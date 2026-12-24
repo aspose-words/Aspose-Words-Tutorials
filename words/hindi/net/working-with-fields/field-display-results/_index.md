@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड प्रदर्शन परिणाम
 
 ## परिचय
@@ -106,14 +100,3 @@ Aspose.Words for .NET के साथ Word दस्तावेज़ों �
 
 ### क्या फ़ील्ड परिणामों को किसी भिन्न प्रारूप में प्रदर्शित करना संभव है?  
 The `DisplayResult` प्रॉपर्टी फ़ॉर्मेटेड आउटपुट प्रदान करती है। यदि आपको किसी भिन्न फ़ॉर्मेट की आवश्यकता है, तो अपनी आवश्यकताओं के आधार पर अतिरिक्त प्रोसेसिंग पर विचार करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

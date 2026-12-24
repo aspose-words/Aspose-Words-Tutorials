@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운 저장 옵션을 사용한 단어 처리
-
 
 "MarkdownSaveOptions를 활용한 단어 처리"는 Aspose.Words for .NET 라이브러리를 사용하여 MarkdownSaveOptions를 활용한 단어 처리 과정을 안내하는 심층적인 자료입니다. 이 자료는 MarkdownSaveOptions를 이해하고 이를 활용하여 Word 문서를 Markdown 형식으로 내보내는 방법을 단계별 설명, 완전한 소스 코드, 그리고 실제 예제를 통해 설명합니다. 이미지 관리, 표 내용 정렬, 스타일 변환 등의 내보내기 옵션을 사용자 지정하는 방법도 배우게 됩니다. 이 자료는 Aspose.Words for .NET을 사용하여 Markdown 내보내기 기능을 애플리케이션에 통합하려는 개발자에게 필수적입니다.
 
@@ -72,12 +65,3 @@
 | [docx를 markdown으로 저장 – LaTeX 수식 포함 전체 가이드](./save-docx-as-markdown-complete-guide-with-latex-equations/) | Aspose.Words for .NET을 사용하여 LaTeX 수식이 포함된 docx를 Markdown으로 변환하는 전체 가이드 |
 | [C#에서 마크다운을 docx로 저장하는 단계별 가이드](./save-markdown-as-docx-in-c-step-by-step-guide/) | Aspose.Words for .NET을 사용하여 C#에서 마크다운을 docx 파일로 저장하는 단계별 가이드 |
 | [docx를 markdown으로 저장 – 이미지 추출 포함 전체 가이드](./save-docx-as-markdown-complete-guide-with-image-extraction/) | Aspose.Words for .NET을 사용하여 이미지 추출과 함께 docx 파일을 markdown 형식으로 저장하는 전체 단계별 가이드 |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

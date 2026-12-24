@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用文档属性
-
 
 ## 文档属性简介
 
@@ -171,14 +164,3 @@ public void useControlCharacters()
 ### 如何在 Aspose.Words for Java 中转换不同的测量单位？
 
 您可以使用 Aspose.Words for Java 中的不同测量单位进行转换 `ConvertUtil` 类。它提供了将英寸转换为点、将点转换为厘米等单位的方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

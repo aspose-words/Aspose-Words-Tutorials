@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Fonts Folders Mặc định
 
 ## Giới thiệu
@@ -100,14 +94,3 @@ Bằng cách thiết lập `FontSettings` đúng cách và đảm bảo phông c
 
 ### Điều gì xảy ra nếu không tìm thấy phông chữ trong thư mục đã chỉ định?
 Aspose.Words sẽ sử dụng phông chữ dự phòng nếu không tìm thấy phông chữ được chỉ định.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

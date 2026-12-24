@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование абзаца в документе Word
 
 ## Введение
@@ -116,14 +110,3 @@ Aspose.Words для .NET — это мощный API для работы с до
 
 ### Где я могу найти более подробную документацию и поддержку?
 Вы можете получить доступ к подробной документации [здесь](https://reference.aspose.com/words/net/) и искать поддержки [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

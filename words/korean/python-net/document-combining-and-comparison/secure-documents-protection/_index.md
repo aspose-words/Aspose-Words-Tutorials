@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 보호 기술을 사용한 문서 보안
-
 
 ## 소개
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## 문서 내용 암호화
 
@@ -100,14 +92,3 @@ Aspose.Words는 문서 내용을 보호하기 위해 AES_256과 같은 암호화
 ### 문서에서 민감한 정보를 영구적으로 제거하려면 어떻게 해야 하나요?
 
 문서에서 민감한 정보를 영구적으로 제거하려면 삭제 기능을 활용하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

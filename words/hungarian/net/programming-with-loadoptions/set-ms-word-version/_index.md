@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ms Word verzió beállítása
 
 ## Bevezetés
@@ -94,15 +88,3 @@ Igen, az Aspose.Words egy átfogó könyvtár, amely lehetővé teszi a Word-dok
 
 ### Hol találok további példákat és dokumentációt?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) további példákért és részletes információkért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

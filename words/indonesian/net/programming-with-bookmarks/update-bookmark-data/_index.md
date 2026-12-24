@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Data Bookmark di Dokumen Word
 
 ## Perkenalan
@@ -132,14 +126,3 @@ Ya, Aspose.Words menyediakan `Remove` metode pada `Bookmarks` koleksi untuk meng
 ### Apakah ada batasan pada konten penanda buku?
 
 Meskipun Anda dapat menyisipkan teks dan bahkan HTML yang diformat dalam bookmark, mungkin ada batasan terkait objek yang rumit seperti gambar atau tabel. Lihat dokumentasi untuk detail spesifik.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: DOCX에서 접근 가능한 PDF 만들기 – 완전한 Aspose 가이드
 url: /ko/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 접근 가능한 PDF 만들기 – 완전한 Aspose 가이드
 
 Word 문서에서 **접근 가능한 PDF**를 만들어야 했지만 어떤 설정을 바꿔야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 접근성은 단순한 유행어가 아니라 많은 산업에서 법적·윤리적 요구사항입니다. 좋은 소식은? Aspose.Words를 사용하면 `.docx` 파일을 몇 줄의 C# 코드만으로 PDF/UA‑2‑준수 파일로 변환할 수 있습니다.
@@ -224,8 +220,3 @@ foreach (var file in docxFiles)
 ![Create accessible PDF example showing the PDF/UA‑2 tag tree in Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="접근 가능한 PDF 예시 - Adobe Acrobat에서 PDF/UA‑2 태그 트리 표시"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

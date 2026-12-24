@@ -22,10 +22,6 @@ title: Converter Word para PDF com Aspose.Words – Guia Completo
 url: /pt/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Word para PDF com Aspose.Words – Guia Completo
 
 Já se perguntou como **converter Word para PDF** sem depender de ferramentas web de terceiros? Talvez você esteja construindo um motor de relatórios automatizado e precise de uma forma confiável de *salvar word como pdf* em tempo real. A boa notícia é que o Aspose.Words torna todo o processo muito simples, e você ainda pode gerar um arquivo compatível com **PDF/UA‑2** — perfeito para requisitos de acessibilidade.
@@ -240,8 +236,3 @@ class Program
 
 **Resultado esperado:**  
 Um arquivo chamado `output.pdf` será criado em `C:\MyFiles`. Ao abri‑lo no Adobe Acrobat, o painel de conformidade exibirá “PDF/A‑2b, PDF/UA‑1”, confirmando que você *converteu word para pdf* com sucesso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

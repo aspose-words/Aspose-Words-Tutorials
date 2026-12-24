@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création et signature d'une nouvelle ligne de signature
 
 ## Introduction
@@ -123,14 +117,3 @@ Vous devrez obtenir un certificat numérique auprès d'une autorité de certific
 
 ### Comment vérifier la signature numérique dans le document ?
 Vous pouvez ouvrir le document signé dans Word et accéder aux détails de la signature pour vérifier l’authenticité et l’intégrité de la signature.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

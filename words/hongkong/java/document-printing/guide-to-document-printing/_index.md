@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件列印指南
-
 
 ## 介紹
 
@@ -181,8 +174,6 @@ try {
 
 ### 在 Java 應用程式中整合文件列印
 
-
-
 開發人員可以將文件列印功能整合到他們的 Java 應用程式中，讓使用者更輕鬆地產生重要文件的列印副本。
 
 ### 自動文件列印
@@ -214,13 +205,3 @@ Aspose.Words for Java 可讓您指定要列印的頁面或頁面範圍。
 ### Aspose.Words for Java 支援雙面列印嗎？
 
 是的，Aspose.Words for Java 提供了雙面列印選項，讓您能夠在紙張的兩面進行列印。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

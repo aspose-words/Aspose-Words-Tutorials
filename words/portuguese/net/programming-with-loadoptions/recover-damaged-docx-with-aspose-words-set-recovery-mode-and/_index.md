@@ -25,10 +25,6 @@ title: Recuperar docx danificado com Aspose.Words – definir modo de recuperaç
 url: /pt/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recuperar docx danificado – Guia Completo do Modo de Recuperação do Aspose.Words
 
 Já se deparou com um arquivo **recover damaged docx** que se recusa a abrir? Você não está sozinho — documentos Word corrompidos aparecem com mais frequência do que gostaríamos, especialmente após desligamentos abruptos ou falhas de rede. A boa notícia? Com Aspose.Words você pode **recover damaged docx** em poucas linhas de código C#, e estará de volta à edição em pouco tempo.
@@ -217,8 +213,3 @@ Feliz codificação, e que seus documentos estejam sempre prontos!
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k revidované verzi
 
 ## Zavedení
@@ -144,14 +138,3 @@ Aspose.Words pro .NET je kompatibilní s širokou škálou verzí .NET. Více in
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 Podporu od komunity Aspose můžete získat na jejich [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

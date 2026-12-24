@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Starta om listnummer
 
 ## Introduktion
@@ -129,17 +123,3 @@ Javisst! Varje listnivå kan ha sina egna formateringsinställningar, såsom tec
 ### Vad händer om jag vill fortsätta numreringen från en tidigare lista istället för att börja om?
 
 Om du vill fortsätta numreringen behöver du inte skapa en kopia av listan. Fortsätt bara att lägga till objekt i den ursprungliga listan.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Altbilgideki Metni Değiştir
 
 ## giriiş
@@ -114,14 +108,3 @@ Evet, Aspose.Words, bulma ve değiştirme işlemleri için düzenli ifadelerin k
 
 ### Bir belgede birden fazla altbilgiyi nasıl idare edebilirim?
 Belgenizde farklı altbilgilere sahip birden fazla bölüm varsa, her bölümü inceleyin ve her altbilgi için metin değiştirmeyi ayrı ayrı uygulayın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

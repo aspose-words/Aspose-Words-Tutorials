@@ -36,10 +36,6 @@ title: Cách tạo tài liệu trống và thêm hình dạng bằng Aspose.Word
 url: /vi/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu trống và thêm các hình dạng với Aspose.Words trong C#
 
 Nếu bạn cần **tạo tài liệu trống** và điền nó bằng đồ họa, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách **chèn hình chữ nhật**, thêm các đối tượng vẽ khác, và sau đó **nhóm nhiều hình dạng** để chúng hoạt động như một đơn vị duy nhất.
@@ -187,8 +183,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Variabel
 
 ## Perkenalan
@@ -101,7 +95,6 @@ Sekarang, mari kita ekstrak variabel dari dokumen kita.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Anggap langkah ini seperti membolak-balik buku dan mencatat semua catatan penting. Kita akan menelusuri dokumen, mengekstrak pasangan kunci-nilai, dan menyimpannya dalam string untuk ditampilkan nanti.
 
 ## Kesimpulan
@@ -124,15 +117,3 @@ Ya, Anda dapat mengintegrasikan Aspose.Words ke dalam aplikasi web, aplikasi des
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Lihat di sini [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) untuk contoh lebih lanjut dan panduan terperinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

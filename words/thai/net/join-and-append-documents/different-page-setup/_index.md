@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าหน้าที่แตกต่างกัน
 
 ## การแนะนำ
@@ -145,15 +139,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.DifferentPageSetup.docx");
 
 ### ฉันจะได้รับความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Words ได้จากที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) หรือเยี่ยมชมพวกเขา [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) เพื่อความช่วยเหลือเพิ่มเติม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

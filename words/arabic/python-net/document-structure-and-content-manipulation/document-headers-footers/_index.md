@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الرؤوس والتذييلات في مستندات Word
 
 تلعب الرؤوس والتذييلات في مستندات Word دورًا محوريًا في توفير السياق والهوية التجارية والمعلومات الإضافية لمحتواك. يمكن أن يُحسّن التعامل مع هذه العناصر باستخدام واجهة برمجة تطبيقات Aspose.Words لـ Python مظهر مستنداتك ووظائفها بشكل ملحوظ. في هذا الدليل التفصيلي، سنستكشف كيفية التعامل مع الرؤوس والتذييلات باستخدام Aspose.Words لـ Python.
-
 
 ## البدء باستخدام Aspose.Words للغة بايثون
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### أين يمكنني معرفة المزيد عن Aspose.Words لـ Python؟
 
 لمزيد من التفاصيل والتوثيق والأمثلة، قم بزيارة [مرجع API لـ Aspose.Words لـ Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

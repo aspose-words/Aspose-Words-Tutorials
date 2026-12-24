@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś węzeł w śledzonym dokumencie
 
 ## Wstęp
@@ -137,14 +131,3 @@ Użyj `StopTrackRevisions` metoda na `Document` sprzeciwu, aby zaprzestać śled
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Words dla .NET?
 
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednotka intervalu mezi popisky na ose grafu
 
 ## Zavedení
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Gratulujeme! Naučili jste se, jak integrovat a manipulovat s grafy pomocí Aspose.Words pro .NET. Tato výkonná knihovna umožňuje vývojářům bez námahy vytvářet dynamické a vizuálně přitažlivé dokumenty.
 
-
 ## Často kladené otázky
 
 ### Co je Aspose.Words pro .NET?
@@ -101,15 +94,3 @@ Pro podporu a diskuze s komunitou navštivte [Fórum Aspose.Words](https://forum
 
 ### Kde si mohu zakoupit licenci pro Aspose.Words pro .NET?
 Můžete si zakoupit licenci [zde](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

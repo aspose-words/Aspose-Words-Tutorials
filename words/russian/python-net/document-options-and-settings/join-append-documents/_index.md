@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные методы объединения и добавления документов
-
 
 ## Введение
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### Где я могу найти более подробную информацию об Aspose.Words для Python?
 
 Для получения более подробной информации, документации и примеров посетите сайт [Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/) страница.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

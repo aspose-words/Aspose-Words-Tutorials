@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить группы ревизий
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words для .NET предлагает такие функции, как 
 ### Как я могу купить Aspose.Words для .NET?
 
 Вы можете приобрести Aspose.Words для .NET [здесь](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

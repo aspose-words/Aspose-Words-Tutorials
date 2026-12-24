@@ -61,10 +61,6 @@ title: ฝังรูปภาพเป็น base64 เมื่อแปล�
 url: /th/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังรูปภาพเป็น base64 เมื่อแปลง DOCX เป็น Markdown ใน Java
 
 เคยต้องการ **embed images as base64** ขณะแปลงไฟล์ Word DOCX เป็น Markdown หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อ Markdown ที่สร้างขึ้นอ้างอิงไฟล์รูปภาพภายนอก ทำให้การพกพาใน static‑site generators หรือ pipeline เอกสารเสียหาย  
@@ -287,11 +283,3 @@ Happy coding, and may your documentation always stay portable and beautifully re
 - [วิธีฝังรูปภาพใน Markdown เมื่อแปลง Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [อัปโหลดรูปภาพไปยัง CDN ขณะแปลง Docx เป็น Markdown เต็มรูปแบบ](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [แปลง Docx เป็น Markdown ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

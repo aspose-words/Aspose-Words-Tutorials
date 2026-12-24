@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 附加節 Word 內容
 
 ## 介紹
@@ -133,13 +127,3 @@ Aspose.Words for .NET 提供了廣泛的功能，包括文件建立、格式化�
 ## 5. 我可以使用 Aspose.Words for .NET 處理其他類型的文件嗎？
 
 是的，Aspose.Words for .NET 支援各種文件格式，包括 DOCX、DOC、RTF、HTML、PDF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Πώς να εξάγετε LaTeX από το Word και να μετατ�
 url: /el/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε LaTeX από το Word και να μετατρέψετε DOCX σε Markdown
 
 Αν χρειάζεστε **πώς να εξάγετε latex** από ένα αρχείο Microsoft Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να μετατρέψετε ένα DOCX που περιέχει εξισώσεις σε ένα καθαρό αρχείο Markdown όπου κάθε εξίσωση αποδίδεται ως LaTeX. Η λύση λειτουργεί με Aspose.Words for Python via `pip`.
@@ -203,8 +199,3 @@ for filename in os.listdir(input_folder):
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Export LaTeX from Word – Convert Word to TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

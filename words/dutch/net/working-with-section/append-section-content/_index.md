@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sectie toevoegen Woordinhoud
 
 ## Invoering
@@ -133,13 +127,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 ## 5. Kan ik andere documenttypen bewerken met Aspose.Words voor .NET?
 
 Ja, Aspose.Words voor .NET ondersteunt verschillende documentformaten, waaronder DOCX, DOC, RTF, HTML, PDF en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

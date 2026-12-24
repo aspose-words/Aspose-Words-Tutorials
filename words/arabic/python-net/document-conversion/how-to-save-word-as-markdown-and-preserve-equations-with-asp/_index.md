@@ -47,10 +47,6 @@ title: كيفية حفظ ملف Word كـ markdown والحفاظ على الم�
 url: /ar/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مستند Word كملف markdown مع الحفاظ على المعادلات باستخدام Aspose.Words للغة Python
 
 إذا كنت بحاجة إلى **حفظ Word كملف markdown** مع الحفاظ على جميع المعادلات دون تغيير، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواءً كنت تنشر مدونات تقنية، أو تبني وثائق لمواقع ثابتة، أو تقوم بترحيل تقارير قديمة، ستتعلم كيفية **تحويل docx إلى markdown** و**تصدير معادلات Word إلى LaTeX** في بضع دقائق.
@@ -191,8 +187,3 @@ for filename in os.listdir(input_dir):
 
 - [كيفية حفظ Markdown من Word – دليل Python كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [تصدير مستندات Word إلى Markdown باستخدام Aspose.Words API لـ .NET مع MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

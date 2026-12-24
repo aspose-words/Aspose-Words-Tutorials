@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorer les images PDF
 
 ## Introduction
@@ -108,15 +102,3 @@ Vous pouvez ouvrir le document de sortie dans un traitement de texte pour confir
 ### Que se passe-t-il si le PDF ne contient pas d’images ?
 
 Le document se charge normalement, sans impact sur le processus. `SkipPdfImages` l'option n'a tout simplement aucun effet dans ce cas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

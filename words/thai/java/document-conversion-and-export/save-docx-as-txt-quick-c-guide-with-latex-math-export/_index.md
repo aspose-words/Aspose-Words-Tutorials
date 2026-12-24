@@ -23,10 +23,6 @@ title: บันทึกไฟล์ docx เป็น txt – คู่มื�
 url: /th/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – คำแนะนำ C# ฉบับสมบูรณ์ (รวมการส่งออกสมการ LaTeX)
 
 เคยสงสัยไหมว่า **บันทึก docx เป็น txt** อย่างไรโดยไม่สูญเสียสมการที่คุณพิมพ์หลายชั่วโมง? คุณไม่ได้เป็นคนเดียวที่มีปัญหานี้ นักพัฒนาจำนวนมากต้องการไฟล์ข้อความธรรมดาจากไฟล์ Word *และ* ตัวแทน LaTeX ที่สะอาดของสมการภายใน ในคู่มือนี้เราจะพาคุณผ่านโซลูชันสั้นกระชับพร้อมใช้งานในระดับผลิตที่ทำได้ทั้งสองอย่างพร้อมกัน
@@ -189,8 +185,3 @@ A: ใช้ `MarkdownSaveOptions` (มีใน Aspose เวอร์ชัน
 ขั้นตอนต่อไป? ลองเชื่อมต่อการแปลงนี้กับ static‑site generator เพื่อสร้างเอกสารพร้อม LaTeX อัตโนมัติ หรือส่งออกไฟล์ TXT ไปยังพาร์เซอร์ที่ดึงสมการเท่านั้นสำหรับฐานข้อมูลเชิงคณิตศาสตร์ คุณยังสามารถสำรวจ **convert word file txt** สำหรับคอร์ปัสหลายภาษา หรือทดลองใช้ flag `convert word math latex` กับงานวิจัยที่ซับซ้อนได้อีกด้วย
 
 หากเจอปัญหาใด ๆ หรือมีการปรับแต่งของคุณเอง อย่าลังเลที่จะคอมเมนต์มา เราขอให้คุณเขียนโค้ดอย่างสนุกสนาน และขอให้ไฟล์ข้อความของคุณสะอาดตลอดเวลา พร้อม LaTeX ที่ไร้ที่ติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

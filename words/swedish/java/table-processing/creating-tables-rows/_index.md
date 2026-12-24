@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tabeller och rader i dokument
-
 
 ## Introduktion
 Att skapa tabeller och rader i dokument är en grundläggande aspekt av dokumentbehandling, och Aspose.Words för Java gör denna uppgift enklare än någonsin. I den här steg-för-steg-guiden kommer vi att utforska hur du använder Aspose.Words för Java för att skapa tabeller och rader i dina dokument. Oavsett om du skapar rapporter, genererar fakturor eller skapar dokument som kräver strukturerad datapresentation, har den här guiden det du behöver.
@@ -127,14 +120,3 @@ Med Aspose.Words för Java kan du spara ditt dokument i olika format, inklusive 
 
 ## Slutsats
 Att skapa tabeller och rader i dokument med Aspose.Words för Java är en kraftfull funktion för dokumentautomation. Med den medföljande källkoden och vägledningen i den här omfattande guiden är du väl rustad för att utnyttja potentialen hos Aspose.Words för Java i dina Java-applikationer. Oavsett om du skapar rapporter, dokument eller presentationer är strukturerad datapresentation bara ett kodavsnitt bort.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

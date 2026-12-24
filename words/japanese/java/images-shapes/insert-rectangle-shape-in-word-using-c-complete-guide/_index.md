@@ -33,10 +33,6 @@ title: C#でWordに長方形の図形を挿入する完全ガイド
 url: /ja/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Word に長方形シェイプを挿入する – 完全ガイド
 
 C# を使用して Word 文書に **insert rectangle shape** を挿入する必要がある場合、このチュートリアルで正確な方法を示します。また、Word で **how to group shapes**、**save document as docx**、そして **how to use Builder** を学び、クリーンで保守しやすいコードを書く方法も学べます。
@@ -221,8 +217,3 @@ Word ドキュメントの自動化を始めませんか？ 例を拡張して�
 - [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words で Word に長方形シェイプを作成する – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

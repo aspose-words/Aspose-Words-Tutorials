@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zjistit pozici u stolu
 
 ## Zavedení
@@ -110,14 +104,3 @@ Pro přístup k vnořeným tabulkám budete muset procházet stromovou strukturo
 ### Je k dispozici zkušební verze?
 
 Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/) nebo a [dočasná licence](https://purchase.aspose.com/temporary-license/) vyzkoušet Aspose.Words pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

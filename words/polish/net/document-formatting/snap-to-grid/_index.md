@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przyciąganie do siatki w dokumencie Word
 
 ## Wstęp
@@ -146,14 +140,3 @@ Nie, włączenie funkcji Przyciągaj do siatki nie ma znaczącego wpływu na wyd
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 Odwiedź [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać szczegółowe informacje i przykłady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 如何恢复 DOCX 文件——使用 Aspose.Words 的完整指南
 url: /zh/python/document-operations/how-to-recover-docx-files-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 DOCX 文件 – 使用 Aspose.Words 的完整指南
 
 如何恢复 docx 文件是许多人至少遇到一次的头疼事——尤其是当关键报告打不开时。如果你曾想过如何在不丢失已投入工作的情况下恢复损坏的 Word 文档，那么你来对地方了。在本教程中，我们将逐步演示 **如何恢复 docx** 文件，向你展示如何 **处理损坏的文件**，并演示在文件恢复后如何 **显示 word 页面计数**。
@@ -202,7 +198,6 @@ if __name__ == "__main__":
 
 ![Diagram showing recovery flow for a corrupted DOCX file](recovery_flow.png "Recovery flow for how to
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中实现的替代方案，每篇都提供完整可运行的代码示例和逐步说明。
@@ -210,8 +205,3 @@ if __name__ == "__main__":
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

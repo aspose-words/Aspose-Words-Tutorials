@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าคอลัมน์เชิงอรรถ
 
 ## การแนะนำ
@@ -89,14 +83,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถดูตัวอย่างการเปลี่ยนแปลงก่อนบันทึกเอกสารได้ไหม  
 ใช่ คุณสามารถใช้ตัวเลือกการแสดงผลของ Aspose.Words เพื่อดูตัวอย่างเอกสารได้ อย่างไรก็ตาม การดำเนินการดังกล่าวต้องมีขั้นตอนและการตั้งค่าเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

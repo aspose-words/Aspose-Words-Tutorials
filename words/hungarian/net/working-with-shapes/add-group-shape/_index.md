@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportos alakzat létrehozása Word dokumentumban az Aspose.Words használatával
 
 Ez az oktatóanyag bemutatja, hogyan hozhat létre és kezelhet csoportos alakzatokat Word-dokumentumokban az Aspose.Words for .NET használatával. Ezzel a hatékony könyvtárral könnyedén kombinálhat több alakzatot, például egy hangsúlyos szegélyfeliratot és egy műveletgombot egyetlen csoportos alakzattá. Az útmutató minden lépést lefed, a dokumentum inicializálásától az alakzatok hozzáadásán és a méretek testreszabásán át a csoportos alakzat Word-fájlba való beszúrásáig. Végül a példa menti a dokumentumot, bemutatva, hogyan integrálhatja zökkenőmentesen a dinamikus alakzatokat a Word-dokumentumokba a vizuálisan vonzó eredmények elérése érdekében.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 1. Aspose.Words letöltése .NET-hez:  
@@ -41,12 +29,3 @@ Ez az oktatóanyag bemutatja, hogyan hozhat létre és kezelhet csoportos alakza
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

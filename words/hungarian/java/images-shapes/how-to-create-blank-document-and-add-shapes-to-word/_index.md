@@ -38,10 +38,6 @@ title: Hogyan hozzunk létre üres dokumentumot, és adjunk hozzá alakzatokat a
 url: /hu/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres dokumentumot és adjunk hozzá alakzatokat a Wordhöz
 
 Ha **üres dokumentumot kell létrehoznod** és azt grafikákkal szeretnéd gazdagítani, ez az útmutató pontosan megmutatja, hogyan. Lépésről lépésre végigvezetünk egy Word fájl létrehozásán az elejétől, és **alakzatok hozzáadását a Wordhöz**, beleértve a **háromszög alakzat beillesztésének** módját, az Aspose.Words for Java használatával.
@@ -188,8 +184,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

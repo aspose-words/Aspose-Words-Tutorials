@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Documentconversie en beveiliging onder de knie krijgen met Aspose.Words Java
 
 ## Invoering
@@ -206,13 +199,3 @@ A: Zorg ervoor dat u een wachtwoord hebt ingesteld met `saveOptions.setPassword(
 
 **V: Hoe los ik problemen op met het laden van gecodeerde documenten?**
 A: Zorg ervoor dat u het juiste wachtwoord gebruikt wanneer u het document laadt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

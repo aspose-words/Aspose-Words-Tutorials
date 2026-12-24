@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставьте пузырьковую диаграмму в Word с помощью Aspose.Words
 
 Легко добавьте пузырьковую диаграмму в документ Word с помощью Aspose.Words для .NET! Это руководство проведет вас через создание нового документа, вставку пузырьковой диаграммы, добавление ряда данных со значениями X, Y и размера, а также сохранение документа. С Aspose.Words программная обработка документов Word никогда не была проще.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 1. Загрузить Aspose.Words для .NET  
@@ -46,12 +34,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

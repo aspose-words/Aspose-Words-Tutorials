@@ -32,10 +32,6 @@ title: 빈 Word 문서를 만들고 ActiveX 버튼을 추가하기 (Java)
 url: /ko/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 ActiveX 버튼을 추가하기 (Java)
 
 프로그램matically **빈 Word 문서를 만들** 필요가 있다면, 이 가이드는 Java와 Aspose.Words를 사용하여 이를 수행하는 방법을 보여줍니다. 또한 **ActiveX 버튼을 추가**, **버튼 캡션 설정**, **버튼 크기 설정** 방법을 배워서 컨트롤이 기대한 대로 보이도록 할 수 있습니다.
@@ -193,8 +189,3 @@ public class ActiveXButtonDemo {
 - [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 만들기 및 콘텐츠 추가](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java를 사용하여 문서에 워터마크 추가](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

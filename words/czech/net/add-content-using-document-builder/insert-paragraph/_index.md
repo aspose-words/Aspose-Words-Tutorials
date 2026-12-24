@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument Wordu pomocí Aspose.Words
 Tento příklad ukazuje, jak programově použít knihovnu Aspose.Words pro .NET k vytvoření dokumentu Word. Pomocí třídy DocumentBuilder můžete do dokumentu vkládat stylizované odstavce s přizpůsobeným nastavením písma. Tato příručka vás provede jednotlivými kroky a zajistí, že budete moci efektivně generovat dokumenty Word pro vaše aplikace.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Nainstalujte knihovnu Aspose.Words:
    - Aspose.Words pro .NET můžete nainstalovat pomocí Správce balíčků NuGet ve Visual Studiu:
@@ -46,13 +34,3 @@ Tento příklad ukazuje, jak programově použít knihovnu Aspose.Words pro .NET
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie czcionki
 
 ## Wstęp
@@ -98,14 +92,3 @@ Użyj wielu `DocumentBuilder` wystąpienia lub przełączaj ustawienia czcionek 
 
 ### Czy Aspose.Words dla platformy .NET obsługuje inne formaty dokumentów oprócz DOCX?
 Tak, obsługuje wiele formatów, w tym PDF, HTML, EPUB i inne. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

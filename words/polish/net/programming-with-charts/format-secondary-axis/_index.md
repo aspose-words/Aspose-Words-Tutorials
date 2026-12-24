@@ -78,23 +78,11 @@ og_description: Dodaj drugą oś X do wykresu liniowego w Word i sformatuj jej e
 og_image_alt: Poradnik pokazujący, jak dodać drugą oś X do wykresu liniowego w Word i sformatować jej etykiety, aby wyświetlały jednostki w tysiącach, przy użyciu Aspose.Words dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatuj drugą oś X i ustaw jednostki wyświetlania na tysiące w wykresach liniowych Word przy użyciu Aspose.Words dla .NET
 Ten samouczek przeprowadza Cię krok po kroku przez tworzenie dokumentu Word zawierającego wykres liniowy, dodawanie drugiej osi X oraz konfigurowanie tej osi tak, aby wyświetlała wartości w tysiącach. Dowiesz się także, jak zastosować niestandardowy format liczbowy do etykiet drugiej osi, co daje precyzyjną kontrolę nad prezentacją danych. Postępuj zgodnie z instrukcjami, aby zwiększyć czytelność wykresów wieloosiowych w raportach Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Nie – kod formatu jest stosowany tylko do osi, którą modyfikujesz (`secon
 
 **Q: Co się stanie, jeśli zapomnę wyczyścić serię demonstracyjną za pomocą `lineChart.Series.Clear();`?**  
 A: Wykres będzie zawierał domyślną serię demonstracyjną oprócz dodanych przez Ciebie, co może spowodować dodatkowe linie i niezgodne kategorie; wyczyszczenie kolekcji zapewnia, że pojawią się tylko zamierzone dane.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

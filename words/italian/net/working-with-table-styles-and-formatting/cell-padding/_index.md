@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cella di tabella di Word con riempimento in Aspose.Words
 
 Aspose.Words per .NET semplifica l'utilizzo dei documenti Word! Questo tutorial illustra come creare una tabella Word con una cella formattata che include una spaziatura interna personalizzata. Utilizzando il potente `DocumentBuilder` Grazie alla classe, puoi definire facilmente la spaziatura interna per le celle della tabella e aggiungere contenuti formattati professionalmente. Che tu stia automatizzando la generazione di report, creando tabelle complesse o creando modelli di Word, Aspose.Words per .NET garantisce che le tue attività siano efficienti e semplici.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per eseguire l'esempio e utilizzare Aspose.Words per .NET, seguire questi passaggi:  
 
@@ -46,12 +34,3 @@ Per eseguire l'esempio e utilizzare Aspose.Words per .NET, seguire questi passag
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

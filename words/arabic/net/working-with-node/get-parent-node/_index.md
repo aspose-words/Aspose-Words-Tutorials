@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على العقدة الأصلية
 
 ## مقدمة
@@ -87,14 +81,3 @@ Console.WriteLine("Section parent is the document: " + (doc == section.ParentNod
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

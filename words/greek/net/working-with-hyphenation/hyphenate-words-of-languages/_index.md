@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λέξεις Γλωσσών με Παύλα
 
 ## Εισαγωγή
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### Πώς μπορώ να χειριστώ πολλές γλώσσες σε ένα μόνο έγγραφο;
 Μπορείτε να καταχωρήσετε πολλά λεξικά με παύλα όπως φαίνεται στο παράδειγμα και το Aspose.Words θα τα χειριστεί ανάλογα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

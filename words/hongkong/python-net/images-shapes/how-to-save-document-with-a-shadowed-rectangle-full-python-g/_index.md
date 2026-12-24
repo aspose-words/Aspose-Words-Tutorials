@@ -28,10 +28,6 @@ title: 如何使用帶陰影矩形儲存檔案 – 完整 Python 指南
 url: /zh-hant/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何以陰影矩形儲存文件 – 完整 Python 指南
 
 有沒有想過 **如何儲存文件** 內含一個漂亮的陰影矩形？也許你正在建立報告產生器，需要額外的視覺效果——你並不孤單。在本教學中，我們將逐步說明 **如何為形狀加入陰影**、**如何建立矩形**、**如何套用陰影**，最後 **如何設定不透明度**，然後實際 **儲存文件**。
@@ -205,8 +201,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

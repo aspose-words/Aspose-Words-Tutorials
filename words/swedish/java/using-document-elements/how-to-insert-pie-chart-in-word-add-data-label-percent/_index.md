@@ -36,10 +36,6 @@ title: hur man infogar ett cirkeldiagram i Word – lägg till datamärkesprocen
 url: /sv/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man infogar cirkeldiagram i Word – lägg till dataetikettprocent
 
 Har du någonsin undrat **hur man infogar cirkeldiagram** i ett Word-dokument utan att kämpa med användargränssnittet? Du är inte ensam. I många rapporteringsscenarier behöver du *lägga till cirkeldiagram i Word* och, ännu viktigare, **visa procent på cirkeldiagram** så att läsarna omedelbart förstår datafördelningen.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Infoga områdesdiagram i Word‑dokument \| Aspose.Words för .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

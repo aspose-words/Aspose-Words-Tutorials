@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie uprawnieniami do dokumentów
-
 
 ## Wstęp
 
@@ -102,13 +95,3 @@ Zarządzanie uprawnieniami do dokumentów jest kluczowe dla zachowania poufnośc
 Teraz, gdy masz już solidne zrozumienie zarządzania uprawnieniami do dokumentów za pomocą Aspose.Words for Java, czas wykorzystać tę wiedzę w praktyce. Ulepsz swoje procesy zarządzania dokumentami i chroń swoje dane z łatwością.
 
 Pamiętaj, że zabezpieczanie dokumentów to proces ciągły, dlatego zachowaj czujność i wykorzystaj potężne funkcje oferowane przez Aspose.Words for Java, aby chronić swoje cenne dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

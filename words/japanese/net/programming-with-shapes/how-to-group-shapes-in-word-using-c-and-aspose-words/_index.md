@@ -32,10 +32,6 @@ title: C# と Aspose.Words を使用して Word で図形をグループ化す�
 url: /ja/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words を使用して Word で図形をグループ化する方法
 
 Word の図形をプログラムで **グループ化** したい場合、このガイドで手順をすべて解説します。矩形の追加、楕円の追加、そしてそれらを単一のグループ図形にまとめる方法を、.NET 用 Aspose.Words ライブラリを使って実演します。
@@ -205,8 +201,3 @@ Happy coding!
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用页眉和页脚
-
 
 在本指南中，我们将带您了解如何在 Aspose.Words for Java 中使用页眉和页脚。页眉和页脚是文档格式化中不可或缺的元素，Aspose.Words 提供了强大的工具，可根据您的需求创建和自定义页眉和页脚。
 
@@ -235,14 +228,3 @@ copyHeadersFootersFromPreviousSection方法源代码
 
 ### 5. 如何开始使用 Aspose.Words for Java？
 首先，请访问 [Aspose.Words Java文档](https://reference.aspose.com/words/java/) 以获得有关使用 API 的全面指导。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,11 +25,6 @@ title: Establecer la devolución de llamada de advertencia en C# – Guía compl
 url: /es/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer callback de advertencia en C# – Guía completa de manejo de fuentes
 
 ¿Alguna vez necesitaste **set warning callback** al cargar un documento Word y te preguntaste cómo *configure default font* al mismo tiempo? No estás solo. En muchos proyectos del mundo real—como generadores automáticos de informes o pipelines de conversión de documentos—las fuentes faltantes pueden romper silenciosamente el diseño, y la única forma de detectar esos problemas es **monitor font changes** mediante un callback de advertencia.
@@ -242,8 +237,3 @@ Ahora tienes un patrón sólido y listo para producción sobre cómo **set warni
 - **Parallel document processing** donde cada hilo obtenga su propio `LoadOptions` para evitar interferencias.
 
 Siéntete libre de experimentar, adaptar el código a tu propia arquitectura y compartir cualquier descubrimiento en los comentarios. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

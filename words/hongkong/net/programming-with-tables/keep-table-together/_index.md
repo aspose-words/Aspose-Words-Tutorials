@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保持桌子齊整
 
 ## 介紹
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### 我可以將其他格式應用於表格同時保持它們一致嗎？  
 絕對地！您可以根據需要格式化表格，同時確保它們保持在一頁上。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

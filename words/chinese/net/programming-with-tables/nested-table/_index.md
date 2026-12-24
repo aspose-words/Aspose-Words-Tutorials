@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 嵌套表
 
 ## 介绍
@@ -147,14 +141,3 @@ Aspose.Words for .NET 与多种 Word 文档格式兼容，包括 DOC、DOCX、RT
 ### 如何获得 Aspose.Words for .NET 的支持？
 
 您可以从 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

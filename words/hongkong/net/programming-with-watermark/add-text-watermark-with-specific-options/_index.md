@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用特定選項新增文字浮水印
 
 ## 介紹
@@ -118,14 +112,3 @@ Aspose.Words 支援一次新增一個浮水印。要新增多個浮水印，您�
 ### 如果我需要半透明水印怎麼辦？
 
 設定 `IsSemitrasparent` 財產 `true` 使您的水印變成半透明的。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

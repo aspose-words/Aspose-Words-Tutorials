@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ne pas enregistrer la puce d'image
 
 ## Introduction
@@ -103,15 +97,3 @@ Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 
 ### Comment acheter une licence pour Aspose.Words pour .NET ?
 Vous pouvez acheter une licence auprès du [Magasin Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Metafile sang Emf hoặc Wmf
 
 ## Giới thiệu
@@ -115,14 +109,3 @@ Hoàn toàn có thể! Bạn có thể lặp qua nhiều tệp HTML, áp dụng 
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/words/net/) và nhận được sự hỗ trợ từ cộng đồng Aspose [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

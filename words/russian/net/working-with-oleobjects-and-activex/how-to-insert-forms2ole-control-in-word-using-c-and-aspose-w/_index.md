@@ -35,10 +35,6 @@ title: Как вставить элемент управления Forms2Ole в 
 url: /ru/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить Forms2Ole control в Word с помощью C# и Aspose.Words
 
 Если вам нужно **вставить Forms2Ole control в Word**, этот учебник покажет, как сделать это с помощью C#. Независимо от того, создаёте ли вы заполняемый шаблон или автоматизируете создание форм, приведённое решение позволяет программно добавить кнопку команды.
@@ -207,8 +203,3 @@ namespace InsertForms2OleDemo
 - [Как вставить кнопку OLE в документ Word с помощью C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [как добавить ActiveX‑элемент в Word с Aspose.Words – пошаговое руководство](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Добавить кнопку команды в документ Word с Aspose.Words – Полное руководство](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

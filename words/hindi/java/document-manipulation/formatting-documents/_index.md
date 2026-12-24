@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में दस्तावेज़ों को फ़ॉर्मेट करना
-
 
 ## जावा के लिए Aspose.Words में दस्तावेज़ों को फ़ॉर्मेट करने का परिचय
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## निष्कर्ष
 
 इस लेख में, हमने Aspose.Words for Java में दस्तावेज़ों को फ़ॉर्मेट करने के विभिन्न पहलुओं का पता लगाया है। इन जानकारियों से लैस होकर, आप अपने Java अनुप्रयोगों के लिए सुंदर फ़ॉर्मेट किए गए दस्तावेज़ बना सकते हैं। [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/) अधिक गहन मार्गदर्शन के लिए.
@@ -190,14 +182,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 ### मैं एशियाई पाठ के लिए पैराग्राफ स्पेसिंग को कैसे अनुकूलित कर सकता हूं?
 
 आप Aspose.Words for Java में प्रासंगिक सेटिंग्स समायोजित करके एशियाई पाठ के लिए पैराग्राफ स्पेसिंग को ठीक कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

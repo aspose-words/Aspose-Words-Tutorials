@@ -20,10 +20,6 @@ title: 如何在 C# 中偵測字型 – 使用 Aspose.Words 的回呼
 url: /zh-hant/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中偵測字型 – 使用 Aspose.Words 的回呼
 
 是否曾經需要以程式方式 **偵測字型** 在 Word 文件中，卻又疑惑為何轉換後某些字元顯示異常？你並不孤單。在許多實務專案——發票產生器、報表匯出工具或批次處理流程中——缺少字型會導致靜默的版面錯誤，且難以除錯。  
@@ -310,8 +306,3 @@ No missing fonts detected.
 ## 小結
 
 我們已說明如何透過將自訂警告回呼接入 Aspose.Words，**偵測 Word 文件中的字型**。此方法輕量且只需要
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit tabulku s ohraničením
 
 ## Zavedení
@@ -117,14 +111,3 @@ Ano, pro ohraničení můžete použít libovolnou barvu zadáním `Color` vlast
 
 ### Je nutné vyčistit stávající hranice před stanovením nových?
 I když to není povinné, vymazání stávajících ohraničení před nastavením nových zajistí, že nová nastavení ohraničení budou použita bez jakéhokoli ovlivnění předchozími styly.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

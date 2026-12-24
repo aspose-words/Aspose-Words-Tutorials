@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนแปลงการอัปเดตแหล่งวัฒนธรรม
 
 ## การแนะนำ
@@ -104,14 +98,3 @@ doc.Save(dataDir + "WorkingWithFields.ChangeFieldUpdateCultureSource.docx");
 
 ### ฉันจะจัดรูปแบบวันที่ในรูปแบบที่แตกต่างกันได้อย่างไร
 คุณสามารถเปลี่ยนรูปแบบรูปแบบวันที่ได้ใน `InsertField` วิธีการโดยการปรับเปลี่ยน `\\@` ค่าสวิตช์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

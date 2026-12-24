@@ -51,10 +51,6 @@ title: Πώς να δημιουργήσετε ένα κενό έγγραφο Wor
 url: /el/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο Word και να προσθέσετε ένα κρυφό σχήμα έλλειψης σε C#
 
 Αν χρειάζεται να **δημιουργήσετε κενό έγγραφο Word** που περιέχει ένα αόρατο γραφικό, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Στο τέλος του tutorial θα έχετε ένα αρχείο .docx που φαίνεται κενό, αλλά στην πραγματικότητα αποθηκεύει ένα σχήμα έλλειψης που είναι κρυφό από τη διάταξη.
@@ -231,8 +227,3 @@ namespace HiddenShapeDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

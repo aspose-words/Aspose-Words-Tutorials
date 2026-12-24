@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst slovník dělení slov pro daný jazyk
 
 ## Zavedení
@@ -117,14 +111,3 @@ Aspose.Words podporuje ukládání dokumentů do různých formátů, včetně P
 ### Potřebuji licenci k používání Aspose.Words?
 
 Ano, Aspose.Words vyžaduje pro plnou funkčnost licenci. Licenci si můžete zakoupit. [zde](https://purchase.aspose.com/buy) nebo si pořídit dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

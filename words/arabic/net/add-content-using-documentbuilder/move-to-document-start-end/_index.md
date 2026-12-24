@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل إلى بداية المستند ونهاية المستند في مستند Word
 
 ## مقدمة
@@ -93,15 +87,3 @@ Aspose.Words for .NET هي مكتبة قوية لإنشاء وتحرير ومع�
 
 ### أين يمكنني العثور على المزيد من الدروس التعليمية حول Aspose.Words لـ .NET؟  
 يمكنك التحقق من [التوثيق](https://reference.aspose.com/words/net/) أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/words/8) لمزيد من المساعدة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

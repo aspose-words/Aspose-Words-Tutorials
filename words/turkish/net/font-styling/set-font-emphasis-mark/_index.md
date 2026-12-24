@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word Belgesinde Vurgu İşaretini Ayarlama
 
 Word belgelerinde vurgu işareti belirlemek, belirli bir metni vurgulamanın ve içeriğinizde öne çıkmasını sağlamanın mükemmel bir yoludur. .NET için Aspose.Words ile, birkaç satır kod kullanarak, dolu dairenin altında olduğu gibi vurgu işaretlerini zahmetsizce uygulayabilirsiniz. Bu örnek, `DocumentBuilder` Word belgelerini düzenlemek, metni vurgu işaretleriyle biçimlendirmek ve sonucu DOCX biçiminde kaydetmek için bu kılavuzu izleyin. Belge biçimlendirme görevlerinizi profesyonel bir hassasiyetle kolaylaştırmak için bu kılavuzu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Sağlanan kod örneğini çalıştırmak ve Aspose.Words for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -51,12 +39,3 @@ Sağlanan kod örneğini çalıştırmak ve Aspose.Words for .NET'i kullanmak i�
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

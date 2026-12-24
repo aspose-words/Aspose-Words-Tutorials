@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज सेटअप के साथ दस्तावेज़ प्रिंट करना
-
 
 ## परिचय
 
@@ -100,14 +93,3 @@ job.print();
 ### मैं मुद्रित दस्तावेज़ को PDF के रूप में कैसे सहेजूँ?
 
 मुद्रित दस्तावेज़ को PDF के रूप में सहेजने के लिए, आप मुद्रण के बाद दस्तावेज़ को PDF फ़ाइल के रूप में सहेजने के लिए Java के लिए Aspose.Words का उपयोग कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

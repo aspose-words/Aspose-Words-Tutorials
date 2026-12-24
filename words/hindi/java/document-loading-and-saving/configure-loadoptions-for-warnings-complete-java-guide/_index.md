@@ -32,10 +32,6 @@ title: चेतावनियों के लिए LoadOptions कॉन्�
 url: /hi/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनियों के लिए LoadOptions को कॉन्फ़िगर करें – पूर्ण जावा गाइड
 
 क्या आपको कभी Aspose.Words for Java के साथ Word दस्तावेज़ खोलते समय **चेतावनियों के लिए LoadOptions को कॉन्फ़िगर** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि जब कोई फ़ॉन्ट गायब होता है तो वह चुपचाप बदल दिया जाता है, जिससे अंतिम PDF का स्वरूप ब्रांड से मेल नहीं खाता। अच्छी खबर? अपने `LoadOptions` में **Java warning callback** जोड़कर आप फ़ॉन्ट‑सब्स्टिट्यूशन की हर चेतावनी को तुरंत पकड़ सकते हैं।
@@ -258,8 +254,3 @@ public class FontSubstitutionDemo {
 - [जावा में Aspose.Words के साथ फ़ॉन्ट सब्स्टिट्यूशन चेतावनियों को कैप्चर करें – पूर्ण गाइड](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Aspose.Words for Java में RTF लोड विकल्प कॉन्फ़िगर करके RTF दस्तावेज़ कैसे लोड करें](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

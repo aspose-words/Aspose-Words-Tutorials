@@ -37,10 +37,6 @@ title: Hoe de vertaler te gebruiken om documentvertaling te automatiseren in C#
 url: /nl/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je vertaler gebruikt om documentvertaling te automatiseren in C#
 
 Als je **how to use translator** nodig hebt voor een snelle, betrouwbare taalconversie, laat deze gids je precies dat zien. Je zult zien hoe je een DOCX‑bestand naar het Spaans vertaalt met behulp van het generatieve model van Google, waardoor een handmatige copy‑paste‑workflow wordt omgezet in een volledig geautomatiseerde documentvertalings‑pipeline.
@@ -197,8 +193,3 @@ Voel je vrij om te experimenteren met andere talen, foutafhandeling toe te voege
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

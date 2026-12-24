@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गणित समीकरण
 
 ## परिचय
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithOfficeMath.MathEquations.docx");
 
 ### मैं .NET के लिए Aspose.Words के अधिक विस्तृत दस्तावेज़ कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज पा सकते हैं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) पृष्ठ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

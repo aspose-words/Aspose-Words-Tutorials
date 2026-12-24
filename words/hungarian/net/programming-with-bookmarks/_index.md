@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás könyvjelzőkkel
-
 
 Az Aspose.Words for .NET oktatóanyagok bemutatják a Word-dokumentumokban található könyvjelzők használatával kapcsolatos különféle funkciókat és programozási technikákat. Ezekben az oktatóanyagokban megtanulhatja, hogyan hozhat létre, nevezhet át, törölhet könyvjelzőket és navigálhat közöttük. Azt is megtanulja, hogyan kinyerheti és cserélheti ki a könyvjelzők tartalmát, valamint hogyan adhat hozzá dinamikus könyvjelzőket és használhatja őket egyéni jelentések létrehozásához.
 
@@ -34,14 +27,3 @@ Ezeket az oktatóanyagokat követve hatékonyan kezelheti a könyvjelzőket Word
 | [Könyvjelzővel ellátott tartalom megjelenítése és elrejtése Word-dokumentumban](./show-hide-bookmarked-content/) | Tanulja meg, hogyan jelenítheti meg és rejtheti el a könyvjelzővel ellátott tartalmat a Word-dokumentumokban az Aspose.Words for .NET használatával ebből a részletes, lépésről lépésre szóló útmutatóból. |
 | [Kibontás Word dokumentumban](./untangle/) | Sajátítsd el a könyvjelzők kibogozását Word dokumentumokban az Aspose.Words for .NET segítségével részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes .NET fejlesztők számára. |
 | [Sor törlése könyvjelzővel Word dokumentumban](./delete-row-by-bookmark/) | Ismerje meg, hogyan törölhet egy sort könyvjelzővel egy Word-dokumentumban az Aspose.Words for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a hatékony dokumentumkezeléshez. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

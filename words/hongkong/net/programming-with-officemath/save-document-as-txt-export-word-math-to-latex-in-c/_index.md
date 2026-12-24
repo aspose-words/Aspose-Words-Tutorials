@@ -19,10 +19,6 @@ title: 將文件另存為 TXT – 在 C# 中將 Word 數學公式匯出為 LaTeX
 url: /zh-hant/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 TXT – 匯出 Word 數學公式為 LaTeX（C#）
 
 有沒有曾經需要 **save document as txt**，同時又想保留精美的公式？你並不是唯一的使用者。Word 內建的「另存為純文字」會直接捨棄 Office Math，留下難以辨識的亂碼。若能保留公式，且以乾淨的 LaTeX 形式輸出，會怎樣？
@@ -223,8 +219,3 @@ A: 預設情況下，`TxtSaveOptions` 會以 UTF‑8 寫入，適用於大多數
 現在你已掌握 **save document as txt** 的技巧，且能在檔案中保留每個公式的乾淨 LaTeX 標記。此方法讓你 **convert Word to LaTeX** 完全不依賴第三方工具，且可從單一檔案擴展至整個資料夾。接下來，你可以探索 **convert word equations to LaTeX** 的批次處理，或深入研究 **export word math latex** 於 HTML 或 Markdown 工作流程中的應用。
 
 盡情實驗吧——替換 `OfficeMathExportMode` 為 MathML、調整換行處理，或將此程式碼片段整合至更大的文件產生流程中。祝開發順利，願你的公式永遠正確渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

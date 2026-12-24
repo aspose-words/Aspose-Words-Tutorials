@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie pól tekstowych w programie Word za pomocą Aspose.Words
 
 ## Wstęp
@@ -144,14 +138,3 @@ Tak, możesz odłączyć pola tekstowe, ustawiając `Next` własność `TextBox`
 
 ### Gdzie mogę znaleźć więcej samouczków dotyczących Aspose.Words dla .NET?
 Więcej samouczków i zasobów znajdziesz na stronie [Strona dokumentacji Aspose.Words dla .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

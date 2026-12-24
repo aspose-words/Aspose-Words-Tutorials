@@ -40,10 +40,6 @@ title: Insérer un diagramme circulaire en Java – Éclater, faire pivoter et m
 url: /fr/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un diagramme circulaire dans Java – Exploser, faire pivoter et mettre en évidence les parts
 
 Vous avez déjà eu besoin d’**insérer un diagramme circulaire** dans un rapport Java mais vous ne saviez pas comment faire ressortir une part ? Vous n’êtes pas seul. Que vous construisiez un tableau de bord, génériez une facture ou visualisiez simplement les résultats d’une enquête, un diagramme circulaire bien stylisé peut transformer des chiffres bruts en informations immédiatement compréhensibles.
@@ -221,14 +217,8 @@ L’exécution du programme crée un fichier nommé **fruit-pie.png**. Ouvrez‑
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

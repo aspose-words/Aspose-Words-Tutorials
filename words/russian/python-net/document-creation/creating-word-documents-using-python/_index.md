@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подробное руководство — Создание документов Word с использованием Python
 
 ## Введение
@@ -172,14 +166,3 @@ Aspose.Words для Python предлагает широкий спектр фу
 ### 8. Подходит ли Aspose.Words для Python для создания сложных документов с несколькими разделами и заголовками?
 
 Да, Aspose.Words for Python предназначен для обработки сложных документов с несколькими разделами, заголовками, колонтитулами и параметрами страницы. Вы можете программно создавать и изменять структуру документа по мере необходимости.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /fr/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploration des notes de bas de page et des notes de fin dans les documents Word
-
 
 Les notes de bas de page et les notes de fin sont des éléments essentiels des documents Word qui vous permettent de fournir des informations ou des références supplémentaires sans perturber le flux principal de votre contenu. Ces outils sont couramment utilisés dans la rédaction universitaire, professionnelle et même créative pour améliorer la clarté et la crédibilité de votre travail. Dans ce guide, nous découvrirons comment utiliser efficacement les notes de bas de page et les notes de fin dans vos documents Word à l'aide de l'API Aspose.Words pour Python.
 
@@ -113,9 +108,3 @@ Vous pouvez réorganiser les notes de bas de page ou les notes de fin par progra
 ### Puis-je convertir des notes de bas de page en notes de fin ?
 
 Oui, vous pouvez convertir des notes de bas de page en notes de fin à l'aide d'Aspose.Words pour Python en supprimant la note de bas de page et en créant une note de fin correspondante à sa place.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

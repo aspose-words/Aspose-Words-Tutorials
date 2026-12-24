@@ -38,10 +38,6 @@ title: Ενεργοποίηση λειτουργίας ανάκτησης για
 url: /el/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση λειτουργίας ανάκτησης για το άνοιγμα ενός κατεστραμμένου εγγράφου Word
 
 Αν χρειάζεται να **ενεργοποιήσετε τη λειτουργία ανάκτησης** κατά το άνοιγμα ενός κατεστραμμένου εγγράφου Word, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Python. Είτε το αρχείο υπέστη ζημιά κατά τη μεταφορά είτε επεξεργάστηκε από ένα μη συμβατό πρόγραμμα, η ενεργοποίηση της λειτουργίας ανάκτησης επιτρέπει στη βιβλιοθήκη να προσπαθήσει να επισκευάσει το έγγραφο αντί να ρίξει εξαίρεση.
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

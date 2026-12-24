@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word में फ़ॉन्ट फ़ॉर्मेटिंग बनाएँ
 
 यह मार्गदर्शिका .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ बनाने और उसे फ़ॉर्मेट करने का एक सरल उदाहरण प्रदान करती है। आप फ़ॉन्ट गुणों जैसे आकार, शैली और रंग को अनुकूलित करना सीखेंगे और फिर दस्तावेज़ में टेक्स्ट लिखेंगे। चरण-दर-चरण निर्देश शुरुआती और अनुभवी डेवलपर्स दोनों के लिए अपने अनुप्रयोगों में Aspose.Words को शामिल करना आसान बनाते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश 
 1. पूर्वापेक्षाएँ: सुनिश्चित करें कि आपकी मशीन पर .NET स्थापित है।
 2. Aspose.Words स्थापित करें: 
@@ -37,13 +25,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование форматирования Markdown в документах Word
-
 
 В современном цифровом мире возможность бесшовной интеграции различных технологий имеет решающее значение. Когда дело доходит до обработки текста, Microsoft Word является популярным выбором, в то время как Markdown приобрел популярность благодаря своей простоте и гибкости. Но что, если бы вы могли объединить эти два? Вот где в игру вступает Aspose.Words для Python. Этот мощный API позволяет вам использовать форматирование Markdown в документах Word, открывая мир возможностей для создания динамичного и визуально привлекательного контента. В этом пошаговом руководстве мы рассмотрим, как добиться этой интеграции с помощью Aspose.Words для Python. Итак, пристегните ремни, поскольку мы отправляемся в это путешествие магии Markdown в Word!
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### Где я могу получить доступ к документации Aspose.Words для Python?
 
 Подробную документацию и ссылки можно найти по адресу [Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

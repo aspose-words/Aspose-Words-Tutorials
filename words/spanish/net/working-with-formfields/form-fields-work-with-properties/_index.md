@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Los campos de formulario funcionan con propiedades
 
 ## Introducción
@@ -130,14 +124,3 @@ Para obtener ayuda, puede visitar el foro de Aspose.Words [aquí](https://forum.
 
 ### ¿Dónde puedo encontrar la documentación de Aspose.Words para .NET?
 Puedes encontrar la documentación completa [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

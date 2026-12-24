@@ -51,10 +51,6 @@ title: Java를 사용하여 Word 문서에서 차트 편집하는 방법
 url: /ko/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에서 차트 편집하기
 
 Word 파일에서 **차트를 편집하는 방법**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 차트 설정을 업데이트하고, 차트 눈금선을 활성화하며, 차트 옵션을 변경하고, 마지막으로 **서식이 손실되지 않도록 업데이트된 문서를 저장**하는 방법을 배울 수 있습니다.
@@ -272,8 +268,3 @@ Aspose.Words는 파일 형식을 추상화하므로 동일한 코드를 `.doc`�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

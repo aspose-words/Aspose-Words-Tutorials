@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la sostituzione senza suffissi
 
 ## Introduzione
@@ -129,14 +123,3 @@ Per supporto, visita il [Forum di supporto di Aspose.Words](https://forum.aspose
 ### È possibile acquistare una licenza temporanea?
 
 Sì, puoi ottenere una licenza temporanea dal [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

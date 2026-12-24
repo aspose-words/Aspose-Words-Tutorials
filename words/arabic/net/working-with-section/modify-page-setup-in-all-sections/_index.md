@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل إعدادات صفحة Word في جميع الأقسام
 
 ## مقدمة
@@ -120,14 +114,3 @@ Aspose.Words for .NET هي مكتبة شاملة للعمل مع مستندات 
 ### 5. هل يمكنني التعامل مع تنسيقات المستندات الأخرى باستخدام Aspose.Words لـ .NET؟
 
 نعم، يدعم Aspose.Words تنسيقات المستندات المتعددة، بما في ذلك DOCX، وDOC، وRTF، وHTML، وPDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

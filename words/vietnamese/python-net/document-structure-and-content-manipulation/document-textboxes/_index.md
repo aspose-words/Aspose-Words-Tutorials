@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện nội dung trực quan bằng hộp văn bản trong tài liệu Word
-
 
 Hộp văn bản là một tính năng mạnh mẽ trong tài liệu Word cho phép bạn tạo bố cục nội dung hấp dẫn và có tổ chức về mặt trực quan. Với Aspose.Words for Python, bạn có thể đưa việc tạo tài liệu của mình lên một tầm cao mới bằng cách tích hợp liền mạch các hộp văn bản vào tài liệu của mình. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách nâng cao nội dung trực quan bằng hộp văn bản bằng cách sử dụng API Python Aspose.Words.
 
@@ -131,13 +124,3 @@ Hoàn toàn được! Bạn có thể chèn siêu liên kết vào nội dung h�
 Có, bạn có thể sao chép hộp văn bản từ một tài liệu và dán nó vào một tài liệu khác bằng cách sử dụng `builder.insert_node` phương pháp.
 
 Với Aspose.Words for Python, bạn có các công cụ để tạo ra các tài liệu hấp dẫn về mặt hình ảnh và có cấu trúc tốt, kết hợp các hộp văn bản một cách liền mạch. Thử nghiệm với các kiểu, bố cục và nội dung khác nhau để tăng cường tác động của tài liệu Word của bạn. Chúc bạn thiết kế tài liệu vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa kích thước PDF bằng cách bỏ qua phông chữ Arial và Times Roman nhúng
 
 ## Giới thiệu
@@ -93,14 +87,3 @@ Aspose.Words cho .NET cung cấp bản dùng thử miễn phí mà bạn có th�
 
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu và hướng dẫn toàn diện [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

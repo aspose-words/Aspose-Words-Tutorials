@@ -25,10 +25,6 @@ title: Aspose betűtípus helyettesítés – Hogyan konfiguráljuk a betűtípu
 url: /hu/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Betűtípus-helyettesítés – Teljes útmutató a betűtípus-beállítások konfigurálásához
 
 Előfordult már, hogy egy dokumentum hirtelen az egyedi betűtípusát egy általánosra cseréli? Ez a **aspose font substitution** munkája – a hiányzó betűtípusok helyettesítése a legközelebbi megtalálhatóval. Praktikus, de ha pontosan tudni akarod, melyik betűtípust cserélte le, akkor a könyvtár figyelmeztetési rendszerét kell használnod, és saját magadnak kell konfigurálnod a betűtípus-beállításokat.
@@ -245,8 +241,3 @@ Boldog kódolást, és legyenek a dokumentumaid mindig a megfelelő betűtípuss
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

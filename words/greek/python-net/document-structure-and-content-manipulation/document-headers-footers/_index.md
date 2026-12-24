@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός κεφαλίδων και υποσέλιδων σε έγγραφα του Word
 
 Οι κεφαλίδες και τα υποσέλιδα στα έγγραφα του Word παίζουν κρίσιμο ρόλο στην παροχή περιεχομένου, επωνυμίας και πρόσθετων πληροφοριών στο περιεχόμενό σας. Η διαχείριση αυτών των στοιχείων χρησιμοποιώντας το Aspose.Words for Python API μπορεί να βελτιώσει σημαντικά την εμφάνιση και τη λειτουργικότητα των εγγράφων σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα εξερευνήσουμε πώς να εργαστείτε με κεφαλίδες και υποσέλιδα χρησιμοποιώντας το Aspose.Words for Python.
-
 
 ## Ξεκινώντας με το Aspose.Words για Python
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### Πού μπορώ να μάθω περισσότερα για το Aspose.Words για Python;
 
 Για πιο λεπτομερή τεκμηρίωση και παραδείγματα, επισκεφθείτε τη διεύθυνση [Aspose.Words για αναφορά API Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

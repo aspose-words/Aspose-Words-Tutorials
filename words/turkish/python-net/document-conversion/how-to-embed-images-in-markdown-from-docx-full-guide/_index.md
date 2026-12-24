@@ -23,10 +23,6 @@ title: DOCX'ten Markdown'a Görselleri Nasıl Gömülür – Tam Kılavuz
 url: /tr/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Markdown'e Görüntü Gömme – Tam Kılavuz
 
 Hiç **görselleri nasıl gömeceğinizi** DOCX dosyasını Markdown'a dönüştürürken merak ettiniz mi? Bu kılavuz, **görselleri nasıl gömeceğinizi** Python ve Aspose.Words kullanarak tam olarak gösteriyor ve kaynak belge kısmen hasar görmüş olsa bile çalışmasını sağlıyor. Ayrıca **convert docx to markdown** konusunu ele alacak, **how to convert docx** açıklayacak, **embed images as base64** örneği sunacak ve **recover corrupted docx** dosyalarını sorunsuz bir şekilde nasıl kurtaracağınızı göstereceğiz.
@@ -184,8 +180,3 @@ Resimler eksikse, şu kontrolleri yapın:
 | **Corrupted DOCX still throws errors** | Dosya şifreli ise `load_options.password` ayarlayın veya dosyayı Word'de açıp yeniden kaydedin. |
 | **Very large images cause huge Markdown files** | Dönüştürmeden önce resimleri yeniden boyutlandırın veya geri çağırmayı Pillow (`PIL.Image`) kullanarak küçültmek üzere değiştirin. |
 | **You need external image files instead of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

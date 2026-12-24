@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betoningar
 
 ## Introduktion
@@ -132,14 +126,3 @@ Absolut! Du kan besöka [Aspose.Words supportforum](https://forum.aspose.com/c/w
 
 ### Hur får jag en tillfällig licens för Aspose.Words för .NET?
 Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att utvärdera bibliotekets fulla kapacitet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

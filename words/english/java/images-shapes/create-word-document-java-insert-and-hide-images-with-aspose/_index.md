@@ -69,10 +69,6 @@ title: Create Word Document Java – Insert and Hide Images with Aspose.Words
 url: /java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Java – Insert and Hide Images with Aspose.Words
 
 Ever wondered how to **create Word document java** projects that need to embed a logo but keep it invisible to the reader? You're not alone. Whether you're generating contracts, reports, or mail‑merge letters, the ability to **insert image into docx** and then **hide image in word** can be a real lifesaver.
@@ -276,17 +272,10 @@ Feel free to experiment, adapt the snippet to your own use case, and let the hid
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

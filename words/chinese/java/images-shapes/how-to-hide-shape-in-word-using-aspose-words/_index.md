@@ -68,10 +68,6 @@ title: 如何使用 Aspose.Words 在 Word 中隐藏形状
 url: /zh/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Word 中隐藏形状
 
 如果您在以编程方式生成文档时需要 **在 Word 中隐藏形状**，Aspose.Words 可以轻松实现。在本指南中，您将看到如何 **创建 Word 文档 aspose**、**插入矩形形状 word**，以及随后隐藏该形状，使其不出现在布局中。我们提供了完整的可运行示例，您可以直接复制粘贴到 IDE 中并立即看到结果。
@@ -285,8 +281,3 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 - [使用 Aspose.Words 在 Java 中以编程方式创建 Word 文档，添加并隐藏形状](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [如何在 Java 中使用 Word 文档隐藏形状](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [使用 Aspose.Words 创建空白 .docx Word 文档并添加隐藏的矩形形状](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث بيانات الإشارة المرجعية في مستند Word
 
 ## مقدمة
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### هل هناك أي قيود على محتوى الإشارة المرجعية؟
 
 مع أنه يمكنك إدراج نص، وحتى تنسيق HTML، ضمن الإشارات المرجعية، إلا أن بعض العناصر المعقدة، مثل الصور أو الجداول، قد تكون محدودة. راجع الوثائق لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

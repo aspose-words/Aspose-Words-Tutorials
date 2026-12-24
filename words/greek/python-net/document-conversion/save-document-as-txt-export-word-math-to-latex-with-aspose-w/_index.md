@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως TXT – Εξαγωγή μαθ�
 url: /el/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT – Εξαγωγή Μαθηματικών Word σε LaTeX με το Aspose.Words
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε ένα έγγραφο ως txt** αλλά ανησυχείτε ότι οι εξισώσεις Office Math θα μετατραπούν σε ακατάληπτο χάος; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να *μετατρέψουν Word σε txt* και να διατηρήσουν τις εξισώσεις αναγνώσιμες. Τα καλά νέα; Με το Aspose.Words for Python μπορείτε να εξάγετε αυτές τις εξισώσεις ως καθαρό LaTeX, κάνοντας το παραγόμενο αρχείο κειμένου φιλικό προς τον άνθρωπο και έτοιμο για περαιτέρω επεξεργασία.
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 ![Αποθήκευση εγγράφου Word ως αρχείο TXT με εξαγωγή μαθηματικών LaTeX](https://example.com/images/save-doc-txt-latex.png "Εικόνα που δείχνει το αρχείο output.txt με εξισώσεις LaTeX μετά τη μετατροπή – αποθήκευση εγγράφου ως txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

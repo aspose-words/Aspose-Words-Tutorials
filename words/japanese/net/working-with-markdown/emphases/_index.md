@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 強調点
 
 ## 導入
@@ -132,14 +126,3 @@ builder.Document.Save(dataDir + "WorkingWithMarkdown.Emphases.md");
 
 ### Aspose.Words for .NET の一時ライセンスを取得するにはどうすればよいですか?
 あなたは [一時ライセンス](https://purchase.aspose.com/temporary-license/) ライブラリの全機能を評価します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

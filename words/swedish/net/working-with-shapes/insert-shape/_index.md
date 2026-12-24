@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga former i Word-dokument med hjälp av Aspose.Words
 Den här guiden visar hur man använder Aspose.Words för .NET för att infoga och manipulera former, till exempel textrutor, i Word-dokument. Du lär dig hur du placerar former absolut eller relativt, ställer in rotationsvinklar och sparar dokumentet i ISO 29500:2008 Transitional DOCX-format med hjälp av... `OoxmlSaveOptions`Det här exemplet förenklar arbetet med former i Word-dokument, vilket gör det möjligt för utvecklare att enkelt skapa visuellt tilltalande innehåll.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 1. Ladda ner Aspose.Words för .NET:  
    Hämta den senaste versionen av Aspose.Words för .NET från [nedladdningssida](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Den här guiden visar hur man använder Aspose.Words för .NET för att infoga o
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

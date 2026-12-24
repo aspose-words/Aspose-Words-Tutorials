@@ -43,10 +43,6 @@ title: Criar txt a partir de documento em C# – Exportar equações para LaTeX
 url: /pt/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar txt a partir de documento em C# – Exportar equações para LaTeX
 
 Já se perguntou como **criar txt a partir de documento** sem perder a matemática que você passou horas digitando? Você não está sozinho. Em muitos pipelines de relatório você precisa de uma versão em texto simples de um arquivo Word, mas ainda quer que as equações sejam renderizadas como LaTeX para que ferramentas subsequentes possam processá‑las.  
@@ -264,8 +260,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Salvar Documento como Txt – Exportar Matemática do Word para LaTeX em C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Salvar docx como txt – Exportar Matemática do Word para LaTeX com C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Salvar Documento como TXT – Guia Completo em C# para Converter DOCX em Texto Simples](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

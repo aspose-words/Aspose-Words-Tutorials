@@ -69,10 +69,6 @@ title: Восстановление повреждённого DOCX и конв�
 url: /ru/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого DOCX и конвертация в PDF с помощью Aspose.Words (Python)
 
 Когда‑нибудь вам приходилось **восстанавливать повреждённые DOCX**‑файлы, которые отказываются открываться в Word? Вы не одиноки — такие документы появляются чаще, чем нам хотелось бы, особенно при работе с автоматизированными конвейерами или загрузками от пользователей. В этом руководстве мы покажем, как спасти повреждённый DOCX, затем **конвертировать DOCX в PDF**, **добавить тень к фигуре**, **сохранить DOCX как Markdown** и, наконец, **экспортировать уравнения в LaTeX** — всё это одним аккуратным скриптом на Python.
@@ -306,8 +302,3 @@ print("All operations completed successfully.")
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

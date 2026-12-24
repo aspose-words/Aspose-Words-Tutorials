@@ -35,10 +35,6 @@ title: วิธีจัดรูปแบบซีรีส์ในแผน�
 url: /th/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบ series ในแผนภูมิเส้นของ Word ด้วย C#
 
 หากคุณต้องการ **how to format series** ในแผนภูมิเส้นของ Word คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธี **create a Word document**, **insert line chart**, และ **apply custom number format** กับค่า Y‑values—ทั้งหมดด้วย Aspose.Words for .NET.
@@ -179,8 +175,3 @@ class Program
 - [สร้างแผนภูมิเส้นใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [แทรกแผนภูมิคอลัมน์ในเอกสาร Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

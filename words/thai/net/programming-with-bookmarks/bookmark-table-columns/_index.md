@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คั่นหน้าคอลัมน์ตารางในเอกสาร Word
 
 ## การแนะนำ
@@ -133,15 +127,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### มี Aspose.Words เวอร์ชันทดลองใช้งานสำหรับ .NET หรือไม่
 ใช่ คุณสามารถรับการทดลองใช้ฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

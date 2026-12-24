@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Főmargó konverziók az Aspose.Words programban Java-hoz: Teljes körű útmutató az oldalbeállításhoz
 
 ## Bevezetés
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Ez az útmutató átfogó áttekintést nyújtott az oldalmargók konvertálásának módjáról az Aspose.Words for Java segítségével. A strukturált megközelítés és a példák követésével hatékonyan kezelheti a dokumentumok elrendezését az alkalmazásaiban.
 
 **Következő lépések:** Fedezze fel az Aspose.Words további funkcióit, hogy tovább javítsa dokumentumfeldolgozási képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

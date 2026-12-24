@@ -47,10 +47,6 @@ title: DOCX'ten Erişilebilir PDF Oluşturun – Tam Programlama Rehberi
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten Erişilebilir PDF Oluşturma – Tam Programlama Kılavuzu
 
 Bir Word dosyasından **erişilebilir PDF** oluşturmanız gerektiğinde hangi ayarları değiştirmeniz gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz—birçok geliştirici, erişilebilirlik bir gereklilik haline geldiğinde bir duvara çarpıyor. İyi haber? Birkaç satır kodla bir DOCX'i tam uyumlu bir PDF/UA‑2 belgesine dönüştürebilir ve **Word'ü PDF olarak kaydet** ve **PDF'i erişilebilir hâle getir** işlemlerini üçüncü‑taraf sıkıntısı olmadan öğrenebilirsiniz.
@@ -270,14 +266,8 @@ Kendi projenizde deneyin, ihtiyaçlarınıza göre seçenekleri ayarlayın ve er
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

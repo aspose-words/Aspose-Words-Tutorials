@@ -46,10 +46,6 @@ title: docx'i txt'ye dönüştür ve Word denklemlerini LaTeX'e dışa aktar
 url: /tr/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt'ye dönüştürme ve Word denklemlerini LaTeX'e aktarma
 
 Matematiksel içeriği koruyarak **docx'i txt'ye dönüştürmeniz** gerekiyorsa, bu rehber size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. Ayrıca **Word denklemlerini LaTeX'e nasıl dönüştüreceğinizi** ve **Word belgesini düz metin olarak nasıl kaydedeceğinizi** tek bir adımda öğreneceksiniz, böylece çıktıyı bilimsel veri akışlarına veya statik site jeneratörlerine besleyebilirsiniz.
@@ -186,8 +182,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [docx'i txt'ye dönüştürme – Word'ü Düz Metin Olarak Kaydetme Tam Kılavuzu](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [docx'i markdown'a dönüştürme – Aspose.Words ile Matematik Denklemlerini LaTeX'e Aktarma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

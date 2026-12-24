@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 優先幅タイプを取得
 
 ## 導入
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### Aspose.Words for .NET を使用するにはライセンスが必要ですか?
 
 はい、Aspose.Words for .NETはライセンス製品です。無料トライアルをご利用いただけます。 [ここ](https://releases.aspose.com/) または一時ライセンス [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

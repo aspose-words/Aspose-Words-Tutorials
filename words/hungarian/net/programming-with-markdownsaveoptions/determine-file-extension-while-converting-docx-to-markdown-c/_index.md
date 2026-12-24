@@ -24,10 +24,6 @@ title: Fájl kiterjesztés meghatározása DOCX konvertálásakor Markdownra –
 url: /hu/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fájl kiterjesztés meghatározása DOCX konvertálásakor Markdown‑ba – Teljes útmutató
 
 Valaha is elgondolkodtál, hogyan **meghatározzuk a fájl kiterjesztését** minden olyan erőforrásra, amely egy DOCX‑ből előjön, amikor Markdown‑ba konvertálod? Nem vagy egyedül. Sok valós projektben **convert docx to markdown**‑ra van szükségünk, minden képet ki kell nyernünk, és a diagramokat éles SVG fájlokként kell megtartani – anélkül, hogy egy titokzatos „resource_3.bin” fájlba torkollna.
@@ -245,8 +241,3 @@ Nyugodtan kísérletezz – cseréld le a `.png`‑t `.jpg`‑ra, ha a fájlmér
 Van kérdésed a széljegyekkel kapcsolatban, vagy szeretnéd megosztani saját módosításaidat? Hagyj egy megjegyzést alább, és jó kódolást!  
 
 ![fájl kiterjesztés meghatározása diagram](determine_file_extension.png){: .align-center alt="fájl kiterjesztés meghatározása példa"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

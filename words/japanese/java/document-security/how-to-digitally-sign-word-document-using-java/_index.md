@@ -30,10 +30,6 @@ title: JavaでWord文書にデジタル署名する方法
 url: /ja/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word ドキュメントにデジタル署名する方法
 
 Java アプリケーションで **digitally sign Word document** が必要な場合、本ガイドでは正確な手順を示します。**digital signature for Word file** の追加方法と、GroupDocs.Signature（または同等のライブラリ）を使用して **add digital signature to docx** を安全に行う方法が分かります。
@@ -266,8 +262,3 @@ Java を使って **digitally sign Word document** する方法、すなわち�
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

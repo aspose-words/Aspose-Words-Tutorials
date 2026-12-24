@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Макет в ячейке
 
 ## Введение
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### Как удалить водяной знак из документа?
 Вы можете удалить водяной знак, найдя его в коллекции фигур документа и вызвав `Remove` метод.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

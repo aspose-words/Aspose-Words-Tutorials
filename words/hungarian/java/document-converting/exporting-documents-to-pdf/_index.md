@@ -10,12 +10,6 @@ url: /hu/java/document-converting/exporting-documents-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum PDF-re konvertálása Aspose.Words for Java segítségével
 
 Ebben a lépésről‑lépésre útmutatóban megtanulja, **hogyan konvertálja a Word dokumentumot PDF-re** az Aspose.Words for Java használatával. Akár dokumentum‑automatizálási szolgáltatást, archiválási megoldást vagy jelentéskészítő motorot épít, ez a tutorial mindent bemutat, amit tudnia kell egy megbízható Java PDF export elvégzéséhez néhány kódsorral.
@@ -111,11 +105,3 @@ A: Igen. Állítsa be a `saveOptions.setCompliance(PdfCompliance.PdfA1b)`-t a PD
 **Utoljára frissítve:** 2025-12-18  
 **Tesztelve ezzel:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

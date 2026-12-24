@@ -55,10 +55,6 @@ title: إنشاء مخطط رادار في مستند Word – دليل C# ال�
 url: /ar/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط رادار في مستند Word – دليل C# كامل
 
 إذا كنت بحاجة إلى **إنشاء مخطط رادار** في ملف Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية **إدراج مخطط في مستند Word** باستخدام Aspose.Words، وتكوين تدرجات المحاور، وإضافة سلاسل البيانات بحيث يكون المخطط جاهزًا للعرض.
@@ -218,8 +214,3 @@ document.Save("RadialChartGraduations.docx");
 - [إدراج مخطط منطقة في مستند Word | Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

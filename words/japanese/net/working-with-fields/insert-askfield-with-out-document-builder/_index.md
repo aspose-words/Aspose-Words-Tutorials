@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントビルダーなしでASKFieldを挿入する
 
 ## 導入
@@ -129,14 +123,3 @@ Aspose.Words の ASK フィールドは、ドキュメントを開いたとき�
 
 ### プロンプトテキストとデフォルトの応答をカスタマイズできますか?
 もちろんです！カスタムプロンプトテキストとデフォルトの応答を設定して、ASK フィールドを特定のニーズに合わせてカスタマイズできます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

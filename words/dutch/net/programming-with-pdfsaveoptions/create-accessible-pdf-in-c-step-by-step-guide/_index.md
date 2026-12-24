@@ -22,10 +22,6 @@ title: Maak een toegankelijke PDF in C# – Stapsgewijze handleiding
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF in C# – Stapsgewijze Gids
 
 Heb je ooit **toegankelijke PDF** bestanden moeten maken vanuit een C#-applicatie, maar wist je niet waar je moest beginnen? Naar mijn ervaring is de grootste hindernis ervoor te zorgen dat de PDF voldoet aan de PDF/UA-standaard en er toch precies uitziet als het oorspronkelijke document.  
@@ -261,8 +257,3 @@ We hebben zojuist **toegankelijke PDF**‑bestanden in C# vanaf nul gemaakt, waa
 * Bouw je inhoud met Aspose’s high‑level objecten (headings, tables) zodat de bibliotheek de tagging automatisch afhandelt.  
 
 Vervolgens kun je verkennen hoe je afbeeldingen met alternatieve tekst toevoegt, PDF/UA‑compatibele lettertypen embedt, of batchverwerking van honderden rapporten automatiseert. Al deze scenario's volgen hetzelfde patroon dat we hebben beschreven — pas gewoon de opslagopties of tagboom aan indien nodig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica bordo contorno
 
 ## Introduzione
@@ -138,14 +132,3 @@ Assolutamente! Puoi usare qualsiasi colore disponibile nel `System.Drawing.Color
 
 ### Come posso allineare al centro la tabella orizzontalmente?  
 IL `table.Alignment = TableAlignment.Center;` riga nel codice centra la tabella orizzontalmente sulla pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

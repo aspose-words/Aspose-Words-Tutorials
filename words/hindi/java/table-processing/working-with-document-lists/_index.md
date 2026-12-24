@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ सूचियों के साथ कार्य करना
-
 
 क्या आप Aspose.Words के साथ Java में दस्तावेज़ हेरफेर की दुनिया में उतरने के लिए तैयार हैं? इस व्यापक गाइड में, हम Java के लिए Aspose.Words का उपयोग करके दस्तावेज़ सूचियों के साथ काम करने की पेचीदगियों का पता लगाएंगे। हम आपको इस बहुमुखी Java API की पूरी शक्ति का उपयोग करने में मदद करने के लिए चरण-दर-चरण निर्देश और स्रोत कोड उदाहरण प्रदान करेंगे। चलिए शुरू करते हैं!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 इस व्यापक गाइड में, हमने Aspose.Words for Java का उपयोग करके दस्तावेज़ सूचियों के साथ काम करने की दुनिया का पता लगाया है। आपने Aspose.Words for Java की शक्ति और लचीलेपन के साथ दस्तावेज़ सूचियों से जानकारी बनाना, संशोधित करना और निकालना सीखा है। आज ही अपने Java प्रोजेक्ट में इन तकनीकों को लागू करना शुरू करें और अपने दस्तावेज़ स्वचालन कार्यों को सुव्यवस्थित करें।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### मैं दस्तावेज़ सूची में बुलेट पॉइंट कैसे जोड़ूँ?
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### क्या Java के लिए Aspose.Words दस्तावेज़ों में तालिकाओं के साथ काम करने का समर्थन करता है?
 हां, Java के लिए Aspose.Words तालिकाओं के साथ काम करने के लिए व्यापक समर्थन प्रदान करता है, जिससे आप आसानी से सारणीबद्ध डेटा बना सकते हैं, संशोधित कर सकते हैं और निकाल सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

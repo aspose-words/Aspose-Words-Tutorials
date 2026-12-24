@@ -50,10 +50,6 @@ title: C# の DocumentBuilder を使用してシェイプを挿入する方法
 url: /ja/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder を使用したシェイプの挿入方法（C#）
 
 .docx ファイルに **DocumentBuilder を使用してシェイプを挿入** したい場合、本チュートリアルでは Aspose.Words for .NET を使った具体的な手順を示します。契約書、レポート、カスタム図表の生成に関わらず、グループシェイプの作成、矩形の追加、結果の保存を数行の C# コードで実現できます。
@@ -255,8 +251,3 @@ Aspose.Words は `ShapeType.Line`、`ShapeType.Arrow`、`ShapeType.Picture` な�
 - [C# で Aspose.Words DocumentBuilder を使用してシェイプを挿入し、複数シェイプをグループ化する方法](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Aspose.Words for .NET を使用した Word 文書へのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET の DocumentBuilder を使用したコンテンツ挿入](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Ładowanie podkreślenia Markdown w Javie – kompletny przewodnik progra
 url: /pl/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie podkreślenia w Markdown w Javie – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **załadować podkreślenie w markdown** podczas konwertowania pliku Markdown na obiekt `Document`, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak **załadować markdown do dokumentu** bez utraty stylu podkreślenia, zapewniając pełne zachowanie oryginalnego formatowania Markdown.
@@ -209,8 +205,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

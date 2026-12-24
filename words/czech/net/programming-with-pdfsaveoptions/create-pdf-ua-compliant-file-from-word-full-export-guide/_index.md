@@ -53,10 +53,6 @@ title: Vytvořte PDF/UA kompatibilní soubor z Wordu – Kompletní průvodce ex
 url: /cs/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru kompatibilního s PDF/UA – Kompletní průvodce exportem
 
 Už jste někdy potřebovali **vytvořit soubor kompatibilní s PDF/UA**, ale nebyli jste si jisti, která nastavení změnit? Nejste v tom sami. Mnoho vývojářů narazí na problém při převodu dokumentu Word na *přístupný* PDF, zejména když je nutná shoda s PDF/UA (Universal Accessibility).
@@ -273,8 +269,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření přístupného PDF z Wordu – kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Vytvoření přístupného PDF v C# – tutoriál o PDF přístupnosti](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

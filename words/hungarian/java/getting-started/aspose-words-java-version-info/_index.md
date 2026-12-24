@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Words verzióinformációinak megjelenítése Java-ban: Fejlesztői útmutató
 
 ## Bevezetés
@@ -164,14 +157,3 @@ A5: Győződjön meg róla, hogy `build.gradle` fájl tartalmazza a megfelelő i
 - **Ingyenes próbaverzió**: [Kezdés most](https://releases.aspose.com/words/java/)
 - **Ideiglenes engedély**: [Gyere ide](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

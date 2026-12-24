@@ -54,10 +54,6 @@ title: Tutorial de LLM local – Cómo invocar un LLM local y ejecutar una verif
 url: /es/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de LLM Local – Llamar a un LLM Local y Ejecutar una Revisión Gramatical
 
 ¿Alguna vez te has preguntado cómo **ejecutar una revisión gramatical** en un archivo Word sin enviar nada a la nube? En este **tutorial de llm local** conectaremos un modelo de lenguaje grande auto‑alojado, cargaremos un archivo `.docx` y dejaremos que la IA ordene la prosa. Sin claves API, sin tráfico externo—solo tu propia máquina haciendo el trabajo pesado.
@@ -262,8 +258,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

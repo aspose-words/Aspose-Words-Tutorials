@@ -33,10 +33,6 @@ title: DOCX konvertálása markdownra Python segítségével – Teljes lépésr
 url: /hu/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása markdownra Python‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **docx konvertálásra markdownra**, de nem tudtad, melyik könyvtár tudja megőrizni a képleteket? Nem vagy egyedül – sok fejlesztő akad el, amikor az alapértelmezett konverterek eltávolítják a matematikát. A jó hír, hogy az Aspose.Words for Python segítségével egyszerűen **docx‑t markdownra konvertálhatsz** *és* a képleteket LaTeX‑ként renderelheted egyszerre.
@@ -263,8 +259,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [DOCX konvertálása markdownra – Matematikai képletek exportálása LaTeX‑be Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan exportáljunk LaTeX‑et Word‑ből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

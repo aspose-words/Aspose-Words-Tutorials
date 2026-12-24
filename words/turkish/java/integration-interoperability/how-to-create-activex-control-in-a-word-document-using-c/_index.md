@@ -61,10 +61,6 @@ title: C# kullanarak bir Word belgesinde ActiveX kontrolü nasıl oluşturulur
 url: /tr/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak bir Word belgesinde ActiveX kontrolü oluşturma
 
 Eğer bir Microsoft Word dosyası içinde **ActiveX kontrolü oluşturmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Word'e düğme ekleme**, düğmenin boyutlarını ayarlama ve kontrolü tıklanabilir hâle getirme işlemlerini kısa, bağımsız bir C# programı ile göreceksiniz.
@@ -252,17 +248,10 @@ Buradan şu konuları keşfedebilirsiniz:
 
 Farklı boyutlarla denemeler yapmaktan çekinmeyin
 
-
 ## Sonra Ne Öğrenmelisin?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [.NET'te Yüzen Görsel ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word में तालिका बॉर्डर संशोधित करें
  
 Aspose.Words for .NET, Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बनाने, संपादित करने और उनमें हेरफेर करने के लिए एक शक्तिशाली लाइब्रेरी है। इस उदाहरण में, आप सीखेंगे कि किसी मौजूदा Word दस्तावेज़ को कैसे प्राप्त करें, पहली तालिका की सीमाओं को कैसे संशोधित करें, और Aspose.Words का उपयोग करके कस्टम फ़ॉर्मेटिंग कैसे लागू करें। यह मार्गदर्शिका आपको मौजूदा सीमाओं को साफ़ करने, तालिका के चारों ओर और अंदर हरे रंग की सीमाएँ लगाने और अपडेट किए गए दस्तावेज़ को सहेजने के बारे में बताती है। इस कार्यक्षमता के साथ, आप Word दस्तावेज़ों में तालिकाओं की प्रस्तुति को कुशलतापूर्वक बढ़ा सकते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 .NET के लिए Aspose.Words के साथ आरंभ करने के लिए, इन चरणों का पालन करें:  
 
@@ -42,12 +30,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

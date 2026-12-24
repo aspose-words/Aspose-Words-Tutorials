@@ -23,10 +23,6 @@ title: แปลง Word เป็น Markdown – คู่มือฉบั�
 url: /th/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น Markdown – คู่มือฉบับสมบูรณ์พร้อมการแยกรูปภาพ
 
 เคยต้องการ **convert Word to markdown** แต่กังวลว่าภาพจะหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจอปัญหานี้เมื่อต้องย้ายเอกสารหรือเว็บไซต์แบบสแตติก และภาพที่หายไปทำให้ทุกอย่างกลายเป็นความยุ่งยาก  
@@ -247,8 +243,3 @@ namespace WordToMarkdownDemo
 - **Custom markdown styling:** ปรับ `MarkdownSaveOptions` (เช่น `ExportHeadersAsHtml`) ให้ตรงกับความคาดหวังของ static‑site generator ของคุณ.  
 
 ลองทดลองได้ตามสบาย, หากเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่าง. ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับสะพานที่ไร้รอยต่อจาก Word ไปยัง markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

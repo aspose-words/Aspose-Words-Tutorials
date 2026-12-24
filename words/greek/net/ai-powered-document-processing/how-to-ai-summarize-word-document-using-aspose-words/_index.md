@@ -45,10 +45,6 @@ title: Πώς να συνοψίσει η AI ένα έγγραφο Word χρησ�
 url: /el/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνοψίσετε αυτόματα ένα έγγραφο Word χρησιμοποιώντας Aspose.Words
 
 Αν χρειάζεστε **ai summarize word document** γρήγορα, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα σε μια πλήρη λύση C#. Είτε δημιουργείτε έναν εξαγωγέα γνώσης είτε μια λειτουργία προεπισκόπησης περιεχομένου, θα μάθετε πώς να **summarize docx file** αυτόματα με ελάχιστο κώδικα.
@@ -237,8 +233,3 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

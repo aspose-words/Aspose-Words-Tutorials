@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trường
 
 ## Giới thiệu
@@ -109,15 +103,3 @@ Có, phương pháp được trình bày ở đây chỉ nhắm mục tiêu cụ
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words ở đâu?
 Ghé thăm [Aspose.Words cho tài liệu API .NET](https://reference.aspose.com/words/net/) và [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8) để được hỗ trợ thêm.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

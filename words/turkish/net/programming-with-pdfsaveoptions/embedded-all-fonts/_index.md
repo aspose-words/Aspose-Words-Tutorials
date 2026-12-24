@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesine Yazı Tiplerini Göm
 
 ## giriiş
@@ -102,14 +96,3 @@ Aspose.Words for .NET ücretsiz deneme sürümü sunuyor, ancak tüm özellikler
 
 ### Aspose.Words for .NET'i kullanarak yazı tiplerini diğer belge biçimlerine gömebilir miyim?
 Evet, Aspose.Words for .NET çeşitli belge biçimlerini destekler ve bunların çoğuna yazı tipleri gömebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks yang Ditandai di Dokumen Word
 
 ## Perkenalan
@@ -130,14 +124,3 @@ Ya, Anda dapat menambahkan teks ke posisi mana pun dengan menavigasi ke simpul y
 
 ### Bagaimana jika saya perlu menambahkan teks dari penanda halaman ke bagian baru?
 Anda dapat membuat bagian baru di dokumen tujuan dan menambahkan teks di sana.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

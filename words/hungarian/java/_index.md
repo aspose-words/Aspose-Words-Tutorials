@@ -10,12 +10,6 @@ url: /hu/java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ### [AI és gépi tanulás integráció](./ai-machine-learning-integration/)
 
 Fedezze fel a legmodernebb dokumentumfunkciókat AI integrációs útmutatókkal. Tanulja meg a szövegösszefoglalás, fordítás és más intelligens dokumentumfeldolgozó funkciók megvalósítását.
@@ -159,14 +153,6 @@ Ezek a képességek a fenti oktatási kategóriákban vannak lefedve, egyetlen f
 Az Aspose.Words for Java lehetővé teszi a fejlesztők számára, hogy minimális erőfeszítéssel fejlett dokumentumkezelő megoldásokat hozzanak létre. Ezek az útmutatók a tudást és gyakorlati példákat nyújtják, amelyekre szüksége van a vállalati szintű dokumentumautomatizálás megvalósításához alkalmazásaiban.
 
 Kezdje el ma átfogó útmutató-gyűjteményünk felfedezését, és alakítsa át a dokumentumfeldolgozási megközelítését az Aspose.Words for Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

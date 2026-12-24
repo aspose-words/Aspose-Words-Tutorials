@@ -37,10 +37,6 @@ title: Aspose.Words kullanarak belgeyi erişilebilir PDF olarak kaydetme
 url: /tr/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak erişilebilir PDF olarak belgeyi kaydetme
 
 Eğer PDF/UA erişilebilirlik standartlarını karşılayarak **belgeyi PDF olarak kaydetmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.Words'ün yerleşik özelliklerini kullanarak Python'da bir Word dosyasından erişilebilir bir PDF oluşturmayı öğreneceksiniz.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python ile Erişilebilir PDF Oluşturma – Tam Adım Adım Kılavuz](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [Word'ü PDF'e dışa aktarma ve erişilebilir PDF/UA oluşturma](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Python'da Word Belgesinden PDF Oluşturma – Adım Adım Kılavuz](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

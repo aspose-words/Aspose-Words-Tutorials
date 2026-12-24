@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de conteúdo claro
 
 ## Introdução
@@ -117,15 +111,3 @@ Marcas de Documento Estruturadas (SDTs) são controles de conteúdo em documento
 ### Onde posso encontrar a documentação do Aspose.Words?
 
 A documentação está disponível [aqui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

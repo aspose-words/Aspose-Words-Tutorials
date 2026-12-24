@@ -38,10 +38,6 @@ title: Word-document opslaan na het bewerken van een donutgrafiek in Java
 url: /nl/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan Word-document na bewerken van donutgrafiek in Java
 
 Als je een **Word-document** moet opslaan dat een aangepaste donutgrafiek bevat, laat deze gids je precies zien hoe. Met slechts een paar regels Java kun je het donutgat aanpassen, de donutgrafiek roteren en vervolgens het resultaat terug naar schijf schrijven.
@@ -185,8 +181,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een kolomgrafiek met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hoe sla je een document op als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Word opslaan met wachtwoord met Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

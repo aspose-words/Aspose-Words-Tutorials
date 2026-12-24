@@ -21,10 +21,6 @@ title: 如何在 C# 中設定 PDF 選項 – 將 Word 轉換為 PDF
 url: /zh-hant/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定 PDF 選項 – 將 Word 轉換為 PDF
 
 有沒有想過在 C# 中**如何設定 PDF**選項，讓 Word 文件變成符合規範且可存取的 PDF？你並非唯一有此需求的人。在許多企業應用程式中，你需要即時**將 Word 轉換為 PDF**，而且結果通常必須通過可存取性稽核 (PDF/UA‑2)。  
@@ -254,8 +250,3 @@ A: 可以——`Document` 會自動偵測格式，因此相同程式碼亦適用
 我們已說明在 C# 中**如何設定 PDF**選項，以**將 Word 轉換為 PDF**、**將 docx 匯出為 PDF**，以及**save word as pdf**，同時確保檔案為**產生可存取的 PDF**。重點在於 `PdfSaveOptions.Compliance` 屬性——若未設定，則可存取性合規僅是空想。  
 
 現在你可以將此程式碼片段整合到 Web 服務、背景工作或桌面工具中。想更進一步？可嘗試加入 OCR 層、數位簽章，或合併多個 PDF——這些主題皆建立在我們今天奠定的基礎上。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

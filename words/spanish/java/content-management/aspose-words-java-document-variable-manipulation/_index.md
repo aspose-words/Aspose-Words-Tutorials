@@ -72,10 +72,6 @@ url: /es/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una plantilla de factura con Aspose.Words para Java
 
 En este tutorial **creará una plantilla de factura** y aprenderá a **manipular variables de documento** con Aspose.Words para Java. Ya sea que esté construyendo un sistema de facturación, generando informes dinámicos o automatizando la creación de contratos, dominar las colecciones de variables le permite inyectar datos personalizados en documentos Word de forma rápida y fiable.
@@ -250,12 +246,3 @@ R: Sí – combine la manipulación de variables con procesamiento por lotes y u
 - [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Manipulación maestra de tablas en documentos Word usando Aspose.Words para Java: Guía completa](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Automatizar la firma de documentos en Java con Aspose.Words: Guía completa](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

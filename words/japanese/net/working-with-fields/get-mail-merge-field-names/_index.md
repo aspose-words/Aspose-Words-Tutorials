@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 差し込み印刷フィールド名を取得する
 
 ## 導入
@@ -118,14 +112,3 @@ Aspose.Words for .NET は、開発者が .NET アプリケーションでプロ�
 
 ### Aspose.Words の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスの申請は、 [Aspose の一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

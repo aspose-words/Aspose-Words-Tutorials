@@ -23,10 +23,6 @@ title: Skapa tillgänglig PDF – Steg‑för‑steg guide för att konvertera W
 url: /sv/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF – Komplett guide
 
 Har du någonsin behövt **create accessible PDF** från ett Word‑dokument men varit osäker på vilka API‑inställningar som faktiskt garanterar PDF/UA‑efterlevnad? Du är inte ensam. I många företag kommer den juridiska avdelningen att avvisa en PDF som inte är märkt för tillgänglighet, även om den visuella layouten ser perfekt ut.  
@@ -202,8 +198,3 @@ Har du en variant du vill dela? Kanske du behöver bädda in en digital signatur
 ![Skärmbild av en tillgänglig PDF öppnad i Adobe Acrobat som visar PDF/UA‑taggen i dokumentegenskaperna](/images/accessible-pdf-properties.png){: .center-image alt="exempel på skapa tillgänglig pdf i Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

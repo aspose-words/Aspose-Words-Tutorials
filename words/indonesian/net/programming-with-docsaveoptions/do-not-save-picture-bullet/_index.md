@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jangan Simpan Gambar Bullet
 
 ## Perkenalan
@@ -103,15 +97,3 @@ Ya, Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/
 
 ### Bagaimana cara membeli lisensi Aspose.Words untuk .NET?
 Anda dapat membeli lisensi dari [Toko Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

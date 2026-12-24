@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar à grade no documento do Word
 
 ## Introdução
@@ -146,14 +140,3 @@ Não, habilitar o Snap to Grid não afeta significativamente o desempenho do doc
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Visite o [documentação](https://reference.aspose.com/words/net/) para obter informações detalhadas e exemplos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

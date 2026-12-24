@@ -64,10 +64,6 @@ title: Vytvoření tvaru textového pole v Javě – Kompletní průvodce přid�
 url: /cs/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření tvaru textového pole v Javě – Kompletní průvodce přidáváním stínů
 
 Už jste se někdy zamysleli, jak **vytvořit tvar textového pole** v Javě a dodat mu elegantní vržený stín? Nejste v tom sami. Ať už generujete zprávy, vytváříte marketingové letáky nebo jen experimentujete se stylováním dokumentů, textové pole se stínem může vašemu výstupu dodat mnohem profesionálnější vzhled.
@@ -281,8 +277,3 @@ Právě jsme prošli kompletním příkladem od začátku do konce, který vám 
 ## Co byste se měli učit dál?
 
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

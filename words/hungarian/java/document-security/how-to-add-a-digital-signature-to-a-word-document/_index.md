@@ -59,10 +59,6 @@ title: Hogyan adjon digitális aláírást egy Word dokumentumhoz
 url: /hu/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon digitális aláírást egy Word dokumentumhoz
 
 Ha digitális aláírásra van szüksége egy szerződéshez, jelentéshez vagy bármely hivatalos dokumentumhoz, ez az útmutató végigvezeti a teljes folyamaton. Megtanulja, hogyan írjon alá egy Word fájlt tanúsítvánnyal, hogyan konfigurálja az XAdES‑EPES beállításokat, és hogyan mentse el az aláírt dokumentumot anélkül, hogy elhagyná a Java projektjét.
@@ -209,8 +205,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

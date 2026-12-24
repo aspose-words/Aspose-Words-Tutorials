@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignoruj tekst wewnątrz wstawianych wersji
 
 ## Wstęp
@@ -101,14 +95,3 @@ Odwiedź [Dokumentacja Aspose.Words dla .NET](https://reference.aspose.com/words
 
 ### Czy istnieje forum społecznościowe umożliwiające dyskusję na temat Aspose.Words w przypadku zapytań związanych z platformą .NET?
 Tak, możesz odwiedzić [Forum Aspose.Words](https://forum.aspose.com/c/words/8) w celu uzyskania wsparcia społeczności i dyskusji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

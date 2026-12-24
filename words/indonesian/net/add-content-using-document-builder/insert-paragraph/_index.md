@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word dengan Aspose.Words
 Contoh ini menunjukkan cara menggunakan pustaka Aspose.Words for .NET untuk membuat dokumen Word secara terprogram. Dengan memanfaatkan kelas DocumentBuilder, Anda dapat menyisipkan paragraf bergaya dengan pengaturan fon yang disesuaikan ke dalam dokumen Anda. Panduan ini akan memandu Anda melalui setiap langkah, memastikan Anda dapat membuat dokumen Word secara efektif untuk aplikasi Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 1. Instal Pustaka Aspose.Words:
    - Anda dapat menginstal Aspose.Words untuk .NET melalui NuGet Package Manager di Visual Studio:
@@ -46,13 +34,3 @@ Contoh ini menunjukkan cara menggunakan pustaka Aspose.Words for .NET untuk memb
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

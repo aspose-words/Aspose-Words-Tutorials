@@ -21,10 +21,6 @@ title: 使用 Aspose.Words 將 docx 另存為 markdown – 完整指南
 url: /zh-hant/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown – 完整程式設計指南
 
 是否曾需要 **將 docx 另存為 markdown**，卻不確定哪個函式庫能完整保留你的方程式？你並非唯一遇到此問題的人；許多開發者在將基於 Word 的內容遷移至靜態網站產生器或文件入口時，都會碰到這道牆。
@@ -203,8 +199,3 @@ A: 是，只要每個執行緒建立獨立的 `Document` 實例。靜態的設�
 祝程式開發順利，願你的文件永遠保持同步！
 
 ![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

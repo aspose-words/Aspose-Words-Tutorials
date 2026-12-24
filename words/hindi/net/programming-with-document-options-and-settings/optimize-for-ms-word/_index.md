@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एमएस वर्ड के लिए अनुकूलित करें
 
 ## परिचय
@@ -91,15 +85,3 @@ doc.Save(dataDir + "WorkingWithDocumentOptionsAndSettings.OptimizeForMsWord.docx
 
 ### अगर मुझे मदद की ज़रूरत पड़े तो क्या होगा?
 यदि आपको कोई समस्या आती है, तो आप हमेशा सहायता ले सकते हैं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

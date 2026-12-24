@@ -22,10 +22,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าจะต้องปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายองค์กร ความสามารถในการเข้าถึงไม่ได้เป็นแค่สิ่งที่ดี—มันเป็นสิ่งจำเป็น โดยเฉพาะเมื่อคุณต้องปฏิบัติตามมาตรฐาน PDF/UA‑2  
@@ -201,8 +197,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 พร้อมรับความท้าทายต่อไปหรือยัง? ลอง **export docx to pdf** พร้อมเพิ่มลายน้ำ, หรือทดลอง **convert word to pdf** ใน Web API ที่ส่งคืน PDF เป็นอาเรย์ไบต์ ความเป็นไปได้ไม่มีที่สิ้นสุดและตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการสร้างเวิร์กโฟลว์เอกสารที่เข้าถึงได้  
 
 *ขอให้สนุกกับการเขียนโค้ดและขอให้ PDF ของคุณอ่านได้เสมอ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

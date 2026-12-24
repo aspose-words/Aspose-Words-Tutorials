@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter la numérotation avec des espaces
 
 ## Introduction
@@ -116,16 +110,3 @@ Cette fonctionnalité spécifique est adaptée à Aspose.Words pour .NET, conçu
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Words pour .NET ?
 Vous pouvez obtenir une licence temporaire auprès du [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) page.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /th/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมไฟล์ Word หลายไฟล์ด้วย Aspose.Words for Java
 
 ## แนะนำการโคลนและรวมเอกสารใน Aspose.Words for Java
@@ -142,11 +136,3 @@ mainDoc.save("Your Directory Path" + "MergedDocument.docx");
 **อัปเดตล่าสุด:** 2026-01-01  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

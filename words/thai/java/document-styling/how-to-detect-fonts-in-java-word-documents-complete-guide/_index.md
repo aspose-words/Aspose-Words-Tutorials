@@ -22,10 +22,6 @@ title: วิธีตรวจจับฟอนต์ในเอกสาร 
 url: /th/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับฟอนต์ในเอกสาร Word ของ Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจจับฟอนต์** ในไฟล์ Word ขณะเขียนโค้ด Java หรือไม่? คุณไม่ได้เป็นคนเดียว—ฟอนต์ที่หายไปสามารถทำให้รายงานที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นข้อความที่อ่านไม่ออก, และนักพัฒนาส่วนใหญ่มักพบปัญหานี้หลังจากเอกสารถูกเผยแพร่แล้ว.  
@@ -206,8 +202,3 @@ public class FontUtils {
 ต่อไป, ลองขยายฟังก์ชันช่วยเหลือเพื่อฝังฟอนต์สำรองโดยอัตโนมัติหรือสร้างรายงานสำหรับทีม QA ของคุณ. คุณอาจสำรวจ **ตารางการแทนที่ฟอนต์** ของ Aspose.Words เพื่อควบคุมได้ละเอียดยิ่งขึ้น.  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้เอกสารของคุณทั้งหมดแสดงผลตามที่คุณต้องการ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

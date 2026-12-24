@@ -9,12 +9,6 @@ url: /vi/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất HTML với Aspose.Words Java: Các tùy chọn nâng cao
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách xuất HTML** từ tài liệu Word bằng Aspose.Words cho Java. Dù bạn cần **lưu Word dưới dạng HTML** để xuất bản trên web hay **chuyển đổi Word sang HTML** để xử lý tiếp theo, các tùy chọn lưu nâng cao cho phép bạn kiểm soát chi tiết đầu ra. Chúng tôi sẽ hướng dẫn từng tùy chọn một cách từng bước, giải thích khi nào nên sử dụng và đưa ra các kịch bản thực tế nơi các cài đặt này tạo ra sự khác biệt.
@@ -248,11 +242,3 @@ Khi bạn cần một biểu diễn chỉ đọc của biểu mẫu để lưu t
 **Cập nhật lần cuối:** 2025-12-19  
 **Đã kiểm tra với:** Aspose.Words cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

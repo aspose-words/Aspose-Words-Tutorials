@@ -7,12 +7,7 @@ weight: 10
 url: /pt/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domine a inteligência do documento
-
 
 ## Compreendendo a inteligência de documentos
 
@@ -308,10 +303,3 @@ Os usuários podem aproveitar bibliotecas Python NLP, como spaCy, em combinaçã
 
 ### Algoritmos de aprendizado de máquina podem ser usados com o Aspose.Words para classificação de documentos?
 Sim, os usuários podem empregar algoritmos de aprendizado de máquina, como os fornecidos pelo scikit-learn, em conjunto com o Aspose.Words para classificar documentos com base em seu conteúdo, ajudando a organizar e categorizar grandes repositórios de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

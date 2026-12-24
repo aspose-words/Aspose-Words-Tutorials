@@ -65,10 +65,6 @@ title: Crear forma de cuadro de texto en Java – Guía completa para añadir so
 url: /es/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear forma de cuadro de texto en Java – Guía completa para agregar sombras
 
 ¿Alguna vez te has preguntado cómo **create text box shape** en Java y darle una elegante sombra paralela? No eres el único. Ya sea que estés generando informes, creando folletos de marketing o simplemente jugando con el estilo de documentos, un cuadro de texto con sombra puede hacer que tu salida se vea mucho más profesional.
@@ -274,8 +270,3 @@ Acabamos de recorrer un ejemplo completo, de extremo a extremo, que te muestra c
 ## ¿Qué deberías aprender a continuación?
 
 - [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

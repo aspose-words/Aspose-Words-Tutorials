@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกการแบ่งหน้าในเอกสาร Word ด้วย Aspose.Words
 ในบทแนะนำเชิงโต้ตอบนี้ คุณจะได้เรียนรู้วิธีการเพิ่มการแบ่งหน้าในเอกสาร Word อย่างโปรแกรมโดยใช้ Aspose.Words for .NET โดยการสร้างอ็อบเจ็กต์ Document และใช้ DocumentBuilder คุณสามารถควบคุมตำแหน่งที่หน้าต่างใหม่เริ่มต้นได้ ซึ่งเป็นสิ่งสำคัญสำหรับการจัดรูปแบบรายงาน ใบแจ้งหนี้ หรือเอกสารหลายส่วนใด ๆ ให้ทำตามตัวอย่างขั้นตอนต่อขั้นตอนเพื่อดูโค้ดทำงานและดูตัวอย่างไฟล์ที่ได้.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: หาก dataDir ไม่มีสแลชต่อท้าย ชื่�
 
 **Q: ฉันสามารถใช้อินสแตนซ์ DocumentBuilder เดียวกันเพื่อแทรกการแบ่งหลายครั้งทั่วทั้งเอกสารได้หรือไม่?**
 A: ได้, DocumentBuilder เดียวกันสามารถใช้ซ้ำได้; ทุกครั้งที่เรียก InsertBreak จะทำการแทรกการแบ่งที่ตำแหน่งเคอร์เซอร์ปัจจุบันของ builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

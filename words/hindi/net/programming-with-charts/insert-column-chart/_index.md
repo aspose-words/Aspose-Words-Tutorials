@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में कॉलम चार्ट डालें
 
 ## परिचय
@@ -94,16 +88,3 @@ doc.Save(dataDir + "InsertColumnChart.docx");
 
 ### मुझे Aspose.Words for .NET के लिए और अधिक सहायता या सहयोग कहां मिल सकता है?
 अधिक सहायता के लिए कृपया यहां जाएं [.NET फ़ोरम के लिए Aspose.Words](https://forum.aspose.com/c/words/8) या Aspose समर्थन से संपर्क करें.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

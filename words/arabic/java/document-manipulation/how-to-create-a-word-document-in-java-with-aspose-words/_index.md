@@ -35,10 +35,6 @@ title: كيفية إنشاء مستند Word في Java باستخدام Aspose.W
 url: /ar/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word في Java**، فإن هذا الدرس يوضح العملية الكاملة من البداية إلى النهاية. ستتعلم كيفية إدراج عنصر تحكم نص عادي، إضافة عنصر نائب، كتابة النص المحيط، وأخيرًا **حفظ المستند إلى ملف**.
@@ -240,7 +236,6 @@ public class InsertSDTDemo {
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -248,8 +243,3 @@ public class InsertSDTDemo {
 - [إنشاء مستند Word في Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [تحسين تحويل المستند إلى نص باستخدام Aspose.Words Java: إتقان الكفاءة والأداء](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [إدراج حقل نموذج إدخال نص في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

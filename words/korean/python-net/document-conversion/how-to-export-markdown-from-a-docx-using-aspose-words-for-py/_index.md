@@ -35,10 +35,6 @@ title: Aspose.Words for Python을 사용하여 DOCX에서 마크다운 내보내
 url: /ko/python/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python을 사용하여 DOCX에서 마크다운 내보내는 방법
 
 Word 문서에서 **마크다운 내보내는 방법**이 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. **docx를 markdown으로 변환하는 방법**, **수식을 LaTeX로 변환하는 방법**, **문서를 txt로 저장하는 방법**, 그리고 **pdf를 저장하는 방법**을 단일 Aspose.Words for Python 스크립트로 확인할 수 있습니다.
@@ -214,8 +210,3 @@ for filename in os.listdir(input_folder):
 - [Aspose.Words를 사용하여 LaTeX와 함께 docx를 markdown으로 저장하는 방법](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [Word에서 LaTeX 내보내기 – DOCX를 Markdown으로 변환](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [PDF 저장 및 DOCX를 Markdown으로 변환하는 방법](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

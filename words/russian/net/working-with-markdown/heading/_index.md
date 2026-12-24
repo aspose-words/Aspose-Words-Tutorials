@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заголовок
 
 ## Введение
@@ -99,14 +93,3 @@ builder.Writeln("Details");
 ### Где я могу найти дополнительную документацию и поддержку?
 
 Подробную документацию можно найти на сайте [здесь](https://reference.aspose.com/words/net/). Для поддержки ознакомьтесь с их [форум](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

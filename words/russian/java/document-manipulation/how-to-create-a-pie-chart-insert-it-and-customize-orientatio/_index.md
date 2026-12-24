@@ -35,10 +35,6 @@ title: Как создать круговую диаграмму, вставит
 url: /ru/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать круговую диаграмму, вставить её и настроить ориентацию в Java
 
 Если вам нужно **создать круговую диаграмму** в документе Word, это руководство покажет, как это сделать. Вы увидите, как **вставить круговую диаграмму**, «взрывать» (выделять) сектор для акцента и **изменить ориентацию диаграммы** простым вращением.
@@ -191,8 +187,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

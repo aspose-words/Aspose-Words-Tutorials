@@ -23,10 +23,6 @@ title: चेतावनियों को कैसे कैप्चर क
 url: /hi/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनियों को कैप्चर कैसे करें – डिफ़ॉल्ट फ़ॉन्ट सेटिंग्स सेट करें
 
 **चेतावनियों को कैसे कैप्चर करें** Aspose.Words के साथ काम करते समय एक सामान्य आवश्यकता है, विशेष रूप से जब आपके दस्तावेज़ विशिष्ट फ़ॉन्ट्स पर निर्भर होते हैं जो लक्ष्य मशीन पर मौजूद नहीं हो सकते। क्या आपने कभी एक DOCX खोला है और सोचा है कि लेआउट क्यों बिगड़ गया? अक्सर उत्तर एक गायब फ़ॉन्ट की चेतावनी में छिपा होता है।  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **कोई चेतावनी नहीं दिखती** जबकि लेआउट गलत दिख रहा है | दस्तावेज़ *एम्बेडेड* फ़ॉन्ट्स का उपयोग कर रहा हो सकता है, जिन्हें Aspose.Words बिना प्रतिस्थापन के रेंडर करता है। | `Document.HasEmbeddedFonts` जांचें और यदि आपको उन्हें किसी अन्य मशीन पर चाहिए तो एम्बेडेड फ़ॉन्ट्स को निकालने पर विचार करें। |
 | **कई चेतावनियाँ** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

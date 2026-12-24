@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen und Formatierung
-
-
 
 ## Einführung in Tabellen und Formatierung in Aspose.Words-Tutorials
 
@@ -48,13 +40,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Wasserzeichen in Dokumenten e
 Erfahren Sie, wie Sie Tabellen mit Aspose.Words für Python für die Datenpräsentation in Word-Dokumenten optimieren. Verbessern Sie Lesbarkeit und visuelle Attraktivität mit Schritt-für-Schritt-Anleitungen und Quellcodebeispielen.
 ### [Dokumenttabellenstile und -formatierung](./document-table-styles-formatting/)
 Erfahren Sie, wie Sie Dokumenttabellen mit Aspose.Words für Python formatieren. Erstellen, anpassen und exportieren Sie Tabellen mit Schritt-für-Schritt-Anleitungen und Codebeispielen. Optimieren Sie Ihre Dokumentpräsentationen noch heute! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

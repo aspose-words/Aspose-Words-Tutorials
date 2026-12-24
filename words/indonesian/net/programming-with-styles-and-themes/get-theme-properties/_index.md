@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Properti Tema Dokumen di Word
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Untuk menerapkan tema baru, Anda perlu mengatur properti tema di `Document` obje
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?
 
 Untuk dukungan, Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/words/8) tempat Anda dapat mengajukan pertanyaan dan menemukan solusi untuk masalah umum.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

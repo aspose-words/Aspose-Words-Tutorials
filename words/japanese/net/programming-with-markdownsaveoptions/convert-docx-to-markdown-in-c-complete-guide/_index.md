@@ -17,10 +17,6 @@ title: C#でDOCXをMarkdownに変換する – 完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでDOCXをMarkdownに変換する
 
 Word の埋め込み画像を保持したまま **DOCX を Markdown に変換** したいことはありませんか？同じ問題に直面した開発者は多く、Word のコンテンツを静的サイトジェネレータやドキュメントリポジトリに移行しようとするときに壁にぶつかります。  
@@ -266,8 +262,3 @@ Another paragraph with **bold** text.
 
 **`ResourceSavingCallback` はスレッドセーフですか？**  
 Aspose.Words は各リソースに対してコールバックを**順次**呼び出すため、基本的にスレッドセーフです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

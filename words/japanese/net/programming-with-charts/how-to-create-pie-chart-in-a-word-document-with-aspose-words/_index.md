@@ -52,10 +52,6 @@ title: Aspose.Words を使用して Word 文書に円グラフを作成する方
 url: /ja/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word 文書に円グラフを作成する方法
 
 プログラムで **円グラフを作成** したい場合、Aspose.Words を使えばシンプルに実現できます。このチュートリアルでは、**Word にチャートを挿入** し、シリーズを設定し、**円グラフにデータ ラベルを追加** し、最後に **円グラフにパーセンテージを表示** させる手順を解説します。最後まで実行すれば、任意の .NET プロジェクトに組み込める完全なサンプルが手に入ります。
@@ -284,8 +280,3 @@ Happy charting!
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

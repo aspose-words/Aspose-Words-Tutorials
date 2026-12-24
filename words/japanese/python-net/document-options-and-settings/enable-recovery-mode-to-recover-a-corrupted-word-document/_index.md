@@ -45,10 +45,6 @@ title: 破損したWord文書を回復するためにリカバリモードを有
 url: /ja/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ドキュメントを復元するためにリカバリーモードを有効にする
 
 Word ファイルを読み込む際に **リカバリーモードを有効に** する必要がある場合、このガイドでは Aspose.Words for Python を使用して正確な手順を示します。リカバリーモードをオンにすることで、例外がスローされるはずの **破損した Word ドキュメントを復元** できます。
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [破損した DOCX の復元 – リカバリーモードを有効にしページ取得までの完全ガイド](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [破損した docx を Aspose.Words で復元 – リカバリーモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

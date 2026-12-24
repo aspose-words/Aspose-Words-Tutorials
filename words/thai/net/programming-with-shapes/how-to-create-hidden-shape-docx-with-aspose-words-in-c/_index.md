@@ -35,10 +35,6 @@ title: วิธีสร้างรูปแบบซ่อนในไฟล�
 url: /th/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ hidden shape docx ด้วย Aspose.Words ใน C#
 
 หากคุณต้องการ **สร้างไฟล์ hidden shape docx** อย่างเป็นโปรแกรมมิ่ง บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอนโดยใช้ Aspose.Words for .NET คุณจะได้เห็นวิธี **ตั้งค่า shape fill color** เพื่อให้รูปปรากฏขณะแก้ไข แล้ว **ซ่อน shape ในเอกสาร Word** เพื่อให้ผู้ใช้ปลายทางไม่เห็นเว้นแต่เปิดการแสดงวัตถุที่ซ่อนอยู่
@@ -166,8 +162,3 @@ class Program
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

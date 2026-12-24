@@ -56,10 +56,6 @@ title: Rechthoekvorm invoegen in Word met C# – volledige gids
 url: /nl/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm invoegen in Word met C# – volledige gids
 
 Als je een **rectangle shape** in een Word‑document wilt **invoegen** met C#, laat deze gids je de exacte stappen zien. Je leert ook **hoe je een shape verbergt** zodat deze niet verschijnt in het uiteindelijke bestand, wat antwoord geeft op de veelgestelde vraag **hide shape in Word** en laat zien hoe je programmatically een **create hidden shape** kunt maken.
@@ -218,8 +214,3 @@ Voel je vrij om te experimenteren met verschillende afmetingen, kleuren en zicht
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

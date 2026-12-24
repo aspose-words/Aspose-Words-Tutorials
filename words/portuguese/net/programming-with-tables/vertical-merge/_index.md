@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclagem vertical
 
 ## Introdução
@@ -124,14 +118,3 @@ Não, o Aspose.Words para .NET funciona independentemente do Microsoft Word. Voc
 
 ### Posso usar o Aspose.Words for .NET para manipular documentos existentes do Word?
 Com certeza! O Aspose.Words para .NET permite que você crie, modifique e gerencie documentos do Word existentes com facilidade.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

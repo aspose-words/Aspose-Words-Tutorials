@@ -22,10 +22,6 @@ title: حفظ المستند كملف TXT – دليل سريع لتصدير م�
 url: /ar/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – دليل سريع لتصدير رياضيات Word
 
 هل احتجت يومًا إلى **save document as txt** لكن لم تكن متأكدًا من كيفية الحفاظ على المعادلات الرياضية سليمة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون تحويل ملف Word غني إلى نص عادي، خاصةً عندما يحتوي هذا الملف على Office Math.  
@@ -221,8 +217,3 @@ txtOpts.setExportHeadersFootersMode(TxtSaveOptions.ExportHeadersFootersMode.CUST
 * **How to save txt** مع صيغ نهاية سطر مخصصة لـ Windows مقابل Unix.  
 
 لا تتردد في ترك تعليق إذا واجهت مشكلة، أو مشاركة نصائحك الخاصة للتعامل مع المعادلات الصعبة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

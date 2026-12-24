@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words for Java 中的邊距轉換：頁面設定完整指南
 
 ## 介紹
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 本指南全面概述了使用 Aspose.Words for Java 轉換頁邊距。透過遵循結構化方法和範例，您可以有效地管理應用程式中的文件佈局。
 
 **後續步驟：** 探索 Aspose.Words 的附加功能，進一步增強您的文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

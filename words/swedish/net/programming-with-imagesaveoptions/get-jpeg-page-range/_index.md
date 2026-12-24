@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta JPEG-sidintervall
 
 ## Introduktion
@@ -92,14 +86,3 @@ Du skulle behöva implementera en förhandsgranskningsmekanism separat, eftersom
 
 ### Hur får jag en tillfällig licens för Aspose.Words?
 Du kan begära en [tillfällig licens här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

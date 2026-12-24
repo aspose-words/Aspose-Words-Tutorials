@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des valeurs de date et d'heure à l'axe d'un graphique
 
 ## Introduction
@@ -134,14 +128,3 @@ Vous pouvez mettre à jour les données du graphique de manière dynamique en ma
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 
 Vous pouvez trouver une documentation plus détaillée [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

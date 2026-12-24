@@ -33,10 +33,6 @@ title: Hogyan exportáljunk PDF-et Wordből az Aspose segítségével – Teljes
 url: /hu/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk PDF-et Word-ből Aspose használatával – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk PDF-et** egy Word fájlból anélkül, hogy elveszítenénk az elrendezést vagy a lebegő képeket? Nem vagy egyedül. Sok projektben—gondolj az automatizált jelentéskészítésre, számlagenerálásra vagy e‑learning tartalomra—egy megbízható PDF előállítása .docx‑ből mindennapi kihívás.  
@@ -197,15 +193,9 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban—például makrók, titk
 
 ![how to export pdf using Aspose.Words – inline figure tags for shapes](/images/how-to-export-pdf-aspose.png)
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word mentése PDF‑ként Aspose.Words‑szel – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word dokumentum fejléc‑lábléc könyvjelzők exportálása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

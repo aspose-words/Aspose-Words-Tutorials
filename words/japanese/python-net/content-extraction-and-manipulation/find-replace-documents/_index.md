@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書における高度な検索と置換テクニック
-
 
 ## Word文書における高度な検索と置換テクニックの紹介
 
@@ -127,14 +120,3 @@ Word文書を効率的に管理・操作するには、多くの場合、検索�
 ### 変更内容を追跡しながらテキストを置き換えることはできますか?
 
 はい、変更を追跡するには、 `revision` Aspose.Wordsの機能です。ドキュメントに加えられたすべての変更を追跡できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

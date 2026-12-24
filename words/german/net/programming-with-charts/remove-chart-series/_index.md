@@ -64,23 +64,11 @@ og_description: Schritt-für-Schritt-Anleitung, um eine Datenreihe aus einem Wor
 og_image_alt: Leitfaden, der zeigt, wie man eine bestimmte Datenreihe aus einem Säulendiagramm in einem Word Document mit Aspose.Words für .NET löscht
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen einer Diagrammserie aus einem Word Document mit Aspose.Words für .NET
 Dieses Tutorial zeigt, wie man ein Word Document erstellt, mit DocumentBuilder ein Säulendiagramm hinzufügt und anschließend eine bestimmte Datenreihe aus diesem Diagramm mit der Methode ChartSeriesCollection.RemoveAt löscht. Am Ende haben Sie ein gespeichertes Dokument, aus dem die unerwünschte Serie entfernt wurde, was Ihnen eine präzise Kontrolle über den Diagramminhalt direkt aus .NET-Code ermöglicht.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Der Code funktioniert für jeden Diagrammtyp, der eine `Series`-Collection un
 
 **Q: Wenn ich die einzige Serie in einem Diagramm entferne, wird das Diagramm trotzdem korrekt gespeichert?**  
 A: Ein Diagramm ohne Serien ist weiterhin ein gültiges `Shape` und wird gespeichert, erscheint jedoch im resultierenden Dokument leer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: حفظ ملف docx كـ markdown – دليل C# الكامل �
 url: /ar/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown – دليل C# كامل
 
 هل احتجت يومًا إلى **حفظ docx كـ markdown** لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور المدمجة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تُزيل التحويل الصور، مما يجعل ملف الـ Markdown يبدو فارغًا. في هذا الدليل سنستعرض حلًا عمليًا لا يقتصر فقط على **تحويل word إلى markdown** بل يُظهر أيضًا **كيفية استخراج الصور**، وإنشاء مجلد **Resources** تلقائيًا، وتكوين خيارات **markdown** بشكل صحيح للحصول على مخرجات نظيفة.
@@ -233,8 +229,3 @@ class Program
 - تعمق أكثر في صيغ التصدير الأخرى لـ Aspose (HTML، PDF) واكتشف كيف يعمل نمط التفويض نفسه معها.
 
 هل لديك سيناريوهات أخرى ترغب في استكشافها؟ اترك تعليقًا أو افتح قضية جديدة في منتديات Aspose. تحويل سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

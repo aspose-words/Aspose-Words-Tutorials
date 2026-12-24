@@ -23,10 +23,6 @@ title: Utwórz siatkę PNG z dokumentu Word – Przewodnik krok po kroku
 url: /pl/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie siatki PNG z dokumentu Word – kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **utworzyć siatkę PNG** z wielostronicowego pliku Word i zastanawiałeś się, jak zrobić to bez ręcznego łączenia obrazów? Nie jesteś sam. W wielu scenariuszach raportowania lub archiwizacji masz długi .docx i chcesz uzyskać jeden obraz, który pokaże kilka stron jednocześnie — pomyśl o arkuszu miniatur lub szybkiej podglądowej podglądzie.  
@@ -195,8 +191,3 @@ Wszystko to opiera się na tych samych podstawowych koncepcjach **konwersji word
 Masz teraz kompletną, gotową do produkcji metodę **tworzenia siatki PNG** z dowolnego wielostronicowego dokumentu Word. Ładując dokument, konfigurując `ImageSaveOptions` pod układ siatki i zapisując jednym wywołaniem, pokryłeś wszystko od **konwersji word na png** po **ustawienie rozdzielczości obrazu** i **zapis docx jako png**.  
 
 Wypróbuj, zmień liczbę kolumn, poeksperymentuj z DPI i zobacz, jak szybko możesz generować profesjonalne arkusze podglądowe. Powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

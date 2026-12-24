@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word
 
 ## Εισαγωγή
@@ -206,13 +200,3 @@ doc.save("output.docx");
 ### 5. Πόσο συχνά ενημερώνεται το Aspose.Words για Java;
 
 Η Aspose δημοσιεύει τακτικά ενημερώσεις και βελτιώσεις στις βιβλιοθήκες της, διασφαλίζοντας βέλτιστη απόδοση και αντιμετωπίζοντας τυχόν προβλήματα που προκύπτουν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

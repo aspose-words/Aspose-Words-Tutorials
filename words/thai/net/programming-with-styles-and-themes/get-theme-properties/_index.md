@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับคุณสมบัติธีมเอกสารใน Word
 
 ## การแนะนำ
@@ -121,14 +115,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/words/8) ที่คุณสามารถสอบถามคำถามและหาแนวทางแก้ไขปัญหาทั่วไปได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

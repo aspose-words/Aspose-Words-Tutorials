@@ -38,10 +38,6 @@ title: Hoe PDF opslaan vanuit DOCX met Aspose.Words (Python)
 url: /nl/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF opslaan vanuit DOCX met Aspose.Words (Python)
 
 Als je **hoe PDF op te slaan** vanuit een DOCX‑bestand nodig hebt, biedt deze gids een complete, kant‑klaar oplossing. Of je nu een document‑generatieservice bouwt of rapport‑exports automatiseert, je leert hoe je **docx opslaan als pdf**, de vormafhandeling beheert, en eindigt met een nette PDF‑output. Je ziet de volledige workflow — van het laden van het bron‑Word‑document tot het configureren van de PDF‑opslaan‑opties die bepalen **hoe vormen te exporteren** — en eindigt met het schrijven van het PDF‑bestand naar schijf. Er zijn geen externe tools nodig, behalve de Aspose.Words‑bibliotheek voor Python.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – DOCX naar PDF converteren in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

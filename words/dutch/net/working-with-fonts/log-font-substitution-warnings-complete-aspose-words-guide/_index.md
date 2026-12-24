@@ -22,10 +22,6 @@ title: Log waarschuwingen voor lettertypevervanging – Complete Aspose.Words-gi
 url: /nl/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Log Font Substitutie Waarschuwingen – Complete Aspose.Words Gids
 
 Het loggen van font‑substitutie‑waarschuwingen is essentieel wanneer je moet garanderen dat een Word‑document er precies hetzelfde uitziet nadat het is geladen door Aspose.Words. Als je je ooit hebt afgevraagd hoe je **ontbrekende lettertypen kunt detecteren** of wilt weten **hoe je ontbrekende lettertypen kunt vastleggen**, ben je hier op de juiste plek.  
@@ -191,8 +187,3 @@ Pak de code, pas de logger aan op jouw stack, en je zult nooit meer verrast word
 - De `FontSettings`‑API van Aspose.Words verkennen om aangepaste fallback‑lettertypen te bieden.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter, en laten we samen het probleem oplossen. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

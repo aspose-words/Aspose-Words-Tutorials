@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Ẩn dấu trang trong tài liệu Word
 
 ## Giới thiệu
@@ -158,9 +154,3 @@ Nếu dấu trang không tồn tại, phương thức sẽ báo lỗi. Đảm b�
 
 ### Làm cách nào tôi có thể nhận được hỗ trợ nếu gặp sự cố?
  Bạn có thể nhận được hỗ trợ từ cộng đồng Aspose[đây](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

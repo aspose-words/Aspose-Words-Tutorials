@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo modulo casella combinata nel documento Word
 
 ## Introduzione
@@ -127,14 +121,3 @@ Sì, Aspose.Words supporta vari campi modulo, come caselle di testo, caselle di 
 
 ### Dove posso trovare ulteriore documentazione?  
 Puoi trovare la documentazione dettagliata su [Pagina di documentazione di Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

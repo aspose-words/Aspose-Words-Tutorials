@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Mail Merge dengan HTML dan Gambar menggunakan Aspose.Words untuk Java
 
 ## Perkenalan
@@ -235,13 +228,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Words untuk Java guna menja
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan Aspose.Words untuk Java dalam proyek gabungan surat Anda, memungkinkan Anda membuat dokumen yang kaya dan dinamis dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación de páginas de documentos como imágenes
-
 
 ## Introducción a Aspose.Words para Java
 
@@ -101,14 +94,3 @@ Sí, Aspose.Words es ideal para el procesamiento de documentos por lotes. Puedes
 ### ¿Dónde puedo encontrar más documentación y ejemplos?
 
 Para obtener documentación completa y ejemplos, visite la Referencia de API de Aspose.Words para Java en [aquí](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

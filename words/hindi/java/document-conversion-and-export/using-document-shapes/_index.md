@@ -10,12 +10,6 @@ url: /hi/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ **insert image shape** कैसे डालें
 
 ## त्वरित उत्तर
@@ -206,11 +200,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 **अंतिम अपडेट:** 2025-12-14  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

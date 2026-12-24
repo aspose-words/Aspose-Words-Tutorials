@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod textového souboru do dokumentu Word
 
 ## Zavedení
@@ -74,14 +68,3 @@ Ano, můžete dávkově zpracovávat více textových souborů pomocí rozhraní
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words?
 Navštivte [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) a [fórum podpory](https://forum.aspose.com/c/words/8) pro více informací a pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

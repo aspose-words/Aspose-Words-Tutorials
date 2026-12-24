@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Docx ke Mhtml dan mengirim email
 
 ## Perkenalan
@@ -107,15 +101,3 @@ Ya, kedua perpustakaan tersebut memerlukan lisensi. Anda bisa mendapatkan lisens
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Anda dapat menemukan dokumentasi terperinci untuk Aspose.Words [Di Sini](https://reference.aspose.com/words/net/) dan untuk Aspose.Email [Di Sini](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

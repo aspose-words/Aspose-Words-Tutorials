@@ -19,10 +19,6 @@ title: WordからPNGを作成する – 完全ステップバイステップガ�
 url: /ja/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from Word – Complete Step‑by‑Step Guide
 
 Word から **png を作成**したいけど、どの API を使えばいいか分からないこと、ありませんか？同じように悩んでいる人は多いです。ドキュメント管理ポータル用のサムネイルジェネレータを作る場合でも、メールに添付する契約書の簡易プレビューが欲しい場合でも、DOCX を PNG 画像に変換する作業は一般的で、時に骨が折れることもあります。
@@ -230,8 +226,3 @@ namespace WordToPngDemo
 DPI、レイアウト、ストリーミングなどを調整し、リアルタイムでサムネイルを返すウェブサービスや、アーカイブ用のデスクトップバッチコンバータなど、さまざまなシナリオに合わせて活用してください。
 
 Got questions about handling large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

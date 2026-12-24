@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir gráfico de colunas em um documento do Word
 
 ## Introdução
@@ -94,16 +88,3 @@ Sim, o Aspose.Words para .NET permite que você salve documentos com gráficos e
 
 ### Onde posso obter mais suporte ou assistência para o Aspose.Words para .NET?
 Para obter mais assistência, visite o [Fórum Aspose.Words para .NET](https://forum.aspose.com/c/words/8) ou entre em contato com o suporte da Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

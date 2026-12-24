@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Web 扩展来扩展文档功能
-
 
 ## 介绍
 
@@ -122,14 +115,3 @@ Aspose.Words 支持多种文档保存格式，包括 DOCX、PDF、HTML 等。您
 ### 有没有办法优化 Web 扩展的性能？
 
 为了优化Web扩展的性能，尽量减少外部请求，使用异步加载，并在不同的浏览器和设备上进行彻底的测试。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

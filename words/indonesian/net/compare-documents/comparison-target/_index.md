@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Target Perbandingan Dalam Dokumen Word
 
 ## Perkenalan
@@ -128,15 +122,3 @@ Tentu saja! Aspose.Words menawarkan berbagai pilihan untuk menyesuaikan perbandi
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 
 Anda dapat memeriksa dokumentasi lengkapnya [Di Sini](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

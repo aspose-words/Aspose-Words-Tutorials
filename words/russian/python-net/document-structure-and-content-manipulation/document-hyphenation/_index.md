@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление переносами и потоком текста в документах Word
 
 Расстановка переносов и поток текста являются важнейшими аспектами, когда дело доходит до создания профессионально выглядящих и хорошо структурированных документов Word. Независимо от того, готовите ли вы отчет, презентацию или любой другой тип документа, обеспечение плавного перехода текста и надлежащей обработки переносов может значительно улучшить читаемость и эстетику вашего контента. В этой статье мы рассмотрим, как эффективно управлять расстановкой переносов и потоком текста с помощью API Aspose.Words for Python. Мы рассмотрим все, от понимания переносов до их программной реализации в ваших документах.
@@ -135,15 +129,3 @@ Aspose.Words позволяет вам выравнивать текст в со
 ### Где я могу получить доступ к документации Aspose.Words для Python?
 
 Доступ к документации API можно получить по адресу [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment optimiser le chargement des PDF en Java avec Aspose.Words : Tutoriel sur le saut d'images
 
 ## Introduction
@@ -162,14 +155,3 @@ N'hésitez pas à explorer les autres fonctionnalités d'Aspose.Words pour bén�
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 En utilisant Aspose.Words pour Java, vous pouvez optimiser vos tâches de traitement PDF et améliorer les performances de vos applications. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนการควบคุมเนื้อหา
 
 ## การแนะนำ
@@ -148,7 +142,6 @@ SDT เป็นองค์ประกอบในเอกสาร Word ท�
 
 ตรวจสอบให้แน่ใจว่า SDT ไม่ถูกซ่อนหรือป้องกัน ตรวจสอบการตั้งค่าเอกสารและให้แน่ใจว่าโค้ดของคุณกำหนดเป้าหมายไปที่ประเภท SDT อย่างถูกต้อง
 
-
 ### ตัวอย่างโค้ดต้นฉบับสำหรับการปรับเปลี่ยนการควบคุมเนื้อหาโดยใช้ Aspose.Words สำหรับ .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 เสร็จเรียบร้อย! คุณได้ปรับเปลี่ยนตัวควบคุมเนื้อหาประเภทต่างๆ ในเอกสาร Word สำเร็จแล้วโดยใช้ Aspose.Words สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

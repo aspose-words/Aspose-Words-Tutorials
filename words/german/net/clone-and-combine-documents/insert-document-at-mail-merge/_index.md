@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument beim Seriendruck einfügen
 
 ## Einführung
@@ -160,14 +154,3 @@ Ja, Aspose.Words unterstützt verschiedene Dateiformate, darunter DOCX, PDF und 
 
 ### Wie gehe ich mit Fehlern beim Einfügen von Dokumenten um?
 Implementieren Sie eine Fehlerbehandlung in Ihrem Rückrufhandler, um alle möglicherweise auftretenden Ausnahmen zu verwalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

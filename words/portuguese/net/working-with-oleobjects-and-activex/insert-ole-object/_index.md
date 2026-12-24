@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir objeto Ole em documento do Word
 
 ## Introdução
@@ -83,14 +77,3 @@ Você pode fornecer um ícone personalizado fornecendo um `Image` objeto como o 
 
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 Você pode encontrar documentação detalhada sobre o [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

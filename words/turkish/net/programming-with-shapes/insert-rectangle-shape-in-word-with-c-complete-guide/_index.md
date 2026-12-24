@@ -56,10 +56,6 @@ title: C# ile Word'e dikdörtgen şekli ekleme – tam kılavuz
 url: /tr/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Word belgesine dikdörtgen şekli ekleme – tam kılavuz
 
 Bir Word belgesine **dikdörtgen şekli eklemeniz** gerektiğinde, bu kılavuz size adım adım gereken işlemleri gösterir. Ayrıca **şekli gizleme** yöntemini öğrenerek şeklin son dosyada görünmemesini sağlayabilir, yaygın olarak sorulan **hide shape in Word** sorusuna yanıt bulabilir ve **create hidden shape** işlemini programatik olarak nasıl yapacağınızı görebilirsiniz.
@@ -218,8 +214,3 @@ Farklı boyutlar, renkler ve görünürlük ayarlarıyla denemeler yapmaktan çe
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

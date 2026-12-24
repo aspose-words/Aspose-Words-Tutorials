@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文档中插入形状
 本指南演示如何使用 Aspose.Words for .NET 在 Word 文档中插入和操作形状（例如文本框）。您将学习如何绝对或相对定位形状、设置旋转角度，以及如何使用以下工具将文档保存为 ISO 29500:2008 过渡 DOCX 格式： `OoxmlSaveOptions`。此示例简化了 Word 文档中形状的处理，使开发人员能够轻松创建具有视觉吸引力的内容。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 1. 下载 Aspose.Words for .NET：  
    从获取最新版本的 Aspose.Words for .NET [下载页面](https://releases。aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

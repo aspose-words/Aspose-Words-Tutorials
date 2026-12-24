@@ -35,10 +35,6 @@ title: Rechteckform erstellen und mehrere Formen in C# gruppieren
 url: /de/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform erstellen und mehrere Formen in C# gruppieren
 
 Wenn Sie in einem Word‑Dokument **eine Rechteckform erstellen** müssen, zeigt dieses Tutorial eine vollständige Lösung. Sie sehen, wie man **mehrere Formen hinzufügt**, **Formen zu einer Gruppe hinzufügt** und **eine Gruppenform einfügt** mithilfe der Aspose.Words‑API für .NET.
@@ -230,8 +226,3 @@ Als Nächstes können Sie verwandte Themen wie **Positionierung von Formen relat
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

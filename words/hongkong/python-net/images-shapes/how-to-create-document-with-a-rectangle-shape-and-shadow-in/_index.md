@@ -49,10 +49,6 @@ title: 如何使用 Python 建立帶有矩形形狀與陰影的文件
 url: /zh-hant/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中建立帶有矩形形狀與陰影的文件
 
 如果您需要 **how to create document** 包含一個已樣式化的矩形，本指南提供完整解決方案。您將看到如何 **add shadow to shape**、設定陰影的顏色，並控制其偏移與模糊——全部使用 Aspose.Words for Python。完成本教學後，您即可產生一個外觀精緻、可直接發佈的 `.docx` 檔案。
@@ -252,8 +248,3 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

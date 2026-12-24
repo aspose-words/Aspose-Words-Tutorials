@@ -54,10 +54,6 @@ title: Zapisz dokument jako DOCX z Aspose.Words – Kompletny przewodnik Java
 url: /pl/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako DOCX przy użyciu Aspose.Words – Kompletny przewodnik Java
 
 Czy kiedykolwiek zastanawiałeś się, jak **save document as docx** jednocześnie dodając odrobinę wizualnego uroku swoim kształtom? Nie jesteś sam. Wielu programistów napotyka trudności, gdy potrzebują szybkiego sposobu na wygenerowanie pliku Word z prostokątem o niestandardowym kolorze wypełnienia i subtelnym cieniem. W tym samouczku przeprowadzimy Cię krok po kroku przez to właśnie — jak wstawić prostokątny kształt, ustawić jego kolor wypełnienia, dostroić przezroczystość i w końcu **save document as docx** jedną linią kodu.
@@ -264,8 +260,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

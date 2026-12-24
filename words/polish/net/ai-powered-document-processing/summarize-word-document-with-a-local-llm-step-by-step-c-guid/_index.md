@@ -26,10 +26,6 @@ title: Podsumuj dokument Word przy użyciu lokalnego LLM – Przewodnik krok po 
 url: /pl/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streszczenie dokumentu Word przy użyciu lokalnego LLM – Kompletny tutorial C#
 
 Czy kiedykolwiek potrzebowałeś **automatycznie podsumować dokument Word**, ale Twoja organizacja odmawia wysyłania danych do chmury? Nie jesteś sam. W wielu regulowanych środowiskach jedynym bezpiecznym rozwiązaniem jest **uruchomienie LLM lokalnie** i pozwolenie mu wykonać ciężką pracę na miejscu. Ten tutorial pokazuje dokładnie, jak **połączyć się z lokalnym LLM**, wczytać plik Word do Aspose.Words i **wygenerować podsumowanie dokumentu** w kilku linijkach C#.
@@ -223,8 +219,3 @@ Teraz wiesz, jak **streszczyć zawartość dokumentu Word** poprzez **połączen
 Co dalej? Spróbuj zamienić wywołanie `Summarize` na `ExtractKeyPhrases` lub `TranslateDocument` – oba są dostępne w `DocumentAI`. Możesz także eksperymentować z różnymi LLM (np. `phi‑3`, `gemma‑2b`), aby porównać jakość i opóźnienia. Wzorzec pozostaje ten sam: wczytaj, połącz, wywołaj i wykorzystaj wynik.
 
 Miłego kodowania, a w razie pytań lub doświadczeń podziel się nimi w komentarzach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

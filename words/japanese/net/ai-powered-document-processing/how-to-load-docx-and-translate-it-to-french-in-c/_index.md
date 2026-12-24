@@ -32,10 +32,6 @@ title: C#でdocxを読み込み、フランス語に翻訳する方法
 url: /ja/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でdocxを読み込み、フランス語に翻訳する方法
 
 別の言語に翻訳するために **how to load docx** ファイルが必要な場合、このガイドでは完全なワークフローを示します。単一の C# プログラムで実行できる実用的な *translate word document* の例を確認できるので、IDE を離れることなく多言語コンテンツを自動化できます。
@@ -266,8 +262,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [C#でAIを使用してdocxをフランス語に翻訳する方法](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [C#でDOCXをロードする方法 – 完全ガイド](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [C#でドキュメントを書き換える方法 – ロード、抽出、編集DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

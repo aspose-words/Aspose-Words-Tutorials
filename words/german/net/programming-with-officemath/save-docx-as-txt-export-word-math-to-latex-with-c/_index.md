@@ -24,10 +24,6 @@ title: DOCX als TXT speichern – Word‑Mathematik nach LaTeX exportieren mit C
 url: /de/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern – Word-Mathematik nach LaTeX exportieren mit C#
 
 Haben Sie jemals **docx als txt speichern** müssen, waren aber besorgt, dass Ihre Gleichungen verschwinden oder in unleserlichen Kauderwelsch verwandelt werden? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn sie versuchen, **word in txt zu konvertieren** für die nachgelagerte Verarbeitung, besonders in wissenschaftlichen oder Bildungs‑Apps, in denen LaTeX‑fertige Formeln ein Muss sind.
@@ -202,8 +198,3 @@ Jetzt, wo Sie diese Konvertierung gemeistert haben, warum nicht verwandte Themen
 Probieren Sie es aus, passen Sie den Code an Ihre Umgebung an, und lassen Sie uns wissen, wie es gelaufen ist. Viel Spaß beim Coden, und möge Ihr LaTeX beim ersten Durchlauf kompilieren!
 
 ![Screenshot einer durch das Speichern von docx als txt erzeugten txt‑Datei, die LaTeX‑Gleichungen zeigt](/images/save-docx-as-txt-latex.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

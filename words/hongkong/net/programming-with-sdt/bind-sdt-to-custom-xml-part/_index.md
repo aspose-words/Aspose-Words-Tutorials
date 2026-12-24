@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 SDT 綁定到自訂 Xml 部分
 
 ## 介紹
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithSdt.BindSDTtoCustomXmlPart.doc");
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多文件？
 您可以在以下位置找到有關 Aspose.Words for .NET 的全面文檔 [Aspose.Words 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

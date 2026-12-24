@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Résoudre les noms de police
 
 ## Introduction
@@ -108,14 +102,3 @@ Cela peut se produire si les polices ne sont pas correctement résolues lors de 
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

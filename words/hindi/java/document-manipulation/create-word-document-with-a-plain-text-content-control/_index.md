@@ -66,10 +66,6 @@ title: सादा टेक्स्ट कंटेंट कंट्रो�
 url: /hi/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सादा पाठ कंटेंट कंट्रोल के साथ Word दस्तावेज़ बनाएं
 
 यदि आपको **Word दस्तावेज़ बनाना** है जिसमें उपयोगकर्ता‑संपादन योग्य क्षेत्र हो, तो सादा पाठ कंटेंट कंट्रोल सबसे भरोसेमंद तरीका है। यह ट्यूटोरियल दिखाता है कि Structured Document Tag (SDT) कैसे डालें, प्लेसहोल्डर सेट करें, और परिणाम को **placeholder वाला docx** के रूप में सहेजें। आप एक पूर्ण, चलाने योग्य Java उदाहरण देखेंगे जो Aspose.Words for Java 23.8 के साथ काम करता है।
@@ -231,8 +227,3 @@ Feel free to adapt the code for your own template engine, and share your results
 - [DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना Aspose.Words for Java में](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word Document Java – शैडो इफ़ेक्ट के साथ रेक्टैंगल शेप जोड़ना](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

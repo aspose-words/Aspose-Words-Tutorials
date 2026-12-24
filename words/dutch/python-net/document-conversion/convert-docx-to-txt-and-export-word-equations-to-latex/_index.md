@@ -45,10 +45,6 @@ title: Converteer docx naar txt en exporteer Word‑vergelijkingen naar LaTeX
 url: /nl/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar txt converteren en Word‑vergelijkingen exporteren naar LaTeX
 
 Als je **docx naar txt** moet converteren terwijl je wiskundige inhoud behoudt, laat deze gids je een complete, kant‑klaar‑te‑gebruiken oplossing zien. Je leert ook **hoe je Word‑vergelijkingen naar LaTeX kunt converteren** en **een Word‑document als platte tekst kunt opslaan** in één stap, zodat je de uitvoer kunt invoeren in wetenschappelijke pipelines of static‑site generators.
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Docx naar txt – Complete gids voor het opslaan van Word als platte tekst](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Docx naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

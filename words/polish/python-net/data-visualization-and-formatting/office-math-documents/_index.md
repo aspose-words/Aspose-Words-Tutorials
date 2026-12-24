@@ -7,12 +7,7 @@ weight: 12
 url: /pl/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystanie Office Math do zaawansowanych wyrażeń matematycznych
-
 
 ## Wprowadzenie do matematyki biurowej
 
@@ -163,9 +158,3 @@ Oczywiście, możesz wstawiać szeroką gamę złożonych wyrażeń matematyczny
 ### Gdzie mogę znaleźć więcej materiałów na temat pracy z Aspose.Words dla języka Python?
 
 Aby uzyskać bardziej szczegółową dokumentację i przykłady, odwiedź stronę[Aspose.Words dla API Pythona Odwołania](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

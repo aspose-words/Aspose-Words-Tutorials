@@ -10,12 +10,6 @@ url: /pl/java/document-converting/document-conversion-saveoptions/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz epub z docx przy użyciu Aspose.Words SaveOptions (Java)
 
 ## Wprowadzenie
@@ -162,11 +156,3 @@ Teraz wiesz, jak **utworzyć epub z docx** przy użyciu Aspose.Words dla Javy, m
 **Ostatnia aktualizacja:** 2026-02-19  
 **Testowano z:** Aspose.Words 24.12 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

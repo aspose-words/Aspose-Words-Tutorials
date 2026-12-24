@@ -52,10 +52,6 @@ title: docx को markdown में परिवर्तित करते �
 url: /hi/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown में बदलते समय रिज़ॉल्यूशन कैसे सेट करें
 
 क्या आपको कभी **docx को markdown में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी समीकरणों, छवियों और फ़ॉर्मेटिंग को बिना किसी झंझट के संभाल सकती है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—स्टैटिक साइट जेनरेटर, डाक्यूमेंटेशन पाइपलाइन, या बस कंटेंट को वर्ज़न‑कंट्रोल‑फ़्रेंडली फॉर्मेट में ले जाने—में Word फ़ाइल को साफ़ Markdown में बदलना एक सामान्य आवश्यकता है।
@@ -260,10 +256,3 @@ A: Office Math के लिए LaTeX एक्सपोर्ट संस्�
 - [Aspose Words For Java का उपयोग करके Docx को Markdown में कैसे बदलें](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Docx को Markdown में बदलें और गणितीय समीकरणों को LaTeX में एक्सपोर्ट करें](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Docx को Markdown में बदलें: इमेज एक्सट्रैक्शन के साथ Java गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

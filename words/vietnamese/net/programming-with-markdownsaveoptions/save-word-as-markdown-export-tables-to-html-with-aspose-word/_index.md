@@ -75,10 +75,6 @@ title: Lưu Word dưới dạng Markdown – Xuất bảng sang HTML với Aspos
 url: /vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Xuất Bảng sang HTML với Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save Word as markdown** trong khi giữ nguyên giao diện bảng giống như trong file `.docx` gốc? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, định dạng markdown là lựa chọn lý tưởng cho việc kiểm soát phiên bản, nhưng các bộ chuyển đổi markdown tích hợp thường loại bỏ bảng hoặc chuyển chúng thành văn bản thuần.  
@@ -260,8 +256,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

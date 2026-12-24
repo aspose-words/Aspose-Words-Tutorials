@@ -57,10 +57,6 @@ title: KI-Dokumentenzusammenfassung in C# – vollständiger Leitfaden
 url: /de/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # KI‑Dokumentenzusammenfassung in C# – vollständiger Leitfaden
 
 Wenn Sie **KI‑Dokumentenzusammenfassung** für eine Word‑Datei benötigen, zeigt Ihnen dieses Tutorial, wie Sie dies in C# von Anfang bis Ende umsetzen. Sie lernen, wie Sie **eine docx‑Datei laden**, Zusammenfassungsoptionen konfigurieren und entweder OpenAI oder Google aufrufen, um **summarize text openai**‑Stil oder **summarize docx google**‑Stil zu verwenden.
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

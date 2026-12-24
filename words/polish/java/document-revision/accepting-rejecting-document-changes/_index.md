@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akceptowanie i odrzucanie zmian w dokumencie
-
 
 ## Wprowadzenie do Aspose.Words dla Javy
 
@@ -102,14 +95,3 @@ Niestety, zaakceptowanych lub odrzuconych zmian nie można łatwo cofnąć w bib
 ### Gdzie mogę znaleźć więcej informacji i dokumentację dotyczącą Aspose.Words dla Java?
 
 Aby uzyskać szczegółową dokumentację i przykłady, odwiedź stronę [Aspose.Words dla Java API Reference](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

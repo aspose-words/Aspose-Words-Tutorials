@@ -22,10 +22,6 @@ title: C#로 DOCX 파일의 문법을 수정하는 방법 – 전체 단계별 �
 url: /ko/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 DOCX 파일의 문법을 수정하는 방법 – 전체 단계별 가이드
 
 Word를 직접 열지 않고도 워드 문서의 **문법을 수정하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서, 계약서, 혹은 대량 생성된 편지의 교정을 자동화해야 하며, 수동으로 수행하면 자동화의 목적에 어긋납니다.
@@ -259,8 +255,3 @@ class Program
 이제 C#를 사용하여 DOCX 파일의 **문법을 수정하는 방법**에 대한 완전한 예제가 준비되었습니다. 문서를 로드하고, **문법 검사기**를 실행하고, **문법 문제를 검사**한 뒤 **c# grammar correction**을 적용하고 최종적으로 저장함으로써 모든 .NET 애플리케이션에서 교정을 자동화할 수 있습니다.
 
 코드를 실행해 보고, AI 모델을 조정하거나 더 큰 문서 생성 서비스에 연결해 보세요—자동 편집기가 준비되었습니다. 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

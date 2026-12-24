@@ -70,23 +70,11 @@ og_description: Adicionar um comentário de autor a um parágrafo específico e 
 og_image_alt: Guia que mostra como adicionar um comentário a um parágrafo em um documento Word usando Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir um Comment em um Parágrafo Específico em um Documento Word usando Aspose.Words
 Com Aspose.Words for .NET você pode adicionar comentários a arquivos Word programaticamente. Este tutorial demonstra a criação de um novo documento, a inserção de três parágrafos, a localização do segundo parágrafo e a anexação de um comentário que inclui informações de autor e data. Por fim, o documento é salvo como um arquivo DOCX preservando o comentário.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Neste trecho o comentário está vinculado ao `Paragraph` inteiro via `Append
 
 **Q: Preciso inserir manualmente os marcadores de comentário ou o `AppendChild` cuida disso?**  
 A: `AppendChild` adiciona o nó `Comment` à coleção de filhos do parágrafo, e o Aspose.Words gera automaticamente os marcadores de início/fim de comentário necessários quando o documento é salvo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

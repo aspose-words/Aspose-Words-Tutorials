@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovení číslování stránek
 
 ## Zavedení
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Tento úryvek kódu importuje `Aspose.Words` jmenný prostor, který poskytuje přístup k základním třídám pro manipulaci s dokumenty. Kromě toho importujeme `Aspose.Words.Settings` jmenný prostor, který nabízí možnosti pro přizpůsobení chování dokumentu.
-
 
 Nyní se pojďme ponořit do praktických kroků spojených s restartováním číslování stránek v dokumentech:
 
@@ -118,14 +111,3 @@ Rozhodně! Aspose.Words nabízí rozsáhlou kontrolu nad formáty číslování 
 ### Kde mohu najít další zdroje nebo pomoc?
 
 Aspose poskytuje komplexní dokumentační portál [Odkaz na dokumentaci](https://reference.aspose.com/words/net/) která se hlouběji zabývá funkcemi číslování stránek a dalšími funkcemi Aspose.Words. Navíc jejich aktivní fórum [Odkaz na podporu](https://forum.aspose.com/c/words/8) je skvělou platformou pro spojení s komunitou vývojářů a vyhledání pomoci s konkrétními problémy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

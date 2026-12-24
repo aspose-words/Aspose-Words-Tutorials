@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع خيارات التلخيص
 
 ## مقدمة
@@ -124,14 +118,3 @@ Aspose.Words هي مكتبة قوية تسمح للمطورين بإجراء ع�
 
 ### ماذا أفعل إذا واجهت مشاكل؟
 إذا كنت تواجه أي مشاكل أو لديك أسئلة، قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/words/8/) للإرشاد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení zvýraznění v dokumentu Word pomocí Aspose.Words
 
 Nastavení zvýraznění v dokumentech Word je vynikající způsob, jak zvýraznit konkrétní text a zajistit, aby vynikl ve vašem obsahu. S Aspose.Words pro .NET můžete snadno použít zvýraznění, například podtržený plný kruh, pomocí několika řádků kódu. Tento příklad ukazuje, jak používat `DocumentBuilder` třída pro manipulaci s dokumenty Wordu, formátování textu pomocí zvýraznění a ukládání výsledku ve formátu DOCX. Postupujte podle tohoto průvodce a zefektivníte úlohy formátování dokumentů s profesionální přesností.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li spustit uvedený příklad kódu a použít Aspose.Words pro .NET, postupujte takto:  
 
@@ -51,12 +39,3 @@ Chcete-li spustit uvedený příklad kódu a použít Aspose.Words pro .NET, pos
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

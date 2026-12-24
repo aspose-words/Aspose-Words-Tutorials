@@ -10,12 +10,6 @@ url: /it/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare la generazione di codici a barre in Aspose.Words per Java
 
 ## Introduzione all'utilizzo della generazione di codici a barre in Aspose.Words per Java
@@ -114,11 +108,3 @@ Per una documentazione completa e più esempi di codice, visitate il [riferiment
 **Ultimo aggiornamento:** 2025-12-11  
 **Testato con:** Aspose.Words per Java 24.12 (latest)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word‑Dokument erstellen – Wie man ein Rechteck und einen Schatten hin
 url: /de/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument erstellen – So fügen Sie ein Rechteck-Shape und Schatten hinzu
 
 Haben Sie jemals **create word document** programmatisch erstellen müssen und sich gefragt, wo Sie anfangen sollen? Sie sind nicht allein. Viele Entwickler stoßen an dieselbe Wand, wenn sie zum ersten Mal versuchen, eine .docx-Datei zu erzeugen, die benutzerdefinierte Grafiken enthält. In diesem Tutorial gehen wir den gesamten Prozess durch – wie man ein Shape hinzufügt, speziell ein **add rectangle shape**, ihm einen stilvollen **add shadow to shape** verleiht und schließlich **save document as docx**.  
@@ -233,8 +229,3 @@ Wenn Sie bereit sind, weiterzugehen, versuchen Sie, das Rechteck durch ein benut
 Haben Sie Fragen zu anderen Shape‑Typen oder benötigen Hilfe bei der Integration in einen ASP.NET Core‑Dienst? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Coden! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: 使用 Java 建立符合 PDF/UA 標準的檔案 – 完整 Aspose.Words �
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 建立符合 PDF/UA 標準的檔案 – 完整 Aspose.Words 指南
 
 是否曾需要 **create pdf/ua compliant file** 但不確定哪個函式庫能同時提供高速與完整的無障礙支援？您並不孤單。許多 Java 開發人員在發現一般的 PDF 匯出常會省略 PDF/UA 1.0 所需的無障礙標籤時，會卡住。  
@@ -295,8 +291,3 @@ A: 將邏輯包在迴圈中，遍歷 `File[] files = new File("inputFolder").lis
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C# Load Word Document with Aspose.Words for .NET API – Detect & Handle 
 url: /net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Load Word Document with Aspose.Words for .NET API – Detect & Handle Missing Fonts
 
 Ever needed to **c# load word document** and wondered whether every font will render correctly? You're not the only one. Missing fonts are a silent culprit that can turn a perfectly formatted report into a garbled mess.  
@@ -211,8 +207,3 @@ Next steps you might explore:
 - **Integration with ASP.NET Core:** Expose an API endpoint that accepts a Word file, runs the detection routine, and returns a JSON report.
 
 Give those ideas a try, and you’ll become the go‑to person for reliable document rendering in your team. Happy coding, and may your fonts always be found!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

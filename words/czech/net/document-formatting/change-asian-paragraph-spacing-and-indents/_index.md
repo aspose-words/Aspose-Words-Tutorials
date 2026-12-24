@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna mezer a odsazení odstavců v asijských jazycích v dokumentu Word
 
 ## Zavedení
@@ -115,15 +109,3 @@ Rozhodně! Můžete procházet kolekcí dokumentů a programově aplikovat tato 
 
 ### Co když narazím na problémy nebo budu mít otázky?
 Pokud narazíte na jakékoli problémy nebo máte další otázky, [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) je skvělé místo, kde vyhledat pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้เชิงอรรถและเชิงอรรถใน Aspose.Words สำหรับ Java
-
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการใช้เชิงอรรถและเชิงท้ายใน Aspose.Words สำหรับ Java เชิงอรรถและเชิงท้ายเป็นองค์ประกอบสำคัญในการจัดรูปแบบเอกสาร มักใช้สำหรับการอ้างอิง เอกสารอ้างอิง และข้อมูลเพิ่มเติม Aspose.Words สำหรับ Java มอบฟังก์ชันการทำงานที่แข็งแกร่งเพื่อทำงานกับเชิงอรรถและเชิงท้ายได้อย่างราบรื่น
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 ใช่ เชิงอรรถและเชิงอรรถตอนท้ายมีความจำเป็นสำหรับการให้ข้อมูลอ้างอิงและข้อมูลเพิ่มเติมในเอกสาร
 
 อย่าลังเลที่จะสำรวจฟีเจอร์เพิ่มเติมของ Aspose.Words สำหรับ Java และปรับปรุงความสามารถในการสร้างเอกสารของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Utwórz dokument Word z prostokątem w cieniu – przewodnik krok po krok
 url: /pl/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z prostokątem z cieniem – przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **create word document**, który zawiera ładnie cieniowany prostokąt, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — wielu programistów napotyka ten sam problem, gdy po raz pierwszy pracują z Aspose.Words.  
@@ -213,8 +209,3 @@ Teraz, gdy znasz **how to insert shape**, **add shape shadow** i **create word d
 ---
 
 *Gotowy, aby wprowadzić to do produkcji? Pobierz kod, dostosuj parametry i zobacz, jak Twoje pliki Word zyskują profesjonalny wygląd w kilka sekund.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)
 url: /ar/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجيًا، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Java و Aspose.Words. ستتعلم أيضًا كيفية **إضافة زر ActiveX**، **تعيين تسمية الزر**، و **تحديد أبعاد الزر** بحيث يظهر التحكم تمامًا كما تتوقع.
@@ -193,8 +189,3 @@ public class ActiveXButtonDemo {
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إضافة علامة مائية إلى مستند باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

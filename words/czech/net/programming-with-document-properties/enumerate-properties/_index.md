@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výčet vlastností
 
 ## Zavedení
@@ -121,15 +115,3 @@ Ano, Aspose.Words podporuje více jazyků .NET včetně VB.NET.
 
 ### Kde najdu další příklady?
 Podívejte se na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) pro více příkladů a podrobnější informace.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

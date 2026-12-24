@@ -24,10 +24,6 @@ title: Document opslaan als TXT in C# – DOCX naar TXT converteren
 url: /nl/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT in C# – DOCX naar TXT converteren
 
 Heb je ooit **een document als txt moeten opslaan** terwijl je bron een Word‑bestand is? Je bent niet de enige. In veel automatiseringspijplijnen ontvangen we DOCX‑rapporten, maar downstream‑systemen begrijpen alleen platte tekst. Het goede nieuws? Met een paar regels C# kun je **docx naar txt converteren**, Unicode‑tekens behouden en zelfs Office‑Math exporteren als leesbare symbolen – allemaal zonder je IDE te verlaten.
@@ -201,8 +197,3 @@ Al deze uitbreidingen bouwen voort op het kernidee van **save document as txt** 
 **Kort samengevat:** Je weet nu hoe je *document als txt opslaat* in C#, hoe je *docx naar txt converteert*, de juiste manier om *codering in te stellen*, en de snelste methode om *wiskunde te exporteren* als platte tekst. Voeg de code toe aan je project, pas de opties aan op jouw omgeving, en je verwerkt platte‑tekst‑exports als een pro.
 
 Heb je vragen of een lastig DOCX‑bestand dat niet meewerkt? Laat een reactie achter, en laten we samen het probleem oplossen. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

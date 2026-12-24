@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и управление списками в документах Word
-
 
 Списки являются основополагающим компонентом многих документов, обеспечивая структурированный и организованный способ представления информации. С Aspose.Words для Python вы можете легко создавать и управлять списками в документах Word. В этом руководстве мы проведем вас через процесс работы со списками с использованием API Aspose.Words Python.
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### Как сохранить документ после создания списков?
 Вы можете сохранить свой документ, используя `doc.save()` метод и указание желаемого выходного формата, например DOCX или PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

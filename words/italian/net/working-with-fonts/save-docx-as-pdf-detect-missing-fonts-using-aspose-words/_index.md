@@ -29,10 +29,6 @@ title: Salva docx come pdf e rileva i font mancanti usando Aspose.Words
 url: /it/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva docx come pdf & rileva i font mancanti usando Aspose.Words
 
 Hai mai dovuto **save docx as pdf** ma temuto che il PDF risultante potesse sostituire silenziosamente i font che non possiedi? Non sei solo. In molte pipeline aziendali un avviso di font mancante è la differenza tra un report dall'aspetto professionale e un caos incomprensibile.  
@@ -205,8 +201,3 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati con i font che intende
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Salva PDF in formato Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst zoeken en vervangen in Aspose.Words voor Java
-
 
 ## Inleiding tot het zoeken en vervangen van tekst in Aspose.Words voor Java
 
@@ -364,14 +357,3 @@ Ja, u kunt tekst in kop- en voetteksten van uw Word-document vervangen. Ga eenvo
 ### Waarvoor dient de optie UseLegacyOrder?
 
 De `UseLegacyOrder` optie in `FindReplaceOptions` Hiermee kunt u de oude volgorde gebruiken bij het uitvoeren van zoek- en vervangbewerkingen. Dit kan nuttig zijn in bepaalde scenario's waarin de oude volgorde gewenst is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

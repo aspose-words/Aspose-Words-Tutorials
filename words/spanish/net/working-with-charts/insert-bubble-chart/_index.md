@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar un gráfico de burbujas en Word usando Aspose.Words
 
 ¡Agregue fácilmente un gráfico de burbujas a su documento de Word con Aspose.Words para .NET! Esta guía le guiará en la creación de un nuevo documento, la inserción de un gráfico de burbujas, la adición de series de datos con valores X, Y y de tamaño, y el guardado del documento. Con Aspose.Words, gestionar documentos de Word mediante programación nunca ha sido tan fácil.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 1. Descargar Aspose.Words para .NET  
@@ -46,12 +34,3 @@
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

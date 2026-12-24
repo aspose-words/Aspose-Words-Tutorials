@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أمان المستندات وتحسينها باستخدام Aspose.Words Java
 
 ## مقدمة
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## التطبيقات العملية
 1. **المشاركة الآمنة للتقارير السرية:** استخدم حماية كلمة المرور لضمان إمكانية الوصول إلى التقارير التجارية الحساسة من قبل الموظفين المصرح لهم فقط.
 2. **سير عمل التحرير التعاوني:** احتفظ ببيانات توجيه التوجيه لضمان مراجعة المستندات والموافقة عليها بسلاسة في إعدادات الفريق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

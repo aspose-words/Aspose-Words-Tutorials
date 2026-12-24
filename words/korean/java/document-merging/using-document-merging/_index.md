@@ -9,12 +9,6 @@ url: /ko/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용한 여러 DOCX 파일 병합
 
 여러 DOCX 파일을 병합하는 것은 보고서, 계약서 또는 배치‑생성된 편지를 하나의 깔끔한 문서로 조합해야 할 때 자주 요구되는 작업입니다. 이 튜토리얼에서는 **여러 DOCX 파일을 빠르고 안정적으로 병합**하는 방법을 Aspose.Words for Java를 사용해 배우게 되며, 서식 유지와 스타일 충돌, 페이지‑브레이크 삽입과 같은 일반적인 문제들을 처리하는 방법도 다룹니다.
@@ -217,11 +211,3 @@ Aspose.Words for Java는 Java 개발자가 **여러 DOCX 파일을** 손쉽게 �
 **Last Updated:** 2026-02-11  
 **Tested With:** Aspose.Words 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

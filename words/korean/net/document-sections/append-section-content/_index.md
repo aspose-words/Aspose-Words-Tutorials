@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 콘텐츠 추가 및 앞에 추가
 
 Aspose.Words for .NET은 .NET 애플리케이션에서 Word 문서를 생성, 조작 및 변환하는 강력한 라이브러리입니다. 이 예제는 Word 문서의 한 섹션에서 다른 섹션으로 콘텐츠를 추가하고 접두사로 추가하는 방법을 보여줍니다. 간단하고 직관적인 API를 사용하여 섹션을 조작하고, 콘텐츠를 병합하고, 고급 문서 편집 작업을 원활하게 수행할 수 있습니다. 자동화 워크플로를 구축하든 사용자 지정 문서 편집기를 구축하든 Aspose.Words는 개발 프로세스를 간소화합니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 Aspose.Words for .NET을 사용하려면 다음 단계를 따르세요.  
@@ -51,16 +39,6 @@ Aspose.Words for .NET을 사용하려면 다음 단계를 따르세요.
      ```  
    - 평가나 테스트를 위해 다음을 요청할 수 있습니다. [무료 임시 면허](https://purchase.aspose.com/temporary-license/).  
 
-
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

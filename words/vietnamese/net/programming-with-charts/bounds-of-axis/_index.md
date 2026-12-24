@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giới hạn của trục trong biểu đồ
 
 ## Giới thiệu
@@ -130,14 +124,3 @@ Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/words/net/
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Words như thế nào?
 Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

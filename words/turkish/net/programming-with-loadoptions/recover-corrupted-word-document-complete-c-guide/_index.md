@@ -24,15 +24,6 @@ title: Bozuk Word Belgesini Kurtarın – Tam C# Rehberi
 url: /tr/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Belgesi Kurtarma – Tam C# Kılavuzu
 
 Bozuk bir Word belgesini **kurtarmaya** çalıştınız ve bir duvar gibi görünen bir hatayla mı karşılaştınız? Yalnız değilsiniz. Birçok projede, en çok ihtiyacınız olduğunda bozuk bir .docx ortaya çıkar ve genellikle “dosya okunamıyor” mesajı bir çıkmaz gibi hissettirir. İyi haber? Aspose.Words, **bozuk docx** dosyalarını bir sorun çıkarmadan açmanız için yerleşik bir yol sunar.
@@ -247,8 +238,3 @@ Aspose.Words kullanarak **bozuk Word belgesi** dosyalarını **kurtarmak** için
 Belirli bozulma desenlerini ele alma konusunda daha fazla sorunuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

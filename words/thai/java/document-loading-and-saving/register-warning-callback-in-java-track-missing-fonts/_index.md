@@ -53,10 +53,6 @@ title: ลงทะเบียน callback คำเตือนใน Java –
 url: /th/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลงทะเบียน warning callback ใน Java – ติดตามฟอนต์ที่หายไป
 
 เคยสงสัยไหมว่า **track missing fonts** อย่างไรเมื่อโหลดไฟล์ Word ด้วย Aspose.Words for Java? บางทีคุณอาจเคยเห็นการแทนที่ฟอนต์แบบเงียบ ๆ แล้วคิดว่า “ทำไมเลย์เอาต์ของฉันถึงเปลี่ยนไป?” ข่าวดีคือคุณไม่ต้องเดาอีกต่อไป ด้วยการ **registering a warning callback** คุณสามารถจับเหตุการณ์การแทนที่ฟอนต์ทุกครั้งในขณะที่เอกสารถูกอ่าน และคุณยังสามารถ **customize document loading** ให้สอดคล้องกับ pipeline ของคุณได้อีกด้วย
@@ -247,14 +243,8 @@ Document saved successfully.
 
 ![Register warning callback diagram](register-warning-callback.png "Register warning callback flow")
 
-
 ## สิ่งที่คุณควรเรียนต่อ
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

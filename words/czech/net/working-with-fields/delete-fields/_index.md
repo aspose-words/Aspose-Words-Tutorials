@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat pole
 
 ## Zavedení
@@ -109,15 +103,3 @@ Ano, zde uvedená metoda cílí konkrétně pouze na pole a ostatní obsah ponec
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words?
 Navštivte [Dokumentace k Aspose.Words pro .NET API](https://reference.aspose.com/words/net/) a [Fórum Aspose.Words](https://forum.aspose.com/c/words/8) pro další pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

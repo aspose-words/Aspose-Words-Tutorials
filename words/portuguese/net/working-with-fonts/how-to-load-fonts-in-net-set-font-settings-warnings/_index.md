@@ -48,10 +48,6 @@ title: Como Carregar Fontes no .NET – Definir Configurações de Fonte e Aviso
 url: /pt/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar Fontes em .NET – Definir Configurações de Fonte e Avisos
 
 Já se perguntou **como carregar fontes** em um documento .NET sem perder a cabeça? Você não está sozinho. Glifos ausentes, substituições silenciosas e avisos enigmáticos podem transformar um simples gerador de relatórios em um pesadelo.  
@@ -249,8 +245,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 
 - [Definir Pastas de Fontes do Sistema e Pasta Personalizada](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Como Detectar Fontes no Aspose.Words – Tratar Avisos & Configurações](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

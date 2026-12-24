@@ -25,10 +25,6 @@ title: DOCX को मार्कडाउन के रूप में नि
 url: /hi/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown के रूप में निर्यात करें – पूर्ण C# गाइड
 
 क्या आपको कभी **DOCX को markdown के रूप में निर्यात** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल उपयोग करना है? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे Word फ़ाइल का साफ़, संस्करण‑नियंत्रण‑अनुकूल प्रतिनिधित्व चाहते हैं।  
@@ -209,8 +205,3 @@ class Program
 क्या आप अगले स्तर पर जाना चाहते हैं? जटिल टेबल्स वाले DOCX को बदलने की कोशिश करें, फिर अंतर देखने के लिए `ExportTableAsHtml` के साथ प्रयोग करें, या उत्पन्न markdown को Hugo जैसे स्थैतिक साइट जेनरेटर में पाइप करें। संभावनाएँ अनंत हैं, और प्रत्येक इटरेशन के साथ आपका वर्कफ़्लो अधिक सहज महसूस करेगा।  
 
 कोडिंग का आनंद लें, और आपका markdown हमेशा आपके कोड जितना साफ़ रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

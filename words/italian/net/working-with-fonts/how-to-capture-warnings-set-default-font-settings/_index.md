@@ -25,10 +25,6 @@ title: Come catturare gli avvisi – Impostare le impostazioni predefinite del c
 url: /it/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come catturare gli avvisi – Impostare le impostazioni predefinite dei font
 
 **Come catturare gli avvisi** è una necessità comune quando si lavora con Aspose.Words, specialmente se i documenti dipendono da font specifici che potrebbero non essere presenti sulla macchina di destinazione. Hai mai aperto un DOCX e ti sei chiesto perché il layout sembrava sbagliato? La risposta è spesso nascosta in un avviso riguardo a un font mancante.  
@@ -205,8 +201,3 @@ namespace CaptureWarningsDemo
 |------------|----------------|---------------|
 | **Nessun avviso appare** anche se il layout sembra errato | Il documento potrebbe utilizzare font *incorporati*, che Aspose.Words rende senza sostituzione. | Controlla `Document.HasEmbeddedFonts` e considera l'estrazione dei font incorporati se ti servono su un'altra macchina. |
 | **Avvisi multipli per il |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

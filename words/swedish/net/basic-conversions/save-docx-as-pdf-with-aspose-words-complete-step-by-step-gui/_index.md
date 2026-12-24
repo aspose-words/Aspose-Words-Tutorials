@@ -56,10 +56,6 @@ title: Spara DOCX som PDF med Aspose.Words – Komplett steg‑för‑steg‑gui
 url: /sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara DOCX som PDF med Aspose.Words – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **sparar DOCX som PDF** utan att förlora de knepiga flytande formerna? Du är inte ensam. I många företagsprojekt måste den slutgiltiga PDF:en se exakt ut som den ursprungliga Word‑filen, inklusive former, och en snabb Google‑sökning leder ofta till halvgjorda svar.
@@ -258,8 +254,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

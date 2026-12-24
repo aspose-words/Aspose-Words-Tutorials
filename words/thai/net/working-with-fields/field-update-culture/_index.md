@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัพเดทวัฒนธรรมภาคสนาม
 
 ## การแนะนำ
@@ -164,14 +158,3 @@ doc.Save(dataDir + "UpdateCultureChamps.pdf");
 ### ฉันสามารถหาข้อมูลเพิ่มเติมหรือขอความช่วยเหลือหากประสบปัญหาได้ที่ไหน
 
 สำหรับเอกสารและการสนับสนุนโดยละเอียด โปรดไปที่ [เอกสารประกอบ Aspose](https://reference.aspose.com/words/net/) และ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 创建带阴影矩形的Word文档 – 步骤指南
 url: /zh/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带阴影矩形的 Word 文档 – 步骤指南
 
 是否曾需要 **创建 word 文档**，其中包含一个精美的阴影矩形，却不知从何入手？你并不孤单——许多开发者在首次使用 Aspose.Words 时都会遇到同样的难题。
@@ -212,8 +208,3 @@ class Program
 ---
 
 *准备好投入生产了吗？获取代码，微调参数，瞬间让你的 Word 文件焕发专业光彩。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

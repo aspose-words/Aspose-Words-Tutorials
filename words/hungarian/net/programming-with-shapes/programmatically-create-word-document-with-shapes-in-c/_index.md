@@ -49,10 +49,6 @@ title: Programozott módon Word dokumentum létrehozása alakzatokkal C#‑ban
 url: /hu/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozottan Word dokumentum létrehozása alakzatokkal C#‑ban
 
 Ha **programozottan Word dokumentumot** szeretnél létrehozni, amely egyedi grafikákat tartalmaz, ez az útmutató megmutatja, hogyan teheted meg az Aspose.Words for .NET segítségével. Megtanulod, hogyan illessz be egy téglalap alakzatot, adj hozzá további alakzatokat, csoportosítsd őket, és végül írd ki az alakzatokat Word‑be – mindezt néhány C#‑sorban.
@@ -174,8 +170,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

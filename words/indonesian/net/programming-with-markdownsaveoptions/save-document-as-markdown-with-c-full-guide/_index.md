@@ -24,10 +24,6 @@ title: Simpan Dokumen sebagai Markdown dengan C# – Panduan Lengkap
 url: /id/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai Markdown – Tutorial Pemrograman Lengkap
 
 Pernah perlu **menyimpan dokumen sebagai markdown** tetapi tidak yakin bagaimana cara menyimpan gambar, file CSS, dan aset eksternal lainnya di tempat yang tepat? Anda bukan satu‑satunya. Dalam banyak proyek, pengembang mengekspor konten Word atau HTML ke Markdown lalu mengalami link yang rusak karena sumber daya tidak pernah disimpan atau URI‑nya tidak ditulis ulang.
@@ -244,8 +240,3 @@ Jika Anda siap melangkah lebih jauh, coba bereksperimen dengan:
 Selamat coding, dan semoga Markdown Anda selalu rapi! 
 
 ![Diagram yang menunjukkan alur dari dokumen sumber ke Markdown dengan folder sumber daya – Simpan Dokumen sebagai Markdown](https://example.com/placeholder-diagram.png "Diagram alur Simpan Dokumen sebagai Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách đặt tên thẻ và thêm SDT trong tài liệu Word bằng C#
 url: /vi/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt tên thẻ và thêm SDT trong tài liệu Word bằng C#
 
 Nếu bạn cần **đặt tên thẻ** cho một StructuredDocumentTag (SDT) khi làm việc với các tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, **tạo một content control**, ghi văn bản vào thẻ, và **sửa đổi tài liệu Word** từ đầu đến cuối.
@@ -218,15 +214,9 @@ Bây giờ bạn đã biết cách **đặt tên thẻ**, **tạo một content 
 
 Từ đây
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thêm nội dung bằng Document Builder trong Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/)
 - [Tài liệu Word - Cách xóa nội dung](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

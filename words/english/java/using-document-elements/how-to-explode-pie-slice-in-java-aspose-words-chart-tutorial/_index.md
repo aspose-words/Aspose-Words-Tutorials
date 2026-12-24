@@ -35,10 +35,6 @@ title: How to explode pie slice in Java – Aspose.Words chart tutorial
 url: /java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to explode pie slice in Java – Aspose.Words chart tutorial
 
 If you need to know **how to explode pie slice** in a Word document using Java, this tutorial has you covered. We'll also show you **how to add leader lines to pie** charts, **java create word chart** objects, and **customize pie chart slices** for a polished result. By the end of this guide you’ll have a complete, runnable example that you can drop into any Java project.
@@ -237,17 +233,10 @@ public class PieChartDemo {
 </dependency>
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Word 방정식을 LaTeX로 변환 – 완전한 C# 가이드
 url: /ko/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 수식을 LaTeX로 변환 – 완전한 C# 가이드
 
 Word 수식을 **LaTeX로 변환**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 *.docx* 파일에서 OfficeMath 객체를 추출해 깔끔한 LaTeX 마크업으로 바꾸는 데 어려움을 겪습니다.  
@@ -175,8 +171,3 @@ using (MemoryStream ms = new MemoryStream())
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고 심화할 수 있는 주제들을 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

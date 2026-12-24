@@ -23,10 +23,6 @@ title: Αποθήκευση docx ως txt – Σύντομος οδηγός γι
 url: /el/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Πλήρης Εγχειρίδιο C#
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως txt** αλλά δεν ήξερες πώς να διατηρήσεις τις εξισώσεις ανέπαφες; Δεν είστε μόνοι. Σε πολλά αυτοματοποιημένα pipelines πρέπει να **μετατρέψουμε Word σε txt** διατηρώντας το μαθηματικό markup, και η συνηθισμένη τεχνική αντιγραφής‑επικόλλησης δεν αρκεί.  
@@ -174,8 +170,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 Μη διστάσετε να πειραματιστείτε με τις ρυθμίσεις του `TxtSaveOptions` για να βελτιώσετε την κωδικοποίηση, τις αλλαγές γραμμής ή ακόμη και προσαρμοσμένους οριοθέτες. Και αν αντιμετωπίσετε κάποιο πρόβλημα, τα φόρουμ της κοινότητας Aspose είναι ένας αξιόπιστος τόπος για βοήθεια.
 
 Καλό προγραμματισμό, και εύχομαι οι εξαγωγές κειμένου σας να είναι καθαρές και οι εξισώσεις σας να αποδίδονται όμορφα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

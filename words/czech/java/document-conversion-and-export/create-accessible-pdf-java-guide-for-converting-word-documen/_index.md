@@ -24,10 +24,6 @@ title: Vytvořte přístupný PDF – Java průvodce převodem dokumentů Word
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF – Průvodce Java pro převod Word dokumentů
 
 Už jste někdy potřebovali **vytvořit přístupný PDF** ze souboru Word, ale nebyli jste si jisti, jak zajistit soulad s PDF/UA? Nejste v tom sami. Mnoho vývojářů bojuje s problémem „převést Word na PDF“, zejména když je přístupnost požadavkem pro vládní zakázky nebo standardy inkluzivního designu.
@@ -195,8 +191,3 @@ A: Ano. Použijte `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` a zaregist
 ---
 
 To je vše! Nyní máte spolehlivý, připravený pro produkci způsob, jak **vytvořit přístupné PDF** soubory z Word dokumentů v Javě. Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

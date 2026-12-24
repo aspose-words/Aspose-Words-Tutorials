@@ -52,10 +52,6 @@ title: 맞춤형 AI 모델 만들기 – C#에서 문법 검사 완전 가이드
 url: /ko/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤형 AI 모델 만들기 – C#에서 문법 검사 전체 가이드
 
 워드 문서에서 문법 오류를 찾아낼 **맞춤형 AI 모델 만들기**가 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 **AI로 문법 검사**가 필요하지만, 일반적인 클라우드 서비스는 무겁거나 비용이 많이 듭니다.  
@@ -280,8 +276,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose Load Options – 사용자 정의 글꼴 설정으로 DOCX 로드](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [DOCX 파일을 Markdown으로 변환](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

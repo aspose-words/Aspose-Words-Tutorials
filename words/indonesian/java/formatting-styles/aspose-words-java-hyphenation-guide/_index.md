@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemenggalan Kata dengan Aspose.Words untuk Java
 
 ## Perkenalan
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Untuk mengoptimalkan kinerja saat menggunakan fitur pemenggalan kata Aspose.Words:
 - **File Kamus Cache**: Simpan file kamus dalam memori jika sering digunakan.
 - **Manajemen Aliran**: Kelola aliran secara efisien untuk menghindari penggunaan sumber daya yang tidak perlu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

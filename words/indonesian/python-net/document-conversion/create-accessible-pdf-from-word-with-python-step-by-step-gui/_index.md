@@ -25,10 +25,6 @@ title: Buat PDF Aksesibel dari Word dengan Python – Panduan Langkah demi Langk
 url: /id/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Aksesibel dari Word dengan Python – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat pdf aksesibel** dari file Word tetapi tidak yakin pustaka mana yang akan menjaga kepatuhan dokumen Anda? Anda tidak sendirian. Dalam tutorial ini kita akan mengubah `.docx` menjadi dokumen **PDF/UA‑1** menggunakan Aspose.Words untuk Python, sehingga Anda dapat **convert word to pdf**, **save docx as pdf**, dan **export docx to pdf** tanpa merusak aksesibilitas.
@@ -206,8 +202,3 @@ Anda akan melihat tanda centang hijau yang mengonfirmasi file telah berhasil dit
 ## Kesimpulan
 
 Kami baru saja **membuat PDF aksesibel** dari dokumen Word menggunakan Python, mencakup semua hal mulai dari instalasi hingga verifikasi. Skrip ini menunjukkan cara bersih untuk **convert word to pdf**, **save docx as pdf**, dan **export docx to pdf** sambil memenuhi standar PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

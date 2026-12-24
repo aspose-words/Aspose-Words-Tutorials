@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση του HarfBuzz στο Aspose.Words για Java
-
 
 Το Aspose.Words για Java είναι ένα ισχυρό API που επιτρέπει στους προγραμματιστές να εργάζονται με έγγραφα Word σε εφαρμογές Java. Παρέχει διάφορες λειτουργίες για τον χειρισμό και τη δημιουργία εγγράφων Word, συμπεριλαμβανομένης της διαμόρφωσης κειμένου. Σε αυτό το βήμα προς βήμα σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιήσετε το HarfBuzz για τη διαμόρφωση κειμένου στο Aspose.Words για Java.
 
@@ -99,14 +92,3 @@ doc.save(outPath + "WorkingWithHarfBuzz.OpenTypeFeatures.pdf");
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και πόρους για το Aspose.Words για Java στη διεύθυνση [Τεκμηρίωση API Aspose.Words](https://reference.aspose.com/words/java/).
 
 Τώρα που έχετε μια ολοκληρωμένη κατανόηση της χρήσης του HarfBuzz στο Aspose.Words για Java, μπορείτε να ξεκινήσετε να ενσωματώνετε προηγμένες λειτουργίες διαμόρφωσης κειμένου στις εφαρμογές Java σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

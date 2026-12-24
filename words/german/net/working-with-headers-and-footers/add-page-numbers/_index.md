@@ -65,23 +65,11 @@ og_description: Schritt‑für‑Schritt‑Code, um Live‑Seitenzahlen zu einer
 og_image_alt: Anleitung, die zeigt, wie man automatische Seitenzahlen zu einer Word‑Dokumentfußzeile mit Aspose.Words für .NET hinzufügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahlen zur Fußzeile eines Word-Dokuments hinzufügen mit Aspose.Words für .NET
 Dieses Tutorial zeigt, wie man Aspose.Words Document und DocumentBuilder verwendet, um automatisch aktualisierende Seitenzahlen in die primäre Fußzeile eines Word-Dokuments einzufügen. Durch das programmgesteuerte Hinzufügen von Seitenzahlen stellen Sie eine konsistente Seitennummerierung im gesamten Dokument sicher, ohne manuelle Bearbeitung. Der Beispielcode ist bereit, in einer .NET-Umgebung ausgeführt zu werden.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: `InsertField` nimmt den Feldcode und ein optionales Feldresultat; das Überge
 
 **Q: Kann ich dieselben "Page X of Y"‑Felder in die Kopfzeile statt in die Fußzeile einfügen?**  
 A: Ja – ersetzen Sie `HeaderFooterType.FooterPrimary` durch `HeaderFooterType.HeaderPrimary` (oder einen anderen Kopfzeilentyp), bevor Sie die Felder einfügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

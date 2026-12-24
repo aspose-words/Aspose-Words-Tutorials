@@ -62,10 +62,6 @@ url: /hu/java/content-management/master-hyperlink-management-word-aspose-words-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word hiperhivatkozások kezelése Aspose.Words Maven segítségével Java-ban
 
 ## Bevezetés
@@ -256,11 +252,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java Könyvjelzők kezelése](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Építőelemek a Wordben – Blokkok az Aspose.Words Java-val](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [Üres Word dokumentum létrehozása Java-val – Teljes Aspose Words útmutató](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

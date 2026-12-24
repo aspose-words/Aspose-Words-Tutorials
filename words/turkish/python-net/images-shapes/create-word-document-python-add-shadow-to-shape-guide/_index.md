@@ -45,10 +45,6 @@ title: Python ile Word Belgesi Oluştur – Şekle Gölge Ekleme Rehberi
 url: /tr/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Python Oluştur – Şekle Gölge Ekleme Kılavuzu
 
 Hiç **create Word document python** kodunun sadece bir şekil eklemekle kalmayıp aynı zamanda şık bir gölge de vermesini merak ettiniz mi? Tek başınıza değilsiniz. Birçok rapor, fatura veya pazarlama broşüründe, ince bir gölge bir dikdörtgenin sayfadan kalkıyormuş gibi hissettirmesini sağlar, ekstra grafik eklemeden derinlik katar.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

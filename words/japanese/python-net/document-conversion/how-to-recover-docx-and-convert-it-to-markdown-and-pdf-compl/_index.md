@@ -29,10 +29,6 @@ title: DOCX を復元し、Markdown と PDF に変換する方法 – 完全な 
 url: /ja/python/document-conversion/how-to-recover-docx-and-convert-it-to-markdown-and-pdf-compl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を復元し、Markdown と PDF に変換する方法 – 完全 Python ガイド
 
 Word で開けない **how to recover docx** ファイルに悩んだことはありませんか？ クライアントから破損したレポートを受け取ったり、夜間バッチジョブが途中で止まった文書ができてしまったりすることがあります。そんなときに欲しいのは「再試行」ボタンではなく、壊れた部分を取り除き、外観を調整し、ステークホルダーが実際に使用する形式で結果を提供できる信頼できる方法です。
@@ -224,8 +220,3 @@ PDF がエラーなく開き、Markdown が正しくレンダリングされれ�
 ## What Should You Learn Next?
 
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

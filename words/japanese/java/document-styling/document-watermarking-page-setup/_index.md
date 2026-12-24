@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの透かしとページ設定
 
 ## 導入
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 この包括的なガイドでは、Aspose.Words for Java を用いたドキュメントの透かし入れとページ設定のテクニックを解説しました。付属のソースコードスニペットと解説を活用することで、ドキュメントを巧みに操作し、書式設定するためのツールが手に入ります。Aspose.Words for Java を使えば、お客様のご要望にぴったり合った、プロフェッショナルでブランド化されたドキュメントを作成できます。
 
 ドキュメント操作をマスターすることは開発者にとって貴重なスキルです。Aspose.Words for Javaは、その道のりを歩むための信頼できるパートナーです。今すぐ魅力的なドキュメントを作成してみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

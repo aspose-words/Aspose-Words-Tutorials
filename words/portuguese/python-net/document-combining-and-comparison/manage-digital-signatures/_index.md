@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando Assinaturas Digitais e Autenticidade
 
 ## Introdução às Assinaturas Digitais
@@ -105,14 +99,3 @@ O Aspose.Words suporta certificados X.509, incluindo arquivos PFX, que são comu
 ### Assinaturas digitais são legalmente válidas?
 
 Sim, as assinaturas digitais são legalmente válidas em muitos países e geralmente são consideradas equivalentes às assinaturas manuscritas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koptekst/voettekst negeren
 
 ## Invoering
@@ -134,15 +128,3 @@ Ja, u kunt meerdere documenten in een lus toevoegen door de `AppendDocument` met
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Words voor .NET?
 
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose-website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

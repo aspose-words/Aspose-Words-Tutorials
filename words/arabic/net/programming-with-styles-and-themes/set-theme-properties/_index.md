@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خصائص السمة في مستند Word
 
 ## مقدمة
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### ما هي خيارات الدعم المتاحة إذا واجهت مشاكل؟  
 يوفر Aspose [منتدى الدعم](https://forum.aspose.com/c/words/8) حيث يمكنك الحصول على المساعدة من المجتمع وفريق Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

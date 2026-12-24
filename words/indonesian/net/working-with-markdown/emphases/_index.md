@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penekanan
 
 ## Perkenalan
@@ -132,14 +126,3 @@ Tentu saja! Anda dapat mengunjungi [Forum dukungan Aspose.Words](https://forum.a
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words untuk .NET?
 Anda bisa mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi kemampuan penuh perpustakaan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

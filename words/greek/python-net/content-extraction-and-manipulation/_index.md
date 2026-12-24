@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή και Χειρισμός Περιεχομένου
 
 ## Εισαγωγή στην εξαγωγή και χειρισμό περιεχομένου στο Aspose.Words - Εκπαιδευτικά σεμινάρια
@@ -48,13 +42,3 @@
 Μάθετε πώς να αφαιρείτε και να βελτιώνετε αποτελεσματικά περιεχόμενο σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Python. Οδηγός βήμα προς βήμα με παραδείγματα πηγαίου κώδικα.
 ### [Πώς να ορίσετε callback για την εξαγωγή εικόνων από DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Μάθετε πώς να ορίσετε callback ώστε να εξάγετε εικόνες από αρχεία DOCX χρησιμοποιώντας το Aspose.Words για Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

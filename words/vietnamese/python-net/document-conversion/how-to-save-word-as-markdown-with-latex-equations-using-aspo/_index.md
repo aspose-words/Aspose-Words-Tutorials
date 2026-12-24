@@ -65,10 +65,6 @@ title: Cách lưu Word dưới dạng Markdown với các phương trình LaTeX 
 url: /vi/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word dưới dạng Markdown với các phương trình LaTeX bằng Aspose.Words cho Python
 
 Nếu bạn cần **lưu Word dưới dạng Markdown** trong khi giữ nguyên các phương trình phức tạp, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách cấu hình `MarkdownSaveOptions` bạn cũng có thể **xuất các phương trình Word sang LaTeX**, cung cấp cho bạn một tệp Markdown sạch sẽ, di động, hiển thị toán học đúng trong bất kỳ trình xem nào hỗ trợ LaTeX.
@@ -249,8 +245,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ để chuyển đổi DOCX sang Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Lưu Word dưới dạng Markdown – Xuất Math sang LaTeX với Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [Lưu docx dưới dạng markdown – Xuất Word Math sang LaTeX với Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

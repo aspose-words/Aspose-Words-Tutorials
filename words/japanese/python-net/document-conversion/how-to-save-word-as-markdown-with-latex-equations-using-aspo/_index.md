@@ -61,10 +61,6 @@ title: Aspose.Words for Python を使用して、Word を LaTeX 方程式付き�
 url: /ja/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用して、LaTeX 方程式付きで Word を Markdown に保存する方法
 
 複雑な方程式を保持したまま **Word を Markdown に保存** したい場合、このガイドで具体的な手順を示します。`MarkdownSaveOptions` を設定することで **Word の方程式を LaTeX にエクスポート** でき、数式が正しく表示されるクリーンでポータブルな Markdown ファイルを取得できます。
@@ -247,8 +243,3 @@ python convert_to_md.py
 - [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

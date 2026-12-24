@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výčet podřízených uzlů
 
 ## Zavedení
@@ -111,15 +105,3 @@ Můžete začít s bezplatnou zkušební verzí nebo získat dočasnou licenci o
 
 ### Kde najdu další příklady a dokumentaci?
 Navštivte [Dokumentace k Aspose.Words pro .NET API](https://reference.aspose.com/words/net/) pro další příklady a podrobnou dokumentaci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

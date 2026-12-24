@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Kesme Ekle
 
 ## giriiş
@@ -136,14 +130,3 @@ Evet, Aspose.Words .NET Core'un yanı sıra .NET Framework ile de uyumludur.
 
 ### Aspose.Words ile karmaşık belge görevlerini otomatikleştirebilir miyim?
 Kesinlikle! Aspose.Words, karmaşık belge otomasyon görevlerini ele almak üzere tasarlanmıştır ve bu da onu geliştiriciler için güçlü bir araç haline getirir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

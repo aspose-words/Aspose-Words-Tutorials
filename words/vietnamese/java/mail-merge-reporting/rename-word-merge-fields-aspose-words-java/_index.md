@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đổi tên trường Word Merge bằng Aspose.Words cho Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -221,13 +214,3 @@ Khi làm việc với các tài liệu Word lớn, hãy cân nhắc các mẹo s
 - **Ủng hộ**: [Nhận trợ giúp](https://forum.aspose.com/c/words/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để đổi tên các trường hợp nhập trong tài liệu Word bằng Aspose.Words cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

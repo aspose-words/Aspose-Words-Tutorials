@@ -22,10 +22,6 @@ title: Aspose.Words로 Word에서 마크다운 생성 – 전체 C# 가이드
 url: /ko/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 마크다운 만들기 – 완전한 C# 튜토리얼  
 
 Ever needed to **Word에서 마크다운 만들기** but weren’t sure where to start? You’re not alone; many developers hit the same wall when a project demands a clean Markdown version of a .docx file, complete with images in the right folder.  
@@ -206,8 +202,3 @@ Ready for the next step? Try chaining this conversion with a static‑site gener
 Happy coding!  
 
 ![Diagram showing the conversion pipeline from DOCX to Markdown with images stored in an img folder – create markdown from word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

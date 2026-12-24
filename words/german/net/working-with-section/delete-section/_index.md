@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abschnitt löschen
 
 ## Einführung
@@ -55,7 +49,6 @@ Nachdem der Abschnitt identifiziert wurde, ist es Zeit, ihn zu entfernen.
 doc.FirstSection.Remove();
 ```
 
-
 ## Abschluss
 
 Die programmgesteuerte Bearbeitung von Word-Dokumenten kann Ihnen viel Zeit und Mühe sparen. Mit Aspose.Words für .NET werden Aufgaben wie das Löschen von Abschnitten zum Kinderspiel. Entdecken Sie die umfangreichen [Dokumentation](https://reference.aspose.com/words/net/) um noch leistungsstärkere Funktionen freizuschalten. Viel Spaß beim Programmieren!
@@ -76,14 +69,3 @@ Absolut! Aspose.Words unterstützt eine Vielzahl von Formaten, darunter DOCX, PD
 
 ### Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?
 Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

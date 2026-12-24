@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OleObjectsとActiveXによるワードプロセッシング
-
 
 Aspose.Words for .NET の OLE および ActiveX オブジェクトを使った Words Processing チュートリアルでは、Word 文書内の OLE および ActiveX オブジェクトを効果的に操作するための様々な機能とテクニックを解説します。これらのチュートリアルでは、グラフ、スプレッドシート、ActiveX コントロールなどの OLE および ActiveX オブジェクトを Word 文書に挿入、チェックアウト、更新、削除する方法を学習します。また、これらのオブジェクトの外観と動作をカスタマイズする方法や、OLE および ActiveX オブジェクトに関連するエラーや例外を処理する方法についても学習します。
 
@@ -37,13 +30,3 @@ Aspose.Words for .NET の OLE および ActiveX オブジェクトを使った W
 | [C# で Word 文書に ActiveX ボタンを挿入する方法](./how-to-insert-activex-button-in-a-word-document-c/) Aspose.Words for .NET を使用して、C# で Word 文書に ActiveX ボタンを挿入する手順をステップバイステップで解説します。 |
 | [C# で Word に ActiveX コントロールを追加する方法](./how-to-add-an-activex-control-word-in-word-with-c/) Aspose.Words for .NET と C# を使用して、Word 文書に ActiveX コントロールを挿入する手順を解説します。 |
 | [C# と Aspose.Words を使用して Word に Forms2Ole コントロールを挿入する方法](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) Aspose.Words for .NET と C# を使い、Word 文書に Forms2Ole コントロールを挿入する手順を解説します。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

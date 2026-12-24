@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację tabelami w dokumentach Word za pomocą Aspose.Words dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -206,14 +199,3 @@ Aby rozwinąć swoje umiejętności, poznaj więcej funkcji Aspose.Words i zinte
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

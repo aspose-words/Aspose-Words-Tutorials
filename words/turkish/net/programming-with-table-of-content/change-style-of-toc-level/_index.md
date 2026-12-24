@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İçindekiler Stilini Değiştir
 
 ## giriiş
@@ -89,14 +83,3 @@ Hayır, Aspose.Words for .NET bilgisayarınızda Microsoft Word'ün yüklü olma
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Daha detaylı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

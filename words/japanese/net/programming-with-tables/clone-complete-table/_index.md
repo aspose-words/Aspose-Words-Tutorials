@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 完全なテーブルのクローン
 
 ## 導入
@@ -133,14 +127,3 @@ Aspose.Words for .NET を使用した Word 文書内の表の複製は、非常�
 
 ### 他のドキュメント形式からテーブルを複製することは可能ですか?
 Aspose.Words はさまざまな形式をサポートしているため、Aspose.Words でサポートされている限り、DOC、DOCX、RTF などの形式からテーブルを複製できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

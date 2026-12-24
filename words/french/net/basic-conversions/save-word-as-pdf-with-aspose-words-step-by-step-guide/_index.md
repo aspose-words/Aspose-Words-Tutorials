@@ -22,10 +22,6 @@ title: Enregistrer Word en PDF avec Aspose.Words – Guide étape par étape
 url: /fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF avec Aspose.Words – Tutoriel complet
 
 Vous êtes‑vous déjà demandé comment **enregistrer Word en PDF** sans perdre la mise en page des images ou graphiques flottants ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsqu'un DOCX contient des formes qui sautent soudainement dans le PDF résultant.  
@@ -178,8 +174,3 @@ N’hésitez pas à expérimenter : remplacez `ExportFloatingShapesAsInlineTag
 ### Bon codage !
 
 Si vous avez rencontré des problèmes en essayant de **save Word as PDF**, laissez un commentaire ci‑dessous. Je serai ravi de vous aider à résoudre le problème. Et rappelez‑vous — une fois que vous avez maîtrisé cet extrait, convertir des dizaines de fichiers DOCX en PDF impeccables devient un jeu d’enfant. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

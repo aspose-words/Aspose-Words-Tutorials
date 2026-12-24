@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak Word'de Tablo Kenarlıklarını Değiştirme
  
 Aspose.Words for .NET, Word belgelerini programatik olarak oluşturmak, düzenlemek ve işlemek için güçlü bir kütüphanedir. Bu örnekte, mevcut bir Word belgesini nasıl alacağınızı, ilk tablonun sınırlarını nasıl değiştireceğinizi ve Aspose.Words kullanarak özel biçimlendirme nasıl uygulayacağınızı öğreneceksiniz. Bu kılavuz, mevcut sınırları temizleme, tablonun etrafına ve içine yeşil sınırlar uygulama ve güncellenmiş belgeyi kaydetme konusunda size yol gösterir. Bu işlevsellikle, Word belgelerindeki tabloların sunumunu verimli bir şekilde geliştirebilirsiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Aspose.Words for .NET'i kullanmaya başlamak için şu adımları izleyin:  
 
@@ -42,12 +30,3 @@ Aspose.Words for .NET'i kullanmaya başlamak için şu adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

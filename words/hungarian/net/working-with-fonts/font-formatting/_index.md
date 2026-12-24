@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus formázása
 
 ## Bevezetés
@@ -98,14 +92,3 @@ Használjon többet `DocumentBuilder` példányok vagy váltson betűtípus-beá
 
 ### Az Aspose.Words for .NET támogat más dokumentumformátumokat is a DOCX-en kívül?
 Igen, számos formátumot támogat, beleértve a PDF-et, HTML-t, EPUB-ot és egyebeket. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /ko/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 인보이스 템플릿 만들기
 
 이 튜토리얼에서는 **인보이스 템플릿을 만들고** Aspose.Words for Java를 사용하여 **문서 변수를 조작하는 방법**을 배웁니다. 청구 시스템을 구축하거나, 동적 보고서를 생성하거나, 계약 작성을 자동화하든, 변수 컬렉션을 마스터하면 Word 문서에 개인화된 데이터를 빠르고 안정적으로 삽입할 수 있습니다.
@@ -248,12 +244,3 @@ A: 예 – 변수 조작을 배치 처리 및 적절한 메모리 관리와 결�
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드를 만들고 콘텐츠를 추가하는 방법](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java를 사용한 Word 문서의 테이블 조작 마스터: 종합 가이드](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Aspose.Words와 Java를 사용한 문서 서명 자동화: 종합 가이드](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

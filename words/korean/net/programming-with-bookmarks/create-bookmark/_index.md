@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 북마크 만들기
 
 ## 소개
@@ -142,14 +136,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 북마크를 만드는 것�
 ### PDF에 책갈피가 올바르게 표시되도록 하려면 어떻게 해야 하나요?
 
 정의를 꼭 하세요 `BookmarksOutlineLevels` 제대로 `PdfSaveOptions`이렇게 하면 책갈피가 PDF 개요에 포함됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

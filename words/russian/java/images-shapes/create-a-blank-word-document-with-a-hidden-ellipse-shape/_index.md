@@ -62,10 +62,6 @@ title: Создать пустой документ Word со скрытой э�
 url: /ru/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте пустой документ Word со скрытой эллиптической фигурой
 
 Если вам нужно **создать пустой документ Word**, который содержит форму, которую вы не хотите, чтобы она отображалась в макете, это руководство покажет вам, как это сделать. С помощью Aspose.Words for .NET вы можете программно вставить эллипс и затем скрыть форму, чтобы документ оставался визуально пустым, но при этом сохранял данные формы.
@@ -235,8 +231,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Создать прямоугольную форму в Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Создать групповую форму в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

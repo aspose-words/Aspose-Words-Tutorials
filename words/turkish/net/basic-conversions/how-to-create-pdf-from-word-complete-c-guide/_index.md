@@ -24,10 +24,6 @@ title: Word'den PDF Nasıl Oluşturulur – Tam C# Rehberi
 url: /tr/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten PDF Oluşturma – Tam C# Kılavuzu
 
 Ever wondered **how to create pdf** from a Word document without wrestling with messy third‑party tools? You're not the only one. In many projects—think automated report generators, invoice pipelines, or compliance‑driven archives—turning a `.docx` into a reliable, accessible PDF is a daily must‑do.  
@@ -271,8 +267,3 @@ Sırada ne var? Bir içerik tablosu eklemeyi, hiperlink yerleştirmeyi ya da ar�
 Happy coding, and enjoy the peace of mind that comes with truly accessible PDFs!
 
 İyi kodlamalar, ve gerçekten erişilebilir PDF'lerin getirdiği huzurun tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Python에서 Aspose.Words 도형 그림자 예제
 url: /ko/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words 도형 그림자 예제 (Python)
 
 Aspose.Words 도형 그림자 예제는 Python을 사용하여 Word 문서의 도형에 그림자 효과를 추가하는 방법을 보여줍니다. 이 튜토리얼에서는 문서를 로드하고, 그림자를 설정하고, 결과를 저장하는 완전한 실행 가능한 스크립트를 제공합니다.
@@ -232,8 +228,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

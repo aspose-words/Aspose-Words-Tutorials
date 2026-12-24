@@ -63,10 +63,6 @@ title: Hoe maak je een toegankelijke PDF vanuit Word met Aspose.Words
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een toegankelijke PDF van Word met Aspose.Words
 
 Het maken van een toegankelijke PDF van een Word‑document is een veelvoorkomende eis voor overheidsformulieren, e‑learning‑inhoud en bedrijfsrapporten. In deze gids leer je **how to make accessible PDF** met Aspose.Words voor Java, inclusief hoe je **convert word to pdf**, **save docx as pdf**, de benodigde lettertypen embedt, en volledige PDF/UA‑conformiteit bereikt.
@@ -234,11 +230,6 @@ Veel plezier met coderen, en geniet van het bouwen van echt inclusieve PDF‑bes
 **Getest met:** Aspose.Words for Java 24.11  
 **Auteur:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -266,11 +257,3 @@ public class AccessiblePdfDemo {
 - [Word naar PDF converteren met Aspose.Words voor Java Document Conversion API](/words/java/document-converting/)
 - [Docx opslaan als PDF met Aspose Words Complete Java Guide](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Word‑documenten renderen naar PDF, XPS, HTML met Aspose.Words voor Java API](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

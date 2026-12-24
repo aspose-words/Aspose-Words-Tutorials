@@ -23,10 +23,6 @@ title: DOCX Nasıl Kurtarılır – Kurtarma Seçenekleriyle Bozuk Dosyaları Y�
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kurtarılır – Bozuk Dosyaları Kurtarma Seçenekleriyle Yükleme
 
 Hiç **docx nasıl kurtarılır** dosyalarının açılmayı reddettiğini merak ettiniz mi? Belki bir iş arkadaşınız, çift tıkladığınızda her seferinde çökten bir Word belgesi gönderdi, ya da bir toplu iş gece boyunca bir dizi raporu bozdu. Bu anlarda, içeriği kurtarabilmek ve projenin ilerlemesini sağlamak için *docx'i kurtarma ile yükleme* gibi güvenilir bir yönteme ihtiyacınız var.
@@ -230,8 +226,3 @@ Sonraki adımda, **bozuk docx'i çok‑iş parçacıklı ortamda kurtarmayı** k
 Kapsam dışı bir senaryonuz mu var? Aşağıya yorum bırakın, birlikte inceleyelim. İyi kodlamalar, ve belgeleriniz sonsuza dek bozulmasın!
 
 ![DOCX nasıl kurtarılır – kurtarma akışının görsel özeti](/images/recover-docx-flow.png "docx kurtarma iş akışı diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

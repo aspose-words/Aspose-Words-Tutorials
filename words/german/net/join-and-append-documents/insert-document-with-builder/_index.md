@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument mit Builder einfügen
 
 ## Einführung
@@ -130,14 +124,3 @@ Absolut! Die beschriebene Methode lässt sich in größere Anwendungen integrier
 
 ### Wo finde ich weitere Ressourcen und Unterstützung?  
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/words/net/)oder besuchen Sie die [Support-Forum](https://forum.aspose.com/c/words/8) um Hilfe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

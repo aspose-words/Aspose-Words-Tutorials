@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรก HTML ที่จัดแนวลงในเอกสาร Word ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีใช้ DocumentBuilder ของ Aspose.Words for .NET เพื่อฝังมาร์กอัป HTML ลงในเอกสาร Word และควบคุมการจัดแนวของมัน คุณจะได้เห็นวิธีแทรก HTML, ตั้งค่าการจัดย่อหน้า (ซ้าย, กลาง หรือ ขวา) และจากนั้นบันทึกเอกสารที่ได้ ตัวอย่างนี้เหมาะสำหรับนักพัฒนาที่ต้องการรักษาการจัดรูปแบบแบบเว็บขณะสร้างไฟล์ Word อย่างอัตโนมัติ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: แท็กที่ไม่รองรับจะถูกละเล�
 
 **Q: ฉันต้องปิด DocumentBuilder ก่อนบันทึกเอกสารหรือไม่?**  
 A: ไม่จำเป็นต้องปิดโดยเฉพาะ; หลังจากแทรก HTML แล้วคุณสามารถเรียก doc.Save ด้วยชื่อไฟล์และรูปแบบที่ต้องการโดยตรง, และทรัพยากรของ builder จะถูกปล่อยโดยอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hogyan konvertáljunk markdownot docx formátumba az Aspose.Words segíts
 url: /hu/python/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk markdown-t docx-be az Aspose.Words használatával Pythonban
 
 Ha programozott módon **markdown-t docx-be** szeretnél konvertálni, ez az útmutató egy azonnal futtatható megoldást mutat be. Egy **nulla szélességű szóköz törés** beállításával a sortöréseket pontosan úgy tartod meg, ahogy a forrásfájlban szerepelnek, elkerülve a nem kívánt bekezdés-összeolvadást. Az alábbi lépések az Aspose.Words for Python via .NET (aw) v23.10 vagy újabb verzióval működnek.
@@ -225,8 +221,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
 - [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

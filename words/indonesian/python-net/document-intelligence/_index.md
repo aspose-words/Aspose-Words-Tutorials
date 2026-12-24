@@ -7,12 +7,7 @@ weight: 12
 url: /id/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kecerdasan Dokumen
-
 
 Kecerdasan Dokumen adalah bidang mutakhir yang memanfaatkan AI dan pembelajaran mesin untuk mengekstrak wawasan dari dokumen. Aspose.Words untuk Python menawarkan tutorial komprehensif tentang Kecerdasan Dokumen, yang memberdayakan pengembang untuk mengungkap nilai tersembunyi dalam dokumen mereka.
 
@@ -31,9 +26,3 @@ Dengan menguasai Document Intelligence dengan Aspose.Words untuk Python, pengemb
 ## Tutorial Kecerdasan Dokumen Python
 ### [Intelijen Dokumen Utama](./master-document-intelligence/)
 Kuasai kecerdasan dokumen dengan Aspose.Words untuk Python. Otomatiskan alur kerja, analisis data, dan proses dokumen secara efisien. Mulailah sekarang!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

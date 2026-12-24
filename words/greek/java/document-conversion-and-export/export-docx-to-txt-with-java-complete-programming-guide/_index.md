@@ -50,10 +50,6 @@ title: Εξαγωγή docx σε txt με Java – Πλήρης Οδηγός Πρ
 url: /el/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή docx σε txt με Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **εξάγετε docx σε txt** αλλά ανησυχείτε για την απώλεια ειδικών χαρακτήρων; Δεν είστε μόνοι. Όταν μετατρέπετε έγγραφα Word σε αρχεία plain‑text, τα σύμβολα Unicode, οι πίνακες και ακόμη και η απλή μορφοποίηση μπορούν να εξαφανιστούν σαν μαγεία.  
@@ -213,8 +209,3 @@ public class BatchExport {
 - [Μετατροπή Docx σε Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Μετατροπή DOCX σε PDF με Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

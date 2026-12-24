@@ -28,10 +28,6 @@ title: docx を txt に保存 – LaTeX で Word を TXT に変換
 url: /ja/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存 – LaTeX で Word を TXT に変換
 
 Ever needed to **save docx as txt** but worried that your equations would get lost in translation? You're not the only one. Many developers hit a wall when they try to **convert word to txt** and keep the math intact.  
@@ -204,8 +200,3 @@ CSV へのエクスポートや検索インデックスへの投入など、独�
 
 - [docx を txt として保存 – C# で Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何使用 C# 在文档中进行字体替换
 url: /zh/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档中的字体替换 – 完整 C# 教程
 
 如果您需要 **font substitution in document** 来正确呈现旧版中文文件，本指南将准确展示如何操作。通过配置适当的文本编码并将过时的字体替换为现代字体，您可以确保最终的 DOCX 按预期显示。
@@ -230,8 +226,3 @@ namespace FontSubstitutionDemo
 
 - [记录字体替换警告 – 完整 Aspose.Words 指南](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [在 Word 文档中使用编码加载](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

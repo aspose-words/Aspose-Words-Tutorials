@@ -49,10 +49,6 @@ title: Aspose.Words के साथ DOCX से TXT में LaTeX निर�
 url: /hi/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से TXT में LaTeX निर्यात करने के लिए Aspise.Words के साथ कैसे करें
 
 क्या आपने कभी सोचा है **how to export LaTeX** को एक Word दस्तावेज़ से बिना किसी सुंदर समीकरण को खोए निर्यात करने के बारे में? आप अकेले नहीं हैं—डेवलपर्स लगातार *how to export LaTeX* पूछते रहते हैं जब उन्हें रिपोर्ट का एक साफ़, खोज योग्य plain‑text संस्करण चाहिए।  
@@ -215,8 +211,3 @@ Aspose.Words आउटपुट को स्ट्रीम करता है
 - [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [docx को markdown में बदलें – Aspose.Words के साथ Math Equations को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word से LaTeX निर्यात कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

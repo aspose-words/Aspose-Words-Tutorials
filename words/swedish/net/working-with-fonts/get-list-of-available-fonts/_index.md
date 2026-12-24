@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta lista över tillgängliga teckensnitt
 
 ## Introduktion
@@ -120,14 +114,3 @@ Ja, du kan hämta teckensnittsinformation från vilken teckensnittskälla som he
 
 ### Stöder Aspose.Words för .NET teckensnittsersättning?
 Ja, den stöder typsnittsersättning för att säkerställa att texten återges korrekt även om det ursprungliga typsnittet inte är tillgängligt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

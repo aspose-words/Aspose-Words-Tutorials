@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva la firma digitale su un documento Word
 
 ## Introduzione
@@ -112,15 +106,3 @@ Potete trovare una documentazione completa su [Pagina della documentazione di As
 ### Posso ottenere supporto per Aspose.Words per .NET?
 
 Sì, puoi ottenere supporto da [Forum di supporto di Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

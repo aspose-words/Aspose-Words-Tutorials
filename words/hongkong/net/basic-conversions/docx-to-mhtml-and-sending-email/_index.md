@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Docx 轉換為 Mhtml 並發送電子郵件
 
 ## 介紹
@@ -107,15 +101,3 @@ client.Send(message);
 
 ### 在哪裡可以找到更多文件？
 您可以找到 Aspose.Words 的詳細文檔 [這裡](https://reference.aspose.com/words/net/) 以及 Aspose.Email [這裡](https://reference。aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier le niveau de la liste
 
 ## Introduction
@@ -132,14 +126,3 @@ Oui, vous pouvez mélanger différents types de listes dans un seul document en 
 
 ### Où puis-je trouver plus de documentation sur Aspose.Words pour .NET ?
 Vous pouvez trouver une documentation détaillée [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

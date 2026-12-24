@@ -24,10 +24,6 @@ title: Tạo PDF Truy cập được – Hướng dẫn từng bước để tu�
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được – Hướng dẫn đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **create accessible PDF** trực tiếp từ tài liệu Word mà không phải vật lộn với các công cụ của bên thứ ba? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo ra các PDF đáp ứng tiêu chuẩn PDF/UA (Universal Accessibility), đặc biệt cho các hợp đồng chính phủ hoặc các cổng web bao trùm. Trong hướng dẫn này, chúng tôi sẽ trình bày các bước chính xác để **generate accessible PDF**, chỉ ra **how to set compliance**, và thậm chí đề cập **how to create PDF/UA** bằng Aspose.Words cho .NET.
@@ -175,8 +171,3 @@ Bạn giờ đã biết chính xác **how to create accessible PDF** từ Word b
 Tiếp theo là gì? Hãy thử thêm siêu dữ liệu tùy chỉnh, nhúng phông chữ tương thích PDF/UA, hoặc xử lý hàng loạt toàn bộ thư mục tài liệu. Các nguyên tắc vẫn áp dụng, và người dùng của bạn sẽ cảm ơn bạn vì đã cung cấp nội dung thực sự bao trùm.
 
 Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn mở rộng quy trình này trong dự án của mình. Chúc lập trình vui vẻ, và hãy giữ các PDF luôn truy cập được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

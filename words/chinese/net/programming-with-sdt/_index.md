@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Sdt 进行文字处理
 
 Aspose.Words for .NET 教程将帮助您深入探索该库的功能，并学习如何使用结构化内容控件 (SDT) 在 Word 中编写结构化内容程序。这些分步教程将引导您完成在 Word 文档中创建、操作和提取 SDT 控件数据所需的步骤。
@@ -44,13 +38,3 @@ Aspose.Words for .NET 教程将帮助您深入探索该库的功能，并学习�
 | [在 C# 中创建新 Word 文档并插入内容控件](./create-new-word-document-and-insert-content-control-in-c/) 通过本教程学习如何使用 Aspose.Words for .NET 在 C# 中创建 Word 文档并添加内容控件。|
 | [如何在 C# 中创建带内容控件的 Word 文档](./how-to-create-word-document-with-content-controls-in-c/) 通过本教程学习使用 Aspose.Words for .NET 在 C# 中创建包含内容控件的 Word 文档的步骤。|
 | [使用 Aspose.Words 在 C# 中创建带纯文本控件的 Word 文档](./create-word-document-with-a-plain-text-control-in-c-using-as/) 学习如何在 C# 使用 Aspose.Words 添加纯文本内容控件并生成 Word 文档。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

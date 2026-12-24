@@ -24,10 +24,6 @@ title: Tworzenie kształtu prostokąta i jak dodać cień w C#
 url: /pl/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz prostokątny kształt i jak dodać cień w C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć kształt prostokąta** w dokumencie Word, ale nie byłeś pewien, jak dodać mu subtelny cień typu drop‑shadow? Nie jesteś sam. W wielu scenariuszach raportowania lub brandingu prosty prostokąt z miękkim, półprzezroczystym cieniem może sprawić, że układ będzie wyglądał elegancko bez dużego wysiłku.
@@ -162,8 +158,3 @@ Wszystko to osiągnięto przy użyciu zaledwie kilku linii kodu, co dowodzi, że
 Śmiało dostosowuj promień rozmycia, kolor lub przezroczystość, aż cień będzie idealnie pasował do Twojego języka projektowego. API jest wyrozumiałe, a zmiany są widoczne od razu po ponownym uruchomieniu aplikacji konsolowej.
 
 Miłego kodowania i niech Twoje dokumenty zawsze mają ten dodatkowy odcień głębi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nummering detecteren met spaties
 
 ## Invoering
@@ -116,16 +110,3 @@ Deze specifieke functie is speciaal ontwikkeld voor Aspose.Words voor .NET en is
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Words voor .NET krijgen?
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) pagina.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

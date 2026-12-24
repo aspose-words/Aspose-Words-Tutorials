@@ -54,10 +54,6 @@ title: 使用 Aspose.Words AI 对 Word 文档进行摘要 – 完整指南
 url: /zh/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words AI 对 Word 文档进行摘要 – 完整指南
 
 是否曾经需要在不手动复制粘贴的情况下对 **Word 文档** 内容进行 **摘要**？你并不是唯一有此需求的人。在本指南中，我们将向你展示一种简洁、端到端的方式，使用 Aspose.Words AI 对 **Word 文档** 文件进行 **摘要**，并且演示如何 **设置 API 密钥环境** 变量，使引擎能够与 OpenAI 或 Google 通信。完成后，你只需几行 C# 代码即可 **从报告中提取摘要**。
@@ -277,8 +273,3 @@ A:
 
 - [在 Aspose.Words for .NET 中创建并设置 Word 文档样式](/words/english/net/document-styling/apply-paragraph-style/)
 - [使用 Aspose.Words for .NET 为 Word 文档添加文字水印](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

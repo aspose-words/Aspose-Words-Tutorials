@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir imagem embutida em documento do Word usando Aspose.Words
 Este exemplo demonstra como inserir uma imagem embutida em um documento do Word usando a biblioteca Aspose.Words para .NET. Ao utilizar a `DocumentBuilder` Com a classe, você pode posicionar e inserir imagens facilmente no local atual do cursor no seu documento. Este guia fornece uma implementação simples para ajudar você a começar a lidar com imagens em documentos do Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-inline-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 1. Instalar Aspose.Words para .NET:
    - Use o Gerenciador de Pacotes NuGet no Visual Studio.
@@ -38,17 +26,6 @@ Este exemplo demonstra como inserir uma imagem embutida em um documento do Word 
      using Aspose.Words.Drawing;
      ```
 
-
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

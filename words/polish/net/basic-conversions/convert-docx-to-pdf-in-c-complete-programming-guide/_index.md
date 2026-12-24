@@ -22,10 +22,6 @@ title: Konwertuj DOCX na PDF w C# – Kompletny przewodnik programistyczny
 url: /pl/net/basic-conversions/convert-docx-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie DOCX do PDF w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **convert DOCX to PDF** w aplikacji C#, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Wielu programistów napotyka problem, gdy odkrywają, że prosty przycisk „zapisz jako PDF” w Wordzie nie przekłada się na kod. Dobre wieści? Kilka linii Aspose.Words (lub dowolnej podobnej biblioteki) pozwala zautomatyzować cały proces, zachować pływające kształty w linii i nawet osiągnąć zgodność PDF/UA‑2 bez wysiłku.
@@ -210,8 +206,3 @@ Szczęśliwego kodowania i niech Twoje PDFy zawsze będą zgodne!
 --- 
 
 ![Convert DOCX to PDF example output](convert-docx-to-pdf-output.png "Convert DOCX to PDF example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

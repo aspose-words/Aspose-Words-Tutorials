@@ -36,10 +36,6 @@ title: Cara mengonversi docx ke txt dan mengekspor persamaan sebagai LaTeX
 url: /id/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi docx ke txt dan mengekspor persamaan sebagai LaTeX
 
 Jika Anda perlu **mengonversi docx ke txt** dan mempertahankan setiap persamaan dalam format LaTeX, panduan ini akan membawa Anda melalui seluruh proses. Anda akan belajar cara **mengekstrak teks dari Word**, mengonfigurasi opsi penyimpanan, dan akhirnya **menyimpan Word sebagai txt** dengan markup LaTeX yang bersih.
@@ -200,17 +196,10 @@ Anda kini tahu cara **mengonversi docx ke txt**, **mengekstrak teks dari Word**,
 
 Silakan sesuaikan skrip dengan alur kerja Anda, bereksperimen dengan berbagai encoding, dan integrasikan ke dalam pipeline pemrosesan dokumen yang lebih besar. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

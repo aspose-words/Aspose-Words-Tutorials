@@ -9,12 +9,6 @@ url: /vi/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Toán học Inline với Office Math trong Aspose.Words cho Java
 
 ## Giới thiệu về việc sử dụng Office Math Objects trong Aspose.Words cho Java
@@ -134,11 +128,3 @@ A: Bạn có thể tải bản phát hành mới nhất từ trang chính thức
 **Cập nhật lần cuối:** 2025-12-15  
 **Kiểm tra với:** Aspose.Words cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Rechthoekvorm invoegen in C# met Aspose.Words – stap‑voor‑stap gids
 url: /nl/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm invoegen in C# met Aspose.Words – stapsgewijze handleiding
 
 Als je een **rechthoekvorm** in een Word‑document wilt invoegen vanuit C#, laat deze gids je precies zien hoe dat moet. Je ziet hoe je de vulkleur instelt, de vorm verbergt zodat deze niet verschijnt in de uiteindelijke lay‑out, en het bestand opslaat – alles met slechts een paar regels code.
@@ -277,8 +273,3 @@ Voel je vrij om de code aan te passen aan je eigen project, en laat ons in de re
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

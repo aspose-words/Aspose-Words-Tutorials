@@ -50,10 +50,6 @@ title: Hoe DOCX te herstellen – Complete gids met Aspose.Words
 url: /nl/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX te herstellen – Complete gids met Aspose.Words
 
 Heb je je ooit afgevraagd **hoe je docx**‑bestanden kunt herstellen die weigeren te openen na een plotselinge stroomuitval of een buggy externe editor? Je bent niet de enige. In veel real‑world projecten kan een beschadigde DOCX een volledige workflow tot stilstand brengen, maar Aspose.Words biedt je een vangnet dat je programmatisch kunt aansturen.
@@ -237,8 +233,3 @@ Veel plezier met coderen, en moge je DOCX‑bestanden gezond blijven!
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [hoe docx te herstellen – recovery mode instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

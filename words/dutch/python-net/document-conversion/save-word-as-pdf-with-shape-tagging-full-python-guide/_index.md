@@ -48,10 +48,6 @@ title: Word opslaan als PDF met vormtagging – Volledige Python-gids
 url: /nl/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Shape Tagging – Volledige Python-gids
 
 Heb je je ooit afgevraagd hoe je **Word als PDF** kunt opslaan terwijl die zwevende vormen toegankelijk blijven? Je bent niet de enige. In veel compliance‑intensieve omgevingen is een gewone PDF niet voldoende—screenreaders hebben juiste tags nodig, vooral voor vormen die boven de tekst zweven.  
@@ -229,13 +225,7 @@ A: De inline‑tagging respecteert de oorspronkelijke lay-out; echter, als je PD
 
 We hebben zojuist behandeld hoe je **Word als PDF** kunt **opslaan** terwijl je ervoor zorgt dat zwevende vormen correct getagd zijn voor toegankelijkheid. De stappen—laden, configureren, opslaan—
 
-
 ## Wat moet je hierna leren?
 
 - [Maak toegankelijke PDF van Word – Converteer naar PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

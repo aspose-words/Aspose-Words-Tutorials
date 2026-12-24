@@ -49,10 +49,6 @@ title: प्रोग्रामेटिक रूप से वर्ड द
 url: /hi/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिक रूप से वर्ड दस्तावेज़ बनाएं और ActiveX बटन जोड़ें
 
 यदि आपको **create word document programmatically** है, तो यह गाइड Aspose.Words for .NET के साथ पूरी प्रक्रिया को समझाता है। आप यह भी सीखेंगे कि **add activex control word** तत्व और **insert activex command button** ऑब्जेक्ट्स को एक ही, स्वतंत्र उदाहरण में सम्मिलित किया जाए।
@@ -220,8 +216,3 @@ namespace WordActiveXDemo
 - [Aspose.Words for .NET का उपयोग करके वर्ड दस्तावेज़ में ग्रुप शेप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words का उपयोग करके हेडर और फुटर के साथ वर्ड दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Exploser une tranche de diagramme circulaire en C# avec Aspose.Words – 
 url: /fr/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploser une tranche de diagramme circulaire en C# avec Aspose.Words – Guide complet
 
 Vous vous êtes déjà demandé comment **exploser une tranche de diagramme circulaire** dans un document Word en utilisant C# ? Vous n'êtes pas le seul. Que vous prépariez une présentation commerciale ou que vous visualisiez les résultats d’une enquête, une tranche éclatée attire immédiatement l’attention là où vous le souhaitez. Dans ce tutoriel, nous parcourrons l’ensemble du processus : charger un document, récupérer le graphique, exploser la première tranche, ajuster le trou du donut, et même modifier les points de données du graphique.
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer un graphique à colonnes dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insérer un graphique à colonnes simple dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insérer un graphique en aires dans un document Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

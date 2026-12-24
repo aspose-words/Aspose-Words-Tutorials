@@ -23,10 +23,6 @@ title: Enregistrer le docx en PDF avec Aspose.Words – Guide complet Python
 url: /fr/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un docx en pdf avec Aspose.Words – Guide complet Python
 
 Vous avez déjà eu besoin de **sauvegarder un docx en pdf** sans savoir quelle bibliothèque préserverait votre mise en page ? Vous n'êtes pas seul — de nombreux développeurs sont bloqués lorsque leurs documents Word contiennent des images flottantes ou des zones de texte. La bonne nouvelle, c’est qu’Aspose.Words pour Python rend tout le processus indolore, même lorsqu’il faut **convertir word en pdf** tout en conservant chaque forme.
@@ -179,8 +175,3 @@ Vous disposez maintenant d’une solution robuste, de bout en bout, pour **sauve
 Prêt pour le prochain défi ? Essayez de convertir des DOCX en PDF avec des marges de page personnalisées, d’incorporer des hyperliens, ou même de générer des PDFs à la volée dans un service web. Les possibilités sont infinies — expérimentez, cassez des choses, puis réparez‑les avec les connaissances que vous venez d’acquérir.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

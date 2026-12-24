@@ -24,10 +24,6 @@ title: Сохранить docx как markdown – Полное руководс
 url: /ru/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # сохранить docx как markdown – Полный учебник C#
 
 Когда‑нибудь вам нужно было **save docx as markdown**, но вы не знали, как сохранить встроенные изображения? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда при конвертации изображения теряются, и файл Markdown оказывается пустым. В этом руководстве мы пройдём практическое решение, которое не только **convert word to markdown**, но и показывает **how to extract images**, автоматически **create resources folder**, и правильно **how to configure markdown** параметры для чистого вывода.
@@ -235,8 +231,3 @@ Aspose рассматривает SVG как отдельный тип ресу�
 - Углубиться в другие форматы экспорта Aspose (HTML, PDF) и увидеть, как тот же шаблон обратного вызова работает для них.  
 
 Есть другие сценарии, которые вас интересуют? Оставьте комментарий или откройте новое обсуждение на форумах Aspose. Счастливой конвертации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Δημιουργία PDF από έγγραφο Word σε Python – Οδ�
 url: /el/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από έγγραφο Word σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε PDF από έγγραφο Word** χωρίς να χάσετε τη τέλεια διάταξη που περάσατε ώρες να τελειοποιήσετε; Δεν είστε μόνοι. Είτε αυτοματοποιείτε τη δημιουργία αναφορών είτε χρειάζεστε μια γρήγορη εφάπαξ μετατροπή, η διαδικασία μπορεί να φαίνεται λίγο μυστηριώδης—ιδιαίτερα όταν θέλετε το PDF να φαίνεται ακριβώς όπως το αρχικό *.docx*.
@@ -234,8 +230,3 @@ doc.custom_document_properties.add("ProjectID", "12345")
 - [Μετατροπή αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
 - [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

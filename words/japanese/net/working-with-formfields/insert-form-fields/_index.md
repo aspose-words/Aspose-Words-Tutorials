@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームフィールドを挿入する
 
 ## 導入
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## ステップ1：新しいドキュメントを作成する
 
 まず、新しいWord文書を作成する必要があります。この文書は、フォームフィールドを追加するためのキャンバスとして機能します。
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### 購入前に Aspose.Words for .NET を試すにはどうすればいいですか?
 
 無料トライアルはこちらからダウンロードできます [ここ](https://releases.aspose.com/) 一時ライセンスを申請する [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

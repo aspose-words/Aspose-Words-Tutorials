@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Web Extensions trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Sử dụng Tiện ích mở rộng Web trong Aspose.Words cho Java
 
@@ -112,14 +105,3 @@ Mặc dù Aspose.Words for Java cung cấp hỗ trợ mạnh mẽ cho tiện íc
 ### Làm thế nào tôi có thể tìm thêm thông tin và tài nguyên về cách sử dụng tiện ích mở rộng web trong Aspose.Words cho Java?
 
 Để biết tài liệu chi tiết và các nguồn tài nguyên về cách sử dụng tiện ích mở rộng web trong Aspose.Words cho Java, bạn có thể tham khảo tài liệu Aspose tại [đây](https://reference.aspose.com/words/java/). Tài liệu này cung cấp thông tin chuyên sâu, ví dụ và hướng dẫn về cách làm việc với tiện ích mở rộng web để nâng cao chức năng của tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument Word se záhlavím a zápatím pomocí Aspose.Words
 
 Tento příklad ukazuje, jak použít Aspose.Words pro .NET k vytvoření dokumentu Word s primární záhlavím a zápatím. Průvodce vás provede inicializací nového dokumentu, přechodem do sekcí záhlaví a zápatí, přidáním vlastního textu a uložením dokumentu ve formátu DOCX. Díky své výkonné třídě DocumentBuilder umožňuje Aspose.Words bezproblémovou a efektivní manipulaci s dokumenty Word. Ať už přidáváte prvky značky nebo čísla stránek, tento příklad poskytuje základ pro programovou úpravu dokumentů Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 1. Stáhněte si Aspose.Words pro .NET: Získejte nejnovější verzi z [Stránka s vydáním Aspose](https://releases.aspose.com/words/net/).  
 2. Nainstalujte Aspose.Slova:  
@@ -40,12 +28,3 @@ Tento příklad ukazuje, jak použít Aspose.Words pro .NET k vytvoření dokume
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

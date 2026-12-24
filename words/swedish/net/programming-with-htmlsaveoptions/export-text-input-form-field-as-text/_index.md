@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera textinmatningsfält som text
 
 ## Introduktion
@@ -137,15 +131,3 @@ Absolut! Aspose.Words erbjuder olika alternativ för att anpassa HTML-utdata. Se
 ### Är Aspose.Words kompatibelt med .NET Core?
 
 Ja, Aspose.Words är kompatibelt med .NET Core, .NET Framework och andra .NET-plattformar.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立並新增段落節點
 
 ## 介紹
@@ -90,14 +84,3 @@ Aspose.Words for .NET 是一個功能強大的函式庫，可以透過程式處�
 
 ### Aspose.Words for .NET 可以處理大型文件嗎？
 絕對地！ Aspose.Words for .NET 旨在高效處理大型文檔，使其成為企業級應用程式的理想選擇。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

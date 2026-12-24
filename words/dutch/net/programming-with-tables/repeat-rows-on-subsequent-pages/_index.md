@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herhaal rijen op volgende pagina's
 
 ## Invoering
@@ -127,14 +121,3 @@ Ja, u kunt bestaande tabellen wijzigen door er toegang toe te krijgen via de `Do
 
 ### Welke andere opties voor tabelopmaak zijn beschikbaar in Aspose.Words voor .NET?
 Aspose.Words voor .NET biedt een breed scala aan opties voor tabelopmaak, waaronder het samenvoegen van cellen, randinstellingen en tabeluitlijning. Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer details.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

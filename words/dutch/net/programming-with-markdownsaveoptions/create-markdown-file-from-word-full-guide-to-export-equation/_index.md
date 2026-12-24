@@ -24,10 +24,6 @@ title: Markdown‑bestand maken vanuit Word – Complete gids voor het exportere
 url: /nl/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown‑bestand maken vanuit Word – Complete gids
 
 Heb je ooit een **create markdown file** vanuit een Word‑document nodig gehad, maar wist je niet hoe je de vergelijkingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **convert word markdown** en wiskundige inhoud te behouden, vooral wanneer het doelsysteem LaTeX of MathML verwacht.
@@ -214,8 +210,3 @@ Veel plezier met coderen, en moge je markdown altijd prachtig renderen!
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

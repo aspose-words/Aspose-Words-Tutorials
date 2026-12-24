@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Lisensi ke Aspose.Words untuk Java
-
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses penerapan lisensi pada Aspose.Words untuk Java. Lisensi sangat penting untuk membuka potensi penuh Aspose.Words dan memastikan bahwa aplikasi Anda dapat menggunakannya tanpa batasan apa pun. Kami akan memberi Anda kode sumber yang diperlukan dan memandu Anda tentang cara menyiapkan lisensi secara efektif.
 
@@ -111,7 +104,6 @@ Terapkan lisensi terukur
 
 Dalam tutorial ini, kami telah membahas langkah-langkah penting untuk menerapkan lisensi pada Aspose.Words untuk Java. Lisensi sangat penting untuk membuka potensi penuh pustaka yang hebat ini. Sekarang, Anda dapat membuat, mengedit, dan memanipulasi dokumen Word dalam aplikasi Java Anda dengan mudah.
 
-
 ## Tanya Jawab Umum
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words untuk Java?
@@ -130,15 +122,3 @@ Aspose.Words untuk Java diperbarui secara berkala untuk memastikan kompatibilita
 Ya, Anda dapat menemukan contoh proyek dan contoh kode dalam dokumentasi Aspose.Words untuk Java.
 
 Sekarang setelah Anda memiliki pemahaman menyeluruh tentang penerapan lisensi pada Aspose.Words untuk Java, Anda dapat mulai memanfaatkan fitur-fiturnya yang canggih untuk pemrosesan dokumen dalam aplikasi Java Anda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

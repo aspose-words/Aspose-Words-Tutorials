@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定單元格填充
 
 ## 介紹
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### 我可以使用 Microsoft Word 設定單元格填入嗎？
 是的，您可以在 Microsoft Word 中設定單元格填充，但使用 Aspose.Words for .NET 可以實現自動化和可編程的文件操作。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

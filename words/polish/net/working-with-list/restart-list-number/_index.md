@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numer listy ponownego uruchomienia
 
 ## Wstęp
@@ -129,17 +123,3 @@ Rzeczywiście! Każdy poziom listy może mieć własne ustawienia formatowania, 
 ### Co zrobić, jeśli chcę kontynuować numerację z poprzedniej listy, zamiast zaczynać ją od nowa?
 
 Jeśli chcesz kontynuować numerowanie, nie musisz tworzyć kopii listy. Po prostu kontynuuj dodawanie elementów do oryginalnej listy.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

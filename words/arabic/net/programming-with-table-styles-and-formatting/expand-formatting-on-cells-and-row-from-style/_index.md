@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع التنسيق على الخلايا والصفوف من النمط
 
 ## مقدمة
@@ -118,14 +112,3 @@ Aspose.Words for .NET عبارة عن واجهة برمجة تطبيقات قو�
 
 ### هل تعمل هذه الطريقة مع كافة إصدارات Aspose.Words لـ .NET؟
 نعم، `ExpandTableStylesToDirectFormatting` تتوفر هذه الطريقة في الإصدارات الحديثة من Aspose.Words لـ .NET. تحقق دائمًا من [التوثيق](https://reference.aspose.com/words/net/) للحصول على آخر التحديثات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

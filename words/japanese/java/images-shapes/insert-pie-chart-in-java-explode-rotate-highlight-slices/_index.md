@@ -33,10 +33,6 @@ title: Javaで円グラフを挿入 – スライスを分離、回転、ハイ�
 url: /ja/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで円グラフを挿入 – スライスの爆発、回転、ハイライト
 
 Ever needed to **insert pie chart** in a Java report but weren’t sure how to make a single slice pop out? You’re not the only one. Whether you’re building a dashboard, generating an invoice, or just visualizing survey results, a well‑styled pie chart can turn raw numbers into instantly understandable insight.
@@ -219,8 +215,3 @@ public class PieChartDemo {
 - [Aspose.Words for Java を使用したカラムチャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [散布図の挿入](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [エリアチャートの挿入](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

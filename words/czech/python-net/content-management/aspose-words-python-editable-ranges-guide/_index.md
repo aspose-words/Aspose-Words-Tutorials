@@ -5,9 +5,7 @@
 "url": "/cs/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Zvládnutí upravitelných rozsahů v Aspose.Words pro Python
 
 ## Zavedení
@@ -166,7 +164,3 @@ Prozkoumejte pokročilejší funkce Aspose.Words nebo integrujte tuto funkcional
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/words/10)
 
 S touto příručkou budete dobře vybaveni k využití možností upravitelných rozsahů ve vašich projektech správy dokumentů pomocí Aspose.Words pro Python!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

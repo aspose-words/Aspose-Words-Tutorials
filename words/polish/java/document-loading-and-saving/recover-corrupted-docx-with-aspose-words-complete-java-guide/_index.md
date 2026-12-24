@@ -79,10 +79,6 @@ title: Odzyskaj uszkodzony plik docx przy użyciu Aspose.Words – Kompletny prz
 url: /pl/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskaj uszkodzony docx przy użyciu Aspose.Words – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **odzyskać uszkodzony docx**, który odmawia otwarcia? W Javie Aspose.Words sprawia, że **odzyskiwanie uszkodzonego docx** jest bezproblemowe i dodatkowo podaje szczegóły ostrzeżeń, na które możesz zareagować. Jeśli kiedykolwiek patrzyłeś na zepsuty dokument Word i zastanawiałeś się *jak odzyskać uszkodzony docx* bez utraty dobrych fragmentów, jesteś we właściwym miejscu.
@@ -250,8 +246,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Odzyskaj uszkodzony docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

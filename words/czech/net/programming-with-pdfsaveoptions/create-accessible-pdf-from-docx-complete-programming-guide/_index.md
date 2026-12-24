@@ -46,10 +46,6 @@ title: Vytvořte přístupný PDF z DOCX – kompletní programovací průvodce
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z DOCX – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** ze souboru Word, ale nebyli jste si jisti, které nastavení upravit? Nejste v tom sami – mnoho vývojářů narazí na problém, když se stane přístupnost požadavkem. Dobrá zpráva? Několika řádky kódu můžete převést DOCX na plně‑kompatibilní PDF/UA‑2 dokument a také se naučíte, jak **uložit Word jako PDF** a **udělat PDF přístupným** bez potíží s třetími stranami.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření přístupného PDF – krok za krokem průvodce pro soulad s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Vytvoření přístupného PDF z Word – kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Uložení Wordu jako PDF s Aspose.Words – kompletní C# průvodce](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

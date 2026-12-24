@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अपने दस्तावेज़ों को सुरक्षित कैसे रखें
-
 
 इस डिजिटल युग में, जहाँ जानकारी महत्वपूर्ण है, अपने दस्तावेज़ों को सुरक्षित रखना अत्यंत महत्वपूर्ण है। चाहे वह व्यक्तिगत फ़ाइलें हों, व्यावसायिक दस्तावेज़ हों या गोपनीय डेटा, उन्हें अनधिकृत पहुँच और संभावित खतरों से सुरक्षित रखना महत्वपूर्ण है। इस व्यापक गाइड में, हम आपको Aspose.Words for Java, एक शक्तिशाली वर्ड प्रोसेसिंग और दस्तावेज़ हेरफेर लाइब्रेरी का उपयोग करके अपने दस्तावेज़ों को सुरक्षित करने की प्रक्रिया से अवगत कराएँगे।
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. सुरक्षित दस्तावेजों को अन्य प्रारूपों में परिवर्तित करना
 
 Java के लिए Aspose.Words आपको अपने सुरक्षित दस्तावेज़ों को विभिन्न प्रारूपों में परिवर्तित करने में सक्षम बनाता है, जैसे कि PDF या HTML:
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### क्या मैं वॉटरमार्क के स्वरूप को अनुकूलित कर सकता हूँ?
 हां, आप टेक्स्ट, फ़ॉन्ट, रंग, आकार और रोटेशन सहित वॉटरमार्क की उपस्थिति को पूरी तरह से अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 빈 워드 문서를 만들고 사각형 도형을 추가하기
 url: /ko/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 사각형 도형 추가하기
 
 레이아웃에 표시되지 않도록 도형이 포함된 **blank word document**를 생성해야 할 때, 이 가이드는 Aspose.Words for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 새 문서를 만들고, 사각형 도형을 추가하고, 해당 도형을 숨긴 뒤 파일을 저장하는 완전한 실행 예제를 확인할 수 있습니다—추가 도구는 필요 없습니다.
@@ -223,13 +219,6 @@ rectangle.GetShapeRenderer().GetShapeXml()
 
 숨겨진 도형은 보이는 도형과 동일한 XML 페이로드를 추가하므로 파일 크기 증가량도 동일합니다. 다만 도형 자체가
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

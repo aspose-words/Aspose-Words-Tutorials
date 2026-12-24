@@ -56,10 +56,6 @@ title: Cách thêm bóng cho hình dạng Word bằng Python
 url: /vi/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm bóng đổ cho hình dạng Word bằng Python
 
 Nếu bạn cần **cách thêm bóng đổ** cho một hình dạng trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách áp dụng hiệu ứng bóng đổ, tạo hiệu ứng bóng đổ và lưu tài liệu Word mà không rời khỏi IDE.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Tạo Tài liệu Word Java – Thêm Hình chữ nhật với Hiệu ứng Bóng đổ](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cách Lưu Markdown từ Word – Hướng dẫn Python đầy đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

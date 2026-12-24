@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner et comparer des documents dans Word
-
 
 ## Introduction à Aspose.Words pour Python
 
@@ -116,14 +109,3 @@ Oui, vous pouvez fusionner n'importe quel nombre de documents à l'aide de `appe
 ### Où puis-je accéder à la bibliothèque et aux ressources ?
 
 Accédez à la bibliothèque et apprenez-en plus sur [ici](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

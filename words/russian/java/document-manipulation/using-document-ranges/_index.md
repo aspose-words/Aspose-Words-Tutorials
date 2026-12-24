@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование диапазонов документов в Aspose.Words для Java
-
 
 ## Введение в использование диапазонов документов в Aspose.Words для Java
 
@@ -82,14 +75,3 @@ Aspose.Words for Java предлагает широкий спектр мето�
 ### Где я могу найти библиотеку Aspose.Words для Java?
 
 Вы можете загрузить библиотеку Aspose.Words для Java с веб-сайта Aspose. [здесь](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

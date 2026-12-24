@@ -48,10 +48,6 @@ title: 如何使用 Aspose Words 將 Word 另存為 PDF – 逐步指南
 url: /zh-hant/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Words 將 Word 儲存為 PDF – 步驟說明指南
 
 如果您需要以程式方式 **save Word as PDF**，本指南將向您展示如何使用 Aspose Words for Python 完成。無論您是構建批次處理服務或單擊匯出按鈕，以下解決方案都能讓您只用幾行程式碼將 docx 轉換為 pdf。
@@ -210,8 +206,3 @@ A: 可使用 Aspose PDF（`aspose-pdf`）將產生的 PDF 合併，或讓 Aspo
 
 - [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [使用 Aspose Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

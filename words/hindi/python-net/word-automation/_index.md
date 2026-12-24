@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शब्द स्वचालन
 
 ## पायथन के लिए Aspose.Words का उपयोग करके वर्ड ऑटोमेशन ट्यूटोरियल
@@ -42,13 +36,3 @@ Python का उपयोग करके docx फ़ाइलों में 
 Python के साथ Aspose का उपयोग करके व्याकरण सुधार को स्वचालित करें, टेक्स्ट को सही बनाएं और उत्पादकता बढ़ाएँ।
 ### [Python में शैडो वाले आकार के साथ खाली Word दस्तावेज़ बनाएं](./create-blank-word-document-with-shadowed-shape-in-python/)
 Python के लिए Aspose.Words का उपयोग करके शैडो वाले आकार के साथ एक खाली Word फ़ाइल बनाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

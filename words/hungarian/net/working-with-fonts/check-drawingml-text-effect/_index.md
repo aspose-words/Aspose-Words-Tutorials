@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DrawingML szövegeffektus ellenőrzése
 
 ## Bevezetés
@@ -90,7 +84,6 @@ Ezek a kódsorok fognak kinyomtatni `true` vagy `false` attól függően, hogy a
 
 Gratulálunk! Megtanultad, hogyan ellenőrizheted a DrawingML szövegeffektusokat a Word dokumentumokban az Aspose.Words for .NET segítségével. Ez a hatékony funkció lehetővé teszi a kifinomult szövegformázás programozott észlelését és kezelését, így nagyobb kontrollt biztosít a dokumentumfeldolgozási feladatok felett.
 
-
 ## GYIK
 
 ### Mi az a DrawingML szövegeffektus?
@@ -107,14 +100,3 @@ Igen, letölthet egy [ingyenes próba](https://releases.aspose.com/) próbáld k
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációt találhat a [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

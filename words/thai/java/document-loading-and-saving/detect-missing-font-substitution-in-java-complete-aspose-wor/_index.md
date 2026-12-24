@@ -47,10 +47,6 @@ title: ตรวจจับการแทนที่ฟอนต์ที่�
 url: /th/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับการแทนที่ฟอนต์ที่หายไปใน Java – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะตรวจจับการแทนที่ฟอนต์ที่หายไป** เมื่อโหลดเอกสาร Word ใน Java อย่างไร? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปอาจทำให้ไฟล์ PDF หรือหน้าแสดงผลเสียหายโดยไม่รู้ตัว และการจับได้ตั้งแต่แรกจะช่วยประหยัดเวลาการดีบักได้หลายชั่วโมง ในบทแนะนำนี้เราจะพาคุณผ่านวิธีแก้ปัญหาที่เป็นประโยชน์ ไม่เพียงแต่โหลดเอกสารเท่านั้น แต่ยังบอกคุณอย่างชัดเจนเมื่อมีการแทนที่ฟอนต์ที่หายไป
@@ -267,8 +263,3 @@ Document loaded successfully.
 
 - [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

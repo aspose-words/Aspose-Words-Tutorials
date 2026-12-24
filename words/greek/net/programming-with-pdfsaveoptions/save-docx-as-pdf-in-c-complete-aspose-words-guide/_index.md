@@ -24,10 +24,6 @@ title: Αποθήκευση DOCX ως PDF σε C# – Πλήρης Οδηγός 
 url: /el/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση DOCX ως PDF σε C# – Πλήρης Οδηγός Aspose.Words  
 
 Έχετε αναρωτηθεί ποτέ πώς να **save docx as pdf** χωρίς να χάνετε τις ιδιαιτερότητες της διάταξης; Ίσως έχετε δοκιμάσει μερικές βιβλιοθήκες, μπλέξει με αιωρούμενες εικόνες, και σκεφτείτε «πρέπει να υπάρχει ένας πιο εύκολος τρόπος». Τα καλά νέα είναι ότι το Aspose.Words κάνει όλη τη διαδικασία παιχνιδάκι. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή ενός εγγράφου Word σε PDF, θα ρυθμίσουμε τις **Aspose PDF save options**, και ακόμη θα εξάγουμε τις αιωρούμενες μορφές ως ετικέτες ενσωματωμένες.  
@@ -227,8 +223,3 @@ doc.FirstSection.PageSetup.Orientation = Orientation.Landscape;
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε εξαγωγή σε άλλες μορφές (π.χ., XPS, HTML) με παρόμοιες επιλογές, ή εξερευνήστε τις δυνατότητες **PDF conversion** του Aspose για συγχώνευση πολλαπλών αρχείων DOCX σε ένα ενιαίο PDF. Οι δυνατότητες είναι ατελείωτες, και η βάση που δημιουργήσατε εδώ θα σας εξυπηρετήσει σε όλα τα έργα επεξεργασίας εγγράφων.  
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα—υπάρχει πάντα μια λύση!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

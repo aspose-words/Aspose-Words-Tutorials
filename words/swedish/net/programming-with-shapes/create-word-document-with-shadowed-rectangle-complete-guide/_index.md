@@ -23,10 +23,6 @@ title: Skapa Word-dokument med skuggad rektangel – Komplett guide
 url: /sv/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med skuggad rektangel – Komplett guide
 
 Har du någonsin behövt **create word document** som ser lite mer polerat ut än en enkel textsida? Kanske bygger du en rapportmall eller en flyer och en enkel rektangel med en subtil skugga skulle lösa det. I den här handledningen går vi igenom exakt det—hur man infogar en rektangelform, slår på skuggan och anpassar dess färg, oskärpa och förskjutningar—allt med C# och Aspose.Words.
@@ -163,8 +159,3 @@ Experimentera med olika färger, oskärpe‑radier och förskjutningar—kanske 
 - Vi sparade filen, klar för distribution.
 
 Nu har du en solid grund för att lägga till visuellt flair i vilket Word‑automatiseringsprojekt som helst. Har du fler idéer? Lämna en kommentar, så fortsätter vi samtalet. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

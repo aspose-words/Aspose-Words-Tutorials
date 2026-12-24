@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のブックマークデータを更新する
 
 ## 導入
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### ブックマークのコンテンツに制限はありますか?
 
 ブックマークにはテキストやフォーマットされたHTMLを挿入できますが、画像や表などの複雑なオブジェクトについては制限がある場合があります。詳細については、ドキュメントをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

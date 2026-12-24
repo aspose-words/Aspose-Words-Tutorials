@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση υποσημειώσεων και σημειώσεων τέλους στο Aspose.Words για Java
-
 
 Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία χρήσης υποσημειώσεων και σημειώσεων τέλους στο Aspose.Words για Java. Οι υποσημειώσεις και οι σημειώσεις τέλους είναι απαραίτητα στοιχεία στη μορφοποίηση εγγράφων και χρησιμοποιούνται συχνά για παραπομπές, αναφορές και πρόσθετες πληροφορίες. Το Aspose.Words για Java παρέχει ισχυρή λειτουργικότητα για την απρόσκοπτη εργασία με υποσημειώσεις και σημειώσεις τέλους.
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 Ναι, οι υποσημειώσεις και οι σημειώσεις τέλους είναι απαραίτητες για την παροχή αναφορών και πρόσθετων πληροφοριών σε έγγραφα.
 
 Μη διστάσετε να εξερευνήσετε περισσότερες δυνατότητες του Aspose.Words για Java και να βελτιώσετε τις δυνατότητες δημιουργίας εγγράφων σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

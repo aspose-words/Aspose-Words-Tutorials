@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informationen zum Exportieren von Rundreisen
 
 ## Einführung
@@ -91,14 +85,3 @@ Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://foru
 
 ### Ist es möglich, die Formatierung bei der Konvertierung von Word-Dokumenten in HTML beizubehalten?
 Ja, durch die Verwendung der Eigenschaft „ExportRoundtripInformation“ in „HtmlSaveOptions“ können Sie während der Konvertierung die gesamte Formatierung beibehalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

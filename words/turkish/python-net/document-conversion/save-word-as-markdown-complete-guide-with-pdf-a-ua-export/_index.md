@@ -24,10 +24,6 @@ title: Word'ü markdown olarak kaydet – PDF/A‑UA Dışa Aktarımlı Tam Kıl
 url: /tr/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü markdown olarak kaydet – PDF/A‑UA Dışa Aktarma ile Tam Kılavuz
 
 Hiç **Word'ü markdown olarak kaydet**meniz gerekti, ancak LaTeX denklemlerini ve yüksek çözünürlüklü görüntüleri bozulmadan nasıl koruyacağınızdan emin değildiniz mi? Bu öğreticide, Aspose.Words for Python ile **Word'ü markdown olarak kaydet**meyi göstereceğiz ve ayrıca **docx'i markdown'a dönüştürme**, **markdown görüntü çözünürlüğünü ayarlama** ve **Word'ü PDF/A‑UA'ya dönüştürme** konularını ele alacağız.
@@ -205,8 +201,3 @@ Eğer bu kontrollerden herhangi biri başarısız olursa, `LoadOptions` kurtarma
 Artık **Word'ü markdown olarak kaydet**meyi, denklemleri, yüksek çözünürlüklü görüntüleri ve boş paragrafları koruyarak nasıl yapacağınızı biliyorsunuz ve ayrıca **word'ü pdf'ye dönüştür**meyi PDF/A‑UA formatında öğrendiniz. Aynı betik, **kurtarma ile docx yükleme**, **markdown görüntü çözünürlüğünü ayarlama** ve gerçek projelerde karşılaşabileceğiniz kenar durumlarını nasıl ele alacağınızı gösteriyor.
 
 Bir sonraki adıma hazır mısınız? Bu betiği bir CI boru hattına bağlayarak her `.docx` commit'inde otomatik olarak yeni markdown ve PDF varlıkları üretin. Ya da `HtmlSaveOptions` ile markdown ile birlikte web‑hazır bir sürüm oluşturmayı deneyin. Olanaklar sonsuz—sadece seçenekleri ayarlayın ve izleyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

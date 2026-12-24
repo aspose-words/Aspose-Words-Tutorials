@@ -34,10 +34,6 @@ title: บันทึก Word เป็น Markdown – ส่งออกต�
 url: /th/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – ส่งออกตารางเป็น HTML ใน Java
 
 เคยสงสัยไหมว่า **save Word as Markdown** อย่างไรโดยยังคงรักษาตารางที่น่ารำคาญไว้? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้อง **convert Word to Markdown** และสงสัย **how to export tables** โดยไม่สูญเสียรูปแบบ ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างที่สมบูรณ์พร้อมรันได้ทันทีซึ่งแสดงอย่างชัดเจน—การส่งออกตาราง Word เป็นส่วน HTML ภายในไฟล์ Markdown
@@ -235,8 +231,3 @@ public class WordToMarkdownDemo {
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
 - [แปลง Word เป็น Markdown ใน C# – คู่มือเต็มพร้อมการดึงรูปภาพ](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

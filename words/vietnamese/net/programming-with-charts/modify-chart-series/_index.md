@@ -65,23 +65,11 @@ og_description: Hướng dẫn từng bước để thay đổi giá trị chu�
 og_image_alt: Hướng dẫn hiển thị tài liệu Word có biểu đồ cột trước và sau khi cập nhật dữ liệu chuỗi của nó bằng Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật dữ liệu chuỗi biểu đồ trong tài liệu Word bằng Aspose.Words
 Bài hướng dẫn này cho thấy cách tạo một tài liệu Word chứa biểu đồ cột, sau đó mở lại tệp, lấy các chuỗi biểu đồ hiện có, chỉnh sửa các điểm dữ liệu của chúng, và lưu tài liệu để biểu đồ hiển thị các giá trị mới. Hãy theo dõi mã từng bước để thấy việc điều chỉnh dữ liệu biểu đồ một cách lập trình với Aspose.Words for .NET thật đơn giản.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Việc cố gắng truy cập một chuỗi không tồn tại sẽ gây ra `
 
 **Q: Tôi có cần lưu lại `document` gốc sau khi chỉnh sửa biểu đồ không, hay việc lưu `openedDoc` là đủ?**  
 A: Lưu `openedDoc` là đủ vì nó là thể hiện của tài liệu chứa biểu đồ đã chỉnh sửa; `document` gốc chỉ được dùng để tạo tệp ban đầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

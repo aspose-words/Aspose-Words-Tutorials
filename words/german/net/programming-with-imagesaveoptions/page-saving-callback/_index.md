@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rückruf zum Speichern der Seite
 
 ## Einführung
@@ -113,14 +107,3 @@ Erwägen Sie bei großen Dokumenten die Stapelverarbeitung der Seiten, um die Sp
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?  
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) für umfassende Anleitungen und Beispiele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

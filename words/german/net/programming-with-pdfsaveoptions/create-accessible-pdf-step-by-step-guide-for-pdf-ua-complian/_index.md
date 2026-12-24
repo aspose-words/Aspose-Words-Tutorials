@@ -25,10 +25,6 @@ title: Erstellen Sie ein barrierefreies PDF – Schritt‑für‑Schritt‑Anlei
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF erstellen – Komplettes Tutorial
 
 Haben Sie sich jemals gefragt, wie man **barrierefreie PDFs** direkt aus einem Word‑Dokument erstellt, ohne auf Drittanbieter‑Tools zurückzugreifen? Sie sind nicht allein. Viele Entwickler müssen PDFs erzeugen, die den PDF/UA‑Standards (Universal Accessibility) entsprechen, insbesondere für Regierungsaufträge oder inklusive Webportale. In diesem Leitfaden gehen wir Schritt für Schritt durch das **Erzeugen eines barrierefreien PDFs**, zeigen **wie man die Konformität einstellt** und behandeln sogar **wie man PDF/UA** mit Aspose.Words für .NET erstellt.
@@ -178,8 +174,3 @@ Sie wissen jetzt genau **wie man barrierefreie PDFs** aus Word mit Aspose.Words 
 Was kommt als Nächstes? Versuchen Sie, benutzerdefinierte Metadaten hinzuzufügen, eine PDF/UA‑kompatible Schriftart einzubetten oder einen ganzen Ordner von Dokumenten stapelweise zu verarbeiten. Die gleichen Prinzipien gelten, und Ihre Nutzer werden Ihnen dankbar sein für wirklich inklusiven Content.
 
 Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, oder teilen Sie, wie Sie diesen Workflow in Ihren Projekten erweitert haben. Viel Spaß beim Coden und halten Sie Ihre PDFs barrierefrei!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

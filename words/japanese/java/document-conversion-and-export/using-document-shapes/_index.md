@@ -8,12 +8,6 @@ url: /ja/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で **insert image shape** を挿入する方法
 
 ## Quick Answers
@@ -202,11 +196,3 @@ A: はい、Aspose.Words for Java は SmartArt シェイプをサポートして
 **最終更新日:** 2025-12-14  
 **テスト環境:** Aspose.Words for Java 24.12 (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

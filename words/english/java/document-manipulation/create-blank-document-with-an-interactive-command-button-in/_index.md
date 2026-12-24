@@ -50,10 +50,6 @@ title: Create blank document with an interactive command button in Word using Ja
 url: /java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank document with an interactive command button in Word using Java
 
 If you need to **create blank document** that contains a clickable button, this guide shows you exactly how to do it with Aspose.Words for Java. You’ll learn to build an interactive form, add an ActiveX button, and finally save the Word file—all in a few concise steps.
@@ -220,17 +216,10 @@ Next, consider exploring these related topics:
 
 Feel free to experiment with button size, position, and caption to match your UI design. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

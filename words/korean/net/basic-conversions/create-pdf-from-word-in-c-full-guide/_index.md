@@ -22,10 +22,6 @@ title: C#에서 Word를 PDF로 변환하기 – 전체 가이드
 url: /ko/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 PDF로 만들기 – 전체 가이드
 
 Word 문서에서 **PDF 만들기**가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 특히 떠다니는 도형이 포함된 경우 레이아웃을 잃지 않고 `.docx`를 깔끔한 PDF로 변환하는 방법을 계속해서 묻고 있습니다.  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **핵심 요약**: 세 줄의 코드—로드, 옵션 설정, 저장—만으로 C#에서 **Word를 PDF로 만들기**를 안정적으로 구현할 수 있습니다. 보고서 엔진, 문서 관리 시스템, 간단한 데스크톱 유틸리티 등 어떤 상황에서도 이 패턴은 견고하고 프로덕션 수준의 기반을 제공합니다. 옵션을 조정해 보면서 직접 시도해 보고, PDF 변환을 손쉽게 활용해 보세요.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Uložte Word jako PDF – Kompletní průvodce s přístupností
 url: /cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako PDF – Kompletní průvodce s přístupností  
 
 Už jste někdy potřebovali **uložit Word jako PDF**, ale zároveň zajistit, aby výsledný soubor byl použitelný čtečkami obrazovky? Nejste v tom sami. V mnoha korporátních i veřejných projektech musíme **převést docx na PDF** a garantovat, že výstup splňuje požadavky PDF/UA (PDF pro univerzální přístupnost).  
@@ -178,8 +174,3 @@ Vyzkoušejte to, upravte možnosti a nechte své PDF mluvit ke všem — vč
 ## Související tutoriály
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

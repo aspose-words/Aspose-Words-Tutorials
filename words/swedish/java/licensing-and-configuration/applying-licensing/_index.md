@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa licenser för Aspose.Words för Java
-
 
 I den här handledningen går vi igenom processen för att ansöka om licensiering för Aspose.Words för Java. Licensiering är avgörande för att frigöra Aspose.Words fulla potential och säkerställa att din applikation kan använda det utan några begränsningar. Vi förser dig med nödvändig källkod och vägleder dig i hur du konfigurerar licensiering effektivt.
 
@@ -111,7 +104,6 @@ Ansök om uppmätt licens
 
 den här handledningen har vi gått igenom de viktigaste stegen för att tillämpa licensiering för Aspose.Words för Java. Licensiering är avgörande för att frigöra den fulla potentialen hos detta kraftfulla bibliotek. Nu kan du skapa, redigera och manipulera Word-dokument i dina Java-applikationer sömlöst.
 
-
 ## Vanliga frågor
 
 ### Hur får jag en tillfällig licens för Aspose.Words för Java?
@@ -130,15 +122,3 @@ Aspose.Words för Java uppdateras regelbundet för att säkerställa kompatibili
 Ja, du kan hitta exempelprojekt och kodexempel i Aspose.Words för Java-dokumentationen.
 
 Nu när du har en omfattande förståelse för hur man tillämpar licensiering på Aspose.Words för Java kan du börja utnyttja dess kraftfulla funktioner för dokumentbehandling i dina Java-applikationer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

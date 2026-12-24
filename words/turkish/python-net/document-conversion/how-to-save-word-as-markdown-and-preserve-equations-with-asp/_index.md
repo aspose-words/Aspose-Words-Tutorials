@@ -47,10 +47,6 @@ title: Word'ü markdown olarak kaydetmek ve denklemleri Aspose.Words for Python 
 url: /tr/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü markdown olarak kaydetme ve denklemleri koruma – Aspose.Words for Python ile
 
 Eğer **Word'ü markdown olarak kaydetme** ve tüm matematiği bozulmadan tutma ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Teknik bloglar yayınlıyor, statik‑site belgeleri oluşturuyor ya da eski raporları taşıyor olun, **docx'i markdown'a dönüştürmeyi** ve **Word denklemlerini LaTeX'e aktarmayı** birkaç dakikada öğreneceksiniz.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Aspose.Words API for .NET ile MarkdownSaveOptions kullanarak Word Belgelerini Markdown'a Dışa Aktarma](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Criar programaticamente um documento Word com formas em C#
 url: /pt/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word programaticamente com formas em C#
 
 Se você precisa **criar um documento Word programaticamente** que contenha gráficos personalizados, este guia mostra como fazer isso com Aspose.Words para .NET. Você aprenderá a inserir uma forma retangular, adicionar formas adicionais, agrupá‑las e, finalmente, gravar as formas no Word — tudo em poucas linhas de C#.
@@ -165,17 +161,10 @@ Ao abrir `GroupShape.docx` no Microsoft Word, você verá um retângulo e uma el
 | **DPI ou tamanho de página diferentes** | Defina explicitamente `builder.PageSetup.PaperSize` antes de inserir as formas para evitar dimensionamento inesperado. |
 | **Precisa posicionar as formas com precisão** | Use `builder.MoveTo` para mover o ponto de inserção, então ajuste as propriedades `groupShape.Left` e `groupShape.Top` (os valores são em pontos). |
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a rtf
 
 ## Introducción
@@ -112,15 +106,3 @@ Verifique su documento de entrada para detectar problemas de compatibilidad o co
 
 ### ¿Dónde puedo encontrar más ayuda si tengo problemas?
 Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/words/8) para obtener ayuda y soporte de la comunidad relacionados con Aspose.Words.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

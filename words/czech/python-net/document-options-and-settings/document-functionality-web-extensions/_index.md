@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozšíření funkcí dokumentů pomocí webových rozšíření
-
 
 ## Zavedení
 
@@ -122,14 +115,3 @@ Aspose.Words podporuje různé formáty pro ukládání dokumentů, včetně DOC
 ### Existuje způsob, jak optimalizovat výkon webových rozšíření?
 
 Pro optimalizaci výkonu webových rozšíření minimalizujte externí požadavky, používejte asynchronní načítání a provádějte důkladné testování v různých prohlížečích a zařízeních.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

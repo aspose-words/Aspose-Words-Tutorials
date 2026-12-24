@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ अनुभाग और लेआउट प्रबंधित करना
 
 दस्तावेज़ हेरफेर के क्षेत्र में, Aspose.Words for Python दस्तावेज़ अनुभागों और लेआउट को आसानी से प्रबंधित करने के लिए एक शक्तिशाली उपकरण के रूप में खड़ा है। यह ट्यूटोरियल आपको दस्तावेज़ अनुभागों में हेरफेर करने, लेआउट बदलने और अपने दस्तावेज़ प्रसंस्करण वर्कफ़्लो को बढ़ाने के लिए Aspose.Words Python API का उपयोग करने के आवश्यक चरणों के माध्यम से मार्गदर्शन करेगा।
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### मैं Python के लिए Aspose.Words का नवीनतम संस्करण कहां से डाउनलोड कर सकता हूं?
 आप Python के लिए Aspose.Words का नवीनतम संस्करण यहाँ से डाउनलोड कर सकते हैं [Aspose.Words रिलीज़ पेज](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

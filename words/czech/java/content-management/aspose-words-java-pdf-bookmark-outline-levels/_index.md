@@ -66,10 +66,6 @@ url: /cs/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit záložky v PDF pomocí Aspose.Words pro Java
 
 ## Úvod
@@ -260,10 +256,3 @@ A: Ano, můžete použít Aspose.PDF pro Java k úpravě, přidání nebo odebr�
 - [Přidat záložky Word pomocí Aspose.Words pro Java – Vložit, aktualizovat, smazat](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Uložit Word jako PDF pomocí Aspose Words krok za krokem – Java průvodce](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Převést Word do PDF pomocí Aspose.Words pro Java](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

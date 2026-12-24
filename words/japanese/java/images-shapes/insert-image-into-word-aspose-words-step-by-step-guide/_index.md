@@ -51,10 +51,6 @@ title: Word に画像を挿入 – Aspose.Words ステップバイステップ�
 url: /ja/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word に画像を挿入 – Aspose.Words ステップバイステップガイド
 
 ファイルを整理された状態に保ちながら、**Word に画像を挿入する方法**を考えたことはありませんか？たとえば、誰かが明示的に表示するまで隠したままにしておく必要があるロゴがあるかもしれません。このチュートリアルでは、まさにそれ—Word 文書に画像を挿入し、レイアウトを乱さないようにシェイプを非表示にする方法を示します。  
@@ -201,8 +197,6 @@ Aspose.Words を使用して Word ファイルを PDF に変換する際（`doc.
 
 以下は、任意の IDE にコピー＆ペーストできる、完全で自己完結型の Java クラスです。すべてのインポート、エラーハンドリング、検証ステップが含まれています。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -210,8 +204,3 @@ Aspose.Words を使用して Word ファイルを PDF に変換する際（`doc.
 - [Word 文書にインライン画像を挿入](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Word 文書にフローティング画像を挿入](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

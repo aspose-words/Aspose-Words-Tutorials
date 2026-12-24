@@ -51,10 +51,6 @@ title: Cara membuat dokumen Word kosong dan menambahkan bentuk elips tersembunyi
 url: /id/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dan menambahkan bentuk elips tersembunyi di C#
 
 Jika Anda perlu **membuat dokumen Word kosong** yang berisi grafik tak terlihat, panduan ini menunjukkan cara melakukannya secara tepat. Pada akhir tutorial Anda akan memiliki file .docx yang tampak kosong namun sebenarnya menyimpan bentuk elips yang disembunyikan dari tata letak.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

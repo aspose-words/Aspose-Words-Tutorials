@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML リソースの CID URL をエクスポート
 
 ## 導入
@@ -114,14 +108,3 @@ MHTML リソースの Cid URL をエクスポートすると、MHTML ファイ�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 サポートが必要な場合は、Aspose サポートフォーラムにアクセスしてください。 [ここ](https://forum.aspose.com/c/words/8) コミュニティと Aspose 開発者からのサポート。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

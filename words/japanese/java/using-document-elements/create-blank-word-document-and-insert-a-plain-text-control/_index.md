@@ -56,10 +56,6 @@ title: 空白のWord文書を作成し、プレーンテキストコントロー
 url: /ja/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白のWord文書を作成し、プレーンテキストコントロールを挿入する
 
 プログラムで **空白のWord文書を作成** する必要がある場合、このガイドではC#を使用してその方法を示します。**プレーンテキストコントロールの挿入**、**プレースホルダーテキストの設定**、**プレースホルダー名の追加**、そして最終的に **docxとして文書を保存** する方法を学びます。手順はすべて自己完結しているので、コードを任意の.NETプロジェクトにコピーしてすぐに実行できます。
@@ -236,8 +232,3 @@ namespace WordSdtExample
 - [Word文書にテキスト入力フォームフィールドを挿入する](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Aspose.Words を使用して表付きの Word 文書を作成する](/words/english/net/add-content-using-document-builder/build-table/)
 - [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

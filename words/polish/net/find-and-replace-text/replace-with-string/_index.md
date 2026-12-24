@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień na ciąg
-
 
 ## Wstęp
 
@@ -111,14 +104,3 @@ Jeśli słowo nie zostanie znalezione, operacja zamiany po prostu niczego nie zm
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Words dla platformy .NET?
 Możesz uzyskać wsparcie od [Społeczność Aspose](https://forum.aspose.com/c/words/8) lub w razie potrzeby zakup wsparcia premium.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

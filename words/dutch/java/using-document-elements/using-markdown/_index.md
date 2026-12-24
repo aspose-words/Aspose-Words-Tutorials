@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown gebruiken in Aspose.Words voor Java
-
 
 In de wereld van documentverwerking is Aspose.Words voor Java een krachtige tool waarmee ontwikkelaars moeiteloos met Word-documenten kunnen werken. Een van de functies is de mogelijkheid om Markdown-documenten te genereren, waardoor het veelzijdig is voor diverse toepassingen. In deze tutorial leiden we je door het gebruik van Markdown in Aspose.Words voor Java.
 
@@ -195,15 +188,3 @@ In deze tutorial hebben we de basisprincipes van Markdown in Aspose.Words voor J
    Voor ondersteuning en hulp kunt u terecht op de [Aspose.Words voor Java-forum](https://forum.aspose.com/).
 
 Nu u de basis onder de knie hebt, kunt u de eindeloze mogelijkheden van Aspose.Words voor Java in uw documentverwerkingsprojecten gaan verkennen.
-   
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

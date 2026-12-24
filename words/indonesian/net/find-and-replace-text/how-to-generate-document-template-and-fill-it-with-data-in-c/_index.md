@@ -33,10 +33,6 @@ title: Cara membuat templat dokumen dan mengisinya dengan data di C#
 url: /id/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan templat dokumen dan mengisinya dengan data di C#
 
 Jika Anda perlu **menghasilkan file templat dokumen** yang dapat digunakan kembali untuk faktur, kontrak, atau laporan, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan belajar **mengisi placeholder templat Word**, menggantinya dengan nilai sebenarnya, dan akhirnya **mengisi file templat docx** secara programatis.
@@ -218,17 +214,10 @@ Cobalah variasi ini untuk membangun mesin generasi dokumen berfitur lengkap untu
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

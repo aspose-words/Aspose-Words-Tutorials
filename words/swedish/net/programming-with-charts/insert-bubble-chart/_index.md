@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga bubbeldiagram i Word-dokument
 
 ## Introduktion
@@ -114,14 +108,3 @@ Du kan få en gratis provperiod från [webbplats](https://releases.aspose.com/)D
 ### Var kan jag hitta fler handledningar och support för Aspose.Words för .NET?
 
 För fler handledningar och support, besök [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

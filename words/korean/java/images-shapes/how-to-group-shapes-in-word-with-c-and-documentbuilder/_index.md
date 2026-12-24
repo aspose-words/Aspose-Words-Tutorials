@@ -66,10 +66,6 @@ title: C#와 DocumentBuilder를 사용하여 Word에서 도형을 그룹화하�
 url: /ko/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 DocumentBuilder를 사용하여 Word에서 도형 그룹화하는 방법
 
 C# 애플리케이션에서 **Word의 도형을 그룹화**해야 할 경우, 이 튜토리얼에서는 정확한 방법을 보여줍니다. *사각형 도형 삽입* 방법을 보고, 여러 그림을 하나의 그룹으로 결합한 다음, 마지막으로 **그룹화된 객체가 포함된 빈 Word 파일을 생성**하는 과정을 확인할 수 있습니다.
@@ -288,8 +284,3 @@ static Document CreateBlankWordFile()
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET을 사용하여 Word 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

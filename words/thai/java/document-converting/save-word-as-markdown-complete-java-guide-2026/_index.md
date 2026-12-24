@@ -22,10 +22,6 @@ title: บันทึก Word เป็น Markdown – คู่มือ Java
 url: /th/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้อง **บันทึก Word เป็น markdown** แต่ไม่แน่ใจว่าจะใช้ไลบรารีไหน? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องย้ายเอกสารจาก .docx ไปเป็นรูปแบบเบา ๆ สำหรับเว็บไซต์สแตติกหรือวิกิ  
@@ -231,8 +227,3 @@ Second paragraph.
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

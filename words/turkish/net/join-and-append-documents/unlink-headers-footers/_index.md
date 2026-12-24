@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlıklar Altbilgilerin Bağlantısını Kaldır
 
 ## giriiş
@@ -109,15 +103,3 @@ Kesinlikle! Aspose.Words for .NET, VB.NET ve F# dahil olmak üzere herhangi bir 
 
 ### Aspose.Words for .NET için daha fazla doküman ve desteği nerede bulabilirim?  
 Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose.Words for .NET dokümantasyon sayfası](https://reference.aspose.com/words/net/)ve destek şu adreste mevcuttur: [Aspose forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

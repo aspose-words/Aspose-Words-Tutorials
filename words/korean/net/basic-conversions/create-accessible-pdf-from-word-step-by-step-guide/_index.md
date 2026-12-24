@@ -22,10 +22,6 @@ title: Word에서 접근성 있는 PDF 만들기 – 단계별 가이드
 url: /ko/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근 가능한 PDF 만들기 – 단계별 가이드
 
 Word 문서에서 **접근 가능한 PDF**를 만들어야 하는데 어떤 설정을 조정해야 할지 몰라 고민했던 적 있나요? 여러분만 그런 것이 아닙니다. 많은 기업 환경에서 접근성은 선택 사항이 아니라 필수이며, 특히 PDF/UA‑2 표준을 충족해야 할 때는 더욱 그렇습니다.  
@@ -203,8 +199,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 다음 도전 과제는? **docx를 pdf로 내보내면서 워터마크를 추가**하거나, **PDF를 바이트 배열로 반환하는 웹 API**를 구현해 보세요. 가능성은 무한하고, 이제 접근 가능한 문서 워크플로를 구축할 탄탄한 기반을 갖추었습니다.
 
 *코딩 즐겁게, 그리고 PDF가 언제나 읽히길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

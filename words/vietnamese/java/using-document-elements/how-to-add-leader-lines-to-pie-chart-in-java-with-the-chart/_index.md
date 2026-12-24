@@ -37,10 +37,6 @@ title: Cách thêm các đường dẫn vào biểu đồ tròn trong Java bằn
 url: /vi/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm leader lines vào biểu đồ tròn trong Java với Chart API
 
 Nếu bạn cần **thêm leader lines vào biểu đồ tròn** trong Java, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn sẽ thấy cách chèn một biểu đồ tròn, nổ tung một lát để nhấn mạnh, thay đổi màu sắc của nó, và cuối cùng bật leader lines để gắn nhãn cho phần đã nổ.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Thêm giá trị ngày giờ vào trục của biểu đồ](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

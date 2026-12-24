@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตเค้าโครงหน้า
 
 ## การแนะนำ
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 การอัปเดตเค้าโครงหน้าในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET เป็นวิธีที่มีประสิทธิภาพในการทำให้เอกสารของคุณดูเป็นไปตามที่คุณต้องการ ด้วยการทำตามขั้นตอนเหล่านี้ คุณสามารถโหลดเอกสาร ปรับเปลี่ยน อัปเดตเค้าโครง และบันทึกการเปลี่ยนแปลงของคุณได้อย่างราบรื่น ไม่ว่าคุณจะปรับเปลี่ยนแบบอักษร เปลี่ยนทิศทาง หรือปรับแต่งระยะขอบ กระบวนการนี้จะช่วยรักษาความสมบูรณ์ของภาพในเอกสารของคุณ
 
-
 ## คำถามที่พบบ่อย
 
 ### Aspose.Words สำหรับ .NET ใช้สำหรับอะไร?  
@@ -132,14 +125,3 @@ Aspose นำเสนอไลบรารีเวอร์ชันทดล�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ไหน  
 คุณสามารถรับการสนับสนุนได้ผ่านทาง [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thư mục phông chữ True Type
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Có, Aspose.Words cho phép bạn nhúng phông chữ vào tài liệu để đ�
 
 ### Tôi có thể lưu tài liệu của mình ở định dạng nào?
 Aspose.Words hỗ trợ nhiều định dạng khác nhau bao gồm PDF, DOCX, HTML, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Převést docx na txt a exportovat rovnice z Wordu do LaTeXu
 url: /cs/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt a export rovnic Word do LaTeXu
 
 Pokud potřebujete **převést docx na txt** a zachovat matematický obsah, tento návod vám ukáže kompletní, připravené řešení. Také se naučíte **jak převést rovnice Wordu do LaTeXu** a **uložit dokument Word jako prostý text** v jediném kroku, takže můžete výstup použít ve vědeckých pipelinech nebo generátorech statických stránek.
@@ -187,8 +183,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

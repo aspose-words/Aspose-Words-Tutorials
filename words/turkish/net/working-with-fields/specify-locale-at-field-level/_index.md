@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Düzeyinde Yerel Ayarı Belirleyin
 
 ## giriiş
@@ -108,14 +102,3 @@ Değerlendirme modunda Aspose.Words for .NET'i lisans olmadan kullanabilirsiniz 
 ### Aspose.Words kütüphanesini en son sürüme nasıl güncelleyebilirim?
 
 Aspose.Words for .NET'in en son sürümünü şu adresten indirebilirsiniz: [indirme sayfası](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

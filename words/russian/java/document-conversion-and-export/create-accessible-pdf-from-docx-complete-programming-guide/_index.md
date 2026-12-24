@@ -51,10 +51,6 @@ title: Создайте доступный PDF из DOCX – полное рук
 url: /ru/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать доступный PDF из DOCX – полное руководство по программированию
 
 Если вам нужно **создавать доступные PDF** файлы из документов Microsoft Word, вы попали в нужное место. Независимо от того, создаёте ли вы портал с высоким уровнем соответствия требованиям или просто хотите, чтобы каждый читатель — включая пользователей скринридеров — мог получить доступ к вашему контенту, это руководство проведёт вас через процесс конвертации DOCX в PDF, соответствующий требованиям тегов PDF/UA‑1.
@@ -274,10 +270,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Конвертировать Docx в Pdf на Java: Полное пошаговое руководство](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Сохранить документ как Pdf с Java: Полное пошаговое руководство](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Создать Pdf из Word: Пошаговое руководство для Java-разработчиков](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

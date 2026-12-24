@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando cabeçalhos e rodapés no Aspose.Words para Java
-
 
 Neste guia completo, mostraremos como trabalhar com cabeçalhos e rodapés no Aspose.Words para Java. Cabeçalhos e rodapés são elementos essenciais na formatação de documentos, e o Aspose.Words oferece ferramentas poderosas para criá-los e personalizá-los de acordo com suas necessidades.
 
@@ -235,14 +228,3 @@ Sim, você pode usar `PageSetup.OddAndEvenPagesHeaderFooter` para especificar ca
 
 ### 5. Como começar a usar o Aspose.Words para Java?
 Para começar, visite o [Documentação Java do Aspose.Words](https://reference.aspose.com/words/java/) para obter orientações abrangentes sobre o uso da API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

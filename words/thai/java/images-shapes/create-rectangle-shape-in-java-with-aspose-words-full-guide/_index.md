@@ -51,10 +51,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมใน Java ด้วย Aspose.Words – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะ **สร้างรูปสี่เหลี่ยม** ใน Java อย่างไรโดยไม่ต้องต่อสู้กับ API การวาดระดับต่ำ? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการวิธีที่รวดเร็วและเชื่อถือได้ในการใส่รูปสี่เหลี่ยมลงในเอกสาร Word, เพิ่มเงาแบบอ่อนโยน, ปรับความโปร่งใส, แล้วส่งออกผลลัพธ์เป็น PDF  
@@ -240,8 +236,3 @@ public class RectangleShadowDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html'den Tablo Ekle
 
 ## giriiş
@@ -107,14 +101,3 @@ Aspose.Words for .NET büyük tabloları otomatik olarak işler ve Word belgesin
 
 ### Aspose.Words for .NET'i bir web uygulamasında kullanabilir miyim?
 Evet, Aspose.Words for .NET hem masaüstü hem de web uygulamalarında kullanılabilir ve bu da onu belge düzenleme için çok yönlü bir araç haline getirir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

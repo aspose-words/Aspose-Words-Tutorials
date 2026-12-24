@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neuer Seite beitreten
 
 ## Einführung
@@ -103,14 +97,3 @@ Aspose.Words unterstützt das Anhängen von Dokumenten mit Makros und Formularfe
 
 ### Kann ich Aufgaben zum Anhängen von Dokumenten in einem Stapelprozess mit Aspose.Words automatisieren?
 Mit Aspose.Words für .NET können Sie Aufgaben zum Anhängen von Dokumenten in Stapelprozessen automatisieren und so die Produktivität im Dokumentenmanagement steigern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

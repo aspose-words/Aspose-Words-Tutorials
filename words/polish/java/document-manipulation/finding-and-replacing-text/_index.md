@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdowanie i zamiana tekstu w Aspose.Words dla Java
-
 
 ## Wprowadzenie do wyszukiwania i zamiany tekstu w Aspose.Words dla Java
 
@@ -364,14 +357,3 @@ Tak, możesz zastąpić tekst wewnątrz nagłówków i stopek dokumentu Word. Po
 ### Do czego służy opcja UseLegacyOrder?
 
 Ten `UseLegacyOrder` opcja w `FindReplaceOptions` pozwala na użycie starszej kolejności podczas wykonywania operacji wyszukiwania i zamiany. Może to być przydatne w pewnych scenariuszach, w których pożądane jest starsze zachowanie kolejności.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

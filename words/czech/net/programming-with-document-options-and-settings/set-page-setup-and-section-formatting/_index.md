@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení nastavení stránky a formátování oddílů
 
 ## Zavedení
@@ -107,15 +101,3 @@ Bezplatnou zkušební verzi můžete získat od [Stránka s vydáním Aspose](ht
 ### Kde najdu podporu pro Aspose.Words pro .NET?
 
 Pro podporu můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) kde můžete klást otázky a získat pomoc od komunity a vývojářů Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

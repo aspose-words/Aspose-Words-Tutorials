@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram adatcímkéjének testreszabása
 
 ## Bevezetés
@@ -141,15 +135,3 @@ Igen, az Aspose.Words for .NET kompatibilis a .NET Core, a .NET Standard és a .
 
 ### Hol kaphatok támogatást az Aspose.Words for .NET-hez?
 Meglátogathatod a [támogatási fórum](https://forum.aspose.com/c/words/8) segítségért és támogatásért az Aspose közösségtől és a szakértőktől.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

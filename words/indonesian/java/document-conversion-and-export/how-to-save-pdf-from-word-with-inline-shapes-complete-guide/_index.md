@@ -49,10 +49,6 @@ title: Cara Menyimpan PDF dari Word dengan Bentuk Inline – Panduan Lengkap
 url: /id/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PDF dari Word dengan Bentuk Inline – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyimpan PDF** dari file Word tanpa kehilangan tata letak gambar mengambang? Anda bukan satu-satunya. Dalam banyak aplikasi pelaporan atau penagihan, bentuk mengambang—seperti kotak teks, balon, atau ikon dekoratif—sering kali berada di tempat yang salah ketika Anda hanya mengklik “Save As PDF.”  
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [aspose word to pdf – Mengonversi DOCX ke PDF dalam Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [simpan docx sebagai pdf dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

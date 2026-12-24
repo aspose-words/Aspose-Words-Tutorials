@@ -23,10 +23,6 @@ title: Converti Word in Markdown in C# – Guida completa con estrazione delle i
 url: /it/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire Word in Markdown con C# – Guida completa con estrazione delle immagini
 
 Ti è mai capitato di dover **convertire Word in Markdown** e di restare bloccato nella gestione delle immagini incorporate? Non sei solo. Molti sviluppatori si trovano di fronte a un problema quando la conversione inserisce le immagini in modo caotico, lasciando il file markdown con link rotti.  
@@ -246,8 +242,3 @@ Sentiti libero di sperimentare: modifica lo schema di denominazione, invia il ma
 Hai altri scenari di cui sei curioso—come la conversione di tabelle, la preservazione di stili personalizzati o la gestione di grandi batch? Lascia un commento o consulta le nostre guide correlate su **c# convert docx markdown** e le tecniche avanzate di Aspose.Words.
 
 Buona programmazione, e che il tuo markdown venga sempre renderizzato alla perfezione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

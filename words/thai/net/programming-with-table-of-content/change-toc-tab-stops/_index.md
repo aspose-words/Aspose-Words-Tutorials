@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนจุดหยุดแท็บ TOC ในเอกสาร Word
 
 ## การแนะนำ
@@ -129,14 +123,3 @@ doc.Save(dataDir + "WorkingWithTableOfContent.ChangeTocTabStops.docx");
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Words สำหรับ .NET หรือไม่?
 ใช่ คุณต้องมีใบอนุญาตที่ถูกต้องเพื่อใช้ Aspose.Words สำหรับ .NET เกินกว่าช่วงทดลองใช้ คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/tempหรือary-license/) or [ซื้อหนึ่งอัน](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

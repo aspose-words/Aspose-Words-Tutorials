@@ -34,10 +34,6 @@ title: C#에서 OpenAI를 사용하여 Word 문서를 요약하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OpenAI를 사용하여 Word 문서 요약하기
 
 If you need to **summarize Word document** quickly and accurately, this guide shows you how to do it with OpenAI in C#. We'll walk through loading a large document, **generate summary OpenAI** using a built‑in summarizer, and **write summary file** to disk so the process can be fully automated.
@@ -235,15 +231,8 @@ class Program
 
 When you run the program (e.g., `dotnet run`), you should see something similar to:
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [C#에서 AI를 사용한 단계별 Word 문서 요약 가이드](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

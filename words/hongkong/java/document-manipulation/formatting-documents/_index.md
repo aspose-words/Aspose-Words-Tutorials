@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中格式化文檔
-
 
 ## Aspose.Words for Java 文件格式化簡介
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## 結論
 
 在本文中，我們探討了 Aspose.Words for Java 中格式化文件的各個面向。有了這些見解，您可以為 Java 應用程式建立格式精美的文件。請記住參考 [Aspose.Words for Java 文檔](https://reference.aspose.com/words/java/) 以獲得更深入的指導。
@@ -190,14 +182,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 ### 如何優化亞洲文本的段落間距？
 
 您可以透過調整 Aspose.Words for Java 中的相關設定來微調亞洲文字的段落間距。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

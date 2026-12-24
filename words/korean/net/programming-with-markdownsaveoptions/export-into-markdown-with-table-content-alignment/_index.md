@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 내용 정렬을 사용하여 마크다운으로 내보내기
 
 ## 소개
@@ -123,15 +117,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

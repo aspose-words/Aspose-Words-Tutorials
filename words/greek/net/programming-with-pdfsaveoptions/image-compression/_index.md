@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπίεση εικόνας σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 Η μείωση του μεγέθους των εγγράφων PDF μέσω της συμπίεσης εικόνων είναι ένα ζωτικό βήμα για τη βελτιστοποίηση της απόδοσης και της αποθήκευσης των εγγράφων. Με το Aspose.Words για .NET, έχετε στη διάθεσή σας ισχυρά εργαλεία για να ελέγχετε αποτελεσματικά τη συμπίεση εικόνων. Ακολουθώντας τα βήματα που περιγράφονται σε αυτό το σεμινάριο, μπορείτε να διασφαλίσετε ότι τα έγγραφα PDF σας είναι υψηλής ποιότητας και συμπαγή. Είτε χρειάζεστε βασική είτε προηγμένη συμπίεση, το Aspose.Words παρέχει την ευελιξία να καλύψει τις ανάγκες σας.
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι η συμπίεση εικόνας σε PDF;
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

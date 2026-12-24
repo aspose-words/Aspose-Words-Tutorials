@@ -22,10 +22,6 @@ title: บันทึกเอกสารเป็น TXT – คู่มื�
 url: /th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์สำหรับแปลง DOCX เป็นข้อความธรรมดา
 
 เคยต้อง **บันทึกเอกสารเป็น txt** แต่ไม่แน่ใจว่าจะทำให้สมการที่ยุ่งยากคงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง **แปลง docx เป็น txt** เพราะฟีเจอร์ “Save As” ของ Word มักทำให้สมการเสียหายหรือหายไปเลย  
@@ -182,8 +178,3 @@ Aspose.Words เคารพการเข้ารหัสของเอก�
 มีคำถามเพิ่มเติมเกี่ยวกับการแปลงเอกสาร, ไลเซนส์, หรือการประมวลผลเป็นชุด? แสดงความคิดเห็นด้านล่าง แล้วขอให้โค้ดดิ้งสนุก! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

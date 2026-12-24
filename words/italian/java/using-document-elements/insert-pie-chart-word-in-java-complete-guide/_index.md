@@ -67,10 +67,6 @@ title: Inserire il grafico a torta in Java – guida completa
 url: /it/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un grafico a torta in Java – guida completa
 
 Se hai bisogno di **inserire un grafico a torta** in un file DOCX, questo tutorial ti mostra esattamente come farlo con Aspose.Words per Java. Vedrai l'intero flusso di lavoro, dalla creazione del documento alla personalizzazione del grafico in modo che la fetta sia esplosa, la dimensione del foro sia impostata a zero e la fetta sia evidenziata.
@@ -219,8 +215,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utilizzare l'API dei grafici Word](/words/english/net/programming-with-charts/)
 - [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

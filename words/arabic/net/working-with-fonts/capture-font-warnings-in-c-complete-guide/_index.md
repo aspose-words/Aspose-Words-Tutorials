@@ -22,10 +22,6 @@ title: التقاط تحذيرات الخط في C# – دليل كامل
 url: /ar/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التقاط تحذيرات الخطوط في C# – دليل شامل
 
 هل احتجت يومًا إلى **التقاط تحذيرات الخطوط** عند معالجة مستند Word؟ إن التقاط تحذيرات الخطوط أمر أساسي **لاكتشاف الخطوط المفقودة** وضمان أن يكون المخرج النهائي بالضبط كما تريد.  
@@ -250,8 +246,3 @@ Document loaded successfully.
 - استخدم نفس النهج لالتقاط أنواع تحذيرات أخرى، مثل دقة الصورة أو الميزات غير المدعومة.
 
 هل لديك المزيد من الأسئلة حول معالجة الخطوط أو Aspose.Words بشكل عام؟ اترك تعليقًا أو شارك في منتديات مجتمع Aspose. برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخطوط التي تتوقعها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वरूपित तालिका
 
 ## परिचय
@@ -183,14 +177,3 @@ Aspose.Words for .NET एक सशुल्क लाइब्रेरी ह�
 
 ### क्या मैं .NET के लिए Aspose.Words के साथ अन्य प्रकार के दस्तावेज़ बना सकता हूँ?
 हां, .NET के लिए Aspose.Words पीडीएफ, HTML और TXT सहित विभिन्न दस्तावेज़ स्वरूपों का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

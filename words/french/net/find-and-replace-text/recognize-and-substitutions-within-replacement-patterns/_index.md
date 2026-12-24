@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître et substitutions dans les modèles de remplacement
 
 ## Introduction
@@ -120,15 +114,3 @@ Modèles de substitution, comme `$1` et `$2`, font référence aux groupes captu
 
 ### Comment obtenir de l'assistance pour Aspose.Words pour .NET ?
 Vous pouvez obtenir de l'aide sur les forums de la communauté Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak vložit tvar a seskupit více tvarů pomocí DocumentBuilderu v C#
 url: /cs/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit tvar a seskupit více tvarů pomocí DocumentBuilder v C#
 
 Pokud potřebujete vědět **jak vložit tvar** do dokumentu Word pomocí Aspose.Words, tento průvodce vám ukáže přesné kroky. Také se naučíte, jak **seskupit více tvarů**, aby se chovaly jako jeden objekt, a jak **vložit tvar obdélníku** spolu s dalšími grafikami.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

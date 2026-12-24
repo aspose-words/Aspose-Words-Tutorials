@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrato
 
 ## Introduzione
@@ -85,14 +79,3 @@ Puoi ottenere supporto dalla comunità Aspose e dagli esperti su [forum di suppo
 
 ### Posso applicare altre opzioni di formattazione del testo utilizzando Aspose.Words per .NET?
 Assolutamente sì! Aspose.Words per .NET supporta un'ampia gamma di opzioni di formattazione del testo, tra cui grassetto, corsivo, sottolineato e altro ancora.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

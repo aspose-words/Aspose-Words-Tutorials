@@ -51,10 +51,6 @@ title: Save as PDF with Aspose.Words – Complete Programming Guide
 url: /python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save as PDF with Aspose.Words – Complete Programming Guide
 
 Ever needed to **save as PDF** from a Word document but worried about accessibility or losing fancy equations? You're not the only one. In this tutorial we’ll walk through a real‑world scenario: loading a potentially corrupted *.docx*, converting it to an accessible PDF, turning the same file into Markdown while **export equations latex**, and even sprinkling a custom‑shadowed shape on the final PDF.  
@@ -250,17 +246,10 @@ Running the script produces three files:
 | *What if my source DOCX has no equations?* | The Markdown exporter simply skips the LaTeX step; you still get a clean `.md` file. |
 | *Can I change the compliance level to PDF/A?* | Yes – set `pdf_options.compliance = aw.saving.PdfCompliance.PDF_A_1B` for PDF/A‑1b. |
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Criar documento Word em Java com verificação gramatical personalizada L
 url: /pt/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word java com Verificação Gramatical de LLM Personalizado
 
 Já se perguntou como **create word document java** projetos que também se revisam? Você não está sozinho—muitos desenvolvedores querem um pipeline único que gere um arquivo *.docx* polido sem precisar de várias ferramentas. Neste tutorial vamos percorrer exatamente isso, mostrando **how to create docx** arquivos com Aspose.Words, conectar um LLM hospedado localmente e, finalmente, **how to check grammar** automaticamente. Ao final, você terá um programa Java autônomo que escreve, valida e salva um documento Word—tudo enquanto **using custom LLM** endpoints que você controla.
@@ -196,8 +192,3 @@ Quando **using custom llm** endpoints, alguns contratempos são comuns:
 | `Connection refused` error | LLM server not running or wrong port | Start Ollama (`ollama serve`) and verify `http://localhost:11434/api/generate` works with `curl`. |
 | Response JSON missing `completion` field | Model name mismatch | Ensure the model you set (`llama3.1:8b`) is installed (`ollama list`). |
 | Grammar check returns the original text unchanged | Prompt not recognized by LLM | Adjust the model’s system |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

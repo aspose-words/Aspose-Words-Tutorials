@@ -22,10 +22,6 @@ title: Ẩn hàng trong bảng bằng C# – Hướng dẫn đơn giản để x
 url: /vi/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn Hàng trong Bảng – Hướng Dẫn C# Toàn Diện
 
 Bạn đã bao giờ cần **ẩn hàng trong bảng** khi tạo tài liệu Word một cách lập trình chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi *cách ẩn hàng* mà không làm hỏng bố cục. Tin tốt? Chỉ với vài dòng C# và thư viện mạnh mẽ Aspose.Words, bạn có thể ẩn một hàng, thực tế loại bỏ nó khỏi kết quả cuối cùng, và giữ mã của bạn sạch sẽ.
@@ -193,8 +189,3 @@ Chúng ta vừa tìm hiểu **cách ẩn hàng** trong một bảng Word bằng 
 Sẵn sàng cho thử thách tiếp theo? Hãy kết hợp kỹ thuật này với logic điều kiện—ẩn hàng dựa trên đầu vào người dùng, hoặc tạo báo cáo động nơi một số phần tự động biến mất. Bạn cũng có thể khám phá **ẩn hàng trong Word** cho tiêu đề, chân trang, hoặc thậm chí toàn bộ phần.
 
 Có câu hỏi về *ẩn hàng C#* hoặc cần hỗ trợ tích hợp vào quy trình lớn hơn? Hãy để lại bình luận bên dưới hoặc xem các hướng dẫn liên quan của chúng tôi về **điều khiển bảng trong Word với Aspose.Words**. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat podrobnosti o revizní skupině
 
 ## Zavedení
@@ -115,14 +109,3 @@ Ano, Aspose.Words pro .NET vyžaduje pro plnou funkčnost licenci. Můžete si j
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

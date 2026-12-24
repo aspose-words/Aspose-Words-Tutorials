@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับระยะห่างระหว่างบรรทัดแบบอักษร
 
 ## การแนะนำ
@@ -107,14 +101,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถค้นหาเอกสารสำหรับ Aspose.Words สำหรับ .NET ได้ที่ไหน
 เอกสารประกอบสำหรับ Aspose.Words สำหรับ .NET พร้อมใช้งานแล้ว [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

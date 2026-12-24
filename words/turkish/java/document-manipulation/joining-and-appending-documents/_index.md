@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belgeleri Birleştirme ve Ekleme
-
 
 ## Java için Aspose.Words'de Belgeleri Birleştirme ve Eklemeye Giriş
 
@@ -149,14 +142,3 @@ Ayarlamak `importFormatOptions.setIgnoreTextBoxes(false)` Ekleme sırasında met
 ### Belgeler arasındaki üstbilgi ve altbilgileri birbirine bağlamak/bağlantısını kaldırmak istersem ne olur?
 
 Başlıkları ve altbilgileri şu şekilde bağlayabilirsiniz: `linkToPrevious(true)` veya onları bağlantısını kes `linkToPrevious(false)` ihtiyaç duyulduğu takdirde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

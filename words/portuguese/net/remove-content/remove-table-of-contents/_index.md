@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover índice em documento do Word
 
 ## Introdução
@@ -110,14 +104,3 @@ Embora o Visual Studio seja altamente recomendado para facilitar o desenvolvimen
 ### Onde posso encontrar mais informações sobre o Aspose.Words?
 
 Para documentação mais detalhada, visite o [Documentação da API Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

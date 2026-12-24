@@ -20,11 +20,6 @@ og_title: "convert docx to markdown – Export Word to Markdown"
 og_description: "convert docx to markdown with a complete C# guide. Export Word to markdown, save word as markdown, and control empty paragraph handling."
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 docx 為 markdown – 匯出 Word 為 Markdown
 
 有沒有曾經需要 **convert docx to markdown** 但不確定哪個 API 呼叫真正能達成？你並非唯一遇到這個問題的人。大多數開發者在輸出包含零散的空白行，或是空段落完全消失時，都會卡住。  
@@ -157,8 +152,3 @@ class Program
 * 嘗試使用上述迴圈模式批次轉換多個文件。  
 * 使用 `MarkdownSaveOptions` 進一步微調表格、程式碼區塊或圖片嵌入。  
 * 查閱相關關鍵字 **how to convert docx**，了解更進階的情境，如轉換大型檔案集或整合至 ASP.NET Core 端點。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

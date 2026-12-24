@@ -63,23 +63,11 @@ og_description: Kode langkah demi langkah untuk menambahkan nomor halaman dinami
 og_image_alt: Panduan yang menunjukkan cara menambahkan nomor halaman otomatis ke footer dokumen Word menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Nomor Halaman ke Footer Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menggunakan Aspose.Words Document dan DocumentBuilder untuk menyisipkan nomor halaman yang otomatis diperbarui ke footer utama dokumen Word. Dengan menambahkan nomor halaman secara programatik, Anda memastikan penomoran halaman yang konsisten di seluruh file tanpa penyuntingan manual. Kode contoh siap dijalankan di lingkungan .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: `InsertField` menerima kode field dan hasil field opsional; memberikan `null`
 
 **Q: Apakah saya dapat menempatkan field \"Page X of Y\" yang sama di header alih-alih di footer?**  
 A: Ya—ganti `HeaderFooterType.FooterPrimary` dengan `HeaderFooterType.HeaderPrimary` (atau tipe header lain) sebelum menyisipkan field.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

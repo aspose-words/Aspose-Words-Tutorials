@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fitur Tipe Terbuka
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Aspose.Words mendukung berbagai versi .NET, termasuk .NET Framework, .NET Core, 
 
 ### Bagaimana saya bisa mencoba Aspose.Words sebelum membeli?
 Anda dapat mengunduh uji coba gratis dari [Situs web Aspose](https://releases.aspose.com/) dan meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

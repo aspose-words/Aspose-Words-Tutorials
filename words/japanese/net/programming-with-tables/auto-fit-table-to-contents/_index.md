@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表をコンテンツに自動調整
 
 ## 導入
@@ -109,14 +103,3 @@ Aspose.Words for .NET を使えば、表をコンテンツに合わせて自動�
 
 ### 自動調整が成功したかどうかはどうすればわかりますか?
 保存したドキュメントを開き、表のレイアウトを確認してください。内容に応じて調整されるはずです。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invoegen van een keuzelijst met invoervak in een Word-document
 
 Met Aspose.Words voor .NET kunt u eenvoudig Word-documenten programmatisch maken en bewerken. In dit voorbeeld leert u hoe u een invoerveld in een Word-document invoegt. De invoerveld bevat vooraf gedefinieerde items zoals 'Een', 'Twee' en 'Drie', met een standaardselectie. Deze stapsgewijze tutorial demonstreert het gebruik van `DocumentBuilder` Om moeiteloos dynamische, interactieve Word-documenten te maken. Perfect voor ontwikkelaars die hun .NET-applicaties willen uitbreiden met aanpasbare Word-formulieren.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 Om het voorbeeld te gebruiken, moet Aspose.Words voor .NET in uw ontwikkelomgeving geïnstalleerd zijn. Volg deze stappen:  
@@ -49,12 +37,3 @@ Om het voorbeeld te gebruiken, moet Aspose.Words voor .NET in uw ontwikkelomgevi
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentrevision
-
 
 Dokumentrevision är en avgörande aspekt av ordbehandling och dokumenthantering, vilket säkerställer att dokument genomgår grundliga granskningar och uppdateringar. Aspose.Words för Java erbjuder omfattande handledningar om dokumentrevision, vilket ger utvecklare möjlighet att hantera revisioner effektivt och upprätthålla versionskontroll.
 
@@ -45,13 +38,3 @@ Lär dig hur du hanterar dokumentändringar enkelt med Aspose.Words för Java. A
 Lär dig effektiv versionshantering av dokument med Aspose.Words för Java. Hantera ändringar, samarbeta sömlöst och spåra revisioner utan ansträngning.
 ### [Dokumentsamarbete och granskning](./document-collaboration-review/)
 Lås upp effektivt dokumentsamarbete och granskning med Aspose.Words för Java. Lär dig hur du spårar ändringar, delar dokument och effektiviserar arbetsflödet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

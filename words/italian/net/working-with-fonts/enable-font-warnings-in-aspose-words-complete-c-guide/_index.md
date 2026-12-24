@@ -25,10 +25,6 @@ title: Abilita gli avvisi dei font in Aspose.Words – Guida completa C#
 url: /it/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita gli avvisi di carattere in Aspose.Words – Guida completa C#
 
 Ti sei mai chiesto perché un documento Word appare improvvisamente diverso dopo averlo caricato programmaticamente? **Abilita gli avvisi di carattere** e saprai subito quando Aspose.Words sostituisce un carattere mancante con un fallback. In questo tutorial seguirai un esempio pratico che non solo cattura queste sostituzioni ma spiega anche *perché* avvengono.
@@ -165,8 +161,3 @@ Hai appena aggiunto una rete di sicurezza al tuo flusso di lavoro **Aspose.Words
 - **Sperimenta con diversi formati di documento** (`.doc`, `.rtf`, `.html`) per vedere come ciascuno gestisce i caratteri mancanti.  
 
 Hai domande o uno scenario particolare? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

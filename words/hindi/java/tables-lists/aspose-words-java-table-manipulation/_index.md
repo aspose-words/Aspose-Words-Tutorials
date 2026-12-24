@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में मास्टर टेबल मैनिपुलेशन: एक व्यापक गाइड
 
 ## परिचय
@@ -206,14 +199,3 @@ Java के लिए Aspose.Words के साथ काम करते स�
 
 ## संसाधन
 - [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

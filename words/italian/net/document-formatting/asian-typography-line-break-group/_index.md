@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppo di interruzioni di riga tipografiche asiatiche nel documento Word
 
 ## Introduzione
@@ -109,15 +103,3 @@ Sebbene Visual Studio sia consigliato, è possibile utilizzare qualsiasi ambient
 
 ### Dove posso trovare altre risorse su Aspose.Words per .NET?
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/words/net/)e per qualsiasi domanda, il forum di supporto è molto utile [Qui](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

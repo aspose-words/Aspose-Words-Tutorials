@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入氣泡圖
 
 ## 介紹
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertBubbleChart.docx");
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學和支援？
 
 如需更多教學和支持，請訪問 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

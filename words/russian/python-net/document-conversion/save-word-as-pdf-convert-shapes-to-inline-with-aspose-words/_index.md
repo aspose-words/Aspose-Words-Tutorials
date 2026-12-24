@@ -60,10 +60,6 @@ title: Сохранить Word в PDF – преобразовать фигур�
 url: /ru/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF – Преобразовать фигуры в встроенные с Aspose.Words
 
 Когда‑то задумывались, как **сохранить Word как PDF**, при этом сохранить все назойливые плавающие фигуры ровно там, где нужно? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда DOCX с изображениями, текстовыми полями или диаграммами в полученном PDF имеет смещённый контент.  
@@ -222,8 +218,3 @@ doc = aw.Document(source_path, load_opts)
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

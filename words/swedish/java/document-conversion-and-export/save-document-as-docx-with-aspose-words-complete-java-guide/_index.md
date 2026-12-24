@@ -54,10 +54,6 @@ title: Spara dokument som DOCX med Aspose.Words – Komplett Java-guide
 url: /sv/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som DOCX med Aspose.Words – Komplett Java‑guide
 
 Har du någonsin undrat hur man **save document as docx** medan du lägger till lite visuellt flärd på dina former? Du är inte ensam. Många utvecklare stöter på problem när de snabbt behöver skapa en Word‑fil med en rektangel som har en anpassad fyllningsfärg och en subtil skugga. I den här handledningen går vi igenom exakt det—hur man infogar en rektangel‑form, sätter dess fyllningsfärg, justerar dess transparens och slutligen **save document as docx** med en enda kodrad.
@@ -264,8 +260,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa Word-dokument Java – Lägg till rektangel med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

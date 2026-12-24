@@ -33,10 +33,6 @@ title: Crear documento Word con una imagen oculta en Java usando Aspose.Words
 url: /es/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word con una imagen oculta en Java usando Aspose.Words
 
 Si necesitas **crear documento Word** de forma programática, Aspose.Words para Java lo hace muy sencillo. Este tutorial muestra **cómo ocultar una imagen**, **añadir una imagen a Word** y **insertar una imagen oculta** en un mismo documento manteniendo el diseño limpio.
@@ -179,8 +175,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

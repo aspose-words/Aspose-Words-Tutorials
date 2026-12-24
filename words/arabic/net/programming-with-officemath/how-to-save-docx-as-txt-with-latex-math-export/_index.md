@@ -22,10 +22,6 @@ title: كيفية حفظ ملف DOCX كملف TXT مع تصدير رياضيات
 url: /ar/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف DOCX كـ TXT مع تصدير رياضيات LaTeX
 
 هل تساءلت يومًا **كيفية حفظ docx** كملفات نصية عادية مع الحفاظ على قابلية قراءة معادلات الرياضيات؟ لست وحدك—فالكثير من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى نسخة خفيفة الوزن من مستند Word بصيغة `.txt` للتحكم في الإصدارات أو فهرسة البحث.  
@@ -189,8 +185,3 @@ class DocxToTxtConverter
 - استكشف صيغ تصدير أخرى من Aspose.Words (HTML، PDF) لترى كيف تتعامل مع الصور والتنسيق.  
 
 لا تتردد في تعديل الكود، مشاركة نصائحك في التعليقات، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interpolace obrázků v dokumentu PDF
 
 ## Zavedení
@@ -109,14 +103,3 @@ Můžeš [stáhněte si bezplatnou zkušební verzi](https://releases.aspose.com
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 
 Pro pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/words/8) kde můžete získat pomoc od komunity a odborníků z Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

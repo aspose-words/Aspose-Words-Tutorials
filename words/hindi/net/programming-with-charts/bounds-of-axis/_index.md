@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में अक्ष की सीमा
 
 ## परिचय
@@ -130,14 +124,3 @@ Aspose.Words for .NET एक लाइब्रेरी है जो आपक
 
 ### मैं Aspose.Words के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप यहां जा सकते हैं [सहयता मंच](https://forum.aspose.com/c/words/8) सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

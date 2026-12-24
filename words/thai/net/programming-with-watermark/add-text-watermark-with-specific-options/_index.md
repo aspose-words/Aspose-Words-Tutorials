@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำข้อความด้วยตัวเลือกเฉพาะ
 
 ## การแนะนำ
@@ -118,14 +112,3 @@ Aspose.Words รองรับการเพิ่มลายน้ำคร�
 ### หากฉันต้องการลายน้ำแบบกึ่งโปร่งใสจะทำอย่างไร?
 
 ตั้งค่า `IsSemitrasparent` ทรัพย์สินที่จะ `true` เพื่อทำให้ลายน้ำของคุณเป็นแบบโปร่งแสง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Python を使用して Word 文書のチャートをスタイル設定す
 url: /ja/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して Word 文書のチャートをスタイル設定する方法
 
 Word ファイルで **チャートのスタイル設定方法** が必要な場合、このチュートリアルでは正確な手順を示します。最初の 2 文が終わる頃には、Python で Word 文書を読み込み、チャートを取得し、事前定義されたチャートスタイルを適用する方法が分かります。このソリューションは Aspose.Words for Python ライブラリで動作し、文書を手動で編集する必要はありません。
@@ -209,8 +205,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Word 文書に列グラフを挿入する](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 文書にシンプルな列グラフを挿入する](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Word 文書にエリア グラフを挿入する](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

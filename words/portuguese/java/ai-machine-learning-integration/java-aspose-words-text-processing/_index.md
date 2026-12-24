@@ -68,10 +68,6 @@ url: /pt/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar aspose words maven para processamento de texto Java
 
 Automatizar a sumarização e a tradução de texto em Java torna‑se simples quando você combina **aspose words maven** com modelos de IA modernos, como OpenAI GPT‑4 e Google Gemini. Este tutorial orienta você a configurar a dependência Maven, carregar um documento Word, resumir seu conteúdo e traduzi‑lo para outro idioma — tudo a partir de código Java.
@@ -219,7 +215,6 @@ R: Processar o documento em seções (por exemplo, por capítulo) e usar o méto
 
 ---
 
-
 **Última atualização:** 2026-10-07  
 **Testado com:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose
@@ -229,11 +224,3 @@ R: Processar o documento em seções (por exemplo, por capítulo) e usar o méto
 - [Como extrair texto usando Aspose.Words para Java](/words/java/document-manipulation/extracting-content-from-documents/)
 - [Encontrar e substituir texto no Aspose.Words para Java](/words/java/document-manipulation/finding-and-replacing-text/)
 - [Formatar documentos no Aspose.Words para Java](/words/java/document-manipulation/formatting-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

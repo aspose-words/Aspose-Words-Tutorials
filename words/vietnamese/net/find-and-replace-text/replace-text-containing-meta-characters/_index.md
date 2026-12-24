@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Từ Thay thế Văn bản Có chứa Ký tự Meta
 
 ## Giới thiệu
@@ -131,14 +125,3 @@ Có, bạn có thể tùy chỉnh phông chữ và các tùy chọn định dạ
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Bạn có thể ghé thăm [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) để biết thêm chi tiết và ví dụ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

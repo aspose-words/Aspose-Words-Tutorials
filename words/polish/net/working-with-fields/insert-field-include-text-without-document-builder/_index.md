@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole Dołącz tekst bez tworzenia dokumentu
 
 ## Wstęp
@@ -119,14 +113,3 @@ Tak, Aspose.Words dla .NET obsługuje .NET Framework, .NET Core i .NET 5/6.
 
 ### Jak mogę otrzymać bezpłatną wersję próbną Aspose.Words dla .NET?  
 Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

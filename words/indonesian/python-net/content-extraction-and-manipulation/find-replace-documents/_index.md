@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Pencarian dan Penggantian Lanjutan dalam Dokumen Word
-
 
 ## Pengenalan Teknik Temukan dan Ganti Tingkat Lanjut dalam Dokumen Word
 
@@ -127,14 +120,3 @@ Ya, Anda dapat menggunakan karakter pengganti dan ekspresi reguler untuk melakuk
 ### Bisakah saya mengganti teks sambil melacak perubahan yang dibuat?
 
 Ya, Anda dapat melacak perubahan dengan menggunakan `revision` Fitur Aspose.Words. Fitur ini memungkinkan Anda untuk melacak semua modifikasi yang dilakukan pada dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

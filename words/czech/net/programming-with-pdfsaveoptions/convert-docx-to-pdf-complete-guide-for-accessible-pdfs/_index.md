@@ -22,10 +22,6 @@ title: Převod docx na pdf – Kompletní průvodce pro přístupné PDF
 url: /cs/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na pdf – Kompletní průvodce pro přístupné PDF
 
 Už jste někdy potřebovali **convert docx to pdf**, ale nebyli jste si jisti, která API vám poskytne skutečně přístupný výstup? Nejste v tom sami. V mnoha podnikových projektech musí PDF projít validací PDF/UA, jinak selže při auditech přístupnosti.  
@@ -185,8 +181,3 @@ Nyní máte solidní, připravenou pro produkci metodu k **convert docx to pdf**
 Jste připraveni na další krok? Vyzkoušejte **export docx to pdf** s přidáním vodoznaků, nebo prozkoumejte Aspose.Words API pro sloučení více Word souborů do jediného přístupného PDF. Možnosti jsou neomezené a s touto základnou budete schopni zvládnout jakýkoli úkol generování PDF, který vás potká.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

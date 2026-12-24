@@ -64,10 +64,6 @@ title: Word'ü Markdown Olarak Kaydet – DOCX'i Markdown'a Dönüştürme Tam R
 url: /tr/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – DOCX'i Markdown'e Dönüştürme Tam Rehberi
 
 Hiç **Word'ü markdown olarak kaydet**menin nasıl yapılacağını merak ettiniz mi, saçınızı çekmeden? Tek başınıza değilsiniz. Birçok geliştirici, .docx dosyasını—belki bir teknik özellik belgesi ya da bir pazarlama özeti—temiz markdown’a dönüştürmek zorunda kalıyor; bu, statik siteler, dokümantasyon hatları ya da sürüm‑kontrolü yapılan bloglar için ideal. İyi haber? Birkaç satır Java ve Aspose.Words ile **docx'i markdown'a dönüştürebilir**, görüntü kalitesini kontrol edebilir ve denklemlerinizi keskin tutabilirsiniz.
@@ -278,8 +274,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

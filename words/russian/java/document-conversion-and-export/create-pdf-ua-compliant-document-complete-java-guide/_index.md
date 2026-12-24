@@ -43,10 +43,6 @@ title: Создание PDF/UA‑совместимого документа �
 url: /ru/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # создать pdf/ua‑совместимый документ – Полное руководство по Java
 
 Задумывались ли вы когда‑нибудь, как **создать pdf/ua‑совместимый документ** без бесконечного изучения API‑документации? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен PDF, который не только выглядит правильно, но и удовлетворяет строгим требованиям доступности PDF/UA‑1.
@@ -221,8 +217,3 @@ public class AccessiblePdfCreator {
 - [Как создавать PDF‑документы с помощью Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

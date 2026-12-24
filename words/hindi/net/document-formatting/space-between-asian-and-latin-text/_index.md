@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में एशियाई और लैटिन पाठ के बीच स्थान
 
 ## परिचय
@@ -111,14 +105,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 
 आप Aspose समुदाय से उनके यहां सहायता प्राप्त कर सकते हैं [मंचों](https://forum.aspose.com/c/words/8). आपकी सहायता के लिए उनके पास एक मददगार समुदाय और समर्पित सहायता टीम है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

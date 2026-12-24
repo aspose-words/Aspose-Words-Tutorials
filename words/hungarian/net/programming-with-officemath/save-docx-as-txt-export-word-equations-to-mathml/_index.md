@@ -59,10 +59,6 @@ title: docx mentése txt formátumban – Word egyenletek exportálása MathML-b
 url: /hu/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word egyenletek exportálása MathML‑be
 
 Gondolkodtál már azon, hogyan **save docx as txt**-t végezz, miközben a makacs egyenleteket érintetlenül hagyod? Nem vagy egyedül. Sok fejlesztő akad el, amikor a matematikát ki kell nyerni egy Word fájlból, és egy olyan downstream processzorba kell továbbítani, amely csak egyszerű szöveget ért.
@@ -297,8 +293,3 @@ Van még több forgatókönyved – például csak az egyenletek kinyerése és 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

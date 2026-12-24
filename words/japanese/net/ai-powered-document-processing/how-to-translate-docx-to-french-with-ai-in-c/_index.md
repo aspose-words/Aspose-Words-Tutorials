@@ -59,10 +59,6 @@ title: C#でAIを使ってdocxをフランス語に翻訳する方法
 url: /ja/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でAIを使ってdocxをフランス語に翻訳する方法
 
 docx を **フランス語に翻訳** したい場合、このチュートリアルでは AI 搭載の翻訳サービスを利用した完全なソリューションを示します。ガイドが終わる頃には **ドキュメント全体を翻訳** し、一般的なエッジケースに対処し、C# プロジェクトから離れることなく結果を保存できるようになります。
@@ -294,8 +290,3 @@ dotnet run
 
 - [C# でドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全ガイド](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [DOCX を Markdown に変換 – Aspose.Words を使用した完全ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

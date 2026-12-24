@@ -85,10 +85,6 @@ title: DOCX converteren naar Markdown – Complete Java‑tutorial
 url: /nl/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX naar Markdown converteren – Complete Java‑tutorial
 
 Heb je je ooit afgevraagd hoe je **DOCX naar Markdown** kunt converteren zonder de afbeeldingen die in je Word‑bestanden zitten te verliezen? Je bent niet de enige. In veel projecten—documentatie‑generatoren, static‑site‑pijplijnen, of gewoon het back‑uppen van rapporten—hebben ontwikkelaars een betrouwbare manier nodig om een `.docx` om te zetten naar schone Markdown terwijl elke ingesloten afbeelding intact blijft.
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [DOCX naar Markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Hoe LaTeX uit Word exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

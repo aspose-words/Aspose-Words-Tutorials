@@ -35,10 +35,6 @@ title: Afbeelding verbergen in Word – stapsgewijze Java‑gids met Aspose
 url: /nl/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding verbergen in Word – stapsgewijze Java‑gids met Aspose
 
 Als je programmatically **afbeelding verbergen in Word** moet, toont deze gids de volledige oplossing. Je ziet hoe je een afbeelding kunt vinden, de verborgen‑vlag toepast en het bijgewerkte bestand terug naar schijf schrijft.
@@ -175,8 +171,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Grafiekas verbergen in een Word‑document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Geboekte inhoud tonen/verbergen in Word‑document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

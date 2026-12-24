@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole za pomocą kreatora pól
 
 ## Wstęp
@@ -125,14 +119,3 @@ Możesz zaktualizować pole za pomocą `Update` metodą, jak pokazano w samouczk
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words?
 W razie pytań lub chęci uzyskania pomocy odwiedź forum pomocy technicznej Aspose.Words [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose.WordsでPDF/UAドキュメントを作成 – 完全Javaガイド
 url: /ja/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA ドキュメントの作成 – 完全 Java チュートリアル
 
 Word ファイルから **PDF UA ドキュメント** を作成し、破損したコンテンツにも対応したいですか？このチュートリアルでは、回復モードで DOCX を読み込み、数式を LaTeX にエクスポートし、Word から Markdown を保存し、欠損フォントを取得する方法を Aspose.Words for Java を使って解説します。  
@@ -245,8 +241,3 @@ A: `setExportFloatingShapesAsInlineTag(true)` を有効にすると、Aspose.Wor
 ## まとめ  
 
 Word ソースから **PDF UA ドキュメント** を作成し、**docx の回復ロード**、**数式の LaTeX エクスポート**、**Word からの Markdown 保存**、そして **欠損フォントの取得** までを一連の流れで実装できました。コードは完全に自己完結型で、Java 17+ 環境ならどこでも動作し、アクセシビリティ監査と開発者向け資産の両方に即座に利用可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

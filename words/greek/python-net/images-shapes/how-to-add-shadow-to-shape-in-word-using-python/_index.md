@@ -37,10 +37,6 @@ title: Πώς να προσθέσετε σκιά σε σχήμα στο Word χ�
 url: /el/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σκιά σε σχήμα στο Word χρησιμοποιώντας Python
 
 Αν χρειάζεστε **πώς να προσθέσετε σκιά σε σχήμα στο Word**, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα με το Aspose.Words for Python. Στο τέλος του tutorial θα έχετε ένα έγγραφο Word όπου το πρώτο σχήμα εμφανίζει μια μαύρη σκιά με προσαρμοσμένη μετατόπιση και θόλωση.
@@ -148,17 +144,10 @@ doc.save("YOUR_DIRECTORY/output.docx")
 
 *Έτοιμοι να αυτοματοποιήσετε περισσότερες λειτουργίες του Word; Ρίξτε μια ματιά στα tutorials μας για “how to change shape fill color in Word” και “how to insert watermarks with Aspose.Words”.*
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alhalmaz betűtípusok beágyazása PDF dokumentumba
 
 ## Bevezetés
@@ -91,15 +85,3 @@ Az Aspose.Words for .NET támogatja a dokumentumban használt összes TrueType b
 
 ### Hogyan tudom ellenőrizni, hogy mely betűtípusok vannak beágyazva a PDF-be?
 Megnyithatja a PDF-et az Adobe Acrobat Readerben, és a Betűtípusok lapon ellenőrizheti a tulajdonságokat a beágyazott betűtípusok megtekintéséhez.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

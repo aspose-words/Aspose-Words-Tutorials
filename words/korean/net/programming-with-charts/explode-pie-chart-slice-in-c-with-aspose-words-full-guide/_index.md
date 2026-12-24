@@ -64,10 +64,6 @@ title: C#와 Aspose.Words를 사용한 파이 차트 슬라이스 분리 – 전
 url: /ko/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words를 사용한 파이 차트 조각 폭발 – 전체 가이드
 
 Word 문서에서 C#로 **파이 차트 조각을 폭발**시키는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 영업 프레젠테이션을 준비하거나 설문 결과를 시각화할 때, 폭발된 조각은 눈길을 정확히 원하는 곳으로 끌어당깁니다. 이 튜토리얼에서는 문서를 로드하고, 차트를 가져와 첫 번째 조각을 폭발시키고, 도넛 차트의 구멍을 조정하며, 차트 데이터 포인트까지 변경하는 전체 과정을 단계별로 안내합니다.
@@ -252,8 +248,3 @@ Aspose.Words는 숫자를 double 형태로 저장하므로 로케일에 관계�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

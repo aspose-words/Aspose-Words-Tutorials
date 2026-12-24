@@ -46,10 +46,6 @@ title: 设置警告回调 Aspose – Word 文档加载完整指南
 url: /zh/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置警告回调 aspose – Word 文档加载完整指南
 
 有没有想过如何 **set warning callback aspose**，从而永远不会错过字体替换警报？你并不孤单。当 DOCX 引用的字体未安装时，Aspose.Words 会悄悄替换它，如果没有合适的回调，你可能根本不知道发生了变化。
@@ -283,8 +279,3 @@ else
 
 - [在 Java 中捕获字体替换警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [如何在 Aspose.Words for Java 中设置 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

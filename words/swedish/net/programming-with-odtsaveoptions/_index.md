@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Odtsaveoptions
 
 Handledningarna för Aspose.Words för .NET är en värdefull resurs för att lära dig hur du manipulerar och fullt ut utnyttjar programvarans funktioner i dina utvecklingsprojekt. Handledningen "Word Processing with OdtSaveOptions" tar dig steg för steg genom hur du använder OdtSaveOptions-klassen för att spara och konvertera Word-dokument till ODT-format (Open Document Text). Du lär dig hur du anger olika säkerhetskopieringsalternativ, till exempel bildkomprimering, teckensnittshantering, textformateringsalternativ och mer.
@@ -25,14 +19,3 @@ Oavsett om du behöver konvertera dokument, manipulera innehåll, hantera format
 | Titel | Beskrivning |
 | --- | --- |
 | [Måttenhet](./measure-unit/) | Lär dig hur du konfigurerar måttenhetsfunktionen i Aspose.Words för .NET för att bevara dokumentformatering under ODT-konvertering. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: إنشاء PDF قابل للوصول من Word – دليل برمجة ش
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول من Word – دليل برمجة كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للوصول** مباشرةً من مستند Word لكن لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يكتشفون أن استدعاء `doc.Save()` البسيط لا يدمج تلقائيًا معلومات الوصول المطلوبة للامتثال لـ PDF/UA‑2.  
@@ -299,13 +295,7 @@ namespace AccessiblePdfDemo
 
 ![مثال على إنشاء PDF قابل للوصول](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

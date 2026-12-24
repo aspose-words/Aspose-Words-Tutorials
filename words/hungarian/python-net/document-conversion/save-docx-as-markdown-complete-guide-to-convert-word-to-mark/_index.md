@@ -48,10 +48,6 @@ title: Docx mentése markdownként – Teljes útmutató a Word markdownra konve
 url: /hu/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et markdown formátumban – Teljes útmutató a Word markdown formátumba konvertálásához
 
 Gondolt már arra, **hogyan konvertálja a docx** fájlokat tiszta, olvasható Markdown formátumba? Lehet, hogy egy technikai jelentésében rengeteg Office Math egyenlet található, és ezeket a képleteket LaTeX-ben szeretné egy statikus weboldalkészítőhöz. A **Save docx as markdown** a megoldás, és az Aspose.Words for Python segítségével néhány sor kóddal megteheti.
@@ -200,14 +196,8 @@ Van egy nehéz Word fájl, amelyik gondot okoz? Hagyjon megjegyzést alább, és
 
 ![Diagram, amely a .docx fájlból a LaTeX egyenletekkel ellátott Markdown fájlba történő áramlást mutatja – bemutatva, hogyan mentse a docx-et markdown formátumban](/images/save-docx-as-markdown-flow.png)
 
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

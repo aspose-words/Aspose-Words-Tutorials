@@ -49,10 +49,6 @@ title: Word'ten LaTeX'i nasıl dışa aktarır ve DOCX'i Markdown'a nasıl dön�
 url: /tr/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten LaTeX Nasıl Dışa Aktarılır ve DOCX Markdown'a Dönüştürülür
 
 Microsoft Word dosyasından **how to export latex** yapmanız gerekiyorsa, bu kılavuz tam adımları gösterir. Denklemler içeren bir DOCX'i, her denklemin LaTeX olarak render edildiği temiz bir Markdown dosyasına nasıl dönüştüreceğinizi öğreneceksiniz. Çözüm, `pip` aracılığıyla **Aspose.Words for Python** ile çalışır.
@@ -198,15 +194,8 @@ Bu snippet, bir dizindeki tüm dosyalar için **convert docx with latex** işlem
 
 *Artık bir Word belgesinden LaTeX'i nasıl dışa aktaracağınızı, denklemler içeren DOCX'i temiz bir Markdown'a nasıl dönüştüreceğinizi ve birden çok dosya için süreci nasıl otomatikleştireceğinizi biliyorsunuz. Çalışma akışınıza uyacak ek seçenekleri deneyerek sürecinizi daha da iyileştirin.*
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Export LaTeX from Word – Convert Word to TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hur man skapar docx som innehåller ActiveX med Java och Aspose.Words
 url: /sv/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här skapar du docx som innehåller ActiveX med Java och Aspose.Words
 
 Om du behöver **skapa docx som innehåller ActiveX**, visar den här guiden en komplett lösning. Du kommer att lära dig hur du **infogar en ActiveX‑kommandoknapp** i en Word‑fil med Aspose.Words för Java, och sedan sparar resultatet som en .docx som kan öppnas i Microsoft Word.
@@ -250,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Skapa rektangel‑form i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bindestreckord från språk
 
 ## Introduktion
@@ -83,14 +77,3 @@ Ja, Aspose.Words för .NET stöder både .NET Framework och .NET Core.
 
 ### Hur hanterar jag flera språk i ett enda dokument?
 Du kan registrera flera bindestrecksordböcker som visas i exemplet, och Aspose.Words kommer att hantera dem därefter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

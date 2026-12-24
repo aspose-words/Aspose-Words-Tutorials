@@ -33,10 +33,6 @@ title: Word में ActiveX बटन कैसे डालें – बट�
 url: /hi/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में ActiveX बटन कैसे डालें – बटन कैप्शन सेट करें
 
 क्या आपने कभी **how to insert ActiveX** कंट्रोल्स को Word फ़ाइल में UI खोले बिना डालने के बारे में सोचा है? आप अकेले नहीं हैं। कई एंटरप्राइज़ एप्लिकेशन्स में आपको एक क्लिक करने योग्य बटन चाहिए जो मैक्रो चलाए, और इसे प्रोग्रामेटिकली करने से कई घंटे बचते हैं। यह गाइड आपको बिल्कुल दिखाता है कि Aspose.Words for Java का उपयोग करके **how to insert ActiveX** CommandButton कैसे डालें, और—हाँ—**set button caption** कैसे सेट करें ताकि उपयोगकर्ता को पता चले कि क्या क्लिक करना है।
@@ -223,8 +219,3 @@ public class ActiveXButtonDemo {
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Word दस्तावेज़ हेडर में इमेज डालें | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

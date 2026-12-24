@@ -51,10 +51,6 @@ title: Markdown'ı C#'ta docx olarak kaydet – adım adım rehber
 url: /tr/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'ı C#'ta docx olarak kaydet – adım adım rehber
 
 Bir .NET uygulamasında **markdown'ı docx olarak kaydetmeniz** gerekiyorsa, bu rehber gerekli tam kod ve yapılandırmayı gösterir. GroupDocs.Viewer kullanarak **markdown'ı docx'e (Word) dönüştürmeyi**, alt çizgi biçimlendirmesini nasıl ele alacağınızı ve sonraki işlemler için hazır temiz bir DOCX dosyası üretmeyi göreceksiniz.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [docx'i markdown olarak kaydet – Görsel Çıkarma ile Tam C# Rehberi](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Docx Dosyasını Markdown'a Dönüştür](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

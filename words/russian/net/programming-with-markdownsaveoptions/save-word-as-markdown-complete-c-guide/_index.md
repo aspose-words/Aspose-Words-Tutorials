@@ -25,10 +25,6 @@ title: Сохранить Word как Markdown — Полное руководс
 url: /ru/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Complete C# Guide
 
 Когда‑то вам нужно **сохранить Word как markdown**, но вы не знали, какая библиотека справится с конвертацией без потери уравнений? Вы не одиноки. Во многих проектах — генераторах документации, конвейерах статических сайтов или академических блогах — разработчики смотрят на файл `.docx` и мечтают, что он волшебным образом превратится в чистый markdown.  
@@ -185,8 +181,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 Что дальше? Попробуйте заменить `MarkdownSaveOptions` на `HtmlSaveOptions`, если нужен HTML‑вывод, или поэкспериментируйте с флагом `ExportImagesAsBase64`, чтобы внедрять изображения прямо в markdown. Оба подхода удобны, когда нужен один файл‑payload markdown.
 
 Если столкнётесь с какими‑то странностями — например, необычным расположением таблицы или неподдерживаемой функцией Word — оставляйте комментарий ниже. Приятной конвертации и наслаждайтесь простотой **convert word to markdown** с Aspose.Words!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用内容生成器精确划分文档
-
 
 Aspose.Words for Python 提供了强大的 Word 文档处理 API，让您能够高效地执行各种任务。其中一项重要功能是使用 Content Builder 划分文档，这有助于提高文档的精确度和条理性。在本教程中，我们将探索如何使用 Aspose.Words for Python 的 Content Builder 模块划分文档。
 
@@ -110,15 +103,3 @@ Aspose.Words for Python 提供了各种分节符类型，例如新页、连续�
 
 ### 我可以在哪里访问文档和下载内容？
 访问 [Aspose.Words for Python 文档](https://reference.aspose.com/words/python-net/) 并从下载库 [Aspose.Words Python版本发布](https://releases。aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

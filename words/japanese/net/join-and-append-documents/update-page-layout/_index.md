@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページレイアウトの更新
 
 ## 導入
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 Aspose.Words for .NET を使って Word 文書のページレイアウトを更新すると、文書を思い通りの見栄えに仕上げることができます。以下の手順に従うことで、文書の読み込み、変更の適用、レイアウトの更新、そして変更内容の保存をシームレスに行うことができます。フォント調整、印刷の向きの変更、余白の調整など、どのような変更を加える場合でも、このプロセスによって文書の見た目の整合性が維持されます。
 
-
 ## よくある質問
 
 ### Aspose.Words for .NET は何に使用されますか?  
@@ -132,14 +125,3 @@ Asposeはライブラリの無料試用版を提供しており、 [ここ](http
 
 ### Aspose.Words for .NET のサポートはどこで受けられますか?  
 サポートを受けるには [Aspose サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

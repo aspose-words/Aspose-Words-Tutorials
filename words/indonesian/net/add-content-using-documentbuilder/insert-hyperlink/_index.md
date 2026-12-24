@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Hyperlink Dalam Dokumen Word
 
 ## Perkenalan
@@ -131,14 +125,3 @@ Itu `InsertHyperlink` metode tidak memvalidasi URL, jadi penting untuk memastika
 ### Apakah mungkin untuk menghapus hyperlink setelah disisipkan?
 
 Ya, Anda dapat menghapus hyperlink dengan mengakses `FieldHyperlink` dan memanggil `Remove` metode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

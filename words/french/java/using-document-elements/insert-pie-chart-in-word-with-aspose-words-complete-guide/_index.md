@@ -50,10 +50,6 @@ title: Insérer un diagramme circulaire dans Word avec Aspose.Words – Guide co
 url: /fr/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un diagramme circulaire dans Word avec Aspose.Words – Guide complet
 
 Vous avez déjà eu besoin de **insérer un diagramme circulaire** dans un rapport Word sans savoir par où commencer ? Vous n'êtes pas seul. Dans de nombreuses applications métier, l'impact visuel d'un diagramme circulaire rend les données immédiatement digestes, et Aspose.Words le rend possible en quelques lignes de code seulement.
@@ -224,7 +220,6 @@ Prêt pour l’étape suivante ? Essayez de remplacer le diagramme circulaire 
 
 Bon codage, et que vos documents soient toujours aussi clairs qu’une part de tarte parfaitement découpée !
 
-
 ## What Should You Learn Next?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -232,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

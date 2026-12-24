@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать верхний колонтитул
 
 ## Введение
@@ -196,15 +190,3 @@ Aspose.Words для .NET — это библиотека, которая поз�
 ### Доступна ли поддержка для Aspose.Words?
 
 Да, Aspose предлагает поддержку через своих [форум поддержки](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات التعريف إلى Svg
 
 ## مقدمة
@@ -119,15 +113,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح لك بإنشاء وتع
 
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق مفصلة على [صفحة توثيق Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

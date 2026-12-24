@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüler Klasörünü Ayarla
 
 ## giriiş
@@ -121,15 +115,3 @@ Deneme sürümünde çıktı dosyalarında filigran gibi bazı sınırlamalar va
 ### Aspose.Words için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Ayrıntılı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Salva Word come Markdown – Guida completa Java (2026)
 url: /it/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Word come Markdown – Guida Completa Java
 
 Ti è mai capitato di dover **salvare Word come markdown** ma non eri sicuro di quale libreria usare? Non sei l'unico—molti sviluppatori si trovano di fronte a questo ostacolo quando devono trasferire la documentazione da .docx a un formato leggero per siti statici o wiki.  
@@ -233,8 +229,3 @@ Provalo, regola la modalità dei paragrafi vuoti per adattarla alla tua guida di
 ![Screenshot di output.md dopo aver salvato word come markdown](/images/save-word-as-markdown-example.png "esempio di salvataggio word come markdown")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

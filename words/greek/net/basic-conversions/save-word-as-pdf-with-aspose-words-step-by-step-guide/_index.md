@@ -23,10 +23,6 @@ title: Αποθήκευση Word ως PDF με το Aspose.Words – Οδηγό�
 url: /el/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Εκπαίδευση
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε Word ως PDF** χωρίς να χάσετε τη διάταξη των αιωρούμενων εικόνων ή διαγραμμάτων; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν ένα DOCX περιέχει σχήματα που ξαφνικά μετακινούνται στο παραγόμενο PDF.  
@@ -183,8 +179,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### Καλό Κώδικα!
 
 Αν αντιμετωπίσατε οποιεσδήποτε ιδιαιτερότητες προσπαθώντας να **save Word as PDF**, αφήστε ένα σχόλιο παρακάτω. Θα χαρώ να σας βοηθήσω με την αντιμετώπιση. Και θυμηθείτε—αφού κυριαρχήσετε σε αυτό το απόσπασμα, η μετατροπή δεκάδων αρχείων DOCX σε άψογα PDF γίνεται παιχνιδάκι. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

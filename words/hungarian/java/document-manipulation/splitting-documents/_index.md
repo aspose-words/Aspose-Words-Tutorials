@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok felosztása az Aspose.Words programban Java-ban
-
 
 ## Bevezetés a dokumentumok felosztásába az Aspose.Words for Java programban
 
@@ -121,14 +114,3 @@ Abszolút. Az Aspose.Words for Java lehetővé teszi a különálló dokumentumo
 ### Hol tudom elérni és elkezdeni használni az Aspose.Words for Java-t?
 
 Az Aspose.Words for Java programot az Aspose weboldaláról töltheti le. Kezdje el még ma, látogasson el a következő oldalra: [Aspose.Words Java-hoz letöltés](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

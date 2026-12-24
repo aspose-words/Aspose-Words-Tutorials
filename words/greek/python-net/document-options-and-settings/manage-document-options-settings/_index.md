@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποίηση επιλογών και ρυθμίσεων εγγράφων για αποτελεσματικότητα
-
 
 ## Εισαγωγή στο Aspose. Λέξεις για Python:
 
@@ -150,14 +143,3 @@ doc.save("output.pdf", aw.SaveFormat.PDF)
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για Python;
 
 Μπορείτε να ανατρέξετε στην τεκμηρίωση στη διεύθυνση [εδώ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

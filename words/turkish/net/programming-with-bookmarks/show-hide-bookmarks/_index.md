@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yer İşaretlerini Gizle'yi Göster
 
 ## giriiş
@@ -158,9 +154,3 @@ Yer imi mevcut değilse, yöntem bir hata verecektir. Göstermeye/gizlemeye çal
 
 ### Sorunla karşılaşırsam nasıl destek alabilirim?
  Aspose topluluğundan destek alabilirsiniz[Burada](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

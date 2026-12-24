@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word दस्तावेज़ों में आकृतियाँ सम्मिलित करें
 यह मार्गदर्शिका दर्शाती है कि Word दस्तावेज़ों में टेक्स्ट बॉक्स जैसे आकृतियों को सम्मिलित करने और उनमें हेरफेर करने के लिए .NET के लिए Aspose.Words का उपयोग कैसे करें। आप सीखेंगे कि आकृतियों को पूर्णतः या सापेक्ष रूप से कैसे रखें, रोटेशन कोण कैसे सेट करें, और दस्तावेज़ को ISO 29500:2008 ट्रांज़िशनल DOCX फ़ॉर्मेट में कैसे सेव करें `OoxmlSaveOptions`यह उदाहरण वर्ड दस्तावेजों में आकृतियों के साथ काम करना सरल बनाता है, जिससे डेवलपर्स आसानी से आकर्षक सामग्री बना सकते हैं।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 1. .NET के लिए Aspose.Words डाउनलोड करें:  
    .NET के लिए Aspose.Words का नवीनतम संस्करण प्राप्त करें [डाउनलोड पृष्ठ](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

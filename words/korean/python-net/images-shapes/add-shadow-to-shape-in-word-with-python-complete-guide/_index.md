@@ -53,10 +53,6 @@ title: Python으로 Word에서 도형에 그림자 추가 – 완전 가이드
 url: /ko/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Word에서 도형에 그림자 추가 – 완전 가이드
 
 Word 문서에서 **add shadow to shape**(도형에 그림자 추가)가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 이 튜토리얼에서는 Aspose.Words for Python 라이브러리를 사용하여 **apply shadow effect Word** 파일에 그림자 효과를 적용하는 실용적인 방법을 단계별로 안내합니다.
@@ -249,8 +245,3 @@ Python을 사용하여 Word 파일에 **add shadow to shape**를 수행하는 �
 
 - [Aspose.Words로 Word에 사각형 도형 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

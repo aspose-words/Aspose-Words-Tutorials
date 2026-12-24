@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка знака подчеркивания в документе Word с помощью Aspose.Words
 
 Установка знака акцента в документах Word — отличный способ выделить определенный текст, гарантируя, что он будет выделяться в вашем контенте. С Aspose.Words для .NET вы можете без усилий применять знаки акцента, такие как закрашенный круг, используя несколько строк кода. В этом примере показано, как использовать `DocumentBuilder` класс для работы с документами Word, форматирования текста с помощью знаков ударения и сохранения результата в формате DOCX. Следуйте этому руководству, чтобы оптимизировать задачи по форматированию документов с профессиональной точностью.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы запустить предоставленный пример кода и использовать Aspose.Words для .NET, выполните следующие действия:  
 
@@ -51,12 +39,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

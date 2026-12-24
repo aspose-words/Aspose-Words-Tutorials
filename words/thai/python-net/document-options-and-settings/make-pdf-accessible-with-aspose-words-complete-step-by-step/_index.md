@@ -60,10 +60,6 @@ title: ทำให้ PDF เข้าถึงได้ด้วย Aspose.Wor
 url: /th/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ PDF เข้าถึงได้ด้วย Aspose.Words – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **ทำให้ PDF เข้าถึงได้** อย่างไรโดยไม่ต้องเสียเวลาปรับตั้งค่าเป็นชั่วโมง? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนต้องการวิธีที่เชื่อถือได้ในการสร้าง PDF ที่เป็นไปตามมาตรฐาน PDF/UA (Universal Accessibility) โดยเฉพาะสำหรับพอร์ทัลของรัฐบาลหรือการศึกษา  
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [เพิ่มประสิทธิภาพ Bookmarks ใน PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

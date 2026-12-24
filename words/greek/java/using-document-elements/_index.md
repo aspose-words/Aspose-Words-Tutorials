@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση στοιχείων εγγράφου
-
 
 Αν είστε προγραμματιστής Java και θέλετε να αξιοποιήσετε τη δύναμη του Aspose.Words για Java στις εργασίες επεξεργασίας εγγράφων σας, τότε βρίσκεστε στο σωστό μέρος. Σε αυτό το άρθρο, θα σας καθοδηγήσουμε στην αποτελεσματική χρήση στοιχείων εγγράφων χρησιμοποιώντας τα εκπαιδευτικά σεμινάρια Aspose.Words για Java.
 
@@ -142,9 +135,3 @@
 
 ### [Πώς να δημιουργήσετε ετικέτα δομημένου εγγράφου σε Java χρησιμοποιώντας το Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Μάθετε πώς να δημιουργήσετε Structured Document Tag σε έγγραφο Word με Java και Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

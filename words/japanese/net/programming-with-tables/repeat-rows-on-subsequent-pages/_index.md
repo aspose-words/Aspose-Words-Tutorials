@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 後続のページで行を繰り返す
 
 ## 導入
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### Aspose.Words for .NET では他にどのようなテーブル書式設定オプションが利用できますか?
 Aspose.Words for .NETは、セルの結合、罫線の設定、表の配置など、幅広い表書式設定オプションを提供します。 [ドキュメント](https://reference.aspose.com/words/net/) 詳細についてはこちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

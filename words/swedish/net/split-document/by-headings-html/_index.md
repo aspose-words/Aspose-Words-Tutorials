@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela Word-dokument efter rubriker i HTML
 
 ## Introduktion
@@ -104,14 +98,3 @@ Omfattande dokumentation finns tillgänglig [här](https://reference.aspose.com/
 
 ### Hur får jag stöd?
 För support, besök Aspose.Words [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

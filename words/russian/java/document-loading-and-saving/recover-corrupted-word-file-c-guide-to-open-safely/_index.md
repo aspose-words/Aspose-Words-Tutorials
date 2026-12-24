@@ -22,10 +22,6 @@ title: Восстановление повреждённого файла Word 
 url: /ru/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого файла Word – Полный учебник C#
 
 Пробовали **восстановить повреждённый файл Word** и в итоге сталкивались с непонятным сообщением об ошибке? Вы не одиноки. Во многих офисах один повреждённый *.docx* может остановить дедлайн, а обычный приём «просто открыть» часто не работает.  
@@ -289,8 +285,3 @@ Executive Summary
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri Aşağı Örnekleme ile PDF Belge Boyutunu Azaltın
 
 ## giriiş
@@ -96,14 +90,3 @@ Evet, ayarlayarak `ResolutionThreshold`, orijinal çözünürlüklerine göre ha
 
 ### Aspose.Words for .NET ücretsiz mi?
 Aspose.Words for .NET ticari bir üründür, ancak ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/) veya başvuruda bulunun [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

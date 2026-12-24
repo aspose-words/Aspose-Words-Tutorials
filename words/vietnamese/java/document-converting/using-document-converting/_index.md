@@ -10,17 +10,6 @@ url: /vi/java/document-converting/using-document-converting/
 weight: 10
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Chuyển Đổi Tài Liệu
 
 Trong môi trường kỹ thuật số nhanh chóng ngày nay, việc chuyển đổi **docx to pdf java** là yêu cầu hàng ngày của nhiều nhà phát triển và doanh nghiệp. Cho dù bạn cần tạo hoá đơn, lưu trữ hợp đồng, hay chỉ đơn giản chia sẻ tài liệu Word với nhiều người hơn, việc chuyển đổi tự động giúp tiết kiệm thời gian và loại bỏ lỗi thủ công. Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy cách Aspose.Words for Java làm cho toàn bộ quá trình trở nên dễ dàng đồng thời bao gồm các nhiệm vụ liên quan như **convert word to pdf**, hợp nhất tài liệu, và lưu Word dưới dạng HTML.
@@ -156,11 +145,3 @@ Có, chỉ cần gọi `doc.save("output.html")` và Aspose.Words sẽ **save wo
 **Last Updated:** 2026-02-19  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

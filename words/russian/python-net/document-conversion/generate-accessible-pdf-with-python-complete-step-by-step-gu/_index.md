@@ -67,10 +67,6 @@ title: Создание доступного PDF с помощью Python — �
 url: /ru/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF с помощью Python – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **создать доступный PDF** из документов Word, но вы не знали, как соответствовать стандартам PDF/UA? Вы не одиноки. Во многих отраслях — государственный сектор, образование, финансы — создание действительно доступных PDF не является опцией, а юридическим требованием. К счастью, Aspose.Words for Python делает процесс **делания PDF доступным** простым, требующим всего несколько строк кода.
@@ -278,8 +274,3 @@ if __name__ == "__main__":
 - [Оптимизация закладок PDF с помощью Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Продвинутая работа с PDF в Aspose.Words for Python: Полное руководство](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python Manipulation PDF](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

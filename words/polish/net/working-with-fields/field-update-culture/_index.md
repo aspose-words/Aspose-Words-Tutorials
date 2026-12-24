@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizacja pola Kultura
 
 ## Wstęp
@@ -164,14 +158,3 @@ Możesz rozszerzyć `FieldUpdateCultureProvider` klasa, aby stworzyć niestandar
 ### Gdzie mogę znaleźć więcej informacji lub uzyskać pomoc w przypadku problemów?
 
 Aby uzyskać szczegółową dokumentację i pomoc, odwiedź stronę [Dokumentacja Aspose](https://reference.aspose.com/words/net/) i [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

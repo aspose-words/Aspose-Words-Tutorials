@@ -54,10 +54,6 @@ title: Lưu tài liệu dưới dạng DOCX với Aspose.Words – Hướng dẫ
 url: /vi/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng DOCX với Aspose.Words – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **save document as docx** trong khi thêm một chút thẩm mỹ vào các hình dạng của mình chưa? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cần một cách nhanh chóng để tạo tệp Word với một hình chữ nhật có màu nền tùy chỉnh và bóng nhẹ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết—cách chèn hình chữ nhật, đặt màu nền, điều chỉnh độ trong suốt, và cuối cùng **save document as docx** chỉ với một dòng lệnh.
@@ -257,7 +253,6 @@ Hãy tự do thử nghiệm—đổi màu, thay đổi độ trong suốt của 
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -265,8 +260,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

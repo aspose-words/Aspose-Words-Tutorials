@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadejte úroveň seznamu
 
 ## Zavedení
@@ -132,14 +126,3 @@ Ano, v jednom dokumentu můžete kombinovat různé typy seznamů tak, že podle
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

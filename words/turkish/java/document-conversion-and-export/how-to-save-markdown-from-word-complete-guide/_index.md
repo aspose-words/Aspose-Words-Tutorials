@@ -25,10 +25,6 @@ title: Word'den Markdown Nasıl Kaydedilir – Tam Kılavuz
 url: /tr/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown Nasıl Kaydedilir – Tam Kılavuz
 
 Hiç **markdown nasıl kaydedilir** sorusunu, denklemlerinizi veya resimlerinizi kaybetmeden doğrudan bir Word dosyasından sormuş muydunuz? Tek başınıza değilsiniz. Birçok geliştirici, zengin Word içeriğini hafif bir Markdown iş akışına taşımaya çalışırken bir duvara çarpıyor. İyi haber? Birkaç satır Java ve Aspose.Words kütüphanesi ile bir `.docx` dosyasını `.md`'ye dışa aktarabilir, her Office Math nesnesini temiz LaTeX'e dönüştürebilir ve gömülü resimler için çözünürlüğü bile belirleyebilirsiniz.
@@ -187,8 +183,3 @@ Java ve Aspose.Words kullanarak bir Word belgesinden **markdown nasıl kaydedili
 Sıradaki adım? Bu kod parçacığını, Word dosyaları olarak saklanan dokümantasyonu otomatik olarak sitenizin Markdown kaynağına dönüştüren bir CI/CD işine entegre etmeyi deneyin. Ya da `MarkdownSaveOptions` sınıfını uygun sınıfla değiştirerek HTML, PDF veya düz metin gibi diğer dışa aktarma formatlarıyla deneyler yapın. Aspose.Words'un esnekliği, tek bir gerçek kaynağını (Word dosyası) tutarken birden çok platforma yayın yapmanızı sağlar.
 
 Kenar durumlarıyla ilgili sorularınız mı var, yoksa görüntü çözünürlüğünü nasıl özelleştirdiğinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

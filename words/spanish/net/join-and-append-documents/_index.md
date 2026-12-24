@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unir y anexar documentos
 
 Los tutoriales de Aspose.Words para .NET le guiarán a través de diferentes funciones y técnicas para el procesamiento de textos con documentos de Word en sus aplicaciones. Uno de estos tutoriales es "Unir y fusionar documentos", que muestra cómo combinar varios documentos de Word en uno. Aprenderá a usar... `Document` Clase para abrir y manipular documentos, así como la `AppendDocument` Método para anexar el contenido de un documento a otro. Este tutorial te ofrece instrucciones paso a paso para realizar esta operación fácilmente.
@@ -48,14 +42,3 @@ Estos tutoriales de Aspose.Words para .NET le ofrecen valiosos recursos para dom
 | [Encabezados y pies de página de enlaces](./link-headers-footers/) Aprenda a vincular encabezados y pies de página entre documentos en Aspose.Words para .NET. Garantice la coherencia y la integridad del formato sin esfuerzo.
 | [Eliminar encabezados y pies de página de origen](./remove-source-headers-footers/) Aprenda a eliminar encabezados y pies de página en documentos de Word con Aspose.Words para .NET. Simplifique la gestión de documentos con nuestra guía paso a paso.
 | [Desvincular encabezados y pies de página](./unlink-headers-footers/) Aprenda a desvincular encabezados y pies de página en documentos de Word con Aspose.Words para .NET. Siga nuestra guía detallada paso a paso para dominar la manipulación de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

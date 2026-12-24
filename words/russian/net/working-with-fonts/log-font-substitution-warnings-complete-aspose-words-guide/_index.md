@@ -23,10 +23,6 @@ title: Журнал предупреждений о замене шрифтов 
 url: /ru/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предупреждения о замене шрифтов в журнале – Полное руководство по Aspose.Words
 
 Запись предупреждений о замене шрифтов необходима, когда нужно гарантировать, что документ Word будет выглядеть точно так же после загрузки Aspose.Words. Если вы когда‑нибудь задавались вопросом, как **обнаружить отсутствующие шрифты**, или хотите знать, **как фиксировать отсутствующие шрифты**, вы попали по адресу.  
@@ -192,8 +188,3 @@ foreach ($font in $fonts) {
 - Исследование API `FontSettings` в Aspose.Words для предоставления пользовательских шрифтов‑заменителей.
 
 Есть вопросы или сложный сценарий? Оставьте комментарий, и мы разберёмся вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

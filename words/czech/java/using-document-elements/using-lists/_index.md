@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání seznamů v Aspose.Words pro Javu
-
 
 tomto komplexním tutoriálu se podíváme na to, jak efektivně používat seznamy v Aspose.Words pro Javu, což je výkonné API pro programovou práci s dokumenty Microsoft Word. Seznamy jsou nezbytné pro strukturování a organizaci obsahu v dokumentech. Probereme dva klíčové aspekty práce se seznamy: restartování seznamů v každé sekci a určení úrovní seznamů. Pojďme se na to pustit!
 
@@ -242,15 +235,3 @@ Rozhodně! Aspose.Words pro Javu podporuje pokročilé formátování dokumentů
 
 ### Kde mohu získat dočasnou licenci pro Aspose.Words pro Javu?
 Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

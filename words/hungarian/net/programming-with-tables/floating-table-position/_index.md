@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lebegő táblázat pozíciója
 
 ## Bevezetés
@@ -120,14 +114,3 @@ Igen, az Aspose.Words támogatja a relatív pozicionálást mind vízszintes, mi
 ### Az Aspose.Words támogatja a lebegő táblázatokat a dokumentum különböző szakaszaiban?
 
 Igen, a dokumentumon belül az adott szakaszhoz és annak táblázataihoz hozzáférve lebegő táblázatokat helyezhet el különböző szakaszokban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

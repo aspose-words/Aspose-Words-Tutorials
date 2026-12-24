@@ -77,10 +77,6 @@ title: वर्ड को मार्कडाउन के रूप मे�
 url: /hi/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown के रूप में सहेजें – Aspose.Words के साथ तालिकाओं को HTML में निर्यात करें
 
 क्या आपने कभी सोचा है कि **Word को markdown के रूप में सहेजें** जबकि आपकी तालिकाएँ मूल `.docx` जैसी ही दिखें? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में, markdown फ़ॉर्मेट संस्करण नियंत्रण के लिए एक आदर्श विकल्प है, लेकिन बिल्ट‑इन markdown कन्वर्टर या तो तालिकाओं को हटा देते हैं या उन्हें साधारण टेक्स्ट में बदल देते हैं।  
@@ -276,8 +272,3 @@ Console.WriteLine(containsTable
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

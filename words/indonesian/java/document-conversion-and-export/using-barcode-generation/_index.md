@@ -10,12 +10,6 @@ url: /id/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Generasi Barcode di Aspose.Words untuk Java
 
 ## Pengantar Menggunakan Generasi Barcode di Aspose.Words untuk Java
@@ -114,11 +108,3 @@ Untuk dokumentasi lengkap dan contoh kode lebih banyak, kunjungi [Aspose.Words f
 **Terakhir Diperbarui:** 2025-12-11  
 **Diuji Dengan:** Aspose.Words for Java 24.12 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

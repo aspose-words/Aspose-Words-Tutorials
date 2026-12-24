@@ -22,10 +22,6 @@ title: วิธีตั้งเงาบนรูปร่างใน Aspose
 url: /th/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งเงาบนรูปร่างใน Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตั้งเงา** บนรูปร่างโดยไม่ต้องคุ้ยผ่านเอกสาร API ที่ไม่มีที่สิ้นสุดหรือไม่? คุณไม่ได้เป็นคนเดียวที่รู้สึกเช่นนั้น นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพวกเขาต้องการเงาที่นุ่มนวลสำหรับแผนภาพ โลโก้ หรือคำอธิบายในเอกสาร Word ข่าวดีคือ? ทำได้ง่ายมากด้วย Aspose.Words for Java และคุณสามารถทำได้ในไม่กี่บรรทัด
@@ -229,8 +225,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแสดงความคิดเห็น แบ่งปันวิธีของคุณเอง หรือสำรวจบทแนะนำอื่น ๆ ของเราที่เกี่ยวกับ **การจัดรูปแบบรูปร่าง**, **เอฟเฟกต์ข้อความ**, และ **การแปลงเอกสาร** ขอให้สนุกกับการเขียนโค้ด!
 
 ![ตัวอย่างการตั้งเงาบนรูปร่าง](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

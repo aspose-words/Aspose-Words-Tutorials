@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर को अनदेखा करें
 
 ## परिचय
@@ -134,15 +128,3 @@ dstDocument.Save(dataDir + "JoinAndAppendDocuments.IgnoreHeaderFooter.docx");
 ### मैं .NET के लिए Aspose.Words के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose वेबसाइट](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

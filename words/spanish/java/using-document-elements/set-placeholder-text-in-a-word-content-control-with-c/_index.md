@@ -41,10 +41,6 @@ title: Establecer texto de marcador de posición en un control de contenido de W
 url: /es/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer texto de marcador de posición en un control de contenido de Word con C#
 
 Si necesitas **establecer texto de marcador de posición** en un documento Word de forma programática, esta guía te muestra exactamente cómo hacerlo. Con Aspose.Words para .NET puedes crear una etiqueta personalizada, insertar un control de texto sin formato y añadir un marcador de posición a la etiqueta para que el documento esté listo para la entrada del usuario.
@@ -232,14 +228,8 @@ Ejecuta el programa con `dotnet run`. Tras la ejecución, abre `output.docx` par
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

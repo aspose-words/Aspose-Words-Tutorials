@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الحدود والتظليل على الفقرة في مستند Word
 
 ## مقدمة
@@ -131,15 +125,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyBordersAndShadingToParagraph.doc");
 
 ### هل يمكنني أتمتة هذه العملية لعدة فقرات؟  
 بالتأكيد! يمكنك التنقل بين فقراتك وتطبيق نفس إعدادات الحدود والتظليل برمجيًا.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

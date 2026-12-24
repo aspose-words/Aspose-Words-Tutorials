@@ -49,10 +49,6 @@ url: /vi/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose Words: quản lý nội dung cho Java
 
 Trong **bài hướng dẫn Aspose.Words** này, bạn sẽ học cách **tạo mẫu Word tùy chỉnh** trong Java và xử lý mọi khía cạnh của quản lý nội dung với Aspose.Words cho Java. Cho dù bạn cần **chỉnh sửa tài liệu Word**, xây dựng **mẫu Word tùy chỉnh**, hoặc **tự động định dạng tài liệu**, hướng dẫn này sẽ dẫn bạn qua các kịch bản thực tế từng bước. Khi hoàn thành, bạn sẽ có thể tạo bookmark PDF, cập nhật bookmark Word, và tối ưu hoá quy trình công việc tài liệu của mình một cách tự tin.
@@ -166,10 +162,3 @@ A: Giấy phép tạm thời đủ cho việc đánh giá, nhưng cần một gi
 - [Aspose Words Java: Mức độ đề mục bookmark PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [Tạo tài liệu Word trống trong Java với Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [trích xuất siêu liên kết word java – Quản lý siêu liên kết với Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

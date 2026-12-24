@@ -22,10 +22,6 @@ title: Uložte Word jako markdown s obrázky – C# krok za krokem
 url: /cs/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit word jako markdown – kompletní příklad v C#
 
 Už jste někdy potřebovali **save word as markdown**, ale nebyli jste si jisti, jak zachovat vložené obrázky? Nejste sami. V mnoha projektech rychlá a špinavá konverze ztrácí obrázky a zanechává vás s prázdným markdown souborem.  
@@ -225,8 +221,3 @@ Probrali jsme vše, co potřebujete k **save word as markdown** při zachování
 Dále můžete zkoumat **markdown export with images** pro jiné formáty (HTML, PDF) nebo integrovat konvertor do ASP.NET Core API, které poskytuje markdown na vyžádání. Stejný vzor zpětného volání funguje i pro extrakci fontů, stylových listů nebo vlastních XML částí — stačí zkontrolovat `args.ResourceType` a podle toho reagovat.
 
 Šťastné programování a ať je váš markdown vždy bohatý na obrázky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

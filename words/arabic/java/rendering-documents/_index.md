@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض المستندات باستخدام Aspose.Words Java
-
 
 في عصرنا الرقمي، يلعب عرض المستندات دورًا محوريًا في مختلف التطبيقات، بدءًا من إنشاء التقارير ووصولًا إلى إنشاء واجهات سهلة الاستخدام. إذا كنت مطور جافا وترغب في الاستفادة القصوى من إمكانات عرض المستندات، فأنت في المكان المناسب. في هذه المقالة، سنتعمق في عرض المستندات باستخدام Aspose.Words لجافا، ونقدم لك جميع الأفكار والإرشادات التي تحتاجها.
 
@@ -41,13 +34,3 @@
 ## دروس تقديم المستندات
 ### [عرض الأشكال في Aspose.Words لجافا](./rendering-shapes/)
 تعلم كيفية عرض الأشكال في Aspose.Words لجافا من خلال هذا البرنامج التعليمي خطوة بخطوة. أنشئ صور EMF برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

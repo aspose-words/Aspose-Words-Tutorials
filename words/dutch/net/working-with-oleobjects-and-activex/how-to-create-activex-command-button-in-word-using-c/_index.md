@@ -38,10 +38,6 @@ title: Hoe maak je een ActiveX‑opdrachtknop in Word met C#
 url: /nl/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ActiveX command button in Word te maken met C#
 
 Als je een **ActiveX command button** in een Word‑bestand moet **maken**, laat deze gids je de exacte stappen zien. Met Aspose.Words for .NET kun je de knop volledig vanuit C#‑code toevoegen, positioneren en configureren.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Word‑document met Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Maak een rechthoekige vorm in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Maak een Word‑document met tabel met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

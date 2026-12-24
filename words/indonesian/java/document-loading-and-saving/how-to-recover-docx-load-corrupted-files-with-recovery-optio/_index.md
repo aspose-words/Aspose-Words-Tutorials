@@ -22,11 +22,6 @@ title: Cara Memulihkan DOCX – Memuat File Rusak dengan Opsi Pemulihan
 url: /id/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan DOCX – Memuat File Rusak dengan Opsi Pemulihan
 
 Pernah bertanya‑tanya **cara memulihkan docx** yang tidak dapat dibuka? Mungkin seorang rekan mengirimkan dokumen Word yang selalu crash saat Anda double‑click, atau mungkin sebuah batch job merusak sekumpulan laporan semalaman. Pada saat‑saat seperti itu Anda memerlukan cara yang andal untuk *memuat docx dengan pemulihan* sehingga Anda dapat menyelamatkan kontennya dan melanjutkan proyek.
@@ -248,8 +243,3 @@ Selanjutnya, Anda dapat menjelajahi **memulihkan docx yang rusak** dalam lingkun
 Punya skenario rumit yang belum dibahas? Tinggalkan komentar di bawah, dan kami akan membahasnya bersama. Selamat coding, semoga dokumen Anda selalu tetap tidak rusak! 
 
 ![Cara memulihkan docx – gambaran visual alur pemulihan](/images/recover-docx-flow.png "diagram alur kerja cara memulihkan docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

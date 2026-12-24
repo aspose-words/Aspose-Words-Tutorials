@@ -59,10 +59,6 @@ title: docx opslaan als txt – Exporteer Word‑vergelijkingen naar MathML
 url: /nl/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als txt – Word‑vergelijkingen exporteren naar MathML
 
 Heb je je ooit afgevraagd hoe je **docx opslaat als txt** terwijl je die vervelende vergelijkingen intact houdt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze wiskunde uit een Word‑bestand moeten halen en deze moeten doorgeven aan een downstream‑processor die alleen platte tekst begrijpt.
@@ -297,8 +293,3 @@ Heb je meer scenario's in gedachten—zoals alleen de vergelijkingen extraheren 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [DOCX naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: docx 복구 방법 – 복구 모드 활성화 및 경고 읽기
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 복구 방법 – 완전한 Java 가이드
 
 docx 파일을 복구하는 방법은 사무 자동화를 할 때 흔히 마주치는 장애물입니다. 이 가이드에서는 **복구 모드 활성화 방법**, API가 발생시키는 모든 경고를 캡처하는 방법, 그리고 손상된 docx 파일을 다시 살아나게 하는 과정을 단계별로 살펴보겠습니다.
@@ -199,8 +195,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 고의로 손상시킨 `.docx` 파일로 실험해 보고 경고가 어떻게 나타나는지 확인해 보세요. 실험을 많이 할수록 자동 복구의 한계와 수동 보완이 필요한 시점을 더 잘 이해하게 될 것입니다.
 
 Happy coding, and may your docs stay intact!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ title: 在 C# 中將 DOCX 轉換為 Markdown – 完整指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將 DOCX 轉換為 Markdown
 
 是否曾經需要 **將 DOCX 轉換為 markdown**，卻不確定如何保留內嵌圖片？你並不孤單——許多開發者在將 Word 內容搬移到靜態網站生成器或文件倉庫時，都會遇到這個問題。  
@@ -266,8 +262,3 @@ callback 會取得原始圖片的串流。若想將 PNG 轉為 JPEG，可將串�
 
 **`ResourceSavingCallback` 是執行緒安全的嗎？**  
 Aspose.Words 會依序呼叫每個資源的 callback，因此
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

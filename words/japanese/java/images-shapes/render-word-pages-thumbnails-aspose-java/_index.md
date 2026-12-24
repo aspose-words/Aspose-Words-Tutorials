@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java を使用してドキュメントページをサムネイルとしてレンダリングする方法
 
 ## 導入
@@ -215,13 +208,3 @@ A3: はい、テキストのアンチエイリアスなどのレンダリング�
 
 **Q4: ドキュメントをレンダリングするときによくある問題は何ですか?**
 A4: よくある問題としては、ドキュメントパスの誤り、権限不足、メモリ制限などが挙げられます。最適なパフォーマンスを得るために、環境が正しく構成されていることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

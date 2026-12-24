@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 테마 및 스타일 사용
 
 Aspose.Words for .NET 튜토리얼은 Word 문서에서 테마와 스타일을 사용하는 방법을 배우는 데 유용한 자료를 제공합니다. 이 튜토리얼에서는 스타일 생성, 적용 및 수정, 미리 정의된 테마 사용 등 다양한 측면을 단계별로 안내합니다. 또한 글꼴, 크기, 색, 테두리 등의 속성을 수정하여 스타일과 테마를 사용자 지정하는 방법도 배웁니다.
@@ -29,14 +23,3 @@ Aspose.Words for .NET 튜토리얼은 Word 문서에서 테마와 스타일을 �
 | [Word에서 문서 테마 속성 가져오기](./get-theme-properties/) Aspose.Words for .NET을 사용하여 Word에서 문서 테마 속성에 액세스하고 관리하는 방법을 알아보세요. 가이드를 통해 글꼴과 색상을 가져오는 방법도 알아보세요. |
 | [Word 문서에서 테마 속성 설정](./set-theme-properties/) | Aspose.Words for .NET을 사용하여 Word 문서에서 테마 속성을 설정하는 방법을 알아보세요. 단계별 가이드를 따라 글꼴과 색상을 쉽게 사용자 지정할 수 있습니다. |
 | [Word에 문서 스타일 구분 기호 삽입](./insert-style-separator/) | Aspose.Words for .NET을 사용하여 Word에 문서 스타일 구분 기호를 삽입하는 방법을 알아보세요. 이 가이드에서는 문서 스타일 관리에 대한 지침과 팁을 제공합니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

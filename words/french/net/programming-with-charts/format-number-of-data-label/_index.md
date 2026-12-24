@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater le nombre d'étiquettes de données dans un graphique
 
 ## Introduction
@@ -140,15 +134,3 @@ Oui, vous pouvez lier des étiquettes de données à des cellules sources, ce qu
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

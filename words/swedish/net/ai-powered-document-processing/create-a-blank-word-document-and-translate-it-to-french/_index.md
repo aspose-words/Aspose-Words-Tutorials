@@ -33,10 +33,6 @@ title: Skapa ett tomt Word-dokument och översätt det till franska
 url: /sv/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word-dokument och översätt det till franska
 
 Om du behöver **skapa ett tomt Word-dokument** och sedan **översätta text till franska**, visar den här guiden hur du gör båda med Aspose.Words AI på bara några rader C#. Du får en Word-fil som innehåller en Rich‑Text StructuredDocumentTag och en fransk översättning av vilken inmatningssträng som helst.
@@ -221,7 +217,6 @@ När programmet körs skapas Word-filen `BlankDocument_WithFrenchText.docx` och 
 | **Vad händer om översättningen returnerar en tom sträng?** | Verifiera att källtexten inte är null eller bara whitespace och att språkmodellen har laddats ner korrekt. |
 |
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -229,8 +224,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Skapa ett flersidigt Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

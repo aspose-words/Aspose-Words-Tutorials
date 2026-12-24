@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di una sezione ripetuta della tabella mappata alla parte XML personalizzata
 
 ## Introduzione
@@ -128,14 +122,3 @@ Sì, puoi strutturare la tua parte XML personalizzata con qualsiasi tipo di dati
 
 ### Come posso aggiungere altre righe alla sezione ripetuta?
 La sezione ripetuta replica automaticamente la struttura delle righe per ciascun elemento nel percorso XML mappato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

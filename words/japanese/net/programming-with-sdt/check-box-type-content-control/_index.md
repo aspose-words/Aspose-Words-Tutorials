@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チェックボックス型コンテンツコントロール
 
 ## 導入
@@ -108,15 +102,3 @@ Aspose.Words for .NETはVisual StudioのNuGetパッケージマネージャー�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/words/8) 援助をお願いします。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

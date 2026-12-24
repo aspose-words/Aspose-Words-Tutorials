@@ -24,10 +24,6 @@ title: Aspose.Words AI ile C#'de Dilbilgisi Nasıl Kontrol Edilir
 url: /tr/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words AI Kullanarak Dilbilgisi Nasıl Kontrol Edilir
 
 Word belgesinde **dilbilgisini nasıl kontrol edeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, Word’ü manuel olarak açmadan otomatik düzeltme yapmak istediğinde bir çıkmaza giriyor. İyi haber? Aspose.Words AI sayesinde bir .docx dosyasını yükleyebilir, yerel bir LLM’ye dilbilgisi kontrol isteği gönderebilir ve anında önerileri alabilirsiniz.
@@ -273,8 +269,3 @@ Aspose.Words AI kullanarak bir Word dosyasında **dilbilgisi nasıl kontrol ed
 - Aspose.Words AI’yı daha derinlemesine keşfedin; stil kontrolü, imla kontrolü veya özel dil‑modeli entegrasyonuna bakın.
 
 İstediğiniz gibi kodu özelleştirin, log ekleyin veya bir projeye entegre edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

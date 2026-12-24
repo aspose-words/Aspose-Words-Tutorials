@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontale samenvoeging
 
 ## Invoering
@@ -124,14 +118,3 @@ U kunt de gedetailleerde documentatie bekijken [hier](https://reference.aspose.c
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 Voor vragen of problemen kunt u terecht op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

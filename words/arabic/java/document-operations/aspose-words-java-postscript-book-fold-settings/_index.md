@@ -11,12 +11,6 @@ url: /ar/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Word إلى PostScript مع إعدادات Book Fold في Java
 
 اكتشف كيف يمكنك بسهولة **تحويل Word إلى PostScript** وإنشاء كتيبات ذات مظهر احترافي باستخدام Aspose.Words for Java. يوضح لك هذا الدليل خطوة بخطوة كيفية إعداد بيئة Java الخاصة بك، وتكوين خيارات الحفظ اللازمة، وتطبيق إعدادات الطباعة بنظام Book Fold للحصول على مخرجات عالية الجودة.
@@ -224,11 +218,3 @@ public class UseBookFoldPrintingSettingsDataProvider {
 **آخر تحديث:** 2026-02-06  
 **تم الاختبار مع:** Aspose.Words 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

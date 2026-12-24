@@ -23,10 +23,6 @@ title: Document opslaan als PDF met Aspose.Words – Complete C#-gids
 url: /nl/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF met Aspose.Words – Complete C#-gids
 
 Heb je ooit **document opslaan als PDF** moeten doen, maar wist je niet hoe je elk lettertype intact kon houden? Je bent niet de enige. In veel enterprise-projecten verwijzen de Word‑bestanden die we ontvangen naar lettertypen die simpelweg niet op de server zijn geïnstalleerd, en de conversie vervangt ze stilletjes.  
@@ -227,8 +223,3 @@ We hebben zojuist een **save document as PDF**‑workflow doorlopen die niet all
 Samengevat in één zin: *Laad het Word‑bestand, voeg een warning‑collectie toe, sla op als PDF, en iterate vervolgens de waarschuwingen om eventuele lettertype‑vervangingen te loggen.*  
 
 Als je **convert Word to PDF** in andere contexten wilt doen, overweeg dan de geavanceerde opties van Aspose.Words zoals `PdfSaveOptions` voor afbeelding‑compressie, PDF/A‑compliance, of digitale handtekeningen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

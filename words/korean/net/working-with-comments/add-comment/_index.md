@@ -51,23 +51,11 @@ og_description: 특정 단락에 작성자 댓글을 추가하고 Aspose.Words�
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서의 단락에 댓글을 추가하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서의 특정 단락에 Comment를 삽입합니다.
 Aspose.Words for .NET을 사용하면 프로그래밍 방식으로 Word 파일에 댓글을 추가할 수 있습니다. 이 튜토리얼에서는 새 문서를 만들고, 세 개의 단락을 삽입하고, 두 번째 단락을 찾아 작성자 및 날짜 정보를 포함한 댓글을 첨부하는 과정을 단계별로 안내합니다. 마지막으로 댓글을 보존한 채 문서를 DOCX 파일로 저장합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: 이 코드 조각에서는 `AppendChild`를 통해 댓글이 전체 `Paragrap
 
 **Q: 댓글 마커를 직접 삽입해야 하나요, 아니면 `AppendChild`가 이를 처리하나요?**  
 A: `AppendChild`는 `Comment` 노드를 단락의 자식 컬렉션에 추가하고, Aspose.Words는 문서를 저장할 때 필요한 댓글 시작/끝 마커를 자동으로 생성합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

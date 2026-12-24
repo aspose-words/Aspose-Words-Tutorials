@@ -19,10 +19,6 @@ title: Xử lý cảnh báo phông chữ trong Aspose.Words – Phát hiện ph�
 url: /vi/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý Cảnh báo Phông chữ trong Aspose.Words – Phát hiện Phông chữ Thiếu
 
 Bạn đã bao giờ **xử lý cảnh báo phông chữ** khi tải một tài liệu Word và tự hỏi tại sao một số đoạn văn lại trông lạ không? Bạn không phải là người duy nhất. Các phông chữ thiếu sẽ gây ra cảnh báo thay thế có thể làm hỏng bố cục hiển thị một cách âm thầm, và nếu bạn không **phát hiện phông chữ thiếu** thì sẽ không bao giờ biết điều gì đã sai.
@@ -211,8 +207,3 @@ Mỗi phần mở rộng này đều dựa trên ý tưởng cốt lõi của vi
 ---
 
 *Chúc bạn lập trình vui! Nếu gặp bất kỳ vấn đề nào khi cố gắng **phát hiện phông chữ thiếu**, hãy để lại bình luận bên dưới. Tôi sẽ sẵn sàng hỗ trợ bạn giải quyết.* 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

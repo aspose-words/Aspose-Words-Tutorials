@@ -35,10 +35,6 @@ title: วาดสี่เหลี่ยมใน PDF ด้วย Aspose.Wor
 url: /th/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดสี่เหลี่ยมใน PDF ด้วย Aspose.Words for Python
 
 หากคุณต้องการ **draw rectangle in PDF** ขณะทำงานใน Python คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นอย่างชัดเจนว่า **add shadow to shape** ทำอย่างไร, การกำหนดค่าเงา, และสุดท้าย **save document as PDF** เพื่อการแจกจ่ายหรือการเก็บรักษา
@@ -202,8 +198,3 @@ print(f"PDF successfully created at: {output_path}")
 - [เพิ่มประสิทธิภาพของบุ๊กมาร์ก PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [เพิ่มประสิทธิภาพการโหลด PDF ด้วย Python Aspose Words ข้ามรูปภาพ](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [การจัดการ PDF ด้วย Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

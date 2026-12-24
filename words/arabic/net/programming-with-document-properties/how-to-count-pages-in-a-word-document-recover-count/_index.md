@@ -21,10 +21,6 @@ title: كيفية عد الصفحات في مستند Word – الاسترجا�
 url: /ar/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عد الصفحات في مستند Word – الاستعادة والعد
 
 هل تساءلت يومًا **كيف تحسب عدد الصفحات** في ملف Word يرفض الفتح؟ ربما يكون المستند تالفًا، أو قد تحتاج فقط إلى إجمالي عدد الصفحات دون تشغيل Microsoft Word. لست وحدك—المطورون يواجهون هذه المشكلة باستمرار عند بناء محركات التقارير أو أدوات الترحيل.  
@@ -238,8 +234,3 @@ class Program
 ---
 
 ## الخلاصة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

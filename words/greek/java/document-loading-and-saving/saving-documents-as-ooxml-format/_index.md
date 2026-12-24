@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφων σε μορφή OOXML στο Aspose.Words για Java
-
 
 ## Εισαγωγή στην αποθήκευση εγγράφων σε μορφή OOXML στο Aspose.Words για Java
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### Ποιο είναι το προεπιλεγμένο επίπεδο συμπίεσης κατά την αποθήκευση ενός εγγράφου σε μορφή OOXML;
 
 Το προεπιλεγμένο επίπεδο συμπίεσης κατά την αποθήκευση ενός εγγράφου σε μορφή OOXML χρησιμοποιώντας το Aspose.Words για Java είναι `NORMAL`Μπορείτε να αλλάξετε το επίπεδο συμπίεσης σε `SUPER_FAST` ή `MAXIMUM` όπως απαιτείται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

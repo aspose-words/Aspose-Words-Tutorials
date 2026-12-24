@@ -55,10 +55,6 @@ title: Árnyék hozzáadása alakzathoz a Wordben Python használatával – Tel
 url: /hu/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék hozzáadása alakzathoz Wordben Python segítségével – Teljes útmutató
 
 Valaha is szükséged volt **add shadow to shape** egy Word dokumentumban, de nem tudtad, hol kezdjed? Ebben az útmutatóban bemutatjuk, hogyan alkalmazhatod a **apply shadow effect Word** fájlokra az Aspose.Words for Python könyvtár segítségével.  
@@ -251,8 +247,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

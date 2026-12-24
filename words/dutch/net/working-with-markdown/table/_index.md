@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tafel
 
 ## Invoering
@@ -100,13 +94,3 @@ Ja, u kunt verschillende stijlen toepassen op individuele cellen door ze te open
 
 ### Hoe verwijder ik randen van de tabel?
 U kunt randen verwijderen door de randstijl in te stellen op `LineStyle.None` voor elk randtype.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

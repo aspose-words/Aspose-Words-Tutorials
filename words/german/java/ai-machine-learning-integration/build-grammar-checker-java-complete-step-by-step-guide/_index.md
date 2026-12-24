@@ -32,10 +32,6 @@ title: Erstelle einen Grammatikprüfer in Java – Vollständige Schritt‑für�
 url: /de/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grammar Checker in Java erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, wie man **build grammar checker java** erstellt, das lokal läuft, ohne Ihren Text an eine Drittanbieter‑API zu senden? Sie sind nicht allein. In vielen Unternehmen dürfen Daten das Firmengelände nicht verlassen, sodass ein selbstgehostetes Sprachmodell die einzige praktikable Lösung ist. Dieses Tutorial zeigt Ihnen genau, wie Sie ein Word‑Dokument laden, einen benutzerdefinierten LLM‑Provider einbinden und eine KI‑gestützte Grammatikprüfung durchführen – alles in reinem Java.
@@ -328,8 +324,3 @@ Sie sollten eine Konsolenausgabe erhalten, die der zuvor gezeigten Beispielausga
 - [Wie man Richtung festlegt und Textdateien mit Aspose.Words for Java lädt](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Wie man RTF‑Dokumente mit UTF‑8‑Kodierung in Java mittels Aspose.Words lädt](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java : Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Docx a Txt
 
 ## Introducción
@@ -105,16 +99,3 @@ Sí, Aspose.Words para .NET admite la conversión de archivos DOCX a varios form
 ### ¿Dónde puedo encontrar más tutoriales y soporte para Aspose.Words para .NET?
 
 Puede encontrar más tutoriales en [Documentación de Aspose](https://reference.aspose.com/words/net/), y para obtener ayuda, visite el [Foro de Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: How to insert a plain text content control in a Word document using the A
 url: /java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert plain text content control in a Word document with C#
 
 If you need to **insert plain text content control** into a Word file, this tutorial shows you exactly how to do it using Aspose.Words for .NET. Whether you are building a document‑generation service or automating form creation, the steps below let you add a reusable, editable region that end users can fill out.
@@ -245,17 +241,10 @@ You now know how to **insert plain text content control** into a Word document u
 
 Feel free to experiment with the variations shown earlier, and integrate the pattern into your larger document‑generation pipelines. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create content control in C# with Aspose.Words]({{< relref "net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/" >}})
-- [Create new Word document and insert content control in C#]({{< relref "net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/" >}})
-- [Add Content Using Document Builder in Aspose.Words for .NET]({{< relref "net/add-content-using-document-builder/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [How to create content control in C# with Aspose.Words](../../../net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Create new Word document and insert content control in C#](../../../net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](../../../net/add-content-using-document-builder/)

@@ -56,10 +56,6 @@ title: Cách chèn hình và nhóm nhiều hình bằng DocumentBuilder trong C#
 url: /vi/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình dạng và nhóm nhiều hình dạng bằng DocumentBuilder trong C#
 
 Nếu bạn cần biết **cách chèn hình dạng** vào tài liệu Word bằng Aspose.Words, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ học cách **nhóm nhiều hình dạng** để chúng hoạt động như một đối tượng duy nhất, và cách **chèn hình dạng hình chữ nhật** cùng với các đồ họa khác.
@@ -216,8 +212,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Chèn các hình dạng trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Cách tạo và chèn các hình ellipse và hình chữ nhật vào trong một nhóm hình trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบตัวแบ่งหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -125,14 +119,3 @@ Aspose.Words เสนอให้ทดลองใช้งานฟรี ห
 
 ### Aspose.Words รองรับรูปแบบไฟล์อะไรบ้าง?
 Aspose.Words รองรับรูปแบบไฟล์มากมาย รวมถึง DOCX, DOC, PDF, HTML และอื่นๆ คุณสามารถดูรายการทั้งหมดได้ใน [เอกสารประกอบ Aspose](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

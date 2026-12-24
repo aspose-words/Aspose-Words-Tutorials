@@ -64,10 +64,6 @@ title: Hogyan menthetünk Word dokumentumot Markdown formátumba LaTeX egyenlete
 url: /hu/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentheted el a Word dokumentumot Markdown formátumban LaTeX egyenletekkel az Aspose.Words for Python segítségével
 
 Ha **Word dokumentumot szeretnél Markdown‑ként menteni**, miközben megőrzöd a bonyolult egyenleteket, ez az útmutató pontosan megmutatja, hogyan. A `MarkdownSaveOptions` beállításával **exportálhatod a Word egyenleteket LaTeX‑be**, így egy tiszta, hordozható Markdown fájlt kapsz, amely a matematikát helyesen jeleníti meg bármely LaTeX‑tudatos nézőben.
@@ -250,8 +246,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Word mentése Markdown formátumba – Teljes útmutató a DOCX Markdown‑ra konvertálásához](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Word mentése markdown‑ként – Egyenletek exportálása LaTeX‑be Java‑val](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [docx mentése markdown‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

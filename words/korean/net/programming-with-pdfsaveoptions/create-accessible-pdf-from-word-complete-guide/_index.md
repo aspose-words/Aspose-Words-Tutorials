@@ -22,10 +22,6 @@ title: 워드에서 접근 가능한 PDF 만들기 – 완전 가이드
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근 가능한 PDF 만들기 – 완전 가이드
 
 Word 문서에서 **접근 가능한 PDF**를 만들어야 했지만 어떤 설정을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 일반 PDF 내보내기만으로는 스크린리더 사용자가 내용을 알 수 없게 된다는 사실에 부딪히곤 합니다.  
@@ -196,8 +192,3 @@ namespace AccessiblePdfDemo
 접근 가능한 PDF는 선택 사항이 아니라 포괄적인 소프트웨어를 위한 필수 요구 사항임을 기억하세요. 직접 시도해 보고, 옵션을 프로젝트에 맞게 조정하여 모든 사용자가 활용할 수 있는 콘텐츠를 제공하세요.
 
 코딩 즐겁게 하시고, 여러분의 PDF가 언제나 읽기 쉬우길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

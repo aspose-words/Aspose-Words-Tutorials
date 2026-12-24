@@ -24,10 +24,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को TXT के रूप में सहेजें – Word गणित निर्यात करने की त्वरित गाइड
 
 क्या आपको कभी **save document as txt** करने की ज़रूरत पड़ी है लेकिन गणितीय समीकरणों को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब वे एक समृद्ध Word फ़ाइल को साधारण टेक्स्ट में बदलने की कोशिश करते हैं, विशेषकर जब उन फ़ाइलों में Office Math होता है।  
@@ -225,8 +221,3 @@ A: कंसोल में एक्सेप्शन देखें, सु
 * **How to save txt** को Windows बनाम Unix के लिए कस्टम लाइन‑एंडिंग कन्वेंशन के साथ सहेजें।  
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, या जटिल समीकरणों को संभालने के अपने टिप्स साझा करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

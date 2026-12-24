@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 直接插入表格
 
 ## 介紹
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithTables.InsertTableDirectly.docx");
 
 ### 如果我在使用 Aspose.Words for .NET 時需要支援怎麼辦？
 如需支持，您可以訪問 [Aspose.Words論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

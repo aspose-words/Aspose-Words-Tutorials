@@ -60,10 +60,6 @@ title: Сохранить Word в Markdown — Полное руководств
 url: /ru/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word в Markdown – Полное руководство с Aspose.Words
 
 Когда‑нибудь вам нужно было **сохранить Word в markdown**, но вы не были уверены, какой вызов API подойдет? Вы не одиноки — разработчики постоянно спрашивают, как **конвертировать docx в markdown** без потери особенностей форматирования, таких как пустые абзацы.  
@@ -291,13 +287,7 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 ![Иллюстрация преобразования документа Word в файл Markdown – процесс сохранения Word в markdown](/images/save-word-as-markdown.png "иллюстрация сохранения Word в markdown")
 
-
 ## Связанные руководства
 
 - [Конвертировать Word в Markdown на C# – Полное руководство с извлечением изображений](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

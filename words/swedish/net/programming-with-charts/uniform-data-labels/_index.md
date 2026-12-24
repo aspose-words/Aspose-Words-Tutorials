@@ -71,23 +71,11 @@ og_description: Ge snabbt varje diagrametikett samma teckenstorlek och färg med
 og_image_alt: Guide som visar ett Word‑dokument med ett stapeldiagram där alla data‑labels delar samma teckenstorlek och färg, skapat med Aspose.Words för .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in enhetliga data‑labels i ett stapeldiagram med Aspose.Words för .NET
 Denna handledning visar hur man genererar ett Word‑dokument, infogar ett stapeldiagram och lägger till anpassade dataserier med Aspose.Words för .NET. Den demonstrerar sedan hur man definierar standard data‑label teckenstorlek och färg så att varje serie i diagrammet visar identiska etiketter. Genom att använda en enda stil säkerställer du en konsekvent visuell framtoning i hela diagrammet.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Data‑labels kommer att döljas, så de teckensnittinställningar du applice
 
 **Q: Behöver jag loopa igenom serierna igen om jag lägger till en annan serie senare i koden?**  
 A: Ja—varje `ChartSeries` har sitt eget `DataLabels`‑objekt, så varje serie som läggs till efter den första loopen måste också ha `HasDataLabels`, `ShowValue` och teckensnittsegenskaperna satta, antingen genom att loopa igen eller genom att extrahera stilen till en hjälpfunktion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

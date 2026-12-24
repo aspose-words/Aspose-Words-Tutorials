@@ -31,10 +31,6 @@ title: docx opslaan als pdf met Python – docx converteren naar pdf en vormen e
 url: /nl/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als pdf – Complete Python-gids
 
 Heb je je ooit afgevraagd **hoe je docx als pdf kunt opslaan** zonder die lastige zwevende vormen te verliezen? Misschien heb je een snelle kopie‑plak geprobeerd en eindigde met een verknipte PDF, of begon de toegankelijkheidscontrole te schreeuwen. Je bent niet de enige die tegen die muur aanloopt.  
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je document opslaat als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Maak toegankelijke PDF van DOCX – Complete gids](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hoe je Word naar PDF converteert met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

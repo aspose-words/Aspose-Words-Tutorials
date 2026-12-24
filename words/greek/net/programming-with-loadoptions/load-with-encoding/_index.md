@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση με κωδικοποίηση σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -96,15 +90,3 @@ Document doc = new Document(dataDir + "Encoded in UTF-7.txt", loadOptions);
 
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8) για βοήθεια από την κοινότητα και την ομάδα υποστήριξης Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

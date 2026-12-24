@@ -37,10 +37,6 @@ title: Cara membuat dokumen Word kosong dan mengelompokkan bentuk di C#
 url: /id/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dan mengelompokkan bentuk di C#
 
 Jika Anda perlu **create blank Word document** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara **add rectangle shape**, **insert image shape**, dan **group multiple shapes** sehingga mereka berperilaku sebagai satu objek ketika Anda **add image to Word** nanti.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Inline Image dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hogyan lehet ellipszis és téglalap alakzatokat beszúrni egy csoport al
 url: /hu/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be ellipszis és téglalap alakzatokat egy csoport alakzatba az Aspose.Words segítségével
 
 Ha szeretnéd megtudni, **hogyan szúrj be ellipszist** egy Word dokumentumba programozottan, ez az útmutató a teljes folyamatot mutatja be. Emellett láthatod, **hogyan adj hozzá téglalap** alakzatot, megtanulod, **hogyan mozdítsd a kurzort az alakzatra**, és felfedezed, **hogyan hozhatsz létre csoport alakzatot**, amely több rajzobjektumot tartalmaz.
@@ -172,8 +168,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Hogyan hozzunk létre üres Word dokumentumot és adjunk hozzá rejtett ellipszis alakzatot C#-ban](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Hogyan hozzunk létre csoport alakzatot docx-ben és adjunk hozzá interaktív vezérlőket C#-ban](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

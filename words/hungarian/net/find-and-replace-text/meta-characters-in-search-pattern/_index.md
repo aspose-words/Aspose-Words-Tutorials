@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meta karakterek a keresési mintában
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/tempor
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-hez?
 Átfogó dokumentációt találhat a [Aspose dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

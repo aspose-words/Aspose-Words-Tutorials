@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea invoegen in Word-document
 
 ## Invoering
@@ -96,15 +90,3 @@ Ja, u kunt uw documenten programmatisch versleutelen en beveiligen met Aspose.Wo
 
 ### Waar kan ik meer hulp en ondersteuning vinden voor Aspose.Words voor .NET?
 Bezoek de [Aspose.Words forum](https://forum.aspose.com/c/words/8) voor ondersteuning en discussies vanuit de gemeenschap.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

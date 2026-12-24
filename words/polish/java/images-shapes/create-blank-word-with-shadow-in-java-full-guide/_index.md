@@ -23,10 +23,6 @@ title: Utwórz puste słowo z cieniem w Javie – pełny przewodnik
 url: /pl/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word z cieniem w Javie – Pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **create blank word** z kodu i chcesz, aby wyglądały nieco bardziej efektownie? Nie jesteś sam. W wielu projektach raportowych lub generujących szablony pierwszym krokiem jest utworzenie pustego dokumentu Word, a następnie dodanie kształtu z cieniem, aby uzyskać wykończony wygląd.  
@@ -183,8 +179,3 @@ Zaczęliśmy od **create blank word** przy użyciu `new Document()`, następnie 
 - **Explore other formatting options** takie jak styl linii, kolor wypełnienia czy gradienty — Aspose.Words oferuje bogate API dla wszystkich tych możliwości.
 
 Śmiało modyfikuj promień rozmycia, offsety lub kolory, aż cień będzie idealnie pasował do języka projektowego Twojego dokumentu. Powodzenia w kodowaniu i niech Twoje generowane pliki Word zawsze wyglądają nieco bardziej dopracowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

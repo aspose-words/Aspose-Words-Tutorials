@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les tabulations de la table des matières dans un document Word
 
 ## Introduction
@@ -129,14 +123,3 @@ Oui, vous pouvez spécifier différents alignements et styles de ligne de repèr
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.Words pour .NET ?
 Oui, vous avez besoin d'une licence valide pour utiliser Aspose.Words pour .NET au-delà de la période d'essai. Vous pouvez obtenir une [permis temporaire](https://purchase.aspose.com/tempouary-license/) or [acheter un](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

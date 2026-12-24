@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेबएक्सटेंशन के साथ शब्द प्रसंस्करण
 
 वेब एक्सटेंशन के साथ वर्ड प्रोसेसिंग पर Aspose.Words for .NET ट्यूटोरियल आपको अपने वर्ड दस्तावेज़ों में वेब एक्सटेंशन के साथ वर्ड प्रोसेसिंग की उन्नत सुविधाओं से परिचित कराते हैं। ट्यूटोरियल विस्तार से बताते हैं कि वेब एक्सटेंशन बनाने, संपादित करने और हटाने के लिए Aspose.Words API का उपयोग कैसे करें, साथ ही Word दस्तावेज़ों में एम्बेडेड JavaScript कोड के साथ इंटरैक्ट कैसे करें।
@@ -25,14 +19,3 @@
 | शीर्षक | विवरण |
 | --- | --- |
 | [वेब एक्सटेंशन टास्क पैन का उपयोग करना](./using-web-extension-task-panes/) | इस विस्तृत, चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में वेब एक्सटेंशन टास्क पैन को जोड़ने और कॉन्फ़िगर करने का तरीका जानें। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

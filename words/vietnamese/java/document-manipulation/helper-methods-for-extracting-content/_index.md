@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phương pháp trợ giúp để trích xuất nội dung trong Aspose.Words cho Java
-
 
 ## Giới thiệu về các phương pháp trợ giúp để trích xuất nội dung trong Aspose.Words cho Java
 
@@ -171,14 +164,3 @@ Có, bạn có thể tùy chỉnh định dạng của nội dung được tríc
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.Words cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.Words for Java trên trang web Aspose. Truy cập [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) để biết thêm tài liệu và nguồn thông tin chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

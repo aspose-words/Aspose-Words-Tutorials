@@ -30,10 +30,6 @@ title: Word를 Markdown으로 저장하기 – Aspose.Words 사용 완전 가이
 url: /ko/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – 전체 Aspose.Words 튜토리얼
 
 Word 문서를 **Markdown으로 저장**하면서 멋진 수식까지 그대로 보존하고 싶으셨나요? 혼자만 그런 것이 아닙니다. 개발자들은 종종 DOCX 파일에 수식이 포함되어 있을 때, 일반 변환기가 수식을 이미지나 일반 텍스트로 평탄화하는 문제에 부딪히곤 합니다. 좋은 소식은? Aspose.Words를 사용하면 **Word를 Markdown으로 저장**하면서 모든 수식을 깔끔한 LaTeX 구문으로 유지할 수 있습니다.
@@ -205,8 +201,3 @@ print(f"Found {len(latex_eqs) + len(display_eqs)} LaTeX equations.")
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /el/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνολικές δυνατότητες HTML με Aspose.Words for Java: Οδηγός για Προγραμματιστές
 
 ## Εισαγωγή
@@ -310,11 +304,3 @@ if (!sdt.getTagName().equals("Select")) {
 **Τελευταία ενημέρωση:** 2026-02-06  
 **Δοκιμασμένο με:** Aspose.Words for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

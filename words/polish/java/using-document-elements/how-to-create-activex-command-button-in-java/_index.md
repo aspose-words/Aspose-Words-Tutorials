@@ -57,10 +57,6 @@ title: Jak utworzyć przycisk polecenia ActiveX w Javie
 url: /pl/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć przycisk polecenia ActiveX w Javie
 
 Jeśli potrzebujesz **utworzyć przycisk polecenia ActiveX** w dokumencie Word przy użyciu Javy, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, działający przykład, który **programowo dodaje przycisk polecenia**, pozycjonuje go za pomocą `setLeft` i `setTop`, oraz zapisuje wynik jako plik `.docx`.
@@ -231,8 +227,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Osadzanie obiektów OLE i kontrolek ActiveX w dokumentach Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Javy – pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

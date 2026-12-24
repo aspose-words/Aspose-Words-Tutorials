@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style d'en-tête et de pied de page du document
 
 Vous souhaitez améliorer vos compétences en mise en forme de documents avec Java ? Dans ce guide complet, nous vous expliquerons comment styliser les en-têtes et pieds de page de vos documents avec Aspose.Words pour Java. Que vous soyez un développeur expérimenté ou débutant, nos instructions pas à pas et nos exemples de code source vous aideront à maîtriser cet aspect crucial du traitement de documents.
-
 
 ## Introduction
 
@@ -132,13 +125,3 @@ Dans ce guide complet, nous avons exploré l'art de styliser les en-têtes et pi
 N'oubliez pas de mettre en pratique ces compétences et d'expérimenter différents styles pour trouver celui qui convient le mieux à vos documents. Aspose.Words pour Java vous permet de maîtriser entièrement la mise en forme de vos documents, vous offrant ainsi des possibilités infinies pour créer des contenus exceptionnels.
 
 Alors, lancez-vous et créez des documents qui marqueront les esprits. Votre nouvelle expertise en matière de stylisation des en-têtes et pieds de page vous permettra sans aucun doute d'atteindre la perfection.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

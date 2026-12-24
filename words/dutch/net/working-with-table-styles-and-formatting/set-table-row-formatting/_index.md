@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een opgemaakte tabel in Word met Aspose.Words
 
 Dit voorbeeld laat zien hoe u een Word-document met een opgemaakte tabel maakt met Aspose.Words voor .NET. U leert hoe u een nieuw document initialiseert, een tabel instelt met specifieke rijopmaak en -vulling, en het document opslaat in een opgegeven pad. Deze handleiding is ideaal voor ontwikkelaars die hun documentgeneratiemogelijkheden met Aspose.Words willen uitbreiden.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Installeer Aspose.Words voor .NET: Gebruik NuGet Package Manager om Aspose.Words te installeren. U kunt de volgende opdracht uitvoeren in de Package Manager Console:
    ```
@@ -39,12 +27,3 @@ Dit voorbeeld laat zien hoe u een Word-document met een opgemaakte tabel maakt m
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Word 文件中的文字方塊增強視覺內容
-
 
 文字方塊是 Word 文件中的強大功能，可讓您建立具有視覺吸引力且有條理的內容版面。使用 Aspose.Words for Python，您可以將文字方塊無縫整合到文件中，將文件產生提升到一個新的水平。在本逐步指南中，我們將探討如何使用 Aspose.Words Python API 透過文字方塊增強視覺內容。
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 是的，您可以從一個文件複製文字框，然後使用 `builder.insert_node` 方法。
 
 使用 Aspose.Words for Python，您可以使用工具建立視覺吸引力強、結構良好且無縫整合文字方塊的文件。嘗試不同的樣式、版面和內容來增強 Word 文件的影響力。祝您文件設計愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

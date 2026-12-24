@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingscallback in Word-document
 
 ## Invoering
@@ -112,14 +106,3 @@ Waarschuwingen kunnen betrekking hebben op problemen met niet-ondersteunde funct
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/words/net/) voor gedetailleerde informatie en voorbeelden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

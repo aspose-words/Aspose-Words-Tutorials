@@ -29,10 +29,6 @@ title: Word에서 LaTeX 내보내는 방법 – LaTeX 내보내기 완전 가이
 url: /ko/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – LaTeX 내보내기 완전 가이드
 
 Word 문서에서 각 수식을 수동으로 복사하지 않고 **LaTeX 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OfficeMath가 가득한 `.docx` 파일을 이미 LaTeX 마크업이 포함된 일반 텍스트 파일로 변환해야 하며, 이를 위한 신뢰할 수 있는 프로그래밍 방식이 필요합니다.
@@ -208,8 +204,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [docx를 txt로 저장 – C#으로 Word 수식 LaTeX 내보내기](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

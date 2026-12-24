@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autolink
 
 ## Einführung
@@ -102,14 +96,3 @@ Ja, Sie können Hyperlinks unterschiedlich formatieren, indem Sie die `Font` Eig
 
 ### Wie kann ich einen vorhandenen Hyperlink aktualisieren oder ändern?
 Sie können einen vorhandenen Hyperlink aktualisieren, indem Sie über die Dokumentknoten darauf zugreifen und seine Eigenschaften ändern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

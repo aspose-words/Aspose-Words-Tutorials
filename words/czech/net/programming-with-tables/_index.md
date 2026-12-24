@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s tabulkami
 
 Výukové programy Aspose.Words pro .NET o zpracování textu s tabulkami vás provedou různými funkcemi a technikami pro manipulaci s tabulkami v dokumentech Word. Naučíte se, jak vytvářet, upravovat a formátovat tabulky a také jak dynamicky přidávat buňky, řádky a sloupce. Tyto výukové programy vám poskytnou podrobné pokyny krok za krokem, srozumitelné příklady kódu a vysvětlení, která vám pomohou zvládnout manipulaci s tabulkami v Aspose.Words pro .NET.
@@ -48,13 +42,3 @@ Dodržováním těchto tutoriálů budete schopni plně využít funkce manipula
 | [Plovoucí poloha stolu](./floating-table-position/) | Naučte se, jak ovládat plovoucí pozici tabulek v dokumentech Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem krok za krokem. |
 | [Nastavení relativní horizontální nebo vertikální polohy](./set-relative-horizontal-or-vertical-position/) Naučte se, jak nastavit relativní horizontální a vertikální pozice tabulek v dokumentech Word pomocí Aspose.Words pro .NET v tomto podrobném návodu. |
 | [Skrytí řádku v tabulce pomocí C# – Jednoduchý průvodce odstraňováním řádků tabulky](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Naučte se, jak skrýt řádky v tabulce v dokumentech Word pomocí Aspose.Words pro .NET a C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

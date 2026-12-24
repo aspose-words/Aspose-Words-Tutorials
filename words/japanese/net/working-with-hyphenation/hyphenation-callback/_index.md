@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ハイフネーションコールバック
-
 
 ## 導入
 
@@ -155,14 +148,3 @@ Aspose.Wordsは無料トライアルを提供しています。 [ここ](https:/
 
 ### ハイフネーション辞書が見つからない場合はどうなりますか?
 辞書が見つからない場合は、 `RequestDictionary` メソッドは例外をスローします。これを処理してユーザーに通知したり、フォールバックを提供したりできます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

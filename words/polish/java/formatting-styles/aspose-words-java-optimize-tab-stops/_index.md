@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabulatorów w dokumentach Word przy użyciu Aspose.Words dla Java
 
 ## Wstęp
@@ -203,13 +196,3 @@ Odwiedź oficjalną dokumentację na stronie [Aspose.Words Dokumentacja Java](ht
 - **Zakup**: [Kup Aspose.Words](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wniosek o licencję tymczasową](https://releases.aspose.com/words/java/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

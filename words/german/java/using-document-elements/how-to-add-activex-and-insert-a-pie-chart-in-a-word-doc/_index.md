@@ -36,10 +36,6 @@ title: Wie man ActiveX hinzufügt und ein Kreisdiagramm in ein Word‑Dokument e
 url: /de/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ActiveX hinzufügt und ein Kreisdiagramm in ein Word‑Dokument einfügt
 
 Wenn Sie **wie man ActiveX**‑Steuerelemente hinzufügt und ein Diagramm in ein Word‑Dokument einbettet, zeigt Ihnen dieses Tutorial eine komplette, ausführbare Lösung. Mit Aspose.Words können Sie eine ActiveX CommandButton platzieren, ein Kreisdiagramm erstellen, ein Segment hervorheben und schließlich **als DOCX speichern** – alles in nur wenigen Zeilen C#.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

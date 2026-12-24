@@ -53,10 +53,6 @@ title: كيفية الحصول على الفاصل في مستندات Word با
 url: /ar/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على الفاصل في مستندات Word باستخدام Java
 
 إذا كنت بحاجة إلى **how to get separator** من ملف Word، يوضح لك هذا الدليل الخطوات الدقيقة في Java. ستتعلم كيفية **load a Word document**، وتحديد موقع أول حاشية سفلية، واسترجاع حرف الفاصل الخاص بها، و**display footnote separator** في وحدة التحكم.
@@ -296,8 +292,3 @@ Footnote ID 3 separator: -
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

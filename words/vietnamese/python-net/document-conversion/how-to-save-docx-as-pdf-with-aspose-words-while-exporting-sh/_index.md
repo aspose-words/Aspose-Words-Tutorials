@@ -51,10 +51,6 @@ title: Cách lưu docx thành pdf với Aspose.Words khi xuất các hình dạn
 url: /vi/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu docx thành pdf với Aspose.Words khi xuất hình dạng
 
 Nếu bạn cần **save docx as pdf** và giữ mọi hình dạng nổi chính xác ở vị trí của chúng, hướng dẫn này sẽ cho bạn quy trình đầy đủ. Khi kết thúc tutorial, bạn sẽ có thể chuyển đổi tài liệu Word sang tệp PDF, xuất hình dạng đúng cách, và hiểu tại sao mỗi cài đặt lại quan trọng.
@@ -198,8 +194,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, dự
 - [Cách lưu docx thành pdf với Aspose.Words trong Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Lưu docx thành pdf & phát hiện phông chữ thiếu bằng Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

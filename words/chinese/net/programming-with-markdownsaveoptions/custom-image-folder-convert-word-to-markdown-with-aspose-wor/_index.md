@@ -21,10 +21,6 @@ title: 自定义图片文件夹 – 使用 Aspose.Words 将 Word 转换为 Markd
 url: /zh/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义图像文件夹 – 使用 Aspose.Words 将 Word 转换为 Markdown
 
 是否曾想过如何 **custom image folder** 您的 Word‑to‑Markdown 转换，以便图片恰好出现在您想要的位置？您并不孤单。许多开发者在默认的 Aspose.Words 行为将图片散落在与 Markdown 文件相同的文件夹中时，常常陷入项目清理的噩梦。
@@ -262,8 +258,3 @@ Here is an image:
 ---
 
 *准备好迎接下一个挑战了吗？* 试着将此转换链与 Hugo 或 MkDocs 等静态站点生成器结合，实现文档工作流自动化。亦可探索 Aspose.Words 的 **HTML** 与 **PDF** 导出功能，实现多格式发布。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

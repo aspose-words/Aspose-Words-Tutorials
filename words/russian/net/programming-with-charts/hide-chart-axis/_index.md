@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть ось диаграммы в документе Word
 
 ## Введение
@@ -127,15 +121,3 @@ Aspose.Words для .NET — это мощный API для создания, р
 
 ### Как я могу получить поддержку по Aspose.Words для .NET?
 Вы можете получить поддержку от сообщества Aspose [здесь](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Model AI Kustom – Edit Paragraf Word di Java
 url: /id/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Model AI Kustom – Edit Paragraf Word di Java
 
 Pernah membutuhkan **create custom AI model** yang dapat memperhalus sebuah paragraf di dalam file Word? Mungkin Anda memiliki sekumpulan kontrak yang terdengar terlalu santai, dan Anda ingin membuat teks menjadi lebih formal dengan satu baris kode. Kabar baiknya, Anda dapat melakukan hal itu—tanpa layanan eksternal, tanpa SDK berat, hanya Aspose.Words untuk Java dan endpoint yang kompatibel dengan OpenAI.
@@ -222,8 +218,3 @@ Karena kami hanya mengganti `Run` di dalam objek `Paragraph` yang sama, gaya yan
 ## Kesimpulan
 
 Kami telah menunjukkan cara **create custom AI model** dengan Aspose.Words, menghubungkannya ke endpoint yang kompatibel dengan OpenAI, dan kemudian **edit paragraph with AI** untuk **make text more formal**. Dengan mengikuti enam langkah—menentukan endpoint, memuat dokumen, menginisialisasi model,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

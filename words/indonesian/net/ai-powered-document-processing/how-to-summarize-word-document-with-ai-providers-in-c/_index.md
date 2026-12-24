@@ -58,10 +58,6 @@ title: Cara merangkum dokumen Word dengan penyedia AI di C#
 url: /id/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merangkum dokumen Word dengan penyedia AI di C#
 
 Jika Anda perlu **merangkum dokumen Word** dengan cepat, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat contoh lengkap yang dapat dijalankan yang memungkinkan Anda **memilih penyedia AI** (OpenAI atau Google) dan menangani skenario **merangkum dokumen besar** tanpa meninggalkan IDE Anda.
@@ -235,8 +231,3 @@ Selamat coding, dan nikmati kekuatan summarization dokumen berbasis AI!
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat dokumen word kosong dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

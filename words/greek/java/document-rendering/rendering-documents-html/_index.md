@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση εγγράφων σε HTML
-
 
 ## Εισαγωγή στην απόδοση εγγράφων σε HTML
 
@@ -103,14 +96,3 @@ public class DocumentRenderer {
 ### Μπορώ να αποδώσω έγγραφα σε άλλες μορφές εκτός από HTML;
 
 Ναι, το Aspose.Words για Java υποστηρίζει διάφορες μορφές εξόδου, όπως PDF, DOCX και άλλες. Μπορείτε να επιλέξετε τη μορφή που ταιριάζει καλύτερα στις ανάγκες σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

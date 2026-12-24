@@ -37,10 +37,6 @@ title: Google AI के साथ C# में अनूदित Word दस्
 url: /hi/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Google AI के साथ अनुवादित Word दस्तावेज़ को कैसे सहेजें
 
 यदि आपको प्रोग्रामेटिक रूप से **अनुवादित Word दस्तावेज़ को सहेजना** है, तो यह गाइड आपको बिल्कुल वही दिखाता है। आप एक मौजूदा .docx लोड करेंगे, उसके पैराग्राफ टेक्स्ट को Google की AI अनुवाद सेवा को भेजेंगे, मूल सामग्री को बदलेंगे, और अंत में डिस्क पर **अनुवादित Word दस्तावेज़ को सहेजेंगे**।
@@ -260,8 +256,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [C# में Aspose.Words का उपयोग करके SDT के साथ Word दस्तावेज़ को कैसे सहेजें](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में डायनेमिक हेडर डेट डालें](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में टेक्स्ट वॉटरमार्क जोड़ें](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

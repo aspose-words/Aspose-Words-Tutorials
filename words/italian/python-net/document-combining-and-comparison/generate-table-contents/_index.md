@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di un indice completo per documenti Word
-
 
 ## Introduzione all'indice
 
@@ -104,14 +97,3 @@ Sì, è possibile generare un indice per documenti esistenti. È sufficiente car
 ### Come faccio a rimuovere il sommario dal mio documento?
 
 Se decidi di rimuovere l'indice, elimina semplicemente la sezione che lo contiene. Non dimenticare di aggiornare i numeri di pagina rimanenti per riflettere le modifiche.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

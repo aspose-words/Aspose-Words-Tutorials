@@ -58,10 +58,6 @@ title: Cách thêm biểu đồ tròn vào tài liệu Word bằng Java
 url: /vi/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm biểu đồ tròn vào tài liệu Word – hướng dẫn đầy đủ cho Java
 
 Nếu bạn cần **thêm biểu đồ tròn vào tài liệu Word** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.Words for Java. Bạn sẽ thấy toàn bộ quy trình: tải DOCX, tạo biểu đồ tròn, tách miếng đầu tiên ra, và chuyển biểu đồ thành dạng bánh donut bằng cách đặt kích thước lỗ.
@@ -318,8 +314,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đ
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

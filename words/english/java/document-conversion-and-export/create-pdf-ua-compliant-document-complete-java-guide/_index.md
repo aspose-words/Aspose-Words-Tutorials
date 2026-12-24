@@ -41,10 +41,6 @@ title: create pdf/ua compliant document – Complete Java Guide
 url: /java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create pdf/ua compliant document – Complete Java Guide
 
 Ever wondered how to **create pdf/ua compliant document** without digging through endless API docs? You're not the only one. Many developers hit a wall when they need a PDF that not only looks right but also satisfies the strict PDF/UA‑1 accessibility standards.  
@@ -212,17 +208,10 @@ Ready for the next challenge? Try combining this approach with **Aspose.Words PD
 
 Got questions about edge cases or need help debugging a specific file? Drop a comment below, and let’s troubleshoot together. Happy coding, and keep those PDFs accessible!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

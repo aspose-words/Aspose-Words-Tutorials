@@ -50,10 +50,6 @@ title: Hoe je Word naar PDF exporteert en een toegankelijke PDF/UA genereert
 url: /nl/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word exporteren naar PDF en een toegankelijke PDF/UA genereren
 
 Als je Word naar PDF moet exporteren terwijl je het bestand toegankelijk houdt, laat deze gids je zien hoe je dat doet met Aspose.Words. Je leert een Word‑document te laden, docx naar PDF te converteren en een toegankelijke PDF/UA te genereren in slechts een paar regels code.
@@ -233,8 +229,3 @@ Je weet nu hoe je **export Word to PDF** kunt doen en een PDF/UA‑conform besta
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

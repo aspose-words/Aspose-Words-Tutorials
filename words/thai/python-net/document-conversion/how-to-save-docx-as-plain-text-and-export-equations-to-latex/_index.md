@@ -54,10 +54,6 @@ title: วิธีบันทึกไฟล์ docx เป็นข้อค�
 url: /th/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ docx เป็นข้อความธรรมดาและส่งออกสมการเป็น LaTeX
 
 หากคุณต้องการ **วิธีบันทึกไฟล์ docx** เป็นข้อความธรรมดาโดยคงสมการทั้งหมดในรูปแบบ LaTeX คำแนะนำนี้จะแสดงให้คุณทำได้อย่างแม่นยำ เมื่อจบบทเรียนแล้วคุณจะสามารถแปลงเอกสาร Word เป็นไฟล์ `.txt` ส่งออกสมการ Office Math ทั้งหมดเป็น LaTeX และคงรูปแบบข้อความเดิมไว้ได้
@@ -230,8 +226,3 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

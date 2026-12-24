@@ -60,10 +60,6 @@ title: Tạo biểu đồ tròn trong Word bằng Java – hướng dẫn từng
 url: /vi/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ tròn trong Word bằng Java – hướng dẫn từng bước
 
 Nếu bạn cần **tạo biểu đồ tròn trong Word** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java và Aspose.Words. Bạn sẽ học toàn bộ quy trình, từ việc chèn biểu đồ đến thêm các điểm dữ liệu và xoay lát đầu tiên.
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een nieuwe handtekeningregel maken en ondertekenen
 
 ## Invoering
@@ -123,14 +117,3 @@ moet een digitaal certificaat aanvragen bij een vertrouwde certificeringsinstant
 
 ### Hoe verifieer ik de digitale handtekening in het document?
 U kunt het ondertekende document openen in Word en naar de handtekeningdetails gaan om de authenticiteit en integriteit van de handtekening te verifiëren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

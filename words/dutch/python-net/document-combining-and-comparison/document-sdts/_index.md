@@ -7,12 +7,7 @@ weight: 13
 url: /nl/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik van gestructureerde documenttags (SDT's) voor gestructureerde gegevens
-
 
 ## Inleiding tot gestructureerde documenttags (SDT's)
 
@@ -160,9 +155,3 @@ Microsoft Word ondersteunt nu een vooraf gedefinieerde set SDT-typen. Aangepaste
 ### Hoe kan ik een SDT uit een document verwijderen?
 
 U kunt een SDT uit een document verwijderen door de SDT te selecteren en op de toets 'Delete' te drukken, of door de juiste methode in de Aspose.Words API te gebruiken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

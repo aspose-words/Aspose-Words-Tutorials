@@ -68,10 +68,6 @@ url: /vi/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng aspose words maven cho xử lý văn bản Java
 
 Tự động tóm tắt và dịch văn bản trong Java trở nên đơn giản khi bạn kết hợp **aspose words maven** với các mô hình AI hiện đại như OpenAI GPT‑4 và Google Gemini. Hướng dẫn này sẽ chỉ cho bạn cách thiết lập phụ thuộc Maven, tải tài liệu Word, tóm tắt nội dung và dịch sang ngôn ngữ khác — tất cả từ mã Java.
@@ -228,10 +224,3 @@ A: Xử lý tài liệu theo từng phần (ví dụ, mỗi chương) và sử d
 - [Cách trích xuất văn bản bằng Aspose.Words cho Java](/words/java/document-manipulation/extracting-content-from-documents/)
 - [Tìm và thay thế văn bản trong Aspose.Words cho Java](/words/java/document-manipulation/finding-and-replacing-text/)
 - [Định dạng tài liệu trong Aspose.Words cho Java](/words/java/document-manipulation/formatting-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

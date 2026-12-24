@@ -24,10 +24,6 @@ title: Hogyan rögzítsünk figyelmeztetéseket – Hiányzó betűtípusok ész
 url: /hu/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rögzítsünk figyelmeztetéseket – Hiányzó betűkészletek észlelése az Aspose.Words-ban
 
 Gondolkodtál már azon, **hogyan rögzítsünk figyelmeztetéseket**, amikor egy Word-dokumentum betöltődik, és néhány betűkészlet nem érhető el a gépen? Nem vagy egyedül. Sok valós projektben a hiányzó betűkészletek csendes elrendezésváltozásokat okoznak, és az egyetlen módja annak, hogy megtudd, mi történt, ha figyeled az Aspose.Words által kibocsátott figyelmeztetési adatfolyamot.  
@@ -206,8 +202,3 @@ Most már tudod, **hogyan rögzítsünk figyelmeztetéseket** az Aspose.Words fo
 Készen állsz a következő lépésre? Próbáld meg kiterjeszteni ezt a mintát **hiányzó képek észlelésére**, **nem támogatott funkciók nyomon követésére**, vagy akár **hiányzó betűkészletek automatikus beágyazására** a kimeneti fájlba. Ugyanaz a figyelmeztetés‑rögzítési megközelítés sok más dokumentumfeldolgozási helyzetben működik, így a kódod robusztus és jövőbiztos lesz.  
 
 Boldog kódolást, és legyenek a dokumentumaid mindig gyönyörűen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

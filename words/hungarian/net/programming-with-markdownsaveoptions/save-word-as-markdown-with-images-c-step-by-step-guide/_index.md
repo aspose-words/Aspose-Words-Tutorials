@@ -24,10 +24,6 @@ title: Word mentése markdownként képekkel – C# lépésről‑lépésre útm
 url: /hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Teljes C# példa
 
 Valaha szükséged volt **save word as markdown**-ra, de nem tudtad, hogyan tartsd meg a beágyazott képeket? Nem vagy egyedül. Sok projektben a gyors‑és‑piszkos átalakítás elveszíti a képeket, és egy üres markdown fájlt hagy hátra.  
@@ -227,8 +223,3 @@ Mindezt lefedtük, ami a **save word as markdown**-hez szükséges, miközben mi
 Ezután érdemes lehet a **markdown export with images**-t más formátumokra (HTML, PDF) is kipróbálni, vagy beépíteni a konvertálót egy ASP.NET Core API-ba, amely igény szerint szolgáltat markdownot. Ugyanaz a callback minta használható betűtípusok, stíluslapok vagy akár egyedi XML részek kinyerésére—csak ellenőrizd a `args.ResourceType`-t, és kezeld megfelelően.
 
 Boldog kódolást, és legyen a markdownod mindig képgazdag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

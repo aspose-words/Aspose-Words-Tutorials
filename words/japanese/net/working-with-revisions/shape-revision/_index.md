@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 形状修正
 
 ## 導入
@@ -135,14 +129,3 @@ Aspose.Words for .NETの無料トライアルを入手できます [ここ](http
 
 ### Aspose.Words for .NET を C# 以外の他の .NET 言語で使用できますか?
 もちろんです! Aspose.Words for .NET は、VB.NET や F# を含むあらゆる .NET 言語で使用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

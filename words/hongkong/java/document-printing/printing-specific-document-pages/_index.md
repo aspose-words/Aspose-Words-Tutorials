@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列印特定文件頁面
-
 
 ## 介紹
 
@@ -107,14 +100,3 @@ doc.print(printOptions);
 ### 是否有適用於 Java 的 Aspose.Words 試用版？
 
 是的，您可以從網站下載 Aspose.Words for Java 的試用版。這使您可以在購買許可證之前探索該庫的功能並查看它是否滿足您的要求。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

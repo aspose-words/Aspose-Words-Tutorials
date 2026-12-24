@@ -49,10 +49,6 @@ title: Als Nur‑Text speichern – Vollständiger Leitfaden zum Exportieren von
 url: /de/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # als Klartext speichern – Full‑Stack Tutorial zum Konvertieren von DOCX mit Gleichungen
 
 Haben Sie jemals **als Klartext speichern** müssen, aber Ihre Word‑Datei enthält mathematische Formeln, die dabei beschädigt werden? Sie sind nicht allein. Egal, ob Sie Forschungsarbeiten archivieren, einen Suchindex füttern oder einfach nur eine leichtgewichtige Version eines Vertrags benötigen, die Herausforderung besteht darin, diese OfficeMath‑Objekte nach der Konvertierung lesbar zu halten.
@@ -217,8 +213,3 @@ Viel Spaß beim Programmieren, und mögen Ihre Klartext‑Konvertierungen für i
 - [Dokument als TXT speichern – Schnellleitfaden zum Exportieren von Word‑Mathematik](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [docx zu Markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Aspose.Words for Python ile docx dosyalarını kurtarma ve markdown, PDF 
 url: /tr/python/document-conversion/how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python ile docx dosyalarını kurtarmak ve markdown, PDF veya txt'ye dönüştürmek
 
 Kısmen bozulmuş **docx dosyalarını nasıl kurtaracağınızı** öğrenmeniz gerekiyorsa, bu kılavuz Aspose.Words for Python kullanarak güvenilir bir yöntem gösterir. Kurtarma modunu etkinleştirerek kırık bir DOCX dosyasını açabilir, ardından **docx'i markdown'a dönüştürebilir**, **docx'i pdf olarak kaydedebilir** ve **docx'i txt'ye dönüştürebilirsiniz**; gömülü Office Math denklemlerini kaybetmeden.
@@ -240,8 +236,3 @@ Seçeneklerle denemeler yapmaktan çekinmeyin ve sonuçlarınızı yorumlarda ya
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [DOCX'i Markdown'a Dönüştür – Aspose.Words Kullanarak Tam Kılavuz](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الموارد
 
 ## مقدمة
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportResources.html", saveOption
 
 ### أين يمكنني الحصول على المزيد من الدعم والموارد؟
 لمزيد من المساعدة، قم بزيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8)يمكنك أيضًا العثور على وثائق وأمثلة مفصلة على [موقع Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

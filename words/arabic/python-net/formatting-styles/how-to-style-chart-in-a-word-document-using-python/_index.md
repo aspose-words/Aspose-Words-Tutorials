@@ -33,10 +33,6 @@ title: كيفية تنسيق المخطط في مستند Word باستخدام 
 url: /ar/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق المخطط في مستند Word باستخدام Python
 
 إذا كنت بحاجة إلى **كيفية تنسيق المخطط** في ملف Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة. بنهاية الجملتين الأوليين ستعرف كيفية تحميل مستند Word باستخدام Python، استخراج المخطط، وتطبيق نمط مخطط مسبق التعريف. هذا الحل يعمل مع مكتبة Aspose.Words for Python ولا يتطلب تعديل يدوي للمستند.
@@ -211,8 +207,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi forma di gruppo
 
 ## Introduzione
@@ -143,14 +137,3 @@ Sì, puoi aggiungere testo alle forme utilizzando `AppendChild` metodo per aggiu
 
 ### È possibile raggruppare le forme in modo dinamico in base all'input dell'utente?
 Sì, è possibile creare e raggruppare dinamicamente le forme in base all'input dell'utente, modificando di conseguenza le proprietà e i metodi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

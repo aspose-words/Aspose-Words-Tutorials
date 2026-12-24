@@ -56,10 +56,6 @@ title: Comment créer un PDF accessible à partir d’un document Word en utilis
 url: /fr/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF accessible à partir d'un document Word avec Python
 
 Si vous devez **créer des PDF accessibles** à partir de Microsoft Word, ce guide vous montre les étapes exactes. Vous apprendrez comment **convertir docx en pdf**, **enregistrer word en pdf**, et **ajouter l'accessibilité au pdf** avec un seul appel de bibliothèque.
@@ -212,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un PDF accessible à partir de DOCX – Guide complet Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コメントを追加
 
 ## 導入
@@ -121,14 +115,3 @@ Aspose.Words はコメントの内容と構造に重点を置いていますが�
 ### コメントに返信を追加できますか?
 
 Aspose.Words を使用すると、スレッド化されたコメントを操作できるため、既存のコメントに返信を追加して、より詳細な議論を行うことができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

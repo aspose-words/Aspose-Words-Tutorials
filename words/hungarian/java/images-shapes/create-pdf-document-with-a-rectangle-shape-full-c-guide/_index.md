@@ -24,10 +24,6 @@ title: PDF-dokumentum létrehozása téglalap alakzattal – Teljes C# útmutat�
 url: /hu/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása téglalap alakzattal – Teljes C# útmutató
 
 Valaha szükséged volt **PDF dokumentum** létrehozására, amely egy egyedi stílusú alakzatot tartalmaz, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül. Legyen szó jelentésgenerátorról vagy marketing szórólapról, ha programozottan tudsz téglalapot rajzolni, beállítani a kitöltő színét, finomhangolni a méretét és még az átlátszóságát is, akkor a PDF-jeid sokkal professzionálisabbak lesznek.
@@ -219,8 +215,3 @@ Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot a GitHubon, oszd m
 ---
 
 ![PDF dokumentum létrehozása téglalap alakzattal példa](/images/rectangle-shadow.png "Képernyőfelvétel, amely a sárga téglalappal és szürke külső árnyékkal létrehozott PDF-et mutatja")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

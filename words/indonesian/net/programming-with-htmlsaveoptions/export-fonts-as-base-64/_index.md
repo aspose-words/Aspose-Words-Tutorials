@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Font Sebagai Basis 64
 
 ## Perkenalan
@@ -86,7 +80,6 @@ Pastikan "Rendering.docx" ada di direktori yang Anda tentukan.
 
 Untuk mengekspor font sebagai Base64, kita perlu mengkonfigurasi `HtmlSaveOptions`.
 
-
 Buat contoh dari `HtmlSaveOptions` dan mengatur `ExportFontsAsBase64` properti untuk `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Langkah 4: Simpan Dokumen sebagai HTML
 
 Terakhir, mari simpan dokumen dengan opsi yang dikonfigurasikan.
-
 
 Gunakan `Save` metode dari `Document` kelas untuk menyimpan dokumen Anda:
 
@@ -126,15 +118,3 @@ Tidak masalah! Aspose.Words untuk .NET akan menyematkan semua font yang digunaka
 
 ### Apakah Aspose.Words untuk .NET gratis untuk digunakan?
 Aspose.Words untuk .NET adalah pustaka komersial. Namun, Anda dapat mengunduh uji coba gratis dari [Rilis Aspose](https://releases.aspose.com/) halaman.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

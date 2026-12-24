@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการส่วนหัวและส่วนท้ายในเอกสาร Word
 
 ส่วนหัวและส่วนท้ายในเอกสาร Word มีบทบาทสำคัญในการให้บริบท การสร้างแบรนด์ และข้อมูลเพิ่มเติมแก่เนื้อหาของคุณ การจัดการองค์ประกอบเหล่านี้โดยใช้ Aspose.Words for Python API จะช่วยปรับปรุงรูปลักษณ์และการใช้งานของเอกสารของคุณได้อย่างมาก ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีการทำงานกับส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words for Python
-
 
 ## เริ่มต้นใช้งาน Aspose.Words สำหรับ Python
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### ฉันสามารถเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Python ได้จากที่ใด
 
 สำหรับเอกสารและตัวอย่างโดยละเอียดเพิ่มเติม โปรดไปที่ [เอกสารอ้างอิง API Aspose.Words สำหรับ Python](https://reference-aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

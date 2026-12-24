@@ -24,10 +24,6 @@ title: Mentse a docx-et markdown formátumba Java-val – Teljes lépésről‑l
 url: /hu/java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Teljes Java útmutató
 
 Valaha is szükséged volt **docx mentése markdownként**, de nem tudtad, hol kezdj? Lehet, hogy van egy Word‑jelentésed, amit verziókezelni kell, vagy dokumentációt szeretnél betáplálni egy statikus weboldalkészítőbe. Akármi is legyen a helyzet, jó helyen vagy. Ebben az útmutatóban végigvezetünk a `.docx` fájl Markdown‑re konvertálásán Java‑val, az Aspose.Words könyvtár segítségével, és megmutatjuk, hogyan szabályozhatod az üres bekezdések kezelését.
@@ -201,8 +197,3 @@ Most már tudod, hogyan **save docx as markdown**-et hajts végre Java‑val, az
 Innen kísérletezhetsz a `MarkdownSaveOptions`‑szel a projekted igényei szerint, automatizálhatod a kötegelt feladatokat, vagy kombinálhatod a kimenetet statikus weboldalkészítőkkel. A lehetőségek végtelenek, és most már szilárd alapod van minden **java convert docx to markdown** feladathoz.
 
 További kérdéseid vannak a **load word document java**‑val kapcsolatban, vagy tippeket szeretnél a képek Markdown‑ban való kezeléséhez? Írj kommentet, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

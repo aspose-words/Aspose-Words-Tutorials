@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorer le texte à l'intérieur Supprimer les révisions
 
 ## Introduction
@@ -93,15 +87,3 @@ Aspose.Words pour .NET est optimisé pour gérer efficacement les documents volu
 
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Words pour .NET ?
 Vous pouvez explorer la documentation complète et obtenir l'assistance de la communauté Aspose.Words pour .NET à l'adresse [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /ja/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python によるドキュメント セキュリティ - ステップバイステップ ガイド
-
 
 ## 導入
 
@@ -208,9 +203,3 @@ Aspose.Words for Python は、開発者が Microsoft Word ドキュメントを�
 ### Aspose.Words for Python を使用してドキュメント セキュリティを実装するためのベスト プラクティスはありますか?
 
 はい、Aspose.Words for Python を使用してドキュメント セキュリティを実装する場合は、強力なパスワードの使用、適切な暗号化アルゴリズムの選択、承認されたユーザーへのアクセスの制限、最新のセキュリティ パッチを適用するための Aspose.Words ライブラリの定期的な更新を検討してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

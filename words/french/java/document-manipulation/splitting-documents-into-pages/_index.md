@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Division de documents en pages dans Aspose.Words pour Java
-
 
 Si vous travaillez avec le traitement de documents en Java, Aspose.Words pour Java est une API puissante qui vous permet de fractionner efficacement vos documents en pages distinctes. Dans ce tutoriel, nous vous guiderons pas à pas dans le fractionnement de documents à l'aide du code source fourni. À la fin de ce tutoriel, vous serez capable de fractionner facilement vos documents et d'améliorer ainsi vos capacités de gestion documentaire.
 
@@ -702,14 +695,3 @@ Aspose.Words pour Java n'impose aucune limite spécifique quant au nombre de pag
 ### Comment puis-je gérer les en-têtes et les pieds de page lors du fractionnement de documents ?
 
 Les en-têtes et pieds de page peuvent être gérés lors du fractionnement de documents grâce à la bibliothèque Aspose.Words pour Java. Vous pouvez copier le contenu des en-têtes et pieds de page du document d'origine vers les documents fractionnés, garantissant ainsi leur bonne conservation. Vous devrez peut-être personnaliser ce processus en fonction de vos besoins spécifiques en matière d'en-têtes et pieds de page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

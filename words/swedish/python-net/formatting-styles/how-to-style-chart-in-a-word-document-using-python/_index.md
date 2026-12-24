@@ -34,10 +34,6 @@ title: Hur man formaterar diagram i ett Word‑dokument med Python
 url: /sv/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så stylar du diagram i ett Word‑dokument med Python
 
 Om du behöver **styla diagram** i en Word‑fil visar den här handledningen exakt hur du går tillväga. Efter de två första meningarna vet du hur du laddar ett Word‑dokument med Python, hämtar ett diagram och tillämpar en fördefinierad diagramstil. Lösningen fungerar med Aspose.Words för Python‑biblioteket och kräver ingen manuell redigering av dokumentet.
@@ -212,8 +208,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

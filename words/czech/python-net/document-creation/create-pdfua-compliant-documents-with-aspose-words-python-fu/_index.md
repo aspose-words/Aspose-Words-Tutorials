@@ -64,10 +64,6 @@ title: Vytvořte PDF/UA kompatibilní dokumenty s Aspose.Words pro Python – ko
 url: /cs/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vytvořte pdfua kompatibilní dokumenty s Aspose.Words Python – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit pdfua kompatibilní** soubory, aniž byste strávili hodiny bojem s tagy přístupnosti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují dokument připravený pro PDF/UA‑1 pro právní nebo vládní podání, a běžné PDF knihovny buď postrádají řádnou podporu, nebo vyžadují labyrint ručního zpracování tagů.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Pokročilá manipulace s PDF pomocí Aspose.Words pro Python: komplexní průvodce](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimalizace PDF záložek pomocí Aspose.Words pro Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimalizace načítání PDF v Pythonu s Aspose Words – přeskočit obrázky](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

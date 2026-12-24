@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按頁面拆分 Word 文件
 
 ## 介紹
@@ -86,14 +80,3 @@ Aspose.Words 在提取過程中保留每個頁面的原始格式和方向。
 
 ### 我可以針對多個文件自動執行此程序嗎？
 是的，您可以建立腳本來自動執行目錄中多個文件的分割過程。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

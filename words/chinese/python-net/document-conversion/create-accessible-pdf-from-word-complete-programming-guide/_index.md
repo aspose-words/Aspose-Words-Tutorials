@@ -28,10 +28,6 @@ title: 从 Word 创建可访问的 PDF – 完整编程指南
 url: /zh/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问 PDF – 完整编程指南
 
 Ever wondered how to **创建可访问 PDF** files straight from a Word document without hunting through endless settings? You're not the only one—accessibility is a must‑have, especially for legal, educational, or corporate content that needs to meet PDF/UA‑1 standards. In this guide we’ll walk through converting a `.docx` into a fully compliant PDF, step by step.
@@ -168,8 +164,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [从 Word 创建可访问 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [将 Word 文件转换为 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

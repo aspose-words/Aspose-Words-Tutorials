@@ -83,23 +83,11 @@ og_description: Guia passo a passo para adicionar um gráfico de colunas, verifi
 og_image_alt: Guia que mostra como validar séries de gráficos e pontos de dados em um documento Word usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validar Séries de Gráfico e Pontos de Dados em um Documento Word usando Aspose.Words para .NET
 Neste tutorial você aprenderá como gerar um documento Word que contém um gráfico de colunas, adicionar programaticamente as séries de dados desejadas e verificar se o gráfico possui o número esperado de séries e pontos de dados antes de salvar. Isso garante que os gráficos gerados estejam completos e precisos.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Substitua a constante `requiredPointsPerSeries` por uma verificação por sé
 
 **Q: Se eu carregar um documento que já contém um gráfico com séries pré‑populadas, ainda preciso limpá‑las?**  
 A: Somente se as séries existentes fizerem `chartObj.Series.Count` exceder o `requiredSeriesCount` esperado; caso contrário, você pode mantê‑las e ajustar `requiredSeriesCount` para corresponder ao número real de séries que pretende validar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

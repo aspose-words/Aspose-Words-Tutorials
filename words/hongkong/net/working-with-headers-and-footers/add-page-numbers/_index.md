@@ -48,23 +48,11 @@ og_description: 逐步程式碼示範，使用 Aspose.Words for .NET 為 Word �
 og_image_alt: 指南說明如何使用 Aspose.Words for .NET 為 Word 文件的頁腳加入自動頁碼。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 為 Word 文件的頁腳加入頁碼。
 本教學說明如何使用 Aspose.Words 的 Document 與 DocumentBuilder，將自動更新的頁碼插入 Word 文件的主要頁腳。透過程式方式加入頁碼，可確保整個檔案的分頁一致，免除手動編輯。範例程式碼已可直接在 .NET 環境中執行。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: `InsertField` 需要欄位代碼以及可選的欄位結果；傳入 `null` �
 
 **Q: 我可以將相同的「Page X of Y」欄位放在頁首而不是頁腳嗎？**  
 A: 可以——在插入欄位之前，將 `HeaderFooterType.FooterPrimary` 替換為 `HeaderFooterType.HeaderPrimary`（或其他頁首類型）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

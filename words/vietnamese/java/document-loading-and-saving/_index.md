@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Hình Ảnh từ Word – Tải và Lưu Tài Liệu
 
 Aspose.Words for Java giúp bạn **lưu hình ảnh từ tài liệu Word** một cách đơn giản đồng thời cung cấp các khả năng tải và lưu mạnh mẽ. Trong hướng dẫn này, bạn sẽ khám phá cách trích xuất hình ảnh, tải các loại tài liệu khác nhau và lưu công việc của mình ở các định dạng như PDF, HTML và hơn thế nữa — tất cả đều được giải thích chi tiết, từng bước một.
@@ -160,11 +154,3 @@ Các cài đặt tài liệu là chìa khóa để cung cấp tài liệu phù h
 **Cập nhật lần cuối:** 2025-12-19  
 **Kiểm tra với:** Aspose.Words for Java 24.12 (phiên bản mới nhất)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

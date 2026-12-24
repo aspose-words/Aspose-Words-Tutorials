@@ -35,10 +35,6 @@ title: टेक्स्ट कंट्रोल के साथ एक ख�
 url: /hi/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट कंट्रोल के साथ एक खाली Word दस्तावेज़ कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **एक खाली Word दस्तावेज़ बनाना** है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप देखेंगे कि कैसे एक plain‑text कंट्रोल जोड़ें, placeholder टेक्स्ट सेट करें, और अंत में **docx फ़ाइल को डिस्क पर सहेजें**।
@@ -201,8 +197,3 @@ class Program
 - [Aspose.Words for .NET के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
 - [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

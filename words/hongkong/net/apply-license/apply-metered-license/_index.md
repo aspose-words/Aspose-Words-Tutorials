@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 應用計量許可證
 
 ## 介紹
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### 如何驗證計量許可證是否正確應用？
 您可以透過對 Word 文件執行任何操作（例如列印頁數）並確保其執行時沒有許可錯誤來驗證計量許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

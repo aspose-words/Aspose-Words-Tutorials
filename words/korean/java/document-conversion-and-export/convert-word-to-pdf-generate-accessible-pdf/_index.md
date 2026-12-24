@@ -22,10 +22,6 @@ title: 워드를 PDF로 변환 – 접근성 있는 PDF 만들기
 url: /ko/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 변환 – 접근 가능한 PDF 생성
 
 Word를 **convert Word to PDF** 해야 할 때, 결과 파일이 접근성 검사를 통과할 수 있을지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 겉보기에는 괜찮아 보이는 PDF를 배포하지만, 올바른 태깅이나 준수 설정이 없어 스크린 리더에서 제대로 읽히지 못합니다.  
@@ -187,8 +183,3 @@ namespace WordToPdfAccessible
 소스 문서를 교체하거나, 다른 준수 수준을 시도하거나, 표지를 추가하는 등 자유롭게 실험해 보세요. API를 많이 다룰수록 어떤 프로젝트에서도 **save as accessible pdf** 를 자신 있게 수행할 수 있게 됩니다.
 
 행복한 코딩 되시고, 여러분의 PDF가 언제나 읽기 쉬운 상태가 되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

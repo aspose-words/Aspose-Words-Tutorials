@@ -24,10 +24,6 @@ title: Word दस्तावेज़ लोड करने के लिए 
 url: /hi/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनी कॉलबैक बनाएं – Word दस्तावेज़ लोड करें और लापता फ़ॉन्ट्स का पता लगाएँ
 
 क्या आपको कभी Word दस्तावेज़ लोड करते समय **चेतावनी कॉलबैक बनाना** पड़ा है और आप आश्चर्यचकित हुए हैं कि कुछ फ़ॉन्ट्स क्यों गायब हो जाते हैं? आप अकेले नहीं हैं। कई एंटरप्राइज़ ऐप्स में, लापता फ़ॉन्ट्स लेआउट आपदाएँ पैदा करते हैं, और उचित कॉलबैक के बिना आप समस्या को कभी नहीं देख पाएंगे।  
@@ -263,8 +259,3 @@ namespace FontWarningDemo
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

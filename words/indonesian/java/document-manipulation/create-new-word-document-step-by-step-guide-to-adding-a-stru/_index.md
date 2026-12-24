@@ -46,10 +46,6 @@ title: Buat Dokumen Word Baru – Panduan Langkah demi Langkah untuk Menambahkan
 url: /id/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Baru – Menambahkan Structured Document Tag
 
 Pernah bertanya-tanya bagaimana cara **create new word document** yang sudah berisi placeholder siap pakai untuk input pengguna? Anda tidak sendirian. Dalam banyak aplikasi bisnis Anda memerlukan file Word dengan kontrol—bayangkan sebuah field formulir yang bertuliskan “Enter text here” sampai pengguna mengetik sesuatu.  
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

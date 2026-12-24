@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng các đối tượng OLE và điều khiển ActiveX vào tài liệu Word
 
-
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các tài liệu phong phú và tương tác là rất quan trọng để giao tiếp hiệu quả. Aspose.Words for Python cung cấp một bộ công cụ mạnh mẽ cho phép bạn nhúng các đối tượng OLE (Liên kết và Nhúng đối tượng) và các điều khiển ActiveX trực tiếp vào tài liệu Word của bạn. Tính năng này mở ra một thế giới khả năng, cho phép bạn tạo tài liệu với các bảng tính, biểu đồ, đa phương tiện tích hợp, v.v. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình nhúng các đối tượng OLE và các điều khiển ActiveX bằng Aspose.Words for Python.
-
 
 ## Bắt đầu với Aspose.Words cho Python
 
@@ -78,14 +70,3 @@ Nếu điều khiển ActiveX không hoạt động, có thể là do cài đặ
 ## Phần kết luận
 
 Kết hợp các đối tượng OLE và điều khiển ActiveX bằng Aspose.Words for Python mở ra một thế giới khả năng để tạo các tài liệu Word động và tương tác. Cho dù bạn muốn nhúng bảng tính, đa phương tiện hay biểu mẫu tương tác, tính năng này giúp bạn truyền đạt ý tưởng của mình một cách hiệu quả.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

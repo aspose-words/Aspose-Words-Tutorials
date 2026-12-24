@@ -8,12 +8,6 @@ url: /java/document-loading-and-saving/saving-documents-as-text-files/
 date: 2025-12-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create plain text file with Aspose.Words for Java
 
 ## Introduction to Saving Documents as Text Files in Aspose.Words for Java
@@ -185,11 +179,3 @@ Yes, you can pass an `OutputStream` to `doc.save(outputStream, saveOptions)` for
 **Last Updated:** 2025-12-24  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

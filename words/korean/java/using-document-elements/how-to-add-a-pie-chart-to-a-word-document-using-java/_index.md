@@ -57,10 +57,6 @@ title: Java를 사용하여 Word 문서에 파이 차트를 추가하는 방법
 url: /ko/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 파이 차트 추가 – 완전 Java 가이드
 
 프로그램matically **Word 문서에 파이 차트를 추가**해야 할 경우, 이 튜토리얼에서는 Aspose.Words for Java를 사용해 정확히 어떻게 수행하는지 보여줍니다. 전체 워크플로우를 확인할 수 있습니다: DOCX 로드, 파이 차트 생성, 첫 번째 슬라이스 폭발(엑스플로드), 그리고 구멍 크기를 설정해 차트를 도넛 형태로 변환하기.
@@ -317,8 +313,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

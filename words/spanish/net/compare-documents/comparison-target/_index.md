@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Objetivo de comparación en un documento de Word
 
 ## Introducción
@@ -128,15 +122,3 @@ Si ignora el formato, la comparación se centrará únicamente en los cambios de
 ### ¿Dónde puedo encontrar documentación más detallada?
 
 Puede consultar la documentación completa [aquí](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

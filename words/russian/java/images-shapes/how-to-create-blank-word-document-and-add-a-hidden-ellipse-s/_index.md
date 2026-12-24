@@ -50,10 +50,6 @@ title: Как создать пустой документ Word и добави�
 url: /ru/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word и добавить скрытую форму эллипса в C#
 
 Если вам нужно **создать пустой документ Word**, содержащий невидимую графику, это руководство покажет вам, как это сделать. К концу урока у вас будет файл .docx, который выглядит пустым, но на самом деле хранит форму эллипса, скрытую от разметки.
@@ -228,8 +224,3 @@ namespace HiddenShapeDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

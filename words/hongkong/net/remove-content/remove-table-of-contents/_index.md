@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除Word文檔中的目錄
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 是一個用於文件操作的強大的 .NET 函式庫，�
 ### 在哪裡可以找到有關 Aspose.Words 的更多資訊？
 
 如需更詳細的文檔，請訪問 [Aspose.Words for .NET API 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

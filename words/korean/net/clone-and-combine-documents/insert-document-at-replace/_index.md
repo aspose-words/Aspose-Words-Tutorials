@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바꾸기 위치에 문서 삽입
 
 ## 소개
@@ -177,14 +171,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 조작할 �
 
 ### 삽입한 문서의 서식을 유지할 수 있나요?
 네, `NodeImporter` 클래스를 사용하면 한 문서에서 다른 문서로 노드를 가져올 때 서식을 처리하는 방법을 지정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

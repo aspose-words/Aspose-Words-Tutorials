@@ -63,10 +63,6 @@ title: Cách nhóm các hình dạng trong Word và thêm hình dạng vào tài
 url: /vi/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhóm các hình dạng trong Word và thêm hình dạng vào tài liệu Word
 
 Nếu bạn cần **how to group shapes in Word**, hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình sử dụng Aspose.Words cho .NET. Bạn cũng sẽ học **add shapes to Word document** chỉ với vài dòng mã C#, vì vậy kết quả sẵn sàng cho bất kỳ kịch bản báo cáo hay tạo mẫu nào.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

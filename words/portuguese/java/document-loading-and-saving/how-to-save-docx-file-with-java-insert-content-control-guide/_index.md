@@ -54,10 +54,6 @@ title: Como salvar arquivo DOCX com Java – Guia de inserção de controle de c
 url: /pt/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Arquivo DOCX com Java – Guia de Inserção de Controle de Conteúdo
 
 Salvar um arquivo docx é um obstáculo comum para desenvolvedores Java que precisam gerar documentos Word dinamicamente. Se você também se pergunta **como adicionar controle de conteúdo**, está no lugar certo—este tutorial orienta você em ambas as tarefas em um único exemplo executável.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Como salvar documento como pdf com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Como carregar HTML e salvar como DOCX usando Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

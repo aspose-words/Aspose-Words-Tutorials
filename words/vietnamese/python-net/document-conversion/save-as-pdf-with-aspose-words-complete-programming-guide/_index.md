@@ -52,10 +52,6 @@ title: Lưu dưới dạng PDF với Aspose.Words – Hướng dẫn lập trìn
 url: /vi/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu dưới dạng PDF với Aspose.Words – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **save as PDF** từ một tài liệu Word nhưng lo lắng về khả năng truy cập hoặc mất các công thức phức tạp? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua một kịch bản thực tế: tải một *.docx* có thể bị hỏng, chuyển nó sang PDF có khả năng truy cập, chuyển cùng một tệp thành Markdown trong khi **export equations latex**, và thậm chí thêm một hình dạng có bóng tùy chỉnh vào PDF cuối cùng.  
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 如何将 Word 中的数学公式导出为 LaTeX——完整指南
 url: /zh/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Word 中的数学公式导出为 LaTeX – 完整指南
 
 是否曾经想过 **how to export math** 从 Microsoft Word 文件中而无需手动重新输入每个公式？你并不是唯一有此困惑的人。在许多科学或学术项目中，将 Word 公式转换为 LaTeX 代码的需求比你想象的更常见。好消息是？只需几行 C# 代码和合适的库，你就可以自动化整个过程——无需复制粘贴的繁琐操作。
@@ -234,8 +230,3 @@ System.IO.File.WriteAllText(
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

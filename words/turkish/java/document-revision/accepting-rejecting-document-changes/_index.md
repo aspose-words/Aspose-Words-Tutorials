@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Değişikliklerini Kabul Etme ve Reddetme
-
 
 ## Java için Aspose.Words'e Giriş
 
@@ -102,14 +95,3 @@ Maalesef, kabul edilen veya reddedilen değişikliklerin Aspose.Words kütüphan
 ### Aspose.Words for Java hakkında daha fazla bilgi ve dokümanı nerede bulabilirim?
 
 Ayrıntılı dokümantasyon ve örnekler için şu adresi ziyaret edin: [Aspose.Words for Java API Referansı](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python에서 사각형 모양 만들기 – 그림자 추가 및 PDF 저�
 url: /ko/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 직사각형 모양 만들기 – 파이썬 개발자를 위한 완전 튜토리얼
 
 워드 문서에서 **직사각형 모양 만들기**가 필요했으며, 어떻게 하면 세련된 그림자를 줄 수 있을지 궁금했던 적이 있나요? 보고서 생성기를 만들고 최종 출력이 PDF인 경우 시각적 완성도가 중요할 수 있습니다. 좋은 소식은? Aspose.Words for Python을 사용하면 **shape 추가 방법**뿐만 아니라 색상부터 거리까지 모든 그림자 속성을 조정하고, **문서를 PDF로 저장**까지 한 번에 할 수 있다는 것입니다.
@@ -202,8 +198,3 @@ print(f"PDF saved to {output_path}")
 실험을 두려워하지 마세요—`blur_radius`를 바꾸고, `direction`을 조정하거나, `gray`를 브랜드 고유 색상으로 교체해 보세요. API가 충분히 유연해 몇 가지 조정만으로도 시각적 효과가 크게 달라집니다.
 
 질문이나 까다로운 상황이 있나요? 아래에 댓글을 남기거나 Aspose 커뮤니티 포럼에 문의하세요. 즐거운 코딩 되시고, 아름답게 그림자가 들어간 직사각형을 마음껏 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

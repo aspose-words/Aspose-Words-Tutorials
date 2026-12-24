@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigera dokumentintervall för precisionsredigering
-
 
 ## Introduktion
 
@@ -159,14 +152,3 @@ Du kan navigera till varje avsnitts sidhuvuden och sidfot individuellt med hjäl
 ### Var kan jag komma åt dokumentationen för Aspose.Words för Python?
 
 För detaljerad dokumentation och referenser, besök [här](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

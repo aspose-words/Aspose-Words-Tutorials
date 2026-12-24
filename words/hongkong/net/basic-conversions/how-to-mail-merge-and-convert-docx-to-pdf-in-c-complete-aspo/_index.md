@@ -50,10 +50,6 @@ title: 如何在 C# 中使用郵件合併並將 DOCX 轉換為 PDF – 完整 As
 url: /zh-hant/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中進行郵件合併並將 DOCX 轉換為 PDF – 完整 Aspose 指南
 
 有沒有想過 **如何郵件合併** Word 範本，然後在不使用多個函式庫的情況下將結果轉成 PDF？你並不孤單。許多開發者在同時需要動態文件（感謝郵件合併） **以及** 用於下游系統的乾淨 PDF 輸出時，常會卡住。
@@ -289,8 +285,3 @@ PDF generated at: C:\Docs\final.pdf
 - [將 docx 儲存為 pdf（使用 Aspose.Words） – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Java 中使用自訂資料的郵件合併（Aspose.Words）：完整指南](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [使用 Aspose.Words for Java 以 HTML 與圖片精通郵件合併](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

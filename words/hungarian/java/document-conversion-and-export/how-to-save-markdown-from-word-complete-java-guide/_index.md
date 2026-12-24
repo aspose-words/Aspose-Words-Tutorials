@@ -25,10 +25,6 @@ title: Hogyan menthetünk Markdown-ot a Wordből – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk Markdown‑t Word‑ből – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan menthetünk markdown‑t** egy Word‑dokumentumból anélkül, hogy elveszítenénk a beágyazott képeket? Nem vagy egyedül. Sok projektben – dokumentációs oldalak, statikus blogok vagy automatizált pipeline‑ok – szükség van arra, hogy egy `.docx`‑et tiszta Markdown‑ra konvertáljunk, miközben a vizuális eszközök érintetlenek maradnak.  
@@ -172,8 +168,3 @@ Most már van egy komplett, másolás‑beillesztés‑kész megoldásod, amely 
 Készen állsz a következő lépésre? Próbáld meg egy ciklusban konvertálni a fájlok tömbjét, vagy integráld ezt a kódot egy CI pipeline‑ba, amely automatikusan generál dokumentációt. Ha más formátumok érdekelnek – HTML, PDF vagy egyszerű szöveg – az Aspose.Words hasonló mintával támogatja őket, így a munkafolyamatot új API‑tanulás nélkül bővítheted.
 
 Boldog kódolást, és legyen a Markdown‑od mindig gyönyörűen renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

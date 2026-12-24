@@ -24,10 +24,6 @@ title: Betűtípus Figyelmeztetések Rögzítése C#‑ban – Teljes Útmutató
 url: /hu/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusfigyelmeztetések rögzítése C#‑ban – Teljes útmutató
 
 Szükséged volt már **betűtípusfigyelmeztetések** rögzítésére egy Word dokumentum feldolgozása közben? A betűtípusfigyelmeztetések rögzítése elengedhetetlen a **hiányzó betűtípusok** felismeréséhez, és ahhoz, hogy a végső kimenet pontosan úgy nézzen ki, ahogy elvárod.  
@@ -253,8 +249,3 @@ Ezzel a mintával bármely automatizálási folyamatba beépítheted a betűtíp
 - Használd ugyanezt a megközelítést más figyelmeztetéstípusok (pl. kép‑felbontás vagy nem támogatott funkciók) rögzítésére is.
 
 További kérdéseid vannak a betűtípus‑kezeléssel vagy az Aspose.Words‑szel kapcsolatban? Írj kommentet, vagy látogasd meg az Aspose közösségi fórumait. Boldog kódolást, és legyenek a dokumentumaid mindig a várt betűtípusokkal renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

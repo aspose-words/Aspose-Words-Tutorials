@@ -22,10 +22,6 @@ title: C#에서 docx를 markdown으로 내보내기 – 완전 가이드
 url: /ko/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 docx를 markdown으로 내보내기 – 완전 가이드
 
 Word 파일을 **markdown으로 내보내야** 하는데, 포맷이 손실되지 않는 라이브러리를 찾지 못해 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 *Word를 markdown으로 변환*하려다 내장 도구가 중요한 공백을 제거하거나 표를 망가뜨리는 문제에 부딪히곤 합니다.
@@ -225,8 +221,3 @@ foreach (var file in docxFiles)
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

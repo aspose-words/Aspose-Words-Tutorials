@@ -42,10 +42,6 @@ title: إنشاء تقرير ملخص في C# – دليل كامل خطوة ب�
 url: /ar/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تقرير ملخص في C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تلخص مستندات Word** تلقائيًا دون نسخ الفقرات يدويًا؟ لست الوحيد. سواء كنت تحتاج إلى ملخص سريع لتقرير طويل أو تريد تزويد لوحة تحكم برؤى مختصرة، فإن القدرة على **إنشاء تقرير ملخص** برمجيًا يمكن أن توفر ساعات من العمل اليدوي.
@@ -322,8 +318,3 @@ namespace SummaryReportDemo
 
 - [إنشاء markdown من Word – دليل C# كامل](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

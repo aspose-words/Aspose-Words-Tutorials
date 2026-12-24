@@ -24,10 +24,6 @@ title: Bắt cảnh báo phông chữ trong C# – Hướng dẫn đầy đủ
 url: /vi/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi lại Cảnh báo Phông chữ trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **ghi lại cảnh báo phông chữ** khi xử lý tài liệu Word chưa? Ghi lại cảnh báo phông chữ là cần thiết để **phát hiện phông chữ thiếu** và đảm bảo kết quả cuối cùng hiển thị chính xác như bạn mong muốn.  
@@ -253,8 +249,3 @@ Với mẫu này, bạn có thể tích hợp kiểm tra phông chữ vào bất
 - Áp dụng cùng một cách tiếp cận để ghi lại các loại cảnh báo khác, như độ phân giải ảnh hoặc tính năng không được hỗ trợ.
 
 Có câu hỏi nào thêm về việc xử lý phông chữ hoặc Aspose.Words nói chung? Hãy để lại bình luận hoặc tham gia diễn đàn cộng đồng Aspose. Chúc bạn lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng phông chữ mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

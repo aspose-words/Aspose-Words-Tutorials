@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw obraz w tekście do dokumentu Word
 
 ## Wstęp
@@ -91,14 +85,3 @@ Tak, możesz określić pozycję obrazu osadzonego, korzystając z pozycji kurso
 
 ### Czy mogę osadzać obrazy z adresów URL w dokumencie Word za pomocą Aspose.Words dla .NET?
 Tak, możesz pobierać obrazy z adresów URL za pomocą bibliotek .NET, a następnie wstawiać je do dokumentu Word za pomocą Aspose.Words dla .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

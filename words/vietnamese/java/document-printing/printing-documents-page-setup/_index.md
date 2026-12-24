@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tài liệu với thiết lập trang
-
 
 ## Giới thiệu
 
@@ -100,14 +93,3 @@ Chắc chắn rồi! Bạn có thể chỉ định một máy in cụ thể bằ
 ### Làm thế nào để lưu tài liệu đã in dưới dạng PDF?
 
 Để lưu tài liệu đã in dưới dạng PDF, bạn có thể sử dụng Aspose.Words for Java để lưu tài liệu dưới dạng tệp PDF sau khi in.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

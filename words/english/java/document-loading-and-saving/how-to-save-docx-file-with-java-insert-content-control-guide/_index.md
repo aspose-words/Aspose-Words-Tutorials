@@ -53,10 +53,6 @@ title: How to Save DOCX File with Java – Insert Content Control Guide
 url: /java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save DOCX File with Java – Insert Content Control Guide
 
 How to save docx file is a common hurdle for Java developers who need to generate Word documents on the fly. If you also wonder **how to add content control**, you’re in the right place—this tutorial walks you through both tasks in a single, runnable example.
@@ -255,17 +251,10 @@ Next, consider exploring:
 
 Give it a try, tweak the placeholder text, and watch how quickly you can generate dynamic Word files that feel native to end users. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

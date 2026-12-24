@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में XY अक्ष गुण परिभाषित करें
 
 ## परिचय
@@ -135,15 +129,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 
 ### मैं और अधिक ट्यूटोरियल और दस्तावेज़ कहां पा सकता हूं?
 आप अधिक ट्यूटोरियल और विस्तृत दस्तावेज़ यहाँ पा सकते हैं [.NET के लिए Aspose.Words दस्तावेज़न पृष्ठ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

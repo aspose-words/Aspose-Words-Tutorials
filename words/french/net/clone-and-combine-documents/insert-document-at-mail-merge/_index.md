@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un document lors du publipostage
 
 ## Introduction
@@ -160,14 +154,3 @@ Oui, Aspose.Words prend en charge divers formats de fichiers, notamment DOCX, PD
 
 ### Comment gérer les erreurs lors du processus d’insertion de documents ?
 Implémentez la gestion des erreurs dans votre gestionnaire de rappel pour gérer toutes les exceptions qui peuvent survenir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

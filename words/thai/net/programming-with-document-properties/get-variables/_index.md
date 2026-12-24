@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับตัวแปร
 
 ## การแนะนำ
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 ลองนึกถึงขั้นตอนนี้เหมือนกับการพลิกดูหนังสือและจดบันทึกสิ่งสำคัญทั้งหมดลงไป เราจะดูเอกสารโดยแยกคู่คีย์-ค่าออกมาและจัดเก็บไว้ในสตริงเพื่อแสดงในภายหลัง
 
 ## บทสรุป
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) สำหรับตัวอย่างเพิ่มเติมและคำแนะนำโดยละเอียด
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

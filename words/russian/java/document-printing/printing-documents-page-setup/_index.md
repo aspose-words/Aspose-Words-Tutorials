@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать документов с параметрами страницы
-
 
 ## Введение
 
@@ -100,14 +93,3 @@ job.print();
 ### Как сохранить распечатанный документ в формате PDF?
 
 Чтобы сохранить распечатанный документ в формате PDF, вы можете использовать Aspose.Words for Java, чтобы сохранить документ в формате PDF после печати.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

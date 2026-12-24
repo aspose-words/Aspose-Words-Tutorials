@@ -23,10 +23,6 @@ title: DOCX'i PDF'ye Dönüştür – Erişilebilir PDF Oluştur (PDF/UA)
 url: /tr/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i PDF'e Dönüştür – Erişilebilir PDF (PDF/UA) Oluştur
 
 Hiç **convert DOCX to PDF** yapmanız gerektiğinde aynı zamanda erişilebilirlik standartlarını karşılamanız gerekti mi? Yalnız değilsiniz. Birçok geliştirici, düz bir PDF'in ekran okuyuculara güvenen kullanıcılar için yeterli olmadığını keşfettiklerinde bir duvara çarpar.  
@@ -204,8 +200,3 @@ Artık bu kod parçacığını daha büyük iş akışlarına—batch işleme, w
 - `PdfSignatureOptions` ile dijital imzalar eklemek.  
 - Birden fazla DOCX dosyasını tek bir PDF/UA belgesinde birleştirmek.  
 - `verap` kullanarak doğrulama adımını otomatikleştirmek
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

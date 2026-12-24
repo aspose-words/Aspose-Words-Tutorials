@@ -55,10 +55,6 @@ title: C#에서 AI 문서 요약 – 완전 가이드
 url: /ko/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 AI 문서 요약 – 완전 가이드
 
 Word 파일에 대한 **ai document summarization**이 필요하다면, 이 튜토리얼은 시작부터 끝까지 C#에서 구현하는 방법을 보여줍니다. **docx 파일 로드**, 요약 옵션 설정, 그리고 OpenAI 또는 Google을 호출해 **summarize text openai**‑스타일 또는 **summarize docx google**‑스타일로 **요약**하는 방법을 배울 수 있습니다.
@@ -252,8 +248,3 @@ namespace DocumentSummarizerDemo
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar el diseño de la página
 
 ## Introducción
@@ -115,7 +109,6 @@ Esta operación de guardado final capturará los cambios realizados y aplicará 
 
 Actualizar el diseño de página en documentos de Word con Aspose.Words para .NET es una forma eficaz de garantizar que sus documentos tengan el aspecto deseado. Siguiendo estos pasos, puede cargar el documento, aplicar modificaciones, actualizar el diseño y guardar los cambios sin problemas. Ya sea que ajuste fuentes, cambie la orientación o ajuste los márgenes, este proceso ayuda a mantener la integridad visual de sus documentos.
 
-
 ## Preguntas frecuentes
 
 ### ¿Para qué se utiliza Aspose.Words para .NET?  
@@ -132,14 +125,3 @@ Aspose ofrece una versión de prueba gratuita de la biblioteca, que puede obtene
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words para .NET?  
 Puede obtener ayuda a través de [Foro de soporte de Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

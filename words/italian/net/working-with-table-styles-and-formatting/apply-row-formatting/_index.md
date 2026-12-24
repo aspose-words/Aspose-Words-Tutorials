@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare la formattazione delle righe nei documenti Word con Aspose.Words
 
 Aspose.Words per .NET offre potenti strumenti per la creazione e la modifica di documenti Word a livello di codice. In questo esempio, illustriamo come applicare la formattazione delle righe in un documento Word utilizzando Aspose.Words. Imparerai a impostare l'altezza delle righe, configurare la spaziatura interna e applicare una formattazione precisa per creare tabelle ben strutturate. Questa guida dettagliata include frammenti di codice e istruzioni per aiutarti a implementare rapidamente queste funzionalità nelle tue applicazioni .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per utilizzare Aspose.Words per .NET nel tuo progetto, segui questi passaggi:  
 
@@ -53,12 +40,3 @@ Per utilizzare Aspose.Words per .NET nel tuo progetto, segui questi passaggi:
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

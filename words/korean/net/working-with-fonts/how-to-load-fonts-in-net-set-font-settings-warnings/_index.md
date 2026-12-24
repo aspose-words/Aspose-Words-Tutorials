@@ -46,10 +46,6 @@ title: .NET에서 글꼴 로드하는 방법 – 글꼴 설정 및 경고
 url: /ko/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 글꼴 로드하기 – 글꼴 설정 및 경고
 
 .NET 문서에서 **글꼴을 로드하는 방법**을 고민해 본 적 있나요? 혼자만 그런 것이 아닙니다. 누락된 글리프, 조용히 대체되는 폰트, 그리고 이해하기 어려운 경고는 간단한 보고서 생성기를 악몽으로 만들 수 있습니다.  
@@ -247,8 +243,3 @@ Loaded font sources:
 
 - [시스템 및 사용자 정의 폴더에 글꼴 폴더 설정](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Aspose.Words에서 글꼴 감지 – 경고 및 설정 처리](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

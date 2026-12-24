@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hervorhebungszeichen für die Schriftart festlegen
 
 ## Einführung
@@ -112,14 +106,3 @@ Sie können Unterstützung von der Aspose-Community und dem Support-Team erhalte
 ### Kann ich Aspose.Words für .NET mit anderen .NET-Frameworks verwenden?
 
 Ja, Aspose.Words für .NET ist mit verschiedenen .NET-Frameworks kompatibel, einschließlich .NET Core und .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

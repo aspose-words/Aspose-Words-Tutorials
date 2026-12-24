@@ -84,10 +84,6 @@ title: Convertir DOCX a Markdown – Tutorial completo de Java
 url: /es/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir DOCX a Markdown – Tutorial Completo de Java
 
 ¿Alguna vez te has preguntado cómo **convertir DOCX a Markdown** sin perder las imágenes que se encuentran dentro de tus archivos de Word? No eres el único. En muchos proyectos—generadores de documentación, canalizaciones de sitios estáticos o simplemente respaldando informes—los desarrolladores necesitan una forma fiable de convertir un `.docx` en Markdown limpio mientras conservan cada imagen incrustada.
@@ -256,8 +252,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

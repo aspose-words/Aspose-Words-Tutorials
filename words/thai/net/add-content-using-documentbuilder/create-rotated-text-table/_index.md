@@ -65,23 +65,11 @@ og_description: โค้ดขั้นตอนต่อขั้นตอน�
 og_image_alt: ภาพหน้าจอแสดงเอกสาร Word ที่มีตารางที่มีความกว้างคอลัมน์คงที่, ข้อความหมุนในเซลล์, และความสูงแถวที่กำหนด, สร้างด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางข้อความหมุนในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีสร้างเอกสาร Word และเพิ่มตารางที่คอลัมน์มีความกว้างคงที่, แถวมีความสูงที่แน่นอน, และข้อความในเซลล์ถูกหมุนในแนวตั้ง คุณจะได้เรียนรู้การตั้งค่าการจัดแนวแนวตั้ง, ใช้การหมุนข้อความ, เติมเนื้อหาในแต่ละเซลล์, และในที่สุดบันทึกเอกสาร—ทั้งหมดนี้ด้วย Aspose.Words for .NET
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: ได้—ตั้งค่า `builder.RowFormat.Height` และ `build
 
 **Q: ฉันจะรีเซ็ตการหมุนข้อความกลับเป็นค่าเริ่มต้นหลังจากใช้ `TextOrientation.Upward` หรือ `Downward` อย่างไร?**  
 A: รีเซ็ตการหมุนโดยกำหนด `builder.CellFormat.Orientation = TextOrientation.Horizontal;` ก่อนเขียนในเซลล์ถัดไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

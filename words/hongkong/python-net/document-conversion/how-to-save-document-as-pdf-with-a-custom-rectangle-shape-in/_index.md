@@ -56,10 +56,6 @@ title: 如何在 Python 中將文件儲存為 PDF 並使用自訂矩形形狀
 url: /zh-hant/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中以自訂矩形形狀將文件儲存為 PDF
 
 如果您需要在加入自訂圖形的同時 **save document as PDF**，本指南將一步步說明。我们將示範如何建立空白 Word 檔案、**drawing a rectangle shape**、設定尺寸、套用可見陰影，最後使用 Aspose.Words for Python 套件 **export Word to PDF**。
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [使用 Aspose.Words 將文件儲存為 PDF – 完整 C# 指南](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

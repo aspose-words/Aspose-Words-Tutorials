@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout na célula
 
 ## Introdução
@@ -153,14 +147,3 @@ Sim, você pode definir alturas diferentes para cada linha alterando o `RowForma
 
 ### Como faço para remover uma marca d'água do documento?
 Você pode remover a marca d'água localizando-a na coleção de formas do documento e chamando o `Remove` método.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

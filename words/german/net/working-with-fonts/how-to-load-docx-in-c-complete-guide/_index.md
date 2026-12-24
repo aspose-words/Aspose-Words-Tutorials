@@ -23,10 +23,6 @@ title: DOCX in C# laden – Vollständiger Leitfaden
 url: /de/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX in C# lädt – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man docx**‑Dateien in einer .NET‑Anwendung lädt, ohne sich über fehlende Schriftarten die Haare auszureißen? Sie sind nicht allein. In vielen realen Projekten kommt ein Word‑Dokument mit einer Handvoll benutzerdefinierter Schriftarten, die auf dem Server nicht installiert sind, und das Ganze bricht zusammen oder sieht furchtbar aus.  
@@ -238,8 +234,3 @@ Experimentieren Sie gern, teilen Sie Ihre Erkenntnisse oder stellen Sie Fragen i
 ---
 
 ![Diagramm, das zeigt, wie man DOCX mit benutzerdefinierten Schriftarteinstellungen lädt](/images/how-to-load-docx.png "Beispiel: DOCX laden")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

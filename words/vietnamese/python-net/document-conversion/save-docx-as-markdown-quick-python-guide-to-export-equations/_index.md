@@ -26,10 +26,6 @@ title: Lưu docx dưới dạng markdown – Hướng dẫn nhanh Python để x
 url: /vi/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành markdown – Chuyển Word sang Markdown với các Phương trình LaTeX
 
 Bạn đã bao giờ **save docx as markdown** nhưng gặp khó khăn với phần toán học chưa? Bạn không phải là người duy nhất—các nhà phát triển thường phải vật lộn với việc bảo toàn các phương trình khi chuyển từ Word sang định dạng văn bản thuần. Tin tốt là gì? Với Aspose.Words for Python, bạn có thể **convert word to markdown** và mọi đối tượng Office Math sẽ được render dưới dạng LaTeX trong một lần chạy liền mạch.
@@ -227,8 +223,3 @@ Có câu hỏi về giấy phép, xử lý hình ảnh nhúng, hoặc tích hợ
 ![save docx as markdown example](image.png){: .img-fluid alt="minh hoạ quy trình lưu docx thành markdown"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

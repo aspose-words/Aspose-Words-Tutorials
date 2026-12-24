@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervallenhet mellan etiketter på axeln i ett diagram
 
 ## Introduktion
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Grattis! Du har lärt dig hur man integrerar och manipulerar diagram med Aspose.Words för .NET. Detta kraftfulla bibliotek ger utvecklare möjlighet att skapa dynamiska och visuellt tilltalande dokument utan ansträngning.
 
-
 ## Vanliga frågor
 
 ### Vad är Aspose.Words för .NET?
@@ -101,15 +94,3 @@ För support och diskussioner i samhället, besök [Aspose.Words-forum](https://
 
 ### Var kan jag köpa en licens för Aspose.Words för .NET?
 Du kan köpa en licens [här](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

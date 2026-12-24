@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa chuyển đổi tài liệu thành văn bản với Aspose.Words Java: Làm chủ hiệu quả và hiệu suất
 
 ## Giới thiệu
@@ -163,13 +156,3 @@ Khám phá thêm nhiều tính năng khác do Aspose.Words cung cấp hoặc th�
 - [Tùy chọn mua hàng](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://releases.aspose.com/words/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

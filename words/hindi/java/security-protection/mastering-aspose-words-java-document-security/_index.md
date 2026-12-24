@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java के साथ दस्तावेज़ सुरक्षा और अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## व्यावहारिक अनुप्रयोगों
 1. **गोपनीय रिपोर्टों का सुरक्षित साझाकरण:** यह सुनिश्चित करने के लिए पासवर्ड सुरक्षा का उपयोग करें कि संवेदनशील व्यावसायिक रिपोर्ट केवल अधिकृत व्यक्तियों द्वारा ही देखी जा सकें।
 2. **सहयोगात्मक संपादन कार्यप्रवाह:** टीम सेटिंग में निर्बाध दस्तावेज़ समीक्षा और अनुमोदन के लिए रूटिंग स्लिप डेटा को संरक्षित रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

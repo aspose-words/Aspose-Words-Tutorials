@@ -13,12 +13,6 @@ url: /id/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Tanda Tangan Digital dan Menangani Pengecualian & Format dengan Aspose.Words untuk Java
 
 ## Pendahuluan
@@ -255,11 +249,3 @@ A: Ya, setiap perpustakaan Aspose (Words, PDF, Cells, dll.) memerlukan file lise
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

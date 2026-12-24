@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra språkinställning
 
 ## Introduktion
@@ -122,14 +116,3 @@ Ja, genom att spara den ursprungliga kulturen och återställa den senare kan du
 
 ### Var kan jag få stöd om jag stöter på problem?
 Du kan få stöd från Aspose-communityn [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

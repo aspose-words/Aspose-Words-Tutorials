@@ -24,10 +24,6 @@ title: Word mentése PDF‑be az Aspose.Words segítségével – Lépésről l�
 url: /hu/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF-be az Aspose.Words segítségével – Teljes Java útmutató
 
 Valaha szükséged volt már **save word as pdf**-re, de nem tudtad, melyik API hívás tartja meg a elrendezést? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a DOCX lebegő képeket vagy szövegdobozokat tartalmaz, és az alapértelmezett konverzió vagy elhagyja ezeket a formákat, vagy rossz helyre teszi őket.  
@@ -206,8 +202,3 @@ Most bemutattuk a teljes, termelés‑kész módszert a **save word as pdf**-re 
 Nyugodtan kísérletezz: cseréld le a `BLOCK`-ot `INLINE`-ra, engedélyezd a PDF/A megfelelőséget, vagy kötegelt feldolgozással dolgozz egy Word fájlokból álló mappán. Ugyanez a minta könnyedén skálázható.
 
 Van kérdésed más Aspose.Words funkciókkal kapcsolatban – például a hiperhivatkozások megőrzése vagy betűtípusok beágyazása? Hagyj megjegyzést, és együtt mélyedünk el benne. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

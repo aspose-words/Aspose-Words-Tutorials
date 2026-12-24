@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アスペクト比を固定
 
 ## 導入
@@ -104,14 +98,3 @@ doc.Save(dataDir + "WorkingWithShapes.AspectRatioLocked.docx");
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Save docx as markdown with Java – Complete Step‑by‑Step Guide
 url: /java/document-conversion-and-export/save-docx-as-markdown-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete Java Tutorial
 
 Ever needed to **save docx as markdown** but weren’t sure where to start? Maybe you’ve got a Word report that must be version‑controlled, or you’re feeding documentation into a static‑site generator. Either way, you’re in the right spot. In this guide we’ll walk through converting a `.docx` file to Markdown with Java, using the Aspose.Words library, and we’ll even show you how to control empty paragraph handling.
@@ -199,8 +195,3 @@ You’ve just learned how to **save docx as markdown** using Java, covering ever
 From here, experiment with the `MarkdownSaveOptions` to suit your project’s needs, automate batch jobs, or combine the output with static‑site generators. The possibilities are endless, and you now have a solid foundation for any **java convert docx to markdown** task.
 
 Got more questions about **load word document java**, or want tips on handling images in Markdown? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

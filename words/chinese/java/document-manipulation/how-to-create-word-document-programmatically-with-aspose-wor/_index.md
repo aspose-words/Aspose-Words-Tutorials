@@ -46,10 +46,6 @@ title: 如何使用 Aspose.Words 编程创建 Word 文档
 url: /zh/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 编程创建 Word 文档
 
 如果您需要 **编程创建 Word 文档**，本教程提供了一个完整、可直接运行的解决方案。您将看到如何从空的 Word 文件开始，插入内容控件（也称为结构化文档标签），并使用 Aspose.Words 库 **将文档保存为 docx**。
@@ -240,7 +236,6 @@ Document created and saved as SDT.docx
 
 欢迎尝试不同的 `SdtType` 值、自定义 XML 映射或条件格式化——Aspose.Words 能让所有场景成为可能。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
@@ -248,8 +243,3 @@ Document created and saved as SDT.docx
 - [使用 Aspose.Words for .NET 为 Word 文档添加组合框表单字段](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [使用 Aspose.Words for .NET 为 Word 文档添加复选框表单字段](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

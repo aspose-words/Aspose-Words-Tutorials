@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρη Λήψη Κειμένου σε Έγγραφο Word
 
 ## Εισαγωγή
@@ -115,14 +109,3 @@ Console.WriteLine(text);
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words για .NET;
 
 Για υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Words [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

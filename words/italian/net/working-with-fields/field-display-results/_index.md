@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Risultati della visualizzazione sul campo
 
 ## Introduzione
@@ -106,14 +100,3 @@ campi che richiedono input da parte dell'utente (come i campi dei moduli) dovran
 
 ### È possibile visualizzare i risultati dei campi in un formato diverso?  
 IL `DisplayResult` La proprietà fornisce l'output formattato. Se hai bisogno di un formato diverso, valuta l'elaborazione aggiuntiva in base alle tue esigenze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

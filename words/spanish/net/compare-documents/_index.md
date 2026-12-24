@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparar documentos
-
 
 Comparar Documentos es un tutorial completo sobre cómo comparar documentos con Aspose.Words para .NET. Este tutorial proporciona información detallada sobre los distintos métodos y funciones disponibles para comparar documentos, incluyendo la configuración de opciones de comparación, el análisis de resultados y la gestión de las diferencias detectadas. Incluye numerosos ejemplos de código y capturas de pantalla para facilitar su comprensión. Tanto si eres principiante como si eres un desarrollador experimentado, este recurso te guiará paso a paso por el proceso de comparación de documentos con Aspose.Words para .NET.
 
@@ -26,14 +19,3 @@ Comparar Documentos es un tutorial completo sobre cómo comparar documentos con 
 | [Objetivo de comparación en un documento de Word](./comparison-target/) Compare fácilmente documentos de Word con Aspose.Words para .NET con esta guía detallada paso a paso. Ahorre tiempo y mejore la precisión en la comparación de documentos.
 | [Granularidad de comparación en un documento de Word](./comparison-granularity/) | Aprenda la función de comparación de granularidad en documentos de Word de Aspose.Words para .NET que permite comparar documentos carácter por carácter e informar los cambios realizados. |
 | [Cómo comparar dos documentos de Word y detectar cambios](./how-to-compare-two-word-documents-and-detect-changes/) | Aprenda a comparar dos documentos de Word y detectar las diferencias con Aspose.Words para .NET paso a paso. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

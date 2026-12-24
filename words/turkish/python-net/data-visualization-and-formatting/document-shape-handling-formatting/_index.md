@@ -7,12 +7,7 @@ weight: 13
 url: /tr/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görsel Olarak Etkileyici Belge Şekilleri ve Düzenleri Oluşturma
-
 
 ## giriiş
 
@@ -105,9 +100,3 @@ Belgenize resim eklemek için şunu kullanabilirsiniz:`append_image` resim dosya
 
 ### Aspose.Words for Python'da daha gelişmiş özellikler mevcut mu?
 Evet, Aspose.Words for Python, dinamik ve ilgi çekici belgeler oluşturmak için tablolar, grafikler, köprüler ve daha fazlası dahil olmak üzere çok çeşitli gelişmiş özellikler sunar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

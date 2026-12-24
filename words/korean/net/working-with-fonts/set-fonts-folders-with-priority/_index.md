@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 우선순위를 지정하여 글꼴 폴더 설정
 
 ## 소개
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### 사용자 정의 글꼴 폴더에 네트워크 경로를 사용할 수 있나요?
 네, 네트워크 경로를 사용자 정의 글꼴 폴더로 지정하여 네트워크 위치에서 글꼴 리소스를 중앙에서 관리할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

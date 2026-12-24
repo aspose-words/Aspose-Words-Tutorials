@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kerített kód
 
 ## Bevezetés
@@ -117,14 +111,3 @@ Támogatást kaphatsz az Aspose közösségtől és a fejlesztőktől [itt](http
 
 ### Milyen egyéb funkciókat kínál az Aspose.Words?
 Az Aspose.Words számos funkciót kínál, beleértve a dokumentumkonvertálást, a sablonalapú dokumentumgenerálást, a jelentéskészítést és még sok mást.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

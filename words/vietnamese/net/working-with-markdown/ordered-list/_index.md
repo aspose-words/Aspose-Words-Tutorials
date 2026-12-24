@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Danh sách có thứ tự
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Có, bạn có thể tiếp tục đánh số bằng cách sử dụng cùng m�
 
 ### Làm thế nào để tôi có thể xóa định dạng danh sách?  
 Bạn có thể xóa định dạng danh sách bằng cách gọi `ListFormat.RemoveNumbers()`. Thao tác này sẽ chuyển các mục danh sách trở lại thành các đoạn văn thông thường.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Registra avvisi di sostituzione dei font in Java con Aspose.Words
 url: /it/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrare avvisi di sostituzione dei font in Java – Guida completa
 
 Ti sei mai chiesto come **registrare gli avvisi di sostituzione dei font** quando un documento Word utilizza un font che non è presente sul server? Non sei l’unico a grattarsi la testa per i font mancanti che vengono sostituiti silenziosamente. La buona notizia? Aspose.Words per Java ti offre un modo semplice per intercettare quelle sostituzioni nel momento in cui il documento viene caricato.
@@ -279,8 +275,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

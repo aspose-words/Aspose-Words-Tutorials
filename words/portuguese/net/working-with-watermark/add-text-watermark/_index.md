@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marca d'água de texto em documento do Word usando Aspose.Words
 Adicionar uma marca d'água de texto a um documento do Word é um processo simples usando o Aspose.Words para .NET. Este tutorial demonstra como aplicar uma marca d'água de texto personalizável ao seu documento. Com recursos como família de fontes, tamanho, cor, layout e controle de transparência, você pode personalizar a marca d'água de acordo com suas necessidades. Seja para branding, confidencialidade ou estética, o Aspose.Words simplifica o aprimoramento de seus documentos com marcas d'água profissionais.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 1. Baixe Aspose.Words para .NET:  
    Obtenha a versão mais recente do [Página de downloads do Aspose](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Adicionar uma marca d'água de texto a um documento do Word é um processo simpl
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

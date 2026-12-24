@@ -50,10 +50,6 @@ title: Téglalap alakzat létrehozása Java Word dokumentumban – Teljes lépé
 url: /hu/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Java Word dokumentumban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **téglalap alakzat létrehozására** egy Java Word dokumentumban, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor programozottan generál jelentéseket vagy számlákat. Ebben az útmutatóban pontosan bemutatjuk, hogyan **téglalap alakzat létrehozása**, alkalmazz egy kifinomult árnyékot, és finomhangold az árnyék távolságát, hogy a végeredmény professzionális legyen.
@@ -257,8 +253,3 @@ Boldog kódolást!
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [PDF létrehozása Wordből vonalkód generálással – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как создать PDF из Word – Полное руководств
 url: /ru/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как создать pdf из Word – Полное руководство C# Guide
 
 Ever wondered **how to create pdf** from a Word document without wrestling with messy third‑party tools? You're not the only one. In many projects—think automated report generators, invoice pipelines, or compliance‑driven archives—turning a `.docx` into a reliable, accessible PDF is a daily must‑do.  
@@ -189,8 +185,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 Что дальше? Попробуйте добавить оглавление, встроить гиперссылки или поэкспериментировать с PDF/A‑1a для архивных целей. Если столкнётесь с какими‑либо проблемами — например, отсутствующим шрифтом или сложным уравнением — оставьте комментарий, и мы разберёмся вместе.
 
 Счастливого кодинга и наслаждайтесь спокойствием, которое дарит действительно доступный PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

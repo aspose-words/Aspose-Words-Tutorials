@@ -49,10 +49,6 @@ title: إنشاء مستند Word برمجيًا وإضافة زر ActiveX
 url: /ar/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا وإضافة زر ActiveX
 
 إذا كنت بحاجة إلى **إنشاء مستند Word برمجيًا**، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام Aspose.Words for .NET. ستتعلم أيضًا كيفية **إضافة عناصر تحكم activex في Word** و**إدراج كائنات زر أمر activex** في مثال واحد متكامل.
@@ -224,8 +220,3 @@ namespace WordActiveXDemo
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [إدراج صورة مضمنة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Skapa en assets-mapp för att konvertera Word till Markdown
 url: /sv/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa assets-mapp för att konvertera Word till Markdown
 
 Har du någonsin behövt **skapa assets-mapp** när du **konverterar Word till Markdown**? Om du hämtar bilder från en DOCX är det första steget för en smidig konvertering att ställa in den mappen korrekt.  
@@ -228,13 +224,7 @@ Redo för nästa steg? Prova att anpassa callbacken för att byta namn på bilde
 
 Om du stöter på problem eller har idéer för förbättringar, lämna en kommentar nedan
 
-
 ## Relaterade handledningar
 
 - [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Konvertera Word till Markdown i C# – Full guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

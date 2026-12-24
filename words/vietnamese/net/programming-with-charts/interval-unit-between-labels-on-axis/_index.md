@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đơn vị khoảng cách giữa các nhãn trên trục của biểu đồ
 
 ## Giới thiệu
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Xin chúc mừng! Bạn đã học cách tích hợp và thao tác biểu đồ bằng Aspose.Words cho .NET. Thư viện mạnh mẽ này giúp các nhà phát triển tạo ra các tài liệu động và hấp dẫn về mặt hình ảnh một cách dễ dàng.
 
-
 ## Câu hỏi thường gặp
 
 ### Aspose.Words dành cho .NET là gì?
@@ -101,15 +94,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí [đây](https:/
 
 ### Tôi có thể mua giấy phép Aspose.Words cho .NET ở đâu?
 Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

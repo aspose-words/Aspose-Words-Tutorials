@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörések eltávolítása a Word dokumentumban
 
 ## Bevezetés
@@ -125,14 +119,3 @@ Támogatást kaphatsz az Aspose közösségtől és fórumoktól a következő c
 
 ### Milyen fájlformátumokat támogat az Aspose.Words?
 Az Aspose.Words számos fájlformátumot támogat, beleértve a DOCX, DOC, PDF, HTML és egyebeket. A teljes listát itt találja: [Aspose dokumentáció](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Docx nasıl kurtarılır – Kurtarma Modunu Etkinleştir ve Uyarıları 
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx nasıl kurtarılır – Tam Java Rehberi
 
 docx dosyalarını kurtarmak, ofis iş akışlarını otomatikleştirirken sık karşılaşılan bir engeldir. Bu rehberde **kurtarma modunun nasıl etkinleştirileceğini**, API'nin attığı her uyarıyı yakalamayı ve sonunda bozuk bir docx dosyasını hayata döndürmeyi adım adım göstereceğiz.
@@ -201,8 +197,3 @@ Bu, **bozuk docx kurtarma** iş akışının tamamı, 60 satırdan az Java kodu 
 Kasten bozulmuş bir `.docx` ile deneyin ve uyarıların nasıl ortaya çıktığını görün. Ne kadar çok denerseniz, otomatik kurtarmanın sınırlarını ve ne zaman manuel düzeltmelere dönmeniz gerektiğini o kadar iyi anlarsınız.
 
 Kodlamaktan keyif alın, ve belgeleriniz sağlam kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

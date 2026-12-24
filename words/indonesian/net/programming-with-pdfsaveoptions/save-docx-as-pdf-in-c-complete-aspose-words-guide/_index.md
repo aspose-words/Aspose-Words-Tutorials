@@ -24,10 +24,6 @@ title: Simpan DOCX sebagai PDF di C# – Panduan Lengkap Aspose.Words
 url: /id/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan DOCX sebagai PDF di C# – Panduan Lengkap Aspose.Words  
 
 Pernah bertanya-tanya bagaimana cara **save docx as pdf** tanpa kehilangan keanehan tata letak? Mungkin Anda sudah mencoba beberapa pustaka, terjebak dengan gambar mengambang, dan berpikir “harusnya ada cara yang lebih mudah.” Kabar baiknya, Aspose.Words membuat seluruh proses menjadi sangat mudah. Dalam tutorial ini kita akan melangkah melalui konversi dokumen Word ke PDF, menyesuaikan **Aspose PDF save options**, dan bahkan mengekspor bentuk mengambang sebagai tag inline.  
@@ -227,8 +223,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **save docx as pdf** meng
 Siap untuk langkah selanjutnya? Coba mengekspor ke format lain (mis., XPS, HTML) dengan opsi serupa, atau jelajahi kemampuan **PDF conversion** Aspose untuk menggabungkan beberapa file DOCX menjadi satu PDF. Kemungkinannya tak terbatas, dan fondasi yang Anda bangun di sini akan sangat berguna di semua proyek pemrosesan dokumen.  
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala—selalu ada solusi!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

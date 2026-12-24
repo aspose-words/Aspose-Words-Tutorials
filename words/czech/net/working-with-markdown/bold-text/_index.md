@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tučný text
 
 ## Zavedení
@@ -78,14 +72,3 @@ Aspose.Words nabízí širokou škálu možností formátování textu, jako je 
 
 ### Potřebuji licenci k používání Aspose.Words?
 Aspose.Words můžete používat s bezplatnou zkušební verzí nebo s dočasnou licencí, ale pro plnou funkčnost se doporučuje zakoupená licence. Podívejte se na [nakoupit](https://purchase.aspose.com/buy) stránka pro více informací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar campo de formulário de entrada de texto como texto
 
 ## Introdução
@@ -137,15 +131,3 @@ Com certeza! O Aspose.Words oferece várias opções para personalizar a saída 
 ### O Aspose.Words é compatível com o .NET Core?
 
 Sim, o Aspose.Words é compatível com .NET Core, .NET Framework e outras plataformas .NET.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

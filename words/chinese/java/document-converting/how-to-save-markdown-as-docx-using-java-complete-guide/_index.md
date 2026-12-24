@@ -46,10 +46,6 @@ title: 使用 Java 将 Markdown 保存为 DOCX 的完整指南
 url: /zh/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 将 Markdown 保存为 DOCX – 完整指南
 
 如果您需要在 Java 应用程序中 **save Markdown as DOCX**，Aspose.Words for Java 提供了一个直接的 API，能够解析 Markdown 并一次性写入 Word 文档。在本教程中，您还将看到如何 **convert markdown to docx** 和 **convert markdown file to Word**，并保留下划线格式。
@@ -197,8 +193,3 @@ A: 当然可以。加载 Markdown 后，调用 `doc.save("output.pdf")`，Aspose
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert DOCX to Markdown with Math Export – Full Java Guide](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Save docx as markdown with Aspose.Words – Complete Guide](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

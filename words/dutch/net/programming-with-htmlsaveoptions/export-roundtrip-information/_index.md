@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retourinformatie exporteren
 
 ## Invoering
@@ -91,14 +85,3 @@ Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspos
 
 ### Is het mogelijk om de opmaak te behouden bij het converteren van Word-documenten naar HTML?
 Ja, door de eigenschap ExportRoundtripInformation in HtmlSaveOptions te gebruiken, kunt u alle opmaak behouden tijdens de conversie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

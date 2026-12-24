@@ -35,10 +35,6 @@ title: Java를 사용하여 Word 문서에서 도형을 숨기는 방법
 url: /ko/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에서 도형 숨기기
 
 Word 파일에서 도형을 숨겨야 할 경우, 이 가이드는 **도형을 숨기는 방법**을 프로그래밍 방식으로 정확히 보여줍니다. 보고서를 생성하거나 템플릿을 정리하거나 규정 준위를 위해 문서를 준비할 때, 파일 구조에서 제거하지 않고도 도형을 보이지 않게 만들 수 있습니다.
@@ -219,8 +215,3 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 - [Java로 Word에 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Word에서 도형에 그림자 추가 – 완전한 Aspose.Words 가이드](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

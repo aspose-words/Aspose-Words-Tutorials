@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Powtarzaj wiersze na kolejnych stronach
 
 ## Wstęp
@@ -127,14 +121,3 @@ Tak, możesz modyfikować istniejące tabele, uzyskując do nich dostęp za pomo
 
 ### Jakie inne opcje formatowania tabel są dostępne w Aspose.Words dla platformy .NET?
 Aspose.Words dla .NET oferuje szeroki zakres opcji formatowania tabeli, w tym scalanie komórek, ustawienia obramowania i wyrównywanie tabeli. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) po więcej szczegółów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

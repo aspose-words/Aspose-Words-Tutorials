@@ -53,10 +53,6 @@ title: Cara mengedit bagan dalam dokumen Word menggunakan Java
 url: /id/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit diagram dalam dokumen Word menggunakan Java
 
 Jika Anda perlu **cara mengedit diagram** dalam file Word, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan belajar cara memperbarui pengaturan diagram, mengaktifkan garis kisi diagram, mengubah opsi diagram, dan akhirnya **menyimpan dokumen yang diperbarui** tanpa kehilangan format apa pun.
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Atur Opsi Default untuk Label Data dalam Diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

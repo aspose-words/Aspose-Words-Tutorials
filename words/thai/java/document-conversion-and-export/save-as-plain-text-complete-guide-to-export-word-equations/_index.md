@@ -48,10 +48,6 @@ title: บันทึกเป็นข้อความธรรมดา –
 url: /th/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็นข้อความธรรมดา – Full‑Stack Tutorial สำหรับการแปลง DOCX พร้อมสมการ
 
 เคยต้องการ **save as plain text** แต่ไฟล์ Word ของคุณมีสูตรคณิตศาสตร์ที่ถูกทำให้เสียหายหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังเก็บเอกสารวิจัย, ป้อนข้อมูลให้ดัชนีการค้นหา, หรือแค่ต้องการเวอร์ชันที่เบาของสัญญา, ความท้าทายคือการทำให้วัตถุ OfficeMath นั้นยังอ่านได้หลังการแปลง
@@ -218,8 +214,3 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 - [บันทึกเอกสารเป็น TXT – คู่มือด่วนสำหรับการส่งออก Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Buat dokumen Word diagram lingkaran dengan Aspose.Words
 url: /id/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word diagram pai dengan Aspose.Words
 
 Jika Anda perlu **membuat dokumen Word diagram pai** secara programatis, tutorial ini menunjukkan secara tepat cara melakukannya. Kami akan membahas cara menyisipkan diagram, **menyesuaikan warna diagram pai**, dan **mengubah warna irisan pai** menggunakan Aspose.Words untuk .NET.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

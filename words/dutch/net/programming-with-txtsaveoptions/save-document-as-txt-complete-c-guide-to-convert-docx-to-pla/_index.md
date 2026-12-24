@@ -24,10 +24,6 @@ title: Document opslaan als TXT – Complete C#-gids voor het converteren van DO
 url: /nl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – Complete C# Gids om DOCX naar platte tekst te converteren
 
 Heb je ooit moeten **save document as txt** maar wist je niet hoe je die vervelende vergelijkingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **convert docx to txt** omdat de ingebouwde “Save As” van Word ofwel wiskunde vervormt of helemaal weglaat.  
@@ -184,8 +180,3 @@ Vervolgens kun je onderzoeken om de gegenereerde `.txt`‑bestanden te voeden aa
 Heb je meer vragen over documentconversie, licenties of batch‑verwerking? Laat een reactie achter hieronder, en happy coding! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

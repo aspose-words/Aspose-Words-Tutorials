@@ -66,23 +66,11 @@ og_description: تعلم كيفية تضمين رابط قابل للنقر في
 og_image_alt: دليل يوضح كيفية إضافة تعليق يحتوي على ارتباط تشعبي قابل للنقر إلى مستند Word وتصديره كتعليق توضيحي في PDF باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق ارتباط تشعبي وتصديره كتعليق توضيحي في PDF باستخدام Aspose.Words
 في هذا البرنامج التعليمي ستتعرف على كيفية إنشاء مستند Word، وإدراج تعليق يحتوي على ارتباط تشعبي قابل للنقر إلى موقع ويب خارجي، وتكوين ذلك التعليق ليظهر كتعليق توضيحي في PDF، وتصدير المستند إلى PDF، والتحقق من ملف PDF الناتج. يتيح لك الكود خطوة بخطوة إضافة تعليقات غنية ومفعلة بالروابط والحفاظ عليها عند التحويل إلى PDF، مما يسهل مشاركة ملاحظات تفاعلية مع القراء.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: نعم—كل `Comment` تضيفه إلى فقرة يمكن أن يحتوي �
 
 **Q: كيف يمكنني التحقق من أن الارتباط التشعبي داخل التعليق يعمل فعليًا بعد إنشاء ملف PDF؟**  
 A: افتح ملف PDF المُولَّد، وابحث عن التعليق التوضيحي (عادةً ما يُظهر كأيقونة ملاحظة)، انقر عليه لعرض نص التعليق، ثم انقر على الرابط الأزرق المُسطّر؛ يجب أن يفتح عنوان URL المستهدف في متصفح الويب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

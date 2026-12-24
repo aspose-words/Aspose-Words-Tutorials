@@ -61,10 +61,6 @@ title: Créer un diagramme circulaire dans Word avec Aspose.Words
 url: /fr/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un diagramme circulaire dans Word avec Aspose.Words
 
 Si vous devez **créer un diagramme circulaire dans Word**, ce guide vous montre les étapes exactes pour générer un graphique au rendu professionnel directement depuis C#. Vous apprendrez également comment **ajouter des lignes de repère au graphique**, ce qui améliore la lisibilité des étiquettes, et vous verrez comment intégrer le graphique dans un document Word.
@@ -265,8 +261,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Comment ajouter un diagramme circulaire à un document Word en utilisant Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

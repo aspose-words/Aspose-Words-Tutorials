@@ -63,23 +63,11 @@ og_description: Hướng dẫn từng bước để nhúng một trường ngày
 og_image_alt: Ảnh chụp màn hình cho thấy cách chèn một trường DATE động vào phần đầu trang của tài liệu Word bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn ngày động vào phần đầu trang trong tài liệu Word bằng Aspose.Words
 Hướng dẫn này trình bày cách sử dụng các lớp Document và DocumentBuilder trong Aspose.Words for .NET để chèn một trường DATE động vào phần đầu trang chính của tài liệu Word. Trường được thêm sẽ tự động cập nhật thành ngày hiện tại mỗi khi tài liệu được mở, đảm bảo phần đầu trang luôn hiển thị ngày mới nhất. Thực hiện theo mã từng bước để thêm trường và lưu tệp đã cập nhật.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Thay `HeaderFooterType.HeaderPrimary` bằng `HeaderFooterType.HeaderFirst` k
 
 **Q: Trường DATE có tự động cập nhật khi tài liệu được mở sau này không?**  
 A: Trường được chèn chỉ với switch `\\@`, điều này yêu cầu Word hiển thị ngày hiện tại mỗi khi trường được làm mới (ví dụ, khi mở tệp hoặc khi nhấn Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Comment insérer un rectangle et ajouter une ombre dans Word avec Aspose
 url: /fr/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un rectangle et ajouter une ombre dans Word avec Aspose
 
 Vous vous êtes déjà demandé **comment insérer un rectangle** dans un fichier Word sans ouvrir l’interface utilisateur ? Vous n’êtes pas seul. De nombreux développeurs doivent générer des rapports, factures ou certificats à la volée, et dessiner un simple rectangle avec une belle ombre peut rendre le rendu plus élégant. Dans ce tutoriel, nous allons parcourir les étapes exactes pour créer un document Word, y déposer une forme rectangle et appliquer une ombre réaliste à l’aide d’Aspose.Words pour Python.
@@ -225,12 +221,6 @@ L’exécution de ce script produit exactement le même document que celui prés
 
 **Q : Cela fonctionne‑t‑il sous Linux ?**
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

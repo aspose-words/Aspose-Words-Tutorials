@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع نموذج الذكاء الاصطناعي
 
 ## مقدمة
@@ -140,14 +134,3 @@ Aspose.Words for .NET هي مكتبة قوية تمكن المطورين من إ
 
 ### أين يمكنني العثور على المزيد من الموارد لـ Aspose.Words؟
 يمكنك التحقق من الوثائق [هنا](https://reference.aspose.com/words/net/) للحصول على أدلة ورؤى شاملة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

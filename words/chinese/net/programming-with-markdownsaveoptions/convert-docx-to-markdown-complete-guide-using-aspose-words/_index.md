@@ -22,10 +22,6 @@ title: 将 DOCX 转换为 Markdown – 使用 Aspose.Words 的完整指南
 url: /zh/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DOCX 转换为 Markdown – 使用 Aspose.Words 的完整指南
 
 是否曾经需要 **将 DOCX 转换为 markdown**，但不确定哪个库能够开箱即用地导出 LaTeX 公式？你并不孤单。在许多文档流水线中，Word 文件是唯一可信的来源，而最终输出则以 markdown 格式存放在 GitHub 上。
@@ -221,8 +217,3 @@ class ConvertDemo
 接下来可以尝试在 GitHub Action 中自动化此过程，以保持文档同步；或者实验不同的 `MarkdownSaveOptions`（如 `ExportHeadersAsHtml`），甚至探索 Aspose.Words 的 PDF 导出，以构建多格式流水线。天地无限，而你已经在开发者工具箱中多了一把利器。
 
 祝编码愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将俄语设置为默认编辑语言
 
 ## 介绍
@@ -122,15 +116,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 ### 如何获得 Aspose.Words for .NET 的支持？
 
 您可以从 [Aspose 支持](https://forum.aspose.com/c/words/8) 论坛，您可以在此提问并获得社区和 Aspose 开发人员的帮助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

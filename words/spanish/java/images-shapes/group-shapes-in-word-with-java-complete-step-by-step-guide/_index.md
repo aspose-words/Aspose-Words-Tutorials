@@ -53,10 +53,6 @@ title: Agrupar formas en Word con Java – Guía completa paso a paso
 url: /es/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupar formas en Word con Java – Guía completa paso a paso
 
 Si necesitas **agrupar formas en Word** usando Java, esta guía te cubre. Ya sea que estés construyendo un generador de informes o un motor de plantillas dinámicas, agrupar formas hace que tus documentos se vean pulidos y mantiene juntos los gráficos relacionados.
@@ -268,8 +264,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Uso de formas de documento en Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Renderizado de formas en Aspose.Words para Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

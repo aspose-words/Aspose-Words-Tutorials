@@ -7,15 +7,7 @@ weight: 12
 url: /java/document-styling/customizing-document-themes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Document Themes
-
 
 ## Introduction
 
@@ -132,14 +124,3 @@ Aspose.Words for Java provides a set of predefined themes that you can use as a 
 Customizing document themes using Aspose.Words for Java empowers you to create visually appealing and consistent documents in your Java applications. In this guide, we've covered the essentials of theme customization, including changing colors and fonts. By following the provided examples and best practices, you can master the art of customizing document themes.
 
 Now that you have the knowledge and code at your disposal, go ahead and enhance your Java document processing capabilities with Aspose.Words. Create stunning documents that stand out and impress your users.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

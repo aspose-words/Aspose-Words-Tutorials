@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi tài liệu
-
 
 Sửa đổi tài liệu là một khía cạnh quan trọng của xử lý văn bản và xử lý tài liệu, đảm bảo rằng các tài liệu được xem xét và cập nhật kỹ lưỡng. Aspose.Words for Java cung cấp hướng dẫn toàn diện về sửa đổi tài liệu, giúp các nhà phát triển quản lý hiệu quả các bản sửa đổi và duy trì kiểm soát phiên bản.
 
@@ -45,13 +38,3 @@ Tìm hiểu cách quản lý các thay đổi tài liệu dễ dàng với Aspos
 Tìm hiểu cách kiểm soát phiên bản tài liệu hiệu quả bằng Aspose.Words for Java. Quản lý các thay đổi, cộng tác liền mạch và theo dõi các bản sửa đổi dễ dàng.
 ### [Hợp tác và Đánh giá Tài liệu](./document-collaboration-review/)
 Mở khóa cộng tác và xem xét tài liệu hiệu quả với Aspose.Words cho Java. Tìm hiểu cách theo dõi thay đổi, chia sẻ tài liệu và hợp lý hóa quy trình làm việc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

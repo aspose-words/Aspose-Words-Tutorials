@@ -53,10 +53,6 @@ title: Membuat bentuk persegi panjang di Java dengan Aspose.Words – Panduan Le
 url: /id/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Persegi Panjang di Java dengan Aspose.Words – Panduan Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **create rectangle shape** di Java tanpa berurusan dengan API menggambar tingkat rendah? Anda tidak sendirian. Banyak pengembang membutuhkan cara cepat dan andal untuk menambahkan persegi panjang ke dokumen Word, memberi bayangan halus, menyesuaikan transparansinya, dan kemudian mengirimkan hasilnya sebagai PDF.  
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

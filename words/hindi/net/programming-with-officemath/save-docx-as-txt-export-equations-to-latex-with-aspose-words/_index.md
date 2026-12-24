@@ -23,10 +23,6 @@ title: docx को txt के रूप में सहेजें – Aspose.
 url: /hi/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – Aspose.Words के साथ Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन जब आपका दस्तावेज़ Office Math रखता है तो रुकावट आती है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स मानते हैं कि एक plain‑text निर्यात सभी चीज़ें हटा देगा, लेकिन समीकरण गायब हो जाते हैं, जिससे आपका दस्तावेज़ अपठनीय बन जाता है।  
@@ -169,8 +165,3 @@ Aspose.Words Microsoft द्वारा परिभाषित Office Math �
 यदि आप डाउनस्ट्रीम प्रोसेसिंग के लिए **convert docx to txt** ढूंढ रहे हैं, या आपको सिर्फ वैज्ञानिक पेपर के लिए **how to export equations** चाहिए, तो यह विधि विश्वसनीय और विस्तारित करने में आसान है। अगला, आप **how to export math** को अन्य मार्कअप लैंग्वेज़ (MathML, ASCIIMath) में निर्यात करने या TXT आउटपुट को स्थैतिक साइट जेनरेटर के साथ मिलाकर डॉक्यूमेंटेशन साइट बनाने का अन्वेषण कर सकते हैं।
 
 कोडिंग का आनंद लें, और आपकी रूपांतरण त्रुटि‑रहित हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

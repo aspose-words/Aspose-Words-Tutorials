@@ -21,10 +21,6 @@ title: Word を Markdown に保存 – 完全な Java ガイド (2026)
 url: /ja/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – 完全な Java ガイド
 
 Word を **markdown に保存** したいけど、どのライブラリを信頼すべきか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。`.docx` から軽量な形式へドキュメントを移行したいとき、静的サイトや Wiki 用に変換する必要があります。  
@@ -230,8 +226,3 @@ Aspose.Words for Java を使って **Word を markdown として保存** する�
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

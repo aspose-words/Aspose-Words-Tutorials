@@ -73,10 +73,6 @@ url: /vi/java/advanced-text-processing/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ Word bằng Aspose.Words cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ khám phá cách **tạo PDF từ Word** tài liệu một cách lập trình bằng Aspose.Words cho Java. Dù bạn đang xây dựng một quy trình tạo tài liệu hàng loạt, hợp nhất dữ liệu vào mẫu, hay cần khả năng tìm‑thay văn bản mạnh mẽ, hướng dẫn này sẽ đưa bạn qua các API thiết yếu, mẫu thực hành tốt nhất và mẹo hiệu năng cần thiết để thành công.
@@ -215,11 +211,3 @@ A: Bật `Document.optimizeResources()`, tái sử dụng các thể hiện `Doc
 - [Chuyển đổi Word sang PDF với Aspose.Words cho Java](/words/java/document-converting/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Tạo PDF từ Word với tạo mã vạch – Aspose.Words cho Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية إنشاء مستند بشكـل مستطيل وظل في با
 url: /ar/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند يحتوي على شكل مستطيل وظل في Python
 
 إذا كنت بحاجة إلى **كيفية إنشاء مستند** يحتوي على مستطيل مُنسق، فإن هذا الدليل يقدم حلاً كاملاً. ستتعرف على كيفية **إضافة ظل إلى الشكل**، وتعيين لون الظل، والتحكم في إزاحته وتلطيخه—كل ذلك باستخدام Aspose.Words for Python. في نهاية البرنامج التعليمي يمكنك إنشاء ملف `.docx` يبدو مصقولًا وجاهزًا للتوزيع.
@@ -256,8 +252,3 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

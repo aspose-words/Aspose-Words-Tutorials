@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με Webextension
 
 Τα εκπαιδευτικά σεμινάρια Aspose.Words για .NET σχετικά με την Επεξεργασία Κειμένου με WebExtensions σας καθοδηγούν στις προηγμένες λειτουργίες της Επεξεργασίας Κειμένου με Επεκτάσεις Ιστού στα έγγραφά σας στο Word. Τα εκπαιδευτικά σεμινάρια περιγράφουν λεπτομερώς τον τρόπο χρήσης των API του Aspose.Words για τη δημιουργία, επεξεργασία και διαγραφή επεκτάσεων ιστού, καθώς και την αλληλεπίδραση με κώδικα JavaScript που είναι ενσωματωμένος σε έγγραφα Word.
@@ -25,14 +19,3 @@
 | Τίτλος | Περιγραφή |
 | --- | --- |
 | [Χρήση παραθύρων εργασιών επεκτάσεων ιστού](./using-web-extension-task-panes/) | Μάθετε πώς να προσθέτετε και να ρυθμίζετε παραμέτρους παραθύρων εργασιών επέκτασης ιστού σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET σε αυτό το λεπτομερές, βήμα προς βήμα εκπαιδευτικό βίντεο. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

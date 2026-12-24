@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznat formát souboru dokumentu
 
 ## Zavedení
@@ -180,15 +174,3 @@ Dočasné povolení můžete získat od [Nákup Aspose](https://purchase.aspose.
 
 ### Kde najdu dokumentaci k Aspose.Words?
 Dokumentaci k Aspose.Words naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

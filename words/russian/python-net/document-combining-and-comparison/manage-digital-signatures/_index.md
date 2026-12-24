@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление цифровыми подписями и подлинностью
 
 ## Введение в цифровые подписи
@@ -105,14 +99,3 @@ Aspose.Words поддерживает сертификаты X.509, включа
 ### Имеют ли цифровые подписи юридическую силу?
 
 Да, цифровые подписи имеют юридическую силу во многих странах и часто считаются эквивалентными собственноручным подписям.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

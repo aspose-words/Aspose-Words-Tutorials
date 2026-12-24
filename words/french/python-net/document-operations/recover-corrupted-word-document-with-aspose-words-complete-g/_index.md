@@ -65,10 +65,6 @@ title: Récupérer un document Word corrompu avec Aspose.Words – Guide complet
 url: /fr/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un document Word corrompu – Tutoriel complet Aspose.Words
 
 Vous avez déjà essayé de **récupérer un document Word corrompu** et vous êtes heurté à un mur ? Vous n'êtes pas seul. Que ce soit une coupure de courant qui a brouillé le fichier ou un mauvais téléchargement qui vous a laissé avec un .docx endommagé, vous avez besoin d'une méthode fiable pour l'ouvrir sans tout perdre. La bonne nouvelle ? Aspose.Words propose une **récupération automatique de document** qui vous permet de charger un fichier endommagé en toute sécurité, et ce tutoriel montre exactement **comment ouvrir des fichiers docx corrompus** en Python.
@@ -243,8 +239,3 @@ Testez le script, adaptez-le à votre propre flux de travail, et dites-nous dans
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [comment récupérer docx – définir le mode de récupération & ouvrir des fichiers Word corrompus](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Xây dựng cmake x64 – Hướng dẫn toàn diện về việc tạo v
 url: /vi/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Hướng Dẫn Toàn Diện về Tạo và Xây Dựng Dự Án VS 2022
 
 Bạn đã bao giờ tự hỏi **cách sử dụng CMake** để tạo một giải pháp Visual Studio 64‑bit mà không phải rối bời không? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua quy trình **cmake build x64** thiết lập thư mục nguồn, chạy trình tạo cho Visual Studio 2022, và cuối cùng xây dựng dự án VS — tất cả chỉ với một vài lệnh Bash đơn giản.
@@ -218,8 +214,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Xây dựng Bảng](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Xây dựng Bảng với Kiểu](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Xây dựng Bảng với Viền](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

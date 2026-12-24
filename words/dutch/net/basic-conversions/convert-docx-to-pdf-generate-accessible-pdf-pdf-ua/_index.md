@@ -23,10 +23,6 @@ title: DOCX naar PDF converteren – Toegankelijk PDF genereren (PDF/UA)
 url: /nl/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX naar PDF converteren – Toegankelijk PDF genereren (PDF/UA)
 
 Heb je ooit **DOCX naar PDF moeten converteren** maar ook aan toegankelijkheidsnormen moeten voldoen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze ontdekken dat een gewone PDF niet voldoende is voor gebruikers die afhankelijk zijn van schermlezers.  
@@ -216,8 +212,3 @@ Nu kun je dit fragment integreren in grotere workflows—batch‑verwerking, web
 - Het toevoegen van digitale handtekeningen met `PdfSignatureOptions`.  
 - Meerdere DOCX‑bestanden samenvoegen tot één PDF/UA‑document.  
 - Het automatiseren van de validatiestap met `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

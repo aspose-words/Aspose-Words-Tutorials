@@ -22,10 +22,6 @@ title: บันทึก Word เป็นข้อความ – ส่ง�
 url: /th/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็นข้อความ – ส่งออกสมการเป็น LaTeX ด้วย Aspose.Words
 
 ต้องการ **บันทึก Word เป็นข้อความ** พร้อมกับคงสมการคณิตศาสตร์ที่น่ารำคาญไว้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทางวิทยาศาสตร์ ผลลัพธ์สุดท้ายคือไฟล์ข้อความธรรมดาที่ยังคงมีสมการพร้อมใช้ LaTeX ได้อย่างพร้อมใช้งาน โชคดีที่ Aspose.Words for Java ทำให้เรื่องนี้ง่ายดาย—เพียงตั้งค่าตัวเลือกที่ถูกต้องแล้วให้ไลบรารีทำงานหนักให้คุณ
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 ต่อไปคุณอาจอยากสำรวจ **ส่งออกสมการ word เป็น latex** สำหรับรูปแบบอื่น ๆ เช่น HTML หรือ Markdown หรือทดลองใช้โหมด `OMathXml` เพื่อประมวลผลสมการแบบกำหนดเอง ไม่ว่าคุณจะเลือกทางไหน คุณก็มีพื้นฐานที่เชื่อถือได้สำหรับการแปลงเอกสาร Word ที่เต็มไปด้วยความหลากหลายให้เป็นไฟล์ข้อความเบา ๆ พร้อม LaTeX
 
 มีคำถามหรือเจอสมการแปลก ๆ ที่ไม่แสดงผล? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

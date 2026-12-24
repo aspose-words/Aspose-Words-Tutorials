@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Lebar Pilihan
 
 ## Perkenalan
@@ -137,14 +131,3 @@ Ya, Anda dapat menerapkan berbagai gaya dan pemformatan ke sel terlepas dari pen
 
 ### Apa yang terjadi jika lebar total tabel kurang dari jumlah semua lebar sel?
 Tabel akan secara otomatis menyesuaikan lebar sel agar sesuai dengan ruang yang tersedia, yang dapat menyebabkan beberapa sel menyusut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

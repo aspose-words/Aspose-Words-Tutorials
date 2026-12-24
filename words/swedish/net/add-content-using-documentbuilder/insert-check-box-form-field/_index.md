@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kryssruteformulärfält i Word-dokument
 
 ## Introduktion
@@ -119,15 +113,3 @@ Absolut! Aspose.Words för .NET tillhandahåller olika parametrar för att anpas
 ### Var kan jag hitta fler handledningar om Aspose.Words för .NET?
 
 Du hittar omfattande handledningar och dokumentation på [Aspose.Words dokumentationssida](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

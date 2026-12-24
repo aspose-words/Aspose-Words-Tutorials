@@ -56,10 +56,6 @@ title: Hur man lägger till ActiveX‑kontroller i ett Word‑dokument med C#
 url: /sv/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till ActiveX‑kontroller i ett Word‑dokument med C#
 
 Om du behöver **how to add activex** till en Microsoft Word‑fil visar den här guiden de exakta stegen. Du får se hur du infogar en ActiveX‑kontroll, lägger till en kommandoknapp och slutligen **save document as docx** utan att lämna IDE:n.
@@ -240,8 +236,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

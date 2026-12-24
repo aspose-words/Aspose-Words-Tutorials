@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerando Índice em Aspose.Words para Java
-
 
 ## Introdução à geração de índice no Aspose.Words para Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Agora você tem um Índice personalizado no seu documento com paradas de tabulação ajustadas para alinhamento de números de página.
 
-
 ## Conclusão
 
 Neste tutorial, exploramos como gerar um Índice (TOC) usando o Aspose.Words para Java, uma biblioteca poderosa para trabalhar com documentos do Word. Um Índice bem estruturado é essencial para organizar e navegar em documentos longos, e o Aspose.Words fornece as ferramentas para criar e personalizar Índices sem esforço.
@@ -108,14 +100,3 @@ Para incluir mais níveis no seu TOC, você pode modificar o campo TOC e especif
 ### Posso alterar as posições de parada de tabulação para entradas específicas do sumário?
 
 Sim, conforme mostrado no exemplo de código acima, você pode alterar as posições das paradas de tabulação para entradas específicas do TOC iterando pelos parágrafos e modificando as paradas de tabulação adequadamente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

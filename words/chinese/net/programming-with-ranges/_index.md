@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用范围进行文字处理
 
 Aspose.Words for .NET“使用范围处理文字”教程是学习如何操作和处理 Word 文档中文本范围的综合资源。这些教程将引导您完成实际示例，向您展示如何选择、复制、移动和删除文本范围，以及如何对这些范围应用特定格式。
@@ -26,14 +20,3 @@ Aspose.Words for .NET“使用范围处理文字”教程是学习如何操作�
 | --- | --- |
 | [在 Word 文档中按范围删除文本](./ranges-delete-text/) 学习如何使用 Aspose.Words for .NET 按照本分步教程从 Word 文档的指定区域删除文本。非常适合 C# 开发人员。|
 | [在 Word 文档中获取文本范围](./ranges-get-text/) 使用 Aspose.Words for .NET 轻松从 Word 文档中提取文本。按照我们详细的指南轻松上手。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

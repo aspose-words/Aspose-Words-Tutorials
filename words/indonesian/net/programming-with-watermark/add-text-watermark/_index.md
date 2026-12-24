@@ -74,23 +74,11 @@ og_description: Lihat cara otomatis menerapkan watermark diagonal merah ke setia
 og_image_alt: Panduan yang menunjukkan cara menambahkan watermark teks diagonal merah ke dokumen Word menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Watermark Teks Diagonal Merah ke Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara secara otomatis menyematkan watermark teks diagonal merah ke setiap dokumen Word yang dibuat selama proses pembuatan laporan batch. Dengan menggunakan kelas Document dan DocumentBuilder dari Aspose.Words untuk .NET, watermark diterapkan secara programatis saat file dihasilkan, memastikan setiap dokumen memiliki branding atau pemberitahuan kerahasiaan yang sama tanpa upaya manual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Potongan kode ini membuat instance **Document** baru, tetapi Anda dapat membu
 
 **Q: Bagaimana saya dapat menggunakan warna RGB khusus untuk watermark alih-alih **Color.Red** yang telah ditentukan?**  
 A: Tetapkan warna khusus dengan **Color.FromArgb(red, green, blue)** ke properti **Color** pada **TextWatermarkOptions**, misalnya, `Color = Color.FromArgb(128, 0, 128)` untuk warna ungu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

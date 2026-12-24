@@ -63,23 +63,11 @@ og_description: Пошаговый код для добавления «живы
 og_image_alt: Руководство, показывающее, как добавить автоматические номера страниц в нижний колонтитул документа Word с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте номера страниц в нижний колонтитул документа Word с помощью Aspose.Words
 В этом учебнике показано, как использовать Aspose.Words Document и DocumentBuilder для вставки автоматически обновляемых номеров страниц в основной нижний колонтитул документа Word. Добавляя номера страниц программно, вы обеспечиваете единообразную нумерацию по всему файлу без ручного редактирования. Пример кода готов к запуску в среде .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: `InsertField` принимает код поля и необязательн�
 
 **Q: Могу ли я разместить те же поля "Page X of Y" в заголовке вместо нижнего колонтитула?**  
 A: Да — замените `HeaderFooterType.FooterPrimary` на `HeaderFooterType.HeaderPrimary` (или другой тип заголовка) перед вставкой полей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

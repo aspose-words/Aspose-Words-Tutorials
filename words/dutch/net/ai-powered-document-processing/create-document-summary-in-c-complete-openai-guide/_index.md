@@ -60,10 +60,6 @@ title: Document Samenvatting Maken in C# – Complete OpenAI Gids
 url: /nl/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Samenvatting Maken in C# – Complete OpenAI Gids
 
 Heb je je ooit afgevraagd hoe je **een document samenvatting** kunt maken van een enorm Word‑bestand zonder een hele nacht hackathon? Je bent niet de enige. Of je nu een snelle briefing voor een klant nodig hebt of een geautomatiseerde samenvatting voor een rapportage‑pipeline, het omzetten van een `.docx` naar een beknopte tekstfragment is een veelvoorkomend pijnpunt.
@@ -306,8 +302,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)  
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)  
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

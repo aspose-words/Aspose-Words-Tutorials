@@ -12,12 +12,6 @@ url: /ru/java/document-operations/load-rtf-with-utf8-java-asposewords/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать RTF‑текст с кодировкой UTF‑8 в Java с использованием Aspose.Words
 
 ## Введение
@@ -188,11 +182,3 @@ System.out.println(text);
 **Последнее обновление:** 2026-02-11  
 **Тестировано с:** Aspose.Words 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

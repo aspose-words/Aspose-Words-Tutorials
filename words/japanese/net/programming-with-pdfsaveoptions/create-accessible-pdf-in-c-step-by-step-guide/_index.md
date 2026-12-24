@@ -20,10 +20,6 @@ title: C#でアクセシブルなPDFを作成する – ステップバイステ
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でアクセシブルな PDF を作成 – ステップバイステップガイド
 
 C# アプリケーションから **アクセシブルな PDF** を作成したことがありますか？しかし、どこから始めればよいか分からないこともあるでしょう。私の経験では、最大のハードルは PDF が PDF/UA 標準に準拠しつつ、元のドキュメントと全く同じ外観を保つことです。  
@@ -259,8 +255,3 @@ C# で **アクセシブルな PDF** をゼロから作成し、**export accessi
 * Aspose の高レベルオブジェクト（見出し、テーブル）でコンテンツを構築し、ライブラリに自動的にタグ付けさせる。
 
 次のステップとして、代替テキスト付き画像の追加、PDF/UA 対応フォントの埋め込み、数百件のレポートのバッチ処理の自動化などを検討できます。これらのシナリオはすべて、ここで示したパターンに従い、必要に応じて保存オプションやタグツリーを調整するだけです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

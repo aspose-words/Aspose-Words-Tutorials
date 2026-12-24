@@ -24,10 +24,6 @@ title: Sostituzione dei Font Aspose – Come Configurare le Impostazioni dei Fon
 url: /it/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituzione dei Font Aspose – Guida Completa per Configurare le Impostazioni dei Font
 
 Ti è mai capitato di aprire un documento che improvvisamente sostituisce il tuo carattere personalizzato con qualcosa di generico? È la **aspose font substitution** al lavoro—sostituendo i font mancanti con la corrispondenza più vicina che riesce a trovare. È comodo, ma se hai bisogno di sapere *esattamente* quale font è stato sostituito, devi accedere al sistema di avvisi della libreria e configurare le impostazioni dei font da solo.
@@ -230,8 +226,3 @@ Buona programmazione, e che i tuoi documenti vengano sempre visualizzati con il 
 ---  
 
 ![Diagramma che mostra Aspose.Words caricare un documento, invocare FontSettings, attivare un callback di avviso e visualizzare le informazioni di sostituzione](image-placeholder.png "flusso di lavoro della sostituzione dei font Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

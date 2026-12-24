@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中插入气泡图
 
 使用 Aspose.Words for .NET 轻松将气泡图添加到您的 Word 文档！本指南将指导您如何创建新文档、插入气泡图、添加包含 X、Y 和大小值的数据系列以及保存文档。使用 Aspose.Words，以编程方式处理 Word 文档从未如此简单。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 1. 下载 Aspose.Words for .NET  
@@ -46,12 +34,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

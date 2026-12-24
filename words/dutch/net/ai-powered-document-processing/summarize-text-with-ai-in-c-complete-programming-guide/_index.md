@@ -36,10 +36,6 @@ title: Tekst samenvatten met AI in C# – Complete programmeergids
 url: /nl/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvatten van Tekst met AI in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **tekst kunt samenvatten met AI** zonder je IDE te verlaten? Misschien heb je een stapel rapporten in *.docx* en heb je snel een executive brief nodig. Het goede nieuws: je kunt het allemaal in C# doen—laad het Word‑document, roep een AI‑samenvatter aan en print een nette samenvatting van vijf zinnen.
@@ -292,14 +288,8 @@ Als je `options.Model` wijzigt naar `SummarizationModel.Google`, zie je een soor
 
 ## Wat je hierna moet leren
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: वर्ड दस्तावेज़ से PNG ग्रिड ब�
 url: /hi/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ से PNG ग्रिड बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **create PNG grid** को एक मल्टी‑पेज Word फ़ाइल से बिना मैन्युअल स्क्रीनशॉट लिए कैसे बनाएं? आप अकेले नहीं हैं। कई रिपोर्टिंग या आर्काइव प्रोजेक्ट्स में हमें DOCX को एक ही इमेज में बदलना पड़ता है जो कई पेजों को साइड‑बाय‑साइड दिखाए—जैसे एक त्वरित प्रीव्यू जिसे आप क्लाइंट को ईमेल कर सकें। अच्छी खबर यह है कि Aspose.Words for Python इसे बहुत आसान बना देता है।
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [जावा में DOCX को PNG में बदलने का तरीका – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [जावा में DOCX को PNG में बदलने का तरीका – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [जावा में DOCX को PNG में बदलने का तरीका – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

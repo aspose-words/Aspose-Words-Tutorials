@@ -35,10 +35,6 @@ title: إدراج شكل مستطيل في جافا – تجميع وتحديد 
 url: /ar/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج شكل مستطيل في جافا – تجميع وتحديد موضع الأشكال
 
 هل احتجت يومًا إلى **insert rectangle shape** داخل مستند Word أثناء كتابة كود جافا؟ لست وحدك—المطورون الذين يبنون تقارير، فواتير، أو قوالب مخصصة يواجهون هذه المشكلة كثيرًا. الخبر السار هو أنه ببضع أسطر من Aspose.Words for Java يمكنك **insert rectangle shape**، **set shape size**، **position shape**، وحتى **how to group shapes** بحيث تتحرك كوحدة واحدة.
@@ -184,8 +180,3 @@ public class GroupedRectanglesDemo {
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εφεδρικών ρυθμίσεων Noto
 
 ## Εισαγωγή
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithFonts.NotoFallbackSettings.pdf");
 
 ### Υπάρχει δωρεάν δοκιμαστική έκδοση για το Aspose.Words για .NET;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

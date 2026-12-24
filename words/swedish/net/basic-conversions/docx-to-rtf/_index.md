@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Docx till Rtf
 
 ## Introduktion
@@ -112,15 +106,3 @@ Absolut! Integrera den här koden i dina applikationer eller skript för att aut
 
 ### Var kan jag hitta mer hjälp om jag stöter på problem?
 Besök [Aspose Supportforum](https://forum.aspose.com/c/words/8) för hjälp och stöd från samhället relaterat till Aspose.Words.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak obnovit DOCX – krok za krokem průvodce pro poškozené soubory
 url: /cs/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit DOCX – krok za krokem průvodce pro poškozené soubory
 
 Už jste někdy zkusili otevřít DOCX a setkali se s chybovým dialogem? Je to frustrující, zejména když soubor obsahuje týdny práce. Dobrou zprávou je, že nemusíte začínat od nuly—**how to recover docx** soubory jsou snazší, než si myslíte, když použijete režim obnovy Aspose.Words. V tomto průvodci vám také ukážeme, jak **recover corrupted word document** instance, **how to enable recovery**, a dokonce **fix corrupted docx** soubory bez ztráty většiny obsahu.
@@ -239,8 +235,3 @@ Probrali jsme **how to recover docx** soubory konfigurací `LoadOptions`, povole
 Další kroky? Zkuste kombinovat tento přístup s konverzními funkcemi Aspose.Words — exportujte opravený DOCX do PDF, HTML nebo i prostého textu. Pokud pracujete s dávkovým zpracováním, zabalte logiku do smyčky a zaznamenávejte stav obnovy každého souboru.  
 
 Máte další otázky ohledně obnovy dokumentů nebo chcete prozkoumat pokročilé scénáře, jako je manipulace s vlastními XML částmi? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

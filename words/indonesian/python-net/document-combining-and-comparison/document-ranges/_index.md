@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menavigasi Rentang Dokumen untuk Pengeditan Presisi
-
 
 ## Perkenalan
 
@@ -159,14 +152,3 @@ Anda dapat menavigasi ke setiap header dan footer bagian satu per satu menggunak
 ### Di mana saya dapat mengakses Aspose.Words untuk dokumentasi Python?
 
 Untuk dokumentasi dan referensi terperinci, kunjungi [Di Sini](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

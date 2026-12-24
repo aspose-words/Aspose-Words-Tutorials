@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structuur en inhoud beheren in Word-documenten
-
 
 In het digitale tijdperk van vandaag is het creëren en beheren van complexe documenten een essentieel onderdeel van diverse branches. Of het nu gaat om het genereren van rapporten, het opstellen van juridische documenten of het voorbereiden van marketingmateriaal, de behoefte aan efficiënte tools voor documentbeheer is van cruciaal belang. Dit artikel gaat dieper in op hoe u de structuur en inhoud van Word-documenten kunt beheren met de Aspose.Words Python API. We bieden u een stapsgewijze handleiding, compleet met codefragmenten, om u te helpen de kracht van deze veelzijdige bibliotheek te benutten.
 
@@ -205,14 +198,3 @@ U kunt uw Word-document in PDF-formaat opslaan met behulp van de volgende code:
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

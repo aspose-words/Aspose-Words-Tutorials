@@ -46,10 +46,6 @@ title: Buat Dokumen Word Python – Panduan Menambahkan Bayangan pada Bentuk
 url: /id/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word dengan Python – Panduan Menambahkan Bayangan pada Bentuk
 
 Pernah bertanya-tanya bagaimana cara **create Word document python** kode yang tidak hanya menyisipkan sebuah bentuk tetapi juga memberikannya bayangan yang halus? Anda bukan satu-satunya. Dalam banyak laporan, faktur, atau selebaran pemasaran, bayangan yang halus dapat membuat sebuah persegi panjang terasa seolah terangkat dari halaman, menambah kedalaman tanpa grafik tambahan.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Buat Bentuk Persegi Panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Buat Grup Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

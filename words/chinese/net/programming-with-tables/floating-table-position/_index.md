@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 浮动表格位置
 
 ## 介绍
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### Aspose.Words 是否支持文档不同部分中的浮动表格？
 
 是的，您可以通过访问文档中的特定部分及其表格将浮动表格定位在不同的部分中。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

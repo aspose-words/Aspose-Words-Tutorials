@@ -69,10 +69,6 @@ url: /ar/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام aspose words maven لمعالجة النصوص في Java
 
 أصبح أتمتة تلخيص النصوص وترجمتها في Java أمرًا بسيطًا عندما تجمع **aspose words maven** مع نماذج الذكاء الاصطناعي الحديثة مثل OpenAI GPT‑4 وGoogle Gemini. يشرح هذا الدليل كيفية إعداد تبعية Maven، تحميل مستند Word، تلخيص محتواه، وترجمته إلى لغة أخرى — كل ذلك من خلال كود Java.
@@ -227,10 +223,3 @@ translatedDoc.save(getArtifactsDir() + "AI.AiTranslate.docx");
 - [كيفية استخراج النص باستخدام Aspose.Words for Java](/words/java/document-manipulation/extracting-content-from-documents/)
 - [البحث واستبدال النص في Aspose.Words for Java](/words/java/document-manipulation/finding-and-replacing-text/)
 - [تنسيق المستندات في Aspose.Words for Java](/words/java/document-manipulation/formatting-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

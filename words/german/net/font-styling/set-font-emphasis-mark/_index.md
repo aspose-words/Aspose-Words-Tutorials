@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setzen Sie mit Aspose.Words ein Hervorhebungszeichen im Word-Dokument
 
 Das Setzen eines Hervorhebungszeichens in Word-Dokumenten ist eine hervorragende Möglichkeit, bestimmten Text hervorzuheben und ihn so in Ihren Inhalten hervorzuheben. Mit Aspose.Words für .NET können Sie mit wenigen Codezeilen mühelos Hervorhebungszeichen, wie z. B. einen ausgefüllten Kreis, einfügen. Dieses Beispiel zeigt die Verwendung von `DocumentBuilder` Mit dieser Klasse können Sie Word-Dokumente bearbeiten, Text mit Hervorhebungen formatieren und das Ergebnis im DOCX-Format speichern. Folgen Sie dieser Anleitung, um Ihre Dokumentformatierungsaufgaben mit professioneller Präzision zu optimieren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 Um das bereitgestellte Codebeispiel auszuführen und Aspose.Words für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
 
@@ -51,12 +39,3 @@ Um das bereitgestellte Codebeispiel auszuführen und Aspose.Words für .NET zu v
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

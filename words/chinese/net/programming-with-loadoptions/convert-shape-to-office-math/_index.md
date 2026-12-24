@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将形状转换为办公室数学
 
 ## 介绍
@@ -95,15 +89,3 @@ Aspose.Words for .NET 专为 .NET 语言（主要是 C#）设计。不过，其�
 
 ### Aspose.Words 有免费试用版吗？  
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

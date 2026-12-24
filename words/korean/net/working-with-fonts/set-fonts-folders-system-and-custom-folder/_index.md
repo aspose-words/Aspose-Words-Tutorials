@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 폴더 시스템 및 사용자 정의 폴더 설정
 
 ## 소개
@@ -119,14 +113,3 @@ Aspose.Words는 DOCX, PDF, HTML 등 다양한 형식을 지원합니다.
 ### 글꼴 대체 알림을 어떻게 처리하나요?
 
 다음을 사용하여 글꼴 대체 알림을 처리할 수 있습니다. `FontSettings` 수업의 `FontSubstitutionWarning` 이벤트.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

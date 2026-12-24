@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สารบัญ รุ่น
 
 ## การแนะนำ
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 ขั้นตอนแรกคือการสร้างเอกสารใหม่และใช้ `DocumentBuilder` คลาสที่จะจัดการมัน
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## ขั้นตอนที่ 2: แทรกสารบัญ
 
 ต่อไปเรามาแทรก TOC ไว้ที่จุดเริ่มต้นของเอกสารกันดีกว่า
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## ขั้นตอนที่ 3: เพิ่มหัวข้อเพื่อเติมลงใน TOC
 
 หากต้องการเพิ่มเนื้อหาใน TOC คุณต้องเพิ่มย่อหน้าที่มีรูปแบบหัวเรื่อง
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 เพื่อแสดงระดับ TOC ให้รวมหัวเรื่องที่ซ้อนกัน
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 ต้องอัปเดตฟิลด์ TOC เพื่อแสดงหัวเรื่องล่าสุด
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## ขั้นตอนที่ 6: บันทึกเอกสาร
 
 สุดท้ายให้บันทึกเอกสารในรูปแบบที่คุณต้องการ
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [Aspose.Words สำหรับเอกสาร Java](https://reference.aspose.com/words/java/) สำหรับตัวอย่างและรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

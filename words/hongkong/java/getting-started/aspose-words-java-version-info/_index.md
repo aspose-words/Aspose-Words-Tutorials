@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Java 中顯示 Aspose.Words 版本資訊：開發人員指南
 
 ## 介紹
@@ -164,14 +157,3 @@ A5：確保您的 `build.gradle` 文件包含正確的實作行，並驗證專�
 - **免費試用**： [立即開始](https://releases.aspose.com/words/java/)
 - **臨時執照**： [到達這裡](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

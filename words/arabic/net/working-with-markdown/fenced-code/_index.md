@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قانون مسيج
 
 ## مقدمة
@@ -117,14 +111,3 @@ Aspose.Words هو منتج تجاري، ولكن يمكنك تنزيل نسخة 
 
 ### ما هي الميزات الأخرى التي يقدمها Aspose.Words؟
 يوفر Aspose.Words مجموعة واسعة من الميزات بما في ذلك تحويل المستندات، وتوليد المستندات القائمة على القالب، وإعداد التقارير، وغير ذلك الكثير.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /ru/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освойте интеллектуальный анализ документов
-
 
 ## Понимание документационно-аналитического анализа
 
@@ -308,10 +303,3 @@ Aspose.Words позволяет пользователям работать с �
 
 ### Можно ли использовать алгоритмы машинного обучения с Aspose.Words для классификации документов?
 Да, пользователи могут использовать алгоритмы машинного обучения, такие как предоставляемые scikit-learn, в сочетании с Aspose.Words для классификации документов на основе их содержания, помогая организовывать и категоризировать большие репозитории документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

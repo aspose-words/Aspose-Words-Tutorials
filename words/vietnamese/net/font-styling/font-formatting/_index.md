@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo định dạng phông chữ trong Word bằng Aspose.Words
 
 Hướng dẫn này cung cấp một ví dụ đơn giản về cách tạo và định dạng tài liệu Word bằng Aspose.Words cho .NET. Bạn sẽ học cách tùy chỉnh các thuộc tính phông chữ như kích thước, kiểu và màu sắc, sau đó viết văn bản vào tài liệu. Hướng dẫn từng bước giúp cả người mới bắt đầu và nhà phát triển có kinh nghiệm dễ dàng tích hợp Aspose.Words vào ứng dụng của họ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt 
 1. Điều kiện tiên quyết: Đảm bảo bạn đã cài đặt .NET trên máy của mình.
 2. Cài đặt Aspose.Words: 
@@ -37,13 +25,3 @@ Hướng dẫn này cung cấp một ví dụ đơn giản về cách tạo và 
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

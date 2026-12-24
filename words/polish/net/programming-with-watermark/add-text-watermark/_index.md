@@ -68,23 +68,11 @@ og_description: Zobacz, jak automatycznie zastosować czerwony przekątny znak w
 og_image_alt: Poradnik pokazujący, jak dodać czerwony przekątny znak wodny tekstowy do dokumentów Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj czerwony przekątny znak wodny tekstowy do dokumentów Word przy użyciu Aspose.Words
 Ten tutorial demonstruje, jak automatycznie osadzić czerwony przekątny znak wodny tekstowy w każdym dokumencie Word tworzonym podczas generowania raportów wsadowych. Korzystając z klas Document i DocumentBuilder biblioteki Aspose.Words for .NET, znak wodny jest stosowany programowo w trakcie tworzenia plików, zapewniając, że każdy dokument zawiera tę samą identyfikację marki lub informację poufności bez ręcznego wysiłku.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Fragment kodu tworzy nową instancję **Document**, ale możesz otworzyć dow
 
 **Q: Jak mogę użyć własnego koloru RGB dla znaku wodnego zamiast predefiniowanego **Color.Red**?**  
 A: Przypisz własny kolor za pomocą **Color.FromArgb(red, green, blue)** do właściwości **Color** w **TextWatermarkOptions**, np. `Color = Color.FromArgb(128, 0, 128)` dla fioletowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

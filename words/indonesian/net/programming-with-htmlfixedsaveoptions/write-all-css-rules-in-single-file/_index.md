@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tulis Semua Aturan CSS Dalam Satu File
 
 ## Perkenalan
@@ -98,15 +92,3 @@ Aspose.Words untuk .NET mendukung berbagai format termasuk PDF, TXT, dan format 
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk .NET?
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk panduan lengkap dan referensi API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

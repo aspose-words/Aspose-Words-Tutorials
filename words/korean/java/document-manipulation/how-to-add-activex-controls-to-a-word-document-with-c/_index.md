@@ -54,10 +54,6 @@ title: C#를 사용하여 Word 문서에 ActiveX 컨트롤 추가하는 방법
 url: /ko/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 문서에 ActiveX 컨트롤 추가하는 방법
 
 Microsoft Word 파일에 **how to add activex**를 추가해야 하는 경우, 이 가이드는 정확한 단계들을 보여줍니다. ActiveX 컨트롤을 삽입하고, 명령 버튼을 추가하며, 마지막으로 IDE를 떠나지 않고 **save document as docx**를 수행하는 방법을 확인할 수 있습니다.
@@ -236,8 +232,3 @@ Document created successfully: ActiveXExample.docx
 - [C#를 사용하여 Word에 ActiveX 컨트롤 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Word 문서에 명령 버튼을 프로그래밍 방식으로 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [프로그램matically Word 문서를 만들고 ActiveX 버튼 추가](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Activer le mode de récupération pour récupérer un document Word corro
 url: /fr/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer le mode de récupération pour récupérer un document Word corrompu
 
 Si vous devez **activer le mode de récupération** lors du chargement d'un fichier Word, ce guide vous montre exactement comment le faire avec Aspose.Words for Python. En activant le mode de récupération, vous pouvez **récupérer un document Word corrompu** qui autrement déclencherait une exception.
@@ -208,7 +204,6 @@ Vous savez maintenant comment **activer le mode de récupération** dans Aspose.
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -216,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Récupérer un DOCX corrompu – Guide complet pour activer le mode de récupération et obtenir la page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Récupérer un DOCX corrompu – Ouvrir et charger le document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

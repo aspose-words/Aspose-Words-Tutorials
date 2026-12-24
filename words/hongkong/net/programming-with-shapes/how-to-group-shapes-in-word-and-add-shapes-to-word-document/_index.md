@@ -60,10 +60,6 @@ title: 如何在 Word 中將圖形分組並將圖形加入 Word 文件
 url: /zh-hant/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中將形狀分組並將形狀加入 Word 文件
 
 如果您需要 **how to group shapes in Word**，本指南將使用 Aspose.Words for .NET 帶您完整步驟。您亦會學習 **add shapes to Word document**，只需幾行 C# 程式碼，即可在任何報表或範本情境中使用。
@@ -248,8 +244,3 @@ namespace WordShapeGrouping
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

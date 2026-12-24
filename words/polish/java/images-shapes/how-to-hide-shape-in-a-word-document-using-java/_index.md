@@ -37,10 +37,6 @@ title: Jak ukryć kształt w dokumencie Word przy użyciu Javy
 url: /pl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ukryć kształt w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz ukryć kształt w pliku Word, ten przewodnik pokaże Ci dokładnie **jak ukryć kształt** programowo. Niezależnie od tego, czy generujesz raporty, porządkujesz szablony, czy przygotowujesz dokumenty pod kątem zgodności, możesz uczynić kształt niewidocznym bez usuwania go ze struktury pliku.
@@ -219,8 +215,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz prostokątny kształt w Wordzie przy użyciu Javy – Pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Dodaj cień do kształtu w Wordzie – Kompletny przewodnik Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

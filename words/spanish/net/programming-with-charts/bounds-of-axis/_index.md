@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Límites del eje en un gráfico
 
 ## Introducción
@@ -130,14 +124,3 @@ La documentación detallada está disponible [aquí](https://reference.aspose.co
 
 ### ¿Cómo puedo obtener soporte para Aspose.Words?
 Puedes visitar el [foro de soporte](https://forum.aspose.com/c/words/8) para obtener ayuda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

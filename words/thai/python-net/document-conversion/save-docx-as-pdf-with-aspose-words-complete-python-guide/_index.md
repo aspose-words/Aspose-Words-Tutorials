@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.
 url: /th/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ Python ฉบับเต็ม
 
 เคยต้องการ **save docx as pdf** แต่ไม่แน่ใจว่าห้องสมุดใดจะรักษาเลย์เอาต์ของคุณไว้ได้? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเมื่อเอกสาร Word ของพวกเขามีรูปภาพลอยหรือกล่องข้อความ ข่าวดีคือ Aspose.Words for Python ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย แม้คุณต้อง **convert word to pdf** และรักษาทุกรูปทรงไว้
@@ -176,8 +172,3 @@ Aspose.Words จะละเว้น VBA macros โดยค่าเริ่�
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองแปลง DOCX เป็น PDF ด้วยขอบหน้ากระดาษที่กำหนดเอง, ฝังลิงก์, หรือแม้กระทั่งสร้าง PDF แบบทันทีในเว็บเซอร์วิส ความเป็นไปได้ไม่มีที่สิ้นสุด—ทดลอง, ทำให้เกิดข้อผิดพลาด, แล้วแก้ไขด้วยความรู้ที่คุณเพิ่งได้รับ
 
 ขอให้เขียนโค้ดอย่างสนุก! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SDT'yi Özel Xml Parçasına Bağla
 
 ## giriiş
@@ -119,14 +113,3 @@ Evet, istenilen niteliği hedefleyen uygun XPath ifadesini belirterek SDT'leri X
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Aspose.Words for .NET hakkında kapsamlı belgeleri şu adreste bulabilirsiniz: [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

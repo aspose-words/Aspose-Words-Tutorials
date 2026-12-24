@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 스타일링
-
 
 Aspose.Words for Java를 사용하여 문서의 시각적 디자인을 향상시키고 세련되고 전문적인 결과물을 만들고 싶으시다면, 바로 여기가 정답입니다. 이 단계별 가이드에서는 Aspose.Words for Java를 사용하여 문서 스타일링 및 처리 과정을 살펴보겠습니다. 숙련된 Java 개발자든 초보자든, 이 가이드는 문서를 보기 좋고 보기 좋은 예술 작품으로 만드는 데 도움이 될 것입니다.
 
@@ -179,8 +172,6 @@ builder.writeln("Item 2");
 ### 2. 표 디자인 및 서식 지정
 
 Java용 Aspose.Words를 사용하면 프로그래밍 방식으로 표를 만들고 서식을 지정할 수 있습니다.
-
-
 
 ```java
 import com.aspose.words.Table;
@@ -383,15 +374,3 @@ Aspose.Words for Java는 Java 개발자가 문서에 스타일을 적용하고 �
    네, Aspose는 사용자가 구매 결정을 내리기 전에 기능을 평가할 수 있도록 라이브러리의 무료 평가판 버전을 제공합니다.
 
 ---
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

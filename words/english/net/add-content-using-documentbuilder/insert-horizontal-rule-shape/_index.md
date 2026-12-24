@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Horizontal Rule Shape in Word Document Using Aspose.Words
 In this tutorial you’ll learn how to programmatically insert a horizontal rule shape into a Word document with Aspose.Words for .NET. Using the Document and DocumentBuilder classes we create a new document, add a paragraph of text, and then place a horizontal line shape at the desired location. The horizontal rule provides a visual separator that can be useful for section breaks or visual emphasis.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Absolutely; the rule is saved as a shape inside the .docx file, so Word displ
 
 **Q: What happens if the `dataDir` folder does not exist before calling `doc.Save(...)`?**  
 A: `doc.Save` will throw a `DirectoryNotFoundException`; ensure the target directory exists or create it programmatically before saving.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

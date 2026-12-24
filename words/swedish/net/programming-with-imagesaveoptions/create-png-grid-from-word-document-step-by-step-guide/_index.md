@@ -23,10 +23,6 @@ title: Skapa PNG‑rutnät från Word‑dokument – Steg‑för‑steg‑guide
 url: /sv/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG-rutnät från Word-dokument – Komplett C#-handledning
 
 Har du någonsin behövt **create png grid** från en flersidig Word‑fil och undrat hur du gör det utan att manuellt sy ihop bilder? Du är inte ensam. I många rapport‑ eller arkiveringsscenario har du ett långt .docx och du vill ha en enda bild som visar flera sidor samtidigt – tänk på ett miniatyrblad eller en snabb‑förhandsgranskning.  
@@ -193,8 +189,3 @@ Alla dessa bygger på samma grundkoncept: **convert word to image**, **set image
 Du har nu en komplett, produktionsklar metod för att **create png grid** från vilket flersidigt Word‑dokument som helst. Genom att ladda dokumentet, konfigurera `ImageSaveOptions` för ett rutnätslayout och spara med ett enda anrop, har du täckt allt från **convert word to png** till **set image resolution** och **save docx as png**.  
 
 Prova det, justera kolumnantalet, lek med DPI, och se hur snabbt du kan skapa professionella förhandsgranskningsblad. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

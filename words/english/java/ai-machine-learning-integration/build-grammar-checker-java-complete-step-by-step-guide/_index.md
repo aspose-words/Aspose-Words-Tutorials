@@ -27,10 +27,6 @@ title: Integrate Aspose.Words for Java API to Build a Grammar Checker – Comple
 url: /java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Build Grammar Checker Java – Complete Step‑by‑Step Guide
 
 Ever wondered how to **build grammar checker java** that runs locally without sending your text to a third‑party API? You're not the only one. In many enterprises the data can’t leave the premises, so a self‑hosted language model is the only viable route. This tutorial shows you exactly how to load a Word document, plug in a custom LLM provider, and run an AI‑powered grammar check—all in pure Java.
@@ -318,13 +314,6 @@ You should see the console output similar to the sample shown earlier.
 
 ## Related Tutorials
 
-- [How to Set Direction and Load Text Files with Aspose.Words for Java]({{< relref "java/document-loading-and-saving/loading-text-files/_index.md" >}})
-- [How to Load RTF Documents with UTF-8 Encoding in Java Using Aspose.Words]({{< relref "java/document-operations/load-rtf-with-utf8-java-asposewords/_index.md" >}})
-- [Aspose.Words Java: Comprehensive Guide to Word Document Processing]({{< relref "java/document-operations/aspose-words-java-master-word-processing/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Set Direction and Load Text Files with Aspose.Words for Java](../../document-loading-and-saving/loading-text-files/)
+- [How to Load RTF Documents with UTF-8 Encoding in Java Using Aspose.Words](../../document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](../../document-operations/aspose-words-java-master-word-processing/)

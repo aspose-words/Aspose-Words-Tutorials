@@ -23,10 +23,6 @@ title: Создание markdown‑файла из Word – Полное рук�
 url: /ru/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание markdown‑файла из Word – Полное руководство
 
 Когда‑то вам нужно было **создать markdown‑файл** из документа Word, но вы не знали, как сохранить формулы? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке **конвертировать word markdown** и сохранить математический контент, особенно когда целевая платформа ожидает LaTeX или MathML.  
@@ -213,8 +209,3 @@ dotnet run mathml     # Produces MathML markdown
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить межстрочный интервал шрифта в документе Word
 Aspose.Words for .NET упрощает создание и обработку документов Word. В этом примере показано, как инициализировать документ Word, задать пользовательский шрифт и получить межстрочный интервал определенного шрифта. Независимо от того, автоматизируете ли вы создание документов или анализируете стили текста, это руководство предоставляет четкие инструкции и практические фрагменты кода для эффективного достижения ваших целей. Aspose.Words for .NET — это мощная библиотека для разработчиков, работающих с документами Word на C# или VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы использовать этот пример, выполните следующие действия:  
 1. Загрузите и установите Aspose.Words для .NET  
@@ -45,12 +33,3 @@ Aspose.Words for .NET упрощает создание и обработку д
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

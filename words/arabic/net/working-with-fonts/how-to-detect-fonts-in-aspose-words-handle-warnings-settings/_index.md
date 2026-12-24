@@ -21,10 +21,6 @@ title: كيفية اكتشاف الخطوط في Aspose.Words – التعامل
 url: /ar/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف الخطوط في Aspose.Words – معالجة التحذيرات والإعدادات
 
 هل تساءلت يومًا **عن كيفية اكتشاف الخطوط** في مستند Word قبل أن يصل إلى الإنتاج؟ لست الوحيد. فقدان الخطوط يمكن أن يسبب كوابيس في التخطيط، وبدون تحذيرات مناسبة قد تقوم بنشر ملف PDF أو DOCX معطوب دون أن تدرك ذلك.  
@@ -184,8 +180,3 @@ else
 - أتمتة فحص التحذيرات في خط أنابيب CI/CD لحجب الإصدارات التي تحتوي على مشاكل خطوط—مثالي للفرق التي **تعالج التحذيرات** كجزء من بوابات الجودة.
 
 هل لديك المزيد من الأسئلة حول **إعدادات خطوط Aspose** أو تحتاج مساعدة في دمج ذلك في خدمة أكبر؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

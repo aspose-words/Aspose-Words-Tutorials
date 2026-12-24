@@ -56,23 +56,11 @@ og_description: Word 주석에 클릭 가능한 링크를 삽입하고 이를 PD
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서에 클릭 가능한 하이퍼링크가 포함된 주석을 추가하고 이를 PDF 주석으로 내보내는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 하이퍼링크 주석을 추가하고 PDF 주석으로 내보내기
 이 튜토리얼에서는 Word 문서를 생성하고, 외부 웹사이트로 연결되는 클릭 가능한 하이퍼링크가 포함된 주석을 삽입한 뒤, 해당 주석을 PDF 주석으로 표시하도록 구성하고, 문서를 PDF로 내보내며, 결과 PDF 파일을 확인하는 방법을 보여줍니다. 단계별 코드를 통해 풍부하고 링크가 활성화된 주석을 추가하고 PDF로 변환할 때 이를 보존할 수 있어 독자와 인터랙티브한 메모를 쉽게 공유할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: 예—단락에 추가하는 각 `Comment`는 자체 `InsertHyperlink` 호출
 
 **Q: PDF가 생성된 후 주석 안의 하이퍼링크가 실제로 작동하는지 어떻게 확인합니까?**  
 A: 생성된 PDF를 열고, 주석 주석(보통 메모 아이콘으로 표시)을 찾아 클릭하여 주석 텍스트를 표시한 다음, 파란색 밑줄 링크를 클릭합니다; 그러면 웹 브라우저에서 대상 URL이 열려야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

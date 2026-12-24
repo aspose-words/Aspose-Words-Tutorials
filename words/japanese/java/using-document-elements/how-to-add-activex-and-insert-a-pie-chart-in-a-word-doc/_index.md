@@ -35,10 +35,6 @@ title: Word文書にActiveXを追加し、円グラフを挿入する方法
 url: /ja/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書に ActiveX を追加し、円グラフを挿入する方法
 
 Word 文書に **ActiveX を追加する方法** のコントロールとチャートを埋め込む必要がある場合、このチュートリアルでは完全な実行可能ソリューションを示します。Aspose.Words を使用すると、ActiveX CommandButton を配置し、円グラフを作成し、強調のためにスライスを飛び出させ、最後に **DOCX として保存** を数行の C# で行うことができます。
@@ -211,8 +207,3 @@ class Program
 - [Aspose.Words for .NET を使用して Word に列グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET を使用して Word にシンプルな列グラフを挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Modifica la spaziatura delle note a piè di pagina in DOCX – Guida comp
 url: /it/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica la spaziatura delle note a piè di pagina in DOCX – Guida completa
 
 Mai avuto bisogno di **modificare la spaziatura delle note a piè di pagina** in un documento Word ma non sapevi da dove cominciare? Non sei solo. Che tu stia rifinendo una tesi o aggiustando un contratto, ottenere il separatore delle note a piè di pagina perfetto può fare una grande differenza.  
@@ -224,8 +220,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Modifica la spaziatura e i rientri dei paragrafi asiatici in un documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

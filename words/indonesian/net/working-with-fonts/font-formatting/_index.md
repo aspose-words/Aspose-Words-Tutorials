@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Font
 
 ## Perkenalan
@@ -98,14 +92,3 @@ Gunakan beberapa `DocumentBuilder` contoh atau mengganti pengaturan font antara 
 
 ### Apakah Aspose.Words untuk .NET mendukung format dokumen lain selain DOCX?
 Ya, ia mendukung berbagai format termasuk PDF, HTML, EPUB, dan banyak lagi. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

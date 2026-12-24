@@ -24,10 +24,6 @@ title: Cara Menyimpan Markdown dari Word – Panduan Java Lengkap
 url: /id/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Markdown dari Word – Panduan Java Lengkap
 
 Pernah bertanya‑tanya **cara menyimpan markdown** dari dokumen Word tanpa kehilangan gambar yang disisipkan? Anda tidak sendirian. Dalam banyak proyek—situs dokumentasi, blog statis, atau pipeline otomatis—kita perlu mengubah `.docx` menjadi Markdown bersih sambil mempertahankan aset visual.  
@@ -171,8 +167,3 @@ Anda kini memiliki solusi lengkap, siap salin‑tempel, yang menunjukkan **cara 
 Siap untuk langkah selanjutnya? Coba konversi sekumpulan file dalam loop, atau integrasikan kode ini ke pipeline CI yang menghasilkan dokumentasi secara otomatis. Jika Anda penasaran dengan format lain—HTML, PDF, atau teks biasa—Aspose.Words mendukungnya dengan pola serupa, sehingga Anda dapat memperluas alur kerja ini tanpa harus mempelajari API baru.
 
 Selamat coding, semoga Markdown Anda selalu tampil indah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

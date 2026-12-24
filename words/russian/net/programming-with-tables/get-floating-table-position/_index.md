@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить позицию плавающей таблицы
 
 ## Введение
@@ -118,14 +112,3 @@ if (table.TextWrapping == TextWrapping.Around)
 
 ### Где я могу найти дополнительную информацию и ресурсы по Aspose.Words для .NET?
 Подробную документацию и ресурсы можно найти на сайте [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Jak přidat ovládací prvek obsahu a vytvořit dokument Word pomocí Asp
 url: /cs/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat ovládací prvek obsahu – Vytvořit Word dokument pomocí Aspose
 
 Už jste se někdy zamysleli nad tím, **jak přidat ovládací prvek obsahu** do souboru Word, aniž byste otevírali uživatelské rozhraní? Možná potřebujete generovat smlouvy, faktury nebo šablony za běhu a raději necháte kód udělat těžkou práci. Dobrou zprávou je, že Aspose.Words to dělá hračkou. V tomto průvodci projdeme přesně kroky k **vytvořit Word dokument Aspose**‑style, přidáme jednoduchý textový ovládací prvek a uložíme výsledek — vše v C#.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
 - [Přidat a vložit obsah v dokumentech Word pomocí Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Přidat novou sekci do Word dokumentu | Aspose.Words pro .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

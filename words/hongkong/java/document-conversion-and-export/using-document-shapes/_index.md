@@ -8,12 +8,6 @@ url: /zh-hant/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java **插入圖片形狀**
 
 在本完整教學中，您將了解如何使用 Aspose.Words for Java **插入圖片形狀** 物件到 Word 文件。無論您是建立報告、行銷宣傳資料，或是互動表單，形狀都能讓您加入標註、按鈕、文字方塊、浮水印，甚至 SmartArt。我們將逐步說明每個步驟，解釋為何使用特定形狀，並提供可直接執行的程式碼片段。
@@ -206,11 +200,3 @@ A: 是的，Aspose.Words for Java 支援 SmartArt 形狀，讓您能在文件中
 **最後更新：** 2025-12-14  
 **測試環境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

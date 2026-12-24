@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa il font dal computer di destinazione
 
 ## Introduzione
@@ -119,15 +113,3 @@ Sì, puoi usare il `DocumentRenderer` classe per visualizzare in anteprima il do
 
 ### Posso personalizzare ulteriormente l'output HTML?
 Assolutamente! Il `HtmlFixedSaveOptions` La classe fornisce varie proprietà per personalizzare l'output HTML. Esplora [documentazione](https://reference.aspose.com/words/net/) per tutte le opzioni disponibili.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

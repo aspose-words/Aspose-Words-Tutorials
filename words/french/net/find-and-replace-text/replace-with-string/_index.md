@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer par une chaîne
-
 
 ## Introduction
 
@@ -111,14 +104,3 @@ Si le mot est introuvable, l'opération de remplacement ne changera rien. Aucune
 
 ### Comment obtenir de l'assistance pour Aspose.Words pour .NET ?
 Vous pouvez obtenir du soutien auprès du [Communauté Aspose](https://forum.aspose.com/c/words/8) ou achetez un support premium si nécessaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

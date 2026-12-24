@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط المستندات وإضافتها في Aspose.Words لـ Java
-
 
 ## مقدمة حول ربط المستندات وإضافتها في Aspose.Words لـ Java
 
@@ -149,14 +142,3 @@ dstDoc.appendDocument(srcDoc, ImportFormatMode.KEEP_SOURCE_FORMATTING);
 ### ماذا لو أردت ربط/إلغاء ربط الرؤوس والتذييلات بين المستندات؟
 
 يمكنك ربط الرؤوس والتذييلات بـ `linkToPrevious(true)` أو قم بفك ارتباطهم بـ `linkToPrevious(false)` حسب الحاجة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

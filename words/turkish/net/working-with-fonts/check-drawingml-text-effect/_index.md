@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DrawingML Metin Efektini Kontrol Et
 
 ## giriiş
@@ -90,7 +84,6 @@ Bu kod satırları şunu yazdıracaktır: `true` veya `false` Her bir özel Draw
 
 Tebrikler! Aspose.Words for .NET kullanarak Word belgelerinde DrawingML metin efektlerini nasıl kontrol edeceğinizi öğrendiniz. Bu güçlü özellik, karmaşık metin biçimlendirmelerini programatik olarak algılamanızı ve düzenlemenizi sağlayarak belge işleme görevleriniz üzerinde daha fazla kontrol sahibi olmanızı sağlar.
 
-
 ## SSS
 
 ### DrawingML metin efekti nedir?
@@ -107,14 +100,3 @@ Evet, indirebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Satın a
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı belgeleri şu adreste bulabilirsiniz: [Aspose.Words for .NET Belgeleri sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

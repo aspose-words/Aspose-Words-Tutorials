@@ -22,10 +22,6 @@ title: บันทึก docx เป็น txt – คู่มือด่ว�
 url: /th/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **save docx as txt** แต่ไม่แน่ใจว่าจะรักษาสมการของคุณให้คงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของการทำอัตโนมัติ เราต้อง **convert Word to txt** พร้อมกับคงไว้ซึ่ง markup ของคณิตศาสตร์ และเทคนิคคัดลอก‑วางทั่วไปก็ไม่เพียงพอ  
@@ -161,8 +157,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 คุณสามารถทดลองปรับตั้งค่า `TxtSaveOptions` เพื่อปรับแต่งการเข้ารหัส, การขึ้นบรรทัดใหม่, หรือแม้กระทั่งตัวคั่นแบบกำหนดเองได้ หากเจอปัญหา ฟอรั่มชุมชน Aspose เป็นที่ที่ดีในการขอความช่วยเหลือ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้การส่งออกข้อความของคุณสะอาดและสมการของคุณแสดงผลอย่างสวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

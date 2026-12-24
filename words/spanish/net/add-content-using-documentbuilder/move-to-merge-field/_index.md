@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover al campo de combinación en un documento de Word
 
 ## Introducción
@@ -127,14 +121,3 @@ Puede obtener una licencia temporal en [este enlace](https://purchase.aspose.com
 
 ### ¿Dónde puedo encontrar más ejemplos y soporte para Aspose.Words para .NET?
 Para obtener más ejemplos y ayuda, visite el sitio [Foro de Aspose.Words para .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

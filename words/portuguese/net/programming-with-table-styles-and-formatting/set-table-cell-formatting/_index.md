@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formatação de célula de tabela
 
 ## Introdução
@@ -132,14 +126,3 @@ Sim, você pode alterar o alinhamento do texto usando o `ParagraphFormat` propri
 
 ### Existe uma maneira de adicionar bordas às células da tabela?
 Sim, você pode adicionar bordas às células da tabela definindo o `Borders` propriedade do `CellFormat` aula.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

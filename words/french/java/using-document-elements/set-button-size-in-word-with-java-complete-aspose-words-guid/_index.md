@@ -57,10 +57,6 @@ title: Définir la taille du bouton dans Word avec Java – Guide complet d'Aspo
 url: /fr/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la taille du bouton dans Word avec Java – Guide complet Aspose.Words
 
 Vous êtes‑vous déjà demandé comment **définir la taille du bouton** à l'intérieur d'un fichier Word sans ouvrir l'interface utilisateur ? Vous n'êtes pas le seul. Lorsque vous devez générer un document rempli de formulaires à la volée — par exemple, un paquet d'intégration avec un bouton « Submit », le faire de manière programmatique vous fait gagner des heures de travail manuel.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment définir LoadOptions dans Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Comment supprimer les pieds‑de‑page des documents Word avec Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java : Guide complet du traitement des documents Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

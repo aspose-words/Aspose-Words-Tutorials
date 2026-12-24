@@ -31,10 +31,6 @@ title: Hur man exporterar PDF från Word med Aspose – Fullständig steg‑för
 url: /sv/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så exporterar du PDF från Word med Aspose – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man exporterar PDF** från en Word‑fil utan att förlora layout eller flytande bilder? Du är inte ensam. I många projekt—tänk automatiserad rapportering, fakturagenerering eller e‑learning‑innehåll—är det en daglig smärta att få en pålitlig PDF från en .docx.  
@@ -195,15 +191,9 @@ Har du frågor om kantfall—som hantering av makron, krypterade Word‑filer el
 
 ![hur man exporterar pdf med Aspose.Words – inline‑figur‑taggar för former](/images/how-to-export-pdf-aspose.png)
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Exportera Word‑dokumentets sidhuvud/sidfot bokmärken till PDF‑dokument](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

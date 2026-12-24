@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera dokumentbehörigheter
-
 
 ## Introduktion
 
@@ -102,13 +95,3 @@ Att hantera dokumentbehörigheter är avgörande för att upprätthålla dina do
 Nu när du har en gedigen förståelse för hur man hanterar dokumentbehörigheter med Aspose.Words för Java är det dags att omsätta den här kunskapen i praktiken. Förbättra dina dokumenthanteringsprocesser och skydda dina data med lätthet.
 
 Kom ihåg att dokumentsäkerhet är en ständigt pågående process, så var vaksam och använd de kraftfulla funktionerna som Aspose.Words för Java erbjuder för att skydda dina värdefulla dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

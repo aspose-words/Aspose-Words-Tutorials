@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document maken met horizontale lijn
 Dit voorbeeld demonstreert hoe u Aspose.Words voor .NET kunt gebruiken om een Word-document te maken en een horizontale lijn toe te voegen met DocumentBuilder. Volg de onderstaande stappen om te leren hoe u uw documenten effectief kunt opmaken.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Installeer Aspose.Words: gebruik NuGet Package Manager in Visual Studio.
    - Open uw project in Visual Studio.
@@ -35,17 +23,6 @@ Dit voorbeeld demonstreert hoe u Aspose.Words voor .NET kunt gebruiken om een Wo
    using Aspose.Words.Drawing;
    ```
 
-
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

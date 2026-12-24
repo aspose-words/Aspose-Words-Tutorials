@@ -50,10 +50,6 @@ title: Hur man redigerar fotnotseparator i Java med Aspose.Words
 url: /sv/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar fotnotsavgränsare i Java med Aspose.Words
 
 Om du behöver **edit footnote separator** i ett Word-dokument visar den här guiden exakt hur du gör det i Java. Oavsett om du vill **change footnote separator** till ett streck, en stjärna eller något **custom separator word**, täcker stegen nedan allt du behöver.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga dokumentstilseparator i Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Hämta stycke‑stilseparator i Word‑dokument](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Hur man laddar Word-dokument med Aspose.Words Java: Omfattande guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

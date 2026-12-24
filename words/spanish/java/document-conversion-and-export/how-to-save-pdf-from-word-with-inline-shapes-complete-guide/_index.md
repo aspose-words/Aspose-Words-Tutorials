@@ -49,10 +49,6 @@ title: Cómo guardar PDF desde Word con formas en línea – Guía completa
 url: /es/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PDF desde Word con formas en línea – Guía completa
 
 ¿Alguna vez te has preguntado **cómo guardar PDF** desde un archivo Word sin perder el diseño de las imágenes flotantes? No eres el único. En muchas aplicaciones de informes o facturación, esas formas flotantes —como cuadros de texto, llamadas de atención o íconos decorativos— a menudo terminan descolocadas cuando simplemente haces clic en “Guardar como PDF.”  
@@ -257,8 +253,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [guardar docx como pdf con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

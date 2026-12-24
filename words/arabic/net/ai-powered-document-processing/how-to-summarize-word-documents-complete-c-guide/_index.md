@@ -22,10 +22,6 @@ title: كيفية تلخيص مستندات Word – دليل C# الكامل
 url: /ar/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص مستندات Word – دليل C# كامل
 
 هل تساءلت يومًا **كيف تلخص ملفات word** دون نسخ ولصق الفقرات في تطبيق ملاحظات؟ لست وحدك. في العديد من المشاريع—المراجعات القانونية، ملخصات الأبحاث، أو تقارير الحالة السريعة—الحصول على نظرة مختصرة لمستند `.docx` كبير هو نقطة ألم يومية.  
@@ -208,8 +204,3 @@ class Program
 --- 
 
 *هل تريد استكشاف المزيد؟ تفقد دروسنا حول “**generate PDF with Aspose.Words**” و “**integrate Azure OpenAI with C#**” لتعمق أكثر في أتمتة المستندات.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

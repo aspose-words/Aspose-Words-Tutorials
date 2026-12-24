@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kolumndiagram i Word med hjälp av Aspose.Words
 
 Aspose.Words för .NET gör det otroligt enkelt att skapa och manipulera Word-dokument programmatiskt. Det här exemplet visar hur man infogar ett kolumndiagram i ett Word-dokument med bara några få rader kod. Med hjälp av det kraftfulla API:et kan du lägga till diagram, definiera kategorier och värden och spara dokumentet i önskat format. Följ den här guiden för att se hur enkelt det är att generera professionella diagram direkt från dina .NET-applikationer.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 1. Ladda ner Aspose.Words för .NET  
@@ -47,12 +35,3 @@ Aspose.Words för .NET gör det otroligt enkelt att skapa och manipulera Word-do
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

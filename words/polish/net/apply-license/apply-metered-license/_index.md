@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj licencję licznikową
 
 ## Wstęp
@@ -116,13 +110,3 @@ Jeśli klucze są nieprawidłowe, licencja nie zostanie zastosowana, a aplikacja
 
 ### Jak mogę sprawdzić, czy licencja licznikowa została zastosowana prawidłowo?
 Możesz sprawdzić licencję licznikową, wykonując dowolną operację na dokumencie Word (np. drukując liczbę stron) i upewniając się, że zostanie ona wykonana bez błędów licencyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

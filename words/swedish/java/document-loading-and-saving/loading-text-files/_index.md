@@ -9,12 +9,6 @@ url: /sv/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in riktning och laddar textfiler med Aspose.Words för Java
 
 ## Introduktion till att ladda textfiler med Aspose.Words för Java
@@ -224,11 +218,3 @@ Du har nu ett komplett verktyg för att **ladda txt‑filer**, **detektera listo
 **Senast uppdaterad:** 2025-12-27  
 **Testat med:** Aspose.Words för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

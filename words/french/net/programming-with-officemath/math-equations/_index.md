@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Équations mathématiques
 
 ## Introduction
@@ -107,14 +101,3 @@ Absolument ! Aspose.Words pour .NET prend en charge la conversion de documents 
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 Vous trouverez une documentation complète sur le [Documentation Aspose.Words](https://reference.aspose.com/words/net/) page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

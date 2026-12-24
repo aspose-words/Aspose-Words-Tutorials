@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék generálása
 
 ## Bevezetés
@@ -42,7 +36,6 @@ Kövesse az alábbi lépéseket egy dinamikus tartalomjegyzék létrehozásához
 
 Az első lépés egy új dokumentum létrehozása és használata `DocumentBuilder` osztály manipulálni azt.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## 2. lépés: Tartalomjegyzék beillesztése
 
 Most illesszük be a tartalomjegyzéket a dokumentum elejére.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## 3. lépés: Címsorok hozzáadása a tartalomjegyzék kitöltéséhez
 
 A tartalomjegyzék kitöltéséhez címsorstílusokkal kell bekezdéseket hozzáadni.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 A tartalomjegyzék szintjeinek bemutatásához használjon beágyazott címsorokat.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 A tartalomjegyzék mezőt frissíteni kell a legújabb címsorok megjelenítéséhez.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## 6. lépés: A dokumentum mentése
 
 Végül mentse el a dokumentumot a kívánt formátumban.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Igen, a tartalomjegyzék megjelenik a PDF-ben, ha a dokumentumot ide menti: `.pd
 
 ### Hol találok további dokumentációt?
 Nézd meg a [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/) további példákért és részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

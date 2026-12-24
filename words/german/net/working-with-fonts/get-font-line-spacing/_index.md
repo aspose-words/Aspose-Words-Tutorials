@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich den Zeilenabstand der Schriftart
 
 ## Einführung
@@ -107,14 +101,3 @@ Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases
 
 ### Wo finde ich die Dokumentation für Aspose.Words für .NET?
 Die Dokumentation für Aspose.Words für .NET ist verfügbar [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

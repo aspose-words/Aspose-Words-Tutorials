@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 서식이 지정된 표 만들기
 
 이 예제에서는 Aspose.Words for .NET을 사용하여 서식이 지정된 표가 포함된 Word 문서를 만드는 방법을 보여줍니다. 새 문서를 초기화하고, 특정 행 서식 및 패딩을 사용하여 표를 설정하고, 문서를 지정된 경로에 저장하는 방법을 배웁니다. 이 가이드는 Aspose.Words를 사용하여 문서 생성 기능을 향상시키고자 하는 개발자에게 이상적입니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 1. Aspose.Words for .NET 설치: NuGet 패키지 관리자를 사용하여 Aspose.Words를 설치하세요. 패키지 관리자 콘솔에서 다음 명령을 실행할 수 있습니다.
    ```
@@ -39,12 +27,3 @@
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

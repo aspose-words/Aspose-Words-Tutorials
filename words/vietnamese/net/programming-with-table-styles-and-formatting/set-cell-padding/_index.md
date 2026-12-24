@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt khoảng đệm ô
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Không có giới hạn cụ thể, nhưng việc đệm quá nhiều có thể 
 
 ### Tôi có thể thiết lập khoảng đệm ô bằng Microsoft Word không?
 Có, bạn có thể thiết lập khoảng đệm ô trong Microsoft Word, nhưng sử dụng Aspose.Words cho .NET cho phép thao tác tài liệu tự động và có thể lập trình được.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

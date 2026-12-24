@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้สไตล์และธีมใน Aspose.Words สำหรับ Java
-
 
 ## การแนะนำการใช้สไตล์และธีมใน Aspose.Words สำหรับ Java
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 คู่มือนี้ครอบคลุมพื้นฐานการใช้งานสไตล์และธีมใน Aspose.Words สำหรับ Java คุณได้เรียนรู้วิธีการดึงและคัดลอกสไตล์ จัดการธีม และแทรกตัวคั่นสไตล์เพื่อสร้างเอกสารที่ดึงดูดสายตาและมีการจัดรูปแบบที่ดี ทดลองใช้เทคนิคเหล่านี้เพื่อปรับแต่งเอกสารของคุณตามความต้องการของคุณ
 
-
 ## คำถามที่พบบ่อย
 
 ### ฉันจะดึงคุณสมบัติธีมใน Aspose.Words สำหรับ Java ได้อย่างไร
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### ฉันจะใช้ตัวคั่นสไตล์เพื่อสลับสไตล์ภายในย่อหน้าเดียวกันได้อย่างไร
 
 คุณสามารถแทรกตัวคั่นรูปแบบได้โดยใช้ `insertStyleSeparator` วิธีการของ `DocumentBuilder` ระดับ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

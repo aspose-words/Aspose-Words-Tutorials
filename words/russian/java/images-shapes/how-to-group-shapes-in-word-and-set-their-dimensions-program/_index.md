@@ -53,10 +53,6 @@ title: Как группировать фигуры в Word и задавать 
 url: /ru/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как группировать фигуры в Word и программно задавать их размеры
 
 Если вам нужно **как группировать фигуры в Word** и контролировать их точный размер, это руководство покажет полное, готовое к запуску решение. С помощью Aspose.Words for Java вы можете создать прямоугольник, эллипс, добавить их в `GroupShape`, а затем **как задать размеры фигуры** такие как ширина и высота в одном файле DOCX.
@@ -214,16 +210,9 @@ ellipse.getStroke().setWeight(2.0);
 
 Не стесняйтесь экспериментировать с различными типами фигур, размерами и позициями — группировка даёт мощный контроль над сложными макетами в документах Word.
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 Aspose.Words로 폰트를 다루는 방법 – 완전 가이�
 url: /ko/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 폰트 처리 방법 – 완전 가이드
 
 워드 문서가 서버에 설치되지 않은 글꼴을 참조하고 있을 때 **폰트를 어떻게 처리해야 할지** 궁금하셨나요? 문서 생성이나 변환을 Aspose.Words로 자동화할 때 많은 개발자가 겪는 상황입니다. 좋은 소식은—폰트 대체 이벤트를 모두 포착하고 직접 대응할 수 있다는 것입니다. 추측에 의존할 필요가 없습니다.
@@ -229,8 +225,3 @@ Aspose.Words를 활용한 Java에서 **폰트를 처리하는 방법**을 처음
 다음 도전 과제는? 모든 경고를 로깅하도록 콜백을 확장하거나, `FontSettings`로 맞춤 대체 규칙을 실험하거나, 이 로직을 실시간 문서 처리를 담당하는 Spring‑Boot 마이크로서비스에 통합해 보세요.
 
 행복한 코딩 되시고, 문서가 언제나 올바른 서체로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

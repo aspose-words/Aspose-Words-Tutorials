@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить поле
 
 ## Введение
@@ -96,14 +90,3 @@ Aspose.Words для .NET предлагает бесплатную пробну�
 
 ### Работает ли этот метод со всеми форматами документов Word?
 Да, он работает с DOCX, DOC и другими форматами Word, поддерживаемыми Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

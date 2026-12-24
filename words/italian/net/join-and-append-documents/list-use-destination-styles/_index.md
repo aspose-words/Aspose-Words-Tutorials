@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenco degli stili di destinazione
 
 ## Introduzione
@@ -100,15 +94,3 @@ ImportFormatOptions consente di specificare come gestire la formattazione durant
 
 ### Dove posso ottenere supporto per Aspose.Words?
 Puoi ottenere supporto da [Forum di Aspose.Words](https://forum.aspose.com/c/words/8), dove puoi porre domande e ottenere aiuto dalla community e dagli sviluppatori di Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

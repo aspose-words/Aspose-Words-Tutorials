@@ -44,10 +44,6 @@ title: docx を markdown に変換 – 画像抽出付き完全 Python ガイド
 url: /ja/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – 画像抽出付き完全 Python ガイド
 
 Word ファイルに埋め込まれた画像を失わずに **docx を markdown に変換** したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、変換時に画像が失われ、markdown に壊れたリンクや、最悪の場合画像が全く表示されないという壁にぶつかります。
@@ -234,8 +230,3 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

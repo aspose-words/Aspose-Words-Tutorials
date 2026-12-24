@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichendaten im Word-Dokument aktualisieren
 
 ## Einführung
@@ -132,14 +126,3 @@ Ja, Aspose.Words bietet die `Remove` Methode auf der `Bookmarks` Sammlung zum L�
 ### Gibt es Einschränkungen hinsichtlich des Lesezeicheninhalts?
 
 Sie können zwar Text und sogar formatiertes HTML in Lesezeichen einfügen, bei komplexen Objekten wie Bildern oder Tabellen kann es jedoch Einschränkungen geben. Weitere Informationen finden Sie in der Dokumentation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

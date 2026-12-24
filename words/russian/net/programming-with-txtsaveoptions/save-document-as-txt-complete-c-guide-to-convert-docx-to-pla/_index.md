@@ -26,10 +26,6 @@ title: Сохранить документ как TXT – Полное руко
 url: /ru/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как TXT – Полное руководство C# по конвертации DOCX в обычный текст
 
 Когда‑нибудь вам нужно было **save document as txt**, но вы не знали, как сохранить эти надоедливые уравнения? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке **convert docx to txt**, потому что встроенная функция Word «Сохранить как» либо искажает математику, либо полностью её удаляет.  
@@ -186,8 +182,3 @@ Aspose.Words учитывает кодировку документа. Если 
 Есть дополнительные вопросы о конвертации документов, лицензировании или пакетной обработке? Оставьте комментарий ниже, и happy coding! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

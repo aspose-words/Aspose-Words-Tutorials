@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Word-tabelcel met opvulling in Aspose.Words
 
 Aspose.Words voor .NET maakt het werken met Word-documenten een fluitje van een cent! Deze tutorial laat zien hoe je een Word-tabel maakt met een opgemaakte cel met aangepaste opvulling. Door gebruik te maken van de krachtige `DocumentBuilder` Met de klasse kunt u moeiteloos de opvulling voor tabelcellen definiëren en professioneel opgemaakte inhoud toevoegen. Of u nu de rapportgeneratie automatiseert, complexe tabellen bouwt of Word-sjablonen maakt, Aspose.Words voor .NET zorgt ervoor dat uw taken efficiënt en eenvoudig verlopen.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om het voorbeeld uit te voeren en Aspose.Words voor .NET te gebruiken:  
 
@@ -46,12 +34,3 @@ Volg deze stappen om het voorbeeld uit te voeren en Aspose.Words voor .NET te ge
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

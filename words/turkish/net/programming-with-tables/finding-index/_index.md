@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dizin Bulma
 
 ## giriiş
@@ -105,14 +99,3 @@ Aspose.Words çok sayıda tabloyu işleyebilir, ancak performans belgenin karma�
 
 ### Belirli bir hücrenin özelliklerini, hücrenin indeksini kullanarak değiştirebilir miyim?
 Evet, hücre dizinine sahip olduğunuzda metin, biçimlendirme ve daha fazlası gibi özelliklerini kolayca değiştirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

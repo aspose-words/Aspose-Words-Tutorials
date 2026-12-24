@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando marcadores no Aspose.Words para Java
-
 
 ## Introdução ao uso de marcadores no Aspose.Words para Java
 
@@ -122,14 +115,3 @@ Os marcadores são comumente usados para gerar índices, extrair conteúdo espec
 ### Onde posso encontrar mais informações sobre o Aspose.Words para Java?
 
 Para documentação detalhada e downloads, visite [Aspose.Words para documentação Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

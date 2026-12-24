@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menata Paragraf dan Teks dalam Dokumen
 
 ## Perkenalan
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Margin bawah dalam poin
 Dalam panduan lengkap ini, kami telah menjelajahi kemampuan hebat Aspose.Words untuk Java untuk menata paragraf dan teks dalam dokumen. Anda telah mempelajari cara membuat, memformat, dan menyempurnakan dokumen Anda secara terprogram, dari manipulasi teks dasar hingga fitur lanjutan. Aspose.Words untuk Java memberdayakan pengembang untuk mengotomatiskan tugas pemformatan dokumen secara efisien. Teruslah berlatih dan bereksperimen dengan berbagai fitur untuk menjadi ahli dalam menata dokumen dengan Aspose.Words untuk Java.
 
 Sekarang setelah Anda memiliki pemahaman yang mendalam tentang cara memberi gaya pada paragraf dan teks dalam dokumen menggunakan Aspose.Words untuk Java, Anda siap untuk membuat dokumen berformat indah yang disesuaikan dengan kebutuhan spesifik Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

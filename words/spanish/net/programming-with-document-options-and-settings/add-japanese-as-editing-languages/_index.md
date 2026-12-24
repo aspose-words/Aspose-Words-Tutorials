@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar japonés como idioma de edición
 
 ## Introducción
@@ -114,15 +108,3 @@ Aspose.Words para .NET ofrece una amplia gama de funciones, como generación, co
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words para .NET?
 Puede obtener soporte de la comunidad Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

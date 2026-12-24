@@ -36,10 +36,6 @@ title: 如何將 Word 另存為 PDF 並將 DOCX 轉換為 Markdown
 url: /zh-hant/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 儲存為 PDF 並將 DOCX 轉換為 Markdown
 
 如果您需要 **save Word as PDF** 同時將相同的 DOCX 檔案轉換為 Markdown，本教學會示範一個單一且可重複的工作流程。您將看到 Aspose.Words for Python 如何處理損毀的來源檔案、將方程式匯出為 LaTeX，並在 PDF 輸出中提供對浮動形狀的精細控制。
@@ -205,8 +201,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉換為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [在 C# 中將 Word 儲存為 PDF – 完整指南：將 DOCX 轉換為 PDF 並匯出形狀](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [如何從 Word 匯出 LaTeX 並將 DOCX 轉換為 Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

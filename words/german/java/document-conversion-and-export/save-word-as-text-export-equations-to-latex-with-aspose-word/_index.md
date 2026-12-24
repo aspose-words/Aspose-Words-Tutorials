@@ -23,10 +23,6 @@ title: Word als Text speichern – Gleichungen nach LaTeX exportieren mit As
 url: /de/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als Text speichern – Gleichungen nach LaTeX exportieren mit Aspose.Words
 
 Möchten Sie **Word als Text speichern**, dabei aber die lästigen Formeln intakt halten? Sie sind nicht allein. In vielen wissenschaftlichen Workflows ist das Endprodukt eine reine Textdatei, die dennoch LaTeX‑bereite Gleichungen enthält. Zum Glück macht Aspose.Words for Java das ganz einfach – setzen Sie die richtigen Optionen und lassen Sie die Bibliothek die schwere Arbeit erledigen.
@@ -153,8 +149,3 @@ Wir haben eine komplette, eigenständige Lösung gezeigt, um **Word als Text zu 
 Als Nächstes könnten Sie **export word equations latex** für andere Formate wie HTML oder Markdown erkunden oder den `OMathXml`‑Modus für benutzerdefinierte Gleichungs‑Verarbeitung ausprobieren. So oder so haben Sie jetzt ein zuverlässiges Fundament, um reichhaltige Word‑Dokumente in leichte, LaTeX‑bereite Textdateien zu verwandeln.
 
 Haben Sie Fragen oder stoßen auf eine eigenartige Gleichung, die sich nicht rendern lässt? Hinterlassen Sie einen Kommentar unten – und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,23 +70,11 @@ og_description: Active y personalice el color de las líneas de cuadrícula del 
 og_image_alt: Guía que muestra un documento de Word con un gráfico de columnas donde las líneas de cuadrícula principales del eje X primario están resaltadas con un color personalizado usando Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalice las líneas de cuadrícula del eje X en un gráfico de columnas usando Aspose.Words
 En este tutorial aprenderá cómo crear un documento de Word, insertar un gráfico de columnas, reemplazar sus datos predeterminados y luego habilitar las líneas de cuadrícula principales en el eje X primario. También verá cómo cambiar el color de línea de las líneas de cuadrícula para que coincida con su diseño. Siga el código paso a paso para obtener un control preciso sobre la visibilidad y el estilo de las líneas de cuadrícula del eje X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Utilice `horizontalAxis.Format.Stroke.Weight` y asigne un valor double (p. 
 
 **Q: ¿Puedo cambiar el patrón de guiones de las líneas de cuadrícula principales del eje X?**  
 A: Sí, establezca `horizontalAxis.Format.Stroke.DashStyle` a un valor del enumerado `DashStyle`, como `DashStyle.Dash` o `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

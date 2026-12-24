@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenco ordinato
 
 ## Introduzione
@@ -103,14 +97,3 @@ Sì, puoi continuare a numerare utilizzando lo stesso formato di elenco. Aspose.
 
 ### Come posso rimuovere il formato elenco?  
 È possibile rimuovere il formato dell'elenco chiamando `ListFormat.RemoveNumbers()`In questo modo gli elementi dell'elenco torneranno a essere paragrafi normali.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

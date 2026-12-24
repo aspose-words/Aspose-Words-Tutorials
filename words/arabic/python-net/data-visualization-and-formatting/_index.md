@@ -7,12 +7,7 @@ weight: 15
 url: /ar/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التصور البياني للبيانات وتنسيقها
-
 
 ## مقدمة إلى التصور البياني للبيانات وتنسيقها في دروس Aspose.Words
 
@@ -46,9 +41,3 @@ url: /ar/python-net/data-visualization-and-formatting/
 تعرف على كيفية الاستفادة من Office Math للتعبيرات الرياضية المتقدمة باستخدام Aspose.Words for Python. قم بإنشاء المعادلات وتنسيقها وإدراجها خطوة بخطوة.
 ### [إنشاء أشكال وتخطيطات مستندات مثيرة للإعجاب بصريًا](./document-shape-handling-formatting/)
 أنشئ تخطيطات مستندات مذهلة بصريًا باستخدام Aspose.Words for Python. تعرّف على كيفية إضافة الأشكال وتخصيص الأنماط وإدراج الصور وإدارة تدفق النص وتعزيز الجاذبية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

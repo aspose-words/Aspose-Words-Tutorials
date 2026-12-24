@@ -32,10 +32,6 @@ title: C#'ta grup şekilli docx nasıl oluşturulur ve etkileşimli kontroller n
 url: /tr/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta grup şekilli docx nasıl oluşturulur ve etkileşimli kontroller eklenir
 
 Programlı olarak **create group shape docx** dosyaları oluşturmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Ayrıca **insert ActiveX command button** kontrollerini nasıl **Markdown'ı bir Word belgesine yükleyeceğinizi** alt çizgi biçimlendirmesini kaybetmeden göreceksiniz. Eğitimin sonunda, vektör grafikleri, etkileşimli UI öğeleri ve markdown tabanlı içeriği birleştiren tam işlevsel bir `.docx` dosyanız olacak.
@@ -296,8 +292,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word'den markdown oluşturma – Tam C# Kılavuzu](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

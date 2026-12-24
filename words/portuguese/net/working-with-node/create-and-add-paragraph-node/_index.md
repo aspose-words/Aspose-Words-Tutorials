@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar e adicionar nó de parágrafo
 
 ## Introdução
@@ -90,14 +84,3 @@ Você pode obter suporte da comunidade Aspose e de sua equipe de suporte por mei
 
 ### O Aspose.Words para .NET pode lidar com documentos grandes?
 Com certeza! O Aspose.Words para .NET foi projetado para lidar com documentos grandes com eficiência, tornando-o ideal para aplicações de nível empresarial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

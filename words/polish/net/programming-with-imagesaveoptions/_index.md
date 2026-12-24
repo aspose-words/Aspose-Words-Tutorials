@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z obrazamizapiszopcje
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą ImageSaveOptions pomogą Ci opanować zaawansowane funkcje manipulacji obrazami w dokumentach Word. Te samouczki krok po kroku przeprowadzą Cię przez korzystanie z opcji zapisywania obrazów, w tym kompresji, wybierania formatu obrazu, ustawiania jakości obrazu i nie tylko. Dowiesz się, jak dostosować przetwarzanie obrazu podczas generowania lub konwertowania dokumentów, co zapewni Ci precyzyjną kontrolę nad wyglądem i rozmiarem obrazów w plikach Word.
@@ -31,13 +25,3 @@ Samouczki obejmują również podstawowe koncepcje manipulacji obrazami, w tym w
 | [Utwórz siatkę PNG z dokumentu Word – przewodnik krok po kroku](./create-png-grid-from-word-document-step-by-step-guide/) | Dowiedz się, jak wygenerować siatkę obrazów PNG z dokumentu Word, używając Aspose.Words dla .NET w prostym przewodniku krok po kroku. |
 | [Jak ustawić rozdzielczość przy konwertowaniu Word na PNG – Kompletny przewodnik](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Dowiedz się, jak ustawić rozdzielczość przy konwertowaniu dokumentu Word do obrazu PNG w C# przy użyciu Aspose.Words. |
 | [Konwertuj docx do png – Kompletny przewodnik krok po kroku](./convert-docx-to-png-complete-step-by-step-guide/) | Dowiedz się, jak przekonwertować plik docx na obraz PNG, korzystając z Aspose.Words dla .NET, w pełnym przewodniku krok po kroku. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

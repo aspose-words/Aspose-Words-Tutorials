@@ -24,10 +24,6 @@ title: DOCX mentése TXT-ként – Gyors C# útmutató LaTeX matematikai exportt
 url: /hu/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése TXT‑ként – Teljes C# oktatóanyag (LaTeX matematikai exportálással)
 
 Valaha is elgondolkodtál, hogyan **save docx as txt** anélkül, hogy elveszítenéd a órákig írt matematikát? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy egyszerű szöveges kiíratásra egy Word-fájlból *és* egy tiszta LaTeX ábrázolásra a benne lévő egyenletekről. Ebben az útmutatóban egy tömör, termelés‑kész megoldáson vezetünk végig, amely mindkettőt megvalósítja.
@@ -188,8 +184,3 @@ Most bemutattuk, hogyan **save docx as txt** úgy, hogy minden egyenletet LaTeX 
 Következő lépések? Próbáld meg összekapcsolni ezt a konverziót egy statikus weboldalkészítővel, hogy automatikusan LaTeX‑kész dokumentációt építs, vagy a TXT kimenetet egy egyedi elemzőbe tápláld, amely csak az egyenleteket vonja ki egy matematikára fókuszáló adatbázishoz. Továbbá felfedezheted a **convert word file txt** lehetőséget többnyelvű korpuszokhoz, vagy kísérletezhetsz a `convert word math latex` kapcsolóval összetett kutatási dolgozatoknál.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg a saját módosításaidat. Boldog kódolást, és legyenek a szövegfájljaid mindig tiszták, a LaTeX‑ed hibátlan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

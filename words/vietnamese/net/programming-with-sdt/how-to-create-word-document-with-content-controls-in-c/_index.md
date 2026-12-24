@@ -36,10 +36,6 @@ title: Cách tạo tài liệu Word với các điều khiển nội dung trong 
 url: /vi/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word với các control nội dung trong C#
 
 Nếu bạn cần **tạo tài liệu word** có chứa các control nội dung có cấu trúc, hướng dẫn này sẽ chỉ cho bạn cách thêm một thẻ plain‑text, **đặt văn bản placeholder**, và **lưu tài liệu dưới dạng docx** bằng Aspose.Words cho .NET. Ví dụ được cung cấp có thể chạy đầy đủ và minh họa cách tiếp cận được khuyến nghị cho việc tạo Word một cách lập trình.
@@ -237,14 +233,8 @@ Hãy thử nghiệm các loại thẻ và thông điệp placeholder khác nhau 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

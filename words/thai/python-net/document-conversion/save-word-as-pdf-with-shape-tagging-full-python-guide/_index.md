@@ -47,10 +47,6 @@ title: บันทึก Word เป็น PDF พร้อมการแท�
 url: /th/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF พร้อมการแท็กรูปทรง – คู่มือ Python เต็มรูปแบบ
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น PDF** อย่างไรให้รูปทรงที่ลอยอยู่ยังคงเข้าถึงได้? คุณไม่ได้เป็นคนเดียว ในสภาพแวดล้อมที่ต้องปฏิบัติตามข้อกำหนดอย่างเข้มงวด PDF ธรรมดาอาจไม่พอ—เครื่องอ่านหน้าจอต้องการแท็กที่เหมาะสม โดยเฉพาะรูปทรงที่ลอยเหนือข้อความ  
@@ -234,8 +230,3 @@ python convert_to_accessible_pdf.py
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

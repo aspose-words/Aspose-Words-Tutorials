@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompleksowy przewodnik — Tworzenie dokumentów Word za pomocą Pythona
 
 ## Wstęp
@@ -172,14 +166,3 @@ Tak, Aspose.Words for Python obsługuje funkcję korespondencji seryjnej. Ta fun
 ### 8. Czy Aspose.Words dla języka Python nadaje się do generowania złożonych dokumentów z wieloma sekcjami i nagłówkami?
 
 Tak, Aspose.Words for Python jest przeznaczony do obsługi złożonych dokumentów z wieloma sekcjami, nagłówkami, stopkami i ustawieniami stron. Możesz programowo tworzyć i modyfikować strukturę dokumentu według potrzeb.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

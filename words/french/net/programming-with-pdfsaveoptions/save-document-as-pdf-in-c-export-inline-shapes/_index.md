@@ -44,10 +44,6 @@ title: Enregistrer le document au format PDF en C# – Exporter les formes en li
 url: /fr/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format PDF en C# – Exporter les formes en ligne
 
 Vous vous êtes déjà demandé comment **save document as PDF** directement depuis C# sans perdre la mise en page des images flottantes ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsqu'un fichier Word contient des images ou des zones de texte qui flottent au-dessus du texte — ces éléments disparaissent souvent ou se déplacent lorsque vous appelez simplement `doc.Save("output.pdf")`.  
@@ -249,8 +245,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [enregistrer docx en pdf avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

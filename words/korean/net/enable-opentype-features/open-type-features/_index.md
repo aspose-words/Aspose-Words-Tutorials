@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 오픈형 특징
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words는 .NET Framework, .NET Core, .NET Standard를 포함한 다양한 
 
 ### 구매하기 전에 Aspose.Words를 어떻게 사용할 수 있나요?
 무료 평가판을 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/) 임시 면허를 요청합니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

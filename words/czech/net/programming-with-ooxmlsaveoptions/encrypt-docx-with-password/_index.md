@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrovat Docx heslem
 
 ## Zavedení
@@ -100,15 +94,3 @@ Pokud zapomenete heslo, neexistuje způsob, jak obnovit zašifrovaný dokument p
 ### Podporuje Aspose.Words pro .NET dávkové šifrování více dokumentů?
 
 Ano, můžete napsat skript pro procházení více dokumentů a použití šifrování na každý z nich pomocí stejných kroků popsaných v tomto tutoriálu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

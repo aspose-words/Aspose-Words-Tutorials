@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Woorden van talen afbreken
 
 ## Invoering
@@ -83,14 +77,3 @@ Ja, Aspose.Words voor .NET ondersteunt zowel .NET Framework als .NET Core.
 
 ### Hoe kan ik meerdere talen in één document verwerken?
 U kunt meerdere afbrekingswoordenboeken registreren, zoals in het voorbeeld wordt getoond. Aspose.Words verwerkt ze vervolgens op de juiste manier.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

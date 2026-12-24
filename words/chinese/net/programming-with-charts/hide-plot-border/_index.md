@@ -45,23 +45,11 @@ og_description: 使用 Aspose.Words for .NET 在 Word 柱形图中去除绘图�
 og_image_alt: 指南展示使用 Aspose.Words for .NET 的 Word 文档，其中柱形图的绘图区边框已隐藏，但坐标轴线仍然可见。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 隐藏柱形图的绘图区边框
 在本教程中，您将学习如何生成 Word 文档，插入柱形图，填充示例数据，然后隐藏图表的绘图区边框并保留坐标轴线可见。逐步代码演示每个操作，最后保存文档，让您立即看到效果。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 是的，`Stroke` 属性独立于 `ChartType`，将其 `Weight` 设为 0 可�
 
 **Q: 在调用 `columnChart.Series.Clear()` 后，是否需要在保存文档前刷新图表？**  
 A: 不需要额外的刷新；清除系列并添加新系列会在内部更新图表，`wordDoc.Save(...)` 会将当前状态写入 .docx 文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

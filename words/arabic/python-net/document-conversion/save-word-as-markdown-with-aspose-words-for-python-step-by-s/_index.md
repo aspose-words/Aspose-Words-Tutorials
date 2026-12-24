@@ -55,10 +55,6 @@ title: حفظ Word كـ Markdown باستخدام Aspose.Words للبايثون 
 url: /ar/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ Markdown باستخدام Aspose.Words for Python – دليل كامل
 
 إذا كنت بحاجة إلى **حفظ Word كـ Markdown**، فإن هذا الدرس يوضح لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية تحويل ملف DOCX إلى ملف markdown (`.md`)، وتصدير Word إلى markdown، ومعالجة الفقرات الفارغة بالطريقة التي تتوقعها معظم أدوات التوثيق. في نهاية الدليل يمكنك تشغيل سكريبت Python واحد ينتج markdown نظيفًا من أي مستند Word.
@@ -265,8 +261,3 @@ else:
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

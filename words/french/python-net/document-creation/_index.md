@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de documents
-
 
 La création de documents est un aspect fondamental du traitement de texte et du traitement de documents. Aspose.Words pour Python propose des tutoriels complets sur la création de documents, permettant aux développeurs de générer efficacement des documents professionnels par programmation.
 
@@ -36,13 +29,3 @@ Créez des documents Word dynamiques en Python avec Aspose.Words. Automatisez le
 
 ### [Créer des documents conformes PDF/UA avec Aspose.Words Python – Guide complet](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 Apprenez à générer des documents PDF/UA conformes en Python avec Aspose.Words, incluant les meilleures pratiques et exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

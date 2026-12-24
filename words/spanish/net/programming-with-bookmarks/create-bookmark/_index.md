@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un marcador en un documento de Word
 
 ## Introducción
@@ -142,14 +136,3 @@ Sí, Aspose.Words admite marcadores en varios formatos, incluidos DOCX, HTML y E
 ### ¿Cómo puedo asegurarme de que los marcadores aparezcan correctamente en el PDF?
 
 Asegúrese de definir el `BookmarksOutlineLevels` correctamente en el `PdfSaveOptions`Esto garantiza que los marcadores se incluyan en el esquema del PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

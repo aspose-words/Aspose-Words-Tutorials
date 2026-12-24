@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूची स्रोत स्वरूपण रखें
 
 ## परिचय
@@ -94,14 +88,3 @@ Aspose.Words दस्तावेज़ हेरफेर के लिए क
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ यहां देख सकते हैं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

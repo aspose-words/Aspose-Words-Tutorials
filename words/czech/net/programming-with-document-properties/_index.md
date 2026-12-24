@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s vlastnostmi dokumentu
 
 Výukové programy Aspose.Words pro .NET o zpracování textu s vlastnostmi dokumentů poskytují podrobný pohled na správu vlastností dokumentů ve vašich projektech. V těchto výukových programech se naučíte, jak přistupovat k vlastnostem, jako je název, autor, klíčová slova atd., upravovat je a mazat, abyste si mohli dokumenty Word přizpůsobit. Také se naučíte, jak přidávat vlastní vlastnosti podle svých specifických potřeb.
@@ -33,13 +27,3 @@ Ať už jste začátečník nebo zkušený vývojář, tutoriály Aspose.Words p
 | [Převod mezi měrnými jednotkami](./convert-between-measurement-units/) | Naučte se, jak převádět měrné jednotky v Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu k nastavení okrajů, záhlaví a zápatí dokumentu v palcích a bodech. |
 | [Používejte řídicí znaky](./use-control-characters/) | Zjistěte, jak automatizovat úlohy s dokumenty Wordu pomocí Aspose.Words pro .NET. Tato příručka se zabývá nastavením, nahrazováním textu a dalšími funkcemi, které zefektivní váš pracovní postup. |
 | [Jak spočítat stránky v dokumentu Word – Obnovit a spočítat](./how-to-count-pages-in-a-word-document-recover-count/) | Naučte se, jak pomocí Aspose.Words pro .NET zjistit počet stránek v dokumentu Word a provést jejich obnovu. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

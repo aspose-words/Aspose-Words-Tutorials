@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit OleObjects und ActiveX
-
 
 Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit OLE- und ActiveX-Objekten führen Sie durch die verschiedenen Funktionen und Techniken zur effektiven Bearbeitung von OLE- und ActiveX-Objekten in Ihren Word-Dokumenten. In diesen Tutorials lernen Sie, wie Sie OLE- und ActiveX-Objekte wie Diagramme, Tabellen und ActiveX-Steuerelemente in Ihre Word-Dokumente einfügen, auschecken, aktualisieren und löschen. Sie erfahren außerdem, wie Sie das Erscheinungsbild und Verhalten dieser Objekte anpassen und wie Sie mit Fehlern und Ausnahmen im Zusammenhang mit OLE- und ActiveX-Objekten umgehen.
 
@@ -37,13 +30,3 @@ Diese Tutorials bieten Ihnen eine praktische Schritt-für-Schritt-Anleitung zur 
 | [Word-Dokument programmgesteuert erstellen und ActiveX-Schaltfläche hinzufügen](./create-word-document-programmatically-and-add-activex-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument programmgesteuert erstellen und eine ActiveX-Schaltfläche hinzufügen. |
 | [Wie man ein Word-Dokument in C# mit einer ActiveX-Befehlsschaltfläche erstellt](./how-to-create-word-document-c-with-an-activex-command-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument in C# erstellen und eine ActiveX-Befehlsschaltfläche hinzufügen. |
 | [Wie man das Forms2Ole-Steuerelement in Word mit C# und Aspose.Words einfügt](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET das Forms2Ole-Steuerelement in ein Word-Dokument einfügen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

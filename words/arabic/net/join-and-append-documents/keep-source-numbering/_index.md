@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على ترقيم المصدر
 
 ## مقدمة
@@ -99,15 +93,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.KeepSourceNumbering.docx");
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Words لـ .NET؟
 قم بزيارة [التوثيق](https://reference.aspose.com/words/net/) للحصول على أدلة شاملة ومراجع API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

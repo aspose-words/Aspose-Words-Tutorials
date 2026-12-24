@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw względną pozycję poziomą lub pionową
 
 ## Wstęp
@@ -109,14 +103,3 @@ Aspose.Words został zaprojektowany przede wszystkim dla platformy .NET, ale dos
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?  
 Aby uzyskać bardziej szczegółowe informacje, zapoznaj się z dokumentacją Aspose.Words [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

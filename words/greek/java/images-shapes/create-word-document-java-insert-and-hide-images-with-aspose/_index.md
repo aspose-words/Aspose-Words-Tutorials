@@ -70,10 +70,6 @@ title: Δημιουργία εγγράφου Word με Java – Εισαγωγή
 url: /el/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Java – Εισαγωγή και Απόκρυψη Εικόνων με Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Word document java** έργα που χρειάζεται να ενσωματώσουν ένα λογότυπο αλλά να το κρατούν αόρατο για τον αναγνώστη; Δεν είστε μόνοι. Είτε δημιουργείτε συμβάσεις, εκθέσεις ή επιστολές συγχώνευσης αλληλογραφίας, η δυνατότητα να **insert image into docx** και στη συνέχεια **hide image in word** μπορεί να είναι πραγματικός σωτήρας.
@@ -255,14 +251,8 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 ![Διάγραμμα που απεικονίζει τη ροή δημιουργίας εγγράφου Word, εισαγωγής εικόνας, απόκρυψής της και αποθήκευσης του αρχείου](image.png)
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何建立帶文字控制項的空白 Word 文件
 url: /zh-hant/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立一個空白的 Word 文件並加入文字內容控制項
 
 如果您需要以程式方式 **建立一個空白的 Word 文件**，本教學將一步步示範。您將會看到如何加入純文字控制項、設定佔位文字，最後 **將 docx 檔案儲存** 到磁碟。
@@ -198,8 +194,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

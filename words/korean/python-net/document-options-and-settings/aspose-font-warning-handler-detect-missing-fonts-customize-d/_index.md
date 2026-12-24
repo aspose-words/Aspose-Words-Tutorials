@@ -28,10 +28,6 @@ title: Aspose 폰트 경고 핸들러 – 누락된 폰트 감지 및 문서 로
 url: /ko/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – 누락된 폰트 감지 및 문서 로드 맞춤화
 
 문서 레이아웃을 망치기 전에 **Aspose Font Warning Handler**를 활용해 **누락된 폰트를 감지**하는 방법이 궁금하셨나요? 이번 튜토리얼에서는 Python으로 작성된 간단한 워닝 핸들러를 사용해 Aspose.Words에서 **문서 로드를 맞춤화**하는 방법을 보여드립니다.  
@@ -232,8 +228,3 @@ First page rendered to first_page.png
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

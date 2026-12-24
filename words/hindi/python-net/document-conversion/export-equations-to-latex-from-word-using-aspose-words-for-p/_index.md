@@ -39,10 +39,6 @@ title: Aspose.Words for Python का उपयोग करके Word से �
 url: /hi/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX में समीकरण निर्यात करना Aspose.Words for Python का उपयोग करके
 
 यदि आपको Microsoft Word फ़ाइल से **LaTeX में समीकरण निर्यात** करने की आवश्यकता है, तो यह गाइड आपको Aspose.Words for Python के साथ इसे कैसे करना है, बिल्कुल दिखाता है। चाहे आप एक शोध पत्र तैयार कर रहे हों, एक static‑site जेनरेटर बना रहे हों, या दस्तावेज़ीकरण पाइपलाइन को स्वचालित कर रहे हों, आप कुछ ही कोड लाइनों के साथ *Word समीकरणों को LaTeX में बदल* सकते हैं।
@@ -193,8 +189,3 @@ for doc_file in source_dir.glob("*.docx"):
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
 - [DOCX को Markdown में बदलें – Aspose.Words के साथ Math समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

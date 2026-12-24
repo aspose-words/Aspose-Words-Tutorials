@@ -64,10 +64,6 @@ title: Αποθήκευση DOCX ως Markdown – Πλήρης Οδηγός Jav
 url: /el/java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση DOCX ως Markdown – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **save docx as markdown** χωρίς να χάσετε τη δομή των πινάκων σας; Δεν είστε ο μόνος που το σκέφτεται. Είτε χτίζετε έναν στατικό γεννήτρια ιστοσελίδων, μια γραμμή τεκμηρίωσης, ή απλώς χρειάζεστε έναν γρήγορο τρόπο να μετατρέψετε μια αναφορά Word σε αρχείο Markdown, η σωστή προσέγγιση μπορεί να σας εξοικονομήσει ώρες χειροκίνητης προσαρμογής.
@@ -233,8 +229,3 @@ public class DocxToMarkdown {
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [αποθήκευση docx ως markdown – Πλήρης Οδηγός C# με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

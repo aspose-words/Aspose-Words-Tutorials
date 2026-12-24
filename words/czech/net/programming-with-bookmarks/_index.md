@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu se záložkami
-
 
 Výukové programy Aspose.Words pro .NET vás provedou různými funkcemi a programovacími technikami pro zpracování textu se záložkami v dokumentech Word. V těchto výukových programech se naučíte, jak vytvářet, přejmenovávat, mazat a procházet záložky. Také se dozvíte, jak extrahovat a nahrazovat obsah záložek a také jak přidávat dynamické záložky a používat je ke generování vlastních sestav.
 
@@ -34,14 +27,3 @@ Dodržováním těchto návodů budete schopni efektivně manipulovat se zálož
 | [Zobrazit/skrýt obsah uložený v záložkách v dokumentu Word](./show-hide-bookmarked-content/) | Naučte se, jak zobrazit a skrýt obsah záložek v dokumentech Word pomocí Aspose.Words pro .NET s tímto podrobným návodem krok za krokem. |
 | [Rozmotání v dokumentu Word](./untangle/) | Zvládněte rozmotávání záložek v dokumentech Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem krok za krokem. Ideální pro vývojáře .NET. |
 | [Smazat řádek podle záložky v dokumentu Word](./delete-row-by-bookmark/) | Naučte se, jak odstranit řádek podle záložky v dokumentu Word pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu pro efektivní správu dokumentů. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

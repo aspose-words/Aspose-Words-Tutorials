@@ -31,10 +31,6 @@ title: Hur man infogar en innehållskontroll och sätter platshållartext i Java
 url: /sv/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar innehållskontroll, anger platshållartextord i Java
 
 Om du behöver **hur man infogar innehållskontroll** i en Word‑fil, visar den här handledningen en komplett, färdig‑att‑köra lösning. Du lär dig hur du lägger till en redigerbar StructuredDocumentTag, ger den en meningsfull titel och **anger platshållartextord** som visas när taggen är tom.
@@ -183,8 +179,6 @@ Platshållaren “Enter text here” visas i ljusgrått. När du klickar i rutan
 
 ## Sammanfattning av den kompletta lösningen
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -192,8 +186,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Docx opslaan als txt en Word‑vergelijkingen exporteren naar LaTeX
 url: /nl/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als txt en Word‑vergelijkingen exporteren naar LaTeX
 
 Heb je ooit **docx opslaan als txt** moeten doen, maar tegelijk die vervelende Word‑vergelijkingen intact willen houden? Je bent niet de enige die zich hieraan heeft gebeten. In veel automatiserings‑pipelines is een platte‑tekst dump nodig voor downstream verwerking, maar de vergelijkingen moeten overleven – bij voorkeur als LaTeX zodat ze later gerenderd kunnen worden.
@@ -184,8 +180,3 @@ Heb je de basis onder de knie? Vervolgens kun je:
 * Batch‑conversies automatiseren over een map documenten.  
 
 Voel je vrij om te experimenteren met de optionele instellingen hierboven, en laat een reactie achter als je ergens vastloopt. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

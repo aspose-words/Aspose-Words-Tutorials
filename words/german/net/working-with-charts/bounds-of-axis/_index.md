@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Dokument mit Diagrammen mit Aspose.Words
 
 Dieses Tutorial zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit einem Diagramm erstellen. Sie lernen, ein Säulendiagramm einzufügen, vorhandene Reihen zu löschen, neue Daten hinzuzufügen und die Grenzen der Y-Achse anzupassen. Mit Schritt-für-Schritt-Anleitungen, einschließlich Initialisierung, Datenmanipulation und Speichern des Dokuments als DOCX-Datei, vereinfacht diese Anleitung die Arbeit mit Diagrammen in Aspose.Words für .NET. Ob Sie professionelle Berichte oder dynamische Datenvisualisierungen entwickeln – dieses Beispiel erleichtert Ihnen den Einstieg.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 1. Laden Sie Aspose.Words für .NET herunter  
@@ -48,12 +36,3 @@ Dieses Tutorial zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit 
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

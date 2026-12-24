@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение Word с паролем и расширенными параметрами – Aspose.Words for Java
 
 В современных Java‑приложениях **сохранение Word с паролем** является распространённой задачей по защите конфиденциального контента. Aspose.Words for Java не только позволяет шифровать документы, но и предоставляет тонкую настройку сжатия метафайлов, пунктов‑картинок и многих других параметров сохранения. В этом пошаговом руководстве мы рассмотрим самые полезные *расширенные параметры сохранения*, которые можно применить с помощью API Aspose.Words для Java.
@@ -166,11 +160,3 @@ public void doNotSavePictureBullet() throws Exception {
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

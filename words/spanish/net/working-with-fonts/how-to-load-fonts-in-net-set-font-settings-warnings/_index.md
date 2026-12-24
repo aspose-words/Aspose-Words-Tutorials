@@ -48,10 +48,6 @@ title: Cómo cargar fuentes en .NET – Configurar ajustes de fuentes y adverten
 url: /es/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar fuentes en .NET – Configurar ajustes de fuentes y advertencias
 
 ¿Alguna vez te has preguntado **cómo cargar fuentes** en un documento .NET sin volverte loco? No eres el único. Glifos faltantes, sustituciones silenciosas y advertencias crípticas pueden convertir un simple generador de informes en una pesadilla.  
@@ -249,8 +245,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Configurar carpetas de fuentes del sistema y carpeta personalizada](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Cómo detectar fuentes en Aspose.Words – Manejar advertencias y configuraciones](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

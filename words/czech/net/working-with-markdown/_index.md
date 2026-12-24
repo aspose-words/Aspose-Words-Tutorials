@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí Markdownu
-
 
 Zpracování textu pomocí Markdownu poskytuje komplexní zdroj pro výuku práce s formátem Markdown pomocí knihovny Aspose.Words pro .NET. Výukové programy poskytují podrobná vysvětlení, kompletní zdrojový kód a praktické příklady pro manipulaci a generování dokumentů Markdown, včetně importu souborů Markdown, převodu dokumentů Word do Markdownu, úpravy stylů Markdownu, exportu do PDF atd., dalších formátů a mnoha dalších. Tento zdroj je nezbytný pro vývojáře, kteří chtějí zvládnout používání Markdownu s Aspose.Words pro .NET a plně využít jeho pokročilých funkcí pro generování textového obsahu.
 
@@ -40,13 +33,3 @@ Zpracování textu pomocí Markdownu poskytuje komplexní zdroj pro výuku prác
 | [Číst dokument Markdownu](./read-markdown-document/) | Naučte se, jak číst a manipulovat s dokumenty Markdown pomocí Aspose.Words pro .NET s tímto podrobným návodem krok za krokem. Ideální pro vývojáře všech úrovní. |
 | [Důrazy](./emphases/) | Naučte se, jak vytvořit zvýrazněný text v Markdownu pomocí Aspose.Words pro .NET. Tato příručka se zabývá tučným písmem, kurzívou a kombinovaným písmem s podrobnými pokyny. |
 | [Použít zdroj varování](./use-warning-source/) | Zvládněte Aspose.Words pro .NET s tímto podrobným návodem k použití třídy WarningSource pro zpracování varování v Markdownu. Ideální pro vývojáře v C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hoe een Word-document digitaal te ondertekenen met Java
 url: /nl/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word-document digitaal te ondertekenen met Java
 
 Als u een **Word-document digitaal wilt ondertekenen** in een Java-toepassing, laat deze gids u de exacte stappen zien. U ziet hoe u een **digitale handtekening voor een Word‑bestand** kunt toevoegen en veilig **een digitale handtekening aan een docx kunt toevoegen** met GroupDocs.Signature (of een vergelijkbare bibliotheek).  
@@ -270,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

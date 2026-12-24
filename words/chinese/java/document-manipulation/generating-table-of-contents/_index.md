@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中生成目录
-
 
 ## Aspose.Words for Java 中目录生成简介
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 现在，您的文档中已经有了自定义的目录，其中的制表位已调整以便页码对齐。
 
-
 ## 结论
 
 在本教程中，我们探索了如何使用 Aspose.Words for Java（一个功能强大的 Word 文档处理库）生成目录 (TOC)。结构良好的目录对于组织和浏览冗长的文档至关重要，而 Aspose.Words 提供了轻松创建和自定义目录的工具。
@@ -108,14 +100,3 @@ doc.save("output.docx");
 ### 我可以更改特定目录条目的制表位位置吗？
 
 是的，如上面的代码示例所示，您可以通过遍历段落并相应地修改制表位来更改特定目录条目的制表位位置。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

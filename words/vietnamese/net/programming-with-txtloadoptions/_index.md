@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Txtloadoptions
 
 Hướng dẫn Aspose.Words for .NET hướng dẫn bạn qua các tính năng và khía cạnh khác nhau của Words Processing với Aspose.Words, một thư viện mạnh mẽ để xử lý tài liệu Word. Hướng dẫn "Words Processing với TxtLoadOptions" cho bạn biết cách tải và thao tác các tệp văn bản trong Aspose.Words. Bạn sẽ học cách chỉ định các tùy chọn tải, trích xuất văn bản từ tệp văn bản và chèn vào tài liệu Word, cùng các thao tác xử lý văn bản khác.
@@ -27,14 +21,3 @@ Bằng cách sử dụng Aspose.Words, bạn có thể tự động hóa hiệu 
 | [Phát hiện số có khoảng trắng](./detect-numbering-with-whitespaces/) | Khám phá cách sử dụng Aspose.Words cho .NET để phát hiện việc đánh số có khoảng trắng trong tài liệu văn bản thuần túy và đảm bảo danh sách của bạn được nhận dạng chính xác. |
 | [Xử lý tùy chọn khoảng trống](./handle-spaces-options/) | Tìm hiểu cách xử lý khoảng trắng đầu và cuối trong tài liệu văn bản với Aspose.Words cho .NET. Hướng dẫn này cung cấp hướng dẫn dọn dẹp định dạng văn bản. |
 | [Hướng văn bản tài liệu](./document-text-direction/) | Tìm hiểu cách thiết lập hướng văn bản tài liệu trong Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. Hoàn hảo để xử lý các ngôn ngữ từ phải sang trái. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

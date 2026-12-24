@@ -37,10 +37,6 @@ title: Cara membuat dokumen kosong dan menambahkan bentuk ke Word
 url: /id/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen kosong dan menambahkan bentuk ke Word
 
 Jika Anda perlu **create blank document** dan kemudian memperkaya dengan grafik, panduan ini menunjukkan secara tepat cara melakukannya. Kami akan memandu pembuatan file Word dari awal dan **add shapes to Word**, termasuk **how to insert triangle** shape, menggunakan Aspose.Words for Java.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Buat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

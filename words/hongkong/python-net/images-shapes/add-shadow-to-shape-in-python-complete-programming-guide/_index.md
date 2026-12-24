@@ -47,10 +47,6 @@ title: 在 Python 中為形狀添加陰影 – 完整程式設計指南
 url: /zh-hant/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中為形狀添加陰影 – 完整程式指南
 
 有沒有想過在自動化報告時，**如何為 Word 文件中的形狀添加陰影**？你並不是唯一的疑問。加入細緻的投影可以讓矩形更突出，將平淡的文字區塊變成吸引讀者目光的視覺提示。  
@@ -202,8 +198,3 @@ license.set_license("Aspose.Words.lic")
 
 - [在 Word 中使用 Aspose.Words 建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [使用 Java 建立 Word 文件 – 添加帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta intestazione, piè di pagina, segnalibri del documento Word in un documento PDF
 
 ## Introduzione
@@ -97,14 +91,3 @@ Se il documento non contiene segnalibri, il PDF verrà generato senza alcun cont
 ### Posso usare questo metodo per altri tipi di documenti come DOCX o RTF?
 
 Sì, Aspose.Words per .NET supporta vari tipi di documenti, tra cui DOCX, RTF e altri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

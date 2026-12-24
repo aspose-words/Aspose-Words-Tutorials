@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır Biçimi Sayfalar Arası Kesmeyi Devre Dışı Bırak
 
 ## giriiş
@@ -93,14 +87,3 @@ Bir satırın sayfalar arasında geçişe izin verip vermediğini şuraya erişe
 
 ### Bu ayarı bir belgedeki tüm tablolara uygulamanın bir yolu var mı?  
 Evet, belgedeki tüm tablolar arasında dolaşabilir ve bu ayarı her birine uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

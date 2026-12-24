@@ -25,10 +25,6 @@ title: DOCX mentése TXT‑ként – Word‑matematikai képletek exportálása 
 url: /hu/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑ban
 
 Valaha szükséged volt **docx mentése txt‑ként**, de meg akartad tartani azokat a csinos Office Math egyenleteket is? Nem vagy egyedül. Sok projektben—tudományos dolgozatok, automatizált jelentéscsővezetékek vagy gyors előnézetek—szeretnél egy egyszerű szöveges verziót a Word fájlból, miközben a matematikát egy LaTeX‑nek megfelelő formátumban őrzöd.
@@ -158,8 +154,3 @@ Ezek a forgatókönyvek mind ugyanazt az alapötletet használják: konfiguráld
 ### TL;DR
 
 Bemutattuk, hogyan **mentheted a docx‑et txt‑ként**, miközben **Word‑ot LaTeX‑be konvertálod** minden Office Math objektum esetén, ezzel hatékonyan válaszolva a **hogyan exportálj matematikát** és **hogyan exportálj egyenleteket LaTeX‑be** kérdésekre C#‑ban. A teljes, futtatható példát a fenti kódrészletek tartalmazzák, és az opcionális ellenőrzési lépéssel biztos lehetsz a konverzió sikerességében. Nyugodtan módosítsd a beállításokat a saját munkafolyamatodhoz, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

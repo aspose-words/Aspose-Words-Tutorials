@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή πίνακα στα περιεχόμενα
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.AutoFitTableToContents.docx");
 
 ### Πώς μπορώ να ξέρω αν η αυτόματη προσαρμογή ήταν επιτυχής;
 Ανοίξτε το αποθηκευμένο έγγραφο και ελέγξτε τη διάταξη του πίνακα. Θα πρέπει να προσαρμόζεται ανάλογα με το περιεχόμενο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

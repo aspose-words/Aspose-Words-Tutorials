@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vertikálního a horizontálního slučování buněk v tabulkách s Aspose.Words v Javě
 
 ## Zavedení
@@ -197,13 +190,3 @@ A2: Aspose.Words zpracovává formátování konzistentně napříč formáty. P
 
 **Q3: Existují nějaká omezení pro slučování buněk s obrázky nebo složitým obsahem?**
 A3: Základní text funguje bez problémů, ale ujistěte se, že všechny složité prvky si během procesu sloučení zachovají svůj formát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

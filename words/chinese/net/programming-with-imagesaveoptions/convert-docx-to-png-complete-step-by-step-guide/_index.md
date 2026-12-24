@@ -50,10 +50,6 @@ title: 将 docx 转换为 png – 完整的分步指南
 url: /zh/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 png – 完整分步指南
 
 是否曾经需要 **convert docx to png** 但不确定该使用哪个 API 调用？你并不孤单——许多开发者在需要为 Word 报告生成缩略图或在网页画廊中嵌入逐页图像时都会遇到这个难题。
@@ -227,8 +223,3 @@ YOUR_DIRECTORY/Images/
 - [如何在将 Word 转换为 PNG 时设置 DPI – 完整 C# 指南](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [保存 Word 图像 – 使用 Aspose 将 Word 转换为 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

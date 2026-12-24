@@ -22,10 +22,6 @@ title: Comment détecter les polices dans Aspose.Words – Gérer les avertissem
 url: /fr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment détecter les polices dans Aspose.Words – Gérer les avertissements et les paramètres
 
 Vous vous êtes déjà demandé **comment détecter les polices** dans un document Word avant qu’il ne passe en production ? Vous n’êtes pas seul. Des polices manquantes peuvent provoquer des cauchemars de mise en page, et sans avertissements appropriés vous pourriez livrer un PDF ou un DOCX défectueux sans même vous en rendre compte.  
@@ -185,8 +181,3 @@ Avec ces éléments en place, vous pouvez traiter les documents Word en toute co
 - Automatisez la vérification des avertissements dans un pipeline CI/CD afin de bloquer les versions contenant des problèmes de police—parfait pour les équipes qui **gèrent les avertissements** comme partie des portes de qualité.
 
 Vous avez d’autres questions sur les **paramètres de police Aspose** ou besoin d’aide pour intégrer cela dans un service plus vaste ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

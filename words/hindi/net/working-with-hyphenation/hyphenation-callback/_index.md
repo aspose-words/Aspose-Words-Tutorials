@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाइफ़नेशन कॉलबैक
-
 
 ## परिचय
 
@@ -155,14 +148,3 @@ Aspose.Words एक निःशुल्क परीक्षण प्रद�
 
 ### यदि हाइफ़नेशन शब्दकोश गायब हो तो क्या होगा?
 यदि शब्दकोश गायब है, तो `RequestDictionary` विधि एक अपवाद फेंकती है, जिसे आप उपयोगकर्ता को सूचित करने या फ़ॉलबैक प्रदान करने के लिए संभाल सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verimlilik için Belge Seçeneklerini ve Ayarlarını İnce Ayarlama
-
 
 ## Python için Aspose.Words'e Giriş:
 
@@ -150,14 +143,3 @@ doc.save("output.pdf", aw.SaveFormat.PDF)
 ### Python için Aspose.Words hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Belgelere şu adresten ulaşabilirsiniz: [Burada](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

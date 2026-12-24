@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posição da mesa flutuante
 
 ## Introdução
@@ -120,14 +114,3 @@ Sim, o Aspose.Words oferece suporte ao posicionamento relativo para alinhamentos
 ### O Aspose.Words suporta tabelas flutuantes em diferentes seções de um documento?
 
 Sim, você pode posicionar tabelas flutuantes em diferentes seções acessando a seção específica e suas tabelas dentro do seu documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

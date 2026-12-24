@@ -53,10 +53,6 @@ title: Δημιουργία αρχείου συμβατού με PDF/UA από �
 url: /el/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αρχείου Συμβατού με PDF/UA – Πλήρης Εκπαιδευτική Οδηγία
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αρχείο συμβατό με PDF/UA** αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να ενεργοποιήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν μετατρέπουν ένα έγγραφο Word σε *προσβάσιμο* PDF, ειδικά όταν η συμμόρφωση με το PDF/UA (Universal Accessibility) είναι απαραίτητη.  
@@ -269,8 +265,3 @@ dotnet run
 
 - [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Δημιουργία Προσβάσιμου PDF σε C# – Εξάσκηση Προσβασιμότητας PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

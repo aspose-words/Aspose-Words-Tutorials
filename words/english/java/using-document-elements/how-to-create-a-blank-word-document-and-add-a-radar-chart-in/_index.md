@@ -61,10 +61,6 @@ title: How to create a blank Word document and add a radar chart in C#
 url: /java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a blank Word document and add a radar chart in C#
 
 If you need to **create blank Word document** and embed a radar (radial) chart, this tutorial delivers a ready‑to‑run solution. You’ll see how to use Aspose.Words .NET to generate the file, insert the chart, and save the result—all in a few concise steps.
@@ -261,17 +257,10 @@ You now know how to **create blank Word document**, **how to insert radar chart*
 
 Feel free to experiment with the code, adjust dimensions, or replace the sample data with real business metrics. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

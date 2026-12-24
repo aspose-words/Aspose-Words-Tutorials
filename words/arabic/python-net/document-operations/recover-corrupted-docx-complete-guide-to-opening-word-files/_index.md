@@ -51,10 +51,6 @@ title: استعادة ملفات DOCX التالفة – دليل كامل لف�
 url: /ar/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات DOCX التالفة – دليل كامل لفتح ملفات Word باستخدام Aspose
 
 هل حاولت يوماً **استعادة ملفات DOCX التالفة** فقط لتواجه جداراً من رسائل الخطأ؟ لست الأول. سواءً تضررت الملف أثناء نقل الشبكة أو بسبب انقطاع مفاجئ للتيار، لا يزال بإمكانك استخراج معظم محتوياته—إذا كنت تعرف الحيلة الصحيحة. في هذا الدرس سنوضح لك بالضبط كيفية **تعيين وضع الاستعادة**، **فتح Word مع الاستعادة**، وحتى **الحصول على عدد الصفحات باستخدام Aspose** بمجرد تحميل المستند.
@@ -226,8 +222,3 @@ load_options.recovery_mode = aw.loading.RecoveryMode.REPAIR
 
 - [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Как загружать шрифты в .NET – Настройка п�
 url: /ru/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить шрифты в .NET – Настройка шрифтов и предупреждения
 
 Когда‑то задумывались **как загрузить шрифты** в документ .NET, не теряя волосы? Вы не одиноки. Отсутствующие глифы, тихие подстановки и непонятные предупреждения могут превратить простой генератор отчётов в кошмар.  
@@ -245,13 +241,7 @@ Loaded font sources:
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

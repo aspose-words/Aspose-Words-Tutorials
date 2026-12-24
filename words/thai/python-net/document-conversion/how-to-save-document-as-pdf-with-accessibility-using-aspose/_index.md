@@ -36,10 +36,6 @@ title: วิธีบันทึกเอกสารเป็น PDF พร�
 url: /th/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสารเป็น PDF พร้อมการเข้าถึงด้วย Aspose.Words
 
 หากคุณต้องการ **บันทึกเอกสารเป็น PDF** พร้อมปฏิบัติตามมาตรฐานการเข้าถึง PDF/UA คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้การสร้าง PDF ที่เข้าถึงได้จากไฟล์ Word ใน Python โดยใช้คุณสมบัติในตัวของ Aspose.Words
@@ -203,8 +199,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [สร้าง PDF ที่เข้าถึงได้ด้วย Python – คู่มือขั้นตอนเต็ม](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [วิธีส่งออก Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [สร้าง PDF จากเอกสาร Word ใน Python – คู่มือขั้นตอน](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

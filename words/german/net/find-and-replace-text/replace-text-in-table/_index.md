@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in Tabelle ersetzen
 
 ## Einführung
@@ -111,14 +105,3 @@ Mit Aspose.Words für .NET können Sie Text mithilfe erweiterter Methoden durch 
 
 ### Was ist, wenn der zu ersetzende Text Sonderzeichen enthält?
 Sonderzeichen müssen maskiert oder mithilfe der entsprechenden von Aspose.Words für .NET bereitgestellten Methoden korrekt behandelt werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

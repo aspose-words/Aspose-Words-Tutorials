@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Területdiagram beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Igen, az Aspose.Words for .NET különféle diagramtípusokat támogat, beleért
 
 ### Hol szerezhetek ideiglenes licencet az Aspose.Words for .NET-hez?
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

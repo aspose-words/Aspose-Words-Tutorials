@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้การแก้ไขใน Aspose.Words สำหรับ Java
-
 
 หากคุณเป็นนักพัฒนา Java ที่ต้องการทำงานกับเอกสารและจำเป็นต้องนำการควบคุมการแก้ไขมาใช้ Aspose.Words for Java มีชุดเครื่องมืออันทรงพลังที่จะช่วยให้คุณจัดการการแก้ไขได้อย่างมีประสิทธิภาพ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการใช้การแก้ไขใน Aspose.Words for Java ทีละขั้นตอน 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 หากมีคำถามหรือปัญหาใดๆ คุณสามารถเยี่ยมชมได้ที่ [ฟอรัมสนับสนุน Aspose.Words สำหรับ Java](https://forum-aspose.com/).
 
 เริ่มต้นใช้งาน Aspose.Words สำหรับ Java วันนี้ และปรับปรุงกระบวนการจัดการเอกสารของคุณให้มีประสิทธิภาพ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

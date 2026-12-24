@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa di documenti con impostazione pagina
-
 
 ## Introduzione
 
@@ -100,14 +93,3 @@ Certamente! Puoi specificare una stampante specifica utilizzando `setPrintServic
 ### Come posso salvare il documento stampato come PDF?
 
 Per salvare il documento stampato come PDF, è possibile utilizzare Aspose.Words per Java per salvare il documento come file PDF dopo la stampa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

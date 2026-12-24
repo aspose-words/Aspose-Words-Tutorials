@@ -24,10 +24,6 @@ title: Xuất docx sang markdown trong C# – Hướng dẫn toàn diện
 url: /vi/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất docx sang markdown trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **export docx to markdown** nhưng không chắc thư viện nào có thể thực hiện mà không mất định dạng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng *convert Word to markdown* vì các công cụ tích hợp sẵn hoặc loại bỏ khoảng trắng quan trọng hoặc làm hỏng bảng.
@@ -225,8 +221,3 @@ Có câu hỏi về **export word document markdown** hoặc cần trợ giúp t
 ---
 
 ![minh họa xuất docx sang markdown](https://example.com/placeholder.png "ví dụ xuất docx sang markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

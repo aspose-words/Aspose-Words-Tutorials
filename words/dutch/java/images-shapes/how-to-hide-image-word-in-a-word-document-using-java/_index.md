@@ -36,10 +36,6 @@ title: Hoe een afbeeldingwoord te verbergen in een Word‑document met Java
 url: /nl/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding te verbergen in een Word‑document met Java
 
 Als je een **afbeelding** in een Word‑document moet **verbergen**, laat deze gids je precies zien hoe je dat doet met Java. Je leert ook **hoe je een afbeelding programmatically kunt verbergen**, bekijkt de **code om afbeelding te verbergen**, en begrijpt hoe je **een afbeelding kunt verwijderen** of **een vorm onzichtbaar kunt maken** wanneer dat nodig is.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak nieuw Word‑document met een verborgen afbeelding – stap‑voor‑stap gids](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Maak Word‑document Java – Afbeeldingen invoegen en verbergen met Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Hoe een vorm te verbergen in een Word‑document met Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

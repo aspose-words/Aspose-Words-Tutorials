@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Datums- und Zeitwerten zur Achse eines Diagramms
 
 ## Einführung
@@ -134,14 +128,3 @@ Sie können die Diagrammdaten dynamisch aktualisieren, indem Sie die Reihen- und
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Words für .NET?
 
 Eine ausführlichere Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

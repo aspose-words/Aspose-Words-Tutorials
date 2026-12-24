@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in relativ horisontell eller vertikal position
 
 ## Introduktion
@@ -109,14 +103,3 @@ Aspose.Words är främst utformat för .NET, men det finns versioner tillgängli
 
 ### Var kan jag hitta mer detaljerad dokumentation?  
 För mer ingående information, se Aspose.Words-dokumentationen. [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

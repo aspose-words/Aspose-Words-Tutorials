@@ -58,10 +58,6 @@ title: Δημιουργία Κενής Εγγράφου Word και Προσθή
 url: /el/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Εγγράφου Word και Προσθήκη Σκιάς σε Σχήμα – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε κενό έγγραφο Word** και στη συνέχεια να κάνετε ένα σχήμα να ξεχωρίζει με μια διακριτική σκιά; Δεν είστε μόνοι. Σε πολλές αναφορές, φυλλάδια ή εσωτερικούς πίνακες ελέγχου, λίγη βάθος μπορεί να μετατρέψει ένα επίπεδο ορθογώνιο σε οπτικό στοιχείο που τραβά το βλέμμα.  
@@ -249,8 +245,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Aspose.Words – Οδηγός Βήμα‑Βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

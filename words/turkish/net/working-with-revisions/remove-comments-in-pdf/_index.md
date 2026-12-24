@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pdf Dosyasındaki Yorumları Kaldır
 
 ## giriiş
@@ -45,7 +39,6 @@ Bu ad alanları bize ihtiyaç duyacağımız belge işleme ve düzen seçenekler
 
 Yorumları içeren belgeyi yükleyerek başlayalım. Bu belge erişiminiz olan bir dizinde saklanmalıdır.
 
-
 ```csharp
 // Belgeler dizinine giden yol.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Bu kod satırı, Aspose.Words'e belgeyi işlerken yorumları gizlemesini söyler
 ## Adım 3: Belgeyi PDF olarak kaydedin
 
 Son olarak, değiştirilen belgeyi PDF olarak kaydediyoruz. Bu adım, yorumlarımızın çıktı dosyasından kaldırılmasını sağlar.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/words/8) Karş�
 
 ### Aspose.Words için lisansı nasıl satın alabilirim?
 Lisansı şu adresten satın alabilirsiniz: [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

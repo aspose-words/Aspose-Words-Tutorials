@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Web-Erweiterungsaufgabenbereichen
 
 ## Einführung
@@ -173,14 +167,3 @@ Sie können eine Web-Erweiterung an einen Teil des Dokuments binden, indem Sie `
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu đồ Diện tích Vào Tài liệu Word
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Có, Aspose.Words for .NET hỗ trợ nhiều loại biểu đồ khác nhau bao
 
 ### Tôi có thể lấy giấy phép tạm thời cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

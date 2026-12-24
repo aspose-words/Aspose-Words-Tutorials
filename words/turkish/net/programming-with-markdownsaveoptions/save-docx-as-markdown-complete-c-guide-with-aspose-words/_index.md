@@ -25,10 +25,6 @@ title: docx'i markdown olarak kaydet – Aspose.Words ile Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet – Aspose.Words ile Tam C# Rehberi
 
 Hiç **save docx as markdown** yapmanız gerektiğinde, bunu çok fazla manuel uğraş olmadan yapabilecek bir kütüphanenin olup olmadığından emin olmadınız mı? Yalnız değilsiniz. Birçok projede bir Word raporunu hafif bir Markdown dosyasına dönüştürmemiz, görselleri korumamız ve hâlâ orijinal düzeni muhafaza etmemiz gerekiyor. İyi haber? Aspose.Words ile **convert word to markdown** yapabilir, belgedeki her resmi çekebilir ve **export docx as markdown** işlemini tek, düzenli bir adımda gerçekleştirebilirsiniz.
@@ -246,8 +242,3 @@ Programı çalıştırdığınızda `output.md` ve `image_0a1b2c3d4e5f6g7h8i9j.p
 Artık Aspose.Words kullanarak **save docx as markdown** için sınavdan geçmiş bir deseniniz var; **extract images from word** yapan bir geri arama ve temiz bir `assets` dizini içeriyor. İster bir dokümantasyon üreticisi, ister statik‑site boru hattı, ister sadece raporları hafif Markdown’da arşivlemek isteyin, bu yaklaşım sorunsuz ölçeklenir.
 
 Unutmayın, **convert word to markdown** işlemini tüm klasörler için yapabilir, geri aramayı dosyaları istediğiniz gibi yeniden adlandıracak şekilde ayarlayabilir ya da hatta takas edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

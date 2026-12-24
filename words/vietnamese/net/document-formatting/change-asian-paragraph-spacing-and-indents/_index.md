@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi khoảng cách đoạn văn và thụt lề theo kiểu Châu Á trong tài liệu Word
 
 ## Giới thiệu
@@ -115,15 +109,3 @@ Chắc chắn rồi! Bạn có thể lặp qua một tập hợp các tài liệ
 
 ### Tôi phải làm sao nếu gặp vấn đề hoặc có thắc mắc?
 Nếu bạn gặp phải bất kỳ vấn đề nào hoặc có thêm câu hỏi, [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) là nơi tuyệt vời để tìm kiếm sự giúp đỡ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

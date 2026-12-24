@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image en ligne dans un document Word à l'aide d'Aspose.Words
 Cet exemple montre comment insérer une image en ligne dans un document Word à l'aide de la bibliothèque Aspose.Words pour .NET. `DocumentBuilder` Vous pouvez facilement positionner et insérer des images à l'emplacement actuel du curseur dans votre document. Ce guide propose une implémentation simple pour vous aider à démarrer avec la gestion des images dans les documents Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-inline-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Installer Aspose.Words pour .NET :
    - Utilisez le gestionnaire de packages NuGet dans Visual Studio.
@@ -38,17 +26,6 @@ Cet exemple montre comment insérer une image en ligne dans un document Word à 
      using Aspose.Words.Drawing;
      ```
 
-
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

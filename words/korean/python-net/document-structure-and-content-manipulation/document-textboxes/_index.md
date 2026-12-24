@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 텍스트 상자를 사용하여 시각적 콘텐츠 향상
-
 
 텍스트 상자는 Word 문서의 강력한 기능으로, 시각적으로 매력적이고 체계적인 콘텐츠 레이아웃을 만들 수 있습니다. Aspose.Words for Python을 사용하면 텍스트 상자를 문서에 완벽하게 통합하여 문서 생성을 한 단계 더 발전시킬 수 있습니다. 이 단계별 가이드에서는 Aspose.Words Python API를 사용하여 텍스트 상자로 시각적 콘텐츠를 향상시키는 방법을 살펴보겠습니다.
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 예, 한 문서에서 텍스트 상자를 복사하여 다른 문서에 붙여넣을 수 있습니다. `builder.insert_node` 방법.
 
 Aspose.Words for Python을 사용하면 텍스트 상자를 자연스럽게 통합하여 시각적으로 매력적이고 체계적인 문서를 만들 수 있습니다. 다양한 스타일, 레이아웃, 콘텐츠를 실험하여 Word 문서의 효과를 높여 보세요. 즐거운 문서 디자인 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Hur man ställer in FontSettings – Hantera saknade typsnitt
 url: /sv/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in FontSettings – Hantera saknade teckensnitt
 
 Har du någonsin undrat **hur man ställer in FontSettings** när du arbetar med Aspose.Words och plötsligt stöter på ett dokument som refererar till ett teckensnitt du inte har installerat? Det är ett vanligt problem, särskilt när du bearbetar kundlevererade filer på en server som bara har ett minimalt teckensnittssortiment. Den goda nyheten? Du kan fånga dessa luckor och **hantera saknade teckensnitt** utan att din app kraschar eller producerar fula PDF‑filer.
@@ -205,8 +201,3 @@ Har du frågor om kantfall, som att hantera höger‑till‑vänster‑skript el
 ## Vad bör du lära dig härnäst?
 
 - [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

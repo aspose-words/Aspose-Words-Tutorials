@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में कॉम्बो बॉक्स फॉर्म फ़ील्ड डालें
 
 ## परिचय
@@ -127,14 +121,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertComboBoxFormField.docx"
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?  
 आप विस्तृत दस्तावेज यहाँ पा सकते हैं [Aspose.Words दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

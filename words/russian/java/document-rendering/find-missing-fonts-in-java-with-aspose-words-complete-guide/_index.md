@@ -55,10 +55,6 @@ title: Поиск недостающих шрифтов в Java с Aspose.Words�
 url: /ru/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск недостающих шрифтов в Java с Aspose.Words – Полное руководство
 
 Когда‑то задумывались, как **найти недостающие шрифты** в документе Word до того, как они испортят макет? Вы не одиноки — разработчики постоянно сталкиваются с тихими заменами шрифтов, которые портят PDF‑файлы или печатные отчёты. Хорошая новость в том, что Aspose.Words for Java предоставляет встроенный API диагностики, который делает поиск таких шрифтов простым.
@@ -199,8 +195,3 @@ for (String missingFont : missingFontsSet) {
 - [Использование шрифтов в Aspose.Words для Java](/words/english/java/using-document-elements/using-fonts/)
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

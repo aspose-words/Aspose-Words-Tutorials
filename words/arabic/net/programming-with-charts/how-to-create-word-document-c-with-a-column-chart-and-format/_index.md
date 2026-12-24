@@ -52,10 +52,6 @@ title: كيفية إنشاء مستند Word باستخدام C# مع مخطط �
 url: /ar/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word باستخدام C# مع مخطط عمودي وعناوين منسقة
 
 إذا كنت بحاجة إلى **create Word document C#** التي تتضمن مخططًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم كيفية إدراج **column chart**، وضع تسمية البيانات الخاصة به، وعرض قيم التسمية—كل ذلك باستخدام Aspose.Words for .NET.
@@ -204,8 +200,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

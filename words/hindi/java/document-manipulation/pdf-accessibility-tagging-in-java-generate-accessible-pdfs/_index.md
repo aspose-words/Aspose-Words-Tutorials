@@ -54,10 +54,6 @@ title: जावा में पीडीएफ एक्सेसिबिल�
 url: /hi/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में PDF एक्सेसिबिलिटी टैगिंग – एक्सेसिबल PDFs बनाएं
 
 क्या आपको Java में **pdf accessibility tagging** की ज़रूरत कभी पड़ी लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। चाहे आप एक ई‑लर्निंग प्लेटफ़ॉर्म बना रहे हों या सरकारी पोर्टल, PDF/UA‑1 मानकों को पूरा करने वाले PDFs प्रदान करना समावेशी डिज़ाइन के लिए अनिवार्य है। इस गाइड में हम एक पूर्ण, तैयार‑चलाने‑योग्य उदाहरण के माध्यम से दिखाएंगे कि कैसे **generate accessible pdf** फ़ाइलें, **export accessible pdf** दस्तावेज़, और **add accessibility tags** Aspose.PDF for Java लाइब्रेरी का उपयोग करके बनाएँ।
@@ -268,8 +264,3 @@ public class AccessiblePdfDemo {
 - [Word से एक्सेसिबल PDF बनाएं – PDF/UA में कन्वर्ट करें](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना कैसे करें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

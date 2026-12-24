@@ -22,10 +22,6 @@ title: Como Capturar Avisos no Aspose.Words – Guia Completo
 url: /pt/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Capturar Avisos no Aspose.Words – Guia Completo
 
 Já se perguntou **como capturar avisos** que aparecem quando o Aspose.Words carrega um documento? Em muitos projetos do mundo real você verá alertas de substituição de fonte, notas sobre recursos obsoletos ou até mensagens relacionadas à segurança. Ignorá‑los é como dirigir com o para‑brisa trincado — você pode chegar ao destino, mas nunca saberá quando algo está prestes a quebrar.
@@ -268,8 +264,3 @@ Cobremos **como capturar avisos** no Aspose.Words, demonstramos uma forma confi�
 Próximos passos? Experimente substituir as chamadas `Console.WriteLine` por um logger estruturado como o Serilog, ou envie os avisos para o Application Insights para monitoramento em tempo real. Você também pode explorar o padrão `DocumentVisitor` caso precise inspecionar o conteúdo do documento após o carregamento.
 
 Tem perguntas sobre outros tipos de aviso ou estratégias de incorporação de fontes? Deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

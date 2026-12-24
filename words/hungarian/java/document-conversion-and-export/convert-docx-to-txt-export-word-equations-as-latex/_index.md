@@ -58,10 +58,6 @@ title: Hogyan használjuk az Aspose-t convert docx to txt with LaTeX equations
 url: /hu/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t a docx fájl txt-re konvertálásához LaTeX egyenletekkel
 
 Ha **hogyan használjuk az Aspose-t** keresed, hogy egy Word .docx fájlt egyszerű szöveggé alakíts, miközben minden egyenletet tiszta LaTeX‑ként megőrzöl, jó helyen jársz. Ez az oktatóanyag lépésről‑lépésre bemutatja a C# kódot, elmagyarázza, miért fontos minden beállítás, és gyakorlati tippeket ad valós projektekhez, például adat‑elemzési csővezetékekhez vagy statikus weboldalkészítőkhöz.
@@ -259,10 +255,3 @@ Kísérletezz nyugodtan, és oszd meg az eredményeidet. Ha elakadsz, írj egy m
 - [Docx konvertálása Markdown‑re az Aspose Words teljes útmutatóval](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Dokumentum mentése Docx formátumba, Markdown konvertálása Word‑re Java‑val](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Word exportálása Markdown‑be Java útmutató az Aspose Words használatával](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

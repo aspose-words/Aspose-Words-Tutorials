@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अगले पृष्ठों पर पंक्तियाँ दोहराएँ
 
 ## परिचय
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### .NET के लिए Aspose.Words में अन्य कौन से तालिका स्वरूपण विकल्प उपलब्ध हैं?
 Aspose.Words for .NET टेबल फ़ॉर्मेटिंग विकल्पों की एक विस्तृत श्रृंखला प्रदान करता है, जिसमें सेल मर्जिंग, बॉर्डर सेटिंग और टेबल संरेखण शामिल हैं। [प्रलेखन](https://reference.aspose.com/words/net/) अधिक जानकारी के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

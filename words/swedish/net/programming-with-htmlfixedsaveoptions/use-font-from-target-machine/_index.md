@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd teckensnitt från måldatorn
 
 ## Introduktion
@@ -119,15 +113,3 @@ Ja, du kan använda `DocumentRenderer` klassen för att förhandsgranska dokumen
 
 ### Kan jag anpassa HTML-utdata ytterligare?
 Absolut! Den `HtmlFixedSaveOptions` klassen tillhandahåller olika egenskaper för att anpassa HTML-utdata. Utforska [dokumentation](https://reference.aspose.com/words/net/) för alla tillgängliga alternativ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

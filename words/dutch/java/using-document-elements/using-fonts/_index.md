@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen gebruiken in Aspose.Words voor Java
-
 
 In de wereld van documentverwerking onderscheidt Aspose.Words voor Java zich als een krachtige tool waarmee ontwikkelaars eenvoudig Word-documenten kunnen maken en bewerken. Een van de essentiële aspecten van documentopmaak is het werken met lettertypen. In deze stapsgewijze tutorial laten we zien hoe je lettertypen effectief kunt gebruiken in Aspose.Words voor Java.
 
@@ -99,14 +92,3 @@ A: Je kunt de `Font.setColor()` Methode om de kleur van het lettertype in te ste
 
 ### V: Zijn er beperkingen aan het aantal lettertypen dat ik in een document kan gebruiken?
 A: Aspose.Words voor Java ondersteunt een breed scala aan lettertypen en er zijn over het algemeen geen strikte beperkingen aan het aantal lettertypen dat u in een document kunt gebruiken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Word-Dokument mit Python erstellen – Leitfaden zum Hinzufügen von Scha
 url: /de/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument mit Python erstellen – Anleitung zum Hinzufügen eines Schattens zu einer Form
 
 Haben Sie sich schon einmal gefragt, wie man **create Word document python**‑Code schreibt, der nicht nur eine Form einfügt, sondern ihr auch einen eleganten Schatten verleiht? Sie sind nicht allein. In vielen Berichten, Rechnungen oder Marketing‑Flyern kann ein dezenter Schatten ein Rechteck so wirken lassen, als würde es von der Seite abheben, und so Tiefe erzeugen, ohne zusätzliche Grafiken.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

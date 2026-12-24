@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dijital İmzaları ve Kimlik Doğruluğunu Yönetme
 
 ## Dijital İmzalara Giriş
@@ -105,14 +99,3 @@ Aspose.Words, dijital imzalar için yaygın olarak kullanılan PFX dosyaları da
 ### Dijital imzalar hukuken geçerli midir?
 
 Evet, dijital imzalar birçok ülkede yasal olarak geçerlidir ve çoğu zaman elle atılan imzalarla eşdeğer kabul edilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak ładować czcionki w .NET – Ustawienia czcionek i ostrzeżenia
 url: /pl/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować czcionki w .NET – Ustawienia czcionek i ostrzeżenia
 
 Zastanawiałeś się kiedyś **jak ładować czcionki** w dokumencie .NET, nie tracąc przy tym włosów? Nie jesteś jedyny. Brakujące glify, ciche zamienniki i zagadkowe ostrzeżenia mogą zamienić prosty generator raportów w koszmar.  
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Ustaw foldery czcionek systemowych i własnych](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Δημιουργήστε νέο έγγραφο Word με κρυφή ει�
 url: /el/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου εγγράφου Word με κρυφή εικόνα – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **create new Word document** που περιέχει ένα λογότυπο αλλά δεν θέλετε το λογότυπο να επηρεάσει τη διάταξη της σελίδας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε πώς να **insert image shape**, να καταλάβετε **how to hide shape**, και τελικά **add hidden picture** στο αρχείο χωρίς καμία οπτική επίδραση.
@@ -183,8 +179,3 @@ anotherShape.setHidden(true);
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

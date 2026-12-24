@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn siêu liên kết vào tài liệu Word
 
 ## Giới thiệu
@@ -131,14 +125,3 @@ Các `InsertHyperlink` phương pháp này không xác thực URL, vì vậy đi
 ### Có thể xóa siêu liên kết sau khi đã chèn vào không?
 
 Có, bạn có thể xóa siêu liên kết bằng cách truy cập `FieldHyperlink` và gọi `Remove` phương pháp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

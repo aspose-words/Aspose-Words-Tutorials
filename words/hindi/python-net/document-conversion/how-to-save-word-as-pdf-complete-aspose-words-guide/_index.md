@@ -61,10 +61,6 @@ title: Word को PDF के रूप में कैसे सहेजे�
 url: /hi/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF के रूप में सहेजना – Aspose.Words का पूर्ण गाइड
 
 क्या आपने कभी **Word को PDF के रूप में कैसे सहेजें** इस बारे में सोचा है बिना झंझट वाले थर्ड‑पार्टी टूल्स के? आप अकेले नहीं हैं। कई डेवलपर्स को एक भरोसेमंद, प्रोग्रामेटिक तरीका चाहिए होता है `.docx` फ़ाइल को एक परिष्कृत PDF में बदलने का, खासकर जब स्रोत दस्तावेज़ में फ्लोटिंग शैप्स या जटिल लेआउट हों।
@@ -275,8 +271,3 @@ for filename in os.listdir(source_folder):
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

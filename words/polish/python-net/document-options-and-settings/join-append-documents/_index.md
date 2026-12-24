@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane techniki łączenia i dołączania dokumentów
-
 
 ## Wstęp
 
@@ -125,14 +118,3 @@ Oczywiście, możesz umieścić logikę scalania w funkcjach lub klasach, aby za
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Words dla języka Python?
 
 Aby uzyskać bardziej szczegółowe informacje, dokumentację i przykłady, odwiedź stronę [Aspose.Words dla API Pythona Odwołania](https://reference.aspose.com/words/python-net/) strona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

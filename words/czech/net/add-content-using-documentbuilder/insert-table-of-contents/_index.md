@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit obsah do dokumentu Word
 
 ## Zavedení
@@ -136,14 +130,3 @@ Ano, Aspose.Words zajišťuje kompatibilitu s různými verzemi formátů Micros
 
 ### Kde najdu další pomoc a podporu pro Aspose.Words?
 Pro další pomoc navštivte [Fórum Aspose.Words](https://forum.aspose.com/c/words/8) nebo se podívejte na [oficiální dokumentace](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

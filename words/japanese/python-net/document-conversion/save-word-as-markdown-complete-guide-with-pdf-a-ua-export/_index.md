@@ -22,10 +22,6 @@ title: Word を Markdown に保存 – PDF/A‑UA エクスポート付き 完�
 url: /ja/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as markdown – Complete Guide with PDF/A‑UA Export
 
 Word を **markdown に保存** したいけど、LaTeX の数式や高解像度画像をそのまま残す方法が分からない、ということはありませんか？本チュートリアルでは、Aspose.Words for Python を使って **Word を markdown に保存** する方法を解説すると同時に、**docx を markdown に変換**、**markdown の画像解像度を設定**、そして **Word を PDF/A‑UA に変換** する手順も紹介します。
@@ -203,8 +199,3 @@ Aspose.Words は評価モードで無料利用できますが、生成ファイ�
 これで **Word を markdown に保存** しつつ、数式・高解像度画像・空段落をすべて保持する方法、さらに **PDF/A‑UA 形式の PDF に変換** する方法が分かりました。同じスクリプトで **docx をリカバリーモードで読み込み**、**markdown の画像解像度を設定**、そして実務で遭遇しがちなエッジケースにも対応できます。
 
 次のステップに進みませんか？このスクリプトを CI パイプラインに組み込めば、`.docx` がコミットされるたびに最新の markdown と PDF が自動生成されます。あるいは `HtmlSaveOptions` を試して、markdown と並行して Web 用の HTML 版も生成してみてください。可能性は無限大です—オプションを調整して、結果を見てみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

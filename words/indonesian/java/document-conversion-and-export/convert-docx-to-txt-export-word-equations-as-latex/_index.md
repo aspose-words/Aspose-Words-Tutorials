@@ -58,10 +58,6 @@ title: Cara menggunakan Aspose untuk mengonversi docx ke txt dengan persamaan La
 url: /id/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose untuk Mengonversi docx ke txt dengan Persamaan LaTeX
 
 Jika Anda mencari **cara menggunakan Aspose** untuk mengubah file Word .docx menjadi teks biasa sambil mempertahankan setiap persamaan sebagai LaTeX bersih, Anda berada di tempat yang tepat. Tutorial ini memandu Anda melalui langkah‑langkah C# yang tepat, menjelaskan mengapa setiap pengaturan penting, dan memberikan tip praktis untuk proyek dunia nyata seperti pipeline analisis data atau generator situs statis.
@@ -259,11 +255,3 @@ Silakan bereksperimen dan bagikan hasil Anda. Jika Anda menemui kendala, tinggal
 - [Panduan Lengkap Mengonversi Docx ke Markdown dengan Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Simpan Dokumen sebagai Docx, Konversi Markdown ke Word dengan Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Panduan Java Mengekspor Word ke Markdown menggunakan Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

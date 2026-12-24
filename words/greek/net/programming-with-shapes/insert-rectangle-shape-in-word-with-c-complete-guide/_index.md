@@ -56,10 +56,6 @@ title: Εισαγωγή σχήματος ορθογωνίου στο Word με C
 url: /el/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχήματος ορθογωνίου στο Word με C# – πλήρης οδηγός
 
 Αν χρειάζεστε **εισαγωγή σχήματος ορθογωνίου** σε έγγραφο Word χρησιμοποιώντας C#, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης **πώς να κρύψετε το σχήμα** ώστε να μην εμφανίζεται στο τελικό αρχείο, απαντώντας στο συχνό ερώτημα **hide shape in Word** και δείχνοντας πώς να **create hidden shape** προγραμματιστικά.
@@ -218,8 +214,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

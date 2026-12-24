@@ -54,10 +54,6 @@ title: PDF-tillgänglighetstaggar i Java – Generera tillgängliga PDF-filer
 url: /sv/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf‑tillgänglighetstaggar i Java – Generera Tillgängliga PDF‑filer
 
 Behövde du någonsin **pdf‑tillgänglighetstaggar** i Java men var osäker på var du skulle börja? Du är inte ensam. Oavsett om du bygger en e‑learning‑plattform eller en myndighetsportal är det ett måste att leverera PDF‑filer som uppfyller PDF/UA‑1‑standarderna för inkluderande design. I den här guiden går vi igenom ett komplett, färdigt exempel som visar hur du **genererar tillgängliga pdf**‑filer, **exporterar tillgängliga pdf**‑dokument och **lägger till tillgänglighetstaggar** med Aspose.PDF för Java‑biblioteket.
@@ -263,17 +259,10 @@ Vi har just gått igenom allt du behöver för att bemästra **pdf‑tillgängli
 
 Nästa steg kan vara
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Words Java 中自定义主题颜色和字体：综合指南
 
 ## 介绍
@@ -182,14 +175,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Themes.CustomColorsAndFonts.docx");
 - **免费试用：** 购买前试用功能 [这里](https://releases.aspose.com/words/java/)
 - **临时许可证申请：** 无限制测试功能 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** 获取帮助并与其他用户分享见解 [Aspose 论坛](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

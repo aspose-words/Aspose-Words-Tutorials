@@ -7,12 +7,7 @@ weight: 10
 url: /vi/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ trí thông minh tài liệu
-
 
 ## Hiểu về trí thông minh tài liệu
 
@@ -308,10 +303,3 @@ Người dùng có thể tận dụng các thư viện NLP của Python, chẳng
 
 ### Có thể sử dụng thuật toán học máy với Aspose.Words để phân loại tài liệu không?
 Có, người dùng có thể sử dụng các thuật toán học máy, chẳng hạn như thuật toán do scikit-learn cung cấp, kết hợp với Aspose.Words để phân loại tài liệu dựa trên nội dung của chúng, giúp tổ chức và phân loại các kho lưu trữ tài liệu lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

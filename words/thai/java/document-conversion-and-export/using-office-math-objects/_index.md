@@ -8,12 +8,6 @@ url: /th/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ Office Math Objects ใน Aspose.Words for Java
 
 ## บทนำการใช้ Office Math Objects ใน Aspose.Words for Java
@@ -137,11 +131,3 @@ doc.save("Your Directory Path" + "ModifiedOfficeMath.docx");
 **อัปเดตล่าสุด:** 2025-12-15  
 **ทดสอบกับ:** Aspose.Words for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से तालिका सम्मिलित करें
 
 ## परिचय
@@ -107,14 +101,3 @@ HTML से Word दस्तावेज़ में तालिका सम
 
 ### क्या मैं वेब अनुप्रयोग में .NET के लिए Aspose.Words का उपयोग कर सकता हूँ?
 हां, .NET के लिए Aspose.Words का उपयोग डेस्कटॉप और वेब अनुप्रयोगों दोनों में किया जा सकता है, जिससे यह दस्तावेज़ हेरफेर के लिए एक बहुमुखी उपकरण बन जाता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

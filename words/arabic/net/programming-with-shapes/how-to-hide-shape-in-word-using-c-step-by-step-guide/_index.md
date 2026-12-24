@@ -33,10 +33,6 @@ title: كيفية إخفاء الشكل في Word باستخدام C# – دلي
 url: /ar/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إخفاء الشكل في Word باستخدام C# – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **كيفية إخفاء الشكل** داخل ملف Microsoft Word، يوضح لك هذا الدليل الخطوات الدقيقة باستخدام C#. ستشاهد كيفية تحميل مستند Word، وتحديد الشكل الأول، وتعيين خاصية Hidden له، وحفظ الملف المحدث—كل ذلك في مثال واحد قابل للتنفيذ.
@@ -203,8 +199,3 @@ Document saved with the shape hidden.
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cấu hình MarkdownSaveOptions cho LaTeX trong Python – Hướng dẫn
 url: /vi/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình MarkdownSaveOptions cho LaTeX trong Python – Hướng dẫn Aspose.Words
 
 Nếu bạn cần **cấu hình MarkdownSaveOptions cho LaTeX** khi chuyển đổi tài liệu Word, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách xuất các phương trình Word sang LaTeX, lưu nội dung dưới dạng cả tệp Markdown và tệp văn bản thuần, và xử lý các trường hợp góc phổ biến nhất.
@@ -216,8 +212,3 @@ Nếu bạn đang chuyển đổi nhiều tài liệu trong một lô, hãy tái
 Bạn giờ đã biết cách **cấu hình MarkdownSaveOptions cho LaTeX** và **xuất phương trình Word sang LaTeX** bằng Aspose.Words cho Python. Hướng dẫn đã bao gồm việc tải tài liệu, thiết lập chế độ xuất LaTeX cho cả đầu ra Markdown và văn bản thuần, và xử lý các vấn đề thường gặp. Áp dụng các mẫu này để tự động hoá pipeline tài liệu của bạn, tạo nội dung sẵn sàng cho LaTeX, hoặc tích hợp với bất kỳ hệ thống nào tiêu thụ tệp Markdown hoặc TXT.
 
 Chúc lập trình vui vẻ, và hãy thoải mái thử nghiệm các tùy chọn lưu bổ sung — chẳng hạn như xử lý hình ảnh hoặc kiểu tiêu đề tùy chỉnh — để điều chỉnh đầu ra chính xác theo nhu cầu dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

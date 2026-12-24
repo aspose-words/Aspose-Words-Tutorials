@@ -53,10 +53,6 @@ title: Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρ�
 url: /el/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις κάνουν το αρχείο αναγνώσιμο από προγράμματα ανάγνωσης οθόνης; Δεν είστε μόνοι. Σε πολλά έργα που καθοδηγούνται από συμμόρφωση, η απλή μετατροπή ενός *.docx* σε PDF δεν αρκεί — πρέπει να πείτε στη μηχανή PDF πώς να ετικετοποιήσει το περιεχόμενο, ποιο επίπεδο συμμόρφωσης να στοχεύσει, και ακόμη πώς να αντιμετωπίσει οπτικά στοιχεία όπως οι οριζόντιες γραμμές.
@@ -217,8 +213,3 @@ doc.save("plain.pdf", plainOpts);
 - [Δημιουργία Προσβάσιμου PDF – Οδηγός Βήμα‑βήμα για Συμμόρφωση PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Πώς να Δημιουργήσετε Έγγραφα PDF με Aspose.Words για Java | Document Processing API](/words/english/java/)
 - [Πώς να Εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

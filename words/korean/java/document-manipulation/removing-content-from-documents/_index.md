@@ -9,12 +9,6 @@ url: /ko/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 Word 문서에서 바닥글 제거하는 방법
 
 ## Aspose.Words for Java 소개
@@ -141,11 +135,3 @@ A: 바닥글 자체에 페이지 번호 필드가 포함되지 않은 한 페이
 **마지막 업데이트:** 2026-01-06  
 **테스트 대상:** Aspose.Words for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

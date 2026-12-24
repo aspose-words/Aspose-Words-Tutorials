@@ -49,10 +49,6 @@ title: Tải gạch chân markdown trong Java – hướng dẫn lập trình đ
 url: /vi/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải gạch chân markdown trong Java – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **tải gạch chân markdown** khi chuyển đổi tệp Markdown thành đối tượng `Document`, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn cũng sẽ học cách **tải markdown vào tài liệu** mà không mất bất kỳ kiểu gạch chân nào, đảm bảo định dạng Markdown gốc được bảo toàn hoàn toàn.
@@ -204,13 +200,7 @@ Tiếp theo, khám phá các chủ đề liên quan như **bảo toàn định d
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

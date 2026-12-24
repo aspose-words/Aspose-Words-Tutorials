@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování a správa revizí dokumentů
-
 
 ## Zavedení
 
@@ -132,14 +125,3 @@ Aspose.Words pro Javu si můžete stáhnout z webových stránek na adrese [http
 ## Závěr
 
 V této komplexní příručce jsme prozkoumali, jak sledovat a spravovat revize dokumentů pomocí Aspose.Words pro Javu. Od pochopení základů Aspose.Words pro Javu až po povolení sledování revizí a správu verzí dokumentů nyní máte znalosti pro efektivní správu revizí dokumentů ve vašich projektech. Aspose.Words pro Javu je výkonný nástroj, který zjednodušuje proces, ať už jste začátečník nebo zkušený vývojář. Začněte jej používat ještě dnes a zefektivnite své úkoly správy dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código sangrado
 
 ## Introducción
@@ -104,14 +98,3 @@ Sí, puedes personalizar el estilo con varias opciones de formato, incluido el c
 
 ### ¿Cómo abro el documento guardado después de crearlo?  
 Puede abrir el documento utilizando cualquier procesador de textos como Microsoft Word o software compatible para ver el contenido con estilo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

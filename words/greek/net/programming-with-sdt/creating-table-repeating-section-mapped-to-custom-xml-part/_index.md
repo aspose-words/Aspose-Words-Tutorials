@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επαναλαμβανόμενης ενότητας πίνακα που αντιστοιχίζεται σε προσαρμοσμένο τμήμα Xml
 
 ## Εισαγωγή
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.CreatingTableRepeatingSectionMappedToCustomXm
 
 ### Πώς μπορώ να προσθέσω περισσότερες γραμμές στην επαναλαμβανόμενη ενότητα;
 Η επαναλαμβανόμενη ενότητα αναπαράγει αυτόματα τη δομή γραμμών για κάθε στοιχείο στην αντιστοιχισμένη διαδρομή XML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

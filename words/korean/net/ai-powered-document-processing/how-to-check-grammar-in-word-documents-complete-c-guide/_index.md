@@ -23,10 +23,6 @@ title: Word 문서에서 문법 검사하는 방법 – 완전 C# 가이드
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 문법 검사하기 – 완전한 C# 가이드
 
 파일을 직접 열지 않고 **Word 문서에서 문법을 검사하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—보고서 도구, e‑learning 플랫폼, 혹은 콘텐츠가 많은 앱을 개발하는 사람들은 이 문제에 자주 직면합니다. 좋은 소식은? Aspose.Words AI를 사용하면 클라우드 기반 모델이 무거운 작업을 수행하고 자동으로 추적된 수정 사항을 삽입해 주므로 최종 사용자는 Word의 기본 “변경 내용 추적”처럼 모든 제안을 확인할 수 있습니다.
@@ -177,8 +173,3 @@ namespace GrammarCheckDemo
 
 - **라이선스는 어떻게 관리하나요?**  
   유효한 Aspose.Words 라이선스 파일(`Aspose.Words.lic`)이 필요합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

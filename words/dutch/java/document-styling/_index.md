@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentstyling
-
 
 Aspose.Words voor Java biedt krachtige tools voor documentstyling, waarmee ontwikkelaars het uiterlijk en de lay-out van hun documenten eenvoudig kunnen verbeteren. In deze uitgebreide tutorials verdiepen we ons in de kunst van documentstyling met Aspose.Words voor Java, waarbij we ons richten op verschillende opmaakopties om visueel aantrekkelijke en professionele documenten te creëren. Van het aanpassen van lettertypen, kleuren en groottes tot het aanpassen van alinea-afstand en uitlijning, deze tutorials behandelen het volledige spectrum aan mogelijkheden voor documentstyling. Of je nu een beginner of een ervaren ontwikkelaar bent, deze stapsgewijze handleidingen stellen je in staat om documentstyling onder de knie te krijgen en je vaardigheden in documentverwerking naar een hoger niveau te tillen.
 
@@ -59,13 +52,3 @@ Leer hoe je voetnoten kunt opmaken in Word-documenten met Aspose.Words voor Java
 Leer hoe u de afstand tussen voetnoten aanpast in DOCX-bestanden met Aspose.Words voor Java. Stapsgewijze handleiding met codevoorbeelden.
 ### [Hoe voetnoot te bewerken in Java met Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Leer hoe u voetnoten in een Word-document bewerkt met Aspose.Words voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

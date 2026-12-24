@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص سلسلة مخطط واحد في مخطط
 
 ## مقدمة
@@ -130,14 +124,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح لك بإنشاء مست
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) لمزيد من الأدلة والأمثلة التفصيلية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 윤곽선 테두리 적용
 
 ## 소개
@@ -138,14 +132,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyOutlineBorder.docx"
 
 ### 표를 가로로 가운데 정렬하려면 어떻게 해야 하나요?  
 그만큼 `table.Alignment = TableAlignment.Center;` 코드의 줄은 표를 페이지의 수평 중앙에 배치합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

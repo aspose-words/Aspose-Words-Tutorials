@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mező beszúrása Szöveg beillesztése Dokumentumszerkesztő nélkül
 
 ## Bevezetés
@@ -119,14 +113,3 @@ Igen, az Aspose.Words for .NET támogatja a .NET Framework, a .NET Core és a .N
 
 ### Hogyan szerezhetek ingyenes próbaverziót az Aspose.Words for .NET-hez?  
 Ingyenes próbaverziót kaphatsz a következő címen: [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

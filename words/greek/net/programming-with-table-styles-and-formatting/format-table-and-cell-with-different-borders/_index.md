@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση πίνακα και κελιού με διαφορετικά περιγράμματα
 
 ## Εισαγωγή
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Εφαρμόστε σκίαση στα κελιά για να τα κάνετε οπτικά διακριτά. Σε αυτό το παράδειγμα, θα ορίσουμε το χρώμα φόντου του πρώτου κελιού σε κόκκινο.
 
-
 ```csharp
 // Ορίστε τη σκίαση κελιού για αυτό το κελί.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Βήμα 6: Διαγραφή μορφοποίησης κελιών
 
 Διαγράψτε τη μορφοποίηση κελιών από προηγούμενες λειτουργίες για να βεβαιωθείτε ότι τα επόμενα κελιά δεν θα κληρονομήσουν τα ίδια στυλ.
-
 
 ```csharp
 // Απαλοιφή της μορφοποίησης κελιών από προηγούμενες λειτουργίες.
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### Πώς μπορώ να συγχωνεύσω κελιά σε έναν πίνακα;
 Μπορείτε να συγχωνεύσετε κελιά χρησιμοποιώντας το `CellFormat.HorizontalMerge` και `CellFormat.VerticalMerge` σκηνικά θέατρου.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

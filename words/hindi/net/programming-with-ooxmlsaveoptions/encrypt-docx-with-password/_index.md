@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड के साथ Docx एन्क्रिप्ट करें
 
 ## परिचय
@@ -100,15 +94,3 @@ The `Save` की विधि `Document` क्लास का उपयोग
 ### क्या Aspose.Words for .NET एकाधिक दस्तावेज़ों के बैच एन्क्रिप्शन का समर्थन करता है?
 
 हां, आप एक स्क्रिप्ट लिख सकते हैं जो एकाधिक दस्तावेजों को लूप कर सकती है तथा इस ट्यूटोरियल में बताए गए चरणों का उपयोग करके प्रत्येक पर एन्क्रिप्शन लागू कर सकती है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

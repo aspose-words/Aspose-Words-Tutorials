@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου Συμπερίληψη κειμένου χωρίς δημιουργία εγγράφων
 
 ## Εισαγωγή
@@ -119,14 +113,3 @@ doc.Save(dataDir + "InsertionFieldFieldIncludeTextWithoutDocumentBuilder.docx");
 
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Words για .NET;  
 Μπορείτε να λάβετε μια δωρεάν δοκιμή από [εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

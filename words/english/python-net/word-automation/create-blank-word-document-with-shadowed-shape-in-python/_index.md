@@ -37,10 +37,6 @@ title: Create blank Word document with shadowed shape in Python
 url: /python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank Word document with shadowed shape in Python
 
 If you need to **create blank Word document** and add a custom graphic, this guide has you covered. We'll walk through how to **insert shape in Word**, apply an **outer shadow shape**, and finally **save as PDF using Python**.
@@ -190,15 +186,8 @@ From here you can explore more advanced styling options, add text inside the sha
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

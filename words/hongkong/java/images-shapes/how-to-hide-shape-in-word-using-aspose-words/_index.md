@@ -68,10 +68,6 @@ title: 如何使用 Aspose.Words 在 Word 中隱藏形狀
 url: /zh-hant/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中隱藏圖形（使用 Aspose.Words）
 
 如果您需要在程式化產生文件時 **在 Word 中隱藏圖形**，Aspose.Words 讓這變得輕而易舉。在本指南中，您將會看到如何建立 Word document aspose、插入 rectangle shape word，然後隱藏該圖形，使其不會出現在版面配置中。提供完整可執行的範例，您可以直接複製貼上到 IDE 中，即時看到結果。
@@ -285,8 +281,3 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

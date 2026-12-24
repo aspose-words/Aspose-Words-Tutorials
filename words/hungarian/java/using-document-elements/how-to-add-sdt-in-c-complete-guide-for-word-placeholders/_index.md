@@ -38,10 +38,6 @@ title: Hogyan adjunk hozzá SDT-t C#‑ban – teljes útmutató a Word helyőrz
 url: /hu/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá SDT-t C#-ban – teljes útmutató a Word helyőrzőkhöz
 
 Ha **how to add sdt**-t szeretne egy Word fájlba, ez a tutorial megmutatja a pontos lépéseket az Aspose.Words for .NET használatával. A útmutató végére képes lesz **create word placeholder** címkéket létrehozni, amelyek lehetővé teszik a végfelhasználók számára, hogy közvetlenül a dokumentumba gépeljenek, és megérti, hogyan kell **insert plain text control**-t megbízhatóan beilleszteni.
@@ -227,8 +223,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java segítségével – Beszúrás, frissítés, törlés](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

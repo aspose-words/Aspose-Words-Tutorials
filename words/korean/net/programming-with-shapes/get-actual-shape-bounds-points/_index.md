@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 실제 모양 경계점 가져오기
 
 ## 소개
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### 포인트가 아닌 다른 단위로 경계를 얻는 것이 가능합니까?
 네, 적절한 변환 요소를 사용하여 포인트를 인치나 센티미터 등 다른 단위로 변환할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

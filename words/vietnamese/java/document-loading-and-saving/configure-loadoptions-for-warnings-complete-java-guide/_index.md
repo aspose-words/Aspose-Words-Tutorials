@@ -31,10 +31,6 @@ title: Cấu hình LoadOptions cho Cảnh báo – Hướng dẫn Java toàn di�
 url: /vi/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình LoadOptions cho Cảnh báo – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **cấu hình LoadOptions cho cảnh báo** khi mở tài liệu Word bằng Aspose.Words for Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi một phông chữ thiếu bị thay thế một cách im lặng, khiến PDF cuối cùng trông không đúng thương hiệu. Tin tốt? Bằng cách gắn một **callback cảnh báo Java** vào `LoadOptions` của bạn, bạn có thể bắt mọi cảnh báo thay thế phông chữ ngay khi nó xảy ra.
@@ -259,8 +255,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Cách Tải tài liệu RTF với Cấu hình RTF Load Options trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

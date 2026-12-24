@@ -35,10 +35,6 @@ title: Как создать радиальную диаграмму и доба
 url: /ru/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать радиальную диаграмму и добавить диаграмму в Word с помощью C#
 
 Если вам нужно **create radar chart** внутри файла Word, это руководство проведет вас через весь процесс. Вы узнаете, как **generate blank word document**, вставить радиальную диаграмму, **set chart size word**, и включить деления осей — всё с помощью нескольких строк кода на C#.
@@ -204,8 +200,3 @@ namespace RadarChartDemo
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

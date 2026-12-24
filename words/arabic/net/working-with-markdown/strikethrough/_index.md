@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شطب
 
 ## مقدمة
@@ -85,14 +79,3 @@ Aspose.Words for .NET هي مكتبة معالجة مستندات قوية تس�
 
 ### هل يمكنني تطبيق خيارات تنسيق النص الأخرى باستخدام Aspose.Words لـ .NET؟
 بالتأكيد! يدعم Aspose.Words for .NET مجموعة واسعة من خيارات تنسيق النصوص، بما في ذلك الغامق والمائل والتسطير وغيرها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

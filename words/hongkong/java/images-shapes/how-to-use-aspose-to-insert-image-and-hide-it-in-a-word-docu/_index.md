@@ -51,10 +51,6 @@ title: 如何使用 Aspose 在 Word 文件中插入圖片並隱藏它
 url: /zh-hant/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 Word 文件中插入圖片並隱藏它
 
 如果您需要 **aspose insert image** 到 Word 檔案，同時保持圖片不可見，本指南將完整說明做法。您將看到一個完整的 Java 範例，該範例插入圖片、將其標記為隱藏，並在不影響版面配置的情況下儲存文件。
@@ -210,8 +206,3 @@ public class InsertAndHideImage {
 - [如何在 Java 中將圖片插入 docx 並在 Word 中隱藏圖片](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [使用 Aspose.Words 在 Java 中建立帶隱藏圖片的 Word 文件](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [在 Word 中隱藏圖片 – 使用 Aspose 的逐步 Java 指南](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

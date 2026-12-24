@@ -69,10 +69,6 @@ title: 在 C# 中設定文件載入選項 – 完整指南
 url: /zh-hant/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中設定文件載入選項 – 完整指南
 
 是否曾需要在 C# 中**設定文件載入選項**，因為預設的載入行為無法滿足需求？也許你看到意外的字型替換，或想記錄檔案匯入過程中出現的每個警告。在本教學中，我們將逐步說明一個實用的端對端解決方案，不僅設定這些選項，還示範**警告回呼**（warning callback）以處理字型替換警告。
@@ -266,8 +262,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

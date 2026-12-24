@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ Metafile เป็น PNG
 
 ## การแนะนำ
@@ -103,15 +97,3 @@ Aspose.Words สำหรับ .NET รองรับรูปแบบไฟ�
 
 ### ฉันสามารถใช้วิธีนี้กับรูปแบบกราฟิกอื่นเช่น JPEG หรือ GIF ได้หรือไม่
 วิธีการเฉพาะนี้มีไว้สำหรับเมตาไฟล์ แต่ Aspose.Words สำหรับ .NET รองรับรูปแบบภาพต่างๆ โปรดดูที่ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับข้อมูลเพิ่มเติม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Kreslit obdélník ve Wordu – Přidat tvary ve Wordu s Aspose
 url: /cs/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Kompletní průvodce přidáváním tvarů ve Wordu
 
 Už jste se někdy zamysleli, jak **draw rectangle word** dokumenty bez každého otevírání UI? Nejste sami. Mnoho vývojářů potřebuje generovat soubory Word za běhu a nejjednodušší způsob je nechat knihovnu udělat těžkou práci. V tomto tutoriálu vám ukážeme přesně **jak přidat tvary** – konkrétně obdélník a čáru – pomocí Aspose.Words pro .NET a zaměříme se na frázi *draw rectangle word*, abyste se nikdy neztratili.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vložit tvary do Word dokumentů pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

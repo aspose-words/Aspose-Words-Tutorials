@@ -50,10 +50,6 @@ title: docx를 markdown으로 내보내기 – 전체 단계별 가이드
 url: /ko/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 내보내기 – 전체 단계별 가이드
 
 Word 문서를 **markdown으로 내보내야** 하는데 계속 막히셨나요? 복사‑붙여넣기, 온라인 변환기를 만져보았지만 포맷이 깨진 채로 끝났다면, 좋은 소식이 있습니다. Aspose.Words for Python을 사용하면 **Word를 markdown으로 변환**을 한 번의 깔끔한 호출로 처리할 수 있어, 수동 정리가 전혀 필요 없습니다.
@@ -222,8 +218,3 @@ Aspose.Words for Python을 사용해 **docx를 markdown으로 내보내는** 방
 - [Word에서 Markdown 저장 – 완전한 Python 가이드](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [docx를 markdown으로 변환 – Aspose.Words로 수식 내보내기 (LaTeX)](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

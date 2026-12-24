@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Yedek Ayarlarını Ayarla
 
 ## giriiş
@@ -124,14 +118,3 @@ XML dosyası herhangi bir metin düzenleyicisi kullanılarak oluşturulabilir. B
 ### S5: Aspose.Words için destek mevcut mu?
 
 Evet, destek bulabilirsiniz [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

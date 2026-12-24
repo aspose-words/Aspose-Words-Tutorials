@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Izin Dokumen
-
 
 ## Perkenalan
 
@@ -102,13 +95,3 @@ Mengelola izin dokumen sangat penting untuk menjaga kerahasiaan dan integritas d
 Sekarang setelah Anda memiliki pemahaman yang mendalam tentang pengelolaan izin dokumen menggunakan Aspose.Words untuk Java, saatnya untuk mempraktikkan pengetahuan ini. Tingkatkan proses pengelolaan dokumen Anda dan lindungi data Anda dengan mudah.
 
 Ingat, keamanan dokumen adalah proses yang berkelanjutan, jadi tetaplah waspada dan manfaatkan fitur-fitur canggih yang ditawarkan oleh Aspose.Words untuk Java untuk melindungi dokumen berharga Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

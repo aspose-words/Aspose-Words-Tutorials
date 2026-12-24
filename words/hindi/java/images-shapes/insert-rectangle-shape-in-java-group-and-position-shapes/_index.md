@@ -38,10 +38,6 @@ title: जावा में आयताकार आकार सम्मि
 url: /hi/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में आयताकार आकार सम्मिलित करें – समूह बनाएं और आकारों को स्थित करें
 
 क्या आपको कभी Java कोड लिखते समय Word दस्तावेज़ में **आयताकार आकार सम्मिलित** करने की आवश्यकता पड़ी है? आप अकेले नहीं हैं—रिपोर्ट, इनवॉइस, या कस्टम टेम्प्लेट बनाते डेवलपर्स अक्सर इस समस्या का सामना करते हैं। अच्छी खबर यह है कि Aspose.Words for Java की कुछ लाइनों से आप **आयताकार आकार सम्मिलित** कर सकते हैं, **आकार का आकार सेट** कर सकते हैं, **आकार को स्थित** कर सकते हैं, और यहाँ तक कि **आकारों को समूहित करने का तरीका** भी जान सकते हैं ताकि वे एक इकाई के रूप में चलें।
@@ -187,8 +183,3 @@ public class GroupedRectanglesDemo {
 
 - [Word दस्तावेज़ Java बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

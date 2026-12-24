@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追蹤和管理文件修訂
-
 
 ## 介紹
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## 結論
 
 在本綜合指南中，我們探討如何使用 Aspose.Words for Java 追蹤和管理文件修訂。從了解 Aspose.Words for Java 的基礎知識到啟用修訂追蹤和管理文件版本，您現在掌握了在專案中有效處理文件修訂管理的知識。 Aspose.Words for Java 是一款功能強大的工具，可簡化流程，無論您是初學者還是經驗豐富的開發人員。立即開始使用它並簡化您的文件管理任務。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

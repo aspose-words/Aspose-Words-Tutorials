@@ -7,12 +7,7 @@ weight: 10
 url: /tr/net/programming-with-ooxmlsaveoptions/ooxml-compliance-iso-29500_2008_strict/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml Uyumluluk Iso 29500_2008_Strict
-
 
 Bu eğitimde, Aspose.Words for .NET kullanarak bir belgeyi kaydederken Ooxml Iso 29500_2008_Strict uyumluluğunu sağlamak için sağlanan C# kaynak kodunu inceleyeceğiz. Bu özellik, oluşturulan belgenin ISO 29500_2008_Strict spesifikasyonlarına uygun olmasını sağlar.
 
@@ -77,9 +72,3 @@ Ooxml Iso 29500_2008_Strict uyumluluğu, Microsoft Word'ün daha yeni sürümler
 Aspose.Words for .NET, esnek ve güçlü yedekleme seçenekleri sunarak Ooxml Iso 29500_2008_Strict uyumluluğunu sağlamayı kolaylaştırır. Oluşturulan belgelerin en son standartları karşılamasını sağlamak için bu işlevi projelerinize entegre edebilirsiniz.
 
 Belge işlemenizi iyileştirmek ve iş akışınızı optimize etmek için Aspose.Words for .NET tarafından sunulan diğer özellikleri keşfetmekten çekinmeyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

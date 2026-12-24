@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移至 Word 文件中的頁首頁腳
 
 ## 介紹
@@ -125,15 +119,3 @@ Aspose.Words for .NET 是一個函式庫，使開發人員能夠使用 C# 以程
 
 ### 在哪裡可以找到更多範例和教學？
 查看 [文件](https://reference.aspose.com/words/net/) 和 [支援論壇](https://forum.aspose.com/c/words/8) 獲取更多範例和社區支援。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

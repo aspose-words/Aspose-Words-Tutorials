@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasonlítsa össze az egyenlőséget Word-dokumentumban
 
 ## Bevezetés
@@ -99,15 +93,3 @@ A dokumentumot a következővel mentheti el: `Save` metódust, és a módosítá
 
 ### Az Aspose.Words for .NET támogatja az angoltól eltérő nyelvek összehasonlítását?
 Igen, az Aspose.Words for .NET támogatja a dokumentumok összehasonlítását több nyelven.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

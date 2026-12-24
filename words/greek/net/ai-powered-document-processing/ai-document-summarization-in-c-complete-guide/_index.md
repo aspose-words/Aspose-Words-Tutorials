@@ -57,10 +57,6 @@ title: Σύνοψη εγγράφων AI σε C# – πλήρης οδηγός
 url: /el/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI σύνοψη εγγράφων σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **ai document summarization** για ένα αρχείο Word, αυτό το tutorial σας δείχνει πώς να το κάνετε σε C# από την αρχή μέχρι το τέλος. Θα μάθετε πώς να **load a docx file**, να διαμορφώσετε τις επιλογές σύνοψης και να καλέσετε είτε το OpenAI είτε το Google για **summarize text openai**‑style ή **summarize docx google**‑style.
@@ -254,8 +250,3 @@ namespace DocumentSummarizerDemo
 - [Λήψη κειμένου με Ranges σε έγγραφο Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Αποθήκευση εγγράφου ως TXT – Πλήρης οδηγός C# για μετατροπή DOCX σε απλό κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

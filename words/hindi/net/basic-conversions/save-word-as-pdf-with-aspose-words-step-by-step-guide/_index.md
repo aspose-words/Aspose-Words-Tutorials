@@ -21,10 +21,6 @@ title: Aspose.Words के साथ Word को PDF के रूप में 
 url: /hi/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word को PDF के रूप में सहेजें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **Word को PDF के रूप में सहेजें** बिना फ्लोटिंग इमेज या चार्ट के लेआउट खोए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब DOCX में शैप्स होते हैं और परिणामी PDF में वे अचानक इधर‑उधर कूदते दिखते हैं।  
@@ -181,8 +177,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### Happy Coding!
 
 यदि आप **save Word as PDF** करते समय कोई अजीब समस्या का सामना करते हैं, तो नीचे कमेंट करें। मैं खुशी‑खुशी मदद करूँगा। और याद रखें—एक बार जब आप इस स्निपेट को मास्टर कर लेते हैं, तो दर्जनों DOCX फ़ाइलों को परफ़ेक्ट PDF में बदलना एक आसान काम बन जाता है। 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

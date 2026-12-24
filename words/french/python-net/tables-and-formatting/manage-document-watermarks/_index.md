@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création et formatage de filigranes pour l'esthétique des documents
-
 
 Les filigranes constituent un élément subtil mais percutant dans les documents, ajoutant une touche de professionnalisme et d'esthétique. Avec Aspose.Words pour Python, vous pouvez facilement créer et formater des filigranes pour améliorer l'attrait visuel de vos documents. Ce tutoriel vous guidera pas à pas dans l'ajout de filigranes à vos documents grâce à l'API Aspose.Words pour Python.
 
@@ -154,14 +147,3 @@ Bien que les filigranes ne puissent pas être entièrement protégés, vous pouv
 Oui, Aspose.Words pour Python est compatible avec les environnements Windows et Linux.
 
 Pour plus de détails et des références API complètes, visitez la documentation Aspose.Words : [Références de l'API Python Aspose.Words](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

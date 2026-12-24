@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント書式を設定する
 
 ## 導入
@@ -110,14 +104,3 @@ Asposeコミュニティとサポートチームからサポートを受ける�
 
 ### テキストの特定の部分を異なる形式でフォーマットすることはできますか?
 はい、テキストの特定の部分に異なる書式を適用することができます。 `Font` の特性 `DocumentBuilder` 必要に応じて。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

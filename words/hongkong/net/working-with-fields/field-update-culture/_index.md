@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 現場更新文化
 
 ## 介紹
@@ -164,14 +158,3 @@ doc.Save(dataDir + "UpdateCultureChamps.pdf");
 ### 如果遇到問題，我可以在哪裡找到更多資訊或獲得協助？
 
 如需詳細文件和支持，請訪問 [Aspose 文檔](https://reference.aspose.com/words/net/) 和 [Aspose 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление документами | API обработки документов Python Aspose.Words
 
 ## Комплексные решения для обработки документов Python
@@ -107,14 +101,3 @@ Aspose.Words для Python-net предоставляет мощный, всео
 Aspose.Words для Python-net позволяет разработчикам создавать сложные решения по управлению документами с минимальными усилиями. Эти руководства предоставляют знания и практические примеры, необходимые для внедрения автоматизации документов корпоративного уровня в ваши приложения.
 
 Начните изучать нашу обширную коллекцию учебных пособий уже сегодня и измените свой подход к обработке документов с помощью Aspose.Words для Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

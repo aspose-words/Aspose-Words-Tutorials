@@ -39,10 +39,6 @@ title: Πώς να ανακτήσετε αρχεία docx και να τα με�
 url: /el/python/document-conversion/how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε αρχεία docx και να τα μετατρέψετε σε markdown, PDF ή txt με το Aspose.Words για Python
 
 Αν χρειάζεστε **πώς να ανακτήσετε docx** αρχεία που είναι μερικώς κατεστραμμένα, αυτός ο οδηγός σας δείχνει μια αξιόπιστη μέθοδο χρησιμοποιώντας το Aspose.Words για Python. Ενεργοποιώντας τη λειτουργία ανάκτησης μπορείτε να ανοίξετε ένα κατεστραμμένο DOCX, στη συνέχεια **να μετατρέψετε docx σε markdown**, **να αποθηκεύσετε docx ως pdf**, και **να μετατρέψετε docx σε txt** χωρίς να χάσετε τις ενσωματωμένες εξισώσεις Office Math.
@@ -240,8 +236,3 @@ python convert_docx.py
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Μετατροπή DOCX σε Markdown – Πλήρης Οδηγός με χρήση Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

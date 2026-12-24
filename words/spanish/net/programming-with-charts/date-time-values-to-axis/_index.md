@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar valores de fecha y hora al eje de un gráfico
 
 ## Introducción
@@ -134,14 +128,3 @@ Puede actualizar los datos del gráfico de forma dinámica manipulando las propi
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Words para .NET?
 
 Puede encontrar documentación más detallada [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Word文書をプログラムで作成 – コンテンツコントロー�
 url: /ja/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムで Word 文書を作成 – コンテンツコントロールとプレースホルダーの追加
 
 Word 文書を **プログラムで作成** したい場合、このチュートリアルでは完全に実行可能なソリューションを示します。**Word にコンテンツコントロールを追加**し、意味のあるタイトルを付け、**プレースホルダー テキスト** を設定して、エンドユーザーが後でデータを入力できるようにする方法が分かります。
@@ -225,17 +221,10 @@ class Program
 
 さまざまなタグタイプ、スタイリング、データバインディング手法を試してみてください。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

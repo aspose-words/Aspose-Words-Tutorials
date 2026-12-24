@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum szerkezetének exportálása PDF dokumentumba
 
 ## Bevezetés
@@ -93,14 +87,3 @@ Ingyenes próbaverziót kaphatsz a [Aspose weboldal](https://releases.aspose.com
 
 ### Mit tegyek, ha problémákba ütközöm?
 Segítséget kérhetsz a [Aspose támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

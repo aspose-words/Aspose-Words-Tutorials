@@ -8,12 +8,6 @@ url: /zh/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 保存具有固定布局的 HTML
 
 在本教程中，您将了解 **如何保存 html** 文档为固定布局，同时保留原始 Word 的格式。无论您需要 **将 Word 转换为 HTML**、**导出 Word HTML** 以供网页查看，还是仅仅 **将文档保存为 html** 以进行归档，以下步骤将使用 Aspose.Words for Java 引导您完成整个过程。
@@ -112,11 +106,3 @@ A: 使用 `HtmlSaveOptions`（而非 `HtmlFixedSaveOptions`），它生成基于
 **最后更新：** 2025-12-27  
 **测试版本：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

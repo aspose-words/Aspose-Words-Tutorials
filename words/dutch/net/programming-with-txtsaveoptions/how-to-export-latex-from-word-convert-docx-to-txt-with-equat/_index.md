@@ -26,10 +26,6 @@ title: Hoe LaTeX vanuit Word exporteren – DOCX naar TXT converteren met vergel
 url: /nl/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LaTeX exporteren vanuit Word – DOCX naar TXT converteren met vergelijkingen
 
 Heb je je ooit afgevraagd **hoe je LaTeX kunt exporteren** uit een Word‑document zonder elke formule handmatig te kopiëren? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer ze vergelijkingen uit een *.docx* moeten halen en deze in een LaTeX‑bewuste pipeline moeten voeren.  
@@ -218,8 +214,3 @@ Klaar voor de volgende uitdaging? Probeer **docx als txt opslaan** voor meertali
 ---
 
 ![Diagram die de stroom toont: DOCX → Aspose.Words → TXT met LaTeX‑vergelijkingen](https://example.com/flow-diagram.png "hoe LaTeX exporteren stroomdiagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Sayfalardan PDF Oluştur – Belirli Sayfaları Çıkarma Kılavuzu
 url: /tr/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfalardan PDF Oluştur – Belirli Sayfaları Çıkarma Kılavuzu
 
 Büyük bir belgeden doğru bölümü çeken API çağrılarının hangileri olduğunu hiç merak ettiniz mi? **Sayfalardan PDF oluştur** ihtiyacı duyduğunuzda yalnız değilsiniz. Pek çok projede—örneğin hukuki paketler, rapor oluşturucular veya e‑kitap bölücüler—kaynak dosyadan **belirli sayfaları çıkarmamız** ve bunları yepyeni bir PDF'e dönüştürmemiz gerekir.  
@@ -179,8 +175,3 @@ Bu konular, yeni edindiğiniz beceriyi doğal olarak genişletir ve genellikle a
 Bir kaynak belgeyi yükleyerek, `PageExtractOptions`'ı yapılandırarak, istenen bölümü çıkararak ve yeni bir PDF olarak kaydederek **sayfalardan PDF oluştur**mayı gösterdik. Aynı desen, **belirli sayfaları çıkarmak**, **birden fazla sayfa çıkarmak** ve karşılaşabileceğiniz herhangi bir **sayfa aralığını çıkarmak** senaryosu için de geçerlidir. Kodu alın, seçenekleri ihtiyacınıza göre uyarlayın ve dakikalar içinde güvenilir bir sayfa‑bölme aracına sahip olun.
 
 Kodlamanın tadını çıkarın, bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

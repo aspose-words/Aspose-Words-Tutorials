@@ -7,12 +7,7 @@ weight: 12
 url: /ko/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 인텔리전스
-
 
 Document Intelligence는 AI와 머신 러닝을 활용하여 문서에서 통찰력을 추출하는 최첨단 분야입니다. Aspose.Words for Python은 Document Intelligence에 대한 포괄적인 튜토리얼을 제공하여 개발자가 문서에서 숨겨진 가치를 찾을 수 있도록 지원합니다.
 
@@ -31,9 +26,3 @@ Aspose.Words for Python으로 Document Intelligence를 마스터하면 개발자
 ## 파이썬 문서 인텔리전스 튜토리얼
 ### [마스터 문서 인텔리전스](./master-document-intelligence/)
 Aspose.Words for Python으로 문서 인텔리전스를 마스터하세요. 워크플로를 자동화하고, 데이터를 분석하고, 문서를 효율적으로 처리하세요. 지금 시작하세요!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

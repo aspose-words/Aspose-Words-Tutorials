@@ -36,10 +36,6 @@ title: Jak provést nahrazení písma v dokumentu pomocí C#
 url: /cs/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhrada fontu v dokumentu – kompletní C# tutoriál
 
 Pokud potřebujete **font substitution in document** pro správné vykreslení starých čínských souborů, tento průvodce vám přesně ukáže, jak na to. Nastavením správného kódování textu a výměnou zastaralého fontu za moderní zajistíte, že finální DOCX bude zobrazen podle očekávání.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Zaznamenání varování o náhradě fontů – Kompletní Aspose.Words průvodce](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Načtení s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

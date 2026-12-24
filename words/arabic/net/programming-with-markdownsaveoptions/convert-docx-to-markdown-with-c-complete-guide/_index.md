@@ -64,10 +64,6 @@ title: تحويل ملفات docx إلى markdown باستخدام C#�
 url: /ar/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى markdown باستخدام C# – دليل كامل
 
 هل تساءلت يومًا كيف **تحويل docx إلى markdown** دون أن تشد شعرك؟ أنت لست الوحيد. في العديد من المشاريع—فكر في مولدات المواقع الثابتة، خطوط توثيق، أو معاينات سريعة—ستحتاج إلى تحويل ملف Word إلى Markdown نظيف مع الحفاظ على كل صورة في مكانها الصحيح.
@@ -263,8 +259,3 @@ class Program
 
 - [حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [تحويل docx إلى markdown – دليل C# خطوة بخطوة](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

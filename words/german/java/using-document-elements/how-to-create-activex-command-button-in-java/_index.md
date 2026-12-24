@@ -58,10 +58,6 @@ title: Wie man in Java einen ActiveX‑Befehlsschalter erstellt
 url: /de/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine ActiveX command button in Java erstellt
 
 Wenn Sie **eine ActiveX command button** in einem Word‑Dokument mit Java erstellen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen ein vollständiges, ausführbares Beispiel, das **programmgesteuert eine command button hinzufügt**, sie mit `setLeft` und `setTop` positioniert und das Ergebnis als `.docx`‑Datei speichert.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

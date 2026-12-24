@@ -56,10 +56,6 @@ title: Seskupení tvarů ve Wordu pomocí C# – kompletní programovací průvo
 url: /cs/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skupinování tvarů ve Wordu pomocí C# – kompletní programovací průvodce
 
 Pokud potřebujete **skupinovat tvary ve Wordu** programově, tento průvodce vám ukáže přesně jak. Po přečtení prvních dvou vět budete znát požadovaný kód, důvody pro každý krok a jak **přidat tvary do skupiny** bez překvapení.
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

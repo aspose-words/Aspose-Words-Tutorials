@@ -54,10 +54,6 @@ title: LaTeX数式エクスポートでdocxをtxtに保存 – 完全Javaガイ�
 url: /ja/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存し LaTeX 数式エクスポート – 完全な Java ガイド
 
 docx を txt に保存しながら、厄介な数式をそのまま保持する方法を考えたことがありますか？ あなただけではありません。Word ファイルに Office Math オブジェクトが含まれていると、プレーンテキストへのエクスポートが意味不明な文字列になってしまい、多くの開発者が壁にぶつかります。  
@@ -217,8 +213,3 @@ Word の数式を LaTeX に変換したり、他のファイル形式を扱う�
 
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [ドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全な C# ガイド](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

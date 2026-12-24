@@ -36,10 +36,6 @@ title: Cara mengonversi docx ke markdown di Java dengan dukungan tabel
 url: /id/java/document-conversion-and-export/how-to-convert-docx-to-markdown-in-java-with-table-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi docx ke markdown di Java dengan dukungan tabel
 
 Jika Anda perlu **mengonversi docx ke markdown** dengan cepat, panduan ini menunjukkan solusi lengkap menggunakan Aspose.Words untuk Java. Anda akan belajar cara **menyimpan Word sebagai markdown**, mempertahankan tabel dengan mengekspornya sebagai HTML, dan menghasilkan file `.md` bersih yang siap untuk generator situs statis atau pipeline dokumentasi.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan
 - [Ekstrak dan Simpan Gambar Word – Konversi DOCX ke Markdown Menggunakan Aspose.Words untuk Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Konversi DOCX ke Markdown dengan Aspose.Words untuk Java – Simpan DOCX sebagai Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 - [Simpan Word sebagai Markdown – Ekspor Tabel ke HTML dengan Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

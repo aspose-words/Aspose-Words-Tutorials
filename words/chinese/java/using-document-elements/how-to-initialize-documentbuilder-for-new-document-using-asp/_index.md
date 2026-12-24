@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Words 为新文档初始化 DocumentBuilder
 url: /zh/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中为新文档初始化 DocumentBuilder
 
 如果您需要在 Java 项目中 **为新文档初始化 DocumentBuilder**，本教程将展示完整步骤。您将看到如何创建空白 Word 文件、添加 ActiveX 命令按钮并保存结果——全部通过一个自包含的代码示例实现。
@@ -196,7 +192,6 @@ Document saved to output/ActiveXButton.docx
 
 *准备好构建更复杂的 Word 自动化了吗？查看我们的指南：**使用 DocumentBuilder 插入表格**、**以编程方式应用样式**、以及**使用 Aspose.Words 导出为 PDF**。*
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步运用这些技术。每篇资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并探索替代实现方案。
@@ -204,8 +199,3 @@ Document saved to output/ActiveXButton.docx
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

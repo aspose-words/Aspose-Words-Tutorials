@@ -24,10 +24,6 @@ title: egyéni képmappa – Word konvertálása Markdown formátumba az Aspose.
 url: /hu/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # egyedi képmappa – Word konvertálása Markdown formátumba az Aspose.Words segítségével
 
 Valaha is elgondolkodtál azon, hogyan **custom image folder** a Word‑to‑Markdown konverziódat, hogy a képek pontosan oda kerüljenek, ahová szeretnéd? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett Aspose.Words viselkedés a képeket ugyanabban a mappában helyezi el, mint a Markdown fájl, ami rémálommá teszi a projekt takarítást.  
@@ -263,8 +259,3 @@ Nyugodtan kísérletezz: cseréld le a `SaveFormat.Jpeg`‑t `SaveFormat.Png`‑
 ---
 
 *Készen állsz a következő kihívásra?* Próbáld meg összekapcsolni ezt a konverziót egy statikus weboldal generátorral, például Hugo vagy MkDocs, hogy automatizáld a dokumentációs munkafolyamatot. Vagy fedezd fel az Aspose.Words **HTML** és **PDF** exportereit a többformátumú kiadványszerzéshez. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

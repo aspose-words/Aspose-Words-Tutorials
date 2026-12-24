@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmenšení velikosti PDF dokumentu pomocí převzorkování obrázků
 
 ## Zavedení
@@ -96,14 +90,3 @@ Ideální rozlišení závisí na vašich specifických potřebách. Pro webové
 
 ### Je Aspose.Words pro .NET zdarma?
 Aspose.Words pro .NET je komerční produkt, ale můžete si stáhnout bezplatnou zkušební verzi. [zde](https://releases.aspose.com/) nebo si zažádat o [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

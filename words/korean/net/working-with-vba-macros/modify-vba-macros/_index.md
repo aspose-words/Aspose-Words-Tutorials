@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 VBA 매크로 수정
 
 ## 소개
@@ -138,14 +132,3 @@ VBA 매크로가 포함된 Word 문서를 활성화하지 않고 저장하면 �
 
 ### Aspose.Words for .NET은 어디서 구매할 수 있나요?  
 Aspose.Words for .NET을 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

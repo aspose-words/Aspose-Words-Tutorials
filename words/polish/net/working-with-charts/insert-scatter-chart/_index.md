@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres punktowy słów za pomocą Aspose.Words
 
 Aspose.Words for .NET upraszcza programowe tworzenie i manipulowanie dokumentami Word. Ten przykład pokazuje, jak wstawić wykres punktowy do dokumentu Word. Poprzez inicjalizację dokumentu, używając `DocumentBuilder` do tworzenia treści i programowego wstawiania danych wykresów możesz sprawnie dodawać profesjonalne wykresy punktowe do swoich dokumentów. Dzięki intuicyjnemu API Aspose.Words usprawnia automatyzację dokumentów dla programistów .NET, oszczędzając czas i wysiłek.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby uruchomić ten przykład, wykonaj następujące kroki:  
 
@@ -49,12 +37,3 @@ Aby uruchomić ten przykład, wykonaj następujące kroki:
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

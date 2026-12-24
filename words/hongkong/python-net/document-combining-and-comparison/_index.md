@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件合併與比較
 
 ## 使用 Aspose.Words 進行文件合併和比較的介紹
@@ -48,13 +42,3 @@
 使用 Aspose.Words for Python 為您的文件提供進階保護。了解如何新增密碼、加密內容、應用數位簽章等。
 ### [管理數位簽章和真實性](./manage-digital-signatures/)
 了解如何使用 Aspose.Words for Python 管理數位簽章並確保文件真實性。帶有原始程式碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

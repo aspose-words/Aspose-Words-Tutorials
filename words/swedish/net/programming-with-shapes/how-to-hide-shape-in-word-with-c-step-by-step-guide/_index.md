@@ -47,10 +47,6 @@ title: Hur man döljer en form i Word med C# – Steg‑för‑steg‑guide
 url: /sv/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så döljer du en form i Word – Komplett C#-handledning
 
 Har du någonsin undrat **hur man döljer en form** i en Word‑fil utan att manuellt radera den? Du är inte ensam. I många automatiserade rapporteringsscenarier vill du behålla en platshållargrafik för layoutändamål men förhindra att den visas i den slutgiltiga PDF‑ eller DOCX‑filen som du skickar till kunder.  
@@ -222,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Skapa rektangel‑form i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

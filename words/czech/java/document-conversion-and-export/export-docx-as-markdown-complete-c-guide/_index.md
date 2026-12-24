@@ -24,10 +24,6 @@ title: Export DOCX jako Markdown – Kompletní průvodce C#
 url: /cs/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export DOCX do Markdown – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **exportovat DOCX do markdown** a nebyli si jisti, kterou API metodu použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když chtějí čistou, verzovacímu systému přátelskou reprezentaci Word souboru.  
@@ -209,8 +205,3 @@ Odtud můžete zkoumat pokročilejší scénáře — například přizpůso
 Jste připraveni posunout se dál? Zkuste převést DOCX s komplexními tabulkami a poté experimentujte s `ExportTableAsHtml`, abyste viděli rozdíl, nebo předejte vygenerovaný markdown do statického generátoru stránek jako Hugo. Možnosti jsou neomezené a váš pracovní postup bude s každou iterací plynulejší.  
 
 Šťastné kódování a ať je váš markdown vždy tak čistý jako váš kód!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

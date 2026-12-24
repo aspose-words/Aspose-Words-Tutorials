@@ -23,10 +23,6 @@ title: Maak een toegankelijke PDF vanuit Word – Complete gids
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegankelijke PDF maken vanuit Word – Complete Gids
 
 Heb je ooit **een toegankelijke PDF** moeten **maken vanuit een Word‑document** maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze ontdekken dat een eenvoudige PDF‑export schermlezer‑gebruikers in het duister laat.  
@@ -199,8 +195,3 @@ Als je klaar bent voor de volgende stap, experimenteer dan met:
 Onthoud, een toegankelijke PDF is niet alleen een extraatje — het is een vereiste voor inclusieve software. Probeer het, pas de opties aan op jouw project, en laat je gebruikers genieten van content die voor iedereen werkt.
 
 Happy coding, en moge je PDF’s altijd leesbaar blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

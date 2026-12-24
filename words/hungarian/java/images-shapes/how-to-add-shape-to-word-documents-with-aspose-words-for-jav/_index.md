@@ -54,10 +54,6 @@ title: Hogyan adhatunk hozzá alakzatot Word dokumentumokhoz az Aspose.Words for
 url: /hu/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá alakzatot Word dokumentumokhoz az Aspose.Words for Java segítségével
 
 Ha programozott módon **alakzatot kell hozzáadnia Word** dokumentumokhoz, az Aspose.Words for Java egyszerűvé teszi ezt. Ebben az útmutatóban megtanulja, **hogyan szúrjon be alakzatot**, hogyan szabályozza annak láthatóságát, és **hogyan rejtsen el egy alakzatot**, hogy a végső fájl pontosan úgy nézzen ki, ahogy elvárja.
@@ -227,8 +223,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Word dokumentum programozott létrehozása, alakzat hozzáadása és elrejtése Java-ban az Aspose.Words használatával](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Hogyan rejtsünk el alakzatot Word dokumentumban Java használatával](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Üres .docx Word dokumentum létrehozása és rejtett téglalap alakzat hozzáadása az Aspose.Words segítségével](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

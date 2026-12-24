@@ -35,10 +35,6 @@ title: Como recuperar o Word e converter para Markdown com LaTeX
 url: /pt/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como recuperar Word e converter para Markdown com LaTeX
 
 Se você precisa **como recuperar Word** arquivos que se recusam a abrir, este tutorial mostra uma solução de arquivo único que também converte o documento para Markdown enquanto exporta cada equação como LaTeX. Seja o `.docx` de origem parcialmente corrompido ou apenas precisando de uma mudança de formato, os passos abaixo permitem obter um arquivo `.md` limpo em minutos.
@@ -181,8 +177,3 @@ Em seguida, explore tópicos relacionados como **save document as markdown** com
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Converter Word para Markdown em C# – Exportar Equações como LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 创建带水印的文档
 
 在本教程中，您将使用 Aspose.Words for Java API **创建带水印的文档**。水印（无论是文字还是图片）可帮助您将文件标记为机密、草稿或已批准，并且可以以编程方式应用到任何 Word 文档。我们将逐步演示如何设置库、添加文字和图片水印、定制其外观，以及在不再需要时删除水印。
@@ -149,14 +143,6 @@ A: 在 `TextWatermarkOptions` 中调用 `options.setSemitransparent(true)`。对
 
 **Q: 能否仅对文档的特定章节添加水印？**  
 A: 可以。遍历 `doc.getSections()`，仅在需要的章节中添加水印。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

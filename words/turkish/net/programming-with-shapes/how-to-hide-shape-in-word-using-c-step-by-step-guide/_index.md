@@ -33,10 +33,6 @@ title: C# Kullanarak Word'de Şekli Gizleme – Adım Adım Rehber
 url: /tr/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word’de şekli gizleme C# ile – tam programlama rehberi
 
 Bir Microsoft Word dosyası içinde **şekli gizleme** ihtiyacınız varsa, bu rehber C#’ta tam adımları gösterir. Word belgesini nasıl yükleyeceğinizi, ilk şekli nasıl bulacağınızı, Hidden özelliğini nasıl ayarlayacağınızı ve güncellenmiş dosyayı nasıl kaydedeceğinizi tek bir çalıştırılabilir örnekle göreceksiniz.
@@ -205,8 +201,3 @@ Sonraki adımda, **hide shape in word** gibi koşullu biçimlendirme konuların�
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

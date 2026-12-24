@@ -23,10 +23,6 @@ title: Betűtípus-helyettesítés naplózási figyelmeztetések – Teljes Aspo
 url: /hu/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus‑helyettesítési figyelmeztetések naplózása – Teljes Aspose.Words útmutató
 
 A betűtípus‑helyettesítési figyelmeztetések naplózása elengedhetetlen, ha garantálni kell, hogy egy Word‑dokumentum pontosan ugyanúgy nézzen ki, miután az Aspose.Words betöltötte. Ha valaha is kíváncsi volt arra, hogyan **detektálhat hiányzó betűtípusokat**, vagy szeretné tudni, **hogyan rögzíthet hiányzó betűtípusokat**, jó helyen jár.  
@@ -192,8 +188,3 @@ Vegye a kódot, igazítsa a naplózót a saját környezetéhez, és többé má
 - Az Aspose.Words `FontSettings` API‑jának felfedezése egyedi helyettesítő betűtípusok biztosításához.
 
 Van kérdése vagy bonyolult helyzete? Hagyjon megjegyzést, és oldjuk meg együtt. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

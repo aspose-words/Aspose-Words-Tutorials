@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole formularza Combo Box do dokumentu Word
 
 Aspose.Words for .NET ułatwia programowe tworzenie i manipulowanie dokumentami Word. W tym przykładzie nauczysz się, jak wstawić pole formularza combo box do dokumentu Word. Pole combo box zawiera wstępnie zdefiniowane elementy, takie jak „Jeden”, „Dwa” i „Trzy” z domyślnym zestawem wyboru. Ten samouczek krok po kroku pokazuje użycie `DocumentBuilder` do tworzenia dynamicznych, interaktywnych dokumentów Word bez wysiłku. Idealne dla programistów, którzy chcą udoskonalić swoje aplikacje .NET za pomocą konfigurowalnych formularzy Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 Aby użyć przykładu, musisz mieć zainstalowany Aspose.Words for .NET w swoim środowisku programistycznym. Wykonaj następujące kroki:  
@@ -49,12 +37,3 @@ Aby użyć przykładu, musisz mieć zainstalowany Aspose.Words for .NET w swoim 
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

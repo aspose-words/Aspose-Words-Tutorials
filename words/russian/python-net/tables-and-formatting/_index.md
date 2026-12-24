@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Таблицы и форматирование
-
-
 
 ## Введение в таблицы и форматирование в учебниках Aspose.Words
 
@@ -48,13 +40,3 @@
 Узнайте, как оптимизировать таблицы для представления данных в документах Word с помощью Aspose.Words для Python. Улучшите читаемость и визуальную привлекательность с помощью пошаговых инструкций и примеров исходного кода.
 ### [Стили и форматирование таблиц документов](./document-table-styles-formatting/)
 Узнайте, как стилизовать и форматировать таблицы документов с помощью Aspose.Words для Python. Создавайте, настраивайте и экспортируйте таблицы с помощью пошаговых руководств и примеров кода. Улучшите презентации документов сегодня! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

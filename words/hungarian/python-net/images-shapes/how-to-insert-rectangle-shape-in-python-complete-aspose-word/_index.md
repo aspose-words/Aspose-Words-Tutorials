@@ -47,10 +47,6 @@ title: Hogyan illesszünk be téglalap alakzatot Pythonban – Teljes Aspose.Wor
 url: /hu/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan illesszünk be téglalap alakzatot Pythonban – Teljes Aspose.Words útmutató
 
 Gondolkodtál már azon, **hogyan illesszünk be téglalap alakzatot** egy Word dokumentumba Python segítségével? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába jelentések automatizálásakor vagy sablonok létrehozásakor. A jó hír, hogy az Aspose.Words ezt gyerekjátékká teszi, és ebben az útmutatóban végigvezetünk a teljes folyamaton, a téglalap megrajzolásától a külső árnyék hozzáadásáig.
@@ -206,14 +202,8 @@ Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg a csapat
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML с фиксированным макетом, используя Aspose.Words for Java
 
 В этом руководстве вы узнаете **как сохранять html**‑документы с фиксированным макетом, сохраняя оригинальное форматирование Word. Независимо от того, нужно ли вам **конвертировать Word в HTML**, **экспортировать Word HTML** для просмотра в вебе или просто **сохранить документ как html** для архивирования, нижеописанные шаги проведут вас через весь процесс с использованием Aspose.Words for Java.
@@ -114,11 +108,3 @@ doc.save("Your Directory Path" + "FixedLayoutDocument.html", saveOptions);
 **Последнее обновление:** 2025-12-27  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

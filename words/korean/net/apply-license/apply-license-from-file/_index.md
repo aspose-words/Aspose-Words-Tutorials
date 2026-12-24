@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일에서 라이센스 적용
 
 ## 소개
@@ -106,14 +100,3 @@ else
 
 ### 라이센스 파일은 특정 기계에만 적용되나요?  
 아니요, 라이선스 파일은 특정 컴퓨터에만 국한되지 않습니다. 라이선스 계약 조건에 부합하는 한 어떤 컴퓨터에서든 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

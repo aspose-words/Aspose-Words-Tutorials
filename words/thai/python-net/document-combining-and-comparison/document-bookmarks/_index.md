@@ -7,12 +7,7 @@ weight: 11
 url: /th/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ประโยชน์จากบุ๊กมาร์กเอกสาร
-
 
 ## การแนะนำ
 
@@ -158,9 +153,3 @@ else:
 ### ฉันสามารถเข้าถึงเอกสาร API ของ Aspose.Words สำหรับ Python ได้ที่ไหน
 
  คุณสามารถค้นหาเอกสารสำหรับ Aspose.Words สำหรับ Python API ได้ที่[ที่นี่](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

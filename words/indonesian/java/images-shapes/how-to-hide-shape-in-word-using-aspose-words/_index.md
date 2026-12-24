@@ -73,10 +73,6 @@ title: Cara menyembunyikan bentuk di Word menggunakan Aspose.Words
 url: /id/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyembunyikan shape di Word menggunakan Aspose.Words
 
 Jika Anda perlu **menyembunyikan shape di Word** saat menghasilkan dokumen secara programatis, Aspose.Words membuatnya menjadi sangat mudah. Dalam panduan ini Anda akan melihat secara tepat cara membuat dokumen Word aspose, menyisipkan rectangle shape word, dan kemudian menyembunyikan shape tersebut sehingga tidak muncul di tata letak. Contoh lengkap yang dapat dijalankan disediakan sehingga Anda dapat menyalin‑tempelnya ke IDE Anda dan melihat hasilnya segera.
@@ -285,14 +281,8 @@ Selamat coding, dan biarkan file Word yang Anda hasilkan tetap bersih sambil tet
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

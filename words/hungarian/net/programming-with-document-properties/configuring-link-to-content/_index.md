@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomra mutató hivatkozás konfigurálása
 
 ## Bevezetés
@@ -104,15 +98,3 @@ Az Aspose.Words for .NET egy kereskedelmi termék, de kipróbálhatja egy ingyen
 
 ### Hol kaphatok támogatást az Aspose.Words for .NET-hez?
 Az Aspose.Words for .NET támogatását a következő címen kaphatja meg: [Aspose támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

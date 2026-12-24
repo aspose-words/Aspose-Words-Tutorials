@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में दस्तावेज़ थीम गुण प्राप्त करें
 
 ## परिचय
@@ -121,14 +115,3 @@ Aspose.Words for .NET .NET अनुप्रयोगों के भीतर
 ### मुझे .NET के लिए Aspose.Words का समर्थन कहां मिल सकता है?
 
 सहायता के लिए आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/words/8) जहां आप प्रश्न पूछ सकते हैं और सामान्य समस्याओं का समाधान पा सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

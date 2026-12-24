@@ -10,12 +10,6 @@ url: /pl/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument ze znakiem wodnym przy użyciu Aspose.Words dla Javy
 
 W tym samouczku **utworzysz dokument ze znakiem wodnym** przy użyciu API Aspose.Words dla Javy. Znaki wodne — zarówno tekstowe, jak i graficzne — pomagają oznaczyć plik jako poufny, wersję roboczą lub zatwierdzony, i mogą być stosowane programowo w każdym dokumencie Word. Przeprowadzimy Cię przez konfigurację biblioteki, dodawanie zarówno tekstowych, jak i graficznych znaków wodnych, dostosowywanie ich wyglądu oraz ich usuwanie, gdy nie będą już potrzebne.
@@ -147,14 +141,6 @@ M: Ustaw `options.setSemitransparent(true)` w `TextWatermarkOptions`. Dla obraz�
 
 **P: Czy mogę dodać znaki wodne do konkretnych sekcji dokumentu?**  
 M: Tak. Iteruj przez `doc.getSections()` i dodaj znak wodny tylko do wybranych sekcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

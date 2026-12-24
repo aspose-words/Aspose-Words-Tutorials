@@ -70,10 +70,6 @@ title: Java에서 Word를 PDF로 저장하고 PDF/UA‑2 표준을 충족하는 
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Word를 PDF로 저장하고 접근 가능한 PDF 만들기
 
 Word 문서에서 **접근 가능한 PDF**를 만들어야 했지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—요즘 접근성은 필수이며, 올바른 코드는 이를 손쉽게 만들어 줍니다. 이 튜토리얼에서는 Java를 사용해 DOCX를 접근 가능한 PDF로 변환하는 과정을 살펴보며, PDF/UA‑2 준수에 중점을 둡니다.
@@ -264,10 +260,3 @@ A: `PdfCompliance.PDF_UA_2`를 설정하면 Aspose.Words가 준수 구조 트리
 - [Aspose Words 완전 Java 가이드로 Docx를 PDF로 저장](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [접근 가능한 PDF 만들기 완전 가이드로 Docx를 PDF로 내보내기](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Java 단계별 가이드로 Docx를 PDF로 변환](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

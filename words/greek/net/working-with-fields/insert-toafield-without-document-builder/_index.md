@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου TOA χωρίς δημιουργία εγγράφων
 
 ## Εισαγωγή
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertTOAFieldWithoutDocumentBuilder.docx"
 
 ### Πώς μπορώ να χειριστώ πολλά πεδία TOA σε ένα μόνο έγγραφο;
 Μπορείτε να διαχειριστείτε πολλά πεδία TOA αντιστοιχίζοντας διαφορετικά `EntryCategory` τιμές και διασφαλίζοντας ότι κάθε πεδίο TOA φιλτράρει τις καταχωρήσεις με βάση την κατηγορία του.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

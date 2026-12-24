@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текущее состояние флажка
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words для .NET позволяет манипулировать раз�
 
 ### Как получить временную лицензию на Aspose.Words для .NET?
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/), что позволяет оценить полную функциональность библиотеки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

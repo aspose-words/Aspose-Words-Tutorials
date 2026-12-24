@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Noto tartalékbeállítások betöltése
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Az Aspose.Words for .NET programot a Visual Studio NuGet csomagkezelőjével tel
 
 ### Van ingyenes próbaverzió az Aspose.Words for .NET-hez?
 Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

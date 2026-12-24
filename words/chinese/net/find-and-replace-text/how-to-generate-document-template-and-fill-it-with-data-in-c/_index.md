@@ -31,10 +31,6 @@ title: 如何在 C# 中生成文档模板并填充数据
 url: /zh/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成文档模板并填充数据
 
 如果您需要 **生成文档模板** 文件，以便在发票、合同或报告中重复使用，本指南将准确展示操作方法。您将学习如何 **填充 word 模板** 的占位符，用真实值替换它们，最终以编程方式 **填充 docx 模板** 文件。
@@ -214,7 +210,6 @@ Verification – name found: True
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -222,8 +217,3 @@ Verification – name found: True
 - [Word 文档 - 查找并替换文本](/words/english/net/find-and-replace-text/)
 - [生成 Word 文档](/words/english/java/word-processing/generate-word-document/)
 - [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

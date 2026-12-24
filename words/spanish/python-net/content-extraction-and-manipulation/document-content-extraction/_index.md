@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracción eficiente de contenido en documentos de Word
-
 
 ## Introducción
 
@@ -122,14 +115,3 @@ Sí, puedes extraer contenido tanto de los encabezados como de los pies de pági
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para Python?
 
 Para obtener documentación y referencias completas, visite [aquí](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

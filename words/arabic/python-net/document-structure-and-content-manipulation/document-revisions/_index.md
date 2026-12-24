@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع ومراجعة تنقيحات المستندات
-
 
 يُعدّ مراجعة المستندات وتتبعها جانبين أساسيين في بيئات العمل التعاونية. يوفر Aspose.Words for Python أدوات فعّالة لتسهيل تتبع ومراجعة مراجعات المستندات بكفاءة. في هذا الدليل الشامل، سنستكشف كيفية تحقيق ذلك باستخدام Aspose.Words for Python خطوة بخطوة. بنهاية هذا البرنامج التعليمي، ستكون قد اكتسبت فهمًا متينًا لكيفية دمج إمكانيات تتبع المراجعات في تطبيقات Python الخاصة بك.
 
@@ -131,14 +124,3 @@ doc.save("final_document.docx")
 ### كيف يمكنني قبول أو رفض المراجعات برمجيًا؟
 
 يمكنك تكرار مجموعة المراجعات وقبول كل مراجعة أو رفضها برمجيًا باستخدام وظائف API الخاصة بـ Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

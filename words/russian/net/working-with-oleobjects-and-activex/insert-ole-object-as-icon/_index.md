@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить объект Ole в документ Word как значок
 
 ## Введение
@@ -98,14 +92,3 @@ OLE (Object Linking and Embedding) — это технология, разраб
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 
 Дополнительные руководства и документацию можно найти на сайте [Страница документации Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

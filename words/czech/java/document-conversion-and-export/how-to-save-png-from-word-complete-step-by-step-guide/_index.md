@@ -60,10 +60,6 @@ title: Jak uložit PNG z Wordu – Kompletní krok‑za‑krokem průvodce
 url: /cs/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PNG z Wordu – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli **jak uložit PNG** přímo z dokumentu Word, aniž byste se museli zabývat konvertory třetích stran? Nejste v tom sami. V mnoha projektech – například při automatizované tvorbě reportů nebo dávkovém zpracování smluv – potřebujete spolehlivý způsob, jak převést soubory `.docx` na ostré PNG obrázky. Dobrá zpráva? Několik řádků Java a Aspose.Words vám umožní **převést Word na PNG**, vybrat přesně, které stránky chcete, a dokonce uspořádat výstup v **horizontálním pásovém rozvržení**.
@@ -223,8 +219,3 @@ Pokud narazíte na nějaké potíže, zanechte komentář níže nebo si prohlé
 - [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Jak nastavit DPI při převodu Word na PNG – Kompletní C# průvodce](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

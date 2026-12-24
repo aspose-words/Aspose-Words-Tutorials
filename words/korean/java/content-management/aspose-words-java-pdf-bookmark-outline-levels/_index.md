@@ -65,10 +65,6 @@ url: /ko/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 Aspose.Words for Java를 사용하여 책갈피 만들기
 
 ## 소개
@@ -259,11 +255,3 @@ A: 예, Aspose.PDF for Java를 사용해 기존 PDF의 책갈피를 편집, 추�
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

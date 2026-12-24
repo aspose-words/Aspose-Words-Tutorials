@@ -33,10 +33,6 @@ title: Word 차트에서 슬라이스를 분리하고 외관을 맞춤 설정하
 url: /ko/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 차트에서 슬라이스를 폭발시키고 모양을 사용자 지정하는 방법
 
 Word 차트에서 **슬라이스를 폭발시키는 방법**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 영업 프레젠테이션이나 재무 보고서를 준비하든, 파이 차트 슬라이스를 폭발시키거나 도넛 구멍을 조정하면 가장 중요한 데이터를 돋보이게 할 수 있습니다. 다음 섹션에서는 Aspose.Words for Java를 사용하여 **Word에서 차트 수정**, **파이 차트 슬라이스 폭발**, **도넛 차트 크기 변경**, 그리고 **파이 차트 워드 문서 사용자 지정** 방법도 배울 수 있습니다.
@@ -219,8 +215,3 @@ public class ChartExploder {
 - [Aspose.Words for Java를 사용하여 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 문서에서 차트 축 숨기기](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Word 문서에 버블 차트 삽입](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,14 +11,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Advanced Document Borders with Aspose.Words for Java
 
 ## Introduction
@@ -260,13 +252,3 @@ public class SetupAsposeWords {
    ```java
    doc.save(YOUR_DOCUMENT_DIRECTORY + "VerticalBorders.docx");
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

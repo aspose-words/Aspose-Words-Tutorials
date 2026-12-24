@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Újraindítja a listát minden szakaszban
 
 ## Bevezetés
@@ -118,14 +112,3 @@ Igen, az Aspose.Words segítségével Word dokumentumokat konvertálhatsz más f
 
 ### Hogyan szerezhetek ingyenes próbaverziót az Aspose.Words for .NET-hez?
 Ingyenes próbaverziót kaphatsz a [Aspose kiadások](https://releases.aspose.com/) oldal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

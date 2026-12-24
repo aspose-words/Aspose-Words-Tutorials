@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 목차 생성
-
 
 ## Java용 Aspose.Words에서 목차 생성 소개
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 이제 페이지 번호 정렬을 위한 탭 정지가 조정된 사용자 지정 목차가 문서에 생겼습니다.
 
-
 ## 결론
 
 이 튜토리얼에서는 Word 문서 작업을 위한 강력한 라이브러리인 Aspose.Words for Java를 사용하여 목차(TOC)를 생성하는 방법을 살펴보았습니다. 잘 구성된 TOC는 긴 문서를 정리하고 탐색하는 데 필수적이며, Aspose.Words는 TOC를 손쉽게 만들고 사용자 지정할 수 있는 도구를 제공합니다.
@@ -108,14 +100,3 @@ TOC에 더 많은 수준을 포함하려면 TOC 필드를 수정하고 원하는
 ### 특정 TOC 항목에 대한 탭 정지 위치를 변경할 수 있나요?
 
 네, 위의 코드 예제에서 보듯이 문단을 반복하면서 탭 정지를 적절히 수정하여 특정 TOC 항목에 대한 탭 정지 위치를 변경할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

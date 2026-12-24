@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴을 Base 64로 내보내기
 
 ## 소개
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 글꼴을 Base64로 내보내려면 다음을 구성해야 합니다. `HtmlSaveOptions`.
 
-
 인스턴스를 생성합니다 `HtmlSaveOptions` 그리고 설정하다 `ExportFontsAsBase64` 재산에 `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## 4단계: 문서를 HTML로 저장
 
 마지막으로 구성된 옵션으로 문서를 저장해 보겠습니다.
-
 
 사용하세요 `Save` 방법 `Document` 문서를 저장하는 클래스:
 
@@ -126,15 +118,3 @@ Base64를 사용하면 글꼴이 HTML에 직접 포함되어 글꼴 파일 누�
 
 ### Aspose.Words for .NET은 무료로 사용할 수 있나요?
 Aspose.Words for .NET은 상용 라이브러리입니다. 하지만 다음에서 무료 평가판을 다운로드할 수 있습니다. [Aspose 릴리스](https://releases.aspose.com/) 페이지.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hoe een document opslaan met een rechthoek met schaduw – volledige Pyth
 url: /nl/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Document Op te Slaan met een Schaduwgevulde Rechthoek – Volledige Python‑gids
 
 Heb je je ooit afgevraagd **hoe je een document opslaat** dat een mooi schaduwrandje bevat? Misschien bouw je een rapportgenerator en heb je die extra visuele punch nodig — je bent niet de enige. In deze tutorial lopen we stap voor stap door **hoe je een schaduw toevoegt** aan een vorm, **hoe je een rechthoek maakt**, **hoe je de schaduw toepast**, en uiteindelijk **hoe je de opacity instelt** voordat we het document daadwerkelijk **opslaan**.
@@ -203,15 +199,9 @@ Elk van deze onderwerpen bouwt voort op de kernconcepten die we hebben behandeld
 
 Happy coding, en laat gerust een reactie achter als je ergens tegenaan loopt!
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

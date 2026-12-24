@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ chỉ đọc trong tài liệu Word
 
 ## Giới thiệu
@@ -132,14 +126,3 @@ Có, Aspose.Words cho .NET hỗ trợ nhiều loại bảo vệ khác nhau, bao 
 
 ### Có bản dùng thử miễn phí Aspose.Words dành cho .NET không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [Trang phát hành Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

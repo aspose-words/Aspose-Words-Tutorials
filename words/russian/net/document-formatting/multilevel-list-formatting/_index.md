@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование многоуровневого списка в документе Word
 
 ## Введение
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### Могу ли я создавать многоуровневые списки в других форматах документов, например PDF?
 Да, Aspose.Words поддерживает сохранение документов в различных форматах, включая PDF, сохраняя форматирование.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

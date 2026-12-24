@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir documento em substituir
 
 ## Introdução
@@ -177,14 +171,3 @@ Você pode obter suporte visitando o [Fórum Aspose.Words](https://forum.aspose.
 
 ### Posso manter a formatação do documento inserido?
 Sim, o `NodeImporter` A classe permite que você especifique como a formatação é tratada ao importar nós de um documento para outro.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

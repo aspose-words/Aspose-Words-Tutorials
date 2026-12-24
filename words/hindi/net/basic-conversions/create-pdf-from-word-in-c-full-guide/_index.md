@@ -23,10 +23,6 @@ title: C# में Word से PDF बनाएं – पूर्ण गा�
 url: /hi/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from Word in C# – Full Guide
 
 क्या आपको कभी **Word से PDF बनाना** पड़ा है लेकिन नहीं पता था कि कौन‑सा API कॉल काम करेगा? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं कि `.docx` को बिना लेआउट खोए साफ़ PDF में कैसे बदलें, ख़ासकर जब फ़्लोटिंग शैप्स शामिल हों।  
@@ -181,8 +177,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **Bottom line**: केवल तीन लाइनों के कोड—लोड, कॉन्फ़िगर, सहेज—से आप भरोसेमंद रूप से **C# में Word से PDF बना** सकते हैं। चाहे आप रिपोर्टिंग इंजन, डॉक्यूमेंट‑मैनेजमेंट सिस्टम या साधारण डेस्कटॉप यूटिलिटी बना रहे हों, यह पैटर्न आपको एक ठोस, प्रोडक्शन‑रेडी बेस प्रदान करता है। एक बार आज़माएँ, विकल्पों को अपनी ज़रूरतों के अनुसार ट्यून करें, और PDF कन्वर्ज़न को आसान बनाएं।
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

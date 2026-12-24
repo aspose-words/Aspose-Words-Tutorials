@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản được đánh dấu vào tài liệu Word
 
 ## Giới thiệu
@@ -130,14 +124,3 @@ Có, bạn có thể thêm văn bản vào bất kỳ vị trí nào bằng các
 
 ### Tôi phải làm sao nếu cần thêm văn bản từ dấu trang vào phần mới?
 Bạn có thể tạo một phần mới trong tài liệu đích và thêm văn bản vào đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

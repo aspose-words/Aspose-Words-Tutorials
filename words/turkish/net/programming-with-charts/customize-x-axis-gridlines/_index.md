@@ -60,23 +60,11 @@ og_description: Aspose.Words for .NET kullanarak bir Word grafiğinin birincil X
 og_image_alt: Aspose.Words for .NET kullanarak birincil X ekseni ana ızgara çizgilerinin özel bir renkle vurgulandığı bir sütun grafiği içeren Word belgesini gösteren kılavuz.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir sütun grafiğinde X Ekseni Izgara Çizgilerini Özelleştirin
 Bu öğreticide, bir Word belgesi oluşturmayı, bir sütun grafiği eklemeyi, varsayılan verileri değiştirmeyi ve ardından birincil X ekseninde ana ızgara çizgilerini etkinleştirmeyi öğreneceksiniz. Ayrıca ızgara çizgilerinin çizgi rengini tasarımınıza uygun şekilde nasıl değiştireceğinizi göreceksiniz. X ekseni ızgara çizgilerinin görünürlüğü ve biçimlendirmesi üzerinde hassas kontrol sağlamak için adım adım kodu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: `horizontalAxis.Format.Stroke.Weight` özelliğini kullanın ve ızgara çizg
 
 **Q: X ekseni ana ızgara çizgilerinin tire desenini değiştirebilir miyim?**  
 A: Evet, `horizontalAxis.Format.Stroke.DashStyle` özelliğini `DashStyle.Dash` veya `DashStyle.Dot` gibi bir `DashStyle` enum değeri olarak ayarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

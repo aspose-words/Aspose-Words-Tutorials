@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 목차 삽입
 
 ## 소개
@@ -136,14 +130,3 @@ Aspose.Words는 단일 문서 내에서 다양한 설정을 사용하여 여러 
 
 ### Aspose.Words에 대한 추가 도움말과 지원은 어디에서 찾을 수 있나요?
 추가 지원이 필요하면 다음을 방문하세요. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8) 또는 다음을 확인하세요 [공식 문서](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

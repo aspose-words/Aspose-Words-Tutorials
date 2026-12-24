@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm một phần mới vào tài liệu Word
 
 Aspose.Words for .NET giúp làm việc với các tài liệu Word dễ dàng hơn bằng cách cung cấp các API mạnh mẽ để xử lý các cấu trúc tài liệu phức tạp. Hướng dẫn này hướng dẫn bạn cách thêm một phần mới vào tài liệu Word theo chương trình. Sử dụng `Document` Và `DocumentBuilder` lớp, bạn sẽ học cách khởi tạo tài liệu, thêm văn bản và thêm phần mới. Hoàn hảo cho các nhà phát triển muốn tự động tạo và thao tác tài liệu Word một cách chính xác.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt Aspose.Words cho .NET  
 
 1. Tải xuống Aspose.Words cho .NET:  
@@ -48,12 +36,3 @@ Aspose.Words for .NET giúp làm việc với các tài liệu Word dễ dàng h
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

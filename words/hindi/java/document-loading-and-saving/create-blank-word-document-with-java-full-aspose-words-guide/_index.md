@@ -55,10 +55,6 @@ title: जावा के साथ खाली वर्ड दस्ता�
 url: /hi/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ खाली Word दस्तावेज़ बनाएं – पूर्ण Aspose.Words गाइड
 
 क्या आपने कभी प्रोग्रामेटिकली **खाली Word दस्तावेज़ कैसे बनाएं** और साथ ही आकारों की दृश्यता को नियंत्रित करने के बारे में सोचा है? आप अकेले नहीं हैं। चाहे आपको रिपोर्ट टेम्पलेट के लिए एक साफ़ कैनवास चाहिए या आप मेल‑मर्ज इंजन बना रहे हों, एक खाली दस्तावेज़ से शुरू करना किसी भी Word ऑटोमेशन प्रोजेक्ट का पहला कदम है।
@@ -253,8 +249,3 @@ public class ShapeVisibilityDemo {
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

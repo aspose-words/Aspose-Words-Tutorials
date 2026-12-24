@@ -24,10 +24,6 @@ title: Akadálymentes PDF létrehozása Wordből C#-ban – Lépésről lépésr
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Word-ből C#-ban – Teljes útmutató
 
 Szüksége van **akadálymentes pdf** létrehozására egy Word fájlból? Ebben a bemutatóban megmutatjuk, hogyan **konvertálhatja a Word-ot pdf-be** az Aspose.Words segítségével, miközben megfelel a szigorú PDF/UA‑1 hozzáférhetőségi szabványnak. Akár egy megfelelőség‑központú portált épít, akár csak azt szeretné, hogy minden felhasználó elolvashassa a dokumentumait, az alábbi lépések néhány C# sorral a .docx‑et egy teljesen címkézett PDF‑vé alakítják.
@@ -200,8 +196,3 @@ Mi a következő lépés? Próbáljon meg **metadata**‑t (cím, szerző, nyelv
 Ha hasznosnak találta ezt az útmutatót, ossza meg, hagyjon megjegyzést saját tippekkel, vagy nézze meg a többi Aspose.Words tutorialt a **saving Word as PDF**, **PDF/UA validation**, és **document automation** témakörökben. Boldog kódolást, és élvezze a valóban hozzáférhető dokumentumok építését!  
 
 ![Akadálymentes PDF példája](image-placeholder.png "Akadálymentes PDF példája")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

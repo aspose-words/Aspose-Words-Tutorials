@@ -24,10 +24,6 @@ title: Δημιουργία PDF από DOCX σε C# – Πλήρης Οδηγό�
 url: /el/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από DOCX σε C# – Πλήρης Οδηγός με Εξαγωγή Σχημάτων
 
 Κάποτε χρειάστηκε να **δημιουργήσετε PDF από DOCX** σε ένα έργο .NET αλλά δεν ήξερες από πού να ξεκινήσεις; Μπορείς να το κάνεις με λίγες μόνο γραμμές χρησιμοποιώντας τη δυνατή βιβλιοθήκη Aspose.Words. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή ενός εγγράφου Word σε PDF, τη διαχείριση των αιωρούμενων σχημάτων και τη διασφάλιση ότι το αποτέλεσμα θα είναι ακριβώς όπως η πηγή.
@@ -250,8 +246,3 @@ namespace DocxToPdfDemo
 - **Ενσωμάτωση αυτής της λογικής σε ASP.NET Core API** ώστε οι χρήστες να ανεβάζουν αρχεία DOCX και να λαμβάνουν PDFs άμεσα.
 
 Δοκιμάστε τα και θα έχετε μια ισχυρή γραμμή επεξεργασίας εγγράφων έτοιμη για παραγωγή. Καλή προγραμματιστική, και μη διστάσετε να αφήσετε σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

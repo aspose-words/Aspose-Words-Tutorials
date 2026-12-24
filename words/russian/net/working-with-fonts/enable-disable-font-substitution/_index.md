@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включить Отключить Подстановку Шрифта
 
 ## Введение
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### Могу ли я использовать этот метод для других форматов документов, помимо DOCX?
 
 Определенно! Aspose.Words поддерживает различные форматы, и вы можете применить эти настройки шрифта к любому поддерживаемому формату.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

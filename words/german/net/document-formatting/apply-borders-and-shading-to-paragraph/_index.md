@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie Rahmen und Schattierungen auf Absätze im Word-Dokument an
 
 ## Einführung
@@ -131,15 +125,3 @@ Ja, Sie können Rahmen und Schattierungen auf bestimmte Textabschnitte anwenden,
 
 ### Kann ich diesen Vorgang für mehrere Absätze automatisieren?  
 Auf jeden Fall! Sie können Ihre Absätze durchlaufen und dieselben Rahmen- und Schattierungseinstellungen programmgesteuert anwenden.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

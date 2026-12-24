@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera bokmärkt text i Word-dokument
 
 ## Introduktion
@@ -130,14 +124,3 @@ Det finns ingen specifik gräns, men prestandan kan variera med extremt stora do
 
 ### Kan jag kopiera text mellan olika Word-dokumentformat?
 Ja, Aspose.Words stöder olika Word-format, och metoden fungerar i alla dessa format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

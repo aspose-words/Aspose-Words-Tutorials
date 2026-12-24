@@ -12,12 +12,6 @@ url: /hu/java/document-operations/convert-rtf-docx-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyed rtf‑ből docx‑be konvertálás az Aspose.Words for Java‑val: Teljes útmutató
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Nagy dokumentumokkal dolgozva vegye figyelembe ezeket a tippeket a teljesítmén
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

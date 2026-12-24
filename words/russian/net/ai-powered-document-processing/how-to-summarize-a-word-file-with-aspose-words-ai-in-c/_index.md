@@ -73,10 +73,6 @@ title: Как создать резюме Word‑файла с помощью As
 url: /ru/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать резюме Word‑файла с помощью Aspose.Words.AI на C#
 
 Если вам нужно **быстро и надёжно создать резюме Word‑файла**, это руководство покажет, как это сделать. Используя Aspose.Words.AI совместно с движком суммирования OpenAI, вы также сможете **создавать резюме больших документов AI** без написания собственного кода NLP.
@@ -326,8 +322,3 @@ dotnet run
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

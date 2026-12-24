@@ -72,10 +72,6 @@ title: Jak zapisać Word jako PDF i utworzyć dostępny PDF w Javie
 url: /pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument Word jako PDF i utworzyć dostępny PDF w Javie
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dostępny PDF** z dokumentu Word, ale nie byłeś pewien, które API wybrać? Nie jesteś sam — dostępność jest dziś niezbędna, a odpowiedni kod sprawia, że to bułka z masłem. W tym samouczku przeprowadzimy konwersję pliku DOCX do dostępnego PDF przy użyciu Javy, koncentrując się na zgodności z PDF/UA‑2.
@@ -286,10 +282,3 @@ Następnie możesz chcieć zbadać **save word as pdf** z własnymi czcionkami l
 - [Zapisz Docx jako PDF z pełnym przewodnikiem Aspose Words w Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Eksportuj Docx do PDF – kompletny przewodnik tworzenia dostępnego PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Konwertuj Docx do PDF w Javie – przewodnik krok po kroku](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

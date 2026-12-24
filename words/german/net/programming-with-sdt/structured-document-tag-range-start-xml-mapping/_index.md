@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturiertes Dokument Tag-Bereich Start XML-Mapping
 
 ## Einführung
@@ -128,14 +122,3 @@ Absolut! Sie können komplexe XML-Strukturen in SDTs abbilden, indem Sie detaill
 
 ### Wie kann ich einen XML-Teil aus einem Dokument entfernen?
 Sie können einen XML-Teil entfernen, indem Sie den `Remove` Methode auf der `CustomXmlParts` Sammlung, vorbei an der `xmlPartId` des XML-Teils, den Sie entfernen möchten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

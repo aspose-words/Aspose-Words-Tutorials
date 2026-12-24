@@ -67,10 +67,6 @@ title: วิธีลงนามไฟล์ DOCX ด้วย C# – คู�
 url: /th/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลงนามไฟล์ DOCX ใน C# – คู่มือครบถ้วนแบบขั้นตอนต่อขั้นตอน
 
 เคยสงสัยไหมว่า **how to sign docx** ไฟล์โดยอัตโนมัติ? บางทีคุณอาจกำลังสร้างบริการอัตโนมัติสัญญาหรือจำเป็นต้องฝังตราประทับทางกฎหมายลงในรายงานโดยไม่ต้องคลิกด้วยมือ คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้อง **digitally sign word document** ไฟล์เป็นครั้งแรก
@@ -234,8 +230,3 @@ doc.LoadOptions.Password = "docPassword";
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení barev a písem motivu v Aspose.Words Java: Komplexní průvodce
 
 ## Zavedení
@@ -182,14 +175,3 @@ Přizpůsobení barev a písem motivů v Aspose.Words v Javě umožňuje vývoj�
 - **Bezplatná zkušební verze:** Vyzkoušejte funkce před nákupem [zde](https://releases.aspose.com/words/java/)
 - **Žádost o dočasnou licenci:** Testovací funkce bez omezení [zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Získejte pomoc a sdílejte poznatky s ostatními uživateli na [Fórum Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

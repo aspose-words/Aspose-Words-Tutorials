@@ -48,10 +48,6 @@ title: Aspose docx σε markdown – Πλήρης οδηγός για τη με�
 url: /el/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Πλήρης Οδηγός για Μετατροπή και Εξαγωγή Εικόνων
 
 Έχετε αναρωτηθεί ποτέ πώς να **aspose docx to markdown** χωρίς να χάσετε ενσωματωμένες εικόνες; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν πρέπει να μετατρέψουν αναφορές Word σε ελαφριά αρχεία markdown, ειδικά όταν αυτές οι αναφορές περιέχουν διαγράμματα ή στιγμιότυπα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική, ολοκληρωμένη λύση που **εξάγει εικόνες από docx**, αποθηκεύει το αρχείο markdown και εξηγεί γιατί κάθε ρύθμιση είναι σημαντική.
@@ -269,9 +265,3 @@ class Program
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

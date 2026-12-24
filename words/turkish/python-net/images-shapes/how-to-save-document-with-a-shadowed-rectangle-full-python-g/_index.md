@@ -31,10 +31,6 @@ title: Gölgelendirilmiş Dikdörtgenle Belgeyi Kaydetme – Tam Python Rehberi
 url: /tr/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Gölgelendirilmiş Dikdörtgen ile Kaydetme – Tam Python Rehberi
 
 Hiç **belgeyi nasıl kaydedeceğinizi** güzel gölgeli bir dikdörtgen içeren bir belgeyi merak ettiniz mi? Belki bir rapor oluşturucu geliştiriyorsunuz ve ekstra görsel etkiye ihtiyacınız var—​yalnız değilsiniz. Bu öğreticide **gölge eklemeyi**, **dikdörtgen oluşturmayı**, **gölge uygulamayı** ve sonunda **opaklığı ayarlamayı** adım adım göstereceğiz, ardından **belgeyi nasıl kaydedeceğimizi** öğreneceksiniz.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Word'den Markdown Nasıl Kaydedilir – Tam Python Rehberi](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [C#'da Gölge Nasıl Eklenir – Tam Programlama Rehberi](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

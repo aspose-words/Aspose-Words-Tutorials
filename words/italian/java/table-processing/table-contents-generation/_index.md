@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generazione del sommario
 
 ## Introduzione
@@ -42,7 +36,6 @@ Per generare un indice dinamico nel documento Word, seguire questi passaggi.
 
 Il primo passo è creare un nuovo documento e utilizzare il `DocumentBuilder` classe per manipolarlo.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Passaggio 2: inserire l'indice
 
 Adesso inseriamo l'indice all'inizio del documento.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Passaggio 3: aggiungere titoli per popolare il sommario
 
 Per popolare l'indice è necessario aggiungere paragrafi con stili di intestazione.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Per dimostrare i livelli dell'indice, includere titoli nidificati.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Il campo TOC deve essere aggiornato per visualizzare le intestazioni più recenti.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Passaggio 6: salvare il documento
 
 Infine, salva il documento nel formato desiderato.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Sì, il sommario apparirà nel PDF se salvi il documento in `.pdf` formato.
 
 ### Dove posso trovare ulteriore documentazione?
 Dai un'occhiata al [Documentazione di Aspose.Words per Java](https://reference.aspose.com/words/java/) per ulteriori esempi e dettagli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

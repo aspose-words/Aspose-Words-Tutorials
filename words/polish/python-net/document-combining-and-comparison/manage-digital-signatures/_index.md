@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie podpisami cyfrowymi i autentycznością
 
 ## Wprowadzenie do podpisów cyfrowych
@@ -105,14 +99,3 @@ Aspose.Words obsługuje certyfikaty X.509, w tym pliki PFX, które są powszechn
 ### Czy podpisy cyfrowe są ważne prawnie?
 
 Tak, podpisy cyfrowe są prawnie wiążące w wielu krajach i często uważa się je za równoważne podpisom odręcznym.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

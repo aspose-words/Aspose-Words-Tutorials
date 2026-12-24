@@ -47,10 +47,6 @@ title: บันทึกไฟล์ docx เป็น markdown – คู่�
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete Guide with Image Extraction
 
 เคยสงสัยไหมว่า **save docx as markdown** อย่างไรโดยไม่ทำให้รูปภาพที่ฝังอยู่ในไฟล์ Word หายไป? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายามแปลงเอกสาร rich‑text ให้เป็น markdown ที่สะอาดและเจอลิงก์รูปภาพเสีย  
@@ -295,8 +291,3 @@ namespace DocxToMarkdownDemo
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

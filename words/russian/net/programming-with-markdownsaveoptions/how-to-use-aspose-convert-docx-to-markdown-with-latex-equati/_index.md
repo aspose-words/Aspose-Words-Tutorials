@@ -23,10 +23,6 @@ title: Как использовать Aspose – преобразовать DOC
 url: /ru/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать aspose – Конвертация DOCX в Markdown с уравнениями LaTeX
 
 Вы когда‑нибудь задумывались **как использовать aspose**, чтобы превратить файл Word в чистый Markdown? Возможно, вы уставились на .docx, полный уравнений, и единственный вариант экспорта — яркий PNG. Это распространённая проблема, особенно когда нужен вывод под контролем версий или для статического генератора сайта.
@@ -206,8 +202,3 @@ class Program
 Удачной разработки, и пусть ваш Markdown всегда красиво отображается!  
 
 ![как использовать aspose для конвертации docx в markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

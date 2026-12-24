@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in OLE-objekt och ActiveX-kontroller i Word-dokument
 
-
 I dagens digitala tidsålder är det avgörande för effektiv kommunikation att skapa innehållsrika och interaktiva dokument. Aspose.Words för Python tillhandahåller en kraftfull verktygsuppsättning som gör att du kan bädda in OLE-objekt (Object Linking and Embedding) och ActiveX-kontroller direkt i dina Word-dokument. Den här funktionen öppnar upp en värld av möjligheter och låter dig skapa dokument med integrerade kalkylblad, diagram, multimedia och mer. I den här handledningen guidar vi dig genom processen att bädda in OLE-objekt och ActiveX-kontroller med Aspose.Words för Python.
-
 
 ## Komma igång med Aspose.Words för Python
 
@@ -78,14 +70,3 @@ Om ActiveX-kontrollen inte fungerar kan det bero på säkerhetsinställningarna 
 ## Slutsats
 
 Att integrera OLE-objekt och ActiveX-kontroller med Aspose.Words för Python öppnar upp en värld av möjligheter för att skapa dynamiska och interaktiva Word-dokument. Oavsett om du vill bädda in kalkylblad, multimedia eller interaktiva formulär, ger den här funktionen dig möjlighet att kommunicera dina idéer effektivt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

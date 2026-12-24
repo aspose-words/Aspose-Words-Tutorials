@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar borde de contorno
 
 ## Introducción
@@ -138,14 +132,3 @@ Sí, puede aplicar sombreado a celdas individuales accediendo a cada celda y usa
 
 ### ¿Cómo puedo centrar la tabla horizontalmente?  
 El `table.Alignment = TableAlignment.Center;` La línea en el código centra la tabla horizontalmente en la página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

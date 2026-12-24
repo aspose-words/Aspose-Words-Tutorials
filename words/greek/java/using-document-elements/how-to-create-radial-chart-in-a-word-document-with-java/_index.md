@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ακτινικό γράφημα σ
 url: /el/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ακτινικό γράφημα σε έγγραφο Word με Java
 
 Αν χρειάζεστε να δημιουργήσετε ακτινικό γράφημα σε έγγραφο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να προσθέσετε ετικέτες δεδομένων στο γράφημα και να εισάγετε δεδομένα σειράς ώστε το γράφημα να είναι έτοιμο για παρουσίαση.
@@ -192,8 +188,3 @@ public class RadialChartExample {
 - [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

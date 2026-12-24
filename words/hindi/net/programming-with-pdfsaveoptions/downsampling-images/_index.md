@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डाउनसैंपलिंग छवियों के साथ पीडीएफ दस्तावेज़ का आकार कम करें
 
 ## परिचय
@@ -96,14 +90,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DownsamplingImages.pdf", saveOptio
 
 ### क्या Aspose.Words for .NET निःशुल्क है?
 Aspose.Words for .NET एक वाणिज्यिक उत्पाद है, लेकिन आप एक निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/) या आवेदन करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

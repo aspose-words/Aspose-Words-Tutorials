@@ -34,10 +34,6 @@ title: Jak vytvořit radiální graf v dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit radiální graf v dokumentu Word pomocí Javy
 
 Pokud potřebujete vytvořit radiální graf v dokumentu Word, tento návod vám ukáže přesné kroky. Také se naučíte, jak přidat popisky dat grafu a vložit data řady, aby byl graf připraven k prezentaci.
@@ -190,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

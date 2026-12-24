@@ -66,10 +66,6 @@ url: /id/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat bookmark di PDF dengan Aspose.Words untuk Java
 
 ## Pendahuluan
@@ -260,11 +256,3 @@ J: Ya, Anda dapat menggunakan Aspose.PDF untuk Java untuk mengedit, menambah, at
 - [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Simpan Word Sebagai PDF dengan Aspose Words Panduan Langkah demi Langkah Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Konversi Word ke PDF dengan Aspose.Words untuk Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

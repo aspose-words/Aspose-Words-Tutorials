@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagesaveoptions를 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 ImageSaveOptions를 사용한 워드 프로세싱을 통해 Word 문서의 고급 이미지 조작 기능을 완벽하게 익히는 데 도움을 드립니다. 이 단계별 튜토리얼은 압축, 이미지 형식 선택, 이미지 품질 설정 등 이미지 저장 옵션을 사용하는 방법을 안내합니다. 문서를 생성하거나 변환할 때 이미지 처리를 사용자 지정하여 Word 파일에서 이미지의 모양과 크기를 정밀하게 제어하는 방법을 배우게 됩니다.
@@ -32,13 +26,3 @@ Aspose.Words for .NET 튜토리얼에서는 ImageSaveOptions를 사용한 워드
 | [Word를 PNG로 변환할 때 해상도 설정 방법 – 완전 가이드](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Aspose.Words for .NET을 사용하여 Word 문서를 PNG로 변환할 때 해상도를 설정하고 이미지 품질을 제어하는 방법을 단계별로 안내합니다. |
 
 | [DOCX를 PNG로 변환 – 완전한 단계별 가이드](./convert-docx-to-png-complete-step-by-step-guide/) | Aspose.Words for .NET을 사용하여 DOCX 파일을 PNG 이미지로 변환하는 완전한 단계별 가이드를 확인하세요. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

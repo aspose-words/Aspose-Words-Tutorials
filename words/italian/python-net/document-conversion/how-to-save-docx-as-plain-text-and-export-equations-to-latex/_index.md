@@ -56,10 +56,6 @@ title: Come salvare un file docx come testo semplice ed esportare le equazioni i
 url: /it/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare docx come testo semplice ed esportare le equazioni in LaTeX
 
 Se hai bisogno di **come salvare docx** come testo semplice mantenendo ogni equazione in formato LaTeX, questa guida ti mostra esattamente come fare. Alla fine del tutorial sarai in grado di convertire un documento Word in un file `.txt`, esportare tutte le equazioni Office Math in LaTeX e preservare il layout testuale originale.
@@ -232,8 +228,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

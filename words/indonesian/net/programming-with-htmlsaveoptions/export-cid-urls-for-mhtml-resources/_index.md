@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor URL Cid untuk Sumber Daya Mhtml
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Tentu saja! Anda dapat membuat skrip untuk mengotomatiskan proses untuk beberapa
 
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Jika Anda memerlukan dukungan, kunjungi forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/words/8) untuk bantuan dari komunitas dan pengembang Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

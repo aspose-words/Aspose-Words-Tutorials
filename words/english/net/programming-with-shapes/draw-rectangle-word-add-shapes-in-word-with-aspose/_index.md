@@ -34,10 +34,6 @@ title: draw rectangle word – Add Shapes in Word with Aspose
 url: /net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Complete Guide to Adding Shapes in Word
 
 Ever wondered how to **draw rectangle word** documents without opening the UI every time? You’re not alone. Many developers need to generate Word files on the fly, and the easiest way is to let a library do the heavy lifting. In this tutorial we’ll show you exactly **how to add shapes**—specifically a rectangle and a line—using Aspose.Words for .NET, and we’ll keep the focus on the phrase *draw rectangle word* so you never get lost.
@@ -202,16 +198,9 @@ Each of these topics builds naturally on the foundation we laid out here, and th
 
 Happy coding! If you run into quirks or have a cool use‑case to share, drop a comment below. Your feedback helps us all master the art of **draw rectangle word** and beyond.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

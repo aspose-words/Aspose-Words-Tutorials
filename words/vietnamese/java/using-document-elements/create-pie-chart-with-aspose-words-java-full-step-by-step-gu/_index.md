@@ -50,10 +50,6 @@ title: Tạo biểu đồ tròn với Aspose.Words Java – Hướng dẫn chi t
 url: /vi/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ tròn với Aspose.Words Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo biểu đồ tròn** một cách lập trình trong Java mà không phải vật lộn với các API vẽ cấp thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một hình ảnh nhanh cho báo cáo, bảng điều khiển hoặc tài liệu tự động, và họ chọn Aspose.Words vì nó xử lý phần công việc nặng.  
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cách tạo tài liệu PDF với Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Cách thêm Watermark vào tài liệu bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

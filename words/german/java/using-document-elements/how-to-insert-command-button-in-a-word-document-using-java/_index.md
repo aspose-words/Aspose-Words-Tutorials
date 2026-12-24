@@ -50,10 +50,6 @@ title: Wie man mit Java eine Befehlsschaltfläche in ein Word‑Dokument einfüg
 url: /de/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie eine CommandButton‑Schaltfläche in ein Word‑Dokument mit Java ein
 
 Wenn Sie **command button** in eine Word‑Datei einfügen müssen, zeigt Ihnen dieses Tutorial eine komplette Lösung mit Aspose.Words für Java. Sie sehen, wie Sie ein Form Control hinzufügen, dessen Beschriftung konfigurieren und den Schaltflächennamen festlegen, ohne Ihre IDE zu verlassen.
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Formfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Combo‑Box‑Formfeld in Word‑Dokument einfügen](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Check‑Box‑Formfeld in Word‑Dokument einfügen](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

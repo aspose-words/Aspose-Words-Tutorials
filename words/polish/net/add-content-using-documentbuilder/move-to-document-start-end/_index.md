@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś do dokumentu Początek Koniec w dokumencie Word
 
 ## Wstęp
@@ -93,15 +87,3 @@ Tak, Aspose.Words dla .NET obsługuje zarówno .NET Framework, jak i .NET Core.
 
 ### Gdzie mogę znaleźć więcej samouczków dotyczących Aspose.Words dla .NET?  
 Możesz sprawdzić [dokumentacja](https://reference.aspose.com/words/net/) lub odwiedź ich [forum wsparcia](https://forum.aspose.com/c/words/8) Aby uzyskać więcej pomocy.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير المستندات وحماية البيانات
-
 
 في عصرنا الرقمي، تُعدّ حماية المعلومات الحساسة وخصوصية البيانات أمرًا بالغ الأهمية. سواء كنت تعمل على مستندات قانونية أو تقارير مالية أو سجلات طبية، فإن ضمان الحفاظ على سرية المعلومات السرية أمرٌ بالغ الأهمية. سيرشدك هذا الدليل المُفصّل خطوة بخطوة خلال عملية تحرير المستندات وحماية البيانات باستخدام Aspose.Words for Java، وهي واجهة برمجة تطبيقات Java فعّالة تُمكّنك من التعامل مع مستندات Word بسهولة.
 
@@ -107,14 +100,3 @@ doc.save("redacted_and_protected.docx");
 أ: قم بزيارة وثائق Aspose.Words لـ Java على [https://reference.aspose.com/words/Java/](https://reference.aspose.com/words/java/) للحصول على الموارد والأدلة الشاملة.
 
 حسّن أمان مستنداتك وحماية بياناتك مع Aspose.Words لجافا. ابدأ بحماية معلوماتك الحساسة اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

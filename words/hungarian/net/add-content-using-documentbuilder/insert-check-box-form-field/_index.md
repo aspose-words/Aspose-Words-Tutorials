@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölőnégyzet űrlapmező beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -119,15 +113,3 @@ Abszolút! Az Aspose.Words for .NET különféle paramétereket biztosít a jel�
 ### Hol találok további oktatóanyagokat az Aspose.Words for .NET-ről?
 
 Átfogó oktatóanyagokat és dokumentációt talál a következő címen: [Aspose.Words dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

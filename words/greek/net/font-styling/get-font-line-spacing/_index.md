@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη απόστασης γραμματοσειράς σε έγγραφο Word
 Το Aspose.Words για .NET απλοποιεί τη δημιουργία και τον χειρισμό εγγράφων Word. Αυτό το παράδειγμα δείχνει πώς να αρχικοποιήσετε ένα έγγραφο Word, να ορίσετε μια προσαρμοσμένη γραμματοσειρά και να ανακτήσετε την απόσταση μεταξύ γραμμών μιας συγκεκριμένης γραμματοσειράς. Είτε αυτοματοποιείτε τη δημιουργία εγγράφων είτε αναλύετε στυλ κειμένου, αυτός ο οδηγός παρέχει σαφείς οδηγίες και πρακτικά αποσπάσματα κώδικα για να επιτύχετε τους στόχους σας αποτελεσματικά. Το Aspose.Words για .NET είναι μια ισχυρή βιβλιοθήκη για προγραμματιστές που εργάζονται με έγγραφα Word σε C# ή VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να χρησιμοποιήσετε αυτό το παράδειγμα, ακολουθήστε τα εξής βήματα:  
 1. Λήψη και εγκατάσταση του Aspose.Words για .NET  
@@ -45,12 +33,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: 使用 C# 建立摘要報表 – 完整逐步指南
 url: /zh-hant/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立摘要報告 – 完整逐步指南
 
 有沒有想過 **如何自動摘要 Word** 文件，而不必手動複製貼上段落？你並非唯一有此需求的人。無論你是需要為冗長的報告快速簡報，或是想為儀表板提供精簡的洞見，程式化 **create summary report** 的能力都能節省數小時的人工工作。
@@ -319,8 +315,3 @@ namespace SummaryReportDemo
 
 - [從 Word 建立 Markdown – 完整 C# 教學](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

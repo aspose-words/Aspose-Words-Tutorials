@@ -59,10 +59,6 @@ title: PythonでdocxをPDFに変換する – 完全ガイド
 url: /ja/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでdocxをpdfに変換 – 完全ガイド
 
 リアルタイムで **convert docx to pdf** が必要だったことはありませんか？どのライブラリが重い処理を担当するか分からない場合でも、数行のコードでWordファイルを洗練されたPDFに変換し、配布やアーカイブにすぐ使えるようにできます。  
@@ -276,8 +272,3 @@ A: `PdfSaveOptions` を `PngSaveOptions` や `HtmlSaveOptions` に置き換え�
 - [Java 用 Aspose.Words で Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
 - [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Word からアクセシブル PDF を作成 – PDF/UA に変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

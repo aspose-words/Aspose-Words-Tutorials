@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funzionalità di tipo aperto
 
 ## Introduzione
@@ -118,14 +112,3 @@ Aspose.Words supporta diverse versioni di .NET, tra cui .NET Framework, .NET Cor
 
 ### Come posso provare Aspose.Words prima di acquistarlo?
 Puoi scaricare una versione di prova gratuita da [Sito web di Aspose](https://releases.aspose.com/) e richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

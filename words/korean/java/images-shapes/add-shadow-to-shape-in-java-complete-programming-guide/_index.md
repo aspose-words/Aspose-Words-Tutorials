@@ -62,10 +62,6 @@ title: Java에서 도형에 그림자 추가 – 완전 프로그래밍 가이�
 url: /ko/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 도형에 그림자 추가 – 완전 프로그래밍 가이드
 
 Word 문서에서 **도형에 그림자 추가**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 이 가이드에서는 Word 문서를 로드하고, 그림자의 흐림(blur), 각도, 그리고 그림자 색상 교체까지 조정하는 방법을 깔끔한 Java 코드와 함께 살펴보겠습니다.
@@ -251,14 +247,8 @@ A: `deep` 플래그에 `true`를 전달하면(우리가 한 것처럼) API가 �
 
 ![Java에서 도형에 그림자 추가 예시](add-shadow-to-shape-java.png)
 
-
 ## 관련 튜토리얼
 
 - [Word 문서 만들기 Java – 사각형 도형에 그림자 효과 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드 만들고 내용 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java를 사용해 문서에 워터마크 추가하는 방법](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

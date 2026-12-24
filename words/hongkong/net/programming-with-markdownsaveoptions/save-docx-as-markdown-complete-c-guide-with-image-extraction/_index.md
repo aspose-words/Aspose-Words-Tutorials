@@ -23,10 +23,6 @@ title: 將 docx 儲存為 markdown – 完整 C# 指南與圖片提取
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown – 完整 C# 指南與圖片提取
 
 有沒有想過如何 **save docx as markdown** 而不遺失內嵌圖片？你並不是唯一有此疑問的人。許多開發者需要將 Word 內容抽取到靜態網站、文件流程或無頭 CMS，而一般的複製貼上技巧根本無法勝任。  
@@ -236,8 +232,3 @@ Aspose.Words 會保留大部分格式（標題、粗體、清單、表格）。�
 如果你覺得本指南對你有幫助，歡迎分享、為你保存程式碼的倉庫加星，或留下評論分享你的調整。祝編程愉快！
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

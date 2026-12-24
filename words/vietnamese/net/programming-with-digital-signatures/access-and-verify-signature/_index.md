@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập và xác minh chữ ký trong tài liệu Word
 
 ## Giới thiệu
@@ -98,7 +92,6 @@ Mã này lặp qua từng chữ ký số trong tài liệu và in ra nhiều chi
 
 Khi mọi thứ đã được thiết lập xong, đã đến lúc chạy mã và xem kết quả.
 
-
 1. Nhấn F5 hoặc nhấp vào nút Bắt đầu trong Visual Studio để chạy chương trình của bạn.
 2. Nếu tài liệu của bạn được ký kỹ thuật số, bạn sẽ thấy thông tin chi tiết về chữ ký được in trong bảng điều khiển.
 
@@ -157,14 +150,3 @@ Bạn có thể nhận được giấy phép tạm thời cho Aspose.Words cho .
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết về Aspose.Words cho .NET [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

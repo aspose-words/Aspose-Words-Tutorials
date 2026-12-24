@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에서 표 만들기 및 서식 지정
 
 Aspose.Words for .NET은 Word 문서 조작을 간소화하여 표 만들기 및 서식 지정과 같은 작업을 간편하게 해줍니다. 강력한 `DocumentBuilder` 클래스를 통해 개발자는 표를 쉽게 만들고, 셀 서식을 조정하고, 프로그래밍 방식으로 콘텐츠를 삽입할 수 있습니다. 이 튜토리얼은 표를 만들고, 패딩 및 너비와 같은 셀 속성을 설정하고, 셀에 텍스트를 추가하는 방법을 단계별로 보여줍니다. 보고서를 자동화하거나 문서를 생성하는 경우, 이 가이드는 Aspose.Words의 Word 표 서식 기능을 최대한 활용하는 데 도움이 됩니다. 지금 바로 Word 자동화 프로젝트를 시작하고 더욱 발전시켜 보세요!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 프로젝트에서 Aspose.Words for .NET을 설치하고 사용하려면 다음 단계를 따르세요.  
 
@@ -57,12 +45,3 @@ Aspose.Words for .NET은 Word 문서 조작을 간소화하여 표 만들기 및
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

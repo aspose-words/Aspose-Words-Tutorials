@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belge Özelliklerini Kullanma
-
 
 ## Belge Özelliklerine Giriş
 
@@ -171,14 +164,3 @@ Bir belge içindeki içeriğe bağlanmak, belgenin belirli bölümlerine dinamik
 ### Aspose.Words for Java'da farklı ölçü birimleri arasında nasıl dönüşüm yapabilirim?
 
 Java için Aspose.Words'de farklı ölçü birimleri arasında dönüşüm yapabilirsiniz. `ConvertUtil` sınıfı. İnçleri noktalara, noktaları santimetrelere ve daha fazlasına dönüştürmek için yöntemler sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

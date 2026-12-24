@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lábjegyzet oszlopainak beállítása
 
 ## Bevezetés
@@ -89,14 +83,3 @@ Nem, a lábjegyzet-oszlopok beállítása csak a lábjegyzet-területet érinti.
 
 ### Megtekinthetem a módosításokat a dokumentum mentése előtt?  
 Igen, az Aspose.Words renderelési beállításaival megtekintheti a dokumentumot. Ez azonban további lépéseket és beállításokat igényel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

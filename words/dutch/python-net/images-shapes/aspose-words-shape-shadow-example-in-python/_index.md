@@ -61,10 +61,6 @@ title: Aspose.Words vormschaduw voorbeeld in Python
 url: /nl/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words shape shadow voorbeeld in Python
 
 Het Aspose.Words shape shadow voorbeeld laat zien hoe je een schaduweffect toevoegt aan een vorm in een Word‑document met Python. In deze tutorial krijg je een compleet, uitvoerbaar script dat een document laadt, de schaduw configureert en het resultaat opslaat.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Hoe schaduw instellen op een vorm in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Hoe PNG opslaan en schaduw toevoegen aan vorm met Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

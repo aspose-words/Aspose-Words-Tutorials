@@ -52,10 +52,6 @@ title: Word を Markdown に保存、数式を LaTeX にエクスポート（Pyt
 url: /ja/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存し、数式を LaTeX にエクスポート (Python)
 
 複雑な数式をそのまま保持しながら **Word を Markdown として保存** したい場合、このガイドで具体的な手順を示します。**docx を markdown に変換** し、すべての Office Math オブジェクトを LaTeX としてエクスポートする方法を学べます。これにより、生成された `.md` ファイルは LaTeX 数式をサポートする任意の Markdown エンジンでレンダリングできます。
@@ -172,8 +168,3 @@ for filename in os.listdir(source_dir):
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Word から Markdown を保存する方法 – 完全な Python ガイド](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

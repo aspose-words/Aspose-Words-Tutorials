@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มการนับหน้าใหม่
 
 ## การแนะนำ
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 โค้ดสั้นๆ นี้จะนำเข้า `Aspose.Words` เนมสเปซซึ่งให้การเข้าถึงคลาสการจัดการเอกสารหลัก นอกจากนี้ เรายังนำเข้า `Aspose.Words.Settings` เนมสเปซซึ่งเสนอตัวเลือกสำหรับการปรับแต่งพฤติกรรมของเอกสาร
-
 
 ตอนนี้ เรามาดูขั้นตอนปฏิบัติในการเริ่มการกำหนดหมายเลขหน้าใหม่ในเอกสารของคุณกัน:
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมหรือความช่วยเหลือได้จากที่ใด
 
 Aspose มอบพอร์ทัลเอกสารที่ครอบคลุม [ลิงค์เอกสาร](https://reference.aspose.com/words/net/) ที่เจาะลึกฟังก์ชันการนับหน้าและฟีเจอร์อื่นๆ ของ Aspose.Words นอกจากนี้ ฟอรัมที่ใช้งานอยู่ของพวกเขา [ลิงค์สนับสนุน](https://forum.aspose.com/c/words/8) เป็นแพลตฟอร์มที่ยอดเยี่ยมในการเชื่อมต่อกับชุมชนนักพัฒนาและขอความช่วยเหลือเกี่ยวกับความท้าทายที่เฉพาะเจาะจง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

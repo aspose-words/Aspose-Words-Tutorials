@@ -58,10 +58,6 @@ title: Salvar Word como PDF – Converter formas em linha com Aspose.Words
 url: /pt/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como PDF – Converter Formas para Inline com Aspose.Words
 
 Já se perguntou como **salvar Word como PDF** mantendo aquelas irritantes formas flutuantes exatamente onde você deseja? Você não está sozinho—muitos desenvolvedores se deparam com um obstáculo quando um DOCX com imagens, caixas de texto ou gráficos termina com conteúdo desalinhado no PDF resultante.  
@@ -212,8 +208,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 
 - [Salvar Word como PDF com Aspose.Words – Guia completo em C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Como converter Word para PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

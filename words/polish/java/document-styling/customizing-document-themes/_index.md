@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie motywów dokumentów
-
 
 ## Wstęp
 
@@ -131,14 +124,3 @@ Aspose.Words for Java udostępnia zestaw predefiniowanych motywów, których mo�
 Dostosowywanie motywów dokumentów za pomocą Aspose.Words for Java umożliwia tworzenie atrakcyjnych wizualnie i spójnych dokumentów w aplikacjach Java. W tym przewodniku omówiliśmy podstawy dostosowywania motywów, w tym zmianę kolorów i czcionek. Postępując zgodnie z podanymi przykładami i najlepszymi praktykami, możesz opanować sztukę dostosowywania motywów dokumentów.
 
 Teraz, gdy dysponujesz wiedzą i kodem, idź dalej i rozbuduj swoje możliwości przetwarzania dokumentów Java za pomocą Aspose.Words. Twórz oszałamiające dokumenty, które wyróżniają się i robią wrażenie na użytkownikach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

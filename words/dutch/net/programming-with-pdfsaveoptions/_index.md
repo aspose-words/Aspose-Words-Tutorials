@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met PDF-opslaanopties
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met PDFSaveOptions leiden u door de verschillende functies en technieken voor tekstverwerking met PDF-opslagopties. Deze tutorials helpen u te begrijpen hoe u de conversie van Word naar PDF kunt aanpassen door lay-outinstellingen, lettertypen, afbeeldingen, metadata en meer te wijzigen.
@@ -74,13 +68,3 @@ Of u nu Word-documenten naar PDF wilt converteren voor online distributie, archi
 | [Document opslaan als PDF in C# – Complete gids](./save-document-as-pdf-in-c-complete-guide/) | Leer hoe u met Aspose.Words voor .NET een Word-document volledig naar PDF converteert in C# met alle beschikbare opties. |
 | [Word opslaan als PDF – Complete gids met toegankelijkheid](./save-word-as-pdf-complete-guide-with-accessibility/) | Leer hoe u een Word-document naar PDF converteert met volledige toegankelijkheidsopties met Aspose.Words voor .NET. |
 | [Maak PDF/UA-conforme bestand vanuit Word – Volledige exportgids](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Leer hoe u met Aspose.Words voor .NET een PDF/UA-conform bestand maakt vanuit Word met een volledige exportgids. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

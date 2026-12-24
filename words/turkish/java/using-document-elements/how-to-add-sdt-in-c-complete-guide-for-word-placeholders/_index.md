@@ -37,10 +37,6 @@ title: C#'da SDT Nasıl Eklenir – Word Yer Tutucuları için Eksiksiz Rehber
 url: /tr/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta SDT Nasıl Eklenir – Word Yer Tutucuları İçin Tam Kılavuz
 
 Bir Word dosyasına **how to add sdt** eklemeniz gerekiyorsa, bu öğretici Aspose.Words for .NET kullanarak tam adımları gösterir. Kılavuzun sonunda, son kullanıcıların belgeye doğrudan yazmasını sağlayan **create word placeholder** etiketlerini oluşturabilecek ve **insert plain text control** işlemini güvenilir bir şekilde nasıl yapacağınızı anlayacaksınız.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java kullanarak Salt Okunur Belgelerde Düzenlenebilir Aralıklar Oluşturma](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Aspose.Words for Java ile Word Yer İmleri Ekleme – Ekle, Güncelle, Sil](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

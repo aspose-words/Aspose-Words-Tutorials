@@ -22,10 +22,6 @@ title: Aspose.Words에서 경고를 캡처하는 방법 – 완전한 C# 가이�
 url: /ko/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 경고 캡처하기 – 완전 C# 가이드
 
 Aspose.Words로 Word 문서를 로드할 때 나타나는 **경고를 캡처하는 방법**이 궁금하셨나요? 글꼴이 이상하게 바뀌는 현상을 보고 정확히 왜 그런지 알고 싶을 때가 있죠. 간단히 말해, 라이브러리의 경고 시스템에 훅을 걸어 **경고 메시지를 얻고**, 레이아웃을 망치기 전에 **누락된 글꼴을 처리**할 수 있습니다.  
@@ -249,8 +245,3 @@ A: `IWarningCallback`을 상속한 커스텀 클래스를 구현하고 `Warning`
 - 콜백을 확장해 브랜드 전용 글꼴을 자동으로 적용하도록 만들기.
 
 실험해 보세요—대체 글꼴을 바꾸거나, 배치에 문서를 추가하거나, CI 파이프라인에 경고 수집기를 통합해 글꼴 관련 회귀를 감지할 수 있습니다. 즐거운 코딩 되시고, 문서가 언제나 기대한 대로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Lưu docx thành txt – Xuất công thức Word sang LaTeX bằng Pytho
 url: /vi/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành txt – Xuất công thức Word sang LaTeX bằng Python
 
 Bạn đã bao giờ tự hỏi **cách xuất công thức** từ file Word mà không mất định dạng đẹp mắt chưa? Có thể bạn đã thử sao chép công thức bằng tay và kết quả chỉ là một mớ các ký tự Unicode. Tin tốt là bạn không cần phải làm như vậy. Chỉ với vài dòng Python và Aspose.Words, bạn có thể **lưu docx thành txt** đồng thời **xuất công thức Word sang LaTeX** một cách tự động.  
@@ -268,16 +264,9 @@ Hãy thử chạy script, tùy biến cho quy trình của bạn, và để kh�
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

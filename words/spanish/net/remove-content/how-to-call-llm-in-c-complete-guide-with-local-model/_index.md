@@ -23,10 +23,6 @@ title: Cómo llamar a LLM en C# – Guía completa con modelo local
 url: /es/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Llamar a LLM en C# – Guía Completa con Modelo Local
 
 ¿Alguna vez te has preguntado **cómo llamar a LLM** desde una aplicación .NET sin enviar datos a la nube? No estás solo. Muchos desarrolladores quieren mantener sus prompts y documentos en las instalaciones, especialmente cuando se trata de texto sensible. En este tutorial recorreremos un escenario del mundo real: usar un endpoint LLM auto‑alojado para reescribir un documento Word, eliminar todo el contenido, editar el archivo y, finalmente, **cómo guardar docx** de nuevo en disco.  
@@ -183,8 +179,3 @@ Cada una de estas extensiones se basa en el patrón central que cubrimos, por lo
 En esta guía cubrimos **cómo llamar llm** desde C# usando un endpoint auto‑alojado, demostramos **usar llm local**, mostramos la forma correcta de **eliminar todo el contenido** de un archivo Word, explicamos **cómo editar word** programáticamente y concluimos con un ejemplo claro de **cómo guardar docx**. El ejemplo completo, listo para ejecutar, puede incorporarse a cualquier proyecto .NET, y las explicaciones te brindan el “por qué” detrás de cada paso—para que puedas ajustar, ampliar o depurar con confianza.
 
 Pruébalo, experimenta con diferentes prompts y deja que el LLM local haga el trabajo pesado en tus pipelines de automatización de documentos. Si encuentras algún inconveniente, la sección de solución de problemas te orientará en la dirección correcta. ¡Feliz codificación y disfruta del poder de los LLMs on‑prem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

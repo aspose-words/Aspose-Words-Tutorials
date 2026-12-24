@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 OLE 对象和 ActiveX 控件
 
 在本教程中，我们将探索如何在 Aspose.Words for Java 中使用 OLE（对象链接与嵌入）对象和 ActiveX 控件。OLE 对象和 ActiveX 控件是功能强大的工具，可让您通过嵌入或链接外部内容（例如电子表格、多媒体文件或交互式控件）来增强文档效果。请跟随我们深入研究代码示例，学习如何有效地使用这些功能。
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - 您可以从以下位置下载 Aspose.Words for Java [这里](https://releases。aspose.com/words/java/).
 
 立即开始使用 Aspose.Words for Java 并释放文档自动化和定制的全部潜力！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αιωρούμενης εικόνας σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -151,14 +145,3 @@ doc.Save(outputPath);
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Words για .NET;
 
 Μπορείτε να λάβετε μια δωρεάν δοκιμή από το [Σελίδα δωρεάν δοκιμής Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

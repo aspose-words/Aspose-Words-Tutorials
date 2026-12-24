@@ -19,10 +19,6 @@ title: 在 C# 中设置警告回调 – 字体处理完整指南
 url: /zh/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中设置警告回调 – 完整字体处理指南
 
 是否曾在加载 Word 文档时**设置警告回调**，并且想同时*配置默认字体*？你并不孤单。在许多真实项目中——比如自动化报表生成器或文档转换流水线——缺失的字体会悄悄破坏布局，而捕获这些问题的唯一办法是通过警告回调**监控字体更改**。
@@ -235,8 +231,3 @@ PDF saved to C:\MyProject\output.pdf
 - **并行文档处理**，为每个线程创建独立的 `LoadOptions`，避免相互干扰。
 
 欢迎实验、根据自身架构进行改造，并在评论区分享你的发现。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

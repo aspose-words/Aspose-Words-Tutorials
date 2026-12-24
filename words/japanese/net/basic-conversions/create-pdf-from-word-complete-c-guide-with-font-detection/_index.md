@@ -20,10 +20,6 @@ title: WordからPDFを作成 – フォント検出機能付き完全C#ガイ�
 url: /ja/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PDF を作成 – 完全な C# ガイド
 
 Word から PDF を **create PDF from Word** したいのに、髪の毛を抜くほど悩んだことはありませんか？ いくつかのライブラリを試したものの、元の文書がインストールされていないフォントを参照しているために文字化けしてしまったことがあるかもしれません。 良いニュースは、Aspose.Words が全工程をスムーズにし、**Word を PDF に変換**する際に **欠落フォントを検出** できることです。
@@ -211,8 +207,3 @@ namespace WordToPdfWithFontDetection
 次の課題に挑戦したいですか？ 欠落フォントを PDF に直接埋め込んでみるか、Aspose.Words の `PdfSaveOptions` を使って画像品質、圧縮、PDF/A 準拠などを調整してみてください。 ライブラリはほぼすべての文書自動化シナリオに対応できるほど豊富です。
 
 このガイドが役立ったら、チームと共有したり、リポジトリにスターを付けたり、独自のヒントをコメントで残したりしてください。 コーディングを楽しんで、すべての PDF が完璧にレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

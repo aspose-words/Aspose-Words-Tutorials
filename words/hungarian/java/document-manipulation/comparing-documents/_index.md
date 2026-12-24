@@ -10,12 +10,6 @@ url: /hu/java/document-manipulation/comparing-documents/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hasonlítsunk össze két Word-fájlt az Aspose.Words for Java segítségével
 
 ## Bevezetés a dokumentumösszehasonlításba
@@ -152,11 +146,3 @@ További források és részletes dokumentáció az Aspose.Words for Java-ról a
 **Legutóbb frissítve:** 2026-01-01  
 **Tesztelve a következővel:** Aspose.Words for Java legújabb stabil kiadás  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

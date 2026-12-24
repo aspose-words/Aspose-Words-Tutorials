@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PDF в формате Word (Docx)
 
 ## Введение
@@ -100,14 +94,3 @@ doc.Save(dataDir + "BaseConversions.PdfToDocx.docx");
 
 ### Где я могу найти дополнительную документацию по Aspose.Words для .NET?
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

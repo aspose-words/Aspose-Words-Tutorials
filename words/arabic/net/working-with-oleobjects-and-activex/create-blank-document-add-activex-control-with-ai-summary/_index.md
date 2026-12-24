@@ -35,10 +35,6 @@ title: إنشاء مستند فارغ، إضافة عنصر تحكم ActiveX م�
 url: /ar/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند فارغ، إضافة عنصر تحكم ActiveX مع ملخص AI
 
 إذا كنت بحاجة إلى **إنشاء مستند فارغ** وتضمين عناصر تفاعلية، يوضح لك هذا الدليل كيفية **إضافة عنصر تحكم ActiveX**، تشغيل **ملخص AI**، **ترجمة النص إلى الإسبانية**، وأخيرًا **حفظ مستند Word**. سترى برنامج C# كامل قابل للتنفيذ يستخدم Aspose.Words، Aspose.Words.AI، ومفاتيح السحابة المطلوبة.
@@ -77,15 +73,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

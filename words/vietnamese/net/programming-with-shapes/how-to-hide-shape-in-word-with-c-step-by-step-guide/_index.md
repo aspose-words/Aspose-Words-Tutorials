@@ -47,10 +47,6 @@ title: Cách ẩn hình dạng trong Word bằng C# – Hướng dẫn chi tiế
 url: /vi/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ẩn Hình Dạng trong Word – Hướng Dẫn C# Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách ẩn hình dạng** trong một tệp Word mà không cần xóa thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo tự động, bạn sẽ muốn giữ một đồ họa giữ chỗ cho mục đích bố cục nhưng ngăn nó hiển thị trong PDF hoặc DOCX cuối cùng mà bạn gửi cho khách hàng.  
@@ -222,8 +218,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

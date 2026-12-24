@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el formato de fila de la tabla
 
 ## Introducción
@@ -118,15 +112,3 @@ Sí, puedes fusionar celdas usando el `CellFormat.HorizontalMerge` y `CellFormat
 
 ### ¿Hay alguna manera de darle estilo a la tabla con estilos predefinidos?
 Sí, Aspose.Words para .NET le permite aplicar estilos de tabla predefinidos utilizando el `Table.Style` propiedad.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopdiagram beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -94,16 +88,3 @@ Igen, az Aspose.Words for .NET lehetővé teszi a diagramokkal ellátott dokumen
 
 ### Hol kaphatok további támogatást vagy segítséget az Aspose.Words for .NET-hez?
 További segítségért látogassa meg a [Aspose.Words .NET fórumhoz](https://forum.aspose.com/c/words/8) vagy vegye fel a kapcsolatot az Aspose ügyfélszolgálatával.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

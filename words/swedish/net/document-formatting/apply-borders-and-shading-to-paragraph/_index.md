@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda ramar och skuggning på stycke i Word-dokument
 
 ## Introduktion
@@ -131,15 +125,3 @@ Ja, du kan lägga till ramar och skuggning på specifika textsträckor med hjäl
 
 ### Kan jag automatisera den här processen för flera stycken?  
 Absolut! Du kan loopa igenom dina stycken och tillämpa samma ramar och skuggningsinställningar programmatiskt.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

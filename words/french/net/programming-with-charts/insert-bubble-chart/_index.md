@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un graphique à bulles dans un document Word
 
 ## Introduction
@@ -114,14 +108,3 @@ Vous pouvez obtenir un essai gratuit auprès du [site web](https://releases.aspo
 ### Où puis-je trouver plus de tutoriels et d'assistance pour Aspose.Words pour .NET ?
 
 Pour plus de tutoriels et d'assistance, visitez le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

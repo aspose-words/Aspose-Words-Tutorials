@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với các trường
 
 Đây là một nguồn tài nguyên toàn diện để tìm hiểu cách làm việc với các trường trong tài liệu Word bằng thư viện Aspose.Words for .NET. Các hướng dẫn cung cấp các giải thích từng bước, mã nguồn chi tiết và các ví dụ thực tế để thao tác và quản lý hiệu quả các trường như mã trường, cập nhật, hiển thị kết quả, điều kiện IF, hợp nhất thư và thậm chí nhiều hơn nữa. Nguồn tài nguyên này rất cần thiết cho các nhà phát triển muốn tự động hóa việc tạo và thao tác các tài liệu Word bằng Aspose.Words for .NET.
@@ -46,14 +40,3 @@
 | [Chuyển đổi các trường trong tài liệu](./convert-fields-in-document/) | Tìm hiểu cách chuyển đổi các trường trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn này. Làm theo hướng dẫn của chúng tôi để quản lý và chuyển đổi các trường trong tài liệu của bạn một cách hiệu quả. |
 | [Chuyển đổi các trường trong nội dung](./convert-fields-in-body/) | Tìm hiểu cách sử dụng Aspose.Words cho .NET để chuyển đổi các trường Trang thành văn bản trong nội dung của tài liệu Word. |
 | [Thay đổi ngôn ngữ](./change-locale/) Tìm hiểu cách thay đổi ngôn ngữ trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn này. Hoàn hảo để xử lý các dự án và khách hàng quốc tế. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

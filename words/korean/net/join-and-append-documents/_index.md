@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 결합 및 추가
 
 Aspose.Words for .NET 튜토리얼은 애플리케이션에서 Word 문서를 처리하는 다양한 기능과 기법을 안내합니다. 그중 하나인 "문서 결합 및 병합" 튜토리얼에서는 여러 Word 문서를 하나로 결합하는 방법을 보여줍니다. `Document` 문서를 열고 조작하는 클래스와 `AppendDocument` 한 문서의 내용을 다른 문서에 추가하는 방법입니다. 이 튜토리얼에서는 이 작업을 쉽게 수행할 수 있는 단계별 지침을 제공합니다.
@@ -48,14 +42,3 @@ Aspose.Words for .NET 튜토리얼은 애플리케이션에서 Word 문서를 �
 | [링크 헤더 푸터](./link-headers-footers/) | Aspose.Words for .NET에서 문서 간의 머리글과 바닥글을 연결하는 방법을 알아보세요. 일관성과 서식 무결성을 손쉽게 확보하세요. |
 | [소스 헤더 및 푸터 제거](./remove-source-headers-footers/) | Aspose.Words for .NET을 사용하여 Word 문서에서 머리글과 바닥글을 제거하는 방법을 알아보세요. 단계별 가이드를 통해 문서 관리를 간소화하세요. |
 | [헤더-푸터 연결 해제](./unlink-headers-footers/) Aspose.Words for .NET을 사용하여 Word 문서에서 머리글과 바닥글의 연결을 해제하는 방법을 알아보세요. 자세한 단계별 가이드를 따라 문서 조작을 마스터하세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

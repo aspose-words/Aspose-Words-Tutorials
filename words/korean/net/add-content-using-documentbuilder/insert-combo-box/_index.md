@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 콤보 박스 폼 필드를 추가합니다.
 이 튜토리얼에서는 Aspose.Words for .NET의 DocumentBuilder를 사용하여 새 Word 문서를 만들고 미리 정의된 항목으로 채워진 콤보 박스 폼 필드를 삽입하는 방법을 보여줍니다. 단계별 코드를 따라 하면 콤보 박스 옵션을 구성하고 문서를 저장하여 인터랙티브 폼에서 사용할 수 있는 방법을 확인할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 예—`InsertComboBox`를 호출하기 전에 `MoveToParagraph`, `InsertParag
 
 **Q: 이 코드가 생성하는 파일 형식은 무엇이며 이전 버전의 Word에서도 열 수 있나요?**
 A: 코드는 `.docx` 파일을 저장하며, 이는 Word 2007 이후 버전 및 OpenXML 형식을 지원하는 모든 애플리케이션에서 열 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

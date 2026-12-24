@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Folder Font
 
 ## Perkenalan
@@ -106,14 +100,3 @@ Ya, Aspose.Words mendukung .NET Core dan .NET Framework.
 
 ### Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah?
 Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

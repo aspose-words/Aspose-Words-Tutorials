@@ -22,10 +22,6 @@ title: Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose
 url: /id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose
 
 Pernahkah Anda perlu **menyimpan gambar Word** saat mengubah `.docx` menjadi Markdown? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika konversi menaruh semua gambar dalam satu blob atau, lebih buruk lagi, menghilangkannya sama sekali.  
@@ -261,8 +257,3 @@ Selanjutnya Anda dapat:
 Cobalah pada proyek nyata, sesuaikan logika penamaan sesuai konvensi Anda, dan biarkan otomatisasi menangani pekerjaan berat. Selamat coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование параметров очистки в Aspose.Words для Java
-
 
 ## Введение в использование параметров очистки в Aspose.Words для Java
 
@@ -183,14 +176,3 @@ The `REMOVE_EMPTY_FIELDS` опция удаляет поля слияния, к�
 ### Можно ли настроить параметры очистки в Aspose.Words для Java?
 
 Да, вы можете настроить параметры очистки в соответствии с вашими конкретными потребностями. Вы можете выбрать, какие параметры очистки применить, и настроить их в соответствии с вашими требованиями к очистке документа, гарантируя, что ваш конечный документ будет соответствовать желаемым стандартам.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

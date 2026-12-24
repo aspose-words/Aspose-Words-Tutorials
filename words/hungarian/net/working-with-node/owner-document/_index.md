@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tulajdonosi dokumentum
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Igen, amíg a csomópont egy dokumentumhoz tartozik, módosíthatja a tulajdons�
 
 ### Mi történik, ha egy másik dokumentumhoz adok hozzá egy csomópontot?  
 Egy csomópont csak egy dokumentumhoz tartozhat. Ha egy másik dokumentumhoz próbálod hozzáadni, akkor új csomópontot kell létrehoznod az új dokumentumban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

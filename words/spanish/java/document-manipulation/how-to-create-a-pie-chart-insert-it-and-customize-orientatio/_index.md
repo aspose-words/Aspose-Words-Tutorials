@@ -37,10 +37,6 @@ title: Cómo crear un gráfico circular, insertarlo y personalizar la orientaci�
 url: /es/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico circular, insertarlo y personalizar la orientación en Java
 
 Si necesitas **crear un gráfico circular** dentro de un documento Word, esta guía te muestra exactamente cómo hacerlo. Verás cómo **insertar un gráfico circular**, explotar una porción para enfatizarla y **cambiar la orientación del gráfico** con una simple rotación.
@@ -191,8 +187,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cómo insertar un gráfico circular en un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Cómo explotar una porción del gráfico circular en Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

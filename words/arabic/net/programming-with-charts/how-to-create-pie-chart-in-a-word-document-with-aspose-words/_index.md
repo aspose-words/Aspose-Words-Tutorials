@@ -56,10 +56,6 @@ title: كيفية إنشاء مخطط دائري في مستند Word باستخ
 url: /ar/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مخطط دائري** برمجيًا، فإن Aspose.Words يجعل العملية بسيطة. في هذا البرنامج التعليمي ستتعرف على كيفية **إدراج مخطط في Word**، وتكوين السلسلة، **إضافة تسميات البيانات إلى المخطط الدائري**، وأخيرًا **عرض النسب المئوية على المخطط الدائري** بحيث ينقل الشكل القيم الدقيقة. في النهاية ستحصل على مثال كامل قابل للتنفيذ يمكنك وضعه في أي مشروع .NET.
@@ -288,8 +284,3 @@ class Program
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [إدراج مخطط مساحي في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

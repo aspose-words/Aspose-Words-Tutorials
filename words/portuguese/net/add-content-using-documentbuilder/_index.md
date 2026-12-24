@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar conteúdo usando o DocumentBuilder
-
 
 "Adicionando Conteúdo Usando o DocumentBuilder" é um recurso abrangente que o orienta no processo de adição de conteúdo aos seus documentos do Word usando a classe DocumentBuilder da biblioteca Aspose.Words para .NET. Tutoriais passo a passo oferecem instruções passo a passo, exemplos de código abrangentes e explicações passo a passo sobre como criar parágrafos, inserir texto, formatar texto, adicionar imagens, tabelas e muito mais. Além disso, este recurso é essencial para desenvolvedores que desejam automatizar a geração de documentos do Word usando o Aspose.Words para .NET e adicionar facilmente conteúdo personalizado para atender às suas necessidades específicas.
 
  ## Tutoriais
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Inserir Forma de Regra Horizontal em Documento Word Usando Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Inserir HTML Alinhado em Documento Word Usando Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Título | Descrição |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [Mover para célula de tabela em documento do Word](./move-to-table-cell/) | Aprenda a mover para uma célula de tabela em um documento do Word usando o Aspose.Words para .NET com este guia passo a passo completo. Perfeito para desenvolvedores. |
 | [Mover para o final do marcador no documento do Word](./move-to-bookmark-end/) | Aprenda a mover para o final de um marcador em um documento do Word usando o Aspose.Words para .NET. Siga nosso guia passo a passo detalhado para uma manipulação precisa do documento. |
 | [Mover para campo de mesclagem em documento do Word](./move-to-merge-field/) Aprenda como mover para um campo de mesclagem em um documento do Word usando o Aspose.Words para .NET com nosso guia passo a passo completo. Perfeito para desenvolvedores .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

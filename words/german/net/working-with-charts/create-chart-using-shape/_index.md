@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Aspose.Words ein Liniendiagramm in Word  
 
 Mit Aspose.Words für .NET erstellen Entwickler mühelos visuell ansprechende und professionelle Dokumente. Dieses Tutorial führt Sie Schritt für Schritt durch die Erstellung eines Liniendiagramms in einem Word-Dokument mit Aspose.Words für .NET. Ob Berichte, Dashboards oder Präsentationen – die Möglichkeit, dynamische Diagramme einzubetten, steigert die Wirkung Ihrer Dokumente. Folgen Sie dem einfachen Codebeispiel, um loszulegen. Es enthält detaillierte Erklärungen, Bilder und Tipps für eine nahtlose Integration in Ihr Projekt.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 1. Laden Sie Aspose.Words für .NET herunter:  
@@ -38,16 +26,6 @@ Mit Aspose.Words für .NET erstellen Entwickler mühelos visuell ansprechende un
    - Fordern Sie zur Evaluierung ein [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).  
    - Erwerben Sie eine Volllizenz von der [Aspose-Laden](https://purchase.aspose.com/buy).  
 
-
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: สร้างเอกสาร Word ด้วย Java – เพิ่
 url: /th/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างพร้อมเอฟเฟกต์เงา
 
 เคยต้องการโค้ด **create word document java** ที่วาดสี่เหลี่ยมและใส่เงาอ่อน ๆ ไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างรายงาน ใบแจ้งหนี้ หรือแผ่นพับง่าย ๆ การที่สามารถ **add shape to word document** ด้วยโปรแกรมช่วยประหยัดเวลาการปรับแต่งด้วยมือหลายชั่วโมง  
@@ -235,8 +231,3 @@ public class ShadowEffectDemo {
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้าง PDF ด้วย Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: คู่มือครบวงจรสำหรับการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

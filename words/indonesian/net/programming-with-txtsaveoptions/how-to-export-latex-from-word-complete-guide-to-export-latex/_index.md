@@ -30,10 +30,6 @@ title: Cara Mengekspor LaTeX dari Word – Panduan Lengkap Mengekspor LaTeX
 url: /id/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari Word – Panduan Lengkap Mengekspor LaTeX
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari dokumen Word tanpa menyalin setiap persamaan secara manual? Anda bukan satu-satunya. Banyak pengembang perlu mengubah `.docx` yang penuh dengan OfficeMath menjadi file teks biasa yang sudah berisi markup LaTeX, dan mereka menginginkan cara yang dapat diandalkan dan programatis untuk melakukannya.
@@ -204,15 +200,8 @@ Punya dokumen yang rumit atau pertanyaan tentang lisensi? Tinggalkan komentar di
 
 ![Screenshot of exported LaTeX text file showing equations](/images/exported-latex-sample.png "File teks LaTeX yang diekspor dengan persamaan – cara mengekspor latex")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

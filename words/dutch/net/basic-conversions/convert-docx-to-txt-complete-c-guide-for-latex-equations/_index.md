@@ -50,10 +50,6 @@ title: DOCX naar TXT converteren – Complete C#‑gids voor LaTeX‑vergelijkin
 url: /nl/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX naar TXT converteren – Complete C#-gids voor LaTeX‑vergelijkingen
 
 Heb je ooit **DOCX naar TXT moeten converteren** maar was je bang dat je die mooie vergelijkingen zou verliezen? Je bent niet de enige. In veel bedrijfsrapporten of academische papers vormen de vergelijkingen het hart van het document, en platte‑tekstoutput is vaak vereist voor verdere verwerking.  
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用內容產生器精確劃分文檔
-
 
 Aspose.Words for Python 提供了一個用於處理 Word 文件的強大 API，使您能夠有效率地執行各種任務。一項重要功能是使用內容產生器劃分文檔，這有助於實現文檔的精確性和條理性。在本教學中，我們將探討如何使用 Aspose.Words for Python 透過 Content Builder 模組來劃分文件。
 
@@ -110,15 +103,3 @@ Aspose.Words for Python 提供了各種分節符號類型，例如新頁、連�
 
 ### 我可以在哪裡存取文件和下載內容？
 訪問 [Aspose.Words for Python 文檔](https://reference.aspose.com/words/python-net/) 並從下載庫 [Aspose.Words Python版本發布](https://releases。aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

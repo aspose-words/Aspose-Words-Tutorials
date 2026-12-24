@@ -33,10 +33,6 @@ title: Word を復元し、LaTeX で Markdown に変換する方法
 url: /ja/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を復元し、LaTeX 付き Markdown に変換する方法
 
 Word ファイルが開けない場合の **Word 復元方法** を紹介します。このチュートリアルでは、単一ファイルでドキュメントを復元しながら、すべての数式を LaTeX としてエクスポートし、Markdown に変換する手順を示します。`.docx` が部分的に破損している場合や、単にフォーマットを変更したい場合でも、数分でクリーンな `.md` ファイルを取得できます。
@@ -176,14 +172,8 @@ Aspose.Words for Python を使って **Word 復元方法**、**docx を markdown
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装の検討に役立ちます。
 
 - [Convert Word to Markdown in C# – Export Equations as LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

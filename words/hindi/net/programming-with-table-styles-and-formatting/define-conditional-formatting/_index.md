@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सशर्त स्वरूपण परिभाषित करें
 
 ## परिचय
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DefineConditionalFormatt
 
 ### क्या मैं बड़े दस्तावेज़ों के लिए सशर्त स्वरूपण को स्वचालित कर सकता हूँ?
 हां, आप अपने कोड में लूप और शर्तों का उपयोग करके प्रक्रिया को स्वचालित कर सकते हैं, जिससे यह बड़े दस्तावेज़ों के लिए कुशल बन जाएगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

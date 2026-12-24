@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้แหล่งคำเตือน
 
 ## การแนะนำ
@@ -114,14 +108,3 @@ Aspose.Words for .NET เป็นไลบรารีสำหรับกา�
 
 ### ฉันจะบันทึกเอกสารในรูปแบบต่างๆ โดยใช้ Aspose.Words ได้อย่างไร
 คุณสามารถบันทึกเอกสารในรูปแบบต่างๆ (เช่น DOCX, PDF, Markdown) โดยใช้ `Save` วิธีการของ `Document` คลาส โดยระบุรูปแบบที่ต้องการเป็นพารามิเตอร์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Tablo Hücresine Taşı
 
 ## giriiş
@@ -103,16 +97,3 @@ Evet, `DocumentBuilder` hücrenin içindeki geçerli konuma resim, tablo ve diğ
 
 ### Değiştirilen belgeyi nasıl kaydederim?
 Kullanın `Save` yöntemi `Document` değişikliklerinizi kaydetmek için sınıf. Örneğin: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

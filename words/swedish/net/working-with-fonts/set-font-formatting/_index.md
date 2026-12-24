@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in teckensnittsformatering
 
 ## Introduktion
@@ -110,14 +104,3 @@ Du kan få support från Aspose-communityn och supportteamet [här](https://foru
 
 ### Kan jag formatera specifika delar av texten annorlunda?
 Ja, du kan använda olika formateringar på specifika delar av texten genom att justera `Font` egenskaper hos `DocumentBuilder` efter behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

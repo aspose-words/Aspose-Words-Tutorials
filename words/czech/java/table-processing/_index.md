@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné zpracování stolů
-
 
 Aspose.Words pro Javu poskytuje komplexní sadu API pro zpracování tabulek, což vývojářům umožňuje efektivně vytvářet, manipulovat a formátovat tabulky v dokumentech Word. S Aspose.Words mohou vývojáři snadno přidávat nebo odebírat řádky a sloupce, slučovat a rozdělovat buňky, nastavovat vlastnosti buněk a dynamicky naplňovat tabulky daty pomocí hromadné korespondence.
 
@@ -29,7 +22,6 @@ Zde jsou některé z výhod použití Aspose.Words pro Javu pro zpracování tab
 * Snadno použitelná API
 * Podpora široké škály formátů dokumentů
 * Vysoký výkon a škálovatelnost
-
 
 ## Výukové programy pro zpracování tabulek
 
@@ -47,13 +39,3 @@ Naučte se, jak vytvářet tabulky a řádky v dokumentech pomocí Aspose.Words 
 Zvládněte umění formátování tabulek v dokumentech pomocí Aspose.Words pro Javu. Prozkoumejte podrobné pokyny a příklady zdrojového kódu pro přesné formátování tabulek.
 ### [Generování obsahu](./table-contents-generation/)
 Naučte se, jak vytvořit dynamický obsah pomocí Aspose.Words pro Javu. Zvládněte generování obsahu s podrobnými pokyny a příklady zdrojového kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

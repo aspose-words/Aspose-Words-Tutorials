@@ -65,10 +65,6 @@ title: Создайте доступный PDF из Word – Конвертир�
 url: /ru/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать доступный PDF из Word – Конвертировать в PDF/UA
 
 Если вам нужно **create accessible PDF** файлы из документов Microsoft Word и необходимо соответствовать стандарту PDF/UA 1, вы попали по адресу. Многие организации сталкиваются с юридическими или нормативными требованиями, требующими, чтобы PDF‑файлы были читаемы скрин‑ридерами, и команда разработки часто ищет надёжное решение, ориентированное на код. С помощью Aspose.Words for Java вы можете конвертировать Word в PDF, включить соответствие PDF/UA и получить документ, проходящий аудиты доступности без ручной пост‑обработки.
@@ -276,11 +272,3 @@ A: The library processes documents in a streaming fashion, allowing conversion o
 - [Aspose Word To Pdf Convert Docx To Pdf In Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options Convert Docx To Pdf In Java With Full Contr](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

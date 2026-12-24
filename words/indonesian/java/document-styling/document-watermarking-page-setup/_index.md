@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penandaan Air Dokumen dan Pengaturan Halaman
 
 ## Perkenalan
@@ -149,14 +143,3 @@ Anda dapat meratakan tengah teks di header atau footer dengan menggunakan metode
 Dalam panduan lengkap ini, kami telah menjelajahi seni pemberian tanda air pada dokumen dan pengaturan halaman menggunakan Aspose.Words untuk Java. Berbekal potongan kode sumber dan wawasan yang disediakan, kini Anda memiliki alat untuk memanipulasi dan memformat dokumen Anda dengan cermat. Aspose.Words untuk Java memberdayakan Anda untuk membuat dokumen bermerek profesional yang disesuaikan dengan spesifikasi persis Anda.
 
 Menguasai manipulasi dokumen merupakan keterampilan yang berharga bagi para pengembang, dan Aspose.Words untuk Java adalah teman tepercaya Anda dalam perjalanan ini. Mulailah membuat dokumen yang menakjubkan hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

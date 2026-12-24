@@ -66,23 +66,11 @@ og_description: Usuń obramowanie obszaru wykresu, zachowując widoczne linie os
 og_image_alt: Poradnik pokazujący dokument Word z wykresem kolumnowym, w którym obramowanie obszaru wykresu jest ukryte, a linie osi pozostają widoczne, przy użyciu Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj obramowanie obszaru wykresu w wykresie kolumnowym przy użyciu Aspose.Words
 W tym tutorialu dowiesz się, jak wygenerować dokument Word, wstawić wykres kolumnowy, wypełnić go przykładowymi danymi, a następnie ukryć obramowanie obszaru wykresu, zachowując widoczne linie osi. Kod krok po kroku demonstruje każde działanie i kończy się zapisem dokumentu, abyś mógł od razu zobaczyć rezultat.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Tak, właściwość `Stroke` jest niezależna od `ChartType`, więc ustawieni
 
 **Q: Po wywołaniu `columnChart.Series.Clear()`, czy muszę odświeżyć wykres przed zapisaniem dokumentu?**  
 A: Nie jest wymagane dodatkowe odświeżanie; wyczyszczenie serii i dodanie nowej aktualizuje wykres wewnętrznie, a `wordDoc.Save(...)` zapisuje bieżący stan do pliku .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

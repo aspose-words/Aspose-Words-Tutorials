@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Words Java: полное руководство по пользовательским параметрам масштабирования и просмотра
 
 ## Введение
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## Заключение
 В этом руководстве вы узнали, как использовать Aspose.Words для Java для настройки коэффициентов масштабирования, установки различных типов масштабирования и управления визуальными элементами, такими как фоновые фигуры и границы страниц. Эти функции позволяют вам программно улучшить представление ваших документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

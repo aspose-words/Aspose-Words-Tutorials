@@ -23,10 +23,6 @@ title: 在将 Word 保存为 Markdown 时如何设置分辨率
 url: /zh/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 Word 保存为 Markdown 时设置分辨率
 
 是否曾经想过 **如何为从 Word 文档生成的 Markdown 文件中的图片设置分辨率**？你并不是唯一的遇到此问题的人。许多开发者在默认的光栅化数学图片在高 DPI 屏幕上显得模糊时都会卡住。
@@ -177,8 +173,3 @@ Aspose.Words 通过 `setImageResolution` 全局设置 DPI。若需对单张图�
 如果你觉得本指南有帮助，请在 GitHub 上给它加星，分享给同事，或在下方留下你的使用技巧。祝编码愉快！  
 
 ![如何设置分辨率示例](resolution.png "将 Word 保存为 Markdown 时的分辨率设置")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

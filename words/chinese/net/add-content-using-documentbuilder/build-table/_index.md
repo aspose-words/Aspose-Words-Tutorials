@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中创建表格
 
 ## 介绍
@@ -143,14 +137,3 @@ Aspose.Words 提供 [免费试用](https://releases.aspose.com/) 以便您可以
 
 ### 如果我遇到问题，我可以在哪里获得帮助？
 如果您需要支持，请查看 [Aspose.Words论坛](https://forum.aspose.com/c/words/8) 您可以在这里提出问题并获得社区和 Aspose 开发人员的帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

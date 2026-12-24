@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Denetimlerini Değiştir
 
 ## giriiş
@@ -148,7 +142,6 @@ Kullanın `GetChildNodes` İç içe geçmiş SDT'lere erişmek için uygun param
 
 SDT'nin gizli veya korumalı olmadığından emin olun. Belge ayarlarını kontrol edin ve kodunuzun SDT türünü doğru şekilde hedeflediğinden emin olun.
 
-
 ### Aspose.Words for .NET kullanarak İçerik Denetimlerini Değiştirmek için örnek kaynak kodu 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 İşte bu kadar! Aspose.Words for .NET kullanarak Word belgenizdeki farklı içerik denetimlerini başarıyla değiştirdiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

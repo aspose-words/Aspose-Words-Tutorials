@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用不同的边框格式化表格和单元格
 
 ## 介绍
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 为单元格添加阴影，使其在视觉上更加清晰。在本例中，我们将第一个单元格的背景颜色设置为红色。
 
-
 ```csharp
 // 设置此单元格的单元格阴影。
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## 步骤6：清除单元格格式
 
 清除先前操作的单元格格式，以确保下一个单元格不会继承相同的样式。
-
 
 ```csharp
 // 清除先前操作的单元格格式。
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### 如何合并表格中的单元格？
 您可以使用 `CellFormat.HorizontalMerge` 和 `CellFormat.VerticalMerge` 特性。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

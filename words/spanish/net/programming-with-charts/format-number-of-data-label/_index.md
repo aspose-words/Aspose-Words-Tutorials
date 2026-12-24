@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato del número de etiqueta de datos en un gráfico
 
 ## Introducción
@@ -140,15 +134,3 @@ Sí, puede vincular etiquetas de datos a las celdas de origen, lo que permite he
 
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Words para .NET?
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

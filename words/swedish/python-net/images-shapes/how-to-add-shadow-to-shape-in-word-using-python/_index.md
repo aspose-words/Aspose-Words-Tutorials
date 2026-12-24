@@ -36,10 +36,6 @@ title: Hur man lägger till skugga på en form i Word med Python
 url: /sv/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till skugga på en form i Word med Python
 
 Om du behöver **hur man lägger till skugga på en form i Word**, visar den här guiden de exakta stegen med Aspose.Words för Python. I slutet av tutorialen har du ett Word‑dokument där den första formen visar en svart skugga med anpassad förskjutning och oskärpa.
@@ -147,17 +143,10 @@ Nästa steg är att kombinera denna teknik med andra formateringsalternativ som 
 
 *Redo att automatisera fler Word‑funktioner? Kolla in våra tutorials om “how to change shape fill color in Word” och “how to insert watermarks with Aspose.Words”.*
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

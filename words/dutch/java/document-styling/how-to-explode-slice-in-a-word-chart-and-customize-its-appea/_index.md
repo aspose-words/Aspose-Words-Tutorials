@@ -35,10 +35,6 @@ title: Hoe een segment in een Word‑grafiek explodeert en het uiterlijk aanpast
 url: /nl/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een slice te exploderen in een Word‑diagram en het uiterlijk aan te passen
 
 Als je **how to explode slice** in een Word‑diagram moet doen, laat deze gids je precies zien hoe. Of je nu een verkooppresentatie of een financieel rapport voorbereidt, het exploderen van een slice van een taart‑chart of het aanpassen van een donut‑hole kan de belangrijkste gegevens laten opvallen. In de volgende secties leer je ook hoe je **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, en **customize pie chart word** documenten kunt gebruiken met Aspose.Words for Java.
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Diagramas as verbergen in een Word‑document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Bubbeldiagram invoegen in Word‑document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

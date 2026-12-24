@@ -34,10 +34,6 @@ title: كيفية إنشاء مخطط دائري، إدراجه، وتخصيص �
 url: /ar/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دائري، إدراجه، وتخصيص الاتجاه في Java
 
 إذا كنت بحاجة إلى **إنشاء مخطط دائري** داخل مستند Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعرف على كيفية **إدراج مخطط دائري**، تفجير شريحة لتسليط الضوء، و**تغيير اتجاه المخطط** باستخدام تدوير بسيط.
@@ -190,8 +186,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

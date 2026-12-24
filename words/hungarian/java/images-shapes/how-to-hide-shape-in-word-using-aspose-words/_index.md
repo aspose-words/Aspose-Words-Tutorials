@@ -73,10 +73,6 @@ title: Hogyan rejtsünk el egy alakzatot a Wordben az Aspose.Words segítségév
 url: /hu/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rejtsünk el alakzatot a Wordben az Aspose.Words segítségével
 
 Ha **alakzatot szeretnél elrejteni a Wordben** dokumentumok programozott generálása során, az Aspose.Words ezt egyszerűvé teszi. Ebben az útmutatóban pontosan megmutatjuk, hogyan hozhatsz létre egy Word dokumentumot Aspose‑val, hogyan szúrj be egy téglalap alakzatot a Wordbe, majd hogyan rejtsd el azt, hogy ne jelenjen meg a megjelenítésben. A teljes, futtatható példát is mellékeljük, így egyszerűen átmásolhatod a kedvenc IDE‑dbe és azonnal láthatod az eredményt.
@@ -290,8 +286,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

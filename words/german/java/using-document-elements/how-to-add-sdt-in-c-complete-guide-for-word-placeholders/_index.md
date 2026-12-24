@@ -38,10 +38,6 @@ title: Wie man SDT in C# hinzufügt – vollständiger Leitfaden für Word‑Pla
 url: /de/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SDT in C# hinzufügt – vollständige Anleitung für Word‑Platzhalter
 
 Wenn Sie **wie man sdt hinzufügt** in einer Word‑Datei benötigen, zeigt Ihnen dieses Tutorial die genauen Schritte mit Aspose.Words für .NET. Am Ende der Anleitung können Sie **Word‑Platzhalter**‑Tags erstellen, die Endbenutzern das direkte Eingeben in ein Dokument ermöglichen, und Sie verstehen, wie man **plain text control zuverlässig einfügt**.
@@ -222,17 +218,10 @@ Als Nächstes können Sie verwandte Themen wie **insert rich text control**, **p
 
 Viel Spaß beim Coden und experimentieren Sie gern mit verschiedenen SDT‑Typen, um Ihre Dokumenten‑Automatisierungs‑Bedürfnisse zu erfüllen!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

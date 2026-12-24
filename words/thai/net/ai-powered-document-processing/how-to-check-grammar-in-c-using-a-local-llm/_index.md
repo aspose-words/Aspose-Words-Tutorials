@@ -21,10 +21,6 @@ title: วิธีตรวจสอบไวยากรณ์ใน C# ด้
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์ใน C# ด้วย LLM ภายในเครื่อง
 
 เคยสงสัย **วิธีตรวจสอบไวยากรณ์** ในเอกสาร Word โดยไม่ต้องออกจากโปรเจกต์ C# ของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “ฉันสามารถทำการตรวจสอบอัตโนมัติด้วยโค้ดเดียวกับที่ใช้ขับเคลื่อนแชทบอทได้หรือไม่?” คำตอบสั้นคือใช่ โดยการโหลดไฟล์ DOCX, ดึงข้อความออก, และส่งให้โมเดลภาษาขนาดใหญ่ (LLM) ที่โฮสต์ในเครื่อง คุณจะได้รับการแก้ไขไวยากรณ์ทันทีและเขียนผลลัพธ์ที่ปรับปรุงแล้วกลับเข้าไฟล์โดยตรง
@@ -259,8 +255,3 @@ Writing corrected text to new document...
 ## เคล็ดลับระดับมืออาชีพ & แนวทางปฏิบัติที่ดีที่สุด
 
 - **Cache the client**: การใช้ `HttpClient` ตัวเดียวกันซ้ำจะหลีกเลี่ยง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

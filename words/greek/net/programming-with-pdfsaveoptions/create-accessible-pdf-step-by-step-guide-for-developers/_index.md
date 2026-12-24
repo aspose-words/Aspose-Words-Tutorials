@@ -24,10 +24,6 @@ title: Δημιουργία Προσβάσιμου PDF – Οδηγός Βήμα
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF – Πλήρης Εκμάθηση C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε προσβάσιμα PDF** αρχεία χωρίς να περνάτε ώρες διαβάζοντας προδιαγραφές; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **κάνουν το PDF προσβάσιμο** για χρήστες αναγνώστης οθόνης, αλλά οι API συχνά μοιάζουν με λαβύρινθο.  
@@ -223,8 +219,3 @@ namespace AccessiblePdfDemo
 Δοκιμάστε, σπάστε μερικά PDF και δείτε πόσο γρήγορα μπορούν να περάσουν τους ελέγχους PDF/UA. Αν αντιμετωπίσετε πρόβλημα, τα μηνύματα σφάλματος του `PdfValidator` είναι συνήθως πολύ σαφή· ακολουθήστε τις οδηγίες και θα επιστρέψετε στην πορεία.
 
 **Έτοιμοι να ανεβάσετε το επίπεδο της αλυσίδας εγγράφων σας;** Αφήστε ένα σχόλιο με την περίπτωση χρήσης σας ή μοιραστείτε ένα απόσπασμα ενός δύσκολου PDF που προσπαθείτε να κάνετε προσβάσιμο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

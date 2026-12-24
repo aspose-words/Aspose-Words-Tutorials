@@ -37,10 +37,6 @@ title: Πώς να αλλάξετε τη μορφοποίηση υποσημει
 url: /el/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε τη μορφοποίηση των υποσημειώσεων σε ένα έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **αλλαγή μορφοποίησης υποσημειώσεων** σε ένα έγγραφο Word, αυτό το tutorial σας καθοδηγεί βήμα προς βήμα χρησιμοποιώντας το Aspose.Words for Java. Είτε δημιουργείτε μια αλυσίδα δημοσίευσης είτε απλώς χρειάζεστε **πώς να επεξεργαστείτε την εμφάνιση των υποσημειώσεων** προγραμματιστικά, η παρακάτω λύση καλύπτει τα πάντα, από τη φόρτωση του αρχείου μέχρι την αποθήκευση της ενημερωμένης έκδοσης.
@@ -202,8 +198,3 @@ footnoteSeparator.appendChild(customRun);
 - [Επεξεργασία κειμένου με υποσημειώσεις και σημειώσεις τέλους](/words/english/net/working-with-footnote-and-endnote/)
 - [Ορισμός θέσης υποσημείωσης και σημείωσης τέλους](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Πώς να εμφανίσετε πληροφορίες έκδοσης Aspose.Words σε Java: Ένας ολοκληρωμένος οδηγός](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

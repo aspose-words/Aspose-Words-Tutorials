@@ -53,10 +53,6 @@ title: Πώς να εισάγετε σχήμα χρησιμοποιώντας τ
 url: /el/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#
 
 Αν χρειάζεστε **insert shape using DocumentBuilder** σε ένα αρχείο .docx, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for .NET. Είτε δημιουργείτε συμβόλαια, αναφορές ή προσαρμοσμένα διαγράμματα, θα μάθετε να δημιουργείτε ένα group shape, να προσθέτετε ένα rectangle και να αποθηκεύετε το αποτέλεσμα—όλα σε μερικές σύντομες γραμμές C#.
@@ -256,8 +252,3 @@ groupShape.Top = 200;    // points from the top margin
 - [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας το Aspose.Words DocumentBuilder σε C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Δημιουργία Group Shape σε Έγγραφο Word Χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Εισαγωγή Περιεχομένου Χρησιμοποιώντας το DocumentBuilder στο Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

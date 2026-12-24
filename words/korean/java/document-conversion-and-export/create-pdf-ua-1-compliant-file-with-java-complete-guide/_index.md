@@ -40,10 +40,6 @@ title: Java로 PDF/UA‑1 준수 파일 만들기 – 완전 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 PDF/UA‑1 준수 파일 만들기 – 전체 가이드
 
 Word 문서에서 **PDF/UA‑1 준수 파일**을 만들어야 하는데 어떤 설정을 바꿔야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 접근성은 많은 산업에서 법적·윤리적 요구사항이며, PDF/UA‑1은 PDF가 스크린 리더, 보조 기술 및 준수 도구에서 읽히도록 보장하는 ISO 표준입니다.
@@ -236,8 +232,3 @@ Java와 Aspose.Words를 사용해 **PDF/UA‑1 준수 파일**을 만드는 전�
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

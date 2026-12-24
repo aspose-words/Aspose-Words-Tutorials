@@ -34,10 +34,6 @@ title: Javaでグループ化された図形を含む空白のWord文書を作�
 url: /ja/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでグループ化されたシェイプを含む空のWord文書を作成する
 
 空の **Word 文書** に複数のシェイプを 1 つのユニットとして配置したい場合、このチュートリアルで手順をすべて解説します。シェイプ オブジェクトの **グループ化** 方法、サイズの調整、そして Aspose.Words for Java を使用した **Word へのシェイプ追加** を実演する、完全に実行可能なサンプルが掲載されています。
@@ -189,7 +185,6 @@ public class GroupShapeDemo {
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能習得や代替実装アプローチの検討に役立ちます。
@@ -197,8 +192,3 @@ public class GroupShapeDemo {
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

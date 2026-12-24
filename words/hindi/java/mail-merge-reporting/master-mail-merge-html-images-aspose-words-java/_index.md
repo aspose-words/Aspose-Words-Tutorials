@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words का उपयोग करके HTML और छवियों के साथ मेल मर्ज में महारत हासिल करना
 
 ## परिचय
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* स्ट्र
 - **सहायता**: [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/words/10)
 
 इस गाइड का पालन करके, आप अपने मेल मर्ज प्रोजेक्ट्स में Java के लिए Aspose.Words का उपयोग करने के लिए अच्छी तरह से सुसज्जित होंगे, जिससे आप आसानी से समृद्ध और गतिशील दस्तावेज़ बना सकेंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

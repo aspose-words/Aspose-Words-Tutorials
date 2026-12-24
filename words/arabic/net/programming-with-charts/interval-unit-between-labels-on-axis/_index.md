@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وحدة الفاصل الزمني بين العلامات على محور الرسم البياني
 
 ## مقدمة
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 تهانينا! لقد تعلمت كيفية دمج ومعالجة الرسوم البيانية باستخدام Aspose.Words لـ .NET. تُمكّن هذه المكتبة القوية المطورين من إنشاء مستندات ديناميكية وجذابة بصريًا بسهولة.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو Aspose.Words لـ .NET؟
@@ -101,15 +94,3 @@ Aspose.Words for .NET هي مكتبة معالجة مستندات تسمح لل�
 
 ### أين يمكنني شراء ترخيص لـ Aspose.Words لـ .NET؟
 يمكنك شراء ترخيص [هنا](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

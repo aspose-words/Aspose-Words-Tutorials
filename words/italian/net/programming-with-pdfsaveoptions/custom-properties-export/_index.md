@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportare proprietà personalizzate in un documento PDF
 
 ## Introduzione
@@ -95,15 +89,3 @@ Aspose.Words per .NET supporta l'esportazione in vari formati, tra cui DOCX, HTM
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Per supporto, puoi visitare il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8) per assistenza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

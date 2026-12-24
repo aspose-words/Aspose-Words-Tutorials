@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakresy Usuń Tekst W Dokumencie Word
 
 ## Wstęp
@@ -110,14 +104,3 @@ Jeśli nie zapisałeś dokumentu po usunięciu tekstu, możesz ponownie załadow
 ### Czy mogę usunąć tekst z kilku sekcji jednocześnie?
 
 Tak, możesz przechodzić przez wiele sekcji i używać `Range.Delete` metoda usuwania tekstu z każdej sekcji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

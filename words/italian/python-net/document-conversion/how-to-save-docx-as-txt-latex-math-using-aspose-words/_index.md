@@ -62,10 +62,6 @@ title: Come salvare un file docx come txt con formule LaTeX usando Aspose.Words
 url: /it/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare docx come txt con matematica LaTeX usando Aspose.Words
 
 Se hai bisogno di **salvare docx come txt** mantenendo le tue equazioni leggibili, questa guida ti mostra esattamente come fare. Configurando Aspose.Words per Python puoi anche rispondere a *come esportare la matematica* come LaTeX, il che è ideale per l'elaborazione o la pubblicazione successiva.
@@ -177,8 +173,3 @@ Pronto a automatizzare il tuo flusso di lavoro di documentazione? Prova a conver
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

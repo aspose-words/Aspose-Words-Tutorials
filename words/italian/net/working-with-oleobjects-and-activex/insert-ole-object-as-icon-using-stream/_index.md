@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci oggetto Ole come icona utilizzando Stream
 
 ## Introduzione
@@ -105,14 +99,3 @@ Il metodo genererà un'eccezione. Assicurati che i percorsi dei file siano corre
 
 ### È possibile collegare l'oggetto incorporato anziché incorporarlo?
 Sì, Aspose.Words consente di inserire oggetti OLE collegati, che fanno riferimento al file senza incorporarne il contenuto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

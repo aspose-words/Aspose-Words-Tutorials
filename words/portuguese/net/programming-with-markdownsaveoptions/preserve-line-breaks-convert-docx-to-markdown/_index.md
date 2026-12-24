@@ -23,12 +23,6 @@ title: 'Preservar Quebras de Linha: Converter DOCX para Markdown'
 url: /pt/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservar Quebras de Linha: Converter DOCX para Markdown
 
 Já precisou **preservar quebras de linha** ao converter um arquivo DOCX para Markdown? É um problema comum—seu belo documento Word acaba como um bloco de texto, e aquelas linhas em branco intencionais desaparecem. A boa notícia? Você pode manter cada quebra de linha, até mesmo os parágrafos vazios, com algumas configurações simples.
@@ -224,8 +218,3 @@ Executar isso antes da etapa de salvamento lhe dá confiança de que a conversã
 ## Armadilhas Comuns e Dicas Profissionais
 
 Pitfall:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

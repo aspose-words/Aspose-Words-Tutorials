@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten samenvoegen en vergelijken in Word
-
 
 ## Inleiding tot Aspose.Woorden voor Python
 
@@ -116,14 +109,3 @@ Ja, u kunt een willekeurig aantal documenten samenvoegen met behulp van de `appe
 ### Waar heb ik toegang tot de bibliotheek en de bronnen?
 
 Bezoek de bibliotheek en leer meer op [hier](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

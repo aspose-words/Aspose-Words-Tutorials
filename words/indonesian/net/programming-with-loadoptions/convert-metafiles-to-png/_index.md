@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Metafile ke PNG
 
 ## Perkenalan
@@ -103,15 +97,3 @@ Ya, lisensi diperlukan untuk fungsionalitas penuh. Anda bisa mendapatkannya [lis
 
 ### Bisakah saya menggunakan metode ini untuk format grafik lain seperti JPEG atau GIF?
 Metode khusus ini ditujukan untuk metafile, tetapi Aspose.Words untuk .NET mendukung berbagai format gambar. Lihat [dokumentasi](https://reference.aspose.com/words/net/) untuk informasi lebih lanjut.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

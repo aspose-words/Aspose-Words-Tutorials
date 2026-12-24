@@ -24,10 +24,6 @@ title: वर्ड से एक्सेसिबल पीडीएफ बन
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Accessible PDF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको **accessible PDF** फ़ाइलें सीधे Word दस्तावेज़ से बनानी थीं लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब प्रोजेक्ट की चेकलिस्ट में एक्सेसिबिलिटी रेगुलेशन दिखते हैं। अच्छी खबर? कुछ ही C# लाइनों और Aspose.Words के साथ आप *.docx* को PDF/UA‑1 मानकों के अनुरूप PDF में बदल सकते हैं, और साथ ही **PDF को स्क्रीन‑रीडर उपयोगकर्ताओं के लिए एक्सेसिबल कैसे बनाएं** सीखेंगे।
@@ -232,8 +228,3 @@ A: `Compliance = PdfCompliance.PdfUAX2` सेट करें और वही 
 अगली चुनौती के लिए तैयार हैं? PDF/A‑2b कंप्लायंस को आर्काइविंग के लिए जोड़ें, या टैग्स को बरकरार रखते हुए PDF को पासवर्ड‑प्रोटेक्ट करने के साथ प्रयोग करें। वही पैटर्न लागू होगा—सिर्फ उपयुक्त `PdfSaveOptions` प्रॉपर्टीज़ बदलें।
 
 यदि यह गाइड आपके काम आया, तो इसे स्टार दें, टीम के साथ शेयर करें, या अपने टिप्स कमेंट में डालें। Happy coding, और वेब को अधिक एक्सेसिबल बनाते रहें—एक PDF एक बार में!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

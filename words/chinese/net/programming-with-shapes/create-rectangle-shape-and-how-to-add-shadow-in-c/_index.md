@@ -20,10 +20,6 @@ title: 在 C# 中创建矩形形状以及如何添加阴影
 url: /zh/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建矩形形状并在 C# 中添加阴影
 
 是否曾经需要在 Word 文档中 **创建矩形形状**，但不确定如何为其添加细腻的投影？你并不孤单。在许多报表或品牌化场景中，一个带有柔和半透明阴影的简单矩形可以让布局显得更精致，而不需要付出太多努力。
@@ -158,8 +154,3 @@ rect.Left = 72; // 1 inch from the left margin
 随意调整模糊半径、颜色或透明度，直到阴影与设计语言完美契合。API 容错度高，重新运行控制台应用即可即时看到效果。
 
 祝编码愉快，愿你的文档始终拥有额外的层次感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

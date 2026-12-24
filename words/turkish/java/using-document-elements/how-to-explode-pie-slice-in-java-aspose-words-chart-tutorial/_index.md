@@ -36,10 +36,6 @@ title: Java'da pasta dilimini nasıl patlatılır – Aspose.Words grafik öğre
 url: /tr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da pasta dilimini patlatma – Aspose.Words grafik öğreticisi
 
 Java kullanarak bir Word belgesinde **pasta dilimini nasıl patlatacağınızı** öğrenmeniz gerekiyorsa, bu öğretici ihtiyacınızı karşılayacak. Ayrıca **pasta grafiklerine lider çizgileri eklemeyi**, **java create word chart** nesnelerini ve **pasta grafik dilimlerini özelleştirmeyi** göstereceğiz, böylece profesyonel bir sonuç elde edersiniz. Bu rehberin sonunda, herhangi bir Java projesine ekleyebileceğiniz tam, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java’da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

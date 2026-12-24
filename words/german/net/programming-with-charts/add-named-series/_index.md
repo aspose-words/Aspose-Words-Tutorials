@@ -66,23 +66,11 @@ og_description: Beschriften Sie schnell eine Diagrammreihe in Word mit Aspose.Wo
 og_image_alt: Screenshot, der ein Word-Dokument mit einem Histogramm‑Diagramm zeigt, das eine mit Aspose.Words für .NET erstellte, beschriftete Datenreihe enthält
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eine benannte Datenreihe zu einem Histogramm‑Diagramm in Word hinzufügen mit Aspose.Words für .NET
 Dieses Tutorial demonstriert, wie man mit Aspose.Words für .NET ein Word-Dokument erstellt, ein Histogramm‑Diagramm einfügt und eine beschriftete Datenreihe hinzufügt, wobei die Überladung ChartSeriesCollection.Add verwendet wird, die einen Namen und Werte akzeptiert. Durch das Benennen der Reihe können Sie jedes Datenset im Diagramm eindeutig identifizieren, wodurch die visuelle Darstellung leichter zu lesen und zu interpretieren ist.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Die Überladung erwartet ein `double[]`; wenn Sie `int[]` oder andere numeris
 
 **Q: Wird der von mir angegebene Reihenname automatisch im Diagramm angezeigt?**  
 A: Der als erstes Argument übergebene String (z. B. "Demo Series") wird als Titel der Reihe verwendet und standardmäßig in der Diagrammlegende angezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αποθήκευση του Word ως Markdown – Πλήρης οδηγ�
 url: /el/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Πλήρης Οδηγός C#
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε Word ως markdown** αλλά δεν ήξερατε πώς να διατηρήσετε τις εικόνες ανέπαφες; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να μετατρέψουν ένα αρχείο DOCX σε markdown και θέλουν οι αρχικές εικόνες να εμφανίζονται σωστά.
@@ -265,8 +261,3 @@ class Program
 Από εδώ μπορείτε να επεκτείνετε — ίσως να δημιουργήσετε ένα static‑site blog, να τροφοδοτήσετε το markdown σε έναν γεννήτορα τεκμηρίωσης, ή να ενσωματώσετε τη μετατροπή σε μια CI pipeline. Αν χρειάζεστε **μετατροπή docx σε markdown** για δεκάδες αρχεία, απλώς τυλίξτε τον κώδικα σε βρόχο και είστε έτοιμοι.
 
 Έχετε περισσότερες ερωτήσεις για το Aspose.Words, τη διαχείριση πινάκων ή την προσαρμογή της σύνταξης markdown; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

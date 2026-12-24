@@ -56,10 +56,6 @@ title: Hur man lägger till skugga på en Word-form med Python
 url: /sv/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du lägger till skugga på en Word‑form med Python
 
 Om du behöver **lägga till skugga** på en form i ett Word‑dokument, visar den här guiden de exakta stegen. Du kommer att lära dig hur du applicerar skuggeffekt, skapar skuggeffekt och sparar Word‑dokumentet utan att lämna din IDE.
@@ -222,8 +218,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Seçenekleri ve Ayarları
-
 
 ## Aspose.Words Eğitimlerinde Belge Seçenekleri ve Ayarlarına Giriş
 
@@ -73,13 +66,3 @@ Python ve Aspose.Words ile bozuk docx dosyalarını nasıl kurtaracağınızı a
 
 ### [Python'da Aspose.Words kullanarak bozuk docx dosyalarını nasıl kurtarılır](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Aspose.Words kullanarak Python’da bozuk docx dosyalarını nasıl kurtaracağınızı öğrenin. Bu kılavuz ayrıca bozuk Word dosyasını nasıl kurtaracağınızı ve kurtarma seçenekleriyle Word belgesini nasıl yükleyeceğinizi gösterir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

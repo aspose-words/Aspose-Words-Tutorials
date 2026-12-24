@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak en pas een grafiek aan met behulp van vorm
 
 ## Invoering
@@ -111,15 +105,3 @@ U kunt een licentie rechtstreeks via de Aspose-website aanschaffen [hier](https:
 ### Wat als ik een tijdelijke vergunning nodig heb voor een kortlopend project?
 
 Aspose biedt tijdelijke licenties aan, die u kunt aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

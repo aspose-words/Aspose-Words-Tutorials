@@ -26,10 +26,6 @@ title: Docx mentése txt formátumba – Matematikai képletek exportálása LaT
 url: /hu/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et txt-ként – Matematikai képletek exportálása LaTeX-be az Aspose.Words segítségével
 
 Valaha is szüksége volt **docx mentésére txt‑ként**, de attól tartott, hogy a bonyolult egyenletek eltűnnek? Nem csak Ön gondolja – a fejlesztők gyakran kérdezik: „Hogyan konvertálhatom a docx‑et txt‑be anélkül, hogy a matematikát elveszíteném?” A jó hír, hogy az Aspose.Words ezt gyerekjátékká teszi. Néhány C# sorral **docx‑et txt‑be konvertálhat**, és minden Office Math objektum LaTeX‑ként lesz renderelve.
@@ -186,8 +182,3 @@ Most már tudja, hogyan **mentse a docx-et txt‑ként**, miközben minden egyen
 Mi a következő lépés? Próbálja ki a `OfficeMathExportMode`‑t `Unicode`‑ra, ha egyszerű szöveges matematikát igényel, vagy irányítsa a generált `.txt`‑t egy statikus weboldalkészítőbe dokumentációs buildhez. Egy egyszerű `foreach` ciklussal akár egy egész mappát is batch‑feldolgozhat Word fájlokból – tökéletes automatizált jelentéskészítő csővezetékekhez.
 
 Van kérdése a **matematikai exportálás** más formátumokban, vagy segítségre van szüksége a beépítéshez egy ASP.NET Core szolgáltatásba? Hagyjon megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

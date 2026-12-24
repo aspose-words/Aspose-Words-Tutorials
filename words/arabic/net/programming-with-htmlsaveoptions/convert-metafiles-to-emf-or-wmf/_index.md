@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات التعريف إلى Emf أو WMF
 
 ## مقدمة
@@ -115,14 +109,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ConvertMetafilesToPng.html", save
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/words/net/) واحصل على الدعم من مجتمع Aspose [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

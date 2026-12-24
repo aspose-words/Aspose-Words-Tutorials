@@ -22,10 +22,6 @@ title: Сохранить изображения Word – преобразов�
 url: /ru/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображений Word – Конвертация Word в Markdown с помощью Aspose
 
 Когда‑то вам нужно было **сохранить изображения Word**, преобразуя `.docx` в Markdown? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда при конвертации изображения собираются в один большой файл или, что ещё хуже, полностью теряются.  
@@ -261,8 +257,3 @@ class Program
 Попробуйте это в реальном проекте, настройте логику именования под свои конвенции и позвольте автоматизации выполнить тяжёлую работу. Счастливого кодинга!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

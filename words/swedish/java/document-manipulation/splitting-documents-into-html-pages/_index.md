@@ -10,12 +10,6 @@ url: /sv/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Word till HTML och dela dokument i HTML‑sidor med Aspose.Words för Java
 
 ## Introduktion till att dela dokument i HTML‑sidor med Aspose.Words för Java
@@ -190,11 +184,3 @@ I den här omfattande guiden demonstrerade vi hur man **konverterar Word till HT
 **Senast uppdaterad:** 2026-01-06  
 **Testad med:** Aspose.Words for Java 24.12 (latest)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

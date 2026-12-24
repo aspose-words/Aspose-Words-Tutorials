@@ -54,10 +54,6 @@ title: How to Check Grammar with Aspose.Words AI – Complete Guide
 url: /net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Check Grammar with Aspose.Words AI – Complete Guide
 
 How to check grammar in a Word document using Aspose.Words AI is easier than you think. If you’ve ever wondered whether a self‑hosted language model can power real‑time grammar validation, you’re in the right place. In this tutorial we’ll walk through loading a .docx file, configuring a local LLM endpoint, and finally running the built‑in `GrammarChecker`. By the end you’ll know exactly **how to use GrammarChecker** in a production‑grade C# app—no cloud keys required.
@@ -246,16 +242,9 @@ What’s next? Try swapping the endpoint for a larger model, experiment with bat
 
 Happy coding, and may your documents be forever error‑free!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

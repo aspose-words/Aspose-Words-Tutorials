@@ -36,10 +36,6 @@ title: Σύνοψη Κειμένου με AI σε C# – Πλήρης Οδηγό
 url: /el/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνοψίστε Κείμενο με AI σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **συνοψίσετε κείμενο με AI** χωρίς να αφήσετε το IDE σας; Ίσως έχετε μια στοίβα αναφορών σε *.docx* και χρειάζεστε μια γρήγορη εκτελεστική περίληψη. Τα καλά νέα είναι ότι μπορείτε να το κάνετε όλα σε C#—να φορτώσετε το έγγραφο Word, να καλέσετε έναν AI συνοψιστή και να εκτυπώσετε μια καθαρή περίληψη πέντε προτάσεων.
@@ -283,8 +279,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/english/net/find-and-replace-text/)
 - [Εύρεση Κειμένου σε Περιοχές σε Έγγραφο Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Αντιγραφή Κειμένου με Σελιδοδείκτη σε Έγγραφο Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

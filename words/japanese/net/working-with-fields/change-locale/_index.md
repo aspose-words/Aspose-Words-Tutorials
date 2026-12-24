@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ロケールの変更
 
 ## 導入
@@ -122,14 +116,3 @@ Word文書のロケール変更は、特に海外のクライアントやプロ�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 Asposeコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

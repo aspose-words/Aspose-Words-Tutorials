@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masayı Bir Arada Tutun
 
 ## giriiş
@@ -139,14 +133,3 @@ Evet! Aspose.Words for .NET, DOC, DOCX, PDF ve diğerleri gibi birçok formatı 
 ### Aspose.Words for .NET ücretsiz bir kütüphane midir?
 
 Aspose.Words for .NET ücretsiz deneme sunuyor, ancak tüm özelliklere tam erişim için bir lisans satın almanız gerekiyor. Lisanslama seçeneklerini şu adreste inceleyebilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

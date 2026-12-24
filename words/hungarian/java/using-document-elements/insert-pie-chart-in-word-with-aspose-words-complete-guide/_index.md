@@ -49,10 +49,6 @@ title: Kördiagram beszúrása Wordbe az Aspose.Words segítségével – Teljes
 url: /hu/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pie chart beillesztése Word dokumentumba az Aspose.Words segítségével – Teljes útmutató
 
 Valaha is szükséged volt **pie chart beillesztése** egy Word jelentésbe, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok üzleti alkalmazásban a pie chart vizuális hatása az adatokat azonnal emészthetővé teszi, és az Aspose.Words csak néhány kódsorral teszi ezt lehetővé.
@@ -228,8 +224,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

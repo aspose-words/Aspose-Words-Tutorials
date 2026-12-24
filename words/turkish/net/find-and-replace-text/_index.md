@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi - Metni Bul ve Değiştir
 
 Metni Bul ve Değiştir öğreticisi, Word belgelerinizde hızlı ve etkili düzenlemeler yapmak için Metni Bul ve Değiştir özelliklerinin nasıl kullanılacağını açıklar. Belirli sözcükleri, ifadeleri veya desenleri nasıl arayacağınızı ve bunları yeni içerikle nasıl değiştireceğinizi öğreneceksiniz. Bu tekniklerle metin düzenleme görevlerini otomatikleştirebilir, zamandan tasarruf edebilir ve belge işleme iş akışınızın verimliliğini artırabilirsiniz.
@@ -38,13 +32,3 @@ Belirli kelimeleri değiştirmeniz, metin şablonlarını güncellemeniz veya Wo
 | [Tablodaki Metni Değiştir](./replace-text-in-table/) | Bu ayrıntılı, adım adım kılavuzla Aspose.Words for .NET'i kullanarak Word tablosundaki metni zahmetsizce değiştirin. |
 | [C# ile belge şablonu oluşturma ve verilerle doldurma](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Aspose.Words for .NET kullanarak C# dilinde belge şablonu oluşturup, veri ile doldurmayı öğrenin. |
 | [Aspose.Words ile bir belgeyi posta birleştirme (mail merge) nasıl yapılır](./how-to-mail-merge-a-document-with-aspose-words/) | Aspose.Words for .NET kullanarak belgeyi mail merge ile birleştirmeyi öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

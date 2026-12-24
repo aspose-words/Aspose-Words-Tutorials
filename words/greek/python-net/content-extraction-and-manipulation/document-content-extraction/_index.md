@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική εξαγωγή περιεχομένου σε έγγραφα του Word
-
 
 ## Εισαγωγή
 
@@ -122,14 +115,3 @@ for section in doc.sections:
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για Python;
 
 Για πλήρη τεκμηρίωση και αναφορές, επισκεφθείτε την ιστοσελίδα [εδώ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Word Belgesini Kaydet – Yazı Tipi Ayarlarını Belirle, Eksik Yazı Ti
 url: /tr/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini Kaydet – Yazı Tipi Ayarlarını Belirle, Eksik Yazı Tiplerini Yönet
 
 Kaynak dosya, sunucunuzda bulunmayan yazı tiplerini kullanıyorsa **Word belgesini kaydet**meniz gerektiğinde hiç zorlandınız mı? Bu, sorunsuz bir otomasyon hattını baş ağrısına dönüştürebilen yaygın bir engeldir.  
@@ -210,8 +206,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Programı çalıştırın, konsolda herhangi bir **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

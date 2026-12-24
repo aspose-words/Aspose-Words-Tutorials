@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett dokument med diagram med hjälp av Aspose.Words
 
 Den här handledningen visar hur man skapar ett Word-dokument med ett diagram med hjälp av Aspose.Words för .NET. Du lär dig att infoga ett stapeldiagram, rensa befintliga serier, lägga till ny data och anpassa Y-axelns gränser. Med steg-för-steg-instruktioner, inklusive initialisering, datamanipulation och hur du sparar dokumentet som en DOCX-fil, förenklar den här guiden arbetet med diagram i Aspose.Words för .NET. Oavsett om du utvecklar professionella rapporter eller dynamiska datavisualiseringar hjälper det här exemplet dig att komma igång utan problem.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 1. Ladda ner Aspose.Words för .NET  
@@ -48,12 +36,3 @@ Den här handledningen visar hur man skapar ett Word-dokument med ett diagram me
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

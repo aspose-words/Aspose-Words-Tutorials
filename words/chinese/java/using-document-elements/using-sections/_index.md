@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用部分
 
-
 如果您希望使用 Aspose.Words 操作和管理 Java 应用程序中的区块，那么您来对地方了。在本指南中，我们将使用提供的源代码，逐步指导您完成整个过程。
-
 
 ## 介绍
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 您可以购买 Aspose.Words for Java 的许可证 [这里](https://purchase。aspose.com/buy).
 
 立即开始使用 Aspose.Words for Java 并增强您的文档处理能力！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

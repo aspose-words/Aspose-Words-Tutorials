@@ -74,10 +74,6 @@ url: /fr/java/advanced-text-processing/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un PDF à partir de Word avec Aspose.Words pour Java
 
 Dans ce tutoriel complet, vous découvrirez comment **générer un PDF à partir de documents Word** de manière programmatique avec Aspose.Words pour Java. Que vous construisiez une chaîne de génération de documents en lot, fusionniez des données dans un modèle, ou ayez besoin de puissantes capacités de recherche‑remplacement de texte Java, ce guide vous accompagne à travers les API essentielles, les modèles de bonnes pratiques et les astuces de performance nécessaires à votre succès.
@@ -216,11 +212,3 @@ R : Activez `Document.optimizeResources()`, réutilisez les instances `Documen
 - [Convertir Word en PDF avec Aspose.Words pour Java](/words/java/document-converting/)
 - [Comment enregistrer un document au format PDF avec Aspose.Words pour Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Créer un PDF à partir de Word avec génération de code‑barres – Aspose.Words pour Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

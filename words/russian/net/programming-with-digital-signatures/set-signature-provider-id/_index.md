@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить идентификатор поставщика подписи в документе Word
 
 ## Введение
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### Что делать, если в моем документе нет строки для подписи?
 
 Сначала вам нужно будет вставить строку подписи. Aspose.Words предоставляет методы для добавления строк подписи программным способом.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

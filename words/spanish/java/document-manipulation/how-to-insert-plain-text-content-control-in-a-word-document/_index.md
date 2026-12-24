@@ -62,10 +62,6 @@ title: Cómo insertar un control de contenido de texto sin formato en un documen
 url: /es/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar control de contenido de texto plano en un documento Word con C#
 
 Si necesita **insertar control de contenido de texto plano** en un archivo Word, este tutorial le muestra exactamente cómo hacerlo usando Aspose.Words para .NET. Ya sea que esté creando un servicio de generación de documentos o automatizando la creación de formularios, los pasos a continuación le permiten agregar una región reutilizable y editable que los usuarios finales pueden completar.
@@ -251,8 +247,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un control de contenido en C# con Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Crear un nuevo documento Word e insertar control de contenido en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Agregar contenido usando Document Builder en Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

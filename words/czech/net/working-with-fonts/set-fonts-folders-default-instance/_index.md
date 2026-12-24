@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výchozí instance složek písem
 
 ## Zavedení
@@ -100,14 +94,3 @@ Nastavením `FontSettings` Pokud jsou fonty správně a jsou k dispozici, Aspose
 
 ### Co se stane, když se písmo v zadané složce nenajde?
 Aspose.Words použije záložní písmo, pokud zadané písmo nebude nalezeno.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

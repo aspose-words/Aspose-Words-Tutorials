@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث رسم الفن الذكي
 
 ## مقدمة
@@ -136,14 +130,3 @@ Smart Art هي ميزة في Microsoft Word تتيح لك إنشاء مخططا�
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Words؟
 يمكنك الوصول إلى الوثائق [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

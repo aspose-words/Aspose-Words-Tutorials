@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Word 文件中的表單欄位和資料捕獲
 
 在當今數位時代，高效的資料擷取和文件組織至關重要。無論您處理的是調查、回饋表或任何其他資料收集流程，有效管理資料都可以節省時間並提高生產力。 Microsoft Word 是一款廣泛使用的文字處理軟體，它提供了用於建立和管理文件中的表單欄位的強大功能。在本綜合指南中，我們將探討如何使用 Aspose.Words for Python API 掌握表單欄位和資料擷取。從建立表單欄位到提取和處理捕獲的數據，您將掌握簡化基於文件的資料收集過程的技能。
@@ -259,14 +253,3 @@ pip install aspose-words
 ### 我可以將捕獲的資料匯出到外部資料庫嗎？
 
 是的，您可以以程式設計方式從表單欄位中提取資料並將其與外部資料庫或其他系統整合。這使得無縫資料傳輸和處理成為可能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

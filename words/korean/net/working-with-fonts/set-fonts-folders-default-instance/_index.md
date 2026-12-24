@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 폴더 기본 인스턴스 설정
 
 ## 소개
@@ -100,14 +94,3 @@ Aspose.Words는 DOCX, PDF, HTML, EPUB 등 다양한 형식을 지원합니다.
 
 ### 지정된 폴더에서 글꼴을 찾을 수 없으면 어떻게 되나요?
 지정된 글꼴을 찾을 수 없는 경우 Aspose.Words는 대체 글꼴을 사용합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

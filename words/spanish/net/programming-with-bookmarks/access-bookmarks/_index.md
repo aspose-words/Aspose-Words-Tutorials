@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a marcadores en un documento de Word
 
 ## Introducción
@@ -139,15 +133,3 @@ Sí, puedes eliminar un marcador llamando al `Remove` método en el objeto marca
 
 ### ¿Aspose.Words para .NET es compatible con .NET Core?
 Sí, Aspose.Words para .NET es compatible con .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

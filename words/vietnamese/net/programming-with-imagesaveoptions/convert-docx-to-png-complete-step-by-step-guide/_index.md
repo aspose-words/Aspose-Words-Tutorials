@@ -52,10 +52,6 @@ title: Chuyển đổi docx sang png – Hướng dẫn chi tiết từng bướ
 url: /vi/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang png – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **convert docx to png** nhưng không chắc nên dùng API call nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi phải tạo thumbnail cho báo cáo Word hoặc nhúng hình ảnh từng trang vào một bộ sưu tập web.  
@@ -229,8 +225,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách đặt DPI khi chuyển đổi Word sang PNG – Hướng dẫn C# đầy đủ](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Cách chuyển đổi DOCX sang PNG trong Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose Lettertypevervanging Handleiding – Ontbrekende Lettertypen Behan
 url: /nl/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Lettertypevervanging Tutorial – Ontbrekende Lettertypen Afhandelen
 
 Heb je ooit een **aspose font substitution tutorial** nodig gehad omdat een DOCX die je laadt er plotseling verkeerd uitziet? Je bent niet de enige—ontbrekende lettertypen zijn een slinkse bron van bugs die een perfect opgemaakt rapport in een warboel kunnen veranderen. Het goede nieuws is dat Aspose.Words je een nette manier biedt om **ontbrekende lettertypen af te handelen** voordat ze je lay‑out breken.
@@ -165,8 +161,3 @@ Vanaf hier kun je verder verkennen:
 - Het uitbreiden van de callback om statistieken te verzamelen over een batch documenten.
 
 Probeer het, pas de fallback‑lettertypen aan, en laat je documenten mooi blijven, zelfs wanneer de oorspronkelijke lettertypen verdwijnen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

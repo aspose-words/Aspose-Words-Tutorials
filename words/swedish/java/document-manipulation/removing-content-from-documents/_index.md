@@ -9,12 +9,6 @@ url: /sv/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort sidfötter från Word-dokument med Aspose.Words för Java
 
 ## Introduktion till Aspose.Words för Java
@@ -141,11 +135,3 @@ Vi har gått igenom allt du behöver för att **ta bort sidfötter från Word**�
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

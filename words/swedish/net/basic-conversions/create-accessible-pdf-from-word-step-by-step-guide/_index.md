@@ -22,10 +22,6 @@ title: Skapa tillgänglig PDF från Word – Steg‑för‑steg‑guide
 url: /sv/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från Word – Steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa tillgänglig PDF** från ett Word‑dokument men varit osäker på vilka inställningar som ska justeras? Du är inte ensam. I många företagsmiljöer är tillgänglighet inte ett trevligt tillägg – det är ett måste, särskilt när du måste uppfylla PDF/UA‑2‑standarder.  
@@ -201,8 +197,3 @@ Om du vill **spara Word som pdf** i andra scenarier – som server‑sidig gener
 Redo för nästa utmaning? Prova att **exportera docx till pdf** samtidigt som du lägger till vattenstämplar, eller experimentera med **konvertera Word till pdf** i ett webb‑API som returnerar PDF‑filen som en byte‑array. Himlen är gränsen, och du har nu en solid grund för att bygga tillgängliga dokumentarbetsflöden.
 
 *Lycklig kodning, och må dina PDF‑filer alltid vara läsbara!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

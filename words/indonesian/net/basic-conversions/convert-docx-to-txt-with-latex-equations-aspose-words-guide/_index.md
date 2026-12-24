@@ -22,10 +22,6 @@ title: Konversi docx ke txt dengan persamaan LaTeX – panduan Aspose.Words
 url: /id/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke txt – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **convert docx to txt** tetapi khawatir bahwa matematika di dalamnya akan hilang? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika file Word mereka berisi objek Office Math dan mereka hanya menginginkan versi plain‑text yang tetap mempertahankan persamaan.  
@@ -217,8 +213,3 @@ Siap untuk tantangan berikutnya? Cobalah memberi file `.txt` yang dihasilkan ke 
 Jika Anda menemui kendala atau memiliki ide untuk peningkatan lebih lanjut, tinggalkan komentar di bawah. Selamat coding! 
 
 ![contoh mengonversi docx ke txt](https://example.com/images/convert-docx-to-txt.png "contoh mengonversi docx ke txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中将 Ole 对象作为图标插入
 
 ## 介绍
@@ -98,14 +92,3 @@ OLE（对象链接和嵌入）是 Microsoft 开发的一种允许嵌入和链接
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多教程？
 
 您可以在 [Aspose 文档页面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

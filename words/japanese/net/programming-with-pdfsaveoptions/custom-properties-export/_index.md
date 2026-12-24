@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメントのカスタムプロパティをエクスポートする
 
 ## 導入
@@ -95,15 +89,3 @@ Aspose.Words for .NET は、DOCX、HTML、EPUB など、さまざまな形式へ
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 サポートについては、 [Aspose.Words サポートフォーラム](https://forum.aspose.com/c/words/8) 援助をお願いします。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Come esportare Markdown da Word – Guida completa C#
 url: /it/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come esportare markdown da Word usando Aspose.Words
 
 Ti sei mai chiesto **come esportare markdown** da un documento Word senza perdere le tue preziose immagini? Non sei l'unico: gli sviluppatori chiedono continuamente *“Posso convertire Word in markdown e mantenere le immagini ospitate in un luogo sicuro?”* La risposta breve è **sì**, e quella lunga è uno snippet C# ordinato che fa il lavoro pesante per te.
@@ -194,8 +190,3 @@ Abbiamo coperto **come esportare markdown** da un file Word, mostrato **come con
 Pronto per il passo successivo? Prova a sostituire il segnaposto `UploadToCloud` con una vera chiamata a Azure Blob, o sperimenta upload asincroni per batch massivi. Il pattern rimane lo stesso; solo i dettagli di storage cambiano.
 
 Se hai incontrato problemi, lascia un commento qui sotto—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

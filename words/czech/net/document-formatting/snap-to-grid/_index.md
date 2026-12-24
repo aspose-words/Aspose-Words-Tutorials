@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přichytit k mřížce v dokumentu Word
 
 ## Zavedení
@@ -146,14 +140,3 @@ Ne, povolení funkce Přichytit k mřížce nemá významný vliv na výkon doku
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Navštivte [dokumentace](https://reference.aspose.com/words/net/) pro podrobné informace a příklady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

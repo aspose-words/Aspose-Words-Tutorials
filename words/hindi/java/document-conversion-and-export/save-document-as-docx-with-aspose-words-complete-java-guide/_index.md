@@ -54,10 +54,6 @@ title: Aspose.Words के साथ दस्तावेज़ को DOCX क
 url: /hi/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ DOCX के रूप में दस्तावेज़ सहेजें – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है कि **save document as docx** कैसे किया जाए जबकि अपने आकारों में थोड़ा दृश्य आकर्षण भी जोड़ें? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक आयत (rectangle) के साथ कस्टम फ़िल रंग और हल्की छाया वाला Word फ़ाइल जल्दी से बनानी होती है। इस ट्यूटोरियल में हम ठीक वही करेंगे—कैसे आयताकार आकार डालें, उसका फ़िल रंग सेट करें, उसकी पारदर्शिता (transparency) को समायोजित करें, और अंत में एक ही लाइन कोड से **save document as docx** करें।
@@ -257,7 +253,6 @@ public class ShadowEffectDemo {
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -265,8 +260,3 @@ public class ShadowEffectDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

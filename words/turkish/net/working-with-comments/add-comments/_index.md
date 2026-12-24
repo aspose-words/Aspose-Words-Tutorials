@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yorum Ekle
 
 ## giriiş
@@ -121,14 +115,3 @@ Evet, belgedeki yorumlar arasında gezinerek ve gerektiğinde bunları kaldırar
 ### Yorumlara cevap ekleyebilir miyim?
 
 Aspose.Words, daha ayrıntılı tartışmalar için mevcut yorumlara yanıtlar eklemenize olanak tanıyan, dizili yorumlarla çalışmanıza olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

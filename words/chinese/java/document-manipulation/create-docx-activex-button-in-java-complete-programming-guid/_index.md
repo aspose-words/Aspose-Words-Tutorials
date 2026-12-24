@@ -53,10 +53,6 @@ title: 在 Java 中创建 docx ActiveX 按钮 – 完整编程指南
 url: /zh/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建 docx ActiveX 按钮 – 完整编程指南
 
 如果您需要在 Java 中 **create docx ActiveX button**，本指南将带您完成整个过程。您将看到如何在 Word 中添加表单按钮，配置其属性，并生成可直接使用的 .docx 文件。
@@ -242,8 +238,3 @@ public class ActiveXButtonDemo {
 - [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

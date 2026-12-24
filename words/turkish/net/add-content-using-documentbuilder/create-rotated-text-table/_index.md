@@ -82,23 +82,11 @@ og_description: Dikey olarak döndürülmüş metin ve tam satır yüksekliğine
 og_image_alt: Aspose.Words for .NET kullanılarak oluşturulmuş, sabit sütun genişliklerine, hücrelerde döndürülmüş metne ve tanımlı satır yüksekliğine sahip bir tablo içeren Word belgesinin ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgesinde Döndürülmüş Metin Tablosu oluşturun
 Bu öğreticide, sabit genişlikte sütunlara, tam yüksekliğe sahip satırlara ve hücre metni dikey olarak döndürülmüş bir tablo ekleyerek bir Word belgesi oluşturmayı gösterir. Dikey hizalamayı ayarlamayı, metin yönlendirmesini uygulamayı, her hücreyi içerikle doldurmayı ve sonunda belgeyi kaydetmeyi—tümü Aspose.Words for .NET ile öğreneceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -136,12 +124,3 @@ A: Evet—her `builder.EndRow();` çağrısından önce `builder.RowFormat.Heigh
 
 **Q: `TextOrientation.Upward` veya `Downward` kullandıktan sonra metin yönlendirmesini varsayılanına nasıl geri döndürürüm?**  
 A: Bir sonraki hücreye yazmadan önce `builder.CellFormat.Orientation = TextOrientation.Horizontal;` atayarak yönlendirmeyi sıfırlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

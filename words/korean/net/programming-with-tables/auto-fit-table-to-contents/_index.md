@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목차에 표 자동 맞춤
 
 ## 소개
@@ -109,14 +103,3 @@ Aspose.Words for .NET을 사용하여 표를 내용에 맞게 자동 맞춤하�
 
 ### 자동 맞춤이 성공했는지 어떻게 알 수 있나요?
 저장된 문서를 열고 표 레이아웃을 확인하세요. 내용에 맞게 조정되어야 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

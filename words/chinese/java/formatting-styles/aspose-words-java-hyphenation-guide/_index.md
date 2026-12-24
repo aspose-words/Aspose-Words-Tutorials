@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 掌握连字符
 
 ## 介绍
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 为了优化使用 Aspose.Words 连字功能时的性能：
 - **缓存字典文件**：如果经常使用字典文件，则将其保存在内存中。
 - **流管理**：有效管理流以避免不必要的资源使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

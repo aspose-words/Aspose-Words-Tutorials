@@ -53,10 +53,6 @@ title: Como editar um gráfico em um documento Word usando Java
 url: /pt/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar gráfico em um documento Word usando Java
 
 Se você precisa **editar um gráfico** em um arquivo Word, este guia mostra os passos exatos. Você aprenderá a atualizar as configurações do gráfico, habilitar linhas de grade, alterar opções do gráfico e, finalmente, **salvar o documento atualizado** sem perder nenhuma formatação.
@@ -274,8 +270,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Como salvar documento como PDF com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Definir opções padrão para rótulos de dados em um gráfico](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

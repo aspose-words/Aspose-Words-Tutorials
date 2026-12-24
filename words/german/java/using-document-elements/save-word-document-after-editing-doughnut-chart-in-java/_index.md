@@ -38,10 +38,6 @@ title: Word‑Dokument nach dem Bearbeiten des Donut‑Diagramms in Java speiche
 url: /de/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument nach dem Bearbeiten eines Donut‑Diagramms in Java speichern
 
 Wenn Sie ein **Word‑Dokument** speichern müssen, das ein angepasstes Donut‑Diagramm enthält, zeigt Ihnen diese Anleitung genau, wie das geht. Mit nur wenigen Zeilen Java können Sie das Donut‑Loch ändern, das Donut‑Diagramm drehen und das Ergebnis anschließend wieder auf die Festplatte schreiben.
@@ -185,8 +181,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Word mit Passwort speichern mit Aspose.Words für Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

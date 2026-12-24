@@ -63,10 +63,6 @@ title: Cách nhúng hình ảnh markdown – hướng dẫn đầy đủ chuyể
 url: /vi/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh markdown – hướng dẫn đầy đủ để chuyển đổi tài liệu Word
 
 Bạn có bao giờ tự hỏi cách **embed images markdown** khi cần chuyển một tệp Word thành tài liệu Markdown sạch sẽ không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi hình ảnh biến mất hoặc trở thành liên kết hỏng sau một thao tác chuyển đổi docx‑to‑markdown đơn giản. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Words, bạn có thể nhúng mọi hình ảnh trực tiếp vào tệp Markdown dưới dạng chuỗi Base64—không cần tài nguyên bên ngoài. Trong hướng dẫn này, bạn sẽ học **how to embed images** để Markdown của bạn luôn tự chứa và di động.
@@ -274,11 +270,3 @@ A: Có, giấy phép thương mại loại bỏ các giới hạn đánh giá; b
 - [Chuyển đổi Docx sang Markdown Hướng dẫn Java đầy đủ với Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Nhúng hình ảnh dưới dạng Base64 khi chuyển Docx sang Markdown trong J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Cách lưu trang dưới dạng JPEG và trích xuất hình ảnh từ tài liệu với Aspose.Words cho Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

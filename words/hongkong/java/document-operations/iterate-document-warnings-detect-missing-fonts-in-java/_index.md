@@ -20,10 +20,6 @@ title: 遍歷文件警告：在 Java 中偵測缺失字型
 url: /zh-hant/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 逐項檢查文件警告 – 偵測 Java 中缺少的字型
 
 有沒有曾在開啟 Word 檔案時需要 **逐項檢查文件警告**，卻不知道缺少哪些字型？你並不是唯一遇到這個問題的人。缺少的字型會破壞報告的外觀，若沒有辦法即時發現，最終可能會交付一份與原稿相差甚遠的文件。
@@ -146,8 +142,3 @@ Substituted with: Liberation Sans
 接下來，你或許想探索如何 **載入 Word 文件** 並加入自訂字型來源（例如公司字型資料夾），或是直接將缺少的字型嵌入檔案，以確保跨機器的版面配置一致。這兩個主題皆是本教學的自然延伸。
 
 祝開發順利，願你的 PDF 永遠如你所願呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

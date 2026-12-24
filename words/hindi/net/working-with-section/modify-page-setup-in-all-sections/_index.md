@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी अनुभागों में वर्ड पेज सेटअप संशोधित करें
 
 ## परिचय
@@ -120,14 +114,3 @@ Aspose.Words आपको विभिन्न पेज सेटअप गु
 ### 5. क्या मैं .NET के लिए Aspose.Words के साथ अन्य दस्तावेज़ प्रारूपों में हेरफेर कर सकता हूं?
 
 हां, Aspose.Words DOCX, DOC, RTF, HTML और PDF सहित कई दस्तावेज़ स्वरूपों का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Özellikleriyle Kelime İşleme
 
 Belge özellikleriyle Word İşleme konusunda Aspose.Words for .NET eğitimleri, projelerinizdeki belge özelliklerini yönetmeye dair derinlemesine bir bakış sağlar. Bu eğitimlerde, Word belgelerinizi kişiselleştirmek için başlık, yazar, anahtar sözcükler vb. gibi özelliklere nasıl erişeceğinizi, bunları nasıl değiştireceğinizi ve sileceğinizi öğreneceksiniz. Ayrıca, belirli ihtiyaçlarınızı karşılamak için özel özellikleri nasıl ekleyeceğinizi de öğreneceksiniz.
@@ -33,14 +27,3 @@ Bu eğitimler, Aspose.Words for .NET kitaplığını kullanarak belge özellikle
 | [Ölçüm Birimleri Arasında Dönüşüm](./convert-between-measurement-units/) | Aspose.Words for .NET'te ölçü birimlerini nasıl dönüştüreceğinizi öğrenin. Belge kenar boşluklarını, üstbilgileri ve altbilgileri inç ve nokta cinsinden ayarlamak için adım adım kılavuzumuzu izleyin. |
 | [Kontrol Karakterlerini Kullan](./use-control-characters/) | Aspose.Words for .NET kullanarak Word belge görevlerinin nasıl otomatikleştirileceğini keşfedin. Bu kılavuz, iş akışınızı verimli hale getirerek kurulum, metin değiştirme ve daha fazlasını kapsar. |
 | [Word Belgesinde Sayfaları Sayma – Geri Kazan ve Say](./how-to-count-pages-in-a-word-document-recover-count/) | Aspose.Words for .NET kullanarak bir Word belgesindeki sayfaları nasıl sayacağınızı ve sayfa sayısını nasıl alacağınızı öğrenin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

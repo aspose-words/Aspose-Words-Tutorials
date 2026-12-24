@@ -48,10 +48,6 @@ title: Word에서 도형 그룹화 – 완전 프로그래밍 가이드
 url: /ko/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 도형 그룹화 – 완전 프로그래밍 가이드
 
 Word에서 **도형을 그룹화**해야 할 경우, 이 튜토리얼은 Java와 Aspose.Words를 사용한 전체 과정을 단계별로 안내합니다. **빈 Word 문서 만들기**, **직사각형 도형 생성**, **도형 크기 설정**, 그리고 마지막으로 **여러 도형을 그룹화**하여 하나의 객체처럼 동작하도록 하는 방법을 배울 수 있습니다.
@@ -228,8 +224,3 @@ public class GroupShapesDemo {
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

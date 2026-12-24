@@ -21,10 +21,6 @@ title: 使用 Java 將文件儲存為 PDF – 完整逐步指南
 url: /zh-hant/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將文件另存為 PDF – 完整步驟指南
 
 是否曾需要在 Java 應用程式中 **將文件另存為 PDF**，卻不確定該使用哪個 API 呼叫？你並不孤單；許多開發者在自動化報告、發票或任何基於 Word 的工作流程時都會碰到這個問題。好消息是，只要幾行程式碼，你就能即時 **將 Word 轉換為 PDF**，同時還能控制浮動圖形的渲染方式。
@@ -208,8 +204,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ![將文件另存為 PDF 範例](https://example.com/images/save-document-as-pdf.png "示意圖：將 Word 檔案另存為 PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

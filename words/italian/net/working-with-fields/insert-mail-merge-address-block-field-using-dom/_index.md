@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci il campo Blocco indirizzi di stampa unione tramite DOM
 
 ## Introduzione
@@ -131,14 +125,3 @@ Puoi ottenere supporto dalla community e dal team tecnico di Aspose [Qui](https:
 
 ### Posso automatizzare altri aspetti dei documenti Word con Aspose.Words?
 Assolutamente! Aspose.Words per .NET offre un'ampia gamma di funzionalità per automatizzare la generazione, la modifica, la conversione e altro ancora dei documenti. Scopri di più [documentazione](https://reference.aspose.com/words/net/) per maggiori dettagli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

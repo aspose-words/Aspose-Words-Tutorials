@@ -43,10 +43,6 @@ title: DOCXから画像をエクスポートするためのコールバック設
 url: /ja/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から画像をエクスポートするためのコールバック設定方法
 
 Markdown に変換する際に **コールバックの設定方法** を知りたくなったことはありませんか？ **DOCX から画像をエクスポート** したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、デフォルトの変換で画像がすべて汎用フォルダーにダンプされる、あるいは最悪の場合 SVG グラフィックが完全に失われるという壁にぶつかっています。  
@@ -258,9 +254,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

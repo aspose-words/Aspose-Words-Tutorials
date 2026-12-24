@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer toutes les sections
 
 ## Introduction
@@ -81,14 +75,3 @@ Oui, vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum
 
 ### Que faire si j’ai besoin d’un permis temporaire ?
 Vous pouvez obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

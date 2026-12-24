@@ -27,10 +27,6 @@ title: 构建 CMake 项目：配置、构建与测试
 url: /zh/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 构建 CMake 项目：配置、构建与测试
 
 是否曾经想过 **构建 CMake 项目** 却要在 StackOverflow 上耗费数小时寻找答案？你并不是唯一的遇到这种情况的人。大多数开发者在尝试从一个简单的 `CMakeLists.txt` 转向可复现的构建流水线时，都会卡在同一个坑。
@@ -158,8 +154,3 @@ cmake -E chdir "$BUILD" ctest --verbose
 以下教程与本指南紧密相关，进一步扩展了本篇中演示的技巧。每个资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
 - [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

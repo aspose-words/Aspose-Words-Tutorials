@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java'da Belgeleri OOXML Formatında Kaydetme
-
 
 ## Aspose.Words for Java'da Belgeleri OOXML Biçiminde Kaydetmeye Giriş
 
@@ -185,14 +178,3 @@ Evet, bir belgeyi OOXML biçiminde kaydetmeden önce özel özellikler ayarlayab
 ### Bir belgeyi OOXML formatında kaydederken varsayılan sıkıştırma düzeyi nedir?
 
 Aspose.Words for Java kullanılarak bir belge OOXML biçiminde kaydedilirken varsayılan sıkıştırma düzeyi: `NORMAL`Sıkıştırma seviyesini değiştirebilirsiniz `SUPER_FAST` veya `MAXIMUM` ihtiyaç duyulduğu takdirde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

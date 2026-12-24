@@ -46,10 +46,6 @@ title: Uložte docx jako markdown s LaTeXovými rovnicemi – průvodce Pythonem
 url: /cs/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako markdown s LaTeX rovnicemi – Kompletní Python tutoriál
 
 Už jste se někdy zamýšleli, jak **uložit docx jako markdown** bez ztráty těch otravných rovnic? Nejste v tom sami. Mnoho vývojářů narazí na problém, když matematické objekty ve Wordu odmítají čistě přeložit do formátů prostého textu.  
@@ -243,8 +239,3 @@ Máte zpětnou vazbu, příběhy o okrajových případech nebo jiný pracovní 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak uložit Markdown z Wordu – Kompletní Python průvodce](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

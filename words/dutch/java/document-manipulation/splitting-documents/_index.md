@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten splitsen in Aspose.Words voor Java
-
 
 ## Inleiding tot het splitsen van documenten in Aspose.Words voor Java
 
@@ -121,14 +114,3 @@ Absoluut. Met Aspose.Words voor Java kunt u gesplitste documenten naadloos samen
 ### Waar kan ik Aspose.Words voor Java openen en gebruiken?
 
 U kunt Aspose.Words voor Java openen en downloaden vanaf de Aspose-website. Ga vandaag nog aan de slag door naar [Aspose.Words voor Java downloaden](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

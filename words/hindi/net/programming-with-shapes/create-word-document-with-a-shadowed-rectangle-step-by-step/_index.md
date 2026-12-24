@@ -22,10 +22,6 @@ title: छाया वाले आयत के साथ वर्ड दस�
 url: /hi/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैडो वाले आयत के साथ Word Document बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create word document** चाहिए था जिसमें एक सुंदर शेडेड आयत हो, लेकिन आप नहीं जानते थे कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को Aspose.Words के साथ पहली बार काम करते समय यही समस्या आती है।  
@@ -214,8 +210,3 @@ A: हाँ। API संस्करण‑निर्पेक्ष है; 
 ---
 
 *प्रोडक्शन में डालने के लिए तैयार? कोड को पकड़ें, पैरामीटर बदलें, और देखें कि आपके Word फ़ाइल सेकंडों में प्रोफेशनल लुक पा रहे हैं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

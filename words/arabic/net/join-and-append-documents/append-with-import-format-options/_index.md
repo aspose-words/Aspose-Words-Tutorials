@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مع خيارات تنسيق الاستيراد
 
 ## مقدمة
@@ -112,14 +106,3 @@ Aspose.Words مُصمم خصيصًا لمستندات Word. بالنسبة لم�
 
 ###ment قبل الحفظ؟
 يمكنك عرض المستند في مجرى أو استخدام عارض في تطبيقك لمعاينته.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры и настройки документа
-
 
 ## Введение в параметры и настройки документа в учебных пособиях Aspose.Words
 
@@ -74,13 +67,3 @@
 
 ### [Как восстановить повреждённые файлы docx в Python с помощью Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Узнайте, как восстанавливать повреждённые файлы docx в Python с помощью Aspose.Words. В этом руководстве также показано, как восстановить повреждённый файл Word и загрузить документ Word с параметрами восстановления.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

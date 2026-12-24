@@ -24,10 +24,6 @@ title: Cara Menggunakan Aspose – Mengonversi DOCX ke Markdown dengan Persamaan
 url: /id/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan aspose – Mengonversi DOCX ke Markdown dengan Persamaan LaTeX
 
 Pernah bertanya-tanya **cara menggunakan aspose** untuk mengubah file Word menjadi Markdown yang bersih? Mungkin Anda telah menatap .docx penuh persamaan, dan satu‑satunya opsi ekspor yang Anda lihat adalah PNG yang mencolok. Itu adalah masalah umum, terutama ketika Anda membutuhkan output yang dapat dikontrol versi atau dimasukkan ke generator situs statis.
@@ -229,8 +225,3 @@ Jika Anda penasaran tentang konversi lain, lihat tutorial tentang **cara mengonv
 Selamat coding, dan semoga Markdown Anda selalu dirender dengan indah!  
 
 ![cara menggunakan aspose untuk mengonversi docx ke markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

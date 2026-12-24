@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra tabbstopp i Word-dokument med hjälp av Aspose.Words för Java
 
 ## Introduktion
@@ -203,13 +196,3 @@ Besök den officiella dokumentationen på [Aspose.Words Java-referens](https://r
 - **Köpa**: [Köp Aspose.Words](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Ansökan om tillfällig licens](https://releases.aspose.com/words/java/)
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

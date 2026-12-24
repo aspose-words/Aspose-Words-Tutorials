@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа с диаграммами с помощью Aspose.Words
 
 В этом руководстве показано, как создать документ Word с диаграммой с помощью Aspose.Words для .NET. Вы научитесь вставлять столбчатую диаграмму, очищать существующие ряды, добавлять новые данные и настраивать границы оси Y. С пошаговыми инструкциями, включая инициализацию, обработку данных и сохранение документа в виде файла DOCX, это руководство упрощает работу с диаграммами в Aspose.Words для .NET. Независимо от того, разрабатываете ли вы профессиональные отчеты или динамические визуализации данных, этот пример поможет вам начать работу без усилий.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 1. Загрузить Aspose.Words для .NET  
@@ -48,12 +36,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

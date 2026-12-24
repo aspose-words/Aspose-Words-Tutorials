@@ -51,10 +51,6 @@ title: Skapa Word-dokument med en vanlig textkontroll i C# med Aspose.Words
 url: /sv/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med en plain‑text control i C# med Aspose.Words
 
 Om du behöver **skapa Word-dokument** som innehåller interaktiva fält, visar den här guiden hur du **infogar plain text control** (en Structured Document Tag, eller SDT) med Aspose.Words‑biblioteket. I slutet av tutorialen har du en fullt fungerande `.docx`‑fil med en namngiven plain‑text‑innehållskontroll redo för användarinmatning.
@@ -266,8 +262,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa ett tomt Word-dokument och infoga en plain text‑innehållskontroll med Aspose.Words för .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Hur man infogar en plain text‑innehållskontroll i ett Word-dokument med Aspose.Words‑API för .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Hur man lägger till innehållskontroll och skapar Word-dokument med Aspose – Komplett](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

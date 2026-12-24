@@ -36,10 +36,6 @@ title: วิธีสร้างเอกสาร Word ว่างพร้�
 url: /th/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word เปล่าพร้อมคอนเทนต์คอนโทรลแบบข้อความธรรมดาใน C#
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** ด้วยโปรแกรมมิ่ง คู่มือฉบับนี้จะแสดงขั้นตอนอย่างละเอียด ด้วย Aspose.Words for .NET คุณสามารถเริ่มจากไฟล์ว่าง, แทรก StructuredDocumentTag (SDT) แบบข้อความธรรมดา, ตั้งชื่อให้, และเพิ่ม placeholder ที่เป็นประโยชน์—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -192,8 +188,3 @@ myDoc.Save("OrderForm.docx");
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

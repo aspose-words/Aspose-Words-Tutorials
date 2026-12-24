@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kepatuhan Ooxml terhadap Iso 29500_2008_Ketat
 
 ## Perkenalan
@@ -110,15 +104,3 @@ Meskipun tidak wajib, mengoptimalkan versi Word tertentu dapat meningkatkan komp
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk .NET?
 Anda dapat menemukan lebih banyak sumber daya dan dokumentasi [Di Sini](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

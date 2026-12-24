@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les en-têtes et les pieds de page de la source
 
 ## Introduction
@@ -107,15 +101,3 @@ Oui, Aspose.Words pour .NET vous permet de supprimer les en-têtes et les pieds 
 
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Words pour .NET ?
 Visitez le [Aspose.Words pour la documentation .NET](https://reference.aspose.com/words/net/) pour des références API détaillées et des exemples.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Word'ü kurtarma ve LaTeX ile Markdown'a dönüştürme
 url: /tr/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dosyalarını kurtarmak ve LaTeX ile Markdown'a dönüştürmek
 
 Eğer **how to recover Word** dosyaları açılmıyorsa, bu öğretici tek dosyalı bir çözüm sunar; aynı zamanda belgeyi Markdown'a dönüştürürken her denklemi LaTeX olarak dışa aktarır. Kaynak `.docx` kısmî bozuk ya da sadece format değişikliği gerekiyorsa, aşağıdaki adımlar birkaç dakika içinde temiz bir `.md` dosyası elde etmenizi sağlar.
@@ -180,15 +176,8 @@ Sonraki adımda, **save document as markdown** gibi konuları özel görsel klas
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Convert Word to Markdown in C# – Export Equations as LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 如何使用 Java 在 Word 文件中加入圓餅圖
 url: /zh-hant/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中加入圓餅圖 – 完整 Java 指南
 
 如果您需要以程式方式 **在 Word 文件中加入圓餅圖**，本教學將向您展示如何使用 Aspose.Words for Java 完成。您將看到完整的工作流程：載入 DOCX、建立圓餅圖、將第一片分離（explode），以及透過設定孔徑大小將圖表轉換為環形圖（doughnut）。
@@ -315,8 +311,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

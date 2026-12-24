@@ -35,10 +35,6 @@ title: Chart API를 사용하여 Java에서 파이 차트에 리더 라인을 �
 url: /ko/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Chart API를 사용하여 파이 차트에 리더 라인 추가하는 방법
 
 Java에서 **파이 차트에 리더 라인 추가**가 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 파이 차트를 삽입하고, 강조를 위해 슬라이스를 분리하며, 색상을 변경하고, 마지막으로 분리된 섹션에 라벨을 연결하는 리더 라인을 활성화하는 방법을 확인할 수 있습니다.
@@ -211,8 +207,3 @@ public class AddLeaderLinesDemo {
 - [Aspose.Words for Java를 사용해 컬럼 차트 만드는 방법](/words/english/java/document-conversion-and-export/using-charts/)
 - [차트 축에 날짜·시간 값 추가하기](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Aspose.Words for .NET을 사용해 Word에 컬럼 차트 삽입](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

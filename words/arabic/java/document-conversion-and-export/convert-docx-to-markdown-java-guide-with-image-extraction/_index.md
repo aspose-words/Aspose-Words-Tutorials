@@ -48,10 +48,6 @@ title: 'Docx to markdown java: تحويل DOCX إلى Markdown مع استخرا
 url: /ar/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Docx إلى markdown java: تحويل DOCX إلى Markdown مع استخراج الصور
 
 هل احتجت يومًا إلى تحويل DOCX إلى Markdown في Java لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور سليمة؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند نقل الوثائق من Word إلى المواقع الثابتة. يوضح لك هذا الدليل **docx to markdown java** كيفية تحويل مستند Word إلى markdown نظيف **و** استخراج كل صورة مدمجة تلقائيًا باستخدام Aspose.Words. لا خدمات خارجية، لا حيل سطر أوامر—فقط كود Java نقي يمكنك إدراجه في أي مشروع Maven أو Gradle.
@@ -256,10 +252,3 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 - [حفظ الصور من Word – دليل Aspose.Words للـ Java](/words/java/document-loading-and-saving/)
 - [إتقان تحويل Markdown باستخدام Aspose.Words: دليل الجداول والصور](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [تحويل Docx إلى PDF في Java دليل خطوة بخطوة](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

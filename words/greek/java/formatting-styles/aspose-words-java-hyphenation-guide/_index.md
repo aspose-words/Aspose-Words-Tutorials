@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη συλλαβή με το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Για να βελτιστοποιήσετε την απόδοση κατά τη χρήση των λειτουργιών συλλαβισμού του Aspose.Words:
 - **Αρχεία λεξικού προσωρινής αποθήκευσης**: Διατηρήστε τα αρχεία λεξικού στη μνήμη εάν χρησιμοποιούνται συχνά.
 - **Διαχείριση ροής**: Αποτελεσματική διαχείριση ροών για την αποφυγή περιττής χρήσης πόρων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

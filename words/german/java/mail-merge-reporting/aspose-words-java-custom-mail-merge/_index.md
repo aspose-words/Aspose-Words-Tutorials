@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Serienbriefe mit benutzerdefinierten Datenquellen in Aspose.Words für Java meistern
 
 ## Einführung
@@ -260,13 +253,3 @@ Sind Sie bereit, anspruchsvolle Dokumente zu erstellen? Integrieren Sie Aspose.W
    - Es handelt sich um eine Implementierung von `IMailMergeDataSource` Ermöglicht Ihnen die Verwendung benutzerdefinierter Java-Objekte für Serienbriefe in Aspose.Words.
 2. **Wie gehe ich mit verschachtelten Datenstrukturen in Serienbriefen um?**
    - Verwenden Sie die `getChildDataSource` Methode in Ihren Datenquellenklassen, um hierarchische Beziehungen effektiv zu verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

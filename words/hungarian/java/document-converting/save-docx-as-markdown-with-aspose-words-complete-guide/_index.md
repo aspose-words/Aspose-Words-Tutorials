@@ -25,12 +25,6 @@ title: A docx mentése markdown formátumba az Aspose.Words segítségével – 
 url: /hu/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx mentése markdown formátumba – Teljes programozási útmutató
 
 Valaha szükséged volt **docx mentése markdown**-ra, de nem tudtad, melyik könyvtár tartja meg az egyenleteket? Nem vagy egyedül; sok fejlesztő ütközik ebbe a problémába, amikor Word‑alapú tartalmat migrál statikus weboldalkészítőkre vagy dokumentációs portálokra.  
@@ -209,8 +203,3 @@ Nyugodtan kísérletezz – cseréld le a `LATEX`‑t `Unicode`‑ra, engedélye
 Boldog kódolást, és legyen a dokumentációd mindig szinkronban!  
 
 ![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

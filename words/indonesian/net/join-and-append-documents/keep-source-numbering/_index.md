@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pertahankan Penomoran Sumber
 
 ## Perkenalan
@@ -99,15 +93,3 @@ Gunakan blok try-catch untuk menangani pengecualian yang mungkin terjadi selama 
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Words untuk .NET?
 Kunjungi [dokumentasi](https://reference.aspose.com/words/net/) untuk panduan lengkap dan referensi API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

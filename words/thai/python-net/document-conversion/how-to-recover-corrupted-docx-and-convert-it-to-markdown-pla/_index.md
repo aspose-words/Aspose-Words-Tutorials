@@ -36,10 +36,6 @@ title: วิธีกู้ไฟล์ docx ที่เสียหายแ�
 url: /th/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้ไฟล์ docx ที่เสียและแปลงเป็น markdown, plain text, และ PDF ด้วย Aspose.Words
 
 หากคุณต้อง **กู้ไฟล์ docx ที่เสีย** ไฟล์นี้จะแสดงวิธีที่เชื่อถือได้และทำแบบโปรแกรมเมติกให้ทำได้ โดยใช้ Aspose.Words for Python คุณสามารถโหลดเอกสาร Word ที่เสีย, ดึงเนื้อหาออก, แล้ว **แปลง docx เป็น markdown**, **แปลง docx เป็น plain text**, หรือแม้กระทั่งบันทึกผลลัพธ์เป็น PDF
@@ -242,8 +238,3 @@ Aspose.Words จะคงเซลล์ที่ผสานไว้ระห�
 
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

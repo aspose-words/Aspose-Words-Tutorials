@@ -47,10 +47,6 @@ title: Wie man einen Button zu einem Word‑Dokument hinzufügt – Schritt‑f�
 url: /de/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Button zu einem Word-Dokument hinzufügt – Vollständiges Aspose.Words Tutorial
 
 Haben Sie sich jemals gefragt, **wie man einen Button zu einem Word-Dokument hinzufügt**, ohne die UI zu öffnen und herumzuklicken? Sie sind nicht der Einzige. Viele Entwickler müssen interaktive Steuerelemente programmgesteuert einbetten – denken Sie an einen „Submit“-Button in einer Vorlage, die später von einem End‑User ausgefüllt wird. Die gute Nachricht? Mit Aspose.Words für Java können Sie das in ein paar Zeilen erledigen.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Formularelemente erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Inline‑Bild in Word‑Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Gruppiertes Shape in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

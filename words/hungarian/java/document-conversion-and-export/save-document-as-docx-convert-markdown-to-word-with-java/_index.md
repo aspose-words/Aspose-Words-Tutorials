@@ -57,10 +57,6 @@ title: Dokumentum mentése DOCX formátumban – Markdown konvertálása Word-re
 url: /hu/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése DOCX formátumban – Markdown konvertálása Word-re Java-val
 
 Gondoltad már, hogyan **save document as DOCX** (mentheted a dokumentumot DOCX formátumban), ha a forrás egy Markdown fájlban van? Nem vagy egyedül. Sok fejlesztő ütközik ebben a problémában, amikor könnyű `.md` tartalomból kell Word jelentéseket generálni. Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amely nem csak **save document as docx**, hanem azt is megmutatja, hogyan **convert markdown to docx** Java és az Aspose.Words könyvtár segítségével.
@@ -219,8 +215,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan töltsünk be HTML-t és mentsünk DOCX‑et az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Hogyan konvertáljunk DOCX‑et PNG‑re Java‑ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [docx konvertálása markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

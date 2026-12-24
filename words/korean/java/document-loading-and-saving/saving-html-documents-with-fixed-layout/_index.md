@@ -9,12 +9,6 @@ url: /ko/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 고정 레이아웃으로 HTML 저장하는 방법
 
 ## Quick Answers
@@ -111,11 +105,3 @@ A: `HtmlFixedSaveOptions` 대신 `HtmlSaveOptions`를 사용하면 흐름 기반
 **마지막 업데이트:** 2025-12-27  
 **테스트 환경:** Aspose.Words for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

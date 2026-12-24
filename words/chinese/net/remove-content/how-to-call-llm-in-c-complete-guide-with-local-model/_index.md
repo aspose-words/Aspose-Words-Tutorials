@@ -20,10 +20,6 @@ title: 如何在 C# 中调用 LLM – 本地模型完整指南
 url: /zh/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中调用 LLM – 本地模型完整指南
 
 是否曾想过 **如何在 .NET 应用程序中调用 LLM** 而不将数据发送到云端？你并不孤单。许多开发者希望将提示词和文档保存在本地，尤其是处理敏感文本时。在本教程中，我们将通过一个真实场景演示：使用自托管的 LLM 接口重写 Word 文档、删除所有内容、编辑文件，最终 **如何将 docx 保存** 回磁盘。
@@ -180,8 +176,3 @@ catch (HttpRequestException ex)
 本指南详细阐述了 **如何在 C# 中调用 llm**（使用自托管端点），演示了 **使用本地 llm**，展示了从 Word 文件中 **删除所有内容** 的正确方法，解释了 **如何编辑 word** 的编程技巧，并通过示例说明了 **如何保存 docx**。完整、可运行的示例可直接嵌入任意 .NET 项目，配套的原理说明帮助你理解每一步的 “为什么”，从而自如地进行调优、扩展或调试。
 
 快动手尝试吧，实验不同的提示，让本地 LLM 为你的文档自动化流水线提供强大动力。若遇到任何问题，故障排除章节会为你指明方向。祝编码愉快，尽情享受本地 LLM 的强大威力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

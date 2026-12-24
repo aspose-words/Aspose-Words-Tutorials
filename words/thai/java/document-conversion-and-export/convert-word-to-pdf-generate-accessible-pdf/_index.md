@@ -22,10 +22,6 @@ title: แปลง Word เป็น PDF – สร้าง PDF ที่เ�
 url: /th/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PDF – Generate Accessible PDF
 
 เคยต้อง **convert Word to PDF** แล้วสงสัยว่าไฟล์ที่ได้จะผ่านการตรวจสอบความเข้าถึงหรือไม่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากส่งออก PDF ที่ดูดีแต่ทำให้เครื่องอ่านหน้าจอทำงานผิดพลาด เพราะขาดการทำแท็กหรือการตั้งค่าความสอดคล้องที่ถูกต้อง  
@@ -187,8 +183,3 @@ Run the program (`dotnet run`) and you’ll see the confirmation message, then t
 ลองทดลองดู—เปลี่ยนเอกสารต้นฉบับ, ทดลองระดับความสอดคล้องต่าง ๆ, หรือเพิ่มหน้าปก ยิ่งคุณเล่นกับ API มากเท่าไหร่ คุณก็จะมั่นใจมากขึ้นในการ **save as accessible pdf** สำหรับทุกโครงการ
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

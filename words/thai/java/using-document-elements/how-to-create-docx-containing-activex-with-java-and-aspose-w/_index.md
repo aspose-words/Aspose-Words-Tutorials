@@ -53,10 +53,6 @@ title: วิธีสร้างไฟล์ docx ที่มี ActiveX ด�
 url: /th/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง docx ที่มี ActiveX ด้วย Java และ Aspose.Words
 
 หากคุณต้องการ **สร้าง docx ที่มี ActiveX** คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจร คุณจะได้เรียนรู้วิธี **แทรกปุ่มคำสั่ง ActiveX** ลงในไฟล์ Word ด้วย Aspose.Words for Java แล้วบันทึกผลลัพธ์เป็นไฟล์ .docx ที่สามารถเปิดด้วย Microsoft Word ได้
@@ -250,8 +246,3 @@ public class ActiveXDocxCreator {
 - [การใช้ OLE Objects และ ActiveX Controls ใน Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

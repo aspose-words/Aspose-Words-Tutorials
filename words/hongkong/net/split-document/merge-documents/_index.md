@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合併Word文檔
 
 ## 介紹
@@ -120,14 +114,3 @@ Aspose.Words 提供各種合併格式模式，例如 `KeepSourceFormatting` 和 
 ### 我可以將其他文件格式與 Aspose.Words for .NET 合併嗎？
 
 是的，Aspose.Words 支援合併各種文件格式，包括 DOCX、PDF 和 HTML。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /ar/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستندات Word باستخدام Aspose.Words Java
 
 **المقدمة**  
@@ -192,11 +186,3 @@ doc.getCustomDocumentProperties().add("Location of writing", "123 Main St, Londo
 **آخر تحديث:** 2026-02-06  
 **تم الاختبار مع:** Aspose.Words for Java 25.3  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

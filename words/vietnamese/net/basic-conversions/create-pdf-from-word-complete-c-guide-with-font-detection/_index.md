@@ -24,10 +24,6 @@ title: Tạo PDF từ Word – Hướng dẫn C# đầy đủ với phát hiện
 url: /vi/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Word – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PDF from Word** mà không phải rối bời? Có thể bạn đã thử một vài thư viện, chỉ để kết quả là văn bản bị lộn xộn vì tài liệu gốc tham chiếu các phông chữ mà bạn không có trên máy. Tin tốt là Aspose.Words làm cho toàn bộ quy trình trở nên dễ dàng, và thậm chí cho phép bạn **detect missing fonts** khi bạn **convert Word to PDF**.
@@ -217,8 +213,3 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi
 Sẵn sàng cho thử thách tiếp theo? Hãy thử nhúng các phông chữ thiếu trực tiếp vào PDF, hoặc thử nghiệm với `PdfSaveOptions` của Aspose.Words để điều chỉnh chất lượng hình ảnh, nén, hoặc tuân thủ PDF/A. Thư viện này đủ mạnh để bao phủ hầu hết mọi kịch bản tự động hoá tài liệu mà bạn có thể tưởng tượng.
 
 Nếu hướng dẫn này đã giúp bạn, hãy chia sẻ nó với đồng nghiệp, đánh dấu sao cho repository, hoặc để lại bình luận với các mẹo của bạn. Chúc lập trình vui vẻ, và chúc mọi PDF của bạn luôn hiển thị hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

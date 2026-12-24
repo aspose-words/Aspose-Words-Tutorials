@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كرر الصفوف في الصفحات اللاحقة
 
 ## مقدمة
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### ما هي خيارات تنسيق الجدول الأخرى المتوفرة في Aspose.Words لـ .NET؟
 يوفر Aspose.Words لـ .NET مجموعة واسعة من خيارات تنسيق الجداول، بما في ذلك دمج الخلايا، وإعدادات الحدود، ومحاذاة الجدول. اطلع على [التوثيق](https://reference.aspose.com/words/net/) لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

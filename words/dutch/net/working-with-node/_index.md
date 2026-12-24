@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Node
 
 Knooppunten in Aspose.Words voor .NET vertegenwoordigen de verschillende elementen van een Word-document, zoals alinea's, tabellen, afbeeldingen en meer. Door deze knooppunten te manipuleren, kunnen ontwikkelaars de inhoud en opmaak van een Word-document programmatisch aanpassen. Knooppunten zorgen voor een hiërarchische structuur in het document, waardoor navigatie en manipulatie van specifieke elementen eenvoudig is.
@@ -28,14 +22,3 @@ Om met knooppunten in Aspose.Words voor .NET te werken, kunnen ontwikkelaars geb
 | [Opsomming van onderliggende knooppunten](./enumerate-child-nodes/) | Leer hoe u onderliggende knooppunten in een Word-document kunt nummeren met Aspose.Words voor .NET met deze stapsgewijze zelfstudie. |
 | [Getypte toegang](./typed-access/) | Leer hoe u Typed Access in Aspose.Words voor .NET gebruikt om eenvoudig documentelementen zoals tabellen en rijen te bewerken. Deze stapsgewijze handleiding vereenvoudigt uw workflow. |
 | [Alineaknooppunt maken en toevoegen](./create-and-add-paragraph-node/) | Leer hoe u een alineaknooppunt in een document kunt maken en toevoegen met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze zelfstudie. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

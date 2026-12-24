@@ -25,10 +25,6 @@ title: Hogyan állítsuk helyre a docx-et – állítsuk be a helyreállítási 
 url: /hu/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan állítsuk helyre a docx-et – Teljes útmutató .NET fejlesztőknek
 
 Gondoltad már, **hogyan állítsuk helyre a docx** fájlokat, amelyek nem nyílnak meg? Lehet, hogy kaptál egy ügyfél jelentését, megnyitottad, és *boom* – a Word egy „a fájl sérült” hibát dob. Frusztráló, különösen, ha a dokumentum órák munkáját tartalmazza.  
@@ -181,8 +177,3 @@ Ez a kódrészlet bemutatja, hogyan **recover damaged word document** gyűjtemé
 * Merülj el az Aspose.Words `DocumentVisitor`-ben, hogy programozottan tisztítsd meg a maradék artefaktusokat a helyreállítás után.
 
 Van kérdésed vagy egy nehéz fájl, ami még mindig nem nyílik meg? Hagyj kommentet alább, és együtt megoldjuk. Boldog kódolást, és legyenek a dokumentumaid mindig helyreállíthatók!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

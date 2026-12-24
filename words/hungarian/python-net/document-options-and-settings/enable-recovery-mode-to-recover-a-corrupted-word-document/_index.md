@@ -49,10 +49,6 @@ title: A helyreállítási mód engedélyezése a sérült Word-dokumentum helyr
 url: /hu/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A helyreállítási mód engedélyezése a sérült Word dokumentum helyreállításához
 
 Ha **helyreállítási módot** kell **engedélyezned** egy Word fájl betöltésekor, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words for Python segítségével. A helyreállítási mód bekapcsolásával **helyreállíthatod a sérült Word dokumentumot**, amely egyébként kivételt dobna.
@@ -215,8 +211,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Sérült DOCX helyreállítása – Teljes útmutató a helyreállítási mód engedélyezéséhez és az oldal lekéréséhez](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [sérült docx helyreállítása az Aspose.Words segítségével – helyreállítási mód beállítása és betöltési beállítások](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

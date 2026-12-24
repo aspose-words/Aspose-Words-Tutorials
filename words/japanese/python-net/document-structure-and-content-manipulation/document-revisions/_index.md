@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの改訂の追跡とレビュー
-
 
 ドキュメントの改訂と追跡は、共同作業環境において極めて重要な要素です。Aspose.Words for Pythonは、ドキュメントの改訂を効率的に追跡・レビューするための強力なツールを提供します。この包括的なガイドでは、Aspose.Words for Pythonを使ってこれらを実現する方法を段階的に解説します。このチュートリアルを終える頃には、改訂追跡機能をPythonアプリケーションに統合する方法をしっかりと理解できるようになります。
 
@@ -131,14 +124,3 @@ Aspose.Words for Pythonは以下からダウンロードできます。 [ここ]
 ### プログラムで修正を承認または拒否するにはどうすればよいですか?
 
 Aspose.Words の API 関数を使用して、リビジョン コレクションを反復処理し、各リビジョンをプログラムで承認または拒否することができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

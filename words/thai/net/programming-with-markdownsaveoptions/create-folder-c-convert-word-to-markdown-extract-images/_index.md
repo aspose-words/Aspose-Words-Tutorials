@@ -22,10 +22,6 @@ title: สร้างโฟลเดอร์ C# – แปลง Word เป�
 url: /th/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโฟลเดอร์ C# – แปลง Word เป็น Markdown และดึงรูปภาพ
 
 เคยต้อง **สร้างโฟลเดอร์ C#** พร้อมกับแปลงเอกสาร Word เป็น markdown และดึงรูปภาพทั้งหมดออกมาหรือไม่? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในหลาย ๆ pipeline ของการอัตโนมัติ คุณต้องจัดการกับงานระบบไฟล์ การแปลงรูปแบบ และการจัดการข้อมูลไบนารี—ทั้งหมดในครั้งเดียว  
@@ -253,8 +249,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | **ถ้าโฟลเดอร์เป้าหมายมีไฟล์อยู่แล้วจะทำอย่างไร?** | `Directory.CreateDirectory` จะไม่เขียนทับ. หากต้องการการรันที่สะอาด, ลบ |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

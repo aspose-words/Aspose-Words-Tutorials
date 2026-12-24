@@ -49,10 +49,6 @@ title: 将 Forms2OleControl 添加到 DOCX – 完整的 Aspose.Words 指南
 url: /zh/java/using-document-elements/add-forms2olecontrol-to-docx-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Forms2OleControl 添加到 DOCX – 完整 Aspose.Words 指南
 
 有没有想过如何在不抓狂的情况下**将 Forms2OleControl 添加到 DOCX**？你并不是唯一有这种困惑的人。无论是构建基于模板的报告，还是需要在 Word 文件中放置可点击的按钮，嵌入 ActiveX 控件都是关键所在。
@@ -190,8 +186,3 @@ commandButton.setCaption("Accept Terms");
 - [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Aspose.Words for Java 添加 Word 书签 – 插入、更新、删除](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
 - [如何使用 Aspose.Words for Java 为文档添加水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

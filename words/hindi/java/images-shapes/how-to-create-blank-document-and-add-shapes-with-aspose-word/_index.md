@@ -38,10 +38,6 @@ title: C# में Aspose.Words के साथ खाली दस्ता�
 url: /hi/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words in C# के साथ खाली दस्तावेज़ कैसे बनाएं और आकार जोड़ें
 
 यदि आपको **create blank document** बनाकर उसे ग्राफ़िक्स से भरना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप देखेंगे कि **insert rectangle shape** कैसे डालें, अन्य ड्राइंग ऑब्जेक्ट जोड़ें, और फिर **group multiple shapes** करके उन्हें एक इकाई की तरह व्यवहार कराएं।
@@ -187,8 +183,3 @@ class Program
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में आकार डालें](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words के साथ खाली Word दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

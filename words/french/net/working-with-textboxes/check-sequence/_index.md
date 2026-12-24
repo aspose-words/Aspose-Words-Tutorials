@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérification de la séquence de zone de texte dans Word
 
 ## Introduction
@@ -160,14 +154,3 @@ Oui, vous pouvez styliser le texte dans chaque zone de texte indépendamment, ce
 
 ### Où puis-je trouver plus de ressources sur l’utilisation des zones de texte dans Aspose.Words ?
 Pour plus d'informations, consultez le [Documentation d'Aspose.Words](https://reference.aspose.com/words/net/) et [forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

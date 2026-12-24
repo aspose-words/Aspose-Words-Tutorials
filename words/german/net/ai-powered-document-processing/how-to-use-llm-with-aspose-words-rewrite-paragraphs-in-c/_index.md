@@ -25,10 +25,6 @@ title: Wie man LLM mit Aspose.Words verwendet – Absätze in C# neu schreiben
 url: /de/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man LLM mit Aspose.Words verwendet – Absätze in C# neu schreiben
 
 Haben Sie sich jemals gefragt, **wie man LLM** nutzt, um ein Word‑Dokument zu verfeinern, ohne es manuell zu öffnen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie *Absatztext* programmgesteuert ersetzen wollen, aber keinen sauberen, KI‑gesteuerten Workflow haben.  
@@ -269,8 +265,3 @@ Jetzt, wo Sie **how to use llm** für einen einzelnen Absatz beherrschen, denken
 Wir haben den gesamten Ablauf von **how to use llm** mit Aspose.Words durchlaufen: Dokument laden, **connect to local llm**, Absatz extrahieren, **rewrite text using ai**, **replace paragraph text** und schließlich das Ergebnis speichern. Der Code ist eigenständig, funktioniert sofort und zeigt, wie KI praktisch mit traditioneller Dokumenten‑Automatisierung kombiniert werden kann.
 
 Probieren Sie es aus, passen Sie die Prompts an und lassen Sie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

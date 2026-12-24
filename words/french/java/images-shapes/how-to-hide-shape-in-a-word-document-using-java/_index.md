@@ -37,10 +37,6 @@ title: Comment masquer une forme dans un document Word en Java
 url: /fr/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment masquer une forme dans un document Word avec Java
 
 Si vous devez masquer une forme dans un fichier Word, ce guide vous montre exactement **comment masquer une forme** de façon programmatique. Que vous génériez des rapports, nettoyiez des modèles ou prépariez des documents pour la conformité, vous pouvez rendre une forme invisible sans la supprimer de la structure du fichier.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Ajouter une ombre à une forme dans Word – Guide complet Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

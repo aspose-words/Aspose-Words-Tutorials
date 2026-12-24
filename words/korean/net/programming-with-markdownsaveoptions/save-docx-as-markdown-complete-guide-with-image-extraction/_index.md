@@ -47,10 +47,6 @@ title: docx를 markdown으로 저장하기 – 이미지 추출 포함 완전 �
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – 이미지 추출 포함 완전 가이드
 
 Word 파일 안에 숨겨진 그림을 잃지 않고 **docx를 markdown으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 풍부한 텍스트 문서를 깔끔한 markdown으로 변환하려다 이미지 링크가 깨지는 문제에 부딪히곤 합니다.  
@@ -295,8 +291,3 @@ namespace DocxToMarkdownDemo
 
 - [DOCX 변환 시 Markdown에 이미지 삽입하는 방법](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

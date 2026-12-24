@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera former och grafik i dokument
 
 ## Introduktion
@@ -173,14 +167,3 @@ Ja, du kan lägga till text inuti en form. Använd `getTextPath` egenskapen för
 ### Hur kan jag ordna former i en specifik ordning?
 
 Du kan styra ordningen på former med hjälp av egenskapen Z-ordning. Ställ in `ZOrder` egenskapen hos en form för att bestämma dess position i stapeln av former. Lägre värden skickas längst bak, medan högre värden skickas längst fram.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

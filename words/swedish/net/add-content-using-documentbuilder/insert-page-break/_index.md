@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga sidbrytning i ett Word-dokument med Aspose.Words för .NET
 I den här interaktiva handledningen kommer du att lära dig hur du programatiskt lägger till sidbrytningar i ett Word-dokument med Aspose.Words för .NET. Genom att skapa ett Document-objekt och använda DocumentBuilder kan du styra var nya sidor börjar, vilket är avgörande för formatering av rapporter, fakturor eller vilket som helst flersektionsdokument. Följ steg‑för‑steg‑exemplet för att se koden i aktion och förhandsgranska den resulterande filen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Om dataDir saknar ett avslutande snedstreck kommer filnamnet att konkateneras
 
 **Q: Kan jag återanvända samma DocumentBuilder‑instans för att infoga flera brytningar i hela dokumentet?**
 A: Ja, samma DocumentBuilder kan användas upprepade gånger; varje anrop till InsertBreak infogar en brytning vid builderns aktuella markörposition.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

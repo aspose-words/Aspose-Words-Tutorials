@@ -57,10 +57,6 @@ title: Cómo agregar sombra a una forma de Word usando Python
 url: /es/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar sombra a una forma de Word usando Python
 
 Si necesitas **how to add shadow** a una forma dentro de un documento Word, esta guía te muestra los pasos exactos. Aprenderás cómo aplicar el efecto de sombra, crear el efecto de sombra y guardar el documento Word sin salir de tu IDE.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Crear documento Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo guardar Markdown desde Word – Guía completa de Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

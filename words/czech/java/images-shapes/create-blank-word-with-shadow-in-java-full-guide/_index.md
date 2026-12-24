@@ -22,10 +22,6 @@ title: Vytvořte prázdné slovo se stínem v Javě – kompletní průvodce
 url: /cs/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného Wordu s vržením stínu v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prázdný Word** soubory z kódu a udělat je o něco elegantnějšími? Nejste v tom sami. V mnoha projektech zaměřených na reportování nebo generování šablon je první věc, kterou uděláte, vytvořit prázdný dokument Word a poté přidat tvar se stínem, aby získal ten vyleštěný vzhled.
@@ -182,8 +178,3 @@ Začali jsme **vytvořením prázdného Wordu** pomocí `new Document()`, poté 
 - **Prozkoumejte další možnosti formátování** jako styl čáry, barvu výplně nebo gradientní výplně – Aspose.Words nabízí bohaté API pro všechny tyto možnosti.
 
 Neváhejte ladit poloměr rozostření, offsety nebo barvy, dokud stín nebude přesně odpovídat designovému jazyku vašeho dokumentu. Šťastné kódování a ať vaše generované Word soubory vždy vypadají o něco elegantněji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

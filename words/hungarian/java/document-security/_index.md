@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumbiztonság
-
 
 A dokumentumok biztonsága kiemelkedő fontosságú a szövegszerkesztésben és a dokumentumfeldolgozásban. Az Aspose.Words for Java átfogó dokumentumbiztonsági oktatóanyagokat kínál, amelyek a dokumentumvédelem különböző aspektusait fedik le. A fejlesztők megtanulják, hogyan valósítsanak meg robusztus biztonsági intézkedéseket az érzékeny információk védelme és a jogosulatlan hozzáférés megakadályozása érdekében.
 
@@ -59,13 +52,3 @@ Ismerje meg, hogyan használhatja a PFX fájlokat digitális aláírásokhoz Jav
 Tanulja meg, hogyan aláírhat docx dokumentumokat Java segítségével, részletes lépésről‑lépésre útmutatóval és forráskóddal.
 ### [Hogyan adjon digitális aláírást egy Word dokumentumhoz](./how-to-add-a-digital-signature-to-a-word-document/)
 Ismerje meg, hogyan adhat digitális aláírást Word dokumentumokhoz az Aspose.Words for Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

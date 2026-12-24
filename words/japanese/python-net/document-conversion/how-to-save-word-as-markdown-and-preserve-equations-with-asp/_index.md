@@ -46,10 +46,6 @@ title: Aspose.Words for Python を使用して Word を Markdown に保存し、
 url: /ja/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を markdown に保存し、式を保持する方法（Aspose.Words for Python）
 
 Word を **markdown に保存** しながら数式をすべて保持したい場合、本ガイドがその手順を詳しく解説します。技術系ブログの公開、静的サイト向けドキュメントの作成、レガシーレポートの移行など、**docx を markdown に変換** し **Word の数式を LaTeX にエクスポート** する方法を数分で習得できます。
@@ -192,8 +188,3 @@ for filename in os.listdir(input_dir):
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Export Word Documents to Markdown using Aspose.Words API for .NET with MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

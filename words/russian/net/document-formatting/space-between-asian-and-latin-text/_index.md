@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пробел между азиатским и латинским текстом в документе Word
 
 ## Введение
@@ -111,14 +105,3 @@ Aspose.Words for .NET — мощная библиотека, которая по
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 
 Вы можете получить поддержку от сообщества Aspose на их сайте [форумы](https://forum.aspose.com/c/words/8). У них есть полезное сообщество и преданная своему делу команда поддержки, которая вам поможет.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

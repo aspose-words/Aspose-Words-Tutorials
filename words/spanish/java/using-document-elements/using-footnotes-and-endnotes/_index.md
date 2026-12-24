@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de notas al pie y notas finales en Aspose.Words para Java
-
 
 En este tutorial, le guiaremos a través del proceso de uso de notas al pie y notas finales en Aspose.Words para Java. Las notas al pie y las notas finales son elementos esenciales en el formato de documentos, y se utilizan a menudo para citas, referencias e información adicional. Aspose.Words para Java ofrece una funcionalidad robusta para trabajar con notas al pie y notas finales sin problemas.
 
@@ -134,14 +127,3 @@ Sí, puede personalizar el formato de las notas al pie y las notas finales utili
 Sí, las notas a pie de página y las notas finales son esenciales para proporcionar referencias e información adicional en los documentos.
 
 Explora más funciones de Aspose.Words para Java y mejora tus capacidades de creación de documentos. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

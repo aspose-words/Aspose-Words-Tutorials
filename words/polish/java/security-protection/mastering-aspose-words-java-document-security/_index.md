@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie bezpieczeństwa dokumentów i optymalizacji za pomocą Aspose.Words Java
 
 ## Wstęp
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Zastosowania praktyczne
 1. **Bezpieczne udostępnianie poufnych raportów:** Stosuj ochronę hasłem, aby mieć pewność, że poufne raporty biznesowe będą dostępne wyłącznie dla upoważnionego personelu.
 2. **Wspólne przepływy pracy edycyjne:** Zachowaj dane z listów trasowania, aby zapewnić bezproblemowy przegląd i zatwierdzanie dokumentów w środowisku zespołowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

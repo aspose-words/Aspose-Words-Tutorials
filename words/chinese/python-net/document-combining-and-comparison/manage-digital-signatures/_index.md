@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理数字签名和真实性
 
 ## 数字签名简介
@@ -105,14 +99,3 @@ Aspose.Words 支持 X.509 证书，包括 PFX 文件，这些文件通常用于�
 ### 数字签名具有法律效力吗？
 
 是的，数字签名在许多国家都具有法律效力，并且通常被认为等同于手写签名。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Jak podpisać pliki DOCX w C# – Kompletny przewodnik krok po kroku
 url: /pl/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podpisać pliki DOCX w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak podpisać docx** programowo? Może tworzysz usługę automatyzacji umów lub musisz wstawić pieczęć prawną do raportów bez ręcznych kliknięć. Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy musi **cyfrowo podpisać dokument word**.
@@ -238,8 +234,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

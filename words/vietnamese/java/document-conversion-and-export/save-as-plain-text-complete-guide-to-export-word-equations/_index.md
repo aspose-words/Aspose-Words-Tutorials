@@ -49,10 +49,6 @@ title: Lưu dưới dạng văn bản thuần – Hướng dẫn đầy đủ đ
 url: /vi/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu dưới dạng văn bản thuần – Hướng dẫn Full‑Stack chuyển DOCX có công thức
 
 Bạn đã bao giờ cần **lưu dưới dạng văn bản thuần** nhưng tệp Word của bạn chứa các công thức toán học bị biến dạng? Bạn không phải là người duy nhất. Dù bạn đang lưu trữ các bài báo nghiên cứu, đưa vào chỉ mục tìm kiếm, hay chỉ cần một phiên bản nhẹ của hợp đồng, thách thức là giữ cho các đối tượng OfficeMath vẫn đọc được sau khi chuyển đổi.
@@ -219,8 +215,3 @@ Chúc lập trình vui vẻ, và mong các chuyển đổi văn bản thuần c�
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

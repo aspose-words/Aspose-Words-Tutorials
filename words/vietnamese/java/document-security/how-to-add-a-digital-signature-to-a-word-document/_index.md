@@ -57,10 +57,6 @@ title: Cách thêm chữ ký số vào tài liệu Word
 url: /vi/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm chữ ký số vào tài liệu Word
 
 Nếu bạn cần một chữ ký số cho hợp đồng, báo cáo hoặc bất kỳ tài liệu chính thức nào, hướng dẫn này sẽ hướng dẫn bạn qua toàn bộ quy trình. Bạn sẽ học cách ký một tệp Word bằng chứng chỉ, cấu hình các tùy chọn XAdES‑EPES và lưu tài liệu đã ký mà không rời khỏi dự án Java của mình.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

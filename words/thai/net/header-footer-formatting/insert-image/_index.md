@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกภาพลงในส่วนหัวเอกสาร Word
 
 Aspose.Words สำหรับ .NET ช่วยให้การประมวลผลเอกสาร Word ง่ายขึ้นโดยให้ผู้พัฒนาสามารถทำงานอัตโนมัติ เช่น การแทรกภาพลงในส่วนหัว บทช่วยสอนนี้สาธิตวิธีใช้คลาส Document และ DocumentBuilder เพื่อเพิ่มภาพโดยมีตัวเลือกการจัดตำแหน่ง ขนาด และการตัดขอบที่แม่นยำลงในส่วนหัวหลักของเอกสาร Word กระบวนการนี้ตรงไปตรงมา จึงเหมาะอย่างยิ่งสำหรับผู้พัฒนาที่ต้องการปรับปรุงเทมเพลตเอกสารแบบไดนามิก ด้วยขั้นตอนโดยละเอียดและโค้ดตัวอย่าง คุณจะสามารถผสานฟังก์ชันนี้เข้ากับแอปพลิเคชัน .NET ของคุณได้อย่างง่ายดาย  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 หากต้องการเริ่มต้นใช้งาน Aspose.Words สำหรับ .NET ให้ทำตามขั้นตอนง่ายๆ เหล่านี้:  
@@ -51,12 +39,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การประม�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

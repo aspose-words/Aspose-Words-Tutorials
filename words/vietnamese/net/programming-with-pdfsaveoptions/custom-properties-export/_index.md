@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Thuộc tính Tùy chỉnh trong Tài liệu PDF
 
 ## Giới thiệu
@@ -95,15 +89,3 @@ Aspose.Words for .NET hỗ trợ xuất sang nhiều định dạng khác nhau, 
 
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) để được hỗ trợ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

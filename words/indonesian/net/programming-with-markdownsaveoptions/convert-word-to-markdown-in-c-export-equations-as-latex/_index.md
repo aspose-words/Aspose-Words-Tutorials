@@ -23,10 +23,6 @@ title: Konversi Word ke Markdown di C# – Ekspor Persamaan sebagai LaTeX
 url: /id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Word ke Markdown – Panduan Langkah‑ demi‑ Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengonversi Word ke Markdown** tanpa kehilangan rumus rumit yang Anda habiskan berjam‑jam mengetiknya? Anda bukan satu‑satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan file Markdown yang bersih **dan** versi teks biasa yang tetap mempertahankan persamaan sebagai LaTeX.  
@@ -123,8 +119,3 @@ E = mc^2
 ```
 
 Semua persamaan kini dalam LaTeX, siap untuk dimasukkan ke dalam notebook Jupyter atau pipeline apa pun yang mendukung LaTeX.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

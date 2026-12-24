@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k záložkám v dokumentu Word
 
 ## Zavedení
@@ -139,15 +133,3 @@ Ano, záložku můžete odstranit voláním `Remove` metoda na objektu záložky
 
 ### Je Aspose.Words pro .NET kompatibilní s .NET Core?
 Ano, Aspose.Words pro .NET je kompatibilní s .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

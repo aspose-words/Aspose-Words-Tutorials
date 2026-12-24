@@ -21,14 +21,6 @@ title: إنشاء ملف PDF قابل للوصول في C# – دليل خطوة
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه في C# – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء ملفات PDF يمكن الوصول إليها** من تطبيق C# لكن لم تكن متأكدًا من أين تبدأ؟ في تجربتي، أكبر عائق هو التأكد من أن PDF يتوافق مع معيار PDF/UA مع الحفاظ على مظهره الأصلي تمامًا.  
@@ -264,8 +256,3 @@ class AccessiblePdfDemo
 * بنِ محتواك باستخدام كائنات Aspose عالية المستوى (headings, tables) لتترك للمكتبة مهمة العلامات تلقائيًا.  
 
 بعد ذلك، يمكنك استكشاف إضافة صور بنص بديل، تضمين خطوط متوافقة مع PDF/UA، أو أتمتة معالجة دفعات من مئات التقارير. جميع هذه السيناريوهات تتبع النمط نفسه الذي شرحناه—فقط عدّل خيارات الحفظ أو شجرة العلامات حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

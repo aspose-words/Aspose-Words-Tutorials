@@ -23,10 +23,6 @@ title: lưu docx thành txt – Hướng dẫn C# đầy đủ với xuất toá
 url: /vi/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành txt – Hướng dẫn C# đầy đủ với xuất toán học
 
 Bạn đã bao giờ cần **save docx as txt** nhưng không chắc làm sao để giữ nguyên các phương trình? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi đầu ra plain‑text hoặc loại bỏ toán học hoặc làm hỏng các ký tự đặc biệt.  
@@ -203,8 +199,3 @@ Bạn giờ đã biết chính xác cách **save docx as txt** trong khi bảo t
 Hãy chạy thử mã, thử nghiệm ba chế độ xuất, rồi chuyển sang các nhiệm vụ liên quan như **save word as text** cho các pipeline chuyển đổi hàng loạt hoặc đưa đầu ra vào chỉ mục tìm kiếm.  
 
 Nếu gặp bất kỳ khó khăn nào—có thể là thiếu gói NuGet hoặc ký tự Unicode bất ngờ—hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

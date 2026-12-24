@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σελιδοδεικτών στις στήλες του πίνακα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -133,15 +127,3 @@ foreach (Bookmark bookmark in doc.Range.Bookmarks)
 
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Words για .NET;
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή από [εδώ](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

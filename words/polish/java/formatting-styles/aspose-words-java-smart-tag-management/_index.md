@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj tworzenie inteligentnych tagów w Aspose.Words Java: kompletny przewodnik
 
 W dziedzinie automatyzacji dokumentów tworzenie i zarządzanie inteligentnymi tagami może być przełomem. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.Words for Java w celu tworzenia, usuwania i manipulowania inteligentnymi tagami, wzbogacając Twoje dokumenty o dynamiczne elementy, takie jak daty lub tickery giełdowe.
@@ -219,13 +212,3 @@ A: Przed próbą usunięcia należy upewnić się, że obsługa wyjątków jest 
 
 **P: Jakie są zaawansowane funkcje Aspose.Words Java?**
 A: Zapoznaj się z możliwościami dostosowywania dokumentów, integracją z innym oprogramowaniem i innymi funkcjami, aby uzyskać rozszerzone możliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

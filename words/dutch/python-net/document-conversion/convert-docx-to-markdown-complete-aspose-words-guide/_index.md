@@ -51,10 +51,6 @@ title: Docx naar markdown converteren – Complete Aspose.Words-gids
 url: /nl/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar markdown converteren – Complete Aspose.Words-gids
 
 Heb je je ooit afgevraagd hoe je **docx naar markdown kunt converteren** zonder verlies van beeldkwaliteit? Je bent niet de enige. Of je nu een kennisbank migreert of rapporten exporteert, schone markdown uit een Word‑bestand halen is een veelvoorkomend pijnpunt. Het goede nieuws? Met een paar regels Python en Aspose.Words kun je **Word opslaan als markdown** en zelfs de DPI van afbeeldingen regelen – ja, je kunt **afbeeldingsresolutie 300 dpi instellen** voor scherpe ingesloten plaatjes.
@@ -221,17 +217,10 @@ Klaar om verder te gaan? Probeer tabellen te converteren, voetnoten te behouden,
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [save docx as markdown – Volledige C#‑gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Word to Markdown in C# – Volledige gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

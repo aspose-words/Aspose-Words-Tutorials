@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerçek Şekil Sınır Noktalarını Alın
 
 ## giriiş
@@ -99,14 +93,3 @@ Ayarlamak `shape.AspectRatioLocked = true;` yeniden boyutlandırılırken orijin
 
 ### Puan dışındaki birimlerde sınır elde etmek mümkün müdür?
 Evet, uygun dönüşüm faktörlerini kullanarak noktaları inç veya santimetre gibi diğer birimlere dönüştürebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn và cài đặt tài liệu
-
 
 ## Giới thiệu về Tùy chọn và Cài đặt Tài liệu trong Hướng dẫn Aspose.Words
 
@@ -74,13 +67,3 @@ Hướng dẫn chi tiết cách khôi phục các tệp docx bị hỏng bằng 
 
 ### [Cách khôi phục các tệp docx bị hỏng trong Python bằng Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Học cách khôi phục các tệp docx bị hỏng trong Python bằng Aspose.Words. Hướng dẫn này cũng chỉ cách khôi phục tệp Word bị hỏng và tải tài liệu Word với các tùy chọn khôi phục.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

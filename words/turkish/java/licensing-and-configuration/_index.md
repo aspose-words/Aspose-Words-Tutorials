@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisanslama ve Yapılandırma
 
 Java belge işleme alanında Aspose.Words, güçlü bir araç takımı olarak öne çıkıyor. İster deneyimli bir geliştirici olun, ister Java programlama dünyasında yolculuğunuza yeni başlıyor olun, Aspose.Words için lisanslama ve yapılandırmanın nüanslarını anlamak çok önemlidir. Bu makale, Aspose.Words for Java'yı lisanslama ve yapılandırma konusunda kapsamlı bir kılavuz sunarak, tüm potansiyelinden sorunsuz bir şekilde yararlanmanızı sağlayacaktır.
@@ -51,13 +45,3 @@ Aspose.Words for Java'ya lisans başvurusunu adım adım nasıl yapacağınızı
 
 ### [Java'da DocumentConfig Oluşturma – Eksik Yazı Tiplerini Aspose.Words ile İzleme](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Java'da DocumentConfig nesnesi oluşturarak eksik yazı tiplerini tespit edin ve raporlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

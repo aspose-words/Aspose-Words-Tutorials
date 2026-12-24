@@ -54,10 +54,6 @@ title: Группировка фигур в Word с помощью Java – п�
 url: /ru/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка фигур в Word с помощью Java – Полное пошаговое руководство
 
 Если вам нужно **группировать фигуры в Word** с помощью Java, это руководство вам поможет. Независимо от того, создаёте ли вы генератор отчетов или динамический движок шаблонов, группировка фигур делает ваши документы более аккуратными и сохраняет связанные графические элементы вместе.
@@ -253,8 +249,3 @@ groupShape.setTop(200);
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

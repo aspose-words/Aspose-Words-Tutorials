@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με Pdfsaveoptions
 
 Τα σεμινάρια Aspose.Words για .NET σχετικά με την Επεξεργασία Κειμένου με το PdfSaveOptions σας καθοδηγούν στις διάφορες λειτουργίες και τεχνικές για την Επεξεργασία Κειμένου με επιλογές αποθήκευσης PDF. Αυτά τα σεμινάρια σας βοηθούν να κατανοήσετε πώς να προσαρμόσετε τη μετατροπή Word σε PDF αλλάζοντας τις ρυθμίσεις διάταξης, τις γραμματοσειρές, τις εικόνες, τα μεταδεδομένα και πολλά άλλα.
@@ -75,10 +69,3 @@
 | [Δημιουργία αρχείου PDF/UA συμβατού από Word – Πλήρης οδηγός εξαγωγής](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Μάθετε πώς να δημιουργήσετε PDF/UA συμβατό αρχείο από έγγραφο Word με πλήρη οδηγό εξαγωγής. |
 
 | [Αποθήκευση εγγράφου ως PDF σε C# – Πλήρης Οδηγός](./save-document-as-pdf-in-c-complete-guide/) | Μάθετε πώς να αποθηκεύσετε έγγραφα Word ως PDF χρησιμοποιώντας C# και Aspose.Words με πλήρη βήμα-βήμα οδηγίες. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

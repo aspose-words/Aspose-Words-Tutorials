@@ -23,10 +23,6 @@ title: Utwórz plik markdown z Worda – Pełny przewodnik eksportu równań
 url: /pl/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik markdown z Word – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **create markdown file** z dokumentu Word, ale nie byłeś pewien, jak zachować równania w nienaruszonym stanie? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy próbują **convert word markdown** i zachować zawartość matematyczną, szczególnie gdy docelowa platforma oczekuje LaTeX lub MathML.  
@@ -213,8 +209,3 @@ Miłego kodowania i niech Twój markdown zawsze renderuje się pięknie!
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

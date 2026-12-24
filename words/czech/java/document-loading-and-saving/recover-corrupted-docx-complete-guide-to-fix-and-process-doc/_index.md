@@ -25,10 +25,6 @@ title: Obnovení poškozených docx – Kompletní průvodce opravou a zpracová
 url: /cs/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený docx – Kompletní průvodce opravou a zpracováním dokumentů
 
 Už jste někdy zkoušeli otevřít DOCX, který najednou odmítá načíst? Možná se ptáte, jak **obnovit poškozené docx** soubory, aniž byste ztratili hodiny práce. V mnoha reálných projektech může poškozený dokument zastavit celý workflow, ale dobrá zpráva je, že Aspose.Words nabízí vestavěný způsob, jak **povolit režim obnovy** a vrátit soubor do provozu.
@@ -228,8 +224,3 @@ Klidně experimentujte s různými možnostmi `RecoveryMode` (`STRICT`, `IGNORE`
 Máte otázky? Zanechte komentář nebo navštivte oficiální fóra Aspose, kde najdete komunitou vytvořené příklady. Šťastné kódování a ať vaše DOCX soubory zůstávají zdravé!  
 
 ![obnovit poškozený docx](/images/recover-corrupted-docx.png "příklad obnovení poškozeného docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

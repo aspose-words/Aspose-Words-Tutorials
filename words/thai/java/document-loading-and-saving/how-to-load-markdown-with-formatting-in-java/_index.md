@@ -33,10 +33,6 @@ title: วิธีโหลด markdown พร้อมการจัดรู
 url: /th/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด markdown พร้อมการจัดรูปแบบใน Java
 
 หากคุณต้องการ **วิธีโหลด markdown** พร้อมคงสไตล์การแสดงผลเดิม, บทแนะนำนี้ให้โซลูชันที่พร้อมใช้งาน คุณจะได้เห็นอย่างชัดเจนว่า **วิธีอ่าน markdown พร้อมการจัดรูปแบบ** เช่น ข้อความที่มีเส้นขีดเส้นใต้ เพื่อให้เอกสารที่แสดงผลตรงกับแหล่งที่มาต้นฉบับ  
@@ -236,8 +232,3 @@ Rendered HTML snippet:
 - [วิธีโหลดเอกสาร markdown ใน Java ด้วยตัวเลือกการนำเข้าที่กำหนดเอง](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [วิธีอ่านและโหลดไฟล์ Markdown ใน Java ด้วย Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [วิธีโหลด Markdown ใน Java – คู่มือเต็ม](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

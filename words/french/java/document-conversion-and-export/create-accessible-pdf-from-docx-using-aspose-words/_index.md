@@ -59,10 +59,6 @@ title: Comment enregistrer un document Word au format PDF et le rendre accessibl
 url: /fr/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document Word en PDF et le rendre accessible avec Aspose
 
 Si vous devez **enregistrer Word en PDF** tout en garantissant que le fichier résultant fonctionne avec les lecteurs d'écran, vous êtes au bon endroit. Dans ce tutoriel, nous convertirons un DOCX en PDF, baliserons les formes flottantes pour l'accessibilité, et produirons un PDF conforme aux normes WCAG 2.1 AA. Vous verrez également pourquoi le drapeau `setExportFloatingShapesAsInlineTag(true)` est le paramètre clé pour un résultat accessible.
@@ -220,8 +216,3 @@ Vous savez maintenant comment **enregistrer Word en PDF** tout en garantissant q
 - [Convertir Word en PDF avec l'API de conversion de documents Aspose.Words pour Java](/words/java/document-converting/)
 - [Convertir DOCX en PDF en Java avec Aspose.Words – Utilisation de la conversion de documents](/words/java/document-converting/using-document-converting/)
 - [Ajouter un filigrane aux documents DOCX avec Aspose.Words pour Java – Conversion et exportation](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

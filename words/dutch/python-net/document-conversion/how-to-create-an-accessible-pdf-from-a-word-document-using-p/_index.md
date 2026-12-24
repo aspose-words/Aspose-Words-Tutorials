@@ -57,10 +57,6 @@ title: Hoe maak je een toegankelijke PDF van een Word‑document met Python
 url: /nl/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een toegankelijke PDF van een Word‑document met Python
 
 Als je **toegankelijke PDF**‑bestanden wilt maken vanuit Microsoft Word, laat deze gids je de exacte stappen zien. Je leert hoe je **docx naar pdf converteert**, **word opslaat als pdf**, en **toegankelijkheid toevoegt aan pdf** met één enkele bibliotheekaanroep.
@@ -206,17 +202,10 @@ Ga vervolgens verder met gerelateerde onderwerpen zoals **extracting text from a
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Accessible PDF from DOCX – Complete Aspose Guide](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

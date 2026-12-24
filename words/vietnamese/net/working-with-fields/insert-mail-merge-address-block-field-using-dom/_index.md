@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường khối địa chỉ trộn thư bằng DOM
 
 ## Giới thiệu
@@ -131,14 +125,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và n
 
 ### Tôi có thể tự động hóa các khía cạnh khác của tài liệu Word bằng Aspose.Words không?
 Chắc chắn rồi! Aspose.Words cho .NET cung cấp nhiều tính năng để tự động tạo tài liệu, chỉnh sửa, chuyển đổi và nhiều hơn nữa. Hãy xem [tài liệu](https://reference.aspose.com/words/net/) để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

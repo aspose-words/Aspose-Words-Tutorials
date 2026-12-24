@@ -61,10 +61,6 @@ title: Παράδειγμα σκιάς σχήματος Aspose.Words σε Python
 url: /el/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα σκιάς σχήματος Aspose.Words σε Python
 
 Το παράδειγμα σκιάς σχήματος Aspose.Words δείχνει πώς να προσθέσετε εφέ σκιάς σε ένα σχήμα σε έγγραφο Word χρησιμοποιώντας Python. Σε αυτό το tutorial θα λάβετε ένα πλήρες, εκτελέσιμο script που φορτώνει ένα έγγραφο, ρυθμίζει τη σκιά και αποθηκεύει το αποτέλεσμα.
@@ -234,8 +230,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [Προσθήκη σκιάς σε σχήμα σε Python – Πλήρες tutorial Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Πώς να ορίσετε σκιά σε σχήμα στο Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Πώς να αποθηκεύσετε PNG και να προσθέσετε σκιά σε σχήμα με Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

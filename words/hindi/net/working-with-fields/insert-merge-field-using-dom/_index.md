@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM का उपयोग करके मर्ज फ़ील्ड डालें
 
 ## परिचय
@@ -129,14 +123,3 @@ Aspose.Words .NET के कई संस्करणों का समर्�
 
 ###  मैं Aspose.Words के लिए API दस्तावेज़ कहां पा सकता हूं?
 API दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

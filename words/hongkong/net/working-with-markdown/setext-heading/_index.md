@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setext 標題
 
 ## 介紹
@@ -150,14 +144,3 @@ Aspose 提供 [免費試用](https://releases.aspose.com/) 您可以在購買許
 
 ### 在哪裡可以獲得 Aspose.Words for .NET 的支援？
 您可以從 Aspose 社區獲得支持 [支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa caratteri di controllo
 
 ## Introduzione
@@ -125,15 +119,3 @@ Supporta vari formati, tra cui .doc, .docx, .pdf, .html e altri.
 
 ### Dove posso trovare maggiori informazioni o ricevere supporto?
 Dai un'occhiata al [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) o visitare il [forum di supporto](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

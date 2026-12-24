@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合并和克隆文档
-
 
 ## 介绍
 
@@ -157,14 +150,3 @@ Aspose.Words for Java 是一款功能强大的工具，可用于在 Java 应用�
 ### 在哪里可以找到有关 Aspose.Words for Java 的更多资源和文档？
 
 您可以在以下位置找到 Aspose.Words for Java 的全面文档和其他资源 [这里](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

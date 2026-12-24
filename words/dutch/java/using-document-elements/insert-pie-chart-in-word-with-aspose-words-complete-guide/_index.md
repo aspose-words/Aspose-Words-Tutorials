@@ -49,10 +49,6 @@ title: Cirkeldiagram invoegen in Word met Aspose.Words – Complete gids
 url: /nl/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een taartdiagram in Word toe met Aspose.Words – Complete gids
 
 Heb je ooit een **pie chart invoegen** moeten doen in een Word‑rapport, maar wist je niet waar te beginnen? Je bent niet de enige. In veel zakelijke apps geeft een taartdiagram een visuele impact waardoor gegevens direct begrijpelijk worden, en Aspose.Words maakt dat mogelijk met slechts een paar regels code.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

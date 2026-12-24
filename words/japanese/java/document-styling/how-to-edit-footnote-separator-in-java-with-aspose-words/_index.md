@@ -48,10 +48,6 @@ title: Java と Aspose.Words を使用して脚注区切り線を編集する方
 url: /ja/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Words で脚注セパレーターを編集する方法
 
 Word 文書で **脚注セパレーターを編集** したい場合、このガイドでは Java での具体的な手順を示します。**脚注セパレーターを** ダッシュや星、あるいは任意の **カスタムセパレーター文字列** に変更したい場合でも、以下の手順で必要なすべてをカバーしています。
@@ -257,8 +253,3 @@ public class EditFootnoteSeparator {
 - [Word に文書スタイルセパレーターを挿入する](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Word 文書で段落スタイルセパレーターを取得する](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Aspose.Words Java で Word 文書を読み込む方法：包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

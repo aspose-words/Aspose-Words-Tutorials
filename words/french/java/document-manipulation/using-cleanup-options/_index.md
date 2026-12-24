@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des options de nettoyage dans Aspose.Words pour Java
-
 
 ## Introduction aux options de nettoyage dans Aspose.Words pour Java
 
@@ -183,14 +176,3 @@ Pour permettre la suppression des paragraphes avec des signes de ponctuation, vo
 ### Puis-je personnaliser les options de nettoyage dans Aspose.Words pour Java ?
 
 Oui, vous pouvez personnaliser les options de nettoyage selon vos besoins spécifiques. Vous pouvez choisir les options à appliquer et les configurer selon vos exigences de nettoyage, garantissant ainsi que votre document final réponde aux normes souhaitées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

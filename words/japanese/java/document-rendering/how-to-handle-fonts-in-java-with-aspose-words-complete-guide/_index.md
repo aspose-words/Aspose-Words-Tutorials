@@ -20,10 +20,6 @@ title: Aspose.Words を使用した Java のフォント処理方法 – 完全�
 url: /ja/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでフォントを扱う方法 – 完全ガイド
 
 サーバーにインストールされていないフォントがWord文書で参照されているとき、**フォントの扱い方** を疑問に思ったことはありませんか？これは多くの開発者が躓くシナリオで、特にAspose.Wordsで文書生成や変換を自動化している場合に顕著です。良いニュースは、すべてのフォント置換イベントを捕捉して対処できるので、推測は不要です。
@@ -223,8 +219,3 @@ Java で Aspose.Words を使った **フォントの扱い方** を最初から�
 次のステップに挑戦したいですか？コールバックをすべての警告を記録するように切り替え、`FontSettings` でカスタム置換ルールを試す、あるいはこのロジックを Spring‑Boot マイクロサービスに組み込んでリアルタイムに文書を処理してみましょう。
 
 Happy coding, and may your documents always render with the right typeface!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s možnostmi shrnutí
 
 ## Zavedení
@@ -124,14 +118,3 @@ Rozhodně! Zkušební verzi si můžete stáhnout zdarma z [zde](https://release
 
 ### Co dělat, když narazím na problémy?
 Pokud máte nějaké problémy nebo dotazy, navštivte [fórum podpory](https://forum.aspose.com/c/words/8/) pro vodítko.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

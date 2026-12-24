@@ -23,10 +23,6 @@ title: Jak wyeksportować LaTeX z Worda – konwertuj Word na TXT
 url: /pl/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować LaTeX z Worda – Konwertuj Word do TXT
 
 Zastanawiałeś się kiedyś **jak wyeksportować LaTeX z Worda** bez wyrywania włosów? Nie jesteś jedyny. Wielu programistów musi wyciągać równania z plików `.docx` i wprowadzać je do potoków LaTeX, a najprostszym sposobem jest **konwersja Worda do TXT** przy jednoczesnym nakazaniu bibliotece, aby wypisywała LaTeX dla obiektów OfficeMath.
@@ -208,8 +204,3 @@ Omówiliśmy **jak wyeksportować LaTeX z Worda** krok po kroku, pokazując, jak
 Gotowy na kolejny wyzwanie? Spróbuj połączyć to narzędzie z generatorem PDF lub przetworzyć partiami cały folder prac naukowych. Możesz także eksperymentować z różnymi wartościami `OfficeMathExportMode` (`MathML`, `Image`), aby zobaczyć, który format najlepiej pasuje do Twojego potoku.
 
 Jeśli ten tutorial był pomocny, wystaw mu gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej z własnymi wskazówkami. Szczęśliwego kodowania i niech Twoje równania zawsze kompilują się za pierwszym razem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

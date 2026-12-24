@@ -22,10 +22,6 @@ title: 'pdf save options: Convert DOCX to PDF with Shape Tags'
 url: /java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Convert DOCX to PDF and Export Shapes as Inline Tags
 
 Ever wondered how to **pdf save options** can help you **convert docx to pdf** while keeping floating shapes tidy? You're not the only one. Many developers hit a snag when their Word documents contain images, text boxes, or drawing objects that jump around after conversion.  
@@ -184,8 +180,3 @@ Give it a try, tweak the options to suit your project, and let the library do th
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Recuperar DOCX corrompido e converter para PDF com Aspose.Words (Python)
 url: /pt/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar DOCX Corrompido e Converter para PDF com Aspose.Words (Python)
 
 Já precisou **recuperar DOCX corrompido** que se recusa a abrir no Word? Você não está sozinho—documentos quebrados aparecem com mais frequência do que gostaríamos, especialmente ao lidar com pipelines automatizados ou uploads de usuários. Neste tutorial vamos mostrar como resgatar um DOCX danificado, depois **converter DOCX para PDF**, **aplicar sombra a uma forma**, **salvar DOCX como Markdown** e, finalmente, **exportar equações para LaTeX**—tudo com um único script Python organizado.
@@ -297,17 +293,10 @@ A: A conversão para LaTeX faz parte do conjunto padrão de recursos do Aspose.W
 
 Percorremos um fluxo de trabalho completo, de ponta a ponta, que **recupera DOCX corrompido**, **converte DOCX para PDF**, **aplica sombra a forma**, **salva DOC
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

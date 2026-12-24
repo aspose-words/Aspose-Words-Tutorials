@@ -24,10 +24,6 @@ title: Comment récupérer un docx – Guide complet pour lire les fichiers Word
 url: /fr/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer un docx – Guide complet pour lire les fichiers Word corrompus
 
 Vous êtes-vous déjà demandé **comment récupérer un docx** qui refuse de s'ouvrir ? Cela arrive même aux meilleurs d'entre nous — une coupure de courant pendant l’enregistrement ou un petit problème réseau peuvent laisser votre document Word dans un état défectueux. La bonne nouvelle, c’est que vous n’avez pas besoin de jeter le fichier ; vous pouvez lire le fichier Word corrompu de façon programmatique et extraire ce qui reste récupérable.
@@ -183,8 +179,3 @@ Vous disposez maintenant d’une réponse complète, de bout en bout, à **comme
 Et ensuite ? Essayez de remplacer `RecoveryMode.RECOVER_WITH_WARNINGS` par `RECOVER_SILENTLY` dans un job batch à haut débit, ou expérimentez l’extraction du texte brut avec `doc.getText()`. Vous pouvez également explorer la conversion du document récupéré en PDF ou HTML — les deux ne sont qu’un appel de ligne avec Aspose.Words.
 
 Des questions supplémentaires sur la récupération de documents Word, ou envie de voir comment gérer les fichiers chiffrés ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

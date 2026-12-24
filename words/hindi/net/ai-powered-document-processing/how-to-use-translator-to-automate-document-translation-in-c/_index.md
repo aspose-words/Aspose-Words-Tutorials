@@ -36,10 +36,6 @@ title: C# में दस्तावेज़ अनुवाद को स्
 url: /hi/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ अनुवाद को स्वचालित करने के लिए ट्रांसलेटर का उपयोग कैसे करें
 
 यदि आपको तेज़ और विश्वसनीय भाषा रूपांतरण के लिए **how to use translator** की आवश्यकता है, तो यह गाइड ठीक वही दिखाता है। आप देखेंगे कि कैसे Google के जनरेटिव मॉडल का उपयोग करके DOCX फ़ाइल को स्पेनिश में अनुवाद किया जाए, जिससे मैन्युअल कॉपी‑पेस्ट कार्यप्रवाह को पूरी तरह स्वचालित दस्तावेज़ अनुवाद पाइपलाइन में बदला जा सके।
@@ -196,8 +192,3 @@ Translation complete. Output saved to output.docx
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [Word दस्तावेज़ - सामग्री कैसे हटाएँ](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

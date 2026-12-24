@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml-naleving ISO 29500_2008_Strikt
 
 ## Invoering
@@ -110,15 +104,3 @@ Hoewel het niet verplicht is, kan het optimaliseren voor een specifieke versie v
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 Meer bronnen en documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

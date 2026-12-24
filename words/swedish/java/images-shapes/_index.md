@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för bilder och former för Aspose.Words Java
 
 Utforska omfattande steg-för-steg-guider för bild- och formoperationer med Aspose.Words för Java. Dessa handledningar innehåller kompletta kodexempel och detaljerade förklaringar.
@@ -30,17 +24,13 @@ Inom dokumentbehandling är integrering av bilder och former avgörande för att
 
 ### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
-
 ### [Create rectangle shape in a Word document using Java](./create-rectangle-shape-in-a-word-document-using-java/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Hur du döljer en form i Word med Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
-
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Spara anpassade sidor och bilder i Java med Aspose.Words-återanrop](./aspose-words-java-callback-custom-savings/)
 En kodhandledning för Aspose.Words Java
@@ -207,13 +197,3 @@ Infoga form med DocumentBuilder i C# för att skapa grupperade former i en DOCX�
 
 ### [Hur man arbetar med anpassade former i Word i C#](./how-to-work-with-custom-shapes-word-in-c/)
 Lär dig hur du använder anpassade former i Word med C# för att infoga en rektangel, gruppera flera former och dölja en Word-form i ett Word‑dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

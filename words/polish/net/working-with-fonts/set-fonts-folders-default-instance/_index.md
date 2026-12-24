@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw domyślną instancję folderów czcionek
 
 ## Wstęp
@@ -100,14 +94,3 @@ Ustawiając `FontSettings` poprawnie i upewniając się, że czcionki są dostę
 
 ### Co się stanie, jeśli czcionki nie znaleziono w podanym folderze?
 Aspose.Words użyje czcionki zapasowej, jeśli określona czcionka nie zostanie znaleziona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

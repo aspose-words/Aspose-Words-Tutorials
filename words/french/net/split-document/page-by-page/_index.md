@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser un document Word par page
 
 ## Introduction
@@ -86,14 +80,3 @@ Aspose.Words préserve la mise en forme et l'orientation d'origine de chaque pag
 
 ### Puis-je automatiser ce processus pour plusieurs documents ?
 Oui, vous pouvez créer un script pour automatiser le processus de fractionnement de plusieurs documents dans un répertoire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

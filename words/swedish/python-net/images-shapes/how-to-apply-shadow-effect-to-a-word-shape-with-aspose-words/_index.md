@@ -38,10 +38,6 @@ title: Hur man applicerar skuggeffekt på en Word-form med Aspose.Words
 url: /sv/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man applicerar skuggeffekt på en Word‑form med Aspose.Words
 
 Om du behöver **applicera skuggeffekt** på en form i ett Word‑dokument visar den här handledningen exakt hur du gör. Med Aspose.Words för Python kan du **lägga till skugga på en form**, kontrollera **sätta skuggfärg**, och **spara det redigerade dokumentet** utan att någonsin öppna Word manuellt.
@@ -185,16 +181,9 @@ Du vet nu hur du **applicerar skuggeffekt** på en Word‑form med Aspose.Words 
 
 Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

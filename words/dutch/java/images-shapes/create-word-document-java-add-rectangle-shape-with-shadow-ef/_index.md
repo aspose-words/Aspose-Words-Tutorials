@@ -23,10 +23,6 @@ title: Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect
 url: /nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document Java – Voeg rechthoekige vorm toe met schaduweffect
 
 Heb je ooit moeten **create word document java** en het er een beetje professioneler uit laten zien? Misschien bouw je een rapportgenerator en een eenvoudige pagina voldoet niet. Het goede nieuws? Met Aspose.Words for Java kun je een rechthoekige vorm in een document plaatsen, er een vleugje kleur aan geven, en zelfs een subtiele schaduw toevoegen – allemaal in een handvol regels.
@@ -204,8 +200,3 @@ Je hebt nu een solide, end‑to‑end recept voor **create word document java** 
 Wat is de volgende stap? Probeer meerdere vormen te stapelen, experimenteer met `ShadowStyle.ETCHED` voor een ander visueel gevoel, of combineer dit met tabelgeneratie om volledig uitgewerkte rapporten te bouwen. De mogelijkheden worden alleen beperkt door je verbeelding (en misschien het Aspose‑licentieniveau).
 
 Als je tegen problemen aanloopt of ideeën hebt voor verdere verbeteringen, laat dan een reactie achter. Veel plezier met coderen, en geniet ervan om die Word‑documenten er een stuk minder saai uit te laten zien!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

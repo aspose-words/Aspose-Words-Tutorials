@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قبول ورفض تغييرات المستندات
-
 
 ## مقدمة إلى Aspose.Words للغة Java
 
@@ -102,14 +95,3 @@ doc.save("document_with_accepted_changes.docx");
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.Words for Java؟
 
 للحصول على توثيقات وأمثلة مفصلة، قم بزيارة [مرجع Aspose.Words لواجهة برمجة تطبيقات Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

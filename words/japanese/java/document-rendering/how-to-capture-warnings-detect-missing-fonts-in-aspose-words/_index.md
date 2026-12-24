@@ -20,10 +20,6 @@ title: 警告の取得方法 – Aspose.Wordsで欠落フォントを検出す�
 url: /ja/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告の取得方法 – Aspose.Words で欠落フォントを検出する
 
 Word 文書を読み込む際に、一部のフォントがマシンに存在しない場合の **警告の取得方法** を疑問に思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、欠落フォントが原因でレイアウトが静かにずれることが多く、何が起きたかを知る唯一の方法は Aspose.Words が出す警告ストリームをリッスンすることです。
@@ -202,8 +198,3 @@ Requested: Comic Sans MS → Substituted: Arial
 次のステップに進みませんか？このパターンを拡張して **欠落画像の検出**、**未対応機能の追跡**、あるいは **欠落フォントの自動埋め込み** へと応用してみてください。同じ警告取得アプローチは他の多くの文書処理シナリオでも有効で、コードを堅牢かつ将来にわたって保守しやすくします。
 
 コーディングを楽しんで、あなたの文書が常に美しくレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

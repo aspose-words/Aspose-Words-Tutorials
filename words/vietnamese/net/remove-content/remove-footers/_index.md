@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa chân trang trong tài liệu Word
 
 ## Giới thiệu
@@ -113,14 +107,3 @@ Aspose.Words hỗ trợ nhiều phiên bản khác nhau của .NET framework, ba
 
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ chi tiết ở đâu?
 Bạn có thể truy cập chi tiết [tài liệu](https://reference.aspose.com/words/net/) và nhận được sự hỗ trợ về [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

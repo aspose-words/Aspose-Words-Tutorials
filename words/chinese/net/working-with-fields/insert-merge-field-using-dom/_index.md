@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 插入合并字段
 
 ## 介绍
@@ -129,14 +123,3 @@ Aspose.Words 支持多个版本的 .NET，包括 .NET Framework、.NET Core 和 
 
 ###  在哪里可以找到 Aspose.Words 的 API 文档？
 API 文档可用 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

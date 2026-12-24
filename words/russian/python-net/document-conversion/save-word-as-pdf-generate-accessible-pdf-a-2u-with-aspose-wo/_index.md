@@ -59,10 +59,6 @@ title: Сохранить Word в PDF – создать доступный PD
 url: /ru/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF – Создать доступный PDF/A‑2U с помощью Aspose.Words
 
 Когда‑нибудь вам нужно было **save Word as PDF**, но также гарантировать, что полученный файл соответствует стандартам доступности? Вы не одиноки — многие разработчики сталкиваются с этим, когда обнаруживают, что обычный PDF недостаточен для скрин‑ридеров или юридического архивирования.  
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

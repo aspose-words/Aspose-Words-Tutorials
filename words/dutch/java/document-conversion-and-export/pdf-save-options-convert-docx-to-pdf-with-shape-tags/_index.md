@@ -24,10 +24,6 @@ title: 'pdf opslaan opties: Converteer DOCX naar PDF met Shape‑tags'
 url: /nl/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX naar PDF converteren en vormen exporteren als inline-tags
 
 Heb je je ooit afgevraagd hoe **pdf save options** je kunnen helpen **docx naar pdf te converteren** terwijl zwevende vormen netjes blijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer hun Word‑documenten afbeeldingen, tekstvakken of tekenobjecten bevatten die na de conversie gaan springen.  
@@ -186,8 +182,3 @@ Probeer het, pas de opties aan voor jouw project, en laat de bibliotheek het zwa
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

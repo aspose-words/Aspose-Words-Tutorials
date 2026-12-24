@@ -7,12 +7,7 @@ weight: 14
 url: /ru/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучение сносок и концевых примечаний в документах Word
-
 
 Сноски и концевые сноски являются важными элементами в документах Word, которые позволяют вам предоставлять дополнительную информацию или ссылки, не нарушая основного потока вашего контента. Эти инструменты обычно используются в академическом, профессиональном и даже творческом письме для повышения ясности и достоверности вашей работы. В этом руководстве мы рассмотрим, как эффективно использовать сноски и концевые сноски в ваших документах Word с помощью API Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ Aspose.Words позволяет настраивать внешний вид и 
 ### Можно ли преобразовать обычные сноски в концевые?
 
 Да, вы можете преобразовать сноски в концевые сноски с помощью Aspose.Words для Python, удалив сноску и создав на ее месте соответствующую концевую сноску.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

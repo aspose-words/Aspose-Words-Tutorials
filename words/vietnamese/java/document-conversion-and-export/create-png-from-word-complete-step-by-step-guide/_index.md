@@ -21,10 +21,6 @@ title: Tạo PNG từ Word – Hướng dẫn chi tiết từng bước
 url: /vi/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ Word – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo png từ word** nhưng không chắc API nào nên dùng? Bạn không đơn độc. Dù bạn đang xây dựng một trình tạo thumbnail cho cổng quản lý tài liệu hay cần một ảnh chụp nhanh của hợp đồng để gửi email, việc chuyển DOCX thành ảnh PNG là một nhiệm vụ phổ biến, đôi khi gây đau đầu.  
@@ -232,8 +228,3 @@ Bạn đã có một giải pháp toàn diện, đầu‑cuối cho **tạo png 
 Hãy thử nghiệm với DPI, bố cục và streaming để đáp ứng nhu cầu cụ thể—dù bạn đang xây dựng dịch vụ web trả về thumbnail ngay lập tức hay một công cụ chuyển đổi batch trên desktop để lưu trữ.  
 
 Có câu hỏi nào về việc xử lý file lớn không?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

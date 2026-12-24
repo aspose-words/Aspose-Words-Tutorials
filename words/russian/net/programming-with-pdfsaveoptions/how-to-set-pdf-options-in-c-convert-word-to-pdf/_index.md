@@ -23,10 +23,6 @@ title: Как задать параметры PDF в C# – Конвертиро
 url: /ru/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать параметры PDF в C# – Конвертация Word в PDF
 
 Когда‑нибудь задумывались **как задать параметры PDF** в C#, чтобы документ Word превратился в соответствующий требованиям, доступный PDF? Вы не одиноки. Во многих корпоративных приложениях необходимо **конвертировать Word в PDF** «на лету», и часто результат должен проходить аудиты доступности (PDF/UA‑2).  
@@ -272,8 +268,3 @@ class Program
 Мы рассмотрели **как задать параметры PDF** в C# для **конвертации Word в PDF**, **экспорта docx в PDF** и **сохранения word as pdf**, обеспечивая при этом **генерацию доступного PDF**. Ключевой момент — свойство `PdfSaveOptions.Compliance`; без него соответствие требованиям доступности остаётся лишь мечтой.  
 
 Теперь вы можете интегрировать этот фрагмент кода в веб‑сервисы, фоновые задачи или настольные инструменты. Хотите идти дальше? Попробуйте добавить OCR‑слои, цифровые подписи или объединение нескольких PDF — каждый из этих вариантов опирается на фундамент, который мы заложили сегодня.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

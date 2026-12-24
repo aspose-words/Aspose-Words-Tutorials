@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 페이지를 이미지로 렌더링
-
 
 ## Java용 Aspose.Words 소개
 
@@ -101,14 +94,3 @@ for (int pageIndex = 0; pageIndex < doc.getPageCount(); pageIndex++) {
 ### 더 많은 문서와 예제는 어디에서 찾을 수 있나요?
 
 포괄적인 문서 및 예제는 Aspose.Words for Java API 참조에서 확인하세요. [여기](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

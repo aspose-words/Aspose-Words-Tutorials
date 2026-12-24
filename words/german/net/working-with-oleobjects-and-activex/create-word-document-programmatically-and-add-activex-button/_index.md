@@ -51,10 +51,6 @@ title: Word‑Dokument programmgesteuert erstellen und ActiveX‑Schaltfläche h
 url: /de/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Word-Dokument programmgesteuert und fügen Sie eine ActiveX-Schaltfläche hinzu
 
 Wenn Sie **ein Word-Dokument programmgesteuert erstellen** müssen, führt Sie diese Anleitung durch den gesamten Prozess mit Aspose.Words für .NET. Sie lernen außerdem, wie Sie **ActiveX-Steuerelemente für Word** hinzufügen und **ActiveX-CommandButton**-Objekte in einem einzigen, eigenständigen Beispiel einfügen.
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen einer Gruppierung in einem Word-Dokument mit Aspose.Words für .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Erstellen eines Word-Dokuments mit Kopf‑ und Fußzeile mit Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Einfügen eines Inline‑Bildes in ein Word-Dokument mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Utwórz plik txt z dokumentu w C# – Eksportuj równania do LaTeX
 url: /pl/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik txt z dokumentu w C# – Eksportuj równania do LaTeX
 
 Zastanawiałeś się kiedyś, jak **create txt from document** bez utraty równań, które wpisywałeś godzinami? Nie jesteś jedyny. W wielu pipeline'ach raportowych potrzebna jest wersja tekstowa pliku Word, ale nadal chcesz, aby równania były renderowane jako LaTeX, aby narzędzia downstream mogły je przetwarzać.  
@@ -265,8 +261,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz dokument jako Txt – Eksportuj matematyki Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Zapisz docx jako txt – Eksportuj matematyki Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Zapisz dokument jako TXT – Kompletny przewodnik C# konwertujący DOCX na tekst zwykły](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

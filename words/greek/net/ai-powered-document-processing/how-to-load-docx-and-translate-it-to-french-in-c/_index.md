@@ -37,10 +37,6 @@ title: Πώς να φορτώσετε ένα docx και να το μεταφρ�
 url: /el/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε docx και να το μεταφράσετε στα Γαλλικά σε C#
 
 Αν χρειάζεστε **how to load docx** αρχεία και να τα μεταφράσετε σε άλλη γλώσσα, αυτός ο οδηγός δείχνει τη πλήρη ροή εργασίας. Θα δείτε ένα πρακτικό *translate word document* παράδειγμα που εκτελείται με ένα μόνο πρόγραμμα C#, ώστε να μπορείτε να αυτοματοποιήσετε πολυγλωσσικό περιεχόμενο χωρίς να αφήσετε το IDE σας.
@@ -269,8 +265,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [Πώς να μεταφράσετε docx στα Γαλλικά με AI σε C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Πώς να φορτώσετε DOCX σε C# – Πλήρης Οδηγός](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Πώς να ξαναγράψετε Έγγραφο σε C# – Φόρτωση, Εξαγωγή και Επεξεργασία DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

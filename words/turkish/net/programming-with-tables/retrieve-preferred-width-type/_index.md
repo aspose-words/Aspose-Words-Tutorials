@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tercih Edilen Genişlik Türünü Al
 
 ## giriiş
@@ -127,14 +121,3 @@ Bu eğitim özellikle Word belgelerini kapsar. Diğer belge türleri için uygun
 ### Aspose.Words for .NET'i kullanmak için lisansa ihtiyacım var mı?
 
 Evet, Aspose.Words for .NET lisanslı bir üründür. Ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/) veya geçici bir lisans [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Wie man ein Word-Dokument in C# mit einem X509-Zertifikat signiert
 url: /de/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word-Dokument in C# mit einem X509-Zertifikat signiert
 
 Wenn Sie ein **Word-Dokument** programmgesteuert **signieren** müssen, zeigt Ihnen dieses Tutorial eine vollständige, sofort einsatzbereite Lösung. Sie lernen, wie Sie ein **x509-Zertifikat** aus einer *.pfx*-Datei **laden**, das Signaturlevel konfigurieren und eine standardkonforme XML‑Signatur erzeugen, die an einen Vertrag angehängt werden kann.  
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Digitale Signatur in Word-Dokument erkennen](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Zugriff und Verifizierung der Signatur in Word-Dokument](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Vorhandene Signaturzeile in Word-Dokument signieren](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

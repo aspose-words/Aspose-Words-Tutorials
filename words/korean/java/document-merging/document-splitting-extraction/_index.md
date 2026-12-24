@@ -7,12 +7,7 @@ weight: 14
 url: /ko/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 분할 및 추출
-
 
 ## 소개
 
@@ -117,9 +112,3 @@ Aspose.Words for Java는 DOC, DOCX, RTF, PDF 등 다양한 문서 형식을 지�
 ### Java용 Aspose.Words에 대한 설명서는 어디에서 볼 수 있나요?
 
  Java용 Aspose.Words에 대한 설명서를 찾을 수 있습니다.[여기](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Veri Etiketinin Sayısını Biçimlendir
 
 ## giriiş
@@ -140,15 +134,3 @@ Evet, veri etiketlerini kaynak hücrelere bağlayabilir, böylece sayı biçimin
 
 ### Aspose.Words for .NET için daha detaylı dokümanları nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

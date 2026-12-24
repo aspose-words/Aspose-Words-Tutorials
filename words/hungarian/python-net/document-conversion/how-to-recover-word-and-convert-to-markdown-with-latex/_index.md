@@ -39,10 +39,6 @@ title: Hogyan állítsuk vissza a Word dokumentumot, és konvertáljuk Markdown 
 url: /hu/python/document-conversion/how-to-recover-word-and-convert-to-markdown-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a Word fájlt és konvertáljuk Markdownra LaTeX-szel
 
 Ha **hogyan állítsuk helyre a Word** fájlokat, amelyek nem nyílnak meg, akkor ez a bemutató egy egyetlen fájlból álló megoldást mutat, amely a dokumentumot Markdownra konvertálja, miközben minden egyenletet LaTeX‑ként exportál. Akár a forrás `.docx` részben sérült, akár csak formátumváltásra van szükség, az alábbi lépések segítségével percek alatt tiszta `.md` fájlt kap.
@@ -185,8 +181,3 @@ Ezután fedezze fel a kapcsolódó témákat, mint a **save document as markdown
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Word konvertálása Markdownra C#‑ban – Egyenletek exportálása LaTeX‑ként](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

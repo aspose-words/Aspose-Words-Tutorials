@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ένα κενό έγγραφο κ�
 url: /el/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο και να προσθέσετε σχήματα στο Word
 
 Αν χρειάζεστε να **create blank document** και στη συνέχεια να το εμπλουτίσετε με γραφικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα περάσουμε από τη δημιουργία ενός αρχείου Word από το μηδέν και **add shapes to Word**, συμπεριλαμβανομένου του **how to insert triangle** σχήματος, χρησιμοποιώντας το Aspose.Words for Java.
@@ -186,8 +182,3 @@ public class ShapeDemo {
 
 - [Δημιουργία ομαδοποιημένου σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: docx'yi txt'ye dönüştür ve Word'ten denklemleri LaTeX olarak dışa a
 url: /tr/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt'ye dönüştür – Word Denklemlerini LaTeX'e Aktar
 
 Hiç **convert docx to txt** yapmanız gerektiğinde, şık denklemlerinizin kaybolacağından endişe ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, Office Math içeren bir Word dosyasından düz metin çıkarmaya çalışırken bu sorunu yaşıyor. İyi haber? Birkaç Python satırı ve Aspose.Words ile **export equations from word** işlemini temiz LaTeX olarak yapabilir, ardından **save word as txt** yaparak tek bir sembol bile kaybetmezsiniz.
@@ -224,8 +220,3 @@ Kodlamaktan keyif alın, ve LaTeX'inizin her zaman ilk denemede derlenmesi dile�
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Belgeyi Txt Olarak Kaydet – Word Matematiklerini LaTeX'e Aktar (C#)](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

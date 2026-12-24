@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Sdt
 
 تتيح لك دروس Aspose.Words لـ .NET استكشاف ميزات المكتبة بعمق وتعلم كيفية البرمجة باستخدام محتوى مُهيكل في Word باستخدام عناصر تحكم المحتوى المُهيكل (SDTs). تُرشدك هذه الدروس خطوة بخطوة خلال الخطوات اللازمة لإنشاء البيانات ومعالجتها واستخراجها من عناصر تحكم SDT في مستندات Word.
@@ -45,13 +39,3 @@
 | [كيفية إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | تعلم خطوة بخطوة كيفية إضافة عنصر تحكم محتوى إلى مستند Word باستخدام Aspose.Words لـ .NET. |
 | [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](./create-new-word-document-and-insert-content-control-in-c/) | تعلّم كيفية إنشاء مستند Word وإضافة عنصر تحكم محتوى باستخدام C#. |
 | [كيفية إنشاء مستند Word مع عناصر تحكم المحتوى في C#](./how-to-create-word-document-with-content-controls-in-c/) | تعلم خطوة بخطوة إنشاء مستند Word يحتوي على عناصر تحكم المحتوى باستخدام C# و Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

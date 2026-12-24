@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in teckensnittsmarkering
 
 ## Introduktion
@@ -112,14 +106,3 @@ Du kan få support från Aspose-communityn och supportteamet genom att besöka d
 ### Kan jag använda Aspose.Words för .NET med andra .NET-ramverk?
 
 Ja, Aspose.Words för .NET är kompatibelt med olika .NET-ramverk, inklusive .NET Core och .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

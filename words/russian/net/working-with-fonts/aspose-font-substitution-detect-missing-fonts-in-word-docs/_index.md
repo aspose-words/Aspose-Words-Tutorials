@@ -25,10 +25,6 @@ title: 'Подстановка шрифтов Aspose: обнаружение о�
 url: /ru/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Обнаружение отсутствующих шрифтов в документах Word
 
 Вы когда‑нибудь задавались вопросом, почему документ Word выглядит неправильно на другом компьютере? Часто виновником является отсутствующий шрифт, а **Aspose font substitution** — это инструмент, позволяющий обнаружить такие пробелы до того, как они превратятся в визуальную катастрофу. В этом руководстве мы пройдемся по тому, как **обнаружить отсутствующие шрифты** сразу после **загрузки документа Word**, а затем **получить сведения об отсутствующих шрифтах**, чтобы вы могли исправить или заменить их.
@@ -257,8 +253,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 Готовы к следующему шагу? Попробуйте интегрировать эту логику в более крупный конвейер обработки документов или изучите другие возможности Aspose.Words, такие как встраивание шрифтов (`doc.FontSettings.EmbeddedFonts`). Возможностей бесконечно много, и ваши пользователи оценят безупречный результат.
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

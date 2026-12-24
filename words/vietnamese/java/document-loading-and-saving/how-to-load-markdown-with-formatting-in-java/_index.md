@@ -34,10 +34,6 @@ title: Cách tải markdown với định dạng trong Java
 url: /vi/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải markdown có định dạng trong Java
 
 Nếu bạn cần **cách tải markdown** đồng thời giữ nguyên các kiểu hiển thị, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy chính xác cách **đọc markdown có định dạng** như văn bản gạch chân, để tài liệu được hiển thị giống như nguồn gốc.
@@ -232,14 +228,8 @@ Chúc bạn lập trình vui vẻ!
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

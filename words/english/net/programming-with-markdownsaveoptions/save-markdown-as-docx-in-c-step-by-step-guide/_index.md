@@ -51,10 +51,6 @@ title: Save markdown as docx in C# – step‑by‑step guide
 url: /net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save markdown as docx in C# – step‑by‑step guide
 
 If you need to **save markdown as docx** in a .NET application, this guide shows you the exact code and configuration required. You’ll see how to **convert markdown to docx** (Word) using GroupDocs.Viewer, handle underline formatting, and produce a clean DOCX file ready for further processing.
@@ -223,16 +219,9 @@ Ready to automate your documentation workflow? Try converting a batch of Markdow
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

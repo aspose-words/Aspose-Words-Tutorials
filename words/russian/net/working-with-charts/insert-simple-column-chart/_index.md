@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставьте простую столбчатую диаграмму в Word с помощью Aspose.Words
 
 Aspose.Words for .NET позволяет без усилий создавать профессиональные документы Word с богатым содержанием. В этом руководстве вы узнаете, как вставить простую столбчатую диаграмму в документ Word программным способом. Мы рассмотрим каждый шаг, от инициализации документа до настройки серии диаграмм и сохранения файла. Независимо от того, создаете ли вы отчеты или визуализируете данные, это руководство содержит все необходимые сведения для освоения вставки диаграмм с помощью Aspose.Words for .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы использовать этот пример, убедитесь, что у вас установлен Aspose.Words for .NET. Выполните следующие шаги:  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET позволяет без усилий создавать 
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

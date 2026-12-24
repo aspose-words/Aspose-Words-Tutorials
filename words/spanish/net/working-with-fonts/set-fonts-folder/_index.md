@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpeta de fuentes
 
 ## Introducción
@@ -106,14 +100,3 @@ Sí, Aspose.Words es compatible con .NET Core junto con .NET Framework.
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puede obtener ayuda de la [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: تكوين LoadOptions للتحذيرات – دليل جافا الكا�
 url: /ar/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين LoadOptions للتحذيرات – دليل Java الكامل
 
 هل احتجت يوماً إلى **تكوين LoadOptions للتحذيرات** عند فتح مستند Word باستخدام Aspose.Words for Java؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يتم استبدال خط مفقود بصمت، مما يجعل ملف PDF النهائي يبدو غير متطابق مع العلامة التجارية. الخبر السار؟ من خلال ربط **Java warning callback** إلى `LoadOptions` الخاص بك، يمكنك التقاط كل تنبيه استبدال خط في اللحظة التي يحدث فيها.
@@ -254,8 +250,3 @@ public class FontSubstitutionDemo {
 - [التقاط تحذيرات استبدال الخطوط في Java باستخدام Aspose.Words – دليل كامل](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [كيفية ضبط LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [كيفية تحميل مستندات RTF مع تكوين خيارات تحميل RTF في Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Java ile bir Word belgesinde halka grafik nasıl oluşturulur
 url: /tr/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word belgesinde halka (doughnut) grafiği oluşturma
 
 Bir Word dosyası içinde **halka (doughnut) grafiği oluşturmanız** gerektiğinde, bu öğretici size tamamen çalıştırılabilir bir çözüm sunar. **Pasta grafiği ekleme**, onu halka grafiğine dönüştürme, **pasta grafiğini döndürme** ile daha iyi denge sağlama ve **pasta grafiğini biçimlendirme** adımlarını göreceksiniz. Sonunda, raporlar, kontrol panelleri veya otomatik e‑posta ekleri için kullanılabilecek profesyonel bir Word belgeniz olacak.
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

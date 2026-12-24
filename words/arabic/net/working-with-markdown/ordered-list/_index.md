@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قائمة مرتبة
 
 ## مقدمة
@@ -103,14 +97,3 @@ builder.Writeln("Item 2b");
 
 ### كيف يمكنني إزالة تنسيق القائمة؟  
 يمكنك إزالة تنسيق القائمة عن طريق الاتصال `ListFormat.RemoveNumbers()`سيؤدي هذا إلى تحويل عناصر القائمة إلى فقرات عادية مرة أخرى.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

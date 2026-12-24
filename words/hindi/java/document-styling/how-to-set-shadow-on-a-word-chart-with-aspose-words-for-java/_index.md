@@ -54,10 +54,6 @@ title: Aspose.Words for Java के साथ Word चार्ट पर शै
 url: /hi/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ Word चार्ट पर शैडो कैसे सेट करें
 
 यदि आपको **how to set shadow on a Word chart** जल्दी चाहिए, तो यह गाइड Aspose.Words for Java का उपयोग करके सटीक चरण दिखाता है। आप सीखेंगे कि **load a Word document** कैसे करें, पहला चार्ट कैसे प्राप्त करें, और फिर शैडो इफ़ेक्ट और कस्टम बॉर्डर दोनों कैसे लागू करें।
@@ -227,8 +223,3 @@ API वर्तमान में एक सरल ऑन/ऑफ़ टॉग�
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word दस्तावेज़ Java बनाएं – आयताकार आकार में शैडो इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İmza Sağlayıcı Kimliğini Ayarla
 
 ## giriiş
@@ -124,15 +118,3 @@ Evet, birden fazla belge arasında geçiş yapabilir ve her birine aynı imzalam
 ### Belgemde imza satırı yoksa ne olur?
 
 Öncelikle bir imza satırı eklemeniz gerekecek. Aspose.Words, imza satırlarını programlı olarak eklemek için yöntemler sağlar.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

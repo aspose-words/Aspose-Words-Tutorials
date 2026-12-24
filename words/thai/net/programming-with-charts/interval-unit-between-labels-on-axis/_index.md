@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หน่วยช่วงระหว่างป้ายกำกับบนแกนของแผนภูมิ
 
 ## การแนะนำ
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 ขอแสดงความยินดี! คุณได้เรียนรู้วิธีการผสานรวมและจัดการแผนภูมิโดยใช้ Aspose.Words สำหรับ .NET แล้ว ไลบรารีอันทรงพลังนี้ช่วยให้ผู้พัฒนาสามารถสร้างเอกสารที่มีชีวิตชีวาและดึงดูดสายตาได้อย่างง่ายดาย
 
-
 ## คำถามที่พบบ่อย
 
 ### Aspose.Words สำหรับ .NET คืออะไร?
@@ -101,15 +94,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีการ�
 
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ใด
 คุณสามารถซื้อใบอนุญาตได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

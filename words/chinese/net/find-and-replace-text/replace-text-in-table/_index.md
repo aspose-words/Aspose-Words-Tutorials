@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替换表中的文本
 
 ## 介绍
@@ -111,14 +105,3 @@ Aspose.Words for .NET 允许您使用高级方法用各种对象（包括图像�
 
 ### 如果要替换的文本包含特殊字符怎么办？
 特殊字符需要使用 Aspose.Words for .NET 提供的适当方法进行转义或正确处理。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

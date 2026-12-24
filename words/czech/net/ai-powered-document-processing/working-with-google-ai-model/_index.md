@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s modelem umělé inteligence Google
 
 ## Zavedení
@@ -134,15 +128,3 @@ Můžete si vybrat mezi krátkým, středním a dlouhým shrnutím podle vašich
 
 ### Kde najdu další zdroje o Aspose.Words?
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro další příklady a pokyny.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

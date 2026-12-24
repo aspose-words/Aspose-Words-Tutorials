@@ -24,10 +24,6 @@ title: Téglalap alakzat létrehozása és árnyék hozzáadása C#‑ban
 url: /hu/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása és árnyék hozzáadása C#-ban
 
 Valaha szükséged volt **téglalap alakzat létrehozására** egy Word dokumentumban, de nem tudtad, hogyan adj hozzá egy finom vetett árnyékot? Nem vagy egyedül. Sok jelentéskészítési vagy márkázási helyzetben egy egyszerű téglalap lágy, félig átlátszó árnyékkal professzionálisabbá teheti a megjelenést anélkül, hogy sok erőfeszítést igényelne.
@@ -162,8 +158,3 @@ Mindez csak néhány sor kóddal valósult meg, bizonyítva, hogy a kifinomult v
 Nyugodtan finomhangold az elmosódási sugár, a szín vagy az átlátszóság értékét, amíg az árnyék tökéletesen illeszkedik a tervezési nyelvedhez. Az API toleráns, és a változások azonnal láthatóak, amikor újra futtatod a konzolos alkalmazást.
 
 Boldog kódolást, és legyenek a dokumentumaid mindig egy kis plusz mélységgel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Header và Footer trong Aspose.Words cho Java
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình làm việc với tiêu đề và chân trang trong Aspose.Words for Java. Tiêu đề và chân trang là những thành phần thiết yếu trong định dạng tài liệu và Aspose.Words cung cấp các công cụ mạnh mẽ để tạo và tùy chỉnh chúng theo nhu cầu của bạn.
 
@@ -235,14 +228,3 @@ Có, bạn có thể sử dụng `PageSetup.OddAndEvenPagesHeaderFooter` để c
 
 ### 5. Làm thế nào để bắt đầu sử dụng Aspose.Words cho Java?
 Để bắt đầu, hãy truy cập [Tài liệu Java Aspose.Words](https://reference.aspose.com/words/java/) để có hướng dẫn toàn diện về cách sử dụng API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

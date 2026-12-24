@@ -22,17 +22,6 @@ title: حفظ ملف docx كـ pdf باستخدام تصدير الشك�
 url: /ar/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ pdf – دليل شامل (C#)
 
 هل احتجت يومًا إلى **save docx as pdf** والحفاظ على تلك المخططات العائمة بنفس الشكل تمامًا؟ أنت لست وحدك. يواجه العديد من المطورين مشكلة عندما تختفي أشكال Word أو تتشوه بعد التحويل. الخبر السار؟ ببضع أسطر من C# يمكنك إخبار المكتبة بمعاملة كل شكل كعنصر على مستوى الكتلة، والنتيجة هي نسخة PDF مطابقة.
@@ -192,8 +181,3 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 - استكشف صيغ إخراج أخرى (مثل XPS، HTML) باستخدام نفس كائن `Document`؛ التغيير الوحيد هو وسيط صيغة الدالة `Save`.
 
 هل لديك أسئلة إضافية؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

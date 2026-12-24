@@ -23,10 +23,6 @@ title: Tạo Markdown từ Word bằng Aspose — Hướng dẫn từng bước
 url: /vi/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Markdown từ Word – Hướng Dẫn Đầy Đủ Aspose.Words
 
 Bạn đã bao giờ cần **tạo markdown từ word** nhưng gặp phải các rào cản như hình ảnh biến mất hoặc định dạng bị hỏng? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo site tĩnh, quy trình tài liệu, thậm chí ghi chú nhanh—việc chuyển một `.docx` thành Markdown sạch sẽ thực sự tiết kiệm thời gian.  
@@ -255,8 +251,3 @@ Các bước tiếp theo? Thử:
 * Tích hợp bộ chuyển đổi vào trình tạo site tĩnh như Hugo hoặc MkDocs để tự động hoá việc xây dựng tài liệu.
 
 Có câu hỏi về **cách sử dụng aspose** cho các định dạng khác (PDF, HTML, EPUB) hoặc muốn tùy chỉnh cách đặt tên hình ảnh? Hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc bạn chuyển đổi vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

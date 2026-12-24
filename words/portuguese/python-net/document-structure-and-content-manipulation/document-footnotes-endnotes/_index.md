@@ -7,12 +7,7 @@ weight: 14
 url: /pt/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explorando notas de rodapé e notas finais em documentos do Word
-
 
 Notas de rodapé e notas de fim são elementos essenciais em documentos do Word que permitem que você forneça informações ou referências adicionais sem interromper o fluxo principal do seu conteúdo. Essas ferramentas são comumente usadas em escrita acadêmica, profissional e até mesmo criativa para aumentar a clareza e a credibilidade do seu trabalho. Neste guia, exploraremos como usar efetivamente notas de rodapé e notas de fim em seus documentos do Word usando o Aspose.Words para API Python.
 
@@ -113,9 +108,3 @@ Você pode reordenar notas de rodapé ou notas finais programaticamente manipula
 ### Posso converter notas de rodapé em notas finais?
 
 Sim, você pode converter notas de rodapé em notas finais usando o Aspose.Words para Python removendo a nota de rodapé e criando uma nota final correspondente em seu lugar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αλλαγής σελίδας σε έγγραφο Word με το Aspose.Words
 Σε αυτό το διαδραστικό σεμινάριο θα μάθετε πώς να προσθέτετε προγραμματιστικά αλλαγές σελίδας σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET. Δημιουργώντας ένα αντικείμενο Document και χρησιμοποιώντας το DocumentBuilder, μπορείτε να ελέγχετε πού αρχίζουν οι νέες σελίδες, κάτι που είναι απαραίτητο για τη μορφοποίηση αναφορών, τιμολογίων ή οποιουδήποτε εγγράφου πολλαπλών ενοτήτων. Ακολουθήστε το παράδειγμα βήμα‑βήμα για να δείτε τον κώδικα σε δράση και να προεπισκοπήσετε το παραγόμενο αρχείο.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Αν στο dataDir λείπει το τελικό slash, το όνομα τ�
 
 **Q: Μπορώ να επαναχρησιμοποιήσω το ίδιο αντικείμενο DocumentBuilder για να εισάγω πολλαπλές αλλαγές σε όλο το έγγραφο;**
 A: Ναι, το ίδιο DocumentBuilder μπορεί να χρησιμοποιηθεί επανειλημμένα· κάθε κλήση του InsertBreak εισάγει μια αλλαγή στη τρέχουσα θέση του κέρσορα του builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

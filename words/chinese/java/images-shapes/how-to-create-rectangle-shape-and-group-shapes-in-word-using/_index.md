@@ -55,10 +55,6 @@ title: 如何使用 C# 在 Word 中创建矩形形状并对形状进行分组
 url: /zh/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 Word 中创建矩形形状并对形状进行分组
 
 如果您需要在 Word 文档中 **创建矩形形状**，本教程提供了一个完整、可直接运行的解决方案。您将看到如何设置形状大小、设置形状位置，以及在 Word 中对形状进行分组，使其表现为单个对象。
@@ -242,8 +238,3 @@ class ShapeDemo
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建分组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

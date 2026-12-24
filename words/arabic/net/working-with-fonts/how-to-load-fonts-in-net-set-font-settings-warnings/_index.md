@@ -46,10 +46,6 @@ title: كيفية تحميل الخطوط في .NET – ضبط إعدادات ا
 url: /ar/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل الخطوط في .NET – ضبط إعدادات الخطوط والتحذيرات
 
 هل تساءلت يومًا **كيفية تحميل الخطوط** في مستند .NET دون أن تفقد أعصابك؟ لست الوحيد. فقدان الرموز، والبدائل الصامتة، والتحذيرات الغامضة يمكن أن تحول مولد التقارير البسيط إلى كابوس.  
@@ -245,8 +241,3 @@ Loaded font sources:
 
 - [ضبط مجلدات الخطوط النظامية والمخصصة](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [كيفية اكتشاف الخطوط في Aspose.Words – معالجة التحذيرات والإعدادات](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

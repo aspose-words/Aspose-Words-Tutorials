@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ थंबनेल जनरेशन
-
 
 ## दस्तावेज़ थंबनेल निर्माण का परिचय
 
@@ -91,14 +84,3 @@ Java के लिए Aspose.Words स्थापित करने के ल
 ### मैं Java के लिए Aspose.Words हेतु अतिरिक्त दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Words for Java प्रलेखन पृष्ठ पर व्यापक प्रलेखन और API संदर्भ पा सकते हैं [यहाँ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

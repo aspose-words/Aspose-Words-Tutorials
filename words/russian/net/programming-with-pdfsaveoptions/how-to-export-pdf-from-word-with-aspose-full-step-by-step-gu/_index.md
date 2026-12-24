@@ -32,10 +32,6 @@ title: Как экспортировать PDF из Word с помощью Aspos
 url: /ru/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать PDF из Word с помощью Aspose – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались **как экспортировать PDF** из файла Word без потери макета или плавающих изображений? Вы не одиноки. Во многих проектах — автоматизированные отчёты, генерация счетов или e‑learning контент — получение надёжного PDF из .docx является ежедневной проблемой.  
@@ -202,8 +198,3 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 - [Сохранить Word как PDF с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Экспорт закладок заголовков и колонтитулов Word в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

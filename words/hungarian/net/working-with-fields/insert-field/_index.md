@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mező beszúrása
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Igen, automatizálhatja a mezők tömeges beszúrását az adatainak végigkeres
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-ről?  
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: 使用 C# 將 docx 轉換為 markdown – 完整指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 轉換 docx 為 markdown – 完整指南
 
 有沒有想過如何 **convert docx to markdown** 而不抓狂？你並不是唯一有此困擾的人。在許多專案中——例如靜態網站產生器、文件流水線或快速預覽——你都需要將 Word 檔案轉換成乾淨的 Markdown，且每張圖片都保持在正確的位置。
@@ -263,8 +259,3 @@ class Program
 
 - [將 docx 儲存為 markdown – 完整 C# 指南與圖片抽取](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert docx to markdown – 步驟式 C# 指南](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

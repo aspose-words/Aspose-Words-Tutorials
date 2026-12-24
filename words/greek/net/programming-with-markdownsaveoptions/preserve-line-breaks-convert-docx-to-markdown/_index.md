@@ -24,10 +24,6 @@ title: 'Διατήρηση αλλαγών γραμμής: Μετατροπή DOC
 url: /el/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση αλλαγών γραμμής: Μετατροπή DOCX σε Markdown
 
 Έχετε ποτέ χρειαστεί να **διατηρήσετε τις αλλαγές γραμμής** όταν μετατρέπετε ένα αρχείο DOCX σε Markdown; Είναι ένα συνηθισμένο πρόβλημα—το όμορφο έγγραφο Word σας καταλήγει σε ένα τοίχος κειμένου, και οι σκόπιμες κενές γραμμές εξαφανίζονται. Τα καλά νέα; Μπορείτε να διατηρήσετε κάθε αλλαγή γραμμής, ακόμη και τις κενές παραγράφους, με μερικές απλές ρυθμίσεις.
@@ -223,8 +219,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## Συνηθισμένα λάθη & επαγγελματικές συμβουλές
 
 - **Pitfall:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

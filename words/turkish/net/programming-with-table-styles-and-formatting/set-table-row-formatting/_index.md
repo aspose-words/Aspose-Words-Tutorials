@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Satır Biçimlendirmesini Ayarla
 
 ## giriiş
@@ -118,15 +112,3 @@ Evet, hücreleri şu şekilde birleştirebilirsiniz: `CellFormat.HorizontalMerge
 
 ### Tabloyu önceden tanımlanmış stillerle biçimlendirmenin bir yolu var mı?
 Evet, Aspose.Words for .NET, önceden tanımlanmış tablo stillerini kullanarak uygulamanıza olanak tanır. `Table.Style` mülk.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

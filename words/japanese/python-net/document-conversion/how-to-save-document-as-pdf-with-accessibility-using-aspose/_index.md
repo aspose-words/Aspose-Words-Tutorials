@@ -34,10 +34,6 @@ title: Aspose.Words を使用してアクセシビリティ対応の PDF とし�
 url: /ja/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用してアクセシビリティ対応の PDF として文書を保存する方法
 
 PDF/UA のアクセシビリティ基準を満たしながら **文書を PDF として保存** したい場合は、このガイドが手順をすべて示します。Python で Word ファイルからアクセシブルな PDF を生成する方法を、Aspose.Words の組み込み機能を使って学びます。
@@ -201,8 +197,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

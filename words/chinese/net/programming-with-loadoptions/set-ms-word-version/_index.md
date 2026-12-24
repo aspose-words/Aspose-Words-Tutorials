@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Ms Word 版本
 
 ## 介绍
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.SetMsWordVersion.docx");
 
 ### 在哪里可以找到更多示例和文档？
 查看 [文档](https://reference.aspose.com/words/net/) 了解更多示例和详细信息。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spreidingsdiagram invoegen in Word-document
 
 ## Invoering
@@ -94,14 +88,3 @@ Jazeker, u kunt grafiekgegevens dynamisch bijwerken met behulp van Aspose.Words 
 
 ### Waar kan ik verdere hulp of ondersteuning krijgen voor Aspose.Words?
 Voor verdere hulp kunt u terecht op de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

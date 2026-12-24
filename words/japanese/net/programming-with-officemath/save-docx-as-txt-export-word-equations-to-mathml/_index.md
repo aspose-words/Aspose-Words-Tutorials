@@ -56,10 +56,6 @@ title: docx を txt として保存 – Word の数式を MathML にエクスポ
 url: /ja/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Word の数式を MathML にエクスポート
 
 Ever wondered how to **save docx as txt** while keeping those pesky equations intact? You're not the only one. Many developers hit a wall when they need to pull math out of a Word file and feed it to a downstream processor that only speaks plain text.
@@ -322,8 +318,3 @@ The following tutorials cover closely related topics that build on the technique
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

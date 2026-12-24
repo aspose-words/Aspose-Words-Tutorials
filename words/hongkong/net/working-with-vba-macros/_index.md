@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Word VBA 巨集進行文字處理
 
 使用 VBA 巨集的文字處理對於開發人員來說是一項寶貴的資源。這些教學將引導您完成在 Word 文件中操作和管理 VBA 巨集的步驟。您將學習如何新增、刪除、複製和修改 VBA 模組，以及如何載入和儲存包含巨集的文件。清晰的程式碼範例和詳細的解釋將使您有效地掌握 Aspose.Words for .NET 中的 VBA 巨集操作技術。
@@ -29,14 +23,3 @@
 | [修改 Vba 宏](./modify-vba-macros/) |了解如何使用 Aspose.Words for .NET 修改 Word 文件中的 VBA 巨集。請按照我們詳細的分步指南實現無縫文件自動化！ |
 | [克隆 Vba 項目](./clone-vba-project/) |了解如何使用 Aspose.Words for .NET 在 Word 文件中複製 VBA 專案。請按照我們的逐步指南進行無縫文檔操作！ |
 | [克隆 Vba 模組](./clone-vba-module/) |使用 Aspose.Words for .NET 輕鬆複製 Word 文件中的 VBA 模組。請按照我們的逐步指南進行無縫文檔操作！ |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

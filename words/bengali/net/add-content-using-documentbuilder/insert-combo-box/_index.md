@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ব্যবহার করে একটি Word ডকুমেন্টে Combo Box Form Field যোগ করুন।
 এই টিউটোরিয়ালটি দেখায় কীভাবে Aspose.Words for .NET-এর DocumentBuilder ব্যবহার করে একটি নতুন Word ডকুমেন্ট তৈরি করা যায় এবং পূর্বনির্ধারিত আইটেমসহ একটি কম্বো বক্স ফর্ম ফিল্ড সন্নিবেশ করা যায়। ধাপে ধাপে কোড অনুসরণ করে আপনি কম্বো বক্সের অপশনগুলো কীভাবে কনফিগার করবেন এবং ইন্টারেক্টিভ ফর্মে ব্যবহার করার জন্য ডকুমেন্টটি কীভাবে সংরক্ষণ করবেন তা দেখতে পাবেন।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: হ্যাঁ—`InsertComboBox` কল করার আগে `MoveToParag
 
 **Q: এই কোডটি কোন ফাইল ফরম্যাট তৈরি করে এবং কি এটি Word-এর পুরোনো সংস্করণে খোলা যায়?**
 A: কোডটি একটি `.docx` ফাইল সংরক্ষণ করে, যা Word 2007 এবং তার পরের সংস্করণগুলোতে, পাশাপাশি OpenXML ফরম্যাট সমর্থনকারী যেকোনো অ্যাপ্লিকেশনে খোলা যায়।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

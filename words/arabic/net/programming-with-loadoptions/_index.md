@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Loadoptions
 
 تُقدم دروس Aspose.Words لـ .NET موردًا قيّمًا للمطورين الراغبين في إتقان معالجة الكلمات باستخدام LoadOptions. تُغطي هذه الدروس بالتفصيل مختلف ميزات وتقنيات تحميل مستندات Word إلى تطبيقات .NET. سواءً كنت بحاجة إلى تحديد خيارات تحميل مُحددة، أو معالجة أخطاء تحميل المستندات، أو تخصيص إعدادات الخطوط، ستُرشدك هذه الدروس خطوة بخطوة لتحقيق أهدافك.
@@ -50,13 +44,3 @@
 | [استعادة ملف DOCX تالف – دليل C# كامل للإصلاح والحفظ](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | تعلم كيفية استعادة ملفات DOCX التالفة باستخدام Aspose.Words لـ .NET مع دليل خطوة بخطوة بلغة C#. |
 | [تمكين وضع الاستعادة – استعادة مستند Word تالف](./enable-recovery-mode-recover-corrupted-word-document/) | تعلم كيفية تمكين وضع الاستعادة لاستعادة مستندات Word التالفة باستخدام Aspose.Words لـ .NET. |
 | [كيفية تحويل markdown إلى docx في C# – دليل خطوة بخطوة](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | تعلم كيفية تحويل ملفات markdown إلى مستندات Word بصيغة docx باستخدام Aspose.Words في C# خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Как прочитать markdown‑файл в Java с помощью A
 url: /ru/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать markdown‑файл java с помощью Aspose.Words
 
 Если вам нужно **читать markdown‑файл java**, это руководство покажет, как **загрузить markdown‑документ** с помощью Aspose.Words. Вы получите готовый к запуску пример, объяснение каждой опции и советы для реальных проектов.
@@ -232,17 +228,10 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 
 *Готовы автоматизировать конвейер документации? Добавьте приведённый выше код в проект, замените примерный Markdown и начните генерировать PDF, DOCX или HTML‑страницы одной строкой Java.*
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [convert markdown to docx with Aspose.Words for Java – step‑by‑step guide](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

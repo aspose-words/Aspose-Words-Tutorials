@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tata Letak Dalam Sel
 
 ## Perkenalan
@@ -153,14 +147,3 @@ Ya, Anda dapat mengatur ketinggian yang berbeda untuk setiap baris dengan mengub
 
 ### Bagaimana cara menghapus tanda air dari dokumen?
 Anda dapat menghapus tanda air dengan menemukannya di koleksi bentuk dokumen dan memanggil perintah `Remove` metode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

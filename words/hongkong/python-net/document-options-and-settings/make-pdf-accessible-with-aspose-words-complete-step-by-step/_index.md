@@ -60,10 +60,6 @@ title: 使用 Aspose.Words 讓 PDF 可存取 – 完整逐步指南
 url: /zh-hant/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 讓 PDF 可存取 – 完整逐步指南
 
 有沒有想過如何在不花費數小時調整設定的情況下 **make PDF accessible**？你並不孤單。許多開發人員需要一種可靠的方法來產生符合 PDF/UA（Universal Accessibility）標準的 PDF，特別是用於政府或教育入口網站。
@@ -254,8 +250,3 @@ A: 當然可以。若自動標記不足，可使用 `pdf_save_options.custom_tag
 - [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [使用 Aspose.Words for Python 進階 PDF 操作：完整指南](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Thêm điều khiển nội dung trong tài liệu Word bằng Aspose.Wor
 url: /vi/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm điều khiển nội dung trong tài liệu Word với Aspose.Words
 
 Nếu bạn cần **add content control in Word document** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words cho .NET. Dù bạn đang xây dựng dịch vụ tạo tài liệu hay tự động hoá việc tạo biểu mẫu, bạn sẽ học cách chèn một Structured Document Tag (SDT) dạng văn bản thuần và đặt cho nó một tiêu đề có ý nghĩa.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

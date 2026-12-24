@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एआई मॉडल के साथ काम करना
 
 ## परिचय
@@ -140,14 +134,3 @@ Aspose एक निःशुल्क परीक्षण प्रदान 
 
 ### मैं Aspose.Words के लिए और अधिक संसाधन कहां पा सकता हूं?
 आप दस्तावेज़ की जांच कर सकते हैं [यहाँ](https://reference.aspose.com/words/net/) व्यापक मार्गदर्शन और अंतर्दृष्टि के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

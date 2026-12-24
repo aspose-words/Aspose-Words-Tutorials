@@ -57,10 +57,6 @@ title: criar gráfico de radar em um documento Word – guia completo de C#
 url: /pt/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # criar radar chart em um documento Word – guia completo C#  
 
 Se você precisar **criar radar chart** em um arquivo Word, este tutorial mostra as etapas exatas. Você verá como **insert chart into word document** com Aspose.Words, configurar graduações dos eixos e adicionar séries de dados para que o gráfico esteja pronto para apresentação.
@@ -220,8 +216,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Inserir Gráfico de Área em Documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Inserir Gráfico de Coluna em Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Criar Gráfico de Dispersão Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

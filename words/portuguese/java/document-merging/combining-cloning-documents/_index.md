@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinando e clonando documentos
-
 
 ## Introdução
 
@@ -157,14 +150,3 @@ Com certeza! O Aspose.Words permite aplicar estilo e formatação personalizados
 ### Onde posso encontrar mais recursos e documentação para o Aspose.Words para Java?
 
 Você pode encontrar documentação abrangente e recursos adicionais para Aspose.Words para Java em [aqui](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till avsnitt i Word
-
 
 ## Introduktion
 
@@ -138,14 +131,3 @@ Nej, avsnitt kan inte kapslas in i varandra. Du kan däremot ha flera avsnitt ef
 ### Var kan jag hitta fler resurser om Aspose.Words?
 
 För mer information kan du besöka [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) eller den [supportforum](https://forum.aspose.com/c/words/8) för hjälp och diskussioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

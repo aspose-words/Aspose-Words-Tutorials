@@ -30,10 +30,6 @@ title: docx mentése txt‑ként – Word átalakítása TXT‑re LaTeX‑szel
 url: /hu/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Word konvertálása TXT‑re LaTeX‑szel
 
 Valaha is szükséged volt **save docx as txt**-re, de aggódtál, hogy az egyenletek elvesznek a konverzió során? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor **convert word to txt**-t próbál megvalósítani, és a matematikát érintetlenül szeretné megtartani.  
@@ -206,8 +202,3 @@ Van egy saját megoldásod, amit meg szeretnél osztani – például exportál�
 
 - [docx mentése txt‑ként – Word Math exportálása LaTeX‑be C#-val](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Hogyan exportáljunk LaTeX-et Wordből: DOCX konvertálása Markdownra és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

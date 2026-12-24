@@ -33,10 +33,6 @@ title: PythonでWord文書に長方形の図形を作成する方法
 url: /ja/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して Word 文書に長方形シェイプを作成する方法
 
 Word ファイルに **長方形シェイプを作成** したい場合、このガイドでは完全に実行可能なソリューションを示します。シェイプの追加方法、影効果の適用、ぼかしの調整、そして最終的に **シェイプ付きの Word を保存** して Microsoft Word や互換ビューアで開けるようにする手順が分かります。
@@ -196,8 +192,3 @@ print(f"Document saved to {output_path}")
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

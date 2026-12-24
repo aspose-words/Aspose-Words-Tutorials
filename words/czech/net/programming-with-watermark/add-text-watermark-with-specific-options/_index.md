@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat textový vodoznak se specifickými možnostmi
 
 ## Zavedení
@@ -118,14 +112,3 @@ Ten/Ta/To `WatermarkLayout` Vlastnost určuje orientaci, ale přesné úpravy um
 ### Co když potřebuji poloprůhledný vodoznak?
 
 Nastavte `IsSemitrasparent` majetek `true` aby byl váš vodoznak poloprůhledný.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

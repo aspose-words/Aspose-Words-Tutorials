@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/date-time-values-to-axis/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Date Time Values To Axis Of A Chart
 
 ## Introduction
@@ -135,14 +128,3 @@ You can update the chart data dynamically by manipulating the series and axis pr
 ### Where can I find more detailed documentation for Aspose.Words for .NET?
 
 You can find more detailed documentation [here](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على فاصل نمط الفقرة في مستند Word
-
 
 ## مقدمة
 
@@ -108,14 +101,3 @@ using System;
 
 ### هل يمكنني استخدام Aspose.Words مجانًا؟
 يقدم Aspose.Words [نسخة تجريبية مجانية](https://releases.aspose.com/) ويوفر أيضا [تراخيص مؤقتة](https://purchase.aspose.com/temporary-license/) للتقييم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

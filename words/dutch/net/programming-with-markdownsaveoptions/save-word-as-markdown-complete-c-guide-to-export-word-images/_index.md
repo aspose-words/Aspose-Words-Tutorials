@@ -23,10 +23,6 @@ title: Word opslaan als Markdown – Complete C#‑gids voor het exporteren van 
 url: /nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete C# Gids
 
 Heb je ooit **Word als markdown opslaan** moeten, maar wist je niet hoe je de afbeeldingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een DOCX‑bestand naar markdown converteren en toch willen dat de originele afbeeldingen correct worden weergegeven.  
@@ -248,8 +244,3 @@ We hebben zojuist behandeld hoe je **Word als markdown opslaat** terwijl je elke
 Vanaf hier kun je verder gaan — misschien een static‑site blog genereren, de markdown in een documentatiegenerator voeden, of de conversie integreren in een CI‑pipeline. Als je **docx naar markdown wilt converteren** on‑the‑fly voor tientallen bestanden, wikkel de code dan gewoon in een lus en je bent klaar.
 
 Heb je meer vragen over Aspose.Words, het omgaan met tabellen, of het aanpassen van markdown‑syntaxis? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

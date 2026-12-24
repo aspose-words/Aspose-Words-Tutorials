@@ -51,10 +51,6 @@ title: 如何在 Word 中將圖形分組並以程式方式設定其尺寸
 url: /zh-hant/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中將圖形分組並以程式方式設定其尺寸
 
 如果您需要 **how to group shapes in Word** 並控制其精確大小，本指南將提供完整、可執行的解決方案。使用 Aspose.Words for Java，您可以建立矩形、橢圓，將它們加入 `GroupShape`，然後 **how to set shape dimensions** 如寬度與高度，全部寫入同一個 DOCX 檔案。
@@ -218,8 +214,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

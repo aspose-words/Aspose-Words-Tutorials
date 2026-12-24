@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparer les options dans un document Word
 
 ## Introduction
@@ -138,14 +132,3 @@ Oui, mais vous devez d’abord déverrouiller les documents à l’aide du mot d
 
 ### Où puis-je trouver plus d'exemples et de documentation ?  
 Vous pouvez trouver plus d'exemples et une documentation détaillée sur le [Documentation Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

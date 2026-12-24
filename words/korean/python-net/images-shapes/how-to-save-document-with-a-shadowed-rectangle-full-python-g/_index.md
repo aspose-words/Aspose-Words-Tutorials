@@ -30,10 +30,6 @@ title: 그림자 사각형으로 문서 저장하기 – 파이썬 전체 가이
 url: /ko/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그림자 사각형이 있는 문서 저장 방법 – 전체 Python 가이드
 
 문서에 멋진 그림자 사각형을 **저장하는 방법**이 궁금하셨나요? 보고서 생성기를 만들면서 시각적인 포인트가 필요할 때—​당신만 그런 것이 아닙니다. 이 튜토리얼에서는 **그림자 추가 방법**, **사각형 만들기**, **그림자 적용 방법**, 그리고 마지막으로 **불투명도 설정** 후 **문서 저장 방법**을 단계별로 살펴보겠습니다.
@@ -207,8 +203,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [Word에서 Markdown 저장하기 – 완전한 Python 가이드](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [C#에서 그림자 추가하기 – 완전한 프로그래밍 가이드](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

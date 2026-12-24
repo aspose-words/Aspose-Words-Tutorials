@@ -21,10 +21,6 @@ title: วิธีนับจำนวนหน้าในเอกสาร 
 url: /th/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนับจำนวนหน้าในเอกสาร Word – กู้คืนและนับ
 
 เคยสงสัย **วิธีนับจำนวนหน้า** ในไฟล์ Word ที่ไม่เปิดได้หรือไม่? บางทีเอกสารอาจเสียหาย หรือคุณแค่ต้องการจำนวนหน้าทั้งหมดโดยไม่ต้องเปิด Microsoft Word คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหานี้เมื่อต้องสร้างเครื่องมือรายงานหรือเครื่องมือย้ายข้อมูล  
@@ -233,8 +229,3 @@ class Program
   แน่นอน ใช้ overload `new Document(Stream, LoadOptions)`
 
 ## สรุป  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

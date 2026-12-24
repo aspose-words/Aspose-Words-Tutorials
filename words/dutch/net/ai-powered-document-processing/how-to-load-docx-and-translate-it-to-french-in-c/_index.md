@@ -35,10 +35,6 @@ title: Hoe een docx te laden en te vertalen naar het Frans in C#
 url: /nl/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx te laden en te vertalen naar het Frans in C#
 
 Als je **hoe docx te laden** bestanden moet laden en ze naar een andere taal wilt vertalen, laat deze gids de volledige workflow zien. Je ziet een praktisch *translate word document* voorbeeld dat draait met één C# programma, zodat je meertalige inhoud kunt automatiseren zonder je IDE te verlaten.
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe docx naar Frans te vertalen met AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Hoe DOCX te laden in C# – Complete gids](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Hoe document te herschrijven in C# – Laden, extraheren en DOCX bewerken](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

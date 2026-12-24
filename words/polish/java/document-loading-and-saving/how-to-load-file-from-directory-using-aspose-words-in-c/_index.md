@@ -35,10 +35,6 @@ title: Jak załadować plik z katalogu przy użyciu Aspose.Words w C#
 url: /pl/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować plik z katalogu przy użyciu Aspose.Words w C#
 
 Jeśli potrzebujesz **załadować plik z katalogu** do przepływu pracy przetwarzania dokumentów Word, Aspose.Words ułatwia to. Ten przewodnik pokazuje, jak używać **default load options**, **set document encoding** i **set load options**, aby dopasować je do Twojego konkretnego scenariusza.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [odzyskaj uszkodzony docx przy użyciu Aspose.Words – ustaw tryb odzyskiwania i opcje ładowania](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Jak ładować dokumenty RTF konfigurować RTF Load Options w Aspose.Words dla Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Opanuj Markdown Load Options w Aspose.Words dla Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

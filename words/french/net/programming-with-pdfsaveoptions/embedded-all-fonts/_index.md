@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporer des polices dans un document PDF
 
 ## Introduction
@@ -102,14 +96,3 @@ Aspose.Words pour .NET propose un essai gratuit, mais pour bénéficier de toute
 
 ### Puis-je intégrer des polices dans d’autres formats de documents à l’aide d’Aspose.Words pour .NET ?
 Oui, Aspose.Words pour .NET prend en charge divers formats de documents et vous pouvez intégrer des polices dans bon nombre d’entre eux.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

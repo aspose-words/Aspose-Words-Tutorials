@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعطيل تنسيق الصف عبر الصفحات
 
 ## مقدمة
@@ -93,14 +87,3 @@ doc.Save(dataDir + "WorkingWithTables.RowFormatDisableBreakAcrossPages.docx");
 
 ### هل هناك طريقة لتطبيق هذا الإعداد على كافة الجداول في المستند؟  
 نعم، يمكنك المرور عبر كافة الجداول في المستند وتطبيق هذا الإعداد على كل جدول.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

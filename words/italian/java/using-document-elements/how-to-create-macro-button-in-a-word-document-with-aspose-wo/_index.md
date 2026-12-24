@@ -59,10 +59,6 @@ title: Come creare un pulsante macro in un documento Word con Aspose.Words per J
 url: /it/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un pulsante macro in un documento Word con Aspose.Words per Java
 
 Se hai bisogno di **creare un pulsante macro** in un file Word, questa guida ti accompagna passo passo attraverso le operazioni necessarie. Imparerai come **inserire un pulsante di comando**, **impostare il testo del pulsante** e **collegare la macro al pulsante** affinché il documento diventi completamente interattivo.
@@ -242,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come inserire un pulsante di comando in un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Come impostare la posizione del pulsante in un documento Word con Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Come inserire un pulsante ActiveX in Word – Impostare la didascalia del pulsante](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

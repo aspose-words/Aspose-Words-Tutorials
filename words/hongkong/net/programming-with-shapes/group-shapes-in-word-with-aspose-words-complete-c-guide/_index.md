@@ -68,10 +68,6 @@ title: 使用 Aspose.Words 在 Word 中群組形狀 – 完整 C# 指南
 url: /zh-hant/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中群組形狀 – 完整 C# 指南
 
 有沒有想過如何在不操作介面的情況下 **group shapes in Word**？你並不孤單。無論是程式化產生合約、傳單或圖表，能夠 **add rectangle shape**、**define ellipse shape**，然後 **group shapes in Word** 都能為你節省數小時的手動工作。
@@ -309,8 +305,3 @@ class Program
 
 - [在 Word 文件中插入形狀（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/insert-shape/)
 - [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: docx konvertálása markdownra az Aspose.Words segítségével – Teljes
 url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása markdownra az Aspose.Words segítségével – Teljes útmutató
 
 Ha **docx-t markdownra** kell konvertálnod, miközben minden Office Math egyenletet érintetlenül hagyod, jó helyen jársz. Ez az útmutató megmutatja, hogyan **mentheted a Word dokumentumot markdownként**, és hogyan exportálhatod automatikusan az egyenleteket LaTeX (vagy HTML/TEXT) formátumba az Aspose.Words for .NET használatával, így soha nem kell kézzel másolni‑beilleszteni a képleteket.
@@ -244,9 +240,3 @@ foreach (string file in files)
 
 - [Markdown konvertálása Docx-re Aspose Words for Java lépésről lépésre](/words/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Hogyan mentsünk Markdownot Docx-ként Aspose Words for Java használatával](/words/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

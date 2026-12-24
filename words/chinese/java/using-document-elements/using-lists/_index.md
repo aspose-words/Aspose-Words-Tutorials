@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用列表
-
 
 在本篇综合教程中，我们将探索如何在 Aspose.Words for Java 中高效使用列表。Aspose.Words for Java 是一款功能强大的 API，可用于以编程方式处理 Microsoft Word 文档。列表对于构建和组织文档内容至关重要。我们将介绍使用列表的两个关键方面：在每个部分重新启动列表以及指定列表级别。让我们开始吧！
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### 我可以在哪里获得 Aspose.Words for Java 的临时许可证？
 您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

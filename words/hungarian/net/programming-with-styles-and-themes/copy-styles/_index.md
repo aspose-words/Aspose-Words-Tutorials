@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentumstílusok másolása
 
 ## Bevezetés
@@ -94,14 +88,3 @@ A `CopyStylesFromTemplate` A metódus felülírja a céldokumentumban lévő meg
 
 ### Ingyenesen használható az Aspose.Words for .NET?  
 Az Aspose.Words for .NET egy kereskedelmi termék, de ingyenes próbaverziót szerezhet a következő címen: [Aspose.Words .NET-hez – Ingyenes próbaverzió](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

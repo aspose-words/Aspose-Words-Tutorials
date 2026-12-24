@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom hozzáadása a DocumentBuilder használatával
-
 
 A Tartalom hozzáadása a DocumentBuilder segítségével egy átfogó forrás, amely végigvezeti Önt a Word-dokumentumokhoz való tartalom hozzáadásának folyamatán az Aspose.Words .NET-hez készült könyvtár DocumentBuilder osztályának használatával. Lépésről lépésre bemutató oktatóanyagok, átfogó kódpéldák és lépésről lépésre szóló magyarázatok a bekezdések létrehozásához, szöveg beszúrásához, szöveg formázásához, képek, táblázatok hozzáadásához és egyebekhez. Továbbá. Ez az anyag elengedhetetlen azoknak a fejlesztőknek, akik automatizálni szeretnék a Word-dokumentumok létrehozását az Aspose.Words .NET-hez való használatával, és könnyen hozzáadhatnak egyéni tartalmat az igényeiknek megfelelően.
 
  ## Oktatóanyagok
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Vízszintes vonal alakzat beszúrása Word-dokumentumba az Aspose.Words for .NET használatával" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Igazított HTML beszúrása Word dokumentumba az Aspose.Words for .NET használatával" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Cím | Leírás |
 | --- | --- |
@@ -52,14 +39,3 @@ A Tartalom hozzáadása a DocumentBuilder segítségével egy átfogó forrás, 
 | [Ugrás a táblázat cellájába Word dokumentumban](./move-to-table-cell/) | Tanulja meg, hogyan léphet egy táblázatcellába egy Word-dokumentumban az Aspose.Words for .NET használatával ezzel az átfogó, lépésről lépésre szóló útmutatóval. Tökéletes fejlesztők számára. |
 | [Ugrás a könyvjelző végére a Word-dokumentumban](./move-to-bookmark-end/) | Tanulja meg, hogyan helyezhet könyvjelző végére egy Word-dokumentumban az Aspose.Words for .NET használatával. Kövesse részletes, lépésről lépésre szóló útmutatónkat a precíz dokumentumkezeléshez. |
 | [Áthelyezés az egyesítési mezőbe Word-dokumentumban](./move-to-merge-field/) Tanulja meg, hogyan léphet át egy Word-dokumentumban lévő egyesítési mezőre az Aspose.Words for .NET használatával átfogó, lépésről lépésre szóló útmutatónkkal. Tökéletes .NET-fejlesztők számára. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

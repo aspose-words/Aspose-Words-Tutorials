@@ -49,10 +49,6 @@ title: 使用 C# 透過 OpenAI API 摘要 Word 文件
 url: /zh-hant/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 透過 OpenAI API 摘要 Word 文件
 
 如果你需要以程式方式 **summarize word document** 內容，本指南將會一步步說明。透過在 C# 中載入 Word 檔案並呼叫 OpenAI 服務，你可以在數秒內產生簡潔的摘要。此解決方案結合官方 OpenAI API 與流行的 GroupDocs Viewer SDK，讓你在不自行建構語言模型的情況下取得可靠的結果。
@@ -261,8 +257,3 @@ class Program
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

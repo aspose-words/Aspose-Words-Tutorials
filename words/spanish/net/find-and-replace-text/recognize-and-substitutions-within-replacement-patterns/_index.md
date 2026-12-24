@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconocer y sustituciones dentro de patrones de reemplazo
 
 ## Introducción
@@ -120,15 +114,3 @@ Patrones de sustitución, como `$1` y `$2`, se refieren a los grupos capturados 
 
 ### ¿Cómo puedo obtener soporte para Aspose.Words para .NET?
 Puede obtener ayuda en los foros de la comunidad de Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

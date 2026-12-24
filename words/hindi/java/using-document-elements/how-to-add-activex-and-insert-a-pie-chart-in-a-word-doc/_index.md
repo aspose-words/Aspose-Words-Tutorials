@@ -36,10 +36,6 @@ title: Word दस्तावेज़ में ActiveX जोड़ने औ
 url: /hi/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में ActiveX जोड़ना और पाई चार्ट सम्मिलित करना
 
 यदि आपको **ActiveX** कंट्रोल जोड़ने और Word दस्तावेज़ में चार्ट एम्बेड करने की आवश्यकता है, तो यह ट्यूटोरियल एक पूर्ण, चलाने योग्य समाधान दिखाता है। Aspose.Words का उपयोग करके आप एक ActiveX CommandButton रख सकते हैं, पाई चार्ट बना सकते हैं, ज़ोर देने के लिए एक स्लाइस को एक्सप्लोड कर सकते हैं, और अंत में **DOCX के रूप में सहेज सकते** हैं केवल कुछ ही C# लाइनों में।
@@ -212,8 +208,3 @@ class Program
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में सरल कॉलम चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Java에서 사용자 지정 크기, 데이터 레이블 및 회전이 포
 url: /ko/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 지정 크기, 데이터 레이블 및 회전이 포함된 파이 차트 만들기
 
 Java에서 **create pie chart**가 필요하다면, 이 가이드는 전체 과정을 안내합니다. **set chart size**를 설정하고, **show percentages pie chart**를 활성화하며, **data labels pie chart**를 추가하고, **rotate pie chart slice**를 수행하여 첫 번째 슬라이스가 45도 각도에서 시작하도록 할 수 있습니다.
@@ -244,8 +240,3 @@ chart.setFirstSliceAngle(45);
 - [how to insert pie chart in Word – add data label percent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

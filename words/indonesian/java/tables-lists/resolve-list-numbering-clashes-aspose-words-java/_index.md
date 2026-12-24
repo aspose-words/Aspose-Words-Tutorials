@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyelesaikan Bentrokan Penomoran Daftar dengan Aspose.Words untuk Java
 
 ## Perkenalan
@@ -149,13 +142,3 @@ Dengan menguasai fitur-fitur Java Aspose.Words seperti `ImportFormatOptions` Dan
 - **Pembelian**: [Beli Lisensi](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara**: [Halaman Pembelian Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

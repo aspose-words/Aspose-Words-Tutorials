@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu UTF8
 
 ## Zavedení
@@ -106,14 +100,3 @@ Ano, Aspose.Words pro .NET je kompatibilní s .NET Core, takže je všestranný 
 ### Kde najdu další dokumentaci a podporu?
 
 Pro více dokumentace navštivte [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/)Pokud potřebujete podporu, podívejte se na [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

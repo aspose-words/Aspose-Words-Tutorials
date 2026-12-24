@@ -84,10 +84,6 @@ title: Tạo tài liệu Word bằng cách lập trình và nhóm các hình d�
 url: /vi/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình và nhóm các hình dạng trong C#
 
 Nếu bạn cần **create word document programmatically**, hướng dẫn này sẽ chỉ cho bạn cách tạo tệp DOCX bằng Aspose.Words và **group multiple shapes word** lại với nhau. Chúng tôi cũng sẽ đề cập đến **add rectangle to word** và **how to create group shape** chứa cả hình chữ nhật và hình elip, cộng với một StructuredDocumentTag dạng văn bản thuần cho người dùng nhập dữ liệu.
@@ -247,8 +243,3 @@ Tất cả các hình dạng đã nhóm và SDT (được hiển thị dưới d
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo nhóm hình dạng trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

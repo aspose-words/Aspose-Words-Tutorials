@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الخصائص المخصصة في مستند PDF
 
 ## مقدمة
@@ -95,15 +89,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.CustomPropertiesExport.pdf", saveO
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 للحصول على الدعم، يمكنك زيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) للحصول على المساعدة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

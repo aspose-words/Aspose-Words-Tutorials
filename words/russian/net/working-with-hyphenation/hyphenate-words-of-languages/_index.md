@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Дефис в словах языков
 
 ## Введение
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### Как работать с несколькими языками в одном документе?
 Вы можете зарегистрировать несколько словарей переносов, как показано в примере, и Aspose.Words обработает их соответствующим образом.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Word‑Gleichungen nach LaTeX konvertieren – Vollständiger C#‑Leitfa
 url: /de/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Gleichungen in LaTeX konvertieren – Vollständiger C# Leitfaden
 
 Haben Sie schon einmal **Word‑Gleichungen in LaTeX konvertieren** müssen, waren sich aber nicht sicher, welcher API‑Aufruf die schwere Arbeit übernimmt? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie versuchen, OfficeMath‑Objekte aus einer *.docx*-Datei zu extrahieren und in sauberes LaTeX‑Markup zu verwandeln.  
@@ -176,8 +172,3 @@ Haben Sie Fragen zu kniffligen Gleichungen, Lizenzierung oder Performance‑Opti
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [DOCX nach Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

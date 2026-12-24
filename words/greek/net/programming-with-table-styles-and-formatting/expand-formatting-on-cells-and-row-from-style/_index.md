@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάπτυξη μορφοποίησης σε κελιά και γραμμή από στυλ
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ Console.WriteLine("Cell shading after style expansion: " + cellShadingAfter);
 
 ### Λειτουργεί αυτή η μέθοδος με όλες τις εκδόσεις του Aspose.Words για .NET;
 Ναι, το `ExpandTableStylesToDirectFormatting` Η μέθοδος είναι διαθέσιμη σε πρόσφατες εκδόσεις του Aspose.Words για .NET. Ελέγχετε πάντα το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για τις τελευταίες ενημερώσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

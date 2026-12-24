@@ -32,10 +32,6 @@ title: 如何在 Java 中使用 Aspose.Words 创建结构化文档标签
 url: /zh/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 创建结构化文档标签
 
 如果您需要在 Word 文件中**创建结构化文档标签**，本指南将手把手教您使用 Java 完成此操作。您将学习**添加纯文本内容控件**、为其设置友好的标题，并**将 Word 文档保存到指定文件夹**——全部只需几个简洁的步骤。
@@ -206,7 +202,6 @@ public class StructuredTagExample {
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本章节所示技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -214,8 +209,3 @@ public class StructuredTagExample {
 - [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

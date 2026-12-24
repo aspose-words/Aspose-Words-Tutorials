@@ -51,10 +51,6 @@ title: Aspose.Words を使用して docx を markdown に変換する方法
 url: /ja/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した docx を markdown に変換する方法
 
 If you need to **docx を markdown に変換**, this tutorial shows you a reliable way to do it using Aspose.Words for Java. You’ll see how to load a Word document, configure the Markdown save options so that tables are exported as HTML, and write the result to a .md file. By the end you’ll have a ready‑to‑use Markdown file that preserves complex table layouts.
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [docx を markdown に変換 – ステップバイステップ C# ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
 - [Word を Markdown に変換 – 画像抽出付き完全ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
 - [Word 画像の保存 – Aspose を使用した Word から Markdown への変換](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

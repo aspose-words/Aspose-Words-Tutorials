@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlık
 
 ## giriiş
@@ -99,14 +93,3 @@ Evet, Aspose.Words for .NET performans için optimize edilmiştir ve büyük bel
 ### Daha fazla doküman ve desteği nerede bulabilirim?
 
 Ayrıntılı belgeler için şu adresi ziyaret edin: [Burada](https://reference.aspose.com/words/net/)Destek için şuraya göz atın: [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

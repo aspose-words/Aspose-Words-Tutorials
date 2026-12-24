@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met bladwijzers
-
 
 De tutorials van Aspose.Words voor .NET leiden je door verschillende functies en programmeertechnieken voor tekstverwerking met bladwijzers in je Word-documenten. In deze tutorials leer je hoe je bladwijzers kunt maken, hernoemen, verwijderen en ertussen kunt navigeren. Je leert ook hoe je de inhoud van bladwijzers kunt extraheren en vervangen, en hoe je dynamische bladwijzers kunt toevoegen en gebruiken om aangepaste rapporten te genereren.
 
@@ -34,14 +27,3 @@ Door deze tutorials te volgen, kunt u effectief bladwijzers in uw Word-documente
 | [Toon/verberg gemarkeerde inhoud in Word-document](./show-hide-bookmarked-content/) | Leer hoe u bladwijzerinhoud in Word-documenten kunt weergeven en verbergen met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze handleiding. |
 | [Ontwarren in Word-document](./untangle/) | Ontwarren van bladwijzers in Word-documenten met Aspose.Words voor .NET dankzij onze gedetailleerde stapsgewijze handleiding. Perfect voor .NET-ontwikkelaars. |
 | [Rij verwijderen via bladwijzer in Word-document](./delete-row-by-bookmark/) | Leer hoe u een rij verwijdert met behulp van een bladwijzer in een Word-document met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding voor efficiënt documentbeheer. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

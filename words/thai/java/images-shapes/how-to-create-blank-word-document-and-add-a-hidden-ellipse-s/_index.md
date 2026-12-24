@@ -49,10 +49,6 @@ title: วิธีสร้างเอกสาร Word ว่างและ�
 url: /th/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ว่างและเพิ่มรูปวงรีที่ซ่อนอยู่ใน C#
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** ที่มีกราฟิกที่มองไม่เห็น คู่มือนี้จะแสดงขั้นตอนอย่างละเอียดจนคุณจะได้ไฟล์ .docx ที่ดูเหมือนว่างเปล่า แต่จริง ๆ แล้วบรรจุรูปวงรีที่ซ่อนจากเลย์เอาต์
@@ -229,8 +225,3 @@ Happy coding!
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

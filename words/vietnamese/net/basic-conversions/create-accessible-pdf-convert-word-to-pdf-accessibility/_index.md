@@ -25,11 +25,6 @@ title: Tạo PDF Truy cập được – Chuyển đổi Word sang PDF có khả
 url: /vi/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập – Chuyển đổi Word sang PDF có khả năng truy cập
 
 Bạn đã bao giờ cần **tạo PDF có thể truy cập** từ một tệp Word nhưng không chắc các cài đặt nào thực sự tạo ra sự khác biệt? Bạn không phải là người duy nhất. Nhiều nhà phát triển nhìn vào một `docx` và tự hỏi tại sao PDF kết quả lại không vượt qua kiểm tra của trình đọc màn hình. Tin tốt? Chỉ với vài dòng C# và các tùy chọn lưu đúng, bạn có thể **chuyển đổi Word sang PDF**, **xuất docx thành PDF**, và **thêm khả năng truy cập vào PDF** trong một quy trình liền mạch.
@@ -179,8 +174,3 @@ A: Hoàn toàn có. Aspose.Words hỗ trợ .NET Standard 2.0+, vì vậy cùng 
 
 **Q: Nếu tôi cần chuyển đổi nhiều tệp cùng lúc thì sao?**  
 A: Đóng gói logic vào một
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

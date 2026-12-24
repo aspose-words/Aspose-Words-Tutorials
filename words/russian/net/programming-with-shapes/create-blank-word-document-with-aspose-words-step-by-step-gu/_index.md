@@ -24,10 +24,6 @@ title: Создание пустого документа Word с помощью
 url: /ru/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого Word‑документа – Полный учебник C#
 
 Когда‑нибудь задумывались, как **create blank word document** программно, не открывая Microsoft Word? Вы не одиноки. Во многих проектах автоматизации нам нужен свежий файл .docx, на него нужно разместить форму, добавить этой форме красивую тень, а затем **save word with shape** для последующего использования.  
@@ -213,8 +209,3 @@ rectangleShape.FillColor = Color.LightBlue;
 Есть вопросы? Оставляйте комментарий, и удачной разработки!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

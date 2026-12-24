@@ -52,23 +52,11 @@ og_description: เพิ่มคอมเมนต์ของผู้เข�
 og_image_alt: คู่มือแสดงวิธีเพิ่มคอมเมนต์ไปยังย่อหน้าในเอกสาร Word โดยใช้ Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรก Comment บนย่อหน้าที่กำหนดในเอกสาร Word โดยใช้ Aspose.Words
 ด้วย Aspose.Words for .NET คุณสามารถเพิ่มคอมเมนต์ในไฟล์ Word ผ่านโปรแกรมได้ บทแนะนำนี้อธิบายขั้นตอนการสร้างเอกสารใหม่, แทรกย่อหน้า 3 ย่อหน้า, ค้นหาย่อหน้าที่สอง, และแนบคอมเมนต์ที่มีข้อมูลผู้เขียนและวันที่ สุดท้ายเอกสารจะถูกบันทึกเป็นไฟล์ DOCX ที่คงคอมเมนต์ไว้.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: ในโค้ดส่วนนี้คอมเมนต์ถูกเ�
 
 **Q: ฉันต้องใส่เครื่องหมายคอมเมนต์ด้วยตนเองหรือไม่, หรือ `AppendChild` จัดการให้เอง?**  
 A: `AppendChild` เพิ่มโหนด `Comment` ไปยังคอลเลกชันลูกของย่อหน้า, และ Aspose.Words จะสร้างเครื่องหมายเริ่มต้น/สิ้นสุดของคอมเมนต์ที่จำเป็นโดยอัตโนมัติเมื่อบันทึกเอกสาร.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

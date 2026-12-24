@@ -50,10 +50,6 @@ title: Hur man jämför två Word‑dokument och upptäcker ändringar
 url: /sv/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man jämför två Word‑dokument och upptäcker ändringar
 
 Om du behöver **jämföra två Word‑dokument** programmässigt visar den här guiden en komplett lösning i C#. Du får lära dig hur du **jämför docx‑filer**, **upptäcker ändringar i Word** och **sparar jämförelsens resultat** som en ny fil som markerar skillnaderna. Oavsett om du spårar revisioner eller bygger ett arbetsflöde för dokumentgranskning täcker stegen nedan allt du behöver.
@@ -233,17 +229,10 @@ Dessa tillägg låter dig bygga fullständiga dokument‑granskningslösningar s
 
 Du vet nu hur du **compare two Word documents** med Aspose.Words, **detect changes in Word** och **save comparison result** som en ny fil som tydligt markerar insättningar och borttagningar. Genom att följa stegen ovan kan du på ett pålitligt sätt **compare word document versions**, anpassa diffen efter dina behov och integrera processen i större applikationer. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i egna projekt.
 
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

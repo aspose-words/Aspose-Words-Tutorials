@@ -56,10 +56,6 @@ title: DOCX को TXT में बदलें और Word से समीक
 url: /hi/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt में बदलें – Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **convert docx to txt** करने की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि आपके जटिल समीकरण गायब हो जाएंगे? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे Office Math वाले Word फ़ाइल से plain‑text निकालने की कोशिश करते हैं। अच्छी खबर? कुछ Python कोड और Aspose.Words के साथ आप **export equations from word** को साफ़ LaTeX के रूप में निर्यात कर सकते हैं, फिर **save word as txt** बिना किसी प्रतीक को खोए।
@@ -225,8 +221,3 @@ for filename in os.listdir(input_dir):
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

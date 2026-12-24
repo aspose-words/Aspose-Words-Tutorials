@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta colonne note a piè di pagina
 
 ## Introduzione
@@ -89,14 +83,3 @@ No, l'impostazione delle colonne per le note a piè di pagina influisce solo sul
 
 ### Posso visualizzare in anteprima le modifiche prima di salvare il documento?  
 Sì, puoi utilizzare le opzioni di rendering di Aspose.Words per visualizzare l'anteprima del documento. Tuttavia, questo richiede passaggi e configurazioni aggiuntivi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

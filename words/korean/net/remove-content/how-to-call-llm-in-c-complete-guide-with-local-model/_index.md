@@ -22,10 +22,6 @@ title: C#에서 LLM 호출 방법 – 로컬 모델을 활용한 완전 가이�
 url: /ko/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 LLM 호출 방법 – 로컬 모델을 활용한 완전 가이드
 
 클라우드에 데이터를 전송하지 않고 .NET 애플리케이션에서 **how to call LLM**을(를) 호출하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 특히 민감한 텍스트를 다룰 때 프롬프트와 문서를 온프레미스에 보관하고 싶어합니다. 이 튜토리얼에서는 실제 시나리오를 따라가며, 자체 호스팅된 LLM 엔드포인트를 사용해 Word 문서를 재작성하고, 모든 콘텐츠를 제거하고, 파일을 편집한 뒤 최종적으로 **how to save docx**를 디스크에 저장하는 과정을 보여드립니다.
@@ -178,8 +174,3 @@ catch (HttpRequestException ex)
 이 가이드에서는 자체 호스팅 엔드포인트를 사용해 C#에서 **how to call llm**을 수행하는 방법을 다루고, **use local llm**을 시연했으며, Word 파일에서 **remove all content**를 올바르게 수행하는 방법을 보여주고, **how to edit word**를 프로그래밍 방식으로 설명했으며, 마지막으로 **how to save docx**의 명확한 예시를 제공했습니다. 완전하고 실행 가능한 샘플은 어떤 .NET 프로젝트에도 바로 넣어 사용할 수 있으며, 각 단계 뒤에 있는 “왜”에 대한 설명을 통해 필요에 따라 조정·확장·디버깅할 수 있는 자신감을 제공합니다.
 
 한 번 직접 실행해 보고 다양한 프롬프트를 실험해 보세요. 로컬 LLM이 문서 자동화 파이프라인의 무거운 작업을 대신해 줄 것입니다. 문제가 발생하면 문제 해결 섹션을 참고하면 됩니다. 즐거운 코딩 되시고, 온프레미스 LLM의 강력함을 만끽하시기 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

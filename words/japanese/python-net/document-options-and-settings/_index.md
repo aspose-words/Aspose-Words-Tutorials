@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのオプションと設定
-
 
 ## Aspose.Words チュートリアルのドキュメントオプションと設定の概要
 
@@ -79,13 +72,3 @@ Aspose.Words for Python を使用して、破損した Word 文書をリカバ�
 
 ### [Python と Aspose.Words を使用して破損した docx ファイルを復元する方法](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Aspose.Words を使用して Python で破損した docx ファイルを復元する方法を学びます。このガイドでは、破損した Word ファイルを復元し、復元オプションを使用して Word ドキュメントを読み込む方法も示しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

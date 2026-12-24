@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用Word文档中的注释功能
-
 
 注释在文档协作和审阅中起着至关重要的作用，它允许多个用户在同一个 Word 文档中分享他们的想法和建议。Aspose.Words for Python 提供了强大的 API，使开发人员能够轻松地在 Word 文档中使用注释。在本文中，我们将探讨如何使用 Aspose.Words for Python 在 Word 文档中使用注释功能。
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Aspose.Words for Python 是否支持向特定范围的文本添加注释？
 
 当然，您可以使用 Aspose.Words for Python 的丰富 API 向文档中的特定文本范围添加注释。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

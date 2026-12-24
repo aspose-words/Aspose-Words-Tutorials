@@ -61,10 +61,6 @@ title: Salva Word come Markdown – guida completa usando Aspose.Words
 url: /it/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Word come Markdown – guida completa con Aspose.Words
 
 Se hai bisogno di **salvare Word come Markdown**, questa guida ti mostra una soluzione pronta all'uso. Vedrai come **convertire docx in markdown**, configurare l'esportazione delle tabelle come HTML e produrre un file Markdown pulito con una singola chiamata API.
@@ -302,8 +298,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Salva immagini Word – Converti Word in Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

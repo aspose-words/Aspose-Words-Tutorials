@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Russisch als Standardbearbeitungssprache festlegen
 
 ## Einführung
@@ -122,15 +116,3 @@ Ja, Sie können jede von Aspose.Words unterstützte Sprache einstellen, indem Si
 ### Wie erhalte ich Support für Aspose.Words für .NET?
 
 Unterstützung erhalten Sie von der [Aspose-Unterstützung](https://forum.aspose.com/c/words/8) Forum, wo Sie Fragen stellen und Hilfe von der Community und den Aspose-Entwicklern erhalten können.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

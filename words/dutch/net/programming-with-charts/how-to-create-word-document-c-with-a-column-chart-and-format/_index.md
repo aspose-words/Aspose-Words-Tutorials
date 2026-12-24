@@ -55,10 +55,6 @@ title: Hoe een Word‑document te maken in C# met een kolomgrafiek en geformatte
 url: /nl/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Word-document C# met een kolomgrafiek en opgemaakte labels
 
 Als je een **Word-document C#** moet maken dat een grafiek bevat, laat deze gids je precies zien hoe je dat doet. Je leert hoe je een **column chart** invoegt, de gegevenslabel positioneert en de waarden van het label weergeeft — allemaal met Aspose.Words for .NET.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

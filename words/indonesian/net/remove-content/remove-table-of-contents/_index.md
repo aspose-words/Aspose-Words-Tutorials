@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Daftar Isi Dalam Dokumen Word
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Meskipun Visual Studio sangat direkomendasikan untuk kemudahan pengembangan, And
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words?
 
 Untuk dokumentasi yang lebih rinci, kunjungi [Dokumentasi API Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

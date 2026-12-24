@@ -51,10 +51,6 @@ title: Buat PDF yang dapat diakses dari Word – panduan langkah demi langkah
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat diakses dari Word – panduan langkah demi langkah
 
 Pernah perlu **membuat PDF yang dapat diakses** dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian. Dalam banyak proyek PDF harus lulus pemeriksaan PDF/UA (PDF/Universal Accessibility), dan sebuah flag yang hilang dapat mengubah laporan yang diformat dengan sempurna menjadi penghalang bagi pengguna pembaca layar.
@@ -250,11 +246,3 @@ Ada pertanyaan tentang kasus tepi, lisensi, atau mengintegrasikan ini ke layanan
 - [Konversi Word Ke Pdf Menghasilkan Pdf yang Dapat Diakses](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Buat Pdf Ua Di Java Konversi Docx Ke Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word Ke Pdf Konversi Docx Ke Pdf Di Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

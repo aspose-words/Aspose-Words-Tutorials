@@ -55,10 +55,6 @@ title: Aspose.Words for Python के साथ Word से सुलभ PDF ब
 url: /hi/python/document-conversion/create-accessible-pdf-from-word-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python के साथ Word से सुलभ PDF बनाएं
 
 यदि आपको Word दस्तावेज़ से **सुलभ PDF बनाना** है, तो यह गाइड आपको बिल्कुल बताता है कैसे। अंत तक आप जानेंगे कैसे *PDF को सुलभ बनाना* है और कुछ ही पंक्तियों के Python कोड में PDF/UA‑अनुपालन फ़ाइल उत्पन्न करनी है।
@@ -250,8 +246,3 @@ print(f"Accessible PDF saved to: {output_path}")
 - [Aspose.Words के साथ DOCX से सुलभ PDF बनाएं](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
 - [Python का उपयोग करके Word दस्तावेज़ से सुलभ PDF कैसे बनाएं](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
 - [Aspose.Words के साथ PDF को सुलभ बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

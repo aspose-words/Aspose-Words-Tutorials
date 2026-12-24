@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formatação de linhas em documentos do Word com Aspose.Words
 
 Aspose.Words para .NET oferece ferramentas poderosas para criar e modificar documentos do Word programaticamente. Neste exemplo, demonstramos como aplicar formatação de linhas em um documento do Word usando o Aspose.Words. Você aprenderá a definir alturas de linhas, configurar o preenchimento e aplicar formatação precisa para criar tabelas bem estruturadas. Este guia passo a passo inclui trechos de código e instruções para ajudar você a implementar rapidamente esses recursos em seus aplicativos .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para usar o Aspose.Words para .NET em seu projeto, siga estas etapas:  
 
@@ -53,12 +40,3 @@ Para usar o Aspose.Words para .NET em seu projeto, siga estas etapas:
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

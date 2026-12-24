@@ -25,10 +25,6 @@ title: Khôi phục tài liệu Word – Hướng dẫn đầy đủ cách thi�
 url: /vi/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục tài liệu Word – Hướng dẫn đầy đủ để thiết lập chế độ khôi phục trong Java
 
 Bạn đã bao giờ nhìn chằm chằm vào một tệp **corrupted .docx** và tự hỏi liệu bạn có thể cứu lại nội dung không? Đó là một cơn ác mộng phổ biến đối với bất kỳ ai làm việc với tài liệu Word một cách lập trình. Tin tốt? Bạn có thể **recover word document** bằng cách chỉ cần cấu hình chế độ khôi phục đúng. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **set recovery mode** bằng Aspose.Words for Java, ghi lại bất kỳ cảnh báo nào, và cuối cùng có được một tài liệu có thể sử dụng.
@@ -259,8 +255,3 @@ Chúng tôi vừa trình bày cách **recover word document** trong Java bằng 
 Sẵn sàng tiến xa hơn? Hãy thử kết hợp kỹ thuật này với một bộ xử lý hàng loạt quét một thư mục các tệp DOCX, ghi lại tất cả cảnh báo vào CSV, và di chuyển các tệp không thể khôi phục vào thư mục cách ly. Hoặc khám phá các tính năng phong phú hơn của Aspose.Words—như trích xuất văn bản, chuyển đổi sang PDF, hoặc tự động sửa các vấn đề phổ biến như thiếu style.
 
 Nếu bạn có câu hỏi, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose.Words Java để tìm hiểu sâu hơn về `RecoveryMode` và `WarningInfo`. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn có thể khôi phục!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

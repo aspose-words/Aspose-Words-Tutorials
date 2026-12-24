@@ -34,10 +34,6 @@ title: Java에서 Aspose.Words를 사용하여 구조화된 문서 태그를 만
 url: /ko/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용하여 구조화된 문서 태그 만들기
 
 Word 파일에 **구조화된 문서 태그**를 만들어야 할 때, 이 가이드는 Java로 정확히 어떻게 하는지 보여줍니다. **플레인‑텍스트 콘텐츠 컨트롤**을 추가하고, 친절한 제목을 지정하며, **Word 문서를 특정 폴더에 저장**하는 방법을 몇 단계만에 배울 수 있습니다.
@@ -208,17 +204,10 @@ public class StructuredTagExample {
 
 ---
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
-
 
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [새 Word 문서 만들기 – 구조화된 태그 추가 단계별 가이드](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [플레인 텍스트 콘텐츠 컨트롤이 포함된 Word 문서 만들기](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Aspose.Words를 사용한 Word 문서에 콘텐츠 컨트롤 추가](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

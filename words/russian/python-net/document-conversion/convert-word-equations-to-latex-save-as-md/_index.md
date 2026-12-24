@@ -60,10 +60,6 @@ title: Преобразовать уравнения Word в LaTeX — Со�
 url: /ru/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование уравнений Word в LaTeX – Сохранение как .md
 
 Когда‑то задумывались, как **преобразовать уравнения Word в LaTeX** без ручного копирования каждой формулы? Вы не одиноки. Во многих технических документах уравнения находятся внутри файла *.docx*, но конечный результат должен быть файлом Markdown с фрагментами LaTeX. Хорошая новость? С несколькими строками Python и Aspose.Words вы можете **сохранить документ Word как .md**, позволяя библиотеке выполнить всю тяжёлую работу за вас.
@@ -303,8 +299,3 @@ python convert_word_to_latex_md.py
 
 - [Преобразовать docx в markdown — Экспорт уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Сохранить документ как Txt — Экспорт Word Math в LaTeX на C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

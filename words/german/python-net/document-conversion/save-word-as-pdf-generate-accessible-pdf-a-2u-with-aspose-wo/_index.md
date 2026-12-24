@@ -59,10 +59,6 @@ title: Word als PDF speichern – Barrierefreies PDF/A‑2U mit Aspose.Words erz
 url: /de/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word als PDF speichern – Barrierefreies PDF/A‑2U mit Aspose.Words
 
 Haben Sie jemals **Word als PDF speichern** müssen, aber gleichzeitig sicherstellen wollen, dass die resultierende Datei den Barrierefreiheitsstandards entspricht? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie feststellen, dass ein einfaches PDF für Screen‑Reader oder die rechtliche Archivierung nicht ausreicht.  
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Barrierefreies PDF aus Word erstellen – Vollständiger Leitfaden](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

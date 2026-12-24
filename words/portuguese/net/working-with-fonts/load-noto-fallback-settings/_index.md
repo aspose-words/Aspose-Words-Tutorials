@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar configurações de fallback do Noto
 
 ## Introdução
@@ -111,14 +105,3 @@ Você pode instalar o Aspose.Words para .NET por meio do Gerenciador de Pacotes 
 
 ### Existe uma versão de avaliação gratuita do Aspose.Words para .NET?
 Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

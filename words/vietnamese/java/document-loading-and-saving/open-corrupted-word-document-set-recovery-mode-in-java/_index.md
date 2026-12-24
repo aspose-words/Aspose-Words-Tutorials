@@ -52,10 +52,6 @@ title: Mở tài liệu Word bị hỏng – Đặt chế độ khôi phục tro
 url: /vi/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Tài Liệu Word Bị Hỏng – Đặt Chế Độ Phục Hồi trong Java
 
 Bạn đã bao giờ cố gắng mở một tài liệu Word bị hỏng và thấy chương trình gặp lỗi ngoại lệ chưa? Bạn không phải là người duy nhất—những tệp .docx hỏng có thể gây đau đầu thực sự. Tin tốt là Aspose.Words for Java cung cấp cho bạn khả năng kiểm soát chi tiết để bạn có thể **open corrupted word document** mà không làm ứng dụng bị sập, và thậm chí quyết định bạn muốn nhận cảnh báo, phục hồi im lặng, hay từ chối hoàn toàn.
@@ -184,8 +180,3 @@ Tiếp theo bạn muốn làm gì? Hãy thử chuyển chế độ phục hồi 
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Převod Wordu na LaTeX – Kompletní průvodce C# pro export Office Math
 url: /cs/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu na LaTeX – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **convert Word to LaTeX**, ale uvízli jste u části „Office Math“? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží zachovat rovnice při převodu souboru .docx na zdroj v LaTeXu. Dobrá zpráva? Několika řádky C# a Aspose.Words můžete celý proces automatizovat – bez ručního kopírování a vkládání.
@@ -207,8 +203,3 @@ Nyní víte, **how to convert Word to LaTeX** pomocí Aspose.Words, a viděli js
 Jste připraveni na další krok? Zkuste vložit vygenerovaný `.txt` do LaTeX šablony, automatizovat kompilaci PDF pomocí `pdflatex`, nebo prozkoumat další formáty Aspose jako `SaveFormat.Pdf` pro jedním kliknutím PDF export. Možnosti jsou neomezené, když spojíte robustní knihovnu s jasnou konverzní strategií.
 
 Šťastné programování a ať se vaše rovnice vždy vykreslí perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

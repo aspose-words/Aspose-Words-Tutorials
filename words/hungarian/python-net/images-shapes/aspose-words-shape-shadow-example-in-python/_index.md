@@ -61,10 +61,6 @@ title: Aspose.Words alakzat árnyék példája Pythonban
 url: /hu/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words shape shadow példája Pythonban
 
 Az Aspose.Words shape shadow example bemutatja, hogyan lehet árnyékhatást hozzáadni egy alakzathoz egy Word dokumentumban Python használatával. Ebben az útmutatóban egy teljes, futtatható szkriptet kapsz, amely betölti a dokumentumot, beállítja az árnyékot, és elmenti az eredményt.
@@ -234,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words for Python-ban](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Hogyan mentsünk PNG-t és adjunk árnyékot alakzathoz az Aspose.Words segítségével](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hur man sparar dokument med en skuggad rektangel – Fullständig Python�
 url: /sv/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du ett dokument med en skuggad rektangel – Fullständig Python‑guide
 
 Har du någonsin undrat **hur man sparar ett dokument** som innehåller en snyggt skuggad rektangel? Kanske bygger du en rapportgenerator och behöver den extra visuella knuffen—​du är inte ensam. I den här handledningen går vi igenom **hur man lägger till skugga** på en form, **hur man skapar en rektangel**, **hur man applicerar skugga**, och slutligen **hur man ställer in opacitet** innan vi faktiskt **sparar dokumentet**.
@@ -209,8 +205,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Hur man sparar Markdown från Word – Komplett Python‑guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Hur man lägger till skugga i C# – Komplett programmeringsguide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

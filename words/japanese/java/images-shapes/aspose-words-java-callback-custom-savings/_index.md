@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Wordsコールバックを使用してカスタムページと画像の保存を実装する方法
 
 ## 導入
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/words/10)
 
 このガイドに従うことで、Aspose.Words コールバックを使用して、Java アプリケーションにカスタムドキュメント保存機能を効果的に実装できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

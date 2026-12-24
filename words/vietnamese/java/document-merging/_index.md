@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất tài liệu
-
 
 Hợp nhất tài liệu là một khía cạnh quan trọng của xử lý văn bản và xử lý tài liệu cho phép người dùng kết hợp nhiều tài liệu thành một tệp duy nhất, thống nhất. Aspose.Words for Java là một thư viện mạnh mẽ và đa năng giúp hợp nhất tài liệu liền mạch trong các ứng dụng Java. Trong bài viết này, chúng ta sẽ đi sâu vào các nguyên tắc cơ bản của việc hợp nhất tài liệu và khám phá cách Aspose.Words đơn giản hóa quy trình cho các nhà phát triển Java.
 
@@ -42,13 +35,3 @@ Tìm hiểu cách nối và thêm tài liệu bằng Aspose.Words cho Java. Hư�
 Tìm hiểu cách so sánh các tài liệu để tìm sự khác biệt bằng Aspose.Words trong Java. Hướng dẫn từng bước của chúng tôi đảm bảo quản lý tài liệu chính xác.
 ### [Hợp nhất tài liệu với DocumentBuilder](./merging-documents-documentbuilder/)
 Tìm hiểu cách thao tác các tài liệu Word với Aspose.Words cho Java. Tạo, chỉnh sửa, hợp nhất và chuyển đổi tài liệu theo chương trình trong Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

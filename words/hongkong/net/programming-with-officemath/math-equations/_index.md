@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 數學方程式
 
 ## 介紹
@@ -107,14 +101,3 @@ doc.Save(dataDir + "WorkingWithOfficeMath.MathEquations.docx");
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？
 您可以找到有關 [Aspose.Words 文檔](https://reference.aspose.com/words/net/) 頁。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

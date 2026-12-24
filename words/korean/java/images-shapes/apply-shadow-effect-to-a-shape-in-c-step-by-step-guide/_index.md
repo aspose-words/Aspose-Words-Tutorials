@@ -23,10 +23,6 @@ title: C#에서 도형에 그림자 효과 적용하기 – 단계별 가이드
 url: /ko/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 도형에 그림자 효과 적용하기 – 단계별 가이드
 
 도형에 **그림자 효과를 적용**해야 한다면, 바로 여기입니다. *도형에 그림자를 추가*하는 방법을 무한히 찾아보신 적 있나요? 이 튜토리얼에서는 바로 실행 가능한 솔루션을 제공하고, 각 라인의 의미를 설명하며, 투명도와 색상을 조정해 그림자를 원하는 대로 만들 수 있는 방법을 알려드립니다.
@@ -241,8 +237,3 @@ class ShadowDemo
 ## 결론
 
 이제 Aspose.Words를 사용해 C#에서 **그림자 효과를 도형에 적용**하는 방법을 배웠습니다. 또한 **도형에 그림자 추가**, **그림자 투명도 변경**, **그림자 색상 변경** 방법도 익혔습니다. 전체 예제는 실용적인 워크플로를 보여주며, 각 단계의 이유를 상세히 설명합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

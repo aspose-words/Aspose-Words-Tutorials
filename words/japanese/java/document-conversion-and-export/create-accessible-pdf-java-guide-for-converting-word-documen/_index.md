@@ -23,10 +23,6 @@ title: アクセシブルPDFの作成 – Word文書変換のためのJavaガイ
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセシブルな PDF を作成 – Word 文書変換の Java ガイド
 
 Word ファイルから **アクセシブルな PDF** を作成したいが、PDF/UA 準拠を保証する方法が分からないことはありませんか？同じ悩みを抱える開発者は多いです。特に政府の契約やインクルーシブデザイン基準でアクセシビリティが必須になるケースでは、「Word を PDF に変換する」問題に頭を悩ませがちです。
@@ -206,8 +202,3 @@ A: 埋め込みは可能です。`PdfSaveOptions.setEmbedStandardWindowsFonts(tr
 ---
 
 以上です！これで Java で Word 文書から **アクセシブルな PDF** を作成する信頼性の高い、プロダクション向けの手順が手に入りました。問題があったり、拡張アイデアがあればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

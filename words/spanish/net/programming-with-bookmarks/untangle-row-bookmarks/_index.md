@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desenredar marcadores de fila en un documento de Word
 
 ## Introducción
@@ -142,9 +138,3 @@ Actualmente, el código se centra en desenredar los marcadores que se extienden 
 ### ¿Existe alguna limitación para utilizar este enfoque?
 
 Este enfoque supone que los marcadores están bien definidos dentro de las celdas de la tabla. Si los marcadores se colocan fuera de las celdas o en ubicaciones inesperadas, es posible que el proceso de desenredado no funcione según lo previsto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

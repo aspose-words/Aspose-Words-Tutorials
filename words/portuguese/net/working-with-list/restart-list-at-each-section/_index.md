@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reiniciar lista em cada seção
 
 ## Introdução
@@ -118,14 +112,3 @@ Sim, você pode usar o Aspose.Words para converter documentos do Word para outro
 
 ### Como posso obter uma avaliação gratuita do Aspose.Words para .NET?
 Você pode obter um teste gratuito no [Lançamentos Aspose](https://releases.aspose.com/) página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

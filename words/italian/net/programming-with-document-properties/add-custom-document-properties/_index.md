@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi proprietà personalizzate del documento
 
 ## Introduzione
@@ -141,15 +135,3 @@ Sì, puoi facilmente modificare o eliminare le proprietà personalizzate utilizz
 
 ### È possibile utilizzare proprietà personalizzate per filtrare i documenti?
 Assolutamente! Le proprietà personalizzate sono eccellenti per categorizzare e filtrare i documenti in base a metadati specifici.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

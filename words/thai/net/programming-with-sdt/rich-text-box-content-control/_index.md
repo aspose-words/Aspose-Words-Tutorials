@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมเนื้อหากล่องข้อความแบบ Rich Text
 
 ## การแนะนำ
@@ -129,15 +123,3 @@ doc.Save(dataDir + "WorkingWithSdt.RichTextBoxContentControl.docx");
 
 ### ฉันสามารถใช้ Aspose.Words เพื่อแก้ไขเอกสารที่มีอยู่ได้หรือไม่
 ใช่ Aspose.Words ช่วยให้คุณเปิด แก้ไข และบันทึกเอกสาร Word ที่มีอยู่ รวมถึงการเพิ่มหรืออัปเดต SDT
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

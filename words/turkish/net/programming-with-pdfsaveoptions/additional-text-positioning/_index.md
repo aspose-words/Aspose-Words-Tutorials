@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek Metin Konumlandırması ile PDF Metin Konumlandırmasını Geliştirin
 
 ## giriiş
@@ -101,15 +95,3 @@ Evet, indirebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Aspose.W
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose web sitesi](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

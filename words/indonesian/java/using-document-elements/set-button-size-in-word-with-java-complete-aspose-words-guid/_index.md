@@ -57,10 +57,6 @@ title: Atur Ukuran Tombol di Word dengan Java – Panduan Lengkap Aspose.Words
 url: /id/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Ukuran Tombol di Word dengan Java – Panduan Lengkap Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **set button size** di dalam file Word tanpa membuka UI? Anda bukan satu‑satunya. Ketika Anda perlu menghasilkan dokumen berisi formulir secara dinamis—misalnya paket orientasi dengan tombol “Submit”—melakukannya secara programatik menghemat berjam‑jam pekerjaan manual.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

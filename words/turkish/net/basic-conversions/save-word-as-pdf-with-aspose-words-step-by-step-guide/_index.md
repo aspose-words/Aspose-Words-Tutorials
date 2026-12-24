@@ -23,10 +23,6 @@ title: Aspose.Words ile Word'ü PDF olarak kaydedin – Adım Adım Rehber
 url: /tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word'ü PDF Olarak Kaydet – Tam Kılavuz
 
 Hiç **save Word as PDF** yaparken yüzen resimlerin veya grafiklerin düzenini kaybetmek istemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, DOCX içinde bulunan şekillerin sonuç PDF'de aniden yer değiştirmesi sorunuyla karşılaşıyor.  
@@ -179,8 +175,3 @@ Denemekten çekinmeyin: `ExportFloatingShapesAsInlineTag` yerine `ExportEmbedded
 ### Mutlu Kodlamalar!
 
 Eğer **save Word as PDF** yaparken herhangi bir tuhaflıkla karşılaştıysanız, aşağıya yorum bırakın. Memnuniyetle sorun giderme konusunda yardımcı olurum. Ve unutmayın—bu kod parçacığını ustalaştığınızda, onlarca DOCX dosyasını kusursuz PDF'lere dönüştürmek çocuk oyuncağı olur. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

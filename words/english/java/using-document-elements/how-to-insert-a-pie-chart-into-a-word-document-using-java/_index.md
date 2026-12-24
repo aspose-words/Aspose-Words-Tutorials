@@ -52,10 +52,6 @@ title: How to insert a pie chart into a Word document using Java
 url: /java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to insert a pie chart into a Word document using Java
 
 If you need to **how to insert pie chart** into a Word file, this guide walks you through the complete process. You’ll see how to **create pie chart in Word**, display percentages on each slice, and add leader lines for a polished look.
@@ -252,17 +248,10 @@ Next, you might explore:
 
 Feel free to experiment with colors, slice ordering, or exporting to PDF. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

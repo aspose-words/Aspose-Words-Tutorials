@@ -1,4 +1,3 @@
-
 ---
 date: '2026-01-14'
 description: Tanulja meg, hogyan indíthatja újra az oldalszámozást az Aspose.Words
@@ -13,12 +12,6 @@ title: Oldalszámozás újraindítása az Aspose.Words Java segítségével – 
 url: /hu/java/advanced-text-processing/aspose-words-java-layoutcollector-enumerator-guide/
 weight: 1
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Újraindítás oldal számozás Aspose.Words Java‑val – LayoutCollector és LayoutEnumerator
 
@@ -317,11 +310,3 @@ A **oldalszámozás újraindításának**, a `LayoutCollector` és a `LayoutEnum
 **Utolsó frissítés:** 2026-01-14  
 **Tesztelve:** Aspose.Words for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

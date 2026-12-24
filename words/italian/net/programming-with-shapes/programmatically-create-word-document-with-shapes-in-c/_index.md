@@ -47,10 +47,6 @@ title: Creare programmaticamente un documento Word con forme in C#
 url: /it/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare programmaticamente un documento Word con forme in C#
 
 Se devi **creare programmaticamente un documento Word** che contenga grafiche personalizzate, questa guida ti mostra come farlo con Aspose.Words per .NET. Imparerai a inserire una forma rettangolare, aggiungere altre forme, raggrupparle e, infine, scrivere le forme in Word—tutto in poche righe di C#.
@@ -167,14 +163,8 @@ Quando apri `GroupShape.docx` in Microsoft Word, vedrai un rettangolo e un'ellis
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

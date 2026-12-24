@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorovat text uvnitř Smazat revize
 
 ## Zavedení
@@ -93,15 +87,3 @@ Aspose.Words pro .NET je optimalizován pro efektivní zpracování velkých dok
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words pro .NET?
 Komplexní dokumentaci a podporu od komunity Aspose.Words pro .NET si můžete prohlédnout na adrese [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

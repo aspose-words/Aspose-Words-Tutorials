@@ -49,10 +49,6 @@ title: Uložit Word jako markdown – Exportovat matematiku do LaTeXu pomocí Ja
 url: /cs/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako markdown – Exportujte matematiku do LaTeXu pomocí Javy
 
 Už jste někdy potřebovali **uložit Word jako markdown**, ale obávali jste se, že se vaše rovnice změní v nečitelný chaos? Nejste v tom sami. V tomto průvodci si ukážeme **jak exportovat matematiku** z `.docx` souboru přímo do LaTeXu, zatímco zbytek dokumentu se stane čistým Markdownem.
@@ -226,8 +222,3 @@ Máte otázky nebo obtížnou rovnici, která se nevypsala podle očekávání? 
 - [Jak exportovat LaTeX z Wordu: převod DOCX do Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Převod docx do markdown – Export rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

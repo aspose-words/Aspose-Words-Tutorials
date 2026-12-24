@@ -19,10 +19,6 @@ title: 在 Java 中將 DOCX 轉換為 PDF – 可存取 PDF 指南
 url: /zh-hant/java/document-converting/convert-docx-to-pdf-in-java-accessible-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 DOCX 轉換為 PDF – 完整教學
 
 是否曾經需要在 Java 中 **convert DOCX to PDF**，卻不確定如何保持結果的可存取性？你並非唯一遇到此問題的人。許多開發者在發現單純的 PDF 對依賴螢幕閱讀器或其他輔助技術的使用者而言不足時，常會卡住。  
@@ -205,8 +201,3 @@ public class ConvertDocxToPdfAccessible {
 *祝程式開發愉快，讓 PDF 對所有人都友善！* 
 
 ![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

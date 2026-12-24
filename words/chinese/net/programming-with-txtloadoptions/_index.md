@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Txtloadoptions 进行文字处理
 
 Aspose.Words for .NET 教程将带您了解 Aspose.Words（一个功能强大的 Word 文档处理库）在 Word 处理中的各种功能和方面。“使用 TxtLoadOptions 进行 Word 处理”教程将向您展示如何在 Aspose.Words 中加载和操作文本文件。您将学习如何指定加载选项、如何从文本文件中提取文本并将其插入 Word 文档以及其他文字处理操作。
@@ -27,14 +21,3 @@ Aspose.Words for .NET 教程将带您了解 Aspose.Words（一个功能强大的
 | [检测带有空格的数字](./detect-numbering-with-whitespaces/) 了解如何使用 Aspose.Words for .NET 检测纯文本文档中带有空格的编号并确保正确识别您的列表。|
 | [处理空格选项](./handle-spaces-options/) 学习如何使用 Aspose.Words for .NET 处理文本文档中的前导空格和尾随空格。本教程提供了清理文本格式的指南。|
 | [文档文本方向](./document-text-direction/) 学习如何使用 Aspose.Words for .NET 在 Word 中设置文档文本方向，本指南循序渐进。非常适合处理从右到左书写的语言。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

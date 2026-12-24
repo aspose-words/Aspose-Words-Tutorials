@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Простой текстовый поиск и замена в Word
 
 ## Введение
@@ -123,14 +117,3 @@ Aspose.Words for .NET предлагает бесплатную пробную �
 
 ### Поддерживает ли Aspose.Words другие функции обработки текста?
 Да, Aspose.Words — это мощная библиотека, поддерживающая различные функции обработки текста и документов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

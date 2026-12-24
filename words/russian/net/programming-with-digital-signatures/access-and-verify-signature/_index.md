@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ и проверка подписи в документе Word
 
 ## Введение
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 Когда все настроено, пришло время запустить код и посмотреть результаты.
 
-
 1. Нажмите клавишу F5 или кнопку «Пуск» в Visual Studio, чтобы запустить программу.
 2. Если ваш документ имеет цифровую подпись, вы увидите данные подписи, напечатанные в консоли.
 
@@ -157,14 +150,3 @@ Aspose.Words для .NET поддерживает все версии докум
 ### Где я могу найти дополнительную документацию по Aspose.Words для .NET?
 
 Подробную документацию по Aspose.Words для .NET вы можете найти [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

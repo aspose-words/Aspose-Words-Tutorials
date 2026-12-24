@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words 中建立並設定 Word 文件的樣式
 Aspose.Words for .NET 讓開發人員能夠輕鬆地以程式設計方式建立、修改和設計 Word 文件。此範例示範了一種簡單但強大的方法來建立 Word 文件、套用「標題」段落樣式並將其儲存為 .docx 格式。無論您是建立文件自動化解決方案還是僅探索 Aspose.Words 功能，本指南都是一個完美的起點。請依照以下步驟開始在 .NET 中進行文件樣式設定！  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 1. 下載 Aspose.Words for .NET：  
    從 [Aspose.Words for .NET下載頁面](https://releases。aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words for .NET 讓開發人員能夠輕鬆地以程式設計方式建立�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

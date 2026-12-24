@@ -24,10 +24,6 @@ title: Jak uzyskać brakujące czcionki w Javie – przewodnik Aspose.Words
 url: /pl/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać brakujące czcionki w Javie – przewodnik Aspose.Words
 
 Czy kiedykolwiek otworzyłeś dokument Word w Javie i zobaczyłeś dziwne zamiany czcionek, zastanawiając się **jak uzyskać brakujące czcionki**? Nie jesteś pierwszy, który spotkał takie zaskoczenie. W wielu aplikacjach korporacyjnych ostrzeżenia o brakujących czcionkach mogą zepsuć wizualną wierność raportów, umów czy materiałów marketingowych.
@@ -257,8 +253,3 @@ Odpowiedzieliśmy na podstawowe pytanie **jak uzyskać brakujące czcionki** w �
 Kolejne kroki? Spróbuj osadzić zamienione czcionki bezpośrednio w dokumencie (`doc.getFontInfos().add(...)`), aby ostateczny plik był naprawdę samodzielny, lub zintegrować raport ostrzeżeń z panelem monitorującym. Możesz także zgłębić powiązane tematy, takie jak **document processing Java**, **Aspose.Words font substitution warning** i **Java LoadOptions warning callback**, aby pogłębić swoją wiedzę.
 
 Miłego kodowania i niech Twoje dokumenty zawsze renderują się z oczekiwanymi czcionkami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

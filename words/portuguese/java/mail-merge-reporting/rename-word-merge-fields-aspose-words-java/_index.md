@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como renomear campos de mesclagem do Word com Aspose.Words para Java: um guia para desenvolvedores
 
 ## Introdução
@@ -221,13 +214,3 @@ Renomear campos de mesclagem em documentos do Word usando o Aspose.Words para Ja
 - **Apoiar**: [Obter ajuda](https://forum.aspose.com/c/words/10)
 
 Seguindo este tutorial, você estará bem equipado para renomear campos de mesclagem em documentos do Word usando o Aspose.Words para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

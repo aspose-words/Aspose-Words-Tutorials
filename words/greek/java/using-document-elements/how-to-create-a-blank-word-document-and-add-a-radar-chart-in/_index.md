@@ -64,10 +64,6 @@ title: Πώς να δημιουργήσετε ένα κενό έγγραφο Wor
 url: /el/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα κενό έγγραφο Word και να προσθέσετε ένα ραδάριο γράφημα σε C#
 
 Αν χρειάζεστε **δημιουργήσετε ένα κενό έγγραφο Word** και να ενσωματώσετε ένα ραδάριο (ακτινικό) γράφημα, αυτό το tutorial παρέχει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να χρησιμοποιήσετε το Aspose.Words .NET για να δημιουργήσετε το αρχείο, να εισάγετε το γράφημα και να αποθηκεύσετε το αποτέλεσμα—όλα σε λίγα σύντομα βήματα.
@@ -271,8 +267,3 @@ class RadarChartDemo
 - [Εισαγωγή Στήλης Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Δημιουργία Scatter Γραφήματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Εισαγωγή Bubble Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

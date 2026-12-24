@@ -51,10 +51,6 @@ title: كيفية حفظ ملف docx كملف pdf باستخدام Asp
 url: /ar/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ docx كـ pdf باستخدام Aspose.Words مع تصدير الأشكال
 
 إذا كنت بحاجة إلى **حفظ docx كـ pdf** والحفاظ على كل شكل عائم في مكانه بالضبط، يوضح لك هذا الدليل العملية بالكامل. في نهاية البرنامج التعليمي ستتمكن من تحويل مستند Word إلى ملف PDF، وتصدير الأشكال بشكل صحيح، وفهم سبب أهمية كل إعداد.
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - [كيفية حفظ docx كـ pdf باستخدام Aspose.Words في Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [حفظ Word كـ PDF في C# – دليل كامل لتحويل DOCX إلى PDF مع تصدير الأشكال](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [حفظ docx كـ pdf واكتشاف الخطوط المفقودة باستخدام Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

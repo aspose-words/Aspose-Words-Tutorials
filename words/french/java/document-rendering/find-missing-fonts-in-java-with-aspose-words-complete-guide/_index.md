@@ -55,10 +55,6 @@ title: Trouver les polices manquantes en Java avec Aspose.Words – Guide comple
 url: /fr/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trouver les polices manquantes en Java avec Aspose.Words – Guide complet
 
 Vous êtes‑vous déjà demandé comment **trouver les polices manquantes** dans un document Word avant qu'il ne casse votre mise en page ? Vous n'êtes pas le seul—les développeurs rencontrent constamment des substitutions de polices silencieuses qui ruinent les PDF ou les rapports imprimés. La bonne nouvelle, c'est qu'Aspose.Words for Java vous fournit une API de diagnostic intégrée qui facilite la détection de ces polices manquantes.
@@ -199,8 +195,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Utiliser les polices dans Aspose.Words pour Java](/words/english/java/using-document-elements/using-fonts/)
 - [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & les paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

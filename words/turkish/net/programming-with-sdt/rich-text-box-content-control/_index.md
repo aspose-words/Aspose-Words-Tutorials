@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zengin Metin Kutusu İçerik Denetimi
 
 ## giriiş
@@ -129,15 +123,3 @@ Birden fazla oluşturabilirsiniz `StructuredDocumentTag` örnekleri seçin ve bu
 
 ### Mevcut belgeleri düzenlemek için Aspose.Words'ü kullanabilir miyim?
 Evet, Aspose.Words mevcut Word belgelerini açmanıza, değiştirmenize ve kaydetmenize, ayrıca SDT eklemenize veya güncellemenize olanak tanır.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

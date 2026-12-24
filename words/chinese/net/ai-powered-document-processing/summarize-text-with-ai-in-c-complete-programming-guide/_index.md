@@ -33,10 +33,6 @@ title: 使用 AI 在 C# 中进行文本摘要 – 完整编程指南
 url: /zh/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 AI 在 C# 中摘要文本 – 完整编程指南
 
 是否曾想过在不离开 IDE 的情况下 **summarize text with AI**？也许你手头有一堆 *.docx* 报告，需要快速生成执行摘要。好消息是，你可以全部在 C# 中完成——加载 Word 文档，调用 AI 摘要接口，打印整洁的五句概览。
@@ -294,8 +290,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

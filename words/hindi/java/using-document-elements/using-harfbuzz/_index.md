@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में HarfBuzz का उपयोग करना
-
 
 Aspose.Words for Java एक शक्तिशाली API है जो डेवलपर्स को Java अनुप्रयोगों में Word दस्तावेज़ों के साथ काम करने की अनुमति देता है। यह Word दस्तावेज़ों में हेरफेर करने और उन्हें बनाने के लिए विभिन्न सुविधाएँ प्रदान करता है, जिसमें टेक्स्ट शेपिंग भी शामिल है। इस चरण-दर-चरण ट्यूटोरियल में, हम Aspose.Words for Java में टेक्स्ट शेपिंग के लिए HarfBuzz का उपयोग करने का तरीका जानेंगे।
 
@@ -99,14 +92,3 @@ doc.save(outPath + "WorkingWithHarfBuzz.OpenTypeFeatures.pdf");
 आप Aspose.Words for Java के लिए विस्तृत दस्तावेज़ और संसाधन यहां पा सकते हैं [Aspose.Words API दस्तावेज़ीकरण](https://reference.aspose.com/words/java/).
 
 अब जब आपको Aspose.Words for Java में HarfBuzz का उपयोग करने की व्यापक समझ हो गई है, तो आप अपने Java अनुप्रयोगों में उन्नत टेक्स्ट शेपिंग सुविधाओं को शामिल करना शुरू कर सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

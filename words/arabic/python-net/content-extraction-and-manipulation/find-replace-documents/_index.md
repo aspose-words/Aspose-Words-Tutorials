@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات البحث والاستبدال المتقدمة في مستندات Word
-
 
 ## مقدمة إلى تقنيات البحث والاستبدال المتقدمة في مستندات Word
 
@@ -127,14 +120,3 @@ doc.save("path/to/save/document.docx")
 ### هل يمكنني استبدال النص مع متابعة التغييرات التي أجريتها؟
 
 نعم، يمكنك تتبع التغييرات باستخدام `revision` ميزة Aspose.Words. تتيح لك متابعة جميع التعديلات التي أجريتها على المستند.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

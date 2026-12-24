@@ -23,10 +23,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX‑ből – TXT‑re konvertálás
 url: /hu/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et DOCX‑ből – TXT‑re konvertálás
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX-et** egy Word *.docx* fájlból anélkül, hogy manuálisan megnyitnád a dokumentumot? Nem vagy egyedül. Sok projektben **docx‑t txt‑re kell konvertálni**, ki kell nyerni a nyers szöveget, és meg kell őrizni a makacs OfficeMath egyenleteket tiszta LaTeX‑ként vagy MathML‑ként.
@@ -191,8 +187,3 @@ Most megtanultuk, **hogyan exportáljunk LaTeX-et** egy DOCX fájlból, átalak�
 Készen állsz a következő kihívásra? Próbáld megcserélni `OfficeMathExportMode.MathML`‑re a MathML generálásához, vagy kombináld ezt a megközelítést egy kötegelt feldolgozóval, amely végigjár egy teljes mappát Word fájlokkal. A kapott `.txt`‑t akár egy statikus weboldalkészítőbe is betáplálhatod egy kereshető tudásbázis létrehozásához.
 
 Ha hasznosnak találtad ezt az útmutatót, adj neki egy csillagot a GitHub‑on, oszd meg egy kollégával, vagy hagyj alább egy megjegyzést a saját tippjeiddel. Boldog kódolást, és legyenek a LaTeX exportjaid mindig hibátlanok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

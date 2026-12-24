@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的多層清單格式
 
 ## 介紹
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### 我可以在其他文件格式（如 PDF）中建立多層清單嗎？
 是的，Aspose.Words 支援以各種格式儲存文檔，包括 PDF，並保持格式。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

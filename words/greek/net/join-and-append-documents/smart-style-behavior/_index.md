@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έξυπνη Συμπεριφορά Στυλ
 
 ## Εισαγωγή
@@ -138,15 +132,3 @@ builder.Document.Save(dataDir + "JoinAndAppendDocuments.SmartStyleBehavior.docx"
 
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Για οποιοδήποτε πρόβλημα, επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

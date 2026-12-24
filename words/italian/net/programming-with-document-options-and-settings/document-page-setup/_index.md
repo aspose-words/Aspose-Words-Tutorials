@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione pagina documento
 
 ## Introduzione
@@ -103,14 +97,3 @@ Supporta un'ampia gamma di lingue, comprese quelle asiatiche come il cinese e il
 
 ### Dove posso trovare una documentazione più dettagliata?
 È disponibile la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

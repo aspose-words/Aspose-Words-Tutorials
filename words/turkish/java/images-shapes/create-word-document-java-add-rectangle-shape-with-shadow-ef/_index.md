@@ -22,10 +22,6 @@ title: Java ile Word Belgesi Oluştur – Gölge Efektiyle Dikdörtgen Şekil Ek
 url: /tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word Belgesi Oluşturma – Gölge Efektli Dikdörtgen Şekli Ekleme
 
 Hiç **create word document java** oluşturup biraz daha şık bir görünüm elde etmek istediniz mi? Belki bir rapor üreticisi geliştiriyorsunuz ve sade bir sayfa yeterli gelmiyor. İyi haber? Aspose.Words for Java ile bir belgeye dikdörtgen şekil ekleyebilir, ona renk verebilir ve hatta hafif bir gölge de ekleyebilirsiniz—tek bir kaç satır kodla.
@@ -203,8 +199,3 @@ Artık **create word document java** için *add rectangle shape*, *set shape fil
 Sırada ne var? Birkaç şekli üst üste koymayı deneyin, farklı bir görsel his için `ShadowStyle.ETCHED` ile oynayın ya da tablo üretimiyle birleştirerek tam teşekküllü raporlar oluşturun. Olanaklar sadece hayal gücünüzle (ve belki Aspose lisans seviyenizle) sınırlı.
 
 Herhangi bir sorunla karşılaştıysanız ya da ek geliştirme fikirleriniz varsa aşağıya yorum bırakın. Mutlu kodlamalar ve Word belgelerinizi biraz daha az sıradan hâle getirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

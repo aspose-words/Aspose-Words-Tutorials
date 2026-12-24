@@ -50,10 +50,6 @@ title: Добавление Forms2OleControl в DOCX – Полное руков
 url: /ru/java/using-document-elements/add-forms2olecontrol-to-docx-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление Forms2OleControl в DOCX – Полное руководство по Aspose.Words
 
 Вы когда‑нибудь задумывались, как **add Forms2OleControl to DOCX** без лишних усилий? Вы не одиноки. Независимо от того, создаёте ли вы отчёт на основе шаблона или вам нужна кликабельная кнопка внутри файла Word, внедрение ActiveX‑контрола — это секретный ингредиент.
@@ -184,8 +180,3 @@ commandButton.setCaption("Accept Terms");
 - [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Добавление закладок в Word с Aspose.Words for Java – вставка, обновление, удаление](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

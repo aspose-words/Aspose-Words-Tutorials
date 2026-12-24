@@ -50,10 +50,6 @@ title: Jak ustawić cień w Aspose.Words – przykład w Pythonie
 url: /pl/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić cień w Aspose.Words – przykład w Pythonie
 
 Zastanawiałeś się kiedyś **jak ustawić cień** na kształcie Worda bez ręcznego otwierania dokumentu? Nie jesteś jedyny — wielu programistów napotyka ten problem przy automatyzacji raportów lub tworzeniu szablonów zgodnych z identyfikacją wizualną. Dobra wiadomość? Dzięki Aspose.Words for Python możesz dostosować cień kształtu, jego nieprzezroczystość, rozmycie i odległość w zaledwie kilku linijkach kodu.
@@ -263,8 +259,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 
 - [Jak wdrożyć komentarze i odpowiedzi w dokumentach Word przy użyciu Aspose.Words dla Pythona](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Jak zarządzać zmiennymi dokumentu przy użyciu Aspose.Words w Pythonie: kompletny przewodnik](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

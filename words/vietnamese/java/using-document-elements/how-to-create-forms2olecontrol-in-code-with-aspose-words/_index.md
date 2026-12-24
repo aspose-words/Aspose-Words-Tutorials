@@ -62,10 +62,6 @@ title: Cách tạo forms2olecontrol trong mã bằng Aspose.Words
 url: /vi/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo forms2olecontrol trong mã với Aspose.Words
 
 Nếu bạn cần **tạo forms2olecontrol trong mã**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng cách sử dụng API Aspose.Words .NET. Cho dù bạn đang tự động hoá một mẫu cần nút lệnh ActiveX hoặc chỉ muốn làm phong phú tài liệu Word một cách lập trình, các bước dưới đây bao gồm mọi thứ từ việc chèn điều khiển đến cấu hình giao diện của nó.
@@ -285,8 +281,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn chi tiết](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

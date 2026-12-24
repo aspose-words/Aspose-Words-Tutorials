@@ -57,10 +57,6 @@ title: Tworzenie wykresu radarowego w dokumencie Word – kompletny przewodnik C
 url: /pl/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tworzenie wykresu radarowego w dokumencie Word – kompletny przewodnik C#
 
 Jeśli potrzebujesz **create radar chart** w pliku Word, ten tutorial pokaże Ci dokładne kroki. Zobaczysz, jak **insert chart into word document** przy użyciu Aspose.Words, skonfigurujesz podziały osi i dodasz serie danych, aby wykres był gotowy do prezentacji.
@@ -220,8 +216,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstaw wykres obszarowy w dokumencie Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Utwórz wykres punktowy Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

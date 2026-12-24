@@ -23,10 +23,6 @@ title: Cách kiểm tra ngữ pháp trong C# bằng LLM cục bộ
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Ngữ Pháp trong C# Sử Dụng LLM Cục Bộ
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra ngữ pháp** trong một tài liệu Word mà không rời khỏi dự án C# của mình chưa? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên hỏi, “Liệu tôi có thể tự động kiểm tra lỗi chính tả bằng cùng một đoạn mã chạy chatbot không?” Câu trả lời ngắn gọn là có. Bằng cách tải một file DOCX, trích xuất văn bản và đưa nó cho một large language model (LLM) được lưu trữ cục bộ, bạn có thể nhận được các sửa lỗi ngữ pháp ngay lập tức và ghi kết quả đã được chỉnh sửa trở lại file.
@@ -275,8 +271,3 @@ Chắc chắn. Chỉ cần thay đổi URL endpoint và định dạng payload t
 ## Mẹo Chuyên Nghiệp & Thực Hành Tốt Nhất
 
 - **Cache client**: Việc tái sử dụng cùng một instance `HttpClient` tránh
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

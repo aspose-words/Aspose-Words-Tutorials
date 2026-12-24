@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định vị trí ở cấp độ trường
 
 ## Giới thiệu
@@ -108,14 +102,3 @@ Mặc dù bạn có thể sử dụng Aspose.Words cho .NET mà không cần gi�
 ### Làm thế nào để cập nhật thư viện Aspose.Words lên phiên bản mới nhất?
 
 Bạn có thể tải xuống phiên bản mới nhất của Aspose.Words cho .NET từ [trang tải xuống](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

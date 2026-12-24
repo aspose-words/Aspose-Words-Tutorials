@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ क्रमांकन पुनः आरंभ करें
 
 ## परिचय
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 यह कोड स्निपेट आयात करता है `Aspose.Words` नेमस्पेस, जो कोर डॉक्यूमेंट मैनिपुलेशन क्लासेस तक पहुँच प्रदान करता है। इसके अतिरिक्त, हम आयात करते हैं `Aspose.Words.Settings` नामस्थान, दस्तावेज़ व्यवहार को अनुकूलित करने के लिए विकल्प प्रदान करता है।
-
 
 अब, आइए अपने दस्तावेज़ों में पृष्ठ क्रमांकन को पुनः आरंभ करने में शामिल व्यावहारिक चरणों पर गौर करें:
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### मुझे आगे संसाधन या सहायता कहां मिल सकती है?
 
 Aspose एक व्यापक प्रलेखन पोर्टल प्रदान करता है [दस्तावेज़ लिंक](https://reference.aspose.com/words/net/) जो पेज नंबरिंग कार्यक्षमताओं और अन्य Aspose.Words सुविधाओं में गहराई से उतरता है। इसके अतिरिक्त, उनका सक्रिय मंच [सहायता लिंक](https://forum.aspose.com/c/words/8) डेवलपर समुदाय से जुड़ने और विशिष्ट चुनौतियों के संबंध में सहायता प्राप्त करने के लिए एक बेहतरीन मंच है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

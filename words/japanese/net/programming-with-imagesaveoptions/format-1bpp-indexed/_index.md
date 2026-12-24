@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォーマット 1Bpp インデックス
 
 ## 導入
@@ -100,15 +94,3 @@ Aspose.WordsはJPEG、BMP、TIFFなど様々な画像形式をサポートして
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントは [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

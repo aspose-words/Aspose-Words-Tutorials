@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neustartlistennummer
 
 ## Einführung
@@ -129,17 +123,3 @@ Tatsächlich! Jede Listenebene kann eigene Formatierungseinstellungen wie Schrif
 ### Was ist, wenn ich die Nummerierung einer vorherigen Liste fortsetzen und nicht neu starten möchte?
 
 Wenn Sie die Nummerierung fortsetzen möchten, müssen Sie keine Kopie der Liste erstellen. Fügen Sie einfach weiterhin Elemente zur ursprünglichen Liste hinzu.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

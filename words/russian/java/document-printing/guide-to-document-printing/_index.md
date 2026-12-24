@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по печати документов
-
 
 ## Введение
 
@@ -181,8 +174,6 @@ try {
 
 ### Интеграция печати документов в приложения Java
 
-
-
 Разработчики могут интегрировать печать документов в свои приложения Java, упрощая для пользователей создание печатных копий важных документов.
 
 ### Автоматическая печать документов
@@ -214,13 +205,3 @@ Aspose.Words для Java позволяет указать страницы ил
 ### Поддерживает ли Aspose.Words для Java двустороннюю печать?
 
 Да, Aspose.Words для Java предоставляет возможности двусторонней печати, позволяя печатать на обеих сторонах листа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1670
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Pclsaveoptions
 
 Учебники Aspose.Words для .NET проведут вас через основные функции и методы обработки слов с помощью Aspose.Words в среде .NET. Один из этих учебников фокусируется на обработке слов с помощью PclSaveOptions. В этом учебнике показано, как использовать PclSaveOptions для преобразования документов Word в PCL (Printer Command Language), сохраняя форматирование и элементы документа. Вы узнаете, как настраивать параметры сохранения, указывать формат вывода и управлять расширенными настройками для достижения оптимальных результатов.
@@ -23,14 +17,3 @@
 | Название | Описание |
 | --- | --- |
 | [Растеризация преобразованных элементов](./rasterize-transformed-elements/) | Узнайте, как растеризовать преобразованные элементы при конвертации документов Word в формат PCL с помощью Aspose.Words для .NET. Пошаговое руководство включено. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 如何在 C# 中使用 Aspose.Words 建立空白文件並加入圖形
 url: /zh-hant/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Words 建立空白文件並加入圖形
 
 如果您需要 **create blank document** 並以圖形填充它，本指南將精確說明操作步驟。您將會看到如何 **insert rectangle shape**、加入其他繪圖物件，然後 **group multiple shapes**，使它們如同單一單位般運作。
@@ -183,8 +179,3 @@ class Program
 - [在 Word 文件中使用 Aspose.Words for .NET 建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
 - [在 Word 文件中使用 Aspose.Words for .NET 插入圖形](/words/english/net/working-with-shapes/insert-shape/)
 - [使用 Aspose.Words 建立空白 Word 文件 – 步驟指南](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

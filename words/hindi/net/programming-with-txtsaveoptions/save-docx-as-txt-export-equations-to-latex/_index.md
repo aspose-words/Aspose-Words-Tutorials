@@ -22,10 +22,6 @@ title: docx को txt के रूप में सहेजें – सम�
 url: /hi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **docx को txt के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि अंदर का गणित गड़बड़ हो जाएगा? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे Word फ़ाइलों से साधारण टेक्स्ट निकालने की कोशिश करते हैं जिनमें Office Math ऑब्जेक्ट होते हैं। अच्छी खबर? कुछ ही C# लाइनों और सही विकल्पों के साथ, आप **समीकरणों को LaTeX में बदल सकते** हैं जबकि दस्तावेज़ का बाकी हिस्सा सामान्य टेक्स्ट बन जाता है।
@@ -218,8 +214,3 @@ class Program
 अब क्या करें? उत्पन्न `.txt` को ऐसे Markdown प्रोसेसर में पाइप करें जो LaTeX समझता हो, या LaTeX स्निपेट्स को वैज्ञानिक प्रकाशन पाइपलाइन में फीड करें। आप समान विकल्प ऑब्जेक्ट्स का उपयोग करके अन्य एक्सपोर्ट फॉर्मेट (HTML, PDF) के साथ भी प्रयोग कर सकते हैं—Aspose इसे बेहद आसान बनाता है।
 
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। Happy coding, और Word को साफ़, खोजने योग्य साधारण टेक्स्ट में बदलने की सरलता का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

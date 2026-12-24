@@ -63,10 +63,6 @@ title: Java'da docx'i pdf'ye dönüştürün ve PDF/UA oluşturun
 url: /tr/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'yi Java'da pdf'ye dönüştür ve PDF/UA oluştur
 
 If you need to **docx'yi pdf'ye dönüştür** and guarantee that the resulting file meets PDF/UA 1.0 accessibility standards, you’ve come to the right place. In this tutorial we’ll walk through a complete, ready‑to‑run Java example that **erişilebilir bir PDF oluşturur**, **Word belgesini PDF olarak kaydeder**, and shows how to **docx'yi pdf'ye dışa aktar** with just a few lines of code. You’ll also learn why each setting matters for users who rely on assistive technologies.
@@ -261,9 +257,3 @@ C: Evet, Aspose.Words, gerekli erişilebilirlik etiketlerini eklerken yazı tipl
 - [Word'ü PDF'ye Dönüştürmek İçin Adım Adım Erişilebilir PDF Oluşturma Rehberi](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [Erişilebilir PDF Oluşturma İçin Docx'ten Pdf'ye Dışa Aktarma Tam Kılavuzu](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Aspose Java ile Word'den Erişilebilir PDF Oluşturma](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: C#'ta Grafikler İçin Özel Veri Etiketi Yerleşimi
 url: /tr/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Grafikler için Özel Veri Etiketi Yerleşimi
 
 **Custom Data‑Label Placement for Charts** size Word belgesi içindeki bir grafikte her etiketin tam olarak nerede görüneceğini kontrol etmenizi sağlar. Bu öğreticide C# ve Aspose.Words chart API'si kullanarak her dilimin veri etiketlerini ortalamayı öğreneceksiniz.
@@ -213,14 +209,8 @@ Sonraki adımda, `InsideEnd` veya `OutsideEnd` gibi diğer **chart data label po
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Grafik Veri Etiketini Özelleştir](/words/english/net/programming-with-charts/chart-data-label/)
 - [Grafikteki Veri Etiketinin Sayısını Biçimlendir](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

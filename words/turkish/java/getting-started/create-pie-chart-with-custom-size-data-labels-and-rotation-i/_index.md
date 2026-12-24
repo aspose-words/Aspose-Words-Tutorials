@@ -66,10 +66,6 @@ title: Java'da özel boyut, veri etiketleri ve döndürme ile pasta grafiği olu
 url: /tr/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Özel Boyut, Veri Etiketleri ve Döndürme ile Pasta Grafiği Oluşturma
 
 Java'da **create pie chart** ihtiyacınız varsa, bu kılavuz sizi tüm süreç boyunca yönlendirecek. **set chart size**, **show percentages pie chart**, **data labels pie chart** eklemeyi ve **rotate pie chart slice** yaparak ilk dilimin 45 derece açıyla başlamasını öğreneceksiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Word'de pasta grafiği ekleme – veri etiketi yüzde ekleme](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Java'da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Java'da Pasta Grafiği Ekle – Patlatma, Döndürme ve Dilimleri Vurgulama](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

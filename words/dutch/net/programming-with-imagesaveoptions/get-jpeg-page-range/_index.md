@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jpeg-paginabereik ophalen
 
 ## Invoering
@@ -92,14 +86,3 @@ U moet hiervoor een apart voorvertoningsmechanisme implementeren, aangezien Aspo
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Words?
 U kunt een verzoek indienen [tijdelijke licentie hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

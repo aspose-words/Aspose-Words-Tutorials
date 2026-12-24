@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 組合框內容控件
 
 ## 介紹
@@ -122,14 +116,3 @@ Aspose.Words for .NET 是一個功能強大的函式庫，可以透過程式處�
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？
 如需詳細文檔，請訪問 [Aspose.Words for .NET 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

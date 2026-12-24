@@ -22,10 +22,6 @@ title: Word を LaTeX に変換 – Office Math を LaTeX にエクスポート�
 url: /ja/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to LaTeX – Full C# Walkthrough
 
 Word を LaTeX に **変換したい** が「Office Math」の部分でつまずいたことはありませんか？ あなただけではありません。多くの開発者が .docx ファイルから LaTeX ソースへ移行する際、数式を保持できずに壁にぶつかります。朗報です！数行の C# と Aspose.Words を使えば、手動でコピー＆ペーストすることなく、プロセス全体を自動化できます。
@@ -202,8 +198,3 @@ Aspose.Words を使って **how to convert Word to LaTeX** する方法と、`.d
 次のステップに進みませんか？生成した `.txt` を LaTeX テンプレートに流し込み、`pdflatex` で PDF を自動コンパイルしたり、`SaveFormat.Pdf` でワンクリック PDF エクスポートを試したりしてください。堅実なライブラリと明確な変換戦略があれば、可能性は無限です。
 
 Happy coding, and may your equations always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

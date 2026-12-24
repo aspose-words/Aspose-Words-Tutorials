@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รหัสรั้วกั้น
 
 ## การแนะนำ
@@ -117,14 +111,3 @@ Aspose.Words เป็นผลิตภัณฑ์เชิงพาณิช�
 
 ### Aspose.Words มีฟีเจอร์อื่น ๆ อะไรอีกบ้าง?
 Aspose.Words มีคุณสมบัติมากมาย เช่น การแปลงเอกสาร การสร้างเอกสารตามเทมเพลต การสร้างรายงาน และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

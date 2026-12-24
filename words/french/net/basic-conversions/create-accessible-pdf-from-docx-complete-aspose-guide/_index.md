@@ -24,10 +24,6 @@ title: Créer un PDF accessible à partir de DOCX – Guide complet d'Aspose
 url: /fr/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF accessible à partir de DOCX – Guide complet Aspose
 
 Vous avez déjà eu besoin de **créer un PDF accessible** à partir d'un document Word mais vous ne saviez pas quels paramètres activer ? Vous n'êtes pas le seul. L'accessibilité n'est pas seulement un mot à la mode ; c'est une exigence légale et éthique pour de nombreuses industries. La bonne nouvelle ? Avec Aspose.Words, vous pouvez transformer un `.docx` en un fichier conforme PDF/UA‑2 en quelques lignes de C#.
@@ -223,8 +219,3 @@ Des questions sur des cas particuliers ou besoin d'aide pour déboguer un docume
 ![Exemple de création de PDF accessible montrant l'arbre de balises PDF/UA‑2 dans Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="exemple de création de pdf accessible"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

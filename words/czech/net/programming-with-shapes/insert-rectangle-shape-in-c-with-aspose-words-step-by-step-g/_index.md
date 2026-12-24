@@ -63,10 +63,6 @@ title: Vložení obdélníkového tvaru v C# s Aspose.Words – krok za krokem
 url: /cs/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obdélníkového tvaru v C# s Aspose.Words – krok za krokem průvodce
 
 Pokud potřebujete **vložit obdélníkový tvar** do dokumentu Word z C#, tento průvodce vám ukáže přesně, jak na to. Uvidíte, jak nastavit barvu výplně, skrýt tvar, aby se neobjevil v konečném rozvržení, a jak soubor uložit – vše pomocí několika řádků kódu.
@@ -276,8 +272,3 @@ Neváhejte přizpůsobit kód svému projektu a dejte nám vědět v komentář�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

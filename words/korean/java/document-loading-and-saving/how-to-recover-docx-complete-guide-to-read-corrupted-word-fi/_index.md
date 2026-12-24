@@ -23,10 +23,6 @@ title: docx 복구 방법 – 손상된 워드 파일 읽기 완전 가이드
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 복구 방법 – 손상된 Word 파일 읽기 완전 가이드
 
 열리지 않는 **how to recover docx** 파일을 궁금해 본 적 있나요? 우리 모두에게 일어날 수 있습니다—예를 들어 저장 중 전원 장애가 발생하거나 네트워크 오류가 발생해 Word 문서가 손상된 상태가 될 수 있습니다. 좋은 소식은 파일을 버릴 필요가 없으며, 프로그래밍 방식으로 손상된 Word 파일을 읽고 아직 복구 가능한 부분을 추출할 수 있다는 것입니다.
@@ -183,8 +179,3 @@ Recovered document saved to: YOUR_DIRECTORY/Recovered.docx
 다음은? 고처리량 배치 작업에서 `RecoveryMode.RECOVER_WITH_WARNINGS`를 `RECOVER_SILENTLY`로 교체해 보거나, `doc.getText()`를 사용해 순수 텍스트만 추출해 실험해 보세요. 또한 복구된 문서를 PDF 또는 HTML로 변환하는 것도 탐색해 볼 수 있습니다—두 경우 모두 Aspose.Words의 한 줄 호출로 가능합니다.
 
 Word 문서 복구에 대해 더 궁금한 점이 있거나 암호화된 파일 처리 방법을 보고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

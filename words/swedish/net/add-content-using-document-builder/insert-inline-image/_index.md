@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga inbäddad bild i Word-dokument med Aspose.Words
 Det här exemplet visar hur man infogar en inbäddad bild i ett Word-dokument med hjälp av Aspose.Words-biblioteket för .NET. Genom att använda `DocumentBuilder` I klassen kan du enkelt placera och infoga bilder vid markörens aktuella position i dokumentet. Den här guiden ger en enkel implementering som hjälper dig att komma igång med bildhantering i Word-dokument.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-inline-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Installera Aspose.Words för .NET:
    - Använd NuGet-pakethanteraren i Visual Studio.
@@ -38,17 +26,6 @@ Det här exemplet visar hur man infogar en inbäddad bild i ett Word-dokument me
      using Aspose.Words.Drawing;
      ```
 
-
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

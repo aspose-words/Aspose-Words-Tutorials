@@ -24,10 +24,6 @@ title: Сохранить docx как txt и экспортировать ура
 url: /ru/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt и экспортировать уравнения Word в LaTeX
 
 Когда‑то вам **нужно было сохранить docx как txt**, но при этом сохранить те назойливые уравнения Word? Вы не одиноки в этом вопросе. Во многих конвейерах автоматизации требуется дамп простого текста для последующей обработки, однако уравнения должны выжить — желательно в виде LaTeX, чтобы их можно было отобразить позже.
@@ -185,8 +181,3 @@ File.WriteAllText(outputPath, txt);
 * Автоматизировать пакетные конверсии в папке с документами.  
 
 Экспериментируйте с дополнительными настройками, показанными выше, и оставляйте комментарии, если столкнётесь с проблемами. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Word-Dokument mit benutzerdefinierten Tabellenrändern und Schattierungen
 
 Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument erstellen, das eine Tabelle mit benutzerdefinierten Rahmen- und Schattierungsstilen für die Zellen enthält. Sie lernen, ein Dokument zu initialisieren, Tabellenrahmen festzulegen, Hintergrundfarben auf einzelne Zellen anzuwenden und das Dokument im DOCX-Format zu speichern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 1. Laden Sie Aspose.Words für .NET herunter: Besuchen Sie die [Aspose-Website](https://www.aspose.com) und laden Sie die neueste Version von Aspose.Words für .NET herunter.
 2. Referenz hinzufügen: Fügen Sie in Ihrem .NET-Projekt eine Referenz auf die DLL-Datei Aspose.Words hinzu.
@@ -43,12 +31,3 @@ Dieses Beispiel zeigt, wie Sie mit Aspose.Words für .NET ein Word-Dokument erst
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,23 +53,11 @@ og_description: Thêm một biểu đồ cột đã chuẩn bị sẵn vào tài
 og_image_alt: Ảnh chụp màn hình hiển thị tài liệu Word với biểu đồ cột mẫu được chèn bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn biểu đồ cột mẫu vào tài liệu Word bằng Aspose.Words
 Hướng dẫn này sẽ đưa bạn qua quá trình tạo một tài liệu Word mới và chèn một biểu đồ cột mặc định bằng DocumentBuilder.InsertChart. Bạn cũng sẽ thấy cách lấy đối tượng Chart được nhúng để thao tác thêm. Cuối cùng, hướng dẫn chỉ cách lưu tài liệu dưới dạng tệp .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: Chỉ cần thay thế `ChartType.Column` bằng một giá trị enum khác 
 
 **Q: Tôi có cần gọi phương thức bổ sung nào để nhúng biểu đồ trước khi lưu tài liệu không?**  
 A: Không — `docBuilder.InsertChart` tự động nhúng biểu đồ vào một `Shape`; việc gọi `wordDoc.Save` sẽ ghi biểu đồ cùng với tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

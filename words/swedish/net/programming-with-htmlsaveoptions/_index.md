@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Htmlsaveoptions
 
 Aspose.Words för .NET är ett kraftfullt bibliotek för att manipulera och generera Word-dokument i .NET-applikationer. Handledningarna på referenswebbplatsen Aspose.Words för .NET är en värdefull resurs för utvecklare som vill bemästra detta bibliotek och utnyttja dess funktionalitet fullt ut.
@@ -33,14 +27,3 @@ Oavsett om du vill konvertera Word-dokument till HTML för visning på webben, b
 | [Exportera Cid-URL:er för MHTML-resurser](./export-cid-urls-for-mhtml-resources/) | Lär dig hur du exporterar Cid-URL:er för MHTML-resurser med Aspose.Words för .NET i den här steg-för-steg-handledningen. Perfekt för utvecklare på alla nivåer. |
 | [Lös upp typsnittsnamn](./resolve-font-names/) Lär dig hur du tolkar teckensnittsnamn i Word-dokument när du konverterar till HTML med Aspose.Words för .NET. Steg-för-steg-guide med detaljerade förklaringar. |
 | [Exportera textinmatningsfält som text](./export-text-input-form-field-as-text/) | Lär dig hur du exporterar textinmatningsfält som vanlig text med Aspose.Words för .NET med den här omfattande steg-för-steg-guiden. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

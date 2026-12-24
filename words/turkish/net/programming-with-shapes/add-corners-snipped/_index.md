@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Köşeler Kesildi Ekle
 
 ## giriiş
@@ -106,14 +100,3 @@ Kesinlikle! Aspose.Words çeşitli şekilleri destekler. Sadece şunu değiştir
 
 ### Aspose.Words diğer formatlarla uyumlu mudur?
 Evet, Aspose.Words DOCX, PDF, HTML ve daha fazlası dahil olmak üzere birden fazla belge biçimini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

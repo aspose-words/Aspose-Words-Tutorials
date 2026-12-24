@@ -23,10 +23,6 @@ title: Simpan docx sebagai txt – Panduan Cepat untuk Pengembang C#
 url: /id/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Tutorial C# Lengkap
 
 Pernah membutuhkan untuk **save docx as txt** tetapi tidak yakin bagaimana menjaga persamaan tetap utuh? Anda tidak sendirian. Dalam banyak pipeline otomatisasi kami harus **convert Word to txt** sambil mempertahankan markup matematika, dan trik salin‑tempel biasa tidak cukup.  
@@ -176,8 +172,3 @@ Apa selanjutnya?
 Silakan bereksperimen dengan pengaturan `TxtSaveOptions` untuk menyesuaikan encoding, pemisah baris, atau bahkan delimiter khusus. Dan jika Anda menemui masalah, forum komunitas Aspose adalah tempat yang tepat untuk meminta bantuan.
 
 Selamat coding, semoga ekspor teks Anda bersih dan persamaan Anda terrender dengan indah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

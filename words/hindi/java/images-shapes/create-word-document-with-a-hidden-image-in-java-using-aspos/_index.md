@@ -33,10 +33,6 @@ title: Aspose.Words का उपयोग करके जावा में �
 url: /hi/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Words का उपयोग करके छिपी हुई छवि के साथ वर्ड दस्तावेज़ बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **create word document** बनाना है, तो Aspose.Words for Java इसे सरल बनाता है। यह ट्यूटोरियल दिखाता है **how to hide image**, **add image word**, और **insert hidden picture** को एक ही दस्तावेज़ में जोड़ते हुए लेआउट को साफ़ रखता है।
@@ -179,8 +175,3 @@ Word शब्दावली में, चित्र और ड्रॉइ�
 - [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [वर्ड दस्तावेज़ में फ्लोटिंग इमेज डालें](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [जावा में वर्ड दस्तावेज़ बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

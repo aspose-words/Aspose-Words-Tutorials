@@ -42,10 +42,6 @@ title: Aspose.Words에서 글꼴 대체 처리 – 완전 프로그래밍 가이
 url: /ko/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 글꼴 대체 처리 – 완전한 프로그래밍 가이드
 
 Word 문서가 서버에 설치되지 않은 글꼴을 참조할 때 **글꼴 대체를 어떻게 처리할지** 궁금하셨나요? 여러분만 그런 것이 아닙니다. 인보이스 생성기나 자동 보고서 서비스와 같은 실제 애플리케이션에서는 누락된 글꼴 때문에 레이아웃이 깨지는 경우가 많습니다.  
@@ -262,8 +258,3 @@ public class DocumentController : ControllerBase
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

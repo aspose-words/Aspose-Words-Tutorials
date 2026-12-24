@@ -56,10 +56,6 @@ title: Επεξεργασία εγγράφου Word προγραμματιστι
 url: /el/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εγγράφου Word προγραμματιστικά και προσθήκη κουμπιού εντολής
 
 Αν χρειάζεστε να **επεξεργαστείτε ένα έγγραφο Word προγραμματιστικά**, ο πιο γρήγορος τρόπος είναι να χρησιμοποιήσετε το Aspose.Words API. Αυτό το tutorial σας δείχνει ακριβώς **πώς να προσθέσετε κουμπιά** ελέγχου, να ρυθμίσετε τη λεζάντα τους και **να ορίσετε το όνομα του κουμπιού εντολής** ώστε το έγγραφο να λειτουργεί ως απλή φόρμα. Στο τέλος θα έχετε ένα πλήρως επεξεργάσιμο *.docx* που περιέχει ένα λειτουργικό κουμπί εντολής έτοιμο για επεξεργασία downstream.
@@ -256,8 +252,3 @@ public class WordButtonDemo {
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

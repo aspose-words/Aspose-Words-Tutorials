@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της κατακόρυφης και οριζόντιας συγχώνευσης κελιών σε πίνακες με το Aspose.Words Java
 
 ## Εισαγωγή
@@ -197,13 +190,3 @@ A2: Το Aspose.Words χειρίζεται τη μορφοποίηση με συ
 
 **Ε3: Υπάρχουν περιορισμοί στη συγχώνευση κελιών με εικόνες ή σύνθετο περιεχόμενο;**
 A3: Το βασικό κείμενο λειτουργεί άψογα, αλλά βεβαιωθείτε ότι τυχόν σύνθετα στοιχεία διατηρούν τη μορφή τους κατά τη διάρκεια της διαδικασίας συγχώνευσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

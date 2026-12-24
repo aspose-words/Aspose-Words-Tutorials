@@ -59,10 +59,6 @@ title: Word opslaan als PDF – Genereer toegankelijke PDF/A‑2U met Aspose.Wor
 url: /nl/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Toegankelijke PDF/A‑2U genereren met Aspose.Words
 
 Heb je ooit **Word als PDF opslaan** moeten, maar ook willen garanderen dat het resulterende bestand voldoet aan toegankelijkheidsnormen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze ontdekken dat een gewone PDF niet voldoende is voor schermlezers of juridische archivering.  
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

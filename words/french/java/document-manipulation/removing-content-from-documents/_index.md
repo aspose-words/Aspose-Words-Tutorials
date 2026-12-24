@@ -11,12 +11,6 @@ url: /fr/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer les pieds de page des documents Word avec Aspose.Words pour Java
 
 ## Introduction à Aspose.Words pour Java
@@ -143,11 +137,3 @@ Nous avons couvert tout ce qu’il faut savoir pour **supprimer les pieds de pag
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

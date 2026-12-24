@@ -47,10 +47,6 @@ title: Üres Word-dokumentum létrehozása parancsgombbal – lépésről‑lép
 url: /hu/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása parancsgombbal – lépésről‑lépésre útmutató
 
 Ha **create blank word document**-ra van szükséged, amely interaktív gombot tartalmaz, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni az Aspose.Words for .NET segítségével. Megtanulod, hogyan **insert command button**, hogyan állíthatod be a megjelenését, és hogyan teheted kattinthatóvá – mindezt néhány C# sorban.
@@ -229,8 +225,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word dokumentum létrehozása az Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

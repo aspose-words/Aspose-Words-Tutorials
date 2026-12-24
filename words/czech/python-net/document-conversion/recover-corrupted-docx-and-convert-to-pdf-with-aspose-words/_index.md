@@ -66,10 +66,6 @@ title: Obnovte poškozený DOCX a převěďte jej do PDF pomocí Aspose.Words (P
 url: /cs/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený DOCX a převést do PDF pomocí Aspose.Words (Python)
 
 Už jste někdy potřebovali **obnovit poškozené DOCX** soubory, které se odmítají otevřít ve Wordu? Nejste sami — poškozené dokumenty se objevují častěji, než bychom chtěli, zejména při práci s automatizovanými pipeline nebo nahráváním uživatelských souborů. V tomto tutoriálu vám ukážeme, jak zachránit poškozený DOCX, poté **převést DOCX do PDF**, **přidat stín k tvaru**, **uložit DOCX jako Markdown** a nakonec **exportovat rovnice do LaTeXu** — vše pomocí jediného, úhledného Python skriptu.
@@ -303,8 +299,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Obnovit poškozený DOCX a převést Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Jak exportovat LaTeX z Wordu: převést DOCX do Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

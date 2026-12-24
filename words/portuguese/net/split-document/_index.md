@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Divisão de documentos do Word
 
 Dividir Documento é um recurso abrangente que explica como dividir um documento em partes separadas usando a biblioteca Aspose.Words para .NET. Os tutoriais fornecem explicações detalhadas passo a passo, exemplos completos de código-fonte e dicas práticas para dividir um documento de acordo com diferentes condições, como número de páginas, seções, parágrafos, etc. Este recurso é essencial para desenvolvedores que desejam automatizar o processo de divisão de documentos grandes e simplificar o gerenciamento de partes individuais. Com o Aspose.Words para .NET, você pode extrair, salvar e manipular facilmente diferentes partes de um documento, melhorando significativamente a eficiência e a flexibilidade do seu fluxo de trabalho de processamento de documentos.
@@ -27,13 +21,3 @@ Dividir Documento é um recurso abrangente que explica como dividir um documento
 | [Mesclar documentos](./merge-documents/) | Guia passo a passo para explicar o código-fonte C# do recurso Mesclar documentos do Aspose.Words para .NET |
 | [Dividir documento do Word por intervalo de páginas](./by-page-range/) | Aprenda a dividir um documento do Word por intervalo de páginas usando o Aspose.Words para .NET com nosso guia passo a passo detalhado. Perfeito para desenvolvedores. |
 | [Criar PDF a partir de Páginas – Guia de Extração de Páginas Específicas](./create-pdf-from-pages-extract-specific-pages-guide/) | Aprenda a extrair páginas específicas de um PDF usando Aspose.PDF para .NET com este guia passo a passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

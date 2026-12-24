@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Переместить в ячейку таблицы в документе Word
 
 ## Введение
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### Как сохранить измененный документ?
 Используйте `Save` Метод `Document` class для сохранения изменений. Например: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

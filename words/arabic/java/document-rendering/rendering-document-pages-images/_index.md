@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض صفحات المستندات كصور
-
 
 ## مقدمة إلى Aspose.Words للغة Java
 
@@ -101,14 +94,3 @@ for (int pageIndex = 0; pageIndex < doc.getPageCount(); pageIndex++) {
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 للحصول على توثيق شامل وأمثلة، قم بزيارة مرجع واجهة برمجة التطبيقات Aspose.Words for Java على [هنا](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

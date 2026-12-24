@@ -51,10 +51,6 @@ title: Pythonでシェイプに影を追加 – 完全なAspose.Wordsチュー�
 url: /ja/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でシェイプに影を追加 – 完全な Aspose.Words チュートリアル
 
 Aspose.Words for Python でドキュメントを生成する際に **シェイプに影を追加** する方法を考えたことがありますか？ あなただけではありません。レポートテンプレート、マーケティングフライヤー、技術図などを作成する場合、さりげない影が矩形を際立たせ、よりプロフェッショナルに見せます。  
@@ -225,8 +221,3 @@ print(f"✅ PDF generated: {output}")
 
 - [Python で Aspose.Words ライセンスを設定](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Aspose.Words を使用して Word に矩形シェイプを作成 – 手順別ガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

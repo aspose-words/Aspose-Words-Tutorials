@@ -24,10 +24,6 @@ title: Zapisz Word jako Markdown – Kompletny przewodnik C# po eksporcie obraz�
 url: /pl/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako Markdown – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **zapisz Word jako markdown**, ale nie byłeś pewien, jak zachować obrazy? Nie jesteś sam. Wielu programistów napotyka problem, gdy próbują przekonwertować plik DOCX na markdown i jednocześnie chcą, aby oryginalne obrazy wyświetlały się poprawnie.  
@@ -249,8 +245,3 @@ Omówiliśmy właśnie, jak **zapisz Word jako markdown**, zachowując każdy ob
 Od tego momentu możesz rozwijać projekt — np. generować blog statyczny, przekazywać markdown do generatora dokumentacji lub integrować konwersję w pipeline CI. Jeśli potrzebujesz **convert docx to markdown** w locie dla dziesiątek plików, po prostu otocz kod pętlą i gotowe.
 
 Masz więcej pytań dotyczących Aspose.Words, obsługi tabel lub dostosowywania składni markdown? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

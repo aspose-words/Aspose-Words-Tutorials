@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování a kontrola revizí dokumentů
-
 
 Revize a sledování dokumentů jsou klíčovými aspekty prostředí pro spolupráci. Aspose.Words pro Python poskytuje výkonné nástroje pro usnadnění efektivního sledování a kontroly revizí dokumentů. V této komplexní příručce se krok za krokem podíváme, jak toho pomocí Aspose.Words pro Python dosáhnout. Na konci tohoto tutoriálu budete mít důkladné znalosti o tom, jak integrovat funkce sledování revizí do vašich aplikací v Pythonu.
 
@@ -131,14 +124,3 @@ Ano, historie revizí se zachovává i při převodu dokumentu do různých form
 ### Jak mohu programově přijmout nebo odmítnout revize?
 
 Kolekci revizí můžete iterovat a programově každou revizi přijmout nebo odmítnout pomocí funkcí API Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

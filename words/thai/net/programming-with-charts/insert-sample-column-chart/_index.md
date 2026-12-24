@@ -48,23 +48,11 @@ og_description: เพิ่มแผนภูมิคอลัมน์สำ�
 og_image_alt: ภาพหน้าจอแสดงเอกสาร Word ที่มีแผนภูมิคอลัมน์ตัวอย่างแทรกด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแผนภูมิคอลัมน์ตัวอย่างในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้พาคุณผ่านขั้นตอนการสร้างเอกสาร Word ใหม่และแทรกแผนภูมิคอลัมน์เริ่มต้นด้วย DocumentBuilder.InsertChart คุณจะได้เรียนรู้วิธีดึงอ็อบเจ็กต์ Chart ที่ฝังอยู่เพื่อการจัดการต่อไป และในที่สุดคำแนะนำจะแสดงวิธีบันทึกเอกสารเป็นไฟล์ .docx
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -104,12 +92,3 @@ A: เพียงเปลี่ยน `ChartType.Column` เป็นค่า
 
 **Q: ฉันต้องเรียกเมธอดเพิ่มเติมใดเพื่อฝังแผนภูมิก่อนบันทึกเอกสารหรือไม่?**  
 A: ไม่—`docBuilder.InsertChart` จะฝังแผนภูมิลงใน `Shape` โดยอัตโนมัติ; การเรียก `wordDoc.Save` จะบันทึกแผนภูมิพร้อมกับเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

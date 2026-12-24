@@ -55,10 +55,6 @@ title: Python을 사용해 Word 문서에서 접근 가능한 PDF 만들기
 url: /ko/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Word 문서에서 접근 가능한 PDF 만들기
 
 Microsoft Word에서 **접근 가능한 PDF** 파일을 만들어야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. **convert docx to pdf**, **save word as pdf**, 그리고 **add accessibility to pdf**를 단일 라이브러리 호출로 수행하는 방법을 배울 수 있습니다.
@@ -204,7 +200,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명이 포함된 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
@@ -212,8 +207,3 @@ if __name__ == "__main__":
 - [DOCX에서 접근 가능한 PDF 만들기 – 전체 Aspose 가이드](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [DOCX에서 접근 가능한 PDF 만들기 – 전체 가이드](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [접근 가능한 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

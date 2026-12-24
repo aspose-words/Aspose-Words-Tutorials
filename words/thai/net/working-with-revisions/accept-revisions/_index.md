@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยอมรับการแก้ไข
 
 ## การแนะนำ
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithRevisions.AcceptRevisions.docx");
 ### ฉันสามารถดาวน์โหลด Aspose.Words สำหรับ .NET ได้ที่ไหน
 
 คุณสามารถดาวน์โหลด Aspose.Words สำหรับ .NET ได้จาก [ลิงค์ดาวน์โหลด](https://releases-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

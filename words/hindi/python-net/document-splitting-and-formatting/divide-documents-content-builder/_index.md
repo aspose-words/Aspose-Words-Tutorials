@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सटीकता के लिए कंटेंट बिल्डर के साथ दस्तावेजों को विभाजित करना
-
 
 Aspose.Words for Python Word दस्तावेज़ों के साथ काम करने के लिए एक मज़बूत API प्रदान करता है, जिससे आप विभिन्न कार्यों को कुशलतापूर्वक कर सकते हैं। एक आवश्यक विशेषता Content Builder के साथ दस्तावेज़ों को विभाजित करना है, जो आपके दस्तावेज़ों में सटीकता और संगठन प्राप्त करने में मदद करता है। इस ट्यूटोरियल में, हम Content Builder मॉड्यूल का उपयोग करके दस्तावेज़ों को विभाजित करने के लिए Aspose.Words for Python का उपयोग करने का तरीका जानेंगे।
 
@@ -110,15 +103,3 @@ for section in sections:
 
 ### मैं दस्तावेज और डाउनलोड कहां से प्राप्त कर सकता हूं?
 दौरा करना [पायथन दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/python-net/) और लाइब्रेरी को यहाँ से डाउनलोड करें [Aspose.Words पायथन रिलीज़](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

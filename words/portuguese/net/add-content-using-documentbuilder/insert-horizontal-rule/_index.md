@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir régua horizontal em documento do Word
 
 ## Introdução
@@ -134,14 +128,3 @@ O [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) é u
 ### Como posso obter suporte se tiver problemas?
 
 Você pode obter suporte visitando o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

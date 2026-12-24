@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 操作 Word 文件中的頁首和頁尾
 
 Word 文件中的頁首和頁尾在為您的內容提供背景、品牌和附加資訊方面發揮著至關重要的作用。使用 Aspose.Words for Python API 操作這些元素可以顯著增強文件的外觀和功能。在本逐步指南中，我們將探討如何使用 Aspose.Words for Python 處理頁首和頁尾。
-
 
 ## Aspose.Words for Python入門
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### 在哪裡可以了解更多關於 Aspose.Words for Python 的資訊？
 
 如需更詳細的文件和範例，請訪問 [Aspose.Words for Python API參考](https://reference。aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Enregistrer les images Word – Convertir Word en Markdown avec Aspose
 url: /fr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer les images Word – Convertir Word en Markdown avec Aspose
 
 Vous avez déjà eu besoin de **enregistrer les images Word** lorsque vous transformez un `.docx` en Markdown ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque la conversion place les images dans un seul bloc ou, pire, les perd complètement.  
@@ -260,8 +256,3 @@ Vous venez d’apprendre comment **enregistrer les images Word** lorsque vous **
 Essayez-le sur un projet réel, ajustez la logique de nommage selon vos conventions, et laissez l’automatisation faire le gros du travail. Bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

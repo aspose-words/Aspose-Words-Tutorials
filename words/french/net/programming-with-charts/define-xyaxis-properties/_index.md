@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les propriétés de l'axe XY dans un graphique
 
 ## Introduction
@@ -135,15 +129,3 @@ Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 
 ### Où puis-je trouver plus de tutoriels et de documentation ?
 Vous pouvez trouver plus de tutoriels et de documentation détaillée sur le [Page de documentation d'Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

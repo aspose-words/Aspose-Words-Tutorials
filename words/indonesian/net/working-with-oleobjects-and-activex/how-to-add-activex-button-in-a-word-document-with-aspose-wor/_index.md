@@ -59,10 +59,6 @@ title: Cara menambahkan tombol ActiveX dalam dokumen Word dengan Aspose.Words
 url: /id/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan tombol ActiveX dalam dokumen Word dengan Aspose.Words
 
 Jika Anda perlu **menambahkan ActiveX** ke kontrol dalam file Word yang dihasilkan, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan belajar cara **menyisipkan tombol ActiveX** secara programatis, mulai dari **membuat dokumen Word kosong** hingga file yang disimpan yang dapat dibuka di Microsoft Word.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Hogyan menthetünk Word dokumentumot markdown formátumba táblázat-tám
 url: /hu/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetjük el a Word dokumentumot markdown formátumban táblázat‑támogatással az Aspose.Words segítségével
 
 Ha **Word‑et szeretnél markdown‑ként menteni**, miközben a táblázatok elrendezése megmarad, ez az útmutató pontosan megmutatja, hogyan. A Markdown mentési beállítások konfigurálásával **táblázatokat exportálhatsz HTML‑ként**, így egy tiszta markdown fájlt kapsz, amely a legtöbb markdown nézőben helyesen jeleníti meg a táblázatokat.
@@ -171,8 +167,3 @@ Most már tudod, hogyan **mentsd el a Word‑et markdownként**, hogyan állíts
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

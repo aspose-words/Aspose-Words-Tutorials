@@ -54,10 +54,6 @@ title: Téglalap alakzat létrehozása Pythonban – Teljes Aspose.Words útmuta
 url: /hu/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Pythonban – Teljes Aspose.Words útmutató
 
 Valaha is elgondolkodtál, hogyan **create rectangle shape** alakzatot hozhatsz létre egy Word dokumentumban Python segítségével? Lehet, hogy egy merész felhívó dobozra, egy diagram vizuális jelzésére, vagy egyszerűen csak egy elegáns téglalapra van szükséged egy jelentéshez. Bármelyik is legyen, a megfelelő helyen vagy. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a téglalap beszúrásától, egy finom árnyék hozzáadásáig, az árnyék szögének finomhangolásáig, és végül a **save document as PDF** műveletig, hogy megoszthasd bárkivel.
@@ -245,8 +241,3 @@ Van valami saját megoldásod? Oszd meg a kommentekben, vagy tedd fel a maradt k
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

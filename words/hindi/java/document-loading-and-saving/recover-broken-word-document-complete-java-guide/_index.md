@@ -24,10 +24,6 @@ title: टूटा हुआ वर्ड दस्तावेज़ पुन
 url: /hi/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टूटा हुआ Word दस्तावेज़ पुनर्प्राप्त करें – पूर्ण Java गाइड
 
 क्या आपने कभी **टूटा हुआ Word दस्तावेज़ पुनर्प्राप्त करें** को देखा है और सोचा है कि आपको सब कुछ फिर से टाइप करना पड़ेगा? आप अकेले नहीं हैं। *.docx* फ़ाइलें तब भ्रष्ट हो जाती हैं जब लिखने की प्रक्रिया रुक जाती है, हार्ड‑ड्राइव में गड़बड़ी होती है, या ई‑मेल अटैचमेंट बिगड़ जाता है। अच्छी खबर? आपको फ़ाइल फेंकनी नहीं पड़ेगी। इस ट्यूटोरियल में हम Aspose.Words for Java का उपयोग करके **दोषपूर्ण docx खोलें** फ़ाइलें और **क्षतिग्रस्त Word पुनर्प्राप्त करें** दस्तावेज़ों को कैसे बचाया जाए, यह व्यावहारिक रूप से दिखाएँगे।
@@ -182,8 +178,3 @@ Microsoft Word में भी बिल्ट‑इन रिकवरी म�
 ![टूटा हुआ Word दस्तावेज़ पुनर्प्राप्ति प्रवाह का आरेख](/images/recover-broken-word-document.png "टूटा हुआ Word दस्तावेज़ पुनर्प्राप्त करें")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

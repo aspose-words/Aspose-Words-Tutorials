@@ -22,10 +22,6 @@ title: Word Belgelerini Özetleme – Tam C# Kılavuzu
 url: /tr/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerini Özetleme – Tam C# Kılavuzu
 
 Büyük bir `.docx` dosyasının **kelime özetini** kopyalayıp not uygulamasına yapıştırmadan nasıl özetleyeceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—hukuki incelemeler, araştırma özetleri veya hızlı durum raporları—büyük bir Word dosyasının özlü bir görünümünü elde etmek günlük bir sıkıntı.  
@@ -208,8 +204,3 @@ Deneyin, temperature’ı ayarlayın ve Word dosyalarınızın anında sindirile
 --- 
 
 *Daha fazlasını keşfetmeye hazır mısınız? “**Aspose.Words ile PDF oluşturma**” ve “**C# ile Azure OpenAI entegrasyonu**” üzerine tutoriallarımıza göz atın; belge otomasyonu hakkında daha derinlemesine bilgi edinin.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chm-Dateien in Word-Dokument laden
 
 ## Einführung
@@ -130,15 +124,3 @@ Ja, Sie können ein Skript oder eine Funktion erstellen, um den Lade- und Speich
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 
 Besuchen Sie die [Dokumentation](https://reference.aspose.com/words/net/) für ausführlichere Informationen und Beispiele.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

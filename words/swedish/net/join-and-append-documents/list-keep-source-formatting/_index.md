@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista Behåll källformatering
 
 ## Introduktion
@@ -94,14 +88,3 @@ Aspose.Words tillhandahåller effektiva API:er för dokumenthantering, optimerad
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Du kan utforska fler exempel och detaljerad dokumentation på [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

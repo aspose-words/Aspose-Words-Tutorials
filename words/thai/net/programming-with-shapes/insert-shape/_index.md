@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปร่าง
 
 ## การแนะนำ
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithShapes.InsertShape.docx", saveOptions);
 
 ### ฉันสามารถจัดกลุ่มรูปร่างหลาย ๆ รูปร่างเข้าด้วยกันได้ไหม
 ใช่ Aspose.Words สำหรับ .NET ช่วยให้คุณสามารถจัดกลุ่มรูปร่างโดยใช้ `GroupShape` ระดับ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

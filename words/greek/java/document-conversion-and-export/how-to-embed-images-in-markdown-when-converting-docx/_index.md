@@ -56,10 +56,6 @@ title: Πώς να ενσωματώσετε εικόνες σε markdown κατ�
 url: /el/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες σε markdown κατά τη μετατροπή docx
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε εικόνες** σε ένα αρχείο Markdown που προέρχεται από ένα έγγραφο Word; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η μετατροπή αφαιρεί τις εικόνες ή τις αποθηκεύει με τρόπο που διασπά τη τελική διάταξη.  
@@ -283,11 +279,3 @@ args.setUri("data:" + mime + ";base64," + base64);
 - [Αποθήκευση εικόνων Word Μετατροπή Docx σε Markdown με Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Μεταφόρτωση εικόνων σε CDN κατά τη μετατροπή Docx σε Markdown πλήρης](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Μετατροπή Docx σε Markdown Ολοκληρωμένος Οδηγός Java](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

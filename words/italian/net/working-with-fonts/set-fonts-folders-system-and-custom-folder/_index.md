@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le cartelle dei caratteri di sistema e la cartella personalizzata
 
 ## Introduzione
@@ -119,14 +113,3 @@ Aspose.Words supporta vari formati, tra cui DOCX, PDF, HTML e altri.
 ### Come gestisco le notifiche di sostituzione dei font?
 
 È possibile gestire le notifiche di sostituzione dei font utilizzando `FontSettings` della classe `FontSubstitutionWarning` evento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

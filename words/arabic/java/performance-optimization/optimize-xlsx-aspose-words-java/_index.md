@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين ملفات Excel باستخدام Aspose.Words لـ Java: ضغط وتقسيم المصنفات بكفاءة
 
 ## مقدمة
@@ -185,13 +178,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 - **منتدى الدعم:** [منتدى مجتمع Aspose](https://forum.aspose.com/c/words/10)
 
 بالاستفادة من هذه الموارد، يمكنك تعزيز فهمك واستخدامك لـ Aspose.Words في جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

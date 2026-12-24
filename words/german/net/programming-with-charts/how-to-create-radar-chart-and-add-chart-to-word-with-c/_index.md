@@ -37,10 +37,6 @@ title: Wie man ein Radar‑Diagramm erstellt und das Diagramm mit C# in Word ein
 url: /de/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Radar-Diagramm erstellt und ein Diagramm zu Word mit C# hinzufügt
 
 Wenn Sie ein **Radar-Diagramm** in einer Word-Datei erstellen müssen, führt Sie diese Anleitung durch den gesamten Prozess. Sie lernen, wie man ein **leeres Word-Dokument erzeugt**, ein Radar-Diagramm einfügt, **die Diagrammgröße in Word festlegt** und Achsenunterteilungen aktiviert – alles mit wenigen Zeilen C#-Code.
@@ -206,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Scatter-Diagramm in Word-Dokument einfügen](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
 - [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

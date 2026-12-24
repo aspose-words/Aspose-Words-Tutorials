@@ -38,10 +38,6 @@ title: Εισαγωγή διαγράμματος πίτας σε Java – Απο
 url: /el/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Πίτας Γραφήματος σε Java – Έκρηξη, Περιστροφή & Επισήμανση Τμημάτων
 
 Κάποτε χρειάστηκε να **εισάγετε πίτα γράφημα** σε μια αναφορά Java αλλά δεν ήξερες πώς να κάνεις ένα τμήμα να «ξεπροβάλλει»; Δεν είσαι μόνος/η. Είτε δημιουργείς έναν πίνακα ελέγχου, παράγεις ένα τιμολόγιο, είτε απλώς οπτικοποιείς αποτελέσματα έρευνας, ένα καλά σχεδιασμένο πίτα γράφημα μπορεί να μετατρέψει ακατέργαστους αριθμούς σε άμεσα κατανοητές πληροφορίες.
@@ -224,8 +220,3 @@ public class PieChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

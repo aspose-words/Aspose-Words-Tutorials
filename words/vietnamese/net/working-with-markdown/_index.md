@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Markdown
-
 
 Words Processing with Markdown cung cấp một nguồn tài nguyên toàn diện để học cách làm việc với định dạng Markdown bằng cách sử dụng thư viện Aspose.Words for .NET. Các hướng dẫn cung cấp các giải thích chi tiết, mã nguồn hoàn chỉnh và các ví dụ thực tế để thao tác và tạo tài liệu Markdown, bao gồm nhập tệp Markdown, chuyển đổi tài liệu Word sang Markdown, tùy chỉnh kiểu dáng Markdown, xuất sang PDF, v.v. các định dạng khác và nhiều hơn nữa. Nguồn tài nguyên này rất cần thiết cho các nhà phát triển muốn thành thạo sử dụng Markdown với Aspose.Words for .NET và tận dụng tối đa các tính năng nâng cao của nó để tạo nội dung dựa trên văn bản.
 
@@ -40,13 +33,3 @@ Words Processing with Markdown cung cấp một nguồn tài nguyên toàn diệ
 | [Đọc tài liệu Markdown](./read-markdown-document/) Tìm hiểu cách đọc và thao tác tài liệu Markdown bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. Hoàn hảo cho các nhà phát triển ở mọi cấp độ. |
 | [Nhấn mạnh](./emphases/) | Tìm hiểu cách tạo văn bản nhấn mạnh trong Markdown bằng Aspose.Words cho .NET. Hướng dẫn này bao gồm các kiểu in đậm, in nghiêng và kết hợp với hướng dẫn từng bước. |
 | [Sử dụng nguồn cảnh báo](./use-warning-source/) | Làm chủ Aspose.Words cho .NET với hướng dẫn từng bước này về cách sử dụng lớp WarningSource để xử lý cảnh báo Markdown. Hoàn hảo cho các nhà phát triển C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

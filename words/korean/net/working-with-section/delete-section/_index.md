@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 섹션 삭제
 
 ## 소개
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## 결론
 
 Word 문서를 프로그래밍 방식으로 조작하면 시간과 노력을 크게 절약할 수 있습니다. Aspose.Words for .NET을 사용하면 섹션 삭제와 같은 작업이 훨씬 수월해집니다. 자세한 내용은 [선적 서류 비치](https://reference.aspose.com/words/net/) 더욱 강력한 기능을 활용하세요. 즐거운 코딩 되세요!
@@ -76,14 +69,3 @@ Aspose.Words는 무료 체험판을 제공합니다. [여기](https://releases.a
 
 ### 문제가 생기면 어디에서 도움을 받을 수 있나요?
 Aspose 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

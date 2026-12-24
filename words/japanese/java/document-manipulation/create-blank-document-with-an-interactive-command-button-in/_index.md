@@ -48,10 +48,6 @@ title: Java を使って Word でインタラクティブなコマンドボタ�
 url: /ja/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word にインタラクティブなコマンド ボタンを持つ空白ドキュメントを作成する
 
 **空白ドキュメント**にクリック可能なボタンを埋め込みたい場合は、この記事で Aspose.Words for Java を使った手順をすべて解説します。インタラクティブなフォームの作成、ActiveX ボタンの追加、そして Word ファイルの保存まで、簡潔なステップで学べます。
@@ -225,8 +221,3 @@ Document created: CommandButton.docx
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

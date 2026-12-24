@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk dokumentů s nastavením stránky
-
 
 ## Zavedení
 
@@ -100,14 +93,3 @@ Jistě! Konkrétní tiskárnu můžete zadat pomocí `setPrintService` metodu a 
 ### Jak uložím vytištěný dokument jako PDF?
 
 Chcete-li uložit vytištěný dokument jako PDF, můžete k uložení dokumentu jako souboru PDF po vytištění použít Aspose.Words for Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

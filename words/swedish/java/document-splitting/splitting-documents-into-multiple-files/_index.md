@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp dokument i flera filer
 
 ## Introduktion
@@ -93,14 +87,3 @@ Ladda ner biblioteket från [här](https://releases.aspose.com/words/java/) och 
 
 ### Kan jag använda den här koden i en webbapplikation?
 Absolut! Se bara till att nödvändiga behörigheter för fil-I/O-operationer är konfigurerade.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Récupérer un document Word corrompu – Guide complet C#
 url: /fr/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer un document Word corrompu – Guide complet C# 
 
 Vous avez déjà essayé de **récupérer un document Word corrompu** et vous êtes retrouvé face à une erreur qui ressemble à un mur de briques ? Vous n'êtes pas seul. Dans de nombreux projets, un fichier .docx endommagé apparaît au moment où vous en avez le plus besoin, et le message habituel « le fichier est illisible » ressemble à une impasse. Bonne nouvelle : Aspose.Words vous offre une méthode intégrée pour **ouvrir des docx corrompus** sans faire de scène.
@@ -242,8 +238,3 @@ Nous venons de couvrir tout ce dont vous avez besoin pour **récupérer des docu
 Vous avez d’autres questions sur la gestion de modèles de corruption spécifiques ? Laissez un commentaire ci‑dessous, et bon codage !  
 
 ![Processus de récupération d’un document Word corrompu](/images/recover-corrupted-word-document.png "Diagramme montrant le flux de récupération d’un document Word corrompu, du chargement à l’enregistrement d’un fichier réparé")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

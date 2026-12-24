@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt – دليل سريع لمطوري�
 url: /ar/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt – دليل C# الكامل
 
 هل احتجت يومًا إلى **save docx as txt** لكنك لم تكن متأكدًا من كيفية الحفاظ على المعادلات سليمة؟ لست وحدك. في العديد من خطوط الأتمتة علينا **convert Word to txt** مع الحفاظ على ترميز الرياضيات، والحيلة المعتادة للنسخ‑اللصق لا تنجح.  
@@ -165,8 +161,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 لا تتردد في تجربة إعدادات `TxtSaveOptions` لضبط الترميز، فواصل الأسطر، أو حتى الفواصل المخصصة. وإذا واجهت أي مشكلة، فإن منتديات مجتمع Aspose مكان موثوق لطرح الأسئلة.
 
 برمجة سعيدة، ولتكن تصديرات النصوص نظيفة ومعادلاتك مُعروضة بجمال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

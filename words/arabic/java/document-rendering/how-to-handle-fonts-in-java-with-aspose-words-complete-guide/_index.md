@@ -22,10 +22,6 @@ title: كيفية التعامل مع الخطوط في جافا باستخدا�
 url: /ar/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعامل مع الخطوط في جافا – دليل كامل
 
 هل تساءلت يومًا **كيف تتعامل مع الخطوط** عندما يشير مستند Word إلى خط غير مثبت على الخادم الخاص بك؟ هذا السيناريو يسبب إرباكًا للعديد من المطورين، خاصةً عندما تقوم بأتمتة إنشاء المستندات أو تحويلها باستخدام Aspose.Words. الخبر السار؟ يمكنك التقاط كل حدث استبدال خط والرد عليه—بدون أي تخمين.
@@ -223,8 +219,3 @@ loadOptions.setFontSettings(fontSettings);
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال رد النداء لتسجيل *جميع* التحذيرات، جرب `FontSettings` لقواعد استبدال مخصصة، أو دمج هذه المنطق في خدمة مايكرو Spring‑Boot التي تعالج المستندات في الوقت الفعلي.
 
 برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخط المناسب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

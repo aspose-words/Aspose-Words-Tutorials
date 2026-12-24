@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام المراجعات في Aspose.Words لـ Java
-
 
 إذا كنت مطور جافا وترغب في العمل مع المستندات وتحتاج إلى تطبيق أدوات التحكم في المراجعات، فإن Aspose.Words for Java يوفر مجموعة أدوات فعّالة تساعدك على إدارة المراجعات بفعالية. في هذا البرنامج التعليمي، سنرشدك خطوة بخطوة إلى كيفية استخدام المراجعات في Aspose.Words for Java. 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 لأي أسئلة أو مشكلات، يمكنك زيارة [منتدى دعم Aspose.Words لـ Java](https://forum.aspose.com/).
 
 ابدأ باستخدام Aspose.Words for Java اليوم وقم بتبسيط عمليات إدارة المستندات الخاصة بك.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uyarı Kaynağını Kullan
 
 ## giriiş
@@ -114,14 +108,3 @@ Evet, uyarı işlemeyi uygulayarak özelleştirebilirsiniz. `IWarningCallback` a
 
 ### Aspose.Words kullanarak bir belgeyi farklı formatlarda nasıl kaydedebilirim?
 Bir belgeyi çeşitli biçimlerde (DOCX, PDF, Markdown gibi) kaydedebilirsiniz. `Save` yöntemi `Document` sınıf, istenilen formatı parametre olarak belirterek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

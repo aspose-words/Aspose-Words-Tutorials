@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและการจัดการรายการในเอกสาร Word
-
 
 รายการเป็นส่วนประกอบพื้นฐานของเอกสารจำนวนมาก โดยให้วิธีการนำเสนอข้อมูลที่มีโครงสร้างและเป็นระเบียบ ด้วย Aspose.Words สำหรับ Python คุณสามารถสร้างและจัดการรายการในเอกสาร Word ของคุณได้อย่างราบรื่น ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดกระบวนการทำงานกับรายการโดยใช้ Aspose.Words Python API
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### ฉันสามารถบันทึกเอกสารหลังจากสร้างรายการได้อย่างไร
 คุณสามารถบันทึกเอกสารของคุณโดยใช้ `doc.save()` วิธีการและระบุรูปแบบเอาต์พุตที่ต้องการ เช่น DOCX หรือ PDF
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

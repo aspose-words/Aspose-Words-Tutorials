@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모서리 잘라내기 추가
 
 ## 소개
@@ -106,14 +100,3 @@ Aspose.Words가 제공하는 추가 속성과 메서드를 사용하여 모양�
 
 ### Aspose.Words는 다른 형식과 호환됩니까?
 네, Aspose.Words는 DOCX, PDF, HTML 등 다양한 문서 형식을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

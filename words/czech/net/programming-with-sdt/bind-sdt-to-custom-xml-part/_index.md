@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vázat SDT na vlastní část XML
 
 ## Zavedení
@@ -119,14 +113,3 @@ Ano, SDT můžete navázat na atributy XML zadáním příslušného výrazu XPa
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Komplexní dokumentaci k Aspose.Words pro .NET naleznete na adrese [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

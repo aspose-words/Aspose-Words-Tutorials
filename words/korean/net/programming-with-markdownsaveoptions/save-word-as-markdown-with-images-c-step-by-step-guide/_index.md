@@ -22,10 +22,6 @@ title: 이미지가 포함된 워드를 마크다운으로 저장하기 – C# �
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드를 마크다운으로 저장 – 전체 C# 예제
 
 워드를 마크다운으로 저장해야 할 때, 삽입된 그림을 그대로 유지하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 급하게 변환하면 이미지가 사라져 빈 마크다운 파일만 남게 됩니다.  
@@ -225,8 +221,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 다음으로, 다른 포맷(HTML, PDF)에도 **이미지가 포함된 마크다운 내보내기**를 시도하거나, 변환기를 ASP.NET Core API에 통합해 필요 시 마크다운을 제공할 수 있습니다. 동일한 콜백 패턴은 폰트, 스타일시트, 맞춤 XML 파트 추출에도 사용할 수 있으니 `args.ResourceType`을 확인하고 적절히 처리하면 됩니다.
 
 코딩을 즐기세요, 그리고 여러분의 마크다운이 언제나 이미지가 풍부하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

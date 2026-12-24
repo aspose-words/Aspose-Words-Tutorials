@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Opsi Ringkasan
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Tentu saja! Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases
 
 ### Apa yang harus saya lakukan jika saya menemui masalah?
 Jika Anda menghadapi masalah atau memiliki pertanyaan, kunjungi [forum dukungan](https://forum.aspose.com/c/words/8/) untuk panduan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

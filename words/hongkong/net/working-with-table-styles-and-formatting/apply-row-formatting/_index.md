@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文件中套用行格式
 
 Aspose.Words for .NET 提供了強大的工具，以程式設計方式建立和修改 Word 文件。在此範例中，我們示範如何使用 Aspose.Words 在 Word 文件中套用行格式。您將學習設定行高、配置填充以及應用精確格式來建立結構良好的表格。本逐步指南包含程式碼片段和說明，可協助您在 .NET 應用程式中快速實現這些功能。
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要在您的專案中使用 Aspose.Words for .NET，請依照下列步驟操作：  
 
@@ -53,12 +40,3 @@ Aspose.Words for .NET 提供了強大的工具，以程式設計方式建立和�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

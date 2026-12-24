@@ -34,10 +34,6 @@ title: วาดสี่เหลี่ยมใน Word – เพิ่มร
 url: /th/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – คู่มือฉบับสมบูรณ์สำหรับการเพิ่มรูปทรงใน Word
 
 เคยสงสัยไหมว่า如何 **draw rectangle word** เอกสารโดยไม่ต้องเปิด UI ทุกครั้ง? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น. นักพัฒนาจำนวนมากต้องการสร้างไฟล์ Word อย่างรวดเร็ว, และวิธีที่ง่ายที่สุดคือให้ไลบรารีทำงานหนักแทน. ในบทแนะนำนี้เราจะแสดงให้คุณเห็นอย่างชัดเจน **วิธีเพิ่มรูปทรง**—โดยเฉพาะสี่เหลี่ยมผืนผ้าและเส้น—โดยใช้ Aspose.Words for .NET, และเราจะเน้นที่วลี *draw rectangle word* เพื่อให้คุณไม่หลง.
@@ -208,8 +204,3 @@ Aspose.Words สามารถบันทึกเป็นรูปแบบ 
 
 - [สร้างสี่เหลี่ยมผืนผ้าใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

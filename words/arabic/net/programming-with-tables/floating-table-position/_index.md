@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # موضع الجدول العائم
 
 ## مقدمة
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### هل يدعم Aspose.Words الجداول العائمة في أقسام مختلفة من المستند؟
 
 نعم، يمكنك وضع الجداول العائمة في أقسام مختلفة عن طريق الوصول إلى القسم المحدد وجداوله داخل المستند الخاص بك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

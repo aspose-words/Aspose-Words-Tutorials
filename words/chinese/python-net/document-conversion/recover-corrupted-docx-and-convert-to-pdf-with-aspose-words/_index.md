@@ -66,10 +66,6 @@ title: 使用 Aspose.Words（Python）恢复损坏的 DOCX 并转换为 PDF
 url: /zh/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 DOCX 并使用 Aspose.Words (Python) 转换为 PDF
 
 是否曾经需要 **恢复损坏的 DOCX** 文件，而这些文件在 Word 中根本打不开？你并不孤单——损坏的文档出现的频率往往超出我们的预期，尤其是在处理自动化流水线或用户上传时。本文教程将展示如何拯救受损的 DOCX，然后 **将 DOCX 转换为 PDF**、**为形状添加阴影**、**将 DOCX 保存为 Markdown**，并最终 **导出公式为 LaTeX**——全部使用一段简洁的 Python 脚本完成。
@@ -303,8 +299,3 @@ A: LaTeX 转换是 Aspose.Words 标准功能的一部分，无需额外许可证
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

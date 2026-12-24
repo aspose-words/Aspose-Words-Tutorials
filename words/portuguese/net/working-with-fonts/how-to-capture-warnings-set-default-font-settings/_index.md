@@ -23,10 +23,6 @@ title: Como Capturar Avisos – Definir Configurações de Fonte Padrão
 url: /pt/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Capturar Avisos – Definir Configurações de Fonte Padrão
 
 **Como capturar avisos** é uma necessidade comum ao trabalhar com Aspose.Words, especialmente se seus documentos dependem de fontes específicas que podem não estar presentes na máquina de destino. Já abriu um DOCX e se perguntou por que o layout ficou estranho? A resposta costuma estar escondida em um aviso sobre uma fonte ausente.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **Nenhum aviso aparece** mesmo que o layout esteja errado | O documento pode estar usando fontes *incorporadas*, que o Aspose.Words renderiza sem substituição. | Verifique `Document.HasEmbeddedFonts` e considere extrair as fontes incorporadas se precisar delas em outra máquina. |
 | **Múltiplos avisos para o | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

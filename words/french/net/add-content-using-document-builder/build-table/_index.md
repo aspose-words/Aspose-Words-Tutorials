@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec un tableau à l'aide d'Aspose.Words
   
 Cet exemple montre comment créer un document Word avec un tableau à l'aide de la bibliothèque Aspose.Words pour .NET. Le code initialise un nouveau document, construit un tableau de deux lignes et formate les cellules avec différents styles et orientations. Vous apprendrez à manipuler le contenu des cellules, l'alignement et à créer un document structuré par programmation.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation :  
 1. Installer Aspose.Words pour .NET :
    - Utilisation du gestionnaire de packages NuGet :
@@ -38,13 +26,3 @@ Cet exemple montre comment créer un document Word avec un tableau à l'aide de 
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

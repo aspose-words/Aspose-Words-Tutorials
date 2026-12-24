@@ -21,10 +21,6 @@ title: Create warning callback for loading Word documents – Complete Guide
 url: /net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create warning callback – Load Word document & detect missing fonts
 
 Ever needed to **create warning callback** when loading a Word document and wondered why some fonts just disappear? You're not the only one. In many enterprise apps, missing fonts cause layout disasters, and without a proper callback you might never even notice the problem.  
@@ -258,8 +254,3 @@ Got questions about a particular edge case—like handling OpenType features or 
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

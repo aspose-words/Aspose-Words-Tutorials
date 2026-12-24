@@ -36,10 +36,6 @@ title: Πώς να κρύψετε τη λέξη εικόνας σε ένα έγ�
 url: /el/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κρύψετε τη λέξη εικόνας σε ένα έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε να **hide image word** σε ένα έγγραφο Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με Java. Θα μάθετε επίσης **how to hide picture** προγραμματιστικά, θα δείτε τον **hide picture code**, και θα καταλάβετε πώς να **remove image word** ή **make shape invisible** όταν απαιτείται.
@@ -192,8 +188,3 @@ picture.setVisible(false);
 - [Δημιουργία νέου εγγράφου Word με κρυφή εικόνα – οδηγός βήμα‑βήμα](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Δημιουργία εγγράφου Word Java – Εισαγωγή και απόκρυψη εικόνων με Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

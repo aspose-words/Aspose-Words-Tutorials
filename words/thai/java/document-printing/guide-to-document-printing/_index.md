@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการพิมพ์เอกสาร
-
 
 ## การแนะนำ
 
@@ -181,8 +174,6 @@ try {
 
 ### การรวมการพิมพ์เอกสารในแอปพลิเคชัน Java
 
-
-
 นักพัฒนาสามารถรวมการพิมพ์เอกสารเข้าในแอปพลิเคชัน Java ช่วยให้ผู้ใช้สร้างสำเนาที่พิมพ์ของเอกสารสำคัญได้ง่ายขึ้น
 
 ### การพิมพ์เอกสารอัตโนมัติ
@@ -214,13 +205,3 @@ Aspose.Words สำหรับ Java ช่วยให้คุณสามา�
 ### Aspose.Words สำหรับ Java รองรับการพิมพ์สองหน้าหรือไม่
 
 ใช่ Aspose.Words สำหรับ Java มีตัวเลือกสำหรับการพิมพ์สองหน้า ช่วยให้คุณพิมพ์บนกระดาษทั้งสองด้านได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

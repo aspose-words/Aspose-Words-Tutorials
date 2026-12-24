@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 번호 매기기 다시 시작
 
 ## 소개
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 이 코드 조각은 다음을 가져옵니다. `Aspose.Words` 핵심 문서 조작 클래스에 대한 액세스를 제공하는 네임스페이스입니다. 또한 `Aspose.Words.Settings` 네임스페이스는 문서 동작을 사용자 정의하기 위한 옵션을 제공합니다.
-
 
 이제 문서 내에서 페이지 번호 매기기를 다시 시작하는 데 필요한 실제 단계를 살펴보겠습니다.
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### 추가 자료나 지원은 어디에서 찾을 수 있나요?
 
 Aspose는 포괄적인 문서 포털을 제공합니다. [문서 링크](https://reference.aspose.com/words/net/) 페이지 번호 매기기 기능과 기타 Aspose.Words 기능을 심층적으로 다룹니다. 또한, 활발한 포럼 [지원 링크](https://forum.aspose.com/c/words/8) 개발자 커뮤니티와 소통하고 특정 과제에 대한 지원을 구할 수 있는 좋은 플랫폼입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

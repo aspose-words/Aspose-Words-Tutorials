@@ -52,10 +52,6 @@ title: Aspose.Words kullanarak C#'ta düz metin kontrolü ile Word belgesi oluş
 url: /tr/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words kullanarak düz‑met kontrolü içeren Word belgesi oluşturma
 
 Etkileşimli alanlar içeren bir **Word belgesi oluşturmanız** gerektiğinde, bu rehber Aspose.Words kütüphanesini kullanarak **düz metin kontrolü eklemenizi** (Structured Document Tag, yani SDT) gösterir. Eğitim sonunda, kullanıcı girişi için başlıklı bir düz‑met içerik kontrolüne sahip tam işlevli bir `.docx` dosyanız olacak.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

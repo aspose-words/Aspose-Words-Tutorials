@@ -25,10 +25,6 @@ title: Διαχείριση Ελλειπόντων Γραμματοσειρών 
 url: /el/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Ελλειπόντων Γραμματοσειρών σε C# με Aspose.Words – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **διαχειριστείτε ελλείπουσες γραμματοσειρές** κατά τη φόρτωση ενός εγγράφου Word σε C# και να αναρωτηθήκατε γιατί το αποτέλεσμα φαίνεται παράξενο; Δεν είστε μόνοι. Όταν ένα αρχείο πηγής αναφέρει μια γραμματοσειρά που δεν είναι εγκατεστημένη στο σύστημα, το Aspose.Words αντικαθιστά σιωπηλά μια άλλη, κάτι που μπορεί να διαταράξει τη διάταξη ή το branding σας.
@@ -209,8 +205,3 @@ static void Main()
 Από εδώ μπορείτε να εξερευνήσετε **την ενσωμάτωση ελλειπόντων γραμματοσειρών** (`FontSettings.SubstitutionSettings`) ή **την αυτόματη λήψη τους από έναν εταιρικό διακομιστή γραμματοσειρών** — και τα δύο φυσικές επεκτάσεις του μοτίβου που μόλις δημιουργήσαμε.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με **προειδοποίηση γραμματοσειρών Aspose.Words**, **C# LoadOptions**, ή **φόρτωση εγγράφου με ελλείπουσες γραμματοσειρές**; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

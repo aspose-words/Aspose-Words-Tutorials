@@ -22,10 +22,6 @@ title: पेज़ से PDF बनाएं – विशिष्ट पृ�
 url: /hi/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठों से PDF बनाएं – विशिष्ट पृष्ठ निकालने की गाइड
 
 क्या आपको कभी **create PDF from pages** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन से API कॉल बड़े दस्तावेज़ से सही भाग निकालते हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे कानूनी बंडल, रिपोर्ट जेनरेटर, या ई‑बुक स्प्लिटर—हमें स्रोत फ़ाइल से **extract specific pages** निकालकर एक नई PDF बनानी पड़ती है।  
@@ -178,8 +174,3 @@ customExtract.Save("custom-extract.pdf");
 हमने दिखाया कि कैसे **create PDF from pages** किया जाता है स्रोत दस्तावेज़ को लोड करके, `PageExtractOptions` को कॉन्फ़िगर करके, इच्छित भाग को निकालकर, और उसे नई PDF के रूप में सहेजकर। वही पैटर्न **extract specific pages**, **extract multiple pages**, और किसी भी **extract range of pages** स्थिति में काम करता है। कोड को लें, विकल्पों को अपनी जरूरतों के अनुसार अनुकूलित करें, और कुछ ही मिनटों में आपके पास एक विश्वसनीय पेज‑स्प्लिटिंग यूटिलिटी होगी।
 
 कोडिंग का आनंद लें, और यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

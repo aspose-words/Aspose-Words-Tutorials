@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý quyền tài liệu
-
 
 ## Giới thiệu
 
@@ -102,13 +95,3 @@ Quản lý quyền tài liệu là rất quan trọng để duy trì tính bảo
 Bây giờ bạn đã hiểu rõ về cách quản lý quyền tài liệu bằng Aspose.Words for Java, đã đến lúc áp dụng kiến thức này vào thực tế. Nâng cao quy trình quản lý tài liệu và bảo vệ dữ liệu của bạn một cách dễ dàng.
 
 Hãy nhớ rằng, bảo mật tài liệu là một quá trình liên tục, vì vậy hãy luôn cảnh giác và sử dụng các tính năng mạnh mẽ do Aspose.Words for Java cung cấp để bảo vệ các tài liệu có giá trị của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Πώς να αποθηκεύσετε Markdown από αρχείο DOCX χ
 url: /el/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε Markdown από ένα αρχείο DOCX χρησιμοποιώντας το Aspose.Words για Python
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε markdown** από ένα έγγραφο Word, αυτό το tutorial παρουσιάζει τα ακριβή βήματα με το Aspose.Words για Python. Είτε δημιουργείτε έναν static‑site generator, ετοιμάζετε τεκμηρίωση, είτε εξάγετε περιεχόμενο για μια βάση γνώσεων, μπορείτε να μετατρέψετε docx σε markdown, να διατηρήσετε τις εξισώσεις και να ελέγξετε την έξοδο με λίγες γραμμές κώδικα.
@@ -199,8 +195,3 @@ $$
 - [Πώς να μετατρέψετε docx σε markdown με Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Πώς να εξάγετε markdown από ένα DOCX χρησιμοποιώντας Aspose.Words για Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Πώς να αποθηκεύσετε Word ως markdown και να διατηρήσετε εξισώσεις με Aspose.Words για Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

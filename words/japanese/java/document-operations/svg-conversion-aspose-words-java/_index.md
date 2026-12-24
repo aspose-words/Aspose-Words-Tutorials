@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java による SVG 変換の総合ガイド: リソース管理と高度なオプション
 
 ## 導入
@@ -212,13 +205,3 @@ SVG ファイル内の画像の解像度を制限して、ファイル サイズ
 
 ## 結論
 このガイドでは、Aspose.Words for Java を使用してWord文書をSVGに変換する方法について包括的に説明しました。これらの高度なオプションを理解し、適用することで、ニーズに合わせた高品質なSVG出力を実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

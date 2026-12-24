@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用形状进行文字处理
 
 Aspose.Words for .NET 教程“使用形状进行文字处理”提供了在 Word 文档中操作和管理形状的全面指南。这些教程逐步讲解了如何创建、修改和删除形状，以及如何自定义形状的颜色、大小、位置和其他属性。教程包含清晰的代码示例和分步说明，方便理解和操作。
@@ -58,11 +52,3 @@ Aspose.Words for .NET 教程“使用形状进行文字处理”提供了在 Wor
 | [在 C# 中创建空白 Word 文档并分组形状](./how-to-create-blank-word-document-and-group-shapes-in-c/) 通过本分步指南学习如何使用 Aspose.Words for .NET 在 C# 中创建空白的 Word 文档并将形状分组。|
 | [创建空白 Word 文档并添加矩形形状](./create-a-blank-word-document-and-add-a-rectangle-shape/) 通过本分步指南学习如何使用 Aspose.Words for .NET 在空白 Word 文档中添加矩形形状。|
 | [使用 C# 编程方式创建带形状的 Word 文档](./programmatically-create-word-document-with-shapes-in-c/) 通过本分步指南学习如何使用 Aspose.Words for .NET 在 C# 中以编程方式创建包含形状的 Word 文档。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

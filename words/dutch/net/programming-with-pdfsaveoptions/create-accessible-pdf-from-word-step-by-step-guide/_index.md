@@ -24,10 +24,6 @@ title: Maak een toegankelijke PDF vanuit Word – Stapsgewijze handleiding
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF vanuit Word – Stapsgewijze Gids
 
 Heb je ooit **toegankelijke PDF**‑bestanden moeten maken direct vanuit een Word‑document, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer toegankelijkheidsregels op de checklist van een project verschijnen. Het goede nieuws? Met een paar regels C# en Aspose.Words kun je *.docx* omzetten naar een PDF die voldoet aan de PDF/UA‑1‑norm, en je leert ook **hoe je PDF toegankelijk maakt** voor schermlezer‑gebruikers.
@@ -230,8 +226,3 @@ Je weet nu hoe je **toegankelijke PDF**‑bestanden vanuit Word kunt maken met A
 Klaar voor de volgende uitdaging? Probeer PDF/A‑2b‑compliance toe te voegen voor archiveringsdoeleinden, of experimenteer met het wachtwoord‑beveiligen van de PDF terwijl de tags intact blijven. Hetzelfde patroon geldt—vervang gewoon de juiste `PdfSaveOptions`‑eigenschappen.
 
 Als je deze gids nuttig vond, geef hem een ster, deel hem met teamgenoten, of laat een reactie achter met je eigen tips. Veel plezier met coderen, en blijf het web toegankelijker maken—één PDF tegelijk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

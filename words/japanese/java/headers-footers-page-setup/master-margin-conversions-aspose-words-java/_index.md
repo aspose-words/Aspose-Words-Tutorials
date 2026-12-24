@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java のマスター余白変換: ページ設定の完全ガイド
 
 ## 導入
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 このガイドでは、Aspose.Words for Java を用いたページ余白の変換について、包括的な概要を説明しました。体系的なアプローチと例に従うことで、アプリケーション内のドキュメントレイアウトを効率的に管理できます。
 
 **次のステップ:** Aspose.Words の追加機能を調べて、ドキュメント処理機能をさらに強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

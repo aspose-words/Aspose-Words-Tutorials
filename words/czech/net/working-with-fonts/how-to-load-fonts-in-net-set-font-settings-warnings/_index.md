@@ -47,10 +47,6 @@ title: Jak načíst fonty v .NET – Nastavit nastavení fontů a varování
 url: /cs/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst písma v .NET – Nastavení písma a varování
 
 Už jste se někdy zamýšleli **jak načíst písma** v .NET dokumentu, aniž byste si trhali vlasy? Nejste v tom sami. Chybějící glyfy, tiché náhradní písma a kryptické varování mohou proměnit jednoduchý generátor reportů v noční můru.  
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Nastavit složky písem – systémová a vlastní](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Jak detekovat písma v Aspose.Words – zpracovat varování a nastavení](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

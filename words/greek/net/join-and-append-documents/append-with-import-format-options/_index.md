@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη με επιλογές μορφοποίησης εισαγωγής
 
 ## Εισαγωγή
@@ -112,14 +106,3 @@ dstDoc.Save(dataDir + "MergedDocument.docx");
 
 ###ment πριν από την αποθήκευση;
 Μπορείτε να αποδώσετε το έγγραφο σε ροή ή να χρησιμοποιήσετε ένα πρόγραμμα προβολής στην εφαρμογή σας για να το δείτε σε προεπισκόπηση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

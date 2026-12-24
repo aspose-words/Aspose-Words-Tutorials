@@ -25,10 +25,6 @@ title: वर्ड इमेज़ सहेजें – जावा के �
 url: /hi/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word इमेजेज़ को सेव करें – Java के साथ DOCX को Markdown में बदलें
 
 क्या आप DOCX फ़ाइल को Markdown में बदलते समय **Word इमेजेज़ को सेव** करना चाहते हैं? आप अकेले नहीं हैं। कई डेवलपर्स पूछते हैं, *“Word से इमेजेज़ कैसे निकालें और फिर भी एक साफ़ markdown फ़ाइल प्राप्त करें?”* इस गाइड में हम पूरी प्रक्रिया दिखाएंगे—DOCX को लोड करना, Aspose.Words को इस तरह कॉन्फ़िगर करना कि हर चित्र `assets/` फ़ोल्डर में रखे, और अंत में एक markdown दस्तावेज़ लिखना जो उन इमेजेज़ को रेफ़र करे। अंत तक आप **docx को markdown में बदलना**, **docx इमेजेज़ एक्सपोर्ट करना**, और **docx से markdown बनाना** केवल कुछ Java लाइनों से कर पाएँगे।
@@ -230,8 +226,3 @@ public class MarkdownResourceDemo {
 ## निष्कर्ष
 
 अब आप **Word इमेजेज़ को सेव** करते हुए **docx को markdown में बदलना** Aspose.Words for Java की मदद से कर सकते हैं। मुख्य कदम थे डॉक्यूमेंट को लोड करना, `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

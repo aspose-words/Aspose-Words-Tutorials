@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater des paragraphes avec Aspose.Words
 Ce guide présente un exemple de mise en forme de paragraphes dans un document Word avec Aspose.Words pour .NET. Vous apprendrez à définir différentes options de mise en forme, telles que l'alignement, le retrait et l'espacement après les paragraphes. Cet exemple illustre l'utilisation des classes Document et DocumentBuilder, permettant la création de documents bien structurés par programmation.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Téléchargez Aspose.Words pour .NET : Visitez le [Site Web d'Aspose](https://www.aspose.com/downloads/words/net) pour télécharger la dernière version d'Aspose.Words pour .NET.
 
@@ -41,13 +29,6 @@ Ce guide présente un exemple de mise en forme de paragraphes dans un document W
 5. Appliquer la licence (facultatif) :  
    Pour utiliser la version complète, [appliquer une licence](https://purchase.aspose.com/temporary-license/) ou utiliser un [essai gratuit](https://releases.aspose.com/words/net/).  
 
-
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

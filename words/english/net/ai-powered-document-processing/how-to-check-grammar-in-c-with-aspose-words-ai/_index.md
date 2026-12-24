@@ -22,10 +22,6 @@ title: How to Check Grammar in C# with Aspose.Words AI
 url: /net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Check Grammar in C# with Aspose.Words AI
 
 Ever wondered **how to check grammar** in a Word document straight from your C# application? You're not alone—many developers hit a wall when they need to automate proofreading without opening Word manually. The good news? With Aspose.Words AI you can load a .docx, fire a grammar‑check request against an AI model, and instantly get back suggestions.
@@ -272,8 +268,3 @@ We’ve covered **how to check grammar** in a Word file using Aspose.Words AI,
 - Dive deeper into Aspose.Words AI by exploring style‑check, spell‑check, or custom language‑model integration.
 
 Feel free to tweak the code, add logging, or integrate it into a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

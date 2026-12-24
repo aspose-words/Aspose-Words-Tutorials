@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de ancho preferida
 
 ## Introducción
@@ -137,14 +131,3 @@ Sí, puedes aplicar varios estilos y formatos a las celdas independientemente de
 
 ### ¿Qué sucede si el ancho total de la tabla es menor que la suma de todos los anchos de celda?
 La tabla ajustará automáticamente el ancho de las celdas para que quepan en el espacio disponible, lo que puede provocar que algunas celdas se encojan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

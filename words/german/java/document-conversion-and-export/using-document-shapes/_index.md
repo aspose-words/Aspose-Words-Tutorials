@@ -11,12 +11,6 @@ url: /de/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man **Bildform einfügt** mit Aspose.Words für Java
 
 In diesem umfassenden Tutorial erfahren Sie, wie Sie **Bildform**‑Objekte in Word‑Dokumente mit Aspose.Words für Java einfügen. Egal, ob Sie Berichte, Marketing‑Materialien oder interaktive Formulare erstellen – Formen ermöglichen Ihnen, Callouts, Schaltflächen, Textfelder, Wasserzeichen und sogar SmartArt hinzuzufügen. Wir gehen Schritt für Schritt durch, erklären, warum Sie eine bestimmte Form verwenden würden, und stellen sofort ausführbare Code‑Snippets bereit.
@@ -209,11 +203,3 @@ A: Ja, Aspose.Words für Java unterstützt SmartArt‑Formen, sodass Sie komplex
 **Zuletzt aktualisiert:** 2025-12-14  
 **Getestet mit:** Aspose.Words für Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

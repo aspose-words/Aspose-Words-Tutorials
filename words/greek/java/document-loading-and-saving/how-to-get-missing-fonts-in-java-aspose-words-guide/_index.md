@@ -24,10 +24,6 @@ title: Πώς να βρείτε τις ελλείπουσες γραμματοσ
 url: /el/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε Τα Ελλιπή Γραμματοσειρές σε Java – Οδηγός Aspose.Words
 
 Έχετε ανοίξει ποτέ ένα έγγραφο Word σε Java και έχετε δει παράξενες αντικαταστάσεις γραμματοσειρών, αναρωτιέται **πώς να λάβετε τα ελλιπή γραμματοσειρές**; Δεν είστε ο πρώτος που αντιμετωπίζει αυτή την έκπληξη. Σε πολλές επιχειρηματικές εφαρμογές, οι προειδοποιήσεις για ελλιπείς γραμματοσειρές μπορούν να διαταράξουν την οπτική πιστότητα αναφορών, συμβάσεων ή διαφημιστικού υλικού.
@@ -249,8 +245,3 @@ public class MissingFontDetector {
 Τι ακολουθεί; Δοκιμάστε να ενσωματώσετε τις αντικατεστημένες γραμματοσειρές απευθείας στο έγγραφο (`doc.getFontInfos().add(...)`) ώστε το τελικό αρχείο να είναι πραγματικά αυτόνομο, ή ενσωματώστε την αναφορά προειδοποίησης σε έναν πίνακα παρακολούθησης. Μπορείτε επίσης να ερευνήσετε συναφή θέματα όπως **document processing Java**, **Aspose.Words font substitution warning**, και **Java LoadOptions warning callback** για να εμβαθύνετε τις γνώσεις σας.
 
 Καλό κώδικα, και εύχομαι τα έγγραφά σας να αποδίδουν πάντα με τις γραμματοσειρές που περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

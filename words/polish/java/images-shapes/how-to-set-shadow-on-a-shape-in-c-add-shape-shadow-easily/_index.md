@@ -24,10 +24,6 @@ title: Jak ustawić cień na kształcie w C# – Łatwo dodaj cień do kształtu
 url: /pl/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić cień na kształcie w C# – Dodaj cień kształtu łatwo
 
 Zastanawiałeś się kiedyś **jak ustawić cień** na kształcie, nie przeszukując nieskończonych dokumentacji API? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują subtelnego cienia, aby diagram wyróżniał się, a nie mogą znaleźć przejrzystego przykładu pokazującego *zarówno* „co” i „dlaczego”.  
@@ -261,8 +257,3 @@ Właśnie omówiliśmy **jak ustawić cień** na kształcie przy użyciu C#. Pos
 Gotowy na kolejny wyzwanie? Spróbuj połączyć tę technikę z **obracaniem kształtu** lub wygeneruj cały raport, w którym każdy wykres otrzyma własny, markowy cień. Możliwości są nieograniczone, a kod, którego się właśnie nauczyłeś, jest doskonałym punktem wyjścia.
 
 Jeśli ten przewodnik okazał się pomocny, daj gwiazdkę repozytorium, zostaw komentarz lub podziel się własnymi trikami dotyczącymi cieni w sekcji komentarzy poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

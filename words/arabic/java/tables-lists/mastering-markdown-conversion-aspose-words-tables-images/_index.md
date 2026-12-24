@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل Markdown باستخدام Aspose.Words: دليل الجداول والصور
 ## مقدمة
 هل تواجه صعوبة في تحويل مستندات Word المعقدة إلى ملفات Markdown منظمة ومنظمة؟ سواءً كان الأمر يتعلق بمحاذاة محتويات الجدول أو إعادة تسمية الصور أثناء التحويل، فإن الأدوات المناسبة تُحدث فرقًا كبيرًا. سيساعدك هذا الدليل على استخدام **كلمات Aspose لجافا** لتحويلات Markdown سلسة. ستتعلم:
@@ -182,13 +175,3 @@ doc.save("TableAsHtml.md", saveOptions);
 - **الاستفادة من تعدد العمليات**:إذا كان ذلك ممكنًا، استخدم المعالجة المتزامنة للمستندات الكبيرة.
 ## خاتمة
 بإتقان هذه الميزات في Aspose.Words لجافا، يمكنك تحويل مستندات Word إلى Markdown بدقة وسهولة. سواءً كنت ترغب في محاذاة الجداول، أو إعادة تسمية الصور، أو تصدير التنسيقات، فإن هذا الدليل يزودك بالمهارات اللازمة لتحويل المستندات بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

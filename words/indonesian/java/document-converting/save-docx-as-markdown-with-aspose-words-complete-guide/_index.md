@@ -24,10 +24,6 @@ title: Simpan docx sebagai markdown dengan Aspose.Words – Panduan Lengkap
 url: /id/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **menyimpan docx sebagai markdown** tetapi tidak yakin pustaka mana yang dapat mempertahankan persamaan Anda dengan utuh? Anda bukan satu‑satunya; banyak pengembang mengalami hal yang sama saat memigrasikan konten berbasis Word ke generator situs statis atau portal dokumentasi.  
@@ -206,8 +202,3 @@ Jangan ragu bereksperimen—ganti `LATEX` dengan `Unicode`, aktifkan embed gamba
 Selamat coding, semoga dokumentasi Anda selalu sinkron!  
 
 ![Contoh menyimpan docx sebagai markdown](https://example.com/images/save-docx-as-markdown.png "Ilustrasi file Word yang diubah menjadi markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

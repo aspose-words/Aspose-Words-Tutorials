@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формат чисел для осей в диаграмме
 
 ## Введение
@@ -128,15 +122,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти более подробную документацию?
 Подробная документация доступна на [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

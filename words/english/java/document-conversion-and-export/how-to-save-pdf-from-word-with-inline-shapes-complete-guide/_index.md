@@ -48,10 +48,6 @@ title: How to Save PDF from Word with Inline Shapes – Complete Guide
 url: /java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save PDF from Word with Inline Shapes – Complete Guide
 
 Ever wondered **how to save PDF** from a Word file without losing the layout of floating images? You’re not the only one. In many reporting or invoicing apps, those floating shapes—think text boxes, callouts, or decorative icons—often end up misplaced when you simply click “Save As PDF.”  
@@ -249,17 +245,10 @@ We’ve covered **how to save pdf** from a Word document while ensuring floating
 
 Give it a spin, tweak the options, and you’ll quickly see why this approach is the go‑to solution for developers who need to **save word pdf inline** without a hitch. Happy coding, and may your PDFs always look exactly as you intended!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

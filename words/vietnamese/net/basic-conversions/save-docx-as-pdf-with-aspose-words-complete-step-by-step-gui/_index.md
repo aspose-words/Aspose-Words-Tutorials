@@ -56,10 +56,6 @@ title: Lưu DOCX thành PDF với Aspose.Words – Hướng dẫn chi tiết t�
 url: /vi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX thành PDF với Aspose.Words – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu DOCX thành PDF** mà không mất các hình dạng nổi khó xử? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp, file PDF cuối cùng phải trông giống hệt file Word gốc, bao gồm cả các hình dạng, và một tìm kiếm nhanh trên Google thường chỉ đưa bạn đến những câu trả lời nửa vời.  
@@ -248,16 +244,9 @@ Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cá
 
 ![Sơ đồ mô tả luồng chuyển đổi từ DOCX sang PDF bằng Aspose.Words – lưu docx thành pdf](/images/save-docx-as-pdf-flow.png "save docx as pdf flow diagram")
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetir filas en páginas subsiguientes
 
 ## Introducción
@@ -127,14 +121,3 @@ Sí, puedes modificar las tablas existentes accediendo a ellas a través del `Do
 
 ### ¿Qué otras opciones de formato de tabla están disponibles en Aspose.Words para .NET?
 Aspose.Words para .NET ofrece una amplia gama de opciones de formato de tabla, incluyendo la combinación de celdas, la configuración de bordes y la alineación de tablas. Consulte [documentación](https://reference.aspose.com/words/net/) Para más detalles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

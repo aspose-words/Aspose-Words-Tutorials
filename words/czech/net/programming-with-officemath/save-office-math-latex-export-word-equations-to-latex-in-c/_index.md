@@ -22,10 +22,6 @@ title: Uložit Office Math LaTeX – Exportovat rovnice z Wordu do LaTeXu v C#
 url: /cs/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Export rovnic Word do LaTeXu s Aspose.Words
 
 Už jste někdy potřebovali **save office math latex** z `.docx` souboru, ale nebyli jste si jisti, kde začít? Nejste v tom sami a dobrá zpráva je, že řešení je poměrně jednoduché. V tomto průvodci vás provedeme přesné kroky, jak exportovat rovnice Word do LaTeXu (a dokonce i MathML) pomocí Aspose.Words pro .NET, a zároveň vám ukážeme, jak **save word plain text** vedle matematiky.
@@ -214,8 +210,3 @@ class Program
 
 - **Obavy o výkon u velkých dokumentů?**  
   Knihovna streamuje výstup, takže využití paměti zůstává skromné. Nicméně
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

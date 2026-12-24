@@ -20,10 +20,6 @@ title: 如何使用 C# 修正 DOCX 檔案的文法 – 完整逐步指南
 url: /zh-hant/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 修正 DOCX 檔案文法 – 完整步驟指南
 
 有沒有想過 **如何修正文法** 在 Word 文件中而不必自行開啟 Word？你並不孤單。許多開發人員需要自動化校對報告、合約或大量產生的信件，手動處理就失去了自動化的意義。
@@ -249,8 +245,3 @@ class Program
 現在你已擁有一個完整、端對端的 **如何修正文法** 範例，使用 C# 於 DOCX 檔案中執行。透過載入文件、**執行文法檢查器**、**檢視文法問題**、套用 **c# 文法校正**，最後儲存結果，你即可為任何 .NET 應用程式自動化校對。
 
 試試看，調整 AI 模型，或將程式碼整合至更大的文件產生服務——你的自動化編輯器已就緒。若遇到任何問題，歡迎在下方留言；祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

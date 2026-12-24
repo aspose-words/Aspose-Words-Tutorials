@@ -58,10 +58,6 @@ title: वर्ड को मार्कडाउन में निर्य
 url: /hi/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word to Markdown – Full Guide with Image Extraction in Python
 
 क्या आपने कभी सोचा है कि **export Word to markdown** कैसे किया जाए बिना दस्तावेज़ में एम्बेड की गई तस्वीरों को खोए? आप अकेले नहीं हैं—डेवलपर्स लगातार `.docx` से साफ़ markdown में बिना किसी चित्र के नुकसान के बदलने का आसान तरीका चाहते हैं।  
@@ -293,8 +289,3 @@ if __name__ == "__main__":
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

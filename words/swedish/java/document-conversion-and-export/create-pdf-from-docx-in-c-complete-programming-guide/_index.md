@@ -48,10 +48,6 @@ title: Skapa PDF från DOCX i C# – Komplett programmeringsguide
 url: /sv/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från DOCX i C# – Komplett programmeringsguide
 
 I den här guiden kommer du att lära dig hur du **create PDF from DOCX** med Aspose.Words för .NET, och täcker allt från att läsa in en Word‑fil till att exportera flytande former så att layouten förblir perfekt. Oavsett om du bygger en dokumentgenereringstjänst eller lägger till en ett‑klicks‑exportknapp i ett internt verktyg, ger stegen nedan en produktionsklar lösning.
@@ -162,8 +158,6 @@ A: En kommersiell licens krävs för produktionsdistributioner; en gratis tillf�
 **Testat med:** Aspose.Words 24.11 for .NET  
 **Författare:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -254,11 +248,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Konvertera DOCX till PDF i Java med Aspose.Words – Använda dokumentkonvertering](/words/java/document-converting/using-document-converting/)
 - [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Skapa PDF från Word med streckkodsgenerering – Aspose.Words för Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

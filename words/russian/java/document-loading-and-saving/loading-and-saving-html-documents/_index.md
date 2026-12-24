@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words for Java
 
 ## Введение в загрузку и сохранение HTML‑документов с помощью Aspose.Words for Java
@@ -132,11 +126,3 @@ Aspose.Words поддерживает DOC, DOCX, RTF, HTML, PDF, EPUB, XPS и м
 **Последнее обновление:** 2025-12-20  
 **Тестировано с:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

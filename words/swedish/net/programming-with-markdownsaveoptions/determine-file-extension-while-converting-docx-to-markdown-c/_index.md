@@ -23,10 +23,6 @@ title: Bestäm filändelse vid konvertering av DOCX till Markdown – Komplett g
 url: /sv/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bestäm filändelse vid konvertering av DOCX till Markdown – Komplett guide
 
 Har du någonsin undrat hur man **determine file extension** för varje resurs som dyker upp ur en DOCX när du omvandlar den till Markdown? Du är inte ensam. I många verkliga projekt måste vi **convert docx to markdown**, hämta ut varje bild och behålla diagram som skarpa SVG‑filer—utan att sluta med en mystisk “resource_3.bin”.  
@@ -247,8 +243,3 @@ Känn dig fri att experimentera—byt `.png` mot `.jpg` om filstorlek är viktig
 Har du frågor om kantfall eller vill dela dina egna justeringar? Lämna en kommentar nedan, och lycka till med kodandet!  
 
 ![diagram för bestämning av filändelse](determine_file_extension.png){: .align-center alt="exempel på bestämning av filändelse"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Exporteren van Word naar Markdown – Complete Java‑gids
 url: /nl/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word naar Markdown – Complete Java-gids
 
 Heb je je ooit afgevraagd hoe je **Word naar markdown kunt exporteren** zonder je mooie vergelijkingen te verliezen? Je bent niet de enige. Veel ontwikkelaars moeten inhoud van een `.docx`‑bestand naar een schoon, versie‑controle‑vriendelijk markdown‑formaat verplaatsen, vooral wanneer hun documentatie op GitHub of een static site generator staat.  
@@ -234,8 +230,3 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 - [Convert docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Beschadigde DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

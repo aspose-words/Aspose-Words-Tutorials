@@ -24,12 +24,6 @@ title: 'Preservare le interruzioni di riga: Converti DOCX in Markdown'
 url: /it/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservare le interruzioni di riga: Convertire DOCX in Markdown
 
 Ti è mai capitato di dover **preservare le interruzioni di riga** quando converti un file DOCX in Markdown? È un problema comune: il tuo splendido documento Word finisce per diventare un blocco di testo, e quelle righe vuote intenzionali scompaiono. La buona notizia? Puoi mantenere ogni interruzione di riga, anche i paragrafi vuoti, con alcune impostazioni semplici.
@@ -225,8 +219,3 @@ Running this before the save step gives you confidence that the conversion will 
 ## Common Pitfalls & Pro Tips
 
 - **Pitfall:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

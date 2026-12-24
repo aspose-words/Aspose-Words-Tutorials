@@ -7,12 +7,7 @@ weight: 11
 url: /el/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτίωση του αντίκτυπου του εγγράφου με εικόνες εμπλουτισμένων μέσων
-
 
 ## Εισαγωγή
 
@@ -168,9 +163,3 @@ if __name__ == "__main__":
 ### Πώς μπορώ να διασφαλίσω ότι το μέγεθος του αρχείου του εγγράφου μου δεν θα γίνει πολύ μεγάλο;
 
 Για να διαχειριστείτε το μέγεθος του αρχείου, εξετάστε το ενδεχόμενο να βελτιστοποιήσετε τις εικόνες για τον Ιστό και να χρησιμοποιήσετε κατάλληλες ρυθμίσεις συμπίεσης κατά την αποθήκευση του εγγράφου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

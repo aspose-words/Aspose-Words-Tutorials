@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Dokumen Menjadi Beberapa File
 
 ## Perkenalan
@@ -93,14 +87,3 @@ Unduh perpustakaan dari [Di Sini](https://releases.aspose.com/words/java/) dan m
 
 ### Dapatkah saya menggunakan kode ini dalam aplikasi web?
 Tentu saja! Pastikan saja izin yang diperlukan untuk operasi I/O file telah dikonfigurasi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

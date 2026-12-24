@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में दस्तावेज़ गुणों का उपयोग करना
-
 
 ## दस्तावेज़ गुणधर्मों का परिचय
 
@@ -171,14 +164,3 @@ Aspose.Words for Java में अंतर्निहित दस्ता�
 ### मैं Aspose.Words for Java में विभिन्न माप इकाइयों के बीच कैसे रूपांतरण कर सकता हूं?
 
 आप Aspose.Words for Java में विभिन्न मापन इकाइयों के बीच रूपांतरण कर सकते हैं `ConvertUtil` यह इंच को पॉइंट में, पॉइंट को सेंटीमीटर में, आदि इकाइयों को परिवर्तित करने के तरीके प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

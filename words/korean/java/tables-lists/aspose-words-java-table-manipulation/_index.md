@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 Word 문서에서 테이블 조작 마스터하기: 종합 가이드
 
 ## 소개
@@ -206,14 +199,3 @@ Java용 Aspose.Words를 사용하는 경우:
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: บันทึก docx เป็น txt – ส่งออกสมก�
 url: /th/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – ส่งออก Word Math ไปเป็น LaTeX ด้วย Python
 
 เคยสงสัย **วิธีส่งออกคณิตศาสตร์** จากไฟล์ Word โดยไม่เสียรูปแบบที่สวยงามไหม? บางทีคุณอาจลองคัดลอกสมการด้วยตนเองแล้วได้สัญลักษณ์ Unicode ที่ยุ่งยาก ข่าวดีคือคุณไม่ต้องทำเช่นนั้น ด้วยไม่กี่บรรทัดของ Python และ Aspose.Words คุณสามารถ **บันทึก docx เป็น txt** พร้อมกับ **ส่งออกสมการ Word เป็น LaTeX** ได้โดยอัตโนมัติ  
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 
 - [บันทึกเอกสารเป็น TXT – คู่มือด่วนสำหรับการส่งออก Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

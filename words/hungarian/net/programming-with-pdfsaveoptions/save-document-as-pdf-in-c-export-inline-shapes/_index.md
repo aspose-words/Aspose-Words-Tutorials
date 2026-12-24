@@ -44,10 +44,6 @@ title: Dokumentum mentése PDF‑ként C#‑ban – Beágyazott alakzatok export
 url: /hu/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF-ként C#-ban – Beágyazott alakzatok exportálása
 
 Gondolkodtál már azon, hogyan **save document as PDF** közvetlenül C#-ból anélkül, hogy elveszítenéd a lebegő képek elrendezését? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor egy Word-fájl olyan képeket vagy szövegdobozokat tartalmaz, amelyek a szöveg felett lebegnek – ezek az elemek gyakran eltűnnek vagy elmozdulnak, ha egyszerűen csak meghívod a `doc.Save("output.pdf")` parancsot.  
@@ -229,8 +225,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [docx mentése pdf-be Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word mentése PDF-be Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

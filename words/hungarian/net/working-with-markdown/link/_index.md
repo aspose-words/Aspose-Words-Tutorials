@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link
 
 ## Bevezetés
@@ -89,14 +83,3 @@ Igen, létrehozhat e-mail hiperhivatkozásokat a használatával. `mailto:` prot
 
 ### Mi van, ha egy felhőszolgáltatásban tárolt dokumentumra kell hivatkoznom?
 Bármely URL-címre hivatkozhat, beleértve a felhőszolgáltatásokban tárolt dokumentumokra mutatókat is, amennyiben az URL elérhető.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

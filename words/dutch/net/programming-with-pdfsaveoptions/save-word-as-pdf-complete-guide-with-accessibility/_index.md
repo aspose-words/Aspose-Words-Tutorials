@@ -44,10 +44,6 @@ title: Word opslaan als PDF – Complete gids met toegankelijkheid
 url: /nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF – Complete gids met toegankelijkheid  
 
 Heb je ooit **Word opslaan als PDF** moeten doen, maar ook willen zorgen dat het resulterende bestand bruikbaar is voor schermlezers? Je bent niet de enige. In veel bedrijfs- en publieke‑sectorprojecten moeten we **docx naar PDF converteren** en garanderen dat de output voldoet aan de PDF/UA (PDF for Universal Accessibility) eisen.  
@@ -178,8 +174,3 @@ Probeer het, pas de opties aan, en laat je PDF's tot iedereen spreken — scherm
 ## Gerelateerde tutorials
 
 - [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

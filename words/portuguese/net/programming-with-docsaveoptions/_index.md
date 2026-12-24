@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de texto com DocSaveOptions
 
 Os tutoriais do Aspose.Words para .NET sobre Processamento de Texto com DocSaveOptions oferecem um guia completo para Processamento de Texto com opções de salvamento de documentos no Aspose.Words. Esses tutoriais mostram diferentes recursos, incluindo como salvar documentos em PDF, XPS, HTML e muito mais. Você também aprenderá a gerenciar opções de compactação, segurança de documentos, metadados, fontes incorporadas e muito mais.
@@ -27,13 +21,3 @@ Seguindo estes tutoriais, você aprenderá as melhores práticas para salvar seu
 | [Criptografar documento com senha](./encrypt-document-with-password/) | Aprenda a criptografar um documento com senha usando o Aspose.Words para .NET neste guia passo a passo detalhado. Proteja suas informações confidenciais sem esforço. |
 | [Não compacte metarquivos pequenos](./do-not-compress-small-metafiles/) | Aprenda a usar o Aspose.Words para .NET para garantir que pequenos metarquivos em documentos do Word não sejam compactados, preservando sua qualidade e integridade. Guia passo a passo incluído. |
 | [Não salvar marcador de imagem](./do-not-save-picture-bullet/) Aprenda a lidar com marcadores de imagem no Aspose.Words para .NET com nosso guia passo a passo. Simplifique o gerenciamento de documentos e crie documentos profissionais do Word sem esforço. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

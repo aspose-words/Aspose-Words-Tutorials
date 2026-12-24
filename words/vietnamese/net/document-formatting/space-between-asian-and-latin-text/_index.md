@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khoảng cách giữa văn bản Châu Á và La Tinh trong tài liệu Word
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Chắc chắn rồi! Aspose.Words for .NET cung cấp nhiều tùy chọn địn
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose trên [diễn đàn](https://forum.aspose.com/c/words/8). Họ có một cộng đồng hữu ích và đội ngũ hỗ trợ tận tâm để hỗ trợ bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

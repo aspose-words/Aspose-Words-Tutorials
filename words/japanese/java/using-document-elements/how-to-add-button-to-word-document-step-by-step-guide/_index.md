@@ -44,10 +44,6 @@ title: Word文書にボタンを追加する方法 – ステップバイステ�
 url: /ja/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントにボタンを追加する方法 – 完全な Aspose.Words チュートリアル
 
 UI を開いてクリックすることなく、**Word ドキュメントにボタンを追加する方法**を考えたことがありますか？ あなただけではありません。多くの開発者がプログラムでインタラクティブなコントロールを埋め込む必要があります—たとえば、後でエンドユーザーが入力するテンプレート内の「Submit」ボタンを想像してください。良いニュースは、Aspose.Words for Java を使えば、数行のコードで実現できることです。
@@ -249,8 +245,3 @@ Aspose.Words for Java を使用して **Word ドキュメントにボタンを�
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

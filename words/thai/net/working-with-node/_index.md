@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยโหนด
 
 โหนดใน Aspose.Words สำหรับ .NET แสดงถึงองค์ประกอบต่างๆ ของเอกสาร Word เช่น ย่อหน้า ตาราง รูปภาพ และอื่นๆ อีกมากมาย นักพัฒนาสามารถปรับเปลี่ยนเนื้อหาและการจัดรูปแบบของเอกสาร Word ได้ด้วยการจัดการโหนดเหล่านี้ โหนดจะจัดเตรียมโครงสร้างแบบลำดับชั้นให้กับเอกสาร ช่วยให้สามารถนำทางและจัดการองค์ประกอบเฉพาะต่างๆ ได้อย่างง่ายดาย
@@ -28,14 +22,3 @@
 | [ระบุโหนดย่อย](./enumerate-child-nodes/) | เรียนรู้วิธีการระบุโหนดย่อยในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนนี้ -
 | [การเข้าถึงแบบพิมพ์](./typed-access/) | เรียนรู้วิธีใช้ Typed Access ใน Aspose.Words สำหรับ .NET เพื่อจัดการองค์ประกอบเอกสาร เช่น ตารางและแถวได้อย่างง่ายดาย คำแนะนำทีละขั้นตอนนี้จะทำให้เวิร์กโฟลว์ของคุณง่ายขึ้น -
 | [สร้างและเพิ่มโหนดย่อหน้า](./create-and-add-paragraph-node/) | เรียนรู้วิธีการสร้างและเพิ่มโหนดย่อหน้าในเอกสารโดยใช้ Aspose.Words สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนโดยละเอียดนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 간격 허용
 
 ## 소개
@@ -138,14 +132,3 @@ Visual Studio의 NuGet 패키지 관리자를 사용하여 Aspose.Words for .NET
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Gambar Mengambang Dalam Dokumen Word
 
 ## Perkenalan
@@ -151,14 +145,3 @@ Ya, Aspose.Words mendukung berbagai format gambar termasuk JPEG, PNG, BMP, dan G
 ### Bagaimana cara mendapatkan uji coba gratis Aspose.Words untuk .NET?
 
 Anda bisa mendapatkan uji coba gratis dari [Halaman uji coba gratis Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

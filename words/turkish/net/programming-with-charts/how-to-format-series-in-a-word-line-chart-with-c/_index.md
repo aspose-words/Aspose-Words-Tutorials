@@ -38,10 +38,6 @@ title: C# ile Word çizgi grafiğinde serileri nasıl biçimlendiririz?
 url: /tr/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Word satır grafiğinde serileri biçimlendirme
 
 Word satır grafiğinde **serileri nasıl biçimlendireceğinizi** öğrenmek istiyorsanız, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. **Word belgesi oluşturmayı**, **satır grafiği eklemeyi** ve Y‑değerlerine **özel sayı biçimi uygulamayı** Aspose.Words for .NET ile göreceksiniz.  
@@ -182,8 +178,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word'de Aspose.Words for .NET kullanarak Satır Grafiği Oluşturma](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Word Belgesine Sütun Grafiği Ekleme](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word Belgesine Alan Grafiği Ekleme | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

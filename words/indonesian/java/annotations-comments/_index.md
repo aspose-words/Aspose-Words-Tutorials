@@ -51,10 +51,6 @@ url: /id/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus komentar Word dan mengelola anotasi di Java
 
 Dalam aplikasi modern yang berfokus pada dokumen, **menghapus komentar Word** merupakan kebutuhan yang sering muncul bagi pengembang Java. Apakah Anda sedang membangun alat tinjauan kolaboratif, mesin umpan balik otomatis, atau hanya perlu merapikan file Word secara programatis, menguasai penanganan komentar dan anotasi dapat menghemat waktu dan mengurangi kesalahan. Tutorial ini memandu Anda melalui teknik penting—menambahkan anotasi, menyisipkan komentar, menghapus anotasi, menghapus komentar Word, dan menandai komentar sebagai selesai—dengan menggunakan pustaka Aspose.Words for Java yang kuat.
@@ -214,11 +210,3 @@ A: Proses komentar secara batch, hindari memuat seluruh dokumen berulang kali, d
 - [Cara Menambahkan Komentar Java dengan Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Simpan Word Sebagai PDF dengan Aspose Words Panduan Langkah demi Langkah Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

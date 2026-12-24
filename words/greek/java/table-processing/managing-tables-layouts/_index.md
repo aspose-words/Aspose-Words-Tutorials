@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση πινάκων και διατάξεων σε έγγραφα
-
 
 ## Εισαγωγή
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## Σύναψη
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, έχουμε εξερευνήσει τα πάντα για τη διαχείριση πινάκων και διατάξεων σε έγγραφα χρησιμοποιώντας το Aspose.Words για Java. Από τη βασική δημιουργία πινάκων έως τον προηγμένο χειρισμό διατάξεων, τώρα έχετε τις γνώσεις και τα παραδείγματα πηγαίου κώδικα για να βελτιώσετε τις δυνατότητες επεξεργασίας εγγράφων σας. Να θυμάστε ότι η αποτελεσματική διάταξη εγγράφων είναι απαραίτητη για τη δημιουργία εγγράφων με επαγγελματική εμφάνιση και το Aspose.Words σας παρέχει τα εργαλεία για να το πετύχετε αυτό ακριβώς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

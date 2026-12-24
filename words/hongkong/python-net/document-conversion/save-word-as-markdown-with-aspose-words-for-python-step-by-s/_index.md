@@ -53,10 +53,6 @@ title: 使用 Aspose.Words for Python 將 Word 儲存為 Markdown – 步驟指�
 url: /zh-hant/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Python 將 Word 儲存為 Markdown – 完整指南
 
 如果您需要 **save Word as Markdown**，本教學將提供一個即時可執行的解決方案。您將看到如何將 DOCX 檔案轉換為 markdown（`.md`）檔、export Word to markdown，並以大多數文件工具期望的方式處理空段落。完成本指南後，您只需執行一個 Python 腳本，即可從任何 Word 文件產生乾淨的 markdown。
@@ -263,8 +259,3 @@ else:
 
 - [如何從 Word 儲存 Markdown – 完整 Python 教程](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

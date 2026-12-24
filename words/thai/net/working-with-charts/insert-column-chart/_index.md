@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกแผนภูมิคอลัมน์ใน Word โดยใช้ Aspose.Words
 
 Aspose.Words สำหรับ .NET ช่วยให้การสร้างและจัดการเอกสาร Word ด้วยโปรแกรมเป็นเรื่องง่ายมาก ตัวอย่างนี้แสดงวิธีการแทรกแผนภูมิคอลัมน์ในเอกสาร Word ด้วยโค้ดเพียงไม่กี่บรรทัด ด้วยการใช้ API ที่มีประสิทธิภาพ คุณสามารถเพิ่มแผนภูมิ กำหนดหมวดหมู่และค่า และบันทึกเอกสารในรูปแบบที่คุณต้องการได้ ทำตามคำแนะนำนี้เพื่อดูว่าการสร้างแผนภูมิระดับมืออาชีพโดยตรงจากแอปพลิเคชัน .NET ของคุณนั้นง่ายเพียงใด
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET  
@@ -47,12 +35,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การสร้า�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

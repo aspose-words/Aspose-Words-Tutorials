@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesa
 
 ## Introducción
@@ -100,13 +94,3 @@ Sí, puedes aplicar diferentes estilos a celdas individuales accediendo a ellas 
 
 ### ¿Cómo elimino los bordes de la tabla?
 Puede eliminar los bordes configurando el estilo del borde en `LineStyle.None` para cada tipo de borde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

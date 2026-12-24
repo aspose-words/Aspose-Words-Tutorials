@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طرق مساعدة لاستخراج المحتوى في Aspose.Words لـ Java
-
 
 ## مقدمة إلى طرق المساعدة لاستخراج المحتوى في Aspose.Words لـ Java
 
@@ -171,14 +164,3 @@ public static Document generateDocument(Document srcDoc, ArrayList<Node> nodes) 
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.Words for Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.Words لـ Java على موقع Aspose الإلكتروني. تفضل بزيارة [https://reference.aspose.com/words/Java/](https://reference.aspose.com/words/java/) للحصول على توثيقات وموارد مفصلة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

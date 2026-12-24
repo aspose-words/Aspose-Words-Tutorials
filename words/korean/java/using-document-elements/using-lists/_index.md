@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 목록 사용
-
 
 이 포괄적인 튜토리얼에서는 Microsoft Word 문서를 프로그래밍 방식으로 작업할 수 있는 강력한 API인 Aspose.Words for Java에서 목록을 효과적으로 사용하는 방법을 살펴보겠습니다. 목록은 문서의 콘텐츠를 구조화하고 구성하는 데 필수적입니다. 목록 작업의 두 가지 핵심 측면, 즉 각 섹션에서 목록을 다시 시작하는 것과 목록 수준을 지정하는 것에 대해 살펴보겠습니다. 자, 시작해 볼까요!
 
@@ -242,15 +235,3 @@ Aspose.Words for Java는 다음에서 다운로드할 수 있습니다. [여기]
 
 ### Aspose.Words for Java에 대한 임시 라이센스는 어디서 받을 수 있나요?
 임시면허를 취득할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

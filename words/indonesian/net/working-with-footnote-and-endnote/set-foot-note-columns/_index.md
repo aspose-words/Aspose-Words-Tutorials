@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Kolom Catatan Kaki
 
 ## Perkenalan
@@ -89,14 +83,3 @@ Tidak, pengaturan kolom catatan kaki hanya memengaruhi area catatan kaki. Tata l
 
 ### Bisakah saya melihat pratinjau perubahan sebelum menyimpan dokumen?  
 Ya, Anda dapat menggunakan opsi rendering Aspose.Words untuk melihat pratinjau dokumen. Namun, ini memerlukan langkah dan pengaturan tambahan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

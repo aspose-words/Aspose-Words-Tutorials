@@ -51,10 +51,6 @@ title: Jak zapisać PNG i dodać cień do kształtu przy użyciu Aspose.Words
 url: /pl/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PNG i dodać cień do kształtu przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **jak zapisać PNG** z pliku Word, ten przewodnik dostarcza kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz również, jak **dodać cień do kształtu**, **zapisać dokument jako PDF** oraz **wyeksportować Word do PNG** bez opuszczania środowiska Aspose.Words.
@@ -245,13 +241,7 @@ Kolejne kroki mogą obejmować:
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

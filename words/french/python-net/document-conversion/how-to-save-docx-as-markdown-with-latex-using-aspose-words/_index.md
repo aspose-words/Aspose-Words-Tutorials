@@ -57,10 +57,6 @@ title: Comment enregistrer un docx au format markdown avec LaTeX en utilisant As
 url: /fr/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un docx en markdown avec LaTeX en utilisant Aspose.Words
 
 Si vous devez **enregistrer un docx en markdown** tout en conservant les équations complexes, ce guide vous montre exactement comment faire. Vous découvrirez également comment **convertir Word en markdown** et **exporter les mathématiques** au format LaTeX, le tout en quelques lignes de code Python.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment enregistrer le Markdown depuis Word – Guide complet Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convertir DOCX en Markdown – Guide complet utilisant Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

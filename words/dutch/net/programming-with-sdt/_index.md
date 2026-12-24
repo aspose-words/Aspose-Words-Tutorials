@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Sdt
 
 Met de zelfstudies van Aspose.Words voor .NET kunt u de functies van de bibliotheek diepgaand verkennen en leren programmeren met gestructureerde inhoud in Word met behulp van Structured Content Controls (SDT's). Deze stapsgewijze zelfstudies leiden u door de stappen die nodig zijn om SDT-besturingselementen in uw Word-documenten te maken, te bewerken en er gegevens uit te extraheren.
@@ -44,13 +38,3 @@ De codevoorbeelden in de tutorials helpen je de concepten te begrijpen en de fun
 | [Hoe een inhoudsbesturingselement toevoegen aan een Word-document met Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Leer hoe u een inhoudsbesturingselement in een Word-document toevoegt met Aspose.Words voor .NET. |
 | [Nieuw Word-document maken en inhoudsbesturingselement invoegen in C#](./create-new-word-document-and-insert-content-control-in-c/) | Leer hoe u een nieuw Word-document maakt en een inhoudsbesturingselement toevoegt met C# en Aspose.Words voor .NET. |
 | [Hoe maak je een Word-document met inhoudsbesturingselementen in C#](./how-to-create-word-document-with-content-controls-in-c/) | Leer hoe u een Word-document met inhoudsbesturingselementen maakt in C# met Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

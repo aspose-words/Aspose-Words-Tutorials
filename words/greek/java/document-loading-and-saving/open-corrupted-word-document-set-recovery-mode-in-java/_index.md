@@ -54,10 +54,6 @@ title: Άνοιγμα Κατεστραμμένου Εγγράφου Word – Ο�
 url: /el/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα Κατεστραμμένου Εγγράφου Word – Ορισμός Λειτουργίας Ανάκτησης σε Java
 
 Ποτέ προσπαθήσατε να ανοίξετε ένα κατεστραμμένο έγγραφο Word και παρακολουθήσατε το πρόγραμμα να αποτυγχάνει με μια εξαίρεση; Δεν είστε μόνοι—αυτά τα σπασμένα .docx αρχεία μπορούν να γίνουν πραγματικό κεφάλι‑πυρήνα. Τα καλά νέα είναι ότι το Aspose.Words for Java σας δίνει λεπτομερή έλεγχο ώστε να μπορείτε να **open corrupted word document** χωρίς να καταρρεύσει η εφαρμογή, και ακόμη να αποφασίσετε αν θέλετε προειδοποιήσεις, σιωπηλή ανάκτηση ή σκληρή απόρριψη.
@@ -186,8 +182,3 @@ try {
 - [Aspose.Words Java: Ολοκληρωμένος Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Πώς να Συγκρίνετε Δύο Αρχεία Word με Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

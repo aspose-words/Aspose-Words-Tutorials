@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perluas Pemformatan Pada Sel Dan Baris Dari Gaya
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Setelah gaya diperluas, gaya tersebut langsung diterapkan ke sel. Untuk mengemba
 
 ### Apakah metode ini berfungsi dengan semua versi Aspose.Words untuk .NET?
 Ya, itu `ExpandTableStylesToDirectFormatting` metode ini tersedia dalam versi terbaru Aspose.Words untuk .NET. Selalu periksa [dokumentasi](https://reference.aspose.com/words/net/) untuk mengetahui berita terkini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

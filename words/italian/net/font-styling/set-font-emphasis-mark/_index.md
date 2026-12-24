@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il segno di enfasi nel documento Word utilizzando Aspose.Words
 
 Impostare un segno di enfasi nei documenti Word è un ottimo modo per evidenziare un testo specifico, assicurandosi che risalti nel contenuto. Con Aspose.Words per .NET, è possibile applicare facilmente segni di enfasi, come un cerchio pieno sottostante, utilizzando poche righe di codice. Questo esempio illustra come utilizzare `DocumentBuilder` classe per manipolare documenti Word, formattare il testo con segni di enfasi e salvare il risultato in formato DOCX. Segui questa guida per semplificare le tue attività di formattazione dei documenti con precisione professionale.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per eseguire l'esempio di codice fornito e utilizzare Aspose.Words per .NET, attenersi alla seguente procedura:  
 
@@ -51,12 +39,3 @@ Per eseguire l'esempio di codice fornito e utilizzare Aspose.Words per .NET, att
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

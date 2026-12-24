@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で XML データを使用する
-
 
 ## Aspose.Words for Java での XML データの使用入門
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Mustache 構文とは何ですか? いつ使用すればよいですか?
 
 Mustache構文を使用すると、差し込み印刷フィールドをより柔軟にフォーマットできます。 `doc.getMailMerge().setUseNonMergeFields(true)` Mustache 構文を有効にします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

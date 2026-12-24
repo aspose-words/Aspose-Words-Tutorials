@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的首選控制項類型
 
 ## 介紹
@@ -119,15 +113,3 @@ Aspose.Words for .NET 為 HTML 提供全面支持，包括複雜元素。確保�
 
 ### Aspose.Words for .NET 有免費試用版嗎？
 是的，您可以從 [Aspose 網站](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

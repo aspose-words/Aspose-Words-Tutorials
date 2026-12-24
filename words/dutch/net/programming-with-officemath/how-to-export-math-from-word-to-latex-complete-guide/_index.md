@@ -32,10 +32,6 @@ title: Hoe je wiskunde exporteert van Word naar LaTeX – Complete gids
 url: /nl/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe wiskunde exporteren vanuit Word naar LaTeX – Complete gids
 
 Heb je je ooit afgevraagd **hoe je wiskunde kunt exporteren** uit een Microsoft Word‑bestand zonder elke vergelijking handmatig opnieuw te typen? Je bent niet de enige. In veel wetenschappelijke of academische projecten komt de behoefte om Word‑vergelijkingen om te zetten naar LaTeX‑code vaker voor dan je zou denken. Het goede nieuws? Met een paar regels C# en de juiste bibliotheek kun je het hele proces automatiseren—geen copy‑paste‑gymnastiek meer nodig.
@@ -251,14 +247,8 @@ Probeer het, pas de opties aan, en laat de code het zware werk doen. Veel progra
 
 ![Diagram die de stroom van Word document → Aspose.Words → LaTeX export → platte‑tekstbestand illustreert](https://example.com/diagram-export-math.png "Hoe wiskunde exporteren vanuit Word naar LaTeX")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Document opslaan als Txt – Export Word Math naar LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

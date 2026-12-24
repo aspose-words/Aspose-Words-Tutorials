@@ -22,10 +22,6 @@ title: Создание PDF из Pages – Руководство по извл�
 url: /ru/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из страниц – Руководство по извлечению конкретных страниц
 
 Когда‑нибудь вам нужно было **create PDF from pages**, но вы не были уверены, какие вызовы API действительно извлекают нужный фрагмент из большого документа? Вы не одиноки. Во многих проектах — подумайте о юридических пакетах, генераторах отчетов или разделителях e‑book — нам нужно **extract specific pages** из исходного файла и превратить их в совершенно новый PDF.  
@@ -178,8 +174,3 @@ customExtract.Save("custom-extract.pdf");
 Мы показали, как **create PDF from pages**, загрузив исходный документ, настроив `PageExtractOptions`, извлекши нужный фрагмент и сохранив его как новый PDF. Тот же шаблон работает для **extract specific pages**, **extract multiple pages** и любой **extract range of pages**, с которым вы можете столкнуться. Возьмите код, адаптируйте параметры под свои нужды, и у вас будет надёжный инструмент для разрезания страниц за считанные минуты.
 
 Счастливого кодинга, и не стесняйтесь оставить комментарий, если столкнётесь с проблемами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

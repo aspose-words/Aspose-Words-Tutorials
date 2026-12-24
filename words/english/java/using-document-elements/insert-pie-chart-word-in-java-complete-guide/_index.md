@@ -67,10 +67,6 @@ title: Insert pie chart word in Java – complete guide
 url: /java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert pie chart word in Java – complete guide
 
 If you need to **insert pie chart word** in a DOCX file, this tutorial shows you exactly how to do it with Aspose.Words for Java. You’ll see the full workflow from creating the document to customizing the chart so that the slice is exploded, the hole size is set to zero, and the slice is highlighted.
@@ -212,17 +208,10 @@ If you run into issues, remember to verify that you’re using a compatible vers
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

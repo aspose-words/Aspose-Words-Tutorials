@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแสดงข้อมูลเวอร์ชัน Aspose.Words ใน Java: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -164,14 +157,3 @@ A5: ให้แน่ใจว่าคุณ `build.gradle` ไฟล์มี
 - **ทดลองใช้งานฟรี**- [เริ่มเลยตอนนี้](https://releases.aspose.com/words/java/)
 - **ใบอนุญาตชั่วคราว**- [มาที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

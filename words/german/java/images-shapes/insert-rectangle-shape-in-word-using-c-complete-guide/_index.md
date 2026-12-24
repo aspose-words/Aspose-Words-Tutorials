@@ -36,10 +36,6 @@ title: Rechteckform in Word mit C# einfügen – vollständiger Leitfaden
 url: /de/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Word mit C# einfügen – vollständige Anleitung
 
 Wenn Sie **eine Rechteckform** in ein Word‑Dokument mit C# einfügen müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie lernen außerdem **wie man Formen gruppiert** in Word, **ein Dokument als docx speichert** und **wie man Builder verwendet** für sauberen, wartbaren Code.
@@ -224,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Gruppierte Form in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
 - [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
 - [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

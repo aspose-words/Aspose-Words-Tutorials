@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου Utf8
 
 ## Εισαγωγή
@@ -106,14 +100,3 @@ doc.Save(dataDir + "WorkingWithRtfLoadOptions.RecognizeUtf8Text.rtf");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και υποστήριξη;
 
 Για περισσότερη τεκμηρίωση, επισκεφθείτε την [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/). Αν χρειάζεστε υποστήριξη, δείτε το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

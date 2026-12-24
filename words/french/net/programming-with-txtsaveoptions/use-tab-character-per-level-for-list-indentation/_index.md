@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser le caractère de tabulation par niveau pour l'indentation de la liste
 
 ## Introduction
@@ -133,14 +127,3 @@ Malheureusement, la taille de l'onglet dans `TxtSaveOptions` est fixe. Pour ajus
 
 ### Puis-je utiliser ces paramètres lors de l'exportation vers d'autres formats comme PDF ou DOCX ?
 Les paramètres spécifiques aux caractères de tabulation s'appliquent aux fichiers texte. Pour les formats tels que PDF ou DOCX, vous devrez ajuster les options de mise en forme.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

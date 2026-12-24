@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 Tiff 頁面範圍
 
 ## 介紹
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.GetTiffPageRange.tiff", saveOpti
 ### Aspose.Words for .NET 還支援哪些其他圖片格式？
 
 Aspose.Words for .NET 支援多種圖片格式，包括 PNG、JPEG、BMP 和 GIF。您可以在 `ImageSaveOptions`。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

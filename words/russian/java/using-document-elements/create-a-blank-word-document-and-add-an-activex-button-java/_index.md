@@ -33,10 +33,6 @@ title: Создайте пустой документ Word и добавьте �
 url: /ru/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ Word и добавить кнопку ActiveX (Java)
 
 Если вам нужно **создать пустой документ Word** программно, это руководство покажет, как сделать это с помощью Java и Aspose.Words. Вы также узнаете, как **добавить кнопку ActiveX**, **установить подпись кнопки** и **задать размеры кнопки**, чтобы элемент выглядел точно так, как вы ожидаете.
@@ -194,8 +190,3 @@ public class ActiveXButtonDemo {
 - [Создать документ Word Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Добавить водяной знак в документ с помощью Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

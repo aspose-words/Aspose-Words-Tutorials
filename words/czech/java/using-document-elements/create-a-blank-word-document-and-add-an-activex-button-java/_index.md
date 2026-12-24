@@ -32,10 +32,6 @@ title: Vytvořte prázdný dokument Word a přidejte tlačítko ActiveX (Java)
 url: /cs/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a přidejte ActiveX tlačítko (Java)
 
 Pokud potřebujete **vytvořit prázdný dokument Word** programově, tento návod vám ukáže, jak to provést pomocí Javy a Aspose.Words. Také se naučíte, jak **přidat ActiveX tlačítko**, **nastavit popisek tlačítka** a **nastavit rozměry tlačítka**, aby ovládací prvek vypadal přesně tak, jak očekáváte.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte Word dokument v Javě – Přidejte obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Přidejte vodoznak do dokumentu pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új aláírási sor létrehozása és aláírása
 
 ## Bevezetés
@@ -123,14 +117,3 @@ Digitális tanúsítványt kell beszereznie egy megbízható hitelesítésszolg�
 
 ### Hogyan tudom ellenőrizni a dokumentumban lévő digitális aláírást?
 Megnyithatja az aláírt dokumentumot a Wordben, és az aláírás részleteinél ellenőrizheti az aláírás hitelességét és integritását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

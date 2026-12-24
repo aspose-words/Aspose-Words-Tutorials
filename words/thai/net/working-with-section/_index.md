@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยส่วน
 
 การประมวลผลคำด้วยส่วนต่างๆ เป็นแหล่งข้อมูลอันมีค่าสำหรับนักพัฒนาที่ต้องการเชี่ยวชาญการประมวลผลคำด้วยส่วนต่างๆ ในเอกสาร Word บทช่วยสอนเหล่านี้ให้คำแนะนำทีละขั้นตอน โค้ดตัวอย่าง และคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเข้าใจและใช้คุณลักษณะที่เกี่ยวข้องกับส่วนต่างๆ ใน Aspose.Words ได้อย่างมีประสิทธิภาพ
@@ -36,14 +30,3 @@
 | [ลบเนื้อหาส่วน](./delete-section-content/) | เรียนรู้วิธีการลบเนื้อหาส่วนต่างๆ ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET คำแนะนำทีละขั้นตอนนี้จะช่วยให้จัดการเอกสารได้อย่างมีประสิทธิภาพ -
 | [ปรับเปลี่ยนการตั้งค่าหน้า Word ในทุกส่วน](./modify-page-setup-in-all-sections/) ในบทช่วยสอนนี้ เรียนรู้วิธีปรับเปลี่ยนการตั้งค่าหน้า Word ในทุกส่วนของเอกสาร Word ด้วย Aspose.Words สำหรับ .NET -
 | [การเข้าถึงส่วนต่างๆ โดยดัชนี](./sections-access-by-index/) | เรียนรู้วิธีการเข้าถึงและจัดการส่วนต่างๆ ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET คำแนะนำทีละขั้นตอนนี้จะช่วยให้การจัดการเอกสารมีประสิทธิภาพ |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

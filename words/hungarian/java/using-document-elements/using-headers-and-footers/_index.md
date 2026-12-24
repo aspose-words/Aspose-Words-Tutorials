@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlécek és láblécek használata az Aspose.Words programban Java-ban
-
 
 Ebben az átfogó útmutatóban végigvezetünk a fejlécek és láblécek használatának folyamatán az Aspose.Words for Java programban. A fejlécek és láblécek alapvető elemek a dokumentumformázásban, és az Aspose.Words hatékony eszközöket biztosít a létrehozásukhoz és testreszabásukhoz az igényeid szerint.
 
@@ -235,14 +228,3 @@ Igen, használhatod `PageSetup.OddAndEvenPagesHeaderFooter` hogy a páratlan és
 
 ### 5. Hogyan kezdhetem el az Aspose.Words for Java használatát?
 Kezdésként látogassa meg a [Aspose.Words Java dokumentáció](https://reference.aspose.com/words/java/) az API használatára vonatkozó átfogó útmutatásért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

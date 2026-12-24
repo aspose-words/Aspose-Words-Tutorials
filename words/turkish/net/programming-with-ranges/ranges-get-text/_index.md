@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aralıklar Word Belgesinde Metin Al
 
 ## giriiş
@@ -115,14 +109,3 @@ Kapsamlı dokümantasyonu bulabilirsiniz [Burada](https://reference.aspose.com/w
 ### Aspose.Words for .NET desteğini nasıl alabilirim?
 
 Destek için Aspose.Words forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Сохранить docx как txt – Полное руководс�
 url: /ru/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Полный учебник C#
 
 Когда‑нибудь вам нужно было **save docx as txt**, но вы не знали, как сохранить уравнения нетронутыми? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда вывод в виде простого текста удаляет математику, оставляя кучу символов.
@@ -239,8 +235,3 @@ class DocxToTxtConverter
 - Интегрируйте с рендерером LaTeX (например, `MathJax`) для предварительного просмотра уравнений в веб‑интерфейсе.  
 
 Есть вопросы о **export latex equations** или нужна помощь в настройке процесса под ваш конкретный рабочий процесс? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

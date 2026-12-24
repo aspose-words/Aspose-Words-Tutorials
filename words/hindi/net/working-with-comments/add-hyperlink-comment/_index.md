@@ -77,23 +77,11 @@ og_description: Word टिप्पणी में क्लिक करन�
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में क्लिक करने योग्य हाइपरलिंक वाली टिप्पणी जोड़ने और उसे PDF एनोटेशन के रूप में निर्यात करने का गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Hyperlink Comment जोड़ें और PDF Annotation के रूप में निर्यात करें।
 इस ट्यूटोरियल में आप देखेंगे कि कैसे एक Word दस्तावेज़ बनाया जाए, एक टिप्पणी डालें जिसमें बाहरी वेबसाइट के लिए क्लिक करने योग्य हाइपरलिंक हो, उस टिप्पणी को PDF एनोटेशन के रूप में दिखाने के लिए कॉन्फ़िगर करें, दस्तावेज़ को PDF में निर्यात करें, और परिणामी PDF फ़ाइल को सत्यापित करें। चरण‑दर‑चरण कोड आपको समृद्ध, लिंक‑सक्षम टिप्पणियाँ जोड़ने और उन्हें PDF में परिवर्तित करते समय संरक्षित रखने की अनुमति देता है, जिससे पाठकों के साथ इंटरैक्टिव नोट्स साझा करना आसान हो जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: हाँ—आपके द्वारा पैराग्राफ म�
 
 **Q: PDF जेनरेट होने के बाद टिप्पणी के भीतर का हाइपरलिंक वास्तव में काम करता है या नहीं, मैं कैसे सत्यापित करूँ?**  
 A: जेनरेट किए गए PDF को खोलें, टिप्पणी एनोटेशन (आमतौर पर नोट आइकन के रूप में दिखता है) को खोजें, उसे क्लिक करके टिप्पणी टेक्स्ट दिखाएँ, और फिर नीले रेखांकित लिंक को क्लिक करें; यह वेब ब्राउज़र में लक्ष्य URL खोलना चाहिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

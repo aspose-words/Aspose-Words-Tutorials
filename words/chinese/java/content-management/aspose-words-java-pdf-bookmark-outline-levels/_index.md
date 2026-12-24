@@ -64,10 +64,6 @@ url: /zh/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 在 PDF 中创建书签
 
 ## 介绍
@@ -261,11 +257,3 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 - [使用 Aspose.Words for Java 为 Word 添加书签 – 插入、更新、删除](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [使用 Aspose Words 将 Word 保存为 PDF 的分步 Java 指南](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Aspose.Words ile bir belgeyi posta birleştirme nasıl yapılır
 url: /tr/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir belgeyi mail merge (posta birleştirme) nasıl yapılır
 
 Eğer veri **mail merge** işlemi yapmanız gerekiyorsa, bu kılavuz size uçtan uca bir çözüm gösterir. Birleştirilmiş belge dosyaları oluşturmayı, toplu yer tutucuları değiştirmeyi ve büyük bir DOCX'i başlıklara göre bölmeyi—hepsini Aspose.Words LowCode API ile—öğreneceksiniz.
@@ -259,8 +255,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

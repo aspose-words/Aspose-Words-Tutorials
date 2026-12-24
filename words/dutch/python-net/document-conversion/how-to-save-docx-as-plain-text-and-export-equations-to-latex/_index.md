@@ -56,10 +56,6 @@ title: Hoe je een docx opslaat als platte tekst en vergelijkingen exporteert naa
 url: /nl/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een docx op te slaan als platte tekst en vergelijkingen te exporteren naar LaTeX
 
 Als je **how to save docx** bestanden als platte tekst wilt opslaan terwijl elke vergelijking in LaTeX‑formaat behouden blijft, laat deze gids je precies zien hoe. Aan het einde van de tutorial kun je een Word‑document converteren naar een `.txt`‑bestand, alle Office‑Math‑vergelijkingen exporteren als LaTeX, en de oorspronkelijke tekstindeling behouden.
@@ -232,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Docx converteren en opslaan als txt met Aspose.Words voor Java API – Word‑vergelijkingen exporteren naar LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx opslaan als txt – Word‑vergelijkingen exporteren naar LaTeX met C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Hoe docx op te slaan als txt met LaTeX‑vergelijkingen met Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

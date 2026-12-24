@@ -25,10 +25,6 @@ title: Hoe Markdown vanuit Word op te slaan – Complete Python-gids
 url: /nl/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown op te slaan vanuit Word – Complete Python-gids
 
 Heb je je ooit afgevraagd **hoe je markdown** uit een Word‑document kunt opslaan zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **Word naar markdown moeten converteren** voor statische site‑generatoren, documentatie‑pijplijnen, of gewoon om het lichtgewicht te houden.  
@@ -277,8 +273,3 @@ Let op hoe de vergelijking is omgeven door `$$` — perfect voor MathJax. De tab
 
 | Valkuil | Waarom het gebeurt | Oplossing |
 |---------|--------------------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

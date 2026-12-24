@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusok és betűtípusok alkalmazása dokumentumokban
 
 A dokumentumfeldolgozás világában az Aspose.Words for Java kiemelkedően hatékony eszköz a dokumentumok manipulálására és formázására. Ha egyéni stílusokkal és betűtípusokkal rendelkező dokumentumokat szeretne létrehozni, jó helyen jár. Ez az átfogó útmutató lépésről lépésre végigvezeti Önt a folyamaton, forráskód-példákkal kiegészítve. A cikk végére rendelkezni fog azzal a szakértelemmel, hogy könnyedén alkalmazzon stílusokat és betűtípusokat a dokumentumaira.
@@ -123,14 +117,3 @@ Az Aspose.Words for Java képes különböző méretű és összetettségű doku
 ## Következtetés
 
 Ebben az átfogó útmutatóban az Aspose.Words for Java segítségével megismerkedtünk a stílusok és betűtípusok dokumentumokban való alkalmazásának művészetével. Akár üzleti jelentéseket készít, akár számlákat generál, akár gyönyörű dokumentumokat készít, a dokumentumformázás elsajátítása kulcsfontosságú. Az Aspose.Words for Java erejével rendelkezel az eszközökkel, hogy dokumentumaid ragyogjanak.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Zapisz dokument jako TXT – Eksportuj równania Word do LaTeX
 url: /pl/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako TXT – eksportuj równania Word do LaTeX
 
 Czy kiedykolwiek potrzebowałeś **save document as txt**, ale obawiałeś się, że twoje piękne równania Word znikną? Nie jesteś jedyny. Wielu programistów napotyka ten problem, gdy próbują wyodrębnić zwykły tekst z pliku .docx zawierającego obiekty Office Math. Dobre wiadomości? Z Aspose.Words możesz **save document as txt** *i* zachować każde równanie w czystej składni LaTeX.
@@ -195,8 +191,3 @@ Wypróbuj, poeksperymentuj z trybem eksportu i pozwól plikom tekstowym LaTeX wy
 ---
 
 *Miłego kodowania i niech twoje równania zawsze renderują się pięknie!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

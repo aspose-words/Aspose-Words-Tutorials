@@ -7,12 +7,7 @@ weight: 10
 url: /ar/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أمن المستندات باستخدام Python - دليل خطوة بخطوة
-
 
 ## مقدمة
 
@@ -208,9 +203,3 @@ Aspose.Words for Python هي مكتبة قوية تتيح للمطورين ال�
 ### هل هناك أي ممارسات أفضل لتطبيق أمان المستندات باستخدام Aspose.Words لـ Python؟
 
 نعم، عند تنفيذ أمان المستندات باستخدام Aspose.Words لـ Python، ضع في اعتبارك استخدام كلمات مرور قوية، واختيار خوارزميات تشفير مناسبة، وتقييد الوصول للمستخدمين المصرح لهم، وتحديث مكتبة Aspose.Words بانتظام للحصول على أحدث تصحيحات الأمان.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Pdfsaveoptions
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เกี่ยวกับการประมวลผลคำด้วย PdfSaveOptions จะแนะนำคุณเกี่ยวกับคุณลักษณะและเทคนิคต่างๆ สำหรับการประมวลผลคำด้วยตัวเลือกการบันทึก PDF บทช่วยสอนเหล่านี้จะช่วยให้คุณเข้าใจถึงวิธีการปรับแต่งการแปลง Word เป็น PDF โดยการเปลี่ยนการตั้งค่าเค้าโครง แบบอักษร รูปภาพ เมตาดาต้า และอื่นๆ
@@ -76,12 +70,3 @@
 - [สร้างไฟล์ PDF/UA ที่สอดคล้องจาก Word – คู่มือการส่งออกเต็มรูปแบบ](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | เรียนรู้วิธีสร้างไฟล์ PDF/UA ที่สอดคล้องจากเอกสาร Word ด้วย Aspose.Words สำหรับ .NET อย่างละเอียด
 - [บันทึกเอกสารเป็น PDF ใน C# – ส่งออก Inline Shapes](./save-document-as-pdf-in-c-export-inline-shapes/) | เรียนรู้วิธีส่งออก Inline Shapes ไปยัง PDF ด้วย Aspose.Words สำหรับ .NET ผ่านขั้นตอนแบบละเอียด
 - [สร้าง PDF ที่เข้าถึงได้ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./create-accessible-pdf-in-c-step-by-step-guide/) | เรียนรู้วิธีสร้าง PDF ที่เข้าถึงได้ตามมาตรฐาน PDF/UA ด้วย C# ผ่านขั้นตอนละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

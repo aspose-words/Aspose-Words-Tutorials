@@ -23,10 +23,6 @@ title: Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đ�
 url: /vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **lưu Word dưới dạng PDF** nhưng không chắc thư viện nào đáp ứng tiêu chuẩn truy cập đúng không? Bạn không đơn độc. Dù bạn đang xây dựng một cổng quản lý tài liệu hay một công cụ báo cáo tự động, việc chuyển đổi tệp DOCX sang PDF đáp ứng chuẩn PDF/UA‑1 là một yêu cầu thường gặp.
@@ -235,8 +231,3 @@ Hãy thử, điều chỉnh các thiết lập tùy chọn, và bạn sẽ nhanh
 Chúc lập trình vui vẻ, và chúc PDF của bạn luôn có khả năng truy cập! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

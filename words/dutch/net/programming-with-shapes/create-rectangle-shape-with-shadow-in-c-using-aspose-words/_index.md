@@ -24,10 +24,6 @@ title: Maak een rechthoekvorm met schaduw in C# met Aspose.Words
 url: /nl/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een rechthoekvorm met schaduw in C# met Aspose.Words
 
 Heb je ooit een **create rectangle shape** moeten maken in een Word‑document, maar wist je niet hoe je er een subtiele slagschaduw aan moet geven? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst met documentautomatisering experimenteren. In deze gids lopen we precies uit hoe je **add shadow to shape** gebruikt met Aspose.Words, en we beantwoorden ook “**how to add shadow**”, “**how to create rectangle**” en “**how to set shadow**” onderweg.
@@ -180,8 +176,3 @@ Voel je vrij om te experimenteren met verschillende kleuren, hoeken, of zelfs ve
 ---
 
 Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter of bekijk de Aspose.Words‑forums – de community helpt snel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

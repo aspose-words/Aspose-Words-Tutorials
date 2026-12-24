@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कुशल दस्तावेज़ विभाजन और स्वरूपण रणनीतियाँ
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, दस्तावेज़ों को कुशलतापूर्वक प्रबंधित करना और फ़ॉर्मेट करना व्यवसायों और व्यक्तियों दोनों के लिए महत्वपूर्ण है। Aspose.Words for Python एक शक्तिशाली और बहुमुखी API प्रदान करता है जो आपको दस्तावेज़ों को आसानी से हेरफेर और फ़ॉर्मेट करने की अनुमति देता है। इस ट्यूटोरियल में, हम आपको Aspose.Words for Python का उपयोग करके दस्तावेज़ों को कुशलतापूर्वक विभाजित और फ़ॉर्मेट करने के तरीके के बारे में चरण दर चरण बताएंगे। हम आपको प्रत्येक चरण के लिए स्रोत कोड उदाहरण भी प्रदान करेंगे, यह सुनिश्चित करते हुए कि आपको प्रक्रिया की व्यावहारिक समझ है।
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

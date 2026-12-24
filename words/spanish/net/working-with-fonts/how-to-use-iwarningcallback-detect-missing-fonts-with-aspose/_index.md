@@ -29,10 +29,6 @@ title: Cómo usar IWarningCallback – Detectar fuentes faltantes con Aspose.Wor
 url: /es/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar IWarningCallback – Detectar fuentes faltantes con Aspose.Words
 
 Cómo usar **IWarningCallback** es esencial cuando trabajas con Aspose.Words y necesitas **detectar fuentes faltantes** en un archivo DOCX. En esta guía recorreremos un ejemplo completo, listo para copiar y pegar, que muestra exactamente cómo usar IWarningCallback para capturar advertencias de sustitución de fuentes, por qué es importante y qué hacer una vez que las hayas capturado.
@@ -215,8 +211,3 @@ Pruébalo en tu propio proyecto—no más texto misterioso y distorsionado, solo
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo detectar fuentes en Aspose.Words – Manejar advertencias y configuraciones](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チェックボックスの現在の状態
 
 ## 導入
@@ -110,14 +104,3 @@ Aspose.Words for .NET を使用すると、段落、表、画像、ヘッダー�
 
 ### Aspose.Words for .NET の一時ライセンスを取得するにはどうすればよいですか?
 臨時免許証は、 [Aspose 購入ページ](https://purchase.aspose.com/temporary-license/)これにより、ライブラリの全機能を評価できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

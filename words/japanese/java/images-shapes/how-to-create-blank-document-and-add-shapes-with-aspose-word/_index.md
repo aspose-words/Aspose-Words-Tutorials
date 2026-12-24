@@ -34,10 +34,6 @@ title: Aspose.Words を使用して C# で空白の文書を作成し、シェ�
 url: /ja/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET (C#) で空白ドキュメントを作成しシェイプを追加する方法
 
 グラフィックを含む **空白ドキュメントを作成** したい場合、本ガイドが手順をすべて示します。**矩形シェイプの挿入** 方法や他の描画オブジェクトの追加、さらに **複数のシェイプをグループ化** して単一のユニットとして扱う方法が分かります。
@@ -185,8 +181,3 @@ class Program
 - [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words で空白の Word 文書を作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

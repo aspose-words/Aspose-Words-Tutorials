@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रत्येक अनुभाग पर सूची पुनः आरंभ करें
 
 ## परिचय
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkingWithList.RestartListAtEachSection.docx", options);
 
 ### मैं .NET के लिए Aspose.Words का निःशुल्क परीक्षण कैसे प्राप्त कर सकता हूँ?
 आप यहां से निःशुल्क परीक्षण प्राप्त कर सकते हैं [एस्पोज रिलीज](https://releases.aspose.com/) पृष्ठ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informazioni sull'esportazione di andata e ritorno
 
 ## Introduzione
@@ -91,14 +85,3 @@ Puoi ottenere supporto dalla community Aspose [Qui](https://forum.aspose.com/c/w
 
 ### È possibile preservare la formattazione quando si convertono documenti Word in HTML?
 Sì, utilizzando la proprietà ExportRoundtripInformation in HtmlSaveOptions, è possibile mantenere tutta la formattazione durante la conversione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

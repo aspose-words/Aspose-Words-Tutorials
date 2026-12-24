@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة المعلومات الشخصية
 
 ## مقدمة
@@ -97,14 +91,3 @@ doc.Save(dataDir + "DocumentPropertiesAndVariables.RemovePersonalInformation.doc
 ### ما هي الميزات الأخرى التي يقدمها Aspose.Words؟
 
 Aspose.Words غني بالميزات. يمكنك إنشاء المستندات وتحريرها وتحويلها ومعالجتها بطرق متعددة. للاطلاع على القائمة الكاملة، تفضل بزيارة [التوثيق](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παραμέτρων σύνδεσης προς περιεχόμενο
 
 ## Εισαγωγή
@@ -104,15 +98,3 @@ string customPropertyValue = customProperty.Value.ToString();
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να λάβετε υποστήριξη για το Aspose.Words για .NET στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

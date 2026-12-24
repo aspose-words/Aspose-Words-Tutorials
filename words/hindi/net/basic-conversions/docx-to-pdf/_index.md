@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड फ़ाइल को पीडीएफ में बदलें
 
 ## परिचय
@@ -112,14 +106,3 @@ doc.Save(dataDir + "ConvertedDocument.pdf");
 
 ### क्या मैं .NET के लिए Aspose.Words हेतु अस्थायी लाइसेंस लागू कर सकता हूँ?
 हां, आप अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

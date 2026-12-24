@@ -21,10 +21,6 @@ title: Hoe voeg je een schaduw toe in C# – Complete programmeergids
 url: /nl/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe schaduw toe te voegen in C# – Complete programmeergids
 
 Hoe schaduw toe te voegen in C# is een veelvoorkomende behoefte wanneer je wilt dat je graphics van de pagina springen. In deze tutorial lopen we stap voor stap door hoe je een vorm‑schaduw instelt, inclusief het instellen van de schaduwadstand, het aanpassen van de vervaging en het kiezen van de juiste kleur.  
@@ -249,8 +245,3 @@ Nu je de basis onder de knie hebt, experimenteer gerust:
 Elke variatie versterkt dezelfde kernconcepten, zodat je comfortabel schaduwen kunt aanpassen voor elke situatie.  
 
 Heb je meer vragen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

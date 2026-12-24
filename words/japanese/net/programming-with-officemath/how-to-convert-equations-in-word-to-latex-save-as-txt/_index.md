@@ -21,10 +21,6 @@ title: Wordの数式をLaTeXに変換する方法 – TXTとして保存
 url: /ja/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word の数式を LaTeX に変換する方法 – TXT として保存
 
 Word 文書から数式を LaTeX マークアップに変換する必要は、科学論文や e‑learning コンテンツを扱う開発者、あるいは Microsoft Office と LaTeX を橋渡しするワークフローを持つ方にとって一般的です。複雑な Office Math ブロックをコピーして文字化けしたことはありませんか？ あなただけではありません。
@@ -198,8 +194,3 @@ A: 標準機能としては提供されていませんが、保存後に `.txt` 
 ここからは **数式を他形式（HTML、Markdown）へエクスポート**したり、**大量の科学論文に対して docx を txt に自動保存**したりすることを検討してみてください。ロード → 設定 → 保存という同じパターンがすべてに適用できるので、自由に実験してみましょう。
 
 他に気になるシナリオがありますか？ コメントや GitHub での ping をお待ちしています。変換を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

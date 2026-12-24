@@ -20,18 +20,6 @@ title: Добавить тень к фигуре в Word – Полное ру�
 url: /ru/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление тени к фигуре в Word – Полное руководство Aspose.Words
 
 Когда‑то вам нужно было **добавить тень к фигуре** в документе Word, но вы не знали, с чего начать? Вы не одиноки — разработчики часто спрашивают, *как изменить цвет тени в Word*, когда им нужен дополнительный визуальный эффект.  
@@ -254,8 +242,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 Если это руководство оказалось полезным, поделитесь им с коллегами, поставьте звёздочку репозиторию Aspose.Words или оставьте комментарий со своими экспериментами. Приятного кодинга!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

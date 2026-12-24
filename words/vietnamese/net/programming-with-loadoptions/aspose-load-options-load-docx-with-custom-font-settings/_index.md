@@ -24,10 +24,6 @@ title: Tùy chọn tải Aspose – Tải DOCX với cài đặt phông chữ t�
 url: /vi/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Tải DOCX với Cài Đặt Phông Tùy Chỉnh
 
 Bạn đã bao giờ thắc mắc làm sao để tải một tệp DOCX trong C# mà không gặp phải vấn đề phông chữ thiếu chưa? Bạn không phải là người duy nhất. **Aspose Load Options** cho phép bạn kiểm soát chính xác cách một tài liệu Word được mở, giúp bạn thiết lập **cài đặt phông tùy chỉnh** và thậm chí phát hiện phông chữ thiếu trước khi chúng trở thành vấn đề.
@@ -264,8 +260,3 @@ Chúng ta đã đi qua một giải pháp hoàn chỉnh cho **aspose load option
 Từ đây, bạn có thể khám phá các chủ đề liên quan như **chuyển đổi tài liệu Word** sang PDF, thêm watermark, hoặc xử lý hàng chục tệp trong một thư mục. Mẫu tương tự—tạo `LoadOptions`, gắn callback, và gọi `new Document(...)`—hoạt động trên toàn bộ API của Aspose.Words.
 
 Có câu hỏi về một trường hợp đặc biệt, chẳng hạn xử lý ngôn ngữ phải‑từ‑trái hoặc tệp DOCX được mã hoá? Hãy để lại bình luận hoặc tham khảo tài liệu Aspose.Words để tìm hiểu sâu hơn. Chúc bạn lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

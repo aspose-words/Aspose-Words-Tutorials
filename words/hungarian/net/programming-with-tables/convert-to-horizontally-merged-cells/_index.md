@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átalakítás vízszintesen egyesített cellákká
 
 ## Bevezetés
@@ -89,14 +83,3 @@ Igen, az Aspose.Words for .NET lehetővé teszi licenc alkalmazását mind fájl
 
 ### Milyen egyéb funkciókat kínál az Aspose.Words for .NET?  
 Az Aspose.Words for .NET számos funkciót kínál, beleértve a dokumentumok generálását, kezelését, konvertálását és renderelését. Tekintse meg a [dokumentáció](https://reference.aspose.com/words/net/) további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

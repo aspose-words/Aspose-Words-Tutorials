@@ -49,10 +49,6 @@ title: Load markdown underline in Java – complete programming guide
 url: /java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load markdown underline in Java – complete programming guide
 
 If you need to **load markdown underline** while converting a Markdown file to a `Document` object, this guide shows you exactly how to do it. You’ll also learn how to **load markdown into document** without losing any underline styling, ensuring the original Markdown formatting is fully preserved.
@@ -202,16 +198,9 @@ You now know how to **load markdown underline** in Java, how to **load markdown 
 
 Next, explore related topics like **preserve markdown formatting for tables**, **render Markdown to PDF**, or **custom styling of imported Markdown elements**. Adjust the `LoadOptions` flags to match the exact formatting requirements of your application, and you’ll have fine‑grained control over every import step. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words
 Panduan ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna menyisipkan dan memanipulasi bentuk, seperti kotak teks, dalam dokumen Word. Anda akan mempelajari cara memposisikan bentuk secara absolut atau relatif, mengatur sudut rotasi, dan menyimpan dokumen dalam format ISO 29500:2008 Transitional DOCX menggunakan `OoxmlSaveOptions`Contoh ini menyederhanakan pekerjaan dengan bentuk dalam dokumen Word, sehingga pengembang dapat membuat konten yang menarik secara visual dengan mudah.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 1. Unduh Aspose.Words untuk .NET:  
    Dapatkan versi terbaru Aspose.Words untuk .NET dari [halaman unduhan](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Panduan ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna menyisipka
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

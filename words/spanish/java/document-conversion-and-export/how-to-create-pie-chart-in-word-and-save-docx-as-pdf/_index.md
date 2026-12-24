@@ -36,10 +36,6 @@ title: Cómo crear un gráfico circular en Word y guardar el docx como PDF
 url: /es/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico circular en Word y guardar docx como PDF
 
 Si necesitas **crear un gráfico circular** dentro de un documento Word y luego **guardar docx como PDF**, este tutorial te muestra exactamente cómo. Verás un ejemplo completo y ejecutable que convierte un archivo .docx a PDF mientras inserta un gráfico circular, de modo que puedas responder “cómo agregar un gráfico” sin buscar fragmentos dispersos.
@@ -195,8 +191,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo insertar un gráfico circular en un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Cómo guardar Word como PDF y crear PDF accesible en Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Cómo crear un gráfico en Word con Java y Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

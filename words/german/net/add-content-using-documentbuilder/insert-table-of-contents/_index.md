@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsverzeichnis in Word-Dokument einfügen
 
 ## Einführung
@@ -136,14 +130,3 @@ Ja, Aspose.Words gewährleistet die Kompatibilität mit verschiedenen Versionen 
 
 ### Wo finde ich weitere Hilfe und Unterstützung für Aspose.Words?
 Weitere Hilfe erhalten Sie auf der [Aspose.Words Forum](https://forum.aspose.com/c/words/8) oder schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

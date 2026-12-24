@@ -38,10 +38,6 @@ title: Jak zapisać Markdown z pliku DOCX przy użyciu Aspose.Words dla Pythona
 url: /pl/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Markdown z pliku DOCX przy użyciu Aspose.Words dla Pythona
 
 Jeśli potrzebujesz **jak zapisać markdown** z dokumentu Word, ten tutorial pokazuje dokładne kroki z Aspose.Words dla Pythona. Niezależnie od tego, czy tworzysz generator statycznych stron, przygotowujesz dokumentację, czy wyodrębniasz treść do bazy wiedzy, możesz konwertować docx na markdown, zachować równania i kontrolować wynik kilkoma liniami kodu.
@@ -198,8 +194,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować docx na markdown przy użyciu Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Jak wyeksportować markdown z DOCX przy użyciu Aspose.Words dla Pythona](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Jak zapisać Word jako markdown i zachować równania przy użyciu Aspose.Words dla Pythona](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

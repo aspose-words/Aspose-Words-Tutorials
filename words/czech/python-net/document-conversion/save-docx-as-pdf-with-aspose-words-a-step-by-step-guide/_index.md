@@ -35,10 +35,6 @@ title: 'Uložení docx jako PDF pomocí Aspose.Words: krok za krokem průvodce'
 url: /cs/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako pdf pomocí Aspose.Words: krok za krokem
 
 Pokud potřebujete **save docx as pdf** a zachovat výsledek přístupný, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Words pro Python. Také uvidíte, jak **convert word to pdf** při použití *pdf accessibility options*, které zlepšují přístupnost PDF pro čtečky obrazovky a další asistenční technologie.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Word to PDF tutoriál: převod DOCX na PDF pomocí Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Uložení Wordu jako PDF v C# – Kompletní průvodce převodem DOCX na PDF s exportem tvarů](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Uložení docx jako pdf s Aspose.Words – Kompletní Java průvodce](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

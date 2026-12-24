@@ -21,10 +21,6 @@ title: 在 C# 中建立可存取的 PDF – PDF 可存取性教學
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立可存取的 PDF – PDF 可存取性教學
 
 有沒有想過如何直接從 C# 應用程式**建立可存取的 PDF**檔案？你並不是唯一的——全球的開發人員都在為符合 PDF/UA‑2 標準而四處奔走，甚至抓狂。  
@@ -204,8 +200,3 @@ class AccessiblePdfCreator
 ## 結論
 
 你現在已掌握一套完整的步驟，能在 C# 中**建立可存取的 PDF**檔案。透過安裝 Aspose.PDF、以 `PdfCompliance.PdfUa2` 設定 `PdfSaveOptions`，並匯出結果，你已學會如何**為 PDF 加上可存取標記**、**匯出
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

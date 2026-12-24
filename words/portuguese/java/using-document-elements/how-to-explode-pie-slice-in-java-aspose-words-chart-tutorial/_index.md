@@ -36,10 +36,6 @@ title: Como explodir fatia de pizza em Java – tutorial de gráfico Aspose.Word
 url: /pt/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como explodir fatia de pizza em Java – tutorial de gráfico Aspose.Words
 
 Se você precisa saber **como explodir uma fatia de pizza** em um documento Word usando Java, este tutorial tem tudo o que você precisa. Também mostraremos **como adicionar linhas de ligação a gráficos de pizza**, **java create word chart** objects, e **customize pie chart slices** para um resultado refinado. Ao final deste guia, você terá um exemplo completo e executável que pode ser inserido em qualquer projeto Java.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

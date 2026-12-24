@@ -27,10 +27,6 @@ title: WordからアクセシブルPDFを作成する – 完全プログラミ�
 url: /ja/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – 完全プログラミングガイド
 
 Word 文書から直接 **アクセシブルな PDF** を作成する方法を考えたことはありますか？設定をいちいち探す必要はありません。アクセシビリティは必須で、特に法務、教育、企業向けコンテンツで PDF/UA‑1 標準に準拠する必要があります。このガイドでは `.docx` を完全に準拠した PDF に変換する手順をステップバイステップで解説します。
@@ -165,8 +161,3 @@ if __name__ == "__main__":
 
 - [Word からアクセシブルな PDF を作成 – 完全ガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

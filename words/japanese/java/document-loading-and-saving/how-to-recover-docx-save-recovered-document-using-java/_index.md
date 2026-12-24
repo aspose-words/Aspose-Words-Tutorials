@@ -19,10 +19,6 @@ title: docxを復元する方法 – Javaで復元した文書を保存する
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to recover docx – Java guide for saving recovered documents
 
 .docx ファイルが開けなくて困ったことはありませんか？クライアントから Word でクラッシュするレポートが届いたり、夜間バッチジョブが途中で止まって半端な文書がディスクに残っていたりすることがあります。破損した .docx の痛みは実感がありますが、良いニュースは捨てる必要はないということです。Aspose.Words for Java を使えば **load word document java** 形式で読み込み、厳格なリカバリーモードを有効にし、**save recovered document** でクリーンなファイルに保存できます。
@@ -214,8 +210,3 @@ Java で **how to recover docx** を最初から最後まで実装する方法�
 次のステップとして、このロジックを再利用可能なサービスにラップしたり、中央監視システムへログを送ったり、回復したファイルを PDF に変換してアーカイブしたりしてみてください。マクロや埋め込みオブジェクトを含む **recover corrupted docx** シナリオにも Aspose は多く対応しています。
 
 特定のエッジケースやフォルダー単位でのバッチ処理方法について質問があれば、下のコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

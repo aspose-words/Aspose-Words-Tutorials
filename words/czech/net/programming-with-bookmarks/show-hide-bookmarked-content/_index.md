@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit/skrýt obsah uložený v záložkách v dokumentu Word
 
 ## Zavedení
@@ -140,14 +134,3 @@ Aspose.Words nabízí bezplatnou zkušební verzi [zde](https://releases.aspose.
 
 ### Jak mohu získat podporu, pokud narazím na problémy?
 Podporu můžete získat od komunity Aspose [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

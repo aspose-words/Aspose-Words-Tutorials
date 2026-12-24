@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός προεπιλεγμένης γραμματοσειράς κατά την απόδοση
 
 ## Εισαγωγή
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Ακολουθώντας αυτά τα βήματα, μπορείτε να διασφαλίσετε ότι τα έγγραφά σας στο Word αποδίδονται με μια καθορισμένη προεπιλεγμένη γραμματοσειρά, διατηρώντας τη συνέπεια σε διαφορετικές πλατφόρμες. Αυτό μπορεί να είναι ιδιαίτερα χρήσιμο για έγγραφα που κοινοποιούνται ευρέως ή προβάλλονται σε συστήματα με ποικίλη διαθεσιμότητα γραμματοσειρών.
 
-
 ## Συχνές ερωτήσεις
 
 ### Γιατί να ορίσω μια προεπιλεγμένη γραμματοσειρά στο Aspose.Words;
@@ -101,14 +94,3 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose και τους προγραμματιστές στο [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

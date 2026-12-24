@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام خيارات وإعدادات المستند
 
 تشرح لك دروس Aspose.Words لـ .NET "معالجة النصوص باستخدام خيارات وإعدادات المستندات" الميزات والتقنيات المختلفة للتعامل مع خيارات وإعدادات المستندات في Aspose.Words لـ .NET. تساعدك هذه الدروس على فهم كيفية تخصيص إعدادات التحميل، وإدارة الخطوط، وتنسيقات المستندات، والقوالب، والمزيد.
@@ -31,14 +25,3 @@
 | [إضافة اللغة اليابانية كلغة تحرير](./add-japanese-as-editing-languages/) |تعرف على كيفية إضافة اللغة اليابانية كلغة تحرير في مستنداتك باستخدام Aspose.Words for .NET من خلال هذا الدليل المفصل خطوة بخطوة. |
 | [تعيين اللغة الروسية كلغة تحرير افتراضية](./set-russian-as-default-editing-language/) تعرّف على كيفية تعيين اللغة الروسية كلغة تحرير افتراضية في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل خطوة بخطوة.
 | [تعيين إعداد الصفحة وتنسيق القسم](./set-page-setup-and-section-formatting/) تعرّف على كيفية ضبط إعدادات الصفحات وتنسيق الأقسام في مستندات Word باستخدام Aspose.Words لـ .NET من خلال دليلنا المفصل. حسّن عرض مستندك بسهولة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

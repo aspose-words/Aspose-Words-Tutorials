@@ -24,10 +24,6 @@ title: docx Nasıl Kurtarılır – Bozuk Word Dosyaları İçin C# Rehberi
 url: /tr/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx nasıl kurtarılır – Tam C# Öğreticisi
 
 Hiç **docx nasıl kurtarılır** dosyalarının açılmayı reddettiğini merak ettiniz mi? Belki bir iş arkadaşınız Visual Studio'yu çökerten bir Word belgesi gönderdi ya da gece çalışan bir toplu iş yarı‑yazılmış bir raporla takıldı. Bu anlarda, bozuk bir Word dosyasını programlı olarak kurtarma yeteneği bir cankurtaran gibi hissettirebilir.
@@ -169,8 +165,3 @@ Aspose.Words kullanarak **how to recover docx** dosyalarını ele aldık, **load
 Bir sonraki adım için hazırsınız? Kurtarılan belgeyi PDF'ye dönüştürmeyi deneyin veya mantığı, yüklemeleri kabul edip temiz bir kopya dönen bir ASP .NET Core API'sine entegre edin. Bu desen güzel ölçeklenir—sadece şu temel noktaları aklınızda tutun: `LoadOptions`'ı yapılandırın, `PageCount`'i kontrol edin ve her zaman yeni bir dosyaya kaydedin.
 
 Sorularınız veya hâlâ açılamayan zor bir dosyanız mı var? Aşağıya bir yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

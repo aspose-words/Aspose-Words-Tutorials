@@ -56,10 +56,6 @@ title: Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guid
 url: /hu/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word-dokumentum létrehozása rejtett ellipszis alakzattal – Teljes C# útmutató
 
 Ever needed to create a **blank word document** and then hide a shape inside it? Maybe you’re generating a template where certain markers must stay invisible until a later step. In this tutorial we’ll walk through exactly **hogyan kell elrejteni az alakzatot**, how to **rejtett objektumot létrehozni**, and even how to **ellipszis alakzatot létrehozni** using Aspose.Words for .NET. By the end you’ll have a ready‑to‑run C# snippet that produces a DOCX file containing an invisible ellipse.
@@ -220,8 +216,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Csoport alakzat létrehozása Word-dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Téglalap alakzat létrehozása Word-ben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

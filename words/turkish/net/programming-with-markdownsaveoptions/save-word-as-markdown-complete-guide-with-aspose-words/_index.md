@@ -59,10 +59,6 @@ title: Word'ü Markdown Olarak Kaydet – Aspose.Words ile Tam Kılavuz
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Aspose.Words ile Tam Kılavuz
 
 Hiç **Word'ü markdown olarak kaydetmek** gerektiğinde, hangi API çağrısının işe yarayacağını bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli **docx'i markdown'a dönüştürmek** için formatlama inceliklerini, özellikle boş paragrafları kaybetmeden nasıl yapacaklarını soruyor.
@@ -290,13 +286,7 @@ Kendi projenize eklemeye hazır mısınız? Kodu alın, dosya yollarını ayarla
 
 ![Word belgesinin Markdown dosyasına dönüşümünü gösteren illüstrasyon – save word as markdown process](/images/save-word-as-markdown.png "save word as markdown illustration")
 
-
 ## İlgili Öğreticiler
 
 - [C# ile Word'ü Markdown'a Dönüştürme – Görsel Çıkarma İçeren Tam Kılavuz](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx'i markdown'a Dönüştür – Matematik Denklemlerini LaTeX'e Aktararak Aspose.Words Kullanma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekcsomópontok felsorolása
 
 ## Bevezetés
@@ -111,15 +105,3 @@ Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet szerezhetsz be a k
 
 ### Hol találok további példákat és dokumentációt?
 Látogassa meg a [Aspose.Words .NET API dokumentációhoz](https://reference.aspose.com/words/net/) további példákért és részletes dokumentációért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

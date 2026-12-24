@@ -58,10 +58,6 @@ title: Hogyan lehet helyreállítani a sérült docx fájlokat az Aspose.Words f
 url: /hu/python/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a sérült docx fájlokat az Aspose.Words for Python segítségével
 
 Ha **hogyan állítsuk helyre a sérült docx** fájlokat kell helyrehozni, ez az útmutató egy teljes, termelésre kész megoldást mutat be. Az Aspose.Words for Python segítségével megnyithat egy sérült .docx fájlt, automatikusan kijavíthatja a szerkezeti hibákat, majd exportálhatja a tiszta dokumentumot Markdown és PDF formátumba, miközben a képleteket, az üres bekezdéseket és a hozzáférhetőségi címkéket érintetlenül hagyja.
@@ -214,8 +210,3 @@ Boldog kódolást, és legyenek a dokumentumai mindig helyreállíthatók!
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [hogyan állítsuk helyre a docx fájlokat – helyreállítási mód beállítása és sérült Word fájlok megnyitása](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

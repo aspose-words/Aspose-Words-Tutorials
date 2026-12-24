@@ -22,10 +22,6 @@ title: Spara docx som txt – Exportera ekvationer till LaTeX med Aspose.Words
 url: /sv/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som txt – Exportera Word-ekvationer till LaTeX med Aspose.Words
 
 Har du någonsin behövt **save docx as txt** men stött på problem när ditt dokument innehåller Office Math? Du är inte ensam. De flesta utvecklare antar att en ren text‑export helt enkelt tar bort allt, men ekvationerna försvinner och du får ett oläsligt kaos.  
@@ -166,8 +162,3 @@ Absolut. Samma mönster fungerar för `HtmlSaveOptions`, `MarkdownSaveOptions` o
 Vi har visat dig hur du **save docx as txt** samtidigt som du bevarar varje ekvation som LaTeX. Den tre‑stegs‑metoden — ladda, konfigurera, spara — täcker hela arbetsflödet, och det fullständiga exemplet låter dig klistra in koden i vilket .NET‑projekt som helst just nu.  
 
 Om du vill **convert docx to txt** för efterföljande bearbetning, eller helt enkelt behöver **how to export equations** för ett vetenskapligt papper, är denna metod både pålitlig och lätt att utöka. Nästa steg kan vara att utforska **how to export math** till andra markup‑språk (MathML, ASCIIMath) eller kombinera TXT‑outputen med en statisk webbplatsgenerator för dokumentationssajter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

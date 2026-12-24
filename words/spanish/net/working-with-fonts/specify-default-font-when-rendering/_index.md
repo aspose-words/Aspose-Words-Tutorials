@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar la fuente predeterminada al renderizar
 
 ## Introducción
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Siguiendo estos pasos, puede asegurarse de que sus documentos de Word se visualicen con una fuente predeterminada específica, manteniendo la coherencia entre diferentes plataformas. Esto puede ser especialmente útil para documentos que se comparten ampliamente o se visualizan en sistemas con disponibilidad de fuentes variable.
 
-
 ## Preguntas frecuentes
 
 ### ¿Por qué especificar una fuente predeterminada en Aspose.Words?
@@ -101,14 +94,3 @@ Sí, Aspose.Words para .NET admite una amplia gama de formatos de documentos de 
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puede obtener soporte de la comunidad y los desarrolladores de Aspose en [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

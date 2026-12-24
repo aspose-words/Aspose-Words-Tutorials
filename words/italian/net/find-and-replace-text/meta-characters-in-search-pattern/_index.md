@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metacaratteri nel modello di ricerca
 
 ## Introduzione
@@ -122,14 +116,3 @@ Aspose.Words per .NET è progettato specificamente per linguaggi .NET come C#. T
 
 ### Dove posso trovare una documentazione più dettagliata per Aspose.Words per .NET?
 Puoi trovare una documentazione completa su [Pagina di documentazione di Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak utworzyć dokument Word w C# z wykresem słupkowym i sformatowanymi e
 url: /pl/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument Word w C# z wykresem słupkowym i sformatowanymi etykietami
 
 Jeśli potrzebujesz **create Word document C#**, który zawiera wykres, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się, jak wstawić wykres słupkowy, ustawić jego etykietę danych oraz wyświetlić wartości etykiety — wszystko przy użyciu Aspose.Words for .NET.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

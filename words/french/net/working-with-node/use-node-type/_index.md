@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser le type de nœud
 
 ## Introduction
@@ -88,14 +82,3 @@ Vous pouvez parcourir les nœuds d'un document et les compter en fonction de leu
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?
 
 Vous trouverez plus d'informations dans le [documentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

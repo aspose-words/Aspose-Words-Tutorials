@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการแปลงเอกสารเป็นข้อความด้วย Aspose.Words Java: เชี่ยวชาญด้านประสิทธิภาพและประสิทธิผล
 
 ## การแนะนำ
@@ -163,13 +156,3 @@ system.out.println(extractedText);  // ส่งออกข้อความ�
 - [ตัวเลือกการซื้อ](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/words/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

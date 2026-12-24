@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentwatermerken en pagina-indeling
 
 ## Invoering
@@ -149,14 +143,3 @@ U kunt tekst in de kop- of voettekst centreren door de methode setAlignment te g
 In deze uitgebreide handleiding hebben we de kunst van het watermerken van documenten en pagina-indeling met Aspose.Words voor Java onderzocht. Gewapend met de meegeleverde broncodefragmenten en inzichten, beschikt u nu over de tools om uw documenten met finesse te bewerken en op te maken. Aspose.Words voor Java stelt u in staat om professionele, gepersonaliseerde documenten te maken, afgestemd op uw specifieke wensen.
 
 Het beheersen van documentmanipulatie is een waardevolle vaardigheid voor ontwikkelaars, en Aspose.Words voor Java is uw betrouwbare partner in deze reis. Begin vandaag nog met het maken van verbluffende documenten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

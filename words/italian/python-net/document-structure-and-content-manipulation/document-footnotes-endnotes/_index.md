@@ -7,12 +7,7 @@ weight: 14
 url: /it/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esplorazione delle note a piè di pagina e delle note di chiusura nei documenti Word
-
 
 Le note a piè di pagina e le note finali sono elementi essenziali nei documenti Word che consentono di fornire informazioni o riferimenti aggiuntivi senza interrompere il flusso principale del contenuto. Questi strumenti sono comunemente utilizzati nella scrittura accademica, professionale e persino creativa per migliorare la chiarezza e la credibilità del tuo lavoro. In questa guida, esploreremo come utilizzare in modo efficace le note a piè di pagina e le note finali nei tuoi documenti Word utilizzando l'API Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ Le note a piè di pagina appaiono in fondo alla pagina, mentre le note finali si
 ### Posso convertire le note a piè di pagina in note finali?
 
 Sì, puoi convertire le note a piè di pagina in note di chiusura utilizzando Aspose.Words per Python rimuovendo la nota a piè di pagina e creando al suo posto una nota di chiusura corrispondente.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

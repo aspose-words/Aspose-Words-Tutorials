@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-htmlsaveoptions/export-fonts-as-base-64/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Fonts As Base 64
 
 ## Introduction
@@ -87,7 +80,6 @@ Ensure that "Rendering.docx" is in your specified directory.
 
 To export fonts as Base64, we need to configure the `HtmlSaveOptions`.
 
-
 Create an instance of `HtmlSaveOptions` and set the `ExportFontsAsBase64` property to `true`:
 
 ```csharp
@@ -97,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Step 4: Save the Document as HTML
 
 Finally, let's save the document with the configured options.
-
 
 Use the `Save` method of the `Document` class to save your document:
 
@@ -127,15 +118,3 @@ No problem! Aspose.Words for .NET will embed all fonts used in your document as 
 
 ### Is Aspose.Words for .NET free to use?
 Aspose.Words for .NET is a commercial library. However, you can download a free trial from the [Aspose Releases](https://releases.aspose.com/) page.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

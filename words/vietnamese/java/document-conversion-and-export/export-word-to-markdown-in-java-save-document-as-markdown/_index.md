@@ -42,10 +42,6 @@ title: Xuất Word sang Markdown trong Java – Lưu tài liệu dưới dạng 
 url: /vi/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Word sang Markdown trong Java – Lưu tài liệu dưới dạng Markdown
 
 Bạn đã bao giờ cần **export Word to markdown** nhưng không chắc làm sao để giữ cho hình ảnh gọn gàng? Bạn không phải là người duy nhất. Trong nhiều dự án—bộ tạo trang tĩnh, quy trình tài liệu, hoặc các nguyên mẫu nhanh—việc có được một tệp *.md* sạch sẽ từ *.docx* thực sự tiết kiệm thời gian.  
@@ -270,8 +266,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Cách xuất Markdown với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Chuyển docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [nhúng hình ảnh markdown – Hướng dẫn đầy đủ chuyển đổi tài liệu Word](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

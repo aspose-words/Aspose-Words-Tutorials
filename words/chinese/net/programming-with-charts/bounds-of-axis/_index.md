@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表中的轴边界
 
 ## 介绍
@@ -130,14 +124,3 @@ Aspose.Words for .NET 是一个库，允许您使用 .NET 框架以编程方式�
 
 ### 如何获得 Aspose.Words 的支持？
 您可以访问 [支持论坛](https://forum.aspose.com/c/words/8) 寻求帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

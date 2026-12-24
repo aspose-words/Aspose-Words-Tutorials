@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書で段落スタイルの区切りを取得する
-
 
 ## 導入
 
@@ -108,14 +101,3 @@ using System;
 
 ### Aspose.Words を無料で使用できますか?
 Aspose.Wordsは [無料トライアル](https://releases.aspose.com/) また、 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 評価のため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

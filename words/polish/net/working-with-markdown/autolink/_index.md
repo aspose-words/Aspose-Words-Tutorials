@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne łączenie
 
 ## Wstęp
@@ -102,14 +96,3 @@ Tak, możesz stylizować hiperłącza inaczej, ustawiając `Font` właściwości
 
 ### Jak mogę zaktualizować lub zmienić istniejący hiperłącze?
 Istniejący hiperłącze można zaktualizować, uzyskując do niego dostęp za pośrednictwem węzłów dokumentu i modyfikując jego właściwości.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

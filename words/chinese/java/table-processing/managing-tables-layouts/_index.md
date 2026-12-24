@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理文档中的表格和布局
-
 
 ## 介绍
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## 结论
 
 在本指南中，我们深入探讨了使用 Aspose.Words for Java 管理文档中表格和布局的方方面面。从基本的表格创建到高级的布局操作，您现在掌握了提升文档处理能力所需的知识和源代码示例。请记住，有效的文档布局对于创建专业外观的文档至关重要，而 Aspose.Words 为您提供了实现这一目标的工具。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

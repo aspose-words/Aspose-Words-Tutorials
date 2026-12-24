@@ -23,10 +23,6 @@ title: บันทึกรูปภาพจาก Word – แปลง DOCX 
 url: /th/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพจาก Word – แปลง DOCX เป็น Markdown ด้วย Java
 
 ต้องการ **บันทึกภาพจาก Word** เมื่อคุณแปลงไฟล์ DOCX เป็น Markdown หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนถามว่า *“ฉันจะดึงภาพจาก Word แล้วยังได้ไฟล์ markdown ที่สะอาดอยู่ได้อย่างไร?”* ในคู่มือนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—การโหลด DOCX, การกำหนดค่า Aspose.Words เพื่อให้รูปภาพทั้งหมดถูกเก็บไว้ในโฟลเดอร์ `assets/`, และสุดท้ายการเขียนไฟล์ markdown ที่อ้างอิงถึงภาพเหล่านั้น. เมื่อเสร็จสิ้นคุณจะสามารถ **convert docx to markdown**, **export docx images**, และ **create markdown from docx** ได้ด้วยเพียงไม่กี่บรรทัดของ Java.
@@ -228,8 +224,3 @@ public class MarkdownResourceDemo {
 ## สรุป
 
 ตอนนี้คุณรู้ **วิธีบันทึกภาพจาก Word** ขณะ **แปลง docx เป็น markdown** ด้วย Aspose.Words for Java. ขั้นตอนสำคัญคือการโหลดเอกสาร, การกำหนดค่า `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

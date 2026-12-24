@@ -23,10 +23,6 @@ title: Конвертировать Word в PDF – создать доступ
 url: /ru/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Word в PDF – Создание доступного PDF
 
 Когда‑нибудь вам нужно было **convert Word to PDF** и вы задавались вопросом, пройдет ли полученный файл проверку доступности? Вы не одиноки. Многие разработчики отдают PDFs, которые выглядят нормально, но сбивают скрин‑ридеры, потому что им не хватает правильных тегов или настроек соответствия.  
@@ -188,8 +184,3 @@ namespace WordToPdfAccessible
 Не стесняйтесь экспериментировать — заменяйте исходный документ, пробуйте разные уровни соответствия или добавляйте титульную страницу. Чем больше вы играете с API, тем увереннее будете в **save as accessible pdf** для любого проекта.
 
 Счастливого кодинга, и пусть ваши PDFs всегда будут читаемыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF létrehozása Wordből – Lépésről lépésre útmutató Java fejl
 url: /hu/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Wordből – Teljes Java konverziós útmutató
 
 Valaha is szükséged volt **PDF létrehozására Wordből**, de nem tudtad, melyik API hívás tartja meg a layoutot? Nem vagy egyedül. Sok fejlesztő akad el, amikor a Word dokumentumaik lebegő képeket vagy szövegdobozokat tartalmaznak, és az alapértelmezett konverzió vagy elhagyja őket, vagy a szélre tolja.  
@@ -186,8 +182,3 @@ We’ve just shown you how to **create PDF from Word** using Aspose.Words for Ja
 Now you can confidently **convert docx to pdf**, **save document as pdf**, or **save docx as pdf** in any Java project—whether it’s a desktop batch tool or a web service. Feel free to experiment with the extra options listed in the FAQ, and let the PDF conversion become a piece of cake in your workflow.
 
 Got more questions? Drop a comment, or check out the Aspose.Words Java documentation for deeper dives into advanced features. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

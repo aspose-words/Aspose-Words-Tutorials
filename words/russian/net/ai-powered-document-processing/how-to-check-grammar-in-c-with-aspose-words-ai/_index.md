@@ -22,10 +22,6 @@ title: Как проверить грамматику в C# с помощью As
 url: /ru/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять грамматику в C# с помощью Aspose.Words AI
 
 Когда‑нибудь задумывались **как проверять грамматику** в документе Word напрямую из вашего C# приложения? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно автоматизировать проверку без ручного открытия Word. Хорошие новости? С Aspose.Words AI вы можете загрузить .docx, отправить запрос на проверку грамматики к локальной LLM и мгновенно получить предложения.
@@ -271,8 +267,3 @@ namespace GrammarDemo
 - Углубитесь в Aspose.Words AI, изучив проверку стиля, орфографии или интеграцию пользовательских языковых моделей.
 
 Не стесняйтесь менять код, добавлять логирование или интегрировать его в 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

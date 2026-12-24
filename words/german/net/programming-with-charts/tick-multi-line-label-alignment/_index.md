@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivieren Sie die Ausrichtung mehrerer Linienbeschriftungen in einem Diagramm
 
 ## Einführung
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Schritt 1: Richten Sie Ihr Dokumentverzeichnis ein
 
 Zuerst müssen wir den Pfad zu Ihrem Dokumentverzeichnis angeben. Hier wird Ihr Word-Dokument gespeichert.
-
 
 Definieren wir den Pfad zu Ihrem Dokumentverzeichnis. Ersetzen Sie `"YOUR DOCUMENT DIRECTORY"` durch den tatsächlichen Pfad, in dem Sie Ihr Dokument speichern möchten.
 
@@ -133,14 +126,3 @@ Unterstützung erhalten Sie von der [Aspose-Community-Forum](https://forum.aspos
 ### Was sind die Systemanforderungen für Aspose.Words für .NET?
 
 Aspose.Words für .NET erfordert eine .NET-Umgebung. Spezifische Systemanforderungen finden Sie im [Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

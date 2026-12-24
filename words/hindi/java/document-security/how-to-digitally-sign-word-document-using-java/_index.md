@@ -34,10 +34,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word दस्तावेज़ को डिजिटल रूप से कैसे साइन करें
 
 यदि आपको **Word दस्तावेज़ को डिजिटल रूप से साइन** करने की आवश्यकता है किसी Java एप्लिकेशन में, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि **Word फ़ाइल के लिए डिजिटल सिग्नेचर** कैसे जोड़ें और GroupDocs.Signature (या समान लाइब्रेरी) का उपयोग करके **docx में डिजिटल सिग्नेचर कैसे जोड़ें**।  
@@ -270,8 +266,3 @@ public class WordSigner {
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

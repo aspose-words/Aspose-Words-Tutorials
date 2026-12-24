@@ -33,10 +33,6 @@ title: Create a doughnut chart and insert a pie chart using Aspose.Cells for Jav
 url: /java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a doughnut chart and insert a pie chart
 
 If you need to **create doughnut chart** in Java, this tutorial walks you through the exact steps. We'll also show how to **insert pie chart** using the same builder API, so you can switch between visual styles effortlessly. By the end of the guide you will have a complete, runnable program that produces both chart types and demonstrates common customizations.
@@ -185,17 +181,10 @@ You now know how to **create doughnut chart** and **insert pie chart** in Java u
 
 Happy charting!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create doughnut chart in a Word document with Java](words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Save Word document after editing doughnut chart in Java](words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

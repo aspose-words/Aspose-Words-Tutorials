@@ -25,10 +25,6 @@ title: markdown görsel göreceli yolu – Word'ü Markdown'a dönüştür
 url: /tr/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Word'ü Markdown'a Dönüştürme
 
 Word'ü **markdown**'a **dönüştürürken** **markdown image relative path**'e ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Çoğu geliştirici, oluşturulan Markdown'ın görüntüleri düz bir klasöre işaret etmesi ve statik bir site ya da GitHub deposunda beklediğiniz göreli bağlantı yapısını bozan bir sorunla karşılaşıyor.
@@ -200,8 +196,3 @@ Artık **Word'ü markdown'a dönüştüren**, **word'ten görüntüleri çıkara
 Sonraki adım? Oluşturduğunuz markdown'ı Hugo ya da Jekyll gibi bir static site generator'a beslemek ya da callback'i doğrudan Base64 gömmek için denemek. SVG görüntüler ya da aşırı büyük dosyalar gibi kenar durumlarıyla karşılaşırsanız, “Common pitfalls” tablosuna geri dönün; genellikle küçük bir ayar sorunu çözüm getirir.
 
 İyi kodlamalar, ve markdown'ınız her zaman doğru klasöre işaret etsin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

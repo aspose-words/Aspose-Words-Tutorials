@@ -23,10 +23,6 @@ title: Tworzenie dokumentu Word – jak dodać kształt prostokąta i cień
 url: /pl/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word – Jak dodać kształt prostokąta i cień
 
 Czy kiedykolwiek potrzebowałeś **create word document** programowo i zastanawiałeś się, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy po raz pierwszy próbują wygenerować plik .docx zawierający własne grafiki. W tym samouczku przeprowadzimy Cię przez cały proces — jak dodać kształt, konkretnie **add rectangle shape**, nadać mu stylowy **add shadow to shape**, i w końcu **save document as docx**.  
@@ -232,8 +228,3 @@ Jeśli jesteś gotowy, aby pójść dalej, spróbuj zamienić prostokąt na wła
 Masz pytania dotyczące innych typów kształtów lub potrzebujesz pomocy przy integracji tego w usłudze ASP.NET Core? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
 ![utwórz dokument word z kształtem prostokąta i cieniem](placeholder-image.png "utwórz dokument word z kształtem prostokąta i cieniem
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

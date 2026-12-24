@@ -46,10 +46,6 @@ title: 如何在 Word 中使用内嵌形状保存 PDF – 完整指南
 url: /zh/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 保存 PDF（内联形状）——完整指南
 
 是否曾想过 **如何保存 PDF** 从 Word 文件而不丢失浮动图像的布局？你并不是唯一有此困惑的人。在许多报表或发票应用中，那些浮动形状——比如文本框、标注或装饰性图标——在你仅仅点击“另存为 PDF”时常常会位置错位。  
@@ -234,8 +230,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – 在 Java 中将 DOCX 转换为 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
 - [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

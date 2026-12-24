@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός φακέλων γραμματοσειρών
 
 ## Εισαγωγή
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFolders.pdf");
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Words;
 
 Μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) από την ιστοσελίδα Aspose για να δοκιμάσετε όλες τις δυνατότητες του Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

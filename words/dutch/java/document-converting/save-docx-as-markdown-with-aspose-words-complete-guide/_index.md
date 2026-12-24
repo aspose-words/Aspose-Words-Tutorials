@@ -22,10 +22,6 @@ title: Docx opslaan als markdown met Aspose.Words – Complete gids
 url: /nl/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete programmeergids
 
 Heb je ooit **docx opslaan als markdown** moeten doen maar wist je niet welke bibliotheek je vergelijkingen intact houdt? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan bij het migreren van Word‑gebaseerde inhoud naar static‑site generators of documentatieportalen.  
@@ -204,8 +200,3 @@ Voel je vrij om te experimenteren—verwissel `LATEX` voor `Unicode`, schakel ba
 Veel programmeerplezier, en moge je documentatie altijd synchroon blijven!
 
 ![Voorbeeld van docx opslaan als markdown](https://example.com/images/save-docx-as-markdown.png "Illustratie van een Word‑bestand dat wordt omgezet naar markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить уровень сжатия
 
 ## Введение
@@ -132,15 +126,3 @@ Aspose.Words for .NET предоставляет несколько уровне
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 
 Вы можете получить поддержку от сообщества Aspose, посетив их сайт [Форум поддержки](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

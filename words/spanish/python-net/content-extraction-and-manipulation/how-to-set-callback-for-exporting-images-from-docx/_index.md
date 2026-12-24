@@ -47,10 +47,6 @@ title: Cómo establecer una función de devolución de llamada para exportar im�
 url: /es/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer una devolución de llamada para exportar imágenes desde DOCX
 
 ¿Alguna vez te has preguntado **cómo establecer una devolución de llamada** para **exportar imágenes desde DOCX** al convertirlo a Markdown? No eres el único. Muchos desarrolladores se topan con el problema de que la conversión predeterminada guarda todas las imágenes en una carpeta genérica o, peor aún, pierde los gráficos SVG por completo.  
@@ -262,9 +258,3 @@ En un único script autocontenido cubrimos la carga del documento, la definició
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

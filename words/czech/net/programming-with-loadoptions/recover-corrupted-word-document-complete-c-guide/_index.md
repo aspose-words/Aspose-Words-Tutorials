@@ -24,12 +24,6 @@ title: Obnova poškozeného dokumentu Word – Kompletní průvodce C#
 url: /cs/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovení poškozeného dokumentu Word – Kompletní průvodce v C#
 
 Už jste se někdy pokusili **obnovit poškozený dokument Word** a skončili s chybou, která vypadá jako cihlová zeď? Nejste v tom sami. V mnoha projektech se poškozený .docx objeví právě ve chvíli, kdy ho nejvíce potřebujete, a obvyklá zpráva „soubor je nečitelný“ působí jako slepá ulička. Dobrá zpráva? Aspose.Words vám poskytuje vestavěný způsob, jak **otevřít poškozený docx** soubor bez házení výčitek.
@@ -244,8 +238,3 @@ Právě jsme prošli vším, co potřebujete k **obnovení poškozených dokumen
 Máte další otázky ohledně zpracování konkrétních vzorů poškození? Zanechte komentář níže a šťastné programování!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

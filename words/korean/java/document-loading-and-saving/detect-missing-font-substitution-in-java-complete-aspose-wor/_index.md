@@ -47,10 +47,6 @@ title: Java에서 누락된 글꼴 대체 감지 – 완전한 Aspose.Words 가�
 url: /ko/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 누락된 폰트 대체 감지 – 완전한 Aspose.Words 가이드
 
 Java에서 Word 문서를 로드할 때 **누락된 폰트 대체를 감지**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 누락된 폰트는 PDF나 렌더링된 페이지를 조용히 망칠 수 있으며, 이를 일찍 발견하면 디버깅에 드는 시간을 크게 절약할 수 있습니다. 이 튜토리얼에서는 문서를 로드할 뿐만 아니라 폰트 대체가 발생했을 때 정확히 알려주는 실용적인 솔루션을 단계별로 살펴보겠습니다.
@@ -267,8 +263,3 @@ Document loaded successfully.
 
 - [Java에서 Aspose.Words를 사용한 폰트 대체 경고 캡처 – 완전 가이드](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Aspose.Words for Java에서 문서 옵션 및 설정 사용](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

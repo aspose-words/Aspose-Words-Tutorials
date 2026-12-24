@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf und Überprüfung der Signatur im Word-Dokument
 
 ## Einführung
@@ -98,7 +92,6 @@ Dieser Code durchläuft jede digitale Signatur im Dokument und gibt verschiedene
 
 Wenn alles eingerichtet ist, ist es an der Zeit, Ihren Code auszuführen und die Ergebnisse anzuzeigen.
 
-
 1. Drücken Sie F5 oder klicken Sie in Visual Studio auf die Schaltfläche „Start“, um Ihr Programm auszuführen.
 2. Wenn Ihr Dokument digital signiert ist, werden die Signaturdetails in der Konsole angezeigt.
 
@@ -157,14 +150,3 @@ Sie können eine temporäre Lizenz für Aspose.Words für .NET erhalten von [Hie
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 
 Eine ausführliche Dokumentation zu Aspose.Words für .NET finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

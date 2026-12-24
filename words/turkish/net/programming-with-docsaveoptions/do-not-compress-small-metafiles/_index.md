@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Küçük Meta Dosyalarını Sıkıştırmayın
 
 ## giriiş
@@ -111,15 +105,3 @@ Aspose.Words for .NET, uyumluluk seçeneklerini ayarlamanıza olanak tanır: `Pd
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/)ve en son sürümü indirebilirsiniz [Burada](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

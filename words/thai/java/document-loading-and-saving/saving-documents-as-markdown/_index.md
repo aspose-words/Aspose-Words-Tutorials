@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น Markdown ด้วย Aspose.Words สำหรับ Java
 
 ## แนะนำการแปลง Word เป็น Markdown ด้วย Aspose.Words สำหรับ Java
@@ -188,11 +182,3 @@ A: สำหรับตัวอย่างเพิ่มเติม, เอ
 **อัปเดตล่าสุด:** 2026-02-24  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

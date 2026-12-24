@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση και επαλήθευση υπογραφής σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 Αφού έχετε ρυθμίσει όλα τα στοιχεία, ήρθε η ώρα να εκτελέσετε τον κώδικά σας και να δείτε τα αποτελέσματα.
 
-
 1. Πατήστε F5 ή κάντε κλικ στο κουμπί Έναρξη στο Visual Studio για να εκτελέσετε το πρόγραμμά σας.
 2. Εάν το έγγραφό σας είναι ψηφιακά υπογεγραμμένο, θα δείτε τις λεπτομέρειες της υπογραφής εκτυπωμένες στην κονσόλα.
 
@@ -157,14 +150,3 @@ catch (Exception ex)
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Words για .NET;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση για το Aspose.Words για .NET [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση εγγράφων με το Content Builder για ακρίβεια
-
 
 Το Aspose.Words για Python παρέχει ένα ισχυρό API για την εργασία με έγγραφα του Word, επιτρέποντάς σας να εκτελείτε αποτελεσματικά διάφορες εργασίες. Ένα βασικό χαρακτηριστικό είναι η διαίρεση εγγράφων με το Content Builder, το οποίο βοηθά στην επίτευξη ακρίβειας και οργάνωσης στα έγγραφά σας. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιήσετε το Aspose.Words για Python για να διαιρέσετε έγγραφα χρησιμοποιώντας τη λειτουργική μονάδα Content Builder.
 
@@ -110,15 +103,3 @@ for section in sections:
 
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση και στα αρχεία λήψης;
 Επισκεφθείτε το [Aspose.Words για τεκμηρίωση Python](https://reference.aspose.com/words/python-net/) και κατεβάστε τη βιβλιοθήκη από [Εκδόσεις Python του Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

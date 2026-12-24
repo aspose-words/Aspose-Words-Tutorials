@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek interpolálása egy PDF dokumentumban
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Megteheted [töltsön le egy ingyenes próbaverziót](https://releases.aspose.co
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 
 Segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/8) ahol segítséget kaphatsz a közösségtől és az Aspose szakértőitől.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

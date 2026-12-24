@@ -36,10 +36,6 @@ title: Ανάκτηση κατεστραμμένου docx με το Aspose.Words
 url: /el/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση κατεστραμμένων docx με Aspose.Words – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **ανάκτηση κατεστραμμένων docx** αρχείων, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for .NET. Είτε το έγγραφο υπέστη ζημιά κατά τη μεταφορά, αποθηκεύτηκε από έναν ασταθή επεξεργαστή, ή περικόπηκε λόγω κατάρρευσης, μπορείτε να ανοίξετε το αρχείο με ασφάλεια και να αφήσετε τη βιβλιοθήκη να προσπαθήσει αυτόματες επισκευές.
@@ -253,8 +249,3 @@ Missing images  : False
 
 - [πώς να ανακτήσετε docx – ορίστε τη λειτουργία ανάκτησης & ανοίξτε κατεστραμμένα αρχεία Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [αποκατάσταση κατεστραμμένου docx με Aspose.Words – ορίστε τη λειτουργία ανάκτησης και τις επιλογές φόρτωσης](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

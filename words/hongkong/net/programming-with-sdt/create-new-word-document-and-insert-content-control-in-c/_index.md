@@ -47,10 +47,6 @@ title: 在 C# 中建立新的 Word 文件並插入內容控制項
 url: /zh-hant/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新 Word 文件並插入內容控制項
 
 如果您需要以程式方式 **建立新 Word 文件**，本指南將示範如何使用 Aspose.Words for .NET 完成。您將學會 **插入內容控制項**、設定 **佔位文字**，以及最終 **儲存 Word 文件 C#** 的程式碼，您可以將其複製到您的專案中。
@@ -225,8 +221,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [在 Word 文件中插入文字輸入表單欄位](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

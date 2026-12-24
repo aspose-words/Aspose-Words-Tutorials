@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyelvek kötőjeles szavai
 
 ## Bevezetés
@@ -83,14 +77,3 @@ Igen, az Aspose.Words for .NET támogatja mind a .NET Framework, mind a .NET Cor
 
 ### Hogyan kezelhetek több nyelvet egyetlen dokumentumban?
 Több elválasztási szótárat is regisztrálhatsz, ahogy a példában látható, és az Aspose.Words ennek megfelelően fogja kezelni őket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

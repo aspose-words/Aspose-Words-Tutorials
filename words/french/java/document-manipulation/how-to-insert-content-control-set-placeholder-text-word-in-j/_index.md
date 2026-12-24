@@ -34,10 +34,6 @@ title: Comment insérer un contrôle de contenu, définir le texte d’espace r�
 url: /fr/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un contrôle de contenu, définir le texte d'espace réservé dans Word en Java
 
 Si vous avez besoin de **how to insert content control** dans un fichier Word, ce tutoriel vous montre une solution complète, prête à l'emploi. Vous apprendrez comment ajouter un StructuredDocumentTag éditable, lui attribuer un titre significatif, et **set placeholder text word** qui apparaît lorsque le tag est vide.
@@ -186,8 +182,6 @@ L'espace réservé « Enter text here » apparaît en gris clair. Cliquer à
 
 ## Récapitulatif de la solution complète
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -195,8 +189,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Ajouter un contrôle de contenu dans un document Word avec Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Créer un document Word vierge et insérer un contrôle en texte brut](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Comment enregistrer un fichier DOCX avec Java – Guide d'insertion de contrôle de contenu](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

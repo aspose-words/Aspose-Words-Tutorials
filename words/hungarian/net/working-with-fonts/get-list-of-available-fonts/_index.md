@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elérhető betűtípusok listájának lekérése
 
 ## Bevezetés
@@ -120,14 +114,3 @@ Igen, betűtípus-adatokat bármely betűtípus-forrásból lekérhet a betűtí
 
 ### Az Aspose.Words for .NET támogatja a betűtípus-helyettesítést?
 Igen, támogatja a betűtípus-helyettesítést, hogy a szöveg helyesen jelenjen meg, még akkor is, ha az eredeti betűtípus nem érhető el.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

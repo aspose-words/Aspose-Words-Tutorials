@@ -23,10 +23,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.
 url: /th/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **save docx as pdf** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่สะอาดและเข้าถึงได้? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม **convert word to pdf** พร้อมรักษามาตรฐาน PDF/UA
@@ -240,8 +236,3 @@ A: คุณสามารถใช้ `Paragraph.ParagraphFormat.StructureTag`
 ขอให้สนุกกับการเขียนโค้ด และขอให้ PDF ของคุณเข้าถึงได้เสมอ! 🚀
 
 ![ตัวอย่างการบันทึก docx เป็น pdf](/images/save-docx-as-pdf.png){alt="บันทึก docx เป็น pdf ด้วย Aspose.Words"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

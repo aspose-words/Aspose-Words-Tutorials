@@ -25,10 +25,6 @@ title: Zapisz Word jako Markdown – Kompletny przewodnik C#
 url: /pl/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako Markdown – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **zapisania Worda jako markdown**, ale nie wiedziałeś, która biblioteka poradzi sobie z konwersją bez utraty równań? Nie jesteś sam. W wielu projektach — generatorach dokumentacji, pipeline’ach statycznych stron czy akademickich blogach — programiści patrzą na plik `.docx` i marzą, aby magicznie stał się czystym markdownem.  
@@ -185,8 +181,3 @@ Właśnie nauczyłeś się, jak **zapisać Word jako markdown** przy użyciu Asp
 Co dalej? Wypróbuj zamianę `MarkdownSaveOptions` na `HtmlSaveOptions`, jeśli potrzebujesz wyjścia HTML, lub zbadaj flagę `ExportImagesAsBase64`, aby osadzić obrazy bezpośrednio w markdownie. Oba podejścia są przydatne, gdy chcesz mieć jednoplikowy payload markdown.
 
 Jeśli napotkasz jakiekolwiek problemy — np. dziwny układ tabeli lub nieobsługiwaną funkcję Worda — zostaw komentarz poniżej. Powodzenia w konwersji i ciesz się prostotą **convert word to markdown** z Aspose.Words!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフのデータラベルの数値の書式設定
 
 ## 導入
@@ -140,15 +134,3 @@ Aspose.Words for .NET は、C# を使用してプログラム的に Word 文書�
 
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

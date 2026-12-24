@@ -22,10 +22,6 @@ title: DOCX에서 LaTeX를 내보내는 방법 – 완전한 Java 가이드
 url: /ko/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 LaTeX 내보내기 – 완전 Java 가이드
 
 워드 문서에서 아름다운 수식을 잃지 않고 **how to export latex** 하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 논문, 슬라이드, 과학 블로그 등에 LaTeX가 필요할 때마다 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Words for Java를 사용하면 DOCX를 일반 텍스트 파일로 변환하면서 모든 Office Math 객체를 LaTeX 코드로 렌더링할 수 있습니다. 이번 튜토리얼에서는 **convert docx to txt** 를 보여주고, **how to save txt** 를 설명하며, **how to export equations** 를 다뤄서 바로 붙여넣을 수 있는 LaTeX 스니펫을 제공합니다.
@@ -169,8 +165,3 @@ public class BatchConvert {
 다음 단계로는 워크플로를 확장해 보세요: 생성된 LaTeX를 더 큰 `.tex` 템플릿에 삽입하거나, `$` 구분자를 `\begin{equation}` 블록으로 교체하는 후처리를 수행하거나, CI 파이프라인에 통합해 자동 보고서 생성을 구현할 수 있습니다. 다른 내보내기 형식(예: Markdown이나 HTML)에도 관심이 있다면 Aspose.Words가 유사한 옵션을 제공하니, 저장 형식만 바꾸고 내보내기 모드만 조정하면 됩니다.
 
 행복한 코딩 되시고, 수식이 언제나 LaTeX에서 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

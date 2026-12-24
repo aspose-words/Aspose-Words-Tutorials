@@ -20,10 +20,6 @@ title: 將 docx 另存為 txt – 匯出方程式至 LaTeX
 url: /zh-hant/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Export equations to LaTeX
 
 有沒有曾經需要 **save docx as txt**，但擔心裡面的數學會變成亂碼？你並不孤單。許多開發者在嘗試從包含 Office Math 物件的 Word 檔案提取純文字時，都會碰到這個問題。好消息是？只要幾行 C# 程式碼加上正確的設定，你就可以 **convert equations to LaTeX**，而文件的其餘部分則會變成普通文字。
@@ -214,8 +210,3 @@ class Program
 接下來可以做什麼？試著將產生的 `.txt` 丟給支援 LaTeX 的 Markdown 處理器，或將 LaTeX 片段輸入科學出版流程。你也可以使用類似的選項物件嘗試其他匯出格式（HTML、PDF）——Aspose 讓這一切變得輕鬆。
 
 如果遇到任何問題，歡迎在下方留言。祝編程愉快，享受將 Word 轉換成乾淨、可搜尋的純文字的簡單體驗！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

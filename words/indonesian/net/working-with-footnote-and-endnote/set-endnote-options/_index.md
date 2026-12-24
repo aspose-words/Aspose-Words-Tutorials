@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Catatan Akhir
 
 ## Perkenalan
@@ -100,14 +94,3 @@ Anda dapat menyesuaikan opsi catatan akhir seperti penomoran, posisi, dan aturan
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Words untuk .NET?
 Dokumentasi terperinci tersedia di [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/) halaman.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 使用 Python 在 Word 中为形状添加阴影 – 完整指南
 url: /zh/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Python 为形状添加阴影 – 完整指南
 
 是否曾经需要在 Word 文档中**为形状添加阴影**但不知从何入手？在本教程中，我们将向您展示一种使用 Aspose.Words for Python 库**为 Word 文件应用阴影效果**的实用方法。  
@@ -249,8 +245,3 @@ shape.shadow_type = aw.ShadowType.OUTER
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

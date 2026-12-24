@@ -69,10 +69,6 @@ title: 在 C# 中配置文档加载选项 – 完整指南
 url: /zh/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中配置文档加载选项 – 完整指南
 
 是否曾经需要在 C# 中**配置文档加载选项**，因为默认的加载行为并不能满足需求？也许你遇到了意外的字体替换，或者想记录文件导入过程中出现的每个警告。在本教程中，我们将一步步演示一个实用的端到端解决方案，不仅设置这些选项，还展示一个用于字体替换警告的**警告回调**。
@@ -266,8 +262,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [掌握 Aspose.Words 在 Python 中的 Markdown 加载选项以提升文档处理](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [使用 HTML、RTF 和 TXT 选项优化文档加载](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [在 Aspose.Words for Java 中使用文档选项和设置](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

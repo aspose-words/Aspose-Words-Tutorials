@@ -30,10 +30,6 @@ title: docx'i txt olarak kaydet – Word'ü LaTeX ile TXT'ye dönüştür
 url: /tr/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt olarak kaydet – Word'ü LaTeX ile TXT'ye Dönüştür
 
 Hiç **docx'i txt olarak kaydetmek** isteyip denklemlerinizin çeviride kaybolacağından endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, **word'ü txt'ye dönüştürürken** matematiği korumaya çalışırken bir duvara çarpıyor.  
@@ -206,8 +202,3 @@ Paylaşmak istediğiniz bir varyasyon var mı—ör. CSV'ye dışa aktarmak ya d
 
 - [docx'i txt olarak kaydet – Word Matematiklerini C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

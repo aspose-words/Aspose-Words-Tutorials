@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρεμβολή εικόνων σε ένα έγγραφο PDF
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.InterpolateImages.pdf", saveOption
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 
 Για βοήθεια, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/words/8) όπου μπορείτε να λάβετε βοήθεια από την κοινότητα και τους ειδικούς της Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

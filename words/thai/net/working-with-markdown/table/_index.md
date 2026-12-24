@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โต๊ะ
 
 ## การแนะนำ
@@ -100,13 +94,3 @@ builder.Writeln("d");
 
 ### ฉันจะลบขอบออกจากตารางได้อย่างไร
 คุณสามารถลบขอบได้โดยการตั้งค่ารูปแบบขอบเป็น `LineStyle.None` สำหรับประเภทเส้นขอบแต่ละประเภท
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

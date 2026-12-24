@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير حقل نموذج إدخال النص كنص
 
 ## مقدمة
@@ -137,15 +131,3 @@ doc.Save(dataDir + "ExportedDocument.html", saveOptions);
 ### هل Aspose.Words متوافق مع .NET Core؟
 
 نعم، Aspose.Words متوافق مع .NET Core، و.NET Framework، ومنصات .NET الأخرى.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

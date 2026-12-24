@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Kiểu Tài Liệu Trong Word
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Bạn có thể lọc các kiểu bằng cách kiểm tra các thuộc tính nh�
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words cho .NET ở đâu?
 Bạn có thể khám phá thêm [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

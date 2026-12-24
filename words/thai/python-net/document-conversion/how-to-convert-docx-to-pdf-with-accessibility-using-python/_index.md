@@ -35,10 +35,6 @@ title: วิธีแปลง docx เป็น pdf พร้อมการ�
 url: /th/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง docx เป็น pdf พร้อมการเข้าถึงด้วย Python
 
 หากคุณต้องการ **convert docx to pdf** และต้องการให้ไฟล์ที่ได้สามารถเข้าถึงได้ คู่มือนี้จะแสดงขั้นตอนที่ชัดเจน คุณจะได้เรียนรู้วิธี **export word document as pdf** พร้อมการปฏิบัติตามมาตรฐาน PDF/UA‑1 ด้วย Aspose.Words for Python
@@ -173,8 +169,3 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 - [บันทึก docx เป็น pdf ด้วย Python – แปลง docx เป็น pdf และส่งออก shapes](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [แปลง docx เป็น pdf – คู่มือฉบับเต็มสำหรับ PDF ที่เข้าถึงได้](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [แปลง DOCX เป็น PDF – สร้าง PDF ที่เข้าถึงได้ (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

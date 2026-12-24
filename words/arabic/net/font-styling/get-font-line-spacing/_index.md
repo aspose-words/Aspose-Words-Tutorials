@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على تباعد أسطر الخط في مستند Word
 يُبسّط Aspose.Words for .NET إنشاء مستندات Word ومعالجتها. يوضح هذا المثال كيفية تهيئة مستند Word، وتعيين خط مخصص، واستعادة تباعد الأسطر لخط معين. سواءً كنت تُؤتمت إنشاء المستندات أو تُحلل أنماط النصوص، يُقدّم هذا الدليل تعليمات واضحة ومقتطفات برمجية عملية لتحقيق أهدافك بكفاءة. Aspose.Words for .NET هي مكتبة فعّالة للمطورين الذين يعملون على مستندات Word باستخدام C# أو VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام هذا المثال، اتبع الخطوات التالية:  
 1. تنزيل وتثبيت Aspose.Words لـ .NET  
@@ -45,12 +33,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

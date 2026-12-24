@@ -71,10 +71,6 @@ title: Tạo tệp PDF/UA tuân thủ bằng Java – Hướng dẫn đầy đ�
 url: /vi/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tệp PDF/UA Tuân Thủ với Java – Hướng Dẫn Đầy Đủ Aspose.Words
 
 Bạn đã bao giờ cần **tạo tệp pdf/ua tuân thủ** nhưng không chắc thư viện nào sẽ cung cấp cả tốc độ và hỗ trợ truy cập đầy đủ? Bạn không phải là người duy nhất. Nhiều nhà phát triển Java gặp khó khăn khi phát hiện rằng việc xuất PDF thông thường thường bỏ qua các thẻ truy cập cần thiết theo PDF/UA 1.0.  
@@ -310,14 +306,8 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm thẻ ngôn ngữ tùy ch�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
 - [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

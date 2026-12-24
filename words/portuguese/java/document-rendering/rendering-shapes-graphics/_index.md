@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizando formas e gráficos em documentos
 
 ## Introdução
@@ -173,14 +167,3 @@ Sim, você pode adicionar texto dentro de uma forma. Use o `getTextPath` proprie
 ### Como posso organizar formas em uma ordem específica?
 
 Você pode controlar a ordem das formas usando a propriedade Ordem Z. Defina a `ZOrder` Propriedade de uma forma para determinar sua posição na pilha de formas. Valores menores são enviados para trás, enquanto valores maiores são trazidos para a frente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

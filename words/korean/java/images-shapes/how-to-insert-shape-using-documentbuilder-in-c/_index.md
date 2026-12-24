@@ -51,10 +51,6 @@ title: C#에서 DocumentBuilder를 사용하여 도형 삽입하는 방법
 url: /ko/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder를 사용하여 C#에서 도형 삽입하는 방법
 
 .docx 파일에 **DocumentBuilder를 사용하여 도형을 삽입**해야 하는 경우, 이 튜토리얼에서는 Aspose.Words for .NET을 사용해 정확히 수행하는 방법을 보여줍니다. 계약서, 보고서 또는 사용자 정의 다이어그램을 생성하든, 그룹 도형을 만들고, 사각형을 추가하고, 결과를 저장하는 방법을 몇 줄의 C# 코드로 배울 수 있습니다.
@@ -256,8 +252,3 @@ Aspose.Words는 `ShapeType.Line`, `ShapeType.Arrow`, `ShapeType.Picture` 등 다
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

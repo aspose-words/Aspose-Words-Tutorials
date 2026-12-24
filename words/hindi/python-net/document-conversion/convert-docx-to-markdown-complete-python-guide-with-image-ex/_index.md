@@ -45,10 +45,6 @@ title: docx को markdown में परिवर्तित करें �
 url: /hi/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown में बदलें – इमेज एक्सट्रैक्शन के साथ पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है कि **docx को markdown में कैसे बदलें** बिना आपके Word फ़ाइल में एम्बेड की गई तस्वीरों को खोए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब रूपांतरण में इमेजेज़ हट जाती हैं, जिससे markdown में टूटे हुए लिंक या, और भी बुरा, कोई इमेज नहीं बचती।  
@@ -235,8 +231,3 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 - [Word से Markdown सहेजें – पूर्ण Python गाइड](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Docx फ़ाइल को Markdown में बदलें](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

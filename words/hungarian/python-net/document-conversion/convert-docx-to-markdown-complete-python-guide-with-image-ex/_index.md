@@ -45,10 +45,6 @@ title: DOCX átalakítása markdownra – Teljes Python útmutató képek kinyer
 url: /hu/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása markdownra – Teljes Python útmutató képek kinyerésével
 
 Gondolkodtál már azon, hogyan **convert docx to markdown**-t végezz anélkül, hogy elveszítenéd a Word fájlodba beágyazott képeket? Nem vagy egyedül. Sok fejlesztő akad el, amikor a konverzió eltávolítja a képeket, így a markdownban törött hivatkozások maradnak, vagy még rosszabb, egyáltalán nincsenek képek.
@@ -235,8 +231,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan mentse a Markdown-t Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Docx fájl konvertálása Markdownra](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

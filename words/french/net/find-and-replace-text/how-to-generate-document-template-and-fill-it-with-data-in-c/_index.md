@@ -36,10 +36,6 @@ title: Comment générer un modèle de document et le remplir avec des données 
 url: /fr/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un modèle de document et le remplir avec des données en C#
 
 Si vous avez besoin de **générer des modèles de document** réutilisables pour des factures, des contrats ou des rapports, ce guide vous montre exactement comment faire. Vous apprendrez à **remplir le modèle Word** les espaces réservés, à les remplacer par de vraies valeurs, et enfin à **remplir le modèle docx** de façon programmatique.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Document Word - Rechercher et remplacer du texte](/words/english/net/find-and-replace-text/)
 - [Générer un document Word](/words/english/java/word-processing/generate-word-document/)
 - [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervangen met string
-
 
 ## Invoering
 
@@ -111,14 +104,3 @@ Als het woord niet wordt gevonden, verandert de vervangingsbewerking niets. Geen
 
 ### Hoe krijg ik ondersteuning voor Aspose.Words voor .NET?
 U kunt ondersteuning krijgen van de [Aspose-gemeenschap](https://forum.aspose.com/c/words/8) of koop premiumondersteuning indien nodig.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

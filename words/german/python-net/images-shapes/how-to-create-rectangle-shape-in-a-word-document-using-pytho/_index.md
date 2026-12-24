@@ -37,10 +37,6 @@ title: Wie man mit Python ein Rechteck in einem Word‑Dokument erstellt
 url: /de/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Rechteck‑Shape in einem Word‑Dokument mit Python erstellt
 
 Wenn Sie ein **Rechteck‑Shape** in einer Word‑Datei **erstellen** müssen, zeigt Ihnen diese Anleitung eine vollständige, ausführbare Lösung. Sie sehen, wie Sie das Shape hinzufügen, einen Schatten‑Effekt anwenden, die Unschärfe anpassen und schließlich **Word mit Shape speichern**, sodass das Ergebnis in Microsoft Word oder einem kompatiblen Viewer geöffnet werden kann.
@@ -200,8 +196,3 @@ Passen Sie den Code gern an Ihre eigenen Reporting‑ oder Templating‑Bedürfn
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

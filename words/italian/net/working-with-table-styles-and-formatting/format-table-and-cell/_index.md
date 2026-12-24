@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word con bordi e ombreggiature personalizzati per le tabelle
 
 Questo esempio illustra come utilizzare Aspose.Words per .NET per creare un documento Word che include una tabella con stili di bordo e ombreggiatura personalizzati per le sue celle. Imparerai a inizializzare un documento, impostare i bordi delle tabelle, applicare colori di sfondo alle singole celle e salvare il documento in formato DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 1. Scarica Aspose.Words per .NET: Visita il [Sito web di Aspose](https://www.aspose.com) e scarica l'ultima versione di Aspose.Words per .NET.
 2. Aggiungi riferimento: nel tuo progetto .NET, aggiungi un riferimento al file DLL Aspose.Words.
@@ -43,12 +31,3 @@ Questo esempio illustra come utilizzare Aspose.Words per .NET per creare un docu
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

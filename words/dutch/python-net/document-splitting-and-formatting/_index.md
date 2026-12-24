@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document splitsen en opmaken
-
 
 ## Inleiding tot het splitsen en opmaken van documenten met Aspose.Words-zelfstudies
 
@@ -50,13 +43,3 @@ Leer hoe je documenten efficiënt combineert en kloont met Aspose.Words voor Pyt
 Leer hoe u documentversies effectief kunt vergelijken met Aspose.Words voor Python. Stapsgewijze handleiding met broncode voor revisiebeheer. Verbeter de samenwerking en voorkom fouten.
 ### [Het beheersen van documentopmaaktechnieken voor visuele impact](./document-formatting-techniques/)
 Leer hoe je documentopmaak onder de knie krijgt met Aspose.Words voor Python. Maak visueel aantrekkelijke documenten met lettertypen, tabellen, afbeeldingen en meer. Stapsgewijze handleiding met codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

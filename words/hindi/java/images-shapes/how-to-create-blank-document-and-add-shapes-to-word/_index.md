@@ -35,10 +35,6 @@ title: खाली दस्तावेज़ कैसे बनाएं औ
 url: /hi/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में खाली दस्तावेज़ कैसे बनाएं और आकार जोड़ें
 
 यदि आपको **खाली दस्तावेज़ बनाना** है और फिर उसे ग्राफ़िक्स से समृद्ध करना है, तो यह गाइड आपको ठीक‑ठीक बताता है। हम शुरू से एक Word फ़ाइल बनाना और **Word में आकार जोड़ना**, जिसमें **त्रिकोण आकार कैसे डालें** शामिल है, Aspose.Words for Java का उपयोग करके दिखाएंगे।
@@ -185,8 +181,3 @@ public class ShapeDemo {
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words के साथ Word में आयत आकार बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

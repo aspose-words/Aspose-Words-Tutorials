@@ -21,10 +21,6 @@ title: WordからPDFを作成する – Java開発者向けステップバイス
 url: /ja/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PDF を作成 – 完全な Java 変換ガイド
 
 Word から PDF を **作成**したいが、どの API 呼び出しがレイアウトをそのまま保つか分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、Word 文書に浮動画像やテキストボックスが含まれているときに壁にぶつかります。デフォルトの変換ではそれらが削除されたり、横にずれたりします。  
@@ -183,8 +179,3 @@ public class WordToPdfConverter {
 これで、任意の Java プロジェクト（デスクトップのバッチツールでもウェブサービスでも）で自信を持って **docx を pdf に変換**、**document を pdf として保存**、または **docx を pdf として保存** できるようになります。FAQ に記載された追加オプションを自由に試して、PDF 変換を作業フローの簡単な工程にしてください。  
 
 さらに質問がありますか？コメントを残すか、Aspose.Words Java のドキュメントで高度な機能を詳しく確認してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

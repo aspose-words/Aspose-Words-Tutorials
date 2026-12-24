@@ -29,10 +29,6 @@ title: IWarningCallback 사용 방법 – Aspose.Words로 누락된 글꼴 감�
 url: /ko/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IWarningCallback 사용 방법 – Aspose.Words에서 누락된 폰트 감지
 
 Aspose.Words를 사용하고 DOCX 파일에서 **누락된 폰트 감지**가 필요할 때 **IWarningCallback**을 사용하는 방법은 필수적입니다. 이 가이드에서는 IWarningCallback을 사용하여 폰트 대체 경고를 포착하는 방법, 그 중요성, 그리고 경고를 캡처한 후 해야 할 일을 정확히 보여주는 완전한 복사‑붙여넣기 예제를 단계별로 안내합니다.
@@ -215,8 +211,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words에서 폰트 감지 – 경고 및 설정 처리](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

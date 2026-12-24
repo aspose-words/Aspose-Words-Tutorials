@@ -24,10 +24,6 @@ title: Πώς να ελέγξετε τη γραμματική σε C# με το 
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε τη Γραμματική σε C# με το Aspose.Words AI
 
 Έχετε αναρωτηθεί ποτέ **πώς να ελέγξετε τη γραμματική** σε ένα έγγραφο Word απευθείας από την εφαρμογή C# σας; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν πρέπει να αυτοματοποιήσουν τον έλεγχο ορθογραφίας χωρίς να ανοίξουν το Word χειροκίνητα. Τα καλά νέα; Με το Aspose.Words AI μπορείτε να φορτώσετε ένα .docx, να στείλετε αίτημα ελέγχου γραμματικής σε ένα τοπικό LLM και να λάβετε αμέσως προτάσεις.
@@ -273,8 +269,3 @@ namespace GrammarDemo
 - Εμβαθύνετε στο Aspose.Words AI εξερευνώντας έλεγχο στυλ, ορθογραφίας ή προσαρμοσμένη ενσωμάτωση μοντέλων γλώσσας.
 
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να προσθέσετε logging ή να τον ενσωματώσετε σε ένα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

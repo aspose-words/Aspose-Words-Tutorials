@@ -36,10 +36,6 @@ title: إنشاء ملخص AI في C# – دليل خطوة بخطوة
 url: /ar/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملخص AI باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء ملخص AI** لملف Word كبير، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C# وGroupDocs AI SDK. ستتعلم كيفية **تلخيص محتوى مستند Word**، **تعيين مفتاح OpenAI API**، و**أتمتة تلخيص المستندات** لتدفقات عمل قابلة للتكرار.
@@ -252,8 +248,3 @@ class Program
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إنشاء مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء مستند Word مع جدول محتويات في .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

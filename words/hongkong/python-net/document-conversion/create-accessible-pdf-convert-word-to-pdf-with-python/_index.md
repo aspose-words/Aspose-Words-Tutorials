@@ -48,10 +48,6 @@ title: 建立可存取 PDF – 使用 Python 將 Word 轉換為 PDF
 url: /zh-hant/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – 使用 Python 將 Word 轉換為 PDF
 
 有沒有想過如何直接從 Word 文件 **建立可存取的 PDF**，而不必與晦澀的設定糾纏？你並不是唯一有此疑問的人。無論是為了符合政府合約的 PDF/UA‑2 標準，還是只想讓所有使用者順暢閱讀你的報告，這個流程其實相當簡單。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [從 Word 建立可存取的 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

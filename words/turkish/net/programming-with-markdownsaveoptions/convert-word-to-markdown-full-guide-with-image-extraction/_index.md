@@ -23,10 +23,6 @@ title: Word'ü Markdown'a Dönüştür – Görsel Çıkarma ile Tam Kılavuz
 url: /tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a Dönüştür – Tam C# Öğreticisi
 
 Word'ü **Markdown'a dönüştürmek** istediğinizde gömülü resimleri nasıl koruyacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, metnin başarılı bir şekilde aktığını fakat resimlerin ortadan kaybolduğunu fark eder. İyi haber? Birkaç satır C# ve güçlü Aspose.Words kütüphanesiyle **Word'ü Markdown'a dönüştürebilir** *ve* **docx'ten resimleri çıkarabilirsiniz** tek bir sorunsuz işlemde.
@@ -269,8 +265,3 @@ Bir sonraki adıma hazır mısınız? Toplu dönüşümleri otomatikleştirmeyi,
 ---
 
 ![convert word to markdown örneği](convert-word-to-markdown.png "convert word to markdown örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

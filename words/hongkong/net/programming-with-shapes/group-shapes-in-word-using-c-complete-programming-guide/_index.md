@@ -53,10 +53,6 @@ title: 使用 C# 在 Word 中群組圖形 – 完整程式設計指南
 url: /zh-hant/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 C# 群組形狀 – 完整程式指南
 
 如果您需要以程式方式 **在 Word 中群組形狀**，本指南會精確說明操作方法。閱讀完前兩句後，您將了解所需的程式碼、每一步背後的原理，以及如何 **將形狀加入群組**，不會有意外。
@@ -246,8 +242,3 @@ class Program
 
 - [在 Word 文件中插入形狀（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/insert-shape/)
 - [在 Word 文件中建立群組形狀（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

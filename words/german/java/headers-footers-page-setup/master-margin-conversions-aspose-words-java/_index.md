@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Randkonvertierungen in Aspose.Words für Java: Eine vollständige Anleitung zur Seiteneinrichtung
 
 ## Einführung
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Diese Anleitung bietet einen umfassenden Überblick über die Konvertierung von Seitenrändern mit Aspose.Words für Java. Mithilfe des strukturierten Ansatzes und der Beispiele können Sie Dokumentlayouts in Ihren Anwendungen effizient verwalten.
 
 **Nächste Schritte:** Entdecken Sie zusätzliche Funktionen von Aspose.Words, um Ihre Dokumentverarbeitungsfunktionen weiter zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

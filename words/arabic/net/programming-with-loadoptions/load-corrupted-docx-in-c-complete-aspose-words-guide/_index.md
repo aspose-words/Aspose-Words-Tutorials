@@ -22,10 +22,6 @@ title: تحميل ملف DOCX تالف في C# – دليل Aspose.Words الك�
 url: /ar/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف DOCX تالف – دليل Aspose.Words الكامل
 
 هل حاولت **load corrupted docx** وشاهدت تطبيقك ينهار على الفور؟ إنه مشهد محبط—خصوصًا عندما يكون باقي الملف سليمًا تمامًا. الخبر السار؟ Aspose.Words يمنحك تحكمًا دقيقًا في كيفية التعامل مع الأجزاء التالفة، بحيث يمكنك لا يزال استخراج ما يمكن استخدامه.
@@ -296,8 +292,3 @@ class LoadCorruptedDocxDemo
 هل لديك أسئلة أو ملف معقد لا يتعاون؟ اترك تعليقًا أدناه، وسنحل المشكلة معًا. Happy coding!
 
 ![مخطط يوضح سير عمل تحميل ملف docx تالف](/images/load-corrupted-docx-workflow.png "مخطط سير عمل تحميل ملف docx تالف")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

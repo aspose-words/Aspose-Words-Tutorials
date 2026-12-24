@@ -33,10 +33,6 @@ title: C# में समूह आकार docx कैसे बनाएं 
 url: /hi/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में समूह आकार (group shape) docx बनाना और इंटरैक्टिव कंट्रोल जोड़ना
 
 यदि आपको **group shape docx** फ़ाइलें प्रोग्रामेटिकली बनानी हैं, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। आप यह भी देखेंगे कि **ActiveX command button** कंट्रोल कैसे **डालें** और **Markdown को Word दस्तावेज़ में** कैसे लोड करें बिना underline फ़ॉर्मेटिंग खोए। ट्यूटोरियल के अंत तक आपके पास एक पूरी तरह कार्यशील `.docx` होगा जिसमें वेक्टर ग्राफ़िक्स, इंटरैक्टिव UI एलिमेंट्स, और markdown‑आधारित कंटेंट सम्मिलित होंगे।
@@ -297,8 +293,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

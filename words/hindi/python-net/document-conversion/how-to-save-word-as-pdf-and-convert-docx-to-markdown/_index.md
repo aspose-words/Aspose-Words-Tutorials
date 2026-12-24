@@ -38,10 +38,6 @@ title: Word को PDF के रूप में कैसे सहेजे�
 url: /hi/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PDF के रूप में सहेजें और DOCX को Markdown में परिवर्तित करें
 
 यदि आपको **Word को PDF के रूप में सहेजना** है और साथ ही उसी DOCX फ़ाइल को Markdown में बदलना है, तो यह ट्यूटोरियल आपको एकल, दोहराने योग्य वर्कफ़्लो दिखाता है। आप देखेंगे कि Aspose.Words for Python कैसे दूषित स्रोत फ़ाइलों को संभाल सकता है, समीकरणों को LaTeX के रूप में निर्यात करता है, और PDF आउटपुट में फ्लोटिंग शैप्स पर सूक्ष्म नियंत्रण प्रदान करता है।
@@ -205,8 +201,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [Word से LaTeX निर्यात करने का तरीका: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [C# में Word को PDF के रूप में सहेजें – शैप एक्सपोर्ट के साथ DOCX को PDF में बदलने का पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Word से LaTeX निर्यात करने और DOCX को Markdown में बदलने का तरीका](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

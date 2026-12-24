@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แรสเตอร์ไรซ์องค์ประกอบที่ถูกแปลง
 
 ## การแนะนำ
@@ -105,15 +99,3 @@ Aspose.Words รองรับรูปแบบต่างๆ มากมา
 
 ### มีข้อจำกัดใด ๆ กับเวอร์ชันทดลองใช้ของ Aspose.Words สำหรับ .NET หรือไม่  
 เวอร์ชันทดลองใช้มีข้อจำกัดบางประการ เช่น ลายน้ำการประเมิน หากต้องการประสบการณ์การใช้งานที่ครบถ้วน ควรพิจารณาซื้อ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Karakter Spasi Per Level Untuk Indentasi Daftar
 
 ## Perkenalan
@@ -113,14 +107,3 @@ Ya, Anda dapat mengubah format daftar dan pengaturan indentasi kapan saja sebelu
 
 ### Format dokumen lain apa yang mendukung pengaturan indentasi daftar?
 Selain file teks, pengaturan indentasi daftar dapat diterapkan ke format lain seperti DOCX, PDF, dan HTML saat menggunakan Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

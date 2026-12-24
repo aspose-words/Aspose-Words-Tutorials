@@ -76,23 +76,11 @@ og_description: Быстро задайте одинаковый размер ш
 og_image_alt: Руководство, показывающее документ Word со столбчатой диаграммой, где все подписи данных имеют одинаковый размер шрифта и цвет, созданный с помощью Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите одинаковые подписи данных в столбчатой диаграмме с помощью Aspose.Words
 В этом руководстве показано, как создать документ Word, вставить столбчатую диаграмму и добавить пользовательские серии данных с помощью Aspose.Words for .NET. Затем демонстрируется определение размера шрифта и цвета подписи данных по умолчанию, чтобы каждая серия на диаграмме отображала одинаковые подписи. Применяя один стиль, вы обеспечиваете единообразный визуальный вид всей диаграммы.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Подписи данных будут скрыты, поэтому прим�
 
 **Q: Нужно ли снова проходить цикл по сериям, если я добавлю ещё одну серию позже в коде?**  
 A: Да — у каждого `ChartSeries` есть собственный объект `DataLabels`, поэтому любые серии, добавленные после первоначального цикла, также должны иметь установленные `HasDataLabels`, `ShowValue` и свойства шрифта, либо путем повторного прохода цикла, либо вынесения оформления в вспомогательный метод.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

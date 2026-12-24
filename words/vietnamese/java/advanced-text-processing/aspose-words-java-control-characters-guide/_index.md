@@ -12,12 +12,6 @@ url: /vi/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # non breaking space java: Điều khiển các ký tự đặc biệt với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -234,11 +228,3 @@ A: Tham khảo tài liệu Aspose.Words và tài liệu API chính thức để 
 **Cập nhật lần cuối:** 2026-01-14  
 **Kiểm tra với:** Aspose.Words 25.3 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

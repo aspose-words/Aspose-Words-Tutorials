@@ -17,10 +17,6 @@ title: Wordで図形に影を追加する – 完全なAspose.Wordsガイド
 url: /ja/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word で図形に影を付ける – 完全 Aspose.Words ガイド
 
 Word 文書で **図形に影を付ける** 必要があっても、どこから始めればいいか分からないことはありませんか？開発者はしばしば *Word で影の色を変更する方法* を尋ねます。  
@@ -243,8 +239,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 このガイドが役立ったら、チームと共有したり、Aspose.Words リポジトリにスターを付けたり、独自の実験結果をコメントで残したりしてください。ハッピーコーディング！
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

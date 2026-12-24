@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline-Code
 
 ## Einführung
@@ -121,14 +115,3 @@ Um Stile auf vorhandenen Text anzuwenden, müssen Sie zuerst den Text auswählen
 
 ### Kann ich Aspose.Words für andere Dokumentformate verwenden?
 Aspose.Words wurde speziell für Word-Dokumente entwickelt. Für andere Formate müssen Sie möglicherweise andere Bibliotheken verwenden oder die Dokumente in ein kompatibles Format konvertieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टिप्पणी जोड़ें हटाएं उत्तर दें
 
 ## परिचय
@@ -102,14 +96,3 @@ Word दस्तावेज़ों में टिप्पणी उत्
 ### क्या Aspose.Words for .NET अन्य टिप्पणी-संबंधी सुविधाओं का समर्थन करता है?
 
 हां, Aspose.Words for .NET विभिन्न टिप्पणी-संबंधी सुविधाओं के लिए व्यापक समर्थन प्रदान करता है, जिसमें नई टिप्पणियां जोड़ना, टिप्पणी गुण सेट करना आदि शामिल है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

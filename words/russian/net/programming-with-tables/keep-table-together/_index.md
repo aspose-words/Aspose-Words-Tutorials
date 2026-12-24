@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Держите стол вместе
 
 ## Введение
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### Могу ли я применить другое форматирование к таблице, сохранив ее целостность?  
 Конечно! Вы можете отформатировать таблицу по своему усмотрению, при этом убедившись, что она находится на одной странице.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

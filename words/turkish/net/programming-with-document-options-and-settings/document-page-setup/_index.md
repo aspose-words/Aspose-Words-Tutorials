@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Sayfa Düzeni
 
 ## giriiş
@@ -103,14 +97,3 @@ Buradan indirebilirsiniz [Burada](https://releases.aspose.com/words/net/) ve kur
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

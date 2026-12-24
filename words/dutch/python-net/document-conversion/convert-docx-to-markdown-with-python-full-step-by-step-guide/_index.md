@@ -31,10 +31,6 @@ title: Docx converteren naar markdown met Python – Volledige stap‑voor‑sta
 url: /nl/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar markdown converteren met Python – Volledige stapsgewijze handleiding
 
 Heb je ooit moeten **convert docx to markdown** maar wist je niet welke bibliotheek je vergelijkingen intact kon houden? Je bent niet alleen—veel ontwikkelaars lopen tegen een muur aan wanneer de standaardconverters de wiskunde verwijderen. Het goede nieuws is dat Aspose.Words for Python het een fluitje van een cent maakt om **convert docx to markdown** *en* vergelijkingen als LaTeX te renderen.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hoe LaTeX te exporteren vanuit Word: Converteer DOCX naar Markdown & sla op als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

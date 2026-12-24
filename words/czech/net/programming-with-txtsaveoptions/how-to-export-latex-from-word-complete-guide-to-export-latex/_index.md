@@ -29,10 +29,6 @@ title: Jak exportovat LaTeX z Wordu – Kompletní průvodce exportem LaTeXu
 url: /cs/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z Wordu – Kompletní průvodce exportem LaTeXu
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z dokumentu Word, aniž byste ručně kopírovali každou rovnici? Nejste v tom sami. Mnoho vývojářů potřebuje převést `.docx` plný OfficeMath na prostý textový soubor, který již obsahuje LaTeX značky, a chtějí spolehlivý programový způsob, jak to udělat.
@@ -203,14 +199,8 @@ Máte složitý dokument nebo otázku ohledně licencování? Zanechte komentá�
 
 ![Snímek obrazovky exportovaného LaTeX textového souboru zobrazujícího rovnice](/images/exported-latex-sample.png "Exportovaný LaTeX textový soubor s rovnicemi – jak exportovat latex")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Uložit docx jako txt – Exportovat Word Math do LaTeXu s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

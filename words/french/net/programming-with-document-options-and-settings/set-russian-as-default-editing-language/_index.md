@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le russe comme langue d'édition par défaut
 
 ## Introduction
@@ -122,15 +116,3 @@ Oui, vous pouvez définir n'importe quelle langue prise en charge par Aspose.Wor
 ### Comment puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 
 Vous pouvez obtenir du soutien auprès du [Assistance Aspose](https://forum.aspose.com/c/words/8) forum, où vous pouvez poser des questions et obtenir de l'aide de la communauté et des développeurs Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

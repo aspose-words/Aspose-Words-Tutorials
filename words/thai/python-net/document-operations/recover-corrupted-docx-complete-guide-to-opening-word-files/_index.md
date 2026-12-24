@@ -51,10 +51,6 @@ title: กู้คืนไฟล์ DOCX ที่เสียหาย – �
 url: /th/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนไฟล์ DOCX ที่เสีย – คู่มือฉบับเต็มในการเปิดไฟล์ Word ด้วย Aspose
 
 เคยพยายาม **recover corrupted DOCX** ไฟล์แล้วเจอข้อความแสดงข้อผิดพลาดจำนวนมากหรือไม่? คุณไม่ได้เป็นคนแรก ไม่ว่าจะไฟล์เสียระหว่างการถ่ายโอนผ่านเครือข่ายหรือไฟล์เสียจากไฟฟ้าดับกะทันหัน คุณยังสามารถดึงเนื้อหาส่วนใหญ่ออกมาได้—ถ้าคุณรู้เทคนิคที่ถูกต้อง ในบทแนะนำนี้เราจะสาธิตให้คุณเห็นวิธี **set recovery mode**, **open Word with recovery**, และแม้กระทั่ง **get page count aspose** เมื่อเอกสารถูกโหลดแล้ว
@@ -226,8 +222,3 @@ load_options.recovery_mode = aw.loading.RecoveryMode.REPAIR
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

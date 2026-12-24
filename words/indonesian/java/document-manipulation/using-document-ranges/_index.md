@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Rentang Dokumen di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Rentang Dokumen di Aspose.Words untuk Java
 
@@ -82,14 +75,3 @@ Tentu saja! Rentang dokumen berguna untuk mengekstrak teks dari bagian tertentu 
 ### Di mana saya dapat menemukan pustaka Aspose.Words untuk Java?
 
 Anda dapat mengunduh pustaka Aspose.Words untuk Java dari situs web Aspose [Di Sini](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

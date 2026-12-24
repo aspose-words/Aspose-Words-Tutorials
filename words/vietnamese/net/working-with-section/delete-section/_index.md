@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa phần
 
 ## Giới thiệu
@@ -55,7 +49,6 @@ Sau khi xác định được phần đó, đã đến lúc xóa nó.
 doc.FirstSection.Remove();
 ```
 
-
 ## Phần kết luận
 
 Thao tác các tài liệu Word theo chương trình có thể giúp bạn tiết kiệm rất nhiều thời gian và công sức. Với Aspose.Words cho .NET, các tác vụ như xóa các phần trở nên dễ dàng. Hãy nhớ khám phá các [tài liệu](https://reference.aspose.com/words/net/) để mở khóa nhiều tính năng mạnh mẽ hơn nữa. Chúc bạn viết mã vui vẻ!
@@ -76,14 +69,3 @@ Chắc chắn rồi! Aspose.Words hỗ trợ nhiều định dạng khác nhau b
 
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

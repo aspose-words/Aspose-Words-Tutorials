@@ -33,10 +33,6 @@ title: Python을 이용해 Word 문서의 차트를 스타일링하는 방법
 url: /ko/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Word 문서에서 차트 스타일 적용하기
 
 Word 파일에서 **차트 스타일 적용 방법**이 필요하다면, 이 튜토리얼이 정확한 단계를 보여줍니다. 처음 두 문장을 읽고 나면 Python으로 Word 문서를 로드하고, 차트를 가져오며, 미리 정의된 차트 스타일을 적용하는 방법을 알게 됩니다. 이 솔루션은 Aspose.Words for Python 라이브러리와 함께 작동하며 문서를 수동으로 편집할 필요가 없습니다.
@@ -212,8 +208,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Word 문서에 열 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word 문서에 간단한 열 차트 삽입](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Word 문서에 영역 차트 삽입](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

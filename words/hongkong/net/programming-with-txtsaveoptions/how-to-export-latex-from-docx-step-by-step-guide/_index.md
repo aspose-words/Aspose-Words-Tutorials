@@ -23,11 +23,6 @@ title: 如何從 DOCX 匯出 LaTeX – 步驟指南
 url: /zh-hant/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 DOCX 匯出 LaTeX – 完整 C# 指南
 
 有沒有想過 **如何從 Word 文件匯出 LaTeX** 而不讓自己抓狂？你並不是唯一的這樣想的人。許多開發者需要將 *.docx* 檔案中的方程式抽取出來，放入純文字流程中，而一般的複製貼上方式很快就會變成噩夢。
@@ -171,8 +166,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - 研究 Aspose.Words 的 **MailMerge** 功能，以程式方式產生大量 DOCX 檔案，然後使用本教學中的方法批次轉換。
 
 還有其他問題嗎？留下評論、動手實驗，讓 LaTeX 流起來！祝開發愉快。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

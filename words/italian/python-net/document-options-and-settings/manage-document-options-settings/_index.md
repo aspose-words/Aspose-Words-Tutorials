@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottimizzazione delle opzioni e delle impostazioni dei documenti per l'efficienza
-
 
 ## Introduzione ad Aspose.Words per Python:
 
@@ -150,14 +143,3 @@ doc.save("output.pdf", aw.SaveFormat.PDF)
 ### Dove posso trovare maggiori informazioni su Aspose.Words per Python?
 
 Puoi fare riferimento alla documentazione su [Qui](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

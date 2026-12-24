@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn HTML căn chỉnh vào tài liệu Word bằng Aspose.Words
 Hướng dẫn này trình bày cách sử dụng DocumentBuilder của Aspose.Words for .NET để nhúng mã HTML vào tài liệu Word và kiểm soát việc căn chỉnh của nó. Bạn sẽ thấy cách chèn HTML, thiết lập căn chỉnh đoạn văn (trái, giữa hoặc phải), và sau đó lưu tài liệu kết quả. Ví dụ này phù hợp cho các nhà phát triển cần giữ nguyên định dạng kiểu web khi tạo tệp Word một cách tự động.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Các thẻ không được hỗ trợ sẽ bị bỏ qua và nội dung bên 
 
 **Q: Tôi có cần đóng DocumentBuilder trước khi lưu tài liệu không?**  
 A: Không cần đóng một cách rõ ràng; sau khi chèn HTML, bạn có thể trực tiếp gọi doc.Save với tên tệp và định dạng mong muốn, và các tài nguyên của builder sẽ được giải phóng tự động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

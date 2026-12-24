@@ -59,23 +59,11 @@ og_description: 문서를 A4로 변경한 후 차트를 자동으로 크기 조�
 og_image_alt: Aspose.Words for .NET을 사용하여 A4 크기의 Word 문서에 맞게 자동으로 크기가 조정된 열 차트를 보여주는 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word에서 페이지 크기를 변경할 때 차트를 비례적으로 크기 조정하기
 이 튜토리얼은 Word 문서에 열 차트를 삽입하고, 문서의 페이지 크기를 A4로 전환한 뒤 차트가 새로운 페이지 너비에 비례하도록 자동으로 크기가 조정되는 방법을 보여줍니다. 단계별로 진행하면 차트가 수동으로 스케일링하지 않아도 크기가 조정되어 다양한 페이지 형식에서도 일관된 레이아웃을 유지하는 것을 확인할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: `if (chartContainer.HasChart)` 조건문은 차트가 없을 때 `Width`와 `
 
 **Q: 80 % 스케일링 팩터를 다른 값으로 변경할 수 있나요?**  
 A: 물론입니다—`0.8` 곱셈자를 원하는 비율로 교체하면 됩니다; 나머지 크기 조정 로직은 여전히 원래 가로세로 비율을 유지합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

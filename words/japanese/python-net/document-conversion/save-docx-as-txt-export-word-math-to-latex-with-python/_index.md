@@ -50,10 +50,6 @@ title: docx を txt に保存 – Python で Word の数式を LaTeX にエク�
 url: /ja/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – Python で Word の数式を LaTeX にエクスポート
 
 Ever wondered **how to export math** from a Word file without losing the beautiful formatting? Maybe you’ve tried copying equations by hand and ended up with a mess of Unicode symbols. The good news is you don’t have to. With a few lines of Python and Aspose.Words, you can **save docx as txt** while **exporting word equations latex** automatically.  
@@ -266,15 +262,9 @@ Give the script a spin, adapt it to your own pipelines, and let the **export wor
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [ドキュメントを TXT として保存 – Word 数式エクスポートのクイックガイド](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

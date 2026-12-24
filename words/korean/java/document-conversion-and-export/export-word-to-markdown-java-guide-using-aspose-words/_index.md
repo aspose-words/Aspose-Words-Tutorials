@@ -50,10 +50,6 @@ title: Aspose.Words를 사용해 Java에서 Word의 markdown을 내보내는 방
 url: /ko/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용하여 Word에서 마크다운을 내보내는 방법
 
 Ever needed to **export Word to markdown** but kept hitting roadblocks with images or corrupted files? You're not the only one. In many projects, developers must turn a `.docx` into clean markdown for static‑site generators, documentation pipelines, or even chat‑bot knowledge bases.  
@@ -298,10 +294,3 @@ If you ran into any quirks or have a use‑case we didn’t cover, drop a commen
 - [Aspose Words 단계별 GUI로 Docx 파일 복구 방법](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [이미지 추출이 포함된 Docx를 Markdown으로 변환하는 Java 가이드](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Word에서 LaTeX 내보내기 및 Docx를 Markdown으로 변환 저장 방법](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

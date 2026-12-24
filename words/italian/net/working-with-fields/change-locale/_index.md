@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia impostazioni locali
 
 ## Introduzione
@@ -122,14 +116,3 @@ Sì, salvando la cultura originale e ripristinandola in un secondo momento, è p
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Puoi ottenere supporto dalla community Aspose [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

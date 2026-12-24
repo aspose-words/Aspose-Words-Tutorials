@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 有序列表
 
 ## 介紹
@@ -103,14 +97,3 @@ builder.Writeln("Item 2b");
 
 ### 我怎麼刪除清單格式？  
 您可以透過呼叫刪除清單格式 `ListFormat.RemoveNumbers()`。這會將清單項目變回常規段落。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

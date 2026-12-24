@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-digital-signatures/access-and-verify-signature/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access And Verify Signature In Word Document
 
 ## Introduction
@@ -99,7 +92,6 @@ This code loops through each digital signature in the document and prints out va
 
 With everything set up, it's time to run your code and see the results.
 
-
 1. Press F5 or click the Start button in Visual Studio to run your program.
 2. If your document is digitally signed, you'll see the signature details printed in the console.
 
@@ -158,14 +150,3 @@ You can get a temporary license for Aspose.Words for .NET from [here](https://pu
 ### Where can I find more documentation on Aspose.Words for .NET?
 
 You can find detailed documentation for Aspose.Words for .NET [here](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

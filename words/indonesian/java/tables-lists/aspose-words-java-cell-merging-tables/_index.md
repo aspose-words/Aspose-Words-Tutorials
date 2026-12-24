@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penggabungan Sel Vertikal dan Horizontal dalam Tabel dengan Aspose.Words Java
 
 ## Perkenalan
@@ -197,13 +190,3 @@ A2: Aspose.Words menangani pemformatan secara konsisten di semua format. Pastika
 
 **Q3: Apakah ada batasan dalam menggabungkan sel dengan gambar atau konten yang kompleks?**
 A3: Teks dasar berfungsi dengan lancar, tetapi pastikan semua elemen kompleks mempertahankan formatnya selama proses penggabungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

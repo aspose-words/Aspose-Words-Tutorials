@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노드 유형 사용
 
 ## 소개
@@ -88,14 +82,3 @@ Console.WriteLine("The NodeType of the document is: " + type);
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 자세한 내용은 다음에서 확인할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

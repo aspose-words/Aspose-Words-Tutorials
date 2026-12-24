@@ -22,10 +22,6 @@ title: 在 Java 中將 docx 另存為 markdown – 完整逐步指南
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 docx 另存為 markdown – 完整逐步指南
 
 需要快速 **save docx as markdown** 嗎？在本教學中，我們將帶領您在 Java 中將 Word 檔案轉換為 markdown，並保留公式與圖片。無論您是正在建置 static‑site generator，或只是需要報告的可攜式文字版本，您都能在此找到完整流程——*從載入 DOCX 到調整圖片解析度*——全部在這裡。
@@ -185,8 +181,3 @@ After running the program, open `output.md` in any markdown viewer:
 - 深入探索 Aspose.Words 其他 markdown 功能，例如自訂標題層級（`mdOptions.setHeadingStyle(HeadingStyle.TITLE)`）。
 
 對 **docx to markdown java** 或 **markdown with latex equations** 的渲染有任何問題嗎？歡迎留言或在儲存庫開立 issue。祝開發愉快，盡情將 Word 文件轉換成輕量的 markdown 寶藏！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

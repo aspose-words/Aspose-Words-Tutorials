@@ -50,10 +50,6 @@ title: วิธีสร้างเอกสาร Word พร้อมแผ�
 url: /th/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word พร้อมแผนภูมิวงกลมใน Java
 
 หากคุณต้อง **สร้างเอกสาร Word** ที่แสดงข้อมูลแบบกราฟิก คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Words for Java คุณจะได้เรียนรู้การแทรกแผนภูมิวงกลม, ทำให้ส่วนหนึ่งของแผนภูมิแยกออก, หมุนแผนภูมิ, และสุดท้าย **สร้างไฟล์ Word** ที่สามารถเปิดด้วย Microsoft Word
@@ -220,8 +216,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

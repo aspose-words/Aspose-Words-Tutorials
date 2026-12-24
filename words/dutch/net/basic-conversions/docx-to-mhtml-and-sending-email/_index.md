@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer Docx naar Mhtml en verstuur e-mail
 
 ## Invoering
@@ -107,15 +101,3 @@ Ja, beide bibliotheken vereisen een licentie. U kunt een tijdelijke licentie ver
 
 ### Waar kan ik meer documentatie vinden?
 Gedetailleerde documentatie voor Aspose.Words vindt u hier [hier](https://reference.aspose.com/words/net/) en voor Aspose.Email [hier](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

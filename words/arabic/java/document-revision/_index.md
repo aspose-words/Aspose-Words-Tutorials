@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مراجعة المستندات
-
 
 يُعدّ مراجعة المستندات جانبًا أساسيًا في معالجة النصوص والمستندات، إذ يضمن خضوعها لمراجعات وتحديثات شاملة. يُقدّم Aspose.Words for Java دروسًا تعليمية شاملة حول مراجعة المستندات، مما يُمكّن المطورين من إدارة المراجعات بكفاءة والحفاظ على التحكم في الإصدارات.
 
@@ -45,13 +38,3 @@
 تعلّم إدارة إصدارات المستندات بكفاءة باستخدام Aspose.Words لجافا. أدر التغييرات، وتعاون بسلاسة، وتتبّع المراجعات بسهولة.
 ### [التعاون في المستندات ومراجعتها](./document-collaboration-review/)
 أطلق العنان لتعاون ومراجعة المستندات بكفاءة مع Aspose.Words لجافا. تعرّف على كيفية تتبع التغييرات ومشاركة المستندات وتبسيط سير العمل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

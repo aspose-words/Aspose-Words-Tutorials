@@ -52,10 +52,6 @@ title: Создание прямоугольной фигуры в Java с Aspos
 url: /ru/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной фигуры в Java с Aspose.Words – Полное руководство
 
 Задумывались ли вы когда‑нибудь, как **создать прямоугольную фигуру** в Java без борьбы с низкоуровневыми API рисования? Вы не одиноки. Многие разработчики нуждаются в быстром, надёжном способе добавить прямоугольник в документ Word, придать ему лёгкую тень, настроить прозрачность и затем экспортировать результат в PDF.  
@@ -241,8 +237,3 @@ public class RectangleShadowDemo {
 - [Создать документ Word на Java – Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как сохранить документ в PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Как создать поля формы и добавить контент с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: docx को markdown के रूप में सहेजें – As
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – Aspose.Words के साथ Word Math को LaTeX में निर्यात करें
 
 क्या आपको कभी **docx को markdown के रूप में सहेजने** की ज़रूरत पड़ी और आप Office Math समीकरणों को स्पष्ट रूप से रखने में फँस गए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स तब रुक जाते हैं जब डिफ़ॉल्ट रूपांतरण समीकरणों को धुंधली छवियों के रूप में छोड़ देता है, जिससे LaTeX में मैन्युअल री‑राइट की ज़रूरत पड़ती है।  
@@ -212,8 +208,3 @@ namespace WordToMarkdown
 क्या आपका वर्कफ़्लो Azure Blob स्टोरेज से Word फ़ाइलें खींचना या API से स्ट्रीम करना शामिल करता है? वही पैटर्न लागू होता है; केवल फ़ाइल‑सिस्टम `Document` कंस्ट्रक्टर को स्ट्रीम‑आधारित वाले से बदलें।  
 
 प्रयोग करने में संकोच न करें, और कमेंट्स में बताएं कि इस दृष्टिकोण ने आपके रूपांतरण समस्याओं को कैसे हल किया। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

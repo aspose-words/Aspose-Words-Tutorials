@@ -12,12 +12,6 @@ url: /cs/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat komentář Java s Aspose.Words
 
 Správa komentářů programově v dokumentu Word může připadat jako procházení bludiště, zejména když potřebujete **how to add comment java** čistým, opakovatelným způsobem. V tomto tutoriálu projdeme kompletní proces přidávání komentářů, odpovídání, tisknutí, odstraňování, označování jako dokončené a dokonce získávání UTC časových razítek – vše pomocí Aspose.Words pro Java. Na konci také budete vědět **how to delete comment replies**, když budete potřebovat dokument uklidit.
@@ -212,11 +206,3 @@ Nyní víte **how to add comment java** pomocí Aspose.Words, jak **how to delet
 **Poslední aktualizace:** 2025-11-25  
 **Testováno s:** Aspose.Words for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

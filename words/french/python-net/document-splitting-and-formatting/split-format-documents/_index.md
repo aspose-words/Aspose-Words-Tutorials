@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stratégies efficaces de division et de formatage de documents
 
 Dans le monde numérique actuel, en constante évolution, gérer et formater efficacement ses documents est crucial pour les entreprises comme pour les particuliers. Aspose.Words pour Python propose une API puissante et polyvalente qui vous permet de manipuler et de formater facilement vos documents. Dans ce tutoriel, nous vous expliquerons étape par étape comment fractionner et formater efficacement vos documents avec Aspose.Words pour Python. Nous vous fournirons également des exemples de code source pour chaque étape, afin que vous puissiez comprendre le processus en pratique.
@@ -107,14 +101,3 @@ Oui, vous pouvez supprimer une section spécifique du document en utilisant le `
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

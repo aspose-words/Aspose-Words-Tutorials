@@ -36,10 +36,6 @@ title: Jak vytvořit dokument Word s přizpůsobeným koláčovým grafem v C#
 url: /cs/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Word dokument s přizpůsobeným koláčovým grafem v C#
 
 Pokud potřebujete **vytvořit Word dokument** programově, tento tutoriál vám ukáže, jak **vložit koláčový graf** a přizpůsobit jeho popisky dat pomocí Aspose.Words pro .NET. Také se naučíte, jak **vygenerovat Word soubor**, který obsahuje plně stylizovaný graf, a to od nastavení projektu až po uložení finálního dokumentu.
@@ -169,8 +165,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit sloupcový graf do Word dokumentu](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Vložit plošný graf do Word dokumentu](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Vložit rozptylový graf do Word dokumentu](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

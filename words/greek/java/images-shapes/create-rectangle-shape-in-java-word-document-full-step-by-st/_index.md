@@ -48,10 +48,6 @@ title: Δημιουργία σχήματος ορθογωνίου σε έγγρ�
 url: /el/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σχήματος Ορθογωνίου σε Έγγραφο Word Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **create rectangle shape** σε ένα έγγραφο Word Java αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν αναφορές ή τιμολόγια προγραμματιστικά. Σε αυτό το tutorial θα δούμε ακριβώς πώς να **create rectangle shape**, να εφαρμόσουμε μια κομψή σκιά και να ρυθμίσουμε τη απόσταση της σκιάς ώστε το αποτέλεσμα να φαίνεται επαγγελματικό.
@@ -255,8 +251,3 @@ Happy coding!
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

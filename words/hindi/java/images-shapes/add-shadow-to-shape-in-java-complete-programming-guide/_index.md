@@ -63,10 +63,6 @@ title: जावा में आकार पर छाया जोड़े�
 url: /hi/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में आकार में छाया जोड़ें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी Word दस्तावेज़ में **add shadow to shape** जोड़ने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? इस गाइड में हम Word दस्तावेज़ लोड करने, छाया के ब्लर, कोण को समायोजित करने और यहाँ तक कि छाया का रंग बदलने की प्रक्रिया को साफ़ Java कोड के साथ दिखाएंगे।
@@ -252,14 +248,8 @@ A: `deep` फ़्लैग के लिए `true` पास करें (ज
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## संबंधित ट्यूटोरियल
 
 - [Word दस्तावेज़ Java बनाएं – आयत आकार में Shadow इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java का उपयोग करके दस्तावेज़ों में वॉटरमार्क जोड़ना](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

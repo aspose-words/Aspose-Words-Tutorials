@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disposition dans la cellule
 
 ## Introduction
@@ -153,14 +147,3 @@ Oui, vous pouvez définir des hauteurs différentes pour chaque rangée en modif
 
 ### Comment supprimer un filigrane du document ?
 Vous pouvez supprimer le filigrane en le localisant dans la collection de formes du document et en appelant la commande `Remove` méthode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

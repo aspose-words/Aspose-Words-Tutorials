@@ -62,10 +62,6 @@ title: C# ile boş bir Word belgesi oluşturma ve radar grafiği ekleme
 url: /tr/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile boş bir Word belgesi oluşturma ve radar grafiği ekleme
 
 Eğer **boş bir Word belgesi oluşturma** ve içine bir radar (radial) grafik yerleştirme ihtiyacınız varsa, bu öğretici çalıştırmaya hazır bir çözüm sunar. Aspose.Words .NET'i kullanarak dosyayı nasıl oluşturacağınızı, grafiği nasıl ekleyeceğinizi ve sonucu nasıl kaydedeceğinizi birkaç kısa adımda göreceksiniz.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hangsúlyok
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Természetesen! Meglátogathatod a [Aspose.Words támogatói fórum](https://for
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words for .NET-hez?
 Szerezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy felmérje a könyvtár teljes kapacitását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use caractere de espaço por nível para recuo de lista
 
 ## Introdução
@@ -113,14 +107,3 @@ Sim, você pode modificar as configurações de formatação e recuo da lista a 
 
 ### Quais outros formatos de documento suportam configurações de recuo de lista?
 Além de arquivos de texto, as configurações de recuo de lista podem ser aplicadas a outros formatos, como DOCX, PDF e HTML, ao usar o Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

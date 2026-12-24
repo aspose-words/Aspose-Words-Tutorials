@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bordbearbetning gjort enkelt
-
 
 Aspose.Words för Java tillhandahåller en omfattande uppsättning API:er för tabellbearbetning, vilket gör det möjligt för utvecklare att effektivt skapa, manipulera och formatera tabeller i Word-dokument. Med Aspose.Words kan utvecklare enkelt lägga till eller ta bort rader och kolumner, slå samman och dela celler, ange cellegenskaper och dynamiskt fylla tabeller med data med hjälp av dokumentkoppling.
 
@@ -29,7 +22,6 @@ Här är några av fördelarna med att använda Aspose.Words för Java för tabe
 * Lättanvända API:er
 * Stöd för ett brett utbud av dokumentformat
 * Hög prestanda och skalbarhet
-
 
 ## Handledningar för tabellbearbetning
 
@@ -47,13 +39,3 @@ Lär dig hur du skapar tabeller och rader i dokument med Aspose.Words för Java.
 Bemästra konsten att formatera tabeller i dokument med Aspose.Words för Java. Utforska steg-för-steg-vägledning och källkodsexempel för exakt tabellformatering.
 ### [Generering av innehållsförteckning](./table-contents-generation/)
 Lär dig hur du skapar dynamiska innehållsförteckningar med Aspose.Words för Java. Bemästra innehållsförteckningsgenerering med steg-för-steg-vägledning och exempel på källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 使用 Aspose.Words 将 Word 保存为 PDF – 步骤指南
 url: /zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 Word 保存为 PDF – 完整教程
 
 是否曾经想过 **将 Word 保存为 PDF** 时不丢失浮动图片或图表的布局？你并不是唯一遇到这个问题的人。许多开发者在 DOCX 中包含形状时，生成的 PDF 中这些形状会突然移动。
@@ -177,8 +173,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### Happy Coding!
 
 如果在尝试 **save Word as PDF** 时遇到任何奇怪的问题，欢迎在下方留言。我会乐意帮助你排查。记住——一旦掌握了这个代码片段，批量将 DOCX 转换为高质量 PDF 将变得轻松愉快。 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

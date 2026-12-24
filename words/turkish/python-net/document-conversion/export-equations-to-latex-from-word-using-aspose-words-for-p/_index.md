@@ -38,10 +38,6 @@ title: Aspose.Words for Python kullanarak Word'den LaTeX'e denklemleri dışa ak
 url: /tr/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX'e denklemleri dışa aktarma Aspose.Words for Python kullanarak
 
 Eğer bir Microsoft Word dosyasından **denklemleri LaTeX'e dışa aktarmanız** gerekiyorsa, bu kılavuz Aspose.Words for Python ile bunu nasıl yapacağınızı adım adım gösterir. Araştırma makalesi hazırlıyor, bir static‑site generator oluşturuyor ya da dokümantasyon boru hatlarını otomatikleştiriyor olun, sadece birkaç satır kodla *Word denklemlerini LaTeX'e dönüştürebilirsiniz*.
@@ -187,15 +183,8 @@ Artık Aspose.Words for Python kullanarak Word'den **denklemleri LaTeX'e dışa 
 
 Seçeneklerle oynamaktan çekinmeyin—Aspose.Words, metin çıkarımı, resim işleme ve yerleşim koruması için birçok ayar sunar. Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

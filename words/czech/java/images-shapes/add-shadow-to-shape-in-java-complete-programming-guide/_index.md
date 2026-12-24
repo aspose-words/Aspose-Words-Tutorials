@@ -62,10 +62,6 @@ title: Přidejte stín k tvaru v Javě – Kompletní programovací průvodce
 url: /cs/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání stínu k tvaru v Javě – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **add shadow to shape** v dokumentu Word, ale nebyli jste si jisti, kde začít? V tomto průvodci vás provedeme načtením dokumentu Word, úpravou rozostření stínu, úhlu a dokonce výměnou barvy stínu — vše pomocí čistého Java kódu.
@@ -251,14 +247,8 @@ Jste připraveni na další výzvu? Vyzkoušejte aplikaci gradientů, emboss efe
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Související tutoriály
 
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

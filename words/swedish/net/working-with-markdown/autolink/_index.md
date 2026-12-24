@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autolänk
 
 ## Introduktion
@@ -102,14 +96,3 @@ Ja, du kan utforma hyperlänkar på olika sätt genom att ställa in `Font` egen
 
 ### Hur kan jag uppdatera eller ändra en befintlig hyperlänk?
 Du kan uppdatera en befintlig hyperlänk genom att komma åt den via dokumentnoderna och ändra dess egenskaper.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

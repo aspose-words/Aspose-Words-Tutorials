@@ -24,10 +24,6 @@ title: Buat PDF dari Halaman – Panduan Mengekstrak Halaman Tertentu
 url: /id/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari Halaman – Panduan Ekstrak Halaman Tertentu
 
 Pernah perlu **membuat PDF dari halaman** tetapi tidak yakin panggilan API mana yang benar‑benar mengambil potongan yang tepat dari dokumen besar? Anda tidak sendirian. Dalam banyak proyek—misalnya paket legal, generator laporan, atau pemisah e‑book—kita harus **mengekstrak halaman tertentu** dari file sumber dan mengubahnya menjadi PDF baru.  
@@ -180,8 +176,3 @@ Semua topik ini secara alami memperluas keahlian yang baru saja Anda bangun, dan
 Kami menunjukkan cara **membuat PDF dari halaman** dengan memuat dokumen sumber, mengonfigurasi `PageExtractOptions`, mengekstrak irisan yang diinginkan, dan menyimpannya sebagai PDF baru. Pola yang sama berlaku untuk **mengekstrak halaman tertentu**, **mengekstrak beberapa halaman**, dan skenario **mengekstrak rentang halaman** apa pun yang Anda temui. Ambil kode, sesuaikan opsi sesuai kebutuhan, dan Anda akan memiliki utilitas pemisahan halaman yang andal dalam hitungan menit.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

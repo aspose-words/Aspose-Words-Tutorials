@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación del contenido del documento con limpieza, campos y datos XML
 
 ## Introducción
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### ¿Es Aspose.Words para Java adecuado para generar documentos dinámicos con datos XML?
 
 Sí, Aspose.Words para Java es ideal para generar documentos dinámicos con datos XML. Ofrece funciones robustas para vincular datos XML a plantillas y crear documentos personalizados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

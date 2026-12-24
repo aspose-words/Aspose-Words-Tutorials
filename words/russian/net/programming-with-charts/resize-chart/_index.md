@@ -78,23 +78,11 @@ og_description: Сохраните пропорциональность диаг
 og_image_alt: Скриншот, показывающий автоматическое изменение размера столбчатой диаграммы для соответствия документу Word формата A4 с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пропорциональное изменение размера диаграммы при изменении размера страницы в Word с использованием Aspose.Words
 Этот учебный материал показывает, как вставить столбчатую диаграмму в документ Word, переключить размер страницы документа на A4 и автоматически изменить размер диаграммы, чтобы она оставалась пропорциональной новой ширине страницы. Следуя инструкциям, вы увидите, как диаграмма корректирует свои размеры без ручного масштабирования, обеспечивая согласованный макет при разных форматах страниц.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Условие `if (chartContainer.HasChart)` предотвращает пр
 
 **Q: Могу ли я изменить коэффициент масштабирования 80 % на другое значение?**  
 A: Конечно — замените множитель `0.8` любой желаемой пропорцией; остальная часть логики изменения размера всё равно сохранит исходное соотношение сторон.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

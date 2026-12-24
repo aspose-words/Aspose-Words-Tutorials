@@ -22,10 +22,6 @@ title: docx を txt に保存する方法 – docx を変換、LaTeX を抽出
 url: /ja/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt として保存する方法 – 完全な C# チュートリアル
 
 Word 文書をプレーンテキストに変換し、埋め込まれた数式を LaTeX 形式のまま保持する方法を考えたことがありますか？ あなただけではありません。多くの開発者が、Word 文書を `.txt` ファイルに素早くプログラム的に変換し、数式のマークアップを保持したいという壁にぶつかります。  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

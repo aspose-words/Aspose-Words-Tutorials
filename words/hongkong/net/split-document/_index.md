@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文件拆分
 
 分割文件是一個綜合資源，它解釋瞭如何使用 Aspose.Words for .NET 函式庫將文件分割成單獨的部分。該教程提供了詳細的逐步說明、完整的原始程式碼範例以及根據不同條件（例如頁數、節、段落等）拆分文件的實用技巧。對於想要自動化拆分大型文件並簡化各個部分管理的開發人員來說，此資源至關重要。使用 Aspose.Words for .NET，您可以輕鬆提取、儲存和操作文件的不同部分，大大提高文件處理工作流程的效率和靈活性。
@@ -27,14 +21,3 @@
 | [合併文檔](./merge-documents/) |逐步指南解釋 Aspose.Words for .NET 的合併文件功能的 C# 原始碼 |
 | [按頁面範圍拆分 Word 文件](./by-page-range/) |透過我們詳細的逐步指南了解如何使用 Aspose.Words for .NET 按頁面範圍分割 Word 文件。非常適合開發人員。 |
 | [從頁面建立 PDF – 提取特定頁面指南](./create-pdf-from-pages-extract-specific-pages-guide/) |透過本指南學習如何使用 Aspose.Words for .NET 從文檔中提取指定頁面並生成 PDF。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

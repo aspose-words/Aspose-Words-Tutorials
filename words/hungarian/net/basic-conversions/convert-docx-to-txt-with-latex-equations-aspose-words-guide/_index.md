@@ -24,10 +24,6 @@ title: DOCX konvertálása TXT-re LaTeX egyenletekkel – Aspose.Words útmutat�
 url: /hu/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása txt‑re – Teljes C# útmutató
 
 Valaha szükséged volt **docx konvertálása txt‑re**, de aggódtál, hogy a benne lévő matematikai képletek elvesznek? Nem vagy egyedül. Sok fejlesztő elakad, amikor a Word fájljaik Office Math objektumokat tartalmaznak, és csak egy egyszerű szöveges verziót szeretnének, amely mégis megőrzi a képleteket.  
@@ -219,8 +215,3 @@ Készen állsz a következő kihívásra? Próbáld meg a generált `.txt`‑et 
 Ha elakadsz, vagy ötleteid vannak a további fejlesztésekhez, hagyj egy megjegyzést alább. Boldog kódolást! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

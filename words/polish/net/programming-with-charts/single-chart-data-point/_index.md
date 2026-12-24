@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj pojedynczy punkt danych wykresu na wykresie
 
 ## Wstęp
@@ -149,14 +143,3 @@ Chociaż Aspose.Words nie obsługuje bezpośredniego używania obrazów jako zna
 ### Czy można animować punkty danych na wykresie?
 
 Aspose.Words dla .NET nie obsługuje animacji punktów danych wykresu. Możesz jednak tworzyć animowane wykresy za pomocą innych narzędzi i osadzać je w dokumentach Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

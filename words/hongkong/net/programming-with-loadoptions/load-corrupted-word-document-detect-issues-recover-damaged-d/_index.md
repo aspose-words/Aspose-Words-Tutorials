@@ -22,10 +22,6 @@ title: 載入損毀的 Word 文件 – 偵測問題並在 C# 中修復受損的 
 url: /zh-hant/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入損壞的 Word 文件 – 偵測問題與復原受損的 docx
 
 有沒有試過打開一個突然拒絕載入、拋出模糊錯誤的 Word 檔案？你並不孤單。**Load corrupted word document** 是許多開發者在處理使用者上傳、自動化流水線或舊有檔案時會遇到的情況。好消息是？使用 Aspose.Words，你可以即時 **detect corrupted word file**，並決定是中止還是嘗試修復。在本教學中，我們將逐步說明如何使用程式庫的 `LoadOptions` — 無需外部工具。
@@ -254,8 +250,3 @@ class RecoverDocx
 - **Advanced recovery** – 使用 `DocumentVisitor` 遍歷修復後的文件，僅收集你關心的元素（如表格、圖片等）。
 
 試試看，依你的情境調整復原選項，讓程式庫負責繁重的工作。若遇到任何問題，歡迎留言或查閱 Aspose.Words API 參考文件以進行更深入的客製化。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

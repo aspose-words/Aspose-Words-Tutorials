@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HarfBuzz gebruiken in Aspose.Words voor Java
-
 
 Aspose.Words voor Java is een krachtige API waarmee ontwikkelaars met Word-documenten in Java-applicaties kunnen werken. Het biedt diverse functies voor het bewerken en genereren van Word-documenten, waaronder tekstvormgeving. In deze stapsgewijze tutorial laten we zien hoe je HarfBuzz kunt gebruiken voor tekstvormgeving in Aspose.Words voor Java.
 
@@ -99,14 +92,3 @@ Ja, HarfBuzz is compatibel met Java-applicaties en kan eenvoudig worden geïnteg
 Gedetailleerde documentatie en bronnen voor Aspose.Words voor Java vindt u op [Aspose.Words API-documentatie](https://reference.aspose.com/words/java/).
 
 Nu je een goed begrip hebt van het gebruik van HarfBuzz in Aspose.Words voor Java, kun je geavanceerde tekstvormgevingsfuncties in je Java-applicaties integreren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

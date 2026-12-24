@@ -50,10 +50,6 @@ title: Cara Memulihkan DOCX, Mengonversi ke Markdown & PDF dengan Aspose
 url: /id/python/document-conversion/how-to-recover-docx-convert-to-markdown-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan DOCX, Mengonversi ke Markdown & PDF dengan Aspose
 
 Pernah bertanya-tanya **cara memulihkan docx** yang tidak dapat dibuka? Mungkin Anda memiliki laporan setengah‑tersimpan, atau dokumen yang rusak selama transfer. Menurut pengalaman saya, cara paling mudah adalah membiarkan pustaka kuat seperti Aspose.Words menangani pekerjaan berat, lalu mengalirkan dokumen bersih ke format yang benar‑benar Anda butuhkan—Markdown untuk catatan yang dikontrol versi, dan PDF yang dapat diakses untuk distribusi.  
@@ -236,12 +232,6 @@ Sekarang Anda dapat memasukkan Markdown ke generator situs statis, atau mengirim
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

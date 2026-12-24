@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте отдельную точку данных диаграммы на диаграмме
 
 ## Введение
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### Можно ли анимировать точки данных на диаграмме?
 
 Aspose.Words for .NET не поддерживает анимацию точек данных диаграммы. Однако вы можете создавать анимированные диаграммы с помощью других инструментов и встраивать их в документы Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

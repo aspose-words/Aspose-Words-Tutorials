@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントプロパティとメタデータ管理
-
 
 ## ドキュメントプロパティとメタデータの概要
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - 追加のコンテキストにはカスタム プロパティを活用します。
 - メタデータを定期的に確認して更新します。
 - メタデータに含まれる機密情報を保護します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

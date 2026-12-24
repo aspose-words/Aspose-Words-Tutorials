@@ -59,10 +59,6 @@ title: Πώς να χρησιμοποιήσετε το LoadOptions για να �
 url: /el/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το LoadOptions για την Ανίχνευση Ελλιπών Γραμματοσειρών
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το LoadOptions** όταν φορτώνετε ένα έγγραφο Word με το Aspose.Words; Σε αυτό το tutorial θα σας δείξουμε ακριβώς **πώς να χρησιμοποιήσετε το LoadOptions** για **την ανίχνευση ελλιπών γραμματοσειρών** και πώς να τις διαχειριστείτε με χάρη. Είτε δημιουργείτε μια υπηρεσία μετατροπής εγγράφων είτε μια μηχανή αναφορών, οι ελλιπείς γραμματοσειρές μπορούν να προκαλέσουν απρόσμενες αλλαγές στη διάταξη, οπότε η έγκαιρη ανίχνευσή τους είναι απαραίτητη.
@@ -265,14 +261,8 @@ Document loaded successfully.
 
 - **Πιθανό σφάλμα:**
 
-
 ## Τι Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική Περίοδο;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

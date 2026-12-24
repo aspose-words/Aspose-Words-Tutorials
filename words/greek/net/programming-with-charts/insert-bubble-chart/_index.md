@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραφήματος φυσαλίδων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertBubbleChart.docx");
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο και υποστήριξη για το Aspose.Words για .NET;
 
 Για περισσότερα εκπαιδευτικά βίντεο και υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

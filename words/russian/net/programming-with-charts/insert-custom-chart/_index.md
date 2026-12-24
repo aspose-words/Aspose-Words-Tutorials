@@ -76,23 +76,11 @@ og_description: Замените данные диаграммы по умолч
 og_image_alt: Скриншот, показывающий документ Word с пользовательской столбчатой диаграммой, созданной с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка пользовательской столбчатой диаграммы в документ Word с помощью Aspose.Words
 Это руководство проведёт вас через процесс создания документа Word, вставки столбчатой диаграммы, очистки её данных по умолчанию и заполнения диаграммы пользовательскими значениями из двумерного массива — сопоставляя каждую строку с рядом и каждый столбец с категорией. Вы также увидите, как добавить заголовок диаграммы перед сохранением файла. Следуйте инструкциям, чтобы получить полностью настроенную диаграмму непосредственно в вашем файле Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Отрегулируйте свойства `Width` и `Height` объект�
 
 **Q: Есть ли быстрый способ отобразить подписи данных на каждом столбце диаграммы?**  
 A: Установите `chartObj.Series[i].HasDataLabel = true;` для каждого ряда после его добавления, либо пройдитесь по `chartObj.Series` и включите `HasDataLabel`, чтобы отобразить значения на диаграмме.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

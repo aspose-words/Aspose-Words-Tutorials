@@ -55,10 +55,6 @@ title: Hoe een rechthoek in te voegen en een schaduw toe te voegen in Word met A
 url: /nl/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek in te voegen en een schaduw toe te voegen in Word met Aspose
 
 Heb je je ooit afgevraagd **hoe je een rechthoek** in een Word‑bestand kunt invoegen zonder de UI te openen? Je bent niet de enige. Veel ontwikkelaars moeten rapporten, facturen of certificaten on‑the‑fly genereren, en het tekenen van een eenvoudige rechthoek met een mooie schaduw kan de output er gepolijst uit laten zien. In deze tutorial lopen we stap voor stap door hoe je een Word‑document maakt, een rechthoekvorm toevoegt en een realistische schaduw toepast met Aspose.Words voor Python.
@@ -224,12 +220,6 @@ Het uitvoeren van dit script levert exact hetzelfde document op als eerder bespr
 
 **Q: Werkt dit op Linux?**
 
-
 ## Wat moet je hierna leren?
 
 - [Word‑document maken Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

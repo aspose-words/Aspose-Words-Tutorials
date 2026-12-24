@@ -48,10 +48,6 @@ title: 如何比较两个Word文档并检测更改
 url: /zh/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何比较两个 Word 文档并检测更改
 
 如果您需要以编程方式 **比较两个 Word 文档**，本指南将为您展示一个完整的 C# 解决方案。您将学习如何 **比较 docx 文件**、**检测 Word 中的更改**，以及 **将比较结果保存** 为一个突出显示差异的新文件。无论是跟踪修订还是构建文档审阅工作流，下面的步骤都涵盖了您所需的一切。
@@ -231,7 +227,6 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 
 现在，您已经掌握了使用 Aspose.Words **比较两个 Word 文档**、**检测 Word 中的更改** 并 **保存比较结果** 为清晰标记插入和删除的新文件的完整流程。按照上述步骤，您可以可靠地 **比较 word 文档版本**、根据需求自定义差异显示，并将该过程集成到更大的应用程序中。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中实现的替代方案。每篇资源均提供完整的可运行代码示例和逐步解释。
@@ -239,8 +234,3 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

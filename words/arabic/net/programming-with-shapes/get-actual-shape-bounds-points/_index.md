@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على نقاط حدود الشكل الفعلية
 
 ## مقدمة
@@ -99,14 +93,3 @@ Console.WriteLine(shape.GetShapeRenderer().BoundsInPoints);
 
 ### هل من الممكن الحصول على حدود بوحدات غير النقاط؟
 نعم، يمكنك تحويل النقاط إلى وحدات أخرى مثل البوصات أو السنتيمترات باستخدام عوامل التحويل المناسبة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 將圖像以 Base64 嵌入於 DOCX 轉換為 Markdown 時
 url: /zh-hant/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在將 DOCX 轉換為 Markdown 時以 Base64 嵌入圖像
 
 有沒有想過在 **將 docx 轉換為 markdown** 時 **以 base64 嵌入圖像**？你並不是唯一有此疑問的人——開發者常常詢問如何在不處理分離檔案的情況下，將圖像直接內嵌。好消息是 Aspose.Words for Java 讓這變得非常簡單：你可以將 Word 文件轉換為 Markdown，並自動將每張圖片以 Base64 字串嵌入。
@@ -203,8 +199,3 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Images from Word – Aspose.Words for Java Guide](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.Words for Java를 사용하여 빈 워드 문서를 만드는 방�
 url: /ko/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java로 빈 워드 문서 만들기
 
 프로그램matically **빈 워드 문서**를 생성해야 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. **플레인 텍스트 콘텐츠 컨트롤**을 추가하고, 의미 있는 제목을 지정하고, 플레이스홀더 텍스트를 제공한 뒤, 최종적으로 **docx 저장**까지 Aspose.Words for Java 라이브러리를 사용해 수행하는 방법을 보여줍니다.
@@ -206,7 +202,6 @@ public class SDTDemo {
 
 코드를 자유롭게 실험하고, 플레이스홀더를 조정하거나 추가 포맷팅 호출을 연결해 보세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
@@ -214,8 +209,3 @@ public class SDTDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

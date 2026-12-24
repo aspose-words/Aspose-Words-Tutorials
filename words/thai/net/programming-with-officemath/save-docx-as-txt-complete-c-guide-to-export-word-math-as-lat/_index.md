@@ -23,10 +23,6 @@ title: บันทึกไฟล์ docx เป็น txt – คู่มื�
 url: /th/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – คู่มือ C# ฉบับสมบูรณ์สำหรับ Export Word Math เป็น LaTeX
 
 เคยต้องการ **save docx as txt** แต่ยังคงรักษาสมการที่ยุ่งยากไว้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการสร้างคลังข้อมูลที่ค้นหาได้, ป้อนข้อมูลให้กับ pipeline การเรียนรู้ของเครื่อง, หรือแค่ต้องการดัมพ์ข้อความธรรมดาอย่างรวดเร็ว—การสูญเสียสัญลักษณ์คณิตศาสตร์เป็นปัญหาจริง  
@@ -182,8 +178,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 ลองทดลองเพิ่มเติม: แปลงเป็น Markdown (`.md`) โดยเปลี่ยนส่วนขยายไฟล์และปรับ `TxtSaveOptions` หรือผสานวิธีนี้กับการสร้าง PDF เพื่อให้ได้ workflow ผลลัพธ์คู่ การเป็นไปได้ไม่มีที่สิ้นสุด และ Aspose.Words จะจัดการงานหนักให้คุณโฟกัสที่ตรรกะของแอปพลิเคชัน  
 
 มีคำถามเกี่ยวกับการจัดการตาราง, รูปภาพ, หรือการตั้งหมายเลขสมการแบบกำหนดเอง? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

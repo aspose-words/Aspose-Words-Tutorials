@@ -24,14 +24,6 @@ title: Simpan Dokumen sebagai TXT di C# – Konversi DOCX ke TXT
 url: /id/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT di C# – Konversi DOCX ke TXT
 
 Pernah perlu **save document as txt** tetapi sumbernya adalah file Word? Anda tidak sendirian. Dalam banyak pipeline otomatisasi kami menerima laporan DOCX, namun sistem hilir hanya memahami plain‑text. Kabar baik? Dengan beberapa baris C# Anda dapat **convert docx to txt**, mempertahankan karakter Unicode, dan bahkan mengekspor Office Math sebagai simbol yang dapat dibaca—semua tanpa meninggalkan IDE Anda.
@@ -205,8 +197,3 @@ Masing‑masing poin ini membangun di atas gagasan inti **save document as txt**
 **Singkatnya:** Anda kini tahu cara *save document as txt* di C#, cara *convert docx to txt*, cara yang tepat untuk *set encoding*, dan metode tercepat untuk *export math* sebagai plain text. Sisipkan kode ke proyek Anda, sesuaikan opsi sesuai lingkungan, dan Anda akan menangani ekspor plain‑text seperti seorang profesional.
 
 Ada pertanyaan atau DOCX sulit yang menolak bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

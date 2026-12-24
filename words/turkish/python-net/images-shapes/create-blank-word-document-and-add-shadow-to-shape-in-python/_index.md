@@ -35,10 +35,6 @@ title: Python'da boş Word belgesi oluştur ve şekle gölge ekle
 url: /tr/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve Python’da şekle gölge ekleyin
 
 Eğer **Aspose.Words for Python** ile **boş bir Word belgesi oluşturmanız** gerekiyorsa, bu kılavuz tam adımları gösterir. Ayrıca **şekle gölge eklemeyi**, **gölge efektini uygulamayı** ve **gölge opaklığını değiştirmeyi** profesyonel bir görünüm elde etmek için öğreneceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

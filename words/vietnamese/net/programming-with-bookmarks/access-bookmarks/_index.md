@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Bookmarks trong tài liệu Word
 
 ## Giới thiệu
@@ -139,15 +133,3 @@ Có, bạn có thể xóa dấu trang bằng cách gọi `Remove` phương pháp
 
 ### Aspose.Words cho .NET có tương thích với .NET Core không?
 Có, Aspose.Words cho .NET tương thích với .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

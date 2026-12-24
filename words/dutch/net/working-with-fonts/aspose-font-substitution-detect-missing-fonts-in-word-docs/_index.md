@@ -23,10 +23,6 @@ title: 'Aspose Lettertypevervanging: Ontdek ontbrekende lettertypen in Word‑do
 url: /nl/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Ontdek ontbrekende lettertypen in Word‑documenten
 
 Heb je je ooit afgevraagd waarom een Word‑document er anders uitziet op een andere computer? Vaak is de boosdoener een ontbrekend lettertype, en **Aspose font substitution** is de tool die je in staat stelt die leemtes te ontdekken voordat ze een visueel rampzalig resultaat geven. In deze tutorial lopen we stap voor stap door hoe je **ontbrekende lettertypen** kunt **detecteren** op het moment dat je een **Word‑document laadt**, en vervolgens **ontbrekende lettertype**‑details kunt **ophalen** zodat je ze kunt repareren of vervangen.
@@ -275,8 +271,3 @@ Klaar voor de volgende stap? Probeer deze logica te integreren in een grotere do
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

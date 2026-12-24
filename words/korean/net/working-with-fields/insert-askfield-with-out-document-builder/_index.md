@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 작성기 없이 ASKField 삽입
 
 ## 소개
@@ -129,14 +123,3 @@ Aspose.Words의 ASK 필드는 문서를 열 때 사용자에게 특정 입력을
 
 ### 프롬프트 텍스트와 기본 응답을 사용자 지정할 수 있나요?
 물론입니다! 사용자 지정 프롬프트 텍스트와 기본 응답을 설정하여 ASK 필드를 특정 요구 사항에 맞게 조정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

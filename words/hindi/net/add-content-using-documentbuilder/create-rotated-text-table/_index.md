@@ -79,23 +79,11 @@ og_description: स्थिर-चौड़ाई वाली तालिक�
 og_image_alt: स्क्रीनशॉट जिसमें एक Word दस्तावेज़ दिखाया गया है, जिसमें तालिका के कॉलम स्थिर चौड़ाइयों वाले हैं, सेल में घुमाया हुआ टेक्स्ट है, और परिभाषित पंक्ति ऊँचाइयाँ हैं, जो Aspose.Words for .NET का उपयोग करके बनाई गई है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में घुमाए हुए टेक्स्ट वाली तालिका बनाएं
 यह ट्यूटोरियल दर्शाता है कि Word दस्तावेज़ कैसे जेनरेट किया जाए और ऐसी तालिका कैसे जोड़ी जाए जिसकी कॉलम स्थिर चौड़ाइयों वाले हों, पंक्तियों की सटीक ऊँचाइयाँ हों, और सेल का टेक्स्ट ऊर्ध्वाधर रूप से घुमाया गया हो। आप ऊर्ध्वाधर संरेखण सेट करना, टेक्स्ट अभिविन्यास लागू करना, प्रत्येक सेल को सामग्री से भरना, और अंत में दस्तावेज़ को सहेजना सीखेंगे—सब कुछ Aspose.Words for .NET के साथ।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: हां—प्रत्येक `builder.EndRow();` कॉल से प
 
 **Q: `TextOrientation.Upward` या `Downward` का उपयोग करने के बाद टेक्स्ट अभिविन्यास को डिफ़ॉल्ट पर कैसे वापस लाया जाए?**  
 A: अगले सेल में लिखने से पहले `builder.CellFormat.Orientation = TextOrientation.Horizontal;` असाइन करके अभिविन्यास को रीसेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

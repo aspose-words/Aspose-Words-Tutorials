@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में मर्ज फ़ील्ड पर जाएँ
 
 ## परिचय
@@ -127,14 +121,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं .NET के लिए Aspose.Words के अधिक उदाहरण और समर्थन कहां पा सकता हूं?
 अधिक उदाहरणों और सहायता के लिए, यहां जाएं [.NET फ़ोरम के लिए Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

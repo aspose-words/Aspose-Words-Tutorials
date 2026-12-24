@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งชื่อตารางและคำอธิบาย
 
 ## การแนะนำ
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetTableTitleAndDescript
 
 ### หากฉันต้องการบันทึกเอกสารในรูปแบบอื่นจะทำอย่างไร?
 Aspose.Words รองรับการบันทึกในรูปแบบต่างๆ เช่น PDF, HTML และอื่นๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

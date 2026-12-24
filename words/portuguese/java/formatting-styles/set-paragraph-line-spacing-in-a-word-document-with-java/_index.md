@@ -50,10 +50,6 @@ title: Definir o espaçamento entre linhas de parágrafo em um documento Word co
 url: /pt/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir espaçamento de linha de parágrafo em um documento Word com Java
 
 Se você precisar **definir o espaçamento de linha de parágrafo** em um documento Word, este tutorial mostra como fazer isso com Java e Aspose.Words. Você também aprenderá **como definir o espaçamento de linha** para separadores de notas de rodapé — um requisito comum ao formatar documentos profissionais.
@@ -216,8 +212,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como definir opções no Aspose.Words for Java – guia completo](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Como definir LoadOptions no Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Alterar espaçamento e recuos de parágrafos asiáticos em documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

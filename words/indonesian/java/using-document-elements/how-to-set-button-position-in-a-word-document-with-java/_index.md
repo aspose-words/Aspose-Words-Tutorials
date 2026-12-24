@@ -79,10 +79,6 @@ title: Cara mengatur posisi tombol dalam dokumen Word dengan Java
 url: /id/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur posisi tombol dalam dokumen Word dengan Java
 
 Jika Anda perlu **mengatur posisi tombol** di dalam file Word, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Baik Anda membuat templat yang memerlukan interaksi pengguna atau mengotomatisasi formulir, Anda akan belajar **cara menyisipkan tombol** menggunakan Aspose.Words for Java dan mengontrol penempatannya.
@@ -294,8 +290,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

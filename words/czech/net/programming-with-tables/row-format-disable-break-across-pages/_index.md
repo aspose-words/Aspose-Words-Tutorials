@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formát řádků Zakázat zalomení napříč stránkami
 
 ## Zavedení
@@ -93,14 +87,3 @@ Zda řádek umožňuje rozdělení na další stránky, můžete zkontrolovat p�
 
 ### Existuje způsob, jak toto nastavení použít na všechny tabulky v dokumentu?  
 Ano, můžete procházet všechny tabulky v dokumentu a toto nastavení použít na každou z nich.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

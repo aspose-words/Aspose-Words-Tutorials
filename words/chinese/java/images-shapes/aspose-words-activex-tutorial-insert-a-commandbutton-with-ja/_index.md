@@ -48,10 +48,6 @@ title: Aspose.Words ActiveX 教程——使用 Java 插入 CommandButton
 url: /zh/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX 教程 – 使用 Java 插入 CommandButton
 
 如果您需要在 Word 文件中嵌入 ActiveX 控件，本 **Aspose.Words ActiveX 教程** 将手把手带您完成整个过程。您将看到如何创建空白文档、插入 CommandButton、设置其属性并保存结果——全部使用纯 Java 代码。
@@ -219,7 +215,6 @@ public class ActiveXDemo {
 
 ---
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -227,8 +222,3 @@ public class ActiveXDemo {
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

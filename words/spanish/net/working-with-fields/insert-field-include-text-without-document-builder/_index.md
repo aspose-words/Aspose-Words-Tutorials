@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo Incluir texto sin el generador de documentos
 
 ## Introducción
@@ -119,14 +113,3 @@ Sí, Aspose.Words para .NET es compatible con .NET Framework, .NET Core y .NET 5
 
 ### ¿Cómo puedo obtener una prueba gratuita de Aspose.Words para .NET?  
 Puede obtener una prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

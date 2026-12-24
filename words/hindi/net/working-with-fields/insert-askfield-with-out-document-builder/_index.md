@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंट बिल्डर के बिना ASKField डालें
 
 ## परिचय
@@ -129,14 +123,3 @@ The `PromptOnceOnMailMerge` गुण यह निर्धारित कर�
 
 ### क्या मैं प्रॉम्प्ट टेक्स्ट और डिफ़ॉल्ट प्रतिक्रिया को अनुकूलित कर सकता हूँ?
 बिल्कुल! आप ASK फ़ील्ड को अपनी विशिष्ट आवश्यकताओं के अनुरूप बनाने के लिए कस्टम प्रॉम्प्ट टेक्स्ट और डिफ़ॉल्ट प्रतिक्रियाएँ सेट कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

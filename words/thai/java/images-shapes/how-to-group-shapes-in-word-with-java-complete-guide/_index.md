@@ -52,10 +52,6 @@ title: วิธีจัดกลุ่มรูปร่างใน Word ด�
 url: /th/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดกลุ่มรูปร่างใน Word ด้วย Java – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **group shapes in Word** ด้วยโปรแกรมมิ่ง, บทแนะนำนี้จะให้โซลูชันที่พร้อมใช้งาน คุณจะได้เห็นวิธี **add rectangle shape**, ปรับขนาด, ตั้งค่า **shape dimensions**, และสุดท้ายบันทึกไฟล์ DOCX ที่มีสี่เหลี่ยมผืนผ้าจัดกลุ่มและรูปวงรี
@@ -242,8 +238,3 @@ shape.setWidth(points);
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

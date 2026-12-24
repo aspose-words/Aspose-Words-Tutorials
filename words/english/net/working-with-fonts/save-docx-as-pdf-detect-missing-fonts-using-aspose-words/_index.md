@@ -29,10 +29,6 @@ title: Save docx as pdf & detect missing fonts using Aspose.Words
 url: /net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as pdf & detect missing fonts using Aspose.Words
 
 Ever needed to **save docx as pdf** but worried that the resulting PDF might silently swap fonts you don’t have? You’re not alone. In many enterprise pipelines a missing‑font warning is the difference between a professional‑looking report and a garbled mess.  
@@ -199,15 +195,8 @@ Next steps? Try adding a custom font folder, automate the log ingestion into Azu
 
 Happy coding, and may your PDFs always render with the fonts you intended!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

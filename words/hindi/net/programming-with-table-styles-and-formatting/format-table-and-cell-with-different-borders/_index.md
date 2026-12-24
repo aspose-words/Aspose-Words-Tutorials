@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल और सेल को अलग-अलग बॉर्डर के साथ फ़ॉर्मेट करें
 
 ## परिचय
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 कोशिकाओं को दृष्टिगत रूप से अलग दिखाने के लिए उन पर छायांकन लागू करें। इस उदाहरण में, हम पहले सेल का पृष्ठभूमि रंग लाल पर सेट करेंगे।
 
-
 ```csharp
 // इस सेल के लिए सेल शेडिंग सेट करें.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## चरण 6: सेल फ़ॉर्मेटिंग साफ़ करें
 
 यह सुनिश्चित करने के लिए कि अगले कक्षों में वही शैलियाँ न आएँ, पिछले ऑपरेशनों से कक्ष स्वरूपण को साफ़ करें।
-
 
 ```csharp
 // पिछले ऑपरेशन से सेल फ़ॉर्मेटिंग साफ़ करें.
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### मैं तालिका में कक्षों को कैसे मर्ज करूँ?
 आप इसका उपयोग करके कोशिकाओं को मर्ज कर सकते हैं `CellFormat.HorizontalMerge` और `CellFormat.VerticalMerge` गुण।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

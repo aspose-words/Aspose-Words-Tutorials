@@ -24,10 +24,6 @@ title: DOCX opslaan als TXT – Word‑vergelijkingen exporteren naar LaTeX
 url: /nl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als TXT – Export Word Equations to LaTeX
 
 Heb je ooit **save docx as txt** moeten doen, maar was je bang dat je mooie vergelijkingen zouden verdwijnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze platte‑tekst uit een Word‑bestand willen halen en toch de wiskunde nodig hebben in een formaat dat downstream‑tools begrijpen.  
@@ -212,8 +208,3 @@ Nu heb je een verzameling `.tex`‑fragmenten klaar voor opname in een groter La
 ## Volledig end‑to‑end voorbeeld (zonder ontbrekende onderdelen)
 
 Hieronder staat de **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

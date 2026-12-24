@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط تشتت الكلمات باستخدام Aspose.Words
 
 يُسهّل Aspose.Words لـ .NET إنشاء مستندات Word ومعالجتها برمجيًا. يوضح هذا المثال كيفية إدراج مخطط تشتت في مستند Word. بتهيئة مستند، باستخدام `DocumentBuilder` لإنشاء المحتوى وإدراج بيانات المخططات برمجيًا، يمكنك إضافة مخططات تشتت احترافية بكفاءة إلى مستنداتك. بفضل واجهة برمجة التطبيقات سهلة الاستخدام، يُسهّل Aspose.Words أتمتة المستندات لمطوري .NET، مما يوفر الوقت والجهد.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لتشغيل هذا المثال، اتبع الخطوات التالية:  
 
@@ -49,12 +37,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /zh-hant/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python 文檔安全 - 逐步指南
-
 
 ## 介紹
 
@@ -208,9 +203,3 @@ Aspose.Words for Python 是一個功能強大的函式庫，可讓開發人員�
 ### 是否有使用 Aspose.Words for Python 實現文件安全性的最佳實務？
 
 是的，在使用 Aspose.Words for Python 實現文件安全時，請考慮使用強密碼、選擇適當的加密演算法、限制授權使用者的存取以及定期更新 Aspose.Words 庫以取得最新的安全性修補程式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

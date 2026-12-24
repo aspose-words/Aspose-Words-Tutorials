@@ -22,10 +22,6 @@ title: Word에서 PDF 만들기 – 폰트 감지를 포함한 완전한 C# 가�
 url: /ko/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PDF 만들기 – 완전한 C# 가이드
 
 머리카락을 뽑을 정도로 **Word에서 PDF 만들기**가 궁금했나요? 몇몇 라이브러리를 시도해 보았지만 원본 문서가 설치되지 않은 폰트를 참조해서 텍스트가 깨진 적이 있나요? 좋은 소식은 Aspose.Words가 전체 파이프라인을 손쉽게 처리해 주며, **Word를 PDF로 변환**하는 동안 **누락된 폰트 감지**도 할 수 있다는 점입니다.
@@ -213,8 +209,3 @@ namespace WordToPdfWithFontDetection
 다음 도전 과제는 무엇인가요? 누락된 폰트를 PDF에 직접 포함해 보거나, Aspose.Words의 `PdfSaveOptions`를 활용해 이미지 품질, 압축, PDF/A 호환성을 조정해 보세요. 이 라이브러리는 거의 모든 문서 자동화 시나리오를 커버할 만큼 풍부합니다.
 
 이 가이드가 도움이 되었다면 팀원과 공유하고, 레포지토리에 ⭐️를 남기거나 직접 팁을 댓글로 달아 주세요. 즐거운 코딩 되시고, 모든 PDF가 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

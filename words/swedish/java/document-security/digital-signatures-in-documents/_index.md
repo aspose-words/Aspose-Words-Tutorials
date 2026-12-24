@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitala signaturer i dokument
 
 ## Introduktion
@@ -157,14 +151,3 @@ Ja, digitala signaturer ger ett säkerhetslager som säkerställer att dokumente
 
 ### Var kan jag lära mig mer om Aspose.Words?
 Du kan utforska [Aspose.Words-dokumentation](https://reference.aspose.com/words/java/) för mer information och avancerade funktioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

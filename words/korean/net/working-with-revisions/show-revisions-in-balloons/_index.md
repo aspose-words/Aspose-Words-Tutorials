@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 풍선에 수정 사항 표시
 
 ## 소개
@@ -97,14 +91,3 @@ Aspose.Words는 주로 .NET용으로 설계되었지만 VB.NET 및 C++/CLI를 �
 
 ### Aspose.Words는 Word 외에 다른 문서 형식을 지원합니까?
 네, Aspose.Words는 PDF, HTML, EPUB 등 다양한 문서 형식을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Save Document as PDF in C# – Complete Guide
 url: /net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF in C# – Complete Guide
 
 Ever wondered how to **save document as pdf** directly from a Word file without juggling third‑party converters? You’re not alone. Many developers hit a wall when they need an accessible PDF that complies with PDF/UA‑1, especially in regulated industries. The good news? With a few lines of C# and the Aspose.Words library you can **convert word to pdf**, **generate accessible pdf**, and **export docx to pdf** in a single, repeatable workflow.
@@ -227,8 +223,3 @@ We’ve covered everything you need to **save document as pdf** in C# while ensu
 Ready for the next step? Try adding watermarks, password protection, or even merging several PDFs together—Aspose.Words makes those extensions just as easy. If you run into quirks, revisit the “Common Pitfalls” table or fire up the PDF/UA validator to keep your PDFs compliant.
 
 Happy coding, and may your PDFs always be both beautiful *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

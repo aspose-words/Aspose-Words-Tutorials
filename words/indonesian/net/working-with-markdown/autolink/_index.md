@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tautan Otomatis
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Ya, Anda dapat memberi gaya hyperlink secara berbeda dengan mengatur `Font` prop
 
 ### Bagaimana cara memperbarui atau mengubah hyperlink yang ada?
 Anda dapat memperbarui hyperlink yang ada dengan mengaksesnya melalui simpul dokumen dan memodifikasi propertinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

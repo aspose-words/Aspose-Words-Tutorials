@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως TXT – Εξαγωγή εξι�
 url: /el/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT – Εξαγωγή Εξισώσεων Word σε LaTeX
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε το έγγραφο ως txt** αλλά ανησυχείτε ότι οι όμορφες εξισώσεις Word θα εξαφανιστούν; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να εξάγουν plain‑text από ένα .docx που περιέχει αντικείμενα Office Math. Τα καλά νέα; Με το Aspose.Words μπορείτε να **αποθηκεύσετε το έγγραφο ως txt** *και* να διατηρήσετε κάθε εξίσωση σε καθαρή σύνταξη LaTeX.
@@ -194,8 +190,3 @@ Document protectedDoc = new Document(@"C:\Path\Protected.docx", loadOpts);
 Δοκιμάστε το, πειραματιστείτε με τη λειτουργία εξαγωγής, και αφήστε τα plain‑text LaTeX αρχεία να κάνουν το σκληρό έργο για την επόμενη ερευνητική σας εργασία ή τεκμηρίωση.
 
 *Καλό προγραμματισμό, και οι εξισώσεις σας να αποδίδονται πάντα όμορφα!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

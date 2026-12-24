@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الانضمام إلى المستندات وإضافتها
 
 تشرح لك دروس Aspose.Words لـ .NET مختلف ميزات وتقنيات معالجة النصوص باستخدام مستندات Word في تطبيقاتك. أحد هذه الدروس هو "دمج المستندات"، الذي يوضح لك كيفية دمج مستندات Word متعددة في مستند واحد. ستتعلم كيفية استخدام `Document` فئة لفتح المستندات ومعالجتها، بالإضافة إلى `AppendDocument` طريقة لإضافة محتويات مستند إلى آخر. يقدم لك هذا البرنامج التعليمي تعليمات خطوة بخطوة لتنفيذ هذه العملية بسهولة.
@@ -48,14 +42,3 @@
 | [روابط الرؤوس والتذييلات](./link-headers-footers/) | تعلّم كيفية ربط الرؤوس والتذييلات بين المستندات في Aspose.Words لـ .NET. تَأكَّد من اتساق وسلامة التنسيق بسهولة. |
 | [إزالة رؤوس وتذييلات المصدر](./remove-source-headers-footers/) | تعرّف على كيفية إزالة الرؤوس والتذييلات من مستندات Word باستخدام Aspose.Words لـ .NET. بسّط إدارة مستنداتك مع دليلنا المفصل. |
 | [إلغاء ربط الرؤوس والتذييلات](./unlink-headers-footers/) تعلّم كيفية فك ارتباط الرؤوس والتذييلات في مستندات Word باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل خطوة بخطوة لإتقان التعامل مع المستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

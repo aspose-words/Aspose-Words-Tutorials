@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj kontrolki zawartości
 
 ## Wstęp
@@ -148,7 +142,6 @@ Użyj `GetChildNodes` metoda z odpowiednimi parametrami umożliwiająca dostęp 
 
 Upewnij się, że SDT nie jest ukryty ani chroniony. Sprawdź ustawienia dokumentu i upewnij się, że kod poprawnie kieruje do typu SDT.
 
-
 ### Przykładowy kod źródłowy dla funkcji Modify Content Controls przy użyciu Aspose.Words dla platformy .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 To wszystko! Udało Ci się zmodyfikować różne typy kontrolek zawartości w dokumencie Word za pomocą Aspose.Words dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

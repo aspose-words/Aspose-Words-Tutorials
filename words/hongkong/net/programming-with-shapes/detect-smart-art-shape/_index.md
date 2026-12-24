@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 偵測智能藝術形狀
-
 
 ## 介紹
 
@@ -111,14 +104,3 @@ Aspose.Words for .NET 是一個強大的程式庫，可讓開發人員以程式�
 ### 5. 我可以透過程式操作 SmartArt 形狀嗎？
 
 是的，Aspose.Words 允許您以程式設計方式操作 SmartArt 形狀。檢查 [文件](https://reference.aspose.com/words/net/) 以獲得詳細說明。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

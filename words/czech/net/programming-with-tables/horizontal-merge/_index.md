@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontální sloučení
 
 ## Zavedení
@@ -124,14 +118,3 @@ Můžete si prohlédnout podrobnou dokumentaci [zde](https://reference.aspose.co
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 V případě jakýchkoli dotazů nebo problémů můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

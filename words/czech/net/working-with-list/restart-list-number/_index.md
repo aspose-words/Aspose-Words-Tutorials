@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Číslo seznamu pro restart
 
 ## Zavedení
@@ -129,17 +123,3 @@ Vskutku! Každá úroveň seznamu může mít svá vlastní nastavení formátov
 ### Co když chci pokračovat v číslování od předchozího seznamu, místo abych začal znovu?
 
 Pokud chcete v číslování pokračovat, nemusíte vytvářet kopii seznamu. Jednoduše pokračujte v přidávání položek do původního seznamu.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

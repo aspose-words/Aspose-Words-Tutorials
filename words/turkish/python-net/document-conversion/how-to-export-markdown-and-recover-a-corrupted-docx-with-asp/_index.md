@@ -72,10 +72,6 @@ title: Markdown'ı dışa aktarma ve bozuk bir DOCX'i Aspose.Words ile kurtarma
 url: /tr/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown dışa aktarma ve bozuk bir DOCX'i Aspose.Words ile kurtarma
 
 Eğer hasar görmüş olabilecek bir Word dosyasından **markdown dışa aktarma** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. Ayrıca **belge kurtarma**, **docx'i txt'ye dışa aktarma** ve **Word'ü pdf olarak kaydetme** konularını Aspose.Words for Python API'si kullanarak kapsar.
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [DOCX'i Kurtarma, Markdown ve PDF/UA'ya Dışa Aktarma – Tam Java Kılavuzu](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [Aspose.Words for Python kullanarak bir DOCX'ten markdown dışa aktarma](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

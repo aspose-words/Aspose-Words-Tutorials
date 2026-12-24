@@ -52,10 +52,6 @@ title: حفظ المستند كملف DOCX باستخدام Aspose.Words – د�
 url: /ar/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف DOCX باستخدام Aspose.Words – دليل Java الكامل
 
 هل تساءلت يوماً كيف **تحفظ المستند كملف docx** مع إضافة لمسة بصرية إلى الأشكال؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى طريقة سريعة لإنشاء ملف Word يحتوي على مستطيل بلون تعبئة مخصص وظل خفيف. في هذا الدرس سنستعرض بالضبط ذلك—كيفية إدراج شكل مستطيل، تعيين لون التعبئة، تعديل الشفافية، وأخيراً **حفظ المستند كملف docx** بسطر واحد من الكود.
@@ -262,8 +258,3 @@ public class ShadowEffectDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

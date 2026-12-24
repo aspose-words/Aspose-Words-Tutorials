@@ -24,10 +24,6 @@ title: Как обнаружить шрифты в Word‑документах �
 url: /ru/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обнаружить шрифты в Java Word документах – Полное руководство
 
 Когда‑нибудь задавались вопросом **как обнаружить шрифты** в файле Word, пока пишете код на Java? Вы не одиноки — отсутствие шрифтов может превратить идеально отформатированный отчёт в неразборчивый беспорядок, и большинство разработчиков узнают о проблеме только после того, как документ уже попал в продакшн.  
@@ -226,8 +222,3 @@ public class FontUtils {
 Далее попробуйте расширить вспомогательный метод, чтобы автоматически встраивать запасные шрифты или генерировать отчёт для вашей QA‑команды. Вы также можете изучить **font substitution tables** Aspose.Words для более тонкого управления.  
 
 Счастливого кодинга, и пусть все ваши документы отображаются точно так, как вы задумали!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

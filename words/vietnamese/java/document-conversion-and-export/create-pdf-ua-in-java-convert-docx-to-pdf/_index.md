@@ -64,10 +64,6 @@ title: Chuyển đổi docx sang pdf trong Java và tạo PDF/UA
 url: /vi/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang pdf trong Java và tạo PDF/UA
 
 Nếu bạn cần **convert docx to pdf** và đảm bảo rằng tệp kết quả đáp ứng tiêu chuẩn truy cập PDF/UA 1.0, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ Java đầy đủ, sẵn sàng chạy, mà **tạo ra một PDF có khả năng truy cập**, **lưu tài liệu Word dưới dạng PDF**, và chỉ ra cách **export docx to pdf** chỉ với vài dòng mã. Bạn cũng sẽ hiểu tại sao mỗi cài đặt lại quan trọng đối với người dùng dựa vào công nghệ hỗ trợ.
@@ -276,9 +272,3 @@ A: Có, Aspose.Words giữ nguyên phông chữ, bảng, đầu/trang chân, và
 - [Tạo PDF có khả năng truy cập Hướng dẫn từng bước để chuyển đổi Word sang](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [Xuất Docx sang Pdf Hướng dẫn đầy đủ để tạo PDF có khả năng truy cập](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Tạo PDF có khả năng truy cập từ Word bằng Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

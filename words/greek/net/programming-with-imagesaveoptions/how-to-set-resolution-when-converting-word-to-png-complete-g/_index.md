@@ -24,10 +24,6 @@ title: πώς να ορίσετε την ανάλυση κατά τη μετατ
 url: /el/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ορίσετε την ανάλυση κατά τη μετατροπή Word σε PNG – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε την ανάλυση** για εξαγωγή PNG και να καταλήξετε με θολή εικόνα; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **convert word to png** με κρυστάλλινη ποιότητα, χρησιμοποιώντας το Aspose.Words για .NET.  
@@ -234,8 +230,3 @@ dotnet run
 Σε αυτόν τον οδηγό απαντήσαμε στο **πώς να ορίσετε την ανάλυση** για εξαγωγή PNG, παρουσιάσαμε μια πλήρη ροή εργασίας **convert word to png**, και σας δείξαμε το **export word as image** χρησιμοποιώντας τη διάταξη **Grid**. Είτε δημιουργείτε μια υπηρεσία προεπισκόπησης εγγράφων, ένα αυτοματοποιημένο pipeline αναφορών, ή απλώς χρειάζεστε μια γρήγορη λήψη οθόνης ενός αρχείου Word, τα παραπάνω βήματα σας δίνουν πλήρη έλεγχο πάνω στο DPI, τη διάταξη και τη μορφή.  
 
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε το **convert docx to image** σε παράλληλα νήματα για τεράστιες μαζικές εργασίες, ή πειραματιστείτε με διαφορετικές επιλογές `PageLayout` όπως `SinglePage` και `Flow`. Μπορείτε επίσης να το ενσωματώσετε σε ένα ASP.NET Core API ώστε οι χρήστες να ανεβάζουν ένα DOCX και άμεσα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

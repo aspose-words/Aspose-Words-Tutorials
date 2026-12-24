@@ -56,10 +56,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose για να εισ
 url: /el/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose για εισαγωγή εικόνας και απόκρυψή της σε έγγραφο Word
 
 Αν χρειάζεστε **aspose insert image** σε αρχείο Word ενώ η εικόνα παραμένει αόρατη, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες παράδειγμα Java που εισάγει μια εικόνα, τη σηματοδοτεί ως κρυφή και αποθηκεύει το έγγραφο χωρίς να επηρεάσει τη διάταξη.  
@@ -208,17 +204,10 @@ public class InsertAndHideImage {
 
 *Τώρα ξέρετε πώς να **aspose insert image**, να την κρύψετε και να διατηρήσετε τα αρχεία Word σας καθαρά. Πειραματιστείτε με διαφορετικές μορφές εικόνας, επιλογές τοποθέτησης και εναλλαγές ορατότητας για να ταιριάζουν στις ανάγκες του έργου σας.*
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
 - [How to insert image into docx and hide image in Word with Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Create word document with a hidden image in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

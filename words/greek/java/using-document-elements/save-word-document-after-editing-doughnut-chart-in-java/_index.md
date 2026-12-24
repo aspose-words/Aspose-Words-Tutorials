@@ -41,10 +41,6 @@ title: Αποθήκευση εγγράφου Word μετά την επεξεργ
 url: /el/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου Word μετά την επεξεργασία διαγράμματος δακτυλίου σε Java
 
 Αν χρειάζεστε **αποθήκευση εγγράφου Word** που περιέχει προσαρμοσμένο διάγραμμα δακτυλίου, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Σε λίγες μόνο γραμμές Java μπορείτε να αλλάξετε το κενό του δακτυλίου, να περιστρέψετε το διάγραμμα δακτυλίου και, στη συνέχεια, να γράψετε το αποτέλεσμα πίσω στο δίσκο.
@@ -186,8 +182,3 @@ public class DoughnutChartEditor {
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με το Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Αποθήκευση Word με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

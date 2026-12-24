@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt med regex
 
 ## Introduktion
@@ -111,14 +105,3 @@ Ja, det kan du. Du kan använda olika metoder för att rikta in dig på specifik
 
 ### Kan jag använda Aspose.Words för .NET i webbapplikationer?  
 Ja, Aspose.Words för .NET är mångsidigt och kan användas i olika typer av applikationer, inklusive webb-, skrivbords- och molnbaserade applikationer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

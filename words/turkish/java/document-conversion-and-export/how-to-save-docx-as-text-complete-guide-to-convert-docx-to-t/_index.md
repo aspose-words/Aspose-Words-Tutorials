@@ -25,10 +25,6 @@ title: DOCX'i Metin Olarak Kaydetme – Matematik Dışa Aktarma ile DOCX'i TXT'
 url: /tr/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kaydedilir – DOCX'i TXT'ye Dönüştürme ve Matematik Aktarma İçin Tam Kılavuz
 
 Ever wondered **how to save docx** as a clean, searchable text file without losing the embedded equations? Maybe you need to feed the content into a search index, a machine‑learning pipeline, or just want a quick way to grab the plain text from a Word document. In my experience, the easiest path is to use a dedicated library that knows how to handle Office Math objects and give you the option to export them as LaTeX.  
@@ -226,8 +222,3 @@ Eğer hâlâ ilgili konular hakkında meraklıysanız, **convert word to txt**'i
 3. Başka kodlamalarda (UTF‑8, UTF‑16) **convert docx to txt** yapmanız gerekirse Aspose.Words’ `SaveFormat` enum'ına bakın.
 
 Sorularınız mı var ya da çözemediğiniz zor bir DOCX dosyanız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

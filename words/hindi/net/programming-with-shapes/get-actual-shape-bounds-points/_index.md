@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वास्तविक आकार सीमा अंक प्राप्त करें
 
 ## परिचय
@@ -99,14 +93,3 @@ The `GetShapeRenderer` विधि आकृति के लिए एक र�
 
 ### क्या बिंदुओं के अलावा अन्य इकाइयों में सीमाएं प्राप्त करना संभव है?
 हां, आप उचित रूपांतरण कारकों का उपयोग करके बिंदुओं को इंच या सेंटीमीटर जैसी अन्य इकाइयों में परिवर्तित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

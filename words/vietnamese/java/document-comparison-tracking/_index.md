@@ -67,10 +67,6 @@ url: /vi/java/document-comparison-tracking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách so sánh hai tệp Word bằng Aspose.Words cho Java
 
 Trong các ứng dụng Java hiện đại, **so sánh hai tệp Word** và giữ một lịch sử kiểm toán đầy đủ cho mọi chỉnh sửa. Dù bạn đang xây dựng hệ thống quản lý tài liệu, nền tảng chỉnh sửa cộng tác, hay quy trình báo cáo tự động, Aspose.Words cho Java cung cấp cho bạn một cách đáng tin cậy, chạy phía máy chủ để so sánh, hợp nhất và theo dõi các phiên bản mà không cần Microsoft Word. Hướng dẫn này sẽ đưa bạn qua các khái niệm cốt lõi, các trường hợp sử dụng thực tế, và các mẫu thực hành tốt nhất để triển khai theo dõi thay đổi và so sánh tài liệu một cách hiệu quả.
@@ -164,10 +160,3 @@ A: Bản phát hành ổn định hiện tại (24.11) hoàn toàn hỗ trợ Ja
 - [Triển khai theo dõi thay đổi trong Aspose.Words cho Java](/words/java/document-comparison-tracking/)
 - [Kết hợp nhiều tệp Word với Aspose.Words cho Java](/words/java/document-manipulation/cloning-and-combining-documents/)
 - [Chuyển đổi Word sang PDF với API chuyển đổi tài liệu Aspose.Words cho Java](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

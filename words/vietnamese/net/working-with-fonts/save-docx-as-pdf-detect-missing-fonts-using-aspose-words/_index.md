@@ -29,10 +29,6 @@ title: Lưu docx thành pdf & phát hiện phông chữ thiếu bằng Aspose.Wo
 url: /vi/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf & phát hiện phông chữ thiếu bằng Aspose.Words
 
 Bạn đã bao giờ cần **save docx as pdf** nhưng lo lắng rằng PDF tạo ra có thể âm thầm thay đổi phông chữ mà bạn không có không? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, cảnh báo phông chữ thiếu là sự khác biệt giữa một báo cáo trông chuyên nghiệp và một mớ hỗn độn.
@@ -205,8 +201,3 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển th�
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

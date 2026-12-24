@@ -23,10 +23,6 @@ title: 将 Word 保存为 Markdown – 完整 C# 指南
 url: /zh/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 C# 指南
 
 是否曾经想要 **将 Word 保存为 markdown**，却不确定哪个库能够在不丢失公式的情况下完成转换？你并不孤单。在许多项目中——文档生成器、静态站点流水线或学术博客——开发者面对 `.docx` 文件时，都希望它能神奇地变成干净的 markdown。  
@@ -183,8 +179,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 接下来可以尝试将 `MarkdownSaveOptions` 替换为 `HtmlSaveOptions`，以获得 HTML 输出，或探索 `ExportImagesAsBase64` 标志，将图片直接嵌入 markdown。两种方式在需要单文件 markdown 负载时都非常实用。
 
 如果遇到任何怪异情况——比如奇怪的表格布局或不受支持的 Word 功能——欢迎在下方留言。祝转换愉快，尽情享受使用 Aspose.Words **convert word to markdown** 的简便吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

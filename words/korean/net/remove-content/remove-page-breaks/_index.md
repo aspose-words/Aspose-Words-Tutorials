@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 페이지 나누기 제거
 
 ## 소개
@@ -125,14 +119,3 @@ Aspose 커뮤니티와 포럼에서 지원을 받을 수 있습니다. [Aspose �
 
 ### Aspose.Words는 어떤 파일 형식을 지원하나요?
 Aspose.Words는 DOCX, DOC, PDF, HTML 등 다양한 파일 형식을 지원합니다. 전체 목록은 다음에서 확인하실 수 있습니다. [Aspose 문서](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

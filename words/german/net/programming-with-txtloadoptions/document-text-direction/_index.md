@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumenttextrichtung
 
 ## Einführung
@@ -114,14 +108,3 @@ Bei Dokumenten mit gemischten Textrichtungen müssen Sie die Formatierung mögli
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 
 Weitere Einzelheiten finden Sie in der [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/)Sie können auch zusätzliche Ressourcen erkunden wie [Download-Link](https://releases.aspose.com/words/net/), [Kaufen](https://purchase.aspose.com/buy), [Kostenlose Testversion](https://releases.aspose.com/), [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/), Und [Unterstützung](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

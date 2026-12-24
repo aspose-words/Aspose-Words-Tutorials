@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستند إلى الفراغ
 
 ## مقدمة
@@ -143,14 +137,3 @@ using Aspose.Words;
 ### كيف يمكنني استكشاف الأخطاء وإصلاحها إذا كانت الوثيقة المرفقة لا تبدو صحيحة؟
 
 تأكد من أن المستند الوجهة فارغ تمامًا قبل الإضافة. أي محتوى متبقٍ قد يُسبب مشاكل في التنسيق.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: DOCX에서 이미지 내보내기를 위한 콜백 설정 방법
 url: /ko/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 이미지 내보내기를 위한 콜백 설정 방법
 
 DOCX를 Markdown으로 변환하면서 **콜백을 설정**하고 **이미지를 내보내는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 기본 변환이 모든 이미지를 일반 폴더에 덤프하거나, 더 나쁜 경우 SVG 그래픽을 완전히 잃어버리는 상황에 많은 개발자들이 부딪히곤 합니다.  
@@ -259,9 +255,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 접근 방식을 제공합니다. 각각의 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 구현 방식을 다양화하는 데 도움이 됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

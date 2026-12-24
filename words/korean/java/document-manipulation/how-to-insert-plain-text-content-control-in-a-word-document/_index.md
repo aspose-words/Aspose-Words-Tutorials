@@ -59,10 +59,6 @@ title: C#를 사용하여 Word 문서에 일반 텍스트 콘텐츠 컨트롤 �
 url: /ko/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 문서에 일반 텍스트 콘텐츠 컨트롤 삽입하기
 
 Word 파일에 **일반 텍스트 콘텐츠 컨트롤**을 삽입해야 할 때, 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 문서 생성 서비스 구축이든 양식 자동화이든, 아래 단계들을 따라 하면 최종 사용자가 입력할 수 있는 재사용 가능한 편집 가능한 영역을 추가할 수 있습니다.
@@ -245,17 +241,10 @@ namespace InsertPlainTextContentControl
 
 앞서 소개한 변형들을 실험해 보고, 여러분의 문서‑생성 파이프라인에 이 패턴을 통합해 보세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

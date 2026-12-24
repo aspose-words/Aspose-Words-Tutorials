@@ -52,10 +52,6 @@ title: PDF/UA-2 अनुरूप दस्तावेज़ बनाएं �
 url: /hi/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA-2 अनुरूप दस्तावेज़ बनाएं – पूर्ण जावा गाइड
 
 क्या आपको कभी Word फ़ाइल से **PDF/UA-2 अनुरूप दस्तावेज़** बनाना पड़ा लेकिन नहीं पता था कि कौन सा API कॉल यह काम करेगा? आप अकेले नहीं हैं। PDF/UA‑2 जैसी एक्सेसिबिलिटी मानक एक भूलभुलैया जैसी लग सकती हैं, विशेष रूप से जब आप जावा प्रोजेक्ट में दस्तावेज़ रूपांतरण संभाल रहे हों।
@@ -246,8 +242,3 @@ PDF जनरेट करने के बाद, वैलिडेटर च�
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

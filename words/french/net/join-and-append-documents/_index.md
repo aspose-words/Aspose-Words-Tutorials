@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Joindre et ajouter des documents
 
 Les tutoriels Aspose.Words pour .NET vous présentent différentes fonctionnalités et techniques de traitement de texte avec des documents Word dans vos applications. L'un de ces tutoriels, « Joindre et fusionner des documents », vous montre comment combiner plusieurs documents Word en un seul. Vous apprendrez à utiliser le `Document` classe pour ouvrir et manipuler des documents, ainsi que la `AppendDocument` Méthode permettant d'ajouter le contenu d'un document à un autre. Ce tutoriel vous explique étape par étape comment réaliser cette opération facilement.
@@ -48,14 +42,3 @@ Ces tutoriels Aspose.Words pour .NET vous offrent des ressources précieuses pou
 | [Liens En-têtes Pieds de page](./link-headers-footers/) | Apprenez à lier les en-têtes et les pieds de page entre vos documents dans Aspose.Words pour .NET. Assurez la cohérence et l'intégrité de votre mise en forme sans effort. |
 | [Supprimer les en-têtes et les pieds de page de la source](./remove-source-headers-footers/) | Apprenez à supprimer les en-têtes et les pieds de page dans vos documents Word avec Aspose.Words pour .NET. Simplifiez la gestion de vos documents grâce à notre guide étape par étape. |
 | [Dissocier les en-têtes et les pieds de page](./unlink-headers-footers/) Apprenez à dissocier les en-têtes et les pieds de page dans vos documents Word avec Aspose.Words pour .NET. Suivez notre guide détaillé, étape par étape, pour maîtriser la manipulation de vos documents. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání ochrany dokumentu v dokumentu Word
-
 
 ## Zavedení
 
@@ -124,15 +117,3 @@ Aspose.Words umožňuje použít různé typy ochrany, například ReadOnly, All
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 偵測 Java 中缺失的字型替代 – 完整 Aspose.Words 指南
 url: /zh-hant/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中偵測缺失字型替換 – 完整 Aspose.Words 指南
 
 有沒有想過在 Java 中載入 Word 文件時如何 **偵測缺失字型替換**？你並不是唯一的疑問。缺失的字型會在不知不覺中搞亂你的 PDF 或渲染頁面，及早發現可節省數小時的除錯時間。在本教學中，我們將示範一個實用的解決方案，不僅能載入文件，還能精確告訴你何時發生字型替換。
@@ -266,8 +262,3 @@ Document loaded successfully.
 
 - [在 Java 中捕捉字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [在 Aspose.Words for Java 中使用文件選項與設定](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

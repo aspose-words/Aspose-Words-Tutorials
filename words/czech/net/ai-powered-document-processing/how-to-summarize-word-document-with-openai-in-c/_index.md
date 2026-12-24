@@ -35,10 +35,6 @@ title: Jak shrnout dokument Word pomocí OpenAI v C#
 url: /cs/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak shrnout Word dokument pomocí OpenAI v C#
 
 Pokud potřebujete **shrnutí Word dokumentu** rychle a přesně, tento návod vám ukáže, jak to provést pomocí OpenAI v C#. Provedeme vás načtením velkého dokumentu, **generováním shrnutí OpenAI** pomocí vestavěného sumarizátoru a **zápisem souboru se shrnutím** na disk, aby mohl být proces plně automatizován.
@@ -236,15 +232,8 @@ class Program
 
 Když spustíte program (např. `dotnet run`), měli byste vidět něco podobného:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Shrnutí Word dokumentu v C# – krok za krokem průvodce s využitím AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

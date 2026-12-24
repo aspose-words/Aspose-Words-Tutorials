@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ช่องว่างต่อระดับสำหรับการเยื้องรายการ
 
 ## การแนะนำ
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### รูปแบบเอกสารอื่นใดที่รองรับการตั้งค่าการเยื้องรายการ?
 นอกเหนือจากไฟล์ข้อความ การตั้งค่าการเยื้องรายการสามารถนำไปใช้กับรูปแบบอื่น เช่น DOCX, PDF และ HTML ได้เมื่อใช้ Aspose.Words
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

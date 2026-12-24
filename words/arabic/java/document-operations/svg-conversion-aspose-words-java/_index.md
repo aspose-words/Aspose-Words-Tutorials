@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لتحويل SVG باستخدام Aspose.Words لـ Java: إدارة الموارد والخيارات المتقدمة
 
 ## مقدمة
@@ -212,13 +205,3 @@ public class InitializeAsposeWords {
 
 ## خاتمة
 يقدم هذا الدليل نظرة شاملة على تحويل مستندات Word إلى SVG باستخدام Aspose.Words لجافا. بفهم هذه الخيارات المتقدمة وتطبيقها، يمكنك ضمان الحصول على مخرجات SVG عالية الجودة مصممة خصيصًا لاحتياجاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

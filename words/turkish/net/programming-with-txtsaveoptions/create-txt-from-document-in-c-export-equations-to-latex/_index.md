@@ -43,10 +43,6 @@ title: C#'ta belgeden txt oluştur – Denklemleri LaTeX'e aktar
 url: /tr/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta belgeden txt oluşturma – Denklemleri LaTeX'e dışa aktarma
 
 Ever wondered how to **create txt from document** without losing the math you spent hours typing? You're not the only one. In many reporting pipelines you need a plain‑text version of a Word file, yet you still want the equations rendered as LaTeX so downstream tools can process them.
@@ -301,7 +297,6 @@ Whatever the next step, you now have a solid, citation‑worthy foundation. Got 
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -311,8 +306,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Belgeyi Txt Olarak Kaydet – Word Matematiğini C#'ta LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [docx'i txt olarak kaydet – Word Matematiğini C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Belgeyi TXT Olarak Kaydet – DOCX'i Düz Metne Dönüştürmek için Tam C# Rehberi](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

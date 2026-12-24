@@ -21,10 +21,6 @@ title: Capturar advertencias de sustitución de fuentes – Detectar fuentes fal
 url: /es/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturar advertencias de sustitución de fuentes – Detectar fuentes faltantes
 
 ¿Alguna vez necesitaste **capturar advertencias de sustitución de fuentes** al abrir un archivo Word, solo para descubrir que una tipografía crucial falta? No estás solo. En muchos flujos de trabajo empresariales, una fuente faltante puede convertir un informe perfectamente formateado en un desastre confuso, y la única pista que obtienes es una advertencia silenciosa que la mayoría de los desarrolladores nunca ve.
@@ -179,8 +175,3 @@ En resumen: establece la devolución de llamada, filtra por `SUBSTITUTED_FONT`, 
 * **Escanear una carpeta completa** de documentos en busca de fuentes faltantes y producir un informe resumido.
 
 Eso es todo por ahora—¡feliz codificación, y que tus documentos siempre se rendericen con la tipografía correcta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

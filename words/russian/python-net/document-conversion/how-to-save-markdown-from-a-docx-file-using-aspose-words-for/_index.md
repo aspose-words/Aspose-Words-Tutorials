@@ -38,10 +38,6 @@ title: Как сохранить Markdown из файла DOCX с помощью
 url: /ru/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить Markdown из файла DOCX с помощью Aspose.Words for Python
 
 Если вам нужно **как сохранить markdown** из документа Word, этот учебник покажет точные шаги с Aspose.Words for Python. Независимо от того, создаёте ли вы генератор статических сайтов, готовите документацию или извлекаете контент для базы знаний, вы можете конвертировать docx в markdown, сохранять уравнения и управлять выводом несколькими строками кода.
@@ -198,8 +194,3 @@ Markdown имеет ограниченные возможности стилиз
 - [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

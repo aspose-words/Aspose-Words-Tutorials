@@ -54,10 +54,6 @@ title: Aspose.Words ile Belgeyi DOCX Olarak Kaydet – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi DOCX Olarak Kaydetme Aspose.Words ile – Tam Java Rehberi
 
 Hiç **save document as docx** yaparken şekillerinize biraz görsel şıklık katmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok geliştirici, özel dolgu rengine ve hafif bir gölgeye sahip bir dikdörtgen oluşturmanın hızlı bir yoluna ihtiyaç duyduklarında bir çıkmaza giriyor. Bu öğreticide tam olarak bunu—bir dikdörtgen şekli ekleme, dolgu rengini ayarlama, şeffaflığını ince ayarlama ve sonunda tek bir satır kodla **save document as docx** yapma—adım adım göstereceğiz.
@@ -257,17 +253,10 @@ Feel free to experiment—swap colors, change shadow opacity, or stack multiple 
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Word Belgesi Oluştur Java – Dikdörtgen Şekil Ekleyin ve Gölge Efekti](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [HTML'yi Yükleme ve Aspose.Words for Java Kullanarak DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

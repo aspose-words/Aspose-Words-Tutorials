@@ -77,10 +77,6 @@ title: วิธีตั้งตำแหน่งปุ่มในเอก�
 url: /th/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งตำแหน่งปุ่มในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **set button position** ภายในไฟล์ Word คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ ไม่ว่าคุณจะสร้างเทมเพลตที่ต้องการการโต้ตอบของผู้ใช้หรืออัตโนมัติฟอร์ม คุณจะได้เรียนรู้อย่างแม่นยำว่า **how to insert button** ด้วย Aspose.Words for Java และควบคุมตำแหน่งของมัน
@@ -290,8 +286,3 @@ A: ย้ายเคอร์เซอร์ของ `DocumentBuilder` ไป�
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [เพิ่มฟิลด์ฟอร์ม Combo Box ไปยังเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

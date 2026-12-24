@@ -57,10 +57,6 @@ title: Πώς να εισάγετε σχήμα και να ομαδοποιήσ�
 url: /el/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας το DocumentBuilder σε C#
 
 Αν χρειάζεστε να μάθετε **πώς να εισάγετε σχήμα** σε ένα έγγραφο Word με το Aspose.Words, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να **ομαδοποιήσετε πολλαπλά σχήματα** ώστε να συμπεριφέρονται ως ένα ενιαίο αντικείμενο, και πώς να **εισάγετε σχήμα ορθογωνίου** μαζί με άλλα γραφικά.
@@ -217,8 +213,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Πώς να δημιουργήσετε και να εισάγετε σχήματα έλλειψης και ορθογωνίου μέσα σε ένα group shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Πώς να ομαδοποιήσετε σχήματα σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

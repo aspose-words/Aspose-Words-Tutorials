@@ -47,10 +47,6 @@ title: Πώς να αποθηκεύσετε το Markdown ως DOCX χρησιμ
 url: /el/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε Markdown ως DOCX χρησιμοποιώντας Java – πλήρης οδηγός
 
 Αν χρειάζεστε **να αποθηκεύσετε Markdown ως DOCX** σε μια εφαρμογή Java, το Aspose.Words for Java παρέχει ένα απλό API που αναλύει το Markdown και γράφει ένα έγγραφο Word σε μία μόνο διαδικασία. Σε αυτό το tutorial θα δείτε επίσης πώς να **μετατρέψετε markdown σε docx** και **να μετατρέψετε αρχείο markdown σε Word** διατηρώντας τη μορφοποίηση υπογράμμισης.
@@ -200,8 +196,3 @@ Conversion complete. DOCX saved to: YOUR_DIRECTORY/MarkdownWithUnderline.docx
 - [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Μετατροπή DOCX σε Markdown με εξαγωγή μαθηματικών – Πλήρης οδηγός Java](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Αποθήκευση docx ως markdown με Aspose.Words – Πλήρης οδηγός](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

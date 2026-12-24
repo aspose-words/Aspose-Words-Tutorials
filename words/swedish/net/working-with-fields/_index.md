@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med fält
 
 Detta är en omfattande resurs för att lära sig arbeta med fält i Word-dokument med hjälp av Aspose.Words för .NET-biblioteket. Handledningarna ger steg-för-steg-förklaringar, detaljerad källkod och praktiska exempel för att effektivt manipulera och hantera fält som fältkoder, uppdateringar, resultatvisningar, OM-villkor, dokumentkopplingar och ännu mer. Denna resurs är viktig för utvecklare som vill automatisera generering och hantering av Word-dokument med hjälp av Aspose.Words för .NET.
@@ -46,14 +40,3 @@ Detta är en omfattande resurs för att lära sig arbeta med fält i Word-dokume
 | [Konvertera fält i dokument](./convert-fields-in-document/) | Lär dig hur du konverterar fält i Word-dokument med Aspose.Words för .NET med den här guiden. Följ vår handledning för att effektivt hantera och transformera fält i dina dokument. |
 | [Konvertera fält i brödtexten](./convert-fields-in-body/) | Lär dig hur du använder Aspose.Words för .NET för att konvertera sidfält till text i brödtexten i ett Word-dokument. |
 | [Ändra språkinställning](./change-locale/) Lär dig hur du ändrar språkinställningen i Word-dokument med Aspose.Words för .NET med den här guiden. Perfekt för att hantera internationella kunder och projekt. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

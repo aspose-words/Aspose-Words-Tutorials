@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wortverarbeitung mit Bereichen
 
 Die Aspose.Words für .NET-Tutorials „Textverarbeitung mit Bereichen“ bieten eine umfassende Ressource zum Erlernen der Bearbeitung und Arbeit mit Textbereichen in Word-Dokumenten. Diese Tutorials führen Sie durch praktische Beispiele und zeigen Ihnen, wie Sie Textbereiche auswählen, kopieren, verschieben und löschen sowie spezifische Formatierungen auf diese Bereiche anwenden.
@@ -26,14 +20,3 @@ Egal, ob Sie Anfänger oder erfahrener Entwickler sind, diese Tutorials helfen I
 | --- | --- |
 | [Bereiche löschen Text im Word-Dokument](./ranges-delete-text/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Words für .NET Text aus einem Bereich in einem Word-Dokument löschen. Perfekt für C#-Entwickler. |
 | [Bereiche erhalten Text im Word-Dokument](./ranges-get-text/) | Extrahieren Sie mühelos Text aus Word-Dokumenten mit Aspose.Words für .NET. Folgen Sie unserer ausführlichen Anleitung, um problemlos loszulegen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

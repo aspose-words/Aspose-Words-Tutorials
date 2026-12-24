@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skupina zalomení řádků asijské typografie v dokumentu Word
 
 ## Zavedení
@@ -109,15 +103,3 @@ když se doporučuje Visual Studio, můžete použít jakékoli vývojové prost
 
 ### Kde najdu další zdroje o Aspose.Words pro .NET?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/)a pro jakékoli dotazy je velmi užitečné fórum podpory [zde](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

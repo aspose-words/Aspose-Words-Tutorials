@@ -63,10 +63,6 @@ title: Создание документа Word программно – пол
 url: /ru/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное создание Word‑документа – Полное пошаговое руководство
 
 Когда‑нибудь нужно было **программно создавать Word‑документ**, но вы не знали, с чего начать? Вы не одиноки — большинство разработчиков сталкиваются с тем же препятствием, когда впервые пытаются автоматизировать файлы Office. Хорошая новость? С несколькими строками C# и правильной библиотекой вы можете создать .docx, добавить в него элемент управления содержимым и записать его в любую папку на диске.
@@ -274,8 +270,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

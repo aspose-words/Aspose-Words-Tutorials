@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση και αντικατάσταση απλού κειμένου στο Word
 
 ## Εισαγωγή
@@ -123,14 +117,3 @@ doc.Save(dataDir + "FindAndReplace.SimpleFindReplace.docx");
 
 ### Υποστηρίζει το Aspose.Words άλλες λειτουργίες χειρισμού κειμένου;
 Ναι, το Aspose.Words είναι μια ισχυρή βιβλιοθήκη που υποστηρίζει διάφορες λειτουργίες χειρισμού κειμένου και επεξεργασίας εγγράφων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

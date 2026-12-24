@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar prefijo al nombre de la clase CSS
 
 ## Introducción
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Por último, guardemos el documento como un archivo HTML con nuestras opciones configuradas.
 
-
 Especifique la ruta del archivo HTML de salida y guarde el documento.
 
 ```csharp
@@ -135,14 +128,3 @@ Puede configurar varias propiedades de `HtmlSaveOptions` Para personalizar la sa
 
 ### ¿Cómo puedo obtener ayuda si tengo problemas?
 Puede obtener ayuda de la [Foro de Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Como salvar PDF do Word com formas embutidas – Guia completo
 url: /pt/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar PDF a partir do Word com Formas Inline – Guia Completo
 
 Já se perguntou **como salvar PDF** de um arquivo Word sem perder o layout das imagens flutuantes? Você não está sozinho. Em muitos aplicativos de relatórios ou faturamento, essas formas flutuantes — pense em caixas de texto, balões ou ícones decorativos — frequentemente acabam fora do lugar quando você simplesmente clica em “Salvar como PDF”.
@@ -257,8 +253,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [aspose word to pdf – Converter DOCX para PDF em Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Como Converter Word para PDF Usando Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

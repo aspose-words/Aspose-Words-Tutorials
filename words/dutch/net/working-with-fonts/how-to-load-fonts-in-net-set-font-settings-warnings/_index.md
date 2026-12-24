@@ -48,10 +48,6 @@ title: Hoe lettertypen te laden in .NET – Lettertype‑instellingen en waarsch
 url: /nl/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen te laden in .NET – Lettertype‑instellingen & Waarschuwingen
 
 Heb je je ooit afgevraagd **hoe je lettertypen** in een .NET‑document kunt laden zonder je haar uit te trekken? Je bent niet de enige. Ontbrekende glyphs, stille fallback‑lettertypen en cryptische waarschuwingen kunnen een eenvoudige rapportgenerator in een nachtmerrie veranderen.  
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Lettertype‑mappen instellen: systeem‑ en aangepaste map](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & Instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

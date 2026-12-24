@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μονάδα διαστήματος μεταξύ ετικετών στον άξονα ενός γραφήματος
 
 ## Εισαγωγή
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Συγχαρητήρια! Μάθατε πώς να ενσωματώνετε και να χειρίζεστε γραφήματα χρησιμοποιώντας το Aspose.Words για .NET. Αυτή η ισχυρή βιβλιοθήκη δίνει τη δυνατότητα στους προγραμματιστές να δημιουργούν δυναμικά και οπτικά ελκυστικά έγγραφα χωρίς κόπο.
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι το Aspose.Words για .NET;
@@ -101,15 +94,3 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

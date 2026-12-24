@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga Ole-objekt i Word med Ole-paketet
 
 ## Introduktion
@@ -110,14 +104,3 @@ Ja, Aspose.Words stöder både .NET Framework och .NET Core.
 
 ### Kan jag redigera det inbäddade OLE-objektet i Word-dokumentet?
 Nej, du kan inte redigera OLE-objektet direkt i Word. Du måste öppna det i dess ursprungliga program.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

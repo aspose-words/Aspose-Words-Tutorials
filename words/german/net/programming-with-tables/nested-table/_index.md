@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschachtelte Tabelle
 
 ## Einführung
@@ -147,14 +141,3 @@ Aspose.Words für .NET ist mit einer Vielzahl von Word-Dokumentformaten kompatib
 ### Wie erhalte ich Support für Aspose.Words für .NET?
 
 Unterstützung erhalten Sie von der [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

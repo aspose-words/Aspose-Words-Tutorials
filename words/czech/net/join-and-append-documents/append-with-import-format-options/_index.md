@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti formátu importu s přidanými údaji
 
 ## Zavedení
@@ -112,14 +106,3 @@ Obrázky se obvykle zpracovávají bez problémů, ale ujistěte se, že jsou zd
 
 ###ment před uložením?
 Dokument můžete vykreslit do streamu nebo k jeho náhledu použít prohlížeč v aplikaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

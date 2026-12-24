@@ -55,10 +55,6 @@ title: Javaでdocxをtxtに変換する – 完全プログラミングガイド
 url: /ja/java/document-converting/convert-docx-to-txt-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでdocxをtxtに変換 – 完全プログラミングガイド
 
 **convert docx to txt** が必要だったことはありませんか？どの API 呼び出しが適切か分からずに悩んだことはありませんか？同じように、Word ファイルを軽量で行単位のテキストダンプにしたい開発者は多いです。朗報です！数行の Java コードで **save word document as plain text file** が可能になり、改行もすべて保持できます。
@@ -258,8 +254,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

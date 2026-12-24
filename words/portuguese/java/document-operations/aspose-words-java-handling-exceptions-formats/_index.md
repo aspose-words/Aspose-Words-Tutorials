@@ -13,12 +13,6 @@ url: /pt/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar Assinatura Digital e Manipular Exceções e Formatos com Aspose.Words para Java
 
 ## Introdução
@@ -255,11 +249,3 @@ A: Sim, cada biblioteca Aspose (Words, PDF, Cells, etc.) requer seu próprio arq
 **Última atualização:** 2026-02-06  
 **Testado com:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

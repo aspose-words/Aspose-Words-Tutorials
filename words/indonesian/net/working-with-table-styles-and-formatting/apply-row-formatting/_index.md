@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Pemformatan Baris dalam Dokumen Word dengan Aspose.Words
 
 Aspose.Words untuk .NET menawarkan berbagai alat canggih untuk membuat dan memodifikasi dokumen Word secara terprogram. Dalam contoh ini, kami menunjukkan cara menerapkan pemformatan baris dalam dokumen Word menggunakan Aspose.Words. Anda akan belajar mengatur tinggi baris, mengonfigurasi padding, dan menerapkan pemformatan yang tepat untuk membuat tabel yang terstruktur dengan baik. Panduan langkah demi langkah ini mencakup potongan kode dan petunjuk untuk membantu Anda menerapkan fitur-fitur ini dengan cepat dalam aplikasi .NET Anda.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk menggunakan Aspose.Words untuk .NET di proyek Anda, ikuti langkah-langkah berikut:  
 
@@ -53,12 +40,3 @@ Untuk menggunakan Aspose.Words untuk .NET di proyek Anda, ikuti langkah-langkah 
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

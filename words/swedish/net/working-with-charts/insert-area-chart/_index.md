@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga ytdiagram i Word-dokument 
 
 Aspose.Words för .NET gör det enkelt att lägga till dynamiska och visuellt tilltalande diagram i Word-dokument. Den här handledningen visar hur man programmatiskt infogar ett ytdiagram i ett Word-dokument. Den medföljande steg-för-steg-guiden inkluderar initiering av dokumentet, infogning av ett ytdiagram, tillägg av dataserier med anpassade datapunkter och sparande av det slutliga dokumentet. Perfekt för utvecklare som vill förbättra sina arbetsflöden för dokumentautomation med diagramfunktioner.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att följa detta exempel, se till att du har Aspose.Words för .NET installerat. Så här kommer du igång:  
@@ -50,12 +38,3 @@ För att följa detta exempel, se till att du har Aspose.Words för .NET install
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

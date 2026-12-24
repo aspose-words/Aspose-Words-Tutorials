@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de formulaire de zone de liste déroulante dans un document Word
 
 Aspose.Words pour .NET simplifie la création et la manipulation de documents Word par programmation. Dans cet exemple, vous apprendrez à insérer un champ de formulaire de type liste déroulante dans un document Word. La liste déroulante comprend des éléments prédéfinis tels que « Un », « Deux » et « Trois », avec une sélection par défaut. Ce tutoriel pas à pas illustre l'utilisation de `DocumentBuilder` Créez facilement des documents Word dynamiques et interactifs. Idéal pour les développeurs souhaitant enrichir leurs applications .NET avec des formulaires Word personnalisables.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 Pour utiliser cet exemple, vous devez avoir installé Aspose.Words pour .NET dans votre environnement de développement. Suivez ces étapes :  
@@ -49,12 +37,3 @@ Pour utiliser cet exemple, vous devez avoir installé Aspose.Words pour .NET dan
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

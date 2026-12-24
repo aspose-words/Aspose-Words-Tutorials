@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des plages modifiables dans des documents en lecture seule avec Aspose.Words pour Java
 
 Créer des plages modifiables dans des documents en lecture seule est une fonctionnalité puissante qui vous permet de protéger les informations sensibles tout en autorisant des utilisateurs ou des groupes spécifiques à y apporter des modifications. Ce tutoriel vous guidera dans l'implémentation et la gestion de ces plages modifiables avec Aspose.Words pour Java, en abordant la création, l'imbrication, la restriction des droits de modification et la gestion des exceptions.
@@ -189,13 +182,3 @@ En suivant ce guide, vous avez appris à gérer efficacement les plages modifiab
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Commencez dès aujourd’hui à implémenter des plages modifiables dans vos documents pour rationaliser le processus d’édition pour des utilisateurs ou des groupes spécifiques !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

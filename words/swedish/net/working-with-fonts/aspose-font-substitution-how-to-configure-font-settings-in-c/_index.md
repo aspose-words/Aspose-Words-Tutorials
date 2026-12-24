@@ -25,10 +25,6 @@ title: Aspose teckensnittssubstitution – Hur man konfigurerar teckensnittsinst
 url: /sv/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Komplett guide för att konfigurera teckensnittsinställningar
 
 Har du någonsin stött på ett dokument som plötsligt byter ditt anpassade typsnitt mot något generiskt? Det är **aspose font substitution** som gör sitt jobb – den ersätter saknade teckensnitt med den närmaste matchning den kan hitta. Det är praktiskt, men om du behöver veta *exakt* vilket teckensnitt som byttes ut, måste du ansluta till bibliotekets varningssystem och konfigurera teckensnittsinställningarna själv.
@@ -231,8 +227,3 @@ Lycka till med kodningen, och må dina dokument alltid renderas med rätt tecken
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

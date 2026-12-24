@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Код поля
 
 ## Введение
@@ -124,14 +118,3 @@ Aspose.Words поддерживает различные типы полей, т
 ### Где я могу получить более подробную информацию об Aspose.Words?
 
 Подробную документацию, руководства и поддержку можно найти на сайте [Документация Aspose.Words](https://reference.aspose.com/words/net/), [Страница загрузки](https://releases.aspose.com/words/net/), или [Форум поддержки](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

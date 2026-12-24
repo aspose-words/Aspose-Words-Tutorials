@@ -53,10 +53,6 @@ title: docx を markdown に保存する – LaTeX 方程式付き 完全ガイ�
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に保存 – LaTeX 数式付き 完全ガイド
 
 数式を失わずに **docx を markdown に保存** できるか、考えたことはありませんか？ あなただけではありません。多くの開発者が、OfficeMath の数式を保持したままクリーンな Markdown ファイルが必要になると壁にぶつかります。このチュートリアルでは、**docx を markdown に変換** し、数式を LaTeX として保持し、任意の .NET プロジェクトで動作するシンプルな解決策をご紹介します。
@@ -192,8 +188,3 @@ foreach (var file in files)
 
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word 画像の保存 – Aspose で Word を Markdown に変換](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentaufteilung und -formatierung
-
 
 ## Einführung in die Dokumentaufteilung und -formatierung mit Aspose.Words-Tutorials
 
@@ -50,13 +43,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Dokumente effizient kombinier
 Erfahren Sie, wie Sie Dokumentversionen mit Aspose.Words für Python effektiv vergleichen. Schritt-für-Schritt-Anleitung mit Quellcode zur Revisionskontrolle. Verbessern Sie die Zusammenarbeit und vermeiden Sie Fehler.
 ### [Beherrschen von Dokumentformatierungstechniken für visuelle Wirkung](./document-formatting-techniques/)
 Lernen Sie die Dokumentformatierung mit Aspose.Words für Python. Erstellen Sie optisch ansprechende Dokumente mit Schriftarten, Tabellen, Bildern und mehr. Schritt-für-Schritt-Anleitung mit Codebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

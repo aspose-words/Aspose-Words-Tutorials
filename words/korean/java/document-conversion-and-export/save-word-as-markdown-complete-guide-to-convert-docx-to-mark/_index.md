@@ -62,10 +62,6 @@ title: Word를 Markdown으로 저장하기 – DOCX를 Markdown으로 변환하�
 url: /ko/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장하기 – DOCX를 Markdown으로 변환하는 완전 가이드
 
 머리카락을 뽑을 정도로 **Word를 markdown으로 저장**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 .docx 파일—예를 들어 기술 사양서나 마케팅 브리프—을 정적 사이트, 문서 파이프라인, 혹은 버전 관리 블로그용 깔끔한 markdown으로 변환해야 합니다. 좋은 소식은? 몇 줄의 Java와 Aspose.Words만 있으면 **docx를 markdown으로 변환**하고, 이미지 품질을 제어하며, 수식도 선명하게 유지할 수 있습니다.
@@ -276,8 +272,3 @@ A: 네. 라이브러리는 플랫폼에 구애받지 않으며, 올바른 Java �
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [C#에서 Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx를 markdown으로 저장 – 이미지 추출 포함 전체 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

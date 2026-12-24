@@ -33,10 +33,6 @@ title: ซ่อนรูปภาพใน Word – คู่มือ Java ท
 url: /th/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนรูปภาพใน Word – คำแนะนำแบบขั้นตอนสำหรับ Java ด้วย Aspose
 
 หากคุณต้องการ **ซ่อนรูปภาพใน Word** ด้วยโปรแกรม คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เห็นวิธีค้นหารูปภาพ การตั้งค่าสถานะซ่อน และการบันทึกไฟล์ที่อัปเดตกลับไปยังดิสก์
@@ -175,8 +171,3 @@ public class HidePictureExample {
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

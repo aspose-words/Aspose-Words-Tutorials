@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 単語の自動化
 
 ## Aspose.Words for Python を使用した Word 自動化チュートリアル
@@ -42,13 +36,3 @@ Pythonを使用してdocxファイル内のテキストを置換する方法を�
 Asposeを活用し、Pythonで文書の文法チェックと自動修正を実装する手順を解説します。
 ### [Pythonで影付きシェイプ付きの空白Word文書を作成](./create-blank-word-document-with-shadowed-shape-in-python/)
 PythonとAspose.Wordsを使用して、影付きシェイプを含む空白のWord文書をプログラムで作成する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

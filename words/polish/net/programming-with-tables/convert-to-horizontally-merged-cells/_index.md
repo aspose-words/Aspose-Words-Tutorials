@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj do komórek połączonych poziomo
 
 ## Wstęp
@@ -89,14 +83,3 @@ Tak, Aspose.Words dla .NET pozwala na zastosowanie licencji zarówno z pliku, ja
 
 ### Jakie inne funkcje oferuje Aspose.Words dla .NET?  
 Aspose.Words dla .NET oferuje szeroki zakres funkcji, w tym generowanie dokumentów, manipulację, konwersję i renderowanie. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) po więcej szczegółów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

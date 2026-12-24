@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 断开 Word 文档中的前向链接
-
 
 ## 介绍
 
@@ -137,14 +130,3 @@ textBox.Previous?.BreakForwardLink();
 ### 在哪里可以找到有关使用 Aspose.Words 的更多资源？
 
 如需更多信息和资源，您可以访问 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 和 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Word‑Dokument mit einem lokalen LLM zusammenfassen – Schritt‑für�
 url: /de/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit einem lokalen LLM zusammenfassen – Vollständiges C#‑Tutorial
 
 Haben Sie jemals **Word-Dokument zusammenfassen** automatisch benötigen, aber Ihre Organisation weigert sich, Daten in die Cloud zu senden? Sie sind nicht allein. In vielen regulierten Umgebungen ist der einzige sichere Weg, **LLM lokal ausführen** und die schwere Arbeit vor Ort erledigen zu lassen. Dieses Tutorial zeigt Ihnen genau, wie Sie **Verbindung zu lokalem LLM herstellen**, eine Word‑Datei in Aspose.Words einspeisen und **Dokumentenzusammenfassung erzeugen** in wenigen Zeilen C#.
@@ -222,8 +218,3 @@ Sie wissen jetzt, wie Sie **Word‑Dokumente** zusammenfassen können, indem Sie
 Nächste Schritte? Ersetzen Sie den Aufruf `Summarize` durch `ExtractKeyPhrases` oder `TranslateDocument` – beide stehen in `DocumentAI` zur Verfügung. Sie können auch mit verschiedenen LLMs (z. B. `phi‑3`, `gemma‑2b`) experimentieren, um Qualität und Latenz zu vergleichen. Das Muster bleibt gleich: laden, verbinden, aufrufen und nutzen.
 
 Viel Spaß beim Programmieren und teilen Sie gern Ihre Erfahrungen oder stellen Sie Nachfragen in den Kommentaren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

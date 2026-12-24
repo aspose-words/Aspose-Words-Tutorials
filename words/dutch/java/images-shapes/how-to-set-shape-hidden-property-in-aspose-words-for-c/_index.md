@@ -38,10 +38,6 @@ title: Hoe de verborgen eigenschap van een shape instellen in Aspose.Words voor 
 url: /nl/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de shape hidden property in te stellen in Aspose.Words voor C#
 
 Als je de **shape hidden property** in een Word‑document moet **instellen**, laat deze tutorial je de exacte stappen zien met Aspose.Words voor .NET. Of je nu een template‑engine bouwt, rapporten genereert, of een logo invoegt dat onzichtbaar moet blijven, je leert hoe je een afbeelding invoegt en de vorm verbergt zodat deze nooit verschijnt in de UI of afdrukoutput.
@@ -199,8 +195,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Rechthoekige vorm maken in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

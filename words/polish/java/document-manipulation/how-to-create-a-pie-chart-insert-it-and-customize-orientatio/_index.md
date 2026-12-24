@@ -36,10 +36,6 @@ title: Jak stworzyć wykres kołowy, wstawić go i dostosować orientację w Jav
 url: /pl/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy, wstawić go i dostosować orientację w Javie
 
 Jeśli potrzebujesz **utworzyć wykres kołowy** w dokumencie Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak **wstawić wykres kołowy**, wyeksplodować wycinek dla podkreślenia oraz **zmienić orientację wykresu** przy użyciu prostej rotacji.
@@ -192,8 +188,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak wstawić wykres kołowy do dokumentu Word przy użyciu Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Jak wyeksplodować wycinek wykresu kołowego w Javie – tutorial wykresów Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

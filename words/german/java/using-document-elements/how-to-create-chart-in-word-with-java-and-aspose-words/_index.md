@@ -47,10 +47,6 @@ title: Wie man ein Diagramm in Word mit Java und Aspose.Words erstellt
 url: /de/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Diagramm in Word mit Java und Aspose.Words erstellt
 
 Wenn Sie ein **Diagramm in Word** aus einer Java-Anwendung erstellen müssen, führt Sie diese Anleitung durch den gesamten Prozess. Sie sehen, wie man ein Radialdiagramm hinzufügt, optional seine Serien füllt und schließlich **save document as docx** mit der Aspose.Words for Java-Bibliothek.
@@ -205,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Leeres Word‑Dokument mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Word‑Dokument Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

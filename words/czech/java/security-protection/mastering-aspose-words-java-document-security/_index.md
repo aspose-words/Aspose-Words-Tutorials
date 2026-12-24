@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí zabezpečení a optimalizace dokumentů s Aspose.Words v Javě
 
 ## Zavedení
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Praktické aplikace
 1. **Bezpečné sdílení důvěrných zpráv:** Používejte ochranu heslem, abyste zajistili, že k citlivým obchodním zprávám budou mít přístup pouze oprávnění pracovníci.
 2. **Pracovní postupy pro kolaborativní úpravy:** Uchovávejte data směrovacích listů pro bezproblémové kontroly a schvalování dokumentů v týmovém prostředí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

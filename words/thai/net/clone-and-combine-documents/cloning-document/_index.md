@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนเอกสาร Word
 
 ## การแนะนำ
@@ -124,14 +118,3 @@ using Aspose.Words;
 ### ฉันสามารถหาบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/words/net/) และ [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/words/8) สำหรับทรัพยากรและการสนับสนุนเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

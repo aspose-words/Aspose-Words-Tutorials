@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση πηγής προειδοποίησης
 
 ## Εισαγωγή
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithMarkdown.UseWarningSource.md");
 
 ### Πώς μπορώ να αποθηκεύσω ένα έγγραφο σε διαφορετικές μορφές χρησιμοποιώντας το Aspose.Words;
 Μπορείτε να αποθηκεύσετε ένα έγγραφο σε διάφορες μορφές (όπως DOCX, PDF, Markdown) χρησιμοποιώντας το `Save` μέθοδος του `Document` κλάση, καθορίζοντας την επιθυμητή μορφή ως παράμετρο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

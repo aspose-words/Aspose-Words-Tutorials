@@ -35,10 +35,6 @@ title: Jak vytvořit prázdný dokument Word a seskupit tvary v C#
 url: /cs/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument Word a seskupit tvary v C#
 
 Pokud potřebujete **vytvořit prázdný dokument Word** programově, tento návod vám přesně ukáže, jak na to. Uvidíte, jak **přidat obdélníkový tvar**, **vložit obrazový tvar** a **seskupit více tvarů**, aby se chovaly jako jeden objekt, když později **přidáte obrázek do Wordu**.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

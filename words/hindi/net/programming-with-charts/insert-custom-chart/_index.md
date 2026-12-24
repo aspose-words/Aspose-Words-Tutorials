@@ -70,23 +70,11 @@ og_description: चार्ट की डिफ़ॉल्ट डेटा क
 og_image_alt: Aspose.Words for .NET का उपयोग करके बनाए गए कस्टम कॉलम चार्ट के साथ Word दस्तावेज़ का स्क्रीनशॉट
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में कस्टम कॉलम चार्ट डालें
 यह ट्यूटोरियल आपको Word दस्तावेज़ बनाने, कॉलम चार्ट डालने, उसकी डिफ़ॉल्ट डेटा साफ़ करने, और दो‑आयामी एरे से कस्टम मानों से चार्ट को भरने की प्रक्रिया दिखाता है—प्रत्येक पंक्ति को एक सीरीज़ और प्रत्येक कॉलम को एक श्रेणी के रूप में मैप करते हुए। आप फ़ाइल सहेजने से पहले चार्ट शीर्षक कैसे जोड़ें, यह भी देखेंगे। पूरी तरह कस्टमाइज़्ड चार्ट बनाने के लिए चरणों का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: `InsertChart` द्वारा लौटाए गए `Shape` की `Width
 
 **Q: क्या चार्ट के प्रत्येक कॉलम पर डेटा लेबल जल्दी से दिखाने का कोई तरीका है?**  
 A: प्रत्येक सीरीज़ को जोड़ने के बाद `chartObj.Series[i].HasDataLabel = true;` सेट करें, या `chartObj.Series` पर लूप करके `HasDataLabel` को सक्षम करें ताकि चार्ट पर मान दिखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

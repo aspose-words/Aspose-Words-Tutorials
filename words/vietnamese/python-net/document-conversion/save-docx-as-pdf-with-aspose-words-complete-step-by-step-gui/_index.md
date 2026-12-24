@@ -61,10 +61,6 @@ title: Lưu DOCX thành PDF với Aspose.Words – Hướng dẫn chi tiết t�
 url: /vi/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX thành PDF với Aspose.Words – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save DOCX as PDF** mà không mất bố cục của các hình dạng nổi không? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với các đồ họa bị lệch vị trí khi họ chỉ gọi một bộ chuyển đổi chung. Tin tốt là Aspose.Words cung cấp cho bạn kiểm soát chi tiết để PDF của bạn trông giống hệt file Word gốc.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
 - [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

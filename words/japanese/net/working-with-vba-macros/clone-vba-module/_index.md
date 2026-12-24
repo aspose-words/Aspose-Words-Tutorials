@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書からVBAモジュールを複製する
-
 
 ## 導入
 
@@ -135,14 +128,3 @@ Word 文書の VBA は、反復的なタスクの自動化、カスタム関数�
 
 ### Aspose.Words for .NET はどこで購入できますか?  
 Aspose.Words for .NETは以下からご購入いただけます。 [Aspose.購入](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

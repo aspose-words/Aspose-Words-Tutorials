@@ -42,10 +42,6 @@ title: DocumentConfig in Java erstellen – Fehlende Schriftarten mit Aspose.Wor
 url: /de/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentConfig in Java erstellen – Fehlende Schriftarten mit Aspose.Words verfolgen
 
 **DocumentConfig in Java erstellen**, um Font‑Substitutionswarnungen beim Laden eines Word‑Dokuments zu überwachen. Haben Sie sich jemals gefragt, warum einige Zeichen nach dem Öffnen einer DOCX seltsam aussehen? Wahrscheinlich ist die Originalschriftart nicht auf dem Rechner installiert, und Aspose.Words ersetzt sie stillschweigend. In diesem Tutorial zeigen wir Ihnen genau, wie Sie **fehlende Schriftarten verfolgen** können, damit Sie nie wieder von einem fehlenden Glyph überrascht werden.
@@ -227,8 +223,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Schriftarten in Aspose.Words für Java verwenden](/words/english/java/using-document-elements/using-fonts/)
 - [Themenfarben & Schriftarten in Aspose.Words Java anpassen: Ein umfassender Leitfaden](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

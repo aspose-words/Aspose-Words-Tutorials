@@ -53,10 +53,6 @@ title: Lägg till rektangelform och gruppera former i Java
 url: /sv/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rektangelform och gruppera former i Java
 
 Om du behöver **add rectangle shape** till ett Word‑dokument med Java, guidar den här guiden dig genom de exakta stegen. Du kommer också att lära dig hur du **set shape size**, **group multiple shapes** och **append shape to group** utan att lämna IDE:n.
@@ -240,8 +236,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga rektangelform i Java – gruppera och positionera former](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Hur man skapar och infogar ellips- och rektangelformer i en gruppform i ett Word‑dokument med Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Skapa rektangelform i ett Word‑dokument med Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man in C# einem Shape einen Schatten hinzufügt – Shape‑Schatten 
 url: /de/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man in C# einen Schatten zu einer Form hinzufügt – Form‑Schatten einfach setzen
 
 Haben Sie sich schon einmal gefragt, **wie man einen Schatten** zu einer Form hinzufügt, ohne endlose API‑Dokumentationen zu durchforsten? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie einen dezenten Drop‑Shadow benötigen, um ein Diagramm hervorzuheben, und dabei kein klares Beispiel finden, das sowohl das „Was“ als auch das „Warum“ zeigt.  
@@ -262,8 +258,3 @@ Wir haben gerade **wie man einen Schatten zu einer Form** in C# setzt, behandelt
 Bereit für die nächste Herausforderung? Kombinieren Sie diese Technik mit **Form‑Rotation** oder erzeugen Sie einen gesamten Bericht, bei dem jedes Diagramm seinen eigenen Marken‑Schatten erhält. Die Möglichkeiten sind endlos, und der gerade gelernte Code ist ein perfekter Sprungbrett.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie dem Repository einen Stern, hinterlassen Sie einen Kommentar oder teilen Sie Ihre eigenen Schatten‑Optimierungstricks unten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

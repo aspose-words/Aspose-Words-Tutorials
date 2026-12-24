@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni XML-alkatrészhez rendelt ismétlődő szakasz táblázat létrehozása
 
 ## Bevezetés
@@ -128,14 +122,3 @@ Igen, az egyéni XML-részt bármilyen adattípussal strukturálhatja, és ennek
 
 ### Hogyan adhatok hozzá további sorokat az ismétlődő szakaszhoz?
 Az ismétlődő szakasz automatikusan replikálja a leképezett XML-elérési út minden elemének sorszerkezetét.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

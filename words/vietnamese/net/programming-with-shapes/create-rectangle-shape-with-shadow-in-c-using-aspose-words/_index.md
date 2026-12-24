@@ -24,10 +24,6 @@ title: Tạo hình chữ nhật có bóng trong C# bằng Aspose.Words
 url: /vi/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật có bóng trong C# bằng Aspose.Words
 
 Bạn đã bao giờ cần **tạo hình chữ nhật** trong một tài liệu Word nhưng không chắc làm thế nào để thêm một bóng đổ nhẹ? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi mới bắt đầu với tự động hoá tài liệu. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **thêm bóng vào hình** bằng Aspose.Words, và đồng thời trả lời các câu hỏi “**cách thêm bóng**”, “**cách tạo hình chữ nhật**”, và “**cách đặt bóng**”.
@@ -178,8 +174,3 @@ Bạn có thể thoải mái thử nghiệm với các màu sắc, góc độ kh
 ---
 
 Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới hoặc kiểm tra diễn đàn Aspose.Words – cộng đồng sẽ nhanh chóng hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

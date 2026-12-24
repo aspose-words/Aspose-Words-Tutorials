@@ -62,10 +62,6 @@ title: Como criar documento Word com marcadores de posição e listas
 url: /pt/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar documento Word com marcadores de posição e listas
 
 Se você precisa **criar documento Word** programaticamente, este guia mostra exatamente como fazer. Vamos percorrer **definir texto de marcador de posição**, **adicionar itens de lista**, e **como usar SDT** (Structured Document Tag) controles com Aspose.Words para .NET.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Criar tabela estilizada em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

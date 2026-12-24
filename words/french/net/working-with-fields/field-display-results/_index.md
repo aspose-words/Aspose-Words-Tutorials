@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Résultats de l'affichage sur le terrain
 
 ## Introduction
@@ -106,14 +100,3 @@ Les champs nécessitant une saisie utilisateur (comme les champs de formulaire) 
 
 ### Est-il possible d'afficher les résultats du terrain dans un format différent ?  
 Le `DisplayResult` La propriété fournit la sortie formatée. Si vous avez besoin d'un format différent, envisagez un traitement supplémentaire en fonction de vos besoins.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

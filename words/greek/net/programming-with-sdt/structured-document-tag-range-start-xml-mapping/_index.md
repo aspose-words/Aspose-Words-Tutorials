@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχικό Xml αντιστοίχισης εύρους ετικετών δομημένου εγγράφου
 
 ## Εισαγωγή
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.StructuredDocumentTagRangeStartXmlMapping.doc
 
 ### Πώς μπορώ να αφαιρέσω ένα τμήμα XML από ένα έγγραφο;
 Μπορείτε να αφαιρέσετε ένα τμήμα XML καλώντας το `Remove` μέθοδος στο `CustomXmlParts` συλλογή, περνώντας το `xmlPartId` του τμήματος XML που θέλετε να καταργήσετε.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

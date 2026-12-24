@@ -66,10 +66,6 @@ title: إنشاء ملف PDF ميسّر باستخدام بايثون – دلي
 url: /ar/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول باستخدام Python – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء ملفات PDF قابلة للوصول** من مستندات Word لكن لم تكن متأكدًا من كيفية تلبية معايير PDF/UA؟ لست وحدك. في العديد من الصناعات—الحكومة، التعليم، المالية—إنشاء ملفات PDF قابلة للوصول حقًا ليس اختياريًا، بل هو مطلب قانوني. لحسن الحظ، Aspose.Words for Python يجعل من السهل **جعل PDF قابلاً للوصول** ببضع أسطر من الشيفرة.
@@ -275,8 +271,3 @@ if __name__ == "__main__":
 - [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [معالجة PDF باستخدام Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

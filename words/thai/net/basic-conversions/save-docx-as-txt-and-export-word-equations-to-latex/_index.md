@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น txt และส่ง�
 url: /th/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ docx เป็น txt และส่งออกสมการ Word เป็น LaTeX
 
 เคยต้อง **บันทึกไฟล์ docx เป็น txt** แต่ยังต้องการให้สมการ Word คงอยู่ไหม? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในหลาย ๆ pipeline ของการทำอัตโนมัติ จำเป็นต้องมีการดัมพ์เป็นข้อความธรรมดาสำหรับการประมวลผลต่อไป แต่สมการต้องอยู่ต่อไป – โดยเฉพาะอย่างยิ่งในรูปแบบ LaTeX เพื่อให้สามารถเรนเดอร์ได้ในภายหลัง
@@ -183,8 +179,3 @@ Enum `OfficeMathExportMode` ปรากฏตั้งแต่เวอร์�
 * ทำการแปลงแบบ batch ให้กับโฟลเดอร์เอกสารหลายไฟล์  
 
 ลองปรับแต่งการตั้งค่าเพิ่มเติมตามที่แสดงด้านบน และทิ้งคอมเมนต์ไว้หากเจออุปสรรค ขอให้สนุกกับการโค้ดดิ้ง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

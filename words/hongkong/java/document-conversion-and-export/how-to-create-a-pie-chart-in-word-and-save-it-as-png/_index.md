@@ -47,10 +47,6 @@ title: 如何在 Word 中建立圓餅圖並另存為 PNG
 url: /zh-hant/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中建立圓餅圖並儲存為 PNG
 
 如果您需要在 Microsoft Word 檔案中 **建立圓餅圖** 物件，本指南將會一步一步示範如何使用 Java 完成。您還會學習如何 **新增資料系列** 到圖表，以及 **將圖表儲存為 PNG**，讓圖像能在 Word 之外重複使用。
@@ -178,7 +174,6 @@ public class PieChartGenerator {
         String outputPath = "YOUR_DIRECTORY/output.docx";
 ```
 
-
 ## 接下來您可以學習什麼？
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -186,8 +181,3 @@ public class PieChartGenerator {
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [使用 Aspose.Words for .NET 在 Word 中插入柱狀圖](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

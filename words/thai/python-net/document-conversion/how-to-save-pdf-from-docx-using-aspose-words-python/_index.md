@@ -36,10 +36,6 @@ title: วิธีบันทึก PDF จาก DOCX ด้วย Aspose.Wor
 url: /th/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF จาก DOCX ด้วย Aspose.Words (Python)
 
 หากคุณต้องการ **how to save pdf** จากไฟล์ DOCX คู่มือนี้ให้วิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะกำลังสร้างบริการสร้างเอกสารหรือทำการส่งออกรายงานอัตโนมัติ คุณจะได้เรียนรู้วิธี **save docx as pdf**, ควบคุมการจัดการรูปทรง และสรุปด้วยไฟล์ PDF ที่สะอาด
@@ -214,8 +210,3 @@ python convert_docx_to_pdf.py
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

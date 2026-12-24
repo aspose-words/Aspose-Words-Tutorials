@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운을 활용한 단어 처리
-
 
 "마크다운을 활용한 단어 처리(Words Processing with Markdown)"는 Aspose.Words for .NET 라이브러리를 사용하여 마크다운 형식을 사용하는 방법을 배우는 데 필요한 포괄적인 리소스를 제공합니다. 튜토리얼에서는 마크다운 파일 가져오기, Word 문서를 마크다운으로 변환, 마크다운 스타일 사용자 지정, PDF로 내보내기 등 마크다운 문서 조작 및 생성에 대한 자세한 설명, 완전한 소스 코드, 그리고 실제 예제를 제공합니다. 이 자료는 Aspose.Words for .NET에서 마크다운을 완벽하게 활용하고 텍스트 기반 콘텐츠 생성을 위한 고급 기능을 최대한 활용하려는 개발자에게 필수적입니다.
 
@@ -40,13 +33,3 @@
 | [마크다운 문서 읽기](./read-markdown-document/) Aspose.Words for .NET을 사용하여 마크다운 문서를 읽고 조작하는 방법을 자세하고 단계별로 안내하는 튜토리얼을 통해 알아보세요. 모든 수준의 개발자에게 적합합니다. |
 | [강조점](./emphases/) | Aspose.Words for .NET을 사용하여 마크다운으로 강조된 텍스트를 만드는 방법을 알아보세요. 이 가이드에서는 굵게, 기울임꼴, 그리고 혼합 스타일에 대한 단계별 지침을 제공합니다. |
 | [경고 소스 사용](./use-warning-source/) | Markdown 경고 처리를 위한 WarningSource 클래스 사용에 대한 단계별 가이드를 통해 Aspose.Words for .NET을 완벽하게 익혀 보세요. C# 개발자에게 안성맞춤입니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

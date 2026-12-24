@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardopties instellen voor gegevenslabels in een grafiek
 
 ## Invoering
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Stap 1: Een nieuw document maken
-
 
 De reis begint met het maken van een nieuw document en het initialiseren van een `DocumentBuilder`. De `DocumentBuilder` klasse biedt een set methoden om de inhoud van het document eenvoudig te manipuleren.
 
@@ -150,16 +143,3 @@ Ja, Aspose.Words is compatibel met .NET Core. Meer informatie vindt u in de [doc
 
 ### Hoe kan ik een licentie voor Aspose.Words aanschaffen?
 U kunt een licentie kopen bij de [Aspose-winkel](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

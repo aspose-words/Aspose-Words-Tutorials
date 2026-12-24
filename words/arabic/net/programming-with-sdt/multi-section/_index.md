@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # متعدد الأقسام
 
 ## مقدمة
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### أين يمكنني الحصول على مزيد من المساعدة مع Aspose.Words لـ .NET؟
 للحصول على دعم إضافي، يمكنك زيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### مثال على كود المصدر لـ Multi Section باستخدام Aspose.Words لـ .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 هذا كل شيء! لقد نجحت في استرجاع ومعالجة علامات مستند مهيكلة متعددة الأقسام في مستند Word باستخدام Aspose.Words لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

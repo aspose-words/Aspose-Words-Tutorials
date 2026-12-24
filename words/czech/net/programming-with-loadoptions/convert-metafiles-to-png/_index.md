@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod metasouborů do formátu Png
 
 ## Zavedení
@@ -103,15 +97,3 @@ Ano, pro plnou funkčnost je vyžadována licence. Můžete si ji pořídit [do�
 
 ### Mohu tuto metodu použít i pro jiné grafické formáty, jako je JPEG nebo GIF?
 Tato konkrétní metoda je určena pro metasoubory, ale Aspose.Words pro .NET podporuje různé obrazové formáty. Viz [dokumentace](https://reference.aspose.com/words/net/) pro více informací.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

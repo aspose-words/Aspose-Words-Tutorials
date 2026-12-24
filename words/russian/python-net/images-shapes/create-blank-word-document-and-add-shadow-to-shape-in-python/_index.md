@@ -36,10 +36,6 @@ title: Создать пустой документ Word и добавить т�
 url: /ru/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ Word и добавить тень к фигуре в Python
 
 Если вам нужно **создать пустой документ Word** с помощью Aspose.Words for Python, это руководство покажет точные шаги. Вы также узнаете, **как добавить тень** к фигуре, **применить эффект тени** и **изменить непрозрачность тени** для профессионального вида.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [Создать пустой документ Word и добавить тень к фигуре – Полное руководство на Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Как добавить тень к фигуре Word с помощью Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Добавить тень к фигуре в Word с Python – Полное руководство](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

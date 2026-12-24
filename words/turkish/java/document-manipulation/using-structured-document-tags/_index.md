@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Yapılandırılmış Belge Etiketlerini (SDT) Kullanma
-
 
 ## Java için Aspose.Words'de Yapılandırılmış Belge Etiketlerini (SDT) Kullanmaya Giriş
 
@@ -248,14 +241,3 @@ Evet, bir SDT'yi özel XML verilerine bağlayabilir, böylece dinamik içerik ü
 ### SDT’lerde Tekrarlayan Bölümler Nedir?
 
 SDT'lerdeki Tekrarlanan Bölümler, eşlenen XML verilerine göre satırların tekrarlanabileceği dinamik veriler içeren tablolar oluşturmanıza olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

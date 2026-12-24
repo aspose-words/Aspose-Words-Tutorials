@@ -69,23 +69,11 @@ og_description: Ganti data default diagram dengan array Anda sendiri dan atur ju
 og_image_alt: Tangkapan layar yang menampilkan dokumen Word dengan diagram kolom kustom yang dibuat menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Diagram Kolom Kustom ke Dokumen Word Menggunakan Aspose.Words
 Tutorial ini memandu Anda melalui pembuatan dokumen Word, penyisipan diagram kolom, penghapusan data defaultnya, dan pengisian diagram dengan nilai khusus dari array dua dimensi—memetakan setiap baris ke sebuah seri dan setiap kolom ke sebuah kategori. Anda juga akan melihat cara menambahkan judul diagram sebelum menyimpan file. Ikuti langkah-langkah untuk menghasilkan diagram yang sepenuhnya disesuaikan langsung di file Word Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Sesuaikan properti `Width` dan `Height` dari `Shape` yang dikembalikan oleh `
 
 **Q: Apakah ada cara cepat untuk menampilkan label data pada setiap kolom diagram?**  
 A: Setel `chartObj.Series[i].HasDataLabel = true;` untuk setiap seri setelah menambahkannya, atau lakukan loop melalui `chartObj.Series` dan aktifkan `HasDataLabel` untuk menampilkan nilai pada diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

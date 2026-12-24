@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alt Küme Yazı Tiplerini PDF Belgesine Göm
 
 ## giriiş
@@ -91,15 +85,3 @@ Aspose.Words for .NET, belgede kullanılan tüm TrueType yazı tipleri için alt
 
 ### PDF dosyamda hangi yazı tiplerinin gömülü olduğunu nasıl doğrulayabilirim?
 PDF'yi Adobe Acrobat Reader'da açabilir ve gömülü fontları görmek için Fontlar sekmesi altındaki özellikleri kontrol edebilirsiniz.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

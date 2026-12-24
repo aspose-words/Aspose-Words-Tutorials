@@ -10,12 +10,6 @@ url: /ru/java/document-converting/document-conversion-saveoptions/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание EPUB из DOCX с помощью Aspose.Words SaveOptions (Java)
 
 ## Введение
@@ -162,11 +156,3 @@ Aspose.Words автоматически сохраняет большую час
 **Последнее обновление:** 2026-02-19  
 **Тестировано с:** Aspose.Words 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

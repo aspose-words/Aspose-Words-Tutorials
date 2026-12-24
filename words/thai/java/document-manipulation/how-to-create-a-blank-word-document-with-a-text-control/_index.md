@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ว่างพร้�
 url: /th/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ว่างพร้อมคอนโทรลข้อความ
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** อย่างอัตโนมัติ คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นวิธีเพิ่มคอนโทรลข้อความธรรมดา ตั้งค่าข้อความตัวแทน (placeholder) และสุดท้าย **บันทึกไฟล์ docx** ลงดิสก์
@@ -200,8 +196,3 @@ class Program
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

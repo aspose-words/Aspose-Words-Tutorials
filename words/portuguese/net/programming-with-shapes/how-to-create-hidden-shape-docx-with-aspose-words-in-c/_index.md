@@ -37,10 +37,6 @@ title: Como criar forma oculta em docx com Aspose.Words em C#
 url: /pt/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar shape oculto docx com Aspose.Words em C#
 
 Se você precisa **criar shape oculto docx** programaticamente, este tutorial mostra os passos exatos usando Aspose.Words para .NET. Você verá como **definir a cor de preenchimento do shape** para que o shape fique visível durante a edição e, em seguida, **ocultar o shape no documento Word** para que o usuário final nunca o veja, a menos que objetos ocultos estejam exibidos.
@@ -166,8 +162,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Criar shape retangular no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Criar Group Shape em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

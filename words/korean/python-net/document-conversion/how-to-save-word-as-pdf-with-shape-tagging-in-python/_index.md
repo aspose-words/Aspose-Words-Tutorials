@@ -34,10 +34,6 @@ title: Python에서 도형 태그가 포함된 Word를 PDF로 저장하는 방�
 url: /ko/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 도형 태깅으로 Word를 PDF로 저장하는 방법
 
 Word를 **PDF로 저장**하면서 모든 그림이 정확히 제자리에서 유지되도록 해야 한다면, 이 가이드는 Aspose.Words for Python을 사용한 신뢰할 수 있는 방법을 보여줍니다. 또한 **도형 내보내기**와 **도형 태깅** 방법을 배워서 변환 중에 부동 객체가 인라인 요소가 되도록 할 수 있습니다.
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 如何在 C# 中使用 Aspose.Words 建立內容控制項
 url: /zh-hant/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Words 建立內容控制項
 
 如果你需要以程式方式在 Word 文件中 **how to create content control**，本指南會完整示範。你將看到如何加入 SDT、設定佔位符、寫入預設文字，以及插入純文字控制項——全部使用 Aspose.Words for .NET。
@@ -219,8 +215,3 @@ Aspose.Words 支援下拉清單、日期選擇器與富文字控制項。將 `Sd
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

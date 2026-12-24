@@ -25,10 +25,6 @@ title: Masquer une ligne dans un tableau avec C# – Guide simple pour supprimer
 url: /fr/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer une ligne dans un tableau – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **masquer une ligne dans un tableau** lors de la génération d'un document Word de façon programmatique ? Vous n'êtes pas le seul — les développeurs demandent constamment *comment masquer une ligne* sans casser la mise en page. Bonne nouvelle ? Avec quelques lignes de C# et la puissante bibliothèque Aspose.Words, vous pouvez masquer une ligne, la retirant effectivement du résultat final, tout en gardant votre code propre.
@@ -204,8 +200,3 @@ Nous venons de couvrir **how to hide row** dans un tableau Word avec C#. En char
 Prêt pour le prochain défi ? Essayez de combiner cette technique avec une logique conditionnelle — masquez des lignes en fonction de l’entrée utilisateur, ou générez des rapports dynamiques où certaines sections disparaissent automatiquement. Vous pouvez également explorer **hide row in word** pour les en‑têtes, pieds de page ou même des sections entières.
 
 Des questions sur *hide row c#* ou besoin d’aide pour intégrer cela dans un flux de travail plus large ? Laissez un commentaire ci‑dessous ou consultez nos tutoriels associés sur **manipulating tables in Word with Aspose.Words**. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

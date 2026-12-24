@@ -23,10 +23,6 @@ title: Apply Shadow Effect to a Shape in C# – Step‑by‑Step Guide
 url: /java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Shadow Effect to a Shape in C# – Step‑by‑Step Guide
 
 If you need to **apply shadow effect to a shape in C#**, you’re in the right place. Ever wondered how to *add shadow to shape* objects without digging through endless docs? This tutorial gives you a ready‑to‑run solution, explains why each line matters, and shows you how to tweak transparency and color so the shadow looks exactly how you envision.
@@ -241,8 +237,3 @@ When you open the saved document, the first shape should display a **red, semi�
 ## Conclusion
 
 You’ve just learned how to **apply shadow effect** to a shape in C# using Aspose.Words, and you now know how to **add shadow to shape**, **change shadow transparency**, and **how to change shadow color**. The complete example demonstrates a practical workflow, explains the reasoning behind each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

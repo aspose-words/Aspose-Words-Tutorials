@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit PDF do formátu Word (Docx)
 
 ## Zavedení
@@ -100,14 +94,3 @@ Ano, Aspose.Words pro .NET je multiplatformní a lze jej používat ve Windows, 
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar Desabilitar Substituição de Fonte
 
 ## Introdução
@@ -122,14 +116,3 @@ Sim, o Aspose.Words fornece métodos para registrar e rastrear a substituição 
 ### Posso usar esse método para outros formatos de documento além de DOCX?
 
 Com certeza! O Aspose.Words suporta vários formatos, e você pode aplicar essas configurações de fonte a qualquer formato compatível.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

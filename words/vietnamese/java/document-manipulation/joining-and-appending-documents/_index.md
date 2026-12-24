@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nối và Thêm Tài liệu trong Aspose.Words cho Java
-
 
 ## Giới thiệu về việc nối và thêm tài liệu trong Aspose.Words cho Java
 
@@ -149,14 +142,3 @@ Bộ `importFormatOptions.setIgnoreTextBoxes(false)` để bao gồm các hộp 
 ### Tôi phải làm sao nếu muốn liên kết/hủy liên kết phần đầu trang và phần chân trang giữa các tài liệu?
 
 Bạn có thể liên kết tiêu đề và chân trang với `linkToPrevious(true)` hoặc hủy liên kết chúng với `linkToPrevious(false)` khi cần thiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

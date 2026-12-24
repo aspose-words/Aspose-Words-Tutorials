@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh bảng theo mục lục
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Có, nhưng hãy đảm bảo bạn có đủ quyền cần thiết để sửa 
 
 ### Làm sao tôi biết được quá trình tự động lắp đặt có thành công không?
 Mở tài liệu đã lưu và kiểm tra bố cục bảng. Nó sẽ điều chỉnh theo nội dung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

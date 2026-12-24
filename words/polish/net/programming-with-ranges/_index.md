@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z zakresami
 
 Samouczki Aspose.Words for .NET „Words Processing with Ranges” to kompleksowe źródło wiedzy na temat manipulowania i pracy z zakresami tekstu w dokumentach Word. Te samouczki przeprowadzą Cię przez praktyczne przykłady, pokazując, jak zaznaczać, kopiować, przenosić i usuwać zakresy tekstu, a także jak stosować określone formatowanie do tych zakresów.
@@ -26,14 +20,3 @@ Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programist
 | --- | --- |
 | [Zakresy Usuń Tekst W Dokumencie Word](./ranges-delete-text/) | Dowiedz się, jak usunąć tekst z zakresu w dokumencie Word za pomocą Aspose.Words dla .NET dzięki temu samouczkowi krok po kroku. Idealne dla programistów C#. |
 | [Zakresy Pobierz tekst w dokumencie Word](./ranges-get-text/) | Bezproblemowo wyodrębniaj tekst z dokumentów Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem, aby łatwo rozpocząć. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

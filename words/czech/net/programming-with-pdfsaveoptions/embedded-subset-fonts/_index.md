@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení podmnožin písem do dokumentu PDF
 
 ## Zavedení
@@ -91,15 +85,3 @@ Aspose.Words pro .NET podporuje vkládání podmnožin pro všechna písma TrueT
 
 ### Jak mohu ověřit, která písma jsou vložena do mého PDF?
 PDF soubor můžete otevřít v programu Adobe Acrobat Reader a vložená písma zobrazit ve vlastnostech na kartě Písma.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

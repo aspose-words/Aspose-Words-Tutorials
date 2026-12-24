@@ -53,10 +53,6 @@ title: C# में कस्टम शैप्स वर्ड के सा�
 url: /hi/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम शेप्स वर्ड के साथ कैसे काम करें
 
 यदि आपको .docx फ़ाइल में कस्टम शेप्स वर्ड के साथ काम करना है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप सीखेंगे कि कैसे rectangle shape डालें, कई shapes को group करें, और Aspose.Words for .NET का उपयोग करके word shape को hide करें।
@@ -271,8 +267,3 @@ namespace CustomShapesWordDemo
 - [Aspose.Words DocumentBuilder का उपयोग करके C# में shape कैसे डालें और कई shapes को group करें](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [C# में rectangle shape बनाएं और कई shapes को group करें](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [C# और Aspose.Words का उपयोग करके Word में shapes को कैसे group करें](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

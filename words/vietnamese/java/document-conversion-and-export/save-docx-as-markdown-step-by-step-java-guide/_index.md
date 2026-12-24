@@ -24,10 +24,6 @@ title: Lưu docx thành markdown – Hướng dẫn Java từng bước
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **lưu docx thành markdown** nhưng không chắc thư viện nào có thể làm được mà không phải dùng hàng tá cách khắc phục? Bạn không cô đơn. Nhiều nhà phát triển gặp khó khăn khi tài liệu Word của họ chứa các phương trình Office Math và họ muốn có đầu ra LaTeX sạch sẽ cho các trình tạo site tĩnh.  
@@ -217,8 +213,3 @@ Hãy thử ngay: đặt một tệp Word có vài phương trình vào `YOUR_DIR
 **Bước tiếp theo** – khám phá các chủ đề liên quan như *“chuyển docx sang markdown với hình ảnh nhúng dưới dạng Base64”*, *“chuyển đổi hàng loạt một thư mục các tệp Word”*, hoặc *“tích hợp chuyển đổi vào endpoint REST Spring Boot”*. Mỗi chủ đề mở rộng dựa trên các khái niệm cốt lõi ở đây và làm phong phú thêm bộ công cụ tự động hoá của bạn.
 
 Chúc lập trình vui vẻ, và mong Markdown của bạn luôn render hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u aangepaste pagina- en afbeeldingsopslag implementeert met Aspose.Words-callbacks in Java
 
 ## Invoering
@@ -316,13 +309,3 @@ Probeer de oplossing vandaag nog uit en ervaar zelf de voordelen van aangepaste 
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Door deze handleiding te volgen, kunt u effectief aangepaste documentopslagfuncties implementeren in uw Java-applicaties met behulp van Aspose.Words callbacks. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

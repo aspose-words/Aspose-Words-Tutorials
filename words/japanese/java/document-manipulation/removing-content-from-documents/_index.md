@@ -8,12 +8,6 @@ url: /ja/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して Word ドキュメントからフッターを削除する方法
 
 ## Aspose.Words for Java の紹介
@@ -140,11 +134,3 @@ Aspose.Words for Java を使用して **Word ドキュメントからフッタ�
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

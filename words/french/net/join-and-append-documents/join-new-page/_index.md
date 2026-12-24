@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejoindre une nouvelle page
 
 ## Introduction
@@ -103,14 +97,3 @@ Aspose.Words prend en charge l'ajout de documents avec des macros et des champs 
 
 ### Puis-je automatiser les tâches d'ajout de documents dans un processus par lots à l'aide d'Aspose.Words ?
 Aspose.Words pour .NET vous permet d'automatiser les tâches d'ajout de documents dans les processus par lots, améliorant ainsi la productivité dans la gestion des documents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

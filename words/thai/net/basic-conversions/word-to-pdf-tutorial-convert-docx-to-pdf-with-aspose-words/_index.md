@@ -22,10 +22,6 @@ title: 'สอนแปลง Word เป็น PDF: แปลง DOCX เป็
 url: /th/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word to PDF Tutorial – Convert DOCX to PDF in C#
 
 เคยสงสัยไหมว่าจะทำ **Word to PDF tutorial** ให้เป็นโค้ดที่ทำงานได้อย่างไร? บางทีคุณอาจมีไฟล์ *.docx* จำนวนมากและต้องการแปลงเป็น PDF, หรือคุณกำลังตามหาข้อกำหนดที่ทำให้รูปแบบลอยอยู่เป็น inline. สรุปคือคุณต้องการวิธีที่เชื่อถือได้ในการ **convert docx to pdf** โดยไม่ต้องหัวล้าน.
@@ -225,8 +221,3 @@ namespace WordToPdfDemo
 จากนี้คุณสามารถทดลองเพิ่มวอเตอร์มาร์ค, เข้ารหัส PDF, หรือรวมการแปลงเข้าไปใน Web API. ความเป็นไปได้ไม่มีที่สิ้นสุด, และเพราะโค้ดเป็นแบบ self‑contained, คุณสามารถนำไปใช้ในโปรเจกต์ .NET ใดก็ได้ทันที
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นด้านล่างหรือสำรวจหัวข้อที่เกี่ยวข้องเช่น **how to convert docx** ในฟังก์ชันคลาวด์, หรือ **save word as pdf** ด้วยไลบรารีอื่นเช่น Open XML SDK. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nagłówek i stopkę
 
 ## Wstęp
@@ -196,15 +190,3 @@ Pełną dokumentację można znaleźć na stronie [Strona dokumentacji API Aspos
 ### Czy jest dostępne wsparcie dla Aspose.Words?
 
 Tak, Aspose oferuje wsparcie poprzez swoje [forum wsparcia](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

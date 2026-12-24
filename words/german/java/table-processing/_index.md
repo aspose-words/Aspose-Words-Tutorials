@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenverarbeitung leicht gemacht
-
 
 Aspose.Words für Java bietet umfassende APIs für die Tabellenverarbeitung, mit denen Entwickler Tabellen in Word-Dokumenten effizient erstellen, bearbeiten und formatieren können. Mit Aspose.Words können Entwickler problemlos Zeilen und Spalten hinzufügen oder entfernen, Zellen zusammenführen und teilen, Zelleneigenschaften festlegen und Tabellen mithilfe von Seriendruck dynamisch mit Daten füllen.
 
@@ -29,7 +22,6 @@ Hier sind einige der Vorteile der Verwendung von Aspose.Words für Java zur Tabe
 * Einfach zu verwendende APIs
 * Unterstützung für eine Vielzahl von Dokumentformaten
 * Hohe Leistung und Skalierbarkeit
-
 
 ## Tutorials zur Tabellenverarbeitung
 
@@ -47,13 +39,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java Tabellen und Zeilen in Dokument
 Meistern Sie die Kunst der Tabellenformatierung in Dokumenten mit Aspose.Words für Java. Entdecken Sie Schritt-für-Schritt-Anleitungen und Quellcodebeispiele für präzise Tabellenformatierung.
 ### [Inhaltsverzeichnisgenerierung](./table-contents-generation/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java dynamische Inhaltsverzeichnisse erstellen. Meistern Sie die Inhaltsverzeichnisgenerierung mit Schritt-für-Schritt-Anleitung und Quellcodebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

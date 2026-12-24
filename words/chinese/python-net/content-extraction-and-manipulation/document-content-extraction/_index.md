@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文档中高效内容提取
-
 
 ## 介绍
 
@@ -122,14 +115,3 @@ for section in doc.sections:
 ### 在哪里可以找到有关 Aspose.Words for Python 的更多信息？
 
 如需全面的文档和参考资料，请访问 [这里](https://reference。aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

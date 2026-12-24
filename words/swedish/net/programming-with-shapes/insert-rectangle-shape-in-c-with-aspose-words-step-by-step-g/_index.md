@@ -64,10 +64,6 @@ title: Infoga rektangel‑form i C# med Aspose.Words – steg‑för‑steg‑gu
 url: /sv/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga rektangelform i C# med Aspose.Words – steg‑för‑steg guide
 
 Om du behöver **infoga rektangelform** i ett Word‑dokument från C#, visar den här guiden exakt hur du gör det. Du kommer att se hur du anger fyllningsfärgen, döljer formen så att den inte visas i den slutliga layouten, och sparar filen—allt med bara några rader kod.
@@ -275,8 +271,3 @@ Känn dig fri att anpassa koden till ditt eget projekt, och låt oss veta i komm
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

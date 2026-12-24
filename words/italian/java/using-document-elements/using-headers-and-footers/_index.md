@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di intestazioni e piè di pagina in Aspose.Words per Java
-
 
 In questa guida completa, ti guideremo attraverso il processo di utilizzo di intestazioni e piè di pagina in Aspose.Words per Java. Intestazioni e piè di pagina sono elementi essenziali nella formattazione dei documenti e Aspose.Words offre potenti strumenti per crearli e personalizzarli in base alle tue esigenze.
 
@@ -235,14 +228,3 @@ Sì, puoi usare `PageSetup.OddAndEvenPagesHeaderFooter` per specificare intestaz
 
 ### 5. Come posso iniziare a usare Aspose.Words per Java?
 Per iniziare, visita il [Documentazione Java di Aspose.Words](https://reference.aspose.com/words/java/) per una guida completa sull'utilizzo dell'API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

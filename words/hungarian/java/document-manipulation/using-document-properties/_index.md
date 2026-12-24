@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtulajdonságok használata az Aspose.Words Java-ban
-
 
 ## Bevezetés a dokumentum tulajdonságaiba
 
@@ -171,14 +164,3 @@ A dokumentumon belüli tartalomra való hivatkozás lehetővé teszi dinamikus h
 ### Hogyan tudok különböző mértékegységek között váltani az Aspose.Words for Java programban?
 
 Az Aspose.Words for Java programban a következőképpen válthat a mértékegységek között: `ConvertUtil` osztály. Metódusokat biztosít olyan mértékegységek átváltoztatására, mint a hüvelyk pontokká, a pontok centiméterekké és egyebek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hur man sparar Word som PDF – Komplett Aspose.Words-guide
 url: /sv/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Word som PDF – Komplett Aspose.Words‑guide
 
 Har du någonsin undrat **hur man sparar Word som PDF** utan att kämpa med krångliga tredjepartsverktyg? Du är inte ensam. Många utvecklare fastnar när de behöver ett pålitligt, programmerbart sätt att omvandla en `.docx`‑fil till en polerad PDF, särskilt när källdokumentet innehåller flytande former eller komplexa layouter.
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

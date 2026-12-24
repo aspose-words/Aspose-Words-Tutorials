@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control de contenido del cuadro combinado
 
 ## Introducción
@@ -122,14 +116,3 @@ Además de los cuadros combinados, puede crear controles de entrada de texto, ca
 
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Words para .NET?
 Para obtener documentación detallada, visite el sitio [Documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

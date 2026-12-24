@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 서식 수정
 
 ## 소개
@@ -123,14 +117,3 @@ Aspose.Words for .NET은 C#과 같은 .NET 언어용으로 설계되었지만 �
 
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 전체 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

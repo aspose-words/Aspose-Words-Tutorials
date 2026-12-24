@@ -24,10 +24,6 @@ title: 'Параметры сохранения PDF: конвертироват�
 url: /ru/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Конвертация DOCX в PDF и экспорт фигур как встроенных тегов
 
 Когда‑нибудь задавались вопросом, как **pdf save options** могут помочь вам **convert docx to pdf**, сохраняя плавающие фигуры в порядке? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их документы Word содержат изображения, текстовые поля или графические объекты, которые перемещаются после конвертации.  
@@ -184,8 +180,3 @@ Give it a try, tweak the options to suit your project, and let the library do th
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

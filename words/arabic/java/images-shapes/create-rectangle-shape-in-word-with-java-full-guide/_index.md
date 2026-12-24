@@ -22,12 +22,6 @@ title: إنشاء شكل مستطيل في Word باستخدام Java – دلي
 url: /ar/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء شكل مستطيل** في مستند Word لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—فالعديد من المطورين يواجهون هذا التحدي عندما يحاولون رسم رسومات برمجيًا في Word للمرة الأولى. الخبر السار؟ مع Aspose.Words for Java يمكنك وضع مستطيل على صفحة، إضافة ظل جميل، وحفظ الملف في ثوانٍ. في هذا الدرس سنستعرض بالضبط **كيفية إضافة الظل**، **تعيين لون الظل**، و**إنشاء مستند Word** من الصفر.  
@@ -213,8 +207,3 @@ private static void applyStandardShadow(Shape shape) {
 * **كيفية تعيين لون الظل** لتشغيل النصوص – يمنح العناوين ارتقاءً طفيفًا.
 * **إنشاء مستند Word** مع جداول وصور – دمج الأشكال مع محتويات أخرى.
 * **كيفية إنشاء شكل** رسوم متحركة باستخدام الأدوات المدمجة في Word
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

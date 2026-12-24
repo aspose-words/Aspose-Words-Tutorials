@@ -53,10 +53,6 @@ title: जावा में आयताकार आकार जोड़े
 url: /hi/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में आयत आकार जोड़ें और आकारों को समूहित करें
 
 यदि आपको Java के साथ Word दस्तावेज़ में **आयत आकार** जोड़ना है, तो यह गाइड आपको सटीक चरणों के माध्यम से ले जाता है। आप यह भी सीखेंगे कि **आकार का आकार सेट करें**, **कई आकारों को समूहित करें**, और **आकार को समूह में जोड़ें** बिना IDE छोड़े।
@@ -240,8 +236,3 @@ public class ShapeDemo {
 - [Java में आयत आकार डालें – समूह बनाएं और स्थिति निर्धारित करें](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में समूह आकार के भीतर दीर्घवृत्त और आयत आकार कैसे बनाएं और डालें](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Java का उपयोग करके Word दस्तावेज़ में आयत आकार बनाएं](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

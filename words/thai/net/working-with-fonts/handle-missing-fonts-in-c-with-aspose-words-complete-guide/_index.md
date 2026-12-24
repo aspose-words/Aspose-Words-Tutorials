@@ -23,10 +23,6 @@ title: จัดการฟอนต์ที่หายไปใน C# ด้
 url: /th/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการฟอนต์ที่หายไปใน C# ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จัดการฟอนต์ที่หายไป** ขณะโหลดเอกสาร Word ใน C# แล้วสงสัยว่าทำไมผลลัพธ์ถึงดูแปลกไหม? คุณไม่ได้เป็นคนเดียว เมื่อไฟล์ต้นฉบับอ้างอิงฟอนต์ที่ไม่ได้ติดตั้งบนเครื่อง Aspose.Words จะทำการแทนที่โดยเงียบ ๆ ซึ่งอาจทำให้การจัดวางหรือแบรนด์ของคุณเสียหาย  
@@ -223,8 +219,3 @@ static void Main()
 ต่อจากนี้คุณอาจสำรวจ **การฝังฟอนต์ที่หายไป** (`FontSettings.SubstitutionSettings`) หรือ **การดาวน์โหลดอัตโนมัติจากเซิร์ฟเวอร์ฟอนต์ขององค์กร**—ซึ่งเป็นการต่อยอดจากแพทเทิร์นที่เราสร้างไว้
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **Aspose.Words font warning**, **C# LoadOptions**, หรือ **การโหลดเอกสารที่มีฟอนต์หายไป**? แสดงความคิดเห็นได้เลย และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

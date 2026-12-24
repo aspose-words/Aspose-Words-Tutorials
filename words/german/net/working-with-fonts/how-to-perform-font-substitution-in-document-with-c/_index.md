@@ -37,10 +37,6 @@ title: Wie man in einem Dokument mit C# Schriftarten ersetzt
 url: /de/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftart‑Ersetzung im Dokument – vollständiges C#‑Tutorial
 
 Wenn Sie **font substitution in document** benötigen, um alte chinesische Dateien korrekt darzustellen, zeigt Ihnen dieser Leitfaden genau, wie Sie das tun. Durch die Konfiguration der richtigen Textkodierung und den Austausch einer veralteten Schriftart gegen eine moderne stellen Sie sicher, dass das endgültige DOCX wie beabsichtigt angezeigt wird.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Warnungen zur Schriftart‑Ersetzung protokollieren – Vollständige Aspose.Words‑Anleitung](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Laden mit Kodierung in Word‑Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

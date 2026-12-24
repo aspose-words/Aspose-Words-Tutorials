@@ -7,12 +7,7 @@ weight: 14
 url: /nl/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voetnoten en eindnoten in Word-documenten verkennen
-
 
 Voetnoten en eindnoten zijn essentiële elementen in Word-documenten waarmee u aanvullende informatie of referenties kunt verstrekken zonder de hoofdstroom van uw inhoud te verstoren. Deze tools worden vaak gebruikt in academisch, professioneel en zelfs creatief schrijven om de helderheid en geloofwaardigheid van uw werk te verbeteren. In deze gids onderzoeken we hoe u voetnoten en eindnoten effectief kunt gebruiken in uw Word-documenten met behulp van de Aspose.Words voor Python API.
 
@@ -113,9 +108,3 @@ U kunt de volgorde van voetnoten en eindnoten programmatisch wijzigen door de in
 ### Kan ik voetnoten omzetten in eindnoten?
 
 Ja, u kunt voetnoten omzetten in eindnoten met Aspose.Words voor Python door de voetnoot te verwijderen en een bijbehorende eindnoot te maken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

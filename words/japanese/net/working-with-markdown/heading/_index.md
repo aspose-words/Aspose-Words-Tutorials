@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 見出し
 
 ## 導入
@@ -99,14 +93,3 @@ builder.Writeln("Details");
 ### さらに詳しいドキュメントやサポートはどこで入手できますか?
 
 詳細なドキュメントについては、 [ここ](https://reference.aspose.com/words/net/)サポートについては、 [フォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký dòng chữ ký hiện có trong tài liệu Word
 
 ## Giới thiệu
@@ -115,14 +109,3 @@ Bạn có thể mua chứng chỉ số từ nhiều nhà cung cấp trực tuy�
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu mở rộng [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

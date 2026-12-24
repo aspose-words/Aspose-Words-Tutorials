@@ -50,10 +50,6 @@ title: DOCX Nasıl Kurtarılır, Aspose ile Markdown ve PDF'ye Dönüştürülü
 url: /tr/python/document-conversion/how-to-recover-docx-convert-to-markdown-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Kurtarma, Markdown ve PDF'ye Dönüştürme Aspose ile
 
 Açılmayı reddeden **docx'i nasıl kurtarılır** dosyalarını hiç merak ettiniz mi? Belki yarı‑kaydedilmiş bir raporunuz ya da bir aktarım sırasında bozulmuş bir belgeniz vardır. Benim deneyimime göre en zahmetsiz yol, Aspose.Words gibi sağlam bir kütüphanenin ağır işleri halletmesine izin vermek, ardından temiz belgeyi gerçekten ihtiyacınız olan formatlara yönlendirmektir—sürüm‑kontrolü yapılan notlar için Markdown ve dağıtım için erişilebilir bir PDF.
@@ -239,8 +235,3 @@ Artık Markdown'ı bir statik site jeneratörüne besleyebilir veya PDF'yi eriş
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [docx'i markdown'a dönüştür – LaTeX ile Matematik Denklemlerini Dışa Aktarma Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

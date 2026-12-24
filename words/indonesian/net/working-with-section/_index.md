@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Bagian
 
 Pemrosesan Kata dengan bagian-bagian menawarkan sumber daya yang berharga bagi pengembang yang ingin menguasai Pemrosesan Kata dengan bagian-bagian dalam dokumen Word. Tutorial ini menyediakan petunjuk langkah demi langkah, contoh kode, dan penjelasan langkah demi langkah untuk membantu Anda memahami dan menggunakan fitur-fitur terkait bagian di Aspose.Words secara efektif.
@@ -36,14 +30,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Hapus Konten Bagian](./delete-section-content/) | Pelajari cara menghapus konten bagian dalam dokumen Word menggunakan Aspose.Words untuk .NET. Panduan langkah demi langkah ini memastikan manajemen dokumen yang efisien. Bahasa Indonesia:
 | [Ubah Pengaturan Halaman Word Di Semua Bagian](./modify-page-setup-in-all-sections/) Dalam tutorial ini, pelajari cara mengubah pengaturan halaman kata di semua bagian dokumen Word dengan Aspose.Words untuk .NET. Bahasa Indonesia:
 | [Akses Bagian Berdasarkan Indeks](./sections-access-by-index/) | Pelajari cara mengakses dan memanipulasi bagian-bagian dalam dokumen Word menggunakan Aspose.Words untuk .NET. Panduan langkah demi langkah ini memastikan manajemen dokumen yang efisien. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

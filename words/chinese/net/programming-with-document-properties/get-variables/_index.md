@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取变量
 
 ## 介绍
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 把这一步想象成翻阅书籍并记下所有重要笔记。我们正在浏览文档，提取键值对，并将它们存储在字符串中以便稍后显示。
 
 ## 结论
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### 在哪里可以找到更多示例和文档？
 查看 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 了解更多示例和详细指南。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

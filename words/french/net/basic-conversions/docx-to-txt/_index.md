@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Docx en Txt
 
 ## Introduction
@@ -105,16 +99,3 @@ Oui, Aspose.Words pour .NET prend en charge la conversion de fichiers DOCX en di
 ### Où puis-je trouver plus de tutoriels et d'assistance pour Aspose.Words pour .NET ?
 
 Vous pouvez trouver plus de tutoriels sur le [Documentation Aspose](https://reference.aspose.com/words/net/), et pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

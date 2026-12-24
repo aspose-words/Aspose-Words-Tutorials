@@ -27,10 +27,6 @@ title: แปลง DOCX เป็น PDF ด้วย Aspose.Words – คู�
 url: /th/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น PDF ด้วย Aspose.Words – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแปลง **DOCX เป็น PDF** อย่างไรโดยไม่ต้องต่อสู้กับปัญหาเลย์เอาต์ที่ยุ่งยาก? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง **บันทึก Word เป็น PDF** แล้วผลลัพธ์ไม่เหมือนต้นฉบับเลย โดยเฉพาะเมื่อมีภาพลอยอยู่  
@@ -207,8 +203,3 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

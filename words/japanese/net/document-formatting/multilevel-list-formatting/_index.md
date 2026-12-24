@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書における多階層リストの書式設定
 
 ## 導入
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### PDF などの他のドキュメント形式で複数レベルのリストを作成できますか?
 はい、Aspose.Words は書式を維持しながら、PDF を含むさまざまな形式でのドキュメントの保存をサポートしています。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /cs/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # neporušitelná mezera java: Mistrovství řídicích znaků s Aspose.Words pro Java
 
 ## Úvod
@@ -238,11 +232,3 @@ A: Navštivte dokumentaci Aspose.Words a oficiální referenci API pro další �
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Terenkripsi Dalam Dokumen Word
 
 ## Perkenalan
@@ -78,15 +72,3 @@ Ya, Aspose.Words menyediakan berbagai opsi untuk mengenkripsi dokumen, termasuk 
 
 ### Apakah ada batasan ukuran dokumen yang dapat dienkripsi?
 Tidak, Aspose.Words dapat menangani dokumen berukuran apa pun, tergantung pada keterbatasan memori sistem Anda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

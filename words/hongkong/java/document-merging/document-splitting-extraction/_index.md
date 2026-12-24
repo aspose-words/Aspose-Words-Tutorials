@@ -7,12 +7,7 @@ weight: 14
 url: /zh-hant/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔拆分和提取
-
 
 ## 介紹
 
@@ -117,9 +112,3 @@ Aspose.Words for Java 支援多種文件格式，包括 DOC、DOCX、RTF、PDF �
 ### 在哪裡可以存取 Aspose.Words for Java 的文檔？
 
 您可以找到 Aspose.Words for Java 的文檔[這裡](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

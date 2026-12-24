@@ -64,10 +64,6 @@ title: C#로 docx를 markdown으로 변환하기 – 완전 가이드
 url: /ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 docx를 markdown으로 변환 – 완전 가이드
 
 머리카락을 뽑지 않고 **convert docx to markdown** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—정적 사이트 생성기, 문서 파이프라인, 혹은 빠른 미리보기 등—에서 Word 파일을 깔끔한 Markdown으로 바꾸면서 모든 이미지를 제자리에 유지해야 할 때가 있습니다.
@@ -257,16 +253,9 @@ class Program
 
 특별히 공유하고 싶은 팁이 있나요? 댓글로 알려 주세요, 그리고 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

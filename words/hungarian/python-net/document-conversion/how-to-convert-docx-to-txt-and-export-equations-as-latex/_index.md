@@ -36,10 +36,6 @@ title: Hogyan konvertáljuk a docx-et txt-re, és exportáljuk a képleteket LaT
 url: /hu/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et txt-be és exportáljuk az egyenleteket LaTeX-ként
 
 Ha **docx-et txt-be kell konvertálni** és minden egyenletet LaTeX formátumban megőrizni, ez az útmutató végigvezet a teljes folyamaton. Megtanulja, hogyan **vonja ki a szöveget a Word-ből**, hogyan állítsa be a mentési opciókat, és végül hogyan **mentse a Word dokumentumot txt‑ként** tiszta LaTeX jelöléssel.
@@ -207,8 +203,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [docx konvertálása txt-be és egyenletek exportálása Word‑ből LaTeX‑ként – Teljes útmutató](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx mentése txt‑ként – Word Math exportálása LaTeX‑be Python‑nal](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx mentése txt‑ként – Teljes útmutató a Word egyenletek exportálásához](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

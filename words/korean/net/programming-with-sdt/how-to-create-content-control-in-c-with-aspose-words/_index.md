@@ -55,10 +55,6 @@ title: C#와 Aspose.Words로 콘텐츠 컨트롤 만드는 방법
 url: /ko/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words로 콘텐츠 컨트롤 만들기
 
 Word 문서에 **콘텐츠 컨트롤을 프로그래밍 방식으로 만드는 방법**이 필요하다면, 이 가이드가 정확히 그 과정을 보여줍니다. SDT를 추가하고, 플레이스홀더를 설정하고, 기본 텍스트를 작성하며, 일반 텍스트 컨트롤을 삽입하는 방법을 Aspose.Words for .NET을 사용해 단계별로 확인할 수 있습니다.
@@ -223,8 +219,3 @@ Happy coding!
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

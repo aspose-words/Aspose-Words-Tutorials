@@ -25,10 +25,6 @@ title: Сохранить Word в PDF на C# – Полное руковод�
 url: /ru/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **save Word as PDF** из .NET приложения, но вы не знали, как сохранить плавающие изображения на своих местах? Вы не одиноки. Многие разработчики сталкиваются с проблемой при конвертации DOCX, содержащего изображения, текстовые блоки или диаграммы — эти элементы либо исчезают, либо смещаются на новую страницу.  
@@ -211,8 +207,3 @@ A: Оберните вышеописанную логику в цикл `foreach
 Далее вы можете исследовать **convert word pdf c#** для других форматов вывода (HTML, XPS) или углубиться в продвинутые возможности PDF, такие как цифровые подписи. Возможности безграничны, а основной шаблон остаётся тем же: загрузка → настройка → сохранение.  
 
 Есть свой вариант, которым хотите поделиться? Оставьте комментарий или откройте Pull Request в GitHub‑gist, ссылка на который ниже. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

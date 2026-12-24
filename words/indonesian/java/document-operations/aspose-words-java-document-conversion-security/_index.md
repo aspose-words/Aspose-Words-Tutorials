@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Konversi dan Keamanan Dokumen dengan Aspose.Words Java
 
 ## Perkenalan
@@ -206,13 +199,3 @@ A: Pastikan Anda telah mengatur kata sandi menggunakan `saveOptions.setPassword(
 
 **T: Bagaimana cara memecahkan masalah pemuatan untuk dokumen terenkripsi?**
 A: Pastikan kata sandi yang benar digunakan saat memuat dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

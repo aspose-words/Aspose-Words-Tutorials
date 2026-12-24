@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # لا تحفظ صورة نقطية
 
 ## مقدمة
@@ -103,15 +97,3 @@ Aspose.Words for .NET هي مكتبة قوية لإنشاء وتحرير وتح�
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.Words لـ .NET؟
 يمكنك شراء ترخيص من [متجر أسبوس](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

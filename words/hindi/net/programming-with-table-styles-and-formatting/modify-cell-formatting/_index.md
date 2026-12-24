@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल स्वरूपण संशोधित करें
 
 ## परिचय
@@ -123,14 +117,3 @@ Aspose.Words for .NET को C# जैसी .NET भाषाओं के ल�
 
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप सम्पूर्ण दस्तावेज यहाँ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

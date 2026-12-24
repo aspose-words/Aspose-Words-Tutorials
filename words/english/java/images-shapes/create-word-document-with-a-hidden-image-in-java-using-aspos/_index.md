@@ -33,10 +33,6 @@ title: Create word document with a hidden image in Java using Aspose.Words
 url: /java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document with a hidden image in Java using Aspose.Words
 
 If you need to **create word document** programmatically, Aspose.Words for Java makes it straightforward. This tutorial shows **how to hide image**, **add image word**, and **insert hidden picture** in a single document while keeping the layout clean.
@@ -172,17 +168,10 @@ These extensions let you build sophisticated document generation pipelines while
 
 *You now know how to create a Word document, add an image, and hide that image using Aspose.Words for Java. Experiment by inserting multiple hidden pictures, toggling their visibility, or integrating the technique into a larger reporting system.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

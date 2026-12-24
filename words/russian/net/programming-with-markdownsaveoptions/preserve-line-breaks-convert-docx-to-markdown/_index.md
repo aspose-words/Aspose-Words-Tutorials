@@ -23,10 +23,6 @@ title: 'Сохранять разрывы строк: конвертироват
 url: /ru/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение разрывов строк: Конвертация DOCX в Markdown
 
 Когда‑то вам нужно было **сохранить разрывы строк** при конвертации файла DOCX в Markdown? Это распространённая проблема — ваш красивый документ Word превращается в сплошной блок текста, а намеренно вставленные пустые строки исчезают. Хорошая новость? Вы можете сохранить каждый разрыв строки, даже пустые абзацы, используя несколько простых настроек.
@@ -222,8 +218,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## Распространённые ошибки и профессиональные советы
 
 - **Ошибка:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

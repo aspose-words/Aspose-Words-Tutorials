@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga Html i Word-dokument
 
 ## Introduktion
@@ -116,14 +110,3 @@ Du kan börja med en [gratis provperiod](https://releases.aspose.com/) eller få
 
 ### Var kan jag hitta fler handledningar och exempel?  
 De [dokumentation](https://reference.aspose.com/words/net/) och [supportforum](https://forum.aspose.com/c/words/8) är bra ställen att börja för mer detaljerade guider och stöd från communityt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: C# kullanarak Word'de ActiveX komut düğmesi nasıl oluşturulur
 url: /tr/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de C# Kullanarak ActiveX Komut Düğmesi Oluşturma
 
 Bir Word dosyası içinde **ActiveX command button** oluşturmanız gerekiyorsa, bu rehber size tam adımları gösterir. Aspose.Words for .NET kullanarak düğmeyi tamamen C# kodundan ekleyebilir, konumlandırabilir ve yapılandırabilirsiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

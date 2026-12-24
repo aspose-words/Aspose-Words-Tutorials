@@ -38,10 +38,6 @@ title: Hogyan formázzuk a sorozatokat egy Word vonaldiagramban C#‑val
 url: /hu/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk a sorozatokat egy Word vonaldiagrammban C#-al
 
 Ha **hogyan formázzuk a sorozatokat** egy Word vonaldiagrammban, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan **hozzunk létre egy Word dokumentumot**, **szúrjunk be vonaldiagramot**, és **alkalmazzunk egyedi számformátumot** az Y‑értékekre – mindezt az Aspose.Words for .NET segítségével.
@@ -182,8 +178,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

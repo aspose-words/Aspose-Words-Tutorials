@@ -34,10 +34,6 @@ title: C# का उपयोग करके Word में आकार को
 url: /hi/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Word में Shape को छुपाने का तरीका – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको Microsoft Word फ़ाइल के भीतर **shape को छुपाने** की आवश्यकता है, तो यह गाइड आपको C# में सटीक चरण दिखाता है। आप देखेंगे कि Word दस्तावेज़ को कैसे लोड करें, पहला shape कैसे खोजें, उसकी Hidden प्रॉपर्टी सेट करें, और अपडेटेड फ़ाइल को सहेजें—सभी एक ही चलाने योग्य उदाहरण के साथ।
@@ -206,8 +202,3 @@ Happy coding!
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगा सकें।
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

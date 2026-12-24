@@ -59,10 +59,6 @@ title: 在 Java 中將 DOCX 轉換為 Markdown 時以 base64 嵌入圖像
 url: /zh-hant/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 DOCX 轉換為 Markdown 時將圖像嵌入為 Base64
 
 是否曾在將 Word DOCX 檔案轉換為 Markdown 時需要 **embed images as base64**？您並非唯一遇到此問題的人。許多開發者在生成的 Markdown 參照外部圖像檔案時卡住，導致靜態網站生成器或文件管道的可移植性受損。
@@ -292,11 +288,3 @@ A: 提升 JVM 堆積大小（`-Xmx4g`）或將來源文件拆分為多個段落�
 - [如何在轉換 Docx 時將圖像嵌入 Markdown](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [在將 Docx 轉換為 Markdown 時上傳圖像至 CDN 完整版](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [將 Docx 轉換為 Markdown 並匯出數學方程式為 LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

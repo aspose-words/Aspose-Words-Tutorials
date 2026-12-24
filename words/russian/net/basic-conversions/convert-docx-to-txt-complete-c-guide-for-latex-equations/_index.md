@@ -50,10 +50,6 @@ title: Конвертировать DOCX в TXT – Полное руковод�
 url: /ru/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация DOCX в TXT – Полное руководство C# по уравнениям LaTeX
 
 Когда‑нибудь вам нужно было **convert DOCX to TXT**, но вы боялись потерять эти изящные уравнения? Вы не одиноки. Во многих бизнес‑отчетах или академических работах уравнения являются сердцем документа, а вывод в виде простого текста часто требуется для последующей обработки.  
@@ -219,8 +215,3 @@ public class DocxToTxtConverter
 
 - [Сохранить docx как txt — экспортировать Word Math в LaTeX с C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Сохранить документ как TXT — полное руководство C# по конвертации DOCX в обычный текст](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

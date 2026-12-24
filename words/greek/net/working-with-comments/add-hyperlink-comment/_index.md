@@ -78,23 +78,11 @@ og_description: Μάθετε πώς να ενσωματώσετε έναν κλ�
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε ένα comment με κλικ‑σύνδεσμο σε ένα έγγραφο Word και να το εξάγετε ως PDF annotation χρησιμοποιώντας Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Hyperlink Comment και εξαγωγή ως PDF Annotation χρησιμοποιώντας Aspose.Words
 Σε αυτόν τον οδηγό θα δείτε πώς να δημιουργήσετε ένα έγγραφο Word, να εισάγετε ένα comment που περιέχει έναν κλικ‑σύνδεσμο προς έναν εξωτερικό ιστότοπο, να διαμορφώσετε αυτό το comment ώστε να εμφανίζεται ως σημείωση PDF, να εξάγετε το έγγραφο σε PDF και να επαληθεύσετε το παραγόμενο αρχείο PDF. Ο κώδικας βήμα‑βήμα σας επιτρέπει να προσθέσετε πλούσια, ενεργοποιημένα με συνδέσμους comments και να τα διατηρήσετε κατά τη μετατροπή σε PDF, καθιστώντας εύκολο το μοίρασμα διαδραστικών σημειώσεων με τους αναγνώστες.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Ναι—κάθε `Comment` που προσθέτετε σε μια παρά�
 
 **Q: Πώς μπορώ να επαληθεύσω ότι ο σύνδεσμος μέσα στο comment λειτουργεί πραγματικά μετά τη δημιουργία του PDF;**  
 A: Ανοίξτε το παραγόμενο PDF, εντοπίστε την annotation του comment (συνήθως εμφανίζεται ως εικονίδιο σημείωσης), κάντε κλικ σε αυτήν για να εμφανιστεί το κείμενο του comment και, στη συνέχεια, κάντε κλικ στον μπλε υπογραμμισμένο σύνδεσμο· θα πρέπει να ανοίξει το URL προορισμού σε έναν φυλλομετρητή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

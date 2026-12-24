@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hóa từ
 
 ## Hướng dẫn tự động hóa Word bằng Aspose.Words cho Python
@@ -41,13 +35,3 @@ Hướng dẫn tự động phát hiện và sửa lỗi ngữ pháp trong tài 
 
 ### [Tạo tài liệu Word trống với hình dạng có bóng trong Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Tạo tài liệu Word trống và chèn hình dạng có hiệu ứng bóng bằng Aspose.Words cho Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Word dokumentum létrehozása programozottan – tartalomvezérlő és he
 url: /hu/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása programból – tartalomvezérlő és helyőrző hozzáadása
 
 Ha **programból szeretnél Word dokumentumot létrehozni**, ez a bemutató egy komplett, azonnal futtatható megoldást mutat be. Megmutatja, hogyan **adj hozzá tartalomvezérlőt a Word-hez**, hogyan adj neki értelmes címet, és hogyan **állíts be helyőrző szöveget a Word-ben**, hogy a végfelhasználók később adatot tölthessenek be.
@@ -230,8 +226,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Word dokumentum létrehozása táblázattal az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

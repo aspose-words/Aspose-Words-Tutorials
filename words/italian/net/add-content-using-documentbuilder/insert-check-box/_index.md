@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un campo modulo casella di controllo a un documento Word con Aspose.Words
 Questo tutorial mostra come creare un nuovo documento Word e utilizzare DocumentBuilder di Aspose.Words for .NET per inserire un campo modulo casella di controllo. Seguendo i passaggi, vedrai il codice esatto necessario per aggiungere l'elemento interattivo e poi salvare il documento su un file. È un modo rapido per creare programmaticamente file Word con moduli semplici.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Carica prima il documento (ad es., `Document doc = new Document(\"Existing.do
 
 **Q: Come posso leggere lo stato della casella di controllo inserita dopo che il documento è stato salvato?**
 A: Recupera il campo modulo tramite `doc.Range.FormFields[\"CheckBox\"]` e controlla la sua proprietà `Checked` per vedere se era selezionata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

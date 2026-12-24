@@ -30,10 +30,6 @@ title: Python에서 Aspose를 사용하여 문법 교정을 자동화하는 방�
 url: /ko/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Python에서 문법 교정을 자동화하는 방법
 
 Word를 직접 열지 않고 문서를 정리하는 방법을 **how to use aspose**가 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 “프로그래밍 방식으로 문법 검사를 실행하고 AI가 실수를 수정하도록 할 수 있는 방법이 있을까?” 라는 질문을 끊임없이 합니다. 좋은 소식은 Aspose.Words for Python을 OpenAI 모델과 결합하면 바로 그 작업을 수행할 수 있다는 점입니다.  
@@ -224,16 +220,9 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 우리는 **how to use aspose**를 활용해 전체 문법 교정 과정을 수행하는 방법을 다루었습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 소개한 기술을 확장하는 데 도움이 되는 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

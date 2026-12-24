@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Směr textu dokumentu
 
 ## Zavedení
@@ -114,14 +108,3 @@ U dokumentů se smíšenými textovými pokyny může být nutné formátování
 ### Kde najdu více informací o Aspose.Words pro .NET?
 
 Pro více informací se podívejte na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/)Můžete si také prohlédnout další zdroje, jako například [Odkaz ke stažení](https://releases.aspose.com/words/net/), [Nakoupit](https://purchase.aspose.com/buy), [Bezplatná zkušební verze](https://releases.aspose.com/), [Dočasná licence](https://purchase.aspose.com/temporary-license/)a [Podpora](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

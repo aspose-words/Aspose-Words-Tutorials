@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการใช้รูปแบบปลายทาง
 
 ## การแนะนำ
@@ -100,15 +94,3 @@ ImportFormatOptions ช่วยให้คุณระบุวิธีกา
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Words ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8)ซึ่งคุณสามารถถามคำถามและรับความช่วยเหลือจากชุมชนและนักพัฒนา Aspose ได้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

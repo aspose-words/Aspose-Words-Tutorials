@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-macro's van een Word-document wijzigen
 
 ## Invoering
@@ -138,14 +132,3 @@ Als u een Word-document met VBA-macro's opslaat zonder deze in te schakelen, wor
 
 ### Waar kan ik Aspose.Words voor .NET kopen?  
 U kunt Aspose.Words voor .NET kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

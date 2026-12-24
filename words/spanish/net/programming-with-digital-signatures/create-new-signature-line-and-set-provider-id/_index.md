@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una nueva línea de firma y establecer el ID del proveedor
 
 ## Introducción
@@ -151,14 +145,3 @@ Sí, Aspose.Words para .NET es compatible con .NET Core, lo que lo hace versáti
 
 ### ¿Qué tan seguras son las firmas digitales?
 Las firmas digitales creadas con Aspose.Words son altamente seguras, siempre que utilice un certificado válido y confiable.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

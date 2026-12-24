@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Bölüme Taşı
 
 ## giriiş
@@ -103,15 +97,3 @@ Destek alabilirsiniz [Aspose.Words forumu](https://forum.aspose.com/c/words/8).
 
 ### Aspose.Words for .NET'i ticari bir projede kullanabilir miyim?
 Evet, ancak bir lisans satın almanız gerekiyor [satın alma bağlantısı](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

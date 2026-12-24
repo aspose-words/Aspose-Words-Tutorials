@@ -32,10 +32,6 @@ title: Az IWarningCallback használata – Hiányzó betűtípusok felderítése
 url: /hu/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az IWarningCallback‑t – Hiányzó betűkészletek észlelése az Aspose.Words‑ban
 
 Az **IWarningCallback** használata elengedhetetlen, ha az Aspose.Words‑szal dolgozunk, és **hiányzó betűkészletek** észlelésére van szükségünk egy DOCX fájlban. Ebben az útmutatóban egy teljes, másolás‑beillesztéses példán keresztül mutatjuk be, hogyan használjuk az IWarningCallback‑t a betűkészlet‑helyettesítési figyelmeztetések elkapására, miért fontos ez, és mit tegyünk, miután rögzítettük őket.
@@ -213,14 +209,8 @@ Következő lépések, amelyeket érdemes felfedezni:
 
 Próbáld ki a saját projektedben – többé nem lesznek rejtélyes, összezavart szövegek, csak tiszta, cselekvőképes diagnosztika. Boldog kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

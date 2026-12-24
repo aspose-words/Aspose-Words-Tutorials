@@ -57,10 +57,6 @@ title: Sintesi di documenti IA in C# – guida completa
 url: /it/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riassunto di documenti AI in C# – guida completa
 
 Se hai bisogno di **ai document summarization** per un file Word, questo tutorial ti mostra come farlo in C# dall'inizio alla fine. Imparerai a **load a docx file**, configurare le opzioni di riassunto e chiamare OpenAI o Google per **summarize text openai**‑style o **summarize docx google**‑style.
@@ -254,8 +250,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

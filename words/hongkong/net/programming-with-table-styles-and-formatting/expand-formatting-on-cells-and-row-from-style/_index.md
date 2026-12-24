@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從樣式擴展單元格和行的格式
 
 ## 介紹
@@ -118,14 +112,3 @@ Aspose.Words for .NET 是一個強大的 API，使開發人員能夠以程式設
 
 ### 此方法適用於所有版本的 Aspose.Words for .NET 嗎？
 是的， `ExpandTableStylesToDirectFormatting` 此方法可在 Aspose.Words for .NET 的最新版本中使用。始終檢查 [文件](https://reference.aspose.com/words/net/) 了解最新更新。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

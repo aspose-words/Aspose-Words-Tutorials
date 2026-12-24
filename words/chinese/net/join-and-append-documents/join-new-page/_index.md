@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加入新页面
 
 ## 介绍
@@ -103,14 +97,3 @@ Aspose.Words 支持在文档中附加宏和表单字段，并在合并的文档�
 
 ### 我可以使用 Aspose.Words 在批处理中自动执行文档附加任务吗？
 Aspose.Words for .NET 允许您在批处理中自动执行文档附加任务，从而提高文档管理的效率。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

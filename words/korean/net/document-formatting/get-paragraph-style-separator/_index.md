@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 단락 스타일 구분 기호 가져오기
-
 
 ## 소개
 
@@ -108,14 +101,3 @@ using System;
 
 ### Aspose.Words를 무료로 사용할 수 있나요?
 Aspose.Words는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 또한 제공합니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 평가를 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

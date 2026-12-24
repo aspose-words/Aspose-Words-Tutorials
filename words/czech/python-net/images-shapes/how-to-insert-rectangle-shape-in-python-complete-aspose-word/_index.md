@@ -45,10 +45,6 @@ title: Jak vložit obdélníkový tvar v Pythonu – kompletní průvodce Aspose
 url: /cs/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obdélníkový tvar v Pythonu – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamýšleli **jak vložit obdélníkový tvar** do dokumentu Word pomocí Pythonu? Nejste jediní – mnoho vývojářů narazí na tento problém při automatizaci reportů nebo tvorbě šablon. Dobrou zprávou je, že Aspose.Words to dělá hračkou, a v tomto tutoriálu projdeme celý proces, od nakreslení obdélníku až po přidání elegantního vnějšího stínu.
@@ -204,14 +200,8 @@ Pokud se vám tento tutoriál líbil, dejte mu palec nahoru, sdílejte ho s kole
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

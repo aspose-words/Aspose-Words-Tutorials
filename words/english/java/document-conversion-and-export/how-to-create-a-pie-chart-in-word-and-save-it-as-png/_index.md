@@ -50,10 +50,6 @@ title: How to create a pie chart in Word and save it as PNG
 url: /java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a pie chart in Word and save it as PNG
 
 If you need to **create pie chart** objects inside a Microsoft Word file, this guide shows you exactly how to do it with Java. You’ll also learn how to **add data series** to the chart and **save chart as PNG** so the visual can be reused outside of Word.
@@ -183,17 +179,10 @@ public class PieChartGenerator {
         String outputPath = "YOUR_DIRECTORY/output.docx";
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

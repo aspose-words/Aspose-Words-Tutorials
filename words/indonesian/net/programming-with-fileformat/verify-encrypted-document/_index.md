@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Dokumen Word yang Terenkripsi
 
 ## Verifikasi Dokumen Word Terenkripsi Menggunakan Aspose.Words untuk .NET
@@ -82,14 +76,3 @@ Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

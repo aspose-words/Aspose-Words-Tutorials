@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatot körülvevő szöveg közötti távolság lekérése
 
 ## Bevezetés
@@ -104,14 +98,3 @@ Az Aspose.Words for .NET csomagot a Visual Studio NuGet csomagkezelőjén keresz
 
 ### Vannak-e korlátozások az Aspose.Words által támogatott dokumentumtípusokra vonatkozóan?
 Az Aspose.Words számos dokumentumformátumot támogat, beleértve a DOCX, DOC, PDF, HTML és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/words/net/) a támogatott formátumok teljes listájáért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Gruplandırılmış şekillerle boş Word belgesi nasıl oluşturulur
 url: /tr/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Word belgesi oluşturma ve şekilleri gruplama
 
 Eğer **boş bir Word belgesi** oluşturup içine özel grafikler eklemek istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Dikdörtgen şekil ekleme**, **birden fazla şekli gruplama** ve **gruba şekil ekleme** işlemlerini Aspose.Words for .NET kullanarak öğreneceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

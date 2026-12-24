@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie tekstu ze stylami i formatowaniem tabeli
 
 Aspose.Words for .NET Tutorials on Words Processing with Table Styles and Formatting to cenne źródło dla programistów, którzy chcą skutecznie manipulować tabelami i formatować je w dokumentach Word. Samouczki obejmują podstawowe koncepcje stylów tabel, takie jak tworzenie, modyfikowanie i usuwanie stylów tabel. Wyjaśniają również, jak stosować wstępnie zdefiniowane i niestandardowe style do tabel, a także jak formatować komórki, obramowania i inne elementy tabeli.
@@ -40,14 +34,3 @@ Te samouczki pomogą programistom opanować podstawowe techniki przetwarzania te
 | [Zdefiniuj formatowanie warunkowe](./define-conditional-formatting/) | Dowiedz się, jak definiować formatowanie warunkowe w dokumentach programu Word za pomocą Aspose.Words dla platformy .NET. Popraw atrakcyjność wizualną i czytelność swojego dokumentu dzięki naszemu przewodnikowi. |
 | [Ustaw formatowanie komórek tabeli](./set-table-cell-formatting/) | Ulepsz swoje dokumenty Word za pomocą profesjonalnego formatowania komórek tabeli przy użyciu Aspose.Words dla .NET. Ten przewodnik krok po kroku uprości Ci ten proces. |
 | [Ustaw formatowanie wierszy tabeli](./set-table-row-formatting/) | Dowiedz się, jak ustawić formatowanie wierszy tabeli w dokumentach Word za pomocą Aspose.Words dla .NET z naszym przewodnikiem. Idealne do tworzenia dobrze sformatowanych i profesjonalnych dokumentów. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

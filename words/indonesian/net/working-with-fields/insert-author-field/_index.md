@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bidang Penulis
 
 ## Perkenalan
@@ -151,14 +145,3 @@ Ya, Aspose.Words mendukung berbagai jenis bidang, termasuk tanggal, waktu, nomor
 ### Di mana saya dapat menemukan dukungan jika saya mengalami masalah?
 
 Anda dapat menemukan dukungan di forum Aspose.Words [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

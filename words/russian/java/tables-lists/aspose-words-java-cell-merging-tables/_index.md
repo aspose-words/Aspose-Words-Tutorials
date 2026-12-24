@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение вертикального и горизонтального объединения ячеек в таблицах с помощью Aspose.Words Java
 
 ## Введение
@@ -197,13 +190,3 @@ A2: Aspose.Words обрабатывает форматирование один�
 
 **В3: Существуют ли ограничения на объединение ячеек с изображениями или сложным содержимым?**
 A3: Базовый текст работает без проблем, но убедитесь, что все сложные элементы сохраняют свой формат в процессе слияния.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

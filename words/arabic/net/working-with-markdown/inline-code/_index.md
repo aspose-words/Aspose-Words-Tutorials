@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الكود المضمن
 
 ## مقدمة
@@ -121,14 +115,3 @@ builder.Writeln("Text with InlineCode style with 3 backticks");
 
 ### هل يمكنني استخدام Aspose.Words لتنسيقات المستندات الأخرى؟
 صُمم Aspose.Words خصيصًا لمستندات Word. بالنسبة للتنسيقات الأخرى، قد تحتاج إلى استخدام مكتبات مختلفة أو تحويل المستندات إلى تنسيق متوافق.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,9 +5,7 @@
 "url": "/th/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # เรียนรู้การจัดรูปแบบเอกสารด้วย Aspose.Words ใน Python
 
 ## การแนะนำ
@@ -167,7 +165,3 @@ A5: เน้นที่คำศัพท์ เช่น "การเพิ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถนำ Aspose.Words ไปใช้ใน Python เพื่อจัดการการจัดรูปแบบเอกสารได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Word'e Resim Ekle – Aspose.Words Adım Adım Kılavuzu
 url: /tr/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'e Resim Ekle – Aspose.Words Adım Adım Kılavuzu
 
 Word'e **nasıl resim eklenir** diye hiç merak ettiniz mi, dosyayı düzenli tutarken? Belki bir logoya ihtiyacınız var ve bu logo, birisi açıkça ortaya çıkarmadıkça gizli kalmalı. Bu öğreticide tam olarak bunu göstereceğiz—bir Word belgesine resim ekleme ve ardından şekli gizleyerek düzeni boğmamasını sağlama.  
@@ -204,8 +200,6 @@ Basitçe `picture.setHidden(false)` ayarlayıp tekrar kaydedin. Çalışma zaman
 
 Aşağıda, herhangi bir IDE'ye kopyalayıp yapıştırabileceğiniz, eksiksiz, bağımsız Java sınıfı yer alıyor. Tüm importları, hata yönetimini ve doğrulama adımını içerir.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
@@ -213,8 +207,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Word Belgesine Satır İçi Resim Ekle](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Word Belgesine Yüzen Resim Ekle](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekle](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

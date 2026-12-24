@@ -72,10 +72,6 @@ title: Buat File PDF/UA yang Mematuhi Standar dengan Java – Panduan Lengkap As
 url: /id/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File yang Mematuhi PDF/UA dengan Java – Panduan Lengkap Aspose.Words
 
 Pernah perlu **create pdf/ua compliant file** tetapi tidak yakin perpustakaan mana yang memberi Anda kecepatan dan dukungan aksesibilitas penuh? Anda tidak sendirian. Banyak pengembang Java menemui kendala ketika mereka menemukan bahwa ekspor PDF biasa sering melewatkan tag aksesibilitas yang diperlukan oleh PDF/UA 1.0.  
@@ -298,8 +294,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Rechteckform in Java einfügen – Formen gruppieren und positionieren
 url: /de/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Java einfügen – Formen gruppieren und positionieren
 
 Haben Sie schon einmal **eine Rechteckform** in ein Word‑Dokument einfügen müssen, während Sie Java‑Code schreiben? Sie sind nicht allein – Entwickler, die Berichte, Rechnungen oder benutzerdefinierte Vorlagen erstellen, stoßen ständig auf dieses Problem. Die gute Nachricht: Mit nur wenigen Zeilen Aspose.Words für Java können Sie **eine Rechteckform einfügen**, **die Formgröße festlegen**, **die Form positionieren** und sogar **Formen gruppieren**, sodass sie sich als Einheit bewegen.
@@ -180,16 +176,9 @@ Was kommt als Nächstes? Experimentieren Sie mit:
 
 - Text in jedes Rechteck einfügen via
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

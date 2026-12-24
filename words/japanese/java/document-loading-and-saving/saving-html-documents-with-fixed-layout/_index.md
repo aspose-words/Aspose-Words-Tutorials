@@ -9,12 +9,6 @@ url: /ja/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用した固定レイアウト HTML の保存方法
 
 このチュートリアルでは、**HTML を保存する方法** を学び、元の Word 書式を保持したまま固定レイアウトの HTML ドキュメントを作成します。**Word から HTML への変換**、**Web 表示用の Word HTML のエクスポート**、あるいは単に **HTML として文書を保存** したい場合でも、以下の手順で Aspose.Words for Java を使った全プロセスをご案内します。
@@ -113,11 +107,3 @@ A: `HtmlFixedSaveOptions` の代わりに `HtmlSaveOptions` を使用してく�
 **最終更新日:** 2025-12-27  
 **テスト環境:** Aspose.Words for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Exportujte rovnice z Wordu do LaTeXu pomocí Pythonu
 url: /cs/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat rovnice z Wordu do LaTeXu pomocí Pythonu
 
 Pokud potřebujete **exportovat rovnice z Wordu do LaTeXu**, tento tutoriál v Pythonu vám ukáže, jak to provést ve třech jednoduchých krocích. Také se naučíte, jak **uložit Word jako txt** a **převést Word math LaTeX** aniž byste opustili své vývojové prostředí.
@@ -178,8 +174,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [uložit docx jako txt – Export Word Math do LaTeXu s Pythonem](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Převést docx na txt a exportovat rovnice z Wordu do LaTeXu](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Uložit dokument jako TXT – Export Word Math do LaTeXu s Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

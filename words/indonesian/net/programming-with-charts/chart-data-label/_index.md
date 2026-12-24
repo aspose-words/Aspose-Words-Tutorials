@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Label Data Bagan
 
 ## Perkenalan
@@ -141,15 +135,3 @@ Ya, Aspose.Words untuk .NET kompatibel dengan .NET Core, .NET Standard, dan .NET
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?
 Anda dapat mengunjungi [forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan dan asistensi dari komunitas dan pakar Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

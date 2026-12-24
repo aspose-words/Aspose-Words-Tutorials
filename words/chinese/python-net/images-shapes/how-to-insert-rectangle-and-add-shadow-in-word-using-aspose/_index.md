@@ -51,10 +51,6 @@ title: 如何在 Word 中使用 Aspose 插入矩形并添加阴影
 url: /zh/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 Aspose 插入矩形并添加阴影
 
 有没有想过 **如何在不打开 UI 的情况下向 Word 文件插入矩形**？你并不孤单。许多开发者需要即时生成报告、发票或证书，而绘制一个带有精美阴影的简单矩形可以让输出看起来更专业。在本教程中，我们将逐步演示如何使用 Aspose.Words for Python 创建 Word 文档、插入矩形形状并应用真实感阴影。
@@ -220,12 +216,6 @@ print(f"Document saved to {output_path}")
 
 **问：这在 Linux 上可用吗？**
 
-
 ## 接下来你可以学习什么？
 
 - [创建 Word 文档（Java） – 添加带阴影的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

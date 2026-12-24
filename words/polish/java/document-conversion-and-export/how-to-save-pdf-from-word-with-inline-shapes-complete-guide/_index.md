@@ -49,10 +49,6 @@ title: Jak zapisać PDF z Worda z obiektami w linii – kompletny przewodnik
 url: /pl/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PDF z Worda z kształtami w linii – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zapisać PDF** z pliku Word bez utraty układu pływających obrazów? Nie jesteś jedyny. W wielu aplikacjach raportujących lub fakturujących, te pływające kształty — myśl o polach tekstowych, dymkach lub dekoracyjnych ikonach — często zostają nieprawidłowo rozmieszczone, gdy po prostu klikniesz „Zapisz jako PDF.”  
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [aspose word to pdf – Konwertuj DOCX do PDF w Javie](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [zapisz docx jako pdf z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

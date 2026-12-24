@@ -22,10 +22,6 @@ title: สร้างรูปสี่เหลี่ยมและวิธ�
 url: /th/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมและวิธีเพิ่มเงาใน C#
 
 เคยต้องการ **create rectangle shape** ในเอกสาร Word แต่ไม่แน่ใจว่าจะให้เงาที่ละเอียดอ่อนอย่างไร? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานหรือการสร้างแบรนด์ รูปสี่เหลี่ยมง่ายๆ ที่มีเงาอ่อนๆ แบบกึ่งโปร่งแสงสามารถทำให้การจัดวางดูเรียบหรูโดยไม่ต้องใช้ความพยายามมาก
@@ -160,8 +156,3 @@ rect.Left = 72; // 1 inch from the left margin
 ปรับค่า blur radius, สี, หรือความโปร่งใสได้ตามต้องการจนกว่าเงาจะดูพอดีกับภาษาการออกแบบของคุณ API มีความยืดหยุ่นและการเปลี่ยนแปลงจะเห็นได้ทันทีเมื่อคุณรันแอปคอนโซลใหม่
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้เอกสารของคุณมีมิติที่เพิ่มขึ้นเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

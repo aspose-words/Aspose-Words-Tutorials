@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट स्वरूपण
 
 ## परिचय
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.FontFormatting.docx");
 
 ### क्या .NET के लिए Aspose.Words DOCX के अलावा अन्य दस्तावेज़ स्वरूपों का समर्थन करता है?
 हां, यह पीडीएफ, एचटीएमएल, ईपीयूबी आदि सहित विभिन्न प्रारूपों का समर्थन करता है। 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

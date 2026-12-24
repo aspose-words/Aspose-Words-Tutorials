@@ -66,10 +66,6 @@ title: Hoe tekst vertalen met de Google Translate API in C# – stapsgewijze han
 url: /nl/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst te vertalen met de Google Translate API in C# – stapsgewijze gids
 
 Als je **tekst wilt vertalen** in een .NET‑applicatie, biedt de Google Cloud Translation API een betrouwbare, taal‑agnostische oplossing. In deze tutorial zie je een **Google Translate‑voorbeeld** dat een eenvoudige string vertaalt, uitbreidt naar **meerdere talen vertalen**, en de beste praktijken voor API‑sleutels en foutafhandeling volgt.
@@ -304,8 +300,3 @@ Veel plezier met coderen, en geniet van het bouwen van wereldwijd toegankelijke 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe een vertaald Word‑document op te slaan in C# met Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

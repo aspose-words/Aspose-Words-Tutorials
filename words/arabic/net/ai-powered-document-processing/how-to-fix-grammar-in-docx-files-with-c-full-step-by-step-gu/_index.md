@@ -22,10 +22,6 @@ title: كيفية إصلاح القواعد في ملفات DOCX باستخدا�
 url: /ar/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح القواعد في ملفات DOCX باستخدام C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تُصلح القواعد** في مستند Word دون فتح Word بنفسك؟ لست وحدك. العديد من المطورين يحتاجون إلى أتمتة التدقيق اللغوي للتقارير، العقود، أو الرسائل المولدة بالجملة، والقيام بذلك يدويًا يُفقد الأتمتة هدفها.  
@@ -259,8 +255,3 @@ class Program
 أصبح لديك الآن مثال شامل من البداية إلى النهاية حول **كيفية إصلاح القواعد** في ملف DOCX باستخدام C#. عبر تحميل المستند، **تشغيل مدقق القواعد**، **فحص مشكلات القواعد**، تطبيق **c# grammar correction**، وأخيرًا حفظ النتيجة، يمكنك أتمتة التدقيق اللغوي لأي تطبيق .NET.  
 
 جرّبه، عدّل نموذج AI، أو أدمج الكود في خدمة توليد مستندات أكبر—المحرّك الآلي الخاص بك جاهز. إذا واجهت أي صعوبات، اترك تعليقًا أدناه؛ برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

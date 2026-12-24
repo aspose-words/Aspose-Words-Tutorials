@@ -28,10 +28,6 @@ title: 使用 Java 建立 Word 文件 – 圖形陰影添加指南
 url: /zh-hant/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Word 文件（Java） – 為圖形新增陰影教學
 
 是否曾需要 **create word document java** 程式碼在不開啟 Microsoft Word 的情況下產生精緻的 DOCX 檔案？你並不孤單。在許多企業應用中，我們必須即時產生報告、發票或證書，而直接從 Java 產生可節省時間與授權費用。  
@@ -191,7 +187,6 @@ public class ShadowEffectDemo {
 
 ![建立 word 文件（Java）並加入陰影圖形](/images/create-word-document-java-shadow.png "create word document java example")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化本章所示技巧。每篇資源皆提供完整的可執行程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索替代實作方式。
@@ -199,8 +194,3 @@ public class ShadowEffectDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

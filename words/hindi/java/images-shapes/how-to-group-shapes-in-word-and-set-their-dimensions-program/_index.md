@@ -54,10 +54,6 @@ title: वर्ड में आकृतियों को समूहित
 url: /hi/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में शैप्स को ग्रुप करने और प्रोग्रामेटिकली उनके आयाम सेट करने का तरीका
 
 यदि आपको **Word में शैप्स को ग्रुप करने** की आवश्यकता है और उनके सटीक आकार को नियंत्रित करना है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। Aspose.Words for Java का उपयोग करके आप एक रेक्टेंगल, एक एलिप्स बना सकते हैं, उन्हें `GroupShape` में जोड़ सकते हैं, और फिर **शैप के आयाम** जैसे चौड़ाई और ऊँचाई को एक ही DOCX फ़ाइल में सेट कर सकते हैं।
@@ -221,8 +217,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

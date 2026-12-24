@@ -52,10 +52,6 @@ title: Hiányzó betűtípus helyettesítésének felderítése Java-ban – Tel
 url: /hu/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hiányzó betűkészlet helyettesítésének észlelése Java-ban – Teljes Aspose.Words útmutató
 
 Gondolkodtál már azon, hogyan **észlelheted a hiányzó betűkészlet helyettesítést** egy Word-dokumentum Java-ban történő betöltésekor? Nem vagy egyedül. A hiányzó betűkészletek csendben tönkretehetik a PDF-jeidet vagy a megjelenített oldalakat, és a korai felismerés órákat takarít meg a hibakeresésben. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, amely nem csak betölti a dokumentumot, hanem pontosan megmutatja, mikor történik betűkészlet helyettesítés.
@@ -270,8 +266,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Dokumentum opciók és beállítások használata az Aspose.Words for Java-ban](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

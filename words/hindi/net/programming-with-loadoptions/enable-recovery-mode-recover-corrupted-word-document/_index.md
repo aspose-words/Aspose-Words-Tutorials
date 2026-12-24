@@ -45,10 +45,6 @@ title: रिकवरी मोड सक्षम करें – दूष�
 url: /hi/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रिकवरी मोड सक्षम करें – भ्रष्ट Word दस्तावेज़ पुनर्प्राप्त करें
 
 क्या आपने कभी **corrupted docx** खोलने की कोशिश की है और त्रुटि संवाद आपको घूरता हुआ देखा? यह निराशाजनक है, खासकर जब फ़ाइल में हफ़्तों का काम हो। सौभाग्य से, Aspose.Words आपको *enable recovery mode* करने का तरीका देता है ताकि आप मैन्युअल कॉपी‑पेस्टिंग के बिना सामग्री को बचाने की कोशिश कर सकें।
@@ -244,8 +240,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
 - [docx को पुनर्प्राप्त करने का तरीका – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

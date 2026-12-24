@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS 클래스 이름 접두사 추가
 
 ## 소개
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 마지막으로, 구성된 옵션을 사용하여 문서를 HTML 파일로 저장해 보겠습니다.
 
-
 출력 HTML 파일 경로를 지정하고 문서를 저장합니다.
 
 ```csharp
@@ -135,14 +128,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.AddCssClassNamePrefix.html", save
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

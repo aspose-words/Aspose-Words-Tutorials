@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj prefiks nazwy klasy CSS
 
 ## Wstęp
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Na koniec zapiszmy dokument jako plik HTML ze skonfigurowanymi opcjami.
 
-
 Określ ścieżkę do pliku wyjściowego HTML i zapisz dokument.
 
 ```csharp
@@ -135,14 +128,3 @@ Oczywiście! Możesz zapisać dokument do strumienia, przekazując obiekt strumi
 
 ### Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy?
 Możesz uzyskać wsparcie od [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

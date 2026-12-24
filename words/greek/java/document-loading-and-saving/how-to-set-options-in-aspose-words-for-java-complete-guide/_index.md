@@ -57,10 +57,6 @@ title: Πώς να ορίσετε επιλογές στο Aspose.Words για Ja
 url: /el/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε επιλογές στο Aspose.Words for Java – πλήρης οδηγός
 
 Αν χρειάζεστε **πώς να ορίσετε επιλογές** για τη φόρτωση ενός παλαιού αρχείου Word σε Java, αυτό το tutorial δείχνει τα ακριβή βήματα. Θα μάθετε πώς να αλλάζετε την κωδικοποίηση του εγγράφου, να ρυθμίζετε το **source encoding** java, και τελικά **να αποθηκεύσετε ως docx** με μια σύγχρονη μορφή αρχείου.
@@ -238,8 +234,3 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

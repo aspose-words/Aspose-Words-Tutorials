@@ -54,10 +54,6 @@ title: Lokales LLM‑Tutorial – Wie man ein lokales LLM aufruft und eine Gramm
 url: /de/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokales LLM‑Tutorial – Lokales LLM aufrufen und Grammatikprüfung durchführen
 
 Haben Sie sich jemals gefragt, wie man **Grammatikprüfung** auf einer Word‑Datei durchführt, ohne etwas in die Cloud zu senden? In diesem **lokalen LLM‑Tutorial** verbinden wir ein selbstgehostetes Large Language Model, laden eine `.docx`‑Datei und lassen die KI den Text aufräumen. Keine API‑Schlüssel, kein externer Datenverkehr – nur Ihr eigener Rechner, der die schwere Arbeit übernimmt.
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Laden mit Kodierung in Word‑Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Laden verschlüsselter Word‑Dokumente](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Beschädigtes DOCX wiederherstellen – Öffnen & Laden von Word‑Dokumenten](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 建立空白 Word 文件，並使用 Aspose.Words 添加彩色形狀
 url: /zh-hant/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並使用 Aspose.Words 加入彩色圖形
 
 如果您需要以程式方式 **建立空白 Word 文件**，本教學將示範如何使用 Aspose.Words。您將學會 **設定圖形大小**、**設定圖形位置**、**設定圖形顏色**，最後 **儲存 docx 檔案**，全程不必離開 IDE。
@@ -249,8 +245,3 @@ class Program
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

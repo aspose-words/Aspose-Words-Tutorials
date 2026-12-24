@@ -39,10 +39,6 @@ title: DOCX को फ्रेंच में कैसे अनुवाद�
 url: /hi/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को फ़्रेंच में कैसे अनुवादित करें और दस्तावेज़ अनुवाद को स्वचालित करें
 
 यदि आपको **DOCX को फ़्रेंच में अनुवादित** करने की आवश्यकता है, तो यह गाइड Aspose.Words का उपयोग करके एक पूर्ण, एंड‑टू‑एंड समाधान दिखाता है। आप यह भी देखेंगे कि OpenAI के साथ **सारांश को फ़ाइल में लिखना** कैसे किया जाता है, जिससे आपको एक ही स्क्रिप्ट मिलती है जो स्वचालित रूप से दस्तावेज़ों का अनुवाद और सारांश दोनों करती है।
@@ -256,8 +252,3 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 - [Java टेक्स्ट सारांश और अनुवाद Aspose.Words & AI के साथ](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [Python में AI सारांश और अनुवाद: Aspose.Words और OpenAI गाइड](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Java के लिए Aspose.Words के साथ प्लेन टेक्स्ट फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

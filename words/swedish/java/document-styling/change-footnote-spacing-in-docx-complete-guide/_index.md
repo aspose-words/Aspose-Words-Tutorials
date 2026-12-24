@@ -36,10 +36,6 @@ title: Ändra fotnotavstånd i DOCX – Komplett guide
 url: /sv/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra fotnotavstånd i DOCX – Komplett guide
 
 Har du någonsin behövt **ändra fotnotavstånd** i ett Word‑dokument men varit osäker på var du ska börja? Du är inte ensam. Oavsett om du putsar på en avhandling eller finjusterar ett kontrakt kan det göra stor skillnad att få fotnotseparatorn precis rätt.  
@@ -222,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ändra asiatiskt styckeavstånd och indrag i Word-dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ändra asiatiskt styckeavstånd och indrag](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ändra asiatiskt styckeavstånd och indrag](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

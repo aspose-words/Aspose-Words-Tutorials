@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยตัวเลือก Imagesave
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เกี่ยวกับการประมวลผลคำด้วย ImageSaveOptions จะช่วยให้คุณเชี่ยวชาญคุณสมบัติการจัดการรูปภาพขั้นสูงในเอกสาร Word ของคุณ บทช่วยสอนแบบทีละขั้นตอนเหล่านี้จะแนะนำคุณเกี่ยวกับการใช้ตัวเลือกการบันทึกรูปภาพ รวมถึงการบีบอัด การเลือกรูปแบบรูปภาพ การตั้งค่าคุณภาพของรูปภาพ และอื่นๆ คุณจะได้เรียนรู้วิธีปรับแต่งการประมวลผลรูปภาพเมื่อสร้างหรือแปลงเอกสาร ซึ่งจะช่วยให้คุณควบคุมลักษณะและขนาดของรูปภาพในไฟล์ Word ของคุณได้อย่างแม่นยำ
@@ -31,13 +25,3 @@
 - [สร้างกริด PNG จากเอกสาร Word – คู่มือทีละขั้นตอน](./create-png-grid-from-word-document-step-by-step-guide/) | เรียนรู้วิธีสร้างกริดรูปภาพ PNG จากเอกสาร Word ด้วยขั้นตอนละเอียดใน Aspose.Words สำหรับ .NET
 - [วิธีตั้งค่าความละเอียดเมื่อแปลง Word เป็น PNG – คู่มือฉบับสมบูรณ์](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | เรียนรู้วิธีตั้งค่าความละเอียดเมื่อแปลงไฟล์ Word เป็น PNG ด้วย C# โดยใช้ Aspose.Words สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอน
 - [แปลง docx เป็น png – คู่มือขั้นตอนเต็ม](./convert-docx-to-png-complete-step-by-step-guide/) | เรียนรู้วิธีแปลงไฟล์ docx เป็น PNG อย่างละเอียดด้วย Aspose.Words สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

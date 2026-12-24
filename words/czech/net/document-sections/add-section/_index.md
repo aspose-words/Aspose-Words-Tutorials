@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání nové sekce do dokumentu Word
 
 Aspose.Words pro .NET usnadňuje práci s dokumenty Wordu díky výkonným API pro zpracování složitých struktur dokumentů. Tento tutoriál vás provede programově přidáním nové sekce do dokumentu Word. Použití `Document` a `DocumentBuilder` těchto kurzech se naučíte inicializovat dokument, přidávat text a přidávat novou sekci. Ideální pro vývojáře, kteří chtějí s přesností automatizovat generování a manipulaci s dokumenty Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci Aspose.Words pro .NET  
 
 1. Stáhněte si Aspose.Words pro .NET:  
@@ -48,12 +36,3 @@ Aspose.Words pro .NET usnadňuje práci s dokumenty Wordu díky výkonným API p
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

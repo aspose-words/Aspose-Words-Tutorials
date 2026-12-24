@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM Kullanarak Posta Birleştirme Adres Bloğu Alanı Ekleme
 
 ## giriiş
@@ -131,14 +125,3 @@ Aspose topluluğundan ve teknik ekipten destek alabilirsiniz [Burada](https://fo
 
 ### Aspose.Words ile Word belgelerinin diğer yönlerini otomatikleştirebilir miyim?
 Kesinlikle! Aspose.Words for .NET, belge oluşturma, düzenleme, dönüştürme ve daha fazlasını otomatikleştirmek için çok çeşitli özellikler sunar. Şuraya göz atın: [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı bilgi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

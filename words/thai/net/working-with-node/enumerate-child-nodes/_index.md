@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุโหนดย่อย
 
 ## การแนะนำ
@@ -111,15 +105,3 @@ foreach (Node child in children)
 
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 เยี่ยมชม [เอกสารประกอบ API Aspose.Words สำหรับ .NET](https://reference.aspose.com/words/net/) สำหรับตัวอย่างเพิ่มเติมและเอกสารโดยละเอียด
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

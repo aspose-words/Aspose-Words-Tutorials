@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การฝังวัตถุ OLE และตัวควบคุม ActiveX ในเอกสาร Word
 
-
 ในยุคดิจิทัลทุกวันนี้ การสร้างเอกสารที่มีเนื้อหาสมบูรณ์และโต้ตอบได้ถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ Aspose.Words สำหรับ Python มอบชุดเครื่องมืออันทรงพลังที่ช่วยให้คุณฝังวัตถุ OLE (Object Linking and Embedding) และตัวควบคุม ActiveX ลงในเอกสาร Word ของคุณได้โดยตรง ฟีเจอร์นี้เปิดโลกแห่งความเป็นไปได้ ช่วยให้คุณสร้างเอกสารที่มีสเปรดชีต แผนภูมิ มัลติมีเดีย และอื่นๆ ที่ผสานรวมเข้าด้วยกันได้ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการฝังวัตถุ OLE และตัวควบคุม ActiveX โดยใช้ Aspose.Words สำหรับ Python
-
 
 ## เริ่มต้นใช้งาน Aspose.Words สำหรับ Python
 
@@ -78,14 +70,3 @@ doc.save(ARTIFACTS_DIR + "WorkingWithOleObjectsAndActiveX.insert_ole_object.docx
 ## บทสรุป
 
 การรวมวัตถุ OLE และตัวควบคุม ActiveX โดยใช้ Aspose.Words สำหรับ Python จะเปิดโลกแห่งความเป็นไปได้สำหรับการสร้างเอกสาร Word แบบไดนามิกและโต้ตอบได้ ไม่ว่าคุณต้องการฝังสเปรดชีต มัลติมีเดีย หรือแบบฟอร์มโต้ตอบ คุณลักษณะนี้ช่วยให้คุณสามารถสื่อสารแนวคิดของคุณได้อย่างมีประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

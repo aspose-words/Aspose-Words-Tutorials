@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Előnyben részesített szélességbeállítások
 
 ## Bevezetés
@@ -137,14 +131,3 @@ Igen, különféle stílusokat és formázásokat alkalmazhat a cellákra, a sz�
 
 ### Mi történik, ha a táblázat teljes szélessége kisebb, mint az összes cella szélességének összege?
 A táblázat automatikusan a rendelkezésre álló helyhez igazítja a cellák szélességét, ami egyes cellák méretének csökkenését okozhatja.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

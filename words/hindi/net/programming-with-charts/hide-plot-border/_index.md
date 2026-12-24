@@ -67,23 +67,11 @@ og_description: Aspose.Words for .NET का उपयोग करके Word �
 og_image_alt: Aspose.Words for .NET का उपयोग करके एक Word दस्तावेज़ में कॉलम चार्ट दिखाने वाला गाइड, जहाँ प्लॉट एरिया बॉर्डर छिपा हुआ है लेकिन एक्सिस लाइनों को दिखाई देना जारी है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET के साथ कॉलम चार्ट में प्लॉट एरिया बॉर्डर को छिपाएँ
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक Word दस्तावेज़ बनाएं, एक कॉलम चार्ट डालें, उसे नमूना डेटा से भरें, और फिर चार्ट की प्लॉट एरिया बॉर्डर को छिपाएं जबकि एक्सिस लाइनों को दिखाई रखें। चरण‑दर‑चरण कोड प्रत्येक ऑपरेशन को दर्शाता है और अंत में दस्तावेज़ को सहेजता है, ताकि आप तुरंत परिणाम देख सकें।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: हाँ, `Stroke` प्रॉपर्टी `ChartType` से स्व�
 
 **Q: `columnChart.Series.Clear()` कॉल करने के बाद, क्या मुझे दस्तावेज़ सहेजने से पहले चार्ट को रिफ्रेश करने की आवश्यकता है?**  
 A: कोई अतिरिक्त रिफ्रेश आवश्यक नहीं है; सीरीज़ को साफ़ करके नई जोड़ने से चार्ट आंतरिक रूप से अपडेट हो जाता है, और `wordDoc.Save(...)` वर्तमान स्थिति को .docx फ़ाइल में लिखता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

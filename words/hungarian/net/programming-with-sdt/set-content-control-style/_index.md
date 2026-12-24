@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomvezérlés stílusának beállítása
 
 ## Bevezetés
@@ -112,14 +106,3 @@ Abszolút! Ez a módszer különféle dokumentumelemekre működik. Csak igazít
 
 ### Az Aspose.Words támogat más platformokat is a .NET-en kívül?  
 Igen, az Aspose.Words elérhető Java, C++ és más platformokon. Ellenőrizze a [dokumentáció](https://reference.aspose.com/words/net/) további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

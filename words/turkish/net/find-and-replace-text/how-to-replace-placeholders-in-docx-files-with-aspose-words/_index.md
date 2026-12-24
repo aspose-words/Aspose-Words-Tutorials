@@ -32,10 +32,6 @@ title: Aspose.Words ile docx dosyalarındaki yer tutucuları nasıl değiştirir
 url: /tr/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile docx dosyalarındaki yer tutucuları nasıl değiştirilir
 
 Eğer **docx dosyalarındaki yer tutucuları değiştirmek** istiyorsanız, bu kılavuz .NET için Aspose.Words ile bunu nasıl yapacağınızı gösterir. Ayrıca **kelime şablonunu veri ile doldurmayı** öğrenecek ve kişiselleştirilmiş belgeleri otomatik olarak oluşturabileceksiniz.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

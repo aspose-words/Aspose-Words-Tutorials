@@ -61,10 +61,6 @@ title: 在 Java 中建立文字方塊形狀 – 完整陰影添加指南
 url: /zh-hant/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立文字方塊形狀 – 完整的陰影添加指南
 
 有沒有想過如何在 Java 中 **create text box shape** 並為它添加時尚的投影？你並非唯一有此需求的人。無論是產生報告、製作行銷傳單，或只是玩弄文件樣式，帶陰影的文字方塊都能讓你的輸出看起來更專業。
@@ -268,8 +264,3 @@ API 完全相同；唯一的差別在於形狀類型。文字方塊為 `ShapeTyp
 ## 接下來該學什麼？
 
 - [在 Java 中建立 Word 文件 – 添加帶陰影的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

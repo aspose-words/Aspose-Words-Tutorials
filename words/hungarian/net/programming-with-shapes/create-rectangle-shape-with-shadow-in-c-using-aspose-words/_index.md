@@ -24,10 +24,6 @@ title: Téglalap alakzat létrehozása árnyékkal C#-ban az Aspose.Words haszn�
 url: /hu/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alak létrehozása árnyékkal C#‑ban az Aspose.Words segítségével
 
 Szükséged volt már **téglalap alak** létrehozására egy Word‑dokumentumban, de nem tudtad, hogyan adj hozzá egy finom vetett árnyékot? Nem vagy egyedül — sok fejlesztő ütközik ebbe a problémába, amikor először foglalkozik dokumentum‑automatizálással. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **adj árnyékot az alaknak** az Aspose.Words használatával, és válaszolunk a „**hogyan adjunk árnyékot**”, „**hogyan hozzunk létre téglalapot**” és „**hogyan állítsuk be az árnyékot**” kérdésekre is.
@@ -180,8 +176,3 @@ Nyugodtan kísérletezz különböző színekkel, szögekkel vagy akár gradient
 ---
 
 Boldog kódolást! Ha bármilyen akadályba ütközöl, írj egy megjegyzést alul, vagy nézd meg az Aspose.Words fórumait — a közösség gyorsan segít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

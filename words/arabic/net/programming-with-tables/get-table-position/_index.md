@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على موضع الجدول
 
 ## مقدمة
@@ -110,14 +104,3 @@ Aspose.Words for .NET هي مكتبة معالجة مستندات قوية تت�
 ### هل هناك نسخة تجريبية متاحة؟
 
 نعم يمكنك الحصول على [نسخة تجريبية مجانية](https://releases.aspose.com/) أو أ [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتجربة Aspose.Words لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

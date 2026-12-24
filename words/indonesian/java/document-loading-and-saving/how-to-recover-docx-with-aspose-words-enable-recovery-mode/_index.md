@@ -24,10 +24,6 @@ title: Cara memulihkan docx dengan Aspose.Words – Aktifkan Mode Pemulihan
 url: /id/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan File DOCX dengan Aspose.Words – Mengaktifkan Recovery Mode
 
 Pernah bertanya-tanya **cara memulihkan docx** ketika file tidak dapat dibuka? Mungkin Anda menerima laporan yang dibuat klien yang membuat viewer Anda crash, atau mungkin gangguan jaringan membuat dokumen Word hanya setengah selesai. Pada saat-saat seperti itu, hal terakhir yang ingin Anda lakukan adalah membangun ulang halaman secara manual—ada cara yang lebih baik.
@@ -206,8 +202,3 @@ Kami telah membahas **cara memulihkan docx** dengan mengaktifkan recovery mode A
 Sekarang Anda tahu **cara mengaktifkan recovery mode**, sehingga dapat mengintegrasikan logika ini ke dalam pipeline pemrosesan dokumen apa pun—baik itu pemindai lampiran email otomatis, alat migrasi batch, atau layanan unggah yang berhadapan dengan pengguna. Langkah selanjutnya mungkin mengeksplorasi detail `RecoveryWarning`, atau memperluas demo untuk menangani PDF dan format Office lainnya.
 
 Ada pertanyaan lebih lanjut? Tinggalkan komentar, coba kode tersebut, dan selamat memulihkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in delmängdsteckensnitt i PDF-dokument
 
 ## Introduktion
@@ -91,15 +85,3 @@ Aspose.Words för .NET stöder inbäddning av delmängder för alla TrueType-tec
 
 ### Hur kan jag kontrollera vilka teckensnitt som är inbäddade i min PDF?
 Du kan öppna PDF-filen i Adobe Acrobat Reader och kontrollera egenskaperna under fliken Teckensnitt för att se de inbäddade teckensnitten.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

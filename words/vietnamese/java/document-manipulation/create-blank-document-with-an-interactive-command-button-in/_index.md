@@ -50,10 +50,6 @@ title: Tạo tài liệu trống với nút lệnh tương tác trong Word bằn
 url: /vi/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu trống với nút lệnh tương tác trong Word bằng Java
 
 Nếu bạn cần **create blank document** chứa một nút có thể nhấp, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words for Java. Bạn sẽ học cách xây dựng một biểu mẫu tương tác, thêm một nút ActiveX, và cuối cùng lưu tệp Word—tất cả trong một vài bước ngắn gọn.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Tạo dự án Vba trong tài liệu Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Tạo tài liệu Word mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

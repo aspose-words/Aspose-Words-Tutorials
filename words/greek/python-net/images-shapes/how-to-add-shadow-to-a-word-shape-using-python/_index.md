@@ -58,10 +58,6 @@ title: Πώς να προσθέσετε σκιά σε σχήμα του Word χ�
 url: /el/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σκιά σε σχήμα Word χρησιμοποιώντας Python
 
 Αν χρειάζεστε **πώς να προσθέσετε σκιά** σε ένα σχήμα μέσα σε ένα έγγραφο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να εφαρμόσετε εφέ σκιάς, να δημιουργήσετε εφέ σκιάς και να αποθηκεύσετε το έγγραφο Word χωρίς να αφήσετε το IDE σας.
@@ -224,8 +220,3 @@ shape = doc.inline_shapes[0]._inline
 
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος Rectangle με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

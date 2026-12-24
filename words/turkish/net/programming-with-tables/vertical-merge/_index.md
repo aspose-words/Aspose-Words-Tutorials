@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dikey Birleştirme
 
 ## giriiş
@@ -124,14 +118,3 @@ Hayır, Aspose.Words for .NET, Microsoft Word'den bağımsız olarak çalışır
 
 ### Mevcut Word belgelerini düzenlemek için Aspose.Words for .NET'i kullanabilir miyim?
 Kesinlikle! Aspose.Words for .NET, mevcut Word belgelerini kolaylıkla oluşturmanıza, değiştirmenize ve yönetmenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

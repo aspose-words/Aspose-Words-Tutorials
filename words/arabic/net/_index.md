@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس Aspose.Words لـ .NET Visual
  
 يقدم Aspose.Words for .NET مكتبة شاملة من الدروس المرئية المصممة لمساعدة المطورين على تحقيق أقصى استفادة من معالجة المستندات في تطبيقات .NET. سواء كنت جديدًا على Aspose أو ترغب في تحسين مهاراتك، فإن هذه الدروس المفصلة تغطي مواضيع متنوعة، من إنشاء مستندات Word وتحريرها إلى تحويلها إلى صيغ أخرى. تُسهّل الأدلة المرئية فهم العمليات المعقدة من خلال تقسيمها إلى خطوات بسيطة وسهلة المتابعة. مع كل درس، ستكتسب المعرفة اللازمة لتطبيق إدارة المستندات بكفاءة في مشاريعك.
  
 تغطي دروس Aspose.Words المرئية لـ .NET مجموعة واسعة من حالات الاستخدام، مثل إدراج الصور والجداول وحقول النماذج وتطبيق التراخيص من مصادر مختلفة. باتباع هذه الدروس، ستتعلم بسرعة كيفية أتمتة مهام مستندات Word ودمجها بسلاسة في تطبيقاتك. صُممت كل دورة تدريبية لتوفير تجربة عملية، مما يضمن لك فهمًا نظريًا وخبرة عملية. بفضل التعليمات الواضحة والعروض التوضيحية المرئية، تُعد هذه الدروس موردًا قيّمًا للمطورين الذين يتطلعون إلى تحسين قدراتهم في معالجة المستندات.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [إضافة محتوى باستخدام Document Builder في Aspose.Words لـ .NET ](./add-content-using-document-builder/)
 تعرف على كيفية إدراج النصوص والجداول والصور والعناصر الأخرى في مستندات Word برمجيًا باستخدام فئة Document Builder.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="إنشاء مستند Word مع جدول باستخدام Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="إنشاء مستند Word متعدد الصفحات باستخدام Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="إنشاء مستند Word مع صورة عائمة في .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="إنشاء مستند Word بمسطرة أفقية في .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="إدراج صورة مضمنة في مستند Word" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="إنشاء مستند Word باستخدام Aspose.Words لـ .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="إنشاء مستند Word مع جدول المحتويات في .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع أنماط الجدول والتنسيق في Aspose.Words لـ .NET](./working-with-table-styles-and-formatting/)
 اكتشف كيفية إنشاء الجداول وتنسيقها وتخصيصها في مستندات Word، بما في ذلك تعيين الحدود والأنماط وحشو الخلايا.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="تطبيق حدود المخطط التفصيلي على جدول في Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="تطبيق تنسيق الصفوف في مستندات Word" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="تعديل حدود الجدول في Word لـ .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="إنشاء جداول مصممة في Word باستخدام Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="إنشاء خلية جدول Word مع الحشو في Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="إنشاء جدول منسق في مستند Word لـ .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="إنشاء مستند Word مع حدود الجدول والتظليل" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="إنشاء جدول وتنسيقه في مستند Word" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="إنشاء جدول منسق في Word باستخدام Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="إضافة عنوان ووصف إلى الجدول في Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [تنسيق المستندات باستخدام Aspose.Words لـ .NET](./document-styling/)
 تعرف على كيفية تطبيق خيارات التنسيق المختلفة على الفقرات والقوائم وعناصر المستند لتحسين المظهر المرئي لملفات Word الخاصة بك.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="تطبيق الحدود والتظليل على الفقرة في Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="إنشاء وتنسيق مستند Word في Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="إنشاء قوائم متعددة المستويات في Word باستخدام Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="تنسيق الفقرات" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع المخططات البيانية في Aspose.Words لـ .NET](./working-with-charts/)
 تعلم كيفية إدراج وتخصيص أنواع مختلفة من المخططات، مثل المخططات الشريطية والخطية والمبعثرة، داخل مستندات Word.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="إنشاء مستند باستخدام المخططات البيانية" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="إنشاء مخطط خطي في Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="إدراج مخطط المنطقة في مستند Word" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="إدراج مخطط فقاعي في Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="إدراج مخطط عمودي في Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="إنشاء مخطط تشتت الكلمات" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="إدراج مخطط عمودي بسيط في Word" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع الخطوط في Aspose.Words لـ .NET](./font-styling/)
 استكشف الميزات المتعلقة بالخطوط مثل أنماط الخطوط ومسافات السطور وعلامات التأكيد وإعدادات الطباعة الأخرى في مستندات Word.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="إنشاء تنسيق الخط في Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="الحصول على تباعد أسطر الخط في مستند Word" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="تعيين علامة التأكيد في مستند Word" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع حقول النموذج في Aspose.Words لـ .NET](./working-with-form-fields/)
 تعرف على كيفية إدراج وإدارة حقول النماذج مثل إدخال النص والقوائم المنسدلة ومربعات الاختيار داخل مستندات Word.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="إدراج حقل نموذج المربع المنسدل في مستند Word" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع الرؤوس والتذييلات في Aspose.Words لـ .NET](./header-footer-formatting/)
 تعرف على كيفية إنشاء الرؤوس والتذييلات ومعالجتها، بما في ذلك إضافة الصور وأرقام الصفحات والنص.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="إنشاء مستند Word مع الرأس والتذييل" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="إدراج صورة في رأس مستند Word" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع الأقسام في Aspose.Words لـ .NET](./document-sections/)
 تعرف على كيفية تنظيم المستندات في أقسام، مما يسمح باستخدام رؤوس وتذييلات وأنماط تنسيق مختلفة.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="إضافة قسم جديد إلى مستند Word" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="إضافة محتوى وإضافته في مستندات Word" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع الأشكال في Aspose.Words لـ .NET](./working-with-shapes/)
 اكتشف كيفية إدراج الأشكال المختلفة ومعالجتها، بما في ذلك الأشكال المجمعة والرسومات المحددة مسبقًا، في مستندات Word.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="إنشاء شكل المجموعة في مستند Word" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="إدراج الأشكال في مستندات Word" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [العمل مع العلامة المائية في Aspose.Words لـ .NET](./working-with-watermark)
 تعلم كيفية إضافة علامات مائية نصية وصورية إلى مستندات Word لأغراض العلامة التجارية أو الأمان.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="إضافة علامة مائية نصية في مستند Word" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## دروس تعليمية
 | العنوان | الوصف |
@@ -233,13 +104,3 @@
 | [معالجة الكلمات باستخدام خيارات حفظ النصوص](./programming-with-txtsaveoptions/) تعلم كيفية البرمجة باستخدام خيارات حفظ الملفات النصية في Aspose.Words لـ .NET. تعلم كيفية تحديد الترميز، وتنسيق النص، وإدارة فواصل الأسطر، والمزيد من خلال دروس تعليمية خطوة بخطوة ونماذج من التعليمات البرمجية بلغة C#.  
 | [التحويلات الأساسية](./basic-conversions/) تعلم أساسيات التحويل باستخدام Aspose.Words لـ .NET. حوّل مستندات Word بسهولة إلى صيغ أخرى مثل PDF وHTML وRTF وغيرها.  
 | [معالجة الكلمات باستخدام Fileformat](./programming-with-fileformat/) تعلّم كيفية التعامل مع تنسيقات الملفات في Aspose.Words لـ .NET. تشرح لك الدروس التعليمية الميزات المختلفة، مثل اكتشاف تنسيقات الملفات والتحويل بينها.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

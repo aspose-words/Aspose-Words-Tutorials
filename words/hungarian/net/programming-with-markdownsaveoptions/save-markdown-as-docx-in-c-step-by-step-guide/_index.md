@@ -52,10 +52,6 @@ title: Markdown mentése docx formátumba C#‑ban – lépésről lépésre út
 url: /hu/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown mentése docx‑ként C#‑ban – lépésről‑lépésre útmutató
 
 Ha **markdown‑t docx‑ként kell menteni** egy .NET alkalmazásban, ez az útmutató megmutatja a pontos kódot és konfigurációt. Megtanulod, hogyan **konvertálj markdown‑t docx‑be** (Word) a GroupDocs.Viewer segítségével, hogyan kezeld az aláhúzott formázást, és hogyan állíts elő egy tiszta DOCX fájlt, amely készen áll a további feldolgozásra.
@@ -224,15 +220,9 @@ Készen állsz automatizálni a dokumentációs munkafolyamatodat? Próbálj meg
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elrendezés a cellában
 
 ## Bevezetés
@@ -153,14 +147,3 @@ Igen, minden sorhoz különböző magasságokat állíthat be a `RowFormat.Heigh
 
 ### Hogyan távolíthatok el egy vízjelet a dokumentumból?
 A vízjelet úgy távolíthatja el, hogy megkeresi azt a dokumentum alakzatgyűjteményében, és meghívja a `Remove` módszer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

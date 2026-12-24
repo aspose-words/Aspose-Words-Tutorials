@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words for Java 中設定 LoadOptions
 
 在本教學中，我們將逐步說明 **如何設定 LoadOptions**，以應對在使用 Aspose.Words for Java 時的各種實務情境。LoadOptions 讓您能細緻控制文件的開啟方式——無論是需要更新未刷新欄位、處理加密檔案、將圖形轉換為 Office Math，或是告訴函式庫暫存資料的存放位置。完成後，您即可依照應用程式的精確需求自訂載入行為。
@@ -247,11 +241,3 @@ A: 完全可以——使用 `loadOptions.setConvertMetafilesToPng(true)` 啟用�
 **最後更新：** 2025-12-27  
 **測試環境：** Aspose.Words for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

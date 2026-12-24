@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการสั่งซื้อ
 
 ## การแนะนำ
@@ -103,14 +97,3 @@ builder.Writeln("Item 2b");
 
 ### ฉันจะลบรูปแบบรายการได้อย่างไร  
 คุณสามารถลบรูปแบบรายการได้โดยการเรียก `ListFormat.RemoveNumbers()`การกระทำนี้จะทำให้รายการกลับเป็นย่อหน้าปกติอีกครั้ง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belichtungsschwellenwertsteuerung für die TIFF-Binarisierung
 
 ## Einführung
@@ -107,15 +101,3 @@ Aspose.Words für .NET ist eine kommerzielle Bibliothek, Sie können jedoch eine
 
 ### Wo finde ich weitere Dokumentation?
 Eine umfassende Dokumentation zu Aspose.Words für .NET finden Sie auf der [Aspose-Website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

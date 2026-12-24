@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości dokumentu i zarządzanie metadanymi
-
 
 ## Wprowadzenie do właściwości i metadanych dokumentu
 
@@ -148,14 +141,3 @@ Aby chronić poufne informacje w metadanych, możesz usunąć określone właśc
 - Wykorzystaj właściwości niestandardowe, aby uzyskać dodatkowy kontekst.
 - Regularnie przeglądaj i aktualizuj metadane.
 - Zabezpiecz poufne informacje zawarte w metadanych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

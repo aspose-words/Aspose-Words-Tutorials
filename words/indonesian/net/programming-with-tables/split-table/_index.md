@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel Terpisah
 
 ## Perkenalan
@@ -128,14 +122,3 @@ Ya, Aspose.Words untuk .NET juga mendukung operasi pada tabel bersarang.
 
 ### Bisakah saya mengotomatiskan proses ini untuk beberapa dokumen?
 Tentu saja! Anda dapat membuat skrip atau aplikasi untuk mengotomatiskan proses pemisahan tabel untuk beberapa dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

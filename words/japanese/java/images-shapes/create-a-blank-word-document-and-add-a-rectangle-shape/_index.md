@@ -30,10 +30,6 @@ title: 空白のWord文書を作成し、長方形の図形を追加する
 url: /ja/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白のWord文書を作成し、長方形の図形を追加する
 
 If you need to **空白のWord文書を作成**, this guide shows you how to do it with Aspose.Words for .NET. You’ll also learn **図形の挿入方法**—specifically a rectangle—and **図形を非表示にする** so it doesn’t affect the layout.
@@ -194,8 +190,3 @@ class Program
 - [Word 文書の作成 – 長方形の図形と影の追加方法](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Aspose.Words for .NET を使用した Word 文書でのグループ図形の作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [非表示の楕円形を含む空白の Word 文書の作成 – 完全 C# ガイド](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

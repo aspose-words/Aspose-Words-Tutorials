@@ -64,10 +64,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap Mengonversi DOCX ke Mark
 url: /id/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Lengkap Mengonversi DOCX ke Markdown
 
 Pernah bertanya-tanya bagaimana cara **menyimpan Word sebagai markdown** tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Banyak pengembang perlu mengambil file .docx—mungkin spesifikasi teknis atau brief pemasaran—dan mengubahnya menjadi markdown bersih untuk situs statis, pipeline dokumentasi, atau blog yang dikontrol versi. Kabar baiknya? Dengan beberapa baris Java dan Aspose.Words Anda dapat **mengonversi docx ke markdown**, mengontrol kualitas gambar, dan menjaga persamaan tetap tajam.
@@ -278,8 +274,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

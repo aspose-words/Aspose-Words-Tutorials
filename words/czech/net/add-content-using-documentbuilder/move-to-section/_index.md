@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout do sekce v dokumentu Word
 
 ## Zavedení
@@ -103,15 +97,3 @@ Podporu můžete získat od [Fórum Aspose.Words](https://forum.aspose.com/c/wor
 
 ### Mohu použít Aspose.Words pro .NET v komerčním projektu?
 Ano, ale musíte si zakoupit licenci od [koupit odkaz](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

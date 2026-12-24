@@ -50,10 +50,6 @@ title: Docx から markdown へ C# – 開発者向け完全ガイド
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to markdown c# – 開発者向け完全ガイド
 
 もし **convert docx to markdown c#** を行い、すべての画像を正しい位置に保ちたい場合、このガイドでは Aspose.Words を使用した具体的な手順を示します。DOCX ファイルから画像をエクスポートし、画像フォルダー構造を制御し、生成された Markdown の画像パスを変更する方法を学べます。ステップバイステップの例は .NET 6+ コンソール アプリケーションで動作し、必要なのは Aspose.Words の NuGet パッケージだけです。
@@ -246,8 +242,3 @@ A: この例は Aspose.Words 22.12 以降でテストされています。API 
 - [Java で Word 画像を保存して Docx を Markdown に変換](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Docx を Markdown に変換し、数式を LaTeX にエクスポート](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Docx を Markdown に変換中に画像を CDN にアップロード（完全版）](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

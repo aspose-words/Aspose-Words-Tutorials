@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversão de documentos em Python - O guia completo
-
 
 ## Introdução
 
@@ -256,14 +249,3 @@ Sim, o Aspose.Words suporta a conversão de documentos do Word para vários form
 ### Como posso lidar com documentos grandes do Word durante a conversão?
 
 O Aspose.Words para Python foi projetado para lidar com documentos grandes do Word com eficiência. Os desenvolvedores podem otimizar o uso de memória e o desempenho ao processar arquivos extensos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

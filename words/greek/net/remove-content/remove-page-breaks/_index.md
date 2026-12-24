@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αλλαγών σελίδας σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -125,14 +119,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### Ποιες μορφές αρχείων υποστηρίζει το Aspose.Words;
 Το Aspose.Words υποστηρίζει πολλές μορφές αρχείων, όπως DOCX, DOC, PDF, HTML και άλλες. Μπορείτε να βρείτε την πλήρη λίστα στο [Τεκμηρίωση Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

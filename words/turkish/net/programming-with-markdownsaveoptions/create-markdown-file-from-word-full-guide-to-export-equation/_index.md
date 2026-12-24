@@ -23,10 +23,6 @@ title: Word'den markdown dosyası oluşturma – Denklemleri dışa aktarma tam 
 url: /tr/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten markdown dosyası oluşturma – Tam Kılavuz
 
 Word belgesinden **markdown dosyası oluşturma** ihtiyacı hiç duydunuz mu ama denklemleri bozulmadan nasıl tutacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, **convert word markdown** yapmaya çalışırken ve matematik içeriğini korumaya çalışırken bir duvara çarpar, özellikle hedef platform LaTeX ya da MathML bekliyorsa.  
@@ -213,8 +209,3 @@ Kodlamaktan keyif alın, ve markdown'unuz her zaman güzel render olsun!
 ![Markdown dosyası oluşturma örneği](/images/create-markdown-file.png "LaTeX denklemlerini gösteren oluşturulan markdown dosyasının ekran görüntüsü")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

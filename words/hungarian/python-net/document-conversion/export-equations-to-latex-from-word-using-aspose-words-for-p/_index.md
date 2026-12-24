@@ -39,10 +39,6 @@ title: Egyenletek exportálása LaTeX‑be Word‑ből az Aspose.Words for Pytho
 url: /hu/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyenletek exportálása LaTeX-be Word-ből az Aspose.Words for Python használatával
 
 Ha **egyenleteket szeretnél exportálni LaTeX-be** egy Microsoft Word fájlból, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Words for Python segítségével. Akár tudományos cikket készítesz, akár statikus‑site generátort építesz, vagy dokumentációs pipeline‑t automatizálsz, *convert Word equations LaTeX* néhány kódsorral megoldható.
@@ -193,8 +189,3 @@ Kísérletezz bátran a beállításokkal – az Aspose.Words számos finomhango
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket alkalmazhass saját projektjeidben.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

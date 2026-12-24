@@ -54,10 +54,6 @@ title: Tạo tài liệu Word trống với hình ellipse ẩn – Hướng dẫ
 url: /vi/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một Tài liệu Word Trống với Hình Elip Ẩn – Hướng dẫn đầy đủ C#  
 
 Bạn đã bao giờ cần tạo một **tài liệu word trống** rồi ẩn một hình bên trong chưa? Có thể bạn đang tạo một mẫu mà một số dấu hiệu phải ở trong trạng thái vô hình cho đến bước sau. Trong hướng dẫn này, chúng ta sẽ đi qua **cách ẩn hình**, **cách tạo đối tượng ẩn**, và thậm chí **cách tạo hình elip** bằng Aspose.Words cho .NET. Khi kết thúc, bạn sẽ có một đoạn mã C# sẵn sàng chạy, tạo ra một tệp DOCX chứa một elip vô hình.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 
 - [Tạo Nhóm Hình trong Tài liệu Word Sử dụng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn Từng Bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

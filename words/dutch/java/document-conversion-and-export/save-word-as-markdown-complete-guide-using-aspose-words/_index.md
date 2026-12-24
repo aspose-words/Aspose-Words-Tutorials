@@ -62,10 +62,6 @@ title: Word opslaan als Markdown – volledige gids met Aspose.Words
 url: /nl/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – volledige gids met Aspose.Words
 
 Als je **Word als Markdown wilt opslaan**, laat deze gids je een kant‑klaar werkende oplossing zien. Je ziet hoe je **docx naar markdown kunt converteren**, de export van tabellen als HTML kunt configureren, en een schoon Markdown‑bestand kunt produceren met één API‑aanroep.
@@ -303,8 +299,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Word-afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /pt/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aproveitando o poder dos marcadores de documentos
-
 
 ## Introdução
 
@@ -158,9 +153,3 @@ Absolutamente! Você pode extrair texto e outros conteúdos de marcadores, o que
 ### Onde posso acessar a documentação da API Aspose.Words para Python?
 
  Você pode encontrar a documentação para a API Aspose.Words for Python em[aqui](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

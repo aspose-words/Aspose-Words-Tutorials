@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟอร์มฟิลด์รับคอลเลกชันฟอร์มฟิลด์
 
 ## การแนะนำ
@@ -105,14 +99,3 @@ Aspose.Words สำหรับ .NET นำเสนอรุ่นทดลอ�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ได้อย่างไร
 คุณสามารถรับการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ผ่านทางฟอรัมสนับสนุนของพวกเขา [ที่นี่](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

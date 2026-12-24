@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐츠 추출 및 조작
 
 ## Aspose.Words 튜토리얼을 통한 콘텐츠 추출 및 조작 소개
@@ -48,13 +42,3 @@ Aspose.Words for Python을 사용하여 Word 문서에서 고급 찾기 및 바�
 Aspose.Words for Python을 사용하여 Word 문서의 콘텐츠를 효율적으로 제거하고 다듬는 방법을 알아보세요. 소스 코드 예제가 포함된 단계별 가이드입니다.
 ### [DOCX에서 이미지 내보내기를 위한 콜백 설정 방법](./how-to-set-callback-for-exporting-images-from-docx/)
 Aspose.Words for Python을 사용하여 DOCX 파일에서 이미지를 내보낼 때 콜백을 설정하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

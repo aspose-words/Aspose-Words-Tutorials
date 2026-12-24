@@ -71,10 +71,6 @@ url: /id/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat templat faktur dengan Aspose.Words untuk Java
 
 Dalam tutorial ini Anda akan **membuat templat faktur** dan mempelajari cara **memanipulasi variabel dokumen** dengan Aspose.Words untuk Java. Baik Anda sedang membangun sistem penagihan, menghasilkan laporan dinamis, atau mengotomatisasi pembuatan kontrak, menguasai koleksi variabel memungkinkan Anda menyuntikkan data yang dipersonalisasi ke dalam dokumen Word dengan cepat dan dapat diandalkan.
@@ -248,12 +244,3 @@ A: Ya – gabungkan manipulasi variabel dengan pemrosesan batch dan penanganan m
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Panduan Lengkap Manipulasi Tabel di Dokumen Word Menggunakan Aspose.Words untuk Java](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Otomatisasi Penandatanganan Dokumen di Java dengan Aspose.Words: Panduan Lengkap](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

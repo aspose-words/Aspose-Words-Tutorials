@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить стиль оглавления в документе Word
 
 ## Введение
@@ -89,14 +83,3 @@ Aspose.Words для .NET — платная библиотека, но вы мо
 
 ### Где я могу найти дополнительную документацию по Aspose.Words для .NET?
 Более подробную документацию вы можете найти [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

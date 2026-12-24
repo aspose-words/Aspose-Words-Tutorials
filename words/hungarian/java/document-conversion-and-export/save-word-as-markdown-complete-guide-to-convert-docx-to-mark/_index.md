@@ -64,10 +64,6 @@ title: Word mentése Markdownként – Teljes útmutató a DOCX Markdownra konve
 url: /hu/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése markdownként – Teljes útmutató a DOCX markdownra konvertálásához
 
 Valaha is elgondolkodtál azon, hogyan **save Word as markdown** anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Sok fejlesztőnek kell egy .docx fájlt—lehet technikai specifikáció vagy marketing brief—átalakítania tiszta markdownra statikus oldalakhoz, dokumentációs csővezetékekhez vagy verzió‑kezelésű blogokhoz. A jó hír? Néhány Java és Aspose.Words sorral **convert docx to markdown**, szabályozhatod a képek minőségét, és a képletek élesek maradnak.
@@ -280,8 +276,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Word képek mentése – Word konvertálása markdownra Aspose-szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Word konvertálása markdownra C#‑ban – Teljes útmutató képek kinyerésével](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx mentése markdownként – Teljes C# útmutató képek kinyerésével](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

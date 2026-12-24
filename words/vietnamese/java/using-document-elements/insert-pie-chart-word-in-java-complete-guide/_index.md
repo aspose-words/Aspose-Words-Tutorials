@@ -67,10 +67,6 @@ title: Chèn từ biểu đồ tròn trong Java – hướng dẫn đầy đủ
 url: /vi/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn pie chart word trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **insert pie chart word** trong một tệp DOCX, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Words for Java. Bạn sẽ thấy quy trình đầy đủ từ việc tạo tài liệu đến tùy chỉnh biểu đồ sao cho phần lát được nổ ra, kích thước lỗ được đặt thành 0, và phần lát được làm nổi bật.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

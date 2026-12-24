@@ -51,10 +51,6 @@ title: Αποθήκευση markdown ως docx σε C# – οδηγός βήμα
 url: /el/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση markdown ως docx σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **αποθήκευση markdown ως docx** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει τον ακριβή κώδικα και τη διαμόρφωση που απαιτούνται. Θα δείτε πώς να **μετατρέψετε markdown σε docx** (Word) χρησιμοποιώντας το GroupDocs.Viewer, πώς να διαχειριστείτε τη μορφοποίηση υπογράμμισης και πώς να παραγάγετε ένα καθαρό αρχείο DOCX έτοιμο για περαιτέρω επεξεργασία.
@@ -223,16 +219,9 @@ namespace MarkdownToDocxDemo
 
 ---
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

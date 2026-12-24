@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obsahu pomocí nástroje DocumentBuilder
-
 
 Přidávání obsahu pomocí DocumentBuilderu je komplexní zdroj, který vás provede procesem přidávání obsahu do dokumentů Word pomocí třídy DocumentBuilder z knihovny Aspose.Words pro .NET. Podrobné návody vám poskytnou podrobné pokyny, komplexní příklady kódu a podrobná vysvětlení pro vytváření odstavců, vkládání textu, formátování textu, přidávání obrázků, tabulek a další. Tento zdroj je navíc nezbytný pro vývojáře, kteří chtějí automatizovat generování dokumentů Word pomocí Aspose.Words pro .NET a snadno přidávat vlastní obsah podle svých specifických potřeb.
 
  ## Návody
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Vložení tvaru vodorovné čáry do Word dokumentu pomocí Aspose.Words pro .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Vložení zarovnaného HTML do dokumentu Word pomocí Aspose.Words pro .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Název | Popis |
 | --- | --- |
@@ -52,14 +39,3 @@ Přidávání obsahu pomocí DocumentBuilderu je komplexní zdroj, který vás p
 | [Přesunout do buňky tabulky v dokumentu Word](./move-to-table-cell/) | Naučte se, jak se pomocí Aspose.Words pro .NET přesunout do buňky tabulky v dokumentu Word v tomto komplexním podrobném návodu. Ideální pro vývojáře. |
 | [Přesunout na konec záložky v dokumentu Word](./move-to-bookmark-end/) | Naučte se, jak se přesunout na konec záložky v dokumentu Word pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu krok za krokem pro přesnou manipulaci s dokumentem. |
 | [Přesunout do sloučeného pole v dokumentu Word](./move-to-merge-field/) Naučte se, jak se přesunout do slučovacího pole v dokumentu Word pomocí Aspose.Words pro .NET s naším komplexním podrobným návodem. Ideální pro vývojáře .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

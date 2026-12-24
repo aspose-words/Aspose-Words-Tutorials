@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat automatikus igazítása a tartalomhoz
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Igen, de győződjön meg arról, hogy rendelkezik a dokumentum módosításáho
 
 ### Honnan tudom, hogy az automatikus illesztés sikeres volt?
 Nyisd meg a mentett dokumentumot, és ellenőrizd a táblázat elrendezését. Annak a tartalomhoz kell igazodnia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

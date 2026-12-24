@@ -24,10 +24,6 @@ title: PDF aus Pages erstellen – Leitfaden zum Extrahieren bestimmter Seiten
 url: /de/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus Seiten erstellen – Anleitung zum Extrahieren bestimmter Seiten
 
 Haben Sie jemals **PDF aus Seiten erstellen** müssen, waren sich aber nicht sicher, welche API‑Aufrufe tatsächlich das richtige Stück aus einem großen Dokument herausziehen? Sie sind nicht allein. In vielen Projekten – denken Sie an juristische Bündel, Berichtsgeneratoren oder E‑Book‑Splitter – müssen wir **bestimmte Seiten** aus einer Quelldatei extrahieren und in ein brandneues PDF umwandeln.  
@@ -180,8 +176,3 @@ All diese Themen erweitern das gerade erworbene Skill‑Set natürlich und verwe
 Wir haben gezeigt, wie man **PDF aus Seiten erstellt**, indem man ein Quell‑Dokument lädt, `PageExtractOptions` konfiguriert, den gewünschten Ausschnitt extrahiert und ihn als neues PDF speichert. Das gleiche Muster funktioniert für **bestimmte Seiten extrahieren**, **mehrere Seiten extrahieren** und jedes **Seitenbereich‑Extraktions‑Szenario**, dem Sie begegnen könnten. Schnappen Sie sich den Code, passen Sie die Optionen Ihren Bedürfnissen an, und Sie haben in wenigen Minuten ein zuverlässiges Tool zum Aufteilen von Seiten.
 
 Viel Spaß beim Coden, und fühlen Sie sich frei, einen Kommentar zu hinterlassen, falls Sie auf Probleme stoßen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Jak nastavit zpětné volání pro export obrázků z DOCX
 url: /cs/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit callback pro export obrázků z DOCX
 
 Už jste se někdy zamysleli **jak nastavit callback**, abyste mohli **exportovat obrázky z DOCX** při převodu do Markdownu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výchozí konverze uloží všechny obrázky do obecné složky nebo, co je horší, úplně ztratí SVG grafiku.
@@ -244,9 +240,3 @@ Máte další otázky ohledně **jak extrahovat obrázky** z jiných formátů O
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

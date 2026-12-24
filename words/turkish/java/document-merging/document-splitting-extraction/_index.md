@@ -7,12 +7,7 @@ weight: 14
 url: /tr/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Bölme ve Çıkarma
-
 
 ## giriiş
 
@@ -117,9 +112,3 @@ Evet, Aspose.Words for Java, OCR yetenekleriyle taranmış belgelerden metin ç�
 ### Aspose.Words for Java'nın belgelerine nereden ulaşabilirim?
 
  Java için Aspose.Words belgelerini bulabilirsiniz[Burada](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

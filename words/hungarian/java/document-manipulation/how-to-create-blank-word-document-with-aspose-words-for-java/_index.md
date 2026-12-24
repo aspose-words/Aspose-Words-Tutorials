@@ -35,10 +35,6 @@ title: Üres Word-dokumentum létrehozása Aspose.Words for Java segítségével
 url: /hu/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres Word dokumentumot az Aspose.Words for Java-val
 
 Ha programozott módon **üres Word dokumentumot** kell létrehoznod, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan adhatunk hozzá egy **egyszerű szöveges tartalomvezérlőt**, hogyan adhatunk neki értelmes címet, hogyan adhatunk meg helyőrző szöveget, és végül hogyan **menthetjük el a docx-et** a lemezre – mindezt az Aspose.Words for Java könyvtárral.
@@ -211,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hogyan hozzunk létre egyszerű szöveges fájlt az Aspose.Words for Java-val](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Hogyan adjunk hozzá vízjelet – Dokumentum konvertálás és exportálás az Aspose.Words for Java-val](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

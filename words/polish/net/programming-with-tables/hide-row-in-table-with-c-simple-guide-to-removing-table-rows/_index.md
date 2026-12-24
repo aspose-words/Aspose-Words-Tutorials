@@ -24,10 +24,6 @@ title: Ukryj wiersz w tabeli w C# – Prosty przewodnik po usuwaniu wierszy tabe
 url: /pl/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukrywanie wiersza w tabeli – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **ukryć wiersz w tabeli** podczas programowego generowania dokumentu Word? Nie jesteś sam — programiści ciągle pytają, *jak ukryć wiersz* bez psucia układu. Dobra wiadomość? Kilka linijek C# i potężna biblioteka Aspose.Words pozwolą Ci ukryć wiersz, skutecznie usuwając go z ostatecznego wyniku, jednocześnie zachowując czysty kod.
@@ -203,8 +199,3 @@ Właśnie omówiliśmy **sposób ukrycia wiersza** w tabeli Word przy użyciu C#
 Gotowy na kolejne wyzwanie? Spróbuj połączyć tę technikę z logiką warunkową — ukrywaj wiersze w zależności od danych wejściowych, lub generuj dynamiczne raporty, w których niektóre sekcje znikają automatycznie. Możesz także zbadać **ukrywanie wiersza w Wordzie** dla nagłówków, stopek czy nawet całych sekcji.
 
 Masz pytania o *ukrywanie wiersza c#* lub potrzebujesz pomocy przy integracji tego rozwiązania w większym przepływie pracy? zostaw komentarz poniżej lub sprawdź nasze powiązane samouczki o **manipulacji tabelami w Wordzie przy użyciu Aspose.Words**. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

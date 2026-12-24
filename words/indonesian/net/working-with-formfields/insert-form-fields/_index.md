@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bidang Formulir
 
 ## Perkenalan
@@ -41,7 +35,6 @@ Sekarang, mari selami panduan langkah demi langkah untuk menyisipkan bidang form
 ## Langkah 1: Buat Dokumen Baru
 
 Pertama, Anda perlu membuat dokumen Word baru. Dokumen ini akan berfungsi sebagai kanvas untuk menambahkan kolom formulir Anda.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Ya, Aspose.Words untuk .NET mendukung berbagai jenis bidang formulir, termasuk b
 ### Bagaimana saya dapat mencoba Aspose.Words untuk .NET sebelum membeli?
 
 Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/) dan meminta lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

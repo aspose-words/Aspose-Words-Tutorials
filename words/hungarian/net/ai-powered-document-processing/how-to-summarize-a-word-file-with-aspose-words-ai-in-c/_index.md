@@ -73,10 +73,6 @@ title: Hogyan lehet összefoglalni egy Word-fájlt az Aspose.Words.AI segítség
 url: /hu/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet összefoglalni egy Word fájlt az Aspose.Words.AI-val C#-ban
 
 Ha gyorsan és megbízhatóan kell **summarize word file**, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.Words.AI-t az OpenAI summarizer motorral együtt használva, **summarize large document AI** feladatokat is elvégezhet anélkül, hogy saját NLP kódot írna.
@@ -322,8 +318,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum összefoglalása Aspose.Words AI‑val – Teljes útmutató](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Hogyan ellenőrizze a nyelvtant és összefoglalja a Word dokumentumot az Aspose.Words AI‑val](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [Hogyan összefoglalja a Word dokumentumot OpenAI-val C#‑ban](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

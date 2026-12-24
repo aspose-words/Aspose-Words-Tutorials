@@ -12,12 +12,6 @@ url: /pl/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompleksowe funkcje HTML w Aspose.Words for Java: Przewodnik dla programistów
 
 ## Wprowadzenie
@@ -310,11 +304,3 @@ A: Implementacja callbacku powinna być bezpieczna wątkowo, jeśli planujesz r�
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Hur man ställer in återuppringning för att exportera bilder från DOCX
 url: /sv/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in återanrop för att exportera bilder från DOCX
 
 Har du någonsin funderat **hur man ställer in återanrop** så att du kan **exportera bilder från DOCX** när du konverterar den till Markdown? Du är inte ensam. Många utvecklare fastnar när standardkonverteringen dumpar alla bilder i en generisk mapp eller, ännu värre, tappar SVG‑grafik helt och hållet.  
@@ -262,9 +258,3 @@ Har du fler frågor om **hur man extraherar bilder** från andra Office‑format
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

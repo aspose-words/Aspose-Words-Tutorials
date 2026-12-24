@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中合并和附加文档
-
 
 ## Aspose.Words for Java 文档合并和追加简介
 
@@ -149,14 +142,3 @@ Aspose.Words for Java 提供了灵活而强大的工具来合并和附加文档�
 ### 如果我想链接/取消链接文档之间的页眉和页脚怎么办？
 
 您可以使用 `linkToPrevious(true)` 或取消链接 `linkToPrevious(false)` 根据需要。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

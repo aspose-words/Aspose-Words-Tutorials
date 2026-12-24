@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit dokument Wordu podle stránek
 
 ## Zavedení
@@ -86,14 +80,3 @@ Aspose.Words zachovává původní formátování a orientaci každé stránky b
 
 ### Mohu tento proces automatizovat pro více dokumentů?
 Ano, můžete vytvořit skript pro automatizaci procesu rozdělení více dokumentů v adresáři.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

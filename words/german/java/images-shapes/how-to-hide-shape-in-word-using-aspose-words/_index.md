@@ -72,10 +72,6 @@ title: Wie man eine Form in Word mit Aspose.Words ausblendet
 url: /de/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Form in Word mit Aspose.Words ausblendet
 
 Wenn Sie **eine Form in Word ausblenden** müssen, während Sie Dokumente programmgesteuert erzeugen, macht Aspose.Words das mühelos. In diesem Leitfaden sehen Sie genau, wie Sie ein Word‑Dokument mit Aspose erstellen, ein Rechteck‑Shape in Word einfügen und dann diese Form ausblenden, sodass sie im Layout nicht erscheint. Das vollständige, ausführbare Beispiel ist enthalten, sodass Sie es einfach in Ihre IDE kopieren und das Ergebnis sofort sehen können.
@@ -284,14 +280,8 @@ Viel Spaß beim Coden, und lassen Sie Ihre generierten Word‑Dateien sauber ble
 
 ### Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

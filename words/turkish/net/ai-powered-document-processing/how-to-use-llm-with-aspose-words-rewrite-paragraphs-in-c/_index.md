@@ -25,10 +25,6 @@ title: LLM'yi Aspose.Words ile Nasıl Kullanılır – C#'ta Paragrafları Yenid
 url: /tr/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile LLM Kullanımı – C#'ta Paragrafları Yeniden Yazma
 
 Hiç **LLM'yi nasıl kullanarak** bir Word belgesini manuel olarak açmadan düzenleyebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, *paragraf metnini* programlı bir şekilde değiştirmeleri gerektiğinde, temiz bir AI‑tabanlı iş akışı eksikliği nedeniyle bir çıkmaza giriyor.  
@@ -269,8 +265,3 @@ Artık tek bir paragraf için **llm'yi nasıl kullanacağınızı** öğrendiği
 **llm'yi nasıl kullanacağınızı** Aspose.Words ile tüm süreci adım adım inceledik: belgeyi yükleme, **yerel llm'ye bağlanma**, bir paragrafı çıkarma, **AI kullanarak metni yeniden yazma**, **paragraf metnini değiştirme** ve sonunda sonucu kaydetme. Kod bağımsızdır, kutudan çıkar çıkmaz çalışır ve AI'yi geleneksel belge otomasyonu ile birleştirmenin pratik bir yolunu gösterir.
 
 Give it a spin, tweak the prompts, and let
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Konten Visual dengan Kotak Teks di Dokumen Word
-
 
 Kotak teks merupakan fitur hebat dalam dokumen Word yang memungkinkan Anda membuat tata letak konten yang menarik dan terorganisasi secara visual. Dengan Aspose.Words untuk Python, Anda dapat membawa pembuatan dokumen ke tingkat berikutnya dengan mengintegrasikan kotak teks ke dalam dokumen Anda secara mulus. Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara menyempurnakan konten visual dengan kotak teks menggunakan API Python Aspose.Words.
 
@@ -131,13 +124,3 @@ Tentu saja! Anda dapat menyisipkan hyperlink di konten kotak teks untuk menyedia
 Ya, Anda dapat menyalin kotak teks dari satu dokumen dan menempelkannya ke dokumen lain menggunakan `builder.insert_node` metode.
 
 Dengan Aspose.Words untuk Python, Anda memiliki alat untuk membuat dokumen yang menarik secara visual dan terstruktur dengan baik yang menggabungkan kotak teks dengan lancar. Bereksperimenlah dengan berbagai gaya, tata letak, dan konten untuk meningkatkan dampak dokumen Word Anda. Selamat mendesain dokumen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

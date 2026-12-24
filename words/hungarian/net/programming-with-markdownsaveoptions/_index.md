@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Markdownsaveoptions segítségével
-
 
 Szövegszerkesztés MarkdownSaveOptions segítségével egy részletes útmutató, amely végigvezeti a szövegszerkesztésen a MarkdownSaveOptions segítségével az Aspose.Words .NET-hez készült könyvtár használatával. Az oktatóanyagok lépésről lépésre bemutatják a szövegszerkesztést a MarkdownSaveOptions segítségével, és segítenek megérteni és használni a MarkdownSaveOptions segítségével Word-dokumentumokat Markdown formátumba exportálva. Megtanulod, hogyan szabhatod testre az exportálási beállításokat, például a képek kezelését, a táblázat tartalmának igazítását, a stílusok konvertálását és egyebeket. Ez az útmutató elengedhetetlen azoknak a fejlesztőknek, akik a Markdown exportálási funkcióit szeretnék integrálni az alkalmazásaikba az Aspose.Words .NET-hez készült változatát használva.
 
@@ -146,11 +139,3 @@ Ismerje meg, hogyan menthet Markdown fájlokat Word formátumba C# fejlesztőkne
 Ismerje meg, hogyan tölthet fel képeket CDN-re a DOCX‑ről Markdown‑ba konvertálás során az Aspose.Words for .NET használatával.
 Ismerje meg, hogyan konvertáljon DOCX fájlokat Markdownba, beleértve az alakzatok árnyékát és a helyreállítást.
 ### [Aspose docx to markdown – Teljes útmutató a konvertáláshoz és a képek kinyeréséhez](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Εισαγωγή σχήματος ορθογωνίου σε C# με το 
 url: /el/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχήματος ορθογωνίου σε C# με Aspose.Words – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **εισαγωγή σχήματος ορθογωνίου** σε ένα έγγραφο Word από C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να ορίσετε το χρώμα γεμίσματος, να κρύψετε το σχήμα ώστε να μην εμφανίζεται στην τελική διάταξη, και να αποθηκεύσετε το αρχείο—όλα με λίγες μόνο γραμμές κώδικα.
@@ -278,8 +274,3 @@ class InsertRectangleShapeDemo
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

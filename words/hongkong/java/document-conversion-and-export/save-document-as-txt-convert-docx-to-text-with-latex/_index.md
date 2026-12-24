@@ -22,10 +22,6 @@ title: 將文件另存為 TXT – 用 LaTeX 將 DOCX 轉換成文字
 url: /zh-hant/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 TXT – 使用 LaTeX 轉換 DOCX 為文字
 
 有沒有曾經需要 **將文件另存為 txt**，但不確定如何保留數學公式？你並不孤單。在許多專案中——例如資料科學工作流程或靜態網站產生器——你會想要 Word 檔案的純文字版本，同時也希望方程式在轉換後仍然保留。  
@@ -221,8 +217,3 @@ namespace DocxToTxtConverter
 ## 結論
 
 我們剛剛示範了如何 **將文件另存為 txt**、**將 docx 轉換為 txt**，以及 ** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

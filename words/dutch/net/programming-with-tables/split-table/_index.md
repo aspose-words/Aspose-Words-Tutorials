@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gesplitste tabel
 
 ## Invoering
@@ -128,14 +122,3 @@ Ja, Aspose.Words voor .NET ondersteunt ook bewerkingen op geneste tabellen.
 
 ### Kan ik dit proces voor meerdere documenten automatiseren?
 Absoluut! Je kunt een script of applicatie maken om het proces van het splitsen van tabellen voor meerdere documenten te automatiseren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

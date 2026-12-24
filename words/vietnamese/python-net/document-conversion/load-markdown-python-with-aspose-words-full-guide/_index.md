@@ -59,10 +59,6 @@ title: Tải markdown Python bằng Aspose.Words – hướng dẫn đầy đủ
 url: /vi/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải markdown python với Aspose.Words – hướng dẫn đầy đủ
 
 Nếu bạn cần **load markdown python** các tệp và chuyển chúng thành tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách đọc một tệp markdown, cấu hình bộ tải, và **convert markdown to docx** chỉ trong vài dòng mã.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Thành thạo tùy chọn tải Markdown của Aspose.Words trong Python để nâng cao xử lý tài liệu](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

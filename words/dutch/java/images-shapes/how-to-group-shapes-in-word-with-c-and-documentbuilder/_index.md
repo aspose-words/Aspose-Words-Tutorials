@@ -68,10 +68,6 @@ title: Hoe vormen te groeperen in Word met C# en DocumentBuilder
 url: /nl/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vormen groeperen in Word met C# en DocumentBuilder
 
 Als je **vormen wilt groeperen in Word** vanuit een C#-applicatie, laat deze tutorial je precies zien hoe je dat doet. Je ziet hoe je een *rechthoekvorm* kunt *invoegen*, verschillende tekeningen combineert tot één groep, en uiteindelijk **een leeg Word‑bestand maakt** dat de gegroepeerde objecten bevat.
@@ -290,8 +286,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

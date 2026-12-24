@@ -24,10 +24,6 @@ title: C# ile Tablo Satırını Gizle – Tablo Satırlarını Kaldırma İçin 
 url: /tr/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo İçinde Satırı Gizleme – Tam C# Öğreticisi
 
 Programlı olarak bir Word belgesi oluştururken **hide row in table** (tabloda satırı gizleme) ihtiyacınız oldu mu? Tek başınıza değilsiniz—geliştiriciler sürekli *how to hide row* (satırı nasıl gizlerim) sorusunu soruyor, düzeni bozmadan. İyi haber? Birkaç C# satırı ve güçlü Aspose.Words kütüphanesi sayesinde bir satırı gizleyebilir, çıktıda etkili bir şekilde kaldırabilir ve kodunuzu temiz tutabilirsiniz.
@@ -203,8 +199,3 @@ C# kullanarak bir Word tablosunda **how to hide row** (satırı nasıl gizlersin
 Bir sonraki zorluğa hazır mısınız? Bu tekniği koşullu mantıkla birleştirin—kullanıcı girdisine göre satırları gizleyin veya dinamik raporlar oluşturun, belirli bölümler otomatik olarak kaybolsun. Ayrıca **hide row in word** (Word’de satırı gizleme) özelliğini başlıklar, altbilgiler ya da tüm bölümler için de keşfedebilirsiniz.
 
 *hide row c#* hakkında sorularınız mı var ya da bu kodu daha büyük bir iş akışına entegre etme konusunda yardıma mı ihtiyacınız var? Aşağıya yorum bırakın ya da **Aspose.Words ile Word’de tabloları manipüle etme** konulu ilgili öğreticilerimize göz atın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

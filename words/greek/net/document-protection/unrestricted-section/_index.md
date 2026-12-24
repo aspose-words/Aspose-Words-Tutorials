@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απεριόριστη ενότητα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -150,14 +144,3 @@ doc = new Document(dataDir + "DocumentProtection.UnrestrictedSection.docx");
 
 ### Πώς μπορώ να ελέγξω αν μια ενότητα προστατεύεται;
 Μπορείτε να ελέγξετε το `ProtectedForForms` ιδιότητα ενός τμήματος για να προσδιοριστεί εάν προστατεύεται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

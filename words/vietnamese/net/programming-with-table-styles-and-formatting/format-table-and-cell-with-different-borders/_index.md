@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng bảng và ô có đường viền khác nhau
 
 ## Giới thiệu
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Áp dụng đổ bóng cho các ô để làm cho chúng khác biệt về mặt thị giác. Trong ví dụ này, chúng ta sẽ đặt màu nền của ô đầu tiên thành màu đỏ.
 
-
 ```csharp
 // Thiết lập chế độ tô bóng cho ô này.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Bước 6: Xóa định dạng ô
 
 Xóa định dạng ô từ các thao tác trước đó để đảm bảo các ô tiếp theo không kế thừa cùng kiểu.
-
 
 ```csharp
 // Xóa định dạng ô từ các thao tác trước đó.
@@ -153,14 +145,3 @@ Mặc dù Aspose.Words không hỗ trợ trực tiếp hình ảnh làm hình n�
 
 ### Làm thế nào để tôi có thể hợp nhất các ô trong bảng?
 Bạn có thể hợp nhất các ô bằng cách sử dụng `CellFormat.HorizontalMerge` Và `CellFormat.VerticalMerge` của cải.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: डोनट चार्ट कैसे बनाएं और पा�
 url: /hi/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डोनट चार्ट कैसे बनाएं और पाई चार्ट सम्मिलित करें
 
 यदि आपको Java में **डोनट चार्ट बनाना** है, तो यह ट्यूटोरियल आपको सटीक चरणों के माध्यम से ले जाएगा। हम यह भी दिखाएंगे कि कैसे **पाई चार्ट सम्मिलित करें** उसी बिल्डर API का उपयोग करके, ताकि आप दृश्य शैलियों के बीच आसानी से स्विच कर सकें। गाइड के अंत तक आपके पास एक पूर्ण, चलाने योग्य प्रोग्राम होगा जो दोनों चार्ट प्रकार बनाता है और सामान्य अनुकूलन दिखाता है।
@@ -179,8 +175,3 @@ public class DoughnutAndPieDemo {
 - [Java के साथ Word दस्तावेज़ में डोनट चार्ट कैसे बनाएं](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Java में डोनट चार्ट संपादित करने के बाद Word दस्तावेज़ सहेजें](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस को हाइलाइट करें](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

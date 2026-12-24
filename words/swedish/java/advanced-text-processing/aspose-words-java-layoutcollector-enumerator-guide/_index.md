@@ -12,12 +12,6 @@ url: /sv/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Starta om sidnumrering med Aspose.Words Java – LayoutCollector & LayoutEnumerator
 
 ## Introduktion
@@ -296,11 +290,3 @@ Genom att behärska **starta om sidnumrering**, `LayoutCollector` och `LayoutEnu
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

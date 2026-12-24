@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des champs de formulaire dans Aspose.Words pour Java
-
 
 À l'ère du numérique, l'automatisation et la manipulation des documents sont des aspects essentiels du développement logiciel. Aspose.Words pour Java offre une solution robuste pour manipuler les documents Word par programmation. Dans ce tutoriel, nous vous guiderons dans l'utilisation des champs de formulaire dans Aspose.Words pour Java. Les champs de formulaire sont essentiels à la création de documents interactifs permettant aux utilisateurs de saisir des données ou d'effectuer des sélections.
 
@@ -106,15 +99,3 @@ Aspose.Words pour Java simplifie l'utilisation des champs de formulaire dans les
    Pour obtenir de l'aide et de l'assistance, visitez le [Forum Aspose.Words](https://forum.aspose.com/).
 
 Lancez-vous avec Aspose.Words pour Java et exploitez pleinement le potentiel de création de documents Word dynamiques et interactifs. Bon codage !
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

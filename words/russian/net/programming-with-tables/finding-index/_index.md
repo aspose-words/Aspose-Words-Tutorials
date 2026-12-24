@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск индекса
 
 ## Введение
@@ -105,14 +99,3 @@ Aspose.Words может обрабатывать большое количест
 
 ### Можно ли изменить свойства конкретной ячейки, используя ее индекс?
 Да, получив индекс ячейки, вы можете легко изменить ее свойства, такие как текст, форматирование и многое другое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

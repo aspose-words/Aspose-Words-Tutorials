@@ -72,10 +72,6 @@ title: PDF/UA kompatibilis fájl létrehozása Java-val – Teljes Aspose.Words 
 url: /hu/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA‑kompatibilis fájl létrehozása Java‑val – Teljes Aspose.Words útmutató
 
 Valaha szükséged volt **pdf/ua kompatibilis fájl** létrehozására, de nem tudtad, melyik könyvtár biztosítja a sebességet és a teljes akadálymentesítést? Nem vagy egyedül. Sok Java fejlesztő akadályba ütközik, amikor rájön, hogy egy hagyományos PDF export gyakran kihagyja a PDF/UA 1.0 által megkövetelt akadálymentesítési címkéket.  
@@ -316,8 +312,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

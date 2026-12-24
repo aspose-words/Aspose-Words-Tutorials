@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig Toc-tabstops in Word-document
 
 ## Invoering
@@ -129,14 +123,3 @@ Ja, u kunt verschillende uitlijningen en leaderstijlen opgeven wanneer u een nie
 
 ### Heb ik een licentie nodig om Aspose.Words voor .NET te gebruiken?
 Ja, u hebt een geldige licentie nodig om Aspose.Words voor .NET na de proefperiode te gebruiken. U kunt een [tijdelijke licentie](https://purchase.aspose.com/tempofary-license/) or [koop er een](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

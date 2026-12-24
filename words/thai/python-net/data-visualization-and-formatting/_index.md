@@ -7,12 +7,7 @@ weight: 15
 url: /th/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงภาพข้อมูลและการจัดรูปแบบ
-
 
 ## บทนำสู่การแสดงภาพข้อมูลและการจัดรูปแบบในบทช่วยสอน Aspose.Words
 
@@ -46,9 +41,3 @@ url: /th/python-net/data-visualization-and-formatting/
 เรียนรู้วิธีใช้ประโยชน์จาก Office Math สำหรับนิพจน์ทางคณิตศาสตร์ขั้นสูงโดยใช้ Aspose.Words สำหรับ Python สร้าง จัดรูปแบบ และแทรกสมการทีละขั้นตอน
 ### [การสร้างรูปร่างและเค้าโครงเอกสารที่น่าประทับใจทางสายตา](./document-shape-handling-formatting/)
 สร้างเค้าโครงเอกสารที่สวยงามโดยใช้ Aspose.Words สำหรับ Python เรียนรู้วิธีการเพิ่มรูปร่าง ปรับแต่งสไตล์ แทรกภาพ จัดการการไหลของข้อความ และเพิ่มความน่าสนใจ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

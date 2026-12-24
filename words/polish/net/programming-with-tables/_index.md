@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą tabel
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów z tabelami przeprowadzą Cię przez różne funkcje i techniki manipulowania tabelami w dokumentach Word. Dowiesz się, jak tworzyć, modyfikować i formatować tabele, a także jak dynamicznie dodawać komórki, wiersze i kolumny. Te samouczki zapewnią Ci szczegółowe instrukcje krok po kroku, przejrzyste przykłady kodu i wyjaśnienia, które pomogą Ci opanować manipulowanie tabelami w Aspose.Words for .NET.
@@ -48,14 +42,3 @@ Postępując zgodnie z tymi samouczkami, będziesz w stanie w pełni wykorzysta�
 | [Pozycja pływającego stołu](./floating-table-position/) | Dowiedz się, jak kontrolować pozycję zmienną tabel w dokumentach programu Word za pomocą pakietu Aspose.Words dla platformy .NET, korzystając z naszego szczegółowego przewodnika krok po kroku. |
 | [Ustaw względną pozycję poziomą lub pionową](./set-relative-horizontal-or-vertical-position/) Dowiedz się, jak ustawić względne położenie poziome i pionowe tabel w dokumentach programu Word za pomocą Aspose.Words dla platformy .NET, korzystając z tego przewodnika krok po kroku. |
 | [Ukryj wiersz w tabeli za pomocą C# – prosty przewodnik usuwania wierszy tabeli](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Dowiedz się, jak ukrywać i usuwać wiersze w tabelach Word przy użyciu Aspose.Words dla .NET i C# w prostym przewodniku krok po kroku. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

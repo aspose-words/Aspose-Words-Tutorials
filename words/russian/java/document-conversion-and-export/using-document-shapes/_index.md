@@ -11,12 +11,6 @@ url: /ru/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как **insert image shape** с Aspose.Words for Java
 
 В этом полном руководстве вы узнаете, как **insert image shape** объекты вставлять в документы Word с помощью Aspose.Words for Java. Независимо от того, создаёте ли вы отчёты, маркетинговые материалы или интерактивные формы, фигуры позволяют добавлять выноски, кнопки, текстовые поля, водяные знаки и даже SmartArt. Мы пройдём каждый шаг, объясним, зачем использовать конкретную форму, и предоставим готовый к запуску код.
@@ -209,11 +203,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 **Последнее обновление:** 2025-12-14  
 **Тестировано с:** Aspose.Words for Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

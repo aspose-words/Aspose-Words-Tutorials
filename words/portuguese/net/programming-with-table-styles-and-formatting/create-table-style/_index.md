@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar estilo de tabela
 
 ## Introdução
@@ -115,14 +109,3 @@ Sim, você pode personalizar os estilos de tabela de várias maneiras, incluindo
 
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 Você pode encontrar documentação mais detalhada [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

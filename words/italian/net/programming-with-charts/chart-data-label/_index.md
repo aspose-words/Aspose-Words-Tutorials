@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizza etichetta dati grafico
 
 ## Introduzione
@@ -141,15 +135,3 @@ Sì, Aspose.Words per .NET è compatibile con .NET Core, .NET Standard e .NET Fr
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?
 Puoi visitare il [forum di supporto](https://forum.aspose.com/c/words/8) per ricevere aiuto e assistenza dalla comunità e dagli esperti di Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

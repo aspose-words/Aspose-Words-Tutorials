@@ -54,10 +54,6 @@ title: Crea un documento Word vuoto con rettangoli raggruppati – Guida C#
 url: /it/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word vuoto con rettangoli raggruppati – Guida C#
 
 Ti è mai capitato di dover **creare un documento Word vuoto** che contenga già un insieme di forme, ma non sapevi come raggrupparle in modo ordinato? Non sei l'unico. In molti scenari di reporting o generazione di template vuoi una tela pulita con un paio di rettangoli che fungano da segnaposto, e ti piacerebbe che si muovessero insieme come un’unica unità.
@@ -255,8 +251,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

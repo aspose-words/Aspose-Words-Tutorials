@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von Feldnamen für Serienbriefe
 
 ## Einführung
@@ -118,14 +112,3 @@ Für Unterstützung besuchen Sie bitte die [Aspose-Forum](https://forum.aspose.c
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Words erhalten?
 Sie können eine vorläufige Lizenz beantragen über [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

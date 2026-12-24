@@ -25,10 +25,6 @@ title: DOCX konvertálása Markdownra – Képek kinyerése a DOCX‑ből az Asp
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdown formátumba – Képek kinyerése DOCX‑ből C#‑ban
 
 Valaha szükséged volt **DOCX konvertálására Markdown formátumba**, de nehezen tudtad kezelni, hogy a képek eltűnnek a kimenetben? Nem vagy egyedül. Sok projektben a markdown verzió tökéletes a verziókezeléshez vagy a statikus weboldalgenerátorokhoz, ám a képek hátramaradnak, így egy gazdag dokumentum egy sivár szövegfájl lesz.  
@@ -309,8 +305,3 @@ Egyetlen lépésben a kód:
 Innen tovább:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

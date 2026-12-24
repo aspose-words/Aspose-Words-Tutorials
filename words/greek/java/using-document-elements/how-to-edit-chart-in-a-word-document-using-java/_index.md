@@ -55,10 +55,6 @@ title: Πώς να επεξεργαστείτε ένα γράφημα σε έγ�
 url: /el/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε ένα γράφημα σε έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **how to edit chart** σε αρχείο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να ενημερώνετε τις ρυθμίσεις του γραφήματος, να ενεργοποιείτε τις γραμμές πλέγματος του γραφήματος, να αλλάζετε τις επιλογές του γραφήματος και τελικά **να αποθηκεύσετε το ενημερωμένο έγγραφο** χωρίς να χάσετε καμία μορφοποίηση.
@@ -276,8 +272,3 @@ chart.setShowGraduations(false);
 - [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات
-
 
 طباعة المستندات جانبٌ أساسيٌّ من معالجة النصوص والمستندات، ويوفر Aspose.Words for Java ميزاتٍ فعّالة تُسهّل طباعة المستندات بكفاءة. تُقدّم هذه الدروس التعليمية لطباعة المستندات باستخدام Aspose.Words for Java إرشاداتٍ شاملةً حول كيفية طباعة المستندات برمجيًا، مما يُمكّن المطورين من أتمتة عملية الطباعة وتبسيطها. مع التركيز على طباعة المستندات ومعالجة النصوص، تُزوّد هذه الدروس التعليمية المطورين بالمعرفة والمهارات اللازمة لتحسين سير عمل إدارة المستندات لديهم.
 
@@ -42,13 +35,3 @@
 تعلّم كيفية طباعة صفحات محددة من مستندات Word باستخدام Aspose.Words لجافا. دليل خطوة بخطوة لمطوري جافا.
 ### [طباعة المستند باستخدام PrintDialog](./print-document-printdialog/)
 تعرّف على كيفية طباعة المستندات باستخدام Aspose.Words لجافا مع PrintDialog. خصّص الإعدادات، واطبع صفحات محددة، والمزيد في هذا الدليل التفصيلي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

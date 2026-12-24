@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Tabel
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan tabel akan memandu Anda melalui berbagai fitur dan teknik untuk memanipulasi tabel dalam dokumen Word Anda. Anda akan mempelajari cara membuat, memodifikasi, dan memformat tabel, serta cara menambahkan sel, baris, dan kolom secara dinamis. Tutorial ini akan memberi Anda petunjuk langkah demi langkah yang terperinci, contoh kode yang jelas, dan penjelasan untuk membantu Anda menguasai manipulasi tabel di Aspose.Words untuk .NET.
@@ -48,13 +42,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Posisi Meja Mengambang](./floating-table-position/) | Pelajari cara mengontrol posisi mengambang tabel dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah terperinci kami. Bahasa Indonesia:
 | [Mengatur Posisi Horizontal atau Vertikal Relatif](./set-relative-horizontal-or-vertical-position/) Pelajari cara mengatur posisi horizontal dan vertikal relatif untuk tabel dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah ini. |
 | [Sembunyikan Baris dalam Tabel dengan C# – Panduan Sederhana Menghapus Baris Tabel](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Pelajari cara menyembunyikan atau menghapus baris dalam tabel Word menggunakan Aspose.Words untuk .NET dengan C# dalam panduan singkat ini. Bahasa Indonesia: |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 손상된 Word 파일 복구 – 안전하게 열기 위한 C# 가이드
 url: /ko/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 Word 파일 복구 – 완전한 C# 튜토리얼
 
 손상된 Word 파일을 **복구**하려다 암호 같은 오류 메시지에 멈춰본 적 있나요? 당신만 그런 것이 아닙니다. 많은 사무실에서 하나의 손상된 *.docx* 파일만으로도 마감이 지연될 수 있으며, 흔히 쓰이는 “그냥 열어보세요” 방법은 종종 실패합니다.  
@@ -287,8 +283,3 @@ A: **DocX**나 **Open XML SDK** 같은 오픈소스 라이브러리는 복구 �
 <img src="recover-word.png" alt="손상된 Word 파일 복구 일러스트">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

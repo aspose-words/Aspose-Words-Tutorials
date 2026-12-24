@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI-aangedreven documentverwerking met Aspose.Words
 
 ## Invoering
@@ -77,11 +71,3 @@ Vergeet ten slotte niet om onze [Werken met samenvattingsopties](./working-with-
 | [Hoe een Word-bestand samen te vatten met Aspose.Words.AI in C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Leer hoe u met Aspose.Words.AI een Word-bestand automatisch kunt samenvatten in C#. |
 | [Hoe AI Word-document samenvatten met Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Leer hoe u met Aspose.Words en AI automatisch Word-documenten kunt samenvatten in C#. |
 | [Hoe docx naar Frans vertalen met Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Leer hoe u docx-bestanden automatisch naar het Frans vertaalt met Aspose.Words AI in C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

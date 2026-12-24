@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 북마크 데이터 업데이트
 
 ## 소개
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 북마크 내용에 제한이 있나요?
 
 북마크에 텍스트나 서식이 적용된 HTML을 삽입할 수 있지만, 이미지나 표와 같은 복잡한 객체에는 제한이 있을 수 있습니다. 자세한 내용은 설명서를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

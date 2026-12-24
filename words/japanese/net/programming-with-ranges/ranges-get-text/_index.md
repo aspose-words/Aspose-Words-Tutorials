@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書内のテキスト範囲の取得
 
 ## 導入
@@ -115,14 +109,3 @@ Aspose.Words for .NET は、開発者がプログラムによって Word 文書�
 ### Aspose.Words for .NET のサポートを受けるにはどうすればよいですか?
 
 サポートについては、Aspose.Words フォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

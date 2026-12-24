@@ -10,12 +10,6 @@ url: /tr/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile Markdown Nasıl Dışa Aktarılır
 
 ## Aspose.Words for Java’da Markdown Dışa Aktarmaya Giriş
@@ -180,11 +174,3 @@ C: Daha fazla örnek, dokümantasyon ve Aspose.Words for Java hakkında detaylı
 **Son Güncelleme:** 2025-12-22  
 **Test Edilen Sürüm:** Aspose.Words for Java 24.12 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Конвертация DOCX в PDF на C# – Полное руково
 url: /ru/net/basic-conversions/convert-docx-to-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация DOCX в PDF на C# – Полное руководство
 
 Когда‑нибудь вам нужно было **convert DOCX to PDF** «на лету» и вы задавались вопросом, почему встроенные варианты не дают точного макета, который вам нужен? Вы не одиноки. Во многих корпоративных приложениях преобразование Word‑документа в точный PDF – ежедневная задача, особенно когда плавающие объекты должны стать встроенными тегами.  
@@ -235,8 +231,3 @@ namespace DocxToPdfDemo
 Если вам интересны другие конвертации — например, **convert word to pdf c#** для файлов с паролем, или требуется внедрить пользовательские шрифты — ознакомьтесь с документацией Aspose.Words или изучите следующий урок в этой серии. Экспериментируйте с различными значениями `PdfSaveOptions`; вы быстро поймёте, насколько гибка эта библиотека.  
 
 Есть вопросы о крайних случаях или хотите поделиться интересным трюком, который вы обнаружили? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

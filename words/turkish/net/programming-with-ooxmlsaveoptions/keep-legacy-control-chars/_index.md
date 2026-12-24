@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eski Kontrol Karakterlerini Koru
 
 ## giriiş
@@ -108,15 +102,3 @@ Evet, geçerli bir lisansa ihtiyacınız var. Değerlendirme amaçlı geçici bi
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

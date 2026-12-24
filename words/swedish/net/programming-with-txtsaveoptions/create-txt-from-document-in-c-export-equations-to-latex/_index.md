@@ -43,10 +43,6 @@ title: Skapa txt från dokument i C# – Exportera ekvationer till LaTeX
 url: /sv/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa txt från dokument i C# – Exportera ekvationer till LaTeX
 
 Har du någonsin undrat hur man **create txt from document** utan att förlora den matematik du lagt ner timmar på att skriva? Du är inte ensam. I många rapporteringspipeline behöver du en ren‑text version av en Word‑fil, men du vill ändå att ekvationerna renderas som LaTeX så att efterföljande verktyg kan bearbeta dem.  
@@ -264,8 +260,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Spara docx som txt – Exportera Word‑matematik till LaTeX med C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

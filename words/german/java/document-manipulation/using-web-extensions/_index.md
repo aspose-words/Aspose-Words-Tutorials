@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Weberweiterungen in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von Weberweiterungen in Aspose.Words für Java
 
@@ -112,14 +105,3 @@ Obwohl Aspose.Words für Java eine robuste Unterstützung für Web-Erweiterungen
 ### Wie finde ich weitere Informationen und Ressourcen zur Verwendung von Weberweiterungen in Aspose.Words für Java?
 
 Ausführliche Dokumentation und Ressourcen zur Verwendung von Web-Erweiterungen in Aspose.Words für Java finden Sie in der Aspose-Dokumentation unter [Hier](https://reference.aspose.com/words/java/). Es bietet ausführliche Informationen, Beispiele und Richtlinien für die Arbeit mit Weberweiterungen, um die Funktionalität Ihres Dokuments zu verbessern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

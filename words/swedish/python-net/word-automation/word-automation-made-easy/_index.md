@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordautomatisering gjort enkelt
 
 ## Introduktion
@@ -185,14 +179,3 @@ Absolut! Med Aspose.Words kan du extrahera text från Word-dokument, vilket gör
 
 ### Erbjuder Aspose.Words stöd för molnbaserad dokumenthantering?
 Ja, Aspose.Words kan integreras sömlöst med molnplattformar, vilket gör det till ett utmärkt val för molnbaserade applikationer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

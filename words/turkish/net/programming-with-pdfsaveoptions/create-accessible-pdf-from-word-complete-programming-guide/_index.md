@@ -59,10 +59,6 @@ title: Word'den Erişilebilir PDF Oluşturma – Tam Programlama Rehberi
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Erişilebilir PDF Oluşturma – Tam Programlama Rehberi
 
 Hiç **erişilebilir PDF** dosyalarını doğrudan bir Word belgesinden oluşturmanız gerekti ama hangi ayarları değiştirmeniz gerektiğini bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici, basit bir `doc.Save()` çağrısının PDF/UA‑2 uyumluluğu için gerekli erişilebilirlik bilgilerini otomatik olarak eklemediğini fark ettiğinde bir duvara çarpar.  
@@ -300,13 +296,7 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

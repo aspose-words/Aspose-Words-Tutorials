@@ -49,10 +49,6 @@ title: 2つのWord文書を比較して変更を検出する方法
 url: /ja/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 2つのWord文書を比較して変更を検出する方法
 
 プログラムで **2つのWord文書を比較** する必要がある場合、このガイドではC#での完全なソリューションを示します。**docxファイルを比較** し、**Wordでの変更を検出** し、**比較結果を保存** して差分をハイライトする新しいファイルを作成する方法を学びます。改訂履歴の追跡や文書レビューのワークフロー構築など、以下の手順ですべてカバーしています。
@@ -237,8 +233,3 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

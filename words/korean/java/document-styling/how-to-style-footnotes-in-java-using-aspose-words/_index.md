@@ -47,10 +47,6 @@ title: Aspose.Words를 사용하여 Java에서 각주 스타일링하는 방법
 url: /ko/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words를 사용한 각주 스타일 지정
 
 Word 문서에서 각주를 스타일링해야 할 경우, 이 가이드는 Aspose.Words를 사용하여 **각주 스타일을 지정하는 방법**을 보여줍니다. 각주 구분자(separator)를 변경하고, 구분자 서식을 편집하며, 몇 가지 명확한 단계로 수정된 문서를 저장하는 방법을 배울 수 있습니다.
@@ -241,8 +237,3 @@ public class FootnoteStyler {
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

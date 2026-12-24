@@ -54,10 +54,6 @@ title: Wie man ein Diagramm in einem Word-Dokument mit Java bearbeitet
 url: /de/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Diagramm in einem Word-Dokument mit Java bearbeitet
 
 Wenn Sie **ein Diagramm bearbeiten** in einer Word‑Datei, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie lernen, wie Sie Diagrammeinstellungen aktualisieren, Diagramm‑Gitternetzlinien aktivieren, Diagrammoptionen ändern und schließlich **das aktualisierte Dokument speichern** ohne Formatierung zu verlieren.
@@ -270,14 +266,8 @@ Viel Spaß beim Coden und experimentieren Sie gern mit anderen Diagrammeinstellu
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wie man ein Dokument mit Aspose.Words for Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Standardoptionen für Datenbeschriftungen in einem Diagramm festlegen](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

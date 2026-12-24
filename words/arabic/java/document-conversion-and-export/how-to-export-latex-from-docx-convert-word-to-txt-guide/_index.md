@@ -23,10 +23,6 @@ title: كيفية تصدير LaTeX من DOCX – دليل تحويل Word إلى
 url: /ar/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير LaTeX من DOCX – دليل تحويل Word إلى TXT
 
 هل تساءلت يومًا **كيفية تصدير LaTeX** من ملف Word دون فقدان أي من تلك المعادلات المتقنة؟ لست وحدك. في العديد من المشاريع العلمية، المستند الأصلي يكون بصيغة *.docx* بينما سير العمل اللاحق يتوقع مقتطفات LaTeX داخل ملف نصي عادي. الخبر السار؟ ببضع أسطر من C# يمكنك **تحويل docx إلى txt**، والحفاظ على كل معادلة Word كـ LaTeX نظيفة، والحصول على ملف *.txt* جاهز للاستخدام.
@@ -165,8 +161,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 - **استكشاف صيغ أخرى:** يدعم Aspose.Words أيضًا `HtmlSaveOptions`، `MarkdownSaveOptions`، وغير ذلك—ممتاز إذا كنت تحتاج لتقديم المحتوى على الويب.
 
 لا تتردد في التجربة، تعديل `TxtSaveOptions`، ومشاركة ما توصلت إليه. إذا واجهت أي شذوذ أو كان لديك أفكار للتحسين، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بالجسر السلس بين Word و LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

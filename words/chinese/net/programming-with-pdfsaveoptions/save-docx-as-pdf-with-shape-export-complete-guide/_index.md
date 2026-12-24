@@ -20,11 +20,6 @@ title: 使用 Shape Export 将 docx 保存为 pdf – 完整指南
 url: /zh/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 pdf – 全栈教程 (C#)
 
 是否曾经需要 **save docx as pdf** 并保持那些浮动图表外观完全一致？你并不孤单。许多开发者在 Word 的形状在转换后消失或被破坏时会遇到困难。好消息是？只需几行 C# 代码，就可以让库将每个形状视为块级元素，最终得到忠实的 PDF 副本。
@@ -182,8 +177,3 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 - 使用相同的 `Document` 对象探索其他输出格式（如 XPS、HTML），只需更改 `Save` 方法的格式参数。
 
 还有其他问题吗？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

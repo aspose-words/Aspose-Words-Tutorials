@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java के साथ तालिकाओं में ऊर्ध्वाधर और क्षैतिज सेल विलय में महारत हासिल करें
 
 ## परिचय
@@ -197,13 +190,3 @@ A2: Aspose.Words सभी फ़ॉर्मेट में फ़ॉर्म
 
 **प्रश्न 3: क्या छवियों या जटिल सामग्री के साथ कोशिकाओं को मर्ज करने पर कोई सीमाएँ हैं?**
 A3: मूल पाठ निर्बाध रूप से काम करता है, लेकिन सुनिश्चित करें कि विलय प्रक्रिया के दौरान कोई भी जटिल तत्व अपना प्रारूप बनाए रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

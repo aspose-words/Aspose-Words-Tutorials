@@ -36,10 +36,6 @@ title: Como salvar docx como txt com Aspose.Words para Python
 url: /pt/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar docx como txt com Aspose.Words para Python
 
 Se você precisa **salvar docx como txt**, este guia mostra como fazer isso com Aspose.Words para Python. Converter Word para texto simples mantendo as equações é simples quando você segue estas etapas.
@@ -173,8 +169,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 
 - [Salvar docx como txt – Exportar Equações para LaTeX com Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Converter docx para txt – Exportar Equações Word como LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

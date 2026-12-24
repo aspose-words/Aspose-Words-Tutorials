@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在替換處插入文檔
 
 ## 介紹
@@ -177,14 +171,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，用於以程式設計�
 
 ### 我可以保留插入文件的格式嗎？
 是的， `NodeImporter` 類別可讓您指定在從一個文件向另一個文件匯入節點時如何處理格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

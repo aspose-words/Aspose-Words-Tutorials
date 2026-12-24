@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बुकमार्क किए गए टेक्स्ट को वर्ड डॉक्यूमेंट में कॉपी करें
 
 ## परिचय
@@ -130,14 +124,3 @@ The `Range.Bookmarks` संपत्ति वापस मिलेगी `nul
 
 ### क्या मैं विभिन्न वर्ड दस्तावेज़ प्रारूपों के बीच पाठ की प्रतिलिपि बना सकता हूँ?
 हां, Aspose.Words विभिन्न Word प्रारूपों का समर्थन करता है, और यह विधि इन प्रारूपों में काम करती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Sayfaya Katıl
 
 ## giriiş
@@ -103,14 +97,3 @@ Aspose.Words, birleştirilmiş belgede işlevselliğini koruyarak makrolar ve fo
 
 ### Aspose.Words kullanarak toplu işlemdeki belge ekleme görevlerini otomatikleştirebilir miyim?
 Aspose.Words for .NET, toplu işlemlerde belge ekleme görevlerini otomatikleştirmenize olanak tanır ve belge yönetiminde üretkenliği artırır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

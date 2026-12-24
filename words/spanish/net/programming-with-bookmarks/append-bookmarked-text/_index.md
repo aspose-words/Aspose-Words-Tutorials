@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir texto marcado en un documento de Word
 
 ## Introducción
@@ -130,14 +124,3 @@ Sí, puede agregar el texto a cualquier posición navegando hasta el nodo desead
 
 ### ¿Qué pasa si necesito agregar texto de un marcador a una nueva sección?
 Puede crear una nueva sección en el documento de destino y agregar el texto allí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

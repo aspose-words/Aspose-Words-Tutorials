@@ -34,10 +34,6 @@ title: 如何使用 Python 将 docx 转换为具有可访问性的 PDF
 url: /zh/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 将 docx 转换为具有可访问性的 pdf
 
 如果您需要 **convert docx to pdf** 并保持生成的文件可访问，本指南将向您展示具体步骤。您将学习如何使用 Aspose.Words for Python 通过 PDF/UA‑1 合规性 **export word document as pdf**。
@@ -172,8 +168,3 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 - [使用 Python 将 docx 保存为 pdf – 将 docx 转换为 pdf 并导出形状](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [将 docx 转换为 pdf – 可访问 PDF 完整指南](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [将 DOCX 转换为 PDF – 生成可访问 PDF（PDF/UA）](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

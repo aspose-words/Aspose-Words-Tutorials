@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomvezérlők módosítása
 
 ## Bevezetés
@@ -148,7 +142,6 @@ Használd a `GetChildNodes` metódus megfelelő paraméterekkel a beágyazott SD
 
 Győződjön meg arról, hogy az SDT nincs rejtve vagy védve. Ellenőrizze a dokumentum beállításait, és győződjön meg arról, hogy a kódja helyesen célozza meg az SDT típusát.
 
-
 ### Példa forráskód a tartalomvezérlők módosításához az Aspose.Words for .NET használatával 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Ennyi! Sikeresen módosítottad a különböző típusú tartalomvezérlőket a Word-dokumentumodban az Aspose.Words for .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

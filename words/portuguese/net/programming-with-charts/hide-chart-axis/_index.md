@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar eixo do gráfico em um documento do Word
 
 ## Introdução
@@ -127,15 +121,3 @@ Você pode encontrar documentação detalhada no Aspose.Words para .NET [aqui](h
 
 ### Como posso obter suporte para o Aspose.Words para .NET?
 Você pode obter suporte da comunidade Aspose [aqui](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

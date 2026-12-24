@@ -36,10 +36,6 @@ title: Java'da Pasta Grafiği Ekle – Dilimleri Patlat, Döndür ve Vurgula
 url: /tr/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Pasta Grafiği Ekle – Dilimi Patlat, Döndür ve Vurgula
 
 Java raporuna **pasta grafiği eklemek** gerektiğinde ama tek bir dilimin nasıl öne çıkarılacağını bilemediğiniz oldu mu? Tek başınıza değilsiniz. İster bir gösterge paneli oluşturuyor olun, fatura üretiyor olun ya da sadece anket sonuçlarını görselleştiriyor olun, iyi tasarlanmış bir pasta grafiği ham sayıları anında anlaşılır bir içgörüye dönüştürebilir.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
 - [Scatter Grafiği Ekle](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Area Grafiği Ekle](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

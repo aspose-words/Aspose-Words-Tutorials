@@ -32,10 +32,6 @@ title: DOCX を PDF にエクスポート – アクセシブル PDF を生成
 url: /ja/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を pdf にエクスポート – アクセシブル PDF を生成
 
 If you need to **export docx to pdf** and keep the document fully accessible, this guide provides a complete solution. You’ll learn how to generate an accessible PDF that complies with PDF/A‑1a and PDF/UA, ensuring word to pdf accessibility for screen‑reader users.
@@ -147,8 +143,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [DOCX からアクセシブル PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [C# でアクセシブル PDF を作成 – PDF アクセシビリティチュートリアル](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

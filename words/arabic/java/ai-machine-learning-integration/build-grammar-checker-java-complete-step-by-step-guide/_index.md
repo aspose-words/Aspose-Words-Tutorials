@@ -31,10 +31,6 @@ title: بناء مدقق القواعد النحوية بلغة جافا – د�
 url: /ar/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بناء مدقق قواعد اللغة Java – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يوماً كيف **تبني مدقق قواعد اللغة Java** يعمل محليًا دون إرسال نصك إلى واجهة برمجة تطبيقات طرف ثالث؟ لست وحدك. في العديد من المؤسسات لا يمكن للبيانات مغادرة الموقع، لذا فإن نموذج اللغة المستضاف ذاتيًا هو الطريق الوحيد القابل للتنفيذ. يوضح هذا الدرس بالضبط كيفية تحميل مستند Word، وربط موفر نموذج LLM مخصص، وتشغيل فحص قواعد اللغة المدعوم بالذكاء الاصطناعي—كل ذلك باستخدام Java النقي.
@@ -327,8 +323,3 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 - [كيفية ضبط الاتجاه وتحميل ملفات النص باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [كيفية تحميل مستندات RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

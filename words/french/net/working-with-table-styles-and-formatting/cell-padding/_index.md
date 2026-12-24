@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une cellule de tableau Word avec remplissage dans Aspose.Words
 
 Aspose.Words pour .NET simplifie l'utilisation des documents Word ! Ce tutoriel montre comment créer un tableau Word avec une cellule formatée et un remplissage personnalisé. Grâce à la puissance de l'outil `DocumentBuilder` Avec la classe, vous pouvez facilement définir le remplissage des cellules d'un tableau et ajouter du contenu au format professionnel. Que vous automatisiez la génération de rapports, créiez des tableaux complexes ou créiez des modèles Word, Aspose.Words pour .NET garantit l'efficacité et la simplicité de vos tâches.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 Pour exécuter l'exemple et utiliser Aspose.Words pour .NET, suivez ces étapes :  
 
@@ -46,12 +34,3 @@ Pour exécuter l'exemple et utiliser Aspose.Words pour .NET, suivez ces étapes�
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

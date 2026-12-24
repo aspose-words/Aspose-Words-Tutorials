@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση σχολίων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 Ας ξεκινήσουμε φορτώνοντας το έγγραφο που περιέχει τα σχόλια. Αυτό το έγγραφο θα πρέπει να αποθηκευτεί σε έναν κατάλογο στον οποίο έχετε πρόσβαση.
 
-
 ```csharp
 // Η διαδρομή προς τον κατάλογο εγγράφων.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## Βήμα 3: Αποθηκεύστε το έγγραφο ως PDF
 
 Τέλος, αποθηκεύουμε το τροποποιημένο έγγραφο ως PDF. Αυτό το βήμα διασφαλίζει ότι τα σχόλιά μας θα αφαιρεθούν από το αρχείο εξόδου.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Words;
 Μπορείτε να αγοράσετε μια άδεια από [εδώ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

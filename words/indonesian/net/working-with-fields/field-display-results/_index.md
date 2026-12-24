@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasil Tampilan Lapangan
 
 ## Perkenalan
@@ -106,14 +100,3 @@ Kolom yang memerlukan masukan pengguna (seperti kolom formulir) perlu diisi seca
 
 ### Apakah mungkin untuk menampilkan hasil lapangan dalam format yang berbeda?  
 Itu `DisplayResult` properti menyediakan output yang diformat. Jika Anda memerlukan format yang berbeda, pertimbangkan pemrosesan tambahan berdasarkan kebutuhan Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Son Not Seçeneklerini Ayarla
 
 ## giriiş
@@ -100,14 +94,3 @@ Numaralandırma, konum ve yeniden başlatma kuralları gibi son not seçenekleri
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose.Words .NET Belgeleri için](https://reference.aspose.com/words/net/) sayfa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

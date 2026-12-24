@@ -33,10 +33,6 @@ title: C#でAI要約を作成する – ステップバイステップガイド
 url: /ja/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で AI 要約を作成する – ステップバイステップガイド
 
 大きな Word ファイルの **AI 要約を作成** する必要がある場合、このチュートリアルでは C# と GroupDocs AI SDK を使用して正確に行う方法を示します。**Word ドキュメントの要約** の方法、**OpenAI API キーの設定**、そして **ドキュメント要約の自動化** を繰り返し可能なワークフローで行う方法を学びます。
@@ -251,8 +247,3 @@ Happy coding, and enjoy the productivity boost that AI‑driven summarization br
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilo del documento
-
 
 Aspose.Words para Java ofrece potentes herramientas para el diseño de documentos, lo que permite a los desarrolladores mejorar la apariencia y el diseño de sus documentos fácilmente. En estos completos tutoriales, profundizaremos en el arte del diseño de documentos con Aspose.Words para Java, centrándonos en diversas opciones de formato para crear documentos visualmente atractivos y profesionales. Desde el ajuste de estilos de fuente, colores y tamaños hasta la personalización del espaciado y la alineación de párrafos, estos tutoriales abarcan todas las posibilidades de diseño de documentos. Tanto si eres principiante como si eres un desarrollador experimentado, estas guías paso a paso te permitirán dominar el diseño de documentos y llevar tus habilidades de procesamiento al siguiente nivel.
 
@@ -67,13 +60,3 @@ Aprenda a aplicar estilo a notas al pie en documentos Word con Aspose.Words para
 Aprenda a modificar el espaciado de notas al pie en documentos DOCX con Aspose.Words para Java. Guía paso a paso con ejemplos de código.
 ### [Cómo editar notas al pie en Java con Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Aprenda a modificar notas al pie en documentos Word usando Aspose.Words para Java. Guía paso a paso con ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Εισαγωγή λέξης διαγράμματος πίτας σε Java
 url: /el/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή pie chart word σε Java – πλήρης οδηγός
 
 Αν χρειάζεστε να **insert pie chart word** σε αρχείο DOCX, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Java. Θα δείτε τη πλήρη ροή εργασίας από τη δημιουργία του εγγράφου μέχρι την προσαρμογή του διαγράμματος ώστε το τμήμα να εκτοξευθεί, το μέγεθος της τρύπας να οριστεί σε μηδέν και το τμήμα να επισημανθεί.
@@ -220,8 +216,3 @@ public class PieChartFormattingDemo {
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Χρήση Word Chart API](/words/english/net/programming-with-charts/)
 - [Εισαγωγή Bubble Chart σε Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

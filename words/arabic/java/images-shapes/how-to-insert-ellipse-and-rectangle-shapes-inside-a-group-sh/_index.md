@@ -34,10 +34,6 @@ title: كيفية إدراج أشكال إهليلجية ومستطيلة داخ
 url: /ar/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج أشكال القطع الناقص والمستطيل داخل شكل مجموعة باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى معرفة **كيفية إدراج القطع الناقص** في مستند Word برمجياً، فإن هذا الدليل يوضح العملية بالكامل. ستتعرف أيضًا على **كيفية إضافة شكل مستطيل**، وتتعلم **نقل المؤشر إلى الشكل**، وتكتشف **كيفية إنشاء شكل مجموعة** يحتوي على عدة كائنات رسومية.
@@ -169,8 +165,3 @@ class GroupShapeDemo
 
 - [كيفية إنشاء مستند Word فارغ وإضافة شكل قطع ناقص مخفي في C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [كيفية إنشاء شكل مجموعة docx وإضافة عناصر تحكم تفاعلية في C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

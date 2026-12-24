@@ -20,10 +20,6 @@ title: 將 docx 轉換為 txt – 完整指南：將 Word 儲存為純文字
 url: /zh-hant/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 txt – 完整的 Word 另存為純文字指南
 
 曾經需要 **convert docx to txt** 但不確定如何保留數學公式嗎？你並非唯一遇到此問題的人。許多開發者在發現簡單的文字匯出會剝除 Office Math，導致科學文件變得毫無用處時，往往卡住了。  
@@ -249,8 +245,3 @@ namespace DocxToTxtConverter
 ![說明 DOCX → Aspose.Words → LaTeX 增強 TXT 檔案 轉換流程的圖表](convert-docx-to-txt-flow.png "convert docx to txt flow diagram")
 
 *如果遇到任何問題，歡迎留言，或分享你如何擴充此腳本以應用於自己的專案。祝編程愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

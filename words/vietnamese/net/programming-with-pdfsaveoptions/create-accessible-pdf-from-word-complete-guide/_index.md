@@ -22,10 +22,6 @@ title: Tạo PDF Truy cập được từ Word – Hướng dẫn toàn diện
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập từ Word – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **tạo PDF có thể truy cập** từ tài liệu Word nhưng không chắc phải điều chỉnh những cài đặt nào? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi phát hiện rằng việc xuất PDF thông thường thường để người dùng trình đọc màn hình gặp khó khăn.  
@@ -198,8 +194,3 @@ Nếu bạn muốn tiến xa hơn, hãy thử:
 Hãy nhớ, một PDF có thể truy cập không chỉ là tính năng “nice‑to‑have”—đó là yêu cầu cho phần mềm bao trùm. Hãy thử, điều chỉnh các tùy chọn cho dự án của bạn, và để người dùng của bạn tận hưởng nội dung hoạt động cho mọi người.
 
 Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn dễ đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /hi/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ बुकमार्क की शक्ति का उपयोग करना
-
 
 ## परिचय
 
@@ -158,9 +153,3 @@ else:
 ### मैं Python API दस्तावेज़ के लिए Aspose.Words का उपयोग कहां कर सकता हूं?
 
  आप Python API के लिए Aspose.Words का दस्तावेज़ यहाँ पा सकते हैं[यहाँ](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

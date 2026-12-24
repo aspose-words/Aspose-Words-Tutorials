@@ -10,12 +10,6 @@ url: /vi/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Watermark – Chuyển Đổi và Xuất Tài Liệu
 
 Nếu bạn đang tìm cách **how to add watermark** trong khi khai thác tối đa tiềm năng của Aspose.Words for Java cho việc chuyển đổi và xuất tài liệu, bạn đã đến đúng nơi. Trong bài viết này, chúng tôi sẽ cung cấp cho bạn danh sách chi tiết các hướng dẫn để giúp bạn làm chủ API mạnh mẽ này, cũng như các mẹo về chuyển đổi DOCX sang PDF, tạo nhãn mã vạch và định dạng bảng.
@@ -387,11 +381,3 @@ A: Có, cần giấy phép thương mại cho các triển khai sản xuất; c�
 **Last Updated:** 2025-12-10  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

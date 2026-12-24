@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการเชื่อมโยงส่วนหัวส่วนท้าย
 
 ## การแนะนำ
@@ -109,15 +103,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถหาเอกสารและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ใด  
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ที่ [หน้าเอกสาร Aspose.Words สำหรับ .NET](https://reference.aspose.com/words/net/)และการสนับสนุนมีให้บริการบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

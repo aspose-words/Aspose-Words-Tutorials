@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadź podzbiory czcionek w dokumencie PDF
 
 ## Wstęp
@@ -91,15 +85,3 @@ Aspose.Words dla platformy .NET obsługuje osadzanie podzbiorów dla wszystkich 
 
 ### Jak mogę sprawdzić, które czcionki są osadzone w moim pliku PDF?
 Możesz otworzyć plik PDF w programie Adobe Acrobat Reader i sprawdzić właściwości na karcie Czcionki, aby zobaczyć osadzone czcionki.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

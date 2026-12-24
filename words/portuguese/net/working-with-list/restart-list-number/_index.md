@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Número da lista de reinicialização
 
 ## Introdução
@@ -129,17 +123,3 @@ De fato! Cada nível de lista pode ter suas próprias configurações de formata
 ### se eu quiser continuar a numeração de uma lista anterior em vez de reiniciar?
 
 Se quiser continuar numerando, não precisa criar uma cópia da lista. Basta continuar adicionando itens à lista original.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

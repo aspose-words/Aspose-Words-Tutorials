@@ -7,13 +7,6 @@ weight: 10
 url: /net/document-formatting/apply-paragraph-style/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Paragraph Style In Word Document
 
 ## Introduction
@@ -110,15 +103,3 @@ Yes, Aspose.Words for .NET is compatible with any .NET language like VB.NET, F#,
 ### Is there a free trial available for Aspose.Words for .NET?
 
 Yes, you can get a free trial [here](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Salva documento PDF con sostituzione dei font in C# – Guida completa
 url: /it/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Documento PDF con Sostituzione dei Font in C# – Guida Completa
 
 Ti è mai capitato di **salvare documento PDF** da un file Word ma i caratteri risultano sbagliati nel PDF finale? Non sei l'unico—le incongruenze dei font sono un problema comune, soprattutto quando la macchina di destinazione non ha installati i caratteri originali.  
@@ -237,8 +233,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Salva Word come PDF con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Incorpora Font Sottoinsieme in Documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Incorpora Font in Documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

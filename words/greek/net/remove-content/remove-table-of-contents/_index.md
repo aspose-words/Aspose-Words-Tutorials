@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση πίνακα περιεχομένων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Words;
 
 Για πιο λεπτομερή τεκμηρίωση, επισκεφθείτε την [Aspose.Words για την τεκμηρίωση του .NET API](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

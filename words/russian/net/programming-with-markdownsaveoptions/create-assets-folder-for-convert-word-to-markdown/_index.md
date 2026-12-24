@@ -32,10 +32,6 @@ title: Создать папку Assets для преобразования Word
 url: /ru/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать папку assets для конвертации Word в Markdown
 
 Когда‑нибудь вам нужно было **create assets folder**, когда вы **convert Word to Markdown**? Если вы извлекаете изображения из DOCX, правильная настройка этой папки — первый шаг к плавной конвертации.  
@@ -228,13 +224,7 @@ Assets folder: C:\Temp\Output\assets
 
 Если возникнут проблемы или есть идеи по улучшению, оставьте комментарий ниже
 
-
 ## Related Tutorials
 
 - [Сохранить изображения Word – Конвертировать Word в Markdown с Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Конвертировать Word в Markdown на C# – Полное руководство с извлечением изображений](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

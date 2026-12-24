@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần nội dung từ
 
 ## Giới thiệu
@@ -133,13 +127,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 ## 5. Tôi có thể thao tác các loại tài liệu khác bằng Aspose.Words cho .NET không?
 
 Có, Aspose.Words for .NET hỗ trợ nhiều định dạng tài liệu khác nhau bao gồm DOCX, DOC, RTF, HTML, PDF, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

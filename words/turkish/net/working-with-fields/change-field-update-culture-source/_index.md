@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Değiştir Kültür Kaynağını Güncelle
 
 ## giriiş
@@ -104,14 +98,3 @@ Evet, ayarlayabilirsiniz `FieldUpdateCultureSource` ile `FieldUpdateCultureSourc
 
 ### Tarihleri farklı bir desende nasıl biçimlendirebilirim?
 Tarih biçimi desenini şurada değiştirebilirsiniz: `InsertField` yöntemi değiştirerek `\\@` anahtar değeri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

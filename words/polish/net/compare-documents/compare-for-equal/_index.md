@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównaj dla równych w dokumencie Word
 
 ## Wstęp
@@ -99,15 +93,3 @@ Możesz zapisać dokument za pomocą `Save` metody, a zmiany zostaną podświetl
 
 ### Czy Aspose.Words dla platformy .NET obsługuje porównania w językach innych niż angielski?
 Tak, Aspose.Words for .NET obsługuje porównywanie dokumentów w wielu językach.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

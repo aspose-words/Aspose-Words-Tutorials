@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Birden Fazla Dosyaya Bölme
 
 ## giriiş
@@ -93,14 +87,3 @@ Kütüphaneyi şu adresten indirin: [Burada](https://releases.aspose.com/words/j
 
 ### Bu kodu bir web uygulamasında kullanabilir miyim?
 Kesinlikle! Sadece dosya G/Ç işlemleri için gerekli izinlerin yapılandırıldığından emin olun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

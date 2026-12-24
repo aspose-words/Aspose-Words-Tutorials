@@ -72,10 +72,6 @@ url: /el/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πρότυπο τιμολογίου με Aspose.Words για Java
 
 Σε αυτό το σεμινάριο θα **δημιουργήσετε ένα πρότυπο τιμολογίου** και θα μάθετε πώς να **χειρίζεστε μεταβλητές εγγράφου** με το Aspose.Words για Java. Είτε δημιουργείτε σύστημα τιμολόγησης, είτε παράγετε δυναμικές αναφορές, είτε αυτοματοποιείτε τη δημιουργία συμβάσεων, η εξοικείωση με τις συλλογές μεταβλητών σας επιτρέπει να ενσωματώνετε εξατομικευμένα δεδομένα σε έγγραφα Word γρήγορα και αξιόπιστα.
@@ -250,12 +246,3 @@ int indexCustomer = variables.indexOfKey("CustomerName"); // Should be 2
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words για Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Ανάλυση διαχείρισης πινάκων σε έγγραφα Word με το Aspose.Words για Java: Ένας ολοκληρωμένος οδηγός](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Αυτοματοποιήστε την υπογραφή εγγράφων σε Java με το Aspose.Words: Ένας ολοκληρωμένος οδηγός](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

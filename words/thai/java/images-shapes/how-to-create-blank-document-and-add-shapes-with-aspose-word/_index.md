@@ -36,10 +36,6 @@ title: วิธีสร้างเอกสารเปล่าและเ�
 url: /th/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสารเปล่าและเพิ่มรูปทรงด้วย Aspose.Words ใน C#
 
 หากคุณต้องการ **สร้างเอกสารเปล่า** และเติมกราฟิกลงไป คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นวิธี **แทรกรูปสี่เหลี่ยม** เพิ่มวัตถุวาดอื่น ๆ และ **จัดกลุ่มหลายรูปทรง** ให้ทำงานเป็นหน่วยเดียว
@@ -187,8 +183,3 @@ class Program
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

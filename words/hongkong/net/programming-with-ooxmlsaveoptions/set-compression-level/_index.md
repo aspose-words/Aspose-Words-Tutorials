@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定壓縮等級
 
 ## 介紹
@@ -132,15 +126,3 @@ Aspose.Words for .NET 提供了幾種壓縮級別，包括正常、最大、快�
 ### 如果遇到問題，我可以在哪裡獲得支援？
 
 您可以透過造訪 Aspose 社群獲得支持 [支援論壇](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

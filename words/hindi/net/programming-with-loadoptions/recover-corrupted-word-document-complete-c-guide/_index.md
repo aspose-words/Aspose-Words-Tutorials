@@ -24,10 +24,6 @@ title: भ्रष्ट वर्ड दस्तावेज़ को पु
 url: /hi/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Corrupted Word Document को पुनर्प्राप्त करें – पूर्ण C# गाइड
 
 क्या आपने कभी **recover a corrupted Word document** करने की कोशिश की है और एक ऐसी त्रुटि का सामना किया है जो ईंट की दीवार जैसी लगती है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में, एक क्षतिग्रस्त .docx तब प्रकट होता है जब आपको इसकी सबसे ज़्यादा ज़रूरत होती है, और आम “file is unreadable” संदेश एक बंद गली जैसा महसूस होता है। अच्छी खबर? Aspose.Words आपको एक अंतर्निहित तरीका देता है **open corrupted docx** फ़ाइलों को बिना किसी त्रुटि के खोलने का।
@@ -242,8 +238,3 @@ First paragraph: This is the first line of the recovered document.
 विशिष्ट भ्रष्टाचार पैटर्न को संभालने के बारे में और प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

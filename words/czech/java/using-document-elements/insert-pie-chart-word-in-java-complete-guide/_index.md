@@ -67,10 +67,6 @@ title: Vložení koláčového grafu v Javě – kompletní průvodce
 url: /cs/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení koláčového grafu do Wordu v Javě – kompletní průvodce
 
 Pokud potřebujete **vložit koláčový graf** do souboru DOCX, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro Java. Uvidíte celý postup od vytvoření dokumentu po přizpůsobení grafu tak, aby byl výsek explodován, velikost díry nastavena na nulu a výsek zvýrazněn.
@@ -215,8 +211,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Použití Word Chart API](/words/english/net/programming-with-charts/)
 - [Vložení bublinového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

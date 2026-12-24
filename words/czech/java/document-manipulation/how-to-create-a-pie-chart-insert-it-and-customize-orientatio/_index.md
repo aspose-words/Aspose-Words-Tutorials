@@ -35,10 +35,6 @@ title: Jak vytvořit koláčový graf, vložit jej a přizpůsobit orientaci v J
 url: /cs/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit koláčový graf, vložit jej a přizpůsobit orientaci v Javě
 
 Pokud potřebujete **vytvořit koláčový graf** uvnitř dokumentu Word, tento návod vám přesně ukáže, jak na to. Uvidíte, jak **vložit koláčový graf**, rozšířit výseč pro zdůraznění a **změnit orientaci grafu** pomocí jednoduché rotace.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Jak rozšířit výseč koláčového grafu v Javě – tutoriál grafu Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

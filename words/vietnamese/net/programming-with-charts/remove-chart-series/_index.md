@@ -58,23 +58,11 @@ og_description: Hướng dẫn từng bước để loại bỏ một series d�
 og_image_alt: Hướng dẫn cách xóa một series dữ liệu cụ thể khỏi biểu đồ cột trong Word document bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa một Chart Series khỏi Word Document bằng Aspose.Words
 Hướng dẫn này chỉ cách tạo một Word document, thêm một biểu đồ cột bằng DocumentBuilder, và sau đó xóa một series dữ liệu cụ thể khỏi biểu đồ đó bằng phương thức ChartSeriesCollection.RemoveAt. Khi hoàn thành, bạn sẽ có một tài liệu đã lưu với series không mong muốn đã bị xóa, cho phép bạn kiểm soát chính xác nội dung biểu đồ trực tiếp từ mã .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: Đoạn mã hoạt động cho bất kỳ loại biểu đồ nào hỗ trợ
 
 **Q: Nếu tôi xóa series duy nhất trong một biểu đồ, biểu đồ có vẫn được lưu đúng không?**  
 A: Biểu đồ không có series vẫn là một `Shape` hợp lệ và sẽ được lưu, nhưng nó sẽ hiển thị trống trong tài liệu kết quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

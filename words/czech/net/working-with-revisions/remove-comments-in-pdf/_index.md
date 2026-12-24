@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat komentáře v PDF souboru
 
 ## Zavedení
@@ -45,7 +39,6 @@ Tyto jmenné prostory nám poskytují přístup k možnostem zpracování a rozv
 
 Začněme načtením dokumentu, který obsahuje komentáře. Tento dokument by měl být uložen v adresáři, ke kterému máte přístup.
 
-
 ```csharp
 // Cesta k adresáři s dokumenty.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Tento řádek kódu říká Aspose.Words, aby při vykreslování dokumentu skry
 ## Krok 3: Uložte dokument jako PDF
 
 Nakonec upravený dokument uložíme jako PDF. Tímto krokem zajistíme, že naše komentáře budou ve výstupním souboru odstraněny.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Můžete navštívit [fórum podpory](https://forum.aspose.com/c/words/8) pro po
 
 ### Jak si mohu zakoupit licenci pro Aspose.Words?
 Licenci si můžete koupit od [zde](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: วิธีส่งออก LaTeX จากเอกสาร Word ด
 url: /th/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จากเอกสาร Word ด้วย Aspose.Words
 
 การส่งออก LaTeX จากเอกสาร Word เป็นความต้องการทั่วไปเมื่อคุณต้องการนำเนื้อหาทางคณิตศาสตร์ไปใช้ใหม่ในงานวิจัย หากคุณต้องการแปลง DOCX เป็น LaTeX พร้อมคง Office Math objects ไว้ การสอนนี้จะพาคุณผ่านขั้นตอนที่แม่นยำโดยใช้ Aspose.Words for Python
@@ -223,8 +219,3 @@ for i, eq in enumerate(eqs, 1):
 - [บันทึก DOCX เป็น TXT – ส่งออกสมการ Word เป็น LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

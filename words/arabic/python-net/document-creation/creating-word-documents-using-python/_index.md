@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل شامل - إنشاء مستندات Word باستخدام Python
 
 ## مقدمة
@@ -172,14 +166,3 @@ Aspose.Words for Python هي مكتبة فعّالة تُوفّر واجهات �
 ### 8. هل Aspose.Words for Python مناسب لإنشاء مستندات معقدة تحتوي على أقسام وعناوين متعددة؟
 
 نعم، صُمم Aspose.Words لبايثون للتعامل مع مستندات معقدة ذات أقسام ورؤوس وتذييلات وإعدادات صفحات متعددة. يمكنك إنشاء بنية المستند وتعديلها برمجيًا حسب الحاجة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

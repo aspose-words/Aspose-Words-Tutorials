@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าเครื่องหมายเน้นข้อความในเอกสาร Word โดยใช้ Aspose.Words
 
 การกำหนดเครื่องหมายเน้นข้อความในเอกสาร Word เป็นวิธีที่ดีเยี่ยมในการเน้นข้อความเฉพาะเจาะจง เพื่อให้แน่ใจว่าข้อความนั้นจะโดดเด่นในเนื้อหาของคุณ ด้วย Aspose.Words สำหรับ .NET คุณสามารถใช้เครื่องหมายเน้นข้อความได้อย่างง่ายดาย เช่น วงกลมทึบด้านล่าง โดยใช้โค้ดเพียงไม่กี่บรรทัด ตัวอย่างนี้สาธิตวิธีใช้ `DocumentBuilder` คลาสสำหรับจัดการเอกสาร Word จัดรูปแบบข้อความด้วยเครื่องหมายเน้น และบันทึกผลลัพธ์เป็นรูปแบบ DOCX ปฏิบัติตามคำแนะนำนี้เพื่อปรับกระบวนการจัดรูปแบบเอกสารของคุณให้มีประสิทธิภาพด้วยความแม่นยำระดับมืออาชีพ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการรันตัวอย่างโค้ดที่ให้มาและใช้ Aspose.Words สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -51,12 +39,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

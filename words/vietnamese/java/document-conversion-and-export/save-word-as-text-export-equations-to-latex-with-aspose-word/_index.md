@@ -24,10 +24,6 @@ title: Lưu Word dưới dạng Văn bản – Xuất các Phương trình sang 
 url: /vi/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Văn bản – Xuất công thức sang LaTeX với Aspose.Words
 
 Cần **lưu Word dưới dạng văn bản** trong khi vẫn giữ nguyên các công thức toán học phiền phức? Bạn không phải là người duy nhất. Trong nhiều quy trình khoa học, sản phẩm cuối cùng là một tệp văn bản thuần túy vẫn chứa các công thức sẵn sàng cho LaTeX. May mắn là Aspose.Words cho Java làm cho việc này trở nên dễ dàng—chỉ cần đặt đúng các tùy chọn và để thư viện thực hiện phần còn lại.
@@ -154,8 +150,3 @@ Chúng tôi đã trình bày một giải pháp hoàn chỉnh, độc lập đ�
 Tiếp theo, bạn có thể muốn khám phá **export word equations latex** cho các định dạng khác, như HTML hoặc Markdown, hoặc thử nghiệm chế độ `OMathXml` để xử lý công thức tùy chỉnh. Dù sao, bạn giờ đã có một nền tảng đáng tin cậy để chuyển các tài liệu Word phong phú thành các tệp văn bản nhẹ, sẵn sàng cho LaTeX.
 
 Có câu hỏi hoặc gặp công thức lạ không thể hiển thị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

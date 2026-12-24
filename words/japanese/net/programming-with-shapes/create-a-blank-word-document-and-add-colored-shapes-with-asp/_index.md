@@ -33,10 +33,6 @@ title: Aspose.Words で空白の Word 文書を作成し、色付きの図形を
 url: /ja/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して空白の Word ドキュメントを作成し、カラーシェイプを追加する
 
 プログラムで **空白の Word ドキュメントを作成** したい場合は、このガイドで Aspose.Words の使い方をご紹介します。**シェイプのサイズ設定**、**シェイプの位置設定**、**シェイプの色設定**、そして最終的に **docx ファイルを保存** する方法を IDE を離れずに学べます。
@@ -248,8 +244,3 @@ class Program
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

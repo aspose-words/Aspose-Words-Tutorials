@@ -22,10 +22,6 @@ title: simpan Word sebagai markdown dengan gambar – panduan langkah demi langk
 url: /id/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan word sebagai markdown – Contoh Lengkap C#
 
 Pernah butuh **save word as markdown** tetapi tidak yakin bagaimana menjaga gambar yang disematkan tetap utuh? Anda tidak sendirian. Dalam banyak proyek, konversi cepat‑dan‑kasar kehilangan gambar, meninggalkan Anda dengan file markdown yang kosong.  
@@ -225,8 +221,3 @@ Kami telah membahas semua yang Anda perlukan untuk **save word as markdown** sam
 Selanjutnya, Anda dapat mengeksplorasi **markdown export with images** untuk format lain (HTML, PDF) atau mengintegrasikan converter ke dalam API ASP.NET Core yang menyajikan markdown secara dinamis. Pola callback yang sama juga dapat dipakai untuk mengekstrak font, stylesheet, atau bahkan bagian XML khusus—cukup periksa `args.ResourceType` dan tangani sesuai kebutuhan.
 
 Selamat coding, semoga markdown Anda selalu kaya gambar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

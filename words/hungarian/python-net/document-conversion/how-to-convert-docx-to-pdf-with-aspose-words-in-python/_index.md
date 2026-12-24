@@ -34,10 +34,6 @@ title: Hogyan konvertáljunk docx-et pdf-re az Aspose.Words segítségével Pyth
 url: /hu/python/document-conversion/how-to-convert-docx-to-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et pdf-re az Aspose.Words segítségével Pythonban
 
 Ha **docx-et pdf-re** szeretnél gyorsan konvertálni, az Aspose.Words for Python megbízható megoldást kínál. Ez az útmutató végigvezet a DOCX fájl PDF‑re konvertálásán, és bemutatja, hogyan **hozzunk létre pdf/a-1a kompatibilis fájlt**, amely megfelel az archiválási szabványoknak.
@@ -201,16 +197,9 @@ A következő lépések, amelyeket érdemes felfedezni:
 
 Kísérletezz ezekkel a variációkkal, hogy a konverziós folyamatot a projekted specifikus igényeihez igazítsd. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészletet és lépésről‑lépésre magyarázatot tartalmaz, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

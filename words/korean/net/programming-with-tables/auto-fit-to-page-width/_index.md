@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 창에 자동 맞춤
 
 ## 소개
@@ -109,14 +103,3 @@ Aspose.Words는 주로 Word 문서(.docx)를 지원합니다. 다른 형식의 �
 
 ### Aspose.Words 평가판을 어떻게 받을 수 있나요?  
 무료 체험판을 다운로드할 수 있습니다 [여기](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

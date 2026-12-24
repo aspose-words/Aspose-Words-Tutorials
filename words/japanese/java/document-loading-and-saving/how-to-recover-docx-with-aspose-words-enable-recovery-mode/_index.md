@@ -22,10 +22,6 @@ title: Aspose.Wordsでdocxを復元する方法 – 復元モードを有効に�
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で DOCX ファイルを復元する方法 – 復元モードの有効化
 
 ファイルが開けないときに **docx を復元する方法** を考えたことはありませんか？クライアントが生成したレポートがビューアをクラッシュさせたり、ネットワークの不具合で Word 文書が途中で途切れたままになっているかもしれません。そのような時に手作業でページを再構築しようとするのは最後の手段です—もっと良い方法があります。
@@ -202,8 +198,3 @@ Aspose.Words の復元モードを有効にし、破損した文書を読み込�
 これで **復元モードの有効化方法** が分かったので、このロジックを任意の文書処理パイプラインに組み込めます—自動メール添付スキャナ、バッチ移行ツール、ユーザー向けアップロードサービスなどに。次のステップとしては、`RecoveryWarning` の詳細を調査したり、デモを PDF や他の Office フォーマットに拡張したりすることが考えられます。
 
 質問がありますか？コメントを残し、コードを試してみて、復元を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

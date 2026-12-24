@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde Son Yazdırılan Özelliği Güncelle
 
 ## giriiş
@@ -92,14 +86,3 @@ Aspose.Words for .NET, indirebileceğiniz ücretsiz bir deneme sürümü sunuyor
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı belgeleri Aspose.Words for .NET'te bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

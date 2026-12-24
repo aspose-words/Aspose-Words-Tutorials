@@ -31,10 +31,6 @@ title: Vytvořte Word dokument v Javě – Průvodce přidáním stínu k tvaru
 url: /cs/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu v Javě – Průvodce přidáním stínu k tvaru
 
 Už jste někdy potřebovali **create word document java** kód, který vytvoří upravený soubor DOCX bez otevření Microsoft Word? Nejste v tom sami. V mnoha podnikových aplikacích musíme generovat zprávy, faktury nebo certifikáty za běhu a provádění toho přímo z Javy šetří čas i licence.  
@@ -195,8 +191,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

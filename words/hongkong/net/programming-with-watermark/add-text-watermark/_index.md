@@ -53,23 +53,11 @@ og_description: 了解如何使用 Aspose.Words 在批次中自動為每個 Word
 og_image_alt: 指南：說明如何使用 Aspose.Words for .NET 為 Word 文件加入紅色斜向文字浮水印
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 為 Word 文件新增紅色斜向文字浮水印
 本教學示範如何在批次報告產生過程中，自動將紅色斜向文字浮水印嵌入每一個產生的 Word 文件。透過 Aspose.Words for .NET 的 Document 與 DocumentBuilder 類別，於檔案產生時以程式方式套用浮水印，確保每份文件皆具相同的品牌或機密標示，免除手動操作。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -109,12 +97,3 @@ A: 此程式碼片段會建立一個全新的 **Document** 實例，但您也可
 
 **Q: 如何使用自訂的 RGB 顏色作為浮水印，而非預設的 **Color.Red**？**  
 A: 使用 **Color.FromArgb(red, green, blue)** 為 **TextWatermarkOptions** 的 **Color** 屬性指派自訂顏色，例如 `Color = Color.FromArgb(128, 0, 128)` 代表紫色。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

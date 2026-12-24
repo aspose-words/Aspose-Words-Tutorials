@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte textový efekt DrawingML
 
 ## Zavedení
@@ -90,7 +84,6 @@ Tyto řádky kódu se vytisknou `true` nebo `false` v závislosti na tom, zda je
 
 Gratulujeme! Právě jste se naučili, jak kontrolovat textové efekty DrawingML v dokumentech Word pomocí Aspose.Words pro .NET. Tato výkonná funkce vám umožňuje programově detekovat a manipulovat se sofistikovaným formátováním textu, což vám dává větší kontrolu nad úlohami zpracování dokumentů.
 
-
 ## Často kladené otázky
 
 ### Co je textový efekt DrawingML?
@@ -107,14 +100,3 @@ Ano, můžete si stáhnout [bezplatná zkušební verze](https://releases.aspose
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

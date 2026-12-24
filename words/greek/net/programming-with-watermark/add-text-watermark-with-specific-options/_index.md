@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υδατογραφήματος κειμένου με συγκεκριμένες επιλογές
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkWithWatermark.AddTextWatermarkWithSpecificOptions.docx")
 ### Τι γίνεται αν χρειάζομαι ένα ημιδιαφανές υδατογράφημα;
 
 Ορίστε το `IsSemitrasparent` ιδιοκτησία σε `true` για να κάνετε το υδατογράφημά σας ημιδιαφανές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

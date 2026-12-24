@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline-Bild in Word-Dokument einfügen
 
 ## Einführung
@@ -91,14 +85,3 @@ Ja, Sie können die Position eines Inline-Bildes mithilfe der Cursorposition des
 
 ### Kann ich mit Aspose.Words für .NET Bilder von URLs in ein Word-Dokument einbetten?
 Ja, Sie können mithilfe von .NET-Bibliotheken Bilder von URLs herunterladen und sie dann mit Aspose.Words für .NET in ein Word-Dokument einfügen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

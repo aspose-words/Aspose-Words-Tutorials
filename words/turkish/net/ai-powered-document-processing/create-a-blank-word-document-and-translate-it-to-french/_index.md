@@ -34,10 +34,6 @@ title: Boş bir Word belgesi oluşturun ve Fransızcaya çevirin
 url: /tr/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve Fransızcaya çevirin
 
 Eğer **boş bir Word belgesi oluşturmanız** ve ardından **metni Fransızcaya çevirmeniz** gerekiyorsa, bu rehber Aspose.Words AI ile sadece birkaç C# satırıyla her ikisini nasıl yapacağınızı gösterir. Sonuçta, Rich‑Text StructuredDocumentTag içeren ve herhangi bir giriş dizesinin Fransızca çevirisini barındıran bir Word dosyanız olacak.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words ile .NET için Word Belgesi Oluşturun](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words ile Çok Sayfalı Word Belgesi Oluşturun](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Aspose.Words ile .NET için Word Belgesi Oluşturun ve Stil Verin](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -136,14 +130,3 @@ Igen, az Aspose.Words biztosítja a kompatibilitást a Microsoft Word formátumo
 
 ### Hol találok további segítséget és támogatást az Aspose.Words-höz?
 További segítségért látogassa meg a [Aspose.Words Fórum](https://forum.aspose.com/c/words/8) vagy nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

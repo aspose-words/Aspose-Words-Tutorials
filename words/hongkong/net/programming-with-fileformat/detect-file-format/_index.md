@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢測文件文件格式
 
 ## 介紹
@@ -180,15 +174,3 @@ Aspose.Words 可以偵測多種格式，包括 DOC、DOCX、RTF、HTML、MHTML�
 
 ### 在哪裡可以找到 Aspose.Words 的文檔？
 Aspose.Words 的文檔可以在 [這裡](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

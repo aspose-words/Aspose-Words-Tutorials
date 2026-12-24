@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo dei riquadri attività dell'estensione Web
 
 ## Introduzione
@@ -173,14 +167,3 @@ Le proprietà dell'estensione web sono proprietà personalizzate che puoi aggiun
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

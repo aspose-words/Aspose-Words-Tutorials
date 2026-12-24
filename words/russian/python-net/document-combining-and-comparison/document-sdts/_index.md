@@ -7,12 +7,7 @@ weight: 13
 url: /ru/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование структурированных тегов документов (SDT) для структурированных данных
-
 
 ## Введение в структурированные теги документов (SDT)
 
@@ -160,9 +155,3 @@ SDT совместимы с Microsoft Word 2010 и более поздними �
 ### Как удалить SDT из документа?
 
 Вы можете удалить SDT из документа, выбрав SDT и нажав клавишу «Delete» или используя соответствующий метод в API Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

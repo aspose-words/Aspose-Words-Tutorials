@@ -10,12 +10,6 @@ url: /vi/java/document-converting/converting-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang DOCX
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Bạn đã thấy việc **chuyển đổi HTML sang DOCX** với Aspose.Words f
 **Cập nhật lần cuối:** 2025-12-16  
 **Kiểm tra với:** Aspose.Words for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบตารางและเซลล์ด้วยเส้นขอบที่แตกต่างกัน
 
 ## การแนะนำ
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 เพิ่มเงาให้กับเซลล์เพื่อให้มองเห็นได้ชัดเจน ในตัวอย่างนี้ เราจะกำหนดสีพื้นหลังของเซลล์แรกเป็นสีแดง
 
-
 ```csharp
 // ตั้งค่าการแรเงาเซลล์สำหรับเซลล์นี้
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## ขั้นตอนที่ 6: ล้างการจัดรูปแบบเซลล์
 
 ล้างการจัดรูปแบบเซลล์จากการดำเนินการก่อนหน้าเพื่อให้แน่ใจว่าเซลล์ถัดไปจะไม่สืบทอดรูปแบบเดียวกัน
-
 
 ```csharp
 // ล้างการจัดรูปแบบเซลล์จากการดำเนินการก่อนหน้า
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### ฉันจะรวมเซลล์ในตารางได้อย่างไร?
 คุณสามารถรวมเซลล์ได้โดยใช้ `CellFormat.HorizontalMerge` และ `CellFormat.VerticalMerge` คุณสมบัติ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

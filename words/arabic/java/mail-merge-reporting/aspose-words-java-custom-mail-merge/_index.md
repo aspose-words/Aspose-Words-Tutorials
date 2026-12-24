@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان دمج البريد باستخدام مصادر البيانات المخصصة في Aspose.Words لـ Java
 
 ## مقدمة
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - إنه تنفيذ لـ `IMailMergeDataSource` يسمح لك باستخدام كائنات Java مخصصة لدمج البريد في Aspose.Words.
 2. **كيف أتعامل مع هياكل البيانات المتداخلة في عمليات دمج البريد؟**
    - استخدم `getChildDataSource` استخدم الطريقة في فئات مصدر البيانات الخاصة بك لإدارة العلاقات الهرمية بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

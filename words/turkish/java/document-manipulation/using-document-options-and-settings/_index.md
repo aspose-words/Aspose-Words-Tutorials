@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belge Seçenekleri ve Ayarlarını Kullanma
-
 
 ## Aspose.Words for Java'da Belge Seçenekleri ve Ayarlarının Kullanımına Giriş
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Düzenleme dilleri belge işlemede hayati bir rol oynar. Aspose.Words for Java ile belgenizin dilsel ihtiyaçlarına uyacak şekilde düzenleme dillerini ayarlayabilir ve özelleştirebilirsiniz.
 
-
 ## Çözüm
 
 Bu kılavuzda, Aspose.Words for Java'da bulunan çeşitli belge seçenekleri ve ayarlarını inceledik. Optimizasyon ve hata görüntülemesinden stil temizleme ve görüntüleme seçeneklerine kadar, bu güçlü kitaplık belgelerinizi yönetmek ve özelleştirmek için kapsamlı yetenekler sunar.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

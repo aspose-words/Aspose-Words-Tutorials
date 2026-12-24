@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ bằng bảng
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với bảng sẽ hướng dẫn bạn qua các tính năng và kỹ thuật khác nhau để thao tác bảng trong tài liệu Word của bạn. Bạn sẽ học cách tạo, sửa đổi và định dạng bảng, cũng như cách thêm ô, hàng và cột một cách động. Các hướng dẫn này sẽ cung cấp cho bạn hướng dẫn từng bước chi tiết, ví dụ mã rõ ràng và giải thích để giúp bạn thành thạo thao tác bảng trong Aspose.Words for .NET.
@@ -48,14 +42,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ có thể khai thác
 | [Vị trí của bảng nổi](./floating-table-position/) | Tìm hiểu cách kiểm soát vị trí nổi của bảng trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước chi tiết của chúng tôi. |
 | [Đặt vị trí ngang hoặc dọc tương đối](./set-relative-horizontal-or-vertical-position/) Tìm hiểu cách thiết lập vị trí ngang và dọc tương đối cho các bảng trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. |
 | [Ẩn hàng trong bảng bằng C# – Hướng dẫn đơn giản để xóa hàng bảng](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Tìm hiểu cách ẩn hàng trong bảng Word bằng Aspose.Words cho .NET với C# qua hướng dẫn chi tiết từng bước. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

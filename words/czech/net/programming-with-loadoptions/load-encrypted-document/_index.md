@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst zašifrovaný dokument Word
 
 ## Zavedení
@@ -78,15 +72,3 @@ Ano, Aspose.Words nabízí různé možnosti šifrování dokumentů, včetně s
 
 ### Existuje nějaký limit velikosti dokumentu, který lze zašifrovat?
 Ne, Aspose.Words zvládne dokumenty jakékoli velikosti, s výhradou omezení paměti vašeho systému.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

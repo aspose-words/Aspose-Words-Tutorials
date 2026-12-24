@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เส้นขอบโครงร่างกับตารางใน Word โดยใช้ Aspose.Words
 
 Aspose.Words สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการประมวลผลเอกสาร Word ตัวอย่างนี้แสดงวิธีการจัดรูปแบบตารางโดยการใช้เส้นขอบแบบโครงร่าง การจัดตารางให้อยู่ตรงกลาง และการเพิ่มพื้นหลังสีเขียวอ่อนให้กับเซลล์ตาราง ไม่ว่าคุณจะทำงานกับเอกสาร Word ที่ซับซ้อนหรือต้องการควบคุมการจัดรูปแบบที่แม่นยำ Aspose.Words ก็ช่วยลดความซับซ้อนของกระบวนการนี้ ปรับปรุงเอกสาร Word ของคุณด้วยโปรแกรมที่มีคุณลักษณะที่ปรับแต่งได้และแข็งแกร่งซึ่งจัดเตรียมไว้โดยไลบรารีนี้
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 ### ข้อกำหนดเบื้องต้น  
@@ -48,12 +35,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

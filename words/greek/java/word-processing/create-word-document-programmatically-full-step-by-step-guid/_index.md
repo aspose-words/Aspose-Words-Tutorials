@@ -63,10 +63,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word Προγραμματιστικά – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **create Word document programmatically** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο όταν προσπαθούν για πρώτη φορά να αυτοματοποιήσουν αρχεία Office. Τα καλά νέα; Με λίγες γραμμές C# και τη σωστή βιβλιοθήκη μπορείτε να δημιουργήσετε ένα .docx, να προσθέσετε ένα content control και να το αποθηκεύσετε σε οποιονδήποτε φάκελο στον δίσκο.
@@ -256,8 +252,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Περιεχομένων σε .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

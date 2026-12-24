@@ -66,10 +66,6 @@ title: C#'ta docx dosyasını Fransızcaya nasıl çevirirsiniz – adım adım 
 url: /tr/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta docx dosyasını Fransızcaya çevir – adım adım rehber
 
 Programlı olarak **translate docx to french** yapmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Bir Word dosyasını yükleyen, **entire document** çeviren ve ardından **saves the translated document** diske kaydeden eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [DOCX'i Fransızcaya Çevirmek ve Belge Çevirisini Otomatikleştirmek](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Boş bir Word belgesi oluşturun ve Fransızcaya çevirin](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

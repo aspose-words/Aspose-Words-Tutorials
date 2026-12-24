@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás tartományokkal
 
 Az Aspose.Words for .NET „Szövegszerkesztés tartományokkal” című oktatóanyagai átfogó forrást kínálnak a Word-dokumentumok szövegtartományainak kezelésének és kezelésének elsajátításához. Ezek az oktatóanyagok gyakorlati példákon keresztül vezetik végig a felhasználót, bemutatva, hogyan jelölhet ki, másolhat, helyezhet át és törölhet szövegtartományokat, valamint hogyan alkalmazhat adott formázást ezekre a tartományokra.
@@ -26,14 +20,3 @@ Akár kezdő, akár tapasztalt fejlesztő vagy, ezek az oktatóanyagok segítene
 | --- | --- |
 | [Tartományok törlése szövegből a Word dokumentumban](./ranges-delete-text/) | Tanulja meg, hogyan törölhet szöveget egy tartományból egy Word-dokumentumban az Aspose.Words for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Tökéletes C# fejlesztők számára. |
 | [Tartományok szövegének beolvasása Word dokumentumban](./ranges-get-text/) | Könnyedén kinyerhet szöveget Word dokumentumokból az Aspose.Words for .NET segítségével. Kövesse részletes útmutatónkat a könnyű kezdéshez. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

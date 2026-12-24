@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení a porovnávání dokumentů ve Wordu
-
 
 ## Úvod do Aspose.Words pro Python
 
@@ -116,14 +109,3 @@ Ano, můžete sloučit libovolný počet dokumentů pomocí `append_document` me
 ### Kde mohu získat přístup ke knihovně a zdrojům?
 
 Vstupte do knihovny a dozvíte se více na [zde](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: 使用 AI 的 C# Word 文档摘要——一步一步指南
 url: /zh/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 AI 的 C# Word 文档摘要 – 步骤指南
 
 如果您需要以编程方式**summarize word document**内容，本教程将精准演示。您将学习**load docx file**、调用**ai feature summarize**，并生成可显示或存储的**quick word summary**。
@@ -286,8 +282,3 @@ dotnet run
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

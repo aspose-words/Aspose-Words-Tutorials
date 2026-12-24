@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Различные настройки страницы
 
 ## Введение
@@ -145,15 +139,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.DifferentPageSetup.docx");
 
 ### Где я могу получить дополнительную помощь по Aspose.Words?
 Проверьте [Документация Aspose.Words](https://reference.aspose.com/words/net/) или посетите их [форум поддержки](https://forum.aspose.com/c/words/8) для получения дополнительной помощи.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

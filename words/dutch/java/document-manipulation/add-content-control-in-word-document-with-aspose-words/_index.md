@@ -37,10 +37,6 @@ title: Inhoudsbesturingselement toevoegen in Word‑document met Aspose.Words
 url: /nl/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Content control toevoegen in Word-document met Aspose.Words
 
 Als je programmatically **content control toevoegen in Word-document** wilt, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor .NET. Of je nu een document‑generatieservice bouwt of het maken van formulieren automatiseert, je leert een plain‑text Structured Document Tag (SDT) in te voegen en er een betekenisvolle titel aan te geven.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Inhoud toevoegen met Document Builder in Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/)
 - [Inline‑afbeelding invoegen in Word-document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Een Word-document met tabel maken met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort fält
 
 ## Introduktion
@@ -109,15 +103,3 @@ Ja, metoden som visas här riktar sig specifikt endast mot fält och lämnar ann
 
 ### Var kan jag hitta fler resurser och support för Aspose.Words?
 Besök [Aspose.Words för .NET API-dokumentation](https://reference.aspose.com/words/net/) och den [Aspose.Words-forum](https://forum.aspose.com/c/words/8) för ytterligare hjälp.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

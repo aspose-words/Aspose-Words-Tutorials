@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de saisie de texte dans un document Word
 
 ## Introduction
@@ -105,15 +99,3 @@ Vous pouvez personnaliser l'apparence des champs de formulaire à l'aide de dive
 
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words pour .NET ?
 Vous pouvez trouver plus de tutoriels et de documentation sur le [Page de documentation d'Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

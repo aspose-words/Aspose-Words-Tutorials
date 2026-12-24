@@ -24,10 +24,6 @@ title: Cómo detectar fuentes en C# – Usar devolución de llamada con Aspose.W
 url: /es/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo detectar fuentes en C# – Usar Callback con Aspose.Words
 
 ¿Alguna vez necesitaste **cómo detectar fuentes** en un documento Word de forma programática y te preguntaste por qué algunos caracteres se ven extraños después de la conversión? No estás solo. En muchos proyectos del mundo real —generadores de facturas, exportadores de informes o canalizaciones de procesamiento por lotes— la falta de fuentes causa fallos de diseño silenciosos que son difíciles de depurar.  
@@ -306,8 +302,3 @@ No missing fonts detected.
 ## Conclusión
 
 Hemos recorrido **cómo detectar fuentes** en un documento Word conectando un callback de advertencia personalizado en Aspose.Words. El enfoque es ligero, requiere
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

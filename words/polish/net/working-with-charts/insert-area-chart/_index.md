@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres obszarowy do dokumentu Word 
 
 Aspose.Words for .NET ułatwia dodawanie dynamicznych i atrakcyjnych wizualnie wykresów do dokumentów Word. Ten samouczek pokazuje, jak programowo wstawić wykres obszarowy do dokumentu Word. Dostarczony przewodnik krok po kroku obejmuje inicjalizację dokumentu, wstawienie wykresu obszarowego, dodanie serii danych z niestandardowymi punktami danych i zapisanie ostatecznego dokumentu. Idealne dla programistów, którzy chcą ulepszyć swoje przepływy pracy automatyzacji dokumentów o możliwości tworzenia wykresów.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 Aby skorzystać z tego przykładu, upewnij się, że masz zainstalowany Aspose.Words dla .NET. Oto jak zacząć:  
@@ -50,12 +38,3 @@ Aby skorzystać z tego przykładu, upewnij się, że masz zainstalowany Aspose.W
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

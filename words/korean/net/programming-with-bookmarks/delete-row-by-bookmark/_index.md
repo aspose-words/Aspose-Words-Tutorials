@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 책갈피로 행 삭제
 
 ## 소개
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### 이 방법이 모든 유형의 Word 문서에 적용되나요?
 이 방법은 Aspose.Words for .NET과 호환되는 문서에 적용됩니다. 문서 형식이 지원되는지 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

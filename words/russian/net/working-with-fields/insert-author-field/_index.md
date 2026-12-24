@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле автора
 
 ## Введение
@@ -151,14 +145,3 @@ Aspose.Words предлагает бесплатную пробную верси
 ### Где я могу найти поддержку, если у меня возникнут проблемы?
 
 Поддержку можно найти на форуме Aspose.Words. [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hogyan hozhatunk létre Word-dokumentumot programozottan az Aspose.Words 
 url: /hu/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Word dokumentumot programozott módon az Aspose.Words segítségével
 
 Ha **programozott módon kell Word dokumentumot létrehozni**, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan kezdjünk egy üres Word fájlból, hogyan illesszünk be egy tartalomvezérlőt (más néven Structured Document Tag), és végül hogyan **mentsük a dokumentumot docx formátumban** az Aspose.Words könyvtár segítségével.
@@ -248,8 +244,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

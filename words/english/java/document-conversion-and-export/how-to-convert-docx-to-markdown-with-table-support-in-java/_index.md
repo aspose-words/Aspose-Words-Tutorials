@@ -56,10 +56,6 @@ title: How to convert docx to markdown with table support in Java
 url: /java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-table-support-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert docx to markdown with table support in Java
 
 If you need to **convert docx to markdown** in a Java application, this guide gives you a ready‑to‑run solution. You’ll see exactly how to export tables as HTML, configure the markdown options, and finally **save Word as markdown** without leaving the IDE.  
@@ -218,16 +214,9 @@ Exploring these topics deepens your understanding of **save word as markdown** w
 
 You now have a complete, production‑ready method to **convert docx to markdown** in Java, including the essential step of **how to export tables** as HTML. The example demonstrates **how to set markdown** options, loads a Word file, and **saves Word as markdown** with a single call. Feel free to adapt the code for batch jobs, web services, or CLI tools—your markdown conversion engine is ready to go.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export Markdown from Word using Java – Complete Guide](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

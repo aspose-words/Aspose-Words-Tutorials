@@ -20,10 +20,6 @@ title: Convert Word to PDF and Generate PDF/UA‑2 Accessible PDF with Aspose.Wo
 url: /java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PDF – Generate Accessible PDF
 
 Ever needed to **convert Word to PDF** and wondered whether the resulting file would pass accessibility checks? You’re not alone. Many developers ship PDFs that look fine but trip up screen readers because they’re missing the right tagging or compliance settings.  
@@ -185,9 +181,3 @@ That’s the whole **export word to pdf** pipeline in under 30 lines of code.
 Feel free to experiment—swap out the source document, try different compliance levels, or add a cover page. The more you play with the API, the more confident you’ll become at **save as accessible pdf** for any project.
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

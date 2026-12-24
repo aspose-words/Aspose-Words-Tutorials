@@ -39,10 +39,6 @@ title: cmake build x64 – Πλήρης οδηγός για τη δημιουρ�
 url: /el/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Πλήρης Οδηγός για Δημιουργία και Κατασκευή Έργων VS 2022
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το CMake** για να δημιουργήσετε μια 64‑bit λύση Visual Studio χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από μια ροή εργασίας **cmake build x64** που ορίζει τον φάκελο πηγής, εκτελεί τον γεννήτρια για το Visual Studio 2022 και τελικά κατασκευάζει το έργο VS—όλα με μερικές καθαρές εντολές Bash.
@@ -218,8 +214,3 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 - [Δημιουργία Πίνακα](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Δημιουργία Πίνακα Με Στυλ](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Δημιουργία Πίνακα Με Περιγράμματα](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

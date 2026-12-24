@@ -59,10 +59,6 @@ title: Сохранить Word в PDF с помощью Aspose.Words – Пол�
 url: /ru/python/document-conversion/save-word-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF с Aspose.Words – Полное руководство на Python
 
 Когда‑нибудь задавались вопросом, как **сохранить Word как PDF** без борьбы с неудобными диалоговыми окнами? Вы не одиноки. Во многих проектах автоматизации нам нужно конвертировать файлы Word в PDF «на лету», и встроенный Office‑interop просто ненадёжен на сервере.  
@@ -228,8 +224,3 @@ A: Используйте `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddin
 - [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
 - [Сохранить Word как PDF с Aspose.Words – Полное руководство на C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

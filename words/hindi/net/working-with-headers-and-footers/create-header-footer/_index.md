@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर बनाएँ
 
 ## परिचय
@@ -196,15 +190,3 @@ Aspose.Words for .NET एक लाइब्रेरी है जो डेव
 ### क्या Aspose.Words के लिए समर्थन उपलब्ध है?
 
 हाँ, Aspose उनके माध्यम से समर्थन प्रदान करता है [सहयता मंच](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

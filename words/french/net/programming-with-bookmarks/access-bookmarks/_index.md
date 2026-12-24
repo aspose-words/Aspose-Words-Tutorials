@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder aux signets dans un document Word
 
 ## Introduction
@@ -139,15 +133,3 @@ Oui, vous pouvez supprimer un signet en appelant le `Remove` méthode sur l'obje
 
 ### Aspose.Words pour .NET est-il compatible avec .NET Core ?
 Oui, Aspose.Words pour .NET est compatible avec .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

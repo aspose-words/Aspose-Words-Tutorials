@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شكل المجموعة
 
 ## مقدمة
@@ -143,14 +137,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddGroupShape.docx");
 
 ### هل من الممكن تجميع الأشكال بشكل ديناميكي استنادًا إلى إدخال المستخدم؟
 نعم، يمكنك إنشاء الأشكال وتجميعها بشكل ديناميكي استنادًا إلى إدخال المستخدم عن طريق ضبط الخصائص والطرق وفقًا لذلك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

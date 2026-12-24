@@ -38,10 +38,6 @@ title: Aangepaste plaatsing van gegevenslabels voor grafieken in C#
 url: /nl/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste gegevens‑labelplaatsing voor diagrammen in C#
 
 **Custom Data‑Label Placement for Charts** stelt je in staat om precies te bepalen waar elk label verschijnt op een diagram in een Word‑document. In deze tutorial leer je hoe je alle gegevenslabels op elke partitie centreert met C# en de Aspose.Words chart‑API.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Grafiekgegevenslabel aanpassen](/words/english/net/programming-with-charts/chart-data-label/)
 - [Aantal gegevenslabels in een diagram opmaken](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Diagramgegevenslabel](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

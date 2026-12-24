@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用样式和主题
-
 
 ## Aspose.Words for Java 中样式和主题的使用简介
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 本指南涵盖了在 Aspose.Words for Java 中使用样式和主题的基础知识。您学习了如何检索和复制样式、管理主题以及插入样式分隔符，从而创建美观且格式良好的文档。您可以尝试使用这些技巧，根据您的需求定制您的文档。
 
-
 ## 常见问题解答
 
 ### 如何在 Aspose.Words for Java 中检索主题属性？
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### 如何使用样式分隔符在同一段落内切换样式？
 
 您可以使用 `insertStyleSeparator` 方法 `DocumentBuilder` 班级。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

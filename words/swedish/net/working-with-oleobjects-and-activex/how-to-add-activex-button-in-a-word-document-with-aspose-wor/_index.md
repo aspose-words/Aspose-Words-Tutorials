@@ -58,10 +58,6 @@ title: Hur man lägger till en ActiveX‑knapp i ett Word‑dokument med Aspose.
 url: /sv/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en ActiveX‑knapp i ett Word‑dokument med Aspose.Words
 
 Om du behöver **how to add ActiveX**‑kontroller i en genererad Word‑fil, visar den här guiden de exakta stegen. Du kommer att lära dig att **insert ActiveX button** programatiskt, med början från ett **create empty Word document** och slutar med en sparad fil som kan öppnas i Microsoft Word.
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word‑dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Skapa ett Word‑dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 如何使用 Aspose.Words 將 DOCX 中的 LaTeX 匯出為 TXT
 url: /zh-hant/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 DOCX 匯出 LaTeX 為 TXT 使用 Aspise.Words
 
 有沒有想過 **如何匯出 LaTeX** 從 Word 文件而不遺失那些美麗的公式？你並非唯一——開發者在需要乾淨、可搜尋的純文字報告時，常常會問 *如何匯出 LaTeX*。
@@ -210,8 +206,3 @@ Aspose.Words 會以串流方式輸出，但你可以啟用 `txtOptions.setMemory
 - [如何使用 Aspose.Words for Java 建立純文字檔案](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學公式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

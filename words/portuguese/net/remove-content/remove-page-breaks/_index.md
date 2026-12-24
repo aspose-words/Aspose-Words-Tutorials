@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover quebras de página em documentos do Word
 
 ## Introdução
@@ -125,14 +119,3 @@ Você pode obter suporte da comunidade e dos fóruns do Aspose em [Suporte Aspos
 
 ### Quais formatos de arquivo o Aspose.Words suporta?
 O Aspose.Words suporta diversos formatos de arquivo, incluindo DOCX, DOC, PDF, HTML e outros. Você pode encontrar a lista completa em [Documentação Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

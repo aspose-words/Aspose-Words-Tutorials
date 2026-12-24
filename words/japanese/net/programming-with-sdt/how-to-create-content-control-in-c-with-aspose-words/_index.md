@@ -53,10 +53,6 @@ title: C# と Aspose.Words を使用してコンテンツコントロールを�
 url: /ja/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words でコンテンツ コントロールを作成する方法
 
 Word 文書にプログラムで **コンテンツ コントロールを作成する方法** が必要な場合、このガイドがまさにその手順を示します。SDT の追加、プレースホルダーの設定、デフォルトテキストの書き込み、プレーンテキスト コントロールの挿入を、すべて Aspose.Words for .NET を使用して確認できます。
@@ -221,8 +217,3 @@ Happy coding!
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

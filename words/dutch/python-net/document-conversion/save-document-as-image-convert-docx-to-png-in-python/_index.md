@@ -51,10 +51,6 @@ title: 'Document opslaan als afbeelding: DOCX naar PNG converteren in Python'
 url: /nl/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als afbeelding: DOCX naar PNG converteren in Python
 
 Als je een **document als afbeelding wilt opslaan** en een enkele preview wilt genereren voor een meer‑pagina Word‑bestand, laat deze gids je zien hoe je dat doet met Aspose.Words voor Python. Je leert ook hoe je **DOCX naar PNG kunt converteren** in één eenvoudige bewerking.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Optimaliseer RTF‑afbeeldingsverwerking in Python met Aspose.Words API: opslaan als WMF en compatibiliteit waarborgen](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [DOCX naar Fixed‑Form XAML converteren in Python met Aspose.Words: een uitgebreide gids](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

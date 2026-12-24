@@ -65,10 +65,6 @@ title: Docx opslaan als PDF met Aspose.Words – Stapsgewijze handleiding
 url: /nl/python/document-conversion/save-docx-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als pdf met Aspose.Words – Complete Guide
 
 Wil je **docx opslaan als pdf** zonder Microsoft Word te openen? Met Aspose.Words kun je **Word naar PDF converteren** in slechts twee regels Python‑code. Of je nu een rapportage‑engine bouwt of factuurgeneratie automatiseert, de mogelijkheid om een Word‑document naar PDF te exporteren is een dagelijkse vereiste voor veel ontwikkelaars.
@@ -314,16 +310,9 @@ Veel programmeerplezier, en geniet van de eenvoud om Word‑bestanden met slecht
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

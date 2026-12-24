@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tercih Edilen Genişlik Ayarları
 
 ## giriiş
@@ -137,14 +131,3 @@ Evet, hücrelere genişlik ayarlarından bağımsız olarak çeşitli stiller ve
 
 ### Tablonun toplam genişliği tüm hücre genişliklerinin toplamından küçük olursa ne olur?
 Tablo, hücrelerin genişliğini mevcut alana sığacak şekilde otomatik olarak ayarlayacaktır; bu da bazı hücrelerin küçülmesine neden olabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

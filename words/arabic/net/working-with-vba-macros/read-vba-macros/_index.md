@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة وحدات الماكرو VBA من مستند Word
 
 ## مقدمة
@@ -145,14 +139,3 @@ Aspose.Words for .NET مكتبة فعّالة تُمكّن المطورين من
 
 ### أين يمكنني شراء Aspose.Words لـ .NET؟  
 يمكنك شراء Aspose.Words لـ .NET من [صفحة الشراء الرسمية](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

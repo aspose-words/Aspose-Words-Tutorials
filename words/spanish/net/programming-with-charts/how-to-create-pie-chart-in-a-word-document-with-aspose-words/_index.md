@@ -56,10 +56,6 @@ title: Cómo crear un gráfico circular en un documento de Word con Aspose.Words
 url: /es/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico circular en un documento Word con Aspose.Words
 
 Si necesitas **crear un gráfico circular** programáticamente, Aspose.Words lo hace sencillo. En este tutorial verás cómo **insertar un gráfico en Word**, configurar la serie, **agregar etiquetas de datos al gráfico circular**, y finalmente **mostrar porcentajes en el gráfico circular** para que la visualización transmita valores exactos. Al final tendrás un ejemplo completo y ejecutable que puedes incorporar a cualquier proyecto .NET.
@@ -288,8 +284,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

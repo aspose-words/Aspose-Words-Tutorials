@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從串流應用許可證
 
 ## 介紹
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5.我可以從其他來源（例如網路串流）應用授權嗎？
 是的，同樣的原則也適用。只需確保流包含許可證文件資料。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

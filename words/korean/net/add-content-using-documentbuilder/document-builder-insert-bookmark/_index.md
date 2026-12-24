@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 작성기 Word 문서에 책갈피 삽입
 
 ## 소개
@@ -121,14 +115,3 @@ Word 문서의 책갈피는 문서 내의 특정 위치로 빠르게 이동하�
 
 ### Aspose.Words for .NET은 무료로 사용할 수 있나요?
 Aspose.Words for .NET은 상용 제품이지만 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

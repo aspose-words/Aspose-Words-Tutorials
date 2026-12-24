@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε σελιδοδείκτες σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -139,15 +133,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 
 ### Είναι το Aspose.Words για .NET συμβατό με το .NET Core;
 Ναι, το Aspose.Words για .NET είναι συμβατό με το .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

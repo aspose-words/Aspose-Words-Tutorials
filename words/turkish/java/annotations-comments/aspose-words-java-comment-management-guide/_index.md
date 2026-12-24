@@ -12,12 +12,6 @@ url: /tr/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Java'da Yorum Ekleme
 
 Word belgesinde yorum programlı olarak yönetmek, özellikle **how to add comment java** temiz ve tekrarlanabilir bir şekilde gerektiğinde bir labirentte dolaşmak gibi hissettirebilir. Bu öğreticide yorum ekleme, yanıt verme, yazdırma, kaldırma, tamamlandı olarak işaretleme ve hatta UTC zaman damgalarını çıkarma süreçlerini Aspose.Words for Java ile adım adım göstereceğiz. Sonunda belgeyi temizlemek istediğinizde **how to delete comment replies** nasıl yapılır da bileceksiniz.
@@ -212,11 +206,3 @@ C: Yorum koleksiyonunu döngüyle gezerek özellikleri (yazar, metin, tarih) ç�
 **Son Güncelleme:** 2025-11-25  
 **Test Edilen Versiyon:** Aspose.Words for Java 25.3  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

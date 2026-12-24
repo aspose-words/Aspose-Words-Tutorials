@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kierunek tekstu dokumentu
 
 ## Wstęp
@@ -114,14 +108,3 @@ W przypadku dokumentów z mieszanymi kierunkami tekstu może być konieczne form
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 
 Więcej szczegółów znajdziesz tutaj [Dokumentacja Aspose.Words dla .NET](https://reference.aspose.com/words/net/). Możesz również zapoznać się z dodatkowymi zasobami, takimi jak [Link do pobrania](https://releases.aspose.com/words/net/), [Kupić](https://purchase.aspose.com/buy), [Bezpłatna wersja próbna](https://releases.aspose.com/), [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/), I [Wsparcie](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

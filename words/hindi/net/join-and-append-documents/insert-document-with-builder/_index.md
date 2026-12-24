@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिल्डर के साथ दस्तावेज़ सम्मिलित करें
 
 ## परिचय
@@ -130,14 +124,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### मुझे और अधिक संसाधन और सहायता कहां मिल सकती है?  
 अधिक जानकारी के लिए आप जांच कर सकते हैं [प्रलेखन](https://reference.aspose.com/words/net/), या पर जाएँ [सहयता मंच](https://forum.aspose.com/c/words/8) सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

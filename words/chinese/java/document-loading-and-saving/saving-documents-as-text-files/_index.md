@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 创建纯文本文件
 
 ## 在 Aspose.Words for Java 中将文档保存为文本文件的简介
@@ -186,11 +180,3 @@ saveOptions.getListIndentation().setCharacter('\t');
 **最后更新：** 2025-12-24  
 **测试环境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

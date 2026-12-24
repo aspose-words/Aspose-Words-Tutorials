@@ -56,10 +56,6 @@ title: สรุปเอกสาร Word ด้วย Aspose.Words AI – ค�
 url: /th/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สรุปเอกสาร Word ด้วย Aspose.Words AI – คู่มือเต็ม
 
 เคยต้องการ **summarize Word document** โดยไม่ต้องคัดลอกและวางบรรทัดด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่สะอาดและครบวงจรเพื่อ **summarize Word document** ด้วย Aspose.Words AI และเราจะสาธิตวิธี **set API key environment** เพื่อให้เอนจินสามารถสื่อสารกับ OpenAI หรือ Google ได้ ในตอนจบคุณจะสามารถ **extract summary from report** จากไฟล์ได้ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -296,8 +292,3 @@ The Q3 earnings rose 15% YoY, driven primarily by the new SaaS offering. Custome
 
 - [สร้างและจัดรูปแบบเอกสาร Word ใน Aspose.Words สำหรับ .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [เพิ่มลายน้ำข้อความในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

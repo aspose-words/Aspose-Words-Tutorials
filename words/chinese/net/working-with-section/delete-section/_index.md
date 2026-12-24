@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除部分
 
 ## 介绍
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## 结论
 
 通过编程操作 Word 文档可以节省大量时间和精力。使用 Aspose.Words for .NET，删除章节等任务变得轻而易举。记得探索丰富的 [文档](https://reference.aspose.com/words/net/) 解锁更多强大功能。祝您编程愉快！
@@ -76,14 +69,3 @@ Aspose.Words 提供免费试用，您可以 [这里](https://releases.aspose.com
 
 ### 如果我遇到问题，我可以在哪里获得帮助？
 您可以从 Aspose 社区获得支持 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

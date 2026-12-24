@@ -32,10 +32,6 @@ title: 使用 ActiveX 控件在文档中插入命令按钮
 url: /zh/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 ActiveX 控件在文档中插入命令按钮
 
 如果您需要在文档中**插入命令按钮**，本教程将展示完整的过程。您将看到如何添加交互式按钮、设置其标题（caption），以及仅用几行代码嵌入 ActiveX 控件。
@@ -196,8 +192,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [如何在 Word 中插入 ActiveX 按钮 – 设置按钮 Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [如何使用 Java 设置 Word 文档中按钮位置](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [创建空白 Word 文档并添加 ActiveX 按钮（Java）](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

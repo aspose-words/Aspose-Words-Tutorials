@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать документов в Aspose.Words для Java
-
 
 Если вы хотите печатать документы с помощью Aspose.Words for Java, вы в правильном месте. В этом пошаговом руководстве мы проведем вас через процесс печати документов с помощью Aspose.Words for Java, используя предоставленный исходный код.
 
@@ -217,14 +210,3 @@ class MultipagePrintDocument implements Printable
 ---
 
 Теперь, когда вы успешно научились печатать документы с помощью Aspose.Words для Java, вы можете начать внедрять эту функциональность в свои приложения Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

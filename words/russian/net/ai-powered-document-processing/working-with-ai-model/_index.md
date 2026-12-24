@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с моделью ИИ
 
 ## Введение
@@ -140,14 +134,3 @@ Aspose предлагает бесплатную пробную версию, п
 
 ### Где я могу найти больше ресурсов по Aspose.Words?
 Вы можете проверить документацию [здесь](https://reference.aspose.com/words/net/) для получения исчерпывающих руководств и информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

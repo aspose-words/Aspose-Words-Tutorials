@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档生成器在 Word 文档中插入书签
 
 ## 介绍
@@ -121,14 +115,3 @@ Word 文档中的书签是一种标记或占位符，您可以使用它快速跳
 
 ### Aspose.Words for .NET 可以免费使用吗？
 Aspose.Words for .NET 是一款商业产品，但您可以从 [这里](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signieren eines verschlüsselten Word-Dokuments
 
 ## Einführung
@@ -117,14 +111,3 @@ Ja, Aspose.Words ermöglicht Ihnen auch das Hinzufügen sichtbarer digitaler Sig
 
 ### Gibt es eine Möglichkeit, die Signatur zu überprüfen?
 Ja, Sie können die `DigitalSignatureUtil.Verify` Methode zum Überprüfen von Signaturen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

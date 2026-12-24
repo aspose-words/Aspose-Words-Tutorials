@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入组合框表单域
 
 Aspose.Words for .NET 让您能够轻松地以编程方式创建和操作 Word 文档。在本例中，您将学习如何在 Word 文档中插入组合框表单字段。组合框包含预定义项，例如“一”、“二”和“三”，并带有默认选择集。本分步教程演示了如何使用 `DocumentBuilder` 轻松创建动态、交互式的 Word 文档。非常适合希望通过可自定义的 Word 表单增强 .NET 应用程序的开发人员。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 要使用该示例，您需要在开发环境中安装 Aspose.Words for .NET。请按照以下步骤操作：  
@@ -49,12 +37,3 @@ Aspose.Words for .NET 让您能够轻松地以编程方式创建和操作 Word �
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

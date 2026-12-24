@@ -56,10 +56,6 @@ title: Jak kontrolovat gramatiku pomocí Aspose.Words AI – kompletní průvodc
 url: /cs/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kontrolovat gramatiku pomocí Aspose.Words AI – Kompletní průvodce
 
 Kontrola gramatiky v dokumentu Word pomocí Aspose.Words AI je jednodušší, než si myslíte. Pokud jste se někdy ptali, zda může samostatně hostovaný jazykový model poskytovat validaci gramatiky v reálném čase, jste na správném místě. V tomto tutoriálu projdeme načtení souboru .docx, konfiguraci lokálního LLM endpointu a nakonec spuštění vestavěného `GrammarChecker`. Na konci přesně budete vědět **jak používat GrammarChecker** v produkční C# aplikaci—žádné cloudové klíče nejsou potřeba.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak integrovat AI s Aspose.Words pro Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

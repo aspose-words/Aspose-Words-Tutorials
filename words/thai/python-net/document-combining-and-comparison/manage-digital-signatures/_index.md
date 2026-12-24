@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการลายเซ็นดิจิทัลและความถูกต้อง
 
 ## บทนำเกี่ยวกับลายเซ็นดิจิทัล
@@ -105,14 +99,3 @@ Aspose.Words รองรับใบรับรอง X.509 รวมถึง
 ### ลายเซ็นดิจิทัลถูกต้องตามกฎหมายหรือไม่?
 
 ใช่ ลายเซ็นดิจิทัลถูกต้องตามกฎหมายในหลายประเทศ และมักถือว่าเทียบเท่ากับลายเซ็นที่เขียนด้วยลายมือ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

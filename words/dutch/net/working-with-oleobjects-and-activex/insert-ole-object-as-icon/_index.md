@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-object in Word-document invoegen als pictogram
 
 ## Invoering
@@ -98,14 +92,3 @@ Ja, Aspose.Words voor .NET vereist een licentie. U kunt het kopen via de [Aspose
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 
 Meer tutorials en documentatie vindt u op de [Aspose documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

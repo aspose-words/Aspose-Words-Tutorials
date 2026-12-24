@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des sections dans Word
-
 
 ## Introduction
 
@@ -138,14 +131,3 @@ Non, les sections ne peuvent pas être imbriquées les unes dans les autres. Cep
 ### Où puis-je trouver plus de ressources sur Aspose.Words ?
 
 Pour plus d'informations, vous pouvez visiter le [Documentation d'Aspose.Words](https://reference.aspose.com/words/net/) ou le [forum d'assistance](https://forum.aspose.com/c/words/8) pour de l'aide et des discussions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

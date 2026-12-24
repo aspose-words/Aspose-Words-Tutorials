@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Posisi Horizontal atau Vertikal Relatif
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Aspose.Words dirancang terutama untuk .NET, tetapi ada versi yang tersedia untuk
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?  
 Untuk informasi lebih mendalam, lihat dokumentasi Aspose.Words [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

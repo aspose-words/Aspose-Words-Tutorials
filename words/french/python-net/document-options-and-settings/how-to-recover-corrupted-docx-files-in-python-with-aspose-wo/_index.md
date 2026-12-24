@@ -36,10 +36,6 @@ title: Comment récupérer des fichiers docx corrompus en Python avec Aspose.Wor
 url: /fr/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer des fichiers docx corrompus en Python avec Aspose.Words
 
 Si vous devez **récupérer des fichiers docx corrompus**, ce guide vous montre une méthode fiable pour le faire en utilisant Aspose.Words pour Python. Que le fichier ait été interrompu lors d’un enregistrement, transféré sur un réseau instable, ou simplement endommagé par une erreur de disque, vous pouvez charger le document en mode récupération et sauver la majeure partie du contenu.
@@ -163,17 +159,10 @@ Ensuite, explorez des sujets connexes tels que **extraction de texte à partir d
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment récupérer un document Word corrompu et enregistrer le fichier Word récupéré avec Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Récupérer un DOCX corrompu et le convertir en PDF avec Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Guide complet de récupération de DOCX corrompu avec Aspose.Words pour Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ar/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML بتخطيط ثابت باستخدام Aspose.Words for Java
 
 في هذا الدرس ستكتشف **كيفية حفظ مستندات html** بتخطيط ثابت مع الحفاظ على تنسيق Word الأصلي. سواء كنت بحاجة إلى **تحويل Word إلى HTML**، **تصدير Word HTML** للعرض على الويب، أو ببساطة **حفظ المستند كـ html** للأرشفة، فإن الخطوات أدناه ستقودك عبر العملية بالكامل باستخدام Aspose.Words for Java.
@@ -113,11 +107,3 @@ doc.save("Your Directory Path" + "FixedLayoutDocument.html", saveOptions);
 **آخر تحديث:** 2025-12-27  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

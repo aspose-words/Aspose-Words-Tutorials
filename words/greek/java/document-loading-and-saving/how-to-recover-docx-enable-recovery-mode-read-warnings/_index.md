@@ -26,10 +26,6 @@ title: Πώς να ανακτήσετε ένα docx – Ενεργοποίηση
 url: /el/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε docx – Πλήρης Οδηγός Java
 
 Το πώς να ανακτήσετε αρχεία docx είναι ένα συχνό εμπόδιο όταν αυτοματοποιείτε εργασίες γραφείου. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από **το πώς να ενεργοποιήσετε τη λειτουργία ανάκτησης**, θα συλλάβουμε κάθε προειδοποίηση που ρίχνει το API, και τελικά θα επαναφέρουμε ένα κατεστραμμένο docx στη ζωή.
@@ -204,8 +200,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 Δοκιμάστε το με ένα σκόπιμα κατεστραμμένο `.docx` και δείτε πώς εμφανίζονται οι προειδοποιήσεις. Όσο περισσότερο πειραματιστείτε, τόσο καλύτερα θα κατανοήσετε τα όρια της αυτόματης ανάκτησης και πότε θα χρειαστεί να στραφείτε σε χειροκίνητες διορθώσεις.
 
 Καλό προγραμματισμό, και να παραμείνουν τα έγγραφά σας άθικτα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

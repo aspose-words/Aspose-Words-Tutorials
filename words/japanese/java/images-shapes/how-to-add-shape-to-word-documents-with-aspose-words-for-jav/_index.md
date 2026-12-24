@@ -50,10 +50,6 @@ title: Aspose.Words for Java を使用して Word 文書に図形を追加する
 url: /ja/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して Word ドキュメントにシェイプを追加する方法
 
 プログラムで **Word にシェイプを追加** する必要がある場合、Aspose.Words for Java を使えば簡単です。このガイドでは **シェイプの挿入方法**、可視性の制御、そして **シェイプの非表示方法** を学び、最終的なファイルが期待通りになるようにします。
@@ -225,8 +221,3 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 - [Aspose.Words を使用して Java でプログラム的に Word ドキュメントを作成し、シェイプを追加・非表示にする](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Java を使用して Word ドキュメントでシェイプを非表示にする方法](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [空白の .docx Word ドキュメントを作成し、Aspose.Words で非表示の長方形シェイプを追加する](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen einzelner Diagrammreihen in einem Diagramm
 
 ## Einführung
@@ -130,14 +124,3 @@ Absolut! Aspose.Words unterstützt verschiedene Diagrammtypen wie Balken-, Kreis
 
 ### Wo finde ich weitere Dokumentation?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/words/net/) für ausführlichere Anleitungen und Beispiele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

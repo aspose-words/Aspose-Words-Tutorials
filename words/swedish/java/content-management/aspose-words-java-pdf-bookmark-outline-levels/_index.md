@@ -65,10 +65,6 @@ url: /sv/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar bokmärken i PDF med Aspose.Words för Java
 
 ## Introduktion
@@ -259,11 +255,3 @@ A: Ja, du kan använda Aspose.PDF för Java för att redigera, lägga till eller
 - [Lägg till bokmärken Word med Aspose.Words för Java – Infoga, Uppdatera, Ta bort](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Spara Word som PDF med Aspose Words steg‑för‑steg Java‑guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Konvertera Word till PDF med Aspose.Words för Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

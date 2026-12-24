@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktura dokumentu a manipulace s obsahem
-
 
 ## Úvod do struktury dokumentů a manipulace s obsahem v Aspose.Words – tutoriály
 
@@ -70,13 +63,3 @@ Naučte se, jak spravovat sekce a rozvržení dokumentů pomocí Aspose.Words pr
 Vylepšete vizuální stránku dokumentů pomocí Aspose.Words v Pythonu! Naučte se krok za krokem, jak vytvářet a upravovat textová pole v dokumentech Wordu. Vylepšete rozvržení, formátování a styling obsahu pro poutavé dokumenty.
 ### [Odemknutí pokročilé automatizace pomocí maker VBA v dokumentech Wordu](./document-vba-macros/)
 Odemkněte pokročilou automatizaci v dokumentech Word pomocí Python API a maker VBA od Aspose.Words. Naučte se krok za krokem pomocí zdrojového kódu a často kladených otázek. Zvyšte produktivitu hned teď. Přístup na [Odkaz].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 插入字段
 
 ## 介紹
@@ -110,14 +104,3 @@ doc.Save(dataDir + "InsertionField.docx");
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？  
 您可以找到全面的文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

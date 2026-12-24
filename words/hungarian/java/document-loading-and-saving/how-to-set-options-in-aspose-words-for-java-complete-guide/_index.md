@@ -57,10 +57,6 @@ title: Hogyan állítsunk be opciókat az Aspose.Words for Java-ban – teljes �
 url: /hu/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a beállításokat az Aspose.Words for Java‑ban – teljes útmutató
 
 Ha **hogyan állítsuk be a beállításokat** kell egy régi Word fájl betöltéséhez Java‑ban, ez a bemutató pontos lépéseket mutat. Megtanulja, hogyan változtassa meg a dokumentum kódolását, hogyan konfigurálja a source encoding java‑t, és végül **save as docx** egy modern fájlformátummal.
@@ -238,8 +234,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

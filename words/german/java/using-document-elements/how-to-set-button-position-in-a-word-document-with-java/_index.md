@@ -80,10 +80,6 @@ title: Wie man die Position eines Buttons in einem Word‑Dokument mit Java fest
 url: /de/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Schaltflächenposition in einem Word-Dokument mit Java festlegt
 
 Wenn Sie die **Schaltflächenposition** in einer Word-Datei festlegen müssen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Egal, ob Sie eine Vorlage erstellen, die Benutzerinteraktion erfordert, oder ein Formular automatisieren, Sie lernen genau **wie man eine Schaltfläche einfügt** mit Aspose.Words für Java und deren Platzierung zu steuern.
@@ -295,8 +291,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Ein Kombinationsfeld‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Wie man Word‑Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setext címsor
 
 ## Bevezetés
@@ -150,14 +144,3 @@ Az Aspose egy [ingyenes próba](https://releases.aspose.com/) amellyel licencvá
 
 ### Hol kaphatok támogatást az Aspose.Words for .NET-hez?
 Az Aspose közösség támogatását a következő címen kaphatod: [támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

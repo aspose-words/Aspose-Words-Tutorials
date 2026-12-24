@@ -55,23 +55,11 @@ og_description: فعّل وقم بتخصيص لون خطوط شبكة المحو
 og_image_alt: دليل يوضح مستند Word يحتوي على مخطط عمودي حيث يتم تمييز خطوط الشبكة الرئيسية للمحور X الأساسي بلون مخصص باستخدام Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص خطوط شبكة المحور X في مخطط عمودي باستخدام Aspose.Words
 في هذا البرنامج التعليمي ستتعلم كيفية إنشاء مستند Word، وإدراج مخطط عمودي، واستبدال بياناته الافتراضية، ثم تمكين خطوط الشبكة الرئيسية على المحور X الأساسي. ستتعرف أيضًا على كيفية تغيير لون خط خطوط الشبكة ليتطابق مع تصميمك. اتبع الشيفرة خطوة بخطوة للحصول على تحكم دقيق في رؤية وتنسيق خطوط شبكة المحور X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: استخدم `horizontalAxis.Format.Stroke.Weight` وعيّن قيمة مزد
 
 **Q: هل يمكنني تغيير نمط الخط المتقطع لخطوط الشبكة الرئيسية للمحور X؟**  
 A: نعم، عيّن `horizontalAxis.Format.Stroke.DashStyle` إلى قيمة من تعداد `DashStyle` مثل `DashStyle.Dash` أو `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

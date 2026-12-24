@@ -21,10 +21,6 @@ title: Cara Mengekspor Markdown dari Word – Panduan Lengkap C#
 url: /id/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengekspor markdown dari Word menggunakan Aspose.Words
 
 Pernah bertanya-tanya **bagaimana cara mengekspor markdown** dari dokumen Word tanpa kehilangan gambar berharga Anda? Anda bukan satu-satunya—para pengembang terus-menerus menanyakan *“Bisakah saya mengonversi Word ke markdown dan tetap menyimpan gambar yang dihosting di tempat yang aman?”* Jawaban singkatnya **ya**, dan jawaban panjangnya adalah cuplikan C# yang rapi yang melakukan pekerjaan berat untuk Anda.
@@ -192,8 +188,3 @@ Kami telah membahas **cara mengekspor markdown** dari file Word, menunjukkan car
 Siap untuk langkah selanjutnya? Coba ganti placeholder `UploadToCloud` dengan panggilan Azure Blob yang sebenarnya, atau bereksperimen dengan unggahan async untuk batch besar. Polanya tetap sama; hanya detail penyimpanan yang berubah.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

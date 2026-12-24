@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con segnalibri
-
 
 I tutorial di Aspose.Words per .NET illustrano diverse funzionalità e tecniche di programmazione per l'elaborazione testi con segnalibri nei documenti Word. In questi tutorial imparerai come creare, rinominare, eliminare e navigare tra i segnalibri. Imparerai anche come estrarre e sostituire il contenuto dei segnalibri, nonché come aggiungere segnalibri dinamici e utilizzarli per generare report personalizzati.
 
@@ -34,14 +27,3 @@ Seguendo questi tutorial, sarai in grado di gestire efficacemente i segnalibri n
 | [Mostra Nascondi contenuto aggiunto ai segnalibri nel documento Word](./show-hide-bookmarked-content/) | Scopri come mostrare e nascondere il contenuto aggiunto ai segnalibri nei documenti Word utilizzando Aspose.Words per .NET con questa guida dettagliata e passo dopo passo.
 | [Districare nel documento Word](./untangle/) | Impara a districare i segnalibri nei documenti Word usando Aspose.Words per .NET con la nostra guida dettagliata passo passo. Perfetta per gli sviluppatori .NET. |
 | [Elimina riga tramite segnalibro nel documento Word](./delete-row-by-bookmark/) | Scopri come eliminare una riga tramite segnalibro in un documento Word utilizzando Aspose.Words per .NET. Segui la nostra guida passo passo per una gestione efficiente dei documenti. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

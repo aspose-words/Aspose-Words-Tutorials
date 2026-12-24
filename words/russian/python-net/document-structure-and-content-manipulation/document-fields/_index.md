@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка полей и данных в документах Word
-
 
 Манипулирование полями и данными в документах Word может значительно улучшить автоматизацию документов и представление данных. В этом руководстве мы рассмотрим, как работать с полями и данными с помощью API Aspose.Words for Python. От вставки динамического контента до извлечения данных мы рассмотрим основные шаги вместе с примерами кода.
 
@@ -135,14 +128,3 @@ doc.update_fields()
 ## Получите доступ к большему количеству ресурсов
 
 Для получения более подробной информации и примеров кода посетите [Справочник API Aspose.Words для Python](https://reference.aspose.com/words/python-net/). Чтобы загрузить последнюю версию библиотеки, посетите [Страница загрузки Aspose.Words для Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

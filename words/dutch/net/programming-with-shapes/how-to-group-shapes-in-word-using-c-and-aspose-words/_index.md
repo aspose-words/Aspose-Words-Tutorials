@@ -35,10 +35,6 @@ title: Hoe vormen te groeperen in Word met C# en Aspose.Words
 url: /nl/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vormen groeperen in Word met C# en Aspose.Words
 
 Als je **vormen in Word** programmatisch wilt **groeperen**, laat deze gids je precies zien hoe. Je ziet hoe je een rechthoek toevoegt, een ellips toevoegt en ze vervolgens combineert tot één groepsvorm met behulp van de Aspose.Words‑bibliotheek voor .NET.
@@ -202,16 +198,9 @@ Vanaf hier kun je extra vormtypen verkennen, styling toepassen, of gegroepeerde 
 
 Veel programmeerplezier!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

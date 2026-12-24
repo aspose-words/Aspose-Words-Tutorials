@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение документов в Aspose.Words для Java
-
 
 ## Введение в разделение документов в Aspose.Words для Java
 
@@ -121,14 +114,3 @@ Aspose.Words for Java предлагает широкий спектр функ�
 ### Где я могу получить доступ к Aspose.Words для Java и начать его использовать?
 
 Вы можете получить доступ и загрузить Aspose.Words для Java с веб-сайта Aspose. Начните сегодня, посетив [Aspose.Words для загрузки Java](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

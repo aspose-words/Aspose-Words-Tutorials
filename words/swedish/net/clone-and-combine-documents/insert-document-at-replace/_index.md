@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga dokument vid Ersätt
 
 ## Introduktion
@@ -177,14 +171,3 @@ Du kan få stöd genom att besöka [Aspose.Words-forum](https://forum.aspose.com
 
 ### Kan jag behålla formateringen på det infogade dokumentet?
 Ja, den `NodeImporter` Med klassen kan du ange hur formatering hanteras när noder importeras från ett dokument till ett annat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

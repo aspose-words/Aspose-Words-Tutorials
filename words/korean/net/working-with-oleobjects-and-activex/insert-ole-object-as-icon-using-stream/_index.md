@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림을 사용하여 Ole 객체를 아이콘으로 삽입
 
 ## 소개
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### 내장된 객체를 내장하는 대신 링크하는 것이 가능합니까?
 네, Aspose.Words를 사용하면 파일의 내용을 포함하지 않고 해당 파일을 참조하는 연결된 OLE 개체를 삽입할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

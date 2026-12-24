@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z niestandardowymi obramowaniami i cieniowaniem tabeli
 
 Ten przykład pokazuje, jak wykorzystać Aspose.Words dla .NET do utworzenia dokumentu Word, który zawiera tabelę z niestandardowymi stylami obramowania i cieniowania dla jej komórek. Nauczysz się inicjować dokument, ustawiać obramowania tabeli, stosować kolory tła do poszczególnych komórek i zapisywać dokument w formacie DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Pobierz Aspose.Words dla .NET: Odwiedź [Strona internetowa Aspose](https://www.aspose.com) i pobierz najnowszą wersję Aspose.Words dla platformy .NET.
 2. Dodaj odwołanie: W projekcie .NET dodaj odwołanie do pliku DLL Aspose.Words.
@@ -43,12 +31,3 @@ Ten przykład pokazuje, jak wykorzystać Aspose.Words dla .NET do utworzenia dok
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

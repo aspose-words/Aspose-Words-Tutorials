@@ -21,10 +21,6 @@ title: 警告を取得する方法 – デフォルトフォント設定
 url: /ja/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 警告の取得方法 – デフォルトフォント設定の設定
 
 **警告の取得方法**は、Aspose.Words を使用する際に特に重要です。特に、ドキュメントが特定のフォントに依存していて、対象マシンにそのフォントが存在しない場合に役立ちます。DOCX を開いたときにレイアウトが崩れていると感じたことはありませんか？その原因は、欠落フォントに関する警告に隠されています。  
@@ -201,8 +197,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **警告が全く出ない** のにレイアウトが崩れている | 文書が *埋め込みフォント* を使用している可能性があり、Aspose.Words は置換せずにそのまま描画します。 | `Document.HasEmbeddedFonts` を確認し、別マシンで必要な場合は埋め込みフォントを抽出することを検討してください。 |
 | **複数の警告が** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

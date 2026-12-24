@@ -36,10 +36,6 @@ title: Hur man skapar ett cirkeldiagram, infogar det och anpassar orienteringen 
 url: /sv/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett pajdiagram, infogar det och anpassar orienteringen i Java
 
 Om du behöver **create a pie chart** i ett Word‑dokument, visar den här guiden exakt hur du gör. Du kommer att se hur du **insert pie chart**, exploderar en skiva för att framhäva den, och **change chart orientation** med en enkel rotation.
@@ -190,8 +186,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

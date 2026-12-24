@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έντονο κείμενο
 
 ## Εισαγωγή
@@ -78,14 +72,3 @@ builder.Writeln("This text will be Bold");
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Words;
 Μπορείτε να χρησιμοποιήσετε το Aspose.Words με δωρεάν δοκιμαστική έκδοση ή προσωρινή άδεια χρήσης, αλλά για πλήρη λειτουργικότητα, συνιστάται η αγορά άδειας χρήσης. Δείτε το [αγορά](https://purchase.aspose.com/buy) σελίδα για περισσότερες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

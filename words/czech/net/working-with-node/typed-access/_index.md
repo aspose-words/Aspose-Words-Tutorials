@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Typový přístup
 
 ## Zavedení
@@ -118,14 +112,3 @@ Rozhodně! Typovaný přístup je navržen tak, aby efektivně zpracovával doku
 
 ### Kde najdu podrobnější dokumentaci?
 K podrobné dokumentaci máte přístup [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

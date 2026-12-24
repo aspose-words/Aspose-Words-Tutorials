@@ -55,10 +55,6 @@ title: Agrupar formas no Word usando C# – guia completo de programação
 url: /pt/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupar formas no Word usando C# – guia completo de programação
 
 Se você precisa **agrupar formas no Word** programaticamente, este guia mostra exatamente como fazer. Ao final das duas primeiras frases, você saberá o código necessário, o raciocínio por trás de cada passo e como **adicionar formas ao grupo** sem surpresas.
@@ -248,8 +244,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 
 - [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Salva Word come Markdown con Aspose.Words per Python – guida passo‑pa
 url: /it/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Word come Markdown con Aspose.Words per Python – guida completa
 
 Se hai bisogno di **salvare Word come Markdown**, questo tutorial ti mostra una soluzione pronta all'uso. Vedrai come convertire un file DOCX in un file markdown (`.md`), esportare Word in markdown e gestire i paragrafi vuoti nel modo in cui la maggior parte degli strumenti di documentazione si aspetta. Alla fine della guida potrai eseguire un unico script Python che produce markdown pulito da qualsiasi documento Word.
@@ -265,8 +261,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

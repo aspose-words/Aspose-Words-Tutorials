@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met samenvattingsopties
 
 ## Invoering
@@ -124,14 +118,3 @@ Absoluut! Je kunt een gratis proefversie downloaden van [hier](https://releases.
 
 ### Wat moet ik doen als ik problemen tegenkom?
 Als u problemen ondervindt of vragen heeft, bezoek dan de [ondersteuningsforum](https://forum.aspose.com/c/words/8/) voor begeleiding.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

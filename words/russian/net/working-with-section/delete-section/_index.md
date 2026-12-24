@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить раздел
 
 ## Введение
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## Заключение
 
 Программное управление документами Word может сэкономить вам кучу времени и усилий. С Aspose.Words для .NET такие задачи, как удаление разделов, становятся легкими. Не забудьте изучить обширный [документация](https://reference.aspose.com/words/net/) чтобы разблокировать еще более мощные функции. Счастливого кодирования!
@@ -76,14 +69,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 Вы можете получить поддержку от сообщества Aspose [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

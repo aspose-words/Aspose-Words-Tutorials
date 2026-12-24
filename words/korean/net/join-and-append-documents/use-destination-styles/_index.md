@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목적지 스타일 사용
 
 ## 소개
@@ -97,14 +91,3 @@ Aspose.Words를 사용하면 다양한 형식의 문서를 추가할 수 있지�
 
 ### Aspose.Words for .NET의 무료 평가판을 받으려면 어떻게 해야 하나요?
 무료 체험판을 받아보실 수 있습니다 [여기](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

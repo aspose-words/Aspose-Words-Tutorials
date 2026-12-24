@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj dane zakładek w dokumencie Word
 
 ## Wstęp
@@ -132,14 +126,3 @@ Tak, Aspose.Words zapewnia `Remove` metoda na `Bookmarks` kolekcja umożliwiają
 ### Czy istnieją jakieś ograniczenia dotyczące zawartości zakładek?
 
 Chociaż możesz wstawiać tekst, a nawet sformatowany kod HTML w zakładkach, mogą istnieć ograniczenia dotyczące złożonych obiektów, takich jak obrazy lub tabele. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe informacje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Come salvare PDF da Word in C# – Guida completa
 url: /it/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare PDF da Word in C# – Guida completa
 
 Ti sei mai chiesto **come salvare PDF** direttamente da un documento Word senza aprire Microsoft Word prima? Non sei l'unico: gli sviluppatori chiedono spesso questo quando devono automatizzare la generazione di report, la creazione di fatture o qualsiasi attività di elaborazione batch. In questo tutorial percorreremo una soluzione pratica che non solo ti mostra **come salvare PDF**, ma copre anche **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, e **add tags to pdf** usando la libreria Aspose.Words.
@@ -187,8 +183,3 @@ Ora disponi di una risposta solida, end‑to‑end, a **come salvare pdf** da un
 Pronto per il passo successivo? Prova a integrare questo snippet in un’API ASP.NET Core così gli utenti possono caricare file DOCX e ricevere PDF taggati al volo. Oppure esplora le altre funzionalità di Aspose.Words—come filigrane, firme digitali o OCR—per arricchire ulteriormente la tua pipeline documentale.
 
 Buon coding, e che i tuoi PDF siano sempre sia belli *che* accessibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

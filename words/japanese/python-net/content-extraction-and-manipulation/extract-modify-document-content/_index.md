@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のコンテンツの抽出と変更
-
 
 ## Python 用 Aspose.Words の紹介
 
@@ -150,14 +143,3 @@ Aspose.Words for Pythonをインストールするには、次のコマンドを
 ### Word 文書を他のどのような形式に変換できますか?
 
 Aspose.Words は、PDF、HTML、EPUB などのさまざまな形式への変換をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

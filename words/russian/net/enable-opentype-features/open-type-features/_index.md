@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Особенности открытого типа
 
 ## Введение
@@ -118,14 +112,3 @@ Aspose.Words поддерживает различные версии .NET, вк
 
 ### Как я могу попробовать Aspose.Words перед покупкой?
 Вы можете загрузить бесплатную пробную версию с сайта [Сайт Aspose](https://releases.aspose.com/) и запросить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

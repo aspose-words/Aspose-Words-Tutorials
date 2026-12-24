@@ -46,10 +46,6 @@ title: 如何以程式方式使用 Aspose.Words 建立 Word 文件
 url: /zh-hant/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 程式化建立 Word 文件
 
 如果您需要**程式化建立 Word 文件**，本教學將示範一個完整、可直接執行的解決方案。您將會看到如何從空白的 Word 檔案開始、插入內容控制項（亦稱為 Structured Document Tag），最後使用 Aspose.Words 函式庫**將文件儲存為 docx**。
@@ -245,8 +241,3 @@ A: 文件儲存並重新開啟後，遍歷 `doc.GetChildNodes(NodeType.Structure
 - [在 Word 文件中加入下拉式方塊表單欄位（Aspose.Words for .NET）](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [在 Word 文件中加入核取方塊表單欄位（Aspose.Words for .NET）](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nie kompresuj małych metaplików
 
 ## Wstęp
@@ -111,15 +105,3 @@ Aspose.Words dla .NET umożliwia ustawienie opcji zgodności, takich jak: `PdfCo
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/words/net/)i możesz pobrać najnowszą wersję [Tutaj](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

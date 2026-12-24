@@ -24,10 +24,6 @@ title: DOCX'i Markdown'a Dönüştür – Aspose.Words ile DOCX'ten Görselleri 
 url: /tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown'e Dönüştür – DOCX'ten Görselleri C# ile Çıkar
 
 DOCX'i **Markdown'e dönüştürmek** istediğinizde ama çıktıda görsellerin kaybolmasıyla mı mücadele ettiniz? Tek başınıza değilsiniz. Birçok projede markdown sürümü sürüm kontrolü veya statik‑site jeneratörleri için mükemmeldir, ancak resimler geride kalır ve zengin bir belgeyi çorak bir metin dosyasına dönüştürür.  
@@ -308,8 +304,3 @@ Tek bir geçişte kod:
 Buradan itibaren:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

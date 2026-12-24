@@ -36,10 +36,6 @@ title: Vytvořte prázdný dokument Word s seskupenými tvary v Javě
 url: /cs/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word se seskupenými tvary v Javě
 
 Pokud potřebujete **vytvořit prázdný dokument Word**, který obsahuje několik tvarů uspořádaných jako jedna jednotka, tento tutoriál vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který demonstruje **jak seskupit tvar** objekty, upravit jejich rozměry a **přidat tvary do Wordu** pomocí Aspose.Words for Java.
@@ -187,7 +183,6 @@ Odtud můžete zkoumat pokročilejší funkce, jako je seskupování grafů, apl
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
@@ -195,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vytvořit dokument Word v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vložit tvary do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

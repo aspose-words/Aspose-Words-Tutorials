@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận danh sách các phông chữ có sẵn
 
 ## Giới thiệu
@@ -120,14 +114,3 @@ Có, bạn có thể lấy thông tin chi tiết về phông chữ từ bất k�
 
 ### Aspose.Words cho .NET có hỗ trợ thay thế phông chữ không?
 Có, nó hỗ trợ thay thế phông chữ để đảm bảo văn bản được hiển thị chính xác ngay cả khi phông chữ gốc không khả dụng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

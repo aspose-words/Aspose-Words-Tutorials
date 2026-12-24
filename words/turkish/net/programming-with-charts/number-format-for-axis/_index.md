@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafikteki Eksen İçin Sayı Biçimi
 
 ## giriiş
@@ -128,15 +122,3 @@ Evet, Aspose.Words for .NET, VB.NET ve F# dahil olmak üzere tüm .NET dilleriyl
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose.Words for .NET dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

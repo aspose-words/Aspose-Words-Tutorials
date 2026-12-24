@@ -44,10 +44,6 @@ title: 在 C# 中開啟損毀的 Word 檔案 – 完整指南
 url: /zh-hant/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中開啟損毀的 Word 檔案 – 完整指南
 
 是否曾經需要在 .NET 專案中 **開啟損毀的 Word 檔案**，並且想知道檔案是否已無法修復？你並非第一個遇到這種情況的人——文件損毀的情況比你想像的更常見，特別是當檔案經過不穩定的網路傳輸或由較舊的 Office 版本編輯時。
@@ -244,15 +240,8 @@ namespace OpenCorruptedWordFileDemo
 
 **Expected output (when the file can be opened):**
 
-
-
 ## 接下來你應該學什麼？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [如何復原 docx – 設定復原模式並開啟損毀的 Word 檔案](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

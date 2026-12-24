@@ -57,10 +57,6 @@ title: Simpan DOCX sebagai PDF dengan Aspose.Words – Panduan Lengkap Langkah d
 url: /id/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save DOCX as PDF dengan Aspose.Words – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **save DOCX as PDF** tanpa kehilangan bentuk mengambang yang rumit? Anda bukan satu-satunya. Dalam banyak proyek korporat, PDF akhir harus terlihat persis seperti file Word asli, termasuk bentuknya, dan pencarian cepat di Google sering membawa Anda ke jawaban setengah matang.  
@@ -253,15 +249,9 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 ![Diagram menunjukkan alur dari DOCX ke PDF menggunakan Aspose.Words – save docx as pdf](/images/save-docx-as-pdf-flow.png "diagram alur save docx as pdf")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [save docx as pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

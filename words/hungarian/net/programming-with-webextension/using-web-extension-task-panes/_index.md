@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webbővítmény feladatpanelek használata
 
 ## Bevezetés
@@ -173,14 +167,3 @@ A webbővítményt a dokumentum egy részéhez kötheti a következő használat
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

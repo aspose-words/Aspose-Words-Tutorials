@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Daftar Dokumen
-
 
 Apakah Anda siap untuk menyelami dunia manipulasi dokumen di Java dengan Aspose.Words? Dalam panduan komprehensif ini, kita akan menjelajahi seluk-beluk bekerja dengan daftar dokumen menggunakan Aspose.Words untuk Java. Kami akan memberi Anda petunjuk langkah demi langkah dan contoh kode sumber untuk membantu Anda memanfaatkan sepenuhnya kekuatan API Java yang serbaguna ini. Mari kita mulai!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 Dalam panduan lengkap ini, kami telah menjelajahi dunia kerja dengan daftar dokumen menggunakan Aspose.Words untuk Java. Anda telah mempelajari cara membuat, memodifikasi, dan mengekstrak informasi dari daftar dokumen, semuanya dengan kekuatan dan fleksibilitas Aspose.Words untuk Java. Mulailah menerapkan teknik ini dalam proyek Java Anda hari ini dan sederhanakan tugas otomatisasi dokumen Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Bagaimana cara menambahkan poin-poin penting ke daftar dokumen?
@@ -120,14 +112,3 @@ Untuk mengonversi daftar dokumen ke PDF, cukup muat dokumen menggunakan Aspose.W
 
 ### Apakah Aspose.Words untuk Java mendukung penggunaan tabel dalam dokumen?
 Ya, Aspose.Words untuk Java menyediakan dukungan luas untuk bekerja dengan tabel, memungkinkan Anda membuat, memodifikasi, dan mengekstrak data tabular dengan mudah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

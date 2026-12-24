@@ -21,10 +21,6 @@ title: Odzyskaj uszkodzony plik Word – Przewodnik C# jak bezpiecznie otworzyć
 url: /pl/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie uszkodzonego pliku Word – Kompletny samouczek C#
 
 Czy kiedykolwiek próbowałeś **odzyskać uszkodzony plik Word** i skończyło to patrzeniem na niejasny komunikat o błędzie? Nie jesteś jedyny. W wielu biurach pojedynczy uszkodzony *.docx* może zatrzymać termin, a zwykła sztuczka „po prostu otwórz” często zawodzi.  
@@ -266,8 +262,3 @@ Teraz masz solidną podstawę do obsługi uszkodzonych dokumentów Word w dowoln
 <img src="recover-word.png" alt="Ilustracja odzyskiwania uszkodzonego pliku Word">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

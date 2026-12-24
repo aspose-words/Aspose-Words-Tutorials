@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner un projet VBA à partir d'un document Word
-
 
 ## Introduction
 
@@ -122,14 +115,3 @@ VBA dans les documents Word est souvent utilisé pour automatiser des tâches, c
 
 ### Où puis-je acheter Aspose.Words pour .NET ?  
 Vous pouvez acheter Aspose.Words pour .NET auprès du [Aspose.Achat](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

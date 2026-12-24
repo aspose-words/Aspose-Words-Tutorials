@@ -24,10 +24,6 @@ title: Simpan Dokumen Word – Atur Pengaturan Font, Tangani Font yang Hilang
 url: /id/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen Word – Atur Pengaturan Font, Tangani Font yang Hilang
 
 Pernahkah Anda perlu **save Word document** tetapi file sumber menggunakan font yang tidak ada di server Anda? Ini adalah masalah umum yang dapat mengubah alur otomatisasi yang mulus menjadi sakit kepala.  
@@ -208,8 +204,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

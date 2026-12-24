@@ -19,10 +19,6 @@ title: Mengonversi DOCX ke Markdown di C# – Panduan Lengkap
 url: /id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DOCX ke Markdown dengan Aspose.Words
 
 Pernah perlu **mengonversi DOCX ke markdown** tetapi tidak yakin bagaimana cara menjaga gambar yang disematkan tetap utuh? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mencoba memindahkan konten Word ke generator situs statis atau repositori dokumentasi.  
@@ -266,8 +262,3 @@ Callback menerima aliran gambar asli. Jika Anda ingin mengonversi PNG ke JPEG, A
 
 **Apakah `ResourceSavingCallback` aman untuk thread?**  
 Aspose.Words memanggil callback secara berurutan untuk setiap sumber daya, jadi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

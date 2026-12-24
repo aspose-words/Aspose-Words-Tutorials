@@ -34,10 +34,6 @@ title: Как создать кольцевую диаграмму и встав
 url: /ru/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать кольцевую диаграмму и вставить круговую диаграмму
 
 Если вам нужно **создать кольцевую диаграмму** в Java, этот учебник проведет вас через все шаги. Мы также покажем, как **вставить круговую диаграмму** с помощью того же API построителя, чтобы вы могли без труда переключаться между визуальными стилями. К концу руководства у вас будет полностью готовая, исполняемая программа, которая генерирует оба типа диаграмм и демонстрирует распространённые настройки.
@@ -179,8 +175,3 @@ public class DoughnutAndPieDemo {
 - [Как создать кольцевую диаграмму в документе Word с помощью Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Сохранить документ Word после редактирования кольцевой диаграммы в Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Вставить круговую диаграмму в Java – Взрыв, Поворот и Выделение секторов](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # True Type betűtípusok mappa beállítása
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Igen, az Aspose.Words lehetővé teszi betűtípusok beágyazását a dokumentum
 
 ### Milyen formátumokban menthetem el a dokumentumaimat?
 Az Aspose.Words számos formátumot támogat, beleértve a PDF-et, DOCX-et, HTML-t és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

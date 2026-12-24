@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Gambar Mini Dokumen
-
 
 ## Pengantar Pembuatan Thumbnail Dokumen
 
@@ -91,14 +84,3 @@ Ya, Aspose.Words untuk Java memerlukan lisensi yang valid untuk penggunaan komer
 ### Di mana saya dapat menemukan dokumentasi tambahan untuk Aspose.Words untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan referensi API di halaman dokumentasi Aspose.Words untuk Java [Di Sini](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Cách xuất LaTeX từ Word – Hướng dẫn lập trình toàn diện
 url: /vi/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tệp Microsoft Word mà không cần sao chép từng công thức một không? Bạn không phải là người duy nhất. Trong nhiều quy trình khoa học hoặc học thuật, bạn cần các công thức ở dạng LaTeX, lưu toàn bộ tài liệu dưới dạng văn bản thuần, và có thể đưa kết quả vào một tệp `.txt` để xử lý sau.
@@ -219,8 +215,3 @@ Có câu hỏi về các trường hợp đặc biệt, như xử lý công th�
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu tài liệu dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

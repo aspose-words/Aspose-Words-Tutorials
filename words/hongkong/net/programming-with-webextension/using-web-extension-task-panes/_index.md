@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Web 擴充任務窗格
 
 ## 介紹
@@ -173,14 +167,3 @@ Web 擴充屬性是您可以新增至 Web 擴充功能以定義其行為或內�
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 您可以找到詳細的文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

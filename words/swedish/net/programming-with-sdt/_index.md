@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Sdt
 
 Med hjälp av handledningarna i Aspose.Words för .NET kan du utforska bibliotekets funktioner på djupet och lära dig hur du programmerar med strukturerat innehåll i Word med hjälp av Structured Content Controls (SDT). Dessa steg-för-steg-handledningar guidar dig genom de steg som krävs för att skapa, manipulera och extrahera data från SDT-kontroller i dina Word-dokument.
@@ -44,13 +38,3 @@ Kodexemplen i handledningarna hjälper dig att förstå koncepten och öva på S
 | [Hur man lägger till innehållskontroll i ett Word-dokument med Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Lär dig att lägga till en innehållskontroll i ett Word-dokument med Aspose.Words. |
 | [Skapa nytt Word-dokument och infoga innehållskontroll i C#](./create-new-word-document-and-insert-content-control-in-c/) | Lär dig hur du skapar ett Word-dokument och lägger till en innehållskontroll med C# och Aspose.Words. |
 | [Skapa Word-dokument med en vanlig textkontroll i C# med Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Lär dig hur du skapar ett Word-dokument med en vanlig textkontroll i C# med Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

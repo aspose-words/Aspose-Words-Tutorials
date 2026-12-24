@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で Word のテキスト ボックスをリンクする
 
 ## 導入
@@ -144,14 +138,3 @@ Aspose.Words の豊富な書式設定オプションまたは Word UI を使用�
 
 ### Aspose.Words for .NET に関するその他のチュートリアルはどこで見つかりますか?
 さらに多くのチュートリアルとリソースは、 [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

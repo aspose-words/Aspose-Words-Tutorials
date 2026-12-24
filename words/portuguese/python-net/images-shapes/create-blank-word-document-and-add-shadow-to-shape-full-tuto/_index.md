@@ -59,10 +59,6 @@ title: Criar Documento Word em Branco e Adicionar Sombra à Forma – Tutorial C
 url: /pt/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento Word em Branco e Adicionar Sombra à Forma – Tutorial Completo
 
 Já precisou **criar um documento Word em branco** e então fazer uma forma se destacar com uma sombra sutil? Você não está sozinho. Em muitos relatórios, folhetos ou painéis internos, um pouco de profundidade pode transformar um retângulo plano em um indicativo visual que chama a atenção.  
@@ -245,14 +241,8 @@ A seguir, você pode explorar **adicionar efeito de sombra** a imagens, experime
 
 Tem alguma variação que você tentou? Deixe um comentário abaixo — compartilhar ajustes do mundo real fortalece a comunidade. Boa codificação!
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

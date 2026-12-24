@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加删除评论回复
 
 ## 介绍
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithComments.AddRemoveCommentReply.docx");
 ### Aspose.Words for .NET 是否支持其他与评论相关的功能？
 
 是的，Aspose.Words for .NET 为各种与评论相关的功能提供了广泛的支持，包括添加新评论、设置评论属性等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

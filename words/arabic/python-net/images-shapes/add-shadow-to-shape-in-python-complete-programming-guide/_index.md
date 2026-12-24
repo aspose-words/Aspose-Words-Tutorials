@@ -49,10 +49,6 @@ title: إضافة ظل إلى الشكل في بايثون – دليل برمج
 url: /ar/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ظل إلى الشكل في بايثون – دليل برمجة شامل
 
 هل تساءلت يومًا **كيف تضيف ظلًا للشكل** في مستند Word عندما تقوم بأتمتة التقارير؟ لست الوحيد. إضافة ظل خفيف يمكن أن يجعل المستطيل يبرز، محولًا كتلة نصية مملة إلى إشارة بصرية تجذب انتباه القارئ.  
@@ -204,8 +200,3 @@ license.set_license("Aspose.Words.lic")
 
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [إنشاء مستند Word بلغة Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

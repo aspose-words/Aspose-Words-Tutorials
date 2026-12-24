@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kolumndiagram i ett Word-dokument
 
 ## Introduktion
@@ -94,16 +88,3 @@ Ja, Aspose.Words för .NET låter dig spara dokument med diagram i olika format,
 
 ### Var kan jag få ytterligare support eller hjälp med Aspose.Words för .NET?
 För ytterligare hjälp, besök [Aspose.Words för .NET-forum](https://forum.aspose.com/c/words/8) eller kontakta Aspose-supporten.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

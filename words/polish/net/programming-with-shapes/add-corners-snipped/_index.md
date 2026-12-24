@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przycięte rogi
 
 ## Wstęp
@@ -106,14 +100,3 @@ Aby dostosować wygląd i zachowanie kształtów, możesz użyć dodatkowych wł
 
 ### Czy Aspose.Words jest kompatybilny z innymi formatami?
 Tak, Aspose.Words obsługuje wiele formatów dokumentów, w tym DOCX, PDF, HTML i inne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire e aggiungere documenti in Aspose.Words per Java
-
 
 ## Introduzione all'unione e all'aggiunta di documenti in Aspose.Words per Java
 
@@ -149,14 +142,3 @@ Impostato `importFormatOptions.setIgnoreTextBoxes(false)` per includere caselle 
 ### Cosa succede se voglio collegare/scollegare intestazioni e piè di pagina tra documenti?
 
 È possibile collegare intestazioni e piè di pagina con `linkToPrevious(true)` o scollegarli con `linkToPrevious(false)` secondo necessità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de rangos de documentos en Aspose.Words para Java
-
 
 ## Introducción al uso de rangos de documentos en Aspose.Words para Java
 
@@ -82,14 +75,3 @@ Sí, puede formatear texto dentro de un rango de documentos utilizando varios m�
 ### ¿Dónde puedo encontrar la biblioteca Aspose.Words para Java?
 
 Puede descargar la biblioteca Aspose.Words para Java desde el sitio web de Aspose [aquí](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

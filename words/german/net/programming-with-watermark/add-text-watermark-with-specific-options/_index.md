@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textwasserzeichen mit bestimmten Optionen hinzufügen
 
 ## Einführung
@@ -118,14 +112,3 @@ Der `WatermarkLayout` Die Eigenschaft bestimmt die Ausrichtung, präzise Positio
 ### Was ist, wenn ich ein halbtransparentes Wasserzeichen benötige?
 
 Legen Sie die `IsSemitrasparent` Eigentum zu `true` um Ihr Wasserzeichen halbtransparent zu machen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

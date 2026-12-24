@@ -49,10 +49,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word και πρ�
 url: /el/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word και προσθήκη κουμπιού ActiveX σε C#
 
 Αν χρειάζεστε να **create blank Word document** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που δημιουργεί ένα νέο έγγραφο, εισάγει ένα ActiveX CommandButton και αποθηκεύει το αρχείο—όλα με το Aspose.Words for .NET.
@@ -218,8 +214,3 @@ Document saved to C:\Temp\ActiveXButton.docx
 
 - [Πώς να προσθέσετε κουμπί ActiveX σε έγγραφο Word με Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Δημιουργία εγγράφου Word με κουμπί ActiveX – Οδηγός C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

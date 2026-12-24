@@ -49,10 +49,6 @@ title: Python'da Şekle Gölge Ekle – Tam Programlama Rehberi
 url: /tr/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Şekle Gölge Ekle – Tam Programlama Rehberi
 
 Raporları otomatikleştirirken bir Word belgesine **şekil gölgesi nasıl eklenir** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. İnce bir gölge, bir dikdörtgeni öne çıkarabilir, sıkıcı bir metin bloğunu okuyucunun gözünü çeken görsel bir ipucu haline getirebilir.  
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 
 - [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Java ile Word Belgesi Oluşturma – Dikdörtgen Şekle Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

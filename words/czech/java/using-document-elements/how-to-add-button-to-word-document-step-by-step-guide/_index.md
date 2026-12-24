@@ -46,10 +46,6 @@ title: Jak přidat tlačítko do dokumentu Word – průvodce krok za krokem
 url: /cs/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat tlačítko do Word dokumentu – Kompletní tutoriál Aspose.Words
 
 Už jste se někdy zamýšleli **jak přidat tlačítko do Word dokumentu** bez otevírání uživatelského rozhraní a klikání? Nejste v tom sami. Mnoho vývojářů potřebuje programově vložit interaktivní ovládací prvky – například tlačítko „Submit“ v šabloně, které později vyplní koncový uživatel. Dobrá zpráva? S Aspose.Words pro Java to můžete udělat během několika řádků kódu.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

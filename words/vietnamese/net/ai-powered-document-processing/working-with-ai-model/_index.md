@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với mô hình AI
 
 ## Giới thiệu
@@ -140,14 +134,3 @@ Aspose cung cấp bản dùng thử miễn phí, cho phép bạn kiểm tra các
 
 ### Tôi có thể tìm thêm tài nguyên cho Aspose.Words ở đâu?
 Bạn có thể kiểm tra tài liệu [đây](https://reference.aspose.com/words/net/) để có hướng dẫn và thông tin chi tiết toàn diện.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

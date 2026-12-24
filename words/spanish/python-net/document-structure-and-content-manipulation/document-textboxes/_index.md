@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar el contenido visual con cuadros de texto en documentos de Word
-
 
 Los cuadros de texto son una potente función en los documentos de Word que permite crear diseños de contenido visualmente atractivos y organizados. Con Aspose.Words para Python, puede llevar la generación de documentos al siguiente nivel integrando cuadros de texto a la perfección. En esta guía paso a paso, exploraremos cómo mejorar el contenido visual con cuadros de texto utilizando la API de Python de Aspose.Words.
 
@@ -131,13 +124,3 @@ Puede agregar bordes a un cuadro de texto utilizando el `textbox.border` propied
 Sí, puedes copiar un cuadro de texto de un documento y pegarlo en otro usando el `builder.insert_node` método.
 
 Con Aspose.Words para Python, tienes las herramientas para crear documentos visualmente atractivos y bien estructurados que incorporan cuadros de texto a la perfección. Experimenta con diferentes estilos, diseños y contenido para mejorar el impacto de tus documentos de Word. ¡Disfruta diseñando tus documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

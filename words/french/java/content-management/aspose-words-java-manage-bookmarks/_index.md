@@ -75,10 +75,6 @@ url: /fr/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des signets Word avec Aspose.Words pour Java : insérer, mettre à jour et supprimer
 
 ## Introduction
@@ -324,11 +320,3 @@ R : Aspose.Words pour Java prend en charge Java 8 à Java 17, y compris to
 - [Ajouter un contrôle de contenu dans un document Word avec Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [extraire les hyperliens Word Java – Maîtriser la gestion des hyperliens avec Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

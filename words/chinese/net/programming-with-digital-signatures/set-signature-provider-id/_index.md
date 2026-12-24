@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中设置签名提供者 ID
 
 ## 介绍
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### 如果我的文档中没有签名怎么办？
 
 您需要先插入签名行。Aspose.Words 提供了以编程方式添加签名行的方法。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

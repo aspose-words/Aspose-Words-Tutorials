@@ -25,10 +25,6 @@ title: Jak wyeksportować LaTeX z Worda – konwertuj DOCX na TXT z równaniami
 url: /pl/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować LaTeX z Word – konwersja DOCX do TXT z równaniami
 
 Zastanawiałeś się kiedyś **jak wyeksportować LaTeX** z dokumentu Word bez ręcznego kopiowania każdej formuły? Nie jesteś sam. Większość programistów napotyka problem, gdy muszą wyciągnąć równania z *.docx* i wprowadzić je do potoku obsługującego LaTeX.  
@@ -217,8 +213,3 @@ Gotowy na kolejny wyzwanie? Spróbuj **zapisania docx jako txt** dla dokumentów
 ---
 
 ![Diagram przedstawiający przepływ: DOCX → Aspose.Words → TXT z równaniami LaTeX](https://example.com/flow-diagram.png "diagram przepływu eksportu latex")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

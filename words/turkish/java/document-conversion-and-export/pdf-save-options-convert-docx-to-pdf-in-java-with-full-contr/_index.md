@@ -23,10 +23,6 @@ title: pdf kaydetme seçenekleri – Java’da DOCX’i PDF’ye Tam Kontrol ile
 url: /tr/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf kaydetme seçenekleri – Java’da DOCX’i PDF’e Dönüştürme
 
 Word dosyasını PDF’e dönüştürürken **pdf kaydetme seçeneklerine** hiç ihtiyaç duydunuz mu? Belki hızlı bir dışa aktarma denediniz ve form alanlarının kaybolduğunu ya da şeffaflığın yok olduğunu fark ettiniz. Bu, özellikle müşteriye hazır bir belge teslim ettiğinizde sinir bozucu olabilir.  
@@ -194,8 +190,3 @@ Daha ileri gitmeye hazırsanız, şunları keşfetmeyi düşünün:
 Denemekten çekinmeyin—`setPreserveGraphicsState(false)` ile değiştirin ve görsel farkı görün, ya da arşiv‑kalitesinde PDF’ler için `pdfSaveOptions.setCompliance(PdfCompliance.PdfA1b)` ekleyin.
 
 *Kodlamanız keyifli olsun! Bu rehber size yardımcı olduysa, depoyu yıldızlayın, bir ekip arkadaşınızla paylaşın veya aşağıya bir yorum bırakın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

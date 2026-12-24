@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εγγράφου
-
 
 ## Εισαγωγή
 
@@ -108,14 +101,3 @@ dstDoc.Save(dataDir + "AppendedDocument.docx");
 ### 5. Μπορώ να προσθέσω έγγραφα διαφορετικών μορφών;
 
 Ναι, το Aspose.Words υποστηρίζει διάφορες μορφές και μπορείτε να προσαρτήσετε έγγραφα διαφορετικών μορφών, όπως DOCX, DOC, RTF κ.λπ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

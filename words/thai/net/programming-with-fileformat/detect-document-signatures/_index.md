@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับลายเซ็นดิจิทัลบนเอกสาร Word
 
 ## การแนะนำ
@@ -112,15 +106,3 @@ if (info.HasDigitalSignature)
 ### ฉันสามารถรับการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ได้หรือไม่
 
 ใช่ คุณสามารถรับการสนับสนุนจาก [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

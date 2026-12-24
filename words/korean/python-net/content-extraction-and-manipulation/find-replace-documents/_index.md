@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 고급 찾기 및 바꾸기 기술
-
 
 ## Word 문서의 고급 찾기 및 바꾸기 기술 소개
 
@@ -127,14 +120,3 @@ Word 문서를 효율적으로 관리하고 조작하려면 찾기 및 바꾸기
 ### 변경 사항을 추적하면서 텍스트를 바꿀 수 있나요?
 
 예, 다음을 사용하여 변경 사항을 추적할 수 있습니다. `revision` Aspose.Words의 기능입니다. 문서의 모든 수정 사항을 추적할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

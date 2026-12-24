@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csak olvasható védelem Word-dokumentumban
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Igen, az Aspose.Words for .NET különféle típusú védelmet támogat, beleér
 
 ### Van ingyenes próbaverzió az Aspose.Words for .NET-hez?
 Igen, letölthetsz egy ingyenes próbaverziót innen: [Aspose kiadási oldal](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

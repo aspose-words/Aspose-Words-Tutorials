@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Docx σε Epub
 
 ## Εισαγωγή
@@ -71,15 +65,3 @@ doc.Save(dataDir + "ConvertedDocument.epub", SaveFormat.Epub);
 
 ### Πώς μπορώ να λάβω υποστήριξη για προβλήματα που σχετίζονται με το Aspose.Words;
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) όπου μπορείτε να κάνετε ερωτήσεις και να αλληλεπιδράσετε με την κοινότητα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Chuyển DOCX sang TXT – Hướng dẫn C# đầy đủ cho các công 
 url: /vi/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển DOCX sang TXT – Hướng dẫn C# đầy đủ cho Phương trình LaTeX
 
 Bạn đã bao giờ cần **chuyển DOCX sang TXT** nhưng lo lắng về việc mất các phương trình đẹp mắt? Bạn không phải là người duy nhất. Trong nhiều báo cáo doanh nghiệp hoặc bài báo học thuật, các phương trình là trái tim của tài liệu, và đầu ra dạng văn bản thuần thường được yêu cầu cho các quy trình xử lý tiếp theo.  
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 
 - [Lưu docx dưới dạng txt – Xuất Word Math sang LaTeX với C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Lưu Document dưới dạng TXT – Hướng dẫn C# đầy đủ để Chuyển DOCX sang Văn bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

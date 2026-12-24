@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getransformeerde elementen rasteren
 
 ## Invoering
@@ -105,15 +99,3 @@ Zorg ervoor dat u de nieuwste versie van Aspose.Words hebt en raadpleeg de docum
 
 ### Zijn er beperkingen aan de proefversie van Aspose.Words voor .NET?  
 De proefversie heeft enkele beperkingen, zoals het evaluatiewatermerk. Voor een volledig functionele ervaring kunt u overwegen een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

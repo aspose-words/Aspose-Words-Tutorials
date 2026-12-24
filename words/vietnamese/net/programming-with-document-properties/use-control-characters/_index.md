@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng ký tự điều khiển
 
 ## Giới thiệu
@@ -125,15 +119,3 @@ Kiến thức cơ bản về C# rất hữu ích, nhưng thư viện được th
 
 ### Tôi có thể tìm thêm thông tin hoặc nhận hỗ trợ ở đâu?
 Kiểm tra các [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) hoặc ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

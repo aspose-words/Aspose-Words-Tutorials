@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Używanie nagłówków i stopek w Aspose.Words dla Java
-
 
 W tym kompleksowym przewodniku przeprowadzimy Cię przez proces pracy z nagłówkami i stopkami w Aspose.Words for Java. Nagłówki i stopki są niezbędnymi elementami formatowania dokumentów, a Aspose.Words zapewnia potężne narzędzia do ich tworzenia i dostosowywania zgodnie z Twoimi potrzebami.
 
@@ -235,14 +228,3 @@ Tak, możesz użyć `PageSetup.OddAndEvenPagesHeaderFooter` aby określić róż
 
 ### 5. Jak rozpocząć pracę z Aspose.Words dla Java?
 Aby rozpocząć, odwiedź [Dokumentacja Aspose.Words Java](https://reference.aspose.com/words/java/) aby uzyskać kompleksowe wskazówki dotyczące korzystania z API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

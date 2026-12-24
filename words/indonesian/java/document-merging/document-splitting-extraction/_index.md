@@ -7,12 +7,7 @@ weight: 14
 url: /id/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemisahan dan Ekstraksi Dokumen
-
 
 ## Perkenalan
 
@@ -117,9 +112,3 @@ Ya, Aspose.Words untuk Java dapat mengekstrak teks dari dokumen yang dipindai de
 ### Di mana saya dapat mengakses dokumentasi Aspose.Words untuk Java?
 
  Anda dapat menemukan dokumentasi untuk Aspose.Words untuk Java[Di Sini](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: DOCX opslaan als PDF met Aspose.Words – Complete stap‑voor‑stap gid
 url: /nl/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als PDF met Aspose.Words – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **DOCX als PDF** kunt opslaan zonder de lay-out van je zwevende vormen te verliezen? Je bent niet de enige—ontwikkelaars worstelen voortdurend met verkeerd geplaatste afbeeldingen wanneer ze simpelweg een generieke converter aanroepen. Het goede nieuws is dat Aspose.Words je fijnmazige controle biedt zodat je PDF er precies uitziet als het oorspronkelijke Word‑bestand.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
 - [Hoe HTML laden en opslaan als DOCX met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

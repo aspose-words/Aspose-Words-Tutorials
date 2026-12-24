@@ -56,10 +56,6 @@ title: Πώς να κάνετε Mail Merge και να μετατρέψετε DO
 url: /el/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Mail Merge και να μετατρέψετε DOCX σε PDF σε C# – Πλήρης Οδηγός Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε mail merge** ένα πρότυπο Word και στη συνέχεια να μετατρέψετε το αποτέλεσμα σε PDF χωρίς να χρειάζεται να χειρίζεστε πολλές βιβλιοθήκες; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν χρειάζονται τόσο ένα δυναμικό έγγραφο (χάρη στο mail‑merge) **και** ένα καθαρό PDF για τα downstream συστήματα.  
@@ -295,8 +291,3 @@ PDF generated at: C:\Docs\final.pdf
 - [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Mail Merge σε Java με Προσαρμοσμένα Δεδομένα Χρησιμοποιώντας Aspose.Words: Ένας Πλήρης Οδηγός](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Master Mail Merge με HTML & Images χρησιμοποιώντας Aspose.Words για Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

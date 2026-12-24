@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và quản lý danh sách trong tài liệu Word
-
 
 Danh sách là thành phần cơ bản của nhiều tài liệu, cung cấp cách trình bày thông tin có cấu trúc và có tổ chức. Với Aspose.Words for Python, bạn có thể dễ dàng tạo và quản lý danh sách trong tài liệu Word của mình. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình làm việc với danh sách bằng cách sử dụng Aspose.Words Python API.
 
@@ -131,14 +124,3 @@ Có, Aspose.Words Python cung cấp các phương pháp để phân tích cú ph
 
 ### Tôi có thể lưu tài liệu của mình như thế nào sau khi tạo danh sách?
 Bạn có thể lưu tài liệu của mình bằng cách sử dụng `doc.save()` phương pháp và chỉ định định dạng đầu ra mong muốn, chẳng hạn như DOCX hoặc PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

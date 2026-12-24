@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code en retrait
 
 ## Introduction
@@ -104,14 +98,3 @@ Oui, vous pouvez personnaliser le style avec diverses options de formatage, nota
 
 ### Comment ouvrir le document enregistré après l'avoir créé ?  
 Vous pouvez ouvrir le document à l’aide de n’importe quel traitement de texte comme Microsoft Word ou un logiciel compatible pour afficher le contenu stylisé.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

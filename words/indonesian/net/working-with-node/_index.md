@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Node
 
 Node dalam Aspose.Words untuk .NET mewakili berbagai elemen dokumen Word, seperti paragraf, tabel, gambar, dan lainnya. Dengan memanipulasi node ini, pengembang dapat memodifikasi konten dan format dokumen Word secara terprogram. Node menyediakan struktur hierarkis pada dokumen, yang memungkinkan navigasi dan manipulasi elemen tertentu dengan mudah.
@@ -28,14 +22,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Hitung Node Anak](./enumerate-child-nodes/) | Pelajari cara menghitung simpul anak dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah ini. Bahasa Indonesia:
 | [Akses yang diketik](./typed-access/) | Pelajari cara menggunakan Typed Access di Aspose.Words untuk .NET untuk memanipulasi elemen dokumen seperti tabel dan baris dengan mudah. Panduan langkah demi langkah ini menyederhanakan alur kerja Anda. Bahasa Indonesia:
 | [Membuat dan Menambahkan Node Paragraf](./create-and-add-paragraph-node/) | Pelajari cara membuat dan menambahkan simpul paragraf dalam dokumen menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah terperinci ini. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

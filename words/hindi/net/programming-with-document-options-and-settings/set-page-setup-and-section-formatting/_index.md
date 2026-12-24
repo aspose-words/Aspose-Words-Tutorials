@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज सेटअप और अनुभाग स्वरूपण सेट करें
 
 ## परिचय
@@ -107,15 +101,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 ### मैं .NET के लिए Aspose.Words का समर्थन कहां पा सकता हूं?
 
 सहायता के लिए आप यहां जा सकते हैं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8) जहां आप प्रश्न पूछ सकते हैं और समुदाय और एस्पोज डेवलपर्स से सहायता प्राप्त कर सकते हैं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

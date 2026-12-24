@@ -23,10 +23,6 @@ title: Erstelle einen Assets‑Ordner und konvertiere DOCX in Markdown mit Aspos
 url: /de/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assets‑Ordner erstellen und DOCX mit Aspose.Words zu Markdown konvertieren
 
 Haben Sie schon einmal **einen Assets‑Ordner erstellen** müssen, wenn Sie eine Word‑Datei in Markdown umwandeln? Sie sind nicht allein – Entwickler fragen ständig, wie sie Bilder ordentlich halten können, während sie *docx zu markdown konvertieren*. Die gute Nachricht: Aspose.Words bietet Ihnen einen sauberen, programmatischen Weg, beides in einem Durchlauf zu erledigen.
@@ -241,8 +237,3 @@ Wir haben gerade eine komplette End‑to‑End‑Lösung durchgegangen, die **ei
 Probieren Sie es aus, passen Sie das Bildformat an oder verpacken Sie die Logik in einen wiederverwendbaren Service – was auch immer Sie wählen, Sie haben jetzt ein solides Fundament für jeden *convert docx to markdown*‑Workflow, der *extract images from word* und *save word as markdown* benötigt.
 
 Viel Spaß beim Coden! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

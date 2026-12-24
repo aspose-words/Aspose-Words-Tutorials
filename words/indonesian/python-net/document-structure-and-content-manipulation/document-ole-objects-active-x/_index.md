@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menanamkan Objek OLE dan Kontrol ActiveX dalam Dokumen Word
 
-
 Di era digital saat ini, membuat dokumen yang kaya dan interaktif sangat penting untuk komunikasi yang efektif. Aspose.Words untuk Python menyediakan perangkat canggih yang memungkinkan Anda untuk menanamkan objek OLE (Object Linking and Embedding) dan kontrol ActiveX langsung ke dalam dokumen Word Anda. Fitur ini membuka dunia kemungkinan, memungkinkan Anda untuk membuat dokumen dengan spreadsheet terintegrasi, bagan, multimedia, dan banyak lagi. Dalam tutorial ini, kami akan memandu Anda melalui proses penanaman objek OLE dan kontrol ActiveX menggunakan Aspose.Words untuk Python.
-
 
 ## Memulai dengan Aspose.Words untuk Python
 
@@ -78,14 +70,3 @@ Jika kontrol ActiveX tidak berfungsi, hal itu mungkin disebabkan oleh pengaturan
 ## Kesimpulan
 
 Menggabungkan objek OLE dan kontrol ActiveX menggunakan Aspose.Words untuk Python membuka banyak kemungkinan untuk membuat dokumen Word yang dinamis dan interaktif. Apakah Anda ingin menyematkan spreadsheet, multimedia, atau formulir interaktif, fitur ini memberdayakan Anda untuk mengomunikasikan ide-ide Anda secara efektif.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

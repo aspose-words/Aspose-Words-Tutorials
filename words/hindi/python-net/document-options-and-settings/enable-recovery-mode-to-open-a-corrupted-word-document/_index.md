@@ -36,10 +36,6 @@ title: एक क्षतिग्रस्त वर्ड दस्ताव�
 url: /hi/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भ्रष्ट Word दस्तावेज़ खोलने के लिए रिकवरी मोड सक्षम करें
 
 यदि आपको भ्रष्ट Word दस्तावेज़ खोलते समय **रिकवरी मोड सक्षम** करना है, तो यह ट्यूटोरियल आपको Aspose.Words for Python के साथ इसे कैसे करना है, बिल्कुल दिखाता है। चाहे फ़ाइल ट्रांसफ़र के दौरान क्षतिग्रस्त हुई हो या किसी असंगत प्रोग्राम द्वारा संपादित की गई हो, रिकवरी मोड सक्षम करने से लाइब्रेरी को दस्तावेज़ को मरम्मत करने का प्रयास करने की अनुमति मिलती है, बजाय इसके कि वह अपवाद फेंके।
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 
 - [docx को कैसे रिकवर करें – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Aspose.Words के साथ क्षतिग्रस्त docx को रिकवर करें – रिकवरी मोड और लोड विकल्प सेट करें](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

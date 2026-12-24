@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words voor .NET visuele tutorials
  
 Aspose.Words voor .NET biedt een uitgebreide bibliotheek met visuele tutorials die ontwikkelaars helpen het maximale uit documentbewerking in hun .NET-applicaties te halen. Of u nu nieuw bent met Aspose of uw vaardigheden wilt verbeteren, deze stapsgewijze tutorials behandelen diverse onderwerpen, van het maken en bewerken van Word-documenten tot het converteren naar andere formaten. De visuele handleidingen maken het gemakkelijker om complexe processen te begrijpen door ze op te delen in eenvoudige, gemakkelijk te volgen stappen. Met elke tutorial doet u de kennis op die u nodig hebt om documentbeheer efficiënt in uw projecten te implementeren.
  
 De visuele tutorials van Aspose.Words voor .NET behandelen een breed scala aan use cases, zoals het invoegen van afbeeldingen, tabellen, formuliervelden en het toepassen van licenties uit verschillende bronnen. Door deze tutorials te volgen, leert u snel hoe u taken in Word-documenten kunt automatiseren en naadloos kunt integreren in uw applicaties. Elke tutorial is ontworpen om praktijkgericht te leren, zodat u niet alleen de theorie begrijpt, maar ook praktische ervaring opdoet. Met duidelijke instructies en visuele demonstraties zijn deze tutorials een onmisbare bron voor ontwikkelaars die hun documentverwerkingsmogelijkheden willen verbeteren.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Inhoud toevoegen met Document Builder in Aspose.Words voor .NET ](./add-content-using-document-builder/)
 Leer hoe u tekst, tabellen, afbeeldingen en andere elementen programmatisch in Word-documenten kunt invoegen met behulp van de Document Builder-klasse.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Maak een Word-document met een tabel met behulp van Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Maak een Word-document met meerdere pagina's met Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Maak een Word-document met een zwevende afbeelding in .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Maak een Word-document met horizontale lijn in .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Inline-afbeelding invoegen in Word-document" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Maak een Word-document met Aspose.Words voor .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Maak een Word-document met inhoudsopgave in .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met tabelstijlen en opmaak in Aspose.Words voor .NET](./working-with-table-styles-and-formatting/)
 Ontdek hoe u tabellen in Word-documenten kunt maken, opmaken en aanpassen, inclusief het instellen van randen, stijlen en celopvulling.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Een omtreklijn toepassen op een tabel in Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Rijopmaak toepassen in Word-documenten" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Tabelranden wijzigen in Word voor .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Maak gestileerde tabellen in Word met Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Maak een Word-tabelcel met opvulling in Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Maak een gestileerde tabel in een Word-document voor .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Maak een Word-document met tabelranden en arcering" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Een tabel maken en opmaken in een Word-document" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Maak een opgemaakte tabel in Word met Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Titel en beschrijving toevoegen aan tabel in Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Documentopmaak met Aspose.Words voor .NET](./document-styling/)
 Leer hoe u verschillende opmaakopties kunt toepassen op alinea's, lijsten en documentelementen om uw Word-bestanden visueel aantrekkelijker te maken.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Randen en arcering toepassen op een alinea in Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Een Word-document maken en stylen in Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Maak meerlaagse lijsten in Word met Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Alinea's opmaken" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met grafieken in Aspose.Words voor .NET](./working-with-charts/)
 Leer hoe u verschillende typen grafieken, zoals staaf-, lijn- en spreidingsdiagrammen, in Word-documenten kunt invoegen en aanpassen.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Een document met grafieken maken" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Een lijndiagram maken in Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Gebiedsdiagram invoegen in Word-document" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Een bellendiagram invoegen in Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Kolomdiagram invoegen in Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Maak een woordspreidingsdiagram" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Een eenvoudige kolomgrafiek in Word invoegen" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met lettertypen in Aspose.Words voor .NET](./font-styling/)
 Ontdek lettertypegerelateerde functies zoals lettertypestijlen, regelafstand, nadruktekens en andere typografische instellingen in Word-documenten.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Lettertypeopmaak maken in Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Regelafstand in Word-document ophalen" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Nadrukmarkering instellen in Word-document" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met formuliervelden in Aspose.Words voor .NET](./working-with-form-fields/)
 Ontdek hoe u formuliervelden zoals tekstinvoer, vervolgkeuzelijsten en selectievakjes in Word-documenten kunt invoegen en beheren.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Invoegen van een keuzelijst met invoervak in een Word-document" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met kop- en voetteksten in Aspose.Words voor .NET](./header-footer-formatting/)
 Leer hoe u kop- en voetteksten maakt en bewerkt, inclusief het toevoegen van afbeeldingen, paginanummers en tekst.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Word-document maken met kop- en voettekst" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Een afbeelding invoegen in de koptekst van een Word-document" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met secties in Aspose.Words voor .NET](./document-sections/)
 Begrijp hoe u documenten in secties kunt structureren, waarbij u rekening houdt met verschillende kopteksten, voetteksten en opmaakstijlen.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Een nieuwe sectie toevoegen aan een Word-document" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Inhoud toevoegen en vooraf toevoegen in Word-documenten" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met vormen in Aspose.Words voor .NET](./working-with-shapes/)
 Ontdek hoe u verschillende vormen, waaronder gegroepeerde vormen en vooraf gedefinieerde tekeningen, in Word-documenten kunt invoegen en bewerken.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Groepsvorm maken in Word-document" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Vormen invoegen in Word-documenten" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Werken met watermerk in Aspose.Words voor .NET](./working-with-watermark)
 Leer hoe u tekst- en afbeeldingswatermerken aan Word-documenten kunt toevoegen voor branding- of beveiligingsdoeleinden.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Tekstwatermerk toevoegen in Word-document" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Zelfstudies
 | Titel | Beschrijving |
@@ -233,13 +104,3 @@ Leer hoe u tekst- en afbeeldingswatermerken aan Word-documenten kunt toevoegen v
 | [Tekstverwerking met Txtsave-opties](./programming-with-txtsaveoptions/) | Leer programmeren met opties voor het opslaan van tekstbestanden in Aspose.Words voor .NET. Leer hoe u codering opgeeft, tekst opmaakt, regeleinden beheert en meer met stapsgewijze tutorials en voorbeeldcode in C#. |  
 | [Basisconversies](./basic-conversions/) | Leer basisconversies met Aspose.Words voor .NET. Converteer Word-documenten eenvoudig naar andere formaten zoals PDF, HTML, RTF en meer. |  
 | [Tekstverwerking met Fileformat](./programming-with-fileformat/) | Leer hoe u met bestandsindelingen werkt in Aspose.Words voor .NET. De tutorials leiden u door de verschillende functies, zoals het detecteren van bestandsindelingen en het converteren tussen indelingen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

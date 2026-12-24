@@ -37,10 +37,6 @@ title: Cómo cambiar el formato de las notas al pie en un documento de Word usan
 url: /es/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar el formato de las notas al pie en un documento Word usando Java
 
 Si necesitas **cambiar el formato de las notas al pie** en un documento Word, este tutorial te guía paso a paso usando Aspose.Words for Java. Ya sea que estés construyendo una canalización de publicación o simplemente necesites **cómo editar la apariencia de las notas al pie** de forma programática, la solución a continuación cubre todo, desde cargar el archivo hasta guardar la versión actualizada.
@@ -200,8 +196,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Procesamiento de palabras con notas al pie y notas finales](/words/english/net/working-with-footnote-and-endnote/)
 - [Establecer la posición de la nota al pie y la nota final](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Cómo mostrar la información de versión de Aspose.Words en Java: Guía completa](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

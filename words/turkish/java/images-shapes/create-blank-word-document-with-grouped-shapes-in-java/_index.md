@@ -37,10 +37,6 @@ title: Java'da gruplanmış şekillerle boş Word belgesi oluştur
 url: /tr/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Gruplanmış Şekiller İçeren Boş Word Belgesi Oluşturma
 
 Eğer **create blank Word document** içeren ve birkaç şeklin tek bir birim olarak düzenlendiği bir dosya oluşturmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. **how to group shape** nesnelerini, boyutlarını ayarlamayı ve Aspose.Words for Java kullanarak **add shapes to Word** işlemini gösteren eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -190,7 +186,6 @@ Bundan sonra, grafik gruplama, tek tek şekillere stil uygulama veya belgeyi PDF
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirleriyle yakından ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -198,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbir
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเนื้อหาอย่างมีประสิทธิภาพในเอกสาร Word
-
 
 ## การแนะนำ
 
@@ -122,14 +115,3 @@ for section in doc.sections:
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Python ได้ที่ไหน
 
 สำหรับเอกสารและเอกสารอ้างอิงที่ครอบคลุม โปรดไปที่ [ที่นี่](https://reference-aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

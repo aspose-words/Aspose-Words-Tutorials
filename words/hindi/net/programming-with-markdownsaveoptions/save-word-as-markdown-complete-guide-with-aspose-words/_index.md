@@ -60,10 +60,6 @@ title: Word को Markdown के रूप में सहेजें – As
 url: /hi/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown के रूप में सहेजें – Aspose.Words के साथ पूर्ण गाइड
 
 क्या आपको कभी **save Word as markdown** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन सा API कॉल काम करेगा? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि कैसे **convert docx to markdown** किया जाए बिना फ़ॉर्मेटिंग की बारीकियों जैसे खाली पैराग्राफ़ खोए।
@@ -275,8 +271,3 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 - [C# में Word को Markdown में बदलें – इमेज एक्सट्रैक्शन के साथ पूर्ण गाइड](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में एक्सपोर्ट करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

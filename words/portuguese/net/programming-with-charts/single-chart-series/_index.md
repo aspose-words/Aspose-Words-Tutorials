@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar séries de gráficos individuais em um gráfico
 
 ## Introdução
@@ -130,14 +124,3 @@ Com certeza! O Aspose.Words suporta vários tipos de gráficos, como gráficos d
 
 ### Onde posso encontrar mais documentação?
 Confira o [documentação](https://reference.aspose.com/words/net/) para guias e exemplos mais detalhados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

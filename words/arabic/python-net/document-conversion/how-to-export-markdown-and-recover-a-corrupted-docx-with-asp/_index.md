@@ -69,10 +69,6 @@ title: كيفية تصدير ماركداون واستعادة ملف DOCX تا�
 url: /ar/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير markdown واستعادة ملف DOCX تالف باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية تصدير markdown** من ملف Word قد يكون تالفًا، يوضح لك هذا الدليل الخطوات الدقيقة. كما يغطي **كيفية استعادة المستند**، **تصدير docx إلى txt**، و**حفظ Word كـ pdf** باستخدام Aspose.Words for Python API.
@@ -283,8 +279,3 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 - [كيفية استعادة DOCX، تصدير إلى Markdown & PDF/UA – دليل Java كامل](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [كيفية تصدير markdown من DOCX باستخدام Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

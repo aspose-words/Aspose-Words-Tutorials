@@ -32,10 +32,6 @@ title: Cách sử dụng Aspose để tự động sửa ngữ pháp trong Pytho
 url: /vi/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose Để Tự Động Sửa Ngữ Pháp Trong Python
 
 Bạn đã bao giờ tự hỏi **how to use aspose** để làm sạch một tài liệu mà không cần mở Word thủ công chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi, “Có cách nào để chạy kiểm tra ngữ pháp một cách lập trình và để AI sửa các lỗi không?” Tin tốt là Aspose.Words cho Python, kết hợp với mô hình OpenAI, có thể làm chính xác điều đó.  
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tóm Tắt & Dịch AI trong Python&#58; Hướng Dẫn Aspose.Words và OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Cách Quản Lý Biến Tài Liệu với Aspose.Words trong Python&#58; Hướng Dẫn Toàn Diện](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

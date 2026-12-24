@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave invoegen in Word-document
 
 ## Invoering
@@ -136,14 +130,3 @@ Ja, Aspose.Words garandeert compatibiliteit met verschillende versies van Micros
 
 ### Waar kan ik meer hulp en ondersteuning voor Aspose.Words vinden?
 Voor meer hulp, bezoek de [Aspose.Words Forum](https://forum.aspose.com/c/words/8) of bekijk de [officiële documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: docx'i markdown olarak kaydet – LaTeX denklemleriyle tam rehber
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını markdown olarak kaydet – LaTeX Denklemleriyle Tam Kılavuz
 
 Bir **docx dosyasını markdown olarak kaydet**mek ve matematik denklemlerinizi kaybetmemek istediğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, OfficeMath denklemlerini hâlâ koruyan temiz bir Markdown dosyasına ihtiyaç duyduklarında bir çıkmaza takılıyor. Bu öğreticide, **docx'i markdown'a dönüştüren**, denklemleri LaTeX olarak tutan ve herhangi bir .NET projesinde çalışan basit bir çözümü adım adım inceleyeceğiz.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konular�
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

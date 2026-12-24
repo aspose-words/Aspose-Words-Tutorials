@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пересмотр формы
 
 ## Введение
@@ -135,14 +129,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Могу ли я использовать Aspose.Words для .NET с другими языками .NET, помимо C#?
 Конечно! Aspose.Words для .NET можно использовать с любым языком .NET, включая VB.NET и F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Como editar nota de rodapé em Java com Aspose.Words
 url: /pt/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar nota de rodapé em Java com Aspose.Words
 
 Se você precisa **como editar nota de rodapé** em um documento Word usando Java, este guia mostra o fluxo de trabalho completo. Você aprenderá a adicionar um traço personalizado, alterar a linha da nota de rodapé e definir o alinhamento do parágrafo para que o separador de nota de rodapé tenha uma aparência profissional.
@@ -219,8 +215,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Definir posição de nota de rodapé e nota de fim](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Como definir LoadOptions no Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

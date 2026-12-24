@@ -38,10 +38,6 @@ title: Aspose.Words ile bir Word şekline gölge efekti nasıl uygulanır
 url: /tr/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir Word şekline gölge efekti uygulama
 
 Bir Word belgesindeki bir şekle **gölge efekti uygulamanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.Words for Python kullanarak **şekle gölge ekleyebilir**, **gölge rengini ayarlayabilir** ve **düzenlenmiş belgeyi kaydedebilirsiniz**; Word'ü manuel olarak açmanıza gerek kalmaz.
@@ -189,8 +185,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Word'de Şekle Gölge Ekle – Tam Aspose.Words Kılavuzu](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Aspose.Words ile Word'de Dikdörtgen Şekil Oluştur – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

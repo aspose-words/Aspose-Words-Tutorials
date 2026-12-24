@@ -60,10 +60,6 @@ title: Jak zapisać dokument Word jako PDF – Kompletny przewodnik Aspose.Words
 url: /pl/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Word jako PDF – Kompletny przewodnik Aspose.Words
 
 Zastanawiałeś się kiedyś **jak zapisać Word jako PDF** bez walki z nieporęcznymi narzędziami firm trzecich? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują niezawodnego, programowego sposobu na przekształcenie pliku `.docx` w elegancki PDF, szczególnie gdy dokument źródłowy zawiera pływające kształty lub skomplikowane układy.
@@ -274,8 +270,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

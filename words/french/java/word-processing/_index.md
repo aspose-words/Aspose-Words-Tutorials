@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte
-
 
 Aspose.Words pour Java est une bibliothèque puissante et polyvalente qui permet aux développeurs Java de créer, modifier, manipuler et gérer des documents Microsoft Word par programmation. Avec Aspose.Words, les développeurs peuvent facilement effectuer un large éventail de tâches de traitement de texte, telles que la génération de rapports, l'automatisation de la création de documents et l'extraction de données à partir de fichiers.
 
@@ -53,13 +46,3 @@ Apprenez à créer un document Word en Java avec Aspose.Words, du code initial �
 ### [Créer un diagramme radial et l’insérer dans Word avec Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Apprenez à créer un diagramme radial avec Aspose.Words pour Java et à l’insérer dans un document Word.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

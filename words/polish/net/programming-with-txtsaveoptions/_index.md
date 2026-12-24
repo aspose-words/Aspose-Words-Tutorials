@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z opcjami Txtsaveoptions
 
 Samouczki Aspose.Words for .NET przeprowadzą Cię przez różne funkcje i zastosowania biblioteki w kontekście manipulowania dokumentami Word. Jeden z samouczków skupia się na przetwarzaniu słów z opcjami zapisu TXT, pokazując, jak generować pliki tekstowe z dokumentów Word, zachowując formatowanie i strukturę treści. Dowiesz się, jak używać różnych dostępnych opcji, aby dostosować konwersję dokumentów do plików tekstowych, takich jak określanie ogranicznika kolumny i zarządzanie odstępami.
@@ -42,13 +36,3 @@ Dzięki tym samouczkom będziesz w stanie w pełni wykorzystać funkcjonalności
 | [Jak wyeksportować LaTeX z Worda – Kompletny przewodnik eksportu LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Dowiedz się, jak przy użyciu Aspose.Words wyeksportować dokumenty Word do formatu LaTeX, krok po kroku, z przykładami C#. |
 | [Zapisz docx jako txt – Kompletny przewodnik po eksportowaniu równań Word do LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Dowiedz się, jak zapisać plik docx jako txt i wyeksportować równania Word do formatu LaTeX przy użyciu Aspose.Words dla .NET. |
 | [Zapisz docx jako txt – Eksportuj równania do LaTeX przy użyciu Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Dowiedz się, jak zapisać plik DOCX jako TXT i wyeksportować równania matematyczne do formatu LaTeX przy użyciu Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Resumir documento Word em C# – guia passo a passo usando IA
 url: /pt/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resumir documento Word em C# – guia passo a passo usando IA
 
 Se você precisa **resumir documento Word** programaticamente, este tutorial mostra exatamente como fazer. Você aprenderá a **carregar arquivo docx**, chamar o **recurso de IA resumir**, e produzir um **resumo rápido de Word** que você pode exibir ou armazenar.
@@ -288,8 +284,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Carregar com codificação em documento Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Carregar documento Word criptografado](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Usar pasta temporária em documento Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

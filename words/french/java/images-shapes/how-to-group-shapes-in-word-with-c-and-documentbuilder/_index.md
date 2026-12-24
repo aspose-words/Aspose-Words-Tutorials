@@ -68,10 +68,6 @@ title: Comment regrouper des formes dans Word avec C# et DocumentBuilder
 url: /fr/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment regrouper des formes dans Word avec C# et DocumentBuilder
 
 Si vous devez **regrouper des formes dans Word** depuis une application C#, ce tutoriel vous montre exactement comment le faire. Vous verrez comment *insérer une forme rectangle*, combiner plusieurs dessins en un seul groupe, et enfin **créer un fichier Word vierge** contenant les objets groupés.
@@ -290,8 +286,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insérer des formes dans des documents Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

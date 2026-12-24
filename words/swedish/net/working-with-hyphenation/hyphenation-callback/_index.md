@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återanrop med bindestreck
-
 
 ## Introduktion
 
@@ -155,14 +148,3 @@ Du kan ladda ner bindestrecksordböcker från olika online-resurser eller skapa 
 
 ### Vad händer om en bindestreckslexikon saknas?
 Om en ordbok saknas, `RequestDictionary` Metoden kastar ett undantag, som du kan hantera för att informera användaren eller tillhandahålla en reservfunktion.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

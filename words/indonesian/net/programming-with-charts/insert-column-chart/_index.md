@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bagan Kolom Dalam Dokumen Word
 
 ## Perkenalan
@@ -94,16 +88,3 @@ Ya, Aspose.Words untuk .NET memungkinkan Anda menyimpan dokumen dengan bagan dal
 
 ### Di mana saya bisa mendapatkan dukungan atau bantuan lebih lanjut untuk Aspose.Words untuk .NET?
 Untuk bantuan lebih lanjut, kunjungi [Aspose.Words untuk forum .NET](https://forum.aspose.com/c/words/8) atau hubungi dukungan Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

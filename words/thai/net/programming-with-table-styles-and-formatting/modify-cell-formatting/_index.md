@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนการจัดรูปแบบเซลล์
 
 ## การแนะนำ
@@ -123,14 +117,3 @@ Aspose.Words สำหรับ .NET ได้รับการออกแบ�
 
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

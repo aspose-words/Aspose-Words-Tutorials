@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití rozsahů dokumentů v Aspose.Words pro Javu
-
 
 ## Úvod do používání rozsahů dokumentů v Aspose.Words pro Javu
 
@@ -82,14 +75,3 @@ Rozhodně! Rozsahy dokumentů jsou užitečné pro extrakci textu z konkrétníc
 ### Kde najdu knihovnu Aspose.Words pro Javu?
 
 Knihovnu Aspose.Words pro Javu si můžete stáhnout z webových stránek Aspose. [zde](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

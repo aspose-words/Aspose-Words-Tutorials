@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiche löschen Text im Word-Dokument
 
 ## Einführung
@@ -110,14 +104,3 @@ Wenn Sie das Dokument nach dem Löschen nicht gespeichert haben, können Sie es 
 ### Kann ich Text aus mehreren Abschnitten gleichzeitig löschen?
 
 Ja, Sie können mehrere Abschnitte durchlaufen und die `Range.Delete` Methode zum Löschen von Text aus jedem Abschnitt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

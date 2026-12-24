@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Не сжимайте небольшие метафайлы
 
 ## Введение
@@ -111,15 +105,3 @@ Aspose.Words для .NET позволяет вам устанавливать п
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/words/net/), и вы можете скачать последнюю версию [здесь](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak vytvořit makro tlačítko v dokumentu Word pomocí Aspose.Words pro 
 url: /cs/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit makro tlačítko v dokumentu Word pomocí Aspose.Words pro Java
 
 Pokud potřebujete **vytvořit makro tlačítko** v souboru Word, tento průvodce vás provede přesně potřebnými kroky. Naučíte se, jak **vložit příkazové tlačítko**, **nastavit text tlačítka** a **propojit makro s tlačítkem**, aby se dokument stal plně interaktivním.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit příkazové tlačítko do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Jak nastavit pozici tlačítka v dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

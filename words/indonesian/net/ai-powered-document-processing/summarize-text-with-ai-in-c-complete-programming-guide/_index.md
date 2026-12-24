@@ -35,10 +35,6 @@ title: Meringkas Teks dengan AI di C# – Panduan Pemrograman Lengkap
 url: /id/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ringkas Teks dengan AI di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **meringkas teks dengan AI** tanpa meninggalkan IDE Anda? Mungkin Anda memiliki tumpukan laporan dalam *.docx* dan membutuhkan ringkasan eksekutif yang cepat. Kabar baiknya, Anda dapat melakukannya semua di C#—memuat dokumen Word, memanggil AI summarizer, dan mencetak ikhtisar lima kalimat yang rapi.
@@ -298,8 +294,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Dokumen Word - Temukan dan Ganti Teks](/words/english/net/find-and-replace-text/)
 - [Rentang Dapatkan Teks dalam Dokumen Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Salin Teks yang Ditandai dalam Dokumen Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

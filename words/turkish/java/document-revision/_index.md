@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Revizyonu
-
 
 Belge revizyonu, kelime işleme ve belge işlemenin önemli bir yönüdür ve belgelerin kapsamlı incelemelerden ve güncellemelerden geçmesini sağlar. Java için Aspose.Words, belge revizyonu hakkında kapsamlı eğitimler sunarak geliştiricilerin revizyonları verimli bir şekilde yönetmelerini ve sürüm kontrolünü sürdürmelerini sağlar.
 
@@ -45,13 +38,3 @@ Aspose.Words for Java ile belge değişikliklerini zahmetsizce nasıl yönetece�
 Java için Aspose.Words'ü kullanarak verimli belge sürüm denetimini öğrenin. Değişiklikleri yönetin, sorunsuz bir şekilde işbirliği yapın ve revizyonları zahmetsizce izleyin.
 ### [Belge İşbirliği ve İnceleme](./document-collaboration-review/)
 Aspose.Words for Java ile Verimli Belge İşbirliği ve İncelemenin Kilidini Açın. Değişiklikleri İzlemeyi, Belgeleri Paylaşmayı ve İş Akışını Düzenlemeyi Öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

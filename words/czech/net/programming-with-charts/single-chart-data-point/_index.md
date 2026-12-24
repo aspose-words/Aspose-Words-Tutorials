@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení jednoho datového bodu v grafu
 
 ## Zavedení
@@ -149,14 +143,3 @@ když Aspose.Words nepodporuje přímé použití obrázků jako značek, může
 ### Je možné animovat datové body v grafu?
 
 Aspose.Words pro .NET nepodporuje animace datových bodů grafů. Animované grafy však můžete vytvářet pomocí jiných nástrojů a vkládat je do dokumentů Wordu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

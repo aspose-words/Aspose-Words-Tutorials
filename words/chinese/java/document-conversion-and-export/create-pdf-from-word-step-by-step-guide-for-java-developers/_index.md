@@ -20,10 +20,6 @@ title: 从 Word 创建 PDF – Java 开发者的分步指南
 url: /zh/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 PDF – 完整的 Java 转换指南
 
 是否曾经需要**create PDF from Word**，却不确定哪个 API 调用能够保持布局完整？你并不孤单。许多开发者在 Word 文档中包含浮动图片或文本框时会遇到障碍，默认的转换要么丢失这些元素，要么把它们推到一旁。  
@@ -182,8 +178,3 @@ public class WordToPdfConverter {
 现在，你可以自信地在任何 Java 项目中**convert docx to pdf**、**save document as pdf**，或**save docx as pdf**——无论是桌面批处理工具还是 Web 服务。欢迎尝试 FAQ 中列出的额外选项，让 PDF 转换在你的工作流中变得轻而易举。
 
 还有其他问题吗？留下评论，或查阅 Aspose.Words Java 文档，深入了解高级功能。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

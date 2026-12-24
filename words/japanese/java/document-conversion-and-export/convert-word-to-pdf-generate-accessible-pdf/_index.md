@@ -21,10 +21,6 @@ title: Word を PDF に変換 – アクセシブルな PDF を生成
 url: /ja/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PDF – Generate Accessible PDF
 
 Word を PDF に **変換** したとき、生成されたファイルがアクセシビリティチェックに合格するか気になったことはありませんか？ あなたは一人ではありません。多くの開発者が見た目は問題ない PDF を出荷しますが、適切なタグ付けやコンプライアンス設定が欠けているためにスクリーンリーダーで正しく読み上げられません。
@@ -186,8 +182,3 @@ That’s the whole **export word to pdf** pipeline in under 30 lines of code.
 Feel free to experiment—swap out the source document, try different compliance levels, or add a cover page. The more you play with the API, the more confident you’ll become at **save as accessible pdf** for any project.
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

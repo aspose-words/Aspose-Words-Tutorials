@@ -47,10 +47,6 @@ title: ตั้งค่าระยะห่างบรรทัดของ�
 url: /th/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการเว้นบรรทัดของย่อหน้าในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **ตั้งค่าการเว้นบรรทัดของย่อหน้า** ในเอกสาร Word, บทแนะนำนี้จะแสดงวิธีทำด้วย Java และ Aspose.Words คุณยังจะได้เรียนรู้ **วิธีตั้งค่าการเว้นบรรทัด** สำหรับตัวคั่นเชิงอรรถ—ความต้องการทั่วไปเมื่อจัดรูปแบบเอกสารระดับมืออาชีพ
@@ -213,8 +209,3 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nomor Daftar Mulai Ulang
 
 ## Perkenalan
@@ -129,17 +123,3 @@ Tentu saja! Setiap level daftar dapat memiliki pengaturan formatnya sendiri, sep
 ### Bagaimana jika saya ingin meneruskan penomoran dari daftar sebelumnya alih-alih memulai ulang?
 
 Jika Anda ingin melanjutkan penomoran, Anda tidak perlu membuat salinan daftar. Cukup lanjutkan menambahkan item ke daftar asli.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Aspose.Words ile Bozuk Word Belgesini Kurtarın – Tam Kılavuz
 url: /tr/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Belgesini Kurtar – Tam Aspose.Words Öğreticisi
 
 Hiç **bozuk bir Word belgesini kurtarmaya** çalışıp bir duvara çarptınız mı? Yalnız değilsiniz. Bir elektrik kesintisi dosyayı karıştırdıysa ya da hatalı bir indirme size kırık bir .docx bıraktıysa, her şeyi kaybetmeden açmanın güvenilir bir yoluna ihtiyacınız var. İyi haber? Aspose.Words, **otomatik belge kurtarma** özelliğiyle hasar görmüş bir dosyayı güvenli bir şekilde yüklemenizi sağlıyor ve bu öğretici, Python'da **bozuk docx dosyalarını nasıl açacağınızı** tam olarak gösteriyor.
@@ -245,8 +241,3 @@ Betikle bir deneme yapın, kendi iş akışınıza göre ayarlayın ve yorumlard
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [bozuk docx nasıl kurtarılır – kurtarma modunu ayarla & bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

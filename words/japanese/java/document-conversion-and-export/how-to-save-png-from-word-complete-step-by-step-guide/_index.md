@@ -58,10 +58,6 @@ title: WordからPNGを保存する方法 – 完全ステップバイステッ�
 url: /ja/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PNG を保存する方法 – 完全ステップバイステップガイド
 
 サードパーティのコンバータをいじらずに、Word 文書から直接 **PNG を保存する方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクト—例えば自動レポート生成や契約書のバッチ処理—では、`.docx` ファイルを鮮明な PNG 画像に変換する信頼できる方法が必要です。良いニュースは、数行の Java と Aspose.Words で **Word を PNG に変換** でき、必要なページだけを選択し、出力を **横方向のストリップレイアウト** に配置できることです。
@@ -221,8 +217,3 @@ PNG は既にアルファチャンネルをサポートしているため、Word
 - [Java で DOCX を PNG に変換する方法 – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Word を PNG に変換する際の DPI 設定方法 – 完全 C# ガイド](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

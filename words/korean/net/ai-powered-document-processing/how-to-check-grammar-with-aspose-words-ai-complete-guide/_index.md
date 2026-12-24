@@ -54,10 +54,6 @@ title: Aspose.Words AI로 문법 검사하는 방법 – 완전 가이드
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI로 문법 검사하는 방법 – 완전 가이드
 
 Aspose.Words AI를 사용하여 Word 문서에서 문법을 검사하는 방법은 생각보다 쉽습니다. 자체 호스팅 언어 모델이 실시간 문법 검증을 제공할 수 있는지 궁금했다면, 바로 여기서 답을 찾을 수 있습니다. 이번 튜토리얼에서는 .docx 파일을 로드하고, 로컬 LLM 엔드포인트를 구성한 뒤, 내장된 `GrammarChecker`를 실행하는 과정을 단계별로 살펴봅니다. 마지막까지 진행하면 **GrammarChecker를 프로덕션 수준 C# 앱에서 사용하는 방법**을 정확히 알게 되며, 클라우드 키는 전혀 필요하지 않습니다.
@@ -252,8 +248,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [Aspose.Words for Java와 AI 통합 방법 – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [Aspose.Words for Java를 사용하여 HTML 로드 및 DOCX 저장 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

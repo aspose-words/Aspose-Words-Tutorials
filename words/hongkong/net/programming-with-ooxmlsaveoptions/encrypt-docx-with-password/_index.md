@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用密碼加密 Docx
 
 ## 介紹
@@ -100,15 +94,3 @@ Aspose.Words for .NET 主要處理 Word 文件。對於其他文件類型，請�
 ### Aspose.Words for .NET 是否支援多個文件的批次加密？
 
 是的，您可以編寫一個腳本來循環遍歷多個文檔，並使用本教程中概述的相同步驟對每個文檔套用加密。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

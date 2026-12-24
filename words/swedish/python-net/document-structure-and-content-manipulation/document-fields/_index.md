@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera fält och data i Word-dokument
-
 
 Fält- och datamanipulation i Word-dokument kan avsevärt förbättra dokumentautomation och datarepresentation. I den här guiden utforskar vi hur man arbetar med fält och data med hjälp av Aspose.Words för Python API. Från att infoga dynamiskt innehåll till att extrahera data kommer vi att gå igenom viktiga steg tillsammans med kodexempel.
 
@@ -135,14 +128,3 @@ Ja, fält kan kapslas in i varandra för att skapa komplext dynamiskt innehåll.
 ## Få tillgång till fler resurser
 
 För mer detaljerad information och kodexempel, besök [Aspose.Words för Python API-referens](https://reference.aspose.com/words/python-net/)För att ladda ner den senaste versionen av biblioteket, besök [Nedladdningssida för Aspose.Words för Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

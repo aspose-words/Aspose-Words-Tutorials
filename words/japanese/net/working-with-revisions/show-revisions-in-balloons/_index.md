@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バルーンで変更履歴を表示
 
 ## 導入
@@ -97,14 +91,3 @@ Aspose.Words は主に .NET 向けに設計されていますが、VB.NET や C+
 
 ### Aspose.Words は Word 以外のドキュメント形式もサポートしていますか?
 はい、Aspose.Words は PDF、HTML、EPUB など、さまざまなドキュメント形式をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

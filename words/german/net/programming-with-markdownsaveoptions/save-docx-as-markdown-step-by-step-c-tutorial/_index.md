@@ -23,10 +23,6 @@ title: DOCX als Markdown speichern – Schritt‑für‑Schritt C#‑Tutorial
 url: /de/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX als Markdown speichern – Schritt‑für‑Schritt C#‑Tutorial
 
 Haben Sie sich schon einmal gefragt, wie man **DOCX als Markdown speichert**, ohne sich die Haare auszureißen? Sie sind nicht allein – Entwickler benötigen ständig eine zuverlässige Methode, um **Word in Markdown zu konvertieren** für statische Websites, Dokumentations‑Pipelines oder Headless‑CMS. Die gute Nachricht? Mit Aspose.Words für .NET geht das in drei sauberen Code‑Zeilen, und Sie haben sogar die Kontrolle darüber, ob leere Absätze im Ergebnis bleiben.
@@ -179,8 +175,3 @@ Sie haben nun eine solide Grundlage, um **docx in markdown zu konvertieren** in 
 ---
 
 **Viel Spaß beim Coden!** Wenn Sie auf ein Problem stoßen oder Ideen für fortgeschrittene Szenarien (wie Fußnoten oder eingebettete Diagramme) haben, hinterlassen Sie gerne einen Kommentar unten. Lassen Sie uns die Konversation am Laufen halten und die Markdown‑Konvertierung noch reibungsloser machen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

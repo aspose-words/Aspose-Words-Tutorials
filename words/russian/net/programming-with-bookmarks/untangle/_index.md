@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распутать в документе Word
 
 ## Введение
@@ -118,14 +112,3 @@ row1.LastCell.LastParagraph.AppendChild(bookmark.BookmarkEnd);
 ### Нужна ли мне лицензия для использования Aspose.Words для .NET?
 
 Да, Aspose.Words for .NET требует лицензию для полной функциональности. Вы можете приобрести лицензию [здесь](https://purchase.aspose.com/buy) или запросить [временная лицензия](https://purchase.aspose.com/temporary-license) для целей оценки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

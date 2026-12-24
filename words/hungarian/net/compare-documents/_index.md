@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összehasonlítása
-
 
 A Dokumentumok összehasonlítása egy átfogó oktatóanyag a dokumentumok összehasonlításáról az Aspose.Words for .NET segítségével. Ez az oktatóanyag részletes információkat nyújt a dokumentumok összehasonlítására rendelkezésre álló különféle módszerekről és funkciókról, beleértve az összehasonlítási beállítások megadását, az eredmények elemzését és az észlelt különbségek kezelését. Számos kódmintát és képernyőképet tartalmaz a könnyebb megértés érdekében. Akár kezdő, akár tapasztalt fejlesztő vagy, ez az útmutató lépésről lépésre végigvezet a dokumentumok összehasonlításának folyamatán az Aspose.Words for .NET segítségével.
 
@@ -26,14 +19,3 @@ A Dokumentumok összehasonlítása egy átfogó oktatóanyag a dokumentumok öss
 | [Összehasonlító cél Word dokumentumban](./comparison-target/) | Könnyedén összehasonlíthatja a Word-dokumentumokat az Aspose.Words for .NET segítségével ezzel a részletes, lépésről lépésre haladó útmutatóval. Takarítson meg időt és növelje a dokumentumok összehasonlításának pontosságát. |
 | [Összehasonlítási részletesség Word-dokumentumban](./comparison-granularity/) | Ismerje meg az Aspose.Words for .NET Word-dokumentumok összehasonlítási granularitási funkcióját, amely lehetővé teszi a dokumentumok karakterenkénti összehasonlítását, és a végrehajtott módosítások jelentését. |
 | [Hogyan hasonlítsa össze a két Word dokumentumot és észlelje a változásokat](./how-to-compare-two-word-documents-and-detect-changes/) | Tanulja meg, hogyan hasonlíthatja össze a két Word dokumentumot és észlelheti a változásokat az Aspose.Words for .NET segítségével. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

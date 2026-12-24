@@ -7,17 +7,9 @@ weight: 16
 url: /python-net/document-structure-and-content-manipulation/document-headers-footers/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulating Headers and Footers in Word Documents
 
 Headers and footers in Word documents play a crucial role in providing context, branding, and additional information to your content. Manipulating these elements using the Aspose.Words for Python API can significantly enhance the appearance and functionality of your documents. In this step-by-step guide, we will explore how to work with headers and footers using Aspose.Words for Python.
-
 
 ## Getting Started with Aspose.Words for Python
 
@@ -138,15 +130,3 @@ Yes, you can clear the content of headers and footers to effectively remove them
 ### Where can I learn more about Aspose.Words for Python?
 
 For more detailed documentation and examples, visit the [Aspose.Words for Python API Reference](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

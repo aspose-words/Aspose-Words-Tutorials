@@ -32,10 +32,6 @@ title: Register Warning Callback in Java – Complete Programming Guide
 url: /hu/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztető visszahívás regisztrálása Java-ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **warning callback** regisztrálására Java-ban, de nem tudtad, hogyan lehet elkapni a hiányzó betűkészletekkel kapcsolatos problémákat? Nem vagy egyedül. Amikor a dokumentumok egyedi betűtípusokra támaszkodnak, a csendes betűkicserélés tönkreteheti az elrendezést, és az egyetlen megbízható módja annak, hogy észrevedd őket, ha figyelsz a figyelmeztetésekre. Ebben az útmutatóban egy gyakorlati megoldáson vezetünk végig, amely nem csak **warning callback**-et **regisztrál**, hanem **hiányzó betűkészleteket is észlel**, mielőtt azok csendben tönkretennék a kimenetet.
@@ -237,8 +233,3 @@ Boldog kódolást, és legyenek a PDF-jeid mindig pontosan úgy megjelenítve, a
 
 - [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Figyelmeztető visszahívás Word dokumentumban](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

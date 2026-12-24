@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로드 옵션이 있는 글꼴 설정
 
 ## 소개
@@ -101,14 +95,3 @@ Aspose.Words는 누락된 글꼴을 시스템에서 사용 가능한 유사한 �
 
 ### 이러한 글꼴 설정을 여러 문서에 동시에 적용할 수 있나요?
 물론입니다! 여러 문서를 순환하면서 각 문서에 동일한 글꼴 설정을 적용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

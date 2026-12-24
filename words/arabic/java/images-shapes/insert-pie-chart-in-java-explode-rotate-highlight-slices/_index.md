@@ -35,10 +35,6 @@ title: إدراج مخطط دائري في جافا – تفجير، تدوير 
 url: /ar/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط دائري في Java – تفجير، تدوير وتظليل الشرائح
 
 هل احتجت يوماً إلى **إدراج مخطط دائري** في تقرير Java لكنك لم تكن متأكدًا من كيفية جعل شريحة واحدة تبرز؟ لست وحدك. سواءً كنت تبني لوحة معلومات، أو تُنشئ فاتورة، أو فقط تُصوّر نتائج استبيان، يمكن لمخطط دائري مُصمم جيدًا أن يحوّل الأرقام الخام إلى رؤى مفهومة فورًا.
@@ -221,8 +217,3 @@ public class PieChartDemo {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إدراج مخطط مبعثر](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [إدراج مخطط مساحي](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

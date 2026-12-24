@@ -22,10 +22,6 @@ title: 'Tutoriel Word vers PDF : Convertir DOCX en PDF avec Aspose.Words'
 url: /fr/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Word vers PDF – Convertir DOCX en PDF en C#
 
 Vous êtes-vous déjà demandé comment transformer un **Word to PDF tutorial** en un morceau de code fonctionnel ? Peut‑être avez‑vous un lot de fichiers *.docx* qui traînent et vous avez besoin de les convertir en PDF, ou vous poursuivez cette exigence insaisissable de garder les formes flottantes en ligne. En bref, vous voulez une méthode fiable pour **convert docx to pdf** sans vous arracher les cheveux.
@@ -225,8 +221,3 @@ Vous venez de parcourir un **word to pdf tutorial** qui montre comment **convert
 À partir d’ici, vous pouvez expérimenter — ajouter un filigrane, chiffrer le PDF, ou intégrer la conversion dans une API web. Les possibilités sont infinies, et comme le code est entièrement autonome, vous pouvez l’insérer dans n’importe quel projet .NET dès maintenant.
 
 Des questions supplémentaires ? N’hésitez pas à laisser un commentaire ci‑dessous ou à explorer des sujets connexes comme **how to convert docx** dans une fonction cloud, ou **save word as pdf** avec d’autres bibliothèques telles que Open XML SDK. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

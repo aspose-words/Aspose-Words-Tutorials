@@ -22,10 +22,6 @@ title: Simpan docx sebagai txt – Ekspor persamaan ke LaTeX
 url: /id/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Ekspor persamaan ke LaTeX
 
 Pernah perlu **save docx as txt** tetapi khawatir bahwa matematika di dalamnya akan menjadi tidak terbaca? Anda tidak sendirian. Banyak pengembang mengalami hal ini ketika mencoba mengekstrak teks biasa dari file Word yang berisi objek Office Math. Kabar baiknya? Dengan beberapa baris C# dan opsi yang tepat, Anda dapat **convert equations to LaTeX** sementara sisanya menjadi teks biasa.
@@ -218,8 +214,3 @@ Kami telah membahas semua yang Anda perlukan untuk **save docx as txt** sambil m
 Apa selanjutnya? Coba alirkan `.txt` yang dihasilkan ke processor Markdown yang mendukung LaTeX, atau masukkan potongan LaTeX ke pipeline penerbitan ilmiah. Anda juga dapat bereksperimen dengan format ekspor lain (HTML, PDF) menggunakan objek opsi serupa—Aspose memudahkan semuanya.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati kemudahan mengubah Word menjadi teks bersih yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

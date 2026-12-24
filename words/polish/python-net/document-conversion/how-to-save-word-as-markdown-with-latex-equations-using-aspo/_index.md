@@ -64,10 +64,6 @@ title: Jak zapisać dokument Word jako Markdown z równaniami LaTeX przy użyciu
 url: /pl/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Word jako Markdown z równaniami LaTeX przy użyciu Aspose.Words dla Pythona
 
 Jeśli potrzebujesz **zapisać Word jako Markdown** zachowując złożone równania, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Konfigurując `MarkdownSaveOptions` możesz także **eksportować równania Word do LaTeX**, otrzymując czysty, przenośny plik Markdown, który renderuje matematykę poprawnie w każdym widoku obsługującym LaTeX.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz Word jako Markdown – Kompletny przewodnik konwersji DOCX do Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Zapisz Word jako markdown – Eksportuj Math do LaTeX przy użyciu Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [Zapisz docx jako markdown – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

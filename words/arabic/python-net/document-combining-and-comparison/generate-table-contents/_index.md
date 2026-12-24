@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول محتويات شامل لمستندات Word
-
 
 ## مقدمة إلى جدول المحتويات
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### كيف يمكنني إزالة جدول المحتويات من مستندي؟
 
 إذا قررتَ حذف جدول المحتويات، فما عليك سوى حذف القسم الذي يحتوي عليه. لا تنسَ تحديث أرقام الصفحات المتبقية لتعكس التغييرات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

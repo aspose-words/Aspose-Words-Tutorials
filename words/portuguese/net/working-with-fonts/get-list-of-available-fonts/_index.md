@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha a lista de fontes disponíveis
 
 ## Introdução
@@ -120,14 +114,3 @@ Sim, você pode recuperar detalhes da fonte de qualquer fonte especificando o í
 
 ### O Aspose.Words para .NET suporta substituição de fontes?
 Sim, ele suporta substituição de fonte para garantir que o texto seja renderizado corretamente, mesmo que a fonte original não esteja disponível.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

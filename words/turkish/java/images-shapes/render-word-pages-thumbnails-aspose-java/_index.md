@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Words Kullanarak Belge Sayfalarını Küçük Resim Olarak Nasıl Oluşturursunuz
 
 ## giriiş
@@ -215,13 +208,3 @@ C3: Evet, metin yumuşatma gibi işleme ipuçlarını ayarlayarak ve yüksek ç�
 
 **S4: Belgeleri işlerken karşılaşılan yaygın sorunlar nelerdir?**
 A4: Yaygın sorunlar arasında yanlış belge yolları, yetersiz izinler veya bellek sınırlamaları bulunur. Ortamınızın optimum performans için doğru şekilde yapılandırıldığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

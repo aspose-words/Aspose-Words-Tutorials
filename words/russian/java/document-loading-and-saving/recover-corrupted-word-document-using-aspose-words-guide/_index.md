@@ -22,10 +22,6 @@ title: Восстановление повреждённого документ�
 url: /ru/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого документа Word – Полный Java‑урок
 
 Когда‑нибудь вам нужно было **восстановить повреждённый документ Word** и вы задавались вопросом, есть ли надёжный способ открыть повреждённый .docx без потери всего? Вы не одиноки. Во многих реальных проектах пользователь может загрузить файл, который испортился при передаче, или автоматический процесс может создать частично записанный документ. Хорошая новость? Aspose.Words предоставляет встроенный режим восстановления, который может **открыть повреждённый docx файл** и сохранить как можно больше содержимого.
@@ -188,8 +184,3 @@ Recovered document saved to YOUR_DIRECTORY/recovered-output.docx
 - Расширить логику для пакетной обработки нескольких повреждённых файлов в каталоге.  
 
 Экспериментируйте с различными значениями `RecoveryMode`, ведите подробный журнал диагностики, и вы обнаружите, что даже самые запутанные файлы Word часто можно спасти. Приятного кодинга, и пусть ваши документы остаются неповреждёнными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

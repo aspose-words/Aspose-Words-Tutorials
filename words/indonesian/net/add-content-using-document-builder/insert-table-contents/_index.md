@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word dengan Daftar Isi
 Contoh ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna membuat dokumen Word yang menyertakan Daftar Isi (TOC) interaktif yang dibuat menggunakan kelas DocumentBuilder. Kode tersebut mengilustrasikan cara menyisipkan judul dari berbagai tingkatan, memformatnya, dan menyimpan dokumen yang dihasilkan sebagai file .docx. Ikuti langkah-langkah di bawah ini untuk penerapan yang mudah.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-table-contents" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 1. Prasyarat: Pastikan Anda telah menginstal .NET di komputer Anda.
 2. Instal Aspose.Words: 
@@ -34,13 +22,3 @@ Contoh ini menunjukkan cara menggunakan Aspose.Words untuk .NET guna membuat dok
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

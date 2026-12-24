@@ -66,10 +66,6 @@ title: DOCX opslaan als Markdown met Aspose.Words – Volledige stapsgewijze han
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als Markdown – Complete Aspose.Words Tutorial
 
 Heb je je ooit afgevraagd hoe je **DOCX als markdown** kunt opslaan zonder de wiskunde te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze documentatie moeten leveren die rijke tekst combineert met vergelijkingen, en de gebruikelijke copy‑paste trucjes werken gewoon niet.
@@ -256,8 +252,3 @@ Heb je vragen over een specifiek type vergelijking of een ander output‑formaat
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

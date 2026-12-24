@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Dokumen dengan Content Builder untuk Presisi
-
 
 Aspose.Words untuk Python menyediakan API yang tangguh untuk bekerja dengan dokumen Word, yang memungkinkan Anda untuk melakukan berbagai tugas secara efisien. Salah satu fitur penting adalah membagi dokumen dengan Content Builder, yang membantu mencapai ketepatan dan pengaturan dalam dokumen Anda. Dalam tutorial ini, kita akan membahas cara menggunakan Aspose.Words untuk Python untuk membagi dokumen menggunakan modul Content Builder.
 
@@ -110,15 +103,3 @@ Tentu saja! Aspose.Words untuk Python digunakan secara luas untuk menghasilkan b
 
 ### Di mana saya dapat mengakses dokumentasi dan unduhan?
 Kunjungi [Dokumentasi Aspose.Words untuk Python](https://reference.aspose.com/words/python-net/) dan unduh perpustakaan dari [Rilis Python Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

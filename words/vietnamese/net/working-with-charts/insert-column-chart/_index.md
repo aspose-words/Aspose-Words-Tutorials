@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu đồ Cột vào Word Sử dụng Aspose.Words
 
 Aspose.Words for .NET giúp bạn dễ dàng tạo và thao tác các tài liệu Word theo chương trình. Ví dụ này minh họa cách chèn biểu đồ cột vào tài liệu Word chỉ bằng vài dòng mã. Sử dụng API mạnh mẽ, bạn có thể thêm biểu đồ, xác định danh mục và giá trị, và lưu tài liệu theo định dạng mong muốn. Hãy làm theo hướng dẫn này để xem cách tạo biểu đồ chuyên nghiệp trực tiếp từ các ứng dụng .NET của bạn đơn giản như thế nào.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 1. Tải xuống Aspose.Words cho .NET  
@@ -47,12 +35,3 @@ Aspose.Words for .NET giúp bạn dễ dàng tạo và thao tác các tài liệ
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

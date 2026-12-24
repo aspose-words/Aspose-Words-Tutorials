@@ -56,10 +56,6 @@ title: วิธีเปลี่ยนชื่อรูปภาพเมื�
 url: /th/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อรูปภาพเมื่อแปลง DOCX เป็น Markdown
 
 เคยสงสัย **วิธีเปลี่ยนชื่อรูปภาพ** โดยอัตโนมัติเมื่อคุณแปลงไฟล์ DOCX เป็น Markdown หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดแบบนี้ ในหลาย ๆ pipeline ของเอกสาร ชื่อรูปภาพเริ่มต้น (เช่น `image1.png`) กลายเป็นปัญหาที่ตามหาได้ยาก โดยเฉพาะเมื่อ markdown เดียวกันถูกควบคุมเวอร์ชันระหว่างทีม
@@ -226,15 +222,8 @@ new_name = f"{hash}{ext}"
 
 ## Full Working Script – Copy, Paste, Run  
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

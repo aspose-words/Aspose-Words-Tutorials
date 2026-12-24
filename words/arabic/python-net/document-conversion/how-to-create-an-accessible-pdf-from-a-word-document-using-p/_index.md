@@ -56,10 +56,6 @@ title: كيفية إنشاء ملف PDF يمكن الوصول إليه من مس
 url: /ar/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف PDF مُمكن من مستند Word باستخدام Python
 
 إذا كنت بحاجة إلى **إنشاء ملفات PDF مُمكنة** من Microsoft Word، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية **تحويل docx إلى pdf**، **حفظ Word كـ pdf**، و**إضافة إمكانية الوصول إلى pdf** باستدعاء مكتبة واحد فقط.
@@ -205,7 +201,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -213,8 +208,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF from DOCX – Complete Aspose Guide](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

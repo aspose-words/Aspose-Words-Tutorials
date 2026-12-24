@@ -54,10 +54,6 @@ title: C#でWord文書を要約する – AIを使ったステップバイステ
 url: /ja/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word ドキュメントを要約する – AI を使用したステップバイステップガイド
 
 プログラムで **summarize word document** の内容を要約する必要がある場合、このチュートリアルで具体的な手順を示します。**load docx file** の方法、**ai feature summarize** の呼び出し方、そして表示または保存できる **quick word summary** の作成方法を学びます。
@@ -286,8 +282,3 @@ dotnet run
 - [Word ドキュメントでエンコーディング付きでロード](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Word ドキュメントで暗号化されたファイルをロード](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Word ドキュメントで一時フォルダーを使用](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

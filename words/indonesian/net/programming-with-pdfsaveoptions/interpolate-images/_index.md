@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interpolasi Gambar dalam Dokumen PDF
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Kamu bisa [unduh uji coba gratis](https://releases.aspose.com/) Aspose.Words unt
 ### Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?
 
 Untuk bantuan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/words/8) di mana Anda bisa mendapatkan bantuan dari komunitas dan pakar Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

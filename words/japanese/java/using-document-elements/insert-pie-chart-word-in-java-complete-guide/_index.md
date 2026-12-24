@@ -65,10 +65,6 @@ title: Javaで円グラフを挿入する – 完全ガイド
 url: /ja/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでpie chart wordを挿入する完全ガイド
 
 DOCXファイルに**insert pie chart word**を挿入する必要がある場合、このチュートリアルではAspose.Words for Javaを使用してその手順を正確に示します。ドキュメントの作成から、スライスを爆発させ、ホールサイズを0に設定し、スライスをハイライトするまでの全作業フローを確認できます。
@@ -217,8 +213,3 @@ public class PieChartFormattingDemo {
 - [Java 用 Aspose.Words でカラムチャートを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Chart API の使用](/words/english/net/programming-with-charts/)
 - [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

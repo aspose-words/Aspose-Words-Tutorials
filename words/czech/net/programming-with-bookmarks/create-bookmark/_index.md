@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit záložku v dokumentu Word
 
 ## Zavedení
@@ -142,14 +136,3 @@ Ano, Aspose.Words podporuje záložky v různých formátech, včetně DOCX, HTM
 ### Jak mohu zajistit, aby se záložky v PDF zobrazovaly správně?
 
 Nezapomeňte definovat `BookmarksOutlineLevels` správně v `PdfSaveOptions`Tím se zajistí, že záložky budou zahrnuty v osnově PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

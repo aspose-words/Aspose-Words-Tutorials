@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw folder czcionek True Type
 
 ## Wstęp
@@ -103,14 +97,3 @@ Tak, Aspose.Words pozwala na osadzanie czcionek w dokumencie w celu zapewnienia 
 
 ### W jakich formatach mogę zapisać swój dokument?
 Aspose.Words obsługuje wiele formatów, w tym PDF, DOCX, HTML i inne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

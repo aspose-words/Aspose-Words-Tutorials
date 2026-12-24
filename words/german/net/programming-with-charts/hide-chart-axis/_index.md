@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammachsen in einem Word-Dokument ausblenden
 
 ## Einführung
@@ -127,15 +121,3 @@ Eine ausführliche Dokumentation finden Sie auf der Aspose.Words für .NET [Hier
 
 ### Wie erhalte ich Support für Aspose.Words für .NET?
 Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

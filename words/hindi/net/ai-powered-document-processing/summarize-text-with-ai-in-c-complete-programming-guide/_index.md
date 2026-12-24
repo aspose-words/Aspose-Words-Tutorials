@@ -36,10 +36,6 @@ title: C# में AI के साथ टेक्स्ट का सार�
 url: /hi/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में AI के साथ टेक्स्ट का सारांश – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **summarize text with AI** को अपने IDE से बाहर निकले बिना कैसे किया जाए? शायद आपके पास *.docx* में कई रिपोर्टें हैं और आपको एक त्वरित कार्यकारी सारांश चाहिए। अच्छी खबर यह है कि आप यह सब C# में कर सकते हैं—Word दस्तावेज़ लोड करें, AI सारांशकर्ता को कॉल करें, और पाँच‑वाक्यीय संक्षिप्त सारांश प्रिंट करें।
@@ -285,8 +281,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word दस्तावेज़ - खोजें और बदलें टेक्स्ट](/words/english/net/find-and-replace-text/)
 - [रेंजेज़ - Word दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Word दस्तावेज़ में बुकमार्केड टेक्स्ट कॉपी करें](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

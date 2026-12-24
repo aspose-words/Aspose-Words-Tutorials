@@ -46,23 +46,11 @@ og_description: 使用 Aspose.Words 的分步指南，将实时日期字段嵌�
 og_image_alt: 截图展示如何使用 Aspose.Words for .NET 将动态 DATE 字段插入 Word 文档的页眉
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中插入动态页眉日期
 本教程演示如何在 Aspose.Words for .NET 中使用 Document 和 DocumentBuilder 类，将动态 DATE 字段插入 Word 文档的主页眉。该字段在每次打开文档时会自动更新为当前日期，确保页眉始终显示最新日期。请按照逐步代码添加字段并保存更新后的文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 在调用 `MoveToHeaderFooter` 时，将 `HeaderFooterType.HeaderPrimary` 替
 
 **Q: DATE 字段在文档以后打开时会自动更新吗？**  
 A: 该字段仅使用 `\@` 开关插入，告诉 Word 每次刷新字段时（例如打开文件或按 Ctrl+Alt+F9）都显示当前日期。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

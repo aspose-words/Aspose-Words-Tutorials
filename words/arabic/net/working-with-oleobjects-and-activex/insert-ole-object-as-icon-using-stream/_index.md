@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج كائن Ole كأيقونة باستخدام Stream
 
 ## مقدمة
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### هل من الممكن ربط الكائن المضمن بدلاً من تضمينه؟
 نعم، يسمح لك Aspose.Words بإدراج كائنات OLE مرتبطة، والتي تشير إلى الملف دون تضمين محتواه.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

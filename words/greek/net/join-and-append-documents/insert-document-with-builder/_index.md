@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εγγράφου με το Builder
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ builder.Document.Save(dataDir + "JoinAndAppendDocuments.InsertDocumentWithBuilde
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη;  
 Για περισσότερες πληροφορίες, μπορείτε να ελέγξετε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/), ή επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

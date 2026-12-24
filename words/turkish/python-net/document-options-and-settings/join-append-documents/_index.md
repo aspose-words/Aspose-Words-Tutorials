@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Birleştirme ve Ekleme İçin Gelişmiş Teknikler
-
 
 ## giriiş
 
@@ -125,14 +118,3 @@ Kesinlikle, birleştirme mantığını fonksiyonlara veya sınıflara kapsülley
 ### Python için Aspose.Words hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha ayrıntılı bilgi, belgeler ve örnekler için şu adresi ziyaret edin: [Aspose.Words for Python API Referansları](https://reference.aspose.com/words/python-net/) sayfa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

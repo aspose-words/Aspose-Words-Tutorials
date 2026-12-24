@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiến lược định dạng và chia tách tài liệu hiệu quả
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc quản lý và định dạng tài liệu hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Aspose.Words for Python cung cấp một API mạnh mẽ và linh hoạt cho phép bạn thao tác và định dạng tài liệu một cách dễ dàng. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước về cách phân chia và định dạng tài liệu hiệu quả bằng Aspose.Words for Python. Chúng tôi cũng sẽ cung cấp cho bạn các ví dụ về mã nguồn cho từng bước, đảm bảo rằng bạn hiểu rõ về quy trình này.
@@ -107,14 +101,3 @@ Có, bạn có thể xóa một phần cụ thể khỏi tài liệu bằng các
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

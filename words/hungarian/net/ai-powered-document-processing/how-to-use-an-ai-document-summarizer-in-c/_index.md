@@ -54,10 +54,6 @@ title: Hogyan használjunk AI dokumentumösszefoglalót C#-ban
 url: /hu/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk ai dokumentum összefoglalót C#-ban
 
 Ha **ai dokumentum összefoglalóra** van szükséged .docx fájlokhoz, ez az útmutató megmutatja, hogyan készíts összefoglalót a Wordből C# használatával. Egy teljes, futtatható példát láthatsz, amely működik akár az OpenAI, akár a Google segítségével, és **ai alapú összefoglalási** megoldást biztosít percek alatt.
@@ -323,8 +319,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word dokumentum létrehozása és formázása Aspose.Words for .NET-ben](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

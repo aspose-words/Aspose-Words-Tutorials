@@ -53,10 +53,6 @@ title: إنشاء PDF من مستند Word باستخدام Python – دليل 
 url: /ar/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من مستند Word باستخدام Python – دليل شامل
 
 هل تساءلت يومًا كيف **إنشاء PDF من مستند Word** دون فقدان التنسيق المثالي الذي قضيت ساعات في تحسينه؟ لست وحدك. سواء كنت تقوم بأتمتة إنشاء التقارير أو تحتاج فقط إلى تحويل سريع لمرة واحدة، قد يبدو العملية غامضة بعض الشيء—خصوصًا عندما تريد أن يكون الـ PDF مطابقًا تمامًا للملف الأصلي *.docx*.
@@ -250,8 +246,3 @@ doc.custom_document_properties.add("ProjectID", "12345")
 - [تحويل ملف Word إلى PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/english/java/document-converting/using-document-converting/)
 - [إنشاء PDF قابل للوصول من Word – دليل شامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

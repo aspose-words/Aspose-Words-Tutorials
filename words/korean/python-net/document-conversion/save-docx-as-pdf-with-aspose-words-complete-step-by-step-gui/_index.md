@@ -60,10 +60,6 @@ title: Aspose.Words로 DOCX를 PDF로 저장하기 – 완전한 단계별 가�
 url: /ko/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 DOCX를 PDF로 저장하기 – 완전 단계별 가이드
 
 플로팅 도형의 레이아웃을 잃지 않고 **DOCX를 PDF로 저장**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 일반 변환기를 호출할 때 종종 그래픽이 잘못 배치되는 문제와 싸웁니다. 좋은 소식은 Aspose.Words가 세밀한 제어를 제공하여 PDF가 원본 Word 파일과 정확히 동일하게 보인다는 것입니다.
@@ -228,7 +224,6 @@ A: `docx2pdf` relies on Microsoft Word installed on Windows, while Aspose.Words 
 
 ![플로팅 도형 처리를 포함한 DOCX에서 PDF 변환 흐름도](image.png "DOCX를 PDF로 저장 다이어그램")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
@@ -236,8 +231,3 @@ A: `docx2pdf` relies on Microsoft Word installed on Windows, while Aspose.Words 
 - [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

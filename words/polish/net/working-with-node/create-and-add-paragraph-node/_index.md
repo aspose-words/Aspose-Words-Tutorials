@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz i dodaj węzeł akapitu
 
 ## Wstęp
@@ -90,14 +84,3 @@ Możesz uzyskać wsparcie od społeczności Aspose i ich zespołu wsparcia za po
 
 ### Czy Aspose.Words dla .NET obsługuje duże dokumenty?
 Oczywiście! Aspose.Words dla .NET jest zaprojektowany do wydajnej obsługi dużych dokumentów, co czyni go idealnym dla aplikacji klasy korporacyjnej.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

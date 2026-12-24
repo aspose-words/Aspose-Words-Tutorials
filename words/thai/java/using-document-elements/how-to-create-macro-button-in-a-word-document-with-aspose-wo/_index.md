@@ -57,10 +57,6 @@ title: วิธีสร้างปุ่มแมโครในเอกส�
 url: /th/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างปุ่มแมโครในไฟล์ Word ด้วย Aspose.Words for Java
 
 หากคุณต้องการ **สร้างปุ่มแมโคร** ในไฟล์ Word คำแนะนำนี้จะพาคุณผ่านขั้นตอนที่จำเป็นอย่างละเอียด คุณจะได้เรียนรู้วิธี **แทรกปุ่มคำสั่ง**, **ตั้งข้อความบนปุ่ม**, และ **เชื่อมโยงแมโครกับปุ่ม** เพื่อทำให้เอกสารเป็นแบบโต้ตอบเต็มรูปแบบ
@@ -248,8 +244,3 @@ public class MacroButtonDemo {
 - [วิธีแทรกปุ่มคำสั่งในไฟล์ Word ด้วย Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [วิธีตั้งตำแหน่งปุ่มในไฟล์ Word ด้วย Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [วิธีแทรกปุ่ม ActiveX ใน Word – ตั้ง Caption ของปุ่ม](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

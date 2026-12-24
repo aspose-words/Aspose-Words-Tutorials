@@ -56,10 +56,6 @@ title: ส่งออก Word เป็น Markdown – คู่มือเ�
 url: /th/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Word เป็น Markdown – คู่มือเต็มพร้อมการดึงรูปภาพใน Python
 
 เคยสงสัยไหมว่า **export Word to markdown** อย่างไรโดยไม่ทำให้รูปภาพที่ฝังอยู่ในเอกสารหายไป? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามหาวิธีที่ง่ายดายในการแปลงจาก `.docx` ไปเป็น markdown ที่สะอาดพร้อมคงรูปภาพทั้งหมดไว้  
@@ -289,8 +285,3 @@ if __name__ == "__main__":
 - [วิธีบันทึก Markdown จาก Word – คู่มือ Python ครบถ้วน](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)  
 - [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)  
 - [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

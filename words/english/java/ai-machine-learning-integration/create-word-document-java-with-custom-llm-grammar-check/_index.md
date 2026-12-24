@@ -19,10 +19,6 @@ title: Generate DOCX Document in Java with Aspose.Words for Java and Custom LLM 
 url: /java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Word Document in Java with Aspose.Words and Custom LLM Grammar Check
 
 Ever wondered how to **create word document java** projects that also proofread themselves? You're not alone—many developers want a single pipeline that spits out a polished *.docx* file without juggling multiple tools. In this tutorial we’ll walk through exactly that, showing you **how to create docx** files with Aspose.Words, hook up a locally hosted LLM, and finally **how to check grammar** automatically. By the end you’ll have a self‑contained Java program that writes, validates, and saves a Word document—all while **using custom LLM** endpoints you control.
@@ -194,10 +190,3 @@ When **using custom llm** endpoints, a few hiccups are common:
 | `Connection refused` error | LLM server not running or wrong port | Start Ollama (`ollama serve`) and verify `http://localhost:11434/api/generate` works with `curl`. |
 | Response JSON missing `completion` field | Model name mismatch | Ensure the model you set (`llama3.1:8b`) is installed (`ollama list`). |
 | Grammar check returns the original text unchanged | Prompt not recognized by LLM | Adjust the model’s system prompt or verify the request payload. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

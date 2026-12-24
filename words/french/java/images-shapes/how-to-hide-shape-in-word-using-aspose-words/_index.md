@@ -72,10 +72,6 @@ title: Comment masquer une forme dans Word avec Aspose.Words
 url: /fr/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment masquer une forme dans Word avec Aspose.Words
 
 Si vous devez **masquer une forme dans Word** lors de la génération de documents de façon programmatique, Aspose.Words le rend très simple. Dans ce guide, vous verrez exactement comment créer un document Word avec Aspose, insérer une forme rectangle dans Word, puis masquer cette forme afin qu’elle n’apparaisse pas dans la mise en page. Un exemple complet et exécutable est fourni afin que vous puissiez le copier‑coller dans votre IDE et voir immédiatement le résultat.
@@ -289,8 +285,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un document Word programmatique, ajouter et masquer une forme en Java avec Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Comment masquer une forme dans un document Word en Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Créer un document .docx vierge et ajouter une forme rectangle masquée avec Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

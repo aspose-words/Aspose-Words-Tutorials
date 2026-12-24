@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak van tabelcellen instellen
 
 ## Invoering
@@ -132,14 +126,3 @@ Ja, u kunt de tekstuitlijning wijzigen met behulp van de `ParagraphFormat` eigen
 
 ### Is er een manier om randen toe te voegen aan tabelcellen?
 Ja, u kunt randen toevoegen aan de tabelcellen door de `Borders` eigendom van de `CellFormat` klas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

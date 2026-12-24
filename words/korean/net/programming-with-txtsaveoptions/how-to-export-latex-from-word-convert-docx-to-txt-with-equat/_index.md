@@ -24,10 +24,6 @@ title: Word에서 LaTeX 내보내는 방법 – 수식이 포함된 DOCX를 TXT�
 url: /ko/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – 방정식이 포함된 DOCX를 TXT로 변환
 
 Word 문서에서 각 수식을 수동으로 복사하지 않고 **LaTeX 내보내기** 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 *.docx* 파일에서 방정식을 추출해 LaTeX‑인식 파이프라인에 전달해야 할 때 벽에 부딪히곤 합니다.  
@@ -216,8 +212,3 @@ Aspose는 기본 `.tex` 라이터를 제공하지 않지만, 내보낸 후 `.txt
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

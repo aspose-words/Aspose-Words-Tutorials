@@ -34,10 +34,6 @@ title: Cách tạo biểu đồ radial trong tài liệu Word bằng Java
 url: /vi/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ radial trong tài liệu Word bằng Java
 
 Nếu bạn cần tạo biểu đồ radial trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn các bước cụ thể. Bạn cũng sẽ học cách thêm nhãn dữ liệu cho biểu đồ và chèn dữ liệu series để biểu đồ sẵn sàng cho việc trình bày.
@@ -190,8 +186,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Đặt tùy chọn mặc định cho nhãn dữ liệu trong biểu đồ](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

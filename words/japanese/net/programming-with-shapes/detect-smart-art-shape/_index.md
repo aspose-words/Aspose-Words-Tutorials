@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートアートシェイプの検出
-
 
 ## 導入
 
@@ -111,14 +104,3 @@ LINQクエリを変更して、他のプロパティや図形の種類をチェ�
 ### 5. SmartArt 図形をプログラムで操作できますか?
 
 はい、Aspose.WordsではSmartArt図形をプログラムで操作できます。 [ドキュメント](https://reference.aspose.com/words/net/) 詳細な手順については、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

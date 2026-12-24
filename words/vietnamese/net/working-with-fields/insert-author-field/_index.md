@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường tác giả
 
 ## Giới thiệu
@@ -151,14 +145,3 @@ Có, Aspose.Words hỗ trợ nhiều loại trường khác nhau, bao gồm ngà
 ### Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?
 
 Bạn có thể tìm thấy sự hỗ trợ trên diễn đàn Aspose.Words [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temp-Ordner im Word-Dokument verwenden
 
 ## Einführung
@@ -86,14 +80,3 @@ Ja, die Leistung kann erheblich verbessert werden, indem ein Teil der Speichernu
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/words/net/) für weitere Details und Beispiele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

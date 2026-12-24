@@ -51,10 +51,6 @@ title: 在 Java 中注册警告回调 – 跟踪缺失的字体
 url: /zh/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中注册 warning callback – 跟踪缺失字体
 
 是否曾想过在使用 Aspose.Words for Java 加载 Word 文档时如何 **跟踪缺失字体**？也许你已经看到那些静默的字体替换并想，“我的布局怎么变了？” 好消息是，你不必猜测。通过 **注册 warning callback**，你可以在文档读取的瞬间捕获每一次字体替换事件，并且还能 **自定义文档加载** 以适配你的流水线。
@@ -250,8 +246,3 @@ Document saved successfully.
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

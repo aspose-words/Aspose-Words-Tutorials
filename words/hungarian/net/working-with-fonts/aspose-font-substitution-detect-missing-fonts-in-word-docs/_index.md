@@ -23,10 +23,6 @@ title: 'Aspose betűtípus helyettesítés: Hiányzó betűtípusok felderítés
 url: /hu/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose betűtípus‑helyettesítés – Hiányzó betűtípusok észlelése Word dokumentumokban
 
 Gondolkodtál már azon, miért néz ki egy Word dokumentum rosszul egy másik gépen? Gyakran a bűnös egy hiányzó betűtípus, és az **Aspose betűtípus‑helyettesítés** az az eszköz, amely lehetővé teszi, hogy ezeket a hiányosságokat még a vizuális katasztrófa előtt felismerd. Ebben a bemutatóban végigvezetünk, hogyan **észleld a hiányzó betűtípusokat** már a **Word dokumentum betöltésekor**, majd hogyan **szerezd meg a hiányzó betűtípusok** részleteit, hogy kijavíthasd vagy helyettesíthesd őket.
@@ -275,8 +271,3 @@ Készen állsz a következő lépésre? Próbáld meg ezt a logikát egy nagyobb
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

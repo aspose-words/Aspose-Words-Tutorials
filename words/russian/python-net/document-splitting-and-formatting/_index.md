@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение и форматирование документа
-
 
 ## Введение в разделение и форматирование документов с помощью Aspose.Words Tutorials
 
@@ -50,13 +43,3 @@
 Узнайте, как эффективно сравнивать версии документов с помощью Aspose.Words для Python. Пошаговое руководство с исходным кодом для контроля версий. Улучшайте совместную работу и предотвращайте ошибки.
 ### [Освоение методов форматирования документов для визуального воздействия](./document-formatting-techniques/)
 Узнайте, как освоить форматирование документов с помощью Aspose.Words для Python. Создавайте визуально привлекательные документы со стилями шрифтов, таблицами, изображениями и т. д. Пошаговое руководство с примерами кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

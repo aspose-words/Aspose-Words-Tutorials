@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi Dokumen di Aspose.Words untuk Java
-
 
 ## Pengantar Perlindungan Dokumen
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 Itu `getProtectionType` metode mengembalikan integer yang mewakili jenis perlindungan yang diterapkan pada dokumen.
 
-
 ## Kesimpulan
 
 Dalam artikel ini, kami membahas cara melindungi dokumen Word menggunakan Aspose.Words untuk Java. Kami mempelajari cara mengatur kata sandi untuk membatasi akses, menghapus perlindungan, dan memeriksa jenis perlindungan. Keamanan dokumen sangat penting, dan dengan Aspose.Words untuk Java, Anda dapat memastikan kerahasiaan informasi Anda.
@@ -79,14 +71,3 @@ Ya, Anda dapat melindungi bagian tertentu dari suatu dokumen dengan menerapkan p
 ### Apakah mungkin untuk melindungi dokumen dalam format lain seperti PDF atau HTML?
 
 Aspose.Words untuk Java terutama menangani dokumen Word, tetapi Anda dapat mengonversi dokumen Anda ke format lain seperti PDF atau HTML, lalu menerapkan proteksi jika diperlukan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

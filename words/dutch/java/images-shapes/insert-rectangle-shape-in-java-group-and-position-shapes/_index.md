@@ -36,10 +36,6 @@ title: Rechthoekvorm invoegen in Java – Groepeer en positioneer vormen
 url: /nl/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm invoegen in Java – Groeperen en positioneren van vormen
 
 Heb je ooit **insert rectangle shape** nodig gehad in een Word-document terwijl je Java-code schrijft? Je bent niet de enige—ontwikkelaars die rapporten, facturen of aangepaste sjablonen bouwen, lopen hier voortdurend tegenaan. Het goede nieuws is dat je met een paar regels Aspose.Words for Java kunt **insert rectangle shape**, **set shape size**, **position shape**, en zelfs **how to group shapes** zodat ze als één geheel bewegen.
@@ -185,8 +181,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

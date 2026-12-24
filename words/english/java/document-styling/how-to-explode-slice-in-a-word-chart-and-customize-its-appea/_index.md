@@ -33,10 +33,6 @@ title: How to explode slice in a Word chart and customize its appearance
 url: /java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to explode slice in a Word chart and customize its appearance
 
 If you need to **how to explode slice** in a Word chart, this guide shows you exactly how. Whether you’re preparing a sales presentation or a financial report, exploding a pie‑chart slice or adjusting a doughnut hole can make the most important data stand out. In the following sections you’ll also learn how to **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, and **customize pie chart word** documents using Aspose.Words for Java.
@@ -212,17 +208,10 @@ You now know **how to explode slice** in a Word chart, how to **modify chart in 
 
 Feel free to experiment with different explosion values or doughnut hole percentages to match your design guidelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用條碼產生
 
 ## 在 Aspose.Words for Java 中使用條碼產生的簡介
@@ -112,11 +106,3 @@ doc.save("WorkingWithBarcodeGenerator.GenerateACustomBarCodeImage.pdf");
 **最後更新：** 2025-12-11  
 **測試環境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

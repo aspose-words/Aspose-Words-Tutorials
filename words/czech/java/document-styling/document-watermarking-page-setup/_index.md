@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vodoznak dokumentu a nastavení stránky
 
 ## Zavedení
@@ -149,14 +143,3 @@ Text v záhlaví nebo zápatí můžete zarovnat na střed pomocí metody setAli
 této rozsáhlé příručce jsme prozkoumali umění vodoznakování dokumentů a nastavení stránek pomocí Aspose.Words pro Javu. Vyzbrojeni poskytnutými úryvky zdrojového kódu a postřehy nyní máte k dispozici nástroje pro jemnou manipulaci a formátování dokumentů. Aspose.Words pro Javu vám umožňuje vytvářet profesionální dokumenty s vlastní značkou, které přesně odpovídají vašim specifikacím.
 
 Zvládnutí manipulace s dokumenty je pro vývojáře cennou dovedností a Aspose.Words pro Javu je vaším důvěryhodným společníkem na této cestě. Začněte vytvářet úžasné dokumenty ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

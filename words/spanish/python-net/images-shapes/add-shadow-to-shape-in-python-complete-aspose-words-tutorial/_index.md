@@ -54,10 +54,6 @@ title: Añadir sombra a una forma en Python – Tutorial completo de Aspose.Word
 url: /es/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sombra a una forma en Python – Tutorial completo de Aspose.Words
 
 ¿Alguna vez te has preguntado cómo **agregar sombra a una forma** al generar un documento con Aspose.Words para Python? No eres el único. Ya sea que estés creando una plantilla de informe, un folleto de marketing o un diagrama técnico, una sombra sutil puede hacer que un rectángulo destaque y se vea más profesional.  
@@ -236,8 +232,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Configura la licencia de Aspose.Words en Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Crear forma rectangular en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Java ile Word'de Pasta Grafiği Oluşturma – Adım Adım Rehber
 url: /tr/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de pasta grafiği oluşturma – adım adım rehber
 
 Programlı olarak **Word'de pasta grafiği oluşturmanız** gerektiğinde, bu rehber Java ve Aspose.Words ile nasıl yapılacağını tam olarak gösterir. Grafiği eklemekten veri noktalarını eklemeye ve ilk dilimi döndürmeye kadar tam iş akışını öğreneceksiniz.
@@ -198,8 +194,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

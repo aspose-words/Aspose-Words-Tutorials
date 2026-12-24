@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط وتخصيصه باستخدام الشكل
 
 ## مقدمة
@@ -111,15 +105,3 @@ doc.Save(dataDir + "WorkingWithCharts.CreateChartUsingShape.docx");
 ### ماذا لو كنت بحاجة إلى ترخيص مؤقت لمشروع قصير الأمد؟
 
 توفر Aspose تراخيص مؤقتة، والتي يمكنك طلبها [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

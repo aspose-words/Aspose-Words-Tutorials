@@ -38,10 +38,6 @@ title: How to translate DOCX to French and automate document translation
 url: /net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to translate DOCX to French and automate document translation
 
 If you need to **translate DOCX to French**, this guide shows you a complete, end‑to‑end solution using Aspose.Words. You’ll also see how to **write summary to file** with OpenAI, giving you a single script that both translates and summarizes documents automatically.
@@ -265,17 +261,10 @@ You now have a complete, production‑ready solution that **translate docx to fr
 
 Feel free to experiment with the code, adapt it to your own file‑structures, and share your results in the comments!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

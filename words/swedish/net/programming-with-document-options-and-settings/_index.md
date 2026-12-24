@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med dokumentalternativ och inställningar
 
 Handledningarna i Aspose.Words för .NET "Ordbehandling med dokumentalternativ och inställningar" guidar dig genom de olika funktionerna och teknikerna för att manipulera dokumentalternativ och inställningar i Aspose.Words för .NET. Dessa handledningar hjälper dig att förstå hur du anpassar uppladdningsinställningar, hanterar teckensnitt, dokumentformat, mallar med mera.
@@ -31,14 +25,3 @@ Handledningarna förklarar hur du anpassar dokumentinläsningsalternativen. Du l
 | [Lägg till japanska som redigeringsspråk](./add-japanese-as-editing-languages/) Lär dig hur du lägger till japanska som redigeringsspråk i dina dokument med Aspose.Words för .NET med den här detaljerade steg-för-steg-guiden. |
 | [Ställ in ryska som standardredigeringsspråk](./set-russian-as-default-editing-language/) | Lär dig hur du ställer in ryska som standardspråk för redigering i Word-dokument med Aspose.Words för .NET. Följ vår steg-för-steg-guide för detaljerade instruktioner. |
 | [Ställ in sidinställningar och sektionsformatering](./set-page-setup-and-section-formatting/) | Lär dig hur du ställer in sidinställningar och avsnittsformatering i Word-dokument med Aspose.Words för .NET med vår steg-för-steg-guide. Förbättra dokumentets presentation utan ansträngning. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

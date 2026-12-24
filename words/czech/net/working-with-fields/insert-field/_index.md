@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole
 
 ## Zavedení
@@ -110,14 +104,3 @@ Ano, hromadné vkládání polí můžete automatizovat tak, že projdete data s
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?  
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

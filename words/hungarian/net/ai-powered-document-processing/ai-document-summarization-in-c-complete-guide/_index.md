@@ -57,10 +57,6 @@ title: AI dokumentumösszefoglalás C#-ban – teljes útmutató
 url: /hu/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI dokumentum összefoglalás C#-ban – teljes útmutató
 
 Ha **ai document summarization**-ra van szükséged egy Word fájlhoz, ez a bemutató megmutatja, hogyan csináld C#-ban az elejétől a végéig. Megtanulod, hogyan **load a docx file**-t, konfiguráld az összefoglalási beállításokat, és hívd meg az OpenAI vagy a Google szolgáltatást **summarize text openai**‑stílusban vagy **summarize docx google**‑stílusban.
@@ -254,8 +250,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Tartományok szöveg lekérése Word dokumentumban](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX egyszerű szöveggé konvertálásához](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Betöltés kódolással Word dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozz létre egy Word dokumentumot táblázattal az Aspose.Words használatával
   
 Ez a példa bemutatja, hogyan hozhatsz létre egy táblázatot tartalmazó Word-dokumentumot az Aspose.Words .NET-hez készült könyvtár használatával. A kód inicializál egy új dokumentumot, létrehoz egy kétsoros táblázatot, és formázza a cellákat különböző stílusokkal és tájolásokkal. Megtanulod, hogyan kezelheted a cellatartalmat és az igazítást, valamint hogyan építhetsz fel strukturált dokumentumokat programozottan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 1. Telepítse az Aspose.Words programot .NET-hez:
    - A NuGet csomagkezelő használata:
@@ -38,13 +26,3 @@ Ez a példa bemutatja, hogyan hozhatsz létre egy táblázatot tartalmazó Word-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védelem típusának beszerzése Word dokumentumban
 
 ## Bevezetés
@@ -93,14 +87,3 @@ Bármilyen probléma esetén felkeresheti a [Aspose.Words támogatói fórum](ht
 
 ### Kompatibilis az Aspose.Words a .NET Core-ral?
 Igen, az Aspose.Words kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

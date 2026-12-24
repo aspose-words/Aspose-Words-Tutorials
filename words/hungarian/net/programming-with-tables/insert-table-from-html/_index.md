@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat beszúrása HTML-ből
 
 ## Bevezetés
@@ -107,14 +101,3 @@ Az Aspose.Words for .NET automatikusan kezeli a nagy táblázatokat, biztosítva
 
 ### Használhatom az Aspose.Words for .NET-et egy webes alkalmazásban?
 Igen, az Aspose.Words for .NET asztali és webes alkalmazásokban is használható, így sokoldalú eszköz a dokumentumkezeléshez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

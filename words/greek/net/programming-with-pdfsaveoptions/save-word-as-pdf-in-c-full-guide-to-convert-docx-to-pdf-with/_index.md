@@ -25,10 +25,6 @@ title: Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός 
 url: /el/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε Word ως PDF** από μια εφαρμογή .NET αλλά δεν ήσασταν σίγουροι πώς να κρατήσετε τις πλωτές εικόνες στη σωστή θέση; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν μετατρέπουν ένα DOCX που περιέχει εικόνες, πλαίσια κειμένου ή διαγράμματα — αυτά τα στοιχεία είτε εξαφανίζονται είτε μετατοπίζονται σε νέα σελίδα.  
@@ -211,8 +207,3 @@ Take this snippet, adapt the options to your needs, and you’ll be able to **sa
 Next, you might explore **convert word pdf c#** for other output formats (HTML, XPS) or dive into advanced PDF features like digital signatures. The possibilities are endless, and the core pattern stays the same: load → configure → save.  
 
 Got a twist you’d like to share? Drop a comment, or fire up a Pull Request on the GitHub gist linked below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

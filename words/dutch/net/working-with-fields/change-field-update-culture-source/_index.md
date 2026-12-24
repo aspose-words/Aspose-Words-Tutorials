@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veld wijzigen Cultuurbron bijwerken
 
 ## Invoering
@@ -104,14 +98,3 @@ Ja, u kunt instellen `FieldUpdateCultureSource` naar `FieldUpdateCultureSource.D
 
 ### Hoe kan ik datums volgens een ander patroon formatteren?
 U kunt het datumnotatiepatroon in de `InsertField` methode door het wijzigen van de `\\@` schakelwaarde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

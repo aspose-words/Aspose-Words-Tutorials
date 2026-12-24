@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir documento a espacio en blanco
 
 ## Introducción
@@ -143,14 +137,3 @@ Sí, Aspose.Words admite varios formatos de documentos y puedes adjuntar distint
 ### ¿Cómo puedo solucionar el problema si el documento adjunto no se ve bien?
 
 Compruebe que el documento de destino esté completamente vacío antes de añadirlo. Cualquier contenido sobrante puede causar problemas de formato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

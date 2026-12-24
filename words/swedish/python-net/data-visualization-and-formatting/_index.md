@@ -7,12 +7,7 @@ weight: 15
 url: /sv/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datavisualisering och formatering
-
 
 ## Introduktion till datavisualisering och formatering i Aspose.Words Tutorials
 
@@ -46,9 +41,3 @@ Förbättra dokumenteffekten med rich media-bilder med Aspose.Words för Python.
 Lär dig hur du använder Office Math för avancerade matematiska uttryck med Aspose.Words för Python. Skapa, formatera och infoga ekvationer steg för steg.
 ### [Skapa visuellt imponerande dokumentformer och layouter](./document-shape-handling-formatting/)
 Skapa visuellt fantastiska dokumentlayouter med Aspose.Words för Python. Lär dig hur du lägger till former, anpassar stilar, infogar bilder, hanterar textflöde och förbättrar överklagandet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

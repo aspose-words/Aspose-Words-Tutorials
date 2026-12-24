@@ -24,10 +24,6 @@ title: Word-dokumentum létrehozása – Hogyan adjunk hozzá téglalap alakzato
 url: /hu/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása – Hogyan adjunk hozzá téglalap alakzatot és árnyékot
 
 Valaha is szükséged volt **create word document** programozottan, és nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő ugyanazon a problémán ütközik, amikor először próbál .docx fájlt generálni, amely egyedi grafikákat tartalmaz. Ebben a bemutatóban végigvezetünk a teljes folyamaton – hogyan adjunk hozzá alakzatot, konkrétan egy **add rectangle shape**‑t, hogyan alkalmazzunk rá egy stílusos **add shadow to shape**‑t, és végül hogyan **save document as docx**.  
@@ -233,8 +229,3 @@ If you’re ready to take it further, try swapping the rectangle for a custom im
 Got questions about other shape types or need help integrating this into an ASP.NET Core service? Drop a comment below, and happy coding! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

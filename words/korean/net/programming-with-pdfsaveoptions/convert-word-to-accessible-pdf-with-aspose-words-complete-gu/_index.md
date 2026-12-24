@@ -51,10 +51,6 @@ title: Aspose.Words로 Word를 접근 가능한 PDF로 변환하는 완전 가�
 url: /ko/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 접근 가능한 PDF로 변환 – 전체 Aspose.Words 튜토리얼
 
 **Word를 접근 가능한 PDF로 변환**해야 하나요? 혼자가 아닙니다. 많은 개발자들이 `.docx` 파일을 엄격한 PDF/UA‑2 접근성 표준을 충족하는 PDF로 변환하는 데 어려움을 겪고 있습니다, 특히 출력물이 자동 감사에 통과해야 할 때 더욱 그렇습니다. 이 가이드에서는 Aspose.Words for .NET을 사용한 깔끔하고 엔드‑투‑엔드 솔루션을 단계별로 안내합니다—무거운 작업을 대신 처리해 주는 검증된 라이브러리입니다.
@@ -237,15 +233,8 @@ class Program
 
 때때로 특정 단락을 보조 기술을 위한 *노트*로 표시해야 할 때가 있습니다. 저장하기 전에 사용자 정의 태그를 삽입하는 간단한 방법은 다음과 같습니다:
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
 - [Word 문서를 PDF로 변환 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

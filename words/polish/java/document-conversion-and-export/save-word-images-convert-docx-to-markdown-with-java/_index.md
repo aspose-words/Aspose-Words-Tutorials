@@ -25,10 +25,6 @@ title: Zapisz obrazy z Worda – konwertuj DOCX na Markdown w Javie
 url: /pl/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obrazy Word – Konwertuj DOCX do Markdown w Javie
 
 Potrzebujesz **zapisania obrazów Word**, gdy konwertujesz plik DOCX do Markdown? Nie jesteś jedynym, który napotyka ten problem. Wielu programistów pyta: *„Jak wyodrębnić obrazy z Worda i jednocześnie uzyskać czysty plik markdown?”* W tym przewodniku przeprowadzimy Cię przez cały proces — wczytanie DOCX, skonfigurowanie Aspose.Words tak, aby każde zdjęcie trafiło do folderu `assets/`, a na końcu zapisanie dokumentu markdown, który odwołuje się do tych obrazów. Po zakończeniu będziesz mógł **konwertować docx do markdown**, **eksportować obrazy z docx** i **tworzyć markdown z docx** przy użyciu kilku linii Javy.
@@ -228,8 +224,3 @@ public class MarkdownResourceDemo {
 ## Podsumowanie
 
 Teraz wiesz **jak zapisać obrazy Word**, jednocześnie **konwertując docx do markdown** przy użyciu Aspose.Words for Java. Kluczowe kroki to wczytanie dokumentu, skonfigurowanie `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

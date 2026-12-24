@@ -35,10 +35,6 @@ title: Erstelle ein leeres Word‑Dokument und übersetze es ins Französische
 url: /de/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein leeres Word‑Dokument und übersetzen Sie es ins Französische
 
 Wenn Sie **ein leeres Word‑Dokument erstellen** und anschließend **Text ins Französische übersetzen** möchten, zeigt Ihnen diese Anleitung, wie Sie beides mit Aspose.Words AI in nur wenigen Zeilen C# erledigen können. Am Ende erhalten Sie eine Word‑Datei, die ein Rich‑Text StructuredDocumentTag sowie eine französische Übersetzung eines beliebigen Eingabestrings enthält.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Mehrseitiges Word‑Dokument mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Word‑Dokument in Aspose.Words für .NET erstellen und formatieren](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

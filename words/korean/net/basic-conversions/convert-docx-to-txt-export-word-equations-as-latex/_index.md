@@ -22,10 +22,6 @@ title: docx를 txt로 변환 – Word 수식을 LaTeX로 내보내기
 url: /ko/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환 – Word 수식을 LaTeX로 내보내기
 
 문서에서 **docx를 txt로 변환**을 해야 하는데, 복잡한 수식이 엉망이 될까 걱정한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word의 기본 “Save As Plain Text” 기능이 Office Math를 제거해 버려, 자리표시자만 남게 되는 상황에 부딪히곤 합니다.  
@@ -212,8 +208,3 @@ class Program
 이제 **export equations from Word**가 가능해졌으니 다음 단계를 고려해 보세요: 결과 `.txt`를 정적 사이트 생성기에 전달하거나, Pandoc을 통해 PDF를 만들거나, 과학 보고를 위해 Jupyter 노트북에 가져올 수 있습니다. 가능성은 무궁무진하며, 여기 제공된 코드는 탄탄한 기반이 됩니다.
 
 **convert word equations latex**에 대해 더 궁금한 점이 있거나 다른 파일 형식에 대한 도움이 필요하면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

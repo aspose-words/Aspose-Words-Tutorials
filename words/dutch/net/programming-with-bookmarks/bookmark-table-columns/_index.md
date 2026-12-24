@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzertabelkolommen in Word-document
 
 ## Invoering
@@ -133,15 +127,3 @@ U kunt ondersteuning krijgen van de Aspose-community en experts door de website 
 
 ### Is er een proefversie van Aspose.Words voor .NET beschikbaar?
 Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

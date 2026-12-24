@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # No comprima metarchivos pequeños
 
 ## Introducción
@@ -111,15 +105,3 @@ Aspose.Words para .NET le permite configurar opciones de cumplimiento como `PdfC
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/words/net/), y podrás descargar la última versión [aquí](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표를 이용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 Word 문서에서 표를 조작하는 다양한 기능과 기법을 안내합니다. 표를 만들고, 수정하고, 서식을 지정하는 방법은 물론, 셀, 행, 열을 동적으로 추가하는 방법도 배우게 됩니다. 이 튜토리얼에서는 Aspose.Words for .NET에서 표를 조작하는 방법을 마스터하는 데 도움이 되는 자세한 단계별 지침, 명확한 코드 예제, 그리고 설명을 제공합니다.
@@ -48,13 +42,3 @@ Aspose.Words for .NET 튜토리얼에서는 Word 문서에서 표를 조작하�
 | [플로팅 테이블 위치](./floating-table-position/) | Aspose.Words for .NET을 사용하여 Word 문서에서 표의 부동 위치를 제어하는 방법을 자세하고 단계별 가이드를 통해 알아보세요. |
 | [상대적 수평 또는 수직 위치 설정](./set-relative-horizontal-or-vertical-position/) 이 단계별 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서에서 표의 상대적 수평 및 수직 위치를 설정하는 방법을 알아보세요. |
 | [C#로 테이블 행 숨기기 – 테이블 행 제거 간단 가이드](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Aspose.Words for .NET을 사용하여 C# 코드로 Word 문서에서 특정 테이블 행을 숨기고 제거하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

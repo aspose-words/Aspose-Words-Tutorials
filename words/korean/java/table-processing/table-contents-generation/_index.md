@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목차 세대
 
 ## 소개
@@ -42,7 +36,6 @@ Word 문서에서 동적 TOC를 생성하려면 다음 단계를 따르세요.
 
 첫 번째 단계는 새 문서를 만들고 사용하는 것입니다. `DocumentBuilder` 이를 조작할 클래스입니다.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## 2단계: 목차 삽입
 
 이제 문서의 시작 부분에 TOC를 삽입해 보겠습니다.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## 3단계: TOC를 채우기 위한 제목 추가
 
 TOC를 채우려면 제목 스타일이 적용된 문단을 추가해야 합니다.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 TOC 수준을 보여주려면 중첩된 제목을 포함합니다.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 최신 제목을 표시하려면 TOC 필드를 업데이트해야 합니다.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## 6단계: 문서 저장
 
 마지막으로, 원하는 형식으로 문서를 저장합니다.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [Java 설명서를 위한 Aspose.Words](https://reference.aspose.com/words/java/) 더 많은 예와 자세한 내용은 여기를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Skonfiguruj LoadOptions dla ostrzeżeń – Kompletny przewodnik po Javie
 url: /pl/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja LoadOptions dla ostrzeżeń – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **skonfigurować LoadOptions dla ostrzeżeń** przy otwieraniu dokumentu Word przy użyciu Aspose.Words for Java? Nie jesteś sam. Wielu programistów napotyka problem, gdy brakująca czcionka jest cicho zamieniana, co powoduje, że końcowy PDF wygląda niezgodnie z marką. Dobra wiadomość? Dodając **callback ostrzeżeń w Javie** do swojego `LoadOptions`, możesz przechwycić każde powiadomienie o zamianie czcionki w momencie jego wystąpienia.
@@ -253,17 +249,10 @@ Wypróbuj to, dopasuj tabelę zamiany do czcionek swojej marki i pożegnaj się 
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

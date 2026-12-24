@@ -22,11 +22,6 @@ title: วิธีจัดการฟอนต์ใน Java ด้วย Asp
 url: /th/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการฟอนต์ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีจัดการฟอนต์** เมื่อเอกสาร Word อ้างอิงแบบอักษรที่ไม่ได้ติดตั้งบนเซิร์ฟเวอร์ของคุณหรือไม่? นี่เป็นสถานการณ์ที่ทำให้หลาย ๆ นักพัฒนาติดขัด โดยเฉพาะเมื่อคุณทำการสร้างหรือแปลงเอกสารโดยอัตโนมัติด้วย Aspose.Words ข่าวดีคือคุณสามารถดักจับเหตุการณ์การแทนที่ฟอนต์ทุกครั้งและตอบสนองต่อมันได้—โดยไม่ต้องเดา
@@ -215,8 +210,3 @@ loadOptions.setFontSettings(fontSettings);
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเปลี่ยน callback ให้บันทึก *ทุก* คำเตือน, ทดลองใช้ `FontSettings` สำหรับกฎการแทนที่แบบกำหนดเอง, หรือรวมตรรกะนี้เข้าไปใน microservice Spring‑Boot ที่ประมวลผลเอกสารแบบเรียลไทม์  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้เอกสารของคุณแสดงผลด้วยแบบอักษรที่ถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

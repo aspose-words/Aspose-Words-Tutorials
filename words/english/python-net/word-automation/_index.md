@@ -7,13 +7,6 @@ weight: 11
 url: /python-net/word-automation/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Automation
 
 ## Word Automation Tutorials Using Aspose.Words for Python
@@ -42,13 +35,3 @@ Discover how to automate grammar correction in Word documents using Aspose.Words
 
 ### [Create blank Word document with shadowed shape in Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 Learn how to generate a blank Word document and add a shadowed shape using Aspose.Words for Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

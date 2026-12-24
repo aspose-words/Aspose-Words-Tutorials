@@ -53,10 +53,6 @@ title: Java ile DOCX Dosyasını Kaydetme – İçerik Kontrolü Ekleme Rehberi
 url: /tr/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile DOCX Dosyasını Kaydetme – İçerik Kontrolü Ekleme Rehberi
 
 DOCX dosyasını kaydetmek, anlık olarak Word belgeleri üretmesi gereken Java geliştiricileri için yaygın bir engeldir. **İçerik kontrolü nasıl eklenir** sorusunu da merak ediyorsanız, doğru yerdesiniz—bu öğretici, iki görevi tek bir çalıştırılabilir örnekle adım adım gösteriyor.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java kullanarak HTML yükleme ve DOCX olarak kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

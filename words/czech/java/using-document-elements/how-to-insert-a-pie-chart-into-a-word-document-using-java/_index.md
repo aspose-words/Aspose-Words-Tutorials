@@ -53,10 +53,6 @@ title: Jak vložit koláčový graf do dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit koláčový graf do dokumentu Word pomocí Javy
 
 Pokud potřebujete **jak vložit koláčový graf** do souboru Word, tento průvodce vás provede celým procesem. Ukážeme vám, jak **vytvořit koláčový graf ve Wordu**, zobrazit procenta na každém výseku a přidat vodící čáry pro profesionální vzhled.
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Javu](/words/english/java/document-conversion-and-export/using-charts/)
 - [Skrýt osu grafu v dokumentu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Vytvořit čárový graf ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

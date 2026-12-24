@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessar e verificar assinatura em documento do Word
 
 ## Introdução
@@ -98,7 +92,6 @@ Este código percorre cada assinatura digital no documento e imprime vários det
 
 Com tudo configurado, é hora de executar seu código e ver os resultados.
 
-
 1. Pressione F5 ou clique no botão Iniciar no Visual Studio para executar seu programa.
 2. Se o seu documento for assinado digitalmente, você verá os detalhes da assinatura impressos no console.
 
@@ -157,14 +150,3 @@ Você pode obter uma licença temporária para Aspose.Words para .NET em [aqui](
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 
 Você pode encontrar documentação detalhada para Aspose.Words para .NET [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

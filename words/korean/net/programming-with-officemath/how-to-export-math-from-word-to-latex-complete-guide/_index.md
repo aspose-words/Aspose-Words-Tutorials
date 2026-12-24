@@ -30,10 +30,6 @@ title: Word에서 LaTeX로 수식 내보내는 방법 – 완전 가이드
 url: /ko/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX로 수식 내보내기 – 완전 가이드
 
 Microsoft Word 파일에서 **수식을 내보내는 방법**을 고민해 본 적 있나요? 수식을 일일이 다시 입력하지 않아도 됩니다. 많은 과학·학술 프로젝트에서 Word 수식을 LaTeX 코드로 변환해야 할 일이 생각보다 자주 발생합니다. 좋은 소식은 C# 몇 줄과 적절한 라이브러리만 있으면 전체 과정을 자동화할 수 있다는 점입니다—복사‑붙여넣기 같은 번거로운 작업이 필요 없습니다.
@@ -254,8 +250,3 @@ C#을 이용해 Word 문서에서 LaTeX로 **수식을 내보내는 방법**을 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [문서를 Txt로 저장 – C#에서 Word 수식을 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Ψηφιακών Υπογραφών και Αυθεντικότητας
 
 ## Εισαγωγή στις Ψηφιακές Υπογραφές
@@ -105,14 +99,3 @@ sign_options.sign_time = datetime.datetime.now()
 ### Είναι οι ψηφιακές υπογραφές νομικά έγκυρες;
 
 Ναι, οι ψηφιακές υπογραφές είναι νομικά έγκυρες σε πολλές χώρες και συχνά θεωρούνται ισοδύναμες με τις χειρόγραφες υπογραφές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

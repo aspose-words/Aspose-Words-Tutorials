@@ -37,10 +37,6 @@ title: Create word document programmatically, group shapes in Java
 url: /java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document programmatically, group shapes in Java
 
 If you need to **create word document programmatically**, this guide walks you through a complete solution. You will see how to **group shapes in Word**, insert a rectangle, set its size, and add other shapes—all using Java and the Aspose.Words for Java library.
@@ -181,17 +177,10 @@ Running the `main` method produces a file named **GroupShapeExample.docx**. Open
 
 **Pro tip:** After creating the group, you can change
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

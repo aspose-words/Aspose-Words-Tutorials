@@ -50,10 +50,6 @@ title: Μετατροπή docx σε markdown & αποθήκευση εικόνω
 url: /el/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε markdown & αποθήκευση εικόνων από docx
 
 Έχετε σκεφτεί ποτέ πώς να **μετατρέψετε docx σε markdown** χωρίς να χάσετε τις εικόνες που είναι ενσωματωμένες στο αρχείο Word; Δεν είστε μόνοι—οι προγραμματιστές συχνά χρειάζονται μια καθαρή έκδοση Markdown μιας αναφοράς, διατηρώντας κάθε διάγραμμα, λογότυπο ή στιγμιότυπο ακριβώς όπως είναι.
@@ -216,8 +212,3 @@ More text follows...
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

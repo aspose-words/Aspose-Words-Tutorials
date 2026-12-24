@@ -12,12 +12,6 @@ url: /ko/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java 로 페이지 배경 색상 설정하기
 
 이 튜토리얼에서는 **Aspose.Words for Java** 를 사용하여 **페이지 배경 색상을 설정하는 방법**을 배우고, **워드 문서의 페이지 색상 변경**, **문서 섹션 병합**, **문서 배경 이미지 만들기**, **문서에서 섹션 가져오기**와 같은 관련 작업도 살펴봅니다. 마지막까지 진행하면 Word 파일을 프로그래밍 방식으로 커스터마이징하기 위한 견고하고 프로덕션 수준의 워크플로우를 갖추게 됩니다.
@@ -267,11 +261,3 @@ A: `new Document("file.doc")` 로 문서를 로드하고 `setPageColor` 를 호�
 **마지막 업데이트:** 2025-11-26  
 **테스트 환경:** Aspose.Words for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

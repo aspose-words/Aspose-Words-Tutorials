@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftart vom Zielcomputer verwenden
 
 ## Einführung
@@ -119,15 +113,3 @@ Ja, Sie können die `DocumentRenderer` Klasse, um das Dokument vor dem Speichern
 
 ### Kann ich die HTML-Ausgabe weiter anpassen?
 Absolut! Die `HtmlFixedSaveOptions` Die Klasse bietet verschiedene Eigenschaften zur Anpassung der HTML-Ausgabe. Entdecken Sie die [Dokumentation](https://reference.aspose.com/words/net/) für alle verfügbaren Optionen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

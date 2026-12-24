@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de etiquetas de documento estructurado (SDT) en Aspose.Words para Java
-
 
 ## Introducción al uso de etiquetas de documento estructurado (SDT) en Aspose.Words para Java
 
@@ -248,14 +241,3 @@ Sí, puede vincular un SDT a datos XML personalizados, lo que permite la generac
 ### ¿Qué son las secciones repetidas en los SDT?
 
 Las secciones repetidas en SDT le permiten crear tablas con datos dinámicos, donde las filas se pueden repetir en función de los datos XML asignados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

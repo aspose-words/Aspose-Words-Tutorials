@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijsten maken en beheren in Word-documenten
-
 
 Lijsten vormen een fundamenteel onderdeel van veel documenten en bieden een gestructureerde en overzichtelijke manier om informatie te presenteren. Met Aspose.Words voor Python kunt u naadloos lijsten maken en beheren in uw Word-documenten. In deze tutorial begeleiden we u bij het werken met lijsten met behulp van de Aspose.Words Python API.
 
@@ -131,14 +124,3 @@ Ja, Aspose.Words Python biedt methoden om platte tekst te parseren en op te make
 
 ### Hoe kan ik mijn document opslaan nadat ik lijsten heb gemaakt?
 U kunt uw document opslaan met behulp van de `doc.save()` methode en het gewenste uitvoerformaat opgeven, zoals DOCX of PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

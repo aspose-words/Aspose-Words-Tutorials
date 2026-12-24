@@ -46,23 +46,11 @@ og_description: 為特定段落加入作者註解，並使用 Aspose.Words 匯�
 og_image_alt: 指南說明如何使用 Aspose.Words for .NET 為 Word 文件的段落加入註解
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件的特定段落插入註解
 使用 Aspose.Words for .NET，您可以以程式方式向 Word 檔案加入註解。本教學說明如何建立新文件、插入三個段落、定位第二個段落，並附加包含作者與日期資訊的註解。最後，文件會以保留註解的方式儲存為 DOCX 檔案。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -102,12 +90,3 @@ A: 在此程式碼片段中，註解透過 `AppendChild` 連結至整個 `Paragr
 
 **Q: 我需要手動插入註解標記嗎，還是 `AppendChild` 會自動處理？**  
 A: `AppendChild` 會將 `Comment` 節點加入段落的子集合，且 Aspose.Words 會在文件儲存時自動產生所需的註解開始/結束標記。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

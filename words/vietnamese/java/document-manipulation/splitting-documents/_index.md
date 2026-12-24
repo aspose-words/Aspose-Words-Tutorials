@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia nhỏ tài liệu trong Aspose.Words cho Java
-
 
 ## Giới thiệu về việc chia nhỏ tài liệu trong Aspose.Words cho Java
 
@@ -121,14 +114,3 @@ Hoàn toàn đúng. Aspose.Words for Java cho phép bạn hợp nhất các tài
 ### Tôi có thể truy cập Aspose.Words for Java và bắt đầu sử dụng ở đâu?
 
 Bạn có thể truy cập và tải xuống Aspose.Words cho Java từ trang web Aspose. Bắt đầu ngay hôm nay bằng cách truy cập [Tải xuống Aspose.Words cho Java](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

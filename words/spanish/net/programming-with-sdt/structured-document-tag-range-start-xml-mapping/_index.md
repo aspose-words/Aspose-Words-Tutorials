@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Asignación de XML de inicio de rango de etiquetas de documentos estructurados
 
 ## Introducción
@@ -128,14 +122,3 @@ Sí, se pueden vincular varias partes XML a diferentes SDT en el mismo documento
 
 ### ¿Cómo puedo eliminar una parte XML de un documento?
 Puede eliminar una parte XML llamando al método `Remove` método en el `CustomXmlParts` colección, pasando la `xmlPartId` de la parte XML que desea eliminar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

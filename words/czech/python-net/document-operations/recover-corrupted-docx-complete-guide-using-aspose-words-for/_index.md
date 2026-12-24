@@ -50,10 +50,6 @@ title: Obnova poškozených souborů DOCX – Kompletní průvodce s využitím 
 url: /cs/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnova poškozeného DOCX – Kompletní průvodce s Aspose.Words pro Python
 
 Už jste někdy zkusili otevřít **obnovit poškozený docx** soubor a dostali jste tu obávanou výstrahu „soubor je poškozen“? Nejste v tom sami—kancelářské dokumenty se poškozují častěji, než bychom chtěli přiznat, zejména po náhlém vypnutí nebo výpadcích sítě. Dobrá zpráva? S Aspose.Words pro Python můžete nejen zachránit obsah, ale také jej transformovat, například **export Word to Markdown** nebo **convert equations to LaTeX**.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [jak obnovit docx – C# průvodce pro poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [Převod docx do markdown – krok za krokem C# průvodce](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

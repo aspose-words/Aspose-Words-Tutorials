@@ -37,10 +37,6 @@ title: Java'da boş bir Word belgesi oluşturma ve şekilleri gruplama
 url: /tr/java/images-shapes/how-to-create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Word belgesi oluşturma ve Java'da şekilleri gruplama
 
 Programlamatik olarak **boş bir Word belgesi oluşturmanız** gerektiğinde, bu rehber Aspose.Words for Java ile bunu nasıl yapacağınızı adım adım gösterir. Ayrıca **Word'de şekilleri gruplama**, her şeklin boyutunu ayarlama, dolgu rengi uygulama ve **çocuğu gruba ekleme** sayesinde nesnelerin tek bir birim gibi davranmasını öğrenirsiniz.
@@ -161,8 +157,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Java ile Word'de Dikdörtgen Şekil Oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [.NET için Aspose.Words ile Word Belgesinde Grup Şekil Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

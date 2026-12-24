@@ -59,23 +59,11 @@ og_description: Voeg binnen enkele minuten een kant‑klaar kolomgrafiek toe aan
 og_image_alt: Schermafbeelding die een Word‑document toont met een voorbeeld kolomgrafiek ingevoegd via Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een voorbeeld kolomgrafiek toe aan een Word‑document met Aspose.Words
 Deze tutorial leidt je stap voor stap door het maken van een nieuw Word‑document en het invoegen van een standaard kolomgrafiek met DocumentBuilder.InsertChart. Je ziet ook hoe je het ingesloten Chart‑object kunt ophalen voor verdere manipulatie. Ten slotte laat de gids zien hoe je het document opslaat als een .docx‑bestand.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: Vervang simpelweg `ChartType.Column` door een andere enum‑waarde, zoals `Ch
 
 **Q: Moet ik nog een extra methode aanroepen om de chart in te sluiten voordat ik het document opsla?**  
 A: Nee—`docBuilder.InsertChart` voegt de chart automatisch in als een `Shape`; het aanroepen van `wordDoc.Save` schrijft de chart mee met het document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

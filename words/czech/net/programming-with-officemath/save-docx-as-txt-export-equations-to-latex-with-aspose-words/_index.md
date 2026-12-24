@@ -22,13 +22,6 @@ title: Uložte docx jako txt – Exportujte rovnice do LaTeXu s Aspose.Words
 url: /cs/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako txt – Exportujte rovnice z Wordu do LaTeXu pomocí Aspose.Words
 
 Už jste někdy potřebovali **uložit docx jako txt**, ale narazili na problém, když váš dokument obsahuje Office Math? Nejste sami. Většina vývojářů předpokládá, že export do prostého textu jednoduše odstraní vše, ale rovnice zmizí a zůstane vám nečitelný chaos.  
@@ -171,8 +164,3 @@ Ukázali jsme vám, jak **uložit docx jako txt** a přitom zachovat každou rov
 Pokud chcete **převést docx na txt** pro další zpracování, nebo jen **exportovat rovnice** pro vědecký článek, tato metoda je spolehlivá a snadno rozšiřitelná. Dále můžete zkoumat **export matematických výrazů** do dalších značkovacích jazyků (MathML, ASCIIMath) nebo kombinovat TXT výstup se statickým generátorem stránek pro dokumentační weby.
 
 Šťastné kódování a ať jsou vaše konverze bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

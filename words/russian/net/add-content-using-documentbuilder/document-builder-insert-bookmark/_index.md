@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конструктор документов Вставить закладку в документ Word
 
 ## Введение
@@ -121,14 +115,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.DocumentBuilderInsertBookmark
 
 ### Является ли Aspose.Words для .NET бесплатным для использования?
 Aspose.Words for .NET — это коммерческий продукт, но вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

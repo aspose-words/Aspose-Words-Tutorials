@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout do sloučeného pole v dokumentu Word
 
 ## Zavedení
@@ -127,14 +121,3 @@ Dočasné povolení můžete získat od [tento odkaz](https://purchase.aspose.co
 
 ### Kde najdu další příklady a podporu pro Aspose.Words pro .NET?
 Pro více příkladů a podporu navštivte [Fórum Aspose.Words pro .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw ustawienia zapasowej czcionki
 
 ## Wstęp
@@ -124,14 +118,3 @@ Plik XML można utworzyć za pomocą dowolnego edytora tekstu. Powinien on mieć
 ### P5: Czy jest dostępne wsparcie dla Aspose.Words?
 
 Tak, możesz znaleźć wsparcie na [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

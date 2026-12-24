@@ -54,10 +54,6 @@ title: Как использовать AI‑сумматор документо�
 url: /ru/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать AI‑сумматор документов на C#
 
 Если вам нужен **AI‑сумматор документов** для файлов .docx, это руководство покажет, как создать резюме из Word с помощью C#. Вы увидите полностью готовый, исполняемый пример, который работает как с OpenAI, так и с Google, предоставляя **решение для суммирования на базе AI** за считанные минуты.
@@ -317,16 +313,9 @@ class Program
 
 Сохраните файл как `Program.cs`, разместите `
 
-
 ## Что вам следует изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

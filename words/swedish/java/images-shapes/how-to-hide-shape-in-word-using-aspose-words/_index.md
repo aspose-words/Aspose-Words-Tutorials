@@ -71,10 +71,6 @@ title: Hur man döljer en form i Word med Aspose.Words
 url: /sv/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så döljer du en form i Word med Aspose.Words
 
 Om du behöver **dölja en form i Word** när du genererar dokument programatiskt, gör Aspose.Words det enkelt. I den här guiden får du se exakt hur du skapar ett Word‑dokument med Aspose, infogar en rektangel‑form i Word och sedan döljer den så att den inte visas i layouten. Det kompletta, körbara exemplet finns med så att du kan kopiera‑klistra in det i din IDE och se resultatet omedelbart.
@@ -288,8 +284,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

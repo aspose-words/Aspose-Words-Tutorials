@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentieverlening en configuratie
 
 Aspose.Words is een formidabele toolkit voor Java-documentverwerking. Of je nu een ervaren ontwikkelaar bent of net begint met programmeren in Java, het begrijpen van de nuances van licenties en configuratie voor Aspose.Words is cruciaal. Dit artikel biedt je een uitgebreide handleiding voor het licenseren en configureren van Aspose.Words voor Java, zodat je het volledige potentieel ervan naadloos kunt benutten.
@@ -51,13 +45,3 @@ Leer stap voor stap hoe u licenties kunt toepassen op Aspose.Words voor Java. Kr
 
 ### [DocumentConfig maken in Java – Ontbrekende lettertypen bijhouden met Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Leer hoe u DocumentConfig maakt en ontbrekende lettertypen detecteert in Aspose.Words voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

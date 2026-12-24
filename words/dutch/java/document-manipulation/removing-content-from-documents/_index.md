@@ -9,12 +9,6 @@ url: /nl/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voetregels uit Word‑documenten te verwijderen met Aspose.Words voor Java
 
 ## Introductie tot Aspose.Words voor Java
@@ -141,11 +135,3 @@ We hebben alles behandeld wat je nodig hebt om **voetregels uit Word**‑documen
 **Laatst bijgewerkt:** 2026-01-06  
 **Getest met:** Aspose.Words voor Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

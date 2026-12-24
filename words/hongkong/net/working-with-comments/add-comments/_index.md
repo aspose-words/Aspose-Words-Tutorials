@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增評論
 
 ## 介紹
@@ -121,14 +115,3 @@ Aspose.Words for .NET 是一個強大的 API，使開發人員能夠使用 .NET 
 ### 我可以添加對評論的回應嗎？
 
 Aspose.Words 允許您使用線程評論，使您能夠對現有評論添加回應以進行更詳細的討論。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX-ből TXT-be az Aspose.Words segítség
 url: /hu/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et DOCX-ből TXT-be az Aspise.Words segítségével
 
 Valaha is elgondolkodtál már **hogyan exportáljunk LaTeX-et** egy Word dokumentumból anélkül, hogy elveszítenénk a gyönyörű egyenleteket? Nem vagy egyedül – a fejlesztők folyamatosan kérdezik, *hogyan exportáljunk LaTeX-et*, amikor egy tiszta, kereshető egyszerű szöveges változatra van szükségük egy jelentésből.  
@@ -213,8 +209,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan exportáljunk LaTeX-et Wordből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Phạm Vi Trang Của Pdf
 
 ## Giới thiệu
@@ -112,17 +106,3 @@ Chắc chắn rồi! Sau khi tải xong, bạn có thể thao tác các trang nh
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Words cho .NET [đây](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het beheren van afbrekingen en tekststroom in Word-documenten
 
 Afbrekingen en tekstdoorloop zijn cruciale aspecten bij het creëren van professioneel ogende en goed gestructureerde Word-documenten. Of u nu een rapport, presentatie of een ander type document voorbereidt, door ervoor te zorgen dat de tekst naadloos doorloopt en afbrekingen correct worden verwerkt, kunt u de leesbaarheid en esthetiek van uw content aanzienlijk verbeteren. In dit artikel onderzoeken we hoe u afbrekingen en tekstdoorloop effectief kunt beheren met behulp van de Aspose.Words voor Python API. We behandelen alles, van het begrijpen van afbrekingen tot de programmatische implementatie ervan in uw documenten.
@@ -135,15 +129,3 @@ Om weduwen en wezen te voorkomen, kunt u gebruikmaken van de opties die Aspose.W
 ### Waar kan ik de Aspose.Words voor Python-documentatie vinden?
 
 U kunt de API-documentatie raadplegen op [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

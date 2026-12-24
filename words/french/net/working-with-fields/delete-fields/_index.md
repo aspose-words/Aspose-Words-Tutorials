@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les champs
 
 ## Introduction
@@ -109,15 +103,3 @@ Oui, la méthode présentée ici cible spécifiquement uniquement les champs et 
 
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Words ?
 Visitez le [Documentation de l'API Aspose.Words pour .NET](https://reference.aspose.com/words/net/) et le [Forum Aspose.Words](https://forum.aspose.com/c/words/8) pour obtenir de l'aide supplémentaire.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

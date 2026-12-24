@@ -25,10 +25,6 @@ title: वर्ड से मार्कडाउन निर्यात क
 url: /hi/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Markdown निर्यात करने का तरीका – पूर्ण गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि **how to export markdown** को Word दस्तावेज़ से बिना एम्बेडेड चित्रों को खोए कैसे निर्यात किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक साफ़ Markdown फ़ाइल और एक व्यवस्थित इमेज फ़ोल्डर चाहिए होता है स्थैतिक‑साइट जेनरेटर, दस्तावेज़ीकरण साइटों, या GitHub README फ़ाइलों के लिए।  
@@ -238,8 +234,3 @@ public class Main {
 ---  
 
 ![डायग्राम जो Word से Markdown निर्यात करने को दर्शाता है – DOCX से Markdown तक की प्रक्रिया जिसमें इमेजेज़ सब‑फ़ोल्डर में होती हैं](https://example.com/placeholder.png "how to export markdown diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

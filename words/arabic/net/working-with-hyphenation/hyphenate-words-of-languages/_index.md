@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كلمات اللغات التي تحتوي على واصلة
 
 ## مقدمة
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### كيف يمكنني التعامل مع لغات متعددة في وثيقة واحدة؟
 يمكنك تسجيل قواميس متعددة للوصلات كما هو موضح في المثال، وسيقوم Aspose.Words بمعالجتها وفقًا لذلك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

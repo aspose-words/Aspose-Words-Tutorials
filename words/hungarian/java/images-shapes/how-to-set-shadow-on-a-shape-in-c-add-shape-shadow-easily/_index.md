@@ -25,10 +25,6 @@ title: Hogyan állítsunk be árnyékot egy alakzatra C#-ban – Alakzatárnyék
 url: /hu/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be árnyékot egy alakzatra C#‑ban – Alakzat árnyék egyszerű hozzáadása
 
 Valaha is elgondolkodtál **hogyan állítsunk be árnyékot** egy alakzatra anélkül, hogy végtelen API dokumentációt kellene átböngészni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy finom drop‑shadow‑ra van szüksége, hogy egy diagram kiemelkedjen, de nem találnak tiszta példát, amely *mind* a „mit”, *mind* a „miért” bemutatja.  
@@ -262,8 +258,3 @@ Most már tudod, **hogyan állítsunk be árnyékot** egy alakzatra C#‑ban. A 
 Készen állsz a következő kihívásra? Próbáld ki ezt a technikát **alakzat forgatással** kombinálva, vagy generálj egy teljes jelentést, ahol minden diagram saját márkás árnyékkal rendelkezik. A lehetőségek végtelenek, és a most megtanult kód tökéletes kiindulópont.
 
 Ha hasznosnak találtad ezt az útmutatót, nyugodtan csillagozd a repót, hagyj megjegyzést, vagy oszd meg saját árnyék‑finomítási trükkjeidet alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

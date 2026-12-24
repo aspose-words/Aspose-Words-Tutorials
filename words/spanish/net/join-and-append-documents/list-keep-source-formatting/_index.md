@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista Mantener Formato Fuente
 
 ## Introducción
@@ -94,14 +88,3 @@ Aspose.Words proporciona API eficientes para la manipulación de documentos, opt
 
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Puede explorar más ejemplos y documentación detallada en [Documentación de Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

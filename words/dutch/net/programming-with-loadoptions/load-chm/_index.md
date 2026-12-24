@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chm-bestanden laden in Word-document
 
 ## Invoering
@@ -130,15 +124,3 @@ Ja, u kunt een script of functie maken om het laad- en opslagproces voor meerder
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 
 U kunt de [documentatie](https://reference.aspose.com/words/net/) voor meer gedetailleerde informatie en voorbeelden.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

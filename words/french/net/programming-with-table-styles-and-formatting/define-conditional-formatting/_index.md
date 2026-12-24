@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la mise en forme conditionnelle
 
 ## Introduction
@@ -128,14 +122,3 @@ Bien que ce didacticiel se concentre sur les tableaux, Aspose.Words pour .NET of
 
 ### Puis-je automatiser la mise en forme conditionnelle pour les documents volumineux ?
 Oui, vous pouvez automatiser le processus en utilisant des boucles et des conditions dans votre code, ce qui le rend efficace pour les documents volumineux.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

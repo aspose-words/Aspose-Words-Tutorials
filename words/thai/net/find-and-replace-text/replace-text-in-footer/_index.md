@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่ข้อความในส่วนท้าย
 
 ## การแนะนำ
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### ฉันจะจัดการส่วนท้ายหลาย ๆ ส่วนในเอกสารได้อย่างไร
 หากเอกสารของคุณมีหลายส่วนที่มีส่วนท้ายที่แตกต่างกัน ให้ทำซ้ำผ่านแต่ละส่วนและนำการแทนที่ข้อความไปใช้กับส่วนท้ายแต่ละรายการ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

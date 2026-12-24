@@ -30,10 +30,6 @@ title: Uložte Word jako Markdown – Kompletní průvodce Pythonem
 url: /cs/python/document-conversion/save-word-as-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako Markdown – Kompletní průvodce v Pythonu
 
 Chtěli jste někdy **save Word as markdown**, ale nebyli jste si jisti, která knihovna to zvládne? Nejste v tom sami; vývojáři se často ptají: „jak mohu převést docx na markdown při zachování rovnic?“ V tomto tutoriálu projdeme praktickým, end‑to‑end řešením pomocí Aspose.Words pro Python. Na konci budete schopni **convert docx to markdown**, vybrat správný režim exportu rovnic a integrovat celý proces do vašeho Python workflow.
@@ -265,8 +261,3 @@ Nyní můžete s jistotou **convert docx to markdown**, vybrat správnou strateg
 
 - [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Uložit docx jako txt – Exportovat rovnice Wordu do MathML
 url: /cs/net/programming-with-officemath/save-docx-as-txt-export-word-equations-to-mathml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako txt – Exportovat rovnice z Wordu do MathML
 
 Už jste se někdy zamysleli, jak **uložit docx jako txt** a přitom zachovat ty otravné rovnice? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují vytáhnout matematiku z Word souboru a předat ji dalšímu zpracovateli, který rozumí jen prostému textu.
@@ -296,8 +292,3 @@ Máte další scénáře v hlavě – například extrahovat jen rovnice a z
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách chuyển đổi các phương trình trong Word sang LaTeX – Lưu
 url: /vi/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi Phương Trình trong Word sang LaTeX – Lưu dưới dạng TXT
 
 Cách chuyển các phương trình từ tài liệu Word sang định dạng LaTeX là nhu cầu phổ biến đối với các nhà phát triển làm việc với bài báo khoa học, nội dung e‑learning, hoặc bất kỳ quy trình nào kết nối Microsoft Office và LaTeX. Bạn đã bao giờ gặp khó khăn khi sao chép một khối Office Math phức tạp và nhận được các ký tự lộn xộn? Bạn không phải là người duy nhất.  
@@ -202,8 +198,3 @@ Bạn đã có một công thức toàn diện, đầu‑cuối‑đầu cho **c
 Từ đây, bạn có thể khám phá **cách export math** sang các định dạng khác (HTML, Markdown) hoặc tự động **save docx as txt** cho một kho tài liệu khoa học lớn. Mẫu chung—load, configure, save—đều áp dụng, vì vậy hãy thoải mái thử nghiệm.
 
 Có thêm kịch bản nào bạn muốn tìm hiểu? Để lại bình luận hoặc nhắn tin cho tôi trên GitHub. Chúc bạn chuyển đổi vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

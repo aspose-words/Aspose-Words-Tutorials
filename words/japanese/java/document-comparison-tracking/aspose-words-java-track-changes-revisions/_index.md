@@ -79,10 +79,6 @@ url: /ja/java/document-comparison-tracking/aspose-words-java-track-changes-revis
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java で Word 文書の変更履歴を追跡する方法
 
 重要な文書で共同作業を行う際、**Word 文書の変更履歴を追跡**する必要があります。Aspose.Words for Java は、Microsoft Word を使用せずに動作するプログラム可能な「変更履歴」エンジンを提供し、コードから直接追跡の開始、クエリ、受諾、または却下が可能です。このガイドでは、ライブラリのセットアップ、インライン改訂の処理方法、大容量ファイル向けのパフォーマンスに配慮したテクニックを紹介します。
@@ -263,8 +259,6 @@ A: ファイルをセクション単位で処理し、低メモリロードオ�
 
 Aspose.Words Java での旅を今すぐ始め、アプリケーションにおける文書処理の可能性を最大限に引き出しましょう！
 
-
-
 ---
 
 **最終更新日:** 2026-11-02  
@@ -276,11 +270,3 @@ Aspose.Words Java での旅を今すぐ始め、アプリケーションにお�
 - [Aspose.Words for Java で変更追跡を実装する](/words/java/document-comparison-tracking/)  
 - [Aspose.Words for Java Document Conversion API を使用した Word から PDF への変換](/words/java/document-converting/)  
 - [Aspose Words Loadoptions で Java の破損した Word 文書を復元する](/words/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

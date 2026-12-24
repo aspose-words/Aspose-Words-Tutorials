@@ -35,10 +35,6 @@ title: كيفية استعادة ملفات docx التالفة في بايثو�
 url: /ar/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx التالفة في بايثون باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، يوضح لك هذا الدليل طريقة موثوقة للقيام بذلك باستخدام Aspose.Words للبايثون. سواء تم مقاطعة الملف أثناء الحفظ، أو تم نقله عبر شبكة غير مستقرة، أو تضرر ببساطة بسبب خطأ في القرص، يمكنك تحميل المستند بوضع الاستعادة وإنقاذ معظم المحتوى.
@@ -169,8 +165,3 @@ for filename in os.listdir(source_folder):
 - [كيفية استعادة مستند Word تالف وحفظ ملف Word المستعاد باستخدام Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [استعادة DOCX تالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [استعادة DOCX تالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

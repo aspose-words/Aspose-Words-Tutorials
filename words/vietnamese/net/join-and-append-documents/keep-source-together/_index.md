@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ bàn lại với nhau
 
 ## Giới thiệu
@@ -139,14 +133,3 @@ Có! Aspose.Words cho .NET hỗ trợ nhiều định dạng như DOC, DOCX, PDF
 ### Aspose.Words cho .NET có phải là thư viện miễn phí không?
 
 Aspose.Words cho .NET cung cấp bản dùng thử miễn phí, nhưng để có quyền truy cập đầy đủ vào tất cả các tính năng, bạn sẽ cần mua giấy phép. Bạn có thể khám phá các tùy chọn cấp phép trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 連結 Word 中的文字框
 
 ## 介紹
@@ -144,14 +138,3 @@ doc.Save("LinkedTextBoxes.docx");
 
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學？
 您可以在 [Aspose.Words for .NET 文件頁面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

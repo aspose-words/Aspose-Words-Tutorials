@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج شكل خط أفقي في مستند Word باستخدام Aspose.Words
 في هذا البرنامج التعليمي ستتعلم كيفية إدراج شكل خط أفقي برمجيًا في مستند Word باستخدام Aspose.Words for .NET. باستخدام الفئتين Document و DocumentBuilder نقوم بإنشاء مستند جديد، وإضافة فقرة نصية، ثم وضع شكل خط أفقي في الموقع المطلوب. يوفر الخط الأفقي فاصلًا بصريًا يمكن أن يكون مفيدًا لفواصل الأقسام أو للتأكيد البصري.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: بالطبع؛ يتم حفظ الخط كشكل داخل ملف .docx، لذا
 
 **Q: ماذا يحدث إذا لم يكن مجلد `dataDir` موجودًا قبل استدعاء `doc.Save(...)`؟**  
 A: `doc.Save` سيُطلق استثناء `DirectoryNotFoundException`؛ تأكد من وجود دليل الهدف أو أنشئه برمجيًا قبل الحفظ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως txt – Πλήρης οδηγός C#
 url: /el/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε docx ως txt** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις εξισώσεις σας άθικτες; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η έξοδος plain‑text αφαιρεί τα μαθηματικά, αφήνοντας ένα μπερδεμένο σύνολο συμβόλων.  
@@ -241,8 +237,3 @@ class DocxToTxtConverter
 - Ενσωματώστε με έναν renderer LaTeX (π.χ., `MathJax`) για προεπισκόπηση εξισώσεων σε web UI.
 
 Έχετε ερωτήσεις σχετικά με **export latex equations** ή χρειάζεστε βοήθεια για την προσαρμογή της διαδικασίας στο συγκεκριμένο workflow σας; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

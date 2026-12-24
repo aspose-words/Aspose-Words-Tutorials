@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-digital-signatures/signing-encrypted-document/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signing Encrypted Word Document
 
 ## Introduction
@@ -118,14 +111,3 @@ Yes, Aspose.Words allows you to add visible digital signatures as well.
 
 ### Is there a way to verify the signature?
 Yes, you can load the signatures using `DigitalSignatureUtil.LoadSignatures` and examine the validation results provided in the returned `DigitalSignatureCollection`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

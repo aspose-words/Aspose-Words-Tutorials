@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Revisi
 
 Tutorial Pemrosesan Kata dengan Revisi memandu Anda melalui fitur Pemrosesan Kata dengan revisi di Aspose.Words untuk .NET. Tutorial ini menunjukkan cara menambahkan, menerima, menolak, dan melihat revisi dalam dokumen Word. Anda juga akan mempelajari cara menelusuri revisi, mengambil informasi terperinci tentang setiap revisi, dan melakukan operasi lanjutan seperti menggabungkan revisi.
@@ -33,14 +27,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Akses Versi Revisi](./access-revised-version/) Pelajari cara mengakses dan menampilkan versi dokumen yang telah direvisi menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk manajemen dokumen yang lancar. Bahasa Indonesia:
 | [Pindahkan Node Dalam Dokumen yang Dilacak](./move-node-in-tracked-document/) | Pelajari cara memindahkan node dalam dokumen Word yang dilacak menggunakan Aspose.Words untuk .NET dengan panduan terperinci dan langkah demi langkah. Sempurna untuk pengembang. Bahasa Indonesia:
 | [Revisi Bentuk](./shape-revision/) | Pelajari cara menangani revisi bentuk dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan lengkap ini. Kuasai pelacakan perubahan, penyisipan bentuk, dan banyak lagi. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

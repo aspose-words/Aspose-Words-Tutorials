@@ -26,10 +26,6 @@ title: DOCX konvertálása Markdownra – Teljes útmutató az Aspose.Words hasz
 url: /hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdown formátumba – Teljes útmutató az Aspose.Words használatával
 
 Valaha szükséged volt **DOCX markdown‑ra konvertálására**, de nem tudtad, melyik könyvtár adja meg a LaTeX‑kész egyenleteket azonnal? Nem vagy egyedül. Sok dokumentációs folyamatban a Word fájlok a forrásigazság, miközben a végső kimenet a GitHubon markdown formátumban él.
@@ -225,8 +221,3 @@ Most már egy szilárd, végponttól végpontig tartó recepted van arra, hogyan
 Mi a következő? Próbáld meg automatizálni ezt egy GitHub Action‑ben, hogy a dokumentáció szinkronban maradjon, kísérletezz különböző `MarkdownSaveOptions`‑okkal (például `ExportHeadersAsHtml`), vagy fedezd fel az Aspose.Words PDF exportot egy többformátumú pipeline létrehozásához. A lehetőségek végtelenek, és most egy új eszközt szereztél a fejlesztői eszköztáradba.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

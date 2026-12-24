@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipleri Klasörlerini Birden Fazla Klasöre Ayarla
 
 ## giriiş
@@ -109,14 +103,3 @@ Font klasörlerinin sayısında kesin bir sınır yoktur. Ancak, daha fazla klas
 
 ### Belgemde hangi yazı tiplerinin kullanıldığını nasıl kontrol edebilirim?
 Kullanabilirsiniz `FontSettings.GetFontsSources` Belgeniz için şu anda ayarlanmış olan yazı tipi kaynaklarını alma ve inceleme yöntemi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

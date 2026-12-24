@@ -62,10 +62,6 @@ title: 使用 Aspose.Words Python 创建符合 PDF/UA 标准的文档 – 完整
 url: /zh/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Python 创建符合 pdfua 标准的文档 – 完整指南
 
 是否曾经想过 **创建符合 pdfua 标准** 的文件，却要花费数小时去处理可访问性标签？你并不孤单。许多开发者在需要为法律或政府提交准备 PDF/UA‑1 合规文档时会遇到瓶颈，而常见的 PDF 库要么缺乏相应支持，要么需要手动处理繁琐的标签。
@@ -256,8 +252,3 @@ A: 在启用 PDF/UA‑1 合规时，Aspose 会为在源 Word 文件中设置了�
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

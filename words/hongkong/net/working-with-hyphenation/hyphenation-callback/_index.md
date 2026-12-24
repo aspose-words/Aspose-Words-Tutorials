@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連字回調
-
 
 ## 介紹
 
@@ -155,14 +148,3 @@ Aspose.Words 提供免費試用。你可以得到它 [這裡](https://releases�
 
 ### 如果缺少連字字典會發生什麼情況？
 如果缺少字典， `RequestDictionary` 方法拋出異常，您可以處理該異常以通知使用者或提供後備。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

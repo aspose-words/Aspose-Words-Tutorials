@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola zawartości pola tekstu sformatowanego
 
 ## Wstęp
@@ -129,15 +123,3 @@ Możesz utworzyć wiele `StructuredDocumentTag` wystąpienia i dodawać je sekwe
 
 ### Czy mogę używać Aspose.Words do modyfikowania istniejących dokumentów?
 Tak, Aspose.Words umożliwia otwieranie, modyfikowanie i zapisywanie istniejących dokumentów Word, w tym dodawanie lub aktualizowanie SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

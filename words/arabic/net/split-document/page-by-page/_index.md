@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم مستند Word حسب الصفحة
 
 ## مقدمة
@@ -86,14 +80,3 @@ for (int page = 0; page < pageCount; page++)
 
 ### هل يمكنني أتمتة هذه العملية لمستندات متعددة؟
 نعم، يمكنك إنشاء برنامج نصي لأتمتة عملية تقسيم المستندات المتعددة في دليل ما.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

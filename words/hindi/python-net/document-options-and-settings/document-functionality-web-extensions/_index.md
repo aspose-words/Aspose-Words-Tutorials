@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेब एक्सटेंशन के साथ दस्तावेज़ कार्यक्षमता का विस्तार करना
-
 
 ## परिचय
 
@@ -122,14 +115,3 @@ Aspose.Words दस्तावेज़ों को सहेजने के 
 ### क्या वेब एक्सटेंशन के प्रदर्शन को अनुकूलित करने का कोई तरीका है?
 
 वेब एक्सटेंशन के प्रदर्शन को अनुकूलित करने के लिए, बाहरी अनुरोधों को न्यूनतम करें, एसिंक्रोनस लोडिंग का उपयोग करें, और विभिन्न ब्राउज़रों और उपकरणों पर गहन परीक्षण करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

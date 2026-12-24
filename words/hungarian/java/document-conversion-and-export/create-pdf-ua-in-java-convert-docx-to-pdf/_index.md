@@ -64,10 +64,6 @@ title: docx konvertálása pdf-re Java-ban és PDF/UA létrehozása
 url: /hu/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása pdf-re Java-ban és PDF/UA
 
 Ha **docx‑t pdf‑re kell konvertálni** és garantálni szeretné, hogy a kapott fájl megfeleljen a PDF/UA 1.0 hozzáférhetőségi szabványoknak, jó helyen jár. Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható Java példán, amely **hozzáférhető PDF‑et generál**, **Word dokumentumot ment PDF‑ként**, és megmutatja, hogyan **exportálhat docx‑t pdf‑re** néhány kódsorral. Emellett megtudja, miért fontos minden beállítás a segítő technológiákat használó felhasználók számára.
@@ -280,8 +276,3 @@ A: Igen, az Aspose.Words megőrzi a betűtípusokat, táblázatokat, fejléceket
 - [Hozzáférhető PDF létrehozása lépésről lépésre útmutató a Word konvertálásához](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [DOCX exportálása PDF‑be: Teljes útmutató a hozzáférhető PDF létrehozásához](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Hozzáférhető PDF generálása Word‑ből Aspose Java‑val](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

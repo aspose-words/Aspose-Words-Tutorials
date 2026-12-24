@@ -43,10 +43,6 @@ title: Vytvořit txt z dokumentu v C# – Exportovat rovnice do LaTeXu
 url: /cs/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření txt z dokumentu v C# – Export rovnic do LaTeXu
 
 Už jste se někdy zamýšleli, jak **vytvořit txt z dokumentu** bez ztráty matematiky, kterou jste strávili hodinami psaním? Nejste v tom sami. V mnoha reportovacích řetězcích potřebujete verzi Word souboru v prostém textu, ale stále chcete, aby rovnice byly vykresleny jako LaTeX, aby je mohly zpracovávat následné nástroje.
@@ -264,8 +260,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit dokument jako Txt – Export Word Math do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Uložit docx jako txt – Export Word Math do LaTeXu s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

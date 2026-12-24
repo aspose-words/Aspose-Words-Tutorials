@@ -37,10 +37,6 @@ title: Вставка круговой диаграммы в Java — разры
 url: /ru/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка круговой диаграммы в Java – Выделение, Поворот и Подсветка Секторов
 
 Когда‑нибудь вам нужно было **insert pie chart** в Java‑отчете, но вы не знали, как сделать отдельный сектор выпадающим? Вы не одиноки. Независимо от того, создаёте ли вы панель мониторинга, генерируете счёт‑фактуру или просто визуализируете результаты опроса, хорошо оформленная круговая диаграмма может превратить сырые цифры в мгновенно понятные инсайты.
@@ -223,8 +219,3 @@ public class PieChartDemo {
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Вставка точечной диаграммы](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Вставка областной диаграммы](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

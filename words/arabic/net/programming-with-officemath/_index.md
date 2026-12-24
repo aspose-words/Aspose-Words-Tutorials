@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Officemath
 
 سترشدك دروس Aspose.Words لـ .NET حول معالجة الكلمات باستخدام OfficeMath إلى كيفية استخدام وظائف OfficeMath لمعالجة المعادلات الرياضية وتنسيقها في مستندات Word. ستتعلم كيفية إنشاء المعادلات الرياضية وتعديلها وحذفها، بالإضافة إلى كيفية تطبيق أنماط وتنسيقات محددة. ستوفر لك هذه الدروس فهمًا متعمقًا لمعالجة المعادلات الرياضية في مستندات Word.
@@ -35,13 +29,3 @@
 | [كيفية تصدير LaTeX من Word – دليل برمجة كامل](./how-to-export-latex-from-word-complete-programming-guide/) | تعلم كيفية تصدير معادلات LaTeX من مستندات Word باستخدام Aspose.Words و C# في دليل شامل خطوة بخطوة. |
 | [تحويل معادلات Word إلى LaTeX – دليل C# كامل](./convert-word-equations-to-latex-complete-c-guide/) | دليل شامل لتحويل معادلات Word إلى LaTeX باستخدام C# مع Aspose.Words. |
 | [حفظ ملف docx كملف txt – تصدير معادلات Word إلى MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | تعلم كيفية حفظ مستندات docx كملفات txt وتصدير معادلات Word إلى MathML باستخدام C# و Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

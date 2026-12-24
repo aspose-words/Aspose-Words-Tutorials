@@ -63,10 +63,6 @@ title: Jak seskupit tvary ve Wordu a přidat tvary do dokumentu Word
 url: /cs/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary ve Wordu a přidat tvary do dokumentu Word
 
 Pokud potřebujete **how to group shapes in Word**, tento průvodce vás provede kompletním procesem pomocí Aspose.Words pro .NET. Také se naučíte **add shapes to Word document** pomocí několika řádků C# kódu, takže výsledek je připravený pro jakýkoli reporting nebo templating scénář.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vložit tvary do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

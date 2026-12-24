@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una celda de tabla de Word con relleno en Aspose.Words
 
 Aspose.Words para .NET facilita el trabajo con documentos de Word. Este tutorial muestra cómo crear una tabla de Word con una celda formateada que incluye relleno personalizado. Mediante el uso de la potente `DocumentBuilder` Con la clase [Aquí falta información], puede definir fácilmente el relleno de las celdas de tabla y agregar contenido con formato profesional. Ya sea que esté automatizando la generación de informes, creando tablas complejas o creando plantillas de Word, Aspose.Words para .NET garantiza que sus tareas sean eficientes y sencillas.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para ejecutar el ejemplo y utilizar Aspose.Words para .NET, siga estos pasos:  
 
@@ -46,12 +34,3 @@ Para ejecutar el ejemplo y utilizar Aspose.Words para .NET, siga estos pasos:
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

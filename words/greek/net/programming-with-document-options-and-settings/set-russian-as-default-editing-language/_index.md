@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Ρωσικών ως Προεπιλεγμένης Γλώσσας Επεξεργασίας
 
 ## Εισαγωγή
@@ -122,15 +116,3 @@ Console.WriteLine(
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words για .NET;
 
 Μπορείτε να λάβετε υποστήριξη από το [Υποστήριξη Aspose](https://forum.aspose.com/c/words/8) φόρουμ, όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα και τους προγραμματιστές του Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Sustitución de fuentes Aspose – Cómo configurar la configuración de 
 url: /es/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sustitución de fuentes Aspose – Guía completa para configurar la configuración de fuentes
 
 ¿Alguna vez te has encontrado con un documento que de repente cambia tu tipografía personalizada por algo genérico? Eso es **aspose font substitution** haciendo su trabajo—reemplazando fuentes faltantes con la coincidencia más cercana que puede encontrar. Es útil, pero si necesitas saber *exactamente* qué fuente se sustituyó, debes acceder al sistema de advertencias de la biblioteca y configurar la configuración de fuentes tú mismo.
@@ -245,8 +241,3 @@ Con este patrón puedes registrar fuentes faltantes para cumplimiento, alertar a
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

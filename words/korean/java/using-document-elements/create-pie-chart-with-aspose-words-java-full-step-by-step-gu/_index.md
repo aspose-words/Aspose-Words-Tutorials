@@ -48,10 +48,6 @@ title: Aspose.Words Java로 파이 차트 만들기 – 전체 단계별 가이�
 url: /ko/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java로 파이 차트 만들기 – 전체 단계별 가이드
 
 Java에서 저수준 그리기 API와 씨름하지 않고 프로그래밍 방식으로 **파이 차트**를 만드는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서, 대시보드 또는 자동화된 문서에 빠른 시각화를 필요로 하며, 무거운 작업을 처리해 주는 Aspose.Words를 사용합니다.
@@ -195,8 +191,3 @@ Word 파일을 열면 차트는 대략 다음과 같이 보입니다:
 - [Aspose.Words for Java를 사용하여 컬럼 차트 만드는 방법](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
 - [Aspose.Words for Java를 사용하여 문서에 워터마크 추가](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

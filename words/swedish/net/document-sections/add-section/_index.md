@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ett nytt avsnitt i Word-dokument
 
 Aspose.Words för .NET gör det enkelt att arbeta med Word-dokument genom att tillhandahålla kraftfulla API:er för att hantera komplexa dokumentstrukturer. Den här handledningen guidar dig genom att lägga till ett nytt avsnitt i ett Word-dokument programmatiskt. Använda `Document` och `DocumentBuilder` kurserna lär du dig att initiera ett dokument, lägga till text och lägga till ett nytt avsnitt. Perfekt för utvecklare som vill automatisera generering och hantering av Word-dokument med precision.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsinstruktioner för Aspose.Words för .NET  
 
 1. Ladda ner Aspose.Words för .NET:  
@@ -48,12 +36,3 @@ Aspose.Words för .NET gör det enkelt att arbeta med Word-dokument genom att ti
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

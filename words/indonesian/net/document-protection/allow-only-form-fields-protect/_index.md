@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Izinkan Hanya Bidang Formulir yang Dilindungi di Dokumen Word
 
 ## Perkenalan
@@ -107,15 +101,3 @@ Jika kata sandi yang digunakan salah, dokumen akan tetap terlindungi, dan peruba
 
 ###	 Dapatkah saya memeriksa secara terprogram apakah suatu dokumen dilindungi?  
 Ya, Anda bisa menggunakan `doc.ProtectionType` properti untuk memeriksa status perlindungan suatu dokumen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

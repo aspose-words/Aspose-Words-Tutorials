@@ -19,10 +19,6 @@ title: Fånga varningar om teckensnittssubstitution – Upptäck saknade teckens
 url: /sv/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fånga varningar om teckensnittssubstitution – Upptäck saknade teckensnitt
 
 Har du någonsin behövt **fånga varningar om teckensnittssubstitution** när du öppnar en Word-fil, bara för att upptäcka att ett viktigt teckensnitt saknas? Du är inte ensam. I många företagsarbetsflöden kan ett saknat teckensnitt förvandla en perfekt formaterad rapport till ett rörigt kaos, och den enda ledtråden du får är en tyst varning som de flesta utvecklare aldrig ser.
@@ -177,8 +173,3 @@ Vill du gå längre? Prova:
 * **Skanna en hel mapp** med dokument för saknade teckensnitt och producera en sammanfattningsrapport.
 
 Det var allt för nu – lycka till med kodandet, och må dina dokument alltid renderas med rätt teckensnitt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

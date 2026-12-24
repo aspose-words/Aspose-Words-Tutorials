@@ -37,10 +37,6 @@ title: C# के साथ दस्तावेज़ में फ़ॉन्
 url: /hi/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ में फ़ॉन्ट प्रतिस्थापन – पूर्ण C# ट्यूटोरियल
 
 यदि आपको **font substitution in document** की आवश्यकता है ताकि लेगेसी चीनी फ़ाइलें सही ढंग से रेंडर हों, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। उचित टेक्स्ट एन्कोडिंग को कॉन्फ़िगर करके और पुराने फ़ॉन्ट को आधुनिक फ़ॉन्ट से बदलकर, आप सुनिश्चित करते हैं कि अंतिम DOCX इच्छित रूप में प्रदर्शित हो।
@@ -234,8 +230,3 @@ namespace FontSubstitutionDemo
 
 - [फ़ॉन्ट प्रतिस्थापन चेतावनियों को लॉग करें – पूर्ण Aspose.Words गाइड](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [वर्ड दस्तावेज़ में एन्कोडिंग के साथ लोड करें](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

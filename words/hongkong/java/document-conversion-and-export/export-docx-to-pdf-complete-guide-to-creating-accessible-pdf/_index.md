@@ -23,10 +23,6 @@ title: 將 DOCX 匯出為 PDF – 完整的無障礙 PDF 建立指南
 url: /zh-hant/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 DOCX 為 PDF – 完整的可存取 PDF 建立指南
 
 曾經需要將 DOCX 匯出為 PDF，卻不確定結果是否能通過可存取性檢查嗎？你並非唯一有此疑慮的人。在許多企業中，PDF 必須符合 PDF/UA 2.0 標準，否則文件會在法務審核中失敗。本教學將 **精確說明如何使用 Aspose.Words for .NET 將 Word 檔案轉換為可存取的 PDF**，並解釋每個設定的意義。
@@ -234,8 +230,3 @@ options.Compliance = PdfCompliance.PdfA1b; // or omit entirely
 - 使用 **PAC 3** 命令列工具自動化 PDF 驗證  
 
 試試看，依你的環境調整選項，你很快就能交付同時通過法務稽核與使用者期待的 PDF。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

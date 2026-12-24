@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ Bookmarks ใน Aspose.Words สำหรับ Java
-
 
 ## บทนำสู่การใช้ Bookmarks ใน Aspose.Words สำหรับ Java
 
@@ -122,14 +115,3 @@ doc.save("Your Directory Path" + "WorkingWithBookmarks.UntangleRowBookmarks.docx
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Java ได้ที่ไหน
 
 สำหรับเอกสารรายละเอียดและดาวน์โหลด โปรดไปที่ [เอกสาร Aspose.Words สำหรับ Java](https://reference-aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

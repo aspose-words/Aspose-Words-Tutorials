@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Démêler dans un document Word
 
 ## Introduction
@@ -118,14 +112,3 @@ Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/wo
 ### Ai-je besoin d’une licence pour utiliser Aspose.Words pour .NET ?
 
 Oui, Aspose.Words pour .NET nécessite une licence pour bénéficier de toutes ses fonctionnalités. Vous pouvez acheter une licence. [ici](https://purchase.aspose.com/buy) ou demander un [permis temporaire](https://purchase.aspose.com/temporary-license) à des fins d'évaluation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

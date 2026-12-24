@@ -5,9 +5,7 @@
 "url": "/nl/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Thema-aanpassing onder de knie krijgen met Aspose.Words in Python
 
 ## Invoering
@@ -167,7 +165,3 @@ A: Hoewel uitgebreid, zijn sommige geavanceerde Word-functies mogelijk niet voll
 - [Gratis proeftoegang](https://releases.aspose.com/words/python/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

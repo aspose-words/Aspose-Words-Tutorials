@@ -24,10 +24,6 @@ title: Word konvertálása Markdown formátumba C#‑ban – Teljes útmutató k
 url: /hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása Markdown formátumba C#‑ban – Teljes útmutató képek kinyerésével
 
 Szükséged volt már **Word konvertálásra Markdown‑ba**, de elakadtál a beágyazott képek kezelése miatt? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy a konverzió a képeket véletlenszerű helyekre teszi, és a markdown fájl törött hivatkozásokat tartalmaz.  
@@ -247,8 +243,3 @@ Nyugodtan kísérletezz: módosítsd a névadási sémát, irányítsd a markdow
 Van még olyan szituáció, ami érdekel – például táblázatok konvertálása, egyedi stílusok megőrzése vagy nagy mennyiségű fájl kezelése? Írj kommentet, vagy nézd meg kapcsolódó útmutatóinkat a **c# convert docx markdown** és az Aspose.Words haladó technikák témakörében.
 
 Jó kódolást, és legyen a markdownod mindig tökéletesen megjelenített!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

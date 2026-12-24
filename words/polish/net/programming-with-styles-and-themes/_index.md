@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z motywów i stylów w dokumencie Word
 
 Aspose.Words for .NET Tutorials on Using Themes and Styles in Word Document to doskonałe źródło wiedzy na temat pracy ze stylami i motywami w dokumentach Word. Te szczegółowe samouczki przeprowadzą Cię krok po kroku przez różne aspekty, takie jak tworzenie, stosowanie i modyfikowanie stylów, a także korzystanie z predefiniowanych motywów. Dowiesz się również, jak dostosowywać style i motywy, modyfikując właściwości, takie jak czcionka, rozmiar, kolor, obramowania i inne.
@@ -29,14 +23,3 @@ Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programist
 | [Pobierz właściwości motywu dokumentu w programie Word](./get-theme-properties/) Dowiedz się, jak uzyskać dostęp i zarządzać właściwościami motywu dokumentu w programie Word za pomocą Aspose.Words dla .NET. Naucz się pobierać czcionki i kolory z naszego przewodnika. |
 | [Ustaw właściwości motywu w dokumencie Word](./set-theme-properties/) | Dowiedz się, jak ustawić właściwości motywu w dokumentach Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby łatwo dostosować czcionki i kolory. |
 | [Wstaw separator stylu dokumentu w programie Word](./insert-style-separator/) | Dowiedz się, jak wstawić separator stylów dokumentu w programie Word za pomocą Aspose.Words dla .NET. Ten przewodnik zawiera instrukcje i wskazówki dotyczące zarządzania stylami dokumentu. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

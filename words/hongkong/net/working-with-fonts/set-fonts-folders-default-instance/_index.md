@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定字體資料夾預設實例
 
 ## 介紹
@@ -100,14 +94,3 @@ Aspose.Words 支援各種格式，包括 DOCX、PDF、HTML、EPUB 等。
 
 ### 如果在指定資料夾中找不到字體會發生什麼？
 如果未找到指定的字體，Aspose.Words 將使用後備字體。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

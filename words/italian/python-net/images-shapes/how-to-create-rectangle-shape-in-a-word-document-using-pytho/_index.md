@@ -36,10 +36,6 @@ title: Come creare una forma rettangolare in un documento Word usando Python
 url: /it/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una forma rettangolare in un documento Word usando Python
 
 Se hai bisogno di **creare una forma rettangolare** in un file Word, questa guida ti mostra una soluzione completa e eseguibile. Vedrai come aggiungere la forma, applicare un effetto ombra, regolare la sfocatura e infine **salvare Word con la forma** in modo che il risultato possa essere aperto in Microsoft Word o in qualsiasi visualizzatore compatibile.
@@ -199,8 +195,3 @@ Sentiti libero di adattare il codice alle tue esigenze di reporting o templating
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

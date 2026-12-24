@@ -8,12 +8,6 @@ url: /zh-hant/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 建立柱狀圖
 
 在本教學中，您將使用 Aspose.Words for Java 直接在 Word 文件中 **建立柱狀圖** 可視化。我們將逐步說明如何建立不同類型的圖表、加入多個資料系列、格式化圖表資料標籤、變更座標軸類型，甚至在需要更簡潔外觀時隱藏圖表座標軸。完成後，您將掌握一套穩固、可投入生產環境的方式，將豐富圖表嵌入文件中。
@@ -177,11 +171,3 @@ A: 使用 `series.hasDataLabels(true)` 啟用，然後透過 `series.getDataLabe
 **最後更新：** 2025-12-13  
 **測試環境：** Aspose.Words for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

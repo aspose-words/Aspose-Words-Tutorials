@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod metasouborů do formátu SVG
 
 ## Zavedení
@@ -119,15 +113,3 @@ Ano, Aspose.Words podporuje převod různých obrazových formátů, včetně me
 
 ### Kde najdu dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete na [Stránka s dokumentací k Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

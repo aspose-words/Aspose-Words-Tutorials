@@ -76,10 +76,6 @@ url: /hu/java/document-conversion-and-export/generating-custom-barcode-labels/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre QR kód Java címkéket az Aspose.Words segítségével
 
 A vonalkódok elengedhetetlenek a modern alkalmazásokban – legyen szó készletkezelésről, jegyek nyomtatásáról vagy személyi igazolványok készítéséről. Ebben az útmutatóban **create QR code Java** címkéket hozunk létre, és közvetlenül egy Word dokumentumba ágyazzuk be az `IBarcodeGenerator` interfész segítségével. Lépésről lépésre végigvezetünk a környezet beállításától a vonalkód kép beillesztéséig, így azonnal használhatod a vonalkódokat Java projektjeidben.
@@ -280,11 +276,3 @@ A fenti lépések követésével most már tudja, hogyan **create QR code Java**
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Create Blank Word Document In Java With Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

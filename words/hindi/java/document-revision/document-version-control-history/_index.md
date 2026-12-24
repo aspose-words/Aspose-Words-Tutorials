@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संस्करण नियंत्रण और इतिहास
-
 
 ## परिचय
 
@@ -103,14 +96,3 @@ Aspose.Words for Java का उपयोग करके दस्तावे�
 ### मैं अधिक संसाधन और दस्तावेज कहां पा सकता हूं?
 
 आप Aspose.Words for Java के लिए व्यापक दस्तावेज़ और अतिरिक्त संसाधनों तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

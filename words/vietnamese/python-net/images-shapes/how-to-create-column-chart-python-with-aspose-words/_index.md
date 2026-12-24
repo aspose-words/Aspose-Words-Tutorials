@@ -46,10 +46,6 @@ title: Cách tạo biểu đồ cột trong Python với Aspose.Words
 url: /vi/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ cột trong Python bằng Aspose.Words
 
 Nếu bạn cần tạo biểu đồ cột trong Python, hướng dẫn này sẽ cho bạn thấy đoạn mã chính xác và lý do cần thiết. Sử dụng API biểu đồ của Aspose.Words, bạn có thể xác định kích thước chính xác, áp dụng một kiểu dựng sẵn, và xuất kết quả mà không rời khỏi Python.
@@ -184,8 +180,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Chèn biểu đồ cột đơn giản trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

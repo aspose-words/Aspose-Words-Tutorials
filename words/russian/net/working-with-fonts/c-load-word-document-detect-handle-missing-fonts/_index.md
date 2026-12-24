@@ -23,10 +23,6 @@ title: c# загрузка документа Word – обнаружение �
 url: /ru/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Обнаружение и обработка отсутствующих шрифтов
 
 Когда‑нибудь вам нужно было **c# load word document** и вы задавались вопросом, будет ли каждый шрифт отображаться корректно? Вы не одиноки. Отсутствующие шрифты — тихий виновник, который может превратить идеально отформатированный отчёт в беспорядочный набор символов.  
@@ -205,8 +201,3 @@ class Program
 - **Интеграция с ASP.NET Core:** Предоставить API‑конечную точку, принимающую файл Word, запускающую процедуру обнаружения и возвращающую отчёт в формате JSON.
 
 Попробуйте эти идеи, и вы станете главным специалистом по надёжному рендерингу документов в вашей команде. Счастливого кодинга, и пусть ваши шрифты всегда находятся!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

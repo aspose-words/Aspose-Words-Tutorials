@@ -53,10 +53,6 @@ title: Word-Dokument mit einem Nur‑Text‑Steuerelement in C# mit Aspose.Words
 url: /de/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument mit einem Plain‑Text‑Steuerelement in C# mit Aspose.Words erstellen
 
 Wenn Sie ein **Word‑Dokument erstellen** müssen, das interaktive Felder enthält, zeigt Ihnen diese Anleitung, wie Sie ein **Plain‑Text‑Steuerelement** (ein Structured Document Tag, oder SDT) mit der Aspose.Words‑Bibliothek einfügen. Am Ende des Tutorials besitzen Sie eine voll funktionsfähige `.docx`‑Datei mit einem benannten Plain‑Text‑Content‑Control, das bereit für Benutzereingaben ist.
@@ -270,8 +266,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

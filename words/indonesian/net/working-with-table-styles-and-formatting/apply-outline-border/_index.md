@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Batas Garis Luar ke Tabel di Word menggunakan Aspose.Words
 
 Aspose.Words untuk .NET adalah pustaka yang hebat untuk pemrosesan dokumen Word. Contoh ini menunjukkan cara memformat tabel dengan menerapkan batas garis luar, memusatkan tabel, dan menambahkan latar belakang hijau muda ke sel tabel. Baik Anda bekerja dengan dokumen Word yang rumit atau memerlukan kontrol yang tepat atas pemformatan, Aspose.Words menyederhanakan prosesnya. Sempurnakan dokumen Word Anda secara terprogram dengan fitur-fitur yang tangguh dan dapat disesuaikan yang disediakan oleh pustaka ini.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 ### Prasyarat  
@@ -48,12 +35,3 @@ Aspose.Words untuk .NET adalah pustaka yang hebat untuk pemrosesan dokumen Word.
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

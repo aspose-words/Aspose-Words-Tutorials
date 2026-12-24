@@ -58,10 +58,6 @@ title: Hogyan nevezzen át képeket a DOCX Markdownra konvertálása során
 url: /hu/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezhetők át a képek a DOCX Markdown‑ra konvertálásakor
 
 Gondoltad már, **hogyan nevezhetők át automatikusan a képek**, amikor egy DOCX fájlt Markdown‑ra konvertálsz? Nem vagy egyedül. Sok dokumentációs folyamatban az alapértelmezett képfájlnevek (például `image1.png`) rémtörténetté válnak a nyomon követés során, különösen, ha ugyanazt a markdownot csapatok között verziókezelik.  
@@ -216,15 +212,8 @@ Ez minden egyes futtatáskor ugyanazt a fájlnevet adja, ha ugyanarról a forrá
 
 ## Teljes működő szkript – Másolás, beillesztés, futtatás  
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [docx mentése markdown‑ként – Teljes C# útmutató képek kinyerésével](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

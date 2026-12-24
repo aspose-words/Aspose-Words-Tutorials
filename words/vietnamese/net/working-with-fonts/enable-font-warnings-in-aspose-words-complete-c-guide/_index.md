@@ -24,10 +24,6 @@ title: Bật Cảnh Báo Phông Chữ trong Aspose.Words – Hướng Dẫn C# �
 url: /vi/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt Cảnh báo Phông chữ trong Aspose.Words – Hướng dẫn đầy đủ C#
 
 Bạn có bao giờ tự hỏi tại sao một tài liệu Word đột nhiên trông khác đi sau khi bạn tải nó bằng chương trình không? **Enable Font Warnings** và bạn sẽ ngay lập tức biết khi Aspose.Words thay thế phông chữ thiếu bằng một phông chữ dự phòng. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực hành không chỉ bắt các sự thay thế mà còn giải thích *tại sao* chúng xảy ra.
@@ -164,8 +160,3 @@ Bạn vừa thêm một lớp bảo vệ vào quy trình làm việc **Aspose.Wo
 - **Thử nghiệm với các định dạng tài liệu khác nhau** (`.doc`, `.rtf`, `.html`) để xem cách mỗi định dạng xử lý phông chữ thiếu.  
 
 Có câu hỏi hoặc tình huống lạ? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

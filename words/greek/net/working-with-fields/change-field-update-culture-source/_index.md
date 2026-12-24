@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή πεδίου ενημέρωσης κουλτούρας πηγής
 
 ## Εισαγωγή
@@ -104,14 +98,3 @@ doc.Save(dataDir + "WorkingWithFields.ChangeFieldUpdateCultureSource.docx");
 
 ### Πώς μπορώ να μορφοποιήσω ημερομηνίες με διαφορετικό μοτίβο;
 Μπορείτε να αλλάξετε το μοτίβο μορφής ημερομηνίας στο `InsertField` μέθοδος τροποποιώντας την `\\@` τιμή διακόπτη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

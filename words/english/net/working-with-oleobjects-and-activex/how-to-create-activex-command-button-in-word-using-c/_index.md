@@ -37,10 +37,6 @@ title: How to create ActiveX command button in Word using C#
 url: /net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create ActiveX command button in Word using C#
 
 If you need to **create ActiveX command button** inside a Word file, this guide shows you the exact steps. Using Aspose.Words for .NET you can add, position, and configure the button entirely from C# code.
@@ -225,17 +221,10 @@ You now know how to **create ActiveX command button** in a Word document using C
 
 Next, explore related topics such as **Aspose.Words ActiveX** form fields, **C# DocumentBuilder** advanced styling, or programmatically adding **ActiveX control in Word** for check boxes and drop‑down lists. Experiment with different coordinates and sizes to fit your specific layout requirements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

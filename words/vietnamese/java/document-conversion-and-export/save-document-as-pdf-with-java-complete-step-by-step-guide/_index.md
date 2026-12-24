@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng PDF bằng Java – Hướng dẫn chi ti
 url: /vi/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF với Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **save document as PDF** từ một ứng dụng Java nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo, hoá đơn, hoặc bất kỳ quy trình làm việc nào dựa trên Word. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể **convert Word to PDF** ngay lập tức, và bạn cũng sẽ có quyền kiểm soát cách các hình dạng nổi được hiển thị.
@@ -194,8 +190,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm watermark, mã hoá P
 ![Lưu tài liệu dưới dạng PDF ví dụ](https://example.com/images/save-document-as-pdf.png "Minh họa một tệp Word được lưu dưới dạng PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

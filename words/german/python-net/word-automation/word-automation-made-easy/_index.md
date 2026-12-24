@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Automatisierung leicht gemacht
 
 ## Einführung
@@ -185,14 +179,3 @@ Absolut! Mit Aspose.Words können Sie Text aus Word-Dokumenten extrahieren, was 
 
 ### Bietet Aspose.Words Unterstützung für die cloudbasierte Dokumentbearbeitung?
 Ja, Aspose.Words kann nahtlos in Cloud-Plattformen integriert werden und ist daher eine ausgezeichnete Wahl für Cloud-basierte Anwendungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

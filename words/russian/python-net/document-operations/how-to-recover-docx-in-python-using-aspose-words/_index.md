@@ -53,10 +53,6 @@ title: Как восстановить docx в Python с помощью Aspose.W
 url: /ru/python/document-operations/how-to-recover-docx-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить docx в Python с помощью Aspose.Words
 
 Если вам нужно **восстановить docx** файлы, которые не открываются в Microsoft Word, это руководство покажет надёжное решение. Настроив Aspose.Words для Python, вы сможете **открыть повреждённый документ Word** и извлечь читаемые части без ручного вмешательства.
@@ -256,8 +252,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

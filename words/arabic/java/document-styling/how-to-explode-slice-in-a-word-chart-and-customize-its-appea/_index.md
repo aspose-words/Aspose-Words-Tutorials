@@ -33,10 +33,6 @@ title: كيفية تفجير شريحة في مخطط Word وتخصيص مظهر
 url: /ar/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تفجير شريحة في مخطط Word وتخصيص مظهره
 
 إذا كنت بحاجة إلى **how to explode slice** في مخطط Word، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواء كنت تُعد عرض مبيعات أو تقريرًا ماليًا، فإن تفجير شريحة مخطط دائري أو تعديل فتحة الدونات يمكن أن يجعل أهم البيانات بارزة. في الأقسام التالية ستتعلم أيضًا كيفية **modify chart in Word**، **explode pie chart slice**، **change doughnut chart size**، و **customize pie chart word** باستخدام Aspose.Words for Java.
@@ -219,8 +215,3 @@ public class ChartExploder {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إخفاء محور المخطط في مستند Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [إدراج مخطط فقاعة في مستند Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

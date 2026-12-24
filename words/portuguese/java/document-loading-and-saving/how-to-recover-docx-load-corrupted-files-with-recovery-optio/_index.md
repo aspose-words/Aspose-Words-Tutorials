@@ -22,10 +22,6 @@ title: Como Recuperar DOCX – Carregar Arquivos Corrompidos com Opções de Rec
 url: /pt/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recuperar DOCX – Carregar Arquivos Corrompidos com Opções de Recuperação
 
 Já se perguntou **como recuperar docx** que se recusam a abrir? Talvez um colega tenha lhe enviado um documento Word que trava toda vez que você dá um duplo‑clique, ou talvez um job em lote tenha corrompido um conjunto de relatórios durante a noite. Nesses momentos você precisa de uma maneira confiável de *carregar docx com recuperação* para salvar o conteúdo e manter o projeto em andamento.
@@ -247,8 +243,3 @@ Em seguida, você pode explorar **recuperar docx corrompido** em um ambiente mul
 Tem um cenário complicado que não foi abordado? Deixe um comentário abaixo e vamos investigá‑lo juntos. Boa codificação, e que seus documentos permaneçam sempre íntegros! 
 
 ![Como recuperar docx – visão geral visual do fluxo de recuperação](/images/recover-docx-flow.png "diagrama do fluxo de trabalho de como recuperar docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

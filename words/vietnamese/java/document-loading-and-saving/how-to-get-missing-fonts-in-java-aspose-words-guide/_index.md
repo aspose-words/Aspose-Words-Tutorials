@@ -23,10 +23,6 @@ title: Cách lấy các phông chữ bị thiếu trong Java – Hướng dẫn 
 url: /vi/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy các phông chữ thiếu trong Java – Hướng dẫn Aspose.Words
 
 Bạn đã bao giờ mở một tài liệu Word trong Java mà thấy các phông chữ bị thay thế lạ và tự hỏi **cách lấy các phông chữ thiếu** chưa? Bạn không phải là người đầu tiên gặp bất ngờ này. Trong nhiều ứng dụng doanh nghiệp, các cảnh báo phông chữ thiếu có thể làm mất đi độ chính xác hình ảnh của báo cáo, hợp đồng hoặc tài liệu marketing.
@@ -256,8 +252,3 @@ Chúng ta đã trả lời câu hỏi cốt lõi **cách lấy các phông chữ
 Bước tiếp theo? Thử chèn các phông chữ đã thay thế trực tiếp vào tài liệu (`doc.getFontInfos().add(...)`) để tệp cuối cùng thực sự tự chứa, hoặc tích hợp báo cáo cảnh báo vào bảng điều khiển giám sát. Bạn cũng có thể khám phá các chủ đề liên quan như **xử lý tài liệu Java**, **cảnh báo thay thế phông chữ Aspose.Words**, và **callback cảnh báo LoadOptions Java** để nâng cao kỹ năng.
 
 Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn hiển thị đúng phông chữ mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

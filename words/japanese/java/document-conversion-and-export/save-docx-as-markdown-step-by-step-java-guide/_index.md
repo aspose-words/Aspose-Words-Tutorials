@@ -21,10 +21,6 @@ title: docx を markdown として保存 – ステップバイステップ Java
 url: /ja/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete Java Tutorial
 
 Word 文書に Office Math の数式が含まれていて、静的サイトジェネレータ用にきれいな LaTeX 出力が欲しいとき、**docx を markdown として保存**できるライブラリを探すのに苦労したことはありませんか？同じ壁にぶつかる開発者は多いです。  
@@ -214,8 +210,3 @@ Aspose.Words for Java を使って **docx を markdown として保存**する�
 **Next steps** – 「*convert docx to markdown with images embedded as Base64*」や「*batch convert a folder of Word files*」や「*integrate the conversion into a Spring Boot REST endpoint*」といった関連トピックを探求してください。いずれも本稿で扱ったコア概念を基に、Automation ツールキットを拡張する内容です。
 
 Happy coding, and may your Markdown always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

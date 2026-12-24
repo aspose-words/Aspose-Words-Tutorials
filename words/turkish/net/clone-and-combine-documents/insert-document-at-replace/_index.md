@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Değiştir'de Belge Ekle
 
 ## giriiş
@@ -177,14 +171,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose.Words forumu](https
 
 ### Eklediğim belgenin formatını koruyabilir miyim?
 Evet, `NodeImporter` sınıfı, düğümleri bir belgeden diğerine aktarırken biçimlendirmenin nasıl işleneceğini belirtmenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

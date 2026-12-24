@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Karakterlerini Kullan
 
 ## giriiş
@@ -125,15 +119,3 @@ Temel C# bilgisine sahip olmak faydalı olacaktır, ancak kütüphane her seviye
 
 ### Daha fazla bilgiye nereden ulaşabilirim veya destek alabilirim?
 Şuna bir göz atın: [Aspose.Words belgeleri](https://reference.aspose.com/words/net/) veya ziyaret edin [destek forumu](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

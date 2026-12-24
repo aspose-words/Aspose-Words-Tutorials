@@ -63,10 +63,6 @@ title: Hogyan hozhatunk létre forms2olecontrol-t kódban az Aspose.Words haszn�
 url: /hu/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre forms2olecontrol-t kódból az Aspose.Words segítségével
 
 Ha **forms2olecontrol-t kell kódból létrehoznod**, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Words .NET API használatával. Akár egy olyan sablont automatizálsz, amelyhez ActiveX parancsgomb szükséges, akár egyszerűen csak programozottan szeretnéd gazdagabbá tenni a Word dokumentumot, az alábbi lépések mindent lefednek a vezérlő beszúrásától a megjelenés beállításáig.
@@ -285,8 +281,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozhatunk létre űrlapmezőket és adhatunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Téglalap alakzat létrehozása Wordben az Aspose.Words‑szal – lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

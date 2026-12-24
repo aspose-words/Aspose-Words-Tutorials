@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word Belgesinde Tablo Oluşturma ve Biçimlendirme
 
 Aspose.Words for .NET, Word belge düzenlemeyi basitleştirir ve tablo oluşturma ve biçimlendirme gibi görevleri basitleştirir. Güçlü `DocumentBuilder` sınıf, geliştiriciler kolayca tablolar oluşturabilir, hücre biçimlendirmesini ayarlayabilir ve programatik olarak içerik ekleyebilir. Bu eğitim, bir tablonun nasıl oluşturulacağını, dolgu ve genişlik gibi hücre özelliklerinin nasıl ayarlanacağını ve hücrelere nasıl metin ekleneceğini adım adım gösterir. İster raporları otomatikleştirin ister belgeler oluşturun, bu kılavuz Aspose.Words'ün Word tablo biçimlendirmesi için tam potansiyelini ortaya çıkarmanıza yardımcı olur. Bugün Word otomasyon projelerinize dalın ve onları geliştirin!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Projenizde Aspose.Words for .NET'i kurmak ve kullanmak için şu adımları izleyin:  
 
@@ -57,12 +45,3 @@ Projenizde Aspose.Words for .NET'i kurmak ve kullanmak için şu adımları izle
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

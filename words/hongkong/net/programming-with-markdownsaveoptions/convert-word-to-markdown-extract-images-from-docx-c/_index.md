@@ -21,10 +21,6 @@ title: 將 Word 轉換為 Markdown 並從 DOCX 中提取圖片 (C#)
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 轉換為 Markdown 並從 DOCX 中提取圖片 (C#)
 
 是否曾經需要 **將 Word 轉換為 Markdown**，卻被神祕消失的圖片卡住？你並不是唯一遇到這個問題的人。在許多實務專案——例如靜態網站產生器、文件化流程或無頭 CMS——你往往同時需要 Markdown 文字 **以及** 原始圖片，且這些圖片要整齊地放在 *assets* 資料夾中。  
@@ -213,8 +209,3 @@ Console.WriteLine($"📁 Extracted images are in: {Path.Combine(outputDir, "asse
 - **使用具意義的檔名** – 若需要可讀性高的圖片名稱，可從 `args.ResourceFileName` 取得原始 `AltText`（若有），並納入檔名。  
 - **版本控制** – 只將 markdown 放入 repo，assets 資料夾可在 CI 流程中自動產生，減少儲存庫體積。  
 - **效能優化** – 處理大型文件時，可將 `markdownOptions.SaveFormat = SaveFormat.Markdown;`，先寫入 `MemoryStream` 再輸出，以降低記憶體佔用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

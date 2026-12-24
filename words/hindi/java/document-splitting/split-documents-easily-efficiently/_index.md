@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों को आसानी से और कुशलता से विभाजित करें
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि Aspose.Words for Java का उपयोग करके दस्तावेज़ों को आसानी से और कुशलता से कैसे विभाजित किया जाए। Aspose.Words for Java एक शक्तिशाली वर्ड प्रोसेसिंग और दस्तावेज़ प्रोसेसिंग लाइब्रेरी है जो डेवलपर्स को प्रोग्रामेटिक रूप से Word दस्तावेज़ों के साथ काम करने की अनुमति देती है, दस्तावेज़ों को सहजता से हेरफेर और प्रबंधित करने के लिए कई प्रकार की सुविधाएँ प्रदान करती है।
 
@@ -140,15 +133,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 ### क्या Aspose.Words for Java एंटरप्राइज़-स्तरीय दस्तावेज़ प्रसंस्करण के लिए उपयुक्त है?
 
 बिल्कुल! Aspose.Words for Java का उपयोग इसकी मजबूती और व्यापक फीचर सेट के कारण विभिन्न दस्तावेज़ प्रसंस्करण कार्यों के लिए एंटरप्राइज़-स्तरीय अनुप्रयोगों में व्यापक रूप से किया जाता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

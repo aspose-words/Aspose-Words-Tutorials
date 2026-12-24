@@ -22,10 +22,6 @@ title: 如何使用 Aspose.Words AI 检查语法并摘要 Word 文档
 url: /zh/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words AI 检查语法并摘要 Word 文档
 
 有没有想过 **如何检查语法** 而不把 Word 文档发送到第三方服务？也许你还需要快速提取报告的摘要——这听起来像是开发者的经典难题，对吧？在本教程中我们将一次性解决这两个问题：使用 Aspose.Words AI **检查语法**，然后 **摘要 word document** 内容，全部在一个简单的 C# 控制台应用中完成。
@@ -250,8 +246,3 @@ The report outlines Q1 sales performance, highlighting a 12% increase in revenue
 准备好下一步了吗？尝试将本地端点替换为云端模型，实验自定义提示以获得更详细的摘要，或将语法检查链入自动纠错流程。结合 Aspose.Words 与现代 AI，可能性无限。
 
 祝编码愉快，别忘了在评论区分享你的成果！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

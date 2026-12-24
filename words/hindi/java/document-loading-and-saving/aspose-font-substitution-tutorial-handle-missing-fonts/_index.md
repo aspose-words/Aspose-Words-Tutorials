@@ -24,10 +24,6 @@ title: Aspose फ़ॉन्ट प्रतिस्थापन ट्यू�
 url: /hi/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose फ़ॉन्ट प्रतिस्थापन ट्यूटोरियल – गायब फ़ॉन्ट्स को संभालें
 
 क्या आपको कभी **aspose font substitution tutorial** की ज़रूरत पड़ी है क्योंकि आप जो DOCX लोड करते हैं वह अचानक गलत दिखता है? आप अकेले नहीं हैं—गायब फ़ॉन्ट्स बग्स का एक चतुर स्रोत हैं जो एक पूरी तरह से फॉर्मेटेड रिपोर्ट को गड़बड़ बना सकते हैं। अच्छी खबर यह है कि Aspose.Words आपको एक साफ़ तरीका देता है **गायब फ़ॉन्ट्स को संभालने** का, इससे पहले कि वे आपके लेआउट को बिगाड़ें।
@@ -165,8 +161,3 @@ A: डिफ़ॉल्ट इम्प्लीमेंटेशन सिं
 - बैच में कई दस्तावेज़ों के लिए सांख्यिकी एकत्र करने हेतु कॉलबैक को विस्तारित करना।
 
 इसे आज़माएँ, फ़ॉलबैक फ़ॉन्ट्स को ट्यून करें, और अपने दस्तावेज़ों को सुंदर रखें भले ही मूल टाइपफ़ेस गायब हो जाएँ। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

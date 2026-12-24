@@ -35,10 +35,6 @@ title: วิธีเพิ่มเส้นนำให้กับแผน�
 url: /th/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม leader lines ให้กับ pie chart ใน Java ด้วย Chart API
 
 หากคุณต้องการ **เพิ่ม leader lines ให้กับ pie chart** ใน Java คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธีแทรก pie chart, ระเบิดส่วนหนึ่งของกราฟเพื่อเน้น, เปลี่ยนสีของส่วนนั้น, และในที่สุดเปิดใช้งาน leader lines ที่เชื่อมป้ายกำกับกับส่วนที่ระเบิดออก
@@ -209,8 +205,3 @@ public class AddLeaderLinesDemo {
 - [วิธีสร้าง column chart ด้วย Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [เพิ่มค่า Date Time ให้กับ Axis ของ Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [แทรก Column Chart ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

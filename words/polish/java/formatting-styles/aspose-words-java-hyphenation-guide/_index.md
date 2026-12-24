@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dzielenia wyrazów za pomocą Aspose.Words dla języka Java
 
 ## Wstęp
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Aby zoptymalizować wydajność podczas korzystania z funkcji dzielenia wyrazów Aspose.Words:
 - **Pliki słownika pamięci podręcznej**: Przechowuj pliki słownika w pamięci, jeśli są często używane.
 - **Zarządzanie strumieniem**:Skutecznie zarządzaj strumieniami, aby uniknąć niepotrzebnego wykorzystania zasobów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

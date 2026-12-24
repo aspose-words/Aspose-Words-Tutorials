@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz zakładkę do tekstu w dokumencie Word
 
 ## Wstęp
@@ -130,14 +124,3 @@ Tak, możesz dodać tekst w dowolnym miejscu, przechodząc do żądanego węzła
 
 ### Co zrobić, jeśli chcę dodać tekst z zakładki do nowej sekcji?
 Możesz utworzyć nową sekcję w dokumencie docelowym i dodać tam tekst.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

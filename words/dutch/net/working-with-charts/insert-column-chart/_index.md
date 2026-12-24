@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolomdiagram invoegen in Word met Aspose.Words
 
 Aspose.Words voor .NET maakt het ongelooflijk eenvoudig om Word-documenten programmatisch te maken en te bewerken. Dit voorbeeld laat zien hoe u met slechts een paar regels code een kolomdiagram in een Word-document invoegt. Met de krachtige API kunt u grafieken toevoegen, categorieën en waarden definiëren en het document opslaan in de gewenste indeling. Volg deze handleiding om te zien hoe eenvoudig het is om professionele grafieken rechtstreeks vanuit uw .NET-applicaties te genereren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 1. Download Aspose.Words voor .NET  
@@ -47,12 +35,3 @@ Aspose.Words voor .NET maakt het ongelooflijk eenvoudig om Word-documenten progr
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

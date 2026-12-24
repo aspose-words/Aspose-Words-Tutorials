@@ -53,10 +53,6 @@ title: Groepvormen in Word met Java – Complete stapsgewijze handleiding
 url: /nl/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepvormen in Word met Java – Complete stapsgewijze gids
 
 Als je **vormen in Word** moet groeperen met Java, biedt deze gids alles wat je nodig hebt. Of je nu een rapportgenerator of een dynamische sjabloonengine bouwt, het groeperen van vormen zorgt ervoor dat je documenten er professioneel uitzien en gerelateerde grafieken bij elkaar houdt.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Documentvormen gebruiken in Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vormen renderen in Aspose.Words voor Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

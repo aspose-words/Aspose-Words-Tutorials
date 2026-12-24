@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trovare e sostituire il testo in Aspose.Words per Java
-
 
 ## Introduzione alla ricerca e sostituzione del testo in Aspose.Words per Java
 
@@ -364,14 +357,3 @@ Sì, puoi sostituire il testo nelle intestazioni e nei piè di pagina del tuo do
 ### A cosa serve l'opzione UseLegacyOrder?
 
 IL `UseLegacyOrder` opzione in `FindReplaceOptions` Consente di utilizzare l'ordinamento legacy durante l'esecuzione di operazioni di ricerca e sostituzione. Questo può essere utile in alcuni scenari in cui è richiesto il comportamento dell'ordinamento legacy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

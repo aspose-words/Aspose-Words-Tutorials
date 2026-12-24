@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文本输入表单字段导出为文本
 
 ## 介绍
@@ -137,15 +131,3 @@ doc.Save(dataDir + "ExportedDocument.html", saveOptions);
 ### Aspose.Words 与 .NET Core 兼容吗？
 
 是的，Aspose.Words 与 .NET Core、.NET Framework 和其他 .NET 平台兼容。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

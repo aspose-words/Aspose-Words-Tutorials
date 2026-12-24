@@ -24,10 +24,6 @@ title: DOCX als TXT speichern und Word‑Gleichungen nach LaTeX exportieren
 url: /de/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern und Word‑Gleichungen nach LaTeX exportieren
 
 Haben Sie schon einmal **docx als txt speichern** müssen, dabei aber die lästigen Word‑Gleichungen erhalten wollen? Sie sind nicht allein. In vielen Automatisierungspipelines wird ein reiner Text‑Dump für nachgelagerte Verarbeitung benötigt, doch die Gleichungen müssen erhalten bleiben – idealerweise als LaTeX, damit sie später gerendert werden können.
@@ -185,8 +181,3 @@ Grundlagen verstanden? Als Nächstes könnten Sie:
 * Stapelkonvertierungen über einen Ordner von Dokumenten automatisieren.  
 
 Probieren Sie die optionalen Einstellungen aus, und hinterlassen Sie einen Kommentar, falls Sie auf Probleme stoßen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

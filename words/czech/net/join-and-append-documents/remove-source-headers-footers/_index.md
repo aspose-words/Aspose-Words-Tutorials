@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat záhlaví a zápatí zdroje
 
 ## Zavedení
@@ -107,15 +101,3 @@ Ano, Aspose.Words pro .NET umožňuje odstranit záhlaví a zápatí a zároveň
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words pro .NET?
 Navštivte [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) pro podrobné reference a příklady API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

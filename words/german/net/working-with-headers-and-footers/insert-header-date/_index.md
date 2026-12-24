@@ -65,23 +65,11 @@ og_description: Schritt‑für‑Schritt‑Anleitung, um ein Live‑Datumsfeld i
 og_image_alt: Screenshot, der zeigt, wie man mit Aspose.Words für .NET ein dynamisches DATE‑Feld in die Kopfzeile eines Word‑Dokuments einfügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamisches Datum in die Kopfzeile eines Word‑Dokuments einfügen mit Aspose.Words für .NET
 Dieses Tutorial zeigt, wie man die Klassen Document und DocumentBuilder in Aspose.Words für .NET verwendet, um ein dynamisches DATE‑Feld in die primäre Kopfzeile eines Word‑Dokuments einzufügen. Das hinzugefügte Feld wird bei jedem Öffnen des Dokuments automatisch auf das aktuelle Datum aktualisiert, sodass Ihre Kopfzeile stets das neueste Datum anzeigt. Folgen Sie dem Schritt‑für‑Schritt‑Code, um das Feld hinzuzufügen und die aktualisierte Datei zu speichern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Ersetzen Sie `HeaderFooterType.HeaderPrimary` durch `HeaderFooterType.HeaderF
 
 **Q: Wird das DATE‑Feld automatisch aktualisiert, wenn das Dokument später geöffnet wird?**  
 A: Das Feld wird nur mit dem Switch `\\@` eingefügt, der Word anweist, bei jeder Aktualisierung des Feldes (z. B. beim Öffnen der Datei oder beim Drücken von Strg+Alt+F9) das aktuelle Datum anzuzeigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

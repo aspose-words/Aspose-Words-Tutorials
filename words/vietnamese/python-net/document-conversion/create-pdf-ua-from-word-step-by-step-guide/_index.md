@@ -24,10 +24,6 @@ title: Tạo PDF UA từ Word – Hướng dẫn từng bước
 url: /vi/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF UA từ Word – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo PDF UA** từ một tệp Word nhưng không chắc cuộc gọi API nào thực sự đảm bảo khả năng truy cập? Bạn không phải là người duy nhất. Nhiều nhà phát triển nhìn chằm chằm vào một DOCX, nhấp “Save As PDF”, và tự hỏi tại sao tệp kết quả vẫn không đạt kiểm tra WCAG.  
@@ -228,8 +224,3 @@ Bạn có thể tự do thử nghiệm các biến thể này; mẫu cốt lõi 
 ### TL;DR
 
 Chúng tôi đã chỉ cho bạn cách **create PDF UA** từ một tài liệu Word bằng Aspose.Words cho Python. Script tải `input.docx`, đặt `PdfSaveOptions` thành `PDF_UA_1`, và ghi `output.pdf`. Với một vài bước kiểm tra tùy chọn, bạn có thể yên tâm rằng tệp kết quả thực sự có khả năng truy cập. Bây giờ bạn có thể **convert word to pdf**, **export docx as pdf**, **generate accessible pdf**, và **save document as pdf**—tất cả trong một cơ sở mã ngắn gọn. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

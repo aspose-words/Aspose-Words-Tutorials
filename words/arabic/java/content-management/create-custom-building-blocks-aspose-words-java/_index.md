@@ -11,12 +11,6 @@ url: /ar/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كتل بناء مخصصة في Microsoft Word باستخدام Aspose.Words للـ Java
 
 ## المقدمة
@@ -245,11 +239,3 @@ public class ManageBuildingBlocks {
 **آخر تحديث:** 2025-12-10  
 **تم الاختبار مع:** Aspose.Words للـ Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

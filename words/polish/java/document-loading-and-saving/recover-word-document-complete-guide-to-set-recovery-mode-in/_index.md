@@ -23,10 +23,6 @@ title: Odzyskiwanie dokumentu Word – Kompletny przewodnik po ustawianiu trybu 
 url: /pl/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie dokumentu Word – Kompletny przewodnik po ustawianiu trybu odzyskiwania w Javie
 
 Czy kiedykolwiek patrzyłeś na **uszkodzony .docx** i zastanawiałeś się, czy da się jeszcze uratować jego zawartość? To powszechny koszmar każdego, kto programowo pracuje z dokumentami Word. Dobra wiadomość? Możesz **odzyskać dokument Word**, po prostu konfigurując odpowiedni tryb odzyskiwania. W tym samouczku pokażemy, jak **ustawić tryb odzyskiwania** przy użyciu Aspose.Words for Java, przechwycić wszelkie ostrzeżenia i uzyskać użyteczny dokument.
@@ -257,8 +253,3 @@ Pokazaliśmy, jak **odzyskać dokument Word** w Javie, prawidłowo **ustawiając
 Gotowy na kolejny krok? Spróbuj połączyć tę technikę z procesorem wsadowym, który skanuje folder z plikami DOCX, zapisuje wszystkie ostrzeżenia do CSV i przenosi nieodwracalne pliki do katalogu kwarantanny. Albo zgłęb funkcje Aspose.Words — takie jak wyodrębnianie tekstu, konwersja do PDF czy programowe naprawianie typowych problemów, np. brakujących stylów.
 
 Jeśli masz pytania, zostaw komentarz poniżej lub zajrzyj do dokumentacji Aspose.Words Java, aby dowiedzieć się więcej o `RecoveryMode` i `WarningInfo`. Szczęśliwego kodowania i niech Twoje dokumenty zawsze będą odzyskiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

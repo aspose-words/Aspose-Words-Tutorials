@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Joindre un document
-
 
 ## Introduction
 
@@ -108,14 +101,3 @@ Vous pouvez obtenir de l'aide en visitant le [Forum d'assistance Aspose](https:/
 ### 5. Puis-je joindre des documents de formats différents ?
 
 Oui, Aspose.Words prend en charge différents formats et vous pouvez ajouter des documents de différents formats, tels que DOCX, DOC, RTF, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

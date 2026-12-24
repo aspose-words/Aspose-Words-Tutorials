@@ -24,10 +24,6 @@ title: Samouczek wymiany czcionek Aspose – Obsługa brakujących czcionek
 url: /pl/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – Obsługa brakujących czcionek
 
 Kiedykolwiek potrzebowałeś **aspose font substitution tutorial**, ponieważ załadowany DOCX wygląda nagle niepoprawnie? Nie jesteś sam — brakujące czcionki to podstępne źródło błędów, które mogą zamienić perfekcyjnie sformatowany raport w nieczytelny bałagan. Dobrą wiadomością jest to, że Aspose.Words zapewnia czysty sposób **obsługi brakujących czcionek** zanim zepsują one układ.
@@ -165,8 +161,3 @@ Od tego momentu możesz eksplorować:
 - Rozszerzenie callbacku w celu zbierania statystyk w partii dokumentów.
 
 Wypróbuj, dostosuj czcionki zastępcze i pozwól swoim dokumentom pozostać pięknymi, nawet gdy oryginalne kroje znikną. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

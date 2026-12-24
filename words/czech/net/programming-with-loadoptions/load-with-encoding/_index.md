@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst s kódováním v dokumentu Word
 
 ## Zavedení
@@ -96,15 +90,3 @@ Rozhodně! Aspose.Words podporuje načítání dokumentů ze streamů. Stačí p
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) za pomoc od komunity a týmu podpory Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

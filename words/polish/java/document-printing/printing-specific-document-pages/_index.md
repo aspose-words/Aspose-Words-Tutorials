@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie określonych stron dokumentu
-
 
 ## Wstęp
 
@@ -107,14 +100,3 @@ Możesz ustawić dodatkowe opcje drukowania, takie jak orientacja strony i rozmi
 ### Czy jest dostępna wersja próbna Aspose.Words dla Java?
 
 Tak, możesz pobrać wersję próbną Aspose.Words for Java ze strony internetowej. Pozwala to na zapoznanie się z funkcjami biblioteki i sprawdzenie, czy spełnia ona Twoje wymagania przed zakupem licencji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

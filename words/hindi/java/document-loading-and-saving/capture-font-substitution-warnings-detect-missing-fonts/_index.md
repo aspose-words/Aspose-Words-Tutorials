@@ -20,10 +20,6 @@ title: फ़ॉन्ट प्रतिस्थापन चेतावन�
 url: /hi/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करें – लापता फ़ॉन्ट्स का पता लगाएँ
 
 क्या आपको कभी Word फ़ाइल खोलते समय **फ़ॉन्ट प्रतिस्थापन चेतावनियों** को कैप्चर करने की ज़रूरत पड़ी है, केवल यह पता चलने पर कि एक महत्वपूर्ण टाइपफ़ेस गायब है? आप अकेले नहीं हैं। कई एंटरप्राइज़ वर्कफ़्लो में एक लापता फ़ॉन्ट एक पूरी तरह से फ़ॉर्मेटेड रिपोर्ट को गड़बड़ mess में बदल सकता है, और एकमात्र संकेत जो आपको मिलता है वह एक चुप्पी चेतावनी है जिसे अधिकांश डेवलपर्स कभी नहीं देखते।
@@ -168,8 +164,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **दस्तावेज़ों के पूरे फ़ोल्डर को स्कैन करना** लापता फ़ॉन्ट्स के लिए और एक सारांश रिपोर्ट बनाना।
 
 अभी के लिए बस इतना ही—हैप्पी कोडिंग, और आपकी दस्तावेज़ हमेशा सही टाइपफ़ेस के साथ रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorkeursbreedte-instellingen
 
 ## Invoering
@@ -137,14 +131,3 @@ Ja, u kunt verschillende stijlen en opmaak toepassen op cellen, ongeacht hun bre
 
 ### Wat gebeurt er als de totale breedte van de tabel kleiner is dan de som van alle celbreedtes?
 De tabel past de breedte van de cellen automatisch aan zodat deze binnen de beschikbare ruimte passen. Hierdoor kunnen sommige cellen kleiner worden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

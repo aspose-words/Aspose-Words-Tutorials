@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word में कॉलम चार्ट डालें
 
 Aspose.Words for .NET, Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बनाना और उनमें हेरफेर करना अविश्वसनीय रूप से आसान बनाता है। यह उदाहरण दर्शाता है कि कोड की कुछ पंक्तियों के साथ Word दस्तावेज़ में कॉलम चार्ट कैसे डालें। शक्तिशाली API का उपयोग करके, आप चार्ट जोड़ सकते हैं, श्रेणियाँ और मान परिभाषित कर सकते हैं, और दस्तावेज़ को अपने इच्छित प्रारूप में सहेज सकते हैं। यह देखने के लिए इस गाइड का पालन करें कि अपने .NET अनुप्रयोगों से सीधे पेशेवर चार्ट बनाना कितना सरल है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 1. .NET के लिए Aspose.Words डाउनलोड करें  
@@ -47,12 +35,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe de opmaak van voetnoten te wijzigen in een Word‑document met Java
 url: /nl/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de opmaak van voetnoten te wijzigen in een Word‑document met Java
 
 Als je de **voetnootopmaak** in een Word‑document moet **wijzigen**, leidt deze tutorial je stap voor stap door het proces met behulp van Aspose.Words for Java. Of je nu een publicatie‑pipeline bouwt of gewoon de **hoe voetnoten te bewerken** uiterlijk programmatisch moet aanpassen, de onderstaande oplossing behandelt alles van het laden van het bestand tot het opslaan van de bijgewerkte versie.
@@ -199,8 +195,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Woorden verwerken met voetnoot en eindnoot](/words/english/net/working-with-footnote-and-endnote/)
 - [Voetnoot‑ en eindnoot‑positie instellen](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Hoe Aspose.Words versie‑info weer te geven in Java: Een uitgebreide gids](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

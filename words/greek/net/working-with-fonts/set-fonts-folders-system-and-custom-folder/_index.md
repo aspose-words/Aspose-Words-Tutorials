@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός συστήματος φακέλων γραμματοσειρών και προσαρμοσμένου φακέλου
 
 ## Εισαγωγή
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersSystemAndCustomFolder.pdf");
 ### Πώς μπορώ να χειριστώ τις ειδοποιήσεις αντικατάστασης γραμματοσειράς;
 
 Μπορείτε να διαχειριστείτε τις ειδοποιήσεις αντικατάστασης γραμματοσειράς χρησιμοποιώντας το `FontSettings` τάξης `FontSubstitutionWarning` συμβάν.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

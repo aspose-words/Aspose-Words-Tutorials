@@ -82,23 +82,11 @@ og_description: Αντικαταστήστε τα προεπιλεγμένα δ�
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει ένα έγγραφο Word με προσαρμοσμένο γράφημα στήλης που δημιουργήθηκε χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή προσαρμοσμένου γραφήματος στήλης σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός εγγράφου Word, την εισαγωγή ενός γραφήματος στήλης, τη διαγραφή των προεπιλεγμένων δεδομένων του και την πλήρωση του γραφήματος με προσαρμοσμένες τιμές από έναν δισδιάστατο πίνακα—αντιστοιχίζοντας κάθε γραμμή σε μια σειρά και κάθε στήλη σε μια κατηγορία. Θα δείτε επίσης πώς να προσθέσετε έναν τίτλο γραφήματος πριν αποθηκεύσετε το αρχείο. Ακολουθήστε τα βήματα για να δημιουργήσετε ένα πλήρως προσαρμοσμένο γράφημα απευθείας στο αρχείο Word σας.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: Ρυθμίστε τις ιδιότητες `Width` και `Height` του `Sh
 
 **Q: Υπάρχει γρήγορος τρόπος να εμφανίσετε ετικέτες δεδομένων σε κάθε στήλη του γραφήματος;**  
 A: Ορίστε `chartObj.Series[i].HasDataLabel = true;` για κάθε σειρά μετά την προσθήκη της, ή κάντε βρόχο μέσω του `chartObj.Series` και ενεργοποιήστε το `HasDataLabel` για να εμφανίσετε τις τιμές στο γράφημα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

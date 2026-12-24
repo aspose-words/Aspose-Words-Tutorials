@@ -37,10 +37,6 @@ title: Alterar espaçamento de notas de rodapé em DOCX – Guia completo
 url: /pt/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar espaçamento de notas de rodapé em DOCX – Guia Completo
 
 Já precisou **alterar o espaçamento de notas de rodapé** em um documento Word, mas não sabia por onde começar? Você não está sozinho. Seja refinando uma tese ou ajustando um contrato, acertar o separador de notas de rodapé pode fazer uma grande diferença.  
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Alterar espaçamento e recuos de parágrafo asiático em documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Alterar espaçamento e recuos de parágrafo asiático](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Alterar espaçamento e recuos de parágrafo asiático](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

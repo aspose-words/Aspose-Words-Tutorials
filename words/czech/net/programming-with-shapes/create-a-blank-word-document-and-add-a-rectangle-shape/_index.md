@@ -53,10 +53,6 @@ title: Vytvořte prázdný dokument Word a přidejte obdélníkový tvar
 url: /cs/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a přidejte obdélníkový tvar
 
 Pokud potřebujete vytvořit **prázdný dokument Word**, který také obsahuje tvar, který nechcete zobrazit v rozvržení, tento návod vám přesně ukáže, jak to provést pomocí Aspose.Words pro .NET. Uvidíte kompletní, spustitelný příklad, který vytvoří nový dokument, přidá obdélníkový tvar, tento tvar skryje a soubor uloží – bez nutnosti dalšího nástroje.
@@ -228,9 +224,3 @@ Skrytý tvar přidává stejný XML payload jako viditelný, takže nárůst vel
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy implementace ve vlastních projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

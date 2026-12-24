@@ -25,10 +25,6 @@ title: Simpan docx sebagai markdown – Ekspor Matematika Word ke LaTeX dengan A
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai markdown – Export Word Math to LaTeX with Aspose.Words
 
 Pernah membutuhkan untuk **save docx as markdown** tetapi terhambat bagaimana menjaga persamaan Office Math tetap tajam? Anda bukan satu-satunya. Kebanyakan pengembang menemui kendala ketika konversi default mengubah persamaan menjadi gambar buram, memaksa penulisan ulang manual dalam LaTeX.  
@@ -199,8 +195,3 @@ Apa selanjutnya? Cobalah memasukkan `.md` yang dihasilkan ke generator situs sta
 Memiliki variasi dalam alur kerja, seperti mengambil file Word dari Azure Blob storage atau mengalirkannya dari API? Pola yang sama berlaku; cukup ganti konstruktor `Document` berbasis file‑system dengan yang berbasis stream.
 
 Silakan bereksperimen, dan beri tahu kami di komentar bagaimana pendekatan ini menyelesaikan masalah konversi Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

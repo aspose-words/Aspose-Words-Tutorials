@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava ovládacích prvků obsahu
 
 ## Zavedení
@@ -148,7 +142,6 @@ Použijte `GetChildNodes` metoda s příslušnými parametry pro přístup k vno
 
 Ujistěte se, že SDT není skrytý nebo chráněný. Zkontrolujte nastavení dokumentu a ujistěte se, že váš kód správně cílí na typ SDT.
 
-
 ### Příklad zdrojového kódu pro úpravu ovládacích prvků obsahu pomocí Aspose.Words pro .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 To je vše! Úspěšně jste upravili různé typy ovládacích prvků obsahu v dokumentu Word pomocí Aspose.Words pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με OleObjects και ActiveX
-
 
 Τα σεμινάρια Aspose.Words για .NET σχετικά με την Επεξεργασία Κειμένου με αντικείμενα OLE και ActiveX σας καθοδηγούν στις διάφορες λειτουργίες και τεχνικές για τον αποτελεσματικό χειρισμό αντικειμένων OLE και ActiveX στα έγγραφά σας στο Word. Σε αυτά τα σεμινάρια, θα μάθετε πώς να εισάγετε, να ελέγχετε, να ενημερώνετε και να διαγράφετε αντικείμενα OLE και ActiveX, όπως γραφήματα, υπολογιστικά φύλλα και στοιχεία ελέγχου ActiveX, στα έγγραφά σας στο Word. Θα μάθετε επίσης πώς να προσαρμόζετε την εμφάνιση και τη συμπεριφορά αυτών των αντικειμένων, καθώς και πώς να χειρίζεστε σφάλματα και εξαιρέσεις που σχετίζονται με αντικείμενα OLE και ActiveX.
 
@@ -37,13 +30,3 @@
 | [Πώς να εισαγάγετε έλεγχο Forms2Ole στο Word χρησιμοποιώντας C# και Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Μάθετε πώς να ενσωματώσετε τον έλεγχο Forms2Ole σε έγγραφα Word με C# και Aspose.Words. |
 | [Πώς να εισαγάγετε κουμπί ActiveX σε έγγραφο Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Μάθετε πώς να προσθέσετε κουμπί ActiveX σε έγγραφα Word χρησιμοποιώντας C# και Aspose.Words. |
 | [Δημιουργία κενού εγγράφου, προσθήκη ελέγχου ActiveX με περίληψη AI](./create-blank-document-add-activex-control-with-ai-summary/) |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

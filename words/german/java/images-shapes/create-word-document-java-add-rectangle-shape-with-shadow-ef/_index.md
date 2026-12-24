@@ -23,10 +23,6 @@ title: Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzu
 url: /de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create word document java – Rechteckform mit Schatteneffekt hinzufügen
 
 Haben Sie schon einmal **create word document java** benötigt und wollten es etwas professioneller aussehen lassen? Vielleicht bauen Sie einen Berichtsgenerator und eine schlichte Seite reicht nicht aus. Die gute Nachricht? Mit Aspose.Words für Java können Sie eine Rechteckform in ein Dokument einfügen, ihm eine Farbtönung geben und sogar einen dezenten Schatten hinzufügen – alles in wenigen Zeilen.
@@ -204,8 +200,3 @@ Sie haben nun ein solides End‑to‑End‑Rezept für **create word document ja
 Was kommt als Nächstes? Versuchen Sie, mehrere Formen zu schichten, experimentieren Sie mit `ShadowStyle.ETCHED` für ein anderes visuelles Gefühl oder kombinieren Sie dies mit Tabellengenerierung, um vollwertige Berichte zu erstellen. Die Möglichkeiten sind nur durch Ihre Vorstellungskraft (und eventuell die Aspose‑Lizenzstufe) begrenzt.
 
 Wenn Sie auf Probleme gestoßen sind oder Ideen für weitere Verbesserungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und beim Aufpeppen Ihrer Word‑Dokumente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

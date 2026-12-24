@@ -23,10 +23,6 @@ title: Python ile bozuk Word belgesini kurtarın – Tam Kılavuz
 url: /tr/python/document-operations/recover-corrupted-word-document-using-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word belgesini Python ile kurtarın – Tam Kılavuz
 
 Hiç **bozuk bir Word belgesini kurtarmaya** çalışıp bir duvara çarptınız mı? Dosyayı açarsınız, bir hata alırsınız ve çalışmanızın bir kısmının kurtarılıp kurtarılamayacağını merak edersiniz. Benim deneyimime göre hayal kırıklığı gerçek—ancak saçınızı çekmeden kırık docx dosyalarını düzeltmenin güvenilir bir yolu var.  
@@ -224,8 +220,3 @@ Sonraki adımda, metni çıkarmayı (`document.get_text()`) veya onarılan dosya
 Deneyin, hata işleme kısmını iş akışınıza göre ayarlayın ve nasıl çalıştığını bize bildirin. Hâlâ açılmayan inatçı bir dosyayla karşılaşırsanız, Aspose forumlarına başvurmayı düşünün—şaşırtıcı derecede yardımcıdırlar.
 
 *Kodlamaktan keyif alın, ve dosyalarınız bozulmasın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

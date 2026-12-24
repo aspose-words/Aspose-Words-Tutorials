@@ -68,10 +68,6 @@ title: Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)
 url: /id/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)
 
 Pernahkah Anda perlu **memulihkan DOCX yang rusak** yang tidak dapat dibuka di Word? Anda tidak sendirian—dokumen yang rusak muncul lebih sering daripada yang kita inginkan, terutama ketika berurusan dengan pipeline otomatis atau unggahan pengguna. Pada tutorial ini kami akan menunjukkan cara menyelamatkan DOCX yang rusak, lalu **mengonversi DOCX ke PDF**, **menambahkan bayangan pada shape**, **menyimpan DOCX sebagai Markdown**, dan akhirnya **mengekspor persamaan ke LaTeX**—semua dengan satu skrip Python yang rapi.
@@ -305,8 +301,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

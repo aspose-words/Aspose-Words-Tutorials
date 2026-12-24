@@ -22,10 +22,6 @@ title: docx als txt speichern – Vollständiger C#‑Leitfaden mit Mathe‑Expo
 url: /de/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern – Vollständiger C#‑Leitfaden mit Mathe‑Export
 
 Haben Sie schon einmal **docx als txt speichern** müssen, waren sich aber nicht sicher, wie Sie Ihre Gleichungen intakt halten? Sie sind nicht allein. Viele Entwickler stoßen auf das Problem, dass die reine Textausgabe entweder die Mathematik entfernt oder Sonderzeichen verunstaltet.  
@@ -202,8 +198,3 @@ Sie wissen jetzt genau, wie Sie **docx als txt speichern** und dabei Gleichungen
 Probieren Sie den Code aus, experimentieren Sie mit den drei Exportmodi und gehen Sie dann zu verwandten Aufgaben über, wie **save word as text** für Bulk‑Konvertierungs‑Pipelines oder das Einspeisen der Ausgabe in einen Suchindex.  
 
 Falls Sie auf Probleme stoßen – etwa ein fehlendes NuGet‑Paket oder ein unerwartetes Unicode‑Zeichen – hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

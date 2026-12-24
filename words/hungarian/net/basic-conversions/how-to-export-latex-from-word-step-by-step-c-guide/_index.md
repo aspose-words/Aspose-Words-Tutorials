@@ -25,10 +25,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – Lépésről lépésre C# út
 url: /hu/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word‑ből – Teljes C# útmutató
 
 Valaha is elgondolkodtál **hogyan exportáljunk LaTeX-et Word‑ből** anélkül, hogy kézzel másolnád minden egyenletet? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy `.docx` fájlba ágyazott egyenletek alapul szolgáló LaTeX‑kódjára van szüksége. A jó hír? Néhány C# sorral és az Aspose.Words könyvtárral Word‑ot TXT‑be konvertálhatsz, és automatikusan kinyerheted a LaTeX‑et.
@@ -217,8 +213,3 @@ A: A `TxtSaveOptions` kifejezetten egyszerű szöveget ad vissza. Ha gazdagabb k
 Készen állsz a következő kihívásra? Próbáld meg egy egész kutatási papírok mappáját konvertálni, vagy bővítsd a kódot úgy, hogy teljes LaTeX‑jelentést generáljon, amely tartalmazza a szöveget és az egyenleteket is. A határ a csillagos ég, és most már van egy megbízható eszközöd a szerszámosládában.
 
 Boldog kódolást, és legyenek hibamentesek a LaTeX exportjaid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gépelt hozzáférés
 
 ## Bevezetés
@@ -118,14 +112,3 @@ Abszolút! A Typed Access hatékonyan kezeli a különféle méretű dokumentumo
 
 ### Hol találok részletesebb dokumentációt?
 A részletes dokumentációhoz hozzáférhet [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

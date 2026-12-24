@@ -58,10 +58,6 @@ title: 使用 Aspose.Words 将 DOCX 保存为 PDF – 完整的分步指南
 url: /zh/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 DOCX 保存为 PDF – 完整分步指南
 
 是否曾想过如何 **将 DOCX 保存为 PDF** 而不丢失浮动形状的布局？你并非唯一——开发者在仅调用通用转换器时经常会遇到图形错位的问题。好消息是 Aspose.Words 为你提供细粒度的控制，使你的 PDF 与原始 Word 文件完全一致。
@@ -226,7 +222,6 @@ A: `docx2pdf` 依赖于 Windows 上已安装的 Microsoft Word，而 Aspose.Word
 
 ![显示 DOCX 到 PDF 转换并处理形状的示意图](image.png "保存 docx 为 pdf 示意图")
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -234,8 +229,3 @@ A: `docx2pdf` 依赖于 Windows 上已安装的 Microsoft Word，而 Aspose.Word
 - [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
 - [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

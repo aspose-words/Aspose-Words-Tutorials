@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 추가 삭제 댓글 답글
 
 ## 소개
@@ -102,14 +96,3 @@ Word 문서에서 댓글 답글을 프로그래밍 방식으로 관리하면, �
 ### Aspose.Words for .NET은 다른 주석 관련 기능을 지원합니까?
 
 네, Aspose.Words for .NET은 새로운 주석 추가, 주석 속성 설정 등 다양한 주석 관련 기능에 대한 광범위한 지원을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

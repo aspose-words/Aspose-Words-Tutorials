@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik knooppunttype
 
 ## Invoering
@@ -88,14 +82,3 @@ U kunt door de knooppunten in een document itereren en ze tellen op basis van hu
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 
 Meer informatie vindt u in de [documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

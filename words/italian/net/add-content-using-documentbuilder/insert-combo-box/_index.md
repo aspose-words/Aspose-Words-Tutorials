@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un campo modulo a casella combinata a un documento Word con Aspose.Words
 Questo tutorial dimostra come utilizzare DocumentBuilder di Aspose.Words for .NET per creare un nuovo documento Word e inserire un campo modulo a casella combinata popolato con elementi predefiniti. Seguendo il codice passo‑passo, vedrai come configurare le opzioni della casella combinata e poi salvare il documento per l'uso in moduli interattivi.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Sì—sposta il cursore di `DocumentBuilder` nel punto desiderato usando meto
 
 **Q: Quale formato di file viene creato da questo codice e può essere aperto nelle versioni precedenti di Word?**
 A: Il codice salva un file `.docx`, che può essere aperto da Word 2007 e versioni successive, nonché da qualsiasi applicazione che supporta il formato OpenXML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

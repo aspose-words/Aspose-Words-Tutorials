@@ -64,10 +64,6 @@ title: Cara menyimpan Word sebagai Markdown dengan persamaan LaTeX menggunakan A
 url: /id/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Word sebagai Markdown dengan persamaan LaTeX menggunakan Aspose.Words untuk Python
 
 Jika Anda perlu **menyimpan Word sebagai Markdown** sambil mempertahankan persamaan kompleks, panduan ini menunjukkan cara melakukannya secara tepat. Dengan mengonfigurasi `MarkdownSaveOptions` Anda juga dapat **mengekspor persamaan Word ke LaTeX**, memberikan Anda file Markdown yang bersih dan portabel yang menampilkan matematika dengan benar di semua penampil yang mendukung LaTeX.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan Word sebagai Markdown – Panduan Lengkap untuk Mengonversi DOCX ke Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Simpan word sebagai markdown – Ekspor Math ke LaTeX dengan Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [simpan docx sebagai markdown – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書をセクションごとに分割するHTML
 
 ## 導入
@@ -107,14 +101,3 @@ Aspose.Words for .NETは商用製品ですが、以下のサイトから無料�
 ### Word 文書を他のどのような形式に変換できますか?
 
 Aspose.Words for .NET は、PDF、DOCX、TXT など、さまざまな形式をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

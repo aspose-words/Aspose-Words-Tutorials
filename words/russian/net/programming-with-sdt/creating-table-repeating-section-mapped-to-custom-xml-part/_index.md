@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание таблицы, повторяющей раздел, сопоставленный с пользовательской частью XML
 
 ## Введение
@@ -128,14 +122,3 @@ SDT, также известный как элемент управления с
 
 ### Как добавить больше строк в повторяющийся раздел?
 Повторяющийся раздел автоматически реплицирует структуру строк для каждого элемента в сопоставленном пути XML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

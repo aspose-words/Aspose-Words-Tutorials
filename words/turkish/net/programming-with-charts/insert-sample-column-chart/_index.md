@@ -57,23 +57,11 @@ og_description: Aspose.Words for .NET ile birkaç dakika içinde bir Word belges
 og_image_alt: Aspose.Words for .NET kullanılarak eklenmiş örnek bir sütun grafiği içeren Word belgesinin ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgesine Örnek Sütun Grafiği ekleyin
 Bu öğreticide, yeni bir Word belgesi oluşturma ve DocumentBuilder.InsertChart ile varsayılan bir sütun grafiği ekleme adımlarını izlersiniz. Ayrıca gömülü Chart nesnesini nasıl alıp daha fazla manipülasyon yapabileceğinizi göreceksiniz. Son olarak, rehber belgeyi .docx dosyası olarak nasıl kaydedeceğinizi gösterir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: `InsertChart` çağrısında `ChartType.Column` ifadesini `ChartType.Line` gi
 
 **Q: Belgeyi kaydetmeden önce grafiği gömmek için ek bir yöntem çağırmam gerekiyor mu?**  
 A: Hayır—`docBuilder.InsertChart` grafiği otomatik olarak bir `Shape` içine gömer; `wordDoc.Save` çağrısı grafiği belgeyle birlikte yazar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

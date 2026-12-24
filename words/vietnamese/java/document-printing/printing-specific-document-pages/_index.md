@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In các trang tài liệu cụ thể
-
 
 ## Giới thiệu
 
@@ -107,14 +100,3 @@ Bạn có thể thiết lập các tùy chọn in bổ sung, chẳng hạn như 
 ### Có phiên bản dùng thử của Aspose.Words cho Java không?
 
 Có, bạn có thể tải xuống phiên bản dùng thử của Aspose.Words for Java từ trang web. Điều này cho phép bạn khám phá các tính năng của thư viện và xem liệu nó có đáp ứng yêu cầu của bạn trước khi mua giấy phép hay không.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

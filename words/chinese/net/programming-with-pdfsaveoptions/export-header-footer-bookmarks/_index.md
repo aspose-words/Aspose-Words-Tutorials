@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 文档页眉页脚书签导出为 PDF 文档
 
 ## 介绍
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### 我可以将此方法用于其他文档类型（例如 DOCX 或 RTF）吗？
 
 是的，Aspose.Words for .NET 支持各种文档类型，包括 DOCX、RTF 等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

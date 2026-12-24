@@ -22,10 +22,6 @@ title: Word Belgesindeki Sayfaları Nasıl Sayarsınız – Kurtar ve Say
 url: /tr/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Sayfa Sayısını Nasıl Sayabilirsiniz – Recover & Count
 
 Hiç **sayfa sayısını** açılmayan bir Word dosyasında merak ettiniz mi? Belki belge bozulmuş olabilir ya da Microsoft Word’ü başlatmadan toplam sayfayı öğrenmek istiyorsunuz. Yalnız değilsiniz—geliştiriciler raporlama motorları veya taşıma araçları oluştururken sık sık bu sorunla karşılaşıyor.  
@@ -242,8 +238,3 @@ Bu net geri bildirim, sıkı kurtarmayı vurgulamamızın tam nedeni.
 ---
 
 ## Özet
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

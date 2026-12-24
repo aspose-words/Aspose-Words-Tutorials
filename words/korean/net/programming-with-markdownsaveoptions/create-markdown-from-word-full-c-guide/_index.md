@@ -23,10 +23,6 @@ title: Word에서 마크다운 만들기 – 전체 C# 가이드
 url: /ko/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 마크다운 만들기 – 완전한 C# 튜토리얼
 
 Word에서 **마크다운을 만들**어야 할 때가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 .docx 파일의 내용을 정적 사이트 생성기나 문서 저장소로 옮기려 할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose.Words를 사용하면 **docx를 markdown으로 변환**하고, 원본 파일에서 모든 이미지를 추출하며, 해당 리소스가 저장될 위치를 정확히 제어할 수 있습니다—모두 간단한 콜백 하나로 가능합니다.
@@ -244,8 +240,3 @@ namespace WordToMarkdown
 ---
 
 ![Word에서 Markdown으로 변환 프로세스를 보여주는 다이어그램](image.png "Word에서 Markdown 만들기 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

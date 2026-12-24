@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi le proprietà di Active XControl dal file Word
 
 ## Introduzione
@@ -129,14 +123,3 @@ Sì, Aspose.Words per .NET può essere utilizzato con qualsiasi linguaggio .NET,
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

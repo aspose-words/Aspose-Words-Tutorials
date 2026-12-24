@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ डालें और बदलें
 
 ## परिचय
@@ -177,14 +171,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 
 ### क्या मैं सम्मिलित दस्तावेज़ का स्वरूपण रख सकता हूँ?
 हां `NodeImporter` क्लास आपको यह निर्दिष्ट करने की अनुमति देता है कि एक दस्तावेज़ से दूसरे दस्तावेज़ में नोड्स आयात करते समय स्वरूपण कैसे प्रबंधित किया जाए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

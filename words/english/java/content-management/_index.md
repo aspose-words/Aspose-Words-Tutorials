@@ -51,10 +51,6 @@ url: /java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words tutorial: content management for Java
 
 In this **Aspose.Words tutorial** you’ll learn how to **create custom word template** in Java and handle every aspect of content management with Aspose.Words for Java. Whether you need to **modify Word documents**, build **custom Word templates**, or **automate document formatting**, this guide walks you through real‑world scenarios step by step. By the end, you’ll be able to generate PDF bookmarks, update Word bookmarks, and streamline your document workflows with confidence.
@@ -180,11 +176,3 @@ A: A temporary license is fine for evaluation, but a full commercial license is 
 - [Aspose Words Java Pdf Bookmark Outline Levels](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [Create Blank Word Document In Java With Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [extract hyperlinks word java – Master Hyperlink Management with Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

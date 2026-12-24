@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik tabteken per niveau voor lijstinspringing
 
 ## Invoering
@@ -133,14 +127,3 @@ Helaas is de tabgrootte in `TxtSaveOptions` is vast. Om de inspringgrootte aan t
 
 ### Kan ik deze instellingen gebruiken bij het exporteren naar andere formaten, zoals PDF of DOCX?
 De specifieke tabtekeninstellingen zijn van toepassing op tekstbestanden. Voor formaten zoals PDF of DOCX moet u de opmaakopties binnen die formaten aanpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

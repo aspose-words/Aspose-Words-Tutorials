@@ -24,10 +24,6 @@ title: Crea forma rettangolare e come aggiungere l'ombra in C#
 url: /it/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea forma rettangolare e come aggiungere l'ombra in C#
 
 Ti è mai capitato di dover **creare una forma rettangolare** in un documento Word ma non sapevi come darle un'ombra leggera? Non sei l'unico. In molti scenari di reporting o branding un semplice rettangolo con un'ombra soffusa e semi‑trasparente può rendere il layout più curato senza molto sforzo.
@@ -162,8 +158,3 @@ Tutto questo è stato ottenuto con poche righe di codice, dimostrando che modifi
 Sentiti libero di modificare il raggio del blur, il colore o la trasparenza finché l'ombra non appare perfetta per il tuo linguaggio di design. L'API è indulgente e le modifiche sono visibili subito quando riesegui l'app console.
 
 Buona programmazione, e che i tuoi documenti abbiano sempre quel tocco extra di profondità!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

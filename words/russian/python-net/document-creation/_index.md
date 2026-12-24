@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа
-
 
 Создание документов является фундаментальным аспектом обработки текстов и обработки документов. Aspose.Words для Python предлагает комплексные руководства по созданию документов, позволяя разработчикам эффективно создавать профессиональные документы программным путем.
 
@@ -35,13 +28,3 @@
 Создавайте динамические документы Word с помощью Python с Aspose.Words. Автоматизируйте контент, форматирование и многое другое. Эффективно оптимизируйте создание документов.
 ### [Подробное руководство: Создание PDF/UA совместимых документов с Aspose.Words для Python](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 Создавайте PDF/UA совместимые документы с помощью Aspose.Words для Python, обеспечивая доступность и соответствие стандартам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

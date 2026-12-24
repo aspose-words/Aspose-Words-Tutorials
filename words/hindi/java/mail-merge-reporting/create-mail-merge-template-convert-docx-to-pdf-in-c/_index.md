@@ -50,10 +50,6 @@ title: C# में मेल मर्ज टेम्पलेट बनाए
 url: /hi/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mail Merge टेम्पलेट बनाएं और C# में DOCX को PDF में परिवर्तित करें
 
 क्या आपने कभी सोचा है कि **create mail merge template** को बिना घंटों Word मैक्रो के साथ झंझट किए कैसे बनाया जाए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक पुन: उपयोग योग्य mail‑merge टेम्पलेट बनाना, DOCX फ़ाइल को PDF में बदलना, और यहाँ तक कि एक ही बार में पूरे फ़ोल्डर के दस्तावेज़ों को प्रोसेस करना—सभी LowCode लाइब्रेरी का उपयोग करके C# में—का चरण‑दर‑चरण मार्गदर्शन करेंगे।
@@ -223,13 +219,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 सब कुछ एक साथ जोड़ते हुए, यहाँ एक न्यूनतम `Program.cs` है जो टेम्पलेट निर्माण से लेकर बैच PDF जनरेशन तक पूरे वर्कफ़्लो को दर्शाता है:
 
-
-
 ## संबंधित ट्यूटोरियल
 
 - [Accessible PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

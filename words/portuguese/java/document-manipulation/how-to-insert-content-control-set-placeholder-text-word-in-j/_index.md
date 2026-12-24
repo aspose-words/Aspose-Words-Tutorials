@@ -34,10 +34,6 @@ title: Como inserir controle de conteúdo e definir texto de espaço reservado n
 url: /pt/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como inserir controle de conteúdo, definir texto de espaço reservado em Java
 
 Se você precisa **como inserir controle de conteúdo** em um arquivo Word, este tutorial mostra uma solução completa e pronta‑para‑executar. Você aprenderá a adicionar um StructuredDocumentTag editável, atribuir um título significativo e **definir texto de espaço reservado** que aparece quando a tag está vazia.
@@ -186,8 +182,6 @@ O placeholder “Enter text here” aparece em cinza claro. Clicar dentro da cai
 
 ## Recapitulação da solução completa
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -195,8 +189,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as t
 - [Adicionar controle de conteúdo em documento Word com Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Criar documento Word em branco e inserir um controle de texto simples](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Como salvar arquivo DOCX com Java – Guia de Inserção de Controle de Conteúdo](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

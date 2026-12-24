@@ -22,10 +22,6 @@ title: Chuyển đổi docx sang pdf bằng C# – Hướng dẫn chi tiết t�
 url: /vi/net/basic-conversions/convert-docx-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang pdf bằng C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **convert docx to pdf** nhưng không chắc gọi API nào thực hiện được không? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi, “làm sao lưu tài liệu Word thành PDF mà không mất bố cục?”  
@@ -200,8 +196,3 @@ Tóm lại, chúng tôi đã trình bày một phương pháp đơn giản, sẵ
 Hãy thử nghiệm, điều chỉnh các tùy chọn cho phù hợp, và bạn sẽ sớm có một công cụ chuyển đổi PDF đáng tin cậy trong bộ công cụ của mình. Có cách nào bạn đã thử? Để lại bình luận—chia sẻ kiến thức sẽ làm cộng đồng mạnh hơn.
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

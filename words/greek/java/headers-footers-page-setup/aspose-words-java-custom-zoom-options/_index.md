@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Words Java: Ένας πλήρης οδηγός για προσαρμοσμένες επιλογές ζουμ και προβολής
 
 ## Εισαγωγή
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## Σύναψη
 Σε αυτόν τον οδηγό, μάθατε πώς να χρησιμοποιείτε το Aspose.Words για Java για να προσαρμόσετε τους συντελεστές ζουμ, να ορίσετε διαφορετικούς τύπους ζουμ και να διαχειριστείτε οπτικά στοιχεία όπως σχήματα φόντου και όρια σελίδας. Αυτές οι λειτουργίες σάς επιτρέπουν να βελτιώσετε την παρουσίαση των εγγράφων σας μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

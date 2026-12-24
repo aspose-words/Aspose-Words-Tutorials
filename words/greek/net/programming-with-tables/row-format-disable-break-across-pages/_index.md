@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφή γραμμής Απενεργοποίηση διαχωρισμού σε σελίδες
 
 ## Εισαγωγή
@@ -93,14 +87,3 @@ doc.Save(dataDir + "WorkingWithTables.RowFormatDisableBreakAcrossPages.docx");
 
 ### Υπάρχει τρόπος να εφαρμοστεί αυτή η ρύθμιση σε όλους τους πίνακες ενός εγγράφου;  
 Ναι, μπορείτε να κάνετε επανάληψη σε όλους τους πίνακες του εγγράφου και να εφαρμόσετε αυτήν τη ρύθμιση σε κάθε έναν από αυτούς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

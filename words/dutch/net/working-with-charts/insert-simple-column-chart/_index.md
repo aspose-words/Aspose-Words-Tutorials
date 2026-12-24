@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een eenvoudige kolomgrafiek in Word invoegen met Aspose.Words
 
 Met Aspose.Words voor .NET maak je moeiteloos professionele Word-documenten met rijke content. In deze tutorial leer je hoe je programmatisch een eenvoudige kolomgrafiek in een Word-document invoegt. We behandelen elke stap, van het initialiseren van het document tot het aanpassen van grafiekreeksen en het opslaan van het bestand. Of je nu rapporten genereert of gegevens visualiseert, deze handleiding biedt alle details die je nodig hebt om grafieken in te voegen met Aspose.Words voor .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om dit voorbeeld te gebruiken, moet u ervoor zorgen dat Aspose.Words voor .NET is geïnstalleerd. Volg deze stappen:  
 
@@ -49,12 +37,3 @@ Om dit voorbeeld te gebruiken, moet u ervoor zorgen dat Aspose.Words voor .NET i
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

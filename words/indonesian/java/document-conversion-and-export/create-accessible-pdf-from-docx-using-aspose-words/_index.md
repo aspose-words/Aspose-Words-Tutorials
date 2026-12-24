@@ -57,10 +57,6 @@ title: Cara menyimpan Word sebagai PDF dan membuatnya dapat diakses dengan Aspos
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan word sebagai pdf dan membuatnya dapat diakses dengan Aspose
 
 Jika Anda perlu **save word as pdf** sambil memastikan bahwa file yang dihasilkan dapat bekerja dengan pembaca layar, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan mengonversi DOCX ke PDF, menandai bentuk mengambang untuk aksesibilitas, dan menghasilkan PDF yang mematuhi WCAG 2.1 AA. Anda juga akan melihat mengapa flag `setExportFloatingShapesAsInlineTag(true)` adalah pengaturan kunci untuk hasil yang dapat diakses.
@@ -220,8 +216,3 @@ Anda sekarang tahu cara **save word as pdf** sambil memastikan PDF sepenuhnya da
 - [Konversi Word ke PDF dengan Aspose.Words untuk Java Document Conversion API](/words/java/document-converting/)
 - [Konversi DOCX ke PDF di Java dengan Aspose.Words – Menggunakan Document Converting](/words/java/document-converting/using-document-converting/)
 - [Tambahkan Watermark ke Dokumen DOCX dengan Aspose.Words untuk Java – Konversi dan Ekspor](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: How to create word document with placeholders and lists
 url: /java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create word document with placeholders and lists
 
 If you need to **create word document** programmatically, this guide shows you exactly how. We'll walk through **set placeholder text**, **add list items**, and **how to use SDT** (Structured Document Tag) controls with Aspose.Words for .NET.
@@ -221,17 +217,10 @@ Next, you might explore:
 
 Feel free to experiment with different control types, styling options, and integration scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar numeración con espacios en blanco
 
 ## Introducción
@@ -116,16 +110,3 @@ Esta característica específica está diseñada para Aspose.Words para .NET y e
 
 ### ¿Cómo puedo obtener una licencia temporal de Aspose.Words para .NET?
 Puede obtener una licencia temporal en la [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) página.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 更改 DOCX 註腳間距 – 完整指南
 url: /zh-hant/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 DOCX 中的註腳間距 – 完整指南
 
 有沒有曾經需要在 Word 文件中**更改註腳間距**，卻不知從何入手？你並不孤單。無論是潤飾論文還是調整合約，將註腳分隔線調整得恰到好處，都能產生顯著的差異。  
@@ -219,8 +215,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [在 Word 文件中變更亞洲段落間距與縮排](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [變更亞洲段落間距與縮排](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [變更亞洲段落間距與縮排](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

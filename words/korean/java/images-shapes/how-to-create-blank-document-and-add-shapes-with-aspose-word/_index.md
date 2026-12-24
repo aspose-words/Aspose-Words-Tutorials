@@ -36,10 +36,6 @@ title: C#에서 Aspose.Words를 사용하여 빈 문서를 만들고 도형을 �
 url: /ko/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 C#에서 빈 문서를 만들고 도형을 추가하는 방법
 
 빈 **문서**를 **생성**하고 그래픽을 채워야 할 때, 이 가이드는 정확한 절차를 보여줍니다. **사각형 도형 삽입**, 다른 그리기 객체 추가, 그리고 **여러 도형을 그룹화**하여 하나의 단위처럼 동작하도록 하는 방법을 확인할 수 있습니다.
@@ -180,17 +176,10 @@ class Program
 
 더 탐구하고 싶나요? 그룹에 그림 도형을 추가해 보거나, 다양한 채우기 색상을 실험해 보세요. 혹은 각 페이지마다 자체 그룹화된 다이어그램을 포함하는 다중 페이지 보고서를 생성해 보세요. 동일한 원칙을 적용하면 어떤 문서 자동화 프로젝트에도 이 패턴을 확장할 수 있습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

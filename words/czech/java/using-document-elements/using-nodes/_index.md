@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití uzlů v Aspose.Words pro Javu
 
 tomto komplexním tutoriálu se ponoříme do světa práce s uzly v Aspose.Words pro Javu. Uzly jsou základními prvky struktury dokumentu a pochopení toho, jak s nimi manipulovat, je klíčové pro úlohy zpracování dokumentů. Prozkoumáme různé aspekty, včetně získávání nadřazených uzlů, vyčíslování podřízených uzlů a vytváření a přidávání uzlů odstavců.
@@ -129,15 +123,3 @@ Můžete získat dočasnou licenci pro Aspose.Words pro Javu [zde](https://purch
 Pro podporu a diskuzi navštivte [Fórum Aspose.Words pro Javu](https://forum.aspose.com/).
 
 Začněte s Aspose.Words pro Javu hned teď a odemkněte plný potenciál zpracování dokumentů!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

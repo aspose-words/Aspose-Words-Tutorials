@@ -22,10 +22,6 @@ title: C# में आयताकार आकार बनाएं और �
 url: /hi/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में आयत आकार बनाना और शैडो जोड़ना
 
 क्या आपको कभी **आयत आकार बनाना** Word दस्तावेज़ में चाहिए था लेकिन यह नहीं पता था कि उसे सूक्ष्म ड्रॉप‑शैडो कैसे दें? आप अकेले नहीं हैं। कई रिपोर्टिंग या ब्रांडिंग परिदृश्यों में एक साधारण आयत जिसमें हल्की, अर्ध‑पारदर्शी शैडो हो, लेआउट को बहुत अधिक प्रयास के बिना परिष्कृत बना देती है।
@@ -160,8 +156,3 @@ rect.Left = 72; // 1 inch from the left margin
 ब्लर रेडियस, रंग या पारदर्शिता को तब‑तक समायोजित करें जब तक शैडो आपके डिज़ाइन भाषा के लिए बिल्कुल सही न लगें। API लचीला है, और बदलाव तुरंत दिखते हैं जब आप कंसोल एप को फिर से चलाते हैं।
 
 हैप्पी कोडिंग, और आपके दस्तावेज़ हमेशा गहराई का अतिरिक्त स्पर्श रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

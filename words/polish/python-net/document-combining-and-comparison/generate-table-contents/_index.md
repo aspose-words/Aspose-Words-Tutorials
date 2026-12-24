@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kompleksowego spisu treści dla dokumentów Word
-
 
 ## Wprowadzenie do spisu treści
 
@@ -104,14 +97,3 @@ Tak, możesz wygenerować spis treści dla istniejących dokumentów. Po prostu 
 ### Jak usunąć spis treści z dokumentu?
 
 Jeśli zdecydujesz się usunąć spis treści, po prostu usuń sekcję zawierającą spis treści. Nie zapomnij zaktualizować pozostałych numerów stron, aby odzwierciedlić zmiany.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

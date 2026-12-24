@@ -63,10 +63,6 @@ title: Hoe vormen te groeperen in Word en vormen aan een Word‑document toe te 
 url: /nl/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vormen groeperen in Word en vormen toevoegen aan een Word‑document
 
 Als je **hoe vormen groeperen in Word** nodig hebt, leidt deze gids je door het volledige proces met behulp van Aspose.Words voor .NET. Je leert ook **vormen toevoegen aan een Word‑document** met een paar regels C#‑code, zodat het resultaat klaar is voor elke rapportage‑ of sjabloonsituatie.
@@ -251,8 +247,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

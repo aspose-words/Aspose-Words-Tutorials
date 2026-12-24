@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Yapısı ve İçerik Düzenlemesi
-
 
 ## Aspose.Words'de Belge Yapısı ve İçerik Düzenlemeye Giriş Eğitimleri
 
@@ -70,13 +63,3 @@ Aspose.Words for Python ile belge bölümlerini ve düzenlerini nasıl yönetece
 Aspose.Words Python kullanarak belge görsellerini geliştirin! Word belgelerinde metin kutularının nasıl oluşturulacağını ve özelleştirileceğini adım adım öğrenin. İlgi çekici belgeler için içerik düzenini, biçimlendirmeyi ve stilini yükseltin.
 ### [Word Belgelerinde VBA Makrolarıyla Gelişmiş Otomasyonun Kilidini Açma](./document-vba-macros/)
 Aspose.Words Python API ve VBA makrolarını kullanarak Word belgelerinde gelişmiş otomasyonun kilidini açın. Kaynak kodu ve SSS ile adım adım öğrenin. Şimdi üretkenliği artırın. [Bağlantı] adresinden erişin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

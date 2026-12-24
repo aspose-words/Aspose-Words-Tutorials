@@ -62,10 +62,6 @@ title: Jak vytvořit přístupný PDF z Wordu pomocí Aspose.Words
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit přístupný PDF z Wordu pomocí Aspose.Words
 
 Vytvoření přístupného PDF z dokumentu Word je běžná potřeba pro vládní formuláře, e‑learningový obsah a firemní zprávy. V tomto průvodci se naučíte **jak vytvořit přístupný PDF** pomocí Aspose.Words pro Java, včetně toho, jak **převést Word na PDF**, **uložit docx jako pdf**, vložit potřebná písma a dosáhnout úplné shody s PDF/UA.
@@ -231,11 +227,6 @@ Co dál? Zkuste převést dávku souborů DOCX, přidejte vlastní metadata nebo
 **Testováno s:** Aspose.Words for Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -263,11 +254,3 @@ public class AccessiblePdfDemo {
 - [Převést Word na PDF pomocí Aspose.Words pro Java Document Conversion API](/words/java/document-converting/)
 - [Uložit Docx jako PDF s kompletním průvodcem Aspose Words pro Java](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Renderovat Word dokumenty do PDF, XPS, HTML pomocí Aspose.Words pro Java API](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

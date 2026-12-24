@@ -32,10 +32,6 @@ title: Создание проверщика грамматики на Java –
 url: /ru/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание проверщика грамматики Java – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **build grammar checker java**, который работает локально, не отправляя ваш текст стороннему API? Вы не одиноки. Во многих компаниях данные не могут покидать территорию, поэтому единственным жизнеспособным решением является самодостаточная языковая модель. В этом руководстве показано, как загрузить документ Word, подключить пользовательского провайдера LLM и выполнить проверку грамматики с помощью ИИ — всё на чистом Java.
@@ -328,8 +324,3 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 - [How to Set Direction and Load Text Files with Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [How to Load RTF Documents with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

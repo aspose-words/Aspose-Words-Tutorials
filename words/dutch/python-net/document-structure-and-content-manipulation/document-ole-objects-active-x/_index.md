@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objecten en ActiveX-besturingselementen in Word-documenten insluiten
 
-
 In het digitale tijdperk van vandaag is het creëren van rijke en interactieve documenten cruciaal voor effectieve communicatie. Aspose.Words voor Python biedt een krachtige toolset waarmee u OLE-objecten (Object Linking and Embedding) en ActiveX-besturingselementen rechtstreeks in uw Word-documenten kunt insluiten. Deze functie opent een wereld aan mogelijkheden, waardoor u documenten kunt maken met geïntegreerde spreadsheets, grafieken, multimedia en meer. In deze tutorial leiden we u door het proces van het insluiten van OLE-objecten en ActiveX-besturingselementen met Aspose.Words voor Python.
-
 
 ## Aan de slag met Aspose.Words voor Python
 
@@ -78,14 +70,3 @@ Als het ActiveX-besturingselement niet werkt, kan dit te wijten zijn aan de beve
 ## Conclusie
 
 Door OLE-objecten en ActiveX-besturingselementen te integreren met Aspose.Words voor Python, opent zich een wereld aan mogelijkheden voor het maken van dynamische en interactieve Word-documenten. Of u nu spreadsheets, multimedia of interactieve formulieren wilt insluiten, deze functie stelt u in staat uw ideeën effectief te communiceren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

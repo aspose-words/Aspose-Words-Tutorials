@@ -55,10 +55,6 @@ title: Chuyển đổi Word sang Markdown bằng Java – Hướng dẫn đầy 
 url: /vi/java/document-conversion-and-export/convert-word-to-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown với Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **convert word to markdown** mà không mất bất kỳ hình ảnh nào được nhúng chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp rắc rối khi các tệp DOCX của họ chứa hình ảnh, bảng hoặc kiểu tùy chỉnh, và việc xuất ra một cách ngây thơ dẫn đến các liên kết bị hỏng hoặc tên tệp trùng lặp.  
@@ -235,8 +231,3 @@ Bạn có cách tiếp cận nào khác? Hãy chia sẻ trong phần bình luậ
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

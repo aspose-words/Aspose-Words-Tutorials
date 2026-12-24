@@ -25,10 +25,6 @@ title: Hogyan készítsünk PDF-et Word‑ből C#‑ban – Teljes útmutató
 url: /hu/net/programming-with-pdfsaveoptions/how-to-create-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et Word-ből C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF-et** egy Word fájlból anélkül, hogy kusza interop könyvtárakkal küzdenél? Nem vagy egyedül. Sok projektben—gondolj az automatizált jelentéskészítésre, számlagenerálásra vagy archiválási szabályokra—egy `.docx` átalakítása egy tiszta, kereshető PDF‑é mindennapi feladat. A jó hír? Az Aspose.Words segítségével **convert Word to PDF** néhány kódsorral megvalósítható, és még a kimenetet **accessible** is teheted képernyőolvasók számára.
@@ -229,8 +225,3 @@ Röviden: telepítsd a NuGet csomagot, töltsd be a `.docx`-et, állítsd be a `
 Mi a következő? Próbálj meg egy egyedi fejlécet/láblécet hozzáadni, egy vállalati logót beágyazni, vagy több PDF-et egyesíteni az Aspose.PDF segítségével. Emellett felfedezheted más formátumok (például HTML) PDF‑re konvertálását ugyanazzal a könyvtárral.  
 
 Ha kérdésed van—legyen szó nagy dokumentumok kezeléséről vagy a tömörítés finomhangolásáról—írj egy megjegyzést alább. Boldog kódolást, és élvezd a Word PDF‑re alakításának egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

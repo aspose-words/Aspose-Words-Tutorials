@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжатие изображений в PDF-документе
 
 ## Введение
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 Уменьшение размера PDF-документов путем сжатия изображений является важным шагом в оптимизации производительности и хранения документов. С Aspose.Words для .NET в вашем распоряжении есть мощные инструменты для эффективного управления сжатием изображений. Выполняя шаги, описанные в этом руководстве, вы можете гарантировать, что ваши PDF-документы будут как высококачественными, так и компактными. Независимо от того, требуется ли вам базовое или расширенное сжатие, Aspose.Words обеспечивает гибкость, соответствующую вашим потребностям.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое сжатие изображений в PDF-файлах?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose docx do markdown – Kompletny przewodnik konwersji i wyodrębnian
 url: /pl/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx do markdown – Kompletny przewodnik konwersji i wyodrębniania obrazów
 
 Zastanawiałeś się kiedyś, jak **aspose docx to markdown** bez utraty osadzonych obrazów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą przekształcić raporty Worda w lekkie pliki markdown, szczególnie gdy te raporty zawierają wykresy lub zrzuty ekranu. W tym samouczku przeprowadzimy praktyczne, kompleksowe rozwiązanie, które **wyodrębnia obrazy z docx**, zapisuje plik markdown i wyjaśnia, dlaczego każde ustawienie ma znaczenie.
@@ -268,9 +264,3 @@ Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz lub otwórz zgłoszenie
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

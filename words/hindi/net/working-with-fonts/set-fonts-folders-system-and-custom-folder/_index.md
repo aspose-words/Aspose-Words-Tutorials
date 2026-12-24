@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट फ़ोल्डर सिस्टम और कस्टम फ़ोल्डर सेट करें
 
 ## परिचय
@@ -119,14 +113,3 @@ Aspose.Words विभिन्न प्रारूपों का समर�
 ### मैं फ़ॉन्ट प्रतिस्थापन अधिसूचनाओं को कैसे संभालूँ?
 
 आप फ़ॉन्ट प्रतिस्थापन अधिसूचनाओं को प्रबंधित करने के लिए निम्न का उपयोग कर सकते हैं: `FontSettings` कक्षा का `FontSubstitutionWarning` आयोजन।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání komentářů v Aspose.Words pro Javu
-
 
 Ve světě zpracování dokumentů může být přidávání komentářů k dokumentům zásadní funkcí. Umožňuje spolupráci, zpětnou vazbu a anotace k obsahu. Aspose.Words pro Javu poskytuje robustní a všestranné API pro práci s dokumenty a v tomto podrobném tutoriálu prozkoumáme, jak používat komentáře v Aspose.Words pro Javu.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Závěr
 V tomto tutoriálu jsme se naučili, jak používat komentáře v Aspose.Words pro Javu. Nyní můžete vytvářet dynamické dokumenty s vysvětleními a anotacemi, což zlepšuje spolupráci a zvyšuje přehlednost dokumentů.
 
@@ -96,15 +88,3 @@ Aspose.Words pro Javu umožňuje přidávat komentáře různé délky, což umo
 ### 5. Kde mohu získat přístup k Aspose.Words pro Javu?
 
 Nyní, když máte komplexní znalosti o práci s komentáři v Aspose.Words pro Javu, můžete snadno začít vytvářet dynamické a informativní dokumenty. Přejeme vám příjemné programování!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

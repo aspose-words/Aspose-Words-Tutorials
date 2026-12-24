@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 페이지별로 분할
 
 ## 소개
@@ -86,14 +80,3 @@ Aspose.Words는 추출하는 동안 각 페이지의 원래 서식과 방향을 
 
 ### 여러 문서에 대해 이 프로세스를 자동화할 수 있나요?
 네, 디렉토리에 있는 여러 문서의 분할 과정을 자동화하는 스크립트를 만들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Aspose.Words kullanarak yeni belge için DocumentBuilder nasıl başlatı
 url: /tr/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile yeni belge için DocumentBuilder nasıl başlatılır
 
 Bir Java projesinde **yeni belge için DocumentBuilder başlatmanız** gerektiğinde, bu öğretici tam adımları gösterir. Boş bir Word dosyası oluşturmayı, bir ActiveX komut düğmesi eklemeyi ve sonucu kaydetmeyi tek bir, bağımsız kod örneğiyle göreceksiniz.
@@ -199,17 +195,10 @@ Bundan sonra ek form denetimlerini (`Forms2OleControlType.CHECKBOX`, `COMBOBOX` 
 
 *Daha karmaşık Word otomasyonu oluşturmak mı istiyorsunuz? **DocumentBuilder ile tablo ekleme**, **programatik olarak stiller uygulama** ve **Aspose.Words ile PDF’ye dışa aktarma** rehberlerimize göz atın.*
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

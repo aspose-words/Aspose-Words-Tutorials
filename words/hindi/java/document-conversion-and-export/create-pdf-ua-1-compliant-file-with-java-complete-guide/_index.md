@@ -40,10 +40,6 @@ title: जावा के साथ PDF/UA‑1 अनुपालन फ़ा�
 url: /hi/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ PDF/UA‑1 अनुपालन वाली फ़ाइल बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **PDF/UA‑1 अनुपालन वाली फ़ाइल** Word दस्तावेज़ से बनानी पड़ी, लेकिन सही सेटिंग्स नहीं पता थीं? आप अकेले नहीं हैं। कई उद्योगों में एक्सेसिबिलिटी एक कानूनी और नैतिक आवश्यकता है, और PDF/UA‑1 वह ISO मानक है जो सुनिश्चित करता है कि आपके PDF स्क्रीन रीडर, सहायक तकनीक और अनुपालन टूल्स द्वारा पढ़े जा सकें।
@@ -236,8 +232,3 @@ public class PdfUaDemo {
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

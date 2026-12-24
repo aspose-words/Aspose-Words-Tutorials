@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع العلامات المائية على المستندات وإعداد الصفحة
 
 ## مقدمة
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 في هذا الدليل الشامل، استكشفنا فن وضع العلامات المائية على المستندات وإعداد الصفحات باستخدام Aspose.Words لجافا. بفضل مقتطفات الشيفرة المصدرية والرؤى المُقدمة، أصبحت تمتلك الآن الأدوات اللازمة للتعامل مع مستنداتك وتنسيقها ببراعة. يُمكّنك Aspose.Words لجافا من إنشاء مستندات احترافية تحمل علامتك التجارية، مُصممة خصيصًا لتلبية احتياجاتك.
 
 يُعدّ إتقان التعامل مع المستندات مهارةً قيّمةً للمطورين، وبرنامج Aspose.Words for Java هو رفيقك الموثوق في هذه الرحلة. ابدأ بإنشاء مستندات رائعة اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

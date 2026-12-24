@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 業主文件
 
 ## 介紹
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### 如果我將節點新增到不同的文件會發生什麼？  
 一個節點只能屬於一個文件。如果您嘗試將其新增至另一個文檔，則需要在新文檔中建立一個新節點。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

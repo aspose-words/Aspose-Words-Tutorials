@@ -32,10 +32,6 @@ title: 如何在 Java 中建立圓餅圖、插入並自訂方向
 url: /zh-hant/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立餅圖、插入它，並自訂方向
 
 如果您需要在 Word 文件中 **create a pie chart**，本指南會精確說明如何操作。您將看到如何 **insert pie chart**、將切片炸開以強調，並使用簡單的旋轉 **change chart orientation**。
@@ -186,8 +182,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

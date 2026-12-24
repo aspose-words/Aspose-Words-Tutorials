@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # انضم إلى الصفحة الجديدة
 
 ## مقدمة
@@ -103,14 +97,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.JoinNewPage.docx");
 
 ### هل يمكنني أتمتة مهام إلحاق المستندات في عملية دفعية باستخدام Aspose.Words؟
 يتيح لك Aspose.Words for .NET أتمتة مهام إلحاق المستندات في عمليات الدفعات، مما يعزز الإنتاجية في إدارة المستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

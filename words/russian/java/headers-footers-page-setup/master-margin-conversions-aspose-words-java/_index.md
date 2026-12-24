@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразования основных полей в Aspose.Words для Java: полное руководство по настройке страницы
 
 ## Введение
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Это руководство предоставило всесторонний обзор преобразования полей страниц с помощью Aspose.Words для Java. Следуя структурированному подходу и примерам, вы сможете эффективно управлять макетами документов в своих приложениях.
 
 **Следующие шаги:** Изучите дополнительные функции Aspose.Words, чтобы еще больше расширить возможности обработки документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

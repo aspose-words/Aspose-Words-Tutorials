@@ -25,10 +25,6 @@ title: Jak osadzać obrazy w Markdown z DOCX – pełny przewodnik
 url: /pl/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak osadzać obrazy w Markdown z DOCX – Pełny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzać obrazy** w Markdown podczas konwersji pliku DOCX? Ten przewodnik pokazuje dokładnie **jak osadzać obrazy** przy użyciu Pythona i Aspose.Words, a przy tym działa nawet wtedy, gdy dokument źródłowy jest częściowo uszkodzony. Omówimy także **convert docx to markdown**, wyjaśnimy **how to convert docx**, pokażemy **embed images as base64** oraz pokażemy, jak **recover corrupted docx** bez większego wysiłku.
@@ -188,8 +184,3 @@ Jeśli obrazy znikają, sprawdź:
 | **Potrzebujesz zewnętrznych plików obrazów zamiast** |  |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

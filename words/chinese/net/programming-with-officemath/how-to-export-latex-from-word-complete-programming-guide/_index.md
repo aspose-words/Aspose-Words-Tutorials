@@ -28,10 +28,6 @@ title: 如何从 Word 导出 LaTeX – 完整编程指南
 url: /zh/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出 LaTeX – 完整编程指南
 
 是否曾想过 **如何从 Microsoft Word 文件导出 LaTeX** 而无需手动复制每个公式？你并不是唯一有此需求的人。在许多科学或学术工作流中，你需要将公式以 LaTeX 形式获取，将整个文档保存为纯文本，并可能将结果放入 `.txt` 文件以供后续处理。
@@ -215,8 +211,3 @@ dotnet run
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
 - [将文档保存为 Txt – 在 C# 中导出 Word 公式为 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

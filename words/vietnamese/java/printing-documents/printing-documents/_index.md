@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tài liệu trong Aspose.Words cho Java
-
 
 Nếu bạn đang muốn in tài liệu bằng Aspose.Words for Java, bạn đã đến đúng nơi rồi. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình in tài liệu bằng Aspose.Words for Java bằng mã nguồn được cung cấp.
 
@@ -217,14 +210,3 @@ Có, bạn có thể tùy chỉnh cài đặt in để đáp ứng các yêu c�
 ---
 
 Bây giờ bạn đã học thành công cách in tài liệu bằng Aspose.Words for Java, bạn có thể bắt đầu triển khai chức năng này trong các ứng dụng Java của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

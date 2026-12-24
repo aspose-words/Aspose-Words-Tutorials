@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合併和克隆文檔
-
 
 ## 介紹
 
@@ -157,14 +150,3 @@ Aspose.Words for Java 是用於在 Java 應用程式中合併和複製文件的�
 ### 在哪裡可以找到有關 Aspose.Words for Java 的更多資源和文件？
 
 您可以在以下位置找到 Aspose.Words for Java 的全面文件和其他資源 [這裡](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

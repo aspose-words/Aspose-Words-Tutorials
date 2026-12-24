@@ -49,10 +49,6 @@ title: Как сохранить PNG и добавить тень к фигур�
 url: /ru/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PNG и добавить тень к фигуре с Aspose.Words
 
 Если вам нужно **how to save PNG** из файла Word, это руководство предоставляет полное, готовое к запуску решение. Вы также увидите, как **add shadow to shape**, **save document as PDF**, и **export Word to PNG** без выхода из среды Aspose.Words.
@@ -245,8 +241,3 @@ Aspose.Words рендерит тень для всех растровых фор
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

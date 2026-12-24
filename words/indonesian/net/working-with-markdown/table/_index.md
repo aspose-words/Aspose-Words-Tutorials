@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meja
 
 ## Perkenalan
@@ -100,13 +94,3 @@ Ya, Anda dapat menerapkan gaya yang berbeda ke sel individual dengan mengaksesny
 
 ### Bagaimana cara menghapus batas dari tabel?
 Anda dapat menghapus batas dengan mengatur gaya batas ke `LineStyle.None` untuk setiap jenis perbatasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

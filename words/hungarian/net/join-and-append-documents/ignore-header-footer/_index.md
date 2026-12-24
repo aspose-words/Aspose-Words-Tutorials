@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc és lábléc figyelmen kívül hagyása
 
 ## Bevezetés
@@ -134,15 +128,3 @@ Igen, több dokumentumot is hozzáfűzhet egy ciklusba a parancs ismétlésével
 ### Hol találok további példákat és dokumentációt az Aspose.Words for .NET-hez?
 
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose weboldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

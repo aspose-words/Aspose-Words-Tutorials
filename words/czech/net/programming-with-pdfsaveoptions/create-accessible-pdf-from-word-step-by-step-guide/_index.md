@@ -23,10 +23,6 @@ title: Vytvořte přístupný PDF z Wordu – krok za krokem
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z Wordu – krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** soubory přímo z dokumentu Word, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na stejný problém, když se v kontrolním seznamu projektu objeví požadavky na přístupnost. Dobrá zpráva? Několika řádky C# a Aspose.Words můžete převést *.docx* na PDF, které splňuje standard PDF/UA‑1, a také se naučíte **how to make PDF accessible** pro uživatele čteček obrazovky.
@@ -231,8 +227,3 @@ Nyní víte, jak **create accessible PDF** soubory z Wordu pomocí Aspose.Words,
 Jste připraveni na další výzvu? Zkuste přidat soulad s PDF/A‑2b pro archivaci, nebo experimentujte s ochranou PDF heslem při zachování tagů. Stejný vzor platí – stačí vyměnit odpovídající vlastnosti `PdfSaveOptions`.
 
 Pokud se vám tento průvodce líbil, dejte mu hvězdičku, sdílejte ho s kolegy nebo zanechte komentář s vlastními tipy. Šťastné kódování a pokračujte v tom, aby byl web přístupnější – jeden PDF po druhém!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

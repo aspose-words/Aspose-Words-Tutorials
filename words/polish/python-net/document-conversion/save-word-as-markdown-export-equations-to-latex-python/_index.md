@@ -55,10 +55,6 @@ title: Zapisz Word jako Markdown, eksportuj równania do LaTeX (Python)
 url: /pl/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako Markdown, eksportuj równania do LaTeX (Python)
 
 Jeśli potrzebujesz **zapisz Word jako Markdown**, zachowując złożone równania, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **konwertować docx do markdown** i eksportować każdy obiekt Office Math jako LaTeX, tak aby wynikowy plik `.md` mógł być renderowany przez dowolny silnik Markdown obsługujący matematykę LaTeX.
@@ -175,8 +171,3 @@ Od tego momentu możesz:
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak zapisać Markdown z Worda – Kompletny przewodnik Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

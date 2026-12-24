@@ -32,10 +32,6 @@ title: Wie man Aspose nutzt, um die Grammatikkorrektur in Python zu automatisier
 url: /de/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose verwendet, um die Grammatikprüfung in Python zu automatisieren
 
 Haben Sie sich schon einmal gefragt, **wie man aspose** verwendet, um ein Dokument zu bereinigen, ohne Word manuell zu öffnen? Sie sind nicht allein – Entwickler fragen ständig: „Gibt es eine Möglichkeit, eine Grammatikprüfung programmgesteuert durchzuführen und die KI die Fehler korrigieren zu lassen?“ Die gute Nachricht: Aspose.Words für Python, kombiniert mit einem OpenAI‑Modell, kann genau das.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

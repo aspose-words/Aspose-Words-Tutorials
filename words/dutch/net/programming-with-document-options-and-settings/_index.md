@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met documentopties en -instellingen
 
 De tutorials "Tekstverwerking met documentopties en -instellingen" van Aspose.Words voor .NET leiden u door de verschillende functies en technieken voor het aanpassen van documentopties en -instellingen in Aspose.Words voor .NET. Deze tutorials helpen u te begrijpen hoe u uploadinstellingen kunt aanpassen, lettertypen, documentindelingen, sjablonen en meer kunt beheren.
@@ -31,14 +25,3 @@ De tutorials leggen uit hoe u de opties voor het laden van documenten kunt aanpa
 | [Japans toevoegen als bewerkingstaal](./add-japanese-as-editing-languages/) Leer hoe u Japans als bewerkingstaal aan uw documenten kunt toevoegen met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze handleiding. |
 | [Russisch instellen als standaard bewerkingstaal](./set-russian-as-default-editing-language/) | Leer hoe u Russisch instelt als standaardbewerkingstaal in Word-documenten met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding voor gedetailleerde instructies. |
 | [Pagina-instelling en sectieopmaak instellen](./set-page-setup-and-section-formatting/) | Leer hoe u de pagina-indeling en sectieopmaak in Word-documenten instelt met Aspose.Words voor .NET met onze stapsgewijze handleiding. Verbeter de presentatie van uw document moeiteloos. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

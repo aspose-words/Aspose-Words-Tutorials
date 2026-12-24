@@ -21,10 +21,6 @@ title: Jak exportovat markdown z Wordu – kompletní průvodce C#
 url: /cs/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak exportovat markdown z Wordu pomocí Aspose.Words
 
 Už jste se někdy zamysleli nad **tím, jak exportovat markdown** z dokumentu Word, aniž byste přišli o své cenné obrázky? Nejste v tom sami — vývojáři se neustále ptají *„Mohu převést Word na markdown a přitom si ponechat obrázky uložené někde bezpečně?“* Krátká odpověď je **ano**, a dlouhá odpověď je úhledný úryvek C#, který za vás udělá těžkou práci.
@@ -190,8 +186,3 @@ Probrali jsme **jak exportovat markdown** z Word souboru, ukázali vám **jak p�
 Připravení na další krok? Zkuste nahradit zástupnou funkci `UploadToCloud` skutečným voláním Azure Blob, nebo experimentujte s asynchronním nahráváním pro masové dávky. Vzor zůstává stejný; mění se jen detaily úložiště.
 
 Pokud narazíte na nějaké potíže, zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

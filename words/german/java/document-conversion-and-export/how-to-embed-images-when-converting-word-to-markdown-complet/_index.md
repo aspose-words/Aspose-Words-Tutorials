@@ -25,10 +25,6 @@ title: Wie man Bilder beim Konvertieren von Word zu Markdown einbettet – Kompl
 url: /de/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder einbettet, wenn man Word in Markdown konvertiert – Komplett‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Bilder** in einer Markdown‑Datei einbettet, die Sie aus einem Word‑Dokument erzeugen? Vielleicht haben Sie einen schnellen Export versucht und endeten mit einer Menge losehängender Bilddateien und kaputten Links. Das ist ein häufiges Problem – besonders wenn Sie ein einzelnes, portables `.md` benötigen, das Sie in einen Static‑Site‑Generator oder ein GitHub‑README einbinden können.
@@ -246,8 +242,3 @@ Asposes `MarkdownSaveOptions` erzeugt bereits GFM‑kompatible Syntax. Der einzi
 Absolut. Der gleiche `ResourceSavingCallback` funktioniert für `HtmlSaveOptions`. Ändern Sie einfach die Options‑Klasse und behalten Sie die Base64‑Logik bei.
 
 ## 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

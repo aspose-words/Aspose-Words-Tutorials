@@ -83,10 +83,6 @@ title: Vytvořit Word dokument programově a seskupit tvary v C#
 url: /cs/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu programově a seskupení tvarů v C#
 
 Pokud potřebujete **create word document programmatically**, tento tutoriál vám ukáže, jak vytvořit soubor DOCX pomocí Aspose.Words a **group multiple shapes word** dohromady. Také se podíváme na **add rectangle to word** a **how to create group shape**, které obsahuje jak obdélník, tak elipsu, plus prostý textový StructuredDocumentTag pro vstup uživatele.
@@ -246,8 +242,3 @@ Všechny seskupené tvary a SDT (zobrazený jako textové pole) se objeví v PDF
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

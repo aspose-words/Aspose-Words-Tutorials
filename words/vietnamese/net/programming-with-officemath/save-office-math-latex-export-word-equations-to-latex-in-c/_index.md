@@ -23,10 +23,6 @@ title: Lưu Office Math LaTeX – Xuất các phương trình Word sang LaTeX tr
 url: /vi/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu Office Math LaTeX – Xuất công thức Word sang LaTeX với Aspose.Words
 
 Bạn đã bao giờ cần **lưu Office Math LaTeX** từ một tệp `.docx` nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất, và tin tốt là giải pháp khá đơn giản. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để xuất công thức Word sang LaTeX (và thậm chí MathML) bằng Aspose.Words cho .NET, đồng thời chỉ cho bạn cách **lưu văn bản thuần Word** cùng với các công thức.
@@ -215,8 +211,3 @@ class Program
 
 - **Lo ngại về hiệu năng khi xử lý tài liệu lớn?**  
   Thư viện stream đầu ra, vì vậy việc sử dụng bộ nhớ vẫn ở mức vừa phải. Tuy nhiên
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

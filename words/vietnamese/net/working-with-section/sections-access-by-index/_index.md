@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các phần Truy cập theo chỉ mục
-
 
 ## Giới thiệu
 
@@ -148,15 +141,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng Word khác nhau, bao gồm D
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu API chi tiết [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

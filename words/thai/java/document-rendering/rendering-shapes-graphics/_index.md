@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์รูปร่างและกราฟิกในเอกสาร
 
 ## การแนะนำ
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### ฉันจะจัดเรียงรูปทรงตามลำดับที่ถูกต้องได้อย่างไร?
 
 คุณสามารถควบคุมลำดับของรูปร่างได้โดยใช้คุณสมบัติ Z-order ตั้งค่า `ZOrder` คุณสมบัติของรูปร่างเพื่อกำหนดตำแหน่งในกองรูปร่าง ค่าที่ต่ำกว่าจะถูกส่งไปด้านหลัง ในขณะที่ค่าที่สูงกว่าจะถูกส่งไปด้านหน้า
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

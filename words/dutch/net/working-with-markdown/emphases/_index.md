@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nadruk
 
 ## Invoering
@@ -132,14 +126,3 @@ Absoluut! Je kunt de [Aspose.Words ondersteuningsforum](https://forum.aspose.com
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Words voor .NET?
 U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de volledige mogelijkheden van de bibliotheek te evalueren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

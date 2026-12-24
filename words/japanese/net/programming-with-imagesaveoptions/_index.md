@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagesaveoptionsを使用したワード処理
 
 Aspose.Words for .NET の ImageSaveOptions を使った Words Processing チュートリアルは、Word 文書における高度な画像操作機能を習得するのに役立ちます。これらのステップバイステップのチュートリアルでは、圧縮、画像形式の選択、画質の設定など、画像保存オプションの使い方を詳しく説明します。文書の作成時または変換時に画像処理をカスタマイズする方法を習得し、Word ファイル内の画像の外観とサイズを細かく制御できるようになります。
@@ -31,13 +25,3 @@ Aspose.Words for .NET の ImageSaveOptions を使った Words Processing チュ�
 | [Word 文書から PNG グリッドを作成 – ステップバイステップ ガイド](./create-png-grid-from-word-document-step-by-step-guide/) Aspose.Words for .NET を使用して、Word 文書内の画像をグリッド状に配置し、PNG に変換する方法を解説します。 |
 | [Word を PNG に変換する際の解像度設定 – 完全ガイド](./how-to-set-resolution-when-converting-word-to-png-complete-g/) Aspose.Words for .NET を使用して、Word 文書を PNG に変換する際の解像度設定方法を詳しく解説する完全ガイドです。 |
 | [docx を PNG に変換 – 完全ステップバイステップガイド](./convert-docx-to-png-complete-step-by-step-guide/) Aspose.Words for .NET を使用して、docx ファイルを PNG 画像に変換する完全なステップバイステップガイドです。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

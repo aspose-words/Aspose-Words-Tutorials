@@ -35,10 +35,6 @@ title: Jak uložit docx jako txt pomocí Aspose.Words pro Python
 url: /cs/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit docx jako txt pomocí Aspose.Words pro Python
 
 Pokud potřebujete **uložit docx jako txt**, tento průvodce vám ukáže, jak to provést pomocí Aspose.Words pro Python. Převod Wordu na prostý text při zachování rovnic je jednoduchý, pokud postupujete podle těchto kroků.
@@ -172,8 +168,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Uložit docx jako txt – Exportovat rovnice do LaTeXu s Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Převést docx na txt – Exportovat rovnice Wordu jako LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

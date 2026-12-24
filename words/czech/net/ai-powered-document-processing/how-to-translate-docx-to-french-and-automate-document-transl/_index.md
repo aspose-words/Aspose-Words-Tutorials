@@ -39,10 +39,6 @@ title: Jak přeložit DOCX do francouzštiny a automatizovat překlad dokumentů
 url: /cs/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přeložit DOCX do francouzštiny a automatizovat překlad dokumentů
 
 Pokud potřebujete **translate DOCX to French**, tento průvodce vám ukáže kompletní řešení end‑to‑end pomocí Aspose.Words. Také uvidíte, jak **write summary to file** s OpenAI, což vám poskytne jediný skript, který automaticky překládá i shrnuje dokumenty.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Java Shrnutí textu a překlad s Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Shrnutí & překlad v Pythonu: Aspose.Words a OpenAI průvodce](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [Jak vytvořit soubor prostého textu s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

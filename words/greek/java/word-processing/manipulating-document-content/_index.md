@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός περιεχομένου εγγράφου με εκκαθάριση, πεδία και δεδομένα XML
 
 ## Εισαγωγή
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Είναι το Aspose.Words για Java κατάλληλο για τη δημιουργία δυναμικών εγγράφων με δεδομένα XML;
 
 Ναι, το Aspose.Words για Java είναι ιδανικό για τη δημιουργία δυναμικών εγγράφων με δεδομένα XML. Παρέχει ισχυρές δυνατότητες για τη σύνδεση δεδομένων XML σε πρότυπα και τη δημιουργία εξατομικευμένων εγγράφων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

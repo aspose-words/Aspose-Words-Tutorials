@@ -66,10 +66,6 @@ title: Kuchendiagramm‑Segment in C# mit Aspose.Words explodieren – Vollstän
 url: /de/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuchendiagrammsegment in C# mit Aspose.Words explodieren – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **Kuchendiagrammsegment explodieren** in einem Word-Dokument mit C#? Sie sind nicht allein. Ob Sie eine Vertriebspräsentation vorbereiten oder Umfrageergebnisse visualisieren, ein explodiertes Segment kann die Aufmerksamkeit genau dorthin lenken, wo Sie sie haben möchten. In diesem Tutorial führen wir Sie durch den gesamten Prozess – Laden eines Dokuments, Abrufen des Diagramms, Explodieren des ersten Segments, Anpassen eines Doughnut‑Lochs und sogar Ändern von Diagrammdatenpunkten.
@@ -242,8 +238,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
 - [Einfaches Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Flächendiagramm in Word‑Dokument einfügen | Aspose.Words für .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

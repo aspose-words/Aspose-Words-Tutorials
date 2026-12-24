@@ -24,10 +24,6 @@ title: Wie man Schriftarten in C# erkennt – Callback mit Aspose.Words verwende
 url: /de/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in C# erkennt – Callback mit Aspose.Words verwenden
 
 Haben Sie schon einmal **wie man Schriftarten erkennt** in einem Word‑Dokument programmatisch benötigt und sich gefragt, warum nach einer Konvertierung einige Zeichen seltsam aussehen? Sie sind nicht allein. In vielen realen Projekten – Rechnungs‑Generatoren, Berichtsexporter oder Batch‑Verarbeitungspipelines – fehlen Schriftarten und verursachen stille Layout‑Fehler, die schwer zu debuggen sind.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Fazit
 
 Wir haben gezeigt, **wie man Schriftarten erkennt** in einem Word‑Dokument, indem wir einen benutzerdefinierten Warn‑Callback in Aspose.Words einbinden. Der Ansatz ist leichtgewichtig, erfordert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

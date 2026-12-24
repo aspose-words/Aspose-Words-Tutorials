@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सापेक्ष क्षैतिज या ऊर्ध्वाधर स्थिति सेट करें
 
 ## परिचय
@@ -109,14 +103,3 @@ Aspose.Words मुख्यतः .NET के लिए डिज़ाइन �
 
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?  
 अधिक गहन जानकारी के लिए, Aspose.Words दस्तावेज़ देखें [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik van commentaarfuncties in Word-documenten
-
 
 Opmerkingen spelen een cruciale rol bij het samenwerken aan en beoordelen van documenten, waardoor meerdere personen hun gedachten en suggesties in een Word-document kunnen delen. Aspose.Words voor Python biedt een krachtige API waarmee ontwikkelaars moeiteloos met opmerkingen in Word-documenten kunnen werken. In dit artikel onderzoeken we hoe u de opmerkingsfuncties in Word-documenten kunt gebruiken met Aspose.Words voor Python.
 
@@ -155,13 +148,3 @@ Ja, u kunt de zichtbaarheid van opmerkingen regelen met behulp van de `comment.v
 ### Ondersteunt Aspose.Words voor Python het toevoegen van opmerkingen aan specifieke tekstbereiken?
 
 Jazeker, u kunt opmerkingen toevoegen aan specifieke tekstgedeelten in een document met behulp van Aspose.Words voor de uitgebreide API van Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

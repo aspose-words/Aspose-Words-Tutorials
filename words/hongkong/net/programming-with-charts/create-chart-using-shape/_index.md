@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用形狀建立和自訂圖表
 
 ## 介紹
@@ -111,15 +105,3 @@ doc.Save(dataDir + "WorkingWithCharts.CreateChartUsingShape.docx");
 ### 如果我需要短期專案的臨時許可證怎麼辦？
 
 Aspose 提供臨時許可證，您可以申請 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

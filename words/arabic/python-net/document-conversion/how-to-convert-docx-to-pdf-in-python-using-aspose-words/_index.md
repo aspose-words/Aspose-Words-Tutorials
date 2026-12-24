@@ -35,10 +35,6 @@ title: كيفية تحويل DOCX إلى PDF في بايثون باستخدام 
 url: /ar/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل DOCX إلى PDF في بايثون باستخدام Aspose.Words
 
 عندما تتساءل **how to convert docx to pdf python**، الجواب هو استخدام Aspose.Words for Python via .NET. يقدم هذا الدرس حلاً جاهزًا للتنفيذ، يشرح لماذا كل خطوة مهمة، ويظهر كيفية تجنب المشكلات الشائعة. في النهاية ستحصل على ملف PDF يطابق تخطيط مستند Word الأصلي، جاهز للتوزيع أو الأرشفة.
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [تحويل DOCX إلى XAML ثابت الشكل في بايثون باستخدام Aspose.Words: دليل شامل](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [إنشاء PDF من Word – دليل بايثون كامل مع Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

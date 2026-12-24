@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java でリスト番号の衝突を解決する
 
 ## 導入
@@ -149,13 +142,3 @@ Aspose.Words Javaの機能をマスターすることで、 `ImportFormatOptions
 - **購入**： [ライセンスを購入する](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**： [Aspose 購入ページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

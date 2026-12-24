@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s modelem otevřené umělé inteligence
 
 ## Zavedení
@@ -152,14 +146,3 @@ Můžete si jej nainstalovat pomocí Správce balíčků NuGet ve Visual Studiu 
 
 ### Existuje bezplatná zkušební verze pro Aspose.Words?  
 Ano, můžete si zdarma vyzkoušet Aspose.Words prostřednictvím jejich [webové stránky](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

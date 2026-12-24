@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقارنة إصدارات المستندات
 
 ## مقدمة
@@ -27,7 +21,6 @@
 2. Aspose.Words for Java: تنزيل [أحدث إصدار هنا](https://releases.aspose.com/words/java/).  
 3. بيئة التطوير المتكاملة (IDE): استخدم أي بيئة تطوير متكاملة Java تفضلها، مثل IntelliJ IDEA أو Eclipse.
 4. ترخيص Aspose: يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للحصول على الميزات الكاملة، أو استكشفها باستخدام الإصدار التجريبي المجاني.
-
 
 ## استيراد الحزم
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. افتح مشروعك في IDE الخاص بك، وتأكد من إضافة مكتبة Aspose.Words بشكل صحيح إلى classpath.
 
-
 ## الخطوة 2: تحميل مستندات Word
 
 لمقارنة مستندين Word، ستحتاج إلى تحميلهما إلى تطبيقك باستخدام `Document` فصل.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`:يحتوي هذا المتغير على المسار إلى المجلد الذي يحتوي على مستندات Word الخاصة بك.
 - `DocumentA.doc` و `DocumentB.doc`:استبدل هذه بأسماء ملفاتك الفعلية.
-
 
 ## الخطوة 3: مقارنة المستندات
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`:يحسب عدد المراجعات (الاختلافات) بين المستندات.
 - اعتمادًا على العدد، ستقوم وحدة التحكم بطباعة ما إذا كانت المستندات متطابقة أم لا.
 
-
 ## الخطوة 5: حفظ المستند المقارن (اختياري)
 
 إذا كنت ترغب في حفظ المستند المقارن مع المراجعات، فيمكنك القيام بذلك بسهولة.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - ال `save` تكتب الطريقة التغييرات في ملف جديد، مع الحفاظ على المراجعات.
-
 
 ## خاتمة
 
@@ -129,14 +118,3 @@ docA.save(dataDir + "ComparedDocument.docx");
 
 ### ماذا يحدث لاختلافات التنسيق أثناء المقارنة؟  
 يمكن لـ Aspose.Words اكتشاف تغييرات التنسيق ووضع علامة عليها كمراجعة، وذلك اعتمادًا على إعداداتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

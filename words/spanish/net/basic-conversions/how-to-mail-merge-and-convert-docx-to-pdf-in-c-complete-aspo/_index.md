@@ -54,10 +54,6 @@ title: Cómo combinar correspondencia y convertir DOCX a PDF en C# – Guía com
 url: /es/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar correspondencia y convertir DOCX a PDF en C# – Guía completa de Aspose
 
 ¿Alguna vez te has preguntado **cómo combinar correspondencia** en una plantilla de Word y luego convertir el resultado en un PDF sin tener que manejar múltiples bibliotecas? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan tanto un documento dinámico (gracias a la combinación de correspondencia) **y** una salida PDF limpia para sistemas posteriores.  
@@ -293,8 +289,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

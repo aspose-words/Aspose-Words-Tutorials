@@ -22,10 +22,6 @@ title: رفع الصور إلى السحابة عند تحويل Word إلى Mar
 url: /ar/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رفع الصور إلى السحابة عند تحويل Word إلى Markdown
 
 هل احتجت يومًا إلى **رفع الصور إلى السحابة** أثناء تحويل ملف Word إلى markdown؟ لست وحدك—المطورون يتعاملون باستمرار مع تحويل المستندات وإدارة الأصول، والقيام بالأمرين في تدفق سلس واحد قد يشعر كأنك تطارد هدفًا متحركًا.  
@@ -240,7 +236,3 @@ class Program
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerde Tablo ve Satır Oluşturma
-
 
 ## giriiş
 Belgelerde tablo ve satır oluşturmak, belge işlemenin temel bir yönüdür ve Aspose.Words for Java bu görevi her zamankinden daha kolay hale getirir. Bu adım adım kılavuzda, Aspose.Words for Java'yı belgelerinizde tablo ve satır oluşturmak için nasıl kullanacağınızı inceleyeceğiz. İster raporlar oluşturun, ister faturalar oluşturun veya yapılandırılmış veri sunumu gerektiren herhangi bir belge oluşturun, bu kılavuz sizi kapsar.
@@ -127,14 +120,3 @@ Aspose.Words for Java, DOCX, PDF, HTML ve daha fazlası dahil olmak üzere belge
 
 ## Çözüm
 Aspose.Words for Java kullanarak belgelerde tablolar ve satırlar oluşturmak, belge otomasyonu için güçlü bir yetenektir. Bu kapsamlı kılavuzda sağlanan kaynak kodu ve rehberlikle, Java uygulamalarınızda Aspose.Words for Java'nın potansiyelinden yararlanmak için iyi bir donanıma sahip olursunuz. İster raporlar, ister belgeler veya sunumlar oluşturun, yapılandırılmış veri sunumu yalnızca bir kod parçacığı uzağınızdadır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

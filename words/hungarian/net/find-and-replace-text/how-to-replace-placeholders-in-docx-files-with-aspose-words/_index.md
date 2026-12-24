@@ -32,10 +32,6 @@ title: Hogyan cserélhetünk helyőrzőket docx fájlokban az Aspose.Words segí
 url: /hu/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan cseréljünk ki helyőrzőket docx fájlokban az Aspose.Words segítségével
 
 Ha **helyőrzőket kell cserélni docx** fájlokban, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.Words for .NET segítségével. Emellett megtanulod, hogyan **töltsd fel a Word sablont adatokkal**, hogy automatikusan személyre szabott dokumentumokat generálhass.
@@ -274,8 +270,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Inline kép beillesztése Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Dinamikus fejléc dátum beillesztése Word dokumentumba az Aspose.Words for .NET használatával](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Üres Word dokumentum létrehozása az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

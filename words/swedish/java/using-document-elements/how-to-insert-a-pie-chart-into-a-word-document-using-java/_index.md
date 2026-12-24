@@ -53,10 +53,6 @@ title: Hur man infogar ett cirkeldiagram i ett Word-dokument med Java
 url: /sv/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här infogar du ett pie chart i ett Word-dokument med Java
 
 Om du behöver **how to insert pie chart** i en Word‑fil, guidar den här artikeln dig genom hela processen. Du får se hur du **create pie chart in Word**, visar procentandelar på varje segment och lägger till leader lines för ett polerat utseende.
@@ -260,8 +256,3 @@ De följande tutorialerna täcker närbesläktade ämnen som bygger på tekniker
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

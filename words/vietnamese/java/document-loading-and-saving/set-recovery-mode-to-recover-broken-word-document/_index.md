@@ -21,10 +21,6 @@ title: đặt chế độ khôi phục để phục hồi tài liệu Word bị 
 url: /vi/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Cách Khôi Phục Tài Liệu Word Bị Hỏng bằng Aspose.Words
 
 Bạn đã bao giờ cố gắng mở một tệp Word mà đột nhiên từ chối tải không? Bạn có thể đang nhìn chằm chằm vào một *.docx* bị hỏng và tự hỏi liệu bạn có cần bắt đầu lại từ đầu không. Tin tốt? **set recovery mode** trong Aspose.Words cung cấp cho bạn một cách nhẹ nhàng để *load document with recovery* và giữ lại hầu hết nội dung.
@@ -191,8 +187,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **set recovery mode** tro
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp **set recovery mode** với các API **document cleaning** của Aspose.Words—loại bỏ các đoạn ẩn, sửa các hyperlink bị hỏng, hoặc thậm chí chuyển tệp đã khôi phục sang PDF trong một bước. Khả năng là vô hạn, và giờ bạn đã có nền tảng vững chắc để đối mặt với các tệp Word bị hỏng.
 
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn khỏe mạnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

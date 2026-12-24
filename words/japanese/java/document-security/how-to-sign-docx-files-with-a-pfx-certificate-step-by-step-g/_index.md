@@ -51,10 +51,6 @@ title: PFX証明書でdocxファイルに署名する方法 – ステップバ�
 url: /ja/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PFX証明書でdocxファイルに署名する方法 – ステップバイステップガイド
 
 プログラムで **how to sign docx** ファイルに署名する必要がある場合、このガイドで正確な手順を示します。**sign document pfx** ファイルへの署名方法、XAdES‑EPES の設定方法、検証可能な DOCX 出力の作成方法を、すべてプレーンな Java で学べます。
@@ -246,8 +242,3 @@ Both signatures created successfully.
 - [Word 文書に署名](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [文書に署名](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [文書に署名](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

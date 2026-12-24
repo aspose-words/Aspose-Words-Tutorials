@@ -55,10 +55,6 @@ title: tạo biểu đồ radar trong tài liệu Word – hướng dẫn C# đ�
 url: /vi/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo biểu đồ radar trong tài liệu Word – hướng dẫn C# đầy đủ
 
 Nếu bạn cần **tạo biểu đồ radar** trong một tệp Word, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách **chèn biểu đồ vào tài liệu Word** bằng Aspose.Words, cấu hình các chia độ trục, và thêm chuỗi dữ liệu để biểu đồ sẵn sàng cho bài thuyết trình.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn biểu đồ khu vực trong tài liệu Word \| Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Tạo biểu đồ Scatter trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

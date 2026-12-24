@@ -5,12 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de combinación de correspondencia e informes para Aspose.Words Java
 
 Explore guías paso a paso completas para operaciones de combinación de correspondencia e informes con Aspose.Words para Java. Estos tutoriales incluyen ejemplos de código completos y explicaciones detalladas.
@@ -52,13 +46,3 @@ Aprenda a crear una plantilla de combinación de correspondencia y convertir doc
 - [Foro de Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

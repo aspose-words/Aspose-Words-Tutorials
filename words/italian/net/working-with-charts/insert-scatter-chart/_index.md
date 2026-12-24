@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico a dispersione di parole usando Aspose.Words
 
 Aspose.Words per .NET semplifica la creazione e la manipolazione di documenti Word a livello di codice. Questo esempio mostra come inserire un grafico a dispersione in un documento Word. Inizializzando un documento, utilizzando `DocumentBuilder` Per la creazione di contenuti e l'inserimento di dati tramite codice, puoi aggiungere in modo efficiente grafici a dispersione di livello professionale ai tuoi documenti. Grazie alla sua API intuitiva, Aspose.Words semplifica l'automazione dei documenti per gli sviluppatori .NET, risparmiando tempo e fatica.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per eseguire questo esempio, segui questi passaggi:  
 
@@ -49,12 +37,3 @@ Per eseguire questo esempio, segui questi passaggi:
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

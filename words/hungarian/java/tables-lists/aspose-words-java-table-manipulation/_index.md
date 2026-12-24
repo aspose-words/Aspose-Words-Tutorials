@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fő tábla manipulációja Word dokumentumokban az Aspose.Words for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -206,14 +199,3 @@ A készségeid fejlesztéséhez fedezd fel az Aspose.Words további funkcióit, 
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Zapisz docx jako pdf i wykryj brakujące czcionki przy użyciu Aspose.Wor
 url: /pl/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako pdf i wykryj brakujące czcionki przy użyciu Aspose.Words
 
 Czy kiedykolwiek potrzebowałeś **zapisz docx jako pdf**, ale obawiałeś się, że powstały PDF może cicho zamienić czcionki, których nie masz? Nie jesteś sam. W wielu przepływach pracy w przedsiębiorstwach ostrzeżenie o brakującej czcionce jest różnicą między profesjonalnie wyglądającym raportem a zniekształconym bałaganem.  
@@ -207,8 +203,3 @@ Miłego kodowania i niech Twoje PDF‑y zawsze renderują się z zamierzonymi cz
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

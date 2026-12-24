@@ -7,12 +7,7 @@ weight: 11
 url: /vi/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khai thác sức mạnh của dấu trang tài liệu
-
 
 ## Giới thiệu
 
@@ -158,9 +153,3 @@ Chắc chắn rồi! Bạn có thể trích xuất văn bản và nội dung kh�
 ### Tôi có thể truy cập tài liệu API Aspose.Words for Python ở đâu?
 
  Bạn có thể tìm thấy tài liệu về Aspose.Words cho API Python tại[đây](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

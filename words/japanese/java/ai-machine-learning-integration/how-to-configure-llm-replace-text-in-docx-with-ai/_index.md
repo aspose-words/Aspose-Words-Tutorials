@@ -22,10 +22,6 @@ title: LLMの設定方法 – AIでDOCXのテキストを置換する
 url: /ja/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LLM の設定方法 – AI で DOCX のテキストを置換する
 
 LLM を **どのように設定**すれば Word ファイルを編集できるか、考えたことはありませんか？ あなただけではありません。Microsoft Word を開かずに `.docx` 内のフレーズをプログラムで置換する必要があると、多くの開発者が壁にぶつかります。良いニュースは、ローカル LLM と小さな Document AI ラッパーさえあれば、数行の Java で DOCX ファイルのテキストを入れ替えることができるということです。
@@ -223,8 +219,3 @@ AI で **DOCX のテキストを置換する方法** を習得したので、次
 - **バッチ処理**：DOCX ファイルが入ったディレクトリをループし、同じ置換を適用する。  
 
 これらはすべて同じ `AiModelConfig` と `DocumentAi` の基盤上に構築できるので、ゼロから始める必要はありません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

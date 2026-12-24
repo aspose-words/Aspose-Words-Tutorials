@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Objek Ole Di Word Dengan Paket Ole
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Ya, Aspose.Words mendukung .NET Framework dan .NET Core.
 
 ### Bisakah saya mengedit objek OLE yang tertanam dalam dokumen Word?
 Tidak, Anda tidak dapat mengedit objek OLE secara langsung di Word. Anda perlu membukanya di aplikasi aslinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

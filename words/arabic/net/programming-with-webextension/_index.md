@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Webextension
 
 تُرشدك دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام WebExtensions إلى الميزات المتقدمة لمعالجة النصوص باستخدام ملحقات الويب في مستندات Word. تُفصّل الدروس كيفية استخدام واجهات برمجة تطبيقات Aspose.Words لإنشاء ملحقات الويب وتحريرها وحذفها، بالإضافة إلى التفاعل مع أكواد JavaScript المُضمّنة في مستندات Word.
@@ -25,14 +19,3 @@
 | العنوان | الوصف |
 | --- | --- |
 | [استخدام أجزاء مهام امتداد الويب](./using-web-extension-task-panes/) |تعرف على كيفية إضافة وتكوين أجزاء مهام ملحقات الويب في مستندات Word باستخدام Aspose.Words لـ .NET في هذا البرنامج التعليمي المفصل خطوة بخطوة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

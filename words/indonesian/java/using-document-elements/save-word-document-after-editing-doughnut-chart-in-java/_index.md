@@ -38,10 +38,6 @@ title: Simpan dokumen Word setelah mengedit diagram donat di Java
 url: /id/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan dokumen Word setelah mengedit diagram donat di Java
 
 Jika Anda perlu **save Word document** yang berisi diagram donat yang disesuaikan, panduan ini menunjukkan cara melakukannya secara tepat. Dalam beberapa baris kode Java saja Anda dapat mengubah lubang donat, memutar diagram donat, dan kemudian menulis hasilnya kembali ke disk.
@@ -185,8 +181,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Simpan Word dengan Password menggunakan Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

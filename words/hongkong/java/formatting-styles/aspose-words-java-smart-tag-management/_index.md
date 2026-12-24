@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words Java 中的智慧標籤創作：完整指南
 
 在文件自動化領域，建立和管理智慧標籤可以改變遊戲規則。本綜合指南將引導您使用 Aspose.Words for Java 建立、刪除和操作智慧標籤，並使用日期或股票行情等動態元素增強您的文件。
@@ -219,13 +212,3 @@ public class SmartTagProperties {
 
 **Q：Aspose.Words Java 有哪些進階功能？**
 答：探索文件客製化、與其他軟體的整合等，以增強功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

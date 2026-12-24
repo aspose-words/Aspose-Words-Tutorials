@@ -26,10 +26,6 @@ title: Docx mentése markdownként és képek kinyerése – C# útmutató
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése markdownként és képek kinyerése – Teljes C# útmutató
 
 Valaha is szükséged volt **docx mentésére markdownként**, miközben minden képet, diagramot vagy SVG‑t is megőriznél, ami a Word fájlban található? Nem vagy egyedül ezzel a problémával. Sok projektben—statikus weboldalkészítők, dokumentációs csővezetékek vagy egyszerű jegyzetkészítő eszközök—**word konvertálására markdownba** van szükségünk az eszközök megőrzése mellett, különben a kapott fájl egy kísértetváros lesz.
@@ -246,8 +242,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | *Szükségem van licencre az Aspose.Words‑hez?* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

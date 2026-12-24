@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文档拆分
 
 “拆分文档”是一个全面的资源，讲解了如何使用 Aspose.Words for .NET 库将文档拆分成多个独立的部分。教程提供了详细的分步说明、完整的源代码示例以及根据不同条件（例如页数、章节、段落等）拆分文档的实用技巧。对于希望自动化大型文档拆分过程并简化各个部分管理的开发人员来说，此资源至关重要。使用 Aspose.Words for .NET，您可以轻松提取、保存和操作文档的不同部分，从而显著提高文档处理工作流程的效率和灵活性。
@@ -27,13 +21,3 @@
 | [合并文档](./merge-documents/) 逐步解释 Aspose.Words for .NET 的合并文档功能的 C# 源代码 |
 | [按页面范围拆分 Word 文档](./by-page-range/) 学习如何使用 Aspose.Words for .NET 按页面范围拆分 Word 文档，并遵循我们详细的分步指南。非常适合开发人员。|
 | [从页面创建 PDF – 提取特定页面指南](./create-pdf-from-pages-extract-specific-pages-guide/) 了解如何使用 Aspose.Words for .NET 从指定页面创建 PDF，提取特定页面并生成文档。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Python का उपयोग करके Word दस्तावेज�
 url: /hi/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word दस्तावेज़ से एक्सेसिबल PDF कैसे बनाएं
 
 यदि आपको Microsoft Word से **create accessible PDF** फ़ाइलें बनानी हैं, तो यह गाइड आपको सटीक चरण दिखाता है। आप सीखेंगे कि कैसे **convert docx to pdf**, **save word as pdf**, और **add accessibility to pdf** को एक ही लाइब्रेरी कॉल से किया जा सकता है।
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण Aspose गाइड](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [एक्सेसिबल PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

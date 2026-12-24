@@ -23,10 +23,6 @@ title: 在 C# 中將 Word 轉換為 PDF – 完整指南（使用 Aspose.Words�
 url: /zh-hant/net/basic-conversions/convert-word-to-pdf-in-c-full-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 Word 轉換為 PDF – 完整程式教學
 
 有沒有想過要 **convert word to pdf**，卻不想與繁雜的指令列工具或第三方服務糾纏？你並不是唯一有此困擾的開發者。當客戶要求直接從 DOCX 檔案產出符合無障礙規範的 PDF 時，常常會卡在這一步。好消息是，只要寫幾行 C# 程式，搭配功能強大的 Aspose.Words 套件，就能瞬間把 Word 文件轉成符合標準的 PDF。
@@ -199,8 +195,3 @@ class Program
 ## 結語
 
 我們已完整示範如何使用 C# 與 Aspose.Words **convert word to pdf**。只要 **load word document**、正確設定 `PdfSaveOptions`，最後 **save docx as pdf**，即可在最少程式碼下產出高品質且符合無障礙標準的 PDF。無論你是建置文件產生微服務，或是本地批次轉換工具，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

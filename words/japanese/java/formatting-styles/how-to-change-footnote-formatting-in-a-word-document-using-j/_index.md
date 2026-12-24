@@ -32,10 +32,6 @@ title: Java を使用して Word 文書の脚注書式を変更する方法
 url: /ja/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書でフットノートの書式をJavaで変更する方法
 
 Word文書で**フットノートの書式を変更**する必要がある場合、このチュートリアルでは Aspose.Words for Java を使用した正確な手順を案内します。出版パイプラインを構築している場合でも、プログラムで**フットノートの外観を編集する方法**が必要な場合でも、以下のソリューションはファイルの読み込みから更新されたバージョンの保存までをすべてカバーしています。
@@ -195,8 +191,3 @@ footnoteSeparator.appendChild(customRun);
 - [フットノートとエンドノートを使用したワード処理](/words/english/net/working-with-footnote-and-endnote/)
 - [フットノートとエンドノートの位置設定](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Java で Aspose.Words のバージョン情報を表示する方法：包括的ガイド](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

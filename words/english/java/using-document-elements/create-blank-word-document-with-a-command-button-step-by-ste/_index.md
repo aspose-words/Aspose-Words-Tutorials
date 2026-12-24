@@ -46,10 +46,6 @@ title: Create blank word document with a command button – step‑by‑step gui
 url: /java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank word document with a command button – step‑by‑step guide
 
 If you need to **create blank word document** that contains an interactive button, this tutorial shows you exactly how to do it with Aspose.Words for .NET. You’ll learn to **insert command button**, adjust its appearance, and make it clickable—all in a few lines of C#.
@@ -224,16 +220,9 @@ You now know how to **create blank word document**, **insert command button**, *
 
 Happy coding, and enjoy building richer Word documents with interactive controls!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

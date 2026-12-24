@@ -42,10 +42,6 @@ title: Buat DocumentConfig di Java – Lacak Font yang Hilang dengan Aspose.Word
 url: /id/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat DocumentConfig di Java – Lacak Font yang Hilang dengan Aspose.Words
 
 **Create DocumentConfig in Java** untuk memantau peringatan substitusi font saat memuat dokumen Word. Pernah bertanya-tanya mengapa beberapa karakter terlihat aneh setelah Anda membuka DOCX? Kemungkinan besar font asli tidak ada di mesin, dan Aspose.Words diam‑diam menggantinya. Dalam tutorial ini kami akan menunjukkan cara **melacak font yang hilang** sehingga Anda tidak pernah terkejut oleh glyph yang tidak diinginkan lagi.
@@ -220,17 +216,10 @@ Langkah selanjutnya? Coba ganti output konsol dengan log JSON terstruktur, atau 
 
 Selamat coding, semoga PDF Anda selalu menampilkan font yang Anda harapkan!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatering av listor på flera nivåer i Word-dokument
 
 ## Introduktion
@@ -137,15 +131,3 @@ Du kan dynamiskt ändra indragningsnivån genom att använda `ListIndent` och `L
 
 ### Kan jag skapa listor på flera nivåer i andra dokumentformat som PDF?
 Ja, Aspose.Words stöder att spara dokument i olika format, inklusive PDF, och bibehåller formateringen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les champs sales dans un document Word
-
 
 ## Introduction
 
@@ -101,15 +94,3 @@ Oui, Aspose.Words est une bibliothèque puissante qui simplifie le processus de 
 
 ### Où puis-je trouver plus d'informations sur Aspose.Words ?
 Découvrez le [documentation](https://reference.aspose.com/words/net/) pour des guides détaillés et des exemples.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

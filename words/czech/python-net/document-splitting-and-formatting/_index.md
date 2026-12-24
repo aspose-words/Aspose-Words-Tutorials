@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení a formátování dokumentů
-
 
 ## Úvod do rozdělení a formátování dokumentů pomocí Aspose.Words – tutoriály
 
@@ -50,13 +43,3 @@ Naučte se, jak efektivně kombinovat a klonovat dokumenty pomocí Aspose.Words 
 Naučte se, jak efektivně porovnávat verze dokumentů pomocí Aspose.Words pro Python. Podrobný návod se zdrojovým kódem pro kontrolu revizí. Vylepšete spolupráci a předcházejte chybám.
 ### [Zvládnutí technik formátování dokumentů pro vizuální dopad](./document-formatting-techniques/)
 Naučte se, jak zvládnout formátování dokumentů pomocí Aspose.Words pro Python. Vytvářejte vizuálně přitažlivé dokumenty se styly písma, tabulkami, obrázky a dalšími prvky. Podrobný návod s příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

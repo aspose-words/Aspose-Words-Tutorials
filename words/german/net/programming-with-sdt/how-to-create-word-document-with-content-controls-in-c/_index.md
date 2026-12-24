@@ -35,10 +35,6 @@ title: Wie man ein Word‑Dokument mit Inhaltssteuerelementen in C# erstellt
 url: /de/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word-Dokument mit Inhaltssteuerelementen in C# erstellt
 
 Wenn Sie ein **Word-Dokument** erstellen müssen, das strukturierte Inhaltssteuerelemente enthält, zeigt Ihnen diese Anleitung, wie Sie ein Nur‑Text‑Tag hinzufügen, **Platzhaltertext festlegen** und **das Dokument als docx speichern** mit Aspose.Words für .NET. Das Beispiel ist vollständig ausführbar und demonstriert den empfohlenen Ansatz für die programmgesteuerte Word‑Erstellung.
@@ -241,8 +237,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
 - [Word-Dokument mit Kopf‑ und Fußzeile mit Aspose.Words erstellen](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

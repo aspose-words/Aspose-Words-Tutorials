@@ -79,10 +79,6 @@ title: 'Πώς να εξάγετε LaTeX από το Word: Μετατρέψτε 
 url: /el/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε LaTeX από το Word: μετατροπή DOCX σε markdown & αποθήκευση ως PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα αρχείο Word χωρίς να χάσετε καμία από τις εντυπωσιακές εξισώσεις; Δεν είστε μόνοι. Σε πολλά έργα—ακαδημαϊκά άρθρα, τεχνικά blogs ή εσωτερικά έγγραφα—οι άνθρωποι χρειάζεται να εξάγουν LaTeX από ένα `.docx`, να μετατρέψουν όλο το περιεχόμενο σε markdown, και να διατηρήσουν μια καθαρή έκδοση PDF για διανομή.  
@@ -324,8 +320,3 @@ A: Δεν είναι εγγενές· τα PDF δεν καταλαβαίνουν
 - [Πώς να εξάγετε LaTeX από Docx – Πλήρης οδηγός Java](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Μετατροπή Docx σε Markdown – Πλήρης οδηγός με εξαγωγή μαθηματικών](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Αποθήκευση Docx ως Txt με εξαγωγή LaTeX Math – Πλήρης οδηγός Java](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

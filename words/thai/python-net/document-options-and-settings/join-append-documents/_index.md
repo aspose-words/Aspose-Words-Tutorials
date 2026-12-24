@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคขั้นสูงสำหรับการเข้าร่วมและการผนวกเอกสาร
-
 
 ## การแนะนำ
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Python ได้ที่ไหน
 
 สำหรับข้อมูลรายละเอียดเพิ่มเติม เอกสารประกอบ และตัวอย่าง โปรดไปที่ [เอกสารอ้างอิง API Aspose.Words สำหรับ Python](https://reference.aspose.com/words/python-net/) หน้าหนังสือ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

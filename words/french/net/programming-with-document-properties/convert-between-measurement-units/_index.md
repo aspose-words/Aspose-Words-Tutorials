@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir entre les unités de mesure
 
 ## Introduction
@@ -108,14 +102,3 @@ Oui, vous pouvez personnaliser les marges et d'autres paramètres pour différen
 
 ### Quelles autres fonctionnalités propose Aspose.Words ?
 Aspose.Words prend en charge un large éventail de fonctionnalités, notamment la conversion de documents, le publipostage et de nombreuses options de mise en forme. Consultez le [documentation](https://reference.aspose.com/words/net/) pour plus de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

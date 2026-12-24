@@ -51,10 +51,6 @@ title: Buat Template Mail Merge & Konversi DOCX ke PDF dalam C#
 url: /id/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Template Mail Merge & Konversi DOCX ke PDF dalam C#
 
 Pernah bertanya-tanya bagaimana cara **create mail merge template** tanpa menghabiskan berjam‑jam mengutak‑atik macro Word? Anda tidak sendirian. Dalam tutorial ini kami akan menjelaskan cara membuat template mail‑merge yang dapat digunakan kembali, mengonversi file DOCX ke PDF, dan bahkan memproses seluruh folder dokumen sekaligus—semua dengan library LowCode dalam C#.
@@ -224,13 +220,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Menggabungkan semuanya, berikut `Program.cs` minimal yang mendemonstrasikan alur kerja lengkap dari pembuatan template hingga batch generasi PDF:
 
-
-
 ## Tutorial Terkait
 
 - [Buat PDF Aksesibel – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

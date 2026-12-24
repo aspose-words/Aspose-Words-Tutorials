@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn in tài liệu
-
 
 ## Giới thiệu
 
@@ -181,8 +174,6 @@ In tài liệu bằng Aspose.Words for Java có thể được ứng dụng tron
 
 ### Tích hợp in tài liệu trong ứng dụng Java
 
-
-
 Các nhà phát triển có thể tích hợp tính năng in tài liệu vào các ứng dụng Java của họ, giúp người dùng dễ dàng tạo bản in của các tài liệu quan trọng.
 
 ### In tài liệu tự động
@@ -214,13 +205,3 @@ Aspose.Words for Java cho phép bạn chỉ định các trang hoặc phạm vi 
 ### Aspose.Words for Java có hỗ trợ in hai mặt không?
 
 Có, Aspose.Words for Java cung cấp tùy chọn in hai mặt, cho phép bạn in trên cả hai mặt giấy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

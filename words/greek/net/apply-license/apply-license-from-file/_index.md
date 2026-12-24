@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή άδειας χρήσης από αρχείο
 
 ## Εισαγωγή
@@ -106,14 +100,3 @@ else
 
 ### Είναι το αρχείο άδειας χρήσης συγκεκριμένο για τον υπολογιστή;  
 Όχι, το αρχείο άδειας χρήσης δεν είναι συνδεδεμένο με συγκεκριμένο μηχάνημα. Μπορείτε να το χρησιμοποιήσετε σε οποιοδήποτε μηχάνημα, εφόσον αυτό πληροί τους όρους της άδειας χρήσης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

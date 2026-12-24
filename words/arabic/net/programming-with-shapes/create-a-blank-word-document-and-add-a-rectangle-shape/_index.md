@@ -53,10 +53,6 @@ title: إنشاء مستند Word فارغ وإضافة شكل مستطيل
 url: /ar/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة شكل مستطيل
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** يحتوي أيضًا على شكل لا تريد أن يظهر في التخطيط، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words for .NET. سترى مثالًا كاملاً وقابلاً للتنفيذ ينشئ مستندًا جديدًا، يضيف شكلًا مستطيلًا، يخفي ذلك الشكل، ويحفظ الملف—دون الحاجة إلى أدوات إضافية.
@@ -228,9 +224,3 @@ rectangle.GetShapeRenderer().GetShapeXml()
 ## ما الذي يجب أن تتعلمه لاحقًا؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cara mengubah format catatan kaki dalam dokumen Word menggunakan Java
 url: /id/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah format catatan kaki dalam dokumen Word menggunakan Java
 
 Jika Anda perlu **mengubah format catatan kaki** dalam dokumen Word, tutorial ini akan memandu Anda melalui langkah‑langkah tepat menggunakan Aspose.Words for Java. Baik Anda sedang membangun pipeline penerbitan atau hanya perlu **cara mengedit tampilan catatan kaki** secara programatis, solusi di bawah ini mencakup semuanya mulai dari memuat file hingga menyimpan versi yang diperbarui.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Pemrosesan Kata dengan Catatan Kaki dan Catatan Akhir](/words/english/net/working-with-footnote-and-endnote/)
 - [Atur Posisi Catatan Kaki dan Catatan Akhir](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Cara Menampilkan Info Versi Aspose.Words di Java: Panduan Komprehensif](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

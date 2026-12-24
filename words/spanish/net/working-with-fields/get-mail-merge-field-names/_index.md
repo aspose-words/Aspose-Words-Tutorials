@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener nombres de campos de combinación de correspondencia
 
 ## Introducción
@@ -118,14 +112,3 @@ Para obtener ayuda, puede visitar el sitio [Foro de Aspose](https://forum.aspose
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Words?
 Puede solicitar una licencia temporal a través de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

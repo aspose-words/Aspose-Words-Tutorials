@@ -37,10 +37,6 @@ title: Hur man skapar dold form i docx med Aspose.Words i C#
 url: /sv/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar dolda shape-docx med Aspose.Words i C#
 
 Om du behöver **skapa dolda shape-docx**-filer programatiskt, visar den här handledningen de exakta stegen med Aspose.Words för .NET. Du kommer att se hur du **sätter shape-fyllningsfärg** så att formen är synlig under redigering, och sedan **gömmer formen i Word-dokumentet** så att slutanvändaren aldrig ser den om inte dolda objekt visas.
@@ -164,8 +160,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa rektangelform i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

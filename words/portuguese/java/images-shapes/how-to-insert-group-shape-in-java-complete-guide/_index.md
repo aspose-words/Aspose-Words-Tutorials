@@ -62,10 +62,6 @@ title: Como inserir forma de grupo no Java – Guia completo
 url: /pt/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como inserir group shape em Java – Guia Completo
 
 Já se perguntou **how to insert group shape** em um documento Word usando Java? Você não é o único. Seja construindo um gerador de relatórios ou um criador de folhetos dinâmicos, agrupar formas mantém seu layout organizado e seu código gerenciável.
@@ -227,8 +223,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

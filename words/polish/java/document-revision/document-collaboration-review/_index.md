@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Współpraca i przegląd dokumentów
-
 
 ## Wprowadzenie do Aspose.Words dla Javy
 
@@ -91,14 +84,3 @@ Tak, Aspose.Words for Java to doskonały wybór do wspólnego zarządzania dokum
 ### Gdzie mogę znaleźć więcej informacji i dokumentację dotyczącą Aspose.Words dla Java?
 
 Pełną dokumentację Aspose.Words dla języka Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

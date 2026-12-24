@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Settabeltitel en beschrijving
 
 ## Invoering
@@ -102,14 +96,3 @@ Absoluut! Je kunt bijna elk aspect van je tabellen en documenten aanpassen.
 
 ### Wat als ik het document in een ander formaat wil opslaan?
 Aspose.Words ondersteunt opslaan in verschillende formaten, zoals PDF, HTML en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

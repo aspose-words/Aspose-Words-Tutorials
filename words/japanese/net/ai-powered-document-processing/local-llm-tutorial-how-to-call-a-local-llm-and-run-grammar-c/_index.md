@@ -51,10 +51,6 @@ title: ローカルLLMチュートリアル – ローカルLLMの呼び出し�
 url: /ja/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ローカルLLMチュートリアル – ローカルLLMを呼び出して文法チェックを実行する
 
 クラウドに何も送信せずに Word ファイルで **文法チェックを実行** する方法を考えたことはありませんか？この **ローカルLLMチュートリアル** では、自己ホスト型の大規模言語モデルを接続し、`.docx` ファイルを読み込み、AI に文章を整えてもらいます。API キーも外部トラフィックも不要—自分のマシンだけで重い処理を行います。
@@ -257,8 +253,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Word ドキュメントでエンコーディングを指定して読み込む](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Word ドキュメントを暗号化された状態で読み込む](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [破損した DOCX の復元 – Word ドキュメントを開いて読み込む](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

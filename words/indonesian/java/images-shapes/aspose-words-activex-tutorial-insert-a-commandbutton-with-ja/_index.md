@@ -51,10 +51,6 @@ title: Tutorial Aspose.Words ActiveX – menyisipkan CommandButton dengan Java
 url: /id/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Aspose.Words ActiveX – menyisipkan CommandButton dengan Java
 
 Jika Anda perlu menyematkan kontrol ActiveX dalam file Word, **tutorial Aspose.Words ActiveX** ini akan memandu Anda melalui seluruh proses. Anda akan melihat cara membuat dokumen kosong, menyisipkan CommandButton, mengatur propertinya, dan menyimpan hasilnya—semua dengan kode Java biasa.
@@ -222,17 +218,10 @@ Dari sini Anda dapat menjelajahi tipe kontrol tambahan, mengotomatisasi penyisip
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Menggunakan OLE Objects dan Kontrol ActiveX dalam Aspose.Words untuk Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder dalam Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Mengonversi Word ke RTF dengan Tutorial Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

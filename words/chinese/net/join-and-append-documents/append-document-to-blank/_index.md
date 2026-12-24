@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档附加到空白处
 
 ## 介绍
@@ -143,14 +137,3 @@ using Aspose.Words;
 ### 如果附加的文档看起来不正确，我该如何排除故障？
 
 附加前请检查目标文档是否完全为空。任何剩余内容都可能导致格式问题。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

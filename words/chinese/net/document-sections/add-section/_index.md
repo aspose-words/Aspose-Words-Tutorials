@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 Word 文档添加新部分
 
 Aspose.Words for .NET 提供强大的 API 来处理复杂的文档结构，让您轻松处理 Word 文档。本教程将指导您如何以编程方式向 Word 文档添加新部分。使用 `Document` 和 `DocumentBuilder` 课程内容：您将学习如何初始化文档、添加文本以及添加新章节。非常适合希望实现 Word 文档生成和精准自动化操作的开发人员。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Words for .NET 安装说明  
 
 1. 下载 Aspose.Words for .NET：  
@@ -48,12 +36,3 @@ Aspose.Words for .NET 提供强大的 API 来处理复杂的文档结构，让�
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

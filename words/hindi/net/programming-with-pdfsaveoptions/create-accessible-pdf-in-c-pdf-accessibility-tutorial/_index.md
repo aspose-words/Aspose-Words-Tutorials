@@ -23,10 +23,6 @@ title: C# में एक्सेसिबल PDF बनाएं – PDF ए�
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में एक्सेसिबल PDF बनाएं – PDF एक्सेसिबिलिटी ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि अपने C# एप्लिकेशन से सीधे **एक्सेसिबल PDF** फ़ाइलें कैसे बनाएं? आप अकेले नहीं हैं—दुनिया भर के डेवलपर्स PDF/UA‑2 मानकों को पूरा करने के लिए संघर्ष कर रहे हैं, बिना अपने बाल खींचे।  
@@ -204,8 +200,3 @@ class AccessiblePdfCreator
 ## निष्कर्ष
 
 अब आपके पास C# में **एक्सेसिबल PDF** फ़ाइलें बनाने की एक ठोस, एंड‑टू‑एंड रेसिपी है। Aspose.PDF को इंस्टॉल करके, `PdfSaveOptions` को `PdfCompliance.PdfUa2` के साथ कॉन्फ़िगर करके, और परिणाम को एक्सपोर्ट करके, आपने सीखा कि **PDF को एक्सेसिबिलिटी के लिए टैग** करें, **एक्सपोर्ट
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

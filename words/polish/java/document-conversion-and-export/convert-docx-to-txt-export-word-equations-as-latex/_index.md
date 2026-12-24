@@ -58,10 +58,6 @@ title: Jak używać Aspose do konwersji docx na txt z równaniami LaTeX
 url: /pl/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose do konwertowania docx na txt z równaniami LaTeX
 
 Jeśli szukasz **jak używać Aspose**, aby przekształcić plik Word .docx w zwykły tekst, zachowując każde równanie jako czysty LaTeX, trafiłeś we właściwe miejsce. Ten tutorial przeprowadzi Cię przez dokładne kroki w C#, wyjaśni, dlaczego każde ustawienie ma znaczenie, i poda praktyczne wskazówki dla projektów rzeczywistych, takich jak potoki analizy danych czy generatory stron statycznych.
@@ -259,10 +255,3 @@ Oto kilka pomysłów na rozszerzenie pipeline konwersji. Możesz zautomatyzować
 - [Konwertuj Docx na Markdown z pełnym przewodnikiem Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Zapisz dokument jako Docx, konwertuj Markdown na Word przy użyciu Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Eksportuj Word do Markdown – przewodnik Java z użyciem Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

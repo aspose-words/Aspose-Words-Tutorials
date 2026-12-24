@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خلية جدول Word مع الحشو في Aspose.Words
 
 يُسهّل Aspose.Words for .NET العمل مع مستندات Word! يوضح هذا البرنامج التعليمي كيفية إنشاء جدول Word بخلية منسقة تتضمن حشوًا مخصصًا. باستخدام الأداة القوية `DocumentBuilder` باستخدام الفئة، يمكنك بسهولة تحديد مساحة خلايا الجدول وإضافة محتوى بتنسيق احترافي. سواء كنت تُؤتمت إنشاء التقارير، أو تُنشئ جداول معقدة، أو تُنشئ قوالب Word، فإن Aspose.Words for .NET يضمن لك كفاءة ووضوح مهامك.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لتشغيل المثال واستخدام Aspose.Words لـ .NET، اتبع الخطوات التالية:  
 
@@ -46,12 +34,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menangani Font di Java dengan Aspose.Words – Panduan Lengkap
 url: /id/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menangani Font di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana menangani font** ketika dokumen Word merujuk pada jenis huruf yang tidak terpasang di server Anda? Ini adalah situasi yang membuat banyak pengembang kebingungan, terutama saat Anda mengotomatisasi pembuatan atau konversi dokumen dengan Aspose.Words. Kabar baiknya? Anda dapat menangkap setiap peristiwa substitusi font dan meresponsnya—tanpa tebakan.
@@ -231,8 +227,3 @@ Dengan mengikuti langkah‑langkah ini Anda mendapatkan visibilitas penuh terhad
 Siap untuk tantangan berikutnya? Coba ubah callback untuk mencatat *semua* peringatan, bereksperimen dengan `FontSettings` untuk aturan substitusi khusus, atau integrasikan logika ini ke dalam microservice Spring‑Boot yang memproses dokumen secara real‑time.
 
 Selamat coding, semoga dokumen Anda selalu tampil dengan tipe huruf yang tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Как создать групповую фигуру docx и добав�
 url: /ru/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать групповой объект docx и добавить интерактивные элементы управления в C#
 
 Если вам нужно **create group shape docx** файлы программно, это руководство покажет вам, как это сделать. Вы также увидите, как **insert ActiveX command button** элементы управления и **load Markdown into a Word document** без потери подчеркивания. К концу урока у вас будет полностью функциональный `.docx`, объединяющий векторную графику, интерактивные элементы UI и контент на основе markdown.
@@ -298,8 +294,3 @@ class Program
 
 - [Создать групповой объект в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Создать markdown из Word – полное руководство C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

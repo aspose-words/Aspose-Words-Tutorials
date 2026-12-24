@@ -74,23 +74,11 @@ og_description: Word comment'ına tıklanabilir bir link yerleştirmeyi ve bunu 
 og_image_alt: Aspose.Words for .NET kullanarak bir Word document'e tıklanabilir hyperlink içeren bir yorum eklemeyi ve bunu PDF annotation olarak dışa aktarmayı gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Hyperlink Comment ekleyin ve PDF Annotation olarak dışa aktarın
 Bu öğreticide, bir Word document oluşturmayı, harici bir web sitesine tıklanabilir bir hyperlink içeren bir yorum eklemeyi, bu yorumun PDF annotation olarak görünmesini yapılandırmayı, document'i PDF olarak dışa aktarmayı ve ortaya çıkan PDF dosyasını doğrulamayı göreceksiniz. Adım adım kod, zengin, link‑etkin yorumlar eklemenizi ve bunları PDF'ye dönüştürürken korumanızı sağlar; böylece okuyucularla etkileşimli notları paylaşmak kolaylaşır.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Evet—bir paragrafın sonuna eklediğiniz her `Comment` kendi `InsertHyperli
 
 **Q: PDF oluşturulduktan sonra yorum içindeki hyperlink'in gerçekten çalıştığını nasıl doğrularım?**  
 A: Oluşturulan PDF'yi açın, yorum annotation'ını (genellikle bir not simgesi olarak gösterilir) bulun, yorum metnini göstermek için üzerine tıklayın ve ardından mavi altı çizili linke tıklayın; hedef URL bir web tarayıcısında açılmalıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

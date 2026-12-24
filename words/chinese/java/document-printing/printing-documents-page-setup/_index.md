@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用页面设置打印文档
-
 
 ## 介绍
 
@@ -100,14 +93,3 @@ job.print();
 ### 如何将打印的文档保存为 PDF？
 
 要将打印的文档保存为 PDF，您可以使用 Aspose.Words for Java 在打印后将文档保存为 PDF 文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

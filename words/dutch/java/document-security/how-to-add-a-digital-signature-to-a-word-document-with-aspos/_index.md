@@ -51,10 +51,6 @@ title: Hoe een digitale handtekening toe te voegen aan een Word‑document met A
 url: /nl/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een digitale handtekening toevoegen aan een Word‑document met Aspose.Words
 
 Als u een **digital signature word** in een Word‑bestand nodig heeft, laat deze gids zien hoe u een certificaat‑gebaseerde handtekening kunt insluiten met RSA‑SHA256. Aan het einde van de tutorial heeft u een ondertekend *.docx* dat kan worden gevalideerd in Microsoft Word of een compatibele viewer. De oplossing werkt met Aspose.Words for Java, zodat u deze kunt integreren in server‑side of desktop‑applicaties zonder extra native afhankelijkheden.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Digital Signature verifiëren met Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digitale Handtekeningbeheer](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Aspose Words Java Digitale Handtekeningbeheer](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words के साथ Word मर्ज फ़ील्ड का नाम कैसे बदलें: एक डेवलपर गाइड
 
 ## परिचय
@@ -221,13 +214,3 @@ Aspose.Words for Java का उपयोग करके Word दस्ता�
 - **सहायता**: [मदद लें](https://forum.aspose.com/c/words/10)
 
 इस ट्यूटोरियल का पालन करके, आप जावा के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में मर्ज फ़ील्ड का नाम बदलने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

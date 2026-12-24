@@ -22,10 +22,6 @@ title: docx を txt に保存 – Aspose.Words で数式を LaTeX にエクス�
 url: /ja/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – Aspose.Words で数式を LaTeX にエクスポート
 
 Fancy な数式が消えてしまうことを心配しながら **docx を txt に保存** したことはありませんか？ あなただけではありません—開発者は常に「数式を失わずに docx を txt に変換するにはどうすればいいか？」と質問しています。 良いニュースは、Aspose.Words がそれをとても簡単にしてくれることです。数行の C# で **docx を txt に変換** でき、すべての Office Math オブジェクトが LaTeX としてレンダリングされます。
@@ -182,8 +178,3 @@ class Program
 次のステップは？ もしプレーンテキスト数式が必要なら `OfficeMathExportMode` を `Unicode` に切り替えるか、生成した `.txt` を静的サイトジェネレータにパイプしてドキュメントビルドに利用してください。また、`foreach` ループを使ってフォルダ内の Word ファイルを一括処理すれば、レポート自動化パイプラインに最適です。
 
 **数式のエクスポート** に関して他のフォーマットでの質問がある場合や、ASP.NET Core サービスへの統合で困っている場合は、下のコメント欄に書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

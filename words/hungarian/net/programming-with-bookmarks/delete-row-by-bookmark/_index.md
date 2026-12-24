@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor törlése könyvjelzővel Word dokumentumban
 
 ## Bevezetés
@@ -98,14 +92,3 @@ Igen, az Aspose.Words for .NET különféle metódusokat kínál a dokumentumele
 
 ### Ez a módszer minden típusú Word dokumentummal működik?
 Ez a módszer az Aspose.Words for .NET-tel kompatibilis dokumentumok esetén működik. Győződjön meg arról, hogy a dokumentum formátuma támogatott.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

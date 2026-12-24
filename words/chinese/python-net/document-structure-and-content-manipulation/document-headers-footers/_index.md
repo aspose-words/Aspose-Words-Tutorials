@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 操作 Word 文档中的页眉和页脚
 
 Word 文档中的页眉和页脚在提供内容上下文、品牌和附加信息方面起着至关重要的作用。使用 Aspose.Words for Python API 操作这些元素可以显著增强文档的外观和功能。在本分步指南中，我们将探索如何使用 Aspose.Words for Python 处理页眉和页脚。
-
 
 ## Aspose.Words for Python入门
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### 在哪里可以了解有关 Aspose.Words for Python 的更多信息？
 
 如需更详细的文档和示例，请访问 [Aspose.Words for Python API参考](https://reference。aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

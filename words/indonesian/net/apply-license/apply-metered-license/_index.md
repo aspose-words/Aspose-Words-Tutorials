@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Lisensi Terukur
 
 ## Perkenalan
@@ -116,13 +110,3 @@ Jika kuncinya salah, lisensi tidak akan diterapkan, dan aplikasi Anda akan memun
 
 ### Bagaimana cara memverifikasi bahwa lisensi terukur diterapkan dengan benar?
 Anda dapat memverifikasi lisensi terukur dengan melakukan operasi apa pun pada dokumen Word (seperti mencetak jumlah halaman) dan memastikannya dijalankan tanpa kesalahan lisensi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

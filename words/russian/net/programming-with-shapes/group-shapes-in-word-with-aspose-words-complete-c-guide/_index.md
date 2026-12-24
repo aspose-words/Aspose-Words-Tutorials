@@ -70,10 +70,6 @@ title: Группировка фигур в Word с Aspose.Words — Полно
 url: /ru/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка фигур в Word – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом, как **группировать фигуры в Word** без возни с пользовательским интерфейсом? Вы не одиноки. Будь то генерация контрактов, листовок или диаграмм программным способом, возможность **добавить прямоугольную фигуру**, **определить эллипс** и затем **группировать фигуры в Word** может сэкономить часы ручной работы.
@@ -313,8 +309,3 @@ class Program
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

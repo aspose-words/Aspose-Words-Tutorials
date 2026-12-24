@@ -60,10 +60,6 @@ title: Tạo PDF Truy cập được với Aspose.Words – Hướng dẫn chi t
 url: /vi/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Có Khả Năng Truy Cập với Aspose.Words – Hướng Dẫn Bước‑đến‑Bước Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi làm thế nào **để làm PDF có khả năng truy cập** mà không phải tốn hàng giờ chỉnh sửa cài đặt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để tạo PDF đáp ứng tiêu chuẩn PDF/UA (Universal Accessibility), đặc biệt cho các cổng thông tin chính phủ hoặc giáo dục.  
@@ -254,8 +250,3 @@ Hãy thử nghiệm, điều chỉnh các tùy chọn cho dự án của bạn, 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

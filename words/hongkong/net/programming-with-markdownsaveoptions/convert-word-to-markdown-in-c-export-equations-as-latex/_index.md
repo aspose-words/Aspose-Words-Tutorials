@@ -22,10 +22,6 @@ title: 將 Word 轉換為 Markdown（C#） – 匯出方程式為 LaTeX
 url: /zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 轉換為 Markdown – 完整步驟指南
 
 有沒有想過如何 **將 Word 轉換為 Markdown**，同時不失去花了好幾小時輸入的精美數學公式？你並不是唯一有此困擾的人。許多開發者在需要一個乾淨的 Markdown 檔案 **以及** 能保留 LaTeX 公式的純文字版本時，常常卡住。
@@ -122,8 +118,3 @@ E = mc^2
 ```
 
 所有公式現在皆為 LaTeX，可直接嵌入 Jupyter Notebook 或任何支援 LaTeX 的工作流程中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

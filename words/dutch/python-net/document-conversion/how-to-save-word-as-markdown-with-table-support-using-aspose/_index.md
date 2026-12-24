@@ -36,10 +36,6 @@ title: Hoe Word opslaan als markdown met tabelondersteuning met Aspose.Words
 url: /nl/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word opslaan als markdown met tabelondersteuning met Aspose.Words
 
 Als je **Word wilt opslaan als markdown** terwijl je de tabelindelingen behoudt, laat deze gids je precies zien hoe. Door de Markdown‑opslaan‑opties te configureren kun je ook **tabellen exporteren als HTML**, waardoor je een schoon markdown‑bestand krijgt dat tabellen correct weergeeft in de meeste markdown‑viewers.
@@ -168,8 +164,3 @@ Je weet nu hoe je **Word kunt opslaan als markdown**, de export kunt configurere
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

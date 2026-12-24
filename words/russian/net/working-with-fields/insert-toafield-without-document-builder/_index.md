@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле TOA без конструктора документов
 
 ## Введение
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertTOAFieldWithoutDocumentBuilder.docx"
 
 ### Как обрабатывать несколько полей TOA в одном документе?
 Вы можете управлять несколькими полями TOA, назначая разные `EntryCategory` значения и обеспечение фильтрации записей в каждом поле TOA на основе его категории.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

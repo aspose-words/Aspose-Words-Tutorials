@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változások megjelenítése buborékokban
 
 ## Bevezetés
@@ -97,14 +91,3 @@ Az Aspose.Words elsősorban .NET-hez készült, de bármilyen .NET által támog
 
 ### Az Aspose.Words támogat más dokumentumformátumokat is a Wordön kívül?
 Igen, az Aspose.Words számos dokumentumformátumot támogat, beleértve a PDF-et, HTML-t, EPUB-ot és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

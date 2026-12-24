@@ -32,10 +32,6 @@ title: Καταχώρηση Callback Προειδοποίησης σε Java – 
 url: /el/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταχώρηση Callback Προειδοποίησης σε Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **καταχωρήσετε callback προειδοποίησης** σε Java αλλά δεν ήξερτε πώς να εντοπίσετε προβλήματα με ελλιπείς γραμματοσειρές; Δεν είστε μόνοι. Όταν τα έγγραφα εξαρτώνται από προσαρμοσμένες γραμματοσειρές, οι σιωπηλές αντικαταστάσεις γραμματοσειρών μπορούν να χαλάσουν τη διάταξη, και ο μόνος αξιόπιστος τρόπος για να τις εντοπίσετε είναι ακούγοντας τις προειδοποιήσεις. Σε αυτόν τον οδηγό θα περάσουμε από μια πρακτική λύση που όχι μόνο **καταχωρεί ένα callback προειδοποίησης** αλλά επίσης **ανιχνεύει ελλιπείς γραμματοσειρές** πριν αυτές σιωπηρά σπάσουν το αποτέλεσμα σας.
@@ -233,8 +229,3 @@ Document loaded and saved successfully.
 
 - [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Callback Προειδοποίησης σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lábjegyzet és végjegyzet pozíciójának beállítása
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Igen, kérhetsz ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-hez?
 
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Aspose kullanarak docx'i txt'ye LaTeX denklemleriyle dönüştürme
 url: /tr/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose kullanarak LaTeX denklemleriyle docx'i txt'ye dönüştürme
 
 Word .docx dosyasını her denklemi temiz LaTeX olarak koruyarak düz metne dönüştürmek için **Aspose nasıl kullanılır** arıyorsanız, doğru yerdesiniz. Bu öğretici, tam C# adımlarını size gösterir, her ayarın neden önemli olduğunu açıklar ve veri analizi boru hatları veya statik site üreticileri gibi gerçek dünya projeleri için pratik ipuçları verir.
@@ -258,10 +254,3 @@ Deney yapmaktan ve sonuçlarınızı paylaşmaktan çekinmeyin. Bir sorunla kar�
 - [Aspose Words ile Docx'i Markdown'a Dönüştürme Tam Kılavuz](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Belgeyi Docx Olarak Kaydet, Java ile Markdown'ı Word'e Dönüştür](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose Words Kullanarak Word'ü Markdown'a Dışa Aktarma Java Rehberi](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

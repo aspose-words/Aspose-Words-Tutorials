@@ -36,10 +36,6 @@ title: Vytvořit Word dokument programově – přidat ovládací prvek obsahu a
 url: /cs/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Word dokument programově – přidat ovládací prvek obsahu a zástupný text
 
 Pokud potřebujete **create word document programmatically**, tento tutoriál vám ukáže kompletní, připravené řešení. Uvidíte, jak **add content control to word**, přiřadit mu smysluplný název a **set placeholder text word**, aby koncoví uživatelé mohli později vyplnit data.
@@ -233,8 +229,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर अनलिंक करें
 
 ## परिचय
@@ -109,15 +103,3 @@ Aspose.Words for .NET .NET अनुप्रयोगों में Word द�
 
 ### मैं .NET के लिए Aspose.Words हेतु अधिक दस्तावेज़ और समर्थन कहां पा सकता हूं?  
 आप यहाँ पर विस्तृत दस्तावेज पा सकते हैं [.NET के लिए Aspose.Words दस्तावेज़न पृष्ठ](https://reference.aspose.com/words/net/), और समर्थन उपलब्ध है [एस्पोज फोरम](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

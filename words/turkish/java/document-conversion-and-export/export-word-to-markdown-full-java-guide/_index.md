@@ -25,10 +25,6 @@ title: Word'ü Markdown'a Dışa Aktar – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/export-word-to-markdown-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ı Markdown'a Dışa Aktarma – Tam Java Eğitimi
 
 Hiç **Word'ı Markdown'a dışa aktarmanın** gömülü resimleri kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “DOCX'i Markdown'a dönüştürürken resimleri düzenli tutmanın yolu nedir?” sorusunu sorar. İyi haber şu ki Aspose.Words for Java bu işi çocuk oyuncağı haline getiriyor. Bu öğreticide, bir `.docx` dosyasını Markdown'a dönüştüren ve ayrıca **görselleri ayrı bir klasöre kaydeden** hazır‑çalıştır örneği adım adım inceleyeceğiz.
@@ -212,8 +208,3 @@ Aspose.Words kullanarak **Word'ı Markdown'a dışa aktardık**, **DOCX'i Markdo
 Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar! 
 
 ![Word'ı Markdown'a dışa aktarma örneği](export_word_to_markdown.png "Word'ı Markdown'a dışa aktarma illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

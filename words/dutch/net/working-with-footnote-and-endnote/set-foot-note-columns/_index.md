@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voetnootkolommen instellen
 
 ## Invoering
@@ -89,14 +83,3 @@ Nee, het instellen van voetnootkolommen heeft alleen invloed op het voetnootgebi
 
 ### Kan ik een voorbeeld van de wijzigingen bekijken voordat ik het document opsla?  
 Ja, u kunt de weergaveopties van Aspose.Words gebruiken om een voorbeeld van het document te bekijken. Dit vereist echter wel extra stappen en instellingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

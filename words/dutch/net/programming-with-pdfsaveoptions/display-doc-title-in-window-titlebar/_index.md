@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenttitel weergeven in titelbalk van venster
 
 ## Invoering
@@ -94,15 +88,3 @@ Ja, u kunt verschillende bestandsformaten, zoals DOCX, RTF, HTML en meer, conver
 
 ### Hoe krijg ik ondersteuning als ik problemen ondervind?
 U kunt de [Aspose.Words Ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp bij eventuele problemen of vragen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

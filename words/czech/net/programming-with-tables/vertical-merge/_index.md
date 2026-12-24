@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikální sloučení
 
 ## Zavedení
@@ -124,14 +118,3 @@ Ne, Aspose.Words pro .NET funguje nezávisle na Microsoft Wordu. Pro vytvářen�
 
 ### Mohu použít Aspose.Words pro .NET k manipulaci s existujícími dokumenty Wordu?
 Rozhodně! Aspose.Words pro .NET vám umožňuje snadno vytvářet, upravovat a spravovat existující dokumenty Wordu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách tách miếng bánh tròn trong Java – Hướng dẫn biểu đ�
 url: /vi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm nổ miếng bánh pie trong Java – Hướng dẫn biểu đồ Aspose.Words
 
 Nếu bạn cần biết **cách làm nổ miếng bánh pie** trong tài liệu Word bằng Java, hướng dẫn này sẽ cung cấp cho bạn mọi thứ. Chúng tôi cũng sẽ chỉ cho bạn **cách thêm các đường dẫn (leader lines) vào biểu đồ pie**, **java create word chart** objects, và **tùy chỉnh các miếng bánh pie** để có kết quả hoàn hảo. Khi kết thúc hướng dẫn, bạn sẽ có một ví dụ đầy đủ, có thể chạy được mà bạn có thể đưa vào bất kỳ dự án Java nào.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cách tải tài liệu Word với Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

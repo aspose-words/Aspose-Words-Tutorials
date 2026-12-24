@@ -36,10 +36,6 @@ title: วิธีแปล DOCX เป็นภาษาฝรั่งเศ�
 url: /th/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปล DOCX เป็นภาษาฝรั่งเศสและอัตโนมัติการแปลเอกสาร
 
 หากคุณต้องการ **translate DOCX to French** คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจรโดยใช้ Aspose.Words คุณจะได้เห็นวิธี **write summary to file** ด้วย OpenAI ซึ่งให้สคริปต์เดียวที่สามารถแปลและสรุปเอกสารโดยอัตโนมัติ
@@ -249,8 +245,3 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 - [การสรุปข้อความและแปลภาษา Java ด้วย Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [การสรุปและแปลด้วย AI ใน Python: คู่มือ Aspose.Words และ OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

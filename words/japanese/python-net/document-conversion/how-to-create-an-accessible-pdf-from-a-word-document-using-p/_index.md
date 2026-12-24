@@ -55,10 +55,6 @@ title: Python を使って Word 文書からアクセシブルな PDF を作成�
 url: /ja/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して Word ドキュメントからアクセシブルな PDF を作成する方法
 
 Microsoft Word から **アクセシブルな PDF** を作成する必要がある場合、このガイドでは正確な手順を示します。**convert docx to pdf**、**save word as pdf**、そして **add accessibility to pdf** を単一のライブラリ呼び出しで行う方法を学びます。
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 - [DOCX からアクセシブルな PDF を作成 – 完全 Aspose ガイド](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [アクセシブルな PDF の作成 – PDF/UA 準拠のステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

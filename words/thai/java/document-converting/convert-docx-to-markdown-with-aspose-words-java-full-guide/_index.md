@@ -50,10 +50,6 @@ title: แปลง docx เป็น markdown ด้วย Aspose.Words Java �
 url: /th/java/document-converting/convert-docx-to-markdown-with-aspose-words-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown ด้วย Aspose.Words Java – คู่มือเต็ม
 
 เคยต้องการ **convert docx to markdown** แต่ติดขัดกับการหาว่าภาพควรอยู่ที่ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ตัวสร้างเว็บไซต์แบบสถิตย์, ระบบท่อเอกสาร, หรือแอปบันทึกโน้ตง่าย ๆ—การได้ไฟล์ Markdown ที่สะอาดจากเอกสาร Word เป็นปัญหาที่เจอทุกวัน
@@ -267,8 +263,3 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [แปลง HTML เป็น DOCX ด้วย Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
 - [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

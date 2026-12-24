@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie tabel i wierszy w dokumentach
-
 
 ## Wstęp
 Tworzenie tabel i wierszy w dokumentach jest podstawowym aspektem przetwarzania dokumentów, a Aspose.Words for Java sprawia, że zadanie to jest łatwiejsze niż kiedykolwiek. W tym przewodniku krok po kroku pokażemy, jak wykorzystać Aspose.Words for Java do tworzenia tabel i wierszy w dokumentach. Niezależnie od tego, czy tworzysz raporty, generujesz faktury, czy tworzysz dowolny dokument wymagający ustrukturyzowanej prezentacji danych, ten przewodnik jest dla Ciebie.
@@ -127,14 +120,3 @@ Aspose.Words for Java pozwala zapisać dokument w różnych formatach, w tym DOC
 
 ## Wniosek
 Tworzenie tabel i wierszy w dokumentach za pomocą Aspose.Words for Java to potężne narzędzie do automatyzacji dokumentów. Dzięki dostarczonemu kodowi źródłowemu i wskazówkom w tym kompleksowym przewodniku jesteś dobrze wyposażony, aby wykorzystać potencjał Aspose.Words for Java w swoich aplikacjach Java. Niezależnie od tego, czy tworzysz raporty, dokumenty czy prezentacje, prezentacja danych strukturalnych jest tylko fragmentem kodu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

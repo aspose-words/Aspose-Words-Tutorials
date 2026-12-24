@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw HTML do dokumentu Word
 
 ## Wstęp
@@ -116,14 +110,3 @@ Możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/) lub
 
 ### Gdzie mogę znaleźć więcej samouczków i przykładów?  
 Ten [dokumentacja](https://reference.aspose.com/words/net/) I [fora wsparcia](https://forum.aspose.com/c/words/8) są doskonałym miejscem, w którym można znaleźć bardziej szczegółowe przewodniki i wsparcie społeczności.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

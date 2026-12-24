@@ -63,10 +63,6 @@ title: 從 Word 建立可存取的 PDF – 轉換為 PDF/UA
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 轉換為 PDF/UA
 
 如果您需要從 Microsoft Word 文件 **建立可存取的 PDF** 並且必須符合 PDF/UA 1 標準，您來對地方了。許多組織面臨法律或合規要求，必須讓 PDF 能被螢幕閱讀器讀取，而開發團隊常常需要尋找可靠的、以程式碼為先的解決方案。使用 Aspose.Words for Java，您可以將 Word 轉換為 PDF、啟用 PDF/UA 合規，並產生通過可存取性稽核的文件，無需手動後處理。
@@ -274,11 +270,3 @@ A: 此函式庫以串流方式處理文件，於一般 8 GB 記憶體的伺服
 - [Aspose Word 轉 PDF：在 Java 中將 Docx 轉為 Pdf](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [使用 Aspose Words 逐步將 Word 儲存為 Pdf 的 Java 教學](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options：在 Java 中完整控制將 Docx 轉為 Pdf](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

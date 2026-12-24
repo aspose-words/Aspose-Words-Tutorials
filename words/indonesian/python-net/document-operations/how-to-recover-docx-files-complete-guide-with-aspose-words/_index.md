@@ -32,10 +32,6 @@ title: Cara Memulihkan File DOCX – Panduan Lengkap dengan Aspose.Words
 url: /id/python/document-operations/how-to-recover-docx-files-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan File DOCX – Panduan Lengkap dengan Aspose.Words
 
 Bagaimana cara memulihkan file docx adalah masalah yang membuat banyak dari kita sakit kepala setidaknya sekali—terutama ketika laporan penting menolak untuk dibuka. Jika Anda pernah bertanya-tanya bagaimana cara memulihkan dokumen Word yang rusak tanpa kehilangan pekerjaan yang telah Anda curahkan ke dalamnya, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas **how to recover docx** files, menunjukkan cara **handle corrupted files**, dan bahkan mendemonstrasikan cara **display word page count** setelah file kembali dalam kondisi baik.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

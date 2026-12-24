@@ -22,10 +22,6 @@ title: حفظ مستند Word كملف PDF في C# – دليل كامل لتح�
 url: /ar/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كـ PDF في C# – دليل كامل
 
 هل احتجت يوماً إلى **حفظ Word كـ PDF** من تطبيق .NET لكن لم تكن متأكدًا من كيفية الحفاظ على الصور العائمة في مكانها الصحيح؟ لست وحدك. يواجه العديد من المطورين مشكلة عند تحويل ملف DOCX يحتوي على صور أو مربعات نصية أو مخططات—فهذه العناصر إما تختفي أو تنتقل إلى صفحة جديدة.  
@@ -208,8 +204,3 @@ namespace WordToPdfDemo
 بعد ذلك، قد تستكشف **convert word pdf c#** لتنسيقات إخراج أخرى (HTML، XPS) أو تغوص في ميزات PDF المتقدمة مثل التوقيعات الرقمية. الاحتمالات لا حصر لها، والنمط الأساسي يبقى نفسه: تحميل → تكوين → حفظ.
 
 هل لديك تعديل ترغب بمشاركته؟ اترك تعليقًا، أو افتح طلب سحب (Pull Request) على الـ GitHub gist المرتبط أدناه. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

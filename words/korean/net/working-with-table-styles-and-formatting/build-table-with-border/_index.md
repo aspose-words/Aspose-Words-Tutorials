@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에서 표 테두리 수정
  
 Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 만들고, 편집하고, 조작할 수 있는 강력한 라이브러리입니다. 이 예제에서는 Aspose.Words를 사용하여 기존 Word 문서를 가져오고, 첫 번째 표의 테두리를 수정하고, 사용자 지정 서식을 적용하는 방법을 알아봅니다. 이 가이드에서는 기존 테두리를 지우고, 표 주변과 내부에 녹색 테두리를 적용하고, 업데이트된 문서를 저장하는 방법을 안내합니다. 이 기능을 사용하면 Word 문서에서 표의 표현을 효율적으로 향상시킬 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 Aspose.Words for .NET을 시작하려면 다음 단계를 따르세요.  
 
@@ -42,12 +30,3 @@ Aspose.Words for .NET을 시작하려면 다음 단계를 따르세요.
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

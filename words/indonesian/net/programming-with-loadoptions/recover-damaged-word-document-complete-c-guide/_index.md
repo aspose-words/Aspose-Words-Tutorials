@@ -22,10 +22,6 @@ title: Pulihkan Dokumen Word yang Rusak – Panduan Lengkap C#
 url: /id/net/programming-with-loadoptions/recover-damaged-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memulihkan Dokumen Word Rusak – Panduan Lengkap C#
 
 Pernah mencoba **memulihkan dokumen word yang rusak** dan menemui jalan buntu? Itu memang membuat frustrasi, terutama ketika file berisi informasi penting yang tidak boleh hilang. Kabar baiknya? Dengan beberapa baris C# dan pengaturan pemulihan yang tepat, Anda dapat membuka .docx yang korup, mengambil teks yang dapat dibaca, dan bahkan menyimpan salinan bersih untuk penggunaan di masa mendatang.
@@ -183,8 +179,3 @@ Selanjutnya, Anda bisa menjelajahi **cara membuka file docx yang rusak** secara 
 - **Integrasi UI:** Bangun antarmuka WinForms atau WPF sederhana yang memungkinkan pengguna drag‑and‑drop file untuk perbaikan instan.
 
 Ada pertanyaan lain? Tinggalkan komentar di bawah atau lihat dokumentasi Aspose.Words untuk penjelasan lebih mendalam tentang opsi pemulihan lanjutan. Selamat coding, semoga dokumen Anda tetap tidak rusak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

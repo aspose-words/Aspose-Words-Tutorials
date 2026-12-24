@@ -35,10 +35,6 @@ title: Aspose.WordsでdocxをPDFに保存する：ステップバイステップ
 url: /ja/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Wordsでdocxをpdfとして保存する: ステップバイステップガイド
 
 docxを**pdfとして保存**し、結果をアクセシブルに保ちたい場合は、このガイドでAspose.Words for Python を使った具体的な手順をご紹介します。また、**convert word to pdf** を実行しながら、スクリーンリーダーやその他の支援技術向けに PDF のアクセシビリティを向上させる *pdf accessibility options* の適用方法も確認できます。
@@ -211,8 +207,3 @@ You now have a complete
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

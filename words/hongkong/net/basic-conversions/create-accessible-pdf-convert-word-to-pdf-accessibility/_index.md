@@ -23,10 +23,6 @@ title: 製作無障礙 PDF – 將 Word 轉換為 PDF 無障礙
 url: /zh-hant/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取的 PDF – 從 Word 轉換為 PDF 可存取性
 
 有沒有曾經需要從 Word 檔案 **create accessible PDF**，卻不確定哪些設定真的會產生差異？你並不孤單。許多開發者盯著 `docx` 看，卻不明白為什麼產生的 PDF 會在螢幕閱讀器檢測中失敗。好消息是，只要幾行 C# 程式碼加上正確的儲存選項，你就可以 **convert Word to PDF**、**export docx as PDF**，以及 **add accessibility to PDF**，一次完成。
@@ -176,8 +172,3 @@ A: 絕對可以。Aspose.Words 支援 .NET Standard 2.0+，因此相同程式碼
 
 **Q: 如果需要一次批次轉換大量檔案怎麼辦？**  
 A: Wrap the logic in a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

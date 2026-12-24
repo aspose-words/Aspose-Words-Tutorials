@@ -33,10 +33,6 @@ title: Как создать шаблон документа и заполнит
 url: /ru/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать шаблон документа и заполнять его данными в C#
 
 Если вам нужно **генерировать шаблоны документов** файлов, которые можно переиспользовать для счетов, контрактов или отчетов, это руководство покажет вам точный процесс. Вы научитесь **заполнять шаблон Word** заполнителями, заменять их реальными значениями и, наконец, **заполнять шаблоны docx** программно.
@@ -223,8 +219,3 @@ Verification – name found: True
 - [Документ Word — поиск и замена текста](/words/english/net/find-and-replace-text/)
 - [Создание документа Word](/words/english/java/word-processing/generate-word-document/)
 - [Восстановление повреждённого DOCX — открыть и загрузить документ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

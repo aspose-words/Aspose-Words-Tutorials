@@ -30,10 +30,6 @@ title: Utwórz siatkę PNG z dokumentu Word – Kompletny przewodnik krok po kro
 url: /pl/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz siatkę PNG z dokumentu Word – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **create PNG grid** z wielostronicowego pliku Word bez ręcznego robienia zrzutów ekranu? Nie jesteś jedyny. W wielu projektach raportowych lub archiwizacyjnych musimy przekształcić DOCX w pojedynczy obraz, który pokazuje kilka stron obok siebie — pomyśl o szybkim podglądzie, który możesz wysłać klientowi e‑mailem. Dobra wiadomość jest taka, że Aspose.Words for Python czyni to dziecinnie prostym.
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które budują na tech
 - [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

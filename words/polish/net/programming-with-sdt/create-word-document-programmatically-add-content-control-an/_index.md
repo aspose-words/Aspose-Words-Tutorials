@@ -34,10 +34,6 @@ title: Tworzenie dokumentu Word programowo – dodaj kontrolkę treści i symbol
 url: /pl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu Word programowo – dodawanie kontrolki treści i tekstu zastępczego
 
 Jeśli potrzebujesz **tworzyć dokument Word programowo**, ten tutorial pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **dodać kontrolkę treści do Worda**, nadać jej znaczącą nazwę oraz **ustawić tekst zastępczy w Wordzie**, aby użytkownicy końcowi mogli później wypełniać dane.
@@ -233,8 +229,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

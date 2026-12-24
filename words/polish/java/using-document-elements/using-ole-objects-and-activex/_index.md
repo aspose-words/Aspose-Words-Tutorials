@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z obiektów OLE i kontrolek ActiveX w Aspose.Words dla Java
 
 tym samouczku pokażemy, jak pracować z obiektami OLE (Object Linking and Embedding) i kontrolkami ActiveX w Aspose.Words for Java. Obiekty OLE i kontrolki ActiveX to potężne narzędzia, które pozwalają na ulepszanie dokumentów poprzez osadzanie lub łączenie zewnętrznej zawartości, takiej jak arkusze kalkulacyjne, pliki multimedialne lub kontrolki interaktywne. Śledź, jak zagłębiamy się w przykłady kodu i uczymy się, jak skutecznie korzystać z tych funkcji.
@@ -140,15 +134,3 @@ Gratulacje! Nauczyłeś się, jak pracować z obiektami OLE i kontrolkami Active
    - Możesz pobrać Aspose.Words dla Javy ze strony [Tutaj](https://releases.aspose.com/words/java/).
 
 Zacznij korzystać z Aspose.Words for Java już dziś i odkryj pełen potencjał automatyzacji i personalizacji dokumentów!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

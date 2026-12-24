@@ -53,10 +53,6 @@ title: Word를 Markdown으로 저장, 수식을 LaTeX로 내보내기 (Python)
 url: /ko/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장하고 LaTeX로 수식 내보내기 (Python)
 
 복잡한 수식을 그대로 유지하면서 **Word를 Markdown으로 저장**해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. **docx를 markdown으로 변환**하고 모든 Office Math 객체를 LaTeX로 내보내는 방법을 배울 수 있으며, 결과 `.md` 파일은 LaTeX 수식을 지원하는 모든 Markdown 엔진에서 렌더링될 수 있습니다.
@@ -173,8 +169,3 @@ for filename in os.listdir(source_dir):
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [Word에서 Markdown 저장하기 – 완전한 Python 가이드](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

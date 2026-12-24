@@ -24,10 +24,6 @@ title: Cómo capturar advertencias – configurar opciones de carga para fuentes
 url: /es/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo capturar advertencias – configurar opciones de carga para fuentes faltantes
 
 ¿Alguna vez te has preguntado **cómo capturar advertencias** que aparecen cuando un documento intenta usar una fuente que no tienes instalada? Es un escenario que sorprende a muchos desarrolladores que trabajan con bibliotecas de procesamiento de texto, especialmente cuando necesitas **detectar fuentes faltantes** antes de que rompan tu canal de exportación a PDF.  
@@ -230,8 +226,3 @@ Da el siguiente paso integrando esta lógica en tu canal de conversión a PDF, a
 - **Automatiza pruebas** – escribe pruebas unitarias que carguen documentos con fuentes faltantes conocidas y verifica que la lista de advertencias contenga los mensajes esperados.  
 
 Si encuentras algún problema o tienes ideas para mejorar, no dudes en dejar un comentario. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

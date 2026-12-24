@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo autore
 
 ## Introduzione
@@ -151,14 +145,3 @@ Sì, Aspose.Words supporta vari tipi di campo, tra cui data, ora, numero di pagi
 ### Dove posso trovare supporto se riscontro problemi?
 
 Puoi trovare supporto sul forum di Aspose.Words [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

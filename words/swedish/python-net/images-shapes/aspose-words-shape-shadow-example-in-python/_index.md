@@ -61,10 +61,6 @@ title: Aspose.Words-exempel på formskugga i Python
 url: /sv/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words-exempel på formskugga i Python
 
 Aspose.Words shape shadow example visar hur man lägger till en skuggeffekt på en form i ett Word‑dokument med Python. I den här handledningen får du ett komplett, körbart skript som laddar ett dokument, konfigurerar skuggan och sparar resultatet.
@@ -234,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Hur man ställer in skugga på en form i Aspose.Words för Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Hur man sparar PNG och lägger till skugga på form med Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

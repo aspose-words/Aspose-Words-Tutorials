@@ -39,10 +39,6 @@ title: Πώς να αποθηκεύσετε το έγγραφο ως PDF με π
 url: /el/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα έγγραφο ως PDF με προσβασιμότητα χρησιμοποιώντας Aspose.Words
 
 Αν χρειάζεστε **αποθήκευση εγγράφου ως PDF** ενώ τηρείτε τα πρότυπα προσβασιμότητας PDF/UA, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να δημιουργείτε ένα προσβάσιμο PDF από ένα αρχείο Word σε Python, χρησιμοποιώντας τις ενσωματωμένες δυνατότητες του Aspose.Words.
@@ -206,8 +202,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [Δημιουργία προσβάσιμου PDF με Python – Πλήρης Οδηγός Βήμα‑Βήμα](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [Πώς να εξάγετε Word σε PDF και να δημιουργήσετε ένα προσβάσιμο PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Δημιουργία PDF από έγγραφο Word σε Python – Οδηγός Βήμα‑Βήμα](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /vi/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Khối Xây Dựng Tùy Chỉnh trong Microsoft Word bằng Aspose.Words cho Java
 
 ## Giới thiệu
@@ -241,11 +235,3 @@ A: Bao bọc các lời gọi Aspose.Words trong khối try‑catch, ghi lại c
 **Last Updated:** 2025-12-10  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

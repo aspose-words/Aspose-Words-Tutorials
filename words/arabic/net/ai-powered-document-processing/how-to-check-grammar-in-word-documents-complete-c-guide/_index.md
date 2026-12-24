@@ -25,10 +25,6 @@ title: كيفية فحص القواعد النحوية في مستندات Word 
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد في مستندات Word – دليل C# الكامل
 
 هل تساءلت يومًا **كيفية فحص القواعد في مستندات Word** دون فتح الملف يدويًا؟ لست وحدك—المطورون الذين يبنون أدوات تقارير، منصات التعلم الإلكتروني، أو أي تطبيق غني بالمحتوى يواجهون هذه العقبة كثيرًا. الخبر السار؟ مع Aspose.Words AI يمكنك ترك النموذج السحابي يقوم بالعمل الشاق وإدراج التعديلات المتعقبة تلقائيًا، بحيث يرى المستخدم النهائي كل اقتراح كما هو في ميزة “Track Changes” الأصلية في Word.
@@ -179,8 +175,3 @@ namespace GrammarCheckDemo
 
 - **ماذا عن الترخيص؟**  
   تحتاج إلى ملف ترخيص Aspose.Words صالح (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

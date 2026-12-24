@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 썸네일 생성
-
 
 ## 문서 썸네일 생성 소개
 
@@ -91,14 +84,3 @@ Aspose.Words for Java를 설치하려면 다운로드 페이지를 방문하세�
 ### Aspose.Words for Java에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Words for Java 문서 페이지에서 포괄적인 문서와 API 참조를 찾을 수 있습니다. [여기](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

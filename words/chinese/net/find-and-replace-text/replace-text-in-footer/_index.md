@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替换页脚中的文本
 
 ## 介绍
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### 如何处理文档中的多个页脚？
 如果您的文档有多个部分且页脚不同，请遍历每个部分并单独对每个页脚应用文本替换。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

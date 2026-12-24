@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit text v zápatí
 
 ## Zavedení
@@ -114,14 +108,3 @@ Ano, Aspose.Words podporuje použití regulárních výrazů pro operace hledán
 
 ### Jak mohu v dokumentu zpracovat více zápatí?
 Pokud má váš dokument více sekcí s různými zápatími, projděte každou sekci iterací a použijte nahrazení textu pro každé zápatí zvlášť.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Section non restreinte dans un document Word
 
 ## Introduction
@@ -150,14 +144,3 @@ Oui, vous pouvez protéger un document sans spécifier de mot de passe.
 
 ### Comment puis-je vérifier si une section est protégée ?
 Vous pouvez vérifier le `ProtectedForForms` propriété d'une section pour déterminer si elle est protégée.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

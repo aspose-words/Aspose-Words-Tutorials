@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumverziók összehasonlítása
 
 ## Bevezetés
@@ -27,7 +21,6 @@ Mielőtt belevágnánk a kódba, ellenőrizzük, hogy minden szükséges dolog m
 2. Aspose.Words Java-hoz: Töltse le a [legújabb verzió itt](https://releases.aspose.com/words/java/).  
 3. Integrált fejlesztői környezet (IDE): Használjon bármilyen Java IDE-t, például az IntelliJ IDEA-t vagy az Eclipse-t.
 4. Aspose licenc: Szerezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a teljes funkciókért, vagy fedezze fel az ingyenes próbaverzióval.
-
 
 ## Csomagok importálása
 
@@ -56,7 +49,6 @@ Először is be kell állítania a Java projektjét az Aspose.Words segítségé
 
 2. Nyisd meg a projektedet az IDE-ben, és győződj meg róla, hogy az Aspose.Words könyvtár helyesen van hozzáadva az osztályútvonalhoz.
 
-
 ## 2. lépés: Töltse be a Word-dokumentumokat
 
 Két Word dokumentum összehasonlításához be kell töltenie őket az alkalmazásba a `Document` osztály.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Ez a változó tartalmazza a Word-dokumentumokat tartalmazó mappa elérési útját.
 - `DocumentA.doc` és `DocumentB.doc`: Cserélje le ezeket a tényleges fájljainak nevére.
-
 
 ## 3. lépés: Hasonlítsa össze a dokumentumokat
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Megszámolja a dokumentumok közötti módosítások (különbségek) számát.
 - A darabszámtól függően a konzol kiírja, hogy a dokumentumok azonosak-e vagy sem.
 
-
 ## 5. lépés: Az összehasonlított dokumentum mentése (opcionális)
 
 Ha menteni szeretné az összehasonlított dokumentumot a módosításokkal együtt, ezt könnyen megteheti.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - A `save` metódus egy új fájlba írja a módosításokat, megőrzi a revíziókat.
-
 
 ## Következtetés
 
@@ -129,14 +118,3 @@ Nem, de felfedezheted egy [ingyenes próba](https://releases.aspose.com/) vagy k
 
 ### Mi történik a formázási különbségekkel az összehasonlítás során?  
 Az Aspose.Words a beállításoktól függően képes észlelni és javításként megjelölni a formázási változtatásokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

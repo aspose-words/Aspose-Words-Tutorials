@@ -55,10 +55,6 @@ title: Word opslaan als Markdown met Aspose.Words voor Python – stapsgewijze h
 url: /nl/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown met Aspose.Words voor Python – volledige gids
 
 Als je **Word wilt opslaan als Markdown**, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je ziet hoe je een DOCX‑bestand naar een markdown‑bestand (`.md`) converteert, Word exporteert naar markdown, en lege alinea's afhandelt op de manier waarop de meeste documentatietools dit verwachten. Aan het einde van de gids kun je één enkel Python‑script uitvoeren dat schone markdown genereert uit elk Word‑document.
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe Markdown opslaan vanuit Word – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

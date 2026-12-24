@@ -69,10 +69,6 @@ title: Aspose.Words for Python ile Word'ü PDF olarak nasıl kaydedilir
 url: /tr/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python ile Word'ü PDF olarak kaydetme
 
 Word'ü hızlı bir şekilde **PDF olarak kaydetmek** istiyorsanız, Aspose.Words for Python bunu yapmanın güvenilir bir yolunu sunar. Bu öğreticide, sadece birkaç satır kodla **docx'i pdf'e dönüştürmeyi** nasıl yapacağınızı gösteriyor ve her adımın neden önemli olduğunu açıklıyor.
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [Word'den PDF Oluşturma – Aspose.Words ile Tam Python Rehberi](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Word'den PDF Öğreticisi: Aspose.Words ile DOCX'i PDF'e Dönüştürme](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Aspose.Words ile Word'ü PDF Olarak Kaydet – Adım Adım Java Rehberi](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

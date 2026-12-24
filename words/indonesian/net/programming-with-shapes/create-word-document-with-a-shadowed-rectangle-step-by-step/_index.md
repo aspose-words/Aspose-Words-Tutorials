@@ -23,10 +23,6 @@ title: Buat Dokumen Word dengan Persegi Panjang Berbayang – Panduan Langkah de
 url: /id/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word dengan Persegi Panjang Berbayang – Panduan Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **create word document** yang berisi persegi panjang berbayang yang bagus, tetapi tidak yakin harus mulai dari mana? Anda bukan satu‑satunya—banyak pengembang mengalami hal yang sama saat pertama kali bermain dengan Aspose.Words.  
@@ -215,8 +211,3 @@ Silakan bereksperimen—mengubah warna, blur, atau ukuran bayangan dapat secara 
 ---
 
 *Siap menerapkan ini ke produksi? Ambil kode, sesuaikan parameter, dan saksikan file Word Anda mendapatkan sentuhan profesional dalam hitungan detik.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

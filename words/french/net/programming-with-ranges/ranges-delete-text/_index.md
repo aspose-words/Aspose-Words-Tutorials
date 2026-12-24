@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plages Supprimer du texte dans un document Word
 
 ## Introduction
@@ -110,14 +104,3 @@ Si vous n'avez pas enregistré le document après avoir supprimé le texte, vous
 ### Puis-je supprimer du texte de plusieurs sections à la fois ?
 
 Oui, vous pouvez parcourir plusieurs sections et utiliser le `Range.Delete` méthode pour supprimer du texte de chaque section.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

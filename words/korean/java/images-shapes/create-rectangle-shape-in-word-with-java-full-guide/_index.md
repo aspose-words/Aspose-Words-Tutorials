@@ -22,10 +22,6 @@ title: Java로 Word에서 사각형 도형 만들기 – 전체 가이드
 url: /ko/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Word에서 사각형 도형 만들기 – 전체 가이드
 
 Ever needed to **create rectangle shape** in a Word document but weren't sure where to start? You're not alone—many developers hit that wall when they first try to programmatically draw graphics in Word. The good news? With Aspose.Words for Java you can drop a rectangle onto a page, give it a nice shadow, and save the file in seconds. In this tutorial we’ll walk through exactly **how to add shadow**, **set shadow color**, and **create word document** from scratch.  
@@ -211,8 +207,3 @@ Now that you know **how to add shadow**, consider exploring these related topics
 * **How to set shadow color** for text runs – gives titles a subtle lift.
 * **Create word document** with tables and images – combine shapes with other content.
 * **How to create shape** animations using Word’s built‑in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

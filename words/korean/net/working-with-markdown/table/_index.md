@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블
 
 ## 소개
@@ -100,13 +94,3 @@ Aspose.Words for .NET에서 표를 만들고 사용자 지정하는 것은 익�
 
 ### 표에서 테두리를 제거하려면 어떻게 해야 하나요?
 테두리 스타일을 설정하여 테두리를 제거할 수 있습니다. `LineStyle.None` 각 테두리 유형에 대해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

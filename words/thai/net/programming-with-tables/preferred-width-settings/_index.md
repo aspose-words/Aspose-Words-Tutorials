@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าความกว้างที่ต้องการ
 
 ## การแนะนำ
@@ -137,14 +131,3 @@ doc.Save(dataDir + "WorkingWithTables.PreferredWidthSettings.docx");
 
 ### จะเกิดอะไรขึ้นถ้าความกว้างทั้งหมดของตารางน้อยกว่าผลรวมของความกว้างของเซลล์ทั้งหมด?
 ตารางจะปรับความกว้างของเซลล์โดยอัตโนมัติเพื่อให้พอดีกับพื้นที่ว่าง ซึ่งอาจทำให้เซลล์บางเซลล์หดตัวลงได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

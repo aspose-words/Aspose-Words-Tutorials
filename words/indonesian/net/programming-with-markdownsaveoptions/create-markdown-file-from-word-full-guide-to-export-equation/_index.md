@@ -24,10 +24,6 @@ title: Buat file markdown dari Word – Panduan Lengkap Mengekspor Persamaan
 url: /id/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat file markdown dari Word – Panduan Lengkap
 
 Pernah membutuhkan untuk **create markdown file** dari dokumen Word tetapi tidak yakin bagaimana menjaga persamaan tetap utuh? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba **convert word markdown** dan mempertahankan konten matematika, terutama ketika platform target mengharapkan LaTeX atau MathML.  
@@ -214,8 +210,3 @@ Selamat coding, semoga markdown Anda selalu tampil dengan indah!
 ![Contoh membuat file markdown](/images/create-markdown-file.png "Tangkapan layar file markdown yang dihasilkan menampilkan persamaan LaTeX")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

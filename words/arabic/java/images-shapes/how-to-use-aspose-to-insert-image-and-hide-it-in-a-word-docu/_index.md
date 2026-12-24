@@ -53,10 +53,6 @@ title: كيفية استخدام Aspose لإدراج صورة وإخفائها �
 url: /ar/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لإدراج صورة وإخفائها في مستند Word
 
 إذا كنت بحاجة إلى **aspose insert image** في ملف Word مع إبقاء الصورة غير مرئية، يوضح لك هذا الدليل الخطوات بالضبط. سترى مثالًا كاملاً بلغة Java يقوم بإدراج صورة، ويضعها كخفيّة، ويحفظ المستند دون التأثير على التخطيط.  
@@ -212,8 +208,3 @@ public class InsertAndHideImage {
 - [كيفية إدراج صورة في docx وإخفاء الصورة في Word باستخدام Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [إنشاء مستند Word بصورة مخفية في Java باستخدام Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [إخفاء صورة في Word – دليل Java خطوة بخطوة مع Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

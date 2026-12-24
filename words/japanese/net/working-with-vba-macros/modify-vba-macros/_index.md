@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のVBAマクロを変更する
 
 ## 導入
@@ -138,14 +132,3 @@ VBAマクロを含むWord文書を、マクロを有効にせずに保存する�
 
 ### Aspose.Words for .NET はどこで購入できますか?  
 Aspose.Words for .NETは以下からご購入いただけます。 [購入ページ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

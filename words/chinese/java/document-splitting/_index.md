@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档拆分
-
 
 文档拆分是文字处理和文档处理中至关重要的环节，它使用户能够将大型文档拆分成更小、更易于管理的部分。Aspose.Words for Java 提供了全面的文档拆分教程，帮助开发人员根据特定标准高效地划分文档。
 
@@ -43,13 +36,3 @@
 学习如何使用 Aspose.Words for Java 按页面提取文档内容。本指南包含源代码，一步步指导，助您快速成为专家。
 ### [文档分割和提取技术](./document-splitting-extraction-techniques/)
 学习使用 Aspose.Words for Java 进行文档拆分和提取。循序渐进的指南，包含源代码，助您高效操作。解锁 Aspose 的强大功能
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

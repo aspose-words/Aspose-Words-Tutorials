@@ -46,10 +46,6 @@ title: Hogyan adjunk gombot a Word dokumentumhoz – Lépésről lépésre útmu
 url: /hu/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk gombot Word dokumentumhoz – Teljes Aspose.Words bemutató
 
 Gondolkodtál már azon, **hogyan adjunk gombot Word dokumentumhoz** anélkül, hogy megnyitnád a felhasználói felületet és kattintgatnál? Nem vagy egyedül. Számos fejlesztőnek kell programozottan beágyazni interaktív vezérlőket – gondolj egy „Submit” gombra egy sablonban, amelyet később egy végfelhasználó tölt ki. A jó hír? Az Aspose.Words for Java-val ezt néhány sorban megteheted.
@@ -233,8 +229,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET segítségével](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

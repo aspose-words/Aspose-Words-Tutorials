@@ -37,10 +37,6 @@ title: Comment insérer un graphique en secteurs dans Word – ajouter le pource
 url: /fr/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment insérer un pie chart dans Word – ajouter le pourcentage d'étiquette de données
 
 Vous vous êtes déjà demandé **comment insérer un pie chart** dans un document Word sans vous battre avec l'interface ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, vous devez *ajouter un pie chart à Word* et, plus important encore, **afficher le pourcentage sur le pie chart** afin que les lecteurs comprennent immédiatement la répartition des données.
@@ -209,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer un graphique en colonnes dans Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insérer un graphique en aires dans un document Word | Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insérer un graphique à bulles dans Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

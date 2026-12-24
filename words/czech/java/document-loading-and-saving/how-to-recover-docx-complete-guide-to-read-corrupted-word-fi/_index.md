@@ -23,16 +23,6 @@ title: Jak obnovit docx – Kompletní průvodce čtením poškozených souborů
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit docx – Kompletní průvodce čtením poškozených souborů Word
 
 Už jste se někdy zamýšleli, **jak obnovit docx** soubory, které se odmítají otevřít? Stane se to i nejlepším z nás – možná výpadek proudu uprostřed ukládání nebo náhodná síťová chyba zanechají váš dokument Word v poškozeném stavu. Dobrou zprávou je, že nemusíte soubor zahodit; můžete programově přečíst poškozený soubor Word a získat, co je ještě zachovatelné.
@@ -188,8 +178,3 @@ Nyní máte kompletní, end‑to‑end odpověď na **jak obnovit docx** soubory
 Co dál? Vyzkoušejte výměnu `RecoveryMode.RECOVER_WITH_WARNINGS` za `RECOVER_SILENTLY` v vysokoprocesním dávkovém úkolu, nebo experimentujte s extrakcí čistého textu pomocí `doc.getText()`. Můžete také prozkoumat převod obnoveného dokumentu do PDF nebo HTML – oba jsou jen jeden řádek volání daleko s Aspose.Words.
 
 Máte další otázky ohledně obnovy Word dokumentů, nebo chcete vidět, jak zacházet s šifrovanými soubory? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

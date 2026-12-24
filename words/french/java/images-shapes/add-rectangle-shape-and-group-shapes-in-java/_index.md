@@ -55,10 +55,6 @@ title: Ajouter une forme rectangulaire et regrouper les formes en Java
 url: /fr/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une forme rectangulaire et regrouper des formes en Java
 
 Si vous devez **ajouter une forme rectangulaire** à un document Word avec Java, ce guide vous accompagne pas à pas. Vous apprendrez également à **définir la taille de la forme**, **regrouper plusieurs formes**, et **ajouter une forme à un groupe** sans quitter l’IDE.
@@ -235,17 +231,10 @@ Vous savez maintenant comment **ajouter une forme rectangulaire** à un document
 
 N’hésitez pas à expérimenter avec différentes dimensions, couleurs et types de formes supplémentaires. Maîtriser la manipulation des formes ouvre la porte à la génération automatisée de rapports, aux diagrammes dynamiques et à des expériences documentaires riches—le tout directement depuis le code Java.
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Word naar PDF converteren – Toegankelijk PDF genereren
 url: /nl/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word naar PDF converteren – Toegankelijke PDF genereren
 
 Heb je ooit moeten **Word naar PDF converteren** en je afgevraagd of het resulterende bestand de toegankelijkheidscontroles zou doorstaan? Je bent niet de enige. Veel ontwikkelaars leveren PDF's die er goed uitzien, maar schermlezers in de war brengen omdat ze de juiste tags of compliance‑instellingen missen.  
@@ -187,8 +183,3 @@ Dat is de volledige **export word to pdf**‑pipeline in minder dan 30 regels co
 Voel je vrij om te experimenteren—verwissel het bron‑document, probeer verschillende compliance‑niveaus, of voeg een voorblad toe. Hoe meer je met de API speelt, hoe zekerder je wordt in **opslaan als toegankelijke pdf** voor elk project.
 
 Veel plezier met coderen, en moge je PDF's altijd leesbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

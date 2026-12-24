@@ -22,10 +22,6 @@ title: Aspose を使用して Word からアクセシブルな PDF を生成す�
 url: /ja/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose – JavaでWordからアクセシブルPDFを生成する
 
 Word ドキュメントから **generate accessible pdf** を髪を引っ張ることなく直接作成したいと思ったことはありませんか？ あなた一人ではありません—アクセシビリティは今や必須で、PDF/UA 準拠は迷路のように感じられます。朗報です！ Aspose.Words for Java を使えば数行のコードで実現でき、さらに **convert word accessible pdf** の方法や **aspose convert docx pdf** ワークフローのマスター方法も学べます。
@@ -175,8 +171,3 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 次は何をしますか？ フォームフィールドを追加したり、インタラクティブ PDF 用に JavaScript を埋め込んだり、ユーザーがアップロードしたドキュメントをリアルタイムで変換する Spring Boot サービスに組み込んでみましょう。同じ原則が適用され、同じライブラリが PDF のアクセシビリティを保ち続けます。
 
 問題が発生したらコメントを残すか、Aspose フォーラムをご覧ください。活発なコミュニティがサポートしてくれます。コーディングを楽しみながら、誰もが読める PDF を作成しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

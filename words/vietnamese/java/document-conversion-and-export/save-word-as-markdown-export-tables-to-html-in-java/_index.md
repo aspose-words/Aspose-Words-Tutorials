@@ -34,10 +34,6 @@ title: Lưu Word dưới dạng Markdown – Xuất bảng sang HTML trong Java
 url: /vi/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Xuất Bảng sang HTML trong Java
 
 Bạn đã bao giờ tự hỏi cách **lưu Word dưới dạng Markdown** mà vẫn giữ nguyên các bảng khó chịu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **chuyển đổi Word sang Markdown** và thắc mắc **cách xuất bảng** mà không mất định dạng. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy ngay, cho thấy cách xuất các bảng Word dưới dạng đoạn HTML trong tệp Markdown.
@@ -230,15 +226,8 @@ Chạy nó, mở `TableExport.md`, và bạn sẽ thấy các bảng được hi
 
 ![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

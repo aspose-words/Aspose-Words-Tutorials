@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # デジタル署名と真正性の管理
 
 ## デジタル署名入門
@@ -105,14 +99,3 @@ Aspose.Words は、デジタル署名によく使用される PFX ファイル�
 ### デジタル署名は法的に有効ですか?
 
 はい、デジタル署名は多くの国で法的に有効であり、手書きの署名と同等とみなされることがよくあります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

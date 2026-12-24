@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Words Java για την αποθήκευση εγγράφων XAML σταθερής μορφής
 
 ## Εισαγωγή
@@ -228,13 +221,3 @@ try {
 
 **3. Μπορώ να χρησιμοποιήσω το Aspose.Words για Java χωρίς άδεια χρήσης;**
 Ναι, αλλά θα αντιμετωπίσετε περιορισμούς όπως υδατογραφήματα σε έγγραφα. Σκεφτείτε να υποβάλετε αίτηση για [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) εάν είναι απαραίτητο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

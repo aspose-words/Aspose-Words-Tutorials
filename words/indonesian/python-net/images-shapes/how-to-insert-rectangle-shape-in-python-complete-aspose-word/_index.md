@@ -46,10 +46,6 @@ title: Cara Menyisipkan Bentuk Persegi Panjang di Python – Panduan Lengkap Asp
 url: /id/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Bentuk Persegi Panjang di Python – Panduan Lengkap Aspose.Words
 
 Pernah bertanya-tanya **bagaimana cara menyisipkan bentuk persegi panjang** ke dalam dokumen Word menggunakan Python? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini saat mengotomatisasi laporan atau membuat templat. Kabar baiknya, Aspose.Words membuatnya sangat mudah, dan dalam tutorial ini kami akan membahas seluruh proses, mulai dari menggambar persegi panjang hingga memberikan bayangan luar yang halus.
@@ -205,14 +201,8 @@ Jika Anda menemukan tutorial ini bermanfaat, beri jempol, bagikan kepada rekan t
 
 ![Diagram yang menunjukkan cara menyisipkan bentuk persegi panjang dengan bayangan luar yang diterapkan dalam dokumen Word](/images/rectangle-shadow.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

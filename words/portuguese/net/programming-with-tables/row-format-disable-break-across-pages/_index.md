@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de linha Desativar quebra entre páginas
 
 ## Introdução
@@ -93,14 +87,3 @@ Você pode verificar se uma linha permite quebra entre páginas acessando o `All
 
 ### Existe uma maneira de aplicar essa configuração a todas as tabelas em um documento?  
 Sim, você pode percorrer todas as tabelas do documento e aplicar essa configuração a cada uma delas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

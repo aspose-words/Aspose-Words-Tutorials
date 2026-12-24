@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok és sorok létrehozása dokumentumokban
-
 
 ## Bevezetés
 A táblázatok és sorok létrehozása a dokumentumokban a dokumentumfeldolgozás alapvető aspektusa, és az Aspose.Words for Java ezt a feladatot minden eddiginél könnyebbé teszi. Ebben a lépésről lépésre bemutatjuk, hogyan használható az Aspose.Words for Java táblázatok és sorok létrehozására a dokumentumokban. Akár jelentéseket készít, akár számlákat generál, akár bármilyen olyan dokumentumot hoz létre, amely strukturált adatmegjelenítést igényel, ez az útmutató mindent lefed.
@@ -127,14 +120,3 @@ Az Aspose.Words for Java lehetővé teszi a dokumentumok mentését különféle
 
 ## Következtetés
 Táblázatok és sorok létrehozása dokumentumokban az Aspose.Words for Java használatával egy hatékony dokumentumautomatizálási funkció. Az ebben az átfogó útmutatóban található forráskóddal és útmutatással felkészülhet arra, hogy kihasználja az Aspose.Words for Java lehetőségeit Java alkalmazásaiban. Akár jelentéseket, dokumentumokat vagy prezentációkat készít, a strukturált adatok megjelenítése csak egy kódrészletnyire van.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

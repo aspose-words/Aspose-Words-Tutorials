@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit zalomení do dokumentu Word
 
 ## Zavedení
@@ -136,14 +130,3 @@ Ano, Aspose.Words je kompatibilní s .NET Core i .NET Framework.
 
 ### Mohu automatizovat složité úlohy s dokumenty pomocí Aspose.Words?
 Rozhodně! Aspose.Words je navržen pro zvládání složitých úloh automatizace dokumentů, což z něj dělá výkonný nástroj pro vývojáře.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

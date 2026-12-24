@@ -49,10 +49,6 @@ title: Εισαγωγή διαγράμματος πίτας στο Word με τ�
 url: /el/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Διαγράμματος Πίτας σε Word με Aspose.Words – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **εισάγετε διάγραμμα πίτας** σε μια αναφορά Word αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές εφαρμογές η οπτική δύναμη ενός διαγράμματος πίτας κάνει τα δεδομένα άμεσα κατανοητά, και το Aspose.Words το καθιστά δυνατό με λίγες μόνο γραμμές κώδικα.
@@ -228,8 +224,3 @@ namespace PieChartDemo
 - [Εισαγωγή Στήλης Διαγράμματος σε Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Εισαγωγή Διαγράμματος Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Δημιουργία Scatter Διαγράμματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

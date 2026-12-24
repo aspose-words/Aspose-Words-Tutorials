@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình dạng
 
 ## Giới thiệu
@@ -127,14 +121,3 @@ Sử dụng `RelativeHorizontalPosition` Và `RelativeVerticalPosition` thuộc 
 
 ### Tôi có thể nhóm nhiều hình dạng lại với nhau không?
 Có, Aspose.Words cho .NET cho phép bạn nhóm các hình dạng bằng cách sử dụng `GroupShape` lớp học.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

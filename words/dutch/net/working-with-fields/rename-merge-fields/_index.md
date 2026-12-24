@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvoegvelden hernoemen
 
 ## Invoering
@@ -112,14 +106,3 @@ Aspose.Words voor .NET is een commercieel product, maar u kunt een [gratis proef
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

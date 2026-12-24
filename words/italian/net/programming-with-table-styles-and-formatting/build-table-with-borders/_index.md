@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Costruisci tavolo con bordi
 
 ## Introduzione
@@ -117,14 +111,3 @@ Sì, puoi usare qualsiasi colore per i bordi specificando il `Color` proprietà.
 
 ### È necessario eliminare i confini esistenti prima di stabilirne di nuovi?
 Sebbene non sia obbligatorio, cancellare i bordi esistenti prima di impostarne di nuovi garantisce che le nuove impostazioni dei bordi vengano applicate senza interferenze da parte degli stili precedenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

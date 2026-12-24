@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение границ и заливки к абзацу в Aspose.Words
 Aspose.Words для .NET позволяет разработчикам создавать богато отформатированные документы Word программным способом. Этот пример демонстрирует, как применять границы и заливку к абзацу в документе Word с помощью Aspose.Words. Вы научитесь устанавливать двойные границы и диагональную перекрестную заливку с пользовательскими цветами для элегантного и профессионального вида. Предоставленный фрагмент кода C# упрощает процесс внедрения, что делает его идеальным решением для разработчиков, желающих улучшить эстетику документа программным способом.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 1. Загрузить Aspose.Words для .NET  
@@ -39,16 +27,6 @@ Aspose.Words для .NET позволяет разработчикам созд�
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

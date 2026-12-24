@@ -38,10 +38,6 @@ title: जावा में HTML तालिकाओं के साथ व
 url: /hi/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML तालिकाओं के साथ Word को markdown के रूप में कैसे सहेजें
 
 यदि आपको **Word को markdown के रूप में सहेजना** है और जटिल तालिकाओं को संरक्षित रखना है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि कैसे करना है। Aspose.Words for Java का उपयोग करके आप **docx को markdown में बदल सकते हैं** और **word तालिकाओं को html के रूप में निर्यात** कर सकते हैं ताकि तालिकाएँ उत्पन्न markdown फ़ाइल में सही ढंग से प्रदर्शित हों।
@@ -193,8 +189,3 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 - [Word से LaTeX निर्यात करने का तरीका: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Word को HTML में बदलें और Aspose.Words for Java के साथ दस्तावेज़ों को HTML पेजों में विभाजित करें](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [HTML लोड करें और Aspose.Words for Java का उपयोग करके DOCX के रूप में सहेजें](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

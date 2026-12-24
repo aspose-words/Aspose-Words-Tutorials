@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑटो फ़िट तालिका सामग्री के लिए
 
 ## परिचय
@@ -109,14 +103,3 @@ The `AutoFit` विधि पूरी तालिका पर लागू �
 
 ### मुझे कैसे पता चलेगा कि ऑटो-फिट सफल रहा?
 सहेजे गए दस्तावेज़ को खोलें और तालिका लेआउट की जाँच करें। इसे सामग्री के अनुसार समायोजित किया जाना चाहिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

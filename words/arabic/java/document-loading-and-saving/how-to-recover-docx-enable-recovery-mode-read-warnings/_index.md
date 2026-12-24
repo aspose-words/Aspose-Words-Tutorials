@@ -22,10 +22,6 @@ title: كيفية استعادة ملف docx – تفعيل وضع الاستر�
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx – دليل Java الكامل
 
 كيفية استعادة ملفات docx هي عقبة شائعة عندما تقوم بأتمتة سير عمل المكتب. في هذا الدليل سنستعرض بالضبط **كيفية تمكين وضع الاستعادة**، التقاط كل التحذيرات التي تُصدرها الـ API، وأخيرًا إحياء ملف docx تالف.
@@ -200,8 +196,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 جرّب ذلك على ملف `.docx` تم إتلافه عمدًا ولاحظ كيف تظهر التحذيرات. كلما جربت أكثر، كلما فهمت حدود الاستعادة الآلية ومتى تحتاج إلى حلول يدوية.
 
 برمجة سعيدة، ولتظل مستنداتك سليمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

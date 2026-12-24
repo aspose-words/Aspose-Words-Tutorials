@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف القسم
 
 ## مقدمة
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## خاتمة
 
 يمكن أن يوفر لك التعامل مع مستندات Word برمجيًا الكثير من الوقت والجهد. مع Aspose.Words لـ .NET، تصبح مهام مثل حذف الأقسام في غاية السهولة. تذكر استكشاف [التوثيق](https://reference.aspose.com/words/net/) لفتح المزيد من الميزات القوية. برمجة ممتعة!
@@ -76,14 +69,3 @@ doc.FirstSection.Remove();
 
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم من مجتمع Aspose [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Αποθήκευση εγγράφου ως DOCX με το Aspose.Words �
 url: /el/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως DOCX με Aspose.Words – Πλήρης Οδηγός Java
 
 Έχετε ποτέ αναρωτηθεί πώς να **save document as docx** ενώ προσθέτετε μια μικρή οπτική πινελιά στα σχήματά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται έναν γρήγορο τρόπο για να δημιουργήσουν ένα αρχείο Word με ένα ορθογώνιο που έχει προσαρμοσμένο χρώμα γεμίσματος και μια διακριτική σκιά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα ακριβώς από αυτό—πώς να εισάγουμε ένα σχήμα ορθογωνίου, να ορίσουμε το χρώμα γεμίσματος, να ρυθμίσουμε τη διαφάνεια και, τέλος, να **save document as docx** με μία μόνο γραμμή κώδικα.
@@ -257,7 +253,6 @@ public class ShadowEffectDemo {
 
 ![save document as docx example](alt="παράδειγμα αποθήκευσης εγγράφου ως docx με ορθογώνιο και σκιά")
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -265,8 +260,3 @@ public class ShadowEffectDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

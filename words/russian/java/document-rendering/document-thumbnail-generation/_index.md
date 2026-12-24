@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация миниатюры документа
-
 
 ## Введение в создание миниатюр документов
 
@@ -91,14 +84,3 @@ stream.writeTo(outputStream);
 ### Где я могу найти дополнительную документацию по Aspose.Words для Java?
 
 Подробную документацию и справочные материалы по API можно найти на странице документации Aspose.Words for Java. [здесь](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

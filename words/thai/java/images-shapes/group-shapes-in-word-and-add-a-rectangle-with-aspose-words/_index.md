@@ -50,10 +50,6 @@ title: จัดกลุ่มรูปร่างใน Word และเพ�
 url: /th/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดกลุ่มรูปร่างใน Word และเพิ่มสี่เหลี่ยมผืนผ้าด้วย Aspose.Words
 
 หากคุณต้องการ **จัดกลุ่มรูปร่างใน Word** ขณะเพิ่มสี่เหลี่ยมผืนผ้าแบบโปรแกรมมิ่ง คำแนะนำนี้จะให้โซลูชันที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นวิธีแทรกกลุ่มรูปร่าง, เพิ่มรูปร่างสี่เหลี่ยมผืนผ้า, ตั้งขนาดรูปร่าง, และสุดท้ายบันทึกเอกสารเพื่อดูผลลัพธ์ทันที
@@ -200,8 +196,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja a Word stílusokat az Aspose.Words Java segítségével: Nem használt és ismétlődő stílusok eltávolítása
 
 ## Bevezetés
@@ -176,13 +169,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Words for J
 - **Ingyenes próbaverzió**: [Ingyenes licenc beszerzése](https://releases.aspose.com/words/java/)
 - **Ideiglenes engedély**: [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

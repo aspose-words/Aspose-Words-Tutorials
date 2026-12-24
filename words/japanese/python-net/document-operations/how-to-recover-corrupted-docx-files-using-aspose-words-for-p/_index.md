@@ -54,10 +54,6 @@ title: Aspose.Words for Python を使用して破損した docx ファイルを�
 url: /ja/python/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用した破損した docx ファイルの復元方法
 
 破損した **docx** ファイルを復元する必要がある場合、このガイドは完全で本番環境でも使用できるソリューションを示します。Aspose.Words for Python を使えば、損傷した .docx を開き、構造上の問題を自動的に修正し、数式、空白段落、アクセシビリティタグを保持したまま Markdown と PDF の両方にエクスポートできます。
@@ -212,8 +208,3 @@ Aspose.Words for Python を使った **破損した docx ファイルの復元�
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
 - [docx の復元 – 復元モード設定と破損 Word ファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

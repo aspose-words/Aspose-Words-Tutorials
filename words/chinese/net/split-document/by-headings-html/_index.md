@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按标题HTML拆分Word文档
 
 ## 介绍
@@ -104,14 +98,3 @@ Aspose.Words 提供免费试用，但要获得完整功能，您需要购买许�
 
 ### 我如何获得支持？
 如需支持，请访问 Aspose.Words [论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

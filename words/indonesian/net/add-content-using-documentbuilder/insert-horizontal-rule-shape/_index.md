@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bentuk Garis Horizontal dalam Dokumen Word Menggunakan Aspose.Words
 Dalam tutorial ini Anda akan belajar cara menyisipkan bentuk garis horizontal ke dalam dokumen Word secara programatis dengan Aspose.Words for .NET. Dengan menggunakan kelas Document dan DocumentBuilder, kami membuat dokumen baru, menambahkan paragraf teks, dan kemudian menempatkan bentuk garis horizontal pada lokasi yang diinginkan. Garis horizontal berfungsi sebagai pemisah visual yang dapat berguna untuk pemisahan bagian atau penekanan visual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Tentu saja; garis tersebut disimpan sebagai bentuk di dalam file .docx, sehin
 
 **Q: Apa yang terjadi jika folder `dataDir` tidak ada sebelum memanggil `doc.Save(...)`?**  
 A: `doc.Save` akan melempar `DirectoryNotFoundException`; pastikan direktori target ada atau buat secara programatis sebelum menyimpan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

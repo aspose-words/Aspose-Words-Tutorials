@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义文档主题
-
 
 ## 介绍
 
@@ -131,14 +124,3 @@ Aspose.Words for Java 提供了一组预定义主题，您可以将其作为自�
 使用 Aspose.Words for Java 自定义文档主题，让您能够在 Java 应用程序中创建美观且一致的文档。本指南涵盖了主题自定义的基本知识，包括更改颜色和字体。通过遵循提供的示例和最佳实践，您可以掌握自定义文档主题的技巧。
 
 现在您已经掌握了相关知识和代码，可以继续使用 Aspose.Words 增强您的 Java 文档处理能力。创建出众且令人印象深刻的文档。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

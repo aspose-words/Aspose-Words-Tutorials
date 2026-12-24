@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントフォルダシステムとカスタムフォルダの設定
 
 ## 導入
@@ -119,14 +113,3 @@ Aspose.Words は、DOCX、PDF、HTML など、さまざまな形式をサポー�
 ### フォント置換通知をどのように処理すればよいですか?
 
 フォント置換通知は、 `FontSettings` クラスの `FontSubstitutionWarning` イベント。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

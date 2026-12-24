@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tài liệu
-
 
 ## Giới thiệu
 
@@ -144,14 +137,3 @@ Bạn có thể lưu cài đặt in bằng cách lưu trữ `PrintRequestAttribu
 ### 5. Tôi có thể tìm thêm thông tin về Aspose.Words cho Java ở đâu?
 
 Để biết thông tin chi tiết và các ví dụ bổ sung, hãy truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

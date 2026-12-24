@@ -34,10 +34,6 @@ title: 텍스트 컨트롤이 포함된 빈 Word 문서 만드는 방법
 url: /ko/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서에 텍스트 컨트롤을 만드는 방법
 
 프로그램matically **빈 Word 문서**를 생성해야 할 때, 이 가이드는 정확한 절차를 보여줍니다. 일반 텍스트 컨트롤을 추가하고, 자리표시자 텍스트를 설정한 뒤, **docx 파일을** 디스크에 **저장**하는 방법을 확인할 수 있습니다.
@@ -193,17 +189,10 @@ class Program
 
 다양한 자리표시자 값과 컨트롤 유형을 실험해 보세요—문서 생성은 보고서, 계약서 및 반복적인 Word 출력물을 자동화하는 강력한 방법입니다. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

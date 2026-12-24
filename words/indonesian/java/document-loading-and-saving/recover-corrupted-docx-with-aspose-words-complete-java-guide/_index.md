@@ -78,10 +78,6 @@ title: Pulihkan file docx yang rusak dengan Aspose.Words – Panduan Lengkap Jav
 url: /id/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan docx yang rusak dengan Aspose.Words – Panduan Lengkap Java
 
 Pernahkah Anda perlu **memulihkan docx yang rusak** yang menolak dibuka? Di Java, Aspose.Words membuatnya mudah untuk **memulihkan docx yang rusak** dan bahkan memberi Anda detail peringatan yang dapat Anda tindak lanjuti. Jika Anda pernah menatap dokumen Word yang rusak dan bertanya-tanya *bagaimana cara memulihkan docx yang rusak* tanpa kehilangan bagian yang baik, Anda berada di tempat yang tepat.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Pulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية فحص القواعد وتلخيص مستند Word باستخ�
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد وتلخيص مستند Word باستخدام Aspose.Words AI
 
 هل تساءلت يومًا **كيفية فحص القواعد** في مستند Word دون إرسال ملفك إلى خدمة طرف ثالث؟ ربما تحتاج أيضًا إلى استخراج ملخص سريع لتقرير—يبدو كمعضلة مطور كلاسيكية، أليس كذلك؟ في هذا الدرس سنحل المشكلتين معًا: سنستخدم Aspose.Words AI لـ **فحص القواعد**، ثم سنقوم **بتلخيص محتوى مستند Word**، كل ذلك من تطبيق C# console بسيط.
@@ -252,8 +248,3 @@ The report outlines Q1 sales performance, highlighting a 12% increase in revenue
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال نقطة النهاية المحلية بنموذج سحابي، جرب مطالبات مخصصة للحصول على ملخصات أكثر تفصيلاً، أو ربط فحص القواعد بروتين تصحيح تلقائي. السماء هي الحد عندما تجمع بين Aspose.Words و AI الحديث.
 
 برمجة سعيدة، ولا تنس مشاركة نتائجك في التعليقات! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

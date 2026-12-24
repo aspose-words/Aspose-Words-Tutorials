@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des commentaires
 
 ## Introduction
@@ -121,14 +115,3 @@ Oui, vous pouvez supprimer des commentaires par programmation en parcourant les 
 ### Puis-je ajouter des réponses aux commentaires ?
 
 Aspose.Words vous permet de travailler avec des commentaires en fil de discussion, vous permettant d'ajouter des réponses aux commentaires existants pour des discussions plus détaillées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

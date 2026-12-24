@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Phông Chữ Dưới Dạng Base 64
 
 ## Giới thiệu
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 Để xuất phông chữ dưới dạng Base64, chúng ta cần cấu hình `HtmlSaveOptions`.
 
-
 Tạo một trường hợp của `HtmlSaveOptions` và thiết lập `ExportFontsAsBase64` tài sản để `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Bước 4: Lưu tài liệu dưới dạng HTML
 
 Cuối cùng, hãy lưu tài liệu với các tùy chọn đã cấu hình.
-
 
 Sử dụng `Save` phương pháp của `Document` lớp để lưu tài liệu của bạn:
 
@@ -126,15 +118,3 @@ Không vấn đề gì! Aspose.Words cho .NET sẽ nhúng tất cả phông ch�
 
 ### Aspose.Words cho .NET có miễn phí sử dụng không?
 Aspose.Words cho .NET là một thư viện thương mại. Tuy nhiên, bạn có thể tải xuống bản dùng thử miễn phí từ [Aspose phát hành](https://releases.aspose.com/) trang.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Pdfloadoptions
 
 Hướng dẫn Aspose.Words for .NET về Xử lý văn bản với PDFLoadOptions là nguồn tài nguyên có giá trị cho các nhà phát triển Xử lý văn bản với các tệp PDF trong ứng dụng của họ. Các hướng dẫn này cung cấp tổng quan chi tiết về cách sử dụng lớp PDFLoadOptions để tùy chỉnh việc tải các tệp PDF.
@@ -26,14 +20,3 @@ Với các hướng dẫn này, bạn sẽ có thể tối ưu hóa quá trình 
 | --- | --- |
 | [Tải PDF đã mã hóa](./load-encrypted-pdf/) Tìm hiểu cách tải PDF được mã hóa bằng Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. Làm chủ mã hóa và giải mã PDF trong thời gian ngắn. |
 | [Tải Phạm Vi Trang Của Pdf](./load-page-range-of-pdf/) | Tìm hiểu cách tải các phạm vi trang cụ thể từ PDF bằng Aspose.Words cho .NET trong hướng dẫn từng bước toàn diện này. Hoàn hảo cho các nhà phát triển .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Translate docx to French with AI in C#
 url: /net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Translate docx to French with AI in C#
 
 If you need to **translate docx to French** quickly, this guide shows you a complete C# solution that leverages AI document translation. You’ll see how to set target language, translate word document, and even batch translate documents without leaving your IDE.
@@ -205,17 +201,10 @@ Next, explore other target languages by changing `TargetLanguage`, or integrate 
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
 - [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

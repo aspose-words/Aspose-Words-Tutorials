@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar campo Actualizar cultura Fuente
 
 ## Introducción
@@ -104,14 +98,3 @@ Sí, puedes configurarlo `FieldUpdateCultureSource` a `FieldUpdateCultureSource.
 
 ### ¿Cómo puedo formatear las fechas con un patrón diferente?
 Puede cambiar el patrón de formato de fecha en el `InsertField` método modificando el `\\@` valor del interruptor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

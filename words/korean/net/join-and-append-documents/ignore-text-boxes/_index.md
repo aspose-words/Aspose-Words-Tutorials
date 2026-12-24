@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 상자 무시
 
 ## 소개
@@ -129,15 +123,3 @@ Aspose.Words for .NET은 .NET 애플리케이션 내에서 Word 문서를 만들
 
 ### Aspose.Words for .NET에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 Aspose 포럼을 방문하세요. [여기](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

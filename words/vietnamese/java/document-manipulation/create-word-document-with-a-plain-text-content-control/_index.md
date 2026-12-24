@@ -66,10 +66,6 @@ title: Tạo tài liệu Word với điều khiển nội dung văn bản thuầ
 url: /vi/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với một plain text content control
 
 Nếu bạn cần **tạo tài liệu Word** chứa một vùng người dùng có thể chỉnh sửa, plain text content control là cách tiếp cận đáng tin cậy nhất. Hướng dẫn này chỉ ra cách chèn Structured Document Tag (SDT), đặt placeholder, và lưu kết quả dưới dạng **docx với placeholder**. Bạn sẽ thấy một ví dụ Java đầy đủ, có thể chạy được, hoạt động với Aspose.Words for Java 23.8.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Word에서 접근성 PDF 만들기 – 단계별 가이드
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근 가능한 PDF 만들기 – 단계별 가이드
 
 Ever needed to **create accessible PDF** from a Word document but weren’t sure which settings to flip? You’re not alone. In many projects the PDF must pass PDF/UA (PDF/Universal Accessibility) checks, and a missing flag can turn a perfectly formatted report into a barrier for screen‑reader users.
@@ -288,11 +284,3 @@ Got questions about edge cases, licensing, or integrating this into an ASP.NET C
 - [Word를 PDF로 변환하여 접근 가능한 PDF 생성](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Java에서 PDF UA 생성 및 Docx를 PDF로 변환](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word를 PDF로 변환하여 Java에서 Docx를 PDF로 변환](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

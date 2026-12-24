@@ -34,10 +34,6 @@ title: แทรกรูปสี่เหลี่ยมใน Word ด้ว�
 url: /th/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปสี่เหลี่ยมผืนผ้าใน Word ด้วย C# – คู่มือเต็ม
 
 หากคุณต้องการ **แทรกรูปสี่เหลี่ยมผืนผ้า** ในเอกสาร Word ด้วย C# บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณยังจะได้เรียนรู้ **วิธีการจัดกลุ่มรูปทรง** ใน Word, **การบันทึกเอกสารเป็น docx**, และ **วิธีใช้ Builder** เพื่อให้โค้ดสะอาดและดูแลรักษาได้ง่าย
@@ -222,8 +218,3 @@ class Program
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [สร้างรูปสี่เหลี่ยมผืนผ้าใน Word ด้วย Aspose.Words – คู่มือแบบขั้นตอน](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

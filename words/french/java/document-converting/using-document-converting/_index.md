@@ -10,12 +10,6 @@ url: /fr/java/document-converting/using-document-converting/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation de la conversion de documents
 
 Dans l'environnement numérique actuel au rythme soutenu, convertir **docx to pdf java** est une exigence quotidienne pour de nombreux développeurs et entreprises. Que vous ayez besoin de générer des factures, d'archiver des contrats ou simplement de partager un document Word avec un public plus large, effectuer la conversion de manière programmatique fait gagner du temps et élimine les erreurs manuelles. Dans ce tutoriel, nous vous montrerons comment Aspose.Words for Java rend le processus complet sans effort tout en couvrant des tâches connexes telles que **convert word to pdf**, la fusion de documents et l’enregistrement de Word en HTML.
@@ -151,11 +145,3 @@ Oui, il suffit d’appeler `doc.save("output.html")` et Aspose.Words **save word
 **Last Updated:** 2026-02-19  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

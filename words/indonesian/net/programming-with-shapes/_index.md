@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Bentuk
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan bentuk menawarkan panduan lengkap untuk memanipulasi dan mengelola bentuk dalam dokumen Word. Tutorial ini menjelaskan langkah demi langkah cara membuat, memodifikasi, dan menghapus bentuk, serta cara menyesuaikannya dalam hal warna, ukuran, posisi, dan atribut lainnya. Tutorial mencakup contoh kode yang jelas dan penjelasan langkah demi langkah untuk memudahkan pemahaman dan penerapan.
@@ -58,13 +52,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Sisipkan bentuk persegi panjang di Word dengan C# – panduan lengkap](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Pelajari cara menyisipkan bentuk persegi panjang ke dokumen Word menggunakan C# dengan panduan lengkap ini. |
 | [Buat dokumen Word kosong dan tambahkan bentuk persegi panjang](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Pelajari cara membuat dokumen Word kosong dan menambahkan bentuk persegi panjang menggunakan Aspose.Words untuk .NET. |
 | [Membuat Dokumen Word secara Programatik dengan Bentuk di C#](./programmatically-create-word-document-with-shapes-in-c/) | Pelajari cara membuat dokumen Word secara programatik dan menambahkan bentuk menggunakan Aspose.Words untuk .NET dengan C#. Bahasa Indonesia: |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

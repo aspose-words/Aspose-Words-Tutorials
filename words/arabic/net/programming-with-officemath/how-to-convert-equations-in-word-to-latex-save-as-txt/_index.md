@@ -23,10 +23,6 @@ title: كيفية تحويل المعادلات في Word إلى LaTeX – حف�
 url: /ar/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل المعادلات في Word إلى LaTeX – حفظ كملف TXT
 
 تحويل المعادلات من مستند Word إلى تنسيق LaTeX هو حاجة شائعة للمطورين الذين يتعاملون مع الأوراق العلمية، محتوى التعلم الإلكتروني، أو أي سير عمل يربط بين Microsoft Office و LaTeX. هل واجهت صعوبة في نسخ كتلة Office Math معقدة وانتهى الأمر برموز مشوشة؟ أنت لست وحدك.  
@@ -200,8 +196,3 @@ class EquationConverter
 من هنا قد ترغب في استكشاف **كيفية تصدير الرياضيات** إلى صيغ أخرى (HTML, Markdown) أو أتمتة **حفظ docx كـ txt** لمجموعات كبيرة من الأوراق العلمية. النمط نفسه—تحميل، تكوين، حفظ—ينطبق على جميع الحالات، لذا لا تتردد في التجربة.
 
 هل لديك سيناريوهات أخرى ترغب في استكشافها؟ اترك تعليقًا أو راسلني على GitHub. تحويل سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

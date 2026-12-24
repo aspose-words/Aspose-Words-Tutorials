@@ -34,10 +34,6 @@ title: วิธีสร้างแผนภูมิเรดาร์แล�
 url: /th/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิเรดาร์และเพิ่มแผนภูมิลงใน Word ด้วย C#
 
 หากคุณต้องการ **create radar chart** ภายในไฟล์ Word คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธี **generate blank word document**, แทรกแผนภูมิเรดาร์, **set chart size word**, และเปิดการแสดงระดับแกน—ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด C#  
@@ -203,8 +199,3 @@ namespace RadarChartDemo
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

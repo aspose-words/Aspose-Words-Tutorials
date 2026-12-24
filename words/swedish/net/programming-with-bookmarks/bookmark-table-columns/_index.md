@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bokmärk tabellkolumner i Word-dokument
 
 ## Introduktion
@@ -133,15 +127,3 @@ Du kan få stöd från Aspose-communityn och experter genom att besöka [support
 
 ### Finns det en testversion av Aspose.Words för .NET tillgänglig?
 Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,14 +22,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้อง **สร้างรูปสี่เหลี่ยม** ในไฟล์ Word แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะเพิ่มเงาให้รูปแล้วยังคงให้เอกสารแก้ไขได้อย่างไร?” ในบทเรียนนี้เราจะตอบคำถามนั้นและยังแสดงให้คุณเห็น **วิธีเพิ่มเงา**, **ตั้งขนาดรูป**, และ **บันทึกไฟล์ Word** ทั้งหมดในกระบวนการเดียวที่ราบรื่น
@@ -211,8 +203,3 @@ class Program
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองเปลี่ยนรูปสี่เหลี่ยมเป็นรูปมุมโค้ง, ทดลองสีเงาต่าง ๆ, หรือฝังรูปภายในเซลล์ตาราง การปรับแต่งแต่ละครั้งจะช่วยย้ำแนวคิดหลักที่เราได้อธิบายไว้
 
 หากคุณพบว่าคู่มือเล่มนี้เป็นประโยชน์ อย่าลืมแชร์, แสดงความคิดเห็นพร้อมตัวอย่างของคุณ, หรือสำรวจบทเรียนอื่น ๆ ของเราที่เกี่ยวกับการอัตโนมัติ Word เช่น การแทรกรูปภาพหรือการสร้างตารางด้วย Aspose.Words. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

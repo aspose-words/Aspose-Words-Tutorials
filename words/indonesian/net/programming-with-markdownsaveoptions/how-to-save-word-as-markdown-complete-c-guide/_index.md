@@ -24,10 +24,6 @@ title: Cara Menyimpan Word sebagai Markdown – Panduan Lengkap C#
 url: /id/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Word sebagai Markdown – Panduan Lengkap C# 
 
 Pernah bertanya-tanya **bagaimana cara menyimpan Word sebagai Markdown** tanpa kehilangan gambar tersemat, klip audio, atau sumber daya lainnya? Anda bukan satu-satunya—para pengembang terus menghadapi masalah ini ketika mereka membutuhkan versi Word yang ringan dan siap untuk web.  
@@ -253,8 +249,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /nl/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe randen in tabelcellen wijzigen met Aspose.Words voor Java
 
 ## Inleiding
@@ -282,11 +278,3 @@ Je beschikt nu over een volledige toolbox voor **celranden wijzigen** in tabelce
 - [Aspose.Words Java Formatting & Styles Tutorials - Verbeter je documenten](/words/java/formatting-styles/)
 - [Geavanceerde documentranden met Aspose.Words for Java: Een uitgebreide gids](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Een watermerk toevoegen aan een document met Aspose.Words for Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

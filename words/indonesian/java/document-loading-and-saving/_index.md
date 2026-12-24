@@ -10,12 +10,6 @@ url: /id/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Gambar dari Word – Memuat dan Menyimpan Dokumen
 
 Aspose.Words for Java makes it simple to **save images from Word** documents while also providing powerful loading and saving capabilities. In this guide you’ll discover how to extract images, load various document types, and save your work in formats such as PDF, HTML, and more—all with clear, step‑by‑step explanations.
@@ -275,11 +269,3 @@ Pelajari cara memuat dokumen markdown di Java dengan opsi impor khusus menggunak
 **Terakhir Diperbarui:** 2025-12-19  
 **Diuji Dengan:** Aspose.Words for Java 24.12 (latest)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

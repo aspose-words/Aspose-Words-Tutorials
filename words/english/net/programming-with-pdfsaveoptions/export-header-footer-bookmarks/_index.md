@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word Document Header Footer Bookmarks to PDF Document
 
 ## Introduction
@@ -98,14 +91,3 @@ If your document has no bookmarks, the PDF will be generated without any bookmar
 ### Can I use this method for other document types like DOCX or RTF?
 
 Yes, Aspose.Words for .NET supports various document types, including DOCX, RTF, and others.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /fr/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer une page au format JPEG et extraire les images des documents avec Aspose.Words for Java
 
 Dans ce tutoriel, vous découvrirez comment **enregistrer une page au format jpeg** à partir d’un document Word et comment **extraire les images d’un fichier Word** en utilisant Aspose.Words for Java. Nous parcourrons des scénarios concrets tels que le réglage de la luminosité d’une image, l’ajustement de la résolution d’image en Java, et la création d’un TIFF multipage. Chaque étape comprend des extraits de code prêts à l’emploi que vous pouvez copier‑coller et voir les résultats immédiatement.
@@ -242,11 +236,3 @@ Vous disposez maintenant d’une boîte à outils complète pour **saving page a
 **Dernière mise à jour :** 2025-12-27  
 **Testé avec :** Aspose.Words for Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

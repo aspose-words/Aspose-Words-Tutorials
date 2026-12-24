@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render 3D DML 3D Effects dalam Dokumen PDF
 
 ## Perkenalan
@@ -101,14 +95,3 @@ Tentu saja! Aspose.Words menyediakan berbagai pilihan untuk menyesuaikan hasil k
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 
 Anda dapat menemukan dokumentasi yang lengkap [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

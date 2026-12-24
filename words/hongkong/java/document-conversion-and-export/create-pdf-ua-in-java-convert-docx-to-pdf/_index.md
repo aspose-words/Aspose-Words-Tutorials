@@ -60,10 +60,6 @@ title: 在 Java 中將 docx 轉換為 pdf 並建立 PDF/UA
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 docx 轉換為 pdf 並建立 PDF/UA
 
 如果您需要 **convert docx to pdf** 並確保產生的檔案符合 PDF/UA 1.0 可及性標準，您來對地方了。在本教學中，我們將逐步說明一個完整、可直接執行的 Java 範例，該範例 **產生可及性 PDF**、**將 Word 文件另存為 PDF**，並展示如何僅用幾行程式碼 **export docx to pdf**。您還將了解每個設定對依賴輔助技術的使用者為何重要。
@@ -274,8 +270,3 @@ A: 會，Aspose.Words 在加入必要的可及性標記的同時，保留字型�
 - [建立可及性 PDF 步驟指南：將 Word 轉換為](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [匯出 Docx 為 Pdf 完整指南：建立可及性 PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [使用 Aspose Java 從 Word 產生可及性 PDF](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

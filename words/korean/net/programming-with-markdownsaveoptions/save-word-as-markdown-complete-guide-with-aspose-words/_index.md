@@ -58,10 +58,6 @@ title: Word를 Markdown으로 저장하기 – Aspose.Words와 함께하는 완�
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – Aspose.Words 완전 가이드
 
 Word를 **markdown으로 저장**해야 할 때가 있었지만 어떤 API 호출이 필요한지 몰랐나요? 당신만 그런 것이 아닙니다—개발자들은 빈 단락과 같은 서식 특성을 잃지 않고 **docx를 markdown으로 변환**하는 방법을 지속적으로 묻습니다.
@@ -275,8 +271,3 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 - [C#에서 Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

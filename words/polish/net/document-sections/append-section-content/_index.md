@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołączanie i dodawanie treści na początku dokumentów programu Word
 
 Aspose.Words for .NET to potężna biblioteka do tworzenia, manipulowania i przekształcania dokumentów Word w aplikacjach .NET. Ten przykład pokazuje, jak dołączać i poprzedzać zawartość z jednej sekcji do drugiej w dokumencie Word. Korzystając z prostych i intuicyjnych interfejsów API, możesz manipulować sekcjami, scalać zawartość i wykonywać zaawansowane zadania edycji dokumentów bezproblemowo. Niezależnie od tego, czy tworzysz przepływy pracy automatyzacji, czy niestandardowe edytory dokumentów, Aspose.Words upraszcza proces rozwoju.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 Aby użyć Aspose.Words dla .NET, wykonaj następujące kroki:  
@@ -51,16 +39,6 @@ Aby użyć Aspose.Words dla .NET, wykonaj następujące kroki:
      ```  
    - W celu przeprowadzenia oceny lub testów możesz poprosić o [bezpłatna licencja tymczasowa](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

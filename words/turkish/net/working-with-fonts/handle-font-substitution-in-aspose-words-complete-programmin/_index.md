@@ -44,10 +44,6 @@ title: Aspose.Words'ta Yazı Tipi Değişimini Yönetme – Tam Programlama Rehb
 url: /tr/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words’te Yazı Tipi Değişimini Yönetme – Tam Programlama Kılavuzu
 
 Bir Word belgesi, sunucuda yüklü olmayan bir yazı tipine başvurduğunda **yazı tipi değişimini nasıl yönetirsiniz**? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—örneğin fatura oluşturucular veya otomatik rapor servisleri—eksik yazı tipleri, düzeni bozan sessiz geri dönüşlere neden olur.  
@@ -261,12 +257,6 @@ Zor bir yazı tipi‑değişim senaryonuz mu var? Aşağıya yorum bırakın, bi
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Aspose.Words’te Yazı Tiplerini Algılamak – Uyarıları ve Ayarları Yönetme](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

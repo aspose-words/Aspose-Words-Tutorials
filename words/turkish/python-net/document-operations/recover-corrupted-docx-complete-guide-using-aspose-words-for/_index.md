@@ -50,10 +50,6 @@ title: Bozuk DOCX Dosyalarını Kurtarma – Aspose.Words for Python ile Tam Kı
 url: /tr/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Kurtarma – Aspose.Words for Python Kullanarak Tam Kılavuz
 
 Hiç **recover corrupted docx** dosyasını açmaya çalışıp “dosya hasarlı” uyarısını aldınız mı? Yalnız değilsiniz—ofis belgeleri, özellikle ani kapanışlar veya ağ kesintileri sonrasında, kabul etmek istediğimizden daha sık bozuluyor. İyi haber? Aspose.Words for Python ile yalnızca içeriği kurtarmakla kalmaz, aynı zamanda **export Word to Markdown** ya da **convert equations to LaTeX** gibi dönüşümler de yapabilirsiniz.
@@ -230,15 +226,9 @@ Daha fazla senaryo keşfetmek ister misiniz? Yorum bırakın, sohbeti sürdürel
 
 ![Bozuk docx kurtarma örneği](/images/recover-corrupted-docx.png "Kurtarılmış belge ve Markdown dışa aktarımını gösteren ekran görüntüsü")
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konuları kapsar ve adım adım kod örnekleriyle API özelliklerini daha da pekiştirmenizi sağlar.
 
 - [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une signature numérique au PDF à l'aide du titulaire du certificat
 
 ## Introduction
@@ -103,14 +97,3 @@ Aspose.Words pour .NET est un produit commercial, mais vous pouvez télécharger
 
 ### Puis-je utiliser Aspose.Words pour .NET pour signer d’autres types de documents ?
 Oui, Aspose.Words pour .NET peut être utilisé pour signer différents types de documents, pas seulement des PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

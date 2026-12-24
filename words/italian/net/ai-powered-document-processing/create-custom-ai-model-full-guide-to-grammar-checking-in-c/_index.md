@@ -55,10 +55,6 @@ title: Crea un modello AI personalizzato – Guida completa al controllo grammat
 url: /it/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un Modello AI Personalizzato – Guida Completa al Controllo Grammaticale in C#
 
 Ti sei mai chiesto come **creare un modello AI personalizzato** in grado di individuare gli errori grammaticali nei tuoi documenti Word? Non sei l'unico. In molti progetti nasce la necessità di **controllare la grammatica con l'AI**, ma i soliti servizi cloud risultano ingombranti o troppo costosi.  
@@ -299,8 +295,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Aspose Load Options – Carica DOCX con Impostazioni Font Personalizzate](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Converti File Docx in Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

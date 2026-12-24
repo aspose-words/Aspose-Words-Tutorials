@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางสไตล์ใน Word ด้วย Aspose.Words
 
 ตัวอย่างนี้สาธิตวิธีการสร้างเอกสาร Word ที่มีตารางสไตล์โดยใช้ Aspose.Words สำหรับ .NET โดยจะแนะนำคุณตลอดขั้นตอนการตั้งค่าเอกสารใหม่โดยใช้ `DocumentBuilder` เพื่อจัดการโครงสร้างเอกสารและจัดรูปแบบตารางด้วยส่วนหัวและแถวข้อมูลเพื่อให้อ่านง่ายขึ้น เอกสารที่ได้จะแสดงให้เห็นเทคนิคการจัดรูปแบบและสไตล์ที่เหมาะสมซึ่งสามารถนำไปใช้กับตารางได้ ทำให้เนื้อหาชัดเจนและนำเสนอได้ดีขึ้น
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 1. ดาวน์โหลด Aspose.Words: เยี่ยมชม [Aspose.คำศัพท์สำหรับ .NET](https://www.nuget.org/packages/Aspose.Words/) หน้าบน NuGet และดาวน์โหลดเวอร์ชันล่าสุด
 
@@ -39,16 +27,6 @@
    using Aspose.Words.Tables;
    ```
 
-
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

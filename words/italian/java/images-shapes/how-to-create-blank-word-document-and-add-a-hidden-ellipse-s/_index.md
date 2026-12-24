@@ -50,10 +50,6 @@ title: Come creare un documento Word vuoto e aggiungere una forma ellisse nascos
 url: /it/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento Word vuoto e aggiungere una forma ellittica nascosta in C#
 
 Se hai bisogno di **create blank Word document** che contenga una grafica invisibile, questa guida ti mostra esattamente come fare. Alla fine del tutorial avrai un file .docx che sembra vuoto ma che in realtà contiene una forma ellittica nascosta dal layout.
@@ -226,8 +222,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

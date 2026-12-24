@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ιδιοτήτων θέματος σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -98,14 +92,3 @@ doc.Save("StyledDocument.docx");
 
 ### Ποιες επιλογές υποστήριξης είναι διαθέσιμες σε περίπτωση που αντιμετωπίσω προβλήματα;  
 Η Aspose παρέχει ένα [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) όπου μπορείτε να λάβετε βοήθεια από την κοινότητα και την ομάδα Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

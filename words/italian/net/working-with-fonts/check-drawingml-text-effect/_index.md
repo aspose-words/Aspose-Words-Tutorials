@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlla l'effetto testo DrawingML
 
 ## Introduzione
@@ -90,7 +84,6 @@ Queste linee di codice verranno stampate `true` O `false` a seconda che ogni spe
 
 Congratulazioni! Hai appena imparato a verificare gli effetti di testo DrawingML nei documenti Word utilizzando Aspose.Words per .NET. Questa potente funzionalità ti consente di rilevare e manipolare a livello di codice formattazioni di testo complesse, offrendoti un maggiore controllo sulle attività di elaborazione dei documenti.
 
-
 ## Domande frequenti
 
 ### Che cos'è un effetto di testo DrawingML?
@@ -107,14 +100,3 @@ Sì, puoi scaricare un [prova gratuita](https://releases.aspose.com/) per provar
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 Puoi trovare la documentazione dettagliata su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /id/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjelajahi Catatan Kaki dan Catatan Akhir dalam Dokumen Word
-
 
 Catatan kaki dan catatan akhir merupakan elemen penting dalam dokumen Word yang memungkinkan Anda memberikan informasi atau referensi tambahan tanpa mengganggu alur utama konten Anda. Alat-alat ini umumnya digunakan dalam penulisan akademis, profesional, dan bahkan kreatif untuk meningkatkan kejelasan dan kredibilitas karya Anda. Dalam panduan ini, kita akan membahas cara menggunakan catatan kaki dan catatan akhir secara efektif dalam dokumen Word Anda menggunakan API Aspose.Words for Python.
 
@@ -113,9 +108,3 @@ Anda dapat menyusun ulang catatan kaki atau catatan akhir secara terprogram deng
 ### Bisakah saya mengubah catatan kaki menjadi catatan akhir?
 
 Ya, Anda dapat mengubah catatan kaki menjadi catatan akhir menggunakan Aspose.Words untuk Python dengan menghapus catatan kaki dan membuat catatan akhir yang sesuai sebagai gantinya.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

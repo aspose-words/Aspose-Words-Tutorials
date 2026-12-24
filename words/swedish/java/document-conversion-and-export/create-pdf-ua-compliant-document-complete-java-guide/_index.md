@@ -42,10 +42,6 @@ title: Skapa pdf/ua‑kompatibelt dokument – Komplett Java‑guide
 url: /sv/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # skapa pdf/ua‑kompatibelt dokument – Komplett Java‑guide
 
 Har du någonsin undrat hur man **skapar pdf/ua‑kompatibelt dokument** utan att gräva igenom ändlösa API‑dokument? Du är inte ensam. Många utvecklare stöter på problem när de behöver en PDF som inte bara ser bra ut utan också uppfyller de strikta PDF/UA‑1‑tillgänglighetsstandarderna.  
@@ -213,17 +209,10 @@ Redo för nästa utmaning? Prova att kombinera detta tillvägagångssätt med **
 
 Har du frågor om edge‑cases eller behöver hjälp med att felsöka en specifik fil? Lämna en kommentar nedan, så hjälper vi varandra. Lycka till med kodningen, och håll PDF‑erna tillgängliga!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

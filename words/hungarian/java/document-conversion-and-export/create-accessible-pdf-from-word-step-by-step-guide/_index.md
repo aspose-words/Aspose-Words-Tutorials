@@ -50,10 +50,6 @@ title: Hozzon létre akadálymentes PDF-et a Wordből – lépésről‑lépésr
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Word-ből – lépésről‑lépésre útmutató
 
 Valaha szüksége volt **akadálymentes PDF** létrehozására egy Word-dokumentumból, de nem tudta, mely beállításokat kell módosítani? Nem egyedül van ezzel. Sok projektben a PDF‑nek meg kell felelnie a PDF/UA (PDF/Universal Accessibility) ellenőrzéseknek, és egy hiányzó jelző egy tökéletesen formázott jelentést akadályossá tehet a képernyőolvasó felhasználók számára.
@@ -249,10 +245,3 @@ Van kérdése a szélhelyzetekkel, licenceléssel vagy az ASP.NET Core szolgált
 - [Convert Word To Pdf Generate Accessible Pdf](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Create Pdf Ua In Java Convert Docx To Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word To Pdf Convert Docx To Pdf In Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

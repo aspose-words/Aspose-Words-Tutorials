@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec DocSaveOptions
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec DocSaveOptions offrent un guide complet sur le traitement de texte avec les options d'enregistrement de documents dans Aspose.Words. Ces tutoriels vous présentent différentes fonctionnalités, notamment l'enregistrement de documents aux formats PDF, XPS, HTML, etc. Vous apprendrez également à gérer les options de compression, la sécurité des documents, les métadonnées, les polices intégrées, etc.
@@ -27,13 +21,3 @@ En suivant ces tutoriels, vous apprendrez les meilleures pratiques pour enregist
 | [Crypter le document avec un mot de passe](./encrypt-document-with-password/) | Découvrez comment chiffrer un document avec un mot de passe grâce à Aspose.Words pour .NET grâce à ce guide détaillé, étape par étape. Sécurisez vos informations sensibles en toute simplicité. |
 | [Ne compressez pas les petits métafichiers](./do-not-compress-small-metafiles/) | Apprenez à utiliser Aspose.Words pour .NET pour garantir que les petits métafichiers des documents Word ne sont pas compressés, préservant ainsi leur qualité et leur intégrité. Guide étape par étape inclus. |
 | [Ne pas enregistrer la puce d'image](./do-not-save-picture-bullet/) Apprenez à gérer les puces d'images dans Aspose.Words pour .NET grâce à notre guide étape par étape. Simplifiez la gestion de vos documents et créez des documents Word professionnels en toute simplicité. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

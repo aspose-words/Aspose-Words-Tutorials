@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste automático da tabela ao conteúdo
 
 ## Introdução
@@ -109,14 +103,3 @@ Sim, mas certifique-se de ter as permissões necessárias para modificar o docum
 
 ### Como sei se o ajuste automático foi bem-sucedido?
 Abra o documento salvo e verifique o layout da tabela. Ele deve se ajustar ao conteúdo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

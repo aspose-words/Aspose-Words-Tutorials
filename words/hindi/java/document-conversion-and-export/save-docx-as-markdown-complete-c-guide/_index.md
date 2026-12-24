@@ -24,10 +24,6 @@ title: docx को markdown के रूप में सहेजें – �
 url: /hi/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपको कभी **docx को markdown के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपके फैंसी समीकरणों को खोए बिना काम कर सकती है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे दस्तावेज़ को Word से static‑site generator में ले जाते हैं, और पता चलता है कि गणितीय सूत्र गायब हो जाते हैं या बकवास में बदल जाते हैं।  
@@ -236,8 +232,3 @@ A: `LoadOptions` के साथ पासवर्ड उपयोग कर�
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

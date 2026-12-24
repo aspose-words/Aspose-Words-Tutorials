@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások cseréje
 
 ## Bevezetés
@@ -101,13 +95,3 @@ Ideiglenes engedélyek szerezhetők be [itt](https://purchase.aspose.com/tempora
 
 ### Milyen támogatási lehetőségek érhetők el az Aspose.Words for .NET-hez?
 Közösségi támogatást kérhet, vagy kérdéseket küldhet be a következő címen: [Aspose.Words fórum](https://forum.aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

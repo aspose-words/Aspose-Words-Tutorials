@@ -25,11 +25,6 @@ title: bepaal bestandsextensie bij het converteren van DOCX naar Markdown – Co
 url: /nl/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepaal de bestandsextensie tijdens het converteren van DOCX naar Markdown – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **bepaal de bestandsextensie** voor elke bron die uit een DOCX verschijnt wanneer je deze naar Markdown omzet, kunt **bepalen**? Je bent niet de enige. In veel real‑world projecten moeten we **docx naar markdown converteren**, elke afbeelding eruit halen, en grafieken behouden als scherpe SVG‑bestanden—zonder dat we eindigen met een mysterieus “resource_3.bin”.  
@@ -250,8 +245,3 @@ Voel je vrij om te experimenteren—verwissel de `.png` voor `.jpg` als bestands
 Heb je vragen over randgevallen of wil je je eigen aanpassingen delen? Laat een reactie achter hieronder, en happy coding!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="bepaal bestandsextensie voorbeeld"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

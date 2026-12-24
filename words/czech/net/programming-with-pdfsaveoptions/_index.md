@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s možností ukládání do PDF
 
 Výukové programy Aspose.Words pro .NET o zpracování textu s PdfSaveOptions vás provedou různými funkcemi a technikami pro zpracování textu s možnostmi ukládání PDF. Tyto výukové programy vám pomohou pochopit, jak přizpůsobit převod z Wordu do PDF změnou nastavení rozvržení, písem, obrázků, metadat a dalších prvků.
@@ -73,10 +67,3 @@ Ať už chcete převést dokumenty Wordu do PDF pro online distribuci, archivaci
 
 | [Převod DOCX do PDF pomocí Aspose.Words – Kompletní programovací průvodce](./convert-docx-to-pdf-with-aspose-words-complete-programming-g/) | Kompletní průvodce převodem souborů DOCX do PDF v C# pomocí Aspose.Words. |
 | [Vytvořte přístupný PDF z DOCX – Kompletní programovací průvodce](./create-accessible-pdf-from-docx-complete-programming-guide/) | Kompletní průvodce programovacím převodem souborů DOCX do přístupného PDF pomocí Aspose.Words pro .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

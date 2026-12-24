@@ -44,10 +44,6 @@ title: Tạo tài liệu Word mới – Hướng dẫn từng bước để thê
 url: /vi/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu Word Mới – Thêm Thẻ Tài Liệu Có Cấu Trúc
 
 Bạn có bao giờ tự hỏi làm thế nào để **create new word document** đã chứa sẵn một placeholder có thể sử dụng ngay cho người dùng nhập liệu chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn cần một tệp Word có một control — giống như một trường biểu mẫu hiển thị “Enter text here” cho đến khi người dùng gõ nội dung.  
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Tài Liệu Word Mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tạo Tài Liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Tạo Tài Liệu Word với Bảng Sử Dụng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

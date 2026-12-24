@@ -24,10 +24,6 @@ title: Δημιουργία κενού εγγράφου Word με το Aspose.Wo
 url: /el/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word – Πλήρη Επισκόπηση C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε κενό έγγραφο Word** προγραμματιστικά χωρίς να ανοίξετε το Microsoft Word; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης χρειαζόμαστε ένα φρέσκο αρχείο .docx, να τοποθετήσουμε ένα σχήμα σε αυτό, να δώσουμε στο σχήμα μια ωραία σκιά και, στη συνέχεια, **να αποθηκεύσουμε το Word με το σχήμα** για μελλοντική χρήση.  
@@ -213,8 +209,3 @@ rectangleShape.FillColor = Color.LightBlue;
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική δουλειά!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

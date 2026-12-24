@@ -49,10 +49,6 @@ title: Crear gráfico de pastel con Aspose.Words Java – Guía completa paso a 
 url: /es/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear gráfico circular con Aspose.Words Java – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **crear un gráfico circular** programáticamente en Java sin luchar contra APIs de dibujo de bajo nivel? No eres el único. Muchos desarrolladores necesitan una visual rápida para informes, paneles o documentos automatizados, y recurren a Aspose.Words porque se encarga del trabajo pesado.  
@@ -198,8 +194,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

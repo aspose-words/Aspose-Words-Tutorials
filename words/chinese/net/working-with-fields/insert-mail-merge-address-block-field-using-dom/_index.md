@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 插入邮件合并地址块字段
 
 ## 介绍
@@ -131,14 +125,3 @@ Aspose.Words 提供免费试用版，您可以下载 [这里](https://releases.a
 
 ### 我可以使用 Aspose.Words 自动化 Word 文档的其他方面吗？
 当然！Aspose.Words for .NET 提供丰富的功能，可自动执行文档生成、编辑、转换等操作。查看 [文档](https://reference.aspose.com/words/net/) 了解更多详情。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

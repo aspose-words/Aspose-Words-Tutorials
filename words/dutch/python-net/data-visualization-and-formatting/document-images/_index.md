@@ -7,12 +7,7 @@ weight: 11
 url: /nl/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter de impact van uw document met Rich Media-afbeeldingen
-
 
 ## Invoering
 
@@ -168,9 +163,3 @@ Absoluut! Aspose.Words kan naadloos worden geïntegreerd in zowel web- als deskt
 ### Hoe kan ik ervoor zorgen dat mijn document niet te groot wordt?
 
 Om de bestandsgrootte te beheren, kunt u overwegen om afbeeldingen te optimaliseren voor het web en de juiste compressie-instellingen te gebruiken bij het opslaan van het document.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

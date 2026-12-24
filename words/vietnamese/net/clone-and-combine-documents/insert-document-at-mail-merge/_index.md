@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn tài liệu vào Mail Merge
 
 ## Giới thiệu
@@ -160,14 +154,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng tệp khác nhau bao gồm D
 
 ### Tôi phải xử lý lỗi như thế nào trong quá trình chèn tài liệu?
 Triển khai xử lý lỗi trong trình xử lý gọi lại để quản lý mọi trường hợp ngoại lệ có thể xảy ra.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

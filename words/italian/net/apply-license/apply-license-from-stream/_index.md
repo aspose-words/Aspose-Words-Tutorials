@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica licenza dal flusso
 
 ## Introduzione
@@ -106,15 +100,3 @@ Salvalo in un luogo sicuro all'interno della directory del progetto e assicurati
 
 ###5. Posso applicare la licenza da altre fonti, come un flusso web?
 Sì, si applica lo stesso principio. Assicurati solo che il flusso contenga i dati del file di licenza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

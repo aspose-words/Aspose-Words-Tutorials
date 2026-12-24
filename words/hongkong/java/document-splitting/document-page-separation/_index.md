@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔頁面分離
 
 ## 介紹
 
 有沒有想過如何輕鬆地將大型 Word 文件拆分成單獨的頁面？假設您有一份很長的報告或手稿，並且您需要將每一頁作為單獨的文件。聽起來很麻煩，對吧？嗯，不再如此了！使用 Aspose.Words for Java，您只需幾個步驟即可自動完成此任務。本文將逐步指導您完成整個過程。那麼，喝杯咖啡，讓我們開始吧！
-
 
 ## 先決條件  
 
@@ -29,7 +22,6 @@
 3. 要拆分的文件：準備好您的 Word 文件（例如， `Big document.docx`) 準備處理。  
 4. Aspose 許可證（選購）：要解鎖全部功能，您可能需要許可證。抓住一個 [臨時執照](https://purchase.aspose.com/temporary-license/) 如果需要的話。  
 
-
 ## 導入包  
 
 首先，您需要將必要的套件匯入到您的 Java 專案中。這是樣板代碼：  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## 步驟 1：載入文檔  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - 代替 `"Your/Document/Directory/"` 以及您的文件目錄的路徑。  
 - `"Big document.docx"` 是要拆分成單獨頁面的文件。  
 
-
 ## 第 2 步：取得總頁數  
 
 現在文檔已加載，您需要確定它包含多少頁。這是使用 `getPageCount` 方法。  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` 取得 Word 文件中的總頁數。  
 - 結果儲存在 `pageCount` 變數以供進一步處理。  
-
 
 ## 步驟3：循環遍歷每一頁  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - 這 `save` 方法將提取的頁面寫入新文件。  
    - `MessageFormat.format` 動態地將每個文件命名為 `SplitDocument.PageByPage_1.docx`， `SplitDocument.PageByPage_2.docx`， 等等。  
 
-
 ## 結論  
 
 從大型 Word 文件中分離頁面從未如此簡單。使用 Aspose.Words for Java，您可以在幾分鐘內完成此任務。無論您管理報告、合約還是電子書，此解決方案都是您的首選工具。那為什麼要等待呢？開始像專業人士一樣拆分這些文件！  
-
 
 ## 常見問題解答  
 
@@ -111,14 +98,3 @@ Aspose.Words 支援各種格式，如 DOCX、DOC、PDF、HTML 等。檢查 [文�
 
 ### 我可以拆分其他文件類型（例如 PDF）嗎？  
 不，本教學重點介紹 Word 文件。對於 PDF 拆分，請使用 Aspose.PDF。  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

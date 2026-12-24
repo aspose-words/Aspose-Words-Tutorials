@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela Word-dokument efter sida
 
 ## Introduktion
@@ -86,14 +80,3 @@ Aspose.Words bevarar den ursprungliga formateringen och orienteringen för varje
 
 ### Kan jag automatisera den här processen för flera dokument?
 Ja, du kan skapa ett skript för att automatisera delningsprocessen för flera dokument i en katalog.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

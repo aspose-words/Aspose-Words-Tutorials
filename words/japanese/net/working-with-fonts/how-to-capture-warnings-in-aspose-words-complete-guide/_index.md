@@ -18,10 +18,6 @@ title: Aspose.Wordsで警告を取得する方法 – 完全ガイド
 url: /ja/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で警告を取得する方法 – 完全ガイド
 
 Aspose.Words がドキュメントを読み込む際に表示される **警告の取得方法** を考えたことはありますか？実際のプロジェクトでは、フォント置換のアラートや非推奨機能の通知、さらにはセキュリティ関連のメッセージが出ることがあります。これらを無視するのは、フロントガラスが割れたまま運転するようなものです—目的地にはたどり着くかもしれませんが、何かが壊れそうになる瞬間を知ることはできません。
@@ -264,8 +260,3 @@ public class HtmlWarningHandler : IWarningCallback
 次のステップは？`Console.WriteLine` 呼び出しを Serilog のような構造化ロガーに置き換えるか、警告を Application Insights に送ってリアルタイムで監視してみてください。また、ロード後にドキュメントの内容を検査する必要がある場合は `DocumentVisitor` パターンの活用も検討できます。
 
 他の警告タイプやフォント埋め込み戦略について質問がありますか？以下にコメントを残してください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

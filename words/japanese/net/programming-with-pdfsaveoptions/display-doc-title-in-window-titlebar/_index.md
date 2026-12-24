@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ウィンドウのタイトルバーにドキュメントのタイトルを表示する
 
 ## 導入
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DisplayDocTitleInWindowTitlebar.pd
 
 ### 問題が発生した場合、どうすればサポートを受けられますか?
 訪問することができます [Aspose.Words サポートフォーラム](https://forum.aspose.com/c/words/8) 問題や質問がある場合はサポートいたします。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

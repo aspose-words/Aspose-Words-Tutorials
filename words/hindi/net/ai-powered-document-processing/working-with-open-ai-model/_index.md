@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ओपन एआई मॉडल के साथ काम करना
 
 ## परिचय
@@ -152,14 +146,3 @@ multiDocumentSummary.Save(ArtifactsDir + "AI.AiSummarize.Multi.docx");
 
 ### क्या Aspose.Words के लिए कोई निःशुल्क परीक्षण उपलब्ध है?  
 हां, आप उनके माध्यम से Aspose.Words का निःशुल्क परीक्षण प्राप्त कर सकते हैं [वेबसाइट](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

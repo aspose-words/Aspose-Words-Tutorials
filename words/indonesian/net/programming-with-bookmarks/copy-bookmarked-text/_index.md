@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyalin Teks yang Ditandai di Dokumen Word
 
 ## Perkenalan
@@ -130,14 +124,3 @@ Tidak ada batasan khusus, tetapi kinerjanya dapat bervariasi pada dokumen yang s
 
 ### Bisakah saya menyalin teks antar format dokumen Word yang berbeda?
 Ya, Aspose.Words mendukung berbagai format Word, dan metode ini berfungsi di semua format ini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

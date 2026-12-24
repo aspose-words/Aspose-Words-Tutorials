@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lösenordsskydd i Word-dokument
 
 ## Introduktion
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Slutligen, låt oss spara vårt skyddade dokument till en angiven katalog.
 
-
 Använd `Save` metod för att spara dokumentet. Ange sökvägen dit du vill spara dokumentet tillsammans med filnamnet.
 
 ```csharp
@@ -119,15 +112,3 @@ Absolut! Du kan ladda ett befintligt dokument med hjälp av `Document` klass och
 ### Var kan jag hitta mer dokumentation om Aspose.Words?
 
 Du kan hitta mer dokumentation på [Aspose.Words dokumentationssida](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

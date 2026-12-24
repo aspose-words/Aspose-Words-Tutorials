@@ -7,24 +7,12 @@ keywords: [Aspose.Words, .NET, Word document, styled table, table formatting, Do
 url: /net/working-with-table-styles-and-formatting/buildtable-with-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Styled Tables in Word with Aspose.Words
 
 This example demonstrates how to create a Word document that includes a styled table using Aspose.Words for .NET. It walks you through the process of setting up a new document, using a `DocumentBuilder` to manage document structure, and formatting a table with headers and data rows to enhance readability. The resulting document showcases proper styling and formatting techniques that can be applied to tables, making the content clearer and more presentable.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words: Visit the [Aspose.Words for .NET](https://www.nuget.org/packages/Aspose.Words/) page on NuGet and download the latest version.
 
@@ -41,16 +29,6 @@ This example demonstrates how to create a Word document that includes a styled t
    using Aspose.Words.Tables;
    ```
 
-
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

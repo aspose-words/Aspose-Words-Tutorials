@@ -69,10 +69,6 @@ url: /ru/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить границы в ячейках таблицы с помощью Aspose.Words for Java
 
 ## Введение
@@ -282,10 +278,3 @@ You now have a complete toolbox for **how to change borders** in table cells, ap
 - [Aspose.Words Java Руководства по форматированию и стилям – улучшите свои документы](/words/java/formatting-styles/)
 - [Advanced Document Borders with Aspose.Words for Java: A Comprehensive Guide](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

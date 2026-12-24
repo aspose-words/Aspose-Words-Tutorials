@@ -24,10 +24,6 @@ title: 'Itereer documentwaarschuwingen: Detecteer ontbrekende lettertypen in Jav
 url: /nl/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentwaarschuwingen itereren – Ontbrekende lettertypen detecteren in Java
 
 Heb je ooit **documentwaarschuwingen moeten itereren** bij het openen van een Word‑bestand en je afgevraagd welke lettertypen ontbreken? Je bent niet de enige. Ontbrekende lettertypen kunnen de uitstraling van een rapport verpesten, en zonder een manier om ze te vinden kun je een document leveren dat er totaal anders uitziet dan het origineel.  
@@ -150,8 +146,3 @@ Je hebt zojuist geleerd hoe je **documentwaarschuwingen kunt itereren** in Aspos
 Vervolgens kun je onderzoeken hoe je **word document kunt laden** met aangepaste lettertype‑bronnen (bijv. een map met bedrijfslettertypen) of hoe je ontbrekende lettertypen direct in het bestand kunt insluiten om de lay‑out op verschillende machines te behouden. Beide onderwerpen bouwen logisch voort op wat we hier hebben behandeld.
 
 Veel programmeerplezier, en moge je PDF‑bestanden er altijd precies zo uitzien als jij wilt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

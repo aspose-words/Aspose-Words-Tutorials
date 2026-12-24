@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi restrizione di sola lettura
 
 ## Introduzione
@@ -122,14 +116,3 @@ Sì, puoi scorrere più documenti e applicare lo stesso metodo a ciascuno di ess
 ### Cosa succede se il documento è protetto da password e non la conosco?
 
 Purtroppo, è necessario conoscere la password per rimuovere qualsiasi restrizione. Senza la password, non sarà possibile modificare le impostazioni di protezione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /pl/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wizualizacja danych za pomocą dynamicznych wykresów dokumentów
-
 
 ## Wstęp
 
@@ -125,9 +120,3 @@ Możesz zapisać swój dokument w różnych formatach, m.in. DOCX i PDF.
 
 ### Gdzie mogę uzyskać dostęp do zasobów Aspose.Words?
  Dostęp do zasobów i dokumentacji Aspose.Words można uzyskać pod adresem:[Tutaj](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

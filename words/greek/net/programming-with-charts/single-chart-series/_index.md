@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε μια σειρά μεμονωμένων γραφημάτων σε ένα γράφημα
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartSeries.docx");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για πιο λεπτομερείς οδηγούς και παραδείγματα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

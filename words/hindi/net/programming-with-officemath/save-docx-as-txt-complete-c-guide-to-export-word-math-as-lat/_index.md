@@ -26,10 +26,6 @@ title: docx को txt के रूप में सहेजें – Word �
 url: /hi/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – Word गणित को LaTeX में निर्यात करने के लिए पूर्ण C# गाइड
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन साथ ही उन परेशान करने वाले समीकरणों को बरकरार रखना है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे आप एक खोज योग्य अभिलेख बना रहे हों, मशीन‑लर्निंग पाइपलाइन को डेटा दे रहे हों, या सिर्फ एक तेज़ plain‑text डंप चाहिए हो—गणितीय प्रतीकों का खो जाना वास्तव में दर्दनाक है।  
@@ -183,8 +179,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 बिना झिझक प्रयोग करें: फ़ाइल एक्सटेंशन बदलकर और `TxtSaveOptions` को समायोजित करके Markdown (`.md`) में निर्यात करने की कोशिश करें, या इस विधि को PDF जनरेशन के साथ मिलाकर द्वि‑आउटपुट वर्कफ़्लो बनाएं। संभावनाएँ अनंत हैं, और Aspose.Words भारी काम संभालता है ताकि आप अपने एप्लिकेशन लॉजिक पर ध्यान केंद्रित कर सकें।
 
 टेबल, इमेज, या कस्टम समीकरण क्रमांकन को संभालने के बारे में प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

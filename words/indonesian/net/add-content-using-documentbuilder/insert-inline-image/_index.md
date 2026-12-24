@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Gambar Sebaris Dalam Dokumen Word
 
 ## Perkenalan
@@ -91,14 +85,3 @@ Ya, Anda dapat menentukan posisi gambar sebaris menggunakan posisi kursor pembua
 
 ### Dapatkah saya menyematkan gambar dari URL ke dalam dokumen Word menggunakan Aspose.Words untuk .NET?
 Ya, Anda dapat mengunduh gambar dari URL menggunakan pustaka .NET lalu memasukkannya ke dalam dokumen Word menggunakan Aspose.Words untuk .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

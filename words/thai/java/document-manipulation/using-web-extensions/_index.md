@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ส่วนขยายเว็บใน Aspose.Words สำหรับ Java
-
 
 ## บทนำสู่การใช้ส่วนขยายเว็บใน Aspose.Words สำหรับ Java
 
@@ -112,14 +105,3 @@ Aspose.Words สำหรับ Java รองรับส่วนขยาย�
 ### ฉันจะค้นหาข้อมูลและทรัพยากรเพิ่มเติมเกี่ยวกับการใช้ส่วนขยายเว็บใน Aspose.Words สำหรับ Java ได้อย่างไร
 
 สำหรับเอกสารและทรัพยากรโดยละเอียดเกี่ยวกับการใช้ส่วนขยายเว็บใน Aspose.Words สำหรับ Java คุณสามารถดูเอกสาร Aspose ได้ที่ [ที่นี่](https://reference.aspose.com/words/java/)มีข้อมูลเชิงลึก ตัวอย่าง และแนวทางสำหรับการทำงานกับส่วนขยายเว็บเพื่อเพิ่มประสิทธิภาพการทำงานของเอกสารของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

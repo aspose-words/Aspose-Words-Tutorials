@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea segnalibro nel documento Word
 
 ## Introduzione
@@ -142,14 +136,3 @@ Sì, Aspose.Words supporta segnalibri in vari formati, tra cui DOCX, HTML ed EPU
 ### Come posso assicurarmi che i segnalibri vengano visualizzati correttamente nel PDF?
 
 Assicurati di definire il `BookmarksOutlineLevels` correttamente nel `PdfSaveOptions`In questo modo si garantisce che i segnalibri vengano inclusi nella struttura del PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

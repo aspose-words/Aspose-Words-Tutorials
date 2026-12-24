@@ -7,24 +7,12 @@ keywords: [Aspose.Words for .NET, insert combo box, form field, Word document, .
 url: /net/working-with-form-fields/insert-form-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Combo Box Form Field in Word Document
 
 Aspose.Words for .NET makes it easy to create and manipulate Word documents programmatically. In this example, you’ll learn how to insert a combo box form field into a Word document. The combo box includes predefined items like "One," "Two," and "Three," with a default selection set. This step-by-step tutorial demonstrates the use of `DocumentBuilder` to create dynamic, interactive Word documents effortlessly. Perfect for developers seeking to enhance their .NET applications with customizable Word forms.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 
 To use the example, you need Aspose.Words for .NET installed in your development environment. Follow these steps:  
@@ -51,12 +39,3 @@ To use the example, you need Aspose.Words for .NET installed in your development
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /sv/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar kantramar i tabellceller med Aspose.Words för Java
 
 ## Introduktion
@@ -273,7 +269,6 @@ Du har nu en komplett verktygslåda för **hur man ändrar kanter** i tabellcell
 
 ---
 
-
 **Last Updated:** 2026-10-17  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
@@ -283,11 +278,3 @@ Du har nu en komplett verktygslåda för **hur man ändrar kanter** i tabellcell
 - [Aspose.Words Java Formaterings‑ & Stilstutorialer – Förbättra dina dokument](/words/java/formatting-styles/)
 - [Avancerade dokumentkanter med Aspose.Words för Java: En omfattande guide](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Lägg till ett vattenmärke i ett dokument med Aspose.Words för Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

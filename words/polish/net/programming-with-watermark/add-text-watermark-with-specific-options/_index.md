@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tekstowy znak wodny z określonymi opcjami
 
 ## Wstęp
@@ -118,14 +112,3 @@ Ten `WatermarkLayout` właściwość określa orientację, ale precyzyjne regula
 ### A co jeśli potrzebuję półprzezroczystego znaku wodnego?
 
 Ustaw `IsSemitrasparent` nieruchomość do `true` aby Twój znak wodny był półprzezroczysty.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

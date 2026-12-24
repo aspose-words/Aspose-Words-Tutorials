@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metody pomocnicze do wyodrębniania zawartości w Aspose.Words dla Java
-
 
 ## Wprowadzenie do metod pomocniczych do wyodrębniania zawartości w Aspose.Words dla języka Java
 
@@ -171,14 +164,3 @@ Tak, możesz dostosować formatowanie wyodrębnionej zawartości, modyfikując i
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.Words dla Java?
 
 Pełną dokumentację i przykłady dla Aspose.Words dla Java można znaleźć na stronie internetowej Aspose. Odwiedź [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) aby uzyskać szczegółową dokumentację i zasoby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

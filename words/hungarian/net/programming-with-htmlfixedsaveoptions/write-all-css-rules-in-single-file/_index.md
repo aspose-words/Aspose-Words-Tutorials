@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minden CSS szabályt egyetlen fájlba kell írni
 
 ## Bevezetés
@@ -98,15 +92,3 @@ Az Aspose.Words for .NET számos formátumot támogat, beleértve a PDF-et, a TX
 
 ### Hol találok további forrásokat az Aspose.Words for .NET-hez?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) átfogó útmutatókért és API-referenciákért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

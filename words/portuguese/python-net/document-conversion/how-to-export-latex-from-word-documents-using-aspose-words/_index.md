@@ -53,10 +53,6 @@ title: Como exportar LaTeX de documentos Word usando Aspose.Words
 url: /pt/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar LaTeX de documentos Word usando Aspose.Words
 
 Exportar LaTeX de um documento Word é uma necessidade comum quando você quer reutilizar conteúdo matemático em artigos científicos. Se você precisa converter DOCX para LaTeX preservando objetos Office Math, este tutorial mostra passo a passo como fazer isso usando Aspose.Words para Python.
@@ -224,8 +220,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Salvar DOCX como TXT – Exportar Equações do Word para LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [Converter docx para txt – Exportar Equações do Word como LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [Como Converter Equações no Word para LaTeX – Salvar como TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

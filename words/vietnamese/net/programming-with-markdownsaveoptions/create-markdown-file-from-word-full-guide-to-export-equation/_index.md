@@ -23,10 +23,6 @@ title: Tạo tệp markdown từ Word – Hướng dẫn đầy đủ để xu�
 url: /vi/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp markdown từ Word – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **tạo tệp markdown** từ một tài liệu Word nhưng không chắc làm sao để giữ nguyên các phương trình? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng **chuyển đổi word markdown** và bảo toàn nội dung toán học, đặc biệt khi nền tảng đích yêu cầu LaTeX hoặc MathML.  
@@ -213,8 +209,3 @@ Chúc lập trình vui vẻ, và hy vọng markdown của bạn luôn hiển th�
 ![Ví dụ tạo tệp markdown](/images/create-markdown-file.png "Ảnh chụp màn hình tệp markdown đã tạo hiển thị các phương trình LaTeX")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

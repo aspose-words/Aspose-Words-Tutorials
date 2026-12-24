@@ -48,10 +48,6 @@ title: Aspose docx markdownra – Teljes útmutató a konvertáláshoz és a ké
 url: /hu/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Teljes útmutató a konvertáláshoz és a képek kinyeréséhez
 
 Valaha is elgondolkodtál, hogyan **aspose docx to markdown** anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor Word‑jelentéseket kell könnyű markdown fájlokká alakítani, különösen, ha a jelentések diagramokat vagy képernyőképeket tartalmaznak. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldáson vezetünk végig, amely **kivonja a képeket a docx‑ből**, elmenti a markdown fájlt, és elmagyarázza, miért fontos minden beállítás.
@@ -269,9 +265,3 @@ Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést vagy nyiss e
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

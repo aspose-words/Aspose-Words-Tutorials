@@ -50,10 +50,6 @@ title: Détecter la substitution de police manquante en Java – Guide complet d
 url: /fr/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # détecter la substitution de police manquante en Java – Guide complet d'Aspose.Words
 
 Vous êtes-vous déjà demandé comment **detect missing font substitution** lors du chargement d’un document Word en Java ? Vous n’êtes pas le seul. Les polices manquantes peuvent altérer silencieusement vos PDF ou pages rendues, et les repérer tôt permet d’économiser des heures de débogage. Dans ce tutoriel, nous parcourrons une solution pratique qui non seulement charge un document, mais indique également exactement quand une substitution de police se produit.
@@ -270,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

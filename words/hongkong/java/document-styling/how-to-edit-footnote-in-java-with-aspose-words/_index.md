@@ -63,10 +63,6 @@ title: 如何在 Java 中使用 Aspose.Words 編輯註腳
 url: /zh-hant/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 編輯註腳
 
 如果您需要 **how to edit footnote**（編輯 Word 文件中的註腳），本指南將展示完整的工作流程。您將學會加入自訂破折號、變更註腳線條，並設定段落對齊，使註腳分隔線看起來更專業。
@@ -214,8 +210,3 @@ public class FootnoteSeparatorDemo {
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyelvtani és helyesírási hibák megjelenítése
 
 ## Bevezetés
@@ -105,15 +99,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 
 ### Hol találom az Aspose.Words for .NET dokumentációját?
 A dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

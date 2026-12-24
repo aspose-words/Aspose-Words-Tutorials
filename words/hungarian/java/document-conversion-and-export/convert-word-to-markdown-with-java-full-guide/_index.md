@@ -55,10 +55,6 @@ title: Word átalakítása Markdown formátumba Java-val – Teljes útmutató
 url: /hu/java/document-conversion-and-export/convert-word-to-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása Markdown-re Java-val – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **convert word to markdown** anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. A legtöbb fejlesztő nehézségekbe ütközik, amikor a DOCX fájljaik képeket, táblázatokat vagy egyedi stílusokat tartalmaznak, és az naiv export törött hivatkozásokat vagy duplikált fájlneveket eredményez.
@@ -235,8 +231,3 @@ Van egy saját megoldásod? Oszd meg a hozzászólásokban, és jó kódolást!
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word képek mentése – Word konvertálása Markdown-re Aspose-szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

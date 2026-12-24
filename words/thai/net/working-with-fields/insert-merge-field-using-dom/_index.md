@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกเขตข้อมูลผสานโดยใช้ DOM
 
 ## การแนะนำ
@@ -129,14 +123,3 @@ Aspose.Words รองรับ .NET หลายเวอร์ชัน รว
 
 ###  ฉันสามารถค้นหาเอกสาร API สำหรับ Aspose.Words ได้ที่ไหน
 เอกสารประกอบ API พร้อมใช้งานแล้ว [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

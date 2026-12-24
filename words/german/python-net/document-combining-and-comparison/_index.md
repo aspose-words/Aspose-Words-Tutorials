@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenführen und Vergleichen von Dokumenten
 
 ## Einführung in die Dokumentkombination und den Vergleich mit Aspose.Words
@@ -48,13 +42,3 @@ Erstellen Sie ein leserfreundliches Inhaltsverzeichnis mit Aspose.Words für Pyt
 Schützen Sie Ihre Dokumente mit erweitertem Schutz mit Aspose.Words für Python. Erfahren Sie, wie Sie Passwörter hinzufügen, Inhalte verschlüsseln, digitale Signaturen anwenden und vieles mehr.
 ### [Verwalten digitaler Signaturen und Authentizität](./manage-digital-signatures/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python digitale Signaturen verwalten und die Authentizität von Dokumenten sicherstellen. Schritt-für-Schritt-Anleitung mit Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

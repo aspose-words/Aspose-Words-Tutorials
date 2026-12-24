@@ -22,10 +22,6 @@ title: บันทึก docx เป็น txt – คู่มือ C# เต
 url: /th/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **save docx as txt** แต่ไม่แน่ใจว่าจะทำให้สมการของคุณคงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อผลลัพธ์เป็น plain‑text ลบคณิตศาสตร์ออก ทำให้เหลือสัญลักษณ์ที่เป็นกอง  
@@ -239,8 +235,3 @@ class DocxToTxtConverter
 - รวมกับ LaTeX renderer (เช่น `MathJax`) เพื่อแสดงตัวอย่างสมการใน UI เว็บ.  
 
 มีคำถามเกี่ยวกับ **export latex equations** หรืออยากได้ความช่วยเหลือในการปรับกระบวนการให้เหมาะกับ workflow ของคุณ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

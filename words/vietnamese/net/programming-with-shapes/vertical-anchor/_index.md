@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mỏ neo dọc
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Chắc chắn rồi! Chỉ cần sử dụng `TextBoxAnchor.Center` để căn g
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Kiểm tra các [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) để biết thêm chi tiết và hướng dẫn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar dicionário de hifenização para idioma
 
 ## Introdução
@@ -117,14 +111,3 @@ Aspose.Words suporta salvar documentos em vários formatos, incluindo PDF, DOCX,
 ### Preciso de uma licença para usar o Aspose.Words?
 
 Sim, o Aspose.Words requer uma licença para funcionalidade completa. Você pode comprar uma licença [aqui](https://purchase.aspose.com/buy) ou obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

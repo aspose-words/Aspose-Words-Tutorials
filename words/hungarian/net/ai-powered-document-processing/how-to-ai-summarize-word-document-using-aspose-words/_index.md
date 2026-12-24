@@ -47,10 +47,6 @@ title: Hogyan összefoglalja az AI a Word dokumentumot az Aspose.Words használa
 url: /hu/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan AI-val összefoglaljuk a Word dokumentumot az Aspose.Words használatával
 
 Ha gyorsan **ai summarize word document**-ra van szükséged, ez az útmutató végigvezet egy teljes C# megoldáson. Akár egy tudásbázis‑kivonatot, akár egy tartalom‑előnézet funkciót építesz, megtanulod, hogyan **summarize docx file**-t automatikusan készíthetsz minimális kóddal.
@@ -237,8 +233,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

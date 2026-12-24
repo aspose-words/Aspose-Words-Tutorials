@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo TOA senza generatore di documenti
 
 ## Introduzione
@@ -132,14 +126,3 @@ Sì, puoi aggiungere campi TA in posizioni specifiche inserendoli nei paragrafi 
 
 ### Come posso gestire più campi TOA in un singolo documento?
 È possibile gestire più campi TOA assegnandone diversi `EntryCategory` valori e assicurando che ogni campo TOA filtri le voci in base alla sua categoria.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /cs/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení více souborů DOCX pomocí Aspose.Words pro Java
 
 Sloučení více souborů DOCX je častý požadavek, když potřebujete sestavit zprávy, smlouvy nebo hromadně generované dopisy do jediného, profesionálního dokumentu. V tomto tutoriálu se naučíte **jak sloučit více souborů DOCX** rychle a spolehlivě pomocí Aspose.Words pro Java, přičemž zachováte formátování a vyřešíte běžné výzvy, jako jsou konflikty stylů a vložení zalomení stránky.
@@ -218,11 +212,3 @@ Aspose.Words pro Java poskytuje vývojářům Java možnost **sloučit více sou
 **Poslední aktualizace:** 2026-02-11  
 **Testováno s:** Aspose.Words 24.12 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

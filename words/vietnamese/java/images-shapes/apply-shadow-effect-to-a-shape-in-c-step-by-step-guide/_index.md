@@ -25,10 +25,6 @@ title: Áp dụng hiệu ứng bóng cho một hình dạng trong C# – Hướn
 url: /vi/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng bóng cho một hình dạng trong C# – Hướng dẫn từng bước
 
 Nếu bạn cần **áp dụng hiệu ứng bóng cho một hình dạng trong C#**, bạn đang ở đúng nơi. Đã bao giờ tự hỏi làm thế nào để *thêm bóng cho hình dạng* mà không phải lục lọi qua vô vàn tài liệu? Bài hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy, giải thích lý do mỗi dòng mã quan trọng, và chỉ cho bạn cách điều chỉnh độ trong suốt và màu sắc để bóng trông chính xác như bạn mong muốn.
@@ -241,8 +237,3 @@ Khi bạn mở tài liệu đã lưu, hình dạng đầu tiên sẽ hiển th�
 ## Kết luận
 
 Bạn vừa học cách **áp dụng hiệu ứng bóng** cho một hình dạng trong C# bằng Aspose.Words, và giờ bạn đã biết cách **thêm bóng cho hình dạng**, **thay đổi độ trong suốt của bóng**, và **cách thay đổi màu bóng**. Ví dụ hoàn chỉnh minh họa quy trình thực tế, giải thích lý do đằng sau mỗi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

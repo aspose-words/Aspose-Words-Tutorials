@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Risolvi i nomi dei font
 
 ## Introduzione
@@ -108,14 +102,3 @@ Ciò può accadere se i caratteri non vengono risolti correttamente durante la c
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?
 Puoi ottenere supporto da [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

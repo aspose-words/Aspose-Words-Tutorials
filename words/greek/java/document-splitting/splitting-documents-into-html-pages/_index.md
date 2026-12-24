@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός εγγράφων σε σελίδες HTML
-
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα εξερευνήσουμε πώς να διαχωρίσουμε έγγραφα σε σελίδες HTML χρησιμοποιώντας το Aspose.Words για Java. Το Aspose.Words είναι ένα ισχυρό API Java που επιτρέπει στους προγραμματιστές να εργάζονται με έγγραφα του Word μέσω προγραμματισμού. Θα σας καθοδηγήσουμε στη διαδικασία βήμα προς βήμα, παρέχοντας παραδείγματα πηγαίου κώδικα στην πορεία.
 
@@ -24,7 +17,6 @@
 
 - Το Java Development Kit (JDK) είναι εγκατεστημένο στο σύστημά σας.
 - Aspose.Words για βιβλιοθήκη Java. Μπορείτε να το κατεβάσετε από [εδώ](https://releases.aspose.com/words/java/).
-
 
 ## Εισαγωγή
 
@@ -97,15 +89,4 @@ for (int i = 0; i < pages.size(); i++) {
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και παραδείγματα κώδικα στη σελίδα τεκμηρίωσης Aspose.Words για Java. [εδώ](https://reference.aspose.com/words/java/).
 
-
 Τώρα που έχετε μια καλή κατανόηση του πώς να χωρίσετε έγγραφα Word σε σελίδες HTML χρησιμοποιώντας το Aspose.Words για Java, μπορείτε να ξεκινήσετε να εφαρμόζετε αυτήν τη λειτουργία στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

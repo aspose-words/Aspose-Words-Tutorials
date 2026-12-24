@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशिष्ट विकल्पों के साथ टेक्स्ट वॉटरमार्क जोड़ें
 
 ## परिचय
@@ -118,14 +112,3 @@ The `WatermarkLayout` प्रॉपर्टी ओरिएंटेशन �
 ### यदि मुझे अर्ध-पारदर्शी वॉटरमार्क की आवश्यकता हो तो क्या होगा?
 
 सेट करें `IsSemitrasparent` संपत्ति को `true` अपने वॉटरमार्क को अर्ध-पारदर्शी बनाने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

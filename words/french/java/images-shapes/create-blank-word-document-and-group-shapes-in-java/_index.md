@@ -37,10 +37,6 @@ title: Créer un document Word vierge et regrouper les formes en Java
 url: /fr/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et regrouper des formes en Java
 
 Si vous devez **créer un document Word vierge** de manière programmatique, Aspose.Words for Java le rend simple. Ce tutoriel vous montre exactement comment **créer un document Word vierge**, insérer un **groupe de formes dans Word**, appliquer une **forme rectangle colorée**, et enfin **enregistrer le document au format docx**. À la fin, vous disposerez d’un extrait de code réutilisable que vous pourrez intégrer à n’importe quel projet Java.
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Comment enregistrer un document au format pdf avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Utilisation des formes de document dans Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desenredar en un documento de Word
 
 ## Introducción
@@ -118,14 +112,3 @@ Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/words/8
 ### ¿Necesito una licencia para usar Aspose.Words para .NET?
 
 Sí, Aspose.Words para .NET requiere una licencia para su completa funcionalidad. Puede adquirir una licencia. [aquí](https://purchase.aspose.com/buy) o solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license) para fines de evaluación.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

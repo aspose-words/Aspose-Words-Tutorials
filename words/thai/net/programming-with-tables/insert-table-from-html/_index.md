@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกตารางจาก HTML
 
 ## การแนะนำ
@@ -107,14 +101,3 @@ Aspose.Words สำหรับ .NET จัดการตารางขนา�
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET ในแอพพลิเคชันเว็บได้หรือไม่
 ใช่ Aspose.Words สำหรับ .NET สามารถใช้ได้ในแอพพลิเคชันเดสก์ท็อปและเว็บ ทำให้เป็นเครื่องมืออเนกประสงค์สำหรับการจัดการเอกสาร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

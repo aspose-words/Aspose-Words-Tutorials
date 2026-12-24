@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart stilbeteende
 
 ## Introduktion
@@ -138,15 +132,3 @@ Den här handledningen är specifik för Word-dokument (.docx). För andra forma
 
 ### Var kan jag få stöd om jag stöter på problem?
 Vid eventuella problem, besök [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

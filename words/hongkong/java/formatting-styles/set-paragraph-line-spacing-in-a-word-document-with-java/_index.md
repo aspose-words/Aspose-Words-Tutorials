@@ -45,10 +45,6 @@ title: 使用 Java 在 Word 文件中設定段落行距
 url: /zh-hant/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中使用 Java 設定段落行距
 
 如果您需要在 Word 文件中 **設定段落行距**，本教學將示範如何使用 Java 及 Aspose.Words 來完成。您還會學習 **如何設定行距** 於註腳分隔線——這是格式化專業文件時的常見需求。
@@ -211,8 +207,3 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 - [如何在 Aspose.Words for Java 中設定選項 – 完整指南](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
 - [變更 Word 文件中亞洲段落間距與縮排](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

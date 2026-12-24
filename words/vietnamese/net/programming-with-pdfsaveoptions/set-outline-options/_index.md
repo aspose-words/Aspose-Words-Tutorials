@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn phác thảo trong tài liệu PDF
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Có, bạn có thể xóa phần phác thảo bằng phần mềm chỉnh sửa 
 ### Tôi có thể cấu hình những tùy chọn lưu PDF nào khác với Aspose.Words?
 
 Aspose.Words cung cấp nhiều tùy chọn như thiết lập mức độ tuân thủ PDF, nhúng phông chữ và điều chỉnh chất lượng hình ảnh.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: ตั้งค่า callback คำเตือน Aspose – คู่
 url: /th/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า warning callback aspose – คู่มือฉบับสมบูรณ์สำหรับการโหลดเอกสาร Word
 
 Ever wondered how to **set warning callback aspose** so you never miss a font‑substitution alert again? You're not alone. When a DOCX references a font that isn’t installed, Aspose.Words silently swaps it, and without a proper callback you might never know something changed.
@@ -283,8 +279,3 @@ else
 
 - [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [วิธีตั้งค่า LoadOptions ใน Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Uložit docx jako txt a exportovat rovnice z Wordu do LaTeXu
 url: /cs/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako txt a exportujte rovnice Word do LaTeXu
 
 Už jste někdy potřebovali **uložit docx jako txt**, ale zároveň zachovat ty otravné rovnice Word? Nejste v tom sami. V mnoha automatizačních pipelinech je potřeba prostý textový výpis pro další zpracování, přičemž rovnice musí přežít – nejlépe jako LaTeX, aby je šlo později vykreslit.
@@ -185,8 +181,3 @@ Máte základy? Další kroky mohou být:
 * Automatizovat dávkové konverze napříč složkou dokumentů.  
 
 Klidně experimentujte s volitelnými nastaveními uvedenými výše a dejte vědět v komentáři, pokud narazíte na problém. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Σύνοψη εγγράφου Word με τοπικό LLM – Οδηγός
 url: /el/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνοψη Εγγράφου Word με Τοπικό LLM – Πλήρες C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **συνοψίσετε έγγραφο word** αυτόματα αλλά η οργάνωσή σας αρνείται να στείλει δεδομένα στο cloud; Δεν είστε μόνοι. Σε πολλά ρυθμιζόμενα περιβάλλοντα, ο μόνος ασφαλής τρόπος είναι να **τρέξετε LLM τοπικά** και να αφήσετε το σύστημα να κάνει το βαριά δουλειά on‑premises. Αυτό το tutorial σας δείχνει ακριβώς πώς να **συνδεθείτε σε τοπικό llm**, να τροφοδοτήσετε ένα αρχείο Word στο Aspose.Words, και να **δημιουργήσετε σύνοψη εγγράφου** σε λίγες γραμμές C#.
@@ -220,8 +216,3 @@ doc.Save("output_with_summary.docx");
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε την κλήση `Summarize` με `ExtractKeyPhrases` ή `TranslateDocument`—και τα δύο είναι διαθέσιμα στο `DocumentAI`. Μπορείτε επίσης να πειραματιστείτε με διαφορετικά LLMs (π.χ., `phi‑3`, `gemma‑2b`) για να συγκρίνετε ποιότητα και καθυστέρηση. Το μοτίβο παραμένει το ίδιο: φόρτωση, σύνδεση, κλήση, και χρήση.
 
 Καλό κώδικα, και μη διστάσετε να μοιραστείτε τις εμπειρίες σας ή να θέσετε περαιτέρω ερωτήσεις στα σχόλια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

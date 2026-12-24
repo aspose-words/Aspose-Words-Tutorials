@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtéma tulajdonságainak beszerzése Wordben
 
 ## Bevezetés
@@ -121,14 +115,3 @@ Igen, az Aspose.Words for .NET segítségével lekérheti a téma tulajdonságai
 ### Hol kaphatok támogatást az Aspose.Words for .NET-hez?
 
 Támogatásért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/8) ahol kérdéseket tehet fel és megoldásokat találhat a gyakori problémákra.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

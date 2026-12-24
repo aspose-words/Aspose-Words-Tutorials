@@ -53,10 +53,6 @@ title: Hogyan szúrjunk be alakzatot a DocumentBuilder használatával C#-ban
 url: /hu/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be alakzatot a DocumentBuilder segítségével C#-ban
 
 Ha **alakzatot szeretne beszúrni a DocumentBuilder segítségével** egy .docx fájlba, ez a tutorial pontosan megmutatja, hogyan teheti meg az Aspose.Words for .NET használatával. Akár szerződéseket, jelentéseket vagy egyedi diagramokat generál, megtanul egy csoport alakzatot létrehozni, egy téglalapot hozzáadni, és az eredményt menteni – mindezt néhány tömör C# sorban.
@@ -256,8 +252,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan szúrjunk be alakzatot és csoportosítsunk több alakzatot az Aspose.Words DocumentBuilder segítségével C#-ban](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Tartalom beszúrása DocumentBuilder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

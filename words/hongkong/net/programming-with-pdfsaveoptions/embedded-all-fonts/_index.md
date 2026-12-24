@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中嵌入字體
 
 ## 介紹
@@ -102,14 +96,3 @@ Aspose.Words for .NET 提供免費試用，但要使用全部功能，您需要�
 
 ### 我可以使用 Aspose.Words for .NET 將字體嵌入其他文件格式嗎？
 是的，Aspose.Words for .NET 支援各種文件格式，您可以在其中許多格式中嵌入字體。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java ile Tablolarda Dikey ve Yatay Hücre Birleştirmeyi Ustalaştırma
 
 ## giriiş
@@ -197,13 +190,3 @@ A2: Aspose.Words, formatlar arasında tutarlı bir şekilde biçimlendirmeyi iş
 
 **S3: Görüntü veya karmaşık içerik içeren hücrelerin birleştirilmesinde sınırlamalar var mı?**
 C3: Temel metinler sorunsuz çalışır, ancak birleştirme işlemi sırasında karmaşık öğelerin biçimini koruduğundan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

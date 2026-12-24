@@ -61,10 +61,6 @@ title: Aspose.Words を使用して LaTeX 方程式を含む docx を txt に保
 url: /ja/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して LaTeX 方程式付きで docx を txt に保存する方法
 
 数式を LaTeX として保持しながら **docx を txt に保存** したい場合、このガイドでは Python での具体的な手順を示します。Word 文書を読み込み、エクスポートオプションを設定し、方程式が LaTeX 構文で出力されたプレーンテキストファイルを書き出す、完全な実行可能スクリプトをご覧いただけます。
@@ -248,8 +244,3 @@ A: プレーンテキスト形式はスタイリングを保持しません。�
 
 - [LaTeX 方程式付きで docx を txt に変換 – Aspose.Words ガイド](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [Word の方程式を LaTeX に変換する方法 – TXT として保存](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /ru/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Полный набор возможностей HTML в Aspose.Words for Java: Руководство разработчика
 
 ## Введение
@@ -309,11 +303,3 @@ if (!sdt.getTagName().equals("Select")) {
 **Последнее обновление:** 2026-02-06  
 **Тестировано с:** Aspose.Words for Java 25.3  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

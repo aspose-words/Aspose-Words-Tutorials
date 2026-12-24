@@ -23,10 +23,6 @@ title: Aspose.Words के साथ जावा में फ़ॉन्ट�
 url: /hi/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में फ़ॉन्ट्स को कैसे हैंडल करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **फ़ॉन्ट्स को कैसे हैंडल करें** जब कोई Word दस्तावेज़ ऐसे फ़ॉन्ट का संदर्भ देता है जो आपके सर्वर पर इंस्टॉल नहीं है? यह वह स्थिति है जो कई डेवलपर्स को उलझा देती है, ख़ासकर जब आप Aspose.Words के साथ दस्तावेज़ जनरेशन या कन्वर्ज़न को ऑटोमेट कर रहे हों। अच्छी खबर? आप हर फ़ॉन्ट‑सबस्टीट्यूशन इवेंट को पकड़ सकते हैं और उस पर प्रतिक्रिया दे सकते हैं—बिना किसी अनुमान के।
@@ -230,8 +226,3 @@ loadOptions.setFontSettings(fontSettings);
 अगली चुनौती के लिए तैयार हैं? सभी वार्निंग्स को लॉग करने के लिए कॉलबैक को बदलें, कस्टम सब्स्टीट्यूशन रूल्स के लिए `FontSettings` के साथ प्रयोग करें, या इस लॉजिक को एक Spring‑Boot माइक्रोसर्विस में इंटीग्रेट करें जो ऑन‑द‑फ़्लाई दस्तावेज़ प्रोसेस करता है।
 
 हैप्पी कोडिंग, और आपके दस्तावेज़ हमेशा सही टाइपफ़ेस के साथ रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

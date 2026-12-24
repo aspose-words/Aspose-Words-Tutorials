@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบแถวโดยคั่นหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### วิธีนี้ใช้ได้กับเอกสาร Word ทุกประเภทหรือไม่?
 วิธีนี้ใช้ได้กับเอกสารที่เข้ากันได้กับ Aspose.Words สำหรับ .NET ตรวจสอบให้แน่ใจว่ารูปแบบเอกสารของคุณได้รับการรองรับ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

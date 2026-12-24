@@ -37,10 +37,6 @@ title: 使用 Aspose.Words for Python 從 Word 匯出方程式至 LaTeX
 url: /zh-hant/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 匯出方程式至 LaTeX（使用 Aspose.Words for Python）
 
 如果您需要從 Microsoft Word 檔案 **匯出方程式至 LaTeX**，本指南將向您展示如何使用 Aspose.Words for Python 完成。無論您是在準備研究論文、建構 static‑site generator，或是自動化文件流程，都可以僅用幾行程式碼 *convert Word equations LaTeX*。
@@ -191,8 +187,3 @@ for doc_file in source_dir.glob("*.docx"):
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

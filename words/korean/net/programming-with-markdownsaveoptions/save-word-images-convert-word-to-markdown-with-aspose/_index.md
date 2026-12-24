@@ -22,10 +22,6 @@ title: 워드 이미지 저장 – Aspose로 워드를 마크다운으로 변환
 url: /ko/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환
 
 `.docx` 파일을 Markdown으로 변환할 때 **Word 이미지를 저장**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 변환 과정에서 그림이 하나의 덩어리로 합쳐지거나, 더 심각하게는 완전히 사라지는 경우를 겪는 개발자가 많습니다.  
@@ -261,8 +257,3 @@ class Program
 실제 프로젝트에 적용해 보고, 네이밍 로직을 조직에 맞게 조정한 뒤 자동화가 무거운 작업을 대신하도록 해보세요. Happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

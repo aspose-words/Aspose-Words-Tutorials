@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從文件應用許可證
 
 ## 介紹
@@ -106,14 +100,3 @@ else
 
 ### 許可證文件是否特定於機器？  
 不，許可證文件不與特定機器綁定。只要符合許可協議的條款，您可以在任何機器上使用它。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

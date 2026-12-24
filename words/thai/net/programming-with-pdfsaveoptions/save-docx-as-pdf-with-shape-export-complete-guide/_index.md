@@ -22,14 +22,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Shape E
 url: /th/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as pdf – Full‑stack Tutorial (C#)
 
 เคยต้องการ **save docx as pdf** และรักษาแผนภาพลอยที่ดูเหมือนเดิมหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อรูปทรงใน Word หายไปหรือบิดเบี้ยวหลังการแปลง ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถบอกไลบรารีให้ถือทุกรูปทรงเป็นองค์ประกอบระดับบล็อก และผลลัพธ์คือสำเนา PDF ที่ตรงกับต้นฉบับ
@@ -189,8 +181,3 @@ Below is a schematic screenshot (placeholder) showing the before/after of a docu
 - สำรวจรูปแบบผลลัพธ์อื่น ๆ (เช่น XPS, HTML) โดยใช้วัตถุ `Document` เดียวกัน; เพียงเปลี่ยนอาร์กิวเมนต์ของเมธอด `Save`
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นได้เลย และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új aláírási sor létrehozása és szolgáltató azonosítójának beállítása
 
 ## Bevezetés
@@ -151,14 +145,3 @@ Igen, az Aspose.Words for .NET támogatja a .NET Core-t, így sokoldalúan haszn
 
 ### Mennyire biztonságosak a digitális aláírások?
 Az Aspose.Words segítségével létrehozott digitális aláírások rendkívül biztonságosak, feltéve, hogy érvényes és megbízható tanúsítványt használ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

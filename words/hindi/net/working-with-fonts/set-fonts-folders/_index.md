@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट फ़ोल्डर सेट करें
 
 ## परिचय
@@ -111,14 +105,3 @@ Aspose.Words फ़ाइल स्वरूपों की एक विस्
 ### मैं Aspose.Words के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 
 आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose.Words की संपूर्ण सुविधाएं आज़माने के लिए Aspose वेबसाइट से साइन इन करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

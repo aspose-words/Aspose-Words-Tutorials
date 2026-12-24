@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes tábla klónozása
 
 ## Bevezetés
@@ -133,14 +127,3 @@ Igen, a klónozás után módosíthatod a klónozott táblázat formázását az
 
 ### Lehetséges táblázatokat klónozni más dokumentumformátumokból?
 Az Aspose.Words számos formátumot támogat, így klónozhatsz táblázatokat olyan formátumokból, mint a DOC, DOCX és RTF, feltéve, hogy azokat az Aspose.Words támogatja.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

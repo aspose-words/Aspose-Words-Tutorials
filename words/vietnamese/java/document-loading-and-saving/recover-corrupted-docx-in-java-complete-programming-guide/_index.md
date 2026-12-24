@@ -62,10 +62,6 @@ title: Khôi phục DOCX bị hỏng trong Java – Hướng dẫn lập trình 
 url: /vi/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục DOCX bị hỏng trong Java – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ cố gắng mở một tệp DOCX mà đột nhiên không tải được chưa? Có thể bạn đang nhìn vào một tệp *bị hỏng* và tự hỏi có còn hy vọng không. **Khôi phục các tệp docx bị hỏng** trong Java dễ hơn bạn nghĩ—Aspose.Words cung cấp một động cơ khôi phục tích hợp có thể tự động sửa hầu hết các vấn đề.
@@ -299,8 +295,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

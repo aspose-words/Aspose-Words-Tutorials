@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的亞洲字體換行組
 
 ## 介紹
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.AsianTypographyLineBreakGroup.docx");
 
 ### 在哪裡可以找到更多有關 Aspose.Words for .NET 的資源？
 您可以找到全面的文檔 [這裡](https://reference.aspose.com/words/net/)，對於任何疑問，支援論壇非常有幫助 [這裡](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

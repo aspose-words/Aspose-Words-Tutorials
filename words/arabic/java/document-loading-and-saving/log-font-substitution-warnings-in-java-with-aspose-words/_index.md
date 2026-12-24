@@ -47,10 +47,6 @@ title: تسجيل تحذيرات استبدال الخطوط في جافا با�
 url: /ar/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسجيل تحذيرات استبدال الخطوط في Java – دليل كامل
 
 هل تساءلت يومًا كيف **تسجل تحذيرات استبدال الخطوط** عندما يقوم مستند Word بسحب خط غير موجود على الخادم؟ لست الوحيد الذي يحك رأسه بسبب الخطوط المفقودة التي يتم استبدالها بصمت. الخبر السار؟ Aspose.Words for Java توفر لك طريقة نظيفة لالتقاط تلك الاستبدالات في اللحظة التي يتم فيها تحميل المستند.
@@ -278,8 +274,3 @@ Document has 3 sections.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Vlastní umístění datových popisků pro grafy v C#
 url: /cs/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní umístění datových popisků pro grafy v C#
 
 **Custom Data‑Label Placement for Charts** vám umožní přesně řídit, kde se každý popisek zobrazí v grafu uvnitř dokumentu Word. V tomto tutoriálu se naučíte, jak vycentrovat všechny datové popisky na každém výseku pomocí C# a Aspose.Words chart API.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

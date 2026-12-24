@@ -31,10 +31,6 @@ title: Δημιουργία πλέγματος PNG από έγγραφο Word �
 url: /el/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πλέγματος PNG από Έγγραφο Word – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε πλέγμα PNG** από ένα πολυ‑σελίδες αρχείο Word χωρίς να τραβάτε χειροκίνητα στιγμιότυπα οθόνης; Δεν είστε ο μόνος. Σε πολλά έργα αναφοράς ή αρχειοθέτησης χρειάζεται να μετατρέψουμε ένα DOCX σε μια ενιαία εικόνα που εμφανίζει πολλές σελίδες πλάι‑πλάι — σκεφτείτε μια γρήγορη προεπισκόπηση που μπορείτε να στείλετε μέσω email σε έναν πελάτη. Τα καλά νέα είναι ότι το Aspose.Words for Python κάνει αυτό το έργο παιχνιδάκι.
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Προσθήκη σκιάς σε σχήμα στη Java – Πλήρης 
 url: /el/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σκιάς σε σχήμα σε Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε σκιά σε σχήμα** σε ένα έγγραφο Word αλλά δεν ήξερτε από πού να ξεκινήσετε; Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση ενός εγγράφου Word, τη ρύθμιση της θολότητας, της γωνίας της σκιάς και ακόμη και την αλλαγή του χρώματος της σκιάς — όλα με καθαρό κώδικα Java.
@@ -253,14 +249,8 @@ public class ShadowDemo {
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Πώς να Προσθέσετε Υδατογράφημα σε Έγγραφα Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

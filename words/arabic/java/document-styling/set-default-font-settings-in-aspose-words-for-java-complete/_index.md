@@ -40,10 +40,6 @@ title: تعيين إعدادات الخط الافتراضية في Aspose.Words
 url: /ar/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين إعدادات الخط الافتراضية في Aspose.Words for Java – دليل كامل
 
 هل تساءلت يومًا كيف **تعيين إعدادات الخط الافتراضية** عند تحميل مستند Word باستخدام Aspose.Words for Java؟ لست وحدك. يمكن أن تحول الأحرف المفقودة تقريرًا مصقولًا إلى فوضى مشوشة، وإن اكتشاف تحذيرات استبدال الخط مبكرًا يوفر ساعات من تصحيح الأخطاء.  
@@ -225,8 +221,3 @@ public class FontConfig {
 - [تعيين إعدادات احتياطي الخط](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [تعيين إعدادات احتياطي الخط](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [تعيين إعدادات احتياطي الخط](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

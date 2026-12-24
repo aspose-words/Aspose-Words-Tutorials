@@ -7,15 +7,7 @@ weight: 21
 url: /java/document-manipulation/generating-table-of-contents/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generating Table of Contents in Aspose.Words for Java
-
 
 ## Introduction to Generating Table of Contents in Aspose.Words for Java
 
@@ -91,7 +83,6 @@ doc.save("output.docx");
 
 Now you have a customized Table of Contents in your document with adjusted tab stops for page number alignment.
 
-
 ## Conclusion
 
 In this tutorial, we've explored how to generate a Table of Contents (TOC) using Aspose.Words for Java, a powerful library for working with Word documents. A well-structured TOC is essential for organizing and navigating lengthy documents, and Aspose.Words provides the tools to create and customize TOCs effortlessly.
@@ -109,14 +100,3 @@ To include more levels in your TOC, you can modify the TOC field and specify the
 ### Can I change the tab stop positions for specific TOC entries?
 
 Yes, as shown in the code example above, you can change the tab stop positions for specific TOC entries by iterating through the paragraphs and modifying the tab stops accordingly.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

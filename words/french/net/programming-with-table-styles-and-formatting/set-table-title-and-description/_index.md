@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le titre et la description de la table
 
 ## Introduction
@@ -102,14 +96,3 @@ Absolument ! Vous pouvez personnaliser presque tous les aspects de vos tableaux
 
 ### Que faire si je souhaite enregistrer le document dans un format différent ?
 Aspose.Words prend en charge l'enregistrement dans divers formats tels que PDF, HTML, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

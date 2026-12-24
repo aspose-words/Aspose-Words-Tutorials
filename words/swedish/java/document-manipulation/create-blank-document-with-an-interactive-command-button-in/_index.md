@@ -52,10 +52,6 @@ title: Skapa ett tomt dokument med en interaktiv kommandoknapp i Word med Java
 url: /sv/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt dokument med en interaktiv kommandoknapp i Word med Java
 
 Om du behöver **create blank document** som innehåller en klickbar knapp, visar den här guiden exakt hur du gör det med Aspose.Words for Java. Du kommer att lära dig att bygga ett interaktivt formulär, lägga till en ActiveX‑knapp och slutligen spara Word‑filen—allt i några korta steg.
@@ -227,8 +223,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Skapa Vba‑projekt i Word‑dokument](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

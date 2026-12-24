@@ -24,10 +24,6 @@ title: Cách Xử Lý Phông Chữ trong Java với Aspose.Words – Hướng D�
 url: /vi/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xử Lý Phông Chữ trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xử lý phông chữ** khi một tài liệu Word tham chiếu tới một kiểu chữ mà không được cài đặt trên máy chủ của bạn chưa? Đó là một tình huống khiến nhiều nhà phát triển gặp khó khăn, đặc biệt khi bạn tự động tạo hoặc chuyển đổi tài liệu bằng Aspose.Words. Tin tốt là gì? Bạn có thể bắt mọi sự kiện thay thế phông chữ và phản hồi lại—không cần đoán mò.
@@ -228,8 +224,3 @@ Bằng cách làm theo các bước này, bạn sẽ có được cái nhìn to�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay đổi callback để ghi lại *tất cả* cảnh báo, khám phá `FontSettings` cho các quy tắc thay thế tùy chỉnh, hoặc tích hợp logic này vào một microservice Spring‑Boot xử lý tài liệu trực tiếp.
 
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng kiểu chữ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

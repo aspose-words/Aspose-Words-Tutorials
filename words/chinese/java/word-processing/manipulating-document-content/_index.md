@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用清理、字段和 XML 数据操作文档内容
 
 ## 介绍
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Aspose.Words for Java 是否适合生成带有 XML 数据的动态文档？
 
 是的，Aspose.Words for Java 非常适合使用 XML 数据生成动态文档。它提供了强大的功能，可以将 XML 数据绑定到模板并创建个性化文档。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

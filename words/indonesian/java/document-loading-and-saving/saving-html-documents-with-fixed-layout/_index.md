@@ -11,12 +11,6 @@ url: /id/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML dengan Tata Letak Tetap menggunakan Aspose.Words untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara menyimpan html** dokumen dengan tata letak tetap sambil mempertahankan format Word asli. Baik Anda perlu **mengonversi Word ke HTML**, **mengekspor Word HTML** untuk tampilan web, atau sekadar **menyimpan dokumen sebagai html** untuk arsip, langkah‑langkah di bawah ini akan memandu Anda melalui seluruh proses menggunakan Aspose.Words untuk Java.
@@ -115,11 +109,3 @@ Anda kini mengetahui **cara menyimpan html** dokumen dengan tata letak tetap men
 **Terakhir Diperbarui:** 2025-12-27  
 **Diuji Dengan:** Aspose.Words untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

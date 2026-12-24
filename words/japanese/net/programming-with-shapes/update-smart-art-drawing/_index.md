@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートアート描画の更新
 
 ## 導入
@@ -136,14 +130,3 @@ Smart Art を更新すると、ドキュメントの最新の変更がグラフ�
 
 ### Aspose.Words に関する詳細なドキュメントはどこで入手できますか?
 ドキュメントにアクセスできます [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

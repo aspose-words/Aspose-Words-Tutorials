@@ -7,12 +7,7 @@ weight: 10
 url: /tr/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Zekasında Ustalaşın
-
 
 ## Belge Zekasını Anlamak
 
@@ -308,10 +303,3 @@ Kullanıcılar, derinlemesine belge analizi, duygu analizi ve varlık tanıma ge
 
 ### Makine öğrenimi algoritmaları Aspose.Words ile belge sınıflandırması için kullanılabilir mi?
 Evet, kullanıcılar, Aspose.Words ile birlikte scikit-learn tarafından sağlananlar gibi makine öğrenimi algoritmalarını kullanarak belgeleri içeriklerine göre sınıflandırabilir, böylece büyük belge depolarını düzenlemeye ve kategorilere ayırmaya yardımcı olabilirler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

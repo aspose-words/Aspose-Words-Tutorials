@@ -60,10 +60,6 @@ title: Wie man Inhaltssteuerelemente hinzufügt und ein Word-Dokument mit Aspose
 url: /de/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Inhaltssteuerelemente hinzufügt – Word‑Dokument mit Aspose erstellen
 
 Haben Sie sich jemals gefragt, **wie man ein Inhaltssteuerelement** zu einer Word‑Datei hinzufügt, ohne die Benutzeroberfläche zu öffnen? Vielleicht müssen Sie Verträge, Rechnungen oder Vorlagen on the fly generieren und lassen lieber den Code die schwere Arbeit erledigen. Die gute Nachricht ist, dass Aspose.Words das kinderleicht macht. In diesem Leitfaden gehen wir die genauen Schritte durch, um **ein Word‑Dokument im Aspose‑Stil** zu erstellen, ein reines Text‑Inhaltssteuerelement einzufügen und das Ergebnis zu speichern – alles in C#.
@@ -278,8 +274,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
 - [Inhalt an Word‑Dokumenten mit Aspose.Words anhängen und voranstellen](/words/english/net/document-sections/append-section-content/)
 - [Neuen Abschnitt zu Word‑Dokument hinzufügen | Aspose.Words für .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

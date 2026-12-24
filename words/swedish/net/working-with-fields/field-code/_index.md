@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fältkod
 
 ## Introduktion
@@ -124,14 +118,3 @@ Aspose.Words stöder olika fälttyper, till exempel bokmärken, dokumentkoppling
 ### Var kan jag få mer information om Aspose.Words?
 
 För detaljerad dokumentation, handledningar och support, besök [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/), [Nedladdningssida](https://releases.aspose.com/words/net/), eller [Supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

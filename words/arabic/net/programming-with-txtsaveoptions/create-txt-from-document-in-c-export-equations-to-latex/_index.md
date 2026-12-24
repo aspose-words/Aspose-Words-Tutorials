@@ -43,10 +43,6 @@ title: إنشاء ملف txt من مستند في C# – تصدير الم
 url: /ar/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء txt من مستند في C# – تصدير المعادلات إلى LaTeX
 
 هل تساءلت يوماً كيف **إنشاء txt من مستند** دون فقدان الرياضيات التي قضيت ساعات في كتابتها؟ لست وحدك. في العديد من خطوط تقارير البيانات تحتاج إلى نسخة نصية عادية من ملف Word، ومع ذلك تريد أن تُظهر المعادلات بصيغة LaTeX حتى تتمكن الأدوات اللاحقة من معالجتها.  
@@ -257,7 +253,6 @@ Found 3 equation(s).
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -265,8 +260,3 @@ Found 3 equation(s).
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

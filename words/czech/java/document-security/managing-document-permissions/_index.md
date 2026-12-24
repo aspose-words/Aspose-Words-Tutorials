@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa oprávnění k dokumentům
-
 
 ## Zavedení
 
@@ -102,13 +95,3 @@ Správa oprávnění k dokumentům je klíčová pro zachování důvěrnosti a 
 Nyní, když máte důkladné znalosti o správě oprávnění k dokumentům pomocí Aspose.Words pro Javu, je čas tyto znalosti uvést do praxe. Vylepšete své procesy správy dokumentů a snadno chraňte svá data.
 
 Nezapomeňte, že zabezpečení dokumentů je průběžný proces, proto buďte ostražití a využívejte výkonné funkce, které Aspose.Words pro Javu nabízí, k ochraně vašich cenných dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

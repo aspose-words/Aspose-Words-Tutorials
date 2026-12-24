@@ -48,10 +48,6 @@ title: Πώς να εισάγετε εικόνα σε αρχείο docx και �
 url: /el/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε εικόνα σε docx και να κρύψετε την εικόνα στο Word με Java
 
 Αν χρειάζεστε **insert image into docx** ενώ διασφαλίζετε ότι η εικόνα δεν εμφανίζεται ποτέ όταν το έγγραφο εκτυπώνεται ή προβάλλεται, αυτός ο οδηγός σας παρέχει μια πλήρη λύση. Θα μάθετε πώς να **hide image in Word** μετατρέποντας την εικόνα σε κρυφή μορφή, όλα με λίγες γραμμές κώδικα Java.
@@ -233,8 +229,3 @@ Document saved to output/HiddenShape.docx
 - [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

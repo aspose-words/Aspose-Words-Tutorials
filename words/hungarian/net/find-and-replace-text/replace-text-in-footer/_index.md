@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg cseréje a láblécben
 
 ## Bevezetés
@@ -114,14 +108,3 @@ Igen, az Aspose.Words támogatja a reguláris kifejezések használatát a keres
 
 ### Hogyan kezelhetek több láblécet egy dokumentumban?
 Ha a dokumentum több, eltérő lábléccel rendelkező szakaszból áll, akkor haladjon végig mindegyik szakaszon, és alkalmazza a szövegcserét minden egyes láblécre külön-külön.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

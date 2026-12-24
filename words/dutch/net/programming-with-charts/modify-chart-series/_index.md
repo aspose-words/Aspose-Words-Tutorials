@@ -72,23 +72,11 @@ og_description: Stapsgewijze gids voor het wijzigen van de seriewaarden van een 
 og_image_alt: Gids die een Word‑document met een kolomgrafiek toont vóór en na het bijwerken van de seriedata met Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekseriedata bijwerken in een Word‑document met Aspose.Words
 Deze tutorial laat zien hoe je een Word‑document met een kolomgrafiek maakt, vervolgens het bestand opnieuw opent, de bestaande grafiekseries ophaalt, hun gegevenspunten wijzigt en het document opslaat zodat de grafiek de nieuwe waarden weergeeft. Volg de stap‑voor‑stap‑code om te zien hoe eenvoudig het is om grafiekgegevens programmatisch aan te passen met Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Het proberen te benaderen van een niet‑bestaande serie veroorzaakt een `Arg
 
 **Q: Moet ik het oorspronkelijke `document` opnieuw opslaan na het wijzigen van de grafiek, of is het opslaan van `openedDoc` voldoende?**  
 A: Het opslaan van `openedDoc` is voldoende omdat dit de documentinstantie is die de gewijzigde grafiek bevat; het oorspronkelijke `document` werd alleen gebruikt om het initiële bestand te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické propojení
 
 ## Zavedení
@@ -102,14 +96,3 @@ Ano, hypertextové odkazy můžete stylovat různě nastavením `Font` vlastnost
 
 ### Jak mohu aktualizovat nebo změnit existující hypertextový odkaz?
 Existující hypertextový odkaz můžete aktualizovat tak, že k němu přistoupíte prostřednictvím uzlů dokumentu a upravíte jeho vlastnosti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

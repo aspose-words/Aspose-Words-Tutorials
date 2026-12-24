@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words के साथ जावा में पीडीएफ लोडिंग को अनुकूलित कैसे करें: छवियों को छोड़ना ट्यूटोरियल
 
 ## परिचय
@@ -162,14 +155,3 @@ Aspose.Words का उपयोग करते समय इष्टतम �
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/words/10)
 
 जावा के लिए Aspose.Words का लाभ उठाकर, आप अपने पीडीएफ प्रसंस्करण कार्यों को अनुकूलित कर सकते हैं और एप्लिकेशन प्रदर्शन को बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

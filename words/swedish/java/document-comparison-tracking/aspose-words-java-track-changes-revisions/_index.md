@@ -80,10 +80,6 @@ url: /sv/java/document-comparison-tracking/aspose-words-java-track-changes-revis
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man spårar ändringar i Word-dokument med Aspose.Words Java
 
 Att samarbeta på viktiga dokument innebär ofta att du måste **spåra ändringar i Word-dokument** så att varje redigering är synlig och kontrollerbar. Aspose.Words för Java ger dig en programmatisk “Track Changes”-motor som fungerar utan Microsoft Word, vilket låter dig starta, fråga, acceptera eller avvisa revisioner direkt från din kod. I den här guiden kommer du att installera biblioteket, utforska hantering av inline‑revisioner och upptäcka prestandavänliga tekniker för stora filer.
@@ -275,11 +271,3 @@ Ge dig in på din resa med Aspose.Words Java idag, och utnyttja hela potentialen
 - [Implementera spårning av ändringar i Aspose.Words för Java](/words/java/document-comparison-tracking/)
 - [Konvertera Word till PDF med Aspose.Words för Java Dokumentkonverterings‑API](/words/java/document-converting/)
 - [Aspose Words Loadoptions återställer korrupta Word‑dokument i Java](/words/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

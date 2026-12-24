@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός χρώματος ελέγχου περιεχομένου
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithSdt.SetContentControlColor.docx");
 ### Είναι δυνατή η αφαίρεση ενός SDT από το έγγραφο;
 
 Ναι, μπορείτε να αφαιρέσετε ένα SDT καλώντας το `Remove()` μέθοδος στον γονικό κόμβο του SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

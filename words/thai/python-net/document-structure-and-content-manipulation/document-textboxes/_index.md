@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับปรุงเนื้อหาภาพด้วยกล่องข้อความในเอกสาร Word
-
 
 Textboxes เป็นฟีเจอร์อันทรงพลังในเอกสาร Word ที่ช่วยให้คุณสร้างเค้าโครงเนื้อหาที่ดึงดูดสายตาและเป็นระเบียบ ด้วย Aspose.Words สำหรับ Python คุณสามารถพัฒนาการสร้างเอกสารของคุณไปสู่อีกระดับด้วยการรวม Textbox เข้ากับเอกสารของคุณอย่างราบรื่น ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีปรับปรุงเนื้อหาวิดีโอด้วย Textboxes โดยใช้ Aspose.Words Python API
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 ใช่ คุณสามารถคัดลอกกล่องข้อความจากเอกสารหนึ่งและวางลงในอีกเอกสารหนึ่งได้โดยใช้ `builder.insert_node` วิธี.
 
 ด้วย Aspose.Words สำหรับ Python คุณมีเครื่องมือในการสร้างเอกสารที่ดึงดูดสายตาและมีโครงสร้างที่ดีซึ่งรวมกล่องข้อความไว้ด้วยกันได้อย่างลงตัว ทดลองใช้รูปแบบ เค้าโครง และเนื้อหาที่แตกต่างกันเพื่อเพิ่มผลกระทบของเอกสาร Word ของคุณ เพลิดเพลินกับการออกแบบเอกสาร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

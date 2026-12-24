@@ -21,10 +21,6 @@ title: Generate PDF from DOCX in Java with Aspose.Words Low‑Code API – Simpl
 url: /java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to PDF in Java – Simple Low‑Code Guide
 
 Need to **convert DOCX to PDF** in Java without wrestling with heavyweight libraries? With Aspose.Words low‑code API you can *generate PDF from Word* in a single line of code.  
@@ -172,10 +168,3 @@ You now have a complete, production‑ready solution to **convert DOCX to PDF** 
 Next steps could include exploring the full Aspose.Words feature set—like converting to HTML, adding watermarks, or merging multiple PDFs. All of those topics tie back to our secondary keywords: *convert word document pdf*, *java document to pdf*, and *docx to pdf java*.  
 
 Give it a try in your own project, experiment with the optional settings, and let the low‑code converter handle the heavy lifting. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

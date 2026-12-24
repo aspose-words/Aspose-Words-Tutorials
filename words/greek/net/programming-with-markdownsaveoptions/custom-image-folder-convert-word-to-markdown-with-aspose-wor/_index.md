@@ -24,10 +24,6 @@ title: προσαρμοσμένος φάκελος εικόνων – Μετατ
 url: /el/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # προσαρμοσμένος φάκελος εικόνων – Μετατροπή Word σε Markdown με Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ πώς να **custom image folder** τη μετατροπή Word‑to‑Markdown ώστε οι εικόνες να καταλήγουν ακριβώς εκεί που θέλετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η προεπιλεγμένη συμπεριφορά του Aspose.Words διασκορπίζει τις εικόνες στον ίδιο φάκελο με το αρχείο Markdown, καθιστώντας τον καθαρισμό του έργου εφιάλτη.
@@ -263,8 +259,3 @@ Here is an image:
 ---
 
 *Έτοιμοι για την επόμενη πρόκληση;* Δοκιμάστε να συνδέσετε αυτή τη μετατροπή με έναν static‑site generator όπως Hugo ή MkDocs για να αυτοματοποιήσετε τη ροή εργασίας τεκμηρίωσης. Ή εξερευνήστε τους εξαγωγείς **HTML** και **PDF** του Aspose.Words για πολυ‑μορφική δημοσίευση. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wcięty kod
 
 ## Wstęp
@@ -104,14 +98,3 @@ Tak, możesz dostosować styl za pomocą różnych opcji formatowania, w tym kol
 
 ### Jak otworzyć zapisany dokument po jego utworzeniu?  
 Dokument można otworzyć za pomocą dowolnego edytora tekstu, np. Microsoft Word lub innego zgodnego oprogramowania, aby wyświetlić sformatowaną zawartość.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

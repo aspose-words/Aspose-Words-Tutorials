@@ -34,10 +34,6 @@ title: How to save Word as PDF with shape tagging in Python
 url: /python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word as PDF with shape tagging in Python
 
 If you need to **save Word as PDF** and keep every drawing exactly where it belongs, this guide shows you a reliable way to do it with Aspose.Words for Python. You’ll also learn **how to export shapes** and **how to tag shapes** so that floating objects become inline elements during the conversion.
@@ -205,17 +201,10 @@ From here you might explore:
 
 Give the script a spin, experiment with the optional settings, and integrate it into your document‑processing pipeline today. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

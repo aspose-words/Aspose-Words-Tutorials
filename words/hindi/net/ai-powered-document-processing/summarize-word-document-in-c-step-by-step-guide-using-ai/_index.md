@@ -57,10 +57,6 @@ title: C# में Word दस्तावेज़ का सारांश �
 url: /hi/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Word दस्तावेज़ का सारांश बनाना – चरण‑दर‑चरण गाइड AI के साथ
 
 यदि आपको प्रोग्रामेटिक रूप से **summarize word document** सामग्री का सारांश बनाना है, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि कैसे करना है। आप सीखेंगे **load docx file**, **ai feature summarize** को कॉल करना, और एक **quick word summary** बनाना जिसे आप प्रदर्शित या संग्रहीत कर सकते हैं।
@@ -289,8 +285,3 @@ dotnet run
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

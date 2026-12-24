@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con il modello Open AI
 
 ## Introduzione
@@ -152,14 +146,3 @@ Assolutamente! Puoi riassumere più documenti in un'unica chiamata, il che è id
 
 ### Esiste una prova gratuita per Aspose.Words?  
 Sì, puoi accedere a una prova gratuita di Aspose.Words tramite il loro [sito web](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

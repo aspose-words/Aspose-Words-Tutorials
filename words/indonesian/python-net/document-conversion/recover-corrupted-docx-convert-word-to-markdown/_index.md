@@ -23,10 +23,6 @@ title: Pulihkan DOCX yang Rusak & Konversi Word ke Markdown
 url: /id/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memulihkan DOCX Rusak & Mengonversi Word ke Markdown
 
 Pernah mengalami kesulitan **memulihkan docx yang rusak** dan bertanya-tanya apakah Anda juga dapat mengubahnya menjadi Markdown yang bersih? Anda tidak sendirian. Dalam banyak alur kerja dunia nyata, dokumen Word yang rusak muncul, dan Anda harus menyelamatkan isinya, menyematkan gambar, bahkan mengekspor matematika sebagai LaTeX—kadang-kadang sekaligus membutuhkan versi PDF/UA.
@@ -205,8 +201,3 @@ Anda baru saja mempelajari cara **memulihkan docx yang rusak**, **mengonversi wo
 Langkah selanjutnya? Coba ganti `MarkdownSaveOptions` dengan `HtmlSaveOptions` jika Anda memerlukan HTML alih‑alih Markdown, atau jelajahi flag `PdfSaveOptions` untuk enkripsi dan tanda tangan digital. Mode pemulihan yang sama juga bekerja untuk file `.dotx` dan `.rtf`, sehingga Anda dapat memperluas cakupan kotak peralatan perbaikan dokumen Anda.
 
 Ada trik khusus yang ingin Anda bagikan—mungkin callback penyimpanan sumber daya khusus untuk SVG? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

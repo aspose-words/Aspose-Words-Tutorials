@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้คุณลักษณะความคิดเห็นในเอกสาร Word
-
 
 ความคิดเห็นมีบทบาทสำคัญในการทำงานร่วมกันและการตรวจสอบเอกสาร ช่วยให้บุคคลหลายคนสามารถแบ่งปันความคิดและข้อเสนอแนะของตนเองภายในเอกสาร Word ได้ Aspose.Words สำหรับ Python มอบ API ที่ทรงพลังซึ่งช่วยให้ผู้พัฒนาสามารถทำงานกับความคิดเห็นในเอกสาร Word ได้อย่างง่ายดาย ในบทความนี้ เราจะสำรวจวิธีการใช้คุณลักษณะความคิดเห็นในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Python
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Aspose.Words สำหรับ Python รองรับการเพิ่มความคิดเห็นในช่วงข้อความที่เฉพาะเจาะจงหรือไม่
 
 แน่นอน คุณสามารถเพิ่มความคิดเห็นในช่วงข้อความที่เจาะจงภายในเอกสารได้โดยใช้ API ที่หลากหลายของ Aspose.Words สำหรับ Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

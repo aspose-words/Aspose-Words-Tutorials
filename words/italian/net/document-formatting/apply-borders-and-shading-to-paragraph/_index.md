@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica bordi e ombreggiature al paragrafo nel documento Word
 
 ## Introduzione
@@ -131,15 +125,3 @@ Sì, puoi applicare bordi e ombreggiature a sequenze di testo specifiche utilizz
 
 ### Posso automatizzare questo processo per più paragrafi?  
 Certamente! Puoi scorrere i paragrafi e applicare le stesse impostazioni di bordi e ombreggiatura a livello di codice.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,23 +82,11 @@ og_description: Aspose.Words for .NET ile programlı olarak yorum eklemeyi ve on
 og_image_alt: Aspose.Words for .NET kullanılarak oluşturulan, stil verilen yorum metni içeren bir Word belgesinin ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word belgelerindeki yorum metnine özel stil uygulama
 Bu öğretici, Aspose.Words for .NET'i kullanarak bir Word dosyasına programlı olarak yorum eklemeyi ve ardından her yorum paragrafına özel bir paragraf stili uygulamayı gösterir. Yorum metnini biçimlendirerek, tüm notların manuel biçimlendirme yapmadan kurumsal markanıza uygun olmasını sağlayabilirsiniz. Örnek, yorumların oluşturulması, bir stilin tanımlanması ve bu stilin her yorum bloğuna atanmasını kapsar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -141,12 +129,3 @@ A: `true` argümanı aramayı özyinelemeli yaptığı için, belge ağacındaki
 
 **Q: Aynı belge üzerinde kodu birden çok kez çalıştırırsam, aynı "BrandComment" stilinin kopyaları oluşturulur mu?**  
 A: Hayır, `document.Styles.Add` yalnızca aynı isimde bir stil mevcut değilse stil oluşturur; sonraki çalıştırmalarda mevcut "BrandComment" stili yeniden kullanılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

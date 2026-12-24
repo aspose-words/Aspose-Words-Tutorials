@@ -36,10 +36,6 @@ title: Как создать пустой документ Word с помощь�
 url: /ru/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word с помощью Aspose.Words for Java
 
 Если вам нужно **программно создать пустой документ Word**, это руководство покажет готовое решение, которое можно сразу запустить. Вы увидите, как добавить **управляемый элемент plain text content control**, задать ему осмысленное название, указать текст‑заполнитель и, наконец, **сохранить docx** на диск — все это с использованием библиотеки Aspose.Words for Java.
@@ -216,8 +212,3 @@ public class SDTDemo {
 - [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Как создавать текстовый файл plain text с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Как добавить водяной знак – конвертация и экспорт документов с Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Aktivera återställningsläge för att öppna ett korrupt Word-dokument
 url: /sv/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera återställningsläge för att öppna ett skadat Word-dokument
 
 Om du behöver **aktivera återställningsläge** när du öppnar ett skadat Word-dokument, visar den här handledningen exakt hur du gör det med Aspose.Words för Python. Oavsett om filen skadades under överföring eller redigerades av ett inkompatibelt program, låter aktivering av återställningsläge biblioteket försöka reparera dokumentet istället för att kasta ett undantag.
@@ -196,8 +192,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [hur man återställer docx – sätt återställningsläge & öppna skadade Word-filer](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [återställ skadat docx med Aspose.Words – sätt återställningsläge och laddningsalternativ](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

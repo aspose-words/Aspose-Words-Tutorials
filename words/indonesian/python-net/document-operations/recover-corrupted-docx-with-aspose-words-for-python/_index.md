@@ -38,10 +38,6 @@ title: Pulihkan docx yang rusak dengan Aspose.Words untuk Python
 url: /id/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan docx yang rusak dengan Aspose.Words untuk Python
 
 Jika Anda perlu **memulihkan docx yang rusak**, panduan ini menunjukkan cara yang dapat diandalkan untuk melakukannya di Python. Dengan mengkonfigurasi Aspose.Words for Python Anda dapat *membuka file word yang rusak* dengan aman, mengaktifkan mode pemulihan, dan **memperbaiki dokumen word secara otomatis** tanpa intervensi manual.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Output yang diharapkan** (ketika pemulihan berhasil):
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -226,8 +220,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Pulihkan DOCX Rusak – Panduan Lengkap Menggunakan Aspose.Words untuk Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Pulihkan DOCX Rusak – Panduan Lengkap untuk Mengaktifkan Mode Pemulihan & Mendapatkan Halaman](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

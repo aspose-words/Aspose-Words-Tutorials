@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование свойств документа в Aspose.Words для Java
-
 
 ## Введение в свойства документа
 
@@ -171,14 +164,3 @@ public void useControlCharacters()
 ### Как можно преобразовать различные единицы измерения в Aspose.Words для Java?
 
 Вы можете конвертировать между различными единицами измерения в Aspose.Words для Java, используя `ConvertUtil` класс. Он предоставляет методы для преобразования единиц измерения, таких как дюймы в пункты, пункты в сантиметры и т. д.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Chèn biểu đồ tròn trong Word bằng Aspose.Words – Hướng dẫ
 url: /vi/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu Đồ Tròn vào Word với Aspose.Words – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **chèn biểu đồ tròn** vào một báo cáo Word nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều ứng dụng kinh doanh, sức mạnh trực quan của biểu đồ tròn giúp dữ liệu trở nên dễ hiểu ngay lập tức, và Aspose.Words cho phép điều đó chỉ với vài dòng mã.
@@ -223,14 +219,8 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn rõ ràng nh
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

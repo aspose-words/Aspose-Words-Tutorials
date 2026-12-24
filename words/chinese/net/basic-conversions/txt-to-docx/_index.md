@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文本文件转换为 Word 文档
 
 ## 介绍
@@ -74,14 +68,3 @@ Aspose.Words 针对性能进行了优化，可以高效处理大型文本文件�
 
 ### 在哪里可以找到有关 Aspose.Words 的更多资源和支持？
 访问 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 和 [支持论坛](https://forum.aspose.com/c/words/8) 以获得更多信息和帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

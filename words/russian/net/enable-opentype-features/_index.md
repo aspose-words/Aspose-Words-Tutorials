@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включить функции OpenType
 
 Узнайте, как включить функции OpenType в ваших документах Word с помощью Aspose.Words for .NET. Это подробное руководство шаг за шагом проведет вас через использование функций OpenType, таких как лигатуры, стилистические альтернативы, контекстные замены и многое другое. Узнайте, как включить эти функции для улучшения типографики и внешнего вида ваших документов Word.
@@ -21,14 +15,3 @@
 | Название | Описание |
 | --- | --- |
 | [Особенности открытого типа](./open-type-features/) | Узнайте, как включить функции OpenType в документах Word с помощью Aspose.Words для .NET с помощью этого подробного пошагового руководства. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

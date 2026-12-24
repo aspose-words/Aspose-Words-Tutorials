@@ -45,10 +45,6 @@ title: 如何在 Java 中使用 Aspose.Words 为脚注设置样式
 url: /zh/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 为脚注设置样式
 
 如果您需要在 Word 文档中使用 Java 为脚注设置样式，本指南将向您展示 **如何为脚注设置样式**，使用 Aspose.Words。您将学习如何更改脚注分隔符、编辑脚注分隔符的格式，并在几个清晰的步骤中保存修改后的文档。
@@ -239,8 +235,3 @@ public class FootnoteStyler {
 - [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何在表格中更改单元格边框 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [如何添加水印 – 使用 Aspose.Words for Java 进行文档转换和导出](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

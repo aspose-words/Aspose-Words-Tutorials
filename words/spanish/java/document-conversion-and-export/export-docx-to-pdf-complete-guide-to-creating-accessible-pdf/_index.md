@@ -23,10 +23,6 @@ title: Exportar DOCX a PDF – Guía completa para crear PDFs accesibles
 url: /es/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar DOCX a PDF – Guía completa para crear PDFs accesibles
 
 ¿Alguna vez necesitaste exportar DOCX a PDF y te preguntaste si el resultado pasará las verificaciones de accesibilidad? No eres el único. En muchas empresas el PDF debe cumplir con PDF/UA 2.0, de lo contrario el documento falla la revisión legal. Este tutorial te muestra **exactamente cómo convertir un archivo Word a un PDF accesible** usando Aspose.Words para .NET, y por qué cada configuración es importante.
@@ -234,8 +230,3 @@ Ahora puedes integrar este fragmento en cualquier servicio C#, procesar por lote
 - Automatizar la validación de PDF con la herramienta de línea de comandos **PAC 3**  
 
 ¡Pruébalo, ajusta las opciones a tu entorno, y pronto estarás entregando PDFs que pasan tanto auditorías legales como las expectativas de los usuarios! ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

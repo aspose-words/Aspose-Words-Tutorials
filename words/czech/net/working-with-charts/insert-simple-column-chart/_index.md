@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení jednoduchého sloupcového grafu do Wordu pomocí Aspose.Words
 
 Aspose.Words pro .NET usnadňuje vytváření profesionálních dokumentů Word s bohatým obsahem. V tomto tutoriálu se naučíte, jak programově vložit jednoduchý sloupcový graf do dokumentu Word. Probereme každý krok, od inicializace dokumentu až po úpravu série grafů a uložení souboru. Ať už generujete sestavy nebo vizualizujete data, tato příručka poskytuje všechny podrobnosti, které potřebujete k zvládnutí vkládání grafů pomocí Aspose.Words pro .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li použít tento příklad, ujistěte se, že máte nainstalovaný Aspose.Words pro .NET. Postupujte takto:  
 
@@ -49,12 +37,3 @@ Chcete-li použít tento příklad, ujistěte se, že máte nainstalovaný Aspos
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

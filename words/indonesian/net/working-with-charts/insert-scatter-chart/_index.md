@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bagan Sebar Kata Menggunakan Aspose.Words
 
 Aspose.Words untuk .NET menyederhanakan pembuatan dan manipulasi dokumen Word secara terprogram. Contoh ini menunjukkan cara memasukkan diagram sebar ke dalam dokumen Word. Dengan menginisialisasi dokumen, menggunakan `DocumentBuilder` untuk pembuatan konten, dan memasukkan data bagan secara terprogram, Anda dapat menambahkan bagan sebar bermutu profesional ke dokumen Anda secara efisien. Dengan API intuitifnya, Aspose.Words menyederhanakan otomatisasi dokumen untuk pengembang .NET, menghemat waktu dan tenaga.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Untuk menjalankan contoh ini, ikuti langkah-langkah berikut:  
 
@@ -49,12 +37,3 @@ Untuk menjalankan contoh ini, ikuti langkah-langkah berikut:
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

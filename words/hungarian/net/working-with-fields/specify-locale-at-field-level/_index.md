@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Területi beállítások megadása mezőszinten
 
 ## Bevezetés
@@ -108,14 +102,3 @@ Bár az Aspose.Words for .NET licenc nélkül is használható próbaverziókén
 ### Hogyan frissíthetem az Aspose.Words könyvtárat a legújabb verzióra?
 
 Az Aspose.Words for .NET legújabb verzióját letöltheti innen: [letöltési oldal](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

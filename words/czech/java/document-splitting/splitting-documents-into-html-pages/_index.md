@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení dokumentů na HTML stránky
-
 
 V této komplexní příručce se podíváme na to, jak rozdělit dokumenty na HTML stránky pomocí Aspose.Words pro Javu. Aspose.Words je výkonné Java API, které umožňuje vývojářům programově pracovat s dokumenty Wordu. Provedeme vás celým procesem krok za krokem a uvedeme příklady zdrojového kódu.
 
@@ -24,7 +17,6 @@ Než se pustíme do kódu, ujistěte se, že máte splněny následující před
 
 - Na vašem systému nainstalovaná sada pro vývoj Java (JDK).
 - Knihovna Aspose.Words pro Javu. Můžete si ji stáhnout z [zde](https://releases.aspose.com/words/java/).
-
 
 ## Zavedení
 
@@ -97,15 +89,4 @@ Ano, v případě potřeby můžete pomocí Aspose.Words převést HTML stránky
 
 Podrobnou dokumentaci a příklady kódu naleznete na stránce dokumentace k Aspose.Words pro Javu. [zde](https://reference.aspose.com/words/java/).
 
-
 Nyní, když máte důkladné znalosti o tom, jak rozdělit dokumenty Wordu na HTML stránky pomocí Aspose.Words pro Javu, můžete začít tuto funkci implementovat do svých projektů. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

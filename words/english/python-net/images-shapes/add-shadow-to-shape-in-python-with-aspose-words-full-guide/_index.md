@@ -43,10 +43,6 @@ title: Add Shadow to Shape in Python with Aspose.Words – Full Guide
 url: /python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Shadow to Shape in Python with Aspose.Words – Full Guide
 
 Add shadow to shape in a Word document using Aspose.Words for Python is easier than you think. If you've ever wondered **how to set shadow distance** or **how to add shape shadow** for a polished look, this guide has you covered.
@@ -226,16 +222,9 @@ Ready for the next challenge? Try combining multiple shadows, layering shapes, o
 
 If you found this guide helpful, feel free to share it, star the Aspose.Words repository, or drop a comment with your own shadow‑tweaking tips. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

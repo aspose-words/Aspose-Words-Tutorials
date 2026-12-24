@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange alternativ för slutnot
 
 ## Introduktion
@@ -100,14 +94,3 @@ Du kan anpassa alternativ för slutnoter, som numrering, position och omstartsre
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Detaljerad dokumentation finns tillgänglig på [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/) sida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

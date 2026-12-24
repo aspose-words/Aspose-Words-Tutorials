@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين كائنات OLE وعناصر التحكم ActiveX في مستندات Word
 
-
 في عصرنا الرقمي، يُعد إنشاء مستندات غنية وتفاعلية أمرًا بالغ الأهمية للتواصل الفعال. يوفر Aspose.Words لبايثون مجموعة أدوات فعّالة تُمكّنك من تضمين كائنات OLE (ربط الكائنات وتضمينها) وعناصر تحكم ActiveX مباشرةً في مستندات Word. تفتح هذه الميزة آفاقًا واسعة من الإمكانيات، مما يسمح لك بإنشاء مستندات تتضمن جداول بيانات ومخططات ووسائط متعددة مدمجة، وغيرها. في هذا البرنامج التعليمي، سنشرح لك عملية تضمين كائنات OLE وعناصر تحكم ActiveX باستخدام Aspose.Words لبايثون.
-
 
 ## البدء باستخدام Aspose.Words للغة بايثون
 
@@ -78,14 +70,3 @@ doc.save(ARTIFACTS_DIR + "WorkingWithOleObjectsAndActiveX.insert_ole_object.docx
 ## خاتمة
 
 يتيح دمج كائنات OLE وعناصر تحكم ActiveX باستخدام Aspose.Words لـ Python آفاقًا واسعة لإنشاء مستندات Word ديناميكية وتفاعلية. سواءً كنت ترغب في تضمين جداول بيانات أو وسائط متعددة أو نماذج تفاعلية، تُمكّنك هذه الميزة من إيصال أفكارك بفعالية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

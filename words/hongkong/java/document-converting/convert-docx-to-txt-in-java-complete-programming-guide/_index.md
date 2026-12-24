@@ -55,10 +55,6 @@ title: 在 Java 中將 docx 轉換為 txt – 完整程式設計指南
 url: /zh-hant/java/document-converting/convert-docx-to-txt-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 docx 轉換為 txt – 完整程式指南
 
 是否曾需要 **convert docx to txt** 但不確定該使用哪個 API 呼叫？你並不孤單；許多開發者在需要輕量、逐行精確的 Word 檔案文字轉存時，都會碰到這個問題。好消息是，只要幾行 Java 程式碼，你就可以 **save word document as plain text file**，並保留每個換行符號。
@@ -256,8 +252,3 @@ A: 若之後需要 **save word document as plain text file** *以及* PDF，你�
 
 - [如何使用 Aspose.Words for Java 建立純文字檔](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

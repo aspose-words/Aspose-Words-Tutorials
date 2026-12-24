@@ -22,10 +22,6 @@ title: كيفية استعادة ملفات DOCX – ضبط وضع الاستر�
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة DOCX – ضبط وضع الاسترداد وعرض التحذيرات
 
 هل فتحت ملف **DOCX** ورأيت نصًا مشوّهًا أو فقرة مفقودة؟ هذه هي اللحظة التي تبدأ فيها بالتساؤل *كيف يمكن استعادة ملفات docx* دون فقدان ساعات من العمل. الخبر السار هو أن Aspose.Words for Java يوفّر وضع استرداد مدمج يمكنه اكتشاف المشكلات، الاحتفاظ بالأجزاء الصالحة، وحتى إخبارك بما حدث خطأ.
@@ -205,8 +201,3 @@ Word يحاول الإصلاح التلقائي لكنه غالبًا ما يخ�
 ما الخطوة التالية؟ جرّب استبدال `RECOVER_WITH_WARNINGS` بـ `RECOVER_SILENTLY` في مهمة ذات حجم كبير، أو دمج قائمة التحذيرات في نظام المراقبة الخاص بك. يمكنك أيضًا استكشاف ميزات أخرى في Aspose.Words مثل **document protection** أو **format conversion**—جميعها تحترم نفس إعدادات الاسترداد.
 
 هل لديك أسئلة إضافية حول استعادة المستندات، التعامل مع صيغ Office أخرى، أو تعديل إعدادات Aspose.Words؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

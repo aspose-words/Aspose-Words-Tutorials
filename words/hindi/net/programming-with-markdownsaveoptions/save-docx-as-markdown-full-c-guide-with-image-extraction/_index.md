@@ -24,10 +24,6 @@ title: docx को markdown में सहेजें – इमेज एक
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – पूर्ण C# ट्यूटोरियल
 
 Ever needed to **save docx as markdown** but weren’t sure how to keep the embedded pictures intact? You’re not alone. Many developers hit a wall when the conversion drops images, leaving the Markdown file looking empty. In this guide we’ll walk through a practical solution that not only **convert word to markdown** but also shows **how to extract images**, automatically **create resources folder**, and correctly **how to configure markdown** options for a clean output.
@@ -235,8 +231,3 @@ Now you can automate documentation pipelines, migrate legacy Word guides to stat
 - Dive deeper into Aspose’s other export formats (HTML, PDF) and see how the same callback pattern works for them.
 
 Got more scenarios you’re curious about? Drop a comment or start a new issue on the Aspose forums. Happy converting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

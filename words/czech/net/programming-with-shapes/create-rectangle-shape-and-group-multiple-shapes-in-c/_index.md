@@ -34,10 +34,6 @@ title: Vytvořte obdélníkový tvar a seskupte více tvarů v C#
 url: /cs/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru a seskupení více tvarů v C#
 
 Pokud potřebujete **vytvořit obdélníkový tvar** v dokumentu Word, tento tutoriál ukazuje kompletní řešení. Uvidíte, jak **přidat více tvarů**, **přidat tvary do skupiny** a **vložit skupinový tvar** pomocí Aspose.Words API pro .NET.
@@ -229,8 +225,3 @@ Dále prozkoumejte související témata, jako je **umístění tvarů relativn�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

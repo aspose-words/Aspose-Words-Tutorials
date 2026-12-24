@@ -48,10 +48,6 @@ title: Ustawienie funkcji zwrotnej ostrzeżeń Aspose – Kompletny przewodnik p
 url: /pl/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Kompletny przewodnik ładowania dokumentów Word
 
 Zastanawiałeś się kiedyś, jak **set warning callback aspose**, aby nigdy nie przegapić alertu o podstawieniu czcionki? Nie jesteś sam. Gdy plik DOCX odwołuje się do czcionki, która nie jest zainstalowana, Aspose.Words cicho ją zamienia, a bez odpowiedniego callbacku możesz nigdy nie dowiedzieć się, że coś się zmieniło.
@@ -285,8 +281,3 @@ Wypróbuj to na własnych plikach DOCX, dostosuj `FontSettings` i obserwuj, jak 
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

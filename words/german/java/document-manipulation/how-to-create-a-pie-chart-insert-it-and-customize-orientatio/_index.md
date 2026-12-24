@@ -35,10 +35,6 @@ title: Wie man ein Kreisdiagramm erstellt, einfügt und die Ausrichtung in Java 
 url: /de/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Kreisdiagramm erstellt, einfügt und die Orientierung in Java anpasst
 
 Wenn Sie ein **create a pie chart** in ein Word‑Dokument einfügen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das tun. Sie sehen, wie man **insert pie chart**, ein Segment zur Hervorhebung explodiert und **change chart orientation** mit einer einfachen Drehung.
@@ -189,8 +185,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Wie man ein Kreisdiagramm‑Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

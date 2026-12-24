@@ -53,10 +53,6 @@ title: Создание PDF/UA‑совместимого файла из Word �
 url: /ru/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF/UA‑совместимого файла – Полный учебник по экспорту
 
 Когда‑нибудь вам нужно было **create PDF/UA compliant file**, но вы не знали, какие настройки включить? Вы не одиноки. Многие разработчики сталкиваются с проблемой при преобразовании документа Word в *доступный* PDF, особенно когда требуется соответствие PDF/UA (Universal Accessibility).
@@ -265,16 +261,9 @@ dotnet run
 
 ![Диаграмма, показывающая поток от документа Word к PDF/UA‑совместимому файлу](/images/create-pdf-ua-compliant-file-diagram.png "диаграмма потока создания pdf/ua‑совместимого файла")
 
-
 ## Что следует изучить дальше?
-
 
 В следующих учебниках рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Создание доступного PDF из Word – Полное руководство](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Создание доступного PDF в C# – Руководство по доступности PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

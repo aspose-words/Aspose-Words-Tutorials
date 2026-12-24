@@ -64,10 +64,6 @@ title: Añadir sombra a una forma en Java – Guía completa de programación
 url: /es/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir sombra a una forma en Java – Guía completa de programación
 
 ¿Alguna vez necesitaste **añadir sombra a una forma** en un documento Word pero no sabías por dónde empezar? En esta guía recorreremos cómo cargar un documento Word, ajustar el desenfoque de la sombra, el ángulo e incluso cambiar el color de la sombra, todo con código Java limpio.
@@ -253,14 +249,8 @@ Acabamos de **añadir sombra a una forma** en un documento Word usando Java, cub
 
 ![Ejemplo de añadir sombra a una forma en Java](add-shadow-to-shape-java.png)
 
-
 ## Tutoriales relacionados
 
 - [Crear documento Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cómo añadir marca de agua a documentos usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

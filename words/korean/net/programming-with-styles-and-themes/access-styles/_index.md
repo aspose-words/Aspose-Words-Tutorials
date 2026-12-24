@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 문서 스타일 가져오기
 
 ## 소개
@@ -124,14 +118,3 @@ Aspose.Words for .NET은 .NET 애플리케이션 내에서 Word 문서를 프로
 
 ### Aspose.Words for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?
 더 많은 것을 탐색할 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

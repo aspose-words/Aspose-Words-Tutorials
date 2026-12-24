@@ -22,10 +22,6 @@ title: Aspose.Words로 손상된 docx 복구 – 복구 모드 및 로드 옵션
 url: /ko/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 docx 복구 – Aspose.Words 복구 모드 완전 가이드
 
 열리지 않는 **recover damaged docx** 파일을 만나본 적 있나요? 당신만 그런 것이 아닙니다—갑작스러운 종료나 네트워크 오류 후에 손상된 Word 문서는 우리가 원하지 않을 만큼 자주 나타납니다. 좋은 소식은? Aspose.Words를 사용하면 몇 줄의 C# 코드로 **recover damaged docx** 파일을 복구할 수 있으며, 금방 편집을 다시 시작할 수 있습니다.
@@ -190,8 +186,3 @@ Aspose.Words를 사용해 **recover damaged docx** 파일을 복구하는 데 �
 코딩을 즐기시고, 문서가 언제나 정상적으로 유지되길 바랍니다!  
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

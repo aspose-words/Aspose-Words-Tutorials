@@ -24,10 +24,6 @@ title: Crear forma de rectángulo con sombra en C# usando Aspose.Words
 url: /es/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear forma rectangular con sombra en C# usando Aspose.Words
 
 ¿Alguna vez necesitaste **crear una forma rectangular** en un documento Word pero no sabías cómo darle una sombra sutil? No estás solo: muchos desarrolladores se topan con ese problema cuando se inician en la automatización de documentos. En esta guía veremos paso a paso cómo **añadir sombra a una forma** usando Aspose.Words, y también responderemos a “**cómo añadir sombra**”, “**cómo crear un rectángulo**” y “**cómo establecer la sombra**” a lo largo del camino.
@@ -180,8 +176,3 @@ Siéntete libre de experimentar con diferentes colores, ángulos o incluso relle
 ---
 
 ¡Feliz codificación! Si encuentras algún inconveniente, deja un comentario abajo o visita los foros de Aspose.Words – la comunidad responde rápido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

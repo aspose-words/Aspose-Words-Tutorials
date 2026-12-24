@@ -35,10 +35,6 @@ title: Shrňte text pomocí AI v C# – Kompletní programovací průvodce
 url: /cs/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrňte text pomocí AI v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **shrňte text pomocí AI** bez opuštění svého IDE? Možná máte hromadu zpráv ve *.docx* a potřebujete rychlý výkonný souhrn. Dobrou zprávou je, že to můžete udělat celé v C# – načíst Word dokument, zavolat AI shrňovač a vytisknout pěkný pětivětý přehled.
@@ -296,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Word Dokument – Najít a nahradit text](/words/english/net/find-and-replace-text/)
 - [Rozsahy – Získat text ve Word dokumentu](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Kopírovat text ze záložky ve Word dokumentu](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

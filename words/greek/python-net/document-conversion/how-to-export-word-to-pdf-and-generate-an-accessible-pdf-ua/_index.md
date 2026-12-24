@@ -49,10 +49,6 @@ title: Πώς να εξάγετε το Word σε PDF και να δημιουρ�
 url: /el/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Word σε PDF και να δημιουργήσετε ένα προσβάσιμο PDF/UA
 
 Αν χρειάζεστε να εξάγετε το Word σε PDF διατηρώντας το αρχείο προσβάσιμο, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words. Θα μάθετε να φορτώνετε ένα έγγραφο Word, να μετατρέπετε docx σε PDF και να δημιουργείτε ένα προσβάσιμο PDF/UA με λίγες μόνο γραμμές κώδικα.
@@ -232,8 +228,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Εξαγωγή Δομής Εγγράφου Word σε Έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

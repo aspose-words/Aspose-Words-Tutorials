@@ -24,10 +24,6 @@ title: Export DOCX to PDF – Complete Guide to Creating Accessible PDFs
 url: /tr/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i PDF'e Aktar – Erişilebilir PDF'ler Oluşturma Tam Kılavuzu
 
 DOCX'i PDF'e aktarmanız gerektiğinde ve sonucun erişilebilirlik kontrollerini geçip geçmeyeceğini merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Birçok işletmede PDF, PDF/UA 2.0 uyumlu olmalı, aksi takdirde belge yasal incelemeden geçmez. Bu öğretici, Aspose.Words for .NET kullanarak **bir Word dosyasını erişilebilir PDF'e nasıl dönüştüreceğinizi** ve her ayarın neden önemli olduğunu gösterir.
@@ -235,8 +231,3 @@ Artık bu kod parçacığını herhangi bir C# servisine entegre edebilir, bir k
 - **PAC 3** komut satırı aracıyla PDF doğrulamayı otomatikleştirme  
 
 Deneyin, ortamınıza uygun olacak şekilde seçenekleri ayarlayın ve yakında hem yasal denetimlerden hem de kullanıcı beklentilerinden geçen PDF'ler dağıtmaya başlayacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Seiteneinrichtung in allen Abschnitten ändern
 
 ## Einführung
@@ -120,14 +114,3 @@ Unterstützung erhalten Sie über die [Aspose-Supportforum](https://forum.aspose
 ### 5. Kann ich mit Aspose.Words für .NET andere Dokumentformate bearbeiten?
 
 Ja, Aspose.Words unterstützt mehrere Dokumentformate, darunter DOCX, DOC, RTF, HTML und PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

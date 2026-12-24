@@ -48,10 +48,6 @@ title: Vytvořte PDF z DOCX v C# – Kompletní programovací průvodce
 url: /cs/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z DOCX v C# – Kompletní programovací průvodce
 
 V tomto průvodci se naučíte, jak **vytvořit PDF z DOCX** pomocí Aspose.Words pro .NET, pokrývající vše od načtení souboru Word až po export plovoucích tvarů, aby rozvržení zůstalo dokonalé. Ať už vytváříte službu pro generování dokumentů nebo přidáváte tlačítko pro jednorázový export do interního nástroje, níže uvedené kroky vám poskytnou řešení připravené pro produkci.
@@ -164,8 +160,6 @@ A: Pro produkční nasazení je vyžadována komerční licence; pro hodnocení 
 **Testováno s:** Aspose.Words 24.11 for .NET  
 **Autor:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -256,11 +250,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Převod DOCX na PDF v Javě s Aspose.Words – Použití konverze dokumentu](/words/java/document-converting/using-document-converting/)
 - [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Vytvoření PDF ze Wordu s generováním čárových kódů – Aspose.Words pro Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

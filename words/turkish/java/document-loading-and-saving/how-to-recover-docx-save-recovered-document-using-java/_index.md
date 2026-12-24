@@ -22,10 +22,6 @@ title: docx nasıl kurtarılır – kurtarılan belgeyi Java ile kaydet
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx nasıl kurtarılır – Kurtarılmış belgeleri kaydetmek için Java rehberi
 
 Hiç **how to recover docx** dosyalarının açılmayı reddettiğini merak ettiniz mi? Belki Word'de çökmesine neden olan bir müşterinin raporunu aldınız ya da gecelik bir toplu iş yarım‑yazılmış bir belgeyi diske bıraktı. Benim deneyimime göre bozuk bir .docx'in acısı çok gerçek, ama iyi haber şu ki onu atmak zorunda değilsiniz. Aspose.Words for Java kullanarak **load word document java**‑stilinde dosyayı yükleyebilir, sıkı bir kurtarma modunu etkinleştirebilir ve ardından **save recovered document**'ı temiz bir dosyaya kaydedebilirsiniz.
@@ -217,8 +213,3 @@ Java'da **how to recover docx** dosyalarını baştan sona ele aldık: Aspose.Wo
 Sonraki adımlar? Bu mantığı yeniden kullanılabilir bir hizmete sarmayı deneyin, merkezi bir izleme sistemine log ekleyin veya kurtarılan dosyayı arşivleme için PDF'ye dönüştürmeyi deneyin. Ayrıca makrolar veya gömülü nesneler içeren **recover corrupted docx** senaryolarını da keşfedebilirsiniz—Aspose bu durumların çoğunu kutudan çıkar çıkmaz yönetir.
 
 Belirli köşe durumlarıyla ilgili sorularınız mı var ya da bir klasördeki dosyaları toplu işleyişini görmek mi istiyorsunuz? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

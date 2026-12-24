@@ -51,10 +51,6 @@ title: Mail Birleştirme Şablonu Oluştur ve DOCX'i C# ile PDF'e Dönüştür
 url: /tr/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mail Merge Şablonu Oluşturma ve DOCX'i C#'ta PDF'e Dönüştürme
 
 Ever wondered how to **create mail merge template** without spending hours fiddling with Word macros? You're not alone. In this tutorial we’ll walk through building a reusable mail‑merge template, converting a DOCX file to PDF, and even processing a whole folder of documents in one go—all with the LowCode library in C#.
@@ -224,13 +220,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Her şeyi bir araya getirerek, şablon oluşturulmasından toplu PDF üretimine kadar tüm iş akışını gösteren minimal bir `Program.cs` örneği:
 
-
-
 ## İlgili Öğreticiler
 
 - [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

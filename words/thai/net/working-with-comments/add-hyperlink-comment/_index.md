@@ -61,23 +61,11 @@ og_description: เรียนรู้การฝังลิงก์คล�
 og_image_alt: คู่มือแสดงวิธีเพิ่มคอมเมนต์ที่มีลิงก์คลิกได้ในเอกสาร Word และส่งออกเป็น PDF annotation ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Hyperlink Comment และส่งออกเป็น PDF Annotation ด้วย Aspose.Words
 ในบทแนะนำนี้คุณจะได้เห็นวิธีสร้างเอกสาร Word, แทรกคอมเมนต์ที่มีลิงก์คลิกได้ไปยังเว็บไซต์ภายนอก, ตั้งค่าให้คอมเมนต์แสดงเป็น PDF annotation, ส่งออกเอกสารเป็น PDF, และตรวจสอบไฟล์ PDF ที่ได้ ผลโค้ดแบบขั้นตอนช่วยให้คุณเพิ่มคอมเมนต์ที่มีลิงก์อย่างเต็มรูปแบบและคงไว้เมื่อตรวจแปลงเป็น PDF ทำให้ง่ายต่อการแชร์โน้ตเชิงโต้ตอบกับผู้อ่าน.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: ใช่—แต่ละ `Comment` ที่คุณเพิ่มลง
 
 **Q: ฉันจะตรวจสอบว่าลิงก์ภายในคอมเมนต์ทำงานจริงหลังจากสร้าง PDF หรือไม่?**  
 A: เปิด PDF ที่สร้างขึ้น, ค้นหา comment annotation (มักแสดงเป็นไอคอนโน้ต), คลิกเพื่อแสดงข้อความคอมเมนต์, แล้วคลิกที่ลิงก์สีน้ำเงินที่มีขีดเส้นใต้; มันควรเปิด URL ปลายทางในเว็บเบราว์เซอร์.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าต้องปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ PDF ต้องผ่านการตรวจสอบ PDF/UA (PDF/Universal Accessibility) และการตั้งค่าที่ขาดหายอาจทำให้รายงานที่จัดรูปแบบอย่างสมบูรณ์กลายเป็นอุปสรรคสำหรับผู้ใช้โปรแกรมอ่านหน้าจอ
@@ -248,10 +244,3 @@ doc.Save(outputPath, opt);
 - [แปลง Word เป็น Pdf สร้าง Pdf ที่เข้าถึงได้](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [สร้าง Pdf Ua ใน Java แปลง Docx เป็น Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word To Pdf แปลง Docx เป็น Pdf ใน Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

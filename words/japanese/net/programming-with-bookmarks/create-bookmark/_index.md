@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にブックマークを作成する
 
 ## 導入
@@ -142,14 +136,3 @@ Aspose.Words for .NET を使ってWord文書にブックマークを作成する
 ### ブックマークが PDF に正しく表示されるようにするにはどうすればよいですか?
 
 必ず定義してください `BookmarksOutlineLevels` 適切に `PdfSaveOptions`これにより、ブックマークが PDF のアウトラインに含まれるようになります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

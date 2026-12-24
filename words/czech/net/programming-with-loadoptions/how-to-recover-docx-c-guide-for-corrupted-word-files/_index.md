@@ -24,10 +24,6 @@ title: Jak obnovit docx – C# průvodce pro poškozené soubory Word
 url: /cs/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak obnovit docx – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak obnovit docx** soubory, které se odmítají otevřít? Možná vám kolega poslal Word dokument, který zhavaruje Visual Studio, nebo noční dávková úloha narazila na polovičně napsanou zprávu. V takových chvílích může schopnost programově zachránit poškozený Word soubor působit jako záchrana.
@@ -177,8 +173,3 @@ Probrali jsme **jak obnovit docx** soubory pomocí Aspose.Words, ukázali **nač
 Jste připraveni na další krok? Zkuste převést obnovený dokument do PDF, nebo integrujte logiku do ASP .NET Core API, které přijímá nahrané soubory a vrací čistou kopii. Vzor se skvěle škáluje – jen si pamatujte klíčové body: nakonfigurujte `LoadOptions`, zkontrolujte `PageCount` a vždy ukládejte do nového souboru.
 
 Máte otázky nebo obtížný soubor, který stále nejde otevřít? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

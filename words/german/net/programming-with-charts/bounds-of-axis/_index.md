@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Achsengrenzen in einem Diagramm
 
 ## Einführung
@@ -130,14 +124,3 @@ Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/w
 
 ### Wie kann ich Support für Aspose.Words erhalten?
 Besuchen Sie die [Support-Forum](https://forum.aspose.com/c/words/8) um Hilfe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

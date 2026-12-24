@@ -36,10 +36,6 @@ title: Δημιουργία ακτινικού διαγράμματος και �
 url: /el/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ακτινικού διαγράμματος και εισαγωγή διαγράμματος σε Word με Java
 
 Αν χρειάζεστε **create radial chart** σε αρχείο Word χρησιμοποιώντας Java, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε πώς να **insert chart into Word**, να ορίσετε τις διαστάσεις του διαγράμματος και να δημιουργήσετε ένα **blank Word document** από την αρχή.
@@ -236,8 +232,3 @@ public class RadialChartExample {
 - [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Εισαγωγή διαγράμματος περιοχής σε έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

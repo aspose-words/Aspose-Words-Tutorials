@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체 활성화 비활성화
 
 ## 소개
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### DOCX 외의 다른 문서 형식에도 이 방법을 사용할 수 있나요?
 
 물론입니다! Aspose.Words는 다양한 형식을 지원하며, 이 글꼴 설정을 지원되는 모든 형식에 적용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

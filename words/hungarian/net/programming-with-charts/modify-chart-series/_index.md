@@ -72,23 +72,11 @@ og_description: Lépésről‑lépésre útmutató a diagram sorozat értékeine
 og_image_alt: Útmutató, amely bemutat egy Word dokumentumot oszlopdiagrammal a sorozat adatainak frissítése előtt és után, az Aspose.Words for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram sorozat adatainak frissítése Word dokumentumban az Aspose.Words for .NET segítségével
 Ez a bemutató azt mutatja be, hogyan hozhatunk létre egy Word dokumentumot oszlopdiagrammal, majd újra megnyithatjuk a fájlt, lekérhetjük a meglévő diagram sorozatokat, módosíthatjuk azok adatpontjait, és elmenthetjük a dokumentumot, hogy a diagram az új értékeket jelenítse meg. Kövesse a lépésről‑lépésre kódot, hogy lássa, milyen egyszerű programozottan módosítani a diagram adatokat az Aspose.Words for .NET segítségével.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: A nem létező sorozat elérése `ArgumentOutOfRangeException` kivételt dob;
 
 **Q: Újra kell-e menteni az eredeti `document` objektumot a diagram módosítása után, vagy elegendő a `openedDoc` mentése?**  
 A: A `openedDoc` mentése elegendő, mivel ez az a dokumentumpéldány, amely a módosított diagramot tartalmazza; az eredeti `document` csak a kezdeti fájl létrehozásához lett használva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

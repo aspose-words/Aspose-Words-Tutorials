@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyzacja słów
 
 ## Samouczki automatyzacji słów przy użyciu Aspose.Words dla Pythona
@@ -42,11 +36,3 @@ Twórz pusty dokument Word i dodawaj cieniowane kształty programowo w Pythonie.
 
 ### [Jak używać Aspose do automatyzacji korekty gramatycznej w Pythonie](./how-to-use-aspose-to-automate-grammar-correction-in-python/)
 Dowiedz się, jak automatycznie poprawiać błędy gramatyczne w dokumentach przy użyciu Aspose.Words w Pythonie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

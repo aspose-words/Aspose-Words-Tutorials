@@ -22,10 +22,6 @@ title: 將 docx 轉換為含 LaTeX 方程式的 txt – Aspose.Words 指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 txt – 完整 C# 教程
 
 是否曾經需要 **convert docx to txt**，卻擔心裡面的數學公式會遺失？你並不是唯一有此困擾的人。許多開發者在 Word 檔案中包含 Office Math 物件時會卡住，因為他們只想要一個仍能保留公式的純文字版本。
@@ -217,8 +213,3 @@ Aspose.Words 會以串流方式處理檔案，因而記憶體使用量保持在�
 如果遇到問題或有進一步的改進想法，歡迎在下方留言。祝編程愉快！ 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

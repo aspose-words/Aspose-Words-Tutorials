@@ -69,10 +69,6 @@ title: Crear gráfico de pastel con tamaño personalizado, etiquetas de datos y 
 url: /es/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear gráfico de pastel con tamaño personalizado, etiquetas de datos y rotación en Java
 
 Si necesitas **crear gráfico de pastel** en Java, esta guía te acompañará paso a paso en todo el proceso. Aprenderás cómo **establecer el tamaño del gráfico**, habilitar **mostrar porcentajes en el gráfico de pastel**, añadir **etiquetas de datos al gráfico de pastel**, y **rotar la porción del gráfico de pastel** para que la primera porción comience en un ángulo de 45 grados.
@@ -250,8 +246,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [cómo insertar gráfico de pastel en Word – añadir etiqueta de datos con porcentaje](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Cómo explotar una porción de pastel en Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Insertar gráfico de pastel en Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

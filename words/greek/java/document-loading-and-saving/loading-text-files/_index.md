@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ορίσετε Κατεύθυνση και να Φορτώσετε Αρχεία Κειμένου με το Aspose.Words for Java
 
 ## Εισαγωγή στη Φόρτωση Αρχείων Κειμένου με το Aspose.Words for Java
@@ -228,11 +222,3 @@ public void documentTextDirection() throws Exception {
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

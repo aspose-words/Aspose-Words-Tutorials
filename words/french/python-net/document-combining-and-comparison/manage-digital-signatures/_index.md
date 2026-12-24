@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des signatures numériques et de l'authenticité
 
 ## Introduction aux signatures numériques
@@ -105,14 +99,3 @@ Aspose.Words prend en charge les certificats X.509, y compris les fichiers PFX, 
 ### Les signatures numériques sont-elles juridiquement valables ?
 
 Oui, les signatures numériques sont juridiquement valables dans de nombreux pays et sont souvent considérées comme équivalentes aux signatures manuscrites.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

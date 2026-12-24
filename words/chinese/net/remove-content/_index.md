@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档 - 如何删除内容
 
 “从文档中删除内容”将逐步指导您如何使用 Aspose.Words 库从 Word 文档中删除特定内容，例如文本、图像或表格。您将学习如何使用 Aspose.Words 的搜索和删除功能来简化文档操作流程并提高任务的自动化程度。
@@ -29,13 +23,3 @@
 | [删除 Word 文档中的页脚](./remove-footers/) 通过本全面的分步指南了解如何使用 Aspose.Words for .NET 从 Word 文档中删除页脚。|
 | [删除Word文档中的目录](./remove-table-of-contents/) 了解如何使用 Aspose.Words for .NET 删除 Word 文档中的目录。|
 | [如何在 C# 中调用 LLM – 本地模型完整指南](./how-to-call-llm-in-c-complete-guide-with-local-model/) 学习如何在 C# 中使用本地模型调用大型语言模型（LLM），并通过完整指南快速上手。|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

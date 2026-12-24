@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف PDF بصيغة Jpeg
 
 ## مقدمة
@@ -100,15 +94,3 @@ Install-Package Aspose.Words
 
 ### أين يمكنني العثور على المزيد من الدروس التعليمية على Aspose.Words؟
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) لمجموعة كبيرة من البرامج التعليمية والإرشادات.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

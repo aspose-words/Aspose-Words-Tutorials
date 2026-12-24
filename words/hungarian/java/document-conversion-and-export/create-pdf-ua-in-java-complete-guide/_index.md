@@ -69,10 +69,6 @@ title: Hogyan konvertáljuk a Word-et PDF-re és hozhatunk létre PDF UA-t Jav
 url: /hu/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk Word-et PDF-re és hozzunk létre PDF UA-t Java-ban
 
 A Word-dokumentum PDF-re konvertálása, miközben garantáljuk a PDF/UA 1.0 hozzáférhetőséget, könnyebb, mint gondolná. Ebben az útmutatóban **konvertálni a word-et pdf-re**, **docx-et pdf-ként menteni**, és **hozzáférhető pdf-et generálni** fájlokat az Aspose.Words for Java segítségével, mindezt csak néhány kódsorral. A végére megtudja, **hogyan kell beállítani a megfelelőséget** helyesen, hogy a létrehozott PDF átmenjen a szigorú PDF/UA validációs ellenőrzéseken, amelyek szükségesek kormányzati szerződésekhez vagy inkluzív digitális kiadáshoz.
@@ -180,11 +176,6 @@ Most már rendelkezik egy teljes, újrahasználható kódrészlettel, amely lehe
 **Tesztelve:** Aspose.Words for Java 24.11  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance
         PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
@@ -252,11 +243,3 @@ public class PdfUaGenerator {
 - [PDF létrehozása Word-ből lépésről lépésre útmutató Java fejlesztőknek](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [Word mentése PDF-ként Aspose Words-szel lépésről lépésre Java útmutató](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Docx konvertálása PDF-re Java-ban lépésről lépésre útmutató](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

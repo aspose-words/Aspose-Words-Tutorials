@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام خصائص المستند
 
 تُقدم دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام خصائص المستندات نظرةً مُعمّقةً على إدارة خصائص المستندات في مشاريعك. ستتعلم في هذه الدروس كيفية الوصول إلى خصائص مثل العنوان والمؤلف والكلمات المفتاحية وتعديلها وحذفها، لتخصيص مستندات Word. ستتعلم أيضًا كيفية إضافة خصائص مُخصصة لتلبية احتياجاتك الخاصة.
@@ -33,14 +27,3 @@
 | [التحويل بين وحدات القياس](./convert-between-measurement-units/) | تعرّف على كيفية تحويل وحدات القياس في Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة لضبط هوامش المستند، ورؤوس الصفحات، وتذييلاتها بالبوصات والنقاط. |
 | [استخدم أحرف التحكم](./use-control-characters/) اكتشف كيفية أتمتة مهام مستندات Word باستخدام Aspose.Words لـ .NET. يغطي هذا الدليل الإعداد، واستبدال النصوص، والمزيد، مما يجعل سير عملك أكثر فعالية.
 | [كيفية عد الصفحات في مستند Word – الاسترداد والعد](./how-to-count-pages-in-a-word-document-recover-count/) | تعلم كيفية حساب عدد الصفحات في مستند Word باستخدام Aspose.Words لـ .NET واستعادة العد بدقة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فهم الخطوط وتنسيق النصوص في مستندات Word
 
 في مجال معالجة النصوص، تلعب الخطوط وتنسيق النصوص دورًا حاسمًا في إيصال المعلومات بفعالية. سواءً كنت تُنشئ مستندًا رسميًا، أو عملًا إبداعيًا، أو عرضًا تقديميًا، فإن فهم كيفية التعامل مع الخطوط وأنماط النصوص يُحسّن بشكل كبير من جاذبية المحتوى وسهولة قراءته. في هذه المقالة، سنتعمق في عالم الخطوط، ونستكشف خيارات تنسيق النصوص المتنوعة، ونقدم أمثلة عملية باستخدام واجهة برمجة تطبيقات Aspose.Words للغة بايثون.
@@ -174,15 +168,3 @@ doc.save("modified_document.docx")
 ### أين يمكنني الوصول إلى وثائق Aspose.Words لـ Python والتنزيلات؟
 
 للحصول على وثائق Aspose.Words لـ Python، قم بزيارة [هنا](https://reference.aspose.com/words/python-net/). لتنزيل المكتبة، قم بزيارة [هنا](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

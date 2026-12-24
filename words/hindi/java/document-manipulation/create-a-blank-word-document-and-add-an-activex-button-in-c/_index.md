@@ -49,10 +49,6 @@ title: एक खाली Word दस्तावेज़ बनाएं औ�
 url: /hi/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक खाली Word दस्तावेज़ बनाएं और C# में ActiveX बटन जोड़ें
 
 यदि आपको प्रोग्रामेटिक रूप से **एक खाली Word दस्तावेज़** बनाना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो नया दस्तावेज़ बनाता है, एक ActiveX CommandButton डालता है, और फ़ाइल को सहेजता है—सभी Aspose.Words for .NET के साथ।
@@ -220,8 +216,3 @@ ActiveX बटन का लुक होस्ट एप्लिकेशन (
 
 - [Aspose.Words के साथ Word दस्तावेज़ में ActiveX बटन कैसे जोड़ें](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何从 Word 保存 Markdown – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 保存 Markdown – 完整 Java 指南
 
 是否曾经想过 **如何从 Word 文档保存 markdown** 而不丢失任何嵌入的图片？你并不是唯一有此困惑的人。在许多项目中——文档站点、静态博客或自动化流水线——我们需要将 `.docx` 转换为干净的 Markdown，同时保持视觉资源完整。
@@ -169,8 +165,3 @@ Aspose.Words 高效地流式处理数据，但如果处理的是 GB 级别的文
 准备好下一步了吗？尝试在循环中批量转换文件，或将此代码集成到 CI 流水线，实现文档自动生成。如果你对其他格式（HTML、PDF、纯文本）感兴趣，Aspose.Words 也提供类似的模式，帮助你在不学习新 API 的前提下扩展工作流。
 
 祝编码愉快，愿你的 Markdown 始终渲染美观！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

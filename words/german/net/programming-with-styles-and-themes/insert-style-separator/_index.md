@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentstil-Trennzeichen in Word einfügen
 
 ## Einführung
@@ -147,14 +141,3 @@ Stellen Sie sicher, dass der Dateipfad korrekt ist und Sie Schreibberechtigung f
 
 ### Wo erhalte ich Support für Aspose.Words?
 Sie finden Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

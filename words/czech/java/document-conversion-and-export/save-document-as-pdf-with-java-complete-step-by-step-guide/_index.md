@@ -23,10 +23,6 @@ title: Uložení dokumentu jako PDF v Javě – kompletní krok‑za‑krokem pr
 url: /cs/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **uložit dokument jako PDF** z Java aplikace, ale nebyli jste si jisti, kterou API metodu použít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku při automatizaci reportů, faktur nebo jakéhokoli workflow založeného na Wordu. Dobrá zpráva? S několika řádky kódu můžete **převést Word do PDF** okamžitě a získáte také kontrolu nad tím, jak jsou vykreslovány plovoucí tvary.
@@ -208,8 +204,3 @@ Jste připraveni na další výzvu? Zkuste přidat vodoznak, šifrovat PDF nebo 
 ![Příklad uložení dokumentu jako PDF](https://example.com/images/save-document-as-pdf.png "Ilustrace souboru Word ukládaného jako PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

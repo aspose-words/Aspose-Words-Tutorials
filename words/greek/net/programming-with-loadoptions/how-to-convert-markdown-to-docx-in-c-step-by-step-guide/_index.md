@@ -35,10 +35,6 @@ title: Πώς να μετατρέψετε markdown σε docx σε C# – βήμ�
 url: /el/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή markdown σε docx σε C# – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε γρήγορη **μετατροπή markdown σε docx**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C#. Διαμορφώνοντας το `LoadOptions` ώστε να διατηρεί τη μορφοποίηση υπογράμμισης και στη συνέχεια αποθηκεύοντας το φορτωμένο περιεχόμενο, μπορείτε να **αποθηκεύσετε markdown ως .docx** με μόλις τρεις γραμμές κώδικα.
@@ -215,8 +211,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Πώς να μετατρέψετε docx σε markdown χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Πώς να αποθηκεύσετε το Word ως PDF και να μετατρέψετε DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

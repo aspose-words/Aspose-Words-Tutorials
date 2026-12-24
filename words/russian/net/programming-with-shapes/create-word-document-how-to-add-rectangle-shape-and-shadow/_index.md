@@ -23,10 +23,6 @@ title: Создать документ Word – Как добавить прям
 url: /ru/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать Word документ – Как добавить прямоугольную форму и тень
 
 Когда‑нибудь вам нужно было **create word document** программно и вы задавались вопросом, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с тем же самым, когда впервые пытаются сгенерировать файл .docx, содержащий пользовательскую графику. В этом руководстве мы пройдем весь процесс — как добавить форму, конкретно **add rectangle shape**, придать ей стильную **add shadow to shape**, и, наконец, **save document as docx**.  
@@ -232,8 +228,3 @@ class Program
 Есть вопросы о других типах форм или нужна помощь с интеграцией в сервис ASP.NET Core? Оставьте комментарий ниже, и удачной разработки! 
 
 ![создать word документ с прямоугольной формой и тенью](placeholder-image.png "создать word документ с прямоугольной формой и тенью
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

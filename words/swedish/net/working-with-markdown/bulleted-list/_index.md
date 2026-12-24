@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Punktlista
 
 ## Introduktion
@@ -105,14 +99,3 @@ Experimentera gärna med olika liststilar och format som passar dina behov. Lyck
 
 ### Hur kan jag skapa en punktlista med flera kolumner?
    Du kan använda tabellformatering för att skapa listor med flera kolumner, där varje cell innehåller en separat punktlista.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

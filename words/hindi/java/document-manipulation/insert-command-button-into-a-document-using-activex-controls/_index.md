@@ -35,10 +35,6 @@ title: ActiveX नियंत्रणों का उपयोग करक�
 url: /hi/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन डालें
 
 यदि आपको किसी दस्तावेज़ में **insert command button** डालने की आवश्यकता है, तो यह ट्यूटोरियल पूरी प्रक्रिया दिखाता है। आप देखेंगे कि इंटरैक्टिव बटन कैसे जोड़ें, उसका कैप्शन सेट करें, और केवल कुछ लाइनों के कोड से ActiveX नियंत्रण को एम्बेड करें।
@@ -197,8 +193,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [Word में ActiveX बटन कैसे डालें – बटन कैप्शन सेट करें](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Java के साथ Word दस्तावेज़ में बटन की स्थिति कैसे सेट करें](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [एक खाली Word दस्तावेज़ बनाएं और ActiveX बटन जोड़ें (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

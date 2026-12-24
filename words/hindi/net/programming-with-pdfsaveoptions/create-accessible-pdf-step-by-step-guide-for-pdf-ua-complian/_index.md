@@ -23,10 +23,6 @@ title: एक्सेसिबल PDF बनाएं – PDF/UA अनुप�
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेसिबल PDF बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **create accessible PDF** को सीधे Word दस्तावेज़ से बिना थर्ड‑पार्टी टूल्स के झंझट के बनाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को ऐसे PDF बनाने होते हैं जो PDF/UA (Universal Accessibility) मानकों को पूरा करते हैं, विशेषकर सरकारी अनुबंधों या समावेशी वेब पोर्टलों के लिए। इस गाइड में हम **generate accessible PDF** के सटीक चरणों को दिखाएंगे, **how to set compliance** को समझाएंगे, और Aspose.Words for .NET का उपयोग करके **how to create PDF/UA** को भी कवर करेंगे।
@@ -174,8 +170,3 @@ namespace AccessiblePdfDemo
 अगला क्या? कस्टम मेटाडेटा जोड़ें, PDF/UA‑संगत फ़ॉन्ट एम्बेड करें, या दस्तावेज़ों के पूरे फ़ोल्डर को बैच‑प्रोसेस करें। वही सिद्धांत लागू होते हैं, और आपके उपयोगकर्ता आपके द्वारा वास्तव में समावेशी कंटेंट प्रदान करने के लिए धन्यवाद देंगे।
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें, या अपने प्रोजेक्ट्स में आपने इस वर्कफ़्लो को कैसे विस्तारित किया, साझा करें। कोडिंग का आनंद लें, और उन PDFs को एक्सेसिबल बनाए रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

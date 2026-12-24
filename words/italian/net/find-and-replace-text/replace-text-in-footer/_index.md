@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci il testo nel piè di pagina
 
 ## Introduzione
@@ -114,14 +108,3 @@ Sì, Aspose.Words supporta l'utilizzo di espressioni regolari per le operazioni 
 
 ### Come posso gestire più piè di pagina in un documento?
 Se il documento contiene più sezioni con piè di pagina diversi, scorrere ogni sezione e applicare la sostituzione del testo singolarmente per ogni piè di pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Maak een toegankelijke PDF – Converteer Word naar PDF-toegankelijkheid
 url: /nl/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF – Word naar PDF Toegankelijkheid Converteren
 
 Heb je ooit een **toegankelijke PDF** moeten maken van een Word‑bestand maar wist je niet welke instellingen echt het verschil maken? Je bent niet de enige. Veel ontwikkelaars staren naar een `docx` en vragen zich af waarom de resulterende PDF niet door screenreaders wordt geaccepteerd. Het goede nieuws? Met een paar regels C# en de juiste opslaan‑opties kun je **Word naar PDF converteren**, **docx exporteren als PDF**, en **toegankelijkheid aan PDF toevoegen** in één soepele workflow.
@@ -178,8 +174,3 @@ A: Absoluut. Aspose.Words ondersteunt .NET Standard 2.0+, dus dezelfde code draa
 
 **Q: Wat als ik veel bestanden in één batch moet converteren?**  
 A: Wrap the logic in a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

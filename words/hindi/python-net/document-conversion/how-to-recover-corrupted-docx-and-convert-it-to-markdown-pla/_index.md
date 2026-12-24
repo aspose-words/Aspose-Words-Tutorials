@@ -40,10 +40,6 @@ title: कैसे भ्रष्ट docx फ़ाइल को पुनर�
 url: /hi/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे corrupted docx को पुनर्प्राप्त करें और Aspose.Words के साथ इसे markdown, plain text, तथा PDF में बदलें
 
 यदि आपको **corrupted docx** फ़ाइलों को पुनर्प्राप्त करने की आवश्यकता है, तो यह गाइड आपको एक विश्वसनीय, प्रोग्रामेटिक तरीका दिखाता है। Aspose.Words for Python का उपयोग करके आप एक क्षतिग्रस्त Word दस्तावेज़ को लोड कर सकते हैं, उसकी सामग्री निकाल सकते हैं, और फिर **docx को markdown में बदल सकते हैं**, **docx को plain text में बदल सकते हैं**, या परिणाम को PDF के रूप में भी सहेज सकते हैं।
@@ -246,8 +242,3 @@ Aspose.Words द्वारा प्रदान किए गए विकल
 
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

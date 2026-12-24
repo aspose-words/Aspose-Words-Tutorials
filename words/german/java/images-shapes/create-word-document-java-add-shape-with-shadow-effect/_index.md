@@ -43,10 +43,6 @@ title: Word-Dokument mit Java erstellen – Form mit Schatteneffekt hinzufügen
 url: /de/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit Java erstellen – Form mit Schatteneffekt hinzufügen
 
 Ever needed to **create word document java** code that draws a rectangle and gives it a subtle shadow? You're not the only one. Whether you're generating reports, invoices, or a simple flyer, being able to **add shape to word document** programmatically saves hours of manual tweaking.  
@@ -227,8 +223,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Java erstellen – Rechteck-Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wie man PDF-Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

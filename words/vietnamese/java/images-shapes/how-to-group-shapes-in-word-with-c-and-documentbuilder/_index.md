@@ -68,10 +68,6 @@ title: Cách nhóm các hình dạng trong Word bằng C# và DocumentBuilder
 url: /vi/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhóm các hình dạng trong Word bằng C# và DocumentBuilder
 
 Nếu bạn cần **nhóm các hình dạng trong Word** từ một ứng dụng C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ thấy cách *chèn hình chữ nhật*, kết hợp một số bản vẽ thành một nhóm duy nhất, và cuối cùng **tạo một tệp Word trống** chứa các đối tượng đã được nhóm.
@@ -290,8 +286,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Tạo Nhóm Hình trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Chèn Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

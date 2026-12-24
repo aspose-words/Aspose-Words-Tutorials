@@ -48,10 +48,6 @@ title: Wordで図形をグループ化し、Aspose.Wordsで矩形を追加する
 url: /ja/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word でシェイプをグループ化し、Aspose.Words で矩形を追加する
 
 Word で **シェイプをグループ化** しながらプログラムで矩形を追加したい場合、このガイドは完全に実行可能なソリューションを提供します。グループシェイプの挿入方法、矩形シェイプの追加方法、シェイプサイズの設定方法、そしてドキュメントを保存してすぐに結果を確認する手順をすべて解説します。
@@ -198,8 +194,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

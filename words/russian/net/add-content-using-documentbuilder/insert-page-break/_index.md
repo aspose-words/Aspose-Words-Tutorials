@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка разрыва страницы в документ Word с помощью Aspose.Words
 В этом интерактивном учебнике вы узнаете, как программно добавлять разрывы страниц в документ Word с помощью Aspose.Words for .NET. Создавая объект Document и используя DocumentBuilder, вы можете управлять тем, где начинаются новые страницы, что важно для форматирования отчётов, счетов‑фактур или любого многоразделного документа. Следуйте пошаговому примеру, чтобы увидеть код в действии и просмотреть полученный файл.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Если в dataDir отсутствует завершающий слеш, �
 
 **Q: Можно ли повторно использовать один и тот же экземпляр DocumentBuilder для вставки нескольких разрывов по всему документу?**
 A: Да, один и тот же DocumentBuilder можно использовать многократно; каждый вызов InsertBreak вставляет разрыв в текущую позицию курсора builder'а.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

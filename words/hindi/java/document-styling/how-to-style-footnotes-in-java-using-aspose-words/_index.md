@@ -48,10 +48,6 @@ title: Aspose.Words का उपयोग करके जावा में �
 url: /hi/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Words का उपयोग करके फुटनोट्स को स्टाइल कैसे करें
 
 यदि आपको Java का उपयोग करके Word दस्तावेज़ में फुटनोट्स को स्टाइल करने की आवश्यकता है, तो यह गाइड Aspose.Words के साथ **how to style footnotes** दिखाता है। आप सीखेंगे कि फुटनोट सेपरेटर को कैसे बदलें, फुटनोट सेपरेटर फ़ॉर्मेटिंग को कैसे संपादित करें, और कुछ स्पष्ट चरणों में संशोधित दस्तावेज़ को कैसे सहेजें।
@@ -242,8 +238,3 @@ public class FootnoteStyler {
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

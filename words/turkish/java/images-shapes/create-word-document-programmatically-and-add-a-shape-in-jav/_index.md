@@ -34,10 +34,6 @@ title: Word belgesini programlı olarak oluştur ve Java'da bir şekil ekle
 url: /tr/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da programlı olarak Word belgesi oluşturma ve şekil ekleme
 
 Programlı olarak **Word belgesi oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını, bir şekil eklemeyi ve ardından Word'de nesneyi gizlemeyi gösterir. Bir rapor oluşturucu ya da otomatik sözleşme sistemi geliştiriyor olsanız da, sadece birkaç dakika içinde eksiksiz, çalıştırmaya hazır bir çözüm elde edeceksiniz.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

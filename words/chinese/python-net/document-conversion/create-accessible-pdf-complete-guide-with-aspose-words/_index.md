@@ -28,10 +28,6 @@ title: 创建可访问的 PDF – 使用 Aspose.Words 的完整指南
 url: /zh/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 使用 Aspose.Words 的完整指南
 
 是否曾需要 **创建可访问的 pdf** 文件，却不知从何入手？你并非唯一——许多开发者在 PDF 必须通过可访问性审计时遇到同样的难题。幸运的是，使用 Aspose.Words for Python，你只需几行代码就能 **使 pdf 可访问**，并且还能学习 **如何正确设置 pdf/ua** 合规性。
@@ -184,8 +180,3 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 - [使用 Aspose.Words for Python 优化 PDF 书签](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [创建可访问 PDF – PDF/UA 合规性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [从 Word 创建可访问 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

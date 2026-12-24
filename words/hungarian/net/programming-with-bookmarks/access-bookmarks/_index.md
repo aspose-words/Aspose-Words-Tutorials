@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők elérése Word-dokumentumban
 
 ## Bevezetés
@@ -139,15 +133,3 @@ Igen, eltávolíthat egy könyvjelzőt a következő felhívásával: `Remove` m
 
 ### Kompatibilis az Aspose.Words for .NET a .NET Core-ral?
 Igen, az Aspose.Words for .NET kompatibilis a .NET Core-ral.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

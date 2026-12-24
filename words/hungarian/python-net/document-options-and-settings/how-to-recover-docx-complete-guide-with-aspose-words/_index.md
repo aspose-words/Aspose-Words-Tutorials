@@ -51,10 +51,6 @@ title: Hogyan állítsuk vissza a DOCX-et – Teljes útmutató az Aspose.Words 
 url: /hu/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a DOCX-et – Teljes útmutató az Aspose.Words segítségével
 
 Valaha is elgondolkodtál már azon, **hogyan állítsuk helyre a docx** fájlokat, amelyek egy hirtelen áramkimaradás vagy egy hibás harmadik fél szerkesztő után nem nyílnak meg? Nem vagy egyedül. Sok valós projektben egy sérült DOCX megállíthatja az egész munkafolyamatot, de az Aspose.Words egy programozható biztonsági hálót biztosít.
@@ -238,8 +234,3 @@ Kellemes kódolást, és legyenek egészségesek a DOCX fájljaid!
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [hogyan állítsuk helyre a docx – helyreállítási mód beállítása & sérült Word fájlok megnyitása](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

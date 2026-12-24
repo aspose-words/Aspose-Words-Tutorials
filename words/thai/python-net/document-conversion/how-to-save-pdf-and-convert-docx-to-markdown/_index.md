@@ -33,10 +33,6 @@ title: วิธีบันทึก PDF และแปลง DOCX เป็�
 url: /th/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF และแปลง DOCX เป็น Markdown
 
 หากคุณต้องการ **วิธีบันทึก PDF** จากไฟล์ Word พร้อมกับแปลงไฟล์เดียวกันเป็น Markdown คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจร ตั้งแต่ต้นจนจบ คุณจะได้เรียนรู้วิธีกู้ไฟล์ DOCX ที่เสียหาย, ส่งออก Office Math เป็น LaTeX, และแท็กรูปแบบลอยเป็นองค์ประกอบแบบอินไลน์—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด Python
@@ -183,8 +179,3 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

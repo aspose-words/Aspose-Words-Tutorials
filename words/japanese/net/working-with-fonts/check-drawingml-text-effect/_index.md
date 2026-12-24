@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チェックDrawingMLテキスト効果
 
 ## 導入
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 おめでとうございます！Aspose.Words for .NET を使って、Word 文書内の DrawingML テキスト効果をチェックする方法を学習しました。この強力な機能により、高度なテキスト書式をプログラムで検出・操作できるようになり、ドキュメント処理タスクをより細かく制御できるようになります。
 
-
 ## よくある質問
 
 ### DrawingML テキスト効果とは何ですか?
@@ -107,14 +100,3 @@ DrawingML テキスト効果は、影、3D 効果、反射、アウトライン�
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントは [Aspose.Words for .NET ドキュメント ページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólás megoldva és megválaszolva
 
 ## Bevezetés
@@ -115,14 +109,3 @@ Igen, az Aspose.Words számos formátumot támogat, beleértve a DOCX-et, PDF-et
 
 ### Hol találok részletes dokumentációt az Aspose.Words for .NET-hez?  
 Hozzáférhet a dokumentációhoz [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

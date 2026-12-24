@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i dostosowywanie wykresu za pomocą kształtu
 
 ## Wstęp
@@ -111,15 +105,3 @@ Licencję można zakupić bezpośrednio na stronie internetowej Aspose [Tutaj](h
 ### Co zrobić, jeśli potrzebuję tymczasowej licencji na krótkoterminowy projekt?
 
 Aspose oferuje tymczasowe licencje, o które możesz poprosić [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

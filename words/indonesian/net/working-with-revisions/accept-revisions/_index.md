@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terima Revisi
 
 ## Perkenalan
@@ -155,14 +149,3 @@ Ya, Anda dapat menolak revisi tertentu dengan menavigasi ke revisi tersebut dan 
 ### Di mana saya dapat mengunduh Aspose.Words untuk .NET?
 
 Anda dapat mengunduh Aspose.Words untuk .NET dari [tautan unduhan](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

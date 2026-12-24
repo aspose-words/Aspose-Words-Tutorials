@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen eines Bildes in die Kopfzeile eines Word-Dokuments
 
 Aspose.Words für .NET vereinfacht die Verarbeitung von Word-Dokumenten, indem Entwickler Aufgaben wie das Einfügen von Bildern in Kopfzeilen automatisieren können. Dieses Tutorial zeigt, wie Sie mit den Klassen Document und DocumentBuilder ein Bild mit präziser Ausrichtung, Abmessungen und Umbruchoptionen in die primäre Kopfzeile eines Word-Dokuments einfügen. Der Vorgang ist unkompliziert und ideal für Entwickler, die Dokumentvorlagen dynamisch verbessern möchten. Mit detaillierten Schritten und Beispielcode können Sie diese Funktionalität mühelos in Ihre .NET-Anwendungen integrieren.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 Um mit Aspose.Words für .NET zu beginnen, befolgen Sie diese einfachen Schritte:  
@@ -51,12 +39,3 @@ Um mit Aspose.Words für .NET zu beginnen, befolgen Sie diese einfachen Schritte
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

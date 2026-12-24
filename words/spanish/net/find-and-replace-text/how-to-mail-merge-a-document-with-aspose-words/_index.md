@@ -53,10 +53,6 @@ title: Cómo combinar correspondencia de un documento con Aspose.Words
 url: /es/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer mail merge de un documento con Aspose.Words
 
 Si necesita **cómo hacer mail merge** de datos en una plantilla de Word, esta guía le muestra una solución completa de extremo a extremo. Aprenderá cómo crear archivos de documentos combinados, reemplazar marcadores de posición en bloque y dividir un DOCX grande por encabezados, todo con la API LowCode de Aspose.Words.
@@ -259,8 +255,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo reemplazar marcadores de posición en archivos docx con Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Cómo hacer Mail Merge y convertir DOCX a PDF en C# – Guía completa de Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Cómo combinar varios archivos DOCX usando Aspose.Words para Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití stylu odstavce v dokumentu Word
 
 ## Zavedení
@@ -109,15 +103,3 @@ Ano, Aspose.Words pro .NET je kompatibilní s jakýmkoli jazykem .NET, jako je V
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Words pro .NET?
 
 Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

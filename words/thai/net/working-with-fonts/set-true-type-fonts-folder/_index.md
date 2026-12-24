@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าโฟลเดอร์แบบอักษร True Type
 
 ## การแนะนำ
@@ -103,14 +97,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetTrueTypeFontsFolder.pdf");
 
 ### ฉันสามารถบันทึกเอกสารของฉันในรูปแบบใดได้บ้าง?
 Aspose.Words รองรับรูปแบบต่างๆ เช่น PDF, DOCX, HTML และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

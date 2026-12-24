@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimindo documentos com configuração de página
-
 
 ## Introdução
 
@@ -100,14 +93,3 @@ Certamente! Você pode especificar uma impressora específica usando o `setPrint
 ### Como faço para salvar o documento impresso como PDF?
 
 Para salvar o documento impresso como PDF, você pode usar o Aspose.Words para Java para salvar o documento como um arquivo PDF após a impressão.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

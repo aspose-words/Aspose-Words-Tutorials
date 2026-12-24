@@ -36,10 +36,6 @@ title: Hogyan formázzuk a diagramot egy Word-dokumentumban Python segítségév
 url: /hu/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk a diagramot egy Word dokumentumban Python használatával
 
 Ha **hogyan formázzuk a diagramot** egy Word fájlban szeretnéd megtudni, ez a bemutató pontos lépéseket mutat. Az első két mondat végére már tudni fogod, hogyan tölts be egy Word dokumentumot Python‑nal, hogyan szerezz meg egy diagramot, és hogyan alkalmazz egy előre definiált diagramstílust. A megoldás az Aspose.Words for Python könyvtárral működik, és nem igényel manuális szerkesztést.
@@ -214,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Egyszerű oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Területdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

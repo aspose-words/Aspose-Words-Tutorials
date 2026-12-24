@@ -34,10 +34,6 @@ title: How to create a blank Word document with a text control
 url: /java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a blank Word document with a text control
 
 If you need to **create a blank Word document** programmatically, this guide shows you exactly how. You’ll see how to add a plain‑text control, set placeholder text, and finally **save the docx file** on disk.
@@ -193,17 +189,10 @@ You now know how to **create a blank Word document**, **add a plain text control
 
 Feel free to experiment with different placeholder values and control types—document generation is a powerful way to automate reporting, contracts, and any repeatable Word output. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

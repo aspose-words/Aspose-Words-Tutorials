@@ -46,10 +46,6 @@ title: تعيين رد النداء للتحذير Aspose – دليل شامل 
 url: /ar/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – دليل كامل لتحميل مستندات Word
 
 هل تساءلت يومًا كيف **set warning callback aspose** حتى لا تفوت أي تنبيه باستبدال الخط مرة أخرى؟ أنت لست وحدك. عندما يشير ملف DOCX إلى خط غير مثبت، يقوم Aspose.Words باستبداله بصمت، وبدون رد نداء مناسب قد لا تعرف أن شيئًا قد تغير.
@@ -283,8 +279,3 @@ else
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

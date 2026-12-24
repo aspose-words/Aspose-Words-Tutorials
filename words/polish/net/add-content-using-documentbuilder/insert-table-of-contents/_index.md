@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw spis treści do dokumentu Word
 
 ## Wstęp
@@ -136,14 +130,3 @@ Tak, Aspose.Words zapewnia zgodność z różnymi wersjami formatów Microsoft W
 
 ### Gdzie mogę znaleźć więcej pomocy i wsparcia dla Aspose.Words?
 Aby uzyskać dalszą pomoc, odwiedź stronę [Forum Aspose.Words](https://forum.aspose.com/c/words/8) lub sprawdź [oficjalna dokumentacja](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

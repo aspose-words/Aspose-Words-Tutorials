@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات العرض المفضلة
 
 ## مقدمة
@@ -137,14 +131,3 @@ doc.Save(dataDir + "WorkingWithTables.PreferredWidthSettings.docx");
 
 ### ماذا يحدث إذا كان العرض الإجمالي للجدول أقل من مجموع عرض كل الخلايا؟
 سيقوم الجدول تلقائيًا بتعديل عرض الخلايا لتناسب المساحة المتوفرة، مما قد يؤدي إلى انكماش بعض الخلايا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

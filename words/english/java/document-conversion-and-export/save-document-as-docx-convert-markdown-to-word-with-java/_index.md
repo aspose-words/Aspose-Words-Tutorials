@@ -55,10 +55,6 @@ title: Save Document as DOCX – Convert Markdown to Word with Java
 url: /java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as DOCX – Convert Markdown to Word with Java
 
 Ever wondered how to **save document as DOCX** when your source lives in a Markdown file? You're not alone. Many developers hit this snag when they need to generate Word reports from lightweight `.md` content. In this guide we’ll walk through a clean, end‑to‑end solution that not only **save document as docx** but also shows the best way to **convert markdown to docx** using Java and the Aspose.Words library.
@@ -214,17 +210,10 @@ Feel free to experiment: change the `SaveFormat` to PDF, tweak page margins, or 
 
 *Ready to put this into production? Grab the latest Aspose.Words for Java from Maven Central, drop the code into your project, and start converting Markdown to Word today.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

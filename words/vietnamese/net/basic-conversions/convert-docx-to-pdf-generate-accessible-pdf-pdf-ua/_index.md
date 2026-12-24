@@ -23,10 +23,6 @@ title: Chuyển đổi DOCX sang PDF – Tạo PDF có khả năng truy cập (P
 url: /vi/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển DOCX sang PDF – Tạo PDF Truy cập được (PDF/UA)
 
 Bạn đã bao giờ cần **convert DOCX to PDF** nhưng đồng thời phải đáp ứng các tiêu chuẩn truy cập chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi phát hiện một tệp PDF thông thường không đủ cho người dùng dựa vào trình đọc màn hình.  
@@ -216,8 +212,3 @@ Bây giờ bạn có thể tích hợp đoạn mã này vào các quy trình l�
 - Thêm chữ ký số với `PdfSignatureOptions`.  
 - Gộp nhiều tệp DOCX thành một tài liệu PDF/UA duy nhất.  
 - Tự động hoá bước xác thực bằng `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Обнаружение отсутствующей подстановки 
 url: /ru/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # обнаружение отсутствующей подстановки шрифтов в Java – Полное руководство Aspose.Words
 
 Когда‑нибудь задумывались, как **detect missing font substitution** при загрузке Word‑документа в Java? Вы не одиноки. Отсутствующие шрифты могут незаметно испортить ваши PDF‑файлы или отрисованные страницы, а их раннее обнаружение экономит часы отладки. В этом руководстве мы пройдем практическое решение, которое не только загружает документ, но и точно сообщает, когда происходит подстановка шрифта.
@@ -270,8 +266,3 @@ Document loaded successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

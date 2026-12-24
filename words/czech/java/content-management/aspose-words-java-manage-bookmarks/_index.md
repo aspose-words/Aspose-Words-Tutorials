@@ -75,10 +75,6 @@ url: /cs/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání záložek do Wordu pomocí Aspose.Words pro Java: vložení, aktualizace a odstranění
 
 ## Úvod
@@ -326,11 +322,3 @@ A: Aspose.Words for Java supports Java 8 through Java 17, including all LTS 
 - [Přidání ovládacího prvku do dokumentu Word s Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [extrahování hypertextových odkazů word java – Správa hyperodkazů s Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

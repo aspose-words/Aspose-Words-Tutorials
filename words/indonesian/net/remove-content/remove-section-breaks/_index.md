@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Hentian Bagian Dalam Dokumen Word
 
 ## Perkenalan
@@ -115,14 +109,3 @@ Tentu saja! Anda dapat membuat skrip untuk mengulang beberapa dokumen dan menera
 Umumnya, tidak demikian. Namun, selalu periksa dokumen Anda setelah modifikasi untuk memastikan formatnya tetap utuh.
 
 ### Contoh kode sumber untuk Hapus Hentian Bagian menggunakan Aspose.Words untuk .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

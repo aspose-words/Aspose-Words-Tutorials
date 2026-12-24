@@ -23,10 +23,6 @@ title: Criar Grade PNG a partir de Documento Word – Guia Passo a Passo
 url: /pt/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Grade PNG a partir de Documento Word – Tutorial Completo em C#
 
 Já precisou **criar grade png** a partir de um arquivo Word de várias páginas e se perguntou como fazer isso sem juntar imagens manualmente? Você não está sozinho. Em muitos cenários de relatórios ou arquivamento você tem um .docx longo e deseja uma única imagem que mostre várias páginas ao mesmo tempo — pense em uma folha de miniaturas ou em uma pré‑visualização rápida.  
@@ -193,8 +189,3 @@ Todas essas se baseiam nos mesmos conceitos centrais de **convert word to image*
 Agora você tem um método completo e pronto para produção para **create png grid** a partir de qualquer documento Word de várias páginas. Ao carregar o documento, configurar `ImageSaveOptions` para um layout de grade e salvar com uma única chamada, você cobriu tudo, desde **convert word to png** até **set image resolution** e **save docx as png**.  
 
 Experimente, ajuste a contagem de colunas, brinque com o DPI e veja como rapidamente você pode gerar folhas de pré‑visualização com aparência profissional. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,23 +72,11 @@ og_description: Προσθέστε ένα σχόλιο συγγραφέα σε �
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε ένα σχόλιο σε μια παράγραφο σε έγγραφο Word χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισάγετε ένα Comment σε μια συγκεκριμένη παράγραφο σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Με το Aspose.Words for .NET μπορείτε προγραμματιστικά να προσθέτετε σχόλια σε αρχεία Word. Αυτό το tutorial περιγράφει τη δημιουργία ενός νέου εγγράφου, την εισαγωγή τριών παραγράφων, τον εντοπισμό της δεύτερης παραγράφου και την επισύναψη ενός σχολίου που περιλαμβάνει πληροφορίες συγγραφέα και ημερομηνίας. Τέλος, το έγγραφο αποθηκεύεται ως αρχείο DOCX διατηρώντας το σχόλιο.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Σε αυτό το απόσπασμα το σχόλιο συνδέεται μ
 
 **Q: Πρέπει να εισάγω χειροκίνητα τους δείκτες σχολίου, ή το `AppendChild` το διαχειρίζεται αυτόματα;**  
 A: `AppendChild` προσθέτει τον κόμβο `Comment` στη συλλογή παιδιών της παραγράφου, και το Aspose.Words δημιουργεί αυτόματα τους απαιτούμενους δείκτες έναρξης/λήξης σχολίου όταν το έγγραφο αποθηκεύεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

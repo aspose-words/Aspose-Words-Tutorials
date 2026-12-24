@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Огороженный код
 
 ## Введение
@@ -117,14 +111,3 @@ Aspose.Words — коммерческий продукт, но вы можете
 
 ### Какие еще функции предлагает Aspose.Words?
 Aspose.Words предлагает широкий спектр функций, включая преобразование документов, создание документов на основе шаблонов, создание отчетов и многое другое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

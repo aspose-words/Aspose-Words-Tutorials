@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit pole formuláře
 
 ## Zavedení
@@ -41,7 +35,6 @@ Nyní se ponořme do podrobného návodu, jak vložit pole formuláře do pole s
 ## Krok 1: Vytvořte nový dokument
 
 Nejprve je třeba vytvořit nový dokument Wordu. Tento dokument bude sloužit jako plátno pro přidávání polí formuláře.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Ano, Aspose.Words pro .NET podporuje různé typy formulářových polí, včetn
 ### Jak si mohu vyzkoušet Aspose.Words pro .NET před zakoupením?
 
 Zkušební verzi zdarma si můžete stáhnout z [zde](https://releases.aspose.com/) a požádat o dočasnou licenci od [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

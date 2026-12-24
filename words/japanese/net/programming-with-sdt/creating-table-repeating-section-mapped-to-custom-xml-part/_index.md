@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム XML パーツにマップされたテーブルの繰り返しセクションを作成する
 
 ## 導入
@@ -128,14 +122,3 @@ SDT (コンテンツ コントロールとも呼ばれます) は、構造化デ
 
 ### 繰り返しセクションに行を追加するにはどうすればよいですか?
 繰り返しセクションは、マップされた XML パス内の各項目の行構造を自動的に複製します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

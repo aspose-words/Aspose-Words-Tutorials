@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar campo de combinación usando DOM
 
 ## Introducción
@@ -129,14 +123,3 @@ Aspose.Words admite varias versiones de .NET, incluidas .NET Framework, .NET Cor
 
 ###  ¿Dónde puedo encontrar la documentación de la API de Aspose.Words?
 La documentación de la API está disponible [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

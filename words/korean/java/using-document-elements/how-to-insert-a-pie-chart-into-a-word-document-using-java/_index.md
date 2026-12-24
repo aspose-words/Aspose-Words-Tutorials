@@ -51,10 +51,6 @@ title: Java를 사용하여 Word 문서에 파이 차트를 삽입하는 방법
 url: /ko/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에 파이 차트 삽입하는 방법
 
 Word 파일에 **how to insert pie chart**를 삽입해야 한다면, 이 가이드는 전체 과정을 단계별로 안내합니다. **create pie chart in Word**를 수행하고, 각 조각에 백분율을 표시하며, 깔끔한 모양을 위해 리더 라인을 추가하는 방법을 확인할 수 있습니다.
@@ -256,8 +252,3 @@ public class PieChartExample {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

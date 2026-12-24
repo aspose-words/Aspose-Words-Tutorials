@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verticale en horizontale celsamenvoeging in tabellen beheersen met Aspose.Words Java
 
 ## Invoering
@@ -197,13 +190,3 @@ A2: Aspose.Words verwerkt de opmaak consistent in alle formaten. Zorg ervoor dat
 
 **V3: Zijn er beperkingen bij het samenvoegen van cellen met afbeeldingen of complexe inhoud?**
 A3: Basistekst wordt naadloos verwerkt, maar zorg ervoor dat complexe elementen hun opmaak behouden tijdens het samenvoegingsproces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

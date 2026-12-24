@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het gebruik van gestructureerde documenttags (SDT) in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van gestructureerde documenttags (SDT) in Aspose.Words voor Java
 
@@ -248,14 +241,3 @@ Ja, u kunt een SDT koppelen aan aangepaste XML-gegevens, waardoor dynamische gen
 ### Wat zijn herhalende secties in SDT's?
 
 Met herhalende secties in SDT's kunt u tabellen met dynamische gegevens maken, waarbij rijen kunnen worden herhaald op basis van de toegewezen XML-gegevens.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีบันทึก DOCX เป็น TXT – คู่มื�
 url: /th/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก DOCX เป็น TXT – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to save docx** จะบันทึกไฟล์เป็นข้อความธรรมดาโดยไม่สูญเสียสมการคณิตศาสตร์ที่คุณพิมพ์อย่างละเอียด? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องส่งต่อเอกสาร Word ไปยัง pipeline ที่รับเฉพาะ `.txt` แต่ยังต้องการให้สมการคงอยู่—อาจเป็น LaTeX, MathML หรือแม้แต่ข้อความธรรมดา  
@@ -254,8 +250,3 @@ class Program
 ![Diagram showing how to save docx as txt using Aspose.Words, highlighting each step from loading the document to exporting math as MathML](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
 
 *ข้อความแทนภาพ:* **แผนภาพแสดงวิธีบันทึก docx เป็น txt ด้วย Aspose.Words, เน้นแต่ละขั้นตอนตั้งแต่การโหลดเอกสารจนถึงการส่งออกสมการเป็น MathML**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

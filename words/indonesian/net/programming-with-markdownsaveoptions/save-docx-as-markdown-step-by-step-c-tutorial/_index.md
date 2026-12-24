@@ -23,10 +23,6 @@ title: Simpan docx sebagai markdown – Tutorial C# Langkah demi Langkah
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Tutorial Langkah‑per‑Langkah C#
 
 Pernah bertanya-tanya bagaimana cara **save docx as markdown** tanpa membuat rambut rontok? Anda tidak sendirian—para pengembang terus-menerus membutuhkan cara yang andal untuk **convert word to markdown** untuk situs statis, alur dokumentasi, atau CMS headless. Kabar baiknya? Dengan Aspose.Words untuk .NET Anda dapat melakukannya dalam tiga baris kode yang rapi, dan Anda bahkan mendapatkan kontrol apakah paragraf kosong tetap ada di output.
@@ -179,8 +175,3 @@ Anda kini memiliki fondasi yang kuat untuk **convert docx to markdown** di lingk
 ---
 
 **Selamat coding!** Jika Anda mengalami kendala atau memiliki ide untuk skenario yang lebih maju (seperti menangani catatan kaki atau diagram tersemat), silakan tinggalkan komentar di bawah. Mari teruskan diskusi dan buat konversi Markdown menjadi lebih mulus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

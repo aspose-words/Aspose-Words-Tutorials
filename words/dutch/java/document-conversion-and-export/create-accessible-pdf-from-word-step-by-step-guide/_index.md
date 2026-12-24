@@ -51,10 +51,6 @@ title: Maak toegankelijke PDF vanuit Word – stapsgewijze handleiding
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak toegankelijke PDF vanuit Word – stapsgewijze handleiding
 
 Heb je ooit **een toegankelijke PDF** moeten maken vanuit een Word‑document, maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige. In veel projecten moet de PDF voldoen aan PDF/UA (PDF/Universal Accessibility) controles, en een ontbrekende vlag kan een perfect opgemaakt rapport veranderen in een barrière voor schermlezer‑gebruikers.
@@ -250,11 +246,3 @@ Heb je vragen over randgevallen, licenties, of het integreren hiervan in een ASP
 - [Word naar PDF converteren en toegankelijke PDF genereren](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [PDF/UA maken in Java – Docx naar PDF converteren](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word naar PDF – Docx naar PDF converteren in Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

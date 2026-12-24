@@ -24,10 +24,6 @@ title: Enregistrer le document au format TXT – Convertir DOCX en texte avec La
 url: /fr/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format TXT – Convertir DOCX en texte avec LaTeX
 
 Vous avez déjà eu besoin d'**enregistrer le document au format txt** mais vous ne saviez pas comment conserver les formules intactes ? Vous n'êtes pas seul. Dans de nombreux projets — pensez aux pipelines de data‑science ou aux générateurs de sites statiques — vous souhaiterez une version texte brut d'un fichier Word, et vous voudrez également que les équations survivent à la conversion.  
@@ -225,8 +221,3 @@ Exécutez le programme, ouvrez `output.txt`, et vous verrez votre contenu origin
 ## Conclusion
 
 Nous venons de démontrer comment **enregistrer le document au format txt**, **convertir docx en txt**, et **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

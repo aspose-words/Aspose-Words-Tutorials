@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Markdown
-
 
 يوفر كتاب "معالجة الكلمات باستخدام Markdown" موردًا شاملًا لتعلم كيفية العمل مع تنسيق Markdown باستخدام مكتبة Aspose.Words لـ .NET. تقدم الدروس التعليمية شروحًا مفصلة، وشفرة مصدرية كاملة، وأمثلة عملية لمعالجة مستندات Markdown وإنشائها، بما في ذلك استيراد ملفات Markdown، وتحويل مستندات Word إلى Markdown، وتخصيص تنسيق Markdown، وتصديرها إلى PDF، وغيرها من التنسيقات، وغيرها الكثير. يُعد هذا المورد ضروريًا للمطورين الراغبين في إتقان استخدام Markdown مع Aspose.Words لـ .NET والاستفادة الكاملة من ميزاته المتقدمة لإنشاء محتوى نصي.
 
@@ -40,13 +33,3 @@
 | [قراءة مستند Markdown](./read-markdown-document/) تعلّم كيفية قراءة مستندات Markdown ومعالجتها باستخدام Aspose.Words لـ .NET من خلال هذا البرنامج التعليمي المفصل خطوة بخطوة. مثالي للمطورين من جميع المستويات. |
 | [التأكيدات](./emphases/) | تعلّم كيفية إنشاء نص مُبرز في Markdown باستخدام Aspose.Words لـ .NET. يغطي هذا الدليل الأنماط الغامقة والمائلة والمدمجة، مع تعليمات خطوة بخطوة. |
 | [استخدم مصدر التحذير](./use-warning-source/) أتقن استخدام Aspose.Words لـ .NET مع هذا الدليل التفصيلي حول استخدام فئة WarningSource للتعامل مع تحذيرات Markdown. مثالي لمطوري C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

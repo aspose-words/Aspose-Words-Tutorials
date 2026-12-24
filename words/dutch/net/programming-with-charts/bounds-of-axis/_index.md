@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grenzen van assen in een grafiek
 
 ## Invoering
@@ -130,14 +124,3 @@ Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/w
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Words?
 U kunt de [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor hulp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

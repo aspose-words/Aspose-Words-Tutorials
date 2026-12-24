@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen und Ersetzen von Text in Aspose.Words für Java
-
 
 ## Einführung in das Suchen und Ersetzen von Text in Aspose.Words für Java
 
@@ -364,14 +357,3 @@ Ja, Sie können Text in Kopf- und Fußzeilen Ihres Word-Dokuments ersetzen. Rufe
 ### Wozu dient die Option „UseLegacyOrder“?
 
 Der `UseLegacyOrder` Option in `FindReplaceOptions` Ermöglicht die Verwendung der alten Reihenfolge bei Such- und Ersetzungsvorgängen. Dies kann in bestimmten Szenarien nützlich sein, in denen das alte Reihenfolgeverhalten erwünscht ist.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

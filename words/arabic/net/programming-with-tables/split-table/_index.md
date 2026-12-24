@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طاولة منقسمة
 
 ## مقدمة
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### هل يمكنني أتمتة هذه العملية لمستندات متعددة؟
 بالتأكيد! يمكنك إنشاء برنامج نصي أو تطبيق لأتمتة عملية تقسيم الجداول لعدة مستندات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Yazı Tiplerini Devre Dışı Bırakarak PDF Boyutunu Küçültün
 
 ## giriiş
@@ -94,15 +88,3 @@ Evet, Aspose.Words for .NET, PDF'lerdeki yazı tipi yerleştirme seçeneklerini 
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Ziyaret edebilirsiniz [Destek forumu](https://forum.aspose.com/c/words/8) Karşılaştığınız herhangi bir sorunda yardım için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

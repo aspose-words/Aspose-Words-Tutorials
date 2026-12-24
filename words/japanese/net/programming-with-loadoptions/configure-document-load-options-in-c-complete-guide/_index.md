@@ -69,10 +69,6 @@ title: C#でドキュメントのロードオプションを設定する – 完
 url: /ja/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でドキュメントロードオプションを構成する – 完全ガイド
 
 デフォルトのロード動作が期待通りでないために **configure document load options** を C# で設定したことがありますか？予期しないフォント置換が発生したり、ファイルインポート時に出るすべての警告を記録したいと考えているかもしれません。このチュートリアルでは、オプションを設定するだけでなく、フォント置換警告のための **warning callback** を実演する実践的なエンドツーエンドソリューションを順を追って説明します。
@@ -266,8 +262,3 @@ Happy coding, and may your documents always render exactly as you intend!
 - [Python で Aspose.Words の Markdown ロードオプションをマスターしてドキュメント処理を強化する](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [HTML、RTF、TXT オプションでドキュメントロードを最適化する](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

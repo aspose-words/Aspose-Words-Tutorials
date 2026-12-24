@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में OLE ऑब्जेक्ट्स और ActiveX नियंत्रणों का उपयोग करना
 
 इस ट्यूटोरियल में, हम Aspose.Words for Java में OLE (ऑब्जेक्ट लिंकिंग और एम्बेडिंग) ऑब्जेक्ट्स और ActiveX कंट्रोल्स के साथ काम करने का तरीका जानेंगे। OLE ऑब्जेक्ट्स और ActiveX कंट्रोल्स शक्तिशाली उपकरण हैं जो आपको स्प्रेडशीट, मल्टीमीडिया फ़ाइलें या इंटरैक्टिव कंट्रोल्स जैसी बाहरी सामग्री को एम्बेड या लिंक करके अपने दस्तावेज़ों को बेहतर बनाने की अनुमति देते हैं। कोड उदाहरणों में गहराई से जाने और इन सुविधाओं का प्रभावी ढंग से उपयोग करने का तरीका जानने के लिए हमारे साथ बने रहें।
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - आप Java के लिए Aspose.Words को यहां से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/words/java/).
 
 आज ही Aspose.Words for Java के साथ शुरुआत करें और दस्तावेज़ स्वचालन और अनुकूलन की पूरी क्षमता को अनलॉक करें!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

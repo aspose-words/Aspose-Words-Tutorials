@@ -33,10 +33,6 @@ title: C# と Aspose.Words を使用して Word に Forms2Ole コントロール
 url: /ja/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words を使用して Word に Forms2Ole コントロールを挿入する方法
 
 Word に **Forms2Ole コントロールを挿入** する必要がある場合、このチュートリアルでは C# を使ってその手順を正確に示します。入力可能なテンプレートを作成する場合や、フォーム作成を自動化する場合でも、以下のソリューションでコマンドボタンをプログラムから追加できます。
@@ -205,8 +201,3 @@ namespace InsertForms2OleDemo
 - [C# を使用して Word ドキュメントに OLE コマンドボタンを挿入する方法](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [Aspose.Words で Word に ActiveX コントロールを追加する方法 – ステップバイステップガイド](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Aspose.Words で Word ドキュメントにコマンドボタンを追加する – 完全ガイド](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

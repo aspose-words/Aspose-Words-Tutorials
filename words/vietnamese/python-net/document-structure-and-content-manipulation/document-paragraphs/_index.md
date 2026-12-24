@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng đoạn văn và văn bản trong tài liệu Word
-
 
 Trong thời đại kỹ thuật số ngày nay, định dạng tài liệu đóng vai trò quan trọng trong việc trình bày thông tin theo cách có cấu trúc và hấp dẫn về mặt trực quan. Aspose.Words for Python cung cấp giải pháp mạnh mẽ để làm việc với các tài liệu Word theo chương trình, cho phép các nhà phát triển tự động hóa quy trình định dạng đoạn văn và văn bản. Trong bài viết này, chúng ta sẽ khám phá cách đạt được định dạng hiệu quả bằng cách sử dụng API Aspose.Words for Python. Vậy, hãy cùng khám phá thế giới định dạng tài liệu!
 
@@ -200,14 +193,3 @@ Chắc chắn rồi! Aspose.Words cung cấp nhiều tính năng giúp nó trở
 
 ### Tôi có thể truy cập thư viện và tài liệu ở đâu?
 Truy cập thư viện và tài liệu Aspose.Words cho Python tại [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

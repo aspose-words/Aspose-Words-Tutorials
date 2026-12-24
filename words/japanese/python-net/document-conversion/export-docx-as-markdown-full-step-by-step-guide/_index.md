@@ -50,10 +50,6 @@ title: docx を markdown にエクスポート – 完全ステップバイス�
 url: /ja/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown にエクスポート – 完全ステップバイステップガイド
 
 **export docx as markdown** が必要だったことはありませんか？ コピー＆ペーストやオンラインコンバータを試しても、フォーマットが崩れたままになっていませんか？ 良いニュースです。Aspose.Words for Python を使えば、**Word を markdown に変換** できるシンプルな呼び出しだけで、手動でのクリーンアップは不要です。
@@ -222,8 +218,3 @@ Aspose.Words for Python を使って **export docx as markdown** を行う方法
 - [Word から Markdown を保存する – 完全 Python ガイド](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word の画像を保存 – Aspose で Word を Markdown に変換](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

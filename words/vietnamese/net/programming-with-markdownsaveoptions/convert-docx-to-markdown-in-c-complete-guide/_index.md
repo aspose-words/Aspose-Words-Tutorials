@@ -19,10 +19,6 @@ title: Chuyển DOCX sang Markdown trong C# – Hướng dẫn đầy đủ
 url: /vi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển DOCX sang Markdown với Aspose.Words
 
 Bạn đã bao giờ cần **chuyển DOCX sang markdown** nhưng không chắc làm sao để giữ nguyên các hình ảnh nhúng không? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi cố gắng đưa nội dung Word vào một trình tạo trang tĩnh hoặc một kho tài liệu.  
@@ -268,8 +264,3 @@ Callback nhận luồng ảnh gốc. Nếu bạn muốn chuyển PNG sang JPEG, 
 
 **`ResourceSavingCallback` có an toàn với đa luồng không?**  
 Aspose.Words gọi callback một cách tuần tự cho mỗi tài nguyên, vì vậy  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

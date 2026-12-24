@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 구조 및 콘텐츠 조작
-
 
 ## Aspose.Words 튜토리얼에서 문서 구조 및 콘텐츠 조작 소개
 
@@ -70,13 +63,3 @@ Aspose.Words for Python을 사용하여 문서 섹션과 레이아웃을 관리�
 Aspose.Words Python을 사용하여 문서의 시각적 효과를 향상시키세요! Word 문서에서 텍스트 상자를 만들고 사용자 지정하는 방법을 단계별로 알아보세요. 매력적인 문서를 위해 콘텐츠 레이아웃, 서식 및 스타일을 향상시키세요.
 ### [Word 문서에서 VBA 매크로를 사용하여 고급 자동화 잠금 해제](./document-vba-macros/)
 Aspose.Words Python API와 VBA 매크로를 사용하여 Word 문서에서 고급 자동화 기능을 활용하세요. 소스 코드와 FAQ를 통해 단계별로 학습하고 생산성을 향상시키세요. [링크]에서 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

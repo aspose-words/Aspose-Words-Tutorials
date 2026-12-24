@@ -22,10 +22,6 @@ title: Uložte dokument jako TXT v C# – Převod DOCX na TXT
 url: /cs/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako TXT v C# – Převod DOCX na TXT
 
 Už jste někdy potřebovali **uložit dokument jako txt**, ale vaším zdrojem je soubor Word? Nejste v tom sami. V mnoha automatizačních pipelinech dostáváme zprávy ve formátu DOCX, zatímco následné systémy rozumí jen prostému textu. Dobrá zpráva? Několik řádků C# vám umožní **převést docx na txt**, zachovat Unicode znaky a dokonce exportovat Office Math jako čitelné symboly – a to vše přímo z vašeho IDE.
@@ -199,8 +195,3 @@ Každý z těchto bodů staví na základní myšlence **save document as txt** 
 **Stručně řečeno:** Nyní víte, jak *save document as txt* v C#, jak *convert docx to txt*, jak správně *set encoding* a jak nejrychleji *export math* jako prostý text. Vložte kód do svého projektu, upravte možnosti podle prostředí a budete s exportem prostého textu pracovat jako profík.
 
 Máte otázky nebo obtížný DOCX, který odmítá spolupracovat? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

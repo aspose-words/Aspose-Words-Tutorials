@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga avancerat fält utan dokumentbyggare
 
 ## Introduktion
@@ -157,14 +151,3 @@ Aspose.Words för .NET erbjuder en gratis provperiod som du kan ladda ner [här]
 ### Hur får jag support för Aspose.Words för .NET?
 
 För stöd kan du besöka [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

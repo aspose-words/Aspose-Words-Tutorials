@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten beveiligen met geavanceerde beschermingstechnieken
-
 
 ## Invoering
 
@@ -45,7 +38,6 @@ U kunt een wachtwoord aan uw document toevoegen om de toegang te beperken:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Documentinhoud versleutelen
 
@@ -100,14 +92,3 @@ Digitale handtekeningen garanderen de authenticiteit en integriteit van document
 ### Hoe kan ik gevoelige informatie permanent uit een document verwijderen?
 
 Gebruik de redactiefunctie om gevoelige informatie permanent uit een document te verwijderen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

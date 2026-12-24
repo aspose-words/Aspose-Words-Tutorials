@@ -7,18 +7,9 @@ weight: 10
 url: /java/document-security/securing-documents-passwords/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Securing Documents with Passwords
 
-
 Unlock the power of Aspose.Words for Java to secure your documents with passwords. In this comprehensive guide, we will walk you through every step, providing you with source code and expert insights. Safeguard your sensitive data effortlessly with Aspose.Words for Java.
-
 
 ## Introduction
 
@@ -95,14 +86,3 @@ Yes, you can automate the password application process using scripting or your p
 Securing your documents with passwords is a fundamental step in data protection. Aspose.Words for Java simplifies this process, making it accessible to developers. By following this step-by-step guide and using the provided source code, you can confidently secure your valuable documents.
 
 Keep your data safe with Aspose.Words for Java, and empower your document security today.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

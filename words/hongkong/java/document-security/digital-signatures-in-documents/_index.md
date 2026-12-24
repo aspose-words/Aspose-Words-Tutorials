@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件中的數位簽名
 
 ## 介紹
@@ -157,14 +151,3 @@ DigitalSignatureUtil.sign(getArtifactsDir() + "SignDocuments.SignatureLineProvid
 
 ### 在哪裡可以了解有關 Aspose.Words 的更多資訊？
 您可以探索 [Aspose.Words 文檔](https://reference.aspose.com/words/java/) 了解更多詳細資訊和進階功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

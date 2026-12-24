@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok optimalizálása az Aspose.Words for Java használatával: Munkafüzetek hatékony tömörítése és felosztása
 
 ## Bevezetés
@@ -185,13 +178,3 @@ Az útmutató követésével megtanultad, hogyan tömörítheted és oszthatod f
 - **Támogatási fórum:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/words/10)
 
 Ezen források felhasználásával tovább bővítheted az Aspose.Words for Java megértését és használatát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

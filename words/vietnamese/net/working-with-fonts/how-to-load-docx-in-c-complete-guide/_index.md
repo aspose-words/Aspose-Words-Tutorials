@@ -22,10 +22,6 @@ title: Cách tải DOCX trong C# – Hướng dẫn đầy đủ
 url: /vi/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải DOCX trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tải docx** trong một ứng dụng .NET mà không phải rối rắm vì thiếu phông chữ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một tài liệu Word đi kèm một vài phông chữ tùy chỉnh không được cài đặt trên máy chủ, và toàn bộ tài liệu bị hỏng hoặc trông rất xấu.  
@@ -237,8 +233,3 @@ Hãy thoải mái thử nghiệm, chia sẻ kết quả của bạn, hoặc đ�
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

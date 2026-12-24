@@ -24,10 +24,6 @@ title: Δημιουργία σχήματος ορθογωνίου και πώς 
 url: /el/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου και πώς να προσθέσετε σκιά σε C#
 
 Κάποτε χρειάστηκε να **δημιουργήσετε σχήμα ορθογωνίου** σε ένα έγγραφο Word αλλά δεν ήξερες πώς να του δώσεις μια διακριτική σκιά‑πτώσης; Δεν είσαι μόνος/η. Σε πολλές περιπτώσεις αναφορών ή branding, ένα απλό ορθογώνιο με μια απαλή, ημιδιαφανή σκιά μπορεί να κάνει τη διάταξη πιο επαγγελματική χωρίς πολύ κόπο.
@@ -162,8 +158,3 @@ rect.Left = 72; // 1 inch from the left margin
 Αλλάξτε ελεύθερα το radius της θόλωσης, το χρώμα ή τη διαφάνεια μέχρι η σκιά να φαίνεται ακριβώς όπως θέλετε για τη γλώσσα σχεδίασής σας. Το API είναι επιεικές, και οι αλλαγές είναι άμεσα ορατές όταν ξανατρέξετε την εφαρμογή κονσόλας.
 
 Καλή προγραμματιστική δουλειά, και τα έγγραφά σας να έχουν πάντα αυτή τη μικρή δόση βάθους!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

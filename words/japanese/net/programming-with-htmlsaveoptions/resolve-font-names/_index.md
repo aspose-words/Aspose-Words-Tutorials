@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント名を解決する
 
 ## 導入
@@ -108,14 +102,3 @@ Aspose.Words for .NETは以下からダウンロードできます。 [ここ](h
 
 ### Aspose.Words for .NET のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

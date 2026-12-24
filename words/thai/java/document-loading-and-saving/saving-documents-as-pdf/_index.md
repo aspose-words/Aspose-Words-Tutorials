@@ -10,12 +10,6 @@ url: /th/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีบันทึกเอกสารเป็น pdf** ด้วยไลบรารี Aspose.Words for Java ที่ทรงพลัง ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงาน ระบบใบแจ้งหนี้อัตโนมัติ หรือเพียงต้องการเก็บไฟล์ Word เป็น PDF คู่มือนี้จะพาคุณผ่านทุกขั้นตอน ตั้งแต่การแปลงพื้นฐานจนถึงการปรับแต่งผลลัพธ์ PDF อย่างละเอียดด้วยตัวเลือกขั้นสูง
@@ -200,11 +194,3 @@ doc.save("output.pdf", saveOptions);
 **อัปเดตล่าสุด:** 2025-12-24  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

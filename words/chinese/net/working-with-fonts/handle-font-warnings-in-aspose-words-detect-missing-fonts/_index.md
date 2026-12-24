@@ -17,10 +17,6 @@ title: 处理 Aspose.Words 中的字体警告 – 检测缺失字体
 url: /zh/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 处理 Aspose.Words 中的字体警告 – 检测缺失字体
 
 是否曾在加载 Word 文档时需要**处理字体警告**，并且疑惑为什么某些文字显示异常？你并不孤单。缺失的字体会触发替换警告，悄悄破坏视觉布局，如果你不**检测缺失字体**，就永远不知道出了什么问题。
@@ -209,8 +205,3 @@ class Program
 ---
 
 *祝编码愉快！如果在**检测缺失字体**的过程中遇到任何奇怪的问题，欢迎在下方留言，我会乐意帮助你排查。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

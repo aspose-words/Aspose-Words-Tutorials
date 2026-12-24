@@ -53,10 +53,6 @@ title: Register warning callback in Java – Track missing fonts
 url: /java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Register warning callback in Java – Track missing fonts
 
 Ever wondered how to **track missing fonts** when loading a Word document with Aspose.Words for Java? Maybe you’ve seen those silent font substitutions and thought, “What happened to my layout?” The good news is you don’t have to guess. By **registering a warning callback**, you can capture every font substitution event the moment the document is read, and you can also **customize document loading** to fit your pipeline.
@@ -247,14 +243,8 @@ Happy coding, and may your documents always render exactly as you intended!
 
 ![Register warning callback diagram](register-warning-callback.png "Register warning callback flow")
 
-
 ## What Should You Learn Next?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

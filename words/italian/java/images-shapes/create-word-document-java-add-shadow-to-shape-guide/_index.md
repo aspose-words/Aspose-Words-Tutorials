@@ -32,10 +32,6 @@ title: Creare documento Word in Java – Guida per aggiungere l'ombra a una form
 url: /it/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word Java – Guida per aggiungere ombra a una forma
 
 Hai mai avuto bisogno di codice **create word document java** che produca un file DOCX rifinito senza aprire Microsoft Word? Non sei solo. In molte applicazioni aziendali dobbiamo generare report, fatture o certificati al volo, e farlo direttamente da Java fa risparmiare tempo e licenze.  
@@ -196,8 +192,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Guida completa all'elaborazione di documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Traccia le modifiche nei documenti Word usando Aspose.Words Java: Guida completa alle revisioni dei documenti](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

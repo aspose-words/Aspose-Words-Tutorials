@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Word文件中插入簡單長條圖
 
 ## 介紹
@@ -103,14 +97,3 @@ doc.Save(dataDir + "InsertSimpleColumnChart.docx");
 
 ### 在哪裡可以找到更多有關 Aspose.Words for .NET 的資源和支援？
 訪問 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/) 以獲得詳細的 API 參考和範例。如需支持，您還可以訪問 [Aspose.Words 論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

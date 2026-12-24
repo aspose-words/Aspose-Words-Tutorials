@@ -53,10 +53,6 @@ title: ฝังรูปภาพเป็น Base64 เมื่อแปล�
 url: /th/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังรูปภาพเป็น Base64 เมื่อแปลง DOCX เป็น Markdown
 
 เคยสงสัยไหมว่าจะแนบรูปภาพเป็น **base64** อย่างไรในขณะที่คุณ **convert docx to markdown**? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธีการทำให้รูปภาพอยู่ในบรรทัดเดียวโดยไม่ต้องจัดการไฟล์แยกต่างหาก ข่าวดีคือ Aspose.Words for Java ทำให้เรื่องนี้ง่ายมาก: คุณสามารถแปลงเอกสาร Word เป็น Markdown และแทรกรูปภาพทุกภาพเป็นสตริง Base64 โดยอัตโนมัติ
@@ -203,8 +199,3 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 - [วิธีฝังรูปภาพใน Markdown เมื่อแปลง DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [บันทึกรูปภาพจาก Word – คู่มือ Aspose.Words for Java](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

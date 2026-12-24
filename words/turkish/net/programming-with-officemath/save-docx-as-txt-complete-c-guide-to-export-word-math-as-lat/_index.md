@@ -25,10 +25,6 @@ title: docx'i txt olarak kaydet – Word Matematiklerini LaTeX'e Aktarmak İçin
 url: /tr/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Complete C# Guide to Export Word Math as LaTeX
 
 Hiç **save docx as txt** yapıp aynı zamanda o sinir bozucu denklemleri korumak istediniz mi? Tek başınıza değilsiniz. Birçok projede—ister aranabilir bir arşiv oluşturuyor olun, ister bir makine‑öğrenimi hattına veri sağlıyor olun, ya da sadece hızlı bir düz metin dökümü ihtiyacınız olsun—matematik sembollerinin kaybolması gerçek bir sıkıntı.
@@ -184,8 +180,3 @@ Unutmayın:
 Deneyin: dosya uzantısını `.md` yapıp `TxtSaveOptions`’ı biraz değiştirerek Markdown’a dışa aktarın, ya da bu yaklaşımı PDF üretimiyle birleştirerek çift‑çıkışlı bir iş akışı oluşturun. Olanaklar sınırsızdır ve Aspose.Words ağır işi üstlenir, siz ise uygulama mantığınıza odaklanabilirsiniz.
 
 Tablolar, görseller veya özel denklem numaralandırma ile ilgili sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

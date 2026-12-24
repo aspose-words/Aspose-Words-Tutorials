@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen instellen Mappen Meerdere mappen
 
 ## Invoering
@@ -109,14 +103,3 @@ Er is geen strikte limiet aan het aantal lettertypemappen. Houd echter rekening 
 
 ### Hoe kan ik controleren welke lettertypen in mijn document worden gebruikt?
 Je kunt de `FontSettings.GetFontsSources` Methode om de lettertypebronnen op te halen en te controleren die momenteel voor uw document zijn ingesteld.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

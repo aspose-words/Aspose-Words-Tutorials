@@ -58,10 +58,6 @@ title: إنشاء ملخص المستند في C# – دليل OpenAI الكام
 url: /ar/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملخص مستند في C# – دليل OpenAI الكامل
 
 هل تساءلت يومًا كيف **إنشاء ملخص مستند** من ملف Word ضخم دون الحاجة إلى هاكاثون طوال الليل؟ لست وحدك. سواء كنت تحتاج إلى ملخص سريع لعميل أو ملخص آلي لسلسلة تقارير، فإن تحويل ملف `.docx` إلى مقتطف نصي مختصر هو مشكلة شائعة.
@@ -304,8 +300,3 @@ class Program
 - [حفظ المستند كـ TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [حفظ المستند كـ Txt – تصدير معادلات Word إلى LaTeX في C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

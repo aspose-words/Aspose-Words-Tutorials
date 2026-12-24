@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbreking onder de knie krijgen met Aspose.Words voor Java
 
 ## Invoering
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Om de prestaties te optimaliseren bij het gebruik van de afbrekingsfuncties van Aspose.Words:
 - **Cachewoordenboekbestanden**: Bewaar woordenboekbestanden in het geheugen als ze vaak worden gebruikt.
 - **Stroombeheer**: Beheer stromen efficiënt om onnodig resourcegebruik te voorkomen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

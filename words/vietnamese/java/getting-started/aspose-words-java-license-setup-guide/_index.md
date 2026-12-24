@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập giấy phép Java của Aspose.Words: Phương pháp tệp và luồng
 
 ## Giới thiệu
@@ -167,13 +160,3 @@ Sẵn sàng cho nhiều hơn nữa? Khám phá thêm các ứng dụng bằng c�
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/words/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Words Java ngay hôm nay và mở khóa các khả năng xử lý tài liệu mạnh mẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

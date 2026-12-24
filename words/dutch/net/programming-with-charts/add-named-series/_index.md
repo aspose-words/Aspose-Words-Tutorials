@@ -66,23 +66,11 @@ og_description: Label snel een grafiekreeks in Word met Aspose.Words en zie deze
 og_image_alt: Schermafbeelding van een Word‑document met een histogram‑grafiek die een gelabelde gegevensreeks bevat, gemaakt met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een benoemde gegevensreeks toe aan een histogram‑grafiek in Word met Aspose.Words
 Deze tutorial toont hoe je een Word‑document maakt met Aspose.Words for .NET, een histogram‑grafiek invoegt en een gelabelde gegevensreeks toevoegt met de ChartSeriesCollection.Add‑overload die een naam en waarden accepteert. Door de reeks een naam te geven, kun je elke dataset in de grafiek duidelijk identificeren, waardoor de visuele weergave makkelijker te lezen en te interpreteren is.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: De overload verwacht een `double[]`; als je `int[]` of andere numerieke array
 
 **Q: Zal de door mij opgegeven reekstenaam automatisch in de grafiek verschijnen?**  
 A: De tekenreeks die als eerste argument wordt doorgegeven (bijv. "Demo Series") wordt gebruikt als de titel van de reeks en wordt standaard in de legenda van de grafiek weergegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

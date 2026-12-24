@@ -77,10 +77,6 @@ title: 'Jak exportovat LaTeX z Word: převést DOCX na Markdown a uložit jako P
 url: /cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z Wordu: převést DOCX na markdown a uložit jako PDF
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z Word souboru, aniž byste ztratili ty složité rovnice? Nejste sami. V mnoha projektech—akademických pracích, technických blozích nebo interních dokumentech—lidé potřebují vytáhnout LaTeX z `.docx`, převést vše na markdown a zároveň mít upravenou PDF verzi pro distribuci.  
@@ -315,8 +311,3 @@ A: Nativně ne; PDF neznají LaTeX. Museli byste rovnice nejprve vykreslit jako 
 - [Jak exportovat LaTeX z Docx – kompletní Java průvodce](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Převod Docx na Markdown – kompletní průvodce s exportem matematiky](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Uložení Docx jako Txt s exportem LaTeX matematiky – kompletní Java průvodce](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

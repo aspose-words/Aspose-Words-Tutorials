@@ -20,10 +20,6 @@ title: C#でDOCXを読み込む方法 – 完全ガイド
 url: /ja/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で DOCX をロードする方法 – 完全ガイド
 
 .NET アプリケーションで **DOCX をロードする方法** を、フォントが足りないことで頭を抱えることなく実装したいと思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、Word 文書にサーバーにインストールされていないカスタムフォントが数種類含まれていることが多く、結果として文書が崩れたり見た目が酷くなったりします。
@@ -235,8 +231,3 @@ Aspose.Words は最初に該当文字を含むフォントにフォールバッ�
 ---
 
 ![カスタムフォント設定で DOCX をロードする方法を示す図](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

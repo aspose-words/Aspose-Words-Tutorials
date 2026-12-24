@@ -62,10 +62,6 @@ title: Yer tutucular ve listelerle Word belgesi nasıl oluşturulur
 url: /tr/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yer tutucular ve listelerle Word belgesi nasıl oluşturulur
 
 Programlı olarak **Word belgesi oluşturmanız** gerekiyorsa, bu kılavuz size tam olarak nasıl yapılacağını gösterir. **Yer tutucu metni ayarlama**, **liste öğeleri ekleme** ve Aspose.Words for .NET ile **SDT** (Structured Document Tag) kontrollerinin nasıl kullanılacağını adım adım anlatacağız.
@@ -228,8 +224,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Aspose.Words for .NET ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET ile Word Belgesinde Stilize Tablo Oluşturma](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

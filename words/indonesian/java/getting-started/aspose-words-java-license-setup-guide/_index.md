@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pengaturan Lisensi Java Aspose.Words: Metode File dan Stream
 
 ## Perkenalan
@@ -167,13 +160,3 @@ Siap untuk lebih banyak lagi? Jelajahi aplikasi lebih lanjut dengan mengintegras
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/words/10)
 
 Mulailah perjalanan Anda dengan Aspose.Wors Java hari ini dan buka kemampuan pemrosesan dokumen yang hebat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

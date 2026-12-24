@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felder im Absatz konvertieren
 
 ## Einführung
@@ -99,14 +93,3 @@ Die Methode nimmt einfach keine Änderungen vor, da keine Felder vorhanden sind,
 
 ### Kann ich die Änderungen rückgängig machen, nachdem ich die Verknüpfung der Felder aufgehoben habe?
 Nein, sobald die Verknüpfung von Feldern aufgehoben und in einfachen Text umgewandelt wurde, können Sie sie nicht wieder in Felder umwandeln.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

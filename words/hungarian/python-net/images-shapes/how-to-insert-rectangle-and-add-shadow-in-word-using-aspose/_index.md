@@ -56,10 +56,6 @@ title: Hogyan szúrjunk be téglalapot és adjunk árnyékot a Wordben az Aspose
 url: /hu/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be téglalapot és adjunk árnyékot a Wordben az Aspose használatával
 
 Gondolkodtál már azon, **hogyan szúrj be egy téglalapot** egy Word fájlba anélkül, hogy megnyitnád a felhasználói felületet? Nem vagy egyedül. Sok fejlesztőnek kell gyorsan jelentéseket, számlákat vagy tanúsítványokat generálnia, és egy egyszerű téglalap megrajzolása szép árnyékkal a kimenetet kifinomulttá teheti. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan hozhatsz létre egy Word dokumentumot, helyezhetsz el egy téglalap alakzatot, és alkalmazhatsz egy valósághű árnyékot az Aspose.Words for Python segítségével.
@@ -227,12 +223,6 @@ A szkript futtatása pontosan ugyanazt a dokumentumot hozza létre, amiről kor�
 
 **K: Működik ez Linuxon?**
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

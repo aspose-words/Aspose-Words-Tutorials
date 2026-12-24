@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control de contenido claro
 
 ## Introducción
@@ -117,15 +111,3 @@ Las etiquetas de documento estructurado (SDT) son controles de contenido en docu
 ### ¿Dónde puedo encontrar la documentación de Aspose.Words?
 
 La documentación está disponible [aquí](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить разрывы страниц в документе Word
 
 ## Введение
@@ -125,14 +119,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Какие форматы файлов поддерживает Aspose.Words?
 Aspose.Words поддерживает множество форматов файлов, включая DOCX, DOC, PDF, HTML и другие. Полный список можно найти в [Документация Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Δημιουργία κενής εγγράφου Word και Προσθή
 url: /el/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Εγγράφου Word και Προσθήκη Σκιάς σε Σχήμα – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε κενό έγγραφο Word** από το μηδέν και στη συνέχεια να κάνετε ένα σχήμα να ξεχωρίζει με μια διακριτική σκιά; Δεν είστε μόνοι. Είτε δημιουργείτε μια μηχανή προτύπων είτε απλώς κάνετε πρωτότυπο μια αναφορά, η κατάκτηση του πώς να προσθέσετε σκιά σε ένα σχήμα μπορεί να δώσει στα αρχεία Word σας το επαγγελματικό φινίρισμα.
@@ -265,8 +261,3 @@ print(f"Document saved to {output_path}")
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

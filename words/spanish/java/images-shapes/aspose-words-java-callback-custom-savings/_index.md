@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar el guardado de imágenes y páginas personalizadas con devoluciones de llamada Aspose.Words en Java
 
 ## Introducción
@@ -316,13 +309,3 @@ En este tutorial, aprendiste a implementar el guardado personalizado de páginas
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/words/10)
 
 Siguiendo esta guía, podrá implementar eficazmente funciones personalizadas para guardar documentos en sus aplicaciones Java mediante devoluciones de llamada de Aspose.Words. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

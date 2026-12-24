@@ -25,10 +25,6 @@ title: Hogyan állítsuk helyre a DOCX-et, exportáljunk Markdownba és PDF/UA-b
 url: /hu/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a DOCX-et, exportáljuk Markdown-be és PDF/UA‑ba – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan lehet helyreállítani a docx** fájlokat, amelyek esetleg sérültek? Lehet, hogy megpróbáltad megnyitni a Word dokumentumot, és a rettenetes „a fájl sérült” üzenetet kaptad. Tapasztalatom szerint egy törött DOCX fájl okozta fájdalom elkerülhető néhány Java kódsorral – különösen, ha olyan könyvtárat használsz, amely támogatja a helyreállítási módot.  
@@ -210,8 +206,3 @@ Futtasd ezt az osztályt az IDE‑dből vagy a parancssorból – győződj meg 
 | **Exportálhatok más markdown változatokba is?** | Igen – a `MarkdownSaveOptions` támogatja a GitHub‑flavored markdownot is a `setSaveFormat(SaveFormat.MARKDOWN)` beállítással. A LaTeX exportálás változatlan marad. |
 | **Kell-e alt‑szöveget beállítanom a képekhez a PDF/UA‑hoz?** | Határozottan igen. Betöltés után iterálj a `Shape` csomópontokon, amelyek típusa `IMAGE`, és hívd meg a `setAlternativeText("Leírás")` metódust. Ez biztosítja, hogy a PDF átmegy az *alternative text* ellenőrzésen. |
 | **Hogyan kezeljem a nagy dokumentumokat anélkül, hogy a memória kifogy?** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

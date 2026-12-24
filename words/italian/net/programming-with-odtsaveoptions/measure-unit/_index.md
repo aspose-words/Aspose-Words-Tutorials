@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unità di misura
 
 ## Introduzione
@@ -101,15 +95,3 @@ Sì, puoi scaricare una versione di prova gratuita di Aspose.Words per .NET da [
 
 ### Come posso ottenere supporto per Aspose.Words per .NET?
 Per supporto, puoi visitare il forum Aspose.Words all'indirizzo [questo collegamento](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

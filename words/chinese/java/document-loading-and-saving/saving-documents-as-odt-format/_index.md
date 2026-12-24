@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/saving-documents-as-odt-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as odt java – 使用 Aspose.Words 将文档保存为 ODT
 
 ## Aspose.Words for Java 中将文档保存为 ODT 格式的介绍
@@ -122,11 +116,3 @@ A: Aspose.Words for Java 会定期更新，以支持最新的 JDK 版本。请�
 **最后更新：** 2025-12-22  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

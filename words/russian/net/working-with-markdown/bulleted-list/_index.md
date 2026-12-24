@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Маркированный список
 
 ## Введение
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // Вернуться на уровень ос
 
 ### Как создать маркированный список из нескольких столбцов?
    Вы можете использовать форматирование таблиц для создания многостолбцовых списков, где каждая ячейка содержит отдельный маркированный список.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

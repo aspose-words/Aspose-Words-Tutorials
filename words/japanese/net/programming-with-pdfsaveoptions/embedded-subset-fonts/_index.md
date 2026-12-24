@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書にサブセットフォントを埋め込む
 
 ## 導入
@@ -91,15 +85,3 @@ Aspose.Words for .NET は、ドキュメントで使用されるすべての Tru
 
 ### PDF に埋め込まれているフォントを確認するにはどうすればよいですか?
 Adobe Acrobat Reader で PDF を開き、「フォント」タブのプロパティをチェックして埋め込まれたフォントを確認できます。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

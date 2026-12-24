@@ -59,23 +59,11 @@ og_description: Quickly label a chart series in Word with Aspose.Words and see i
 og_image_alt: Screenshot showing a Word document with a histogram chart that includes a labeled data series created using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a Named Data Series to a Histogram Chart in Word Using Aspose.Words
 This tutorial demonstrates how to create a Word document with Aspose.Words for .NET, insert a histogram chart, and add a labeled data series using the ChartSeriesCollection.Add overload that accepts a name and values. By naming the series you can clearly identify each data set within the chart, making the visual output easier to read and interpret.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -115,12 +103,3 @@ A: The overload expects a `double[]`; if you have `int[]` or other numeric array
 
 **Q: Will the series name I supply appear in the chart automatically?**  
 A: The string passed as the first argument (e.g., "Demo Series") is used as the series title and is displayed in the chart legend by default.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

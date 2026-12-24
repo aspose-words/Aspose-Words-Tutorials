@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltssteuerelemente ändern
 
 ## Einführung
@@ -148,7 +142,6 @@ Verwenden Sie die `GetChildNodes` Methode mit entsprechenden Parametern für den
 
 Stellen Sie sicher, dass das SDT nicht ausgeblendet oder geschützt ist. Überprüfen Sie die Dokumenteinstellungen und stellen Sie sicher, dass Ihr Code den SDT-Typ korrekt anspricht.
 
-
 ### Beispielquellcode zum Ändern von Inhaltssteuerelementen mit Aspose.Words für .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Das war's! Sie haben mit Aspose.Words für .NET erfolgreich verschiedene Arten von Inhaltssteuerelementen in Ihrem Word-Dokument geändert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

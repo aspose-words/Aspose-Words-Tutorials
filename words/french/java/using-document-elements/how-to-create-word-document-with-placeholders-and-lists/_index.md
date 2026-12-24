@@ -62,10 +62,6 @@ title: Comment créer un document Word avec des espaces réservés et des listes
 url: /fr/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word avec des espaces réservés et des listes
 
 Si vous devez **créer un document Word** de manière programmatique, ce guide vous montre exactement comment procéder. Nous parcourrons **la définition du texte d'espace réservé**, **l'ajout d'éléments de liste**, et **comment utiliser les contrôles SDT** (Structured Document Tag) avec Aspose.Words for .NET.
@@ -228,8 +224,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un document Word avec Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Créer un tableau stylisé dans un document Word en utilisant Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

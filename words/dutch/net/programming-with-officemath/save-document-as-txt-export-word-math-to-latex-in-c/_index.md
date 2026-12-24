@@ -21,10 +21,6 @@ title: Document opslaan als TXT – Exporteer Word‑wiskunde naar LaTeX in C#
 url: /nl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – Word-wiskunde exporteren naar LaTeX in C#
 
 Heb je ooit moeten **document opslaan als txt** terwijl je je mooie vergelijkingen intact wilt houden? Je bent niet de enige. De ingebouwde “Save as plain text” van Word verwijdert Office Math, waardoor je onleesbare rommel overhoudt. Wat als je die vergelijkingen kunt behouden, maar in nette LaTeX?
@@ -221,8 +217,3 @@ A: Standaard schrijft `TxtSaveOptions` UTF‑8, wat veilig is voor de meeste tal
 Je weet nu hoe je **save document as txt** kunt uitvoeren terwijl je elke vergelijking behoudt als nette LaTeX‑opmaak. Deze aanpak stelt je in staat **convert Word to LaTeX** uit te voeren zonder tools van derden, en schaalt van één bestand tot volledige mappen. Vervolgens kun je **convert word equations to LaTeX** verkennen voor batch‑verwerking, of duiken in **export word math latex** voor HTML‑ of Markdown‑pijplijnen.
 
 Voel je vrij om te experimenteren—verwissel `OfficeMathExportMode` voor MathML, pas de regel‑afbrekingsafhandeling aan, of integreer dit fragment in een grotere document‑generatie‑workflow. Veel plezier met coderen, en moge je vergelijkingen altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

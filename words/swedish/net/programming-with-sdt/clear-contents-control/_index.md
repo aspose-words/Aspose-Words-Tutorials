@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa innehållskontroll
 
 ## Introduktion
@@ -117,15 +111,3 @@ Strukturerade dokumenttaggar (SDT) är innehållskontroller i Word-dokument som 
 ### Var kan jag hitta dokumentationen för Aspose.Words?
 
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

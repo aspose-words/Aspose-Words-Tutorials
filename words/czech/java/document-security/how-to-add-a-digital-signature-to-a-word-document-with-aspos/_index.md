@@ -51,10 +51,6 @@ title: Jak přidat digitální podpis do dokumentu Word pomocí Aspose.Words
 url: /cs/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte digitální podpis do dokumentu Word pomocí Aspose.Words
 
 Pokud potřebujete **digital signature word** v souboru Word, tento průvodce vám ukáže, jak vložit podpis založený na certifikátu pomocí RSA‑SHA256. Na konci tutoriálu budete mít podepsaný *.docx*, který lze ověřit v Microsoft Word nebo v jakémkoli kompatibilním prohlížeči. Řešení funguje s Aspose.Words for Java, takže jej můžete integrovat do serverových nebo desktopových aplikací bez dalších nativních závislostí.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Ověření digitálního podpisu pomocí Aspose.Words pro Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Správa digitálního podpisu Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Správa digitálního podpisu Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

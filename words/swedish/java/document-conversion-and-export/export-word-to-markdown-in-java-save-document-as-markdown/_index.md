@@ -42,10 +42,6 @@ title: Exportera Word till Markdown i Java – Spara dokument som Markdown
 url: /sv/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word to Markdown in Java – Save Document as Markdown
 
 Har du någonsin behövt **exportera Word till markdown** men varit osäker på hur du ska hålla bilderna organiserade? Du är inte ensam. I många projekt—statiska webbplatsgeneratorer, dokumentationspipelines eller snabba prototyper—är det en riktig tidsbesparing att få en ren *.md*-fil från en *.docx*.  
@@ -263,17 +259,10 @@ We’ve just **exported Word to markdown** using Java, showing exactly how to **
 
 From here you could explore further—add front‑matter for static site generators, tweak table rendering, or integrate the conversion into a CI pipeline that automatically generates documentation from *.docx* sources. The possibilities are
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

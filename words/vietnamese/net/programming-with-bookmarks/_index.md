@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với dấu trang
-
 
 Hướng dẫn Aspose.Words for .NET hướng dẫn bạn qua nhiều tính năng và kỹ thuật lập trình khác nhau để Xử lý văn bản bằng dấu trang trong tài liệu Word của bạn. Trong các hướng dẫn này, bạn sẽ học cách tạo, đổi tên, xóa và điều hướng giữa các dấu trang. Bạn cũng sẽ học cách trích xuất và thay thế nội dung dấu trang, cũng như cách thêm dấu trang động và sử dụng chúng để tạo báo cáo tùy chỉnh.
 
@@ -34,14 +27,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ có thể thao tác 
 | [Hiển thị Ẩn Nội dung được Đánh dấu trong Tài liệu Word](./show-hide-bookmarked-content/) | Tìm hiểu cách hiển thị và ẩn nội dung được đánh dấu trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. |
 | [Gỡ rối trong tài liệu Word](./untangle/) | Làm chủ việc gỡ rối dấu trang trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước chi tiết của chúng tôi. Hoàn hảo cho các nhà phát triển .NET. |
 | [Xóa Hàng Theo Dấu Trang Trong Tài Liệu Word](./delete-row-by-bookmark/) | Tìm hiểu cách xóa một hàng theo dấu trang trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để quản lý tài liệu hiệu quả. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

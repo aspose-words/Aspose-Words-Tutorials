@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε κενό έγγραφο Word με 
 url: /el/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό έγγραφο Word με ομαδοποιημένα σχήματα
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο Word** που περιέχει προσαρμοσμένα γραφικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **εισάγετε σχήμα ορθογωνίου**, **ομαδοποιείτε πολλαπλά σχήματα**, και **προσθέτετε σχήματα στην ομάδα** χρησιμοποιώντας το Aspose.Words for .NET.
@@ -216,8 +212,3 @@ namespace GroupShapeDemo
 
 - [Εισαγωγή σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

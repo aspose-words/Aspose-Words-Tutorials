@@ -23,10 +23,6 @@ title: Сохранить Word в PDF с помощью Aspose.Words — Пол�
 url: /ru/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as pdf – Полный Java‑урок с Aspose.Words
 
 Когда‑то вам нужно было **save word as pdf**, но результат искажал каждое плавающее изображение или текстовое поле? Вы не одиноки. Во многих проектах, особенно при автоматическом формировании отчётов, расположение фигур является решающим фактором.  
@@ -198,8 +194,3 @@ A: Aspose.Words не предоставляет UI‑просмотр, но мо
 Попробуйте, поиграйте с настройкой `ExportFloatingShapesAsInlineTag` и посмотрите, как меняется результат. Если столкнётесь с краевыми случаями, форумы сообщества Aspose и справочник API — отличные места для вопросов.
 
 Счастливого кодинга и приятного превращения Word‑документов в безупречные PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

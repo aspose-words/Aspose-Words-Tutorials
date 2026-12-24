@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مستند في دمج البريد
 
 ## مقدمة
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### كيف أتعامل مع الأخطاء أثناء عملية إدراج المستند؟
 قم بتنفيذ معالجة الأخطاء في معالج معاودة الاتصال الخاص بك لإدارة أي استثناءات قد تحدث.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

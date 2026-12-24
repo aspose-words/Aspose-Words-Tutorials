@@ -23,10 +23,6 @@ title: Cara Memulihkan DOCX, Mengekspor ke Markdown & PDF/UA – Panduan Java Le
 url: /id/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan DOCX, Ekspor ke Markdown & PDF/UA – Panduan Java Lengkap
 
 Pernah bertanya-tanya **cara memulihkan docx** yang mungkin rusak? Mungkin Anda sudah mencoba membuka dokumen Word hanya untuk mendapatkan pesan “file is damaged” yang menakutkan. Berdasarkan pengalaman saya, rasa sakit karena DOCX yang rusak dapat dihindari dengan beberapa baris kode Java—terutama ketika Anda menggunakan pustaka yang mendukung mode pemulihan.  
@@ -208,8 +204,3 @@ Jalankan kelas ini dari IDE atau command line Anda—pastikan placeholder `YOUR_
 | **Bisakah saya mengekspor ke varian markdown lain?** | Ya—`MarkdownSaveOptions` juga mendukung GitHub‑flavored markdown melalui `setSaveFormat(SaveFormat.MARKDOWN)`. Ekspor LaTeX tetap sama. |
 | **Apakah saya perlu mengatur teks alternatif untuk gambar agar memenuhi PDF/UA?** | Tentu saja. Setelah memuat, iterasi node `Shape` berjenis `IMAGE` dan panggil `setAlternativeText("Deskripsi")`. Ini memastikan PDF melewati pemeriksaan *alternative text*. |
 | **Bagaimana saya menangani dokumen besar tanpa menghabiskan memori?** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

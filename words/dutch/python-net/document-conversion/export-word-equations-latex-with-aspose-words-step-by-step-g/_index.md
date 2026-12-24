@@ -61,10 +61,6 @@ title: Exporteren van Word‑vergelijkingen naar LaTeX met Aspose.Words – stap
 url: /nl/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteer Word‑vergelijkingen LaTeX met Aspose.Words – stapsgewijze handleiding
 
 Als je **export word equations latex** wilt exporteren, laat deze tutorial je precies zien hoe je dat doet. Je leert ook hoe je **convert word math latex** kunt converteren en de onderliggende LaTeX‑representatie van elke vergelijking in een Word‑bestand kunt extraheren.
@@ -214,8 +210,3 @@ Voel je vrij om met de instellingen te experimenteren en het script te integrere
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

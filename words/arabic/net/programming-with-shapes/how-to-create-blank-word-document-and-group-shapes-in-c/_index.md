@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word فارغ وتجميع الأشكا�
 url: /ar/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجيًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيف **تضيف شكل مستطيل**، **تدرج شكل صورة**، و**تجمع عدة أشكال** بحيث تتصرف ككائن واحد عندما **تضيف صورة إلى Word** لاحقًا.
@@ -227,8 +223,3 @@ class Program
 
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

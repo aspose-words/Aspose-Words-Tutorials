@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de formulário de caixa de combinação em documento do Word
 
 ## Introdução
@@ -127,14 +121,3 @@ Sim, o Aspose.Words suporta vários campos de formulário, como caixas de texto,
 
 ### Onde posso encontrar mais documentação?  
 Você pode encontrar documentação detalhada sobre o [Página de documentação do Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

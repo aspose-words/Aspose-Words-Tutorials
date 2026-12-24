@@ -70,10 +70,6 @@ title: How to convert word to pdf and create PDF UA in Java
 url: /java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert word to pdf and create PDF UA in Java
 
 Converting a Word document to a PDF while guaranteeing PDF/UA 1.0 accessibility is easier than you might think. In this guide you’ll **convert word to pdf**, **save docx as pdf**, and **generate accessible pdf** files using Aspose.Words for Java, all in just a few lines of code. By the end you’ll also know **how to set compliance** correctly, so the resulting PDF passes the strict PDF/UA validation checks required for government contracts or inclusive digital publishing.
@@ -181,11 +177,6 @@ You now have a complete, reusable snippet that lets you **convert word to pdf** 
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance
         PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
@@ -253,11 +244,3 @@ public class PdfUaGenerator {
 - [Create Pdf From Word Step By Step Guide For Java Developers](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

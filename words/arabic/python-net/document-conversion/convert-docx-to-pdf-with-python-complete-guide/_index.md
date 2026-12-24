@@ -61,10 +61,6 @@ title: تحويل ملف docx إلى pdf باستخدام بايثون
 url: /ar/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى pdf باستخدام Python – دليل كامل
 
 هل احتجت يومًا إلى **convert docx to pdf** بسرعة، لكنك لم تكن متأكدًا أي مكتبة ستقوم بالعمل الشاق؟ في بضع أسطر فقط يمكنك تحويل ملف Word إلى PDF مصقول، جاهز للتوزيع أو الأرشفة.  
@@ -276,8 +272,3 @@ for docx_path in SOURCE_DIR.glob("*.docx"):
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

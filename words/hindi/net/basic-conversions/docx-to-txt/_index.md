@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx को Txt में बदलें
 
 ## परिचय
@@ -105,16 +99,3 @@ TXT फ़ाइलें रिच टेक्स्ट फ़ॉर्मे�
 ### मैं .NET के लिए Aspose.Words हेतु अधिक ट्यूटोरियल और समर्थन कहां पा सकता हूं?
 
 आप यहाँ पर अधिक ट्यूटोरियल पा सकते हैं [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/words/net/), और सहायता के लिए, पर जाएँ [एस्पोज फोरम](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

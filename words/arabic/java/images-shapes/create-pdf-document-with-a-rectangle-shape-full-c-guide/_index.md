@@ -22,10 +22,6 @@ title: إنشاء مستند PDF مع شكل مستطيل – دليل C# الك
 url: /ar/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF مع شكل مستطيل – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء مستند PDF** يحتوي على شكل مخصص، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تبني مولد تقارير أو نشرة تسويقية، فإن القدرة على رسم مستطيل برمجيًا، وتعيين لون التعبئة، وضبط حجمه وحتى تعديل شفافيته يمكن أن تجعل ملفات PDF الخاصة بك تبدو أكثر احترافية.
@@ -225,8 +221,3 @@ class Program
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

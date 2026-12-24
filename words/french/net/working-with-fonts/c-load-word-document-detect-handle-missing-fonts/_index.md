@@ -23,10 +23,6 @@ title: c# charger un document Word – détecter et gérer les polices manquante
 url: /fr/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Détecter et gérer les polices manquantes
 
 Vous avez déjà eu besoin de **c# load word document** et vous êtes demandé si chaque police s’affichera correctement ? Vous n'êtes pas le seul. Les polices manquantes sont un coupable silencieux qui peut transformer un rapport parfaitement formaté en un méli‑mélange illisible.  
@@ -204,8 +200,3 @@ Les prochaines étapes que vous pourriez explorer :
 - **Intégration avec ASP.NET Core :** Exposez un point d’API qui accepte un fichier Word, exécute la routine de détection et renvoie un rapport JSON.
 
 Essayez ces idées, et vous deviendrez la référence en matière de rendu fiable de documents dans votre équipe. Bon codage, et que vos polices soient toujours trouvées !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

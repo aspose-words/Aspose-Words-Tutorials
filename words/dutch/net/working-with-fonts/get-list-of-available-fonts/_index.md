@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst met beschikbare lettertypen ophalen
 
 ## Invoering
@@ -120,14 +114,3 @@ Ja, u kunt lettertypegegevens ophalen uit elke lettertypebron door de index van 
 
 ### Ondersteunt Aspose.Words voor .NET lettertypevervanging?
 Ja, het ondersteunt lettertypevervanging. Zo weet u zeker dat tekst correct wordt weergegeven, ook als het oorspronkelijke lettertype niet beschikbaar is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

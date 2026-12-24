@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้ามรูปภาพ PDF
 
 ## การแนะนำ
@@ -108,15 +102,3 @@ Document doc = new Document(dataDir + "Pdf Document.pdf", loadOptions);
 ### จะเกิดอะไรขึ้นถ้า PDF ไม่มีรูปภาพ?
 
 เอกสารจะโหลดตามปกติโดยไม่มีผลกระทบต่อกระบวนการ `SkipPdfImages` ตัวเลือกนี้ไม่มีผลอะไรในกรณีนี้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

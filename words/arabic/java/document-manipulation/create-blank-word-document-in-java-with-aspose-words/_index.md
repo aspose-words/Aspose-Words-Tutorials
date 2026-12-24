@@ -36,10 +36,6 @@ title: إنشاء مستند Word فارغ في Java باستخدام Aspose.Wor
 url: /ar/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجياً، فإن Aspose.Words for Java يجعل العملية مباشرة. يوضح هذا الدليل كيفية إنشاء مستند Word فارغ، إضافة عنصر تحكم نص عادي، **تعيين نص العنصر النائب**، وأخيراً **حفظ المستند كملف docx** للمعالجة اللاحقة.
@@ -183,16 +179,9 @@ public class SDTDemo {
 
 ## الشيفرة الكاملة (قابلة للتنفيذ)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مستند Word في Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

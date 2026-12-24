@@ -54,10 +54,6 @@ title: Hogyan mentsünk DOCX fájlt Java-val – Tartalomvezérlő beszúrási �
 url: /hu/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a DOCX fájlt Java‑val – Tartalomvezérlő beszúrása útmutató
 
 A DOCX fájl mentése gyakori akadály a Java fejlesztők számára, akiknek futás közben kell Word dokumentumokat generálniuk. Ha azt is kíváncsi vagy, **hogyan adjon hozzá tartalomvezérlőt**, jó helyen jársz – ez az útmutató mindkét feladatot egyetlen, futtatható példán keresztül mutatja be.
@@ -243,8 +239,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

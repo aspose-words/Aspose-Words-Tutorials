@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置相对水平或垂直位置
 
 ## 介绍
@@ -109,14 +103,3 @@ Aspose.Words 主要为 .NET 设计，但也有适用于 Java、Python 和其他�
 
 ### 在哪里可以找到更详细的文档？  
 如需了解更多详细信息，请参阅 Aspose.Words 文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

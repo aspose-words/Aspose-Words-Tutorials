@@ -25,10 +25,6 @@ title: Как сохранить Markdown из Word – Полное руков
 url: /ru/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить Markdown из Word – Полное руководство по Python
 
 Когда‑нибудь задавались вопросом **как сохранить markdown** из документа Word, не теряя волосы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужно **конвертировать Word в markdown** для генераторов статических сайтов, конвейеров документации или просто чтобы всё было легче.  
@@ -277,8 +273,3 @@ $$E = mc^2$$
 
 | Проблема | Почему происходит | Решение |
 |---------|----------------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

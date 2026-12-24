@@ -25,12 +25,6 @@ title: Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével �
 url: /hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Word-ben az Aspose.Words segítségével – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **téglalap alakzat** létrehozására egy Word‑fájlban, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „hogyan adhatok árnyékot egy alakzathoz, miközben a dokumentum szerkeszthető marad?” Ebben a bemutatóban erre válaszolunk, és megmutatjuk, hogyan **adhatsz árnyékot**, **állítsd be az alakzat méretét**, valamint **mentsd el a Word‑dokumentumot** egyetlen folyamatban.
@@ -212,8 +206,3 @@ Most már tudod, hogyan **create rectangle shape** egy Word‑fájlban az Aspose
 Készen állsz a következő kihívásra? Próbáld ki a téglalap helyett a lekerekített sarkú alakzatot, kísérletezz különböző árnyékszínekkel, vagy ágyazd be az alakzatot egy táblázatcellába. Minden módosítás megerősíti az itt bemutatott alapvető koncepciókat.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj kommentet a saját variációiddal, vagy nézd meg a többi Word‑automatizálással kapcsolatos tutorialunkat, például képek beszúrása vagy táblázatok generálása az Aspose.Words‑szal. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

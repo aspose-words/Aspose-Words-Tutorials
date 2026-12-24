@@ -48,10 +48,6 @@ title: Java を使用して Word 文書にコマンドボタンを挿入する�
 url: /ja/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word 文書にコマンドボタンを挿入する方法
 
 Word ファイルに **コマンドボタン** を挿入する必要がある場合、このチュートリアルでは Aspose.Words for Java を使用した完全なソリューションを示します。フォームコントロールの追加方法、キャプションの設定方法、ボタン名の設定方法を IDE から離れることなく確認できます。
@@ -219,8 +215,3 @@ Java を使用して Word 文書に **コマンドボタンを挿入** する方
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Combo Box Form Field in Word Document](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Insert Check Box Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

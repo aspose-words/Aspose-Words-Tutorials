@@ -66,23 +66,11 @@ og_description: Guide étape par étape pour intégrer un champ de date dynamiqu
 og_image_alt: Capture d’écran montrant comment insérer un champ DATE dynamique dans l’en-tête d’un document Word à l’aide d’Aspose.Words pour .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une date d’en-tête dynamique dans un document Word à l’aide d’Aspose.Words pour .NET
 Ce tutoriel montre comment utiliser les classes Document et DocumentBuilder d’Aspose.Words pour .NET afin d’insérer un champ DATE dynamique dans l’en-tête principal d’un document Word. Le champ ajouté se met automatiquement à jour avec la date actuelle chaque fois que le document est ouvert, garantissant que votre en-tête reflète toujours la date la plus récente. Suivez le code pas à pas pour ajouter le champ et enregistrer le fichier mis à jour.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Remplacez `HeaderFooterType.HeaderPrimary` par `HeaderFooterType.HeaderFirst`
 
 **Q: Le champ DATE se met‑il à jour automatiquement lorsque le document est ouvert ultérieurement ?**  
 A: Le champ est inséré uniquement avec le commutateur `\\@`, qui indique à Word d’afficher la date actuelle chaque fois que le champ est actualisé (par ex., à l’ouverture du fichier ou lorsque vous appuyez sur Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

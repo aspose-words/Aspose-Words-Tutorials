@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Temalarını Özelleştirme
-
 
 ## giriiş
 
@@ -131,14 +124,3 @@ Aspose.Words for Java, özelleştirmeleriniz için bir başlangıç noktası ola
 Java için Aspose.Words kullanarak belge temalarını özelleştirmek, Java uygulamalarınızda görsel olarak çekici ve tutarlı belgeler oluşturmanızı sağlar. Bu kılavuzda, renkleri ve yazı tiplerini değiştirmek de dahil olmak üzere tema özelleştirmenin temellerini ele aldık. Sağlanan örnekleri ve en iyi uygulamaları izleyerek, belge temalarını özelleştirme sanatında ustalaşabilirsiniz.
 
 Artık bilgi ve kod emrinizde olduğuna göre, devam edin ve Java belge işleme yeteneklerinizi Aspose.Words ile geliştirin. Kullanıcılarınızı etkileyen ve öne çıkan çarpıcı belgeler oluşturun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

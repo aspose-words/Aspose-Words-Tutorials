@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Belge Tema Özelliklerini Alın
 
 ## giriiş
@@ -121,14 +115,3 @@ Yeni bir tema uygulamak için tema özelliklerini ayarlamanız gerekir. `Documen
 ### Aspose.Words for .NET için desteği nereden alabilirim?
 
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/words/8) Sorularınızı sorabileceğiniz ve sık karşılaşılan sorunlara çözüm bulabileceğiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

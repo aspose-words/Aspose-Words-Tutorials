@@ -24,10 +24,6 @@ title: Dokument als Markdown mit C# speichern – Vollständiger Leitfaden
 url: /de/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument als Markdown speichern – Vollständiges Programmier‑Tutorial
 
 Haben Sie jemals **ein Dokument als Markdown speichern** müssen, waren sich aber nicht sicher, wie Sie Bilder, CSS‑Dateien und andere externe Assets am richtigen Ort behalten? Sie sind nicht allein. In vielen Projekten exportieren Entwickler Word‑ oder HTML‑Inhalte nach Markdown und stolpern dann über defekte Links, weil die Ressourcen nie gespeichert wurden oder ihre URIs nicht umgeschrieben wurden.
@@ -242,8 +238,3 @@ Wenn Sie bereit für den nächsten Schritt sind, probieren Sie Folgendes aus:
 Viel Spaß beim Coden, und möge Ihr Markdown stets ordentlich bleiben!
 
 ![Diagramm, das den Ablauf vom Quelldokument zum Markdown mit Ressourcen‑Ordner – Dokument als Markdown speichern](https://example.com/placeholder-diagram.png "Ablaufdiagramm Dokument als Markdown speichern")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

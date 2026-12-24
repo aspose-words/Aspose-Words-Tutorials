@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervang tekst in voettekst
 
 ## Invoering
@@ -114,14 +108,3 @@ Ja, Aspose.Words ondersteunt het gebruik van reguliere expressies voor zoek- en 
 
 ### Hoe ga ik om met meerdere voetteksten in een document?
 Als uw document meerdere secties met verschillende voetteksten bevat, doorloopt u elke sectie en past u de tekstvervanging afzonderlijk toe op elke voettekst.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

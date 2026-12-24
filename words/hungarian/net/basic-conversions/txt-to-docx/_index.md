@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfájl konvertálása Word-dokumentummá
 
 ## Bevezetés
@@ -74,14 +68,3 @@ Igen, az Aspose.Words API-k segítségével több szövegfájlt is kötegelt fel
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words-höz?
 Látogassa meg a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) és [támogatási fórum](https://forum.aspose.com/c/words/8) további információkért és segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

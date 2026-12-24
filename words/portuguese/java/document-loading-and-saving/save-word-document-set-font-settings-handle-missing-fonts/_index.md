@@ -25,10 +25,6 @@ title: Salvar documento do Word – Definir configurações de fonte, lidar com 
 url: /pt/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Documento Word – Definir Configurações de Fonte, Tratar Fontes Ausentes
 
 Já precisou **salvar documento Word** mas o arquivo de origem usa fontes que seu servidor não possui? É um problema comum que pode transformar uma pipeline de automação tranquila em uma dor de cabeça.  
@@ -209,8 +205,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

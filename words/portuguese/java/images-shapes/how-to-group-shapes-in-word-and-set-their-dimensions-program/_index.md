@@ -53,10 +53,6 @@ title: Como agrupar formas no Word e definir suas dimensões programaticamente
 url: /pt/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como agrupar formas no Word e definir suas dimensões programaticamente
 
 Se você precisa **como agrupar formas no Word** e controlar seu tamanho exato, este guia mostra uma solução completa e executável. Usando Aspose.Words for Java você pode criar um retângulo, uma elipse, adicioná-los a um `GroupShape` e então **como definir dimensões da forma** como largura e altura em um único arquivo DOCX.
@@ -220,8 +216,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Como criar um documento Word em branco e agrupar formas em Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [Como agrupar formas no Word com Java – guia completo](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Как применить эффект тени к фигуре Word с �
 url: /ru/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить эффект тени к фигуре Word с помощью Aspose.Words
 
 Если вам нужно **применить эффект тени** к фигуре в документе Word, этот учебник покажет, как это сделать. С помощью Aspose.Words for Python вы можете **добавить тень к фигуре**, управлять **цветом тени**, и **сохранить отредактированный документ** без необходимости открывать Word вручную.
@@ -185,16 +181,9 @@ print("Shadow effect applied and document saved as output.docx")
 
 Happy coding!
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

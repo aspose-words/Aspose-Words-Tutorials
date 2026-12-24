@@ -30,10 +30,6 @@ title: PythonでdocxをPDFとして保存 – docxをPDFに変換し、図形を
 url: /ja/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を pdf に保存 – 完全な Python ガイド
 
 docx を pdf に保存する方法で、浮動する形状を失わない方法を考えたことはありますか？クイックコピー＆ペーストを試して、文字化けした PDF ができてしまったり、アクセシビリティチェッカーがエラーを出したりしたことがあるかもしれません。その壁にぶつかっているのはあなただけではありません。  
@@ -202,8 +198,3 @@ Python を使って **docx を pdf に保存する** 方法を解説し、**docx
 - [Aspose.Words for Java を使用してドキュメントを pdf に保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

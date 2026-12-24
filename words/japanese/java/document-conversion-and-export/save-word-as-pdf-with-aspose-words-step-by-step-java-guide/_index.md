@@ -22,10 +22,6 @@ title: Aspose.WordsでWordをPDFに保存する – ステップバイステッ�
 url: /ja/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Word の PDF への保存 – 完全な Java チュートリアル
 
 Word を **save word as pdf** したいと思ったことはありませんか、しかしどの API 呼び出しがレイアウトをそのまま保てるか分からなかった…？ あなたは一人ではありません。多くの開発者が、DOCX に浮動画像やテキストボックスが含まれているときに壁にぶつかります。デフォルトの変換ではそれらの形状が削除されたり、位置がずれたりします。  
@@ -200,8 +196,3 @@ public static void verifyPdf(String pdfPath) {
 ぜひ試してみてください：`BLOCK` を `INLINE` に置き換えたり、PDF/A 準拠を有効にしたり、フォルダ単位で Word ファイルをバッチ処理したり。同じパターンはスケーラブルです。
 
 他の Aspose.Words 機能（ハイパーリンクの保持やフォント埋め込みなど）について質問があればコメントを残してください。さらに深掘りしていきます。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

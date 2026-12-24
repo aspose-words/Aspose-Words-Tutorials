@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить позицию сноски и концевой сноски
 
 ## Введение
@@ -102,14 +96,3 @@ Aspose.Words для .NET разработан для приложений .NET, 
 ### Где я могу найти более подробную документацию по Aspose.Words для .NET?
 
 Подробная документация доступна [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

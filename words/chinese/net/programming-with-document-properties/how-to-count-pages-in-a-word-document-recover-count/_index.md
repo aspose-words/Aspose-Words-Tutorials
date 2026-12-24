@@ -19,10 +19,6 @@ title: 如何在 Word 文档中统计页数 – 恢复与计数
 url: /zh/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何统计 Word 文档页数 – 恢复与计数
 
 是否曾经想过 **如何统计页数** 在一个无法打开的 Word 文件中？也许文档已损坏，或者你仅仅需要在不启动 Microsoft Word 的情况下获取总页数。你并不孤单——开发者在构建报表引擎或迁移工具时经常遇到这个难题。  
@@ -236,8 +232,3 @@ class Program
   完全可以。使用 `new Document(Stream, LoadOptions)` 重载即可。
 
 ## 总结
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

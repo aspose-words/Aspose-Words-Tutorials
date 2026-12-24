@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Előre mutató hivatkozás megszakítása Word dokumentumban
-
 
 ## Bevezetés
 
@@ -137,14 +130,3 @@ A hivatkozások törése potenciálisan befolyásolhatja az elrendezést, külö
 ### Hol találok további forrásokat az Aspose.Words használatáról?
 
 További információkért és forrásokért látogasson el a következő oldalra: [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) és [támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

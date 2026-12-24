@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna stylu obsahu v dokumentu Word
 
 ## Zavedení
@@ -89,14 +83,3 @@ Ne, Aspose.Words pro .NET nevyžaduje instalaci aplikace Microsoft Word na vaše
 
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 Podrobnější dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

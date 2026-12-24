@@ -22,11 +22,6 @@ title: Aspose.Words के साथ Word में आयताकार आक
 url: /hi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word में आयताकार आकार बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create rectangle shape** Word फ़ाइल में बनाना पड़ा लेकिन शुरुआत कैसे करें, यह नहीं पता चला? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं, “मैं आकार में छाया कैसे जोड़ूँ और दस्तावेज़ को अभी भी संपादन योग्य रखूँ?” इस ट्यूटोरियल में हम इसका उत्तर देंगे और साथ ही **छाया कैसे जोड़ें**, **आकार का आकार सेट करें**, और **Word दस्तावेज़ सहेजें** सभी को एक सहज प्रवाह में दिखाएंगे।
@@ -208,8 +203,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? आयत को गोल‑कोने वाले आकार से बदलें, विभिन्न छाया रंगों के साथ प्रयोग करें, या आकार को टेबल सेल के अंदर एम्बेड करें। प्रत्येक बदलाव यहाँ कवर किए गए मूल सिद्धांतों को मजबूत करता है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे शेयर करें, अपने खुद के वैरिएशन के साथ कमेंट करें, या Word ऑटोमेशन पर हमारे अन्य ट्यूटोरियल देखें, जैसे इमेज इन्सर्ट करना या Aspose.Words के साथ टेबल जनरेट करना। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

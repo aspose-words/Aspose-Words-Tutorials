@@ -35,10 +35,6 @@ title: Word 문서에 ActiveX를 추가하고 파이 차트를 삽입하는 방�
 url: /ko/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 ActiveX를 추가하고 파이 차트를 삽입하는 방법
 
 Word 문서에 **ActiveX 추가 방법**과 차트를 삽입하는 방법이 필요하다면, 이 튜토리얼에서 완전하고 실행 가능한 솔루션을 보여줍니다. Aspose.Words를 사용하면 ActiveX CommandButton을 배치하고, 파이 차트를 만든 뒤, 강조를 위해 슬라이스를 분리하고, 마지막으로 **DOCX로 저장**을 몇 줄의 C# 코드만으로 수행할 수 있습니다.
@@ -211,8 +207,3 @@ Word에서 `Output.docx`를 열면 *Click Me* 라는 레이블이 붙은 버튼�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

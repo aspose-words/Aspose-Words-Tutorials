@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern visueller Inhalte mit Textfeldern in Word-Dokumenten
-
 
 Textfelder sind eine leistungsstarke Funktion in Word-Dokumenten, mit der Sie optisch ansprechende und übersichtliche Inhaltslayouts erstellen können. Mit Aspose.Words für Python können Sie Ihre Dokumenterstellung durch die nahtlose Integration von Textfeldern in Ihre Dokumente optimieren. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie visuelle Inhalte mithilfe der Aspose.Words Python-API mit Textfeldern verbessern können.
 
@@ -131,13 +124,3 @@ Auf jeden Fall! Sie können Hyperlinks in den Textfeldinhalt einfügen, um zusä
 Ja, Sie können ein Textfeld aus einem Dokument kopieren und in ein anderes einfügen, indem Sie `builder.insert_node` Verfahren.
 
 Mit Aspose.Words für Python erstellen Sie optisch ansprechende und gut strukturierte Dokumente mit nahtlos integrierten Textfeldern. Experimentieren Sie mit verschiedenen Stilen, Layouts und Inhalten, um die Wirkung Ihrer Word-Dokumente zu steigern. Viel Spaß beim Dokumentdesign!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

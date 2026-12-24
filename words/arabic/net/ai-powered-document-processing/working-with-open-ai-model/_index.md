@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع نموذج الذكاء الاصطناعي المفتوح
 
 ## مقدمة
@@ -152,14 +146,3 @@ Aspose.Words for .NET هي مكتبة قوية تمكن المطورين من إ
 
 ### هل هناك نسخة تجريبية مجانية لـ Aspose.Words؟  
 نعم، يمكنك الوصول إلى نسخة تجريبية مجانية من Aspose.Words من خلال [موقع إلكتروني](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

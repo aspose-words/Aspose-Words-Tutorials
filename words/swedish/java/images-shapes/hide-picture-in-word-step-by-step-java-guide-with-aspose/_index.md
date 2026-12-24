@@ -34,10 +34,6 @@ title: Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose
 url: /sv/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose
 
 Om du behöver **hide picture in Word** programatiskt, visar den här guiden den kompletta lösningen. Du kommer att se hur du lokaliserar en bild, applicerar den dolda flaggan och skriver den uppdaterade filen tillbaka till disk.
@@ -174,8 +170,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

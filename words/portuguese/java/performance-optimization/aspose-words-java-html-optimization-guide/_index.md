@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize o manuseio de documentos HTML com Aspose.Words Java: um guia completo
 
 Aproveite o poder do Aspose.Words para Java para otimizar suas tarefas de processamento de documentos, desde o gerenciamento eficiente de recursos até a otimização aprimorada do desempenho. Este guia mostrará como lidar com recursos externos e melhorar os tempos de carregamento de forma eficaz.
@@ -220,14 +213,3 @@ Aqui estão alguns cenários do mundo real onde esses recursos podem ser incrive
 Para garantir um desempenho ideal:
 - **Otimize o manuseio de recursos:** Carregue apenas recursos essenciais e armazene-os localmente quando necessário.
 - **Monitorar tempos de carregamento:** Use retornos de chamada de progresso para alertar os usuários sobre longos tempos de processamento, permitindo que você otimize ainda mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

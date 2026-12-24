@@ -23,10 +23,6 @@ title: Lưu Word thành Markdown có hình ảnh – Hướng dẫn C# từng b�
 url: /vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu word dưới dạng markdown – Ví dụ đầy đủ C#
 
 Bạn đã bao giờ cần **save word as markdown** nhưng không chắc làm sao để giữ nguyên các hình ảnh nhúng không? Bạn không phải là người duy nhất. Trong nhiều dự án, việc chuyển đổi nhanh và bừa bãi làm mất hình ảnh, để lại cho bạn một tệp markdown trống rỗng.  
@@ -226,8 +222,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **save word as markdown**
 Tiếp theo, bạn có thể khám phá **markdown export with images** cho các định dạng khác (HTML, PDF) hoặc tích hợp trình chuyển đổi vào một ASP.NET Core API phục vụ markdown theo yêu cầu. Mẫu callback tương tự cũng hoạt động cho việc trích xuất phông chữ, stylesheet, hoặc thậm chí các phần XML tùy chỉnh—chỉ cần kiểm tra `args.ResourceType` và xử lý tương ứng.
 
 Chúc lập trình vui vẻ, và hy vọng markdown của bạn luôn giàu hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

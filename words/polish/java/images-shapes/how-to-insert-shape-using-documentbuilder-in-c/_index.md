@@ -53,10 +53,6 @@ title: Jak wstawić kształt przy użyciu DocumentBuilder w C#
 url: /pl/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić kształt przy użyciu DocumentBuilder w C#
 
 Jeśli potrzebujesz **wstawić kształt przy użyciu DocumentBuilder** w pliku .docx, ten samouczek pokaże Ci dokładnie, jak to zrobić z Aspose.Words for .NET. Niezależnie od tego, czy generujesz kontrakty, raporty, czy własne diagramy, nauczysz się tworzyć grupowy kształt, dodać prostokąt i zapisać wynik — wszystko w kilku zwięzłych linijkach C#.
@@ -251,17 +247,10 @@ Teraz wiesz, jak **wstawić kształt przy użyciu DocumentBuilder**, aby tworzy�
 
 *Kolejne kroki*: Poznaj transformacje **group shape** (obrót, skalowanie), osadź **pictures** w grupach lub generuj diagramy w stylu flow‑chart, łącząc kilka kształtów. Wszystko to opiera się na tych samych podstawach **Aspose.Words DocumentBuilder**, które zostały tutaj przedstawione.
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

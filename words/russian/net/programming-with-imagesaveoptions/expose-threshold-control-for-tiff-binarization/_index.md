@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выставить пороговое управление для бинаризации Tiff
 
 ## Введение
@@ -107,15 +101,3 @@ Aspose.Words для .NET — коммерческая библиотека, но
 
 ### Где я могу найти дополнительную документацию?
 Подробную документацию по Aspose.Words для .NET можно найти на сайте [Сайт Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

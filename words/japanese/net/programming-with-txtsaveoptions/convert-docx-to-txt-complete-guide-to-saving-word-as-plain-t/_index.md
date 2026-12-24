@@ -21,10 +21,6 @@ title: docx を txt に変換 – Word をプレーンテキストとして保�
 url: /ja/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換 – Word をプレーンテキストとして保存する完全ガイド
 
 **convert docx to txt** が必要だったけど、数式をそのまま残す方法が分からなかったことはありませんか？ あなただけではありません。多くの開発者が、単純なテキストエクスポートでは Office Math が除去され、科学文書が使い物にならなくなるという壁にぶつかります。  
@@ -248,8 +244,3 @@ Aspose.Words を使って **convert docx to txt** するために必要なすべ
 ![Diagram showing the conversion flow from DOCX → Aspose.Words → LaTeX‑enhanced TXT file](convert-docx-to-txt-flow.png "DOCX から Aspose.Words、そして LaTeX 強化 TXT ファイルへの変換フロー図")
 
 *質問や問題があればコメントで教えてください。また、スクリプトを独自に拡張した事例もぜひ共有してください。Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

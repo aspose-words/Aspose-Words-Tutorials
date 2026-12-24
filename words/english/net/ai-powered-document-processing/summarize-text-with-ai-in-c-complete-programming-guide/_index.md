@@ -35,10 +35,6 @@ title: Summarize Text with AI in C# – Complete Programming Guide
 url: /net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Summarize Text with AI in C# – Complete Programming Guide
 
 Ever wondered how to **summarize text with AI** without leaving your IDE? Maybe you have a stack of reports in *.docx* and you need a quick executive brief. The good news is you can do it all in C#—load the Word document, call an AI summarizer, and print a neat five‑sentence overview.
@@ -292,14 +288,8 @@ If you switch `options.Model` to `SummarizationModel.Google`, you’ll see a sim
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

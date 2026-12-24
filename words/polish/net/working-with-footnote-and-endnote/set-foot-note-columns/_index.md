@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolumny przypisów
 
 ## Wstęp
@@ -89,14 +83,3 @@ Nie, ustawienie kolumn przypisów dotyczy tylko obszaru przypisów. Układ tekst
 
 ### Czy mogę wyświetlić podgląd zmian przed zapisaniem dokumentu?  
 Tak, możesz użyć opcji renderowania Aspose.Words, aby wyświetlić podgląd dokumentu. Wymaga to jednak dodatkowych kroków i konfiguracji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

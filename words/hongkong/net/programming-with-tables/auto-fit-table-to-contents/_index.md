@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動調整表格以適應內容
 
 ## 介紹
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.AutoFitTableToContents.docx");
 
 ### 我如何知道自動調整是否成功？
 開啟已儲存的文件並檢查表格佈局。應根據內容進行調整。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

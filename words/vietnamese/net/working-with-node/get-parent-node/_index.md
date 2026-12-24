@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận nút cha
 
 ## Giới thiệu
@@ -87,14 +81,3 @@ Có, để có đầy đủ chức năng, bạn cần có giấy phép. Bạn c�
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

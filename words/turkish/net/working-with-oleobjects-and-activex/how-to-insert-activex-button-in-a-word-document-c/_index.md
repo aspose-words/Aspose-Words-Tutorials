@@ -57,10 +57,6 @@ title: Word belgesine ActiveX düğmesi ekleme (C#)
 url: /tr/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesine ActiveX düğmesi ekleme (C#)
 
 Word dosyasına **ActiveX ekleme** kontrollerini nasıl ekleyeceğinizi öğrenmeniz gerekiyorsa, bu kılavuz Aspose.Words for .NET ile tam adımları gösterir. **Komut düğmesi ekleyecek**, **düğme başlığını ayarlayacak** ve belge açıldığında çalışan **etkileşimli düğme oluşturacaksınız**.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Aspose.Words ile Word belgesine ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX Düğmeli Word Belgesi Oluşturma – C# Kılavuzu](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

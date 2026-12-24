@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marquer les colonnes du tableau dans un document Word
 
 ## Introduction
@@ -133,15 +127,3 @@ Vous pouvez obtenir le soutien de la communauté et des experts Aspose en visita
 
 ### Existe-t-il une version d'essai d'Aspose.Words pour .NET disponible ?
 Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

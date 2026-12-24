@@ -66,10 +66,6 @@ title: Hoe vertaal je een docx naar het Frans in C# – stapsgewijze handleiding
 url: /nl/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx naar Frans vertalen in C# – stapsgewijze handleiding
 
 Als je **docx naar Frans** wilt vertalen via code, laat deze tutorial je precies zien hoe. Je krijgt een volledig, uitvoerbaar voorbeeld dat een Word‑bestand laadt, het **volledige document** vertaalt en vervolgens het **vertaalde document** opslaat op schijf.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DOCX naar Frans vertalen en documentvertaling automatiseren](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Een leeg Word‑document maken en naar Frans vertalen](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Hoe docx naar Frans vertalen met AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

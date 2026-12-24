@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Gaya Dokumen Word
 
 ## Perkenalan
@@ -94,14 +88,3 @@ Itu `CopyStylesFromTemplate` Metode ini akan menimpa gaya yang ada pada dokumen 
 
 ### Apakah Aspose.Words untuk .NET gratis untuk digunakan?  
 Aspose.Words untuk .NET adalah produk komersial, tetapi Anda bisa mendapatkan uji coba gratis dari [Uji Coba Gratis Aspose.Words untuk .NET](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

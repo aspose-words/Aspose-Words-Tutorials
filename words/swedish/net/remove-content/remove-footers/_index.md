@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort sidfot i Word-dokument
 
 ## Introduktion
@@ -113,14 +107,3 @@ Aspose.Words stöder olika versioner av .NET-ramverket, inklusive .NET Core.
 
 ### Var kan jag hitta mer detaljerad dokumentation och support?
 Du kan få tillgång till detaljerad [dokumentation](https://reference.aspose.com/words/net/) och få stöd på [Aspose.Words-forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

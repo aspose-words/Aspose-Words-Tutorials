@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 自动化
 
 ## 使用 Aspose.Words for Python 的 Word 自动化教程
@@ -42,13 +36,3 @@ Word 自动化彻底改变了文档管理和 Word 文档处理领域的格局。
 使用 Aspose.Words for Python，实现自动语法纠正，提升文档准确性和专业度。
 ### [在 Python 中创建带阴影形状的空白 Word 文档](./create-blank-word-document-with-shadowed-shape-in-python/)
 使用 Aspose.Words for Python 创建空白 Word 文档并添加带阴影的形状，实现高级文档布局。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

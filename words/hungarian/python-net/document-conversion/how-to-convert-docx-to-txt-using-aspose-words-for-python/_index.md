@@ -58,10 +58,6 @@ title: Hogyan konvertáljuk a docx-et txt-re az Aspose.Words for Python segíts�
 url: /hu/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et txt-be az Aspose.Words for Python segítségével
 
 Ha **hogyan konvertáljunk docx-et txt-be** szeretnél, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatja, hogyan tölts be egy Word fájlt, állítsd be a sima szöveg opciókat, és exportáld a beágyazott egyenleteket LaTeX jelölésként. Ugyanaz a megközelítés lehetővé teszi, hogy **word dokumentumot plain text‑be konvertálj** egyetlen hívással, így beépítheted kötegelt feladatokba vagy webszolgáltatásokba.
@@ -222,8 +218,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljunk docx-et txt-be Pythonban az Aspose.Words segítségével](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [docx konvertálása txt-be és egyenletek exportálása Wordből LaTeX‑ként – Teljes útmutató](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx konvertálása txt-be – Teljes útmutató a Word plain text‑ként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

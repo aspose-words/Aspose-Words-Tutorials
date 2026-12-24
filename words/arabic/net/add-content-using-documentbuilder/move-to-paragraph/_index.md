@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الانتقال إلى فقرة في مستند Word
 
 ## مقدمة
@@ -100,15 +94,3 @@ builder.Writeln("This is the 3rd paragraph.");
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Utwórz plik zgodny z PDF/UA z Worda – pełny przewodnik eksportu
 url: /pl/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik zgodny z PDF/UA – Kompletny poradnik eksportu
 
 Czy kiedykolwiek potrzebowałeś **utworzyć plik zgodny z PDF/UA**, ale nie wiedziałeś, które ustawienia włączyć? Nie jesteś sam. Wielu programistów napotyka trudności przy konwertowaniu dokumentu Word na *dostępny* PDF, szczególnie gdy wymagana jest zgodność z PDF/UA (Universal Accessibility).
@@ -269,8 +265,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 
 - [Utwórz dostępny PDF z Word – kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Utwórz dostępny PDF w C# – tutorial o dostępności PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

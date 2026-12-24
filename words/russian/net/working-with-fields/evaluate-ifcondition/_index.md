@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оценить условие IF
 
 ## Введение
@@ -108,14 +102,3 @@ The `EvaluateCondition` Метод оценивает условие, указа
 
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 Для получения более подробной информации вы можете посетить [Документация Aspose.Words](https://reference.aspose.com/words/net/)или изучите дополнительные ресурсы и варианты поддержки, предоставляемые Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

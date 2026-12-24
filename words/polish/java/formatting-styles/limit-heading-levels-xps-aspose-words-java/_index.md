@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ograniczyć poziomy nagłówków w plikach XPS za pomocą Aspose.Words dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -203,13 +196,3 @@ Teraz nauczyłeś się, jak kontrolować poziomy nagłówków podczas eksportowa
 - [Bezpłatna wersja próbna](https://releases.aspose.com/words/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

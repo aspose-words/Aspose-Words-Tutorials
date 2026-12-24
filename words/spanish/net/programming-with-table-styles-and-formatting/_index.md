@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con estilos y formato de tabla
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de texto con estilos y formato de tabla son un recurso valioso para desarrolladores que desean manipular y dar formato a tablas de forma eficaz en sus documentos de Word. Los tutoriales abarcan los conceptos fundamentales de los estilos de tabla, como su creación, modificación y eliminación. También explican cómo aplicar estilos predefinidos y personalizados a las tablas, así como cómo dar formato a celdas, bordes y otros elementos de tabla.
@@ -40,14 +34,3 @@ Estos tutoriales ayudarán a los desarrolladores a dominar las técnicas esencia
 | [Definir formato condicional](./define-conditional-formatting/) Aprenda a definir el formato condicional en documentos de Word con Aspose.Words para .NET. Mejore la legibilidad y el atractivo visual de sus documentos con nuestra guía.
 | [Establecer el formato de celda de la tabla](./set-table-cell-formatting/) Mejore sus documentos de Word con formato profesional de celdas de tabla usando Aspose.Words para .NET. Esta guía paso a paso le simplifica el proceso.
 | [Establecer el formato de fila de la tabla](./set-table-row-formatting/) Aprenda a configurar el formato de filas de tablas en documentos de Word usando Aspose.Words para .NET con nuestra guía. Ideal para crear documentos profesionales y con buen formato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

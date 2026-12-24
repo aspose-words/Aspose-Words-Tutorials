@@ -22,10 +22,6 @@ title: วิธีตรวจสอบไวยากรณ์ใน C# ด้
 url: /th/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบไวยากรณ์ใน C# ด้วย Aspose.Words AI
 
 เคยสงสัย **วิธีตรวจสอบไวยากรณ์** ในเอกสาร Word โดยตรงจากแอปพลิเคชัน C# ของคุณหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการทำการตรวจสอบอัตโนมัติโดยไม่ต้องเปิด Word ด้วยตนเอง ข่าวดีคือ? ด้วย Aspose.Words AI คุณสามารถโหลดไฟล์ .docx, ส่งคำขอตรวจสอบไวยากรณ์ไปยัง LLM ภายในเครื่อง, และรับข้อเสนอแนะกลับมาได้ทันที
@@ -271,8 +267,3 @@ namespace GrammarDemo
 - ศึกษา Aspose.Words AI ให้ลึกขึ้นโดยสำรวจการตรวจสอบสไตล์, การตรวจสอบการสะกด, หรือการรวมโมเดลภาษาที่กำหนดเอง.
 
 อย่าลังเลที่จะปรับแต่งโค้ด, เพิ่มการบันทึก log, หรือผสานเข้ากับระบบของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

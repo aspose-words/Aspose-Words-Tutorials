@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 圖像和形狀教程
 
 探索使用 Aspose.Words for Java 進行影像和形狀操作的全面逐步指南。這些教程包括完整的程式碼範例和詳細的解釋。
@@ -34,14 +28,11 @@
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
-
 ### [如何在 Word 中使用 C# 建立矩形形狀並分組形狀](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [如何在 Word 中使用 Aspose.Words 隱藏形狀](./how-to-hide-shape-in-word-using-aspose-words/)
-
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -221,13 +212,3 @@ Aspose.Words Java 程式碼教程
 - [Aspose.Words 論壇](https://forum.aspose.com/c/words/8)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

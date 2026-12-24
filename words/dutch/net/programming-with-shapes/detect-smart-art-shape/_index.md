@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detecteer slimme kunstvorm
-
 
 ## Invoering
 
@@ -111,14 +104,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 ### 5. Kan ik SmartArt-vormen programmatisch manipuleren?
 
 Ja, met Aspose.Words kunt u SmartArt-vormen programmatisch bewerken. Controleer de [documentatie](https://reference.aspose.com/words/net/) voor gedetailleerde instructies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

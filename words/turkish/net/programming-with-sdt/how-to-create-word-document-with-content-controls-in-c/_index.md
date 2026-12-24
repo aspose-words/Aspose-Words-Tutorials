@@ -36,10 +36,6 @@ title: C#'ta içerik denetimleriyle Word belgesi nasıl oluşturulur
 url: /tr/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile içerik denetimleri içeren Word belgesi nasıl oluşturulur
 
 Yapılandırılmış içerik denetimlerini içeren bir **Word belgesi oluşturmanız** gerektiğinde, bu kılavuz size düz‑met etiketi eklemeyi, **yer tutucu metni ayarlamayı** ve Aspose.Words for .NET kullanarak **belgeyi docx olarak kaydetmeyi** gösterir. Örnek tamamen çalıştırılabilir ve programatik Word oluşturma için önerilen yaklaşımı sergiler.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

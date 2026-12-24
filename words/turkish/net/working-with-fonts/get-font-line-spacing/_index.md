@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Satır Aralığını Al
 
 ## giriiş
@@ -107,14 +101,3 @@ Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https:/
 
 ### Aspose.Words for .NET'in belgelerini nerede bulabilirim?
 Aspose.Words for .NET'e ilişkin belgeler mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

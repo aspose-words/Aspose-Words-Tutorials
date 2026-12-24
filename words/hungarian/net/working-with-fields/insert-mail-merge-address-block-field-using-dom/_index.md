@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körlevél címblokk mező beszúrása DOM használatával
 
 ## Bevezetés
@@ -131,14 +125,3 @@ Támogatást kaphatsz az Aspose közösségétől és technikai csapatától [it
 
 ### Automatizálhatom a Word dokumentumok más aspektusait az Aspose.Words segítségével?
 Abszolút! Az Aspose.Words for .NET számos funkciót kínál a dokumentumok generálásának, szerkesztésének, konvertálásának és egyebek automatizálásához. Nézze meg a [dokumentáció](https://reference.aspose.com/words/net/) további részletekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

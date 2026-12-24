@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un séparateur de style de document dans Word
 
 ## Introduction
@@ -147,14 +141,3 @@ Assurez-vous que le chemin d'accès au fichier est correct et que vous disposez 
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words ?
 Vous pouvez trouver du soutien et poser des questions sur le [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

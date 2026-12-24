@@ -62,10 +62,6 @@ title: 如何使用 Aspose.Words 将 docx 保存为带 LaTeX 方程的 txt
 url: /zh/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 将 docx 保存为带 LaTeX 方程的 txt
 
 如果您需要在保留数学公式为 LaTeX 的同时 **将 docx 保存为 txt**，本指南将向您展示如何在 Python 中实现。您将看到一个完整的可运行脚本，它加载 Word 文档，配置导出选项，并写入一个普通文本文件，其中的公式以 LaTeX 语法呈现。
@@ -251,8 +247,3 @@ Another paragraph follows.
 
 - [将 docx 转换为带 LaTeX 公式的 txt – Aspose.Words 指南](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [如何将 Word 中的公式转换为 LaTeX – 保存为 TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

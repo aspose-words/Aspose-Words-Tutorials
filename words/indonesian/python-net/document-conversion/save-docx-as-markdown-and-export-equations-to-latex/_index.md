@@ -68,10 +68,6 @@ title: Simpan docx sebagai markdown dan ekspor persamaan ke LaTeX
 url: /id/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown dan ekspor persamaan ke LaTeX
 
 Jika Anda perlu **save docx as markdown** sambil mempertahankan persamaan Office Math yang kompleks, panduan ini menunjukkan cara tepatnya. Dengan mengonfigurasi mode ekspor yang tepat, Anda dapat **convert word equations to latex** dan menghasilkan file Markdown bersih yang bekerja dengan generator situs statis apa pun atau alur kerja dokumentasi.
@@ -241,9 +237,3 @@ Selamat coding, dan nikmati jembatan mulus dari Word ke Markdown dengan dukungan
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Δημιουργία σχήματος ορθογωνίου σε έγγρ�
 url: /el/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **create rectangle shape** μέσα σε αρχείο Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με Java. Θα δείτε πώς να **add shapes to Word**, να ελέγξετε το **set shape dimensions**, και τελικά να **save Word document** χωρίς να φύγετε από το IDE σας.
@@ -233,8 +229,3 @@ public class RectangleShapeDemo {
 - [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιά](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word Java – Πλήρης οδηγός βήμα‑βήμα](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Δημιουργία εγγράφου Word java – απόκρυψη σχήματος και ορισμός χρώματος γεμίσματος](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

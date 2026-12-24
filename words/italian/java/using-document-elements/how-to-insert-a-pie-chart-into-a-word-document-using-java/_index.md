@@ -53,10 +53,6 @@ title: Come inserire un grafico a torta in un documento Word usando Java
 url: /it/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire un grafico a torta in un documento Word usando Java
 
 Se hai bisogno di **how to insert pie chart** in un file Word, questa guida ti accompagna attraverso l’intero processo. Vedrai come **create pie chart in Word**, visualizzare le percentuali su ogni fetta e aggiungere linee guida per un aspetto curato.
@@ -260,8 +256,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare un grafico a colonne usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Nascondere l’asse del grafico in un documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Creare un grafico a linee in Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

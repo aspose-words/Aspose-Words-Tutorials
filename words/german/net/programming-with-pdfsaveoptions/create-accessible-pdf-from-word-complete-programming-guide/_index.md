@@ -59,10 +59,6 @@ title: Barrierefreies PDF aus Word erstellen – Vollständiger Programmierleitf
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von barrierefreien PDFs aus Word – Vollständiger Programmierleitfaden
 
 Haben Sie schon einmal **barrierefreie PDF**‑Dateien direkt aus einem Word‑Dokument erstellen wollen, waren sich aber nicht sicher, welche Einstellungen Sie ändern müssen? Sie sind nicht allein – vielen Entwicklern stößt ein einfacher Aufruf `doc.Save()` an seine Grenzen, weil er nicht automatisch die für PDF/UA‑2‑Konformität erforderlichen Barrierefreiheitsinformationen einbettet.  
@@ -300,13 +296,7 @@ Fragen oder ein Problem? Hinterlassen Sie einen Kommentar unten, und wir helfen 
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

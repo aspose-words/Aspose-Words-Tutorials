@@ -49,10 +49,6 @@ title: Πώς να εξάγετε LaTeX από DOCX σε TXT με το Aspose.Wo
 url: /el/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε LaTeX από DOCX σε TXT με Aspise.Words
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα έγγραφο Word χωρίς να χάσετε καμία από αυτές τις όμορφες εξισώσεις; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς *πώς να εξάγουν LaTeX* όταν χρειάζονται μια καθαρή, αναζητήσιμη έκδοση απλού κειμένου μιας αναφοράς.  
@@ -228,8 +224,3 @@ Another paragraph follows...
 - [Πώς να δημιουργήσετε αρχείο απλού κειμένου με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Πώς να εξάγετε LaTeX από Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

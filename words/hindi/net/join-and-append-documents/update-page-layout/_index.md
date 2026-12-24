@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज लेआउट अपडेट करें
 
 ## परिचय
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 Aspose.Words for .NET के साथ Word दस्तावेज़ों में पेज लेआउट अपडेट करना यह सुनिश्चित करने का एक शक्तिशाली तरीका है कि आपके दस्तावेज़ बिल्कुल वैसे ही दिखें जैसे आप उन्हें चाहते हैं। इन चरणों का पालन करके, आप अपना दस्तावेज़ लोड कर सकते हैं, संशोधन लागू कर सकते हैं, लेआउट अपडेट कर सकते हैं और अपने परिवर्तनों को सहजता से सहेज सकते हैं। चाहे आप फ़ॉन्ट समायोजित कर रहे हों, ओरिएंटेशन बदल रहे हों, या मार्जिन में बदलाव कर रहे हों, यह प्रक्रिया आपके दस्तावेज़ों की दृश्य अखंडता को बनाए रखने में मदद करती है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### Aspose.Words for .NET का उपयोग किस लिए किया जाता है?  
@@ -132,14 +125,3 @@ Aspose लाइब्रेरी का एक निःशुल्क पर
 
 ### मुझे .NET के लिए Aspose.Words का समर्थन कहां मिल सकता है?  
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Spara Word som PDF med formtaggning – Fullständig Python-guide
 url: /sv/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word som PDF med formtaggning – Fullständig Python‑guide
 
 Har du någonsin funderat på hur man **sparar Word som PDF** samtidigt som de svävande formerna förblir tillgängliga? Du är inte ensam. I många miljöer med strikta efterlevnadskrav räcker en vanlig PDF inte – skärmläsare behöver korrekta taggar, särskilt för former som svävar över text.  
@@ -230,13 +226,7 @@ A: Inline‑taggning respekterar den ursprungliga layouten; dock kan vissa visue
 
 Vi har just gått igenom hur man **sparar Word som PDF** samtidigt som svävande former taggas korrekt för tillgänglighet. Stegen – ladda, konfigurera, spara –
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

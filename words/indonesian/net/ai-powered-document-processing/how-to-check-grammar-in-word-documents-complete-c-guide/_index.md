@@ -25,10 +25,6 @@ title: Cara Memeriksa Tata Bahasa di Dokumen Word – Panduan Lengkap C#
 url: /id/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memeriksa Tata Bahasa dalam Dokumen Word – Panduan Lengkap C# 
 
 Pernah bertanya-tanya **bagaimana cara memeriksa tata bahasa dalam dokumen Word** tanpa membuka file secara manual? Anda bukan satu-satunya—para pengembang yang membangun alat pelaporan, platform e‑learning, atau aplikasi yang banyak mengandung konten sering menghadapi kendala ini. Kabar baik? Dengan Aspose.Words AI Anda dapat membiarkan model berbasis cloud melakukan pekerjaan berat dan secara otomatis menyisipkan revisi yang dilacak, sehingga pengguna akhir melihat setiap saran seperti fitur “Track Changes” bawaan Word.
@@ -165,8 +161,3 @@ namespace GrammarCheckDemo
 
 - **Bagaimana dengan lisensi?**  
   Anda memerlukan file lisensi Aspose.Words yang valid (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

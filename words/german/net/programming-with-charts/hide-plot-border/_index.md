@@ -70,23 +70,11 @@ og_description: Entfernen Sie den Plot‑Bereichsrand und behalten Sie die Achse
 og_image_alt: Leitfaden, der ein Word‑Dokument mit einem Säulendiagramm zeigt, bei dem der Plot‑Bereichsrand ausgeblendet, die Achsenlinien jedoch mit Aspose.Words für .NET sichtbar bleiben.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plot‑Bereichsrand in einem Säulendiagramm mit Aspose.Words für .NET ausblenden
 In diesem Tutorial lernen Sie, wie man ein Word‑Dokument erzeugt, ein Säulendiagramm einfügt, es mit Beispieldaten füllt und anschließend den Plot‑Bereichsrand des Diagramms ausblendet, während die Achsenlinien sichtbar bleiben. Der Schritt‑für‑Schritt‑Code demonstriert jede Operation und endet mit dem Speichern des Dokuments, sodass Sie das Ergebnis sofort sehen können.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Ja, die `Stroke`‑Eigenschaft ist unabhängig vom `ChartType`, sodass das Se
 
 **Q: Muss ich das Diagramm nach dem Aufruf von `columnChart.Series.Clear()` aktualisieren, bevor ich das Dokument speichere?**  
 A: Eine zusätzliche Aktualisierung ist nicht erforderlich; das Löschen der Serien und das Hinzufügen einer neuen aktualisiert das Diagramm intern, und `wordDoc.Save(...)` schreibt den aktuellen Zustand in die .docx‑Datei.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

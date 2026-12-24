@@ -59,10 +59,6 @@ title: Word를 PDF로 저장하는 방법 – 완전한 Aspose.Words 가이드
 url: /ko/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장하는 방법 – 완전한 Aspose.Words 가이드
 
 복잡한 서드파티 도구와 씨름하지 않고 **Word를 PDF로 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 원본 문서에 떠 있는 도형이나 복잡한 레이아웃이 포함된 경우, `.docx` 파일을 깔끔한 PDF로 변환하는 신뢰할 수 있는 프로그래밍 방식을 찾는 데 어려움을 겪습니다.
@@ -273,8 +269,3 @@ for filename in os.listdir(source_folder):
 - [Java용 Aspose.Words로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [C#용 Aspose.Words로 Word를 PDF로 저장 – 완전 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [C#용 Aspose.Words로 docx를 PDF로 저장 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

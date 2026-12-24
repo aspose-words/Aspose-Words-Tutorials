@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificação de sequência de caixa de texto no Word
 
 ## Introdução
@@ -160,14 +154,3 @@ Sim, você pode estilizar o texto dentro de cada caixa de texto de forma indepen
 
 ### Onde posso encontrar mais recursos sobre como trabalhar com caixas de texto no Aspose.Words?
 Para mais informações, consulte o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) e [fórum de suporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

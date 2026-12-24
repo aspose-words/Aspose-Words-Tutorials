@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में इनलाइन छवि डालें
 
 ## परिचय
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### क्या मैं .NET के लिए Aspose.Words का उपयोग करके URL से छवियों को Word दस्तावेज़ में एम्बेड कर सकता हूँ?
 हां, आप .NET लाइब्रेरी का उपयोग करके URL से चित्र डाउनलोड कर सकते हैं और फिर उन्हें .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में सम्मिलित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

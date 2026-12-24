@@ -34,10 +34,6 @@ title: 如何在 C# 中加入 SDT – Word 佔位符完整指南
 url: /zh-hant/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中加入 SDT – Word 佔位符完整指南
 
 如果您需要在 Word 檔案中 **how to add sdt**，本教學將示範使用 Aspose.Words for .NET 的完整步驟。完成本指南後，您將能夠 **create word placeholder** 標籤，讓最終使用者直接在文件中輸入文字，並且了解如何可靠地 **insert plain text control**。
@@ -225,8 +221,3 @@ After the SDT
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何在 Aspose.Words for Java 中的唯讀文件建立可編輯範圍](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [在 Aspose.Words for Java 中新增書籤 – 插入、更新、刪除](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

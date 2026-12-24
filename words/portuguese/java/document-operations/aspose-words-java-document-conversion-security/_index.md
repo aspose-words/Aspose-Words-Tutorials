@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a conversão e a segurança de documentos com Aspose.Words Java
 
 ## Introdução
@@ -206,13 +199,3 @@ A: Certifique-se de ter definido uma senha usando `saveOptions.setPassword()`. V
 
 **P: Como soluciono problemas de carregamento de documentos criptografados?**
 R: Certifique-se de usar a senha correta ao carregar o documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

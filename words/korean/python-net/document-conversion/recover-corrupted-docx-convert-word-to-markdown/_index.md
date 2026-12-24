@@ -22,10 +22,6 @@ title: 손상된 DOCX 복구 및 Word를 Markdown으로 변환
 url: /ko/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 DOCX 복구 및 Word를 Markdown으로 변환
 
 손상된 **recover corrupted docx** 파일을 복구하려고 애쓴 적이 있나요? 그리고 이를 깔끔한 Markdown으로 변환할 수 있는지도 궁금했나요? 당신만 그런 것이 아닙니다. 실제 파이프라인에서는 종종 손상된 Word 문서가 나타나며, 내용을 복구하고, 이미지를 삽입하며, 수식을 LaTeX로 내보내야 합니다—때로는 PDF/UA 버전도 필요합니다.
@@ -204,8 +200,3 @@ VS Code 또는 브라우저 확장 프로그램에서 Markdown을 열어 삽�
 다음 단계는? HTML이 필요하면 `MarkdownSaveOptions`를 `HtmlSaveOptions`로 교체하거나, 암호화 및 디지털 서명을 위한 `PdfSaveOptions` 플래그를 살펴보세요. 동일한 복구 모드는 `.dotx`와 `.rtf` 파일에도 적용되므로 문서 복구 도구 상자의 범위를 넓힐 수 있습니다.
 
 SVG를 위한 맞춤형 resource‑saving 콜백 등 공유하고 싶은 팁이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

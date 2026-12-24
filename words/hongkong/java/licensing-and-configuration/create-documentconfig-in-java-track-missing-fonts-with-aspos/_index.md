@@ -39,10 +39,6 @@ title: 在 Java 中建立 DocumentConfig – 使用 Aspose.Words 追蹤缺失字
 url: /zh-hant/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立 DocumentConfig – 使用 Aspose.Words 追蹤缺少的字型
 
 **在 Java 中建立 DocumentConfig** 以監控載入 Word 文件時的字型替換警告。是否曾經發現開啟 DOCX 後某些字元顯示怪異？很可能是原本的字型不在機器上，Aspose.Words 會悄悄替換它。在本教學中，我們將示範如何 **追蹤缺少的字型**，讓你不會再因為意外的字形而驚訝。
@@ -224,8 +220,3 @@ public class FontSubstitutionDiagnostics {
 - [在 Aspose.Words for Java 中使用字體](/words/english/java/using-document-elements/using-fonts/)
 - [Aspose.Words Java 主題色彩與字體自訂完整指南](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

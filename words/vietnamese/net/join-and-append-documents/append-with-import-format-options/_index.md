@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm vào với tùy chọn định dạng nhập
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Hình ảnh thường được xử lý liền mạch, nhưng hãy đảm bảo 
 
 ###ment trước khi lưu?
 Bạn có thể hiển thị tài liệu vào luồng hoặc sử dụng trình xem trong ứng dụng để xem trước.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

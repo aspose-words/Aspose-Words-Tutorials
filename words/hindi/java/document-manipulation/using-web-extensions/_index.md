@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में वेब एक्सटेंशन का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में वेब एक्सटेंशन का उपयोग करने का परिचय
 
@@ -112,14 +105,3 @@ Aspose.Words for Java विभिन्न प्रकार के वेब 
 ### मैं Aspose.Words for Java में वेब एक्सटेंशन का उपयोग करने के बारे में अधिक जानकारी और संसाधन कैसे प्राप्त कर सकता हूं?
 
 जावा के लिए Aspose.Words में वेब एक्सटेंशन का उपयोग करने पर विस्तृत दस्तावेज़ीकरण और संसाधनों के लिए, आप Aspose दस्तावेज़न को देख सकते हैं [यहाँ](https://reference.aspose.com/words/java/)यह आपके दस्तावेज़ की कार्यक्षमता बढ़ाने के लिए वेब एक्सटेंशन के साथ काम करने के लिए गहन जानकारी, उदाहरण और दिशानिर्देश प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

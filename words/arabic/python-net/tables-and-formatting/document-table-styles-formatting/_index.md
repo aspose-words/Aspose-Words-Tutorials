@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أنماط وتنسيق جداول المستندات باستخدام Aspose.Words Python
-
 
 تلعب جداول المستندات دورًا محوريًا في عرض المعلومات بطريقة منظمة وجذابة بصريًا. يوفر Aspose.Words لبايثون مجموعة قوية من الأدوات التي تُمكّن المطورين من العمل بكفاءة مع الجداول وتخصيص أنماطها وتنسيقاتها. في هذه المقالة، سنستكشف كيفية التعامل مع جداول المستندات وتحسينها باستخدام واجهة برمجة التطبيقات Aspose.Words لبايثون. هيا بنا!
 
@@ -205,15 +198,3 @@ pip install aspose-words
 ### أين يمكنني معرفة المزيد عن Aspose.Words لـ Python؟
 
 للحصول على وثائق ومراجع شاملة، قم بزيارة [مراجع واجهة برمجة تطبيقات Aspose.Words للغة Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

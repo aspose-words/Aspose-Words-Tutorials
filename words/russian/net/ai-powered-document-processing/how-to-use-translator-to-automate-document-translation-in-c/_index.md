@@ -35,10 +35,6 @@ title: Как использовать переводчик для автома�
 url: /ru/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать переводчик для автоматизации перевода документов на C#
 
 Если вам нужен **how to use translator** для быстрой и надёжной конвертации языка, это руководство покажет именно это. Вы увидите, как перевести файл DOCX на испанский с помощью генеративной модели Google, превратив ручной процесс копирования‑вставки в полностью автоматизированный конвейер перевода документов.
@@ -197,8 +193,3 @@ Translation complete. Output saved to output.docx
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Word Document – Как удалить содержимое](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

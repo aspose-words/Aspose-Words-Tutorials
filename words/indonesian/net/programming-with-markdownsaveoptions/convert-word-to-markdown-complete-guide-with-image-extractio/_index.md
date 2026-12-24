@@ -24,10 +24,6 @@ title: Mengonversi Word ke Markdown – Panduan Lengkap dengan Ekstraksi Gambar
 url: /id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Word ke Markdown – Panduan Lengkap dengan Ekstraksi Gambar
 
 Pernah perlu **mengonversi Word ke markdown** tetapi khawatir gambar akan hilang? Anda tidak sendirian. Banyak pengembang mengalami masalah ini saat memigrasi dokumentasi atau situs statis, dan gambar yang hilang membuat semuanya berantakan.  
@@ -248,8 +244,3 @@ Kami telah membahas semua yang Anda perlukan untuk **mengonversi word ke markdow
 - **Styling markdown khusus:** Sesuaikan `MarkdownSaveOptions` (misalnya `ExportHeadersAsHtml`) agar cocok dengan harapan generator situs statis Anda.  
 
 Silakan bereksperimen, dan jika Anda menemui kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati jembatan mulus dari Word ke markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

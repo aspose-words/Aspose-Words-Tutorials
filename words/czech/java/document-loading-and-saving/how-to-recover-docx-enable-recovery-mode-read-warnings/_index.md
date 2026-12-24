@@ -22,10 +22,6 @@ title: Jak obnovit docx – povolit režim obnovy a číst varování
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit docx – Kompletní průvodce pro Javu
 
 Jak obnovit soubory docx je častou překážkou při automatizaci kancelářských workflow. V tomto průvodci si projdeme **jak povolit režim obnovy**, zachytíme každé varování, které API vyhodí, a nakonec přivedeme poškozený docx zpět k životu.
@@ -200,8 +196,3 @@ Další kroky, které můžete zkusit:
 Vyzkoušejte to s úmyslně poškozeným `.docx` a sledujte, jak se varování objevují. Čím více experimentujete, tím lépe pochopíte limity automatické obnovy a kdy je potřeba přejít na ruční opravy.
 
 Šťastné programování a ať vaše dokumenty zůstávají neporušené!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में छवियों को प्रक्षेपित करें
 
 ## परिचय
@@ -109,14 +103,3 @@ Aspose.Words मुख्य रूप से PDF के लिए इमेज 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 
 सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/words/8) जहाँ आप समुदाय और Aspose विशेषज्ञों से सहायता प्राप्त कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartsa meg a régi vezérlőkaraktereket
 
 ## Bevezetés
@@ -108,15 +102,3 @@ Igen, érvényes jogosítványra van szüksége. Ideiglenes jogosítványt is ig
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

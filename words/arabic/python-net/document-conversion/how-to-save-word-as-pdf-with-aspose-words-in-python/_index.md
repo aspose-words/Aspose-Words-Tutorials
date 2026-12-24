@@ -56,10 +56,6 @@ title: كيفية حفظ مستند Word كملف PDF باستخدام Aspose.Wo
 url: /ar/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Word كملف PDF باستخدام Aspose.Words في بايثون
 
 إذا كنت بحاجة إلى **حفظ Word كملف PDF** باستخدام Aspose.Words للبايثون، يوضح لك هذا الدليل كيفية القيام بذلك. ستتعلم أيضًا كيفية **تحويل docx إلى PDF**، والتحكم في **كيفية تصدير الأشكال**، وتجنب المشكلات الشائعة التي يواجهها المطورون عند أتمتة سير عمل المستندات.
@@ -238,8 +234,3 @@ def batch_convert(folder: str):
 
 - [دليل Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

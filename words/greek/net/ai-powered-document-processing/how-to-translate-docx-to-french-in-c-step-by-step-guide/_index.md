@@ -66,10 +66,6 @@ title: Πώς να μεταφράσετε ένα docx στα Γαλλικά σε
 url: /el/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετάφραση docx σε γαλλικά σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **μετάφραση docx σε γαλλικά** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που φορτώνει ένα αρχείο Word, μεταφράζει το **ολόκληρο το έγγραφο**, και στη συνέχεια **αποθηκεύει το μεταφρασμένο έγγραφο** στο δίσκο.
@@ -241,8 +237,3 @@ Translated file saved as: C:\Projects\TranslateDemo\output_fr.docx
 - [Πώς να μεταφράσετε DOCX σε Γαλλικά και να αυτοματοποιήσετε τη μετάφραση εγγράφων](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Δημιουργία κενού εγγράφου Word και μετάφραση του σε Γαλλικά](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Πώς να μεταφράσετε docx σε Γαλλικά με AI σε C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

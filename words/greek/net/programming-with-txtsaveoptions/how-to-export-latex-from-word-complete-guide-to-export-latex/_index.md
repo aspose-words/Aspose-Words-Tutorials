@@ -31,10 +31,6 @@ title: Πώς να εξάγετε LaTeX από το Word – Πλήρης οδη
 url: /el/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε LaTeX από το Word – Πλήρης Οδηγός για την Εξαγωγή LaTeX
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα έγγραφο Word χωρίς να αντιγράφετε χειροκίνητα κάθε εξίσωση; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να μετατρέψουν ένα `.docx` γεμάτο OfficeMath σε ένα αρχείο plain‑text που ήδη περιέχει σήμανση LaTeX, και θέλουν έναν αξιόπιστο, προγραμματιζόμενο τρόπο για να το κάνουν.
@@ -210,8 +206,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

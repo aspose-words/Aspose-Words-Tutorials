@@ -24,10 +24,6 @@ title: Leeres Word‑Dokument mit Aspose.Words erstellen – Schritt‑für‑Sc
 url: /de/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres Word-Dokument erstellen – Vollständiges C#-Tutorial
 
 Haben Sie sich jemals gefragt, wie man **create blank word document** programmgesteuert erstellt, ohne Microsoft Word zu öffnen? Sie sind nicht allein. In vielen Automatisierungsprojekten benötigen wir eine frische .docx‑Datei, legen eine Form darauf, geben dieser Form einen schönen Schatten und dann **save word with shape** für die spätere Verwendung.  
@@ -211,8 +207,3 @@ Wir haben gerade gezeigt, wie man **create blank word document**, **add rectangl
 Ab hier können Sie experimentieren – probieren Sie verschiedene Shape‑Typen aus, spielen Sie mit Farben oder schichten Sie mehrere Shapes. Wenn Sie dieses Dokument mit bestehendem Inhalt zusammenführen müssen, laden Sie einfach die vorhandene Datei via `new Document("existing.docx")` und folgen Sie denselben Schritten.  
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

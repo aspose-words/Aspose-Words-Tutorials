@@ -31,10 +31,6 @@ title: Jak vložit obsahový ovládací prvek a nastavit zástupný text ve Word
 url: /cs/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit content control, nastavit placeholder text word v Java
 
 Pokud potřebujete **how to insert content control** v souboru Word, tento tutoriál vám ukáže kompletní, připravené řešení. Naučíte se, jak přidat editovatelný StructuredDocumentTag, dát mu smysluplný název a **set placeholder text word**, který se zobrazí, když je značka prázdná.
@@ -183,8 +179,6 @@ Placeholder „Enter text here“ se zobrazí světle šedě. Kliknutím do pole
 
 ## Shrnutí kompletního řešení
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -192,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat content control do Word dokumentu s Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Vytvořit prázdný Word dokument a vložit plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Jak uložit DOCX soubor v Javě – Průvodce vložením content control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

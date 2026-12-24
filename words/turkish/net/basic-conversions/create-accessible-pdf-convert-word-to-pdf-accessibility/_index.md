@@ -25,15 +25,6 @@ title: Erişilebilir PDF Oluştur – Word'ü PDF Erişilebilirliğine Dönüşt
 url: /tr/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF – Convert Word to PDF Accessibility
 
 Word dosyasından **erişilebilir PDF** oluşturmanız gerektiğinde, hangi ayarların gerçekten fark yarattığından emin olmadınız mı? Tek başınıza değilsiniz. Birçok geliştirici bir `docx` dosyasına bakıp, ortaya çıkan PDF'nin ekran okuyucu kontrollerini neden geçemediğini merak ediyor. İyi haber? Birkaç satır C# ve doğru kaydetme seçenekleriyle **Word'ü PDF'ye dönüştürebilir**, **docx'i PDF olarak dışa aktarabilir** ve **PDF'ye erişilebilirlik ekleyebilirsiniz** tek bir akışta.
@@ -183,8 +174,3 @@ C: Kesinlikle. Aspose.Words .NET Standard 2.0+'ı destekler, bu yüzden aynı ko
 
 **S: Bir kerede birçok dosyayı dönüştürmem gerekirse?**  
 C: Mantığı bir ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

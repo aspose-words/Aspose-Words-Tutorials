@@ -52,10 +52,6 @@ title: Word에 이미지 삽입 – Aspose.Words 단계별 가이드
 url: /ko/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에 이미지 삽입 – Aspose.Words 단계별 가이드
 
 파일을 깔끔하게 유지하면서 **Word에 이미지를 삽입하는 방법**이 궁금하셨나요? 누군가 명시적으로 드러내기 전까지 숨겨야 하는 로고가 필요할 수도 있습니다. 이 튜토리얼에서는 바로 그 방법—Word 문서에 이미지를 삽입하고 레이아웃을 어지럽히지 않도록 도형을 숨기는 방법—을 보여드립니다.  
@@ -206,8 +202,6 @@ Aspose.Words(`doc.save("out.pdf")`)를 사용해 Word 파일을 PDF로 변환할
 
 아래는 모든 import, 오류 처리, 검증 단계가 포함된 완전한 Java 클래스입니다. IDE에 복사‑붙여넣기만 하면 바로 실행할 수 있습니다.
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -215,8 +209,3 @@ Aspose.Words(`doc.save("out.pdf")`)를 사용해 Word 파일을 PDF로 변환할
 - [Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Word 문서에 떠다니는 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Aspose.Words for .NET을 사용한 Word 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và thêm nút đoạn văn
 
 ## Giới thiệu
@@ -90,14 +84,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và n
 
 ### Aspose.Words cho .NET có thể xử lý được các tài liệu lớn không?
 Hoàn toàn đúng! Aspose.Words for .NET được thiết kế để xử lý hiệu quả các tài liệu lớn, lý tưởng cho các ứng dụng cấp doanh nghiệp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

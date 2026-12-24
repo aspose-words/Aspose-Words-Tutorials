@@ -39,10 +39,6 @@ title: Comment traduire un DOCX en français et automatiser la traduction de doc
 url: /fr/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment traduire un DOCX en français et automatiser la traduction de documents
 
 Si vous devez **traduire un DOCX en français**, ce guide vous présente une solution complète, de bout en bout, utilisant Aspose.Words. Vous verrez également comment **écrire un résumé dans un fichier** avec OpenAI, vous offrant un script unique qui traduit et résume automatiquement les documents.
@@ -256,8 +252,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

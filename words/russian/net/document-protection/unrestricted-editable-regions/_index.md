@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Неограниченные возможности редактирования областей в документе Word
 
 ## Введение
@@ -140,15 +134,3 @@ Aspose.Words поддерживает различные типы защиты, 
 
 ### Как применить лицензию для Aspose.Words?
 Вы можете применить лицензию, загрузив ее из файла или потока. Проверьте документацию для получения подробных шагов.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

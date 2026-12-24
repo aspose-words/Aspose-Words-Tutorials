@@ -25,10 +25,6 @@ title: Comment définir la résolution lors de l’enregistrement de Word en Mar
 url: /fr/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la résolution lors de l'enregistrement de Word en Markdown
 
 Vous vous êtes déjà demandé **comment définir la résolution** pour les images qui apparaissent dans un fichier Markdown généré à partir d'un document Word ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsque les images mathématiques rasterisées par défaut sont floues, surtout sur les écrans à haute résolution (DPI).  
@@ -179,8 +175,3 @@ Prêt pour l'étape suivante ? Essayez de combiner cette approche avec Aspose.
 Si vous avez trouvé ce guide utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou laissez un commentaire ci‑dessous avec vos propres astuces. Bon codage !  
 
 ![Exemple de réglage de résolution](resolution.png "Comment définir la résolution lors de l'enregistrement de Word en Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

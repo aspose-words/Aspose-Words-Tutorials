@@ -9,12 +9,6 @@ url: /vi/java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Tài Liệu PDF với Aspose.Words cho Java
 
 Aspose.Words cho Java giúp bạn dễ dàng **cách tạo PDF** từ tài liệu Word, cũng như thực hiện một loạt các tác vụ xử lý tài liệu như hợp nhất các tệp Word, thêm watermark, trích xuất văn bản, bảo vệ tài liệu và thực hiện các thao tác mail‑merge. Dù bạn đang xây dựng một công cụ báo cáo, một trình tạo hợp đồng tự động, hay một hệ thống lưu trữ tài liệu, các hướng dẫn này cung cấp cho bạn chỉ dẫn từng bước để triển khai các giải pháp mạnh mẽ một cách nhanh chóng.
@@ -114,14 +108,6 @@ Các khả năng này được bao phủ trong các danh mục hướng dẫn �
 Aspose.Words cho Java cho phép các nhà phát triển tạo ra các giải pháp quản lý tài liệu tinh vi với tối thiểu công sức. Các hướng dẫn này cung cấp kiến thức và ví dụ thực tế bạn cần để triển khai tự động hoá tài liệu cấp doanh nghiệp trong ứng dụng của mình.
 
 Bắt đầu khám phá bộ sưu tập hướng dẫn toàn diện của chúng tôi ngay hôm nay và chuyển đổi cách tiếp cận xử lý tài liệu của bạn với Aspose.Words cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

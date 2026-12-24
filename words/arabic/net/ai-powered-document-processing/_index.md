@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة المستندات المدعومة بالذكاء الاصطناعي باستخدام Aspose.Words
 
 ## مقدمة
@@ -74,10 +68,3 @@
 | [كيفية ترجمة النص باستخدام واجهة برمجة تطبيقات Google Translate في C# – دليل خطوة بخطوة](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | دليل شامل يوضح كيفية استخدام Google Translate API في C# لترجمة النصوص خطوة بخطوة. |
 | [كيفية تلخيص ملف Word باستخدام Aspose.Words.AI في C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | دليل خطوة بخطوة لتلخيص ملفات Word باستخدام Aspose.Words.AI في C#. |
 | [كيفية تلخيص مستند Word باستخدام الذكاء الاصطناعي و Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | تعلم كيفية تلخيص مستندات Word باستخدام الذكاء الاصطناعي عبر Aspose.Words في C# خطوة بخطوة. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: aspose words loadoptions – استعادة مستندات Word التا�
 url: /ar/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – استعادة مستندات Word التالفة في Java
 
 هل حاولت فتح ملف Word يرفض التحميل فجأة؟ إنه ذلك الشعور المفاجئ عندما يرسل لك عميل **docx تالف** ولا تعرف إذا كان بإمكانك إنقاذه. الخبر السار؟ مع **aspose words loadoptions** يمكنك إخبار Aspose.Words بالضبط كيف يتصرف عندما يكون المستند تالفًا، سواءً برمي استثناء أو بمحاولة إصلاح صامت.
@@ -173,8 +169,3 @@ try {
 هل تريد المضي قدمًا؟ جرّب استبدال `RecoveryMode.STRICT` بـ `REPAIR` في وظيفة دفعة، أو وسّع المثال لحفظ الملف المُصلح تلقائيًا في مجلد آمن. الاحتمالات لا حصر لها، ومع Aspose.Words ستكون مستعدًا للتعامل مع أصعب مشكلات ملفات Word.
 
 برمجة سعيدة، ولتظل مستنداتك دائمًا تُحمَّل بنظافة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

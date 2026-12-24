@@ -52,10 +52,6 @@ title: เพิ่มเงาให้รูปทรงใน Python – บ�
 url: /th/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเงาให้กับรูปร่างใน Python – บทแนะนำ Aspose.Words อย่างครบถ้วน
 
 เคยสงสัยไหมว่า **จะเพิ่มเงาให้กับรูปร่าง** อย่างไรเมื่อสร้างเอกสารด้วย Aspose.Words for Python? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเทมเพลตรายงาน ใบปลิวการตลาด หรือแผนภาพเทคนิค เงาแบบเบา ๆ สามารถทำให้สี่เหลี่ยมเด่นขึ้นและดูเป็นมืออาชีพมากขึ้น  
@@ -234,8 +230,3 @@ print(f"✅ PDF generated: {output}")
 
 - [Set Up Aspose.Words License in Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

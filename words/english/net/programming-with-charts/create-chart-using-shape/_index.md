@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-charts/create-chart-using-shape/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create & Customize Chart Using Shape
 
 ## Introduction
@@ -112,15 +105,3 @@ You can purchase a license directly from the Aspose website [here](https://purch
 ### What if I need a temporary license for a short-term project?
 
 Aspose offers temporary licenses, which you can request [here](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

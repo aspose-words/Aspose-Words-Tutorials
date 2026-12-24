@@ -9,12 +9,6 @@ url: /el/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε HTML με το Aspose.Words Java: Προχωρημένες Επιλογές
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να εξάγετε HTML** από έγγραφα Word χρησιμοποιώντας το Aspose.Words for Java. Είτε χρειάζεστε **να αποθηκεύσετε το Word ως HTML** για δημοσίευση στο web είτε **να μετατρέψετε το Word σε HTML** για επεξεργασία downstream, οι προχωρημένες επιλογές αποθήκευσης σας δίνουν λεπτομερή έλεγχο του αποτελέσματος. Θα περάσουμε από κάθε επιλογή βήμα‑βήμα, θα εξηγήσουμε πότε να τη χρησιμοποιήσετε και θα δείξουμε πραγματικά σενάρια όπου αυτές οι ρυθμίσεις κάνουν τη διαφορά.
@@ -246,11 +240,3 @@ public void exportTextInputFormFieldAsText() throws Exception {
 **Τελευταία ενημέρωση:** 2025-12-19  
 **Δοκιμάστηκε με:** Aspose.Words for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

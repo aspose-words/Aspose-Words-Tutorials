@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Loại Bảo Vệ Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -93,14 +87,3 @@ Aspose.Words có thể phát hiện nhiều loại bảo vệ khác nhau như No
 
 ### Aspose.Words có tương thích với .NET Core không?
 Có, Aspose.Words tương thích với cả .NET Framework và .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

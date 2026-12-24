@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام الخطوط
-
 
 ترشدك دروس معالجة الكلمات باستخدام الخطوط خلال الجوانب المختلفة لمعالجة الكلمات باستخدام الخطوط، مما يسمح لك بإجراء عمليات مثل تغيير تنسيق الخط، وتحميل الخطوط من دلائل محددة، وإدارة خطوط الاستبدال والمزيد.
 
@@ -73,10 +66,3 @@
 
 | [استبدال الخطوط في Aspose: اكتشاف الخطوط المفقودة في مستندات Word](./aspose-font-substitution-detect-missing-fonts-in-word-docs/) |تعرف على كيفية اكتشاف الخطوط المفقودة في مستندات Word باستخدام Aspose.Words لـ .NET. |
 | [كيفية استخدام IWarningCallback – اكتشاف الخطوط المفقودة باستخدام Aspose.Words](./how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/) |تعلم كيفية استخدام IWarningCallback لاكتشاف الخطوط المفقودة في مستندات Word باستخدام Aspose.Words لـ .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

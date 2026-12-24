@@ -60,10 +60,6 @@ title: DOCX को PDF में बदलें C# – पूर्ण चर�
 url: /hi/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को PDF C# में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **convert docx to pdf c#** को Microsoft Word लॉन्च किए बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को एक Word फ़ाइल को सर्वर पर, बैकग्राउंड जॉब में, या CI पाइपलाइन के भीतर PDF में बदलना होता है, और वे UI‑आधारित Office इंस्टॉलेशन के ओवरहेड को नहीं चाहते।
@@ -302,8 +298,3 @@ A: हाँ। `Converter.Convert(Stream source, Stream destination, PdfSaveOpt
 
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

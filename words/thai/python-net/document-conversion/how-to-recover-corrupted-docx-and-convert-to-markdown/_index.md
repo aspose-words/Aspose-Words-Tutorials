@@ -33,10 +33,6 @@ title: วิธีกู้ไฟล์ docx ที่เสียหายแ�
 url: /th/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ docx ที่เสียหายและแปลงเป็น markdown
 
 หากคุณต้องการ **กู้คืนไฟล์ docx ที่เสียหาย** คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการทำเช่นนั้นด้วย Aspose.Words for Python นอกจากนี้คุณจะได้เรียนรู้วิธี **แปลง docx เป็น markdown**, สร้าง PDF ที่มีรูปแบบ inline, และปรับแต่งลักษณะของรูปแรกให้ดีขึ้น
@@ -177,8 +173,3 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 - [How to recover corrupted docx files using Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

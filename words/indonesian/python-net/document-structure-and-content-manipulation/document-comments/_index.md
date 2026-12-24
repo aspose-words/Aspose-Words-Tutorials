@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanfaatkan Fitur Komentar dalam Dokumen Word
-
 
 Komentar memainkan peran penting dalam berkolaborasi dan meninjau dokumen, yang memungkinkan banyak orang untuk berbagi pemikiran dan saran mereka dalam dokumen Word. Aspose.Words untuk Python menyediakan API canggih yang memungkinkan pengembang untuk bekerja dengan mudah menggunakan komentar dalam dokumen Word. Dalam artikel ini, kita akan membahas cara memanfaatkan fitur komentar dalam dokumen Word menggunakan Aspose.Words untuk Python.
 
@@ -155,13 +148,3 @@ Ya, Anda dapat mengontrol visibilitas komentar menggunakan `comment.visible` pro
 ### Apakah Aspose.Words untuk Python mendukung penambahan komentar ke rentang teks tertentu?
 
 Tentu saja, Anda dapat menambahkan komentar ke rentang teks tertentu dalam dokumen menggunakan Aspose.Words untuk API Python yang kaya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

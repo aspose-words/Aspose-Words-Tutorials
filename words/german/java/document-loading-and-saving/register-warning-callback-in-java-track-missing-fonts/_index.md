@@ -55,10 +55,6 @@ title: Warn-Callback in Java registrieren – Fehlende Schriftarten verfolgen
 url: /de/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungs‑Callback in Java registrieren – Fehlende Schriftarten verfolgen
 
 Haben Sie sich schon einmal gefragt, wie Sie **fehlende Schriftarten** beim Laden eines Word‑Dokuments mit Aspose.Words für Java **verfolgen** können? Vielleicht haben Sie diese stillen Schriftart‑Ersetzungen bemerkt und sich gefragt: „Was ist mit meinem Layout passiert?“ Die gute Nachricht: Sie müssen nicht raten. Durch **Registrieren eines Warnungs‑Callbacks** können Sie jedes Schriftart‑Ersetzungs‑Ereignis im Moment des Lesevorgangs erfassen und zudem **das Laden des Dokuments anpassen**, um es in Ihre Pipeline zu integrieren.
@@ -247,14 +243,8 @@ Viel Spaß beim Coden, und mögen Ihre Dokumente stets exakt so rendern, wie Sie
 
 ![Diagramm zum Registrieren des Warnungs-Callbacks](register-warning-callback.png "Ablaufdiagramm des Warnungs-Callback‑Registrierens")
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

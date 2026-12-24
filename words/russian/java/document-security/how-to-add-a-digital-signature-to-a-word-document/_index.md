@@ -59,10 +59,6 @@ title: Как добавить цифровую подпись в докумен
 url: /ru/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить цифровую подпись в документ Word
 
 Если вам нужна цифровая подпись word для контракта, отчёта или любого официального документа, это руководство проведёт вас через весь процесс. Вы узнаете, как подписать файл Word с помощью сертификата, настроить параметры XAdES‑EPES и сохранить подписанный документ, не покидая ваш Java‑проект.
@@ -209,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

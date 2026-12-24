@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入水平線形狀。
 在本教學中，您將學習如何使用 Aspose.Words for .NET 以程式方式在 Word 文件中插入水平線形狀。透過 Document 與 DocumentBuilder 類別，我們建立新文件、加入文字段落，然後在指定位置放置水平線形狀。水平線作為視覺分隔線，可用於章節分割或強調重點。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: 當然會；水平線會以形狀的形式儲存在 .docx 檔案中，Word �
 
 **Q: 如果在呼叫 `doc.Save(...)` 之前 `dataDir` 資料夾不存在，會發生什麼情況？**  
 A: `doc.Save` 會拋出 `DirectoryNotFoundException`；請確保目標目錄已存在，或在儲存前以程式方式建立它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

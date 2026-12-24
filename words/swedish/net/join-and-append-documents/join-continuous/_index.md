@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gå med kontinuerligt
 
 ## Introduktion
@@ -111,14 +105,3 @@ Ja, men du kan behöva justera sidinställningarna för att säkerställa en sö
 
 ### Var kan jag få stöd om jag stöter på problem?
 Du kan få stöd från Aspose communityforum [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

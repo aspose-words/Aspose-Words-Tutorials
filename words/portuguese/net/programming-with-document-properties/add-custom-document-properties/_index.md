@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar propriedades personalizadas do documento
 
 ## Introdução
@@ -141,15 +135,3 @@ Sim, você pode editar ou excluir facilmente propriedades personalizadas usando 
 
 ### Propriedades personalizadas podem ser usadas para filtrar documentos?
 Com certeza! Propriedades personalizadas são excelentes para categorizar e filtrar documentos com base em metadados específicos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

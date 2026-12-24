@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε ένα διάγραμμα πίτα
 url: /el/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα διάγραμμα πίτας, να το εισάγετε και να προσαρμόσετε τον προσανατολισμό σε Java
 
 Αν χρειάζεστε **δημιουργία διαγράμματος πίτας** μέσα σε ένα έγγραφο Word, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να **εισάγετε διάγραμμα πίτας**, να «ξεσπάσετε» ένα τμήμα για έμφαση και να **αλλάξετε τον προσανατολισμό του διαγράμματος** με μια απλή περιστροφή.
@@ -193,8 +189,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

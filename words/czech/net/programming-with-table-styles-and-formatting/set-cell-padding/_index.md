@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení odsazení buněk
 
 ## Zavedení
@@ -109,14 +103,3 @@ Neexistuje žádné konkrétní omezení, ale nadměrné odsazení může ovlivn
 
 ### Mohu nastavit odsazení buněk v aplikaci Microsoft Word?
 Ano, v aplikaci Microsoft Word můžete nastavit odsazení buněk, ale použití Aspose.Words pro .NET umožňuje automatizovanou a programovatelnou manipulaci s dokumenty.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

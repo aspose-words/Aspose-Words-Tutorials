@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit revize v bublinách
 
 ## Zavedení
@@ -97,14 +91,3 @@ Aspose.Words je primárně navržen pro .NET, ale můžete ho použít s jakýmk
 
 ### Podporuje Aspose.Words i jiné formáty dokumentů než Word?
 Ano, Aspose.Words podporuje různé formáty dokumentů, včetně PDF, HTML, EPUB a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

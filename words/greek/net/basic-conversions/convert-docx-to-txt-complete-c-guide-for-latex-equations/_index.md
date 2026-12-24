@@ -51,10 +51,6 @@ title: Μετατροπή DOCX σε TXT – Πλήρης οδηγός C# για 
 url: /el/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DOCX σε TXT – Πλήρης Οδηγός C# για Εξισώσεις LaTeX
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε DOCX σε TXT** αλλά να ανησυχείτε για την απώλεια αυτών των εντυπωσιακών εξισώσεων; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές αναφορές ή ακαδημαϊκές εργασίες, οι εξισώσεις είναι η καρδιά του εγγράφου, και η έξοδος απλού κειμένου συχνά απαιτείται για επεξεργασία σε επόμενα στάδια.  
@@ -220,8 +216,3 @@ public class DocxToTxtConverter
 
 - [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

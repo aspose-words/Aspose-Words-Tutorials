@@ -70,10 +70,6 @@ url: /ar/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قالب فاتورة باستخدام Aspose.Words للـ Java
 
 في هذا الدرس ستقوم **إنشاء قالب فاتورة** وتتعلم كيفية **معالجة متغيرات المستند** باستخدام Aspose.Words للـ Java. سواءً كنت تبني نظام فوترة، أو تولد تقارير ديناميكية، أو تقوم بأتمتة إنشاء العقود، فإن إتقان مجموعات المتغيرات يتيح لك إدخال بيانات مخصصة في مستندات Word بسرعة وبشكل موثوق.
@@ -246,11 +242,3 @@ int indexCustomer = variables.indexOfKey("CustomerName"); // Should be 2
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words للـ Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إتقان معالجة الجداول في مستندات Word باستخدام Aspose.Words للـ Java: دليل شامل](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [أتمتة توقيع المستندات في Java باستخدام Aspose.Words: دليل شامل](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

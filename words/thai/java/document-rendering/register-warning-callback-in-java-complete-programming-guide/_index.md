@@ -30,10 +30,6 @@ title: ลงทะเบียน Callback คำเตือนใน Java –
 url: /th/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลงทะเบียน Callback คำเตือนใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **register warning callback** ใน Java แต่ไม่แน่ใจว่าจะจับปัญหาแบบอักษรที่หายไปอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว เมื่อเอกสารพึ่งพาแบบอักษรที่กำหนดเอง การแทนที่แบบอักษรโดยเงียบ ๆ สามารถทำลายการจัดหน้าได้ และวิธีที่เชื่อถือได้เดียวในการตรวจจับคือการฟังคำเตือน ในคู่มือนี้เราจะอธิบายวิธีแก้ปัญหาที่ใช้งานได้จริง ซึ่งไม่เพียงแต่ **register warning callback** แต่ยัง **detect missing fonts** ก่อนที่มันจะทำลายผลลัพธ์ของคุณโดยเงียบ ๆ
@@ -237,8 +233,3 @@ Document loaded and saved successfully.
 
 - [จับคำเตือนการแทนที่แบบอักษรใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback ในเอกสาร Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

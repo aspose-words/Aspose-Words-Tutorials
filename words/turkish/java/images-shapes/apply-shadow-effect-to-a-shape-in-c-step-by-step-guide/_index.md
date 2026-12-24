@@ -24,10 +24,6 @@ title: C#'ta Bir Şekle Gölge Efekti Uygulama – Adım Adım Rehber
 url: /tr/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Bir Şekle Gölge Efekti Uygulama – Adım Adım Kılavuz
 
 C#'ta **apply shadow effect to a shape** ihtiyacınız varsa, doğru yerdesiniz. Sonsuz belgeler arasında kaybolmadan *add shadow to shape* nesnelerini nasıl ekleyeceğinizi hiç merak ettiniz mi? Bu öğretici, çalıştırmaya hazır bir çözüm sunar, her satırın neden önemli olduğunu açıklar ve gölgenin tam istediğiniz gibi görünmesi için şeffaflık ve rengi nasıl ayarlayacağınızı gösterir.
@@ -242,8 +238,3 @@ Kaydedilen belgeyi açtığınızda, ilk şekil hafif sağa ve aşağıya kaydı
 ## Sonuç
 
 Aspose.Words kullanarak C#'ta bir şekle **apply shadow effect** (gölge efekti uygulama) nasıl yapılacağını yeni öğrendiniz ve artık **add shadow to shape**, **change shadow transparency** ve **how to change shadow color** nasıl yapılacağını biliyorsunuz. Tam örnek, pratik bir iş akışını gösterir, her bir adımın mantığını açıklar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

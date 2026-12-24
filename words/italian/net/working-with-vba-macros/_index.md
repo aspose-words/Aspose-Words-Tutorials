@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con macro VBA di Word
 
 L'elaborazione testi con macro VBA è una risorsa preziosa per gli sviluppatori. Questi tutorial ti guideranno passo dopo passo nella manipolazione e gestione delle macro VBA nei tuoi documenti Word. Imparerai come aggiungere, rimuovere, clonare e modificare moduli VBA, nonché come caricare e salvare documenti contenenti macro. Gli esempi di codice chiari e le spiegazioni dettagliate ti permetteranno di padroneggiare efficacemente le tecniche di manipolazione delle macro VBA in Aspose.Words per .NET.
@@ -29,14 +23,3 @@ Seguendo questi tutorial, imparerai a utilizzare efficacemente Aspose.Words per 
 | [Modificare le macro Vba](./modify-vba-macros/) Scopri come modificare le macro VBA nei documenti Word utilizzando Aspose.Words per .NET. Segui la nostra guida dettagliata e passo passo per automatizzare al meglio i documenti! |
 | [Progetto Vba clonato](./clone-vba-project/) | Scopri come clonare progetti VBA in documenti Word utilizzando Aspose.Words per .NET. Segui la nostra guida passo passo per una manipolazione impeccabile dei documenti!
 | [Clona modulo Vba](./clone-vba-module/) | Clona senza problemi i moduli VBA nei documenti Word con Aspose.Words per .NET. Segui la nostra guida passo passo per una manipolazione impeccabile dei documenti! |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Изменение интервала сносок в DOCX – Полно
 url: /ru/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение интервала сносок в DOCX – Полное руководство
 
 Вам когда‑нибудь нужно было **изменить интервал сносок** в документе Word, но вы не знали, с чего начать? Вы не одиноки. Будь то полировка диссертации или корректировка контракта, правильная настройка разделителя сносок может существенно повлиять.  
@@ -223,8 +219,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [Изменение интервала и отступов азиатского абзаца в документе Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Изменение интервала и отступов азиатского абзаца](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Изменение интервала и отступов азиатского абзаца](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

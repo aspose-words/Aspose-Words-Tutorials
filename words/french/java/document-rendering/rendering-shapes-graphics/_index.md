@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu des formes et des graphiques dans les documents
 
 ## Introduction
@@ -173,14 +167,3 @@ Oui, vous pouvez ajouter du texte à l'intérieur d'une forme. Utilisez le `getT
 ### Comment puis-je organiser les formes dans un ordre spécifique ?
 
 Vous pouvez contrôler l'ordre des formes à l'aide de la propriété Ordre Z. Définissez le `ZOrder` Propriété d'une forme permettant de déterminer sa position dans la pile de formes. Les valeurs faibles sont placées en arrière-plan, tandis que les valeurs élevées sont placées en avant.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

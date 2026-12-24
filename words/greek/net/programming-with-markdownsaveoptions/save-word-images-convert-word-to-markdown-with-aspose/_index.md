@@ -24,10 +24,6 @@ title: Αποθήκευση εικόνων Word – Μετατροπή Word σε
 url: /el/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε εικόνες Word** όταν μετατρέπετε ένα `.docx` σε Markdown; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η μετατροπή τοποθετεί τις εικόνες σε ένα ενιαίο μπλοκ ή, χειρότερα, τις χάνει εντελώς.  
@@ -263,8 +259,3 @@ class Program
 Δοκιμάστε το σε ένα πραγματικό project, προσαρμόστε τη λογική ονομασίας ώστε να ταιριάζει στις συμβάσεις σας, και αφήστε την αυτοματοποίηση να αναλάβει το δύσκολο μέρος. Καλό προγραμματισμό!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

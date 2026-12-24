@@ -57,10 +57,6 @@ title: DOCX を PDF に変換する C# – 完全ステップバイステップ�
 url: /ja/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を PDF に変換する C# – 完全ステップバイステップガイド
 
 Microsoft Word を起動せずに **convert docx to pdf c#** する方法を考えたことがありますか？ あなたは一人ではありません。多くの開発者がサーバー上、バックグラウンドジョブ、または CI パイプライン内で Word ファイルを PDF に変換する必要があり、UI ベースの Office インストールのオーバーヘッドを望んでいません。
@@ -297,8 +293,3 @@ A: はい。`Converter.Convert(Stream source, Stream destination, PdfSaveOptions
 
 - [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Word ドキュメントのヘッダー・フッター・ブックマークを PDF にエクスポート](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

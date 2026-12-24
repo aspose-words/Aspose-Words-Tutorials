@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में अनुभाग पर जाएँ
 
 ## परिचय
@@ -103,15 +97,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 
 ### क्या मैं किसी व्यावसायिक परियोजना में .NET के लिए Aspose.Words का उपयोग कर सकता हूँ?
 हां, लेकिन आपको लाइसेंस खरीदना होगा [खरीदें लिंक](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

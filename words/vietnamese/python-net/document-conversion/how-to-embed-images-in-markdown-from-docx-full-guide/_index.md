@@ -23,10 +23,6 @@ title: Cách nhúng hình ảnh vào Markdown từ DOCX – Hướng dẫn đầ
 url: /vi/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh trong Markdown từ DOCX – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to embed images** trong Markdown khi chuyển đổi một tệp DOCX chưa? Hướng dẫn này sẽ cho bạn thấy chính xác **how to embed images** bằng Python và Aspose.Words, và thực hiện theo cách vẫn hoạt động ngay cả khi tài liệu nguồn bị hư hỏng một phần. Chúng tôi cũng sẽ đề cập đến **convert docx to markdown**, giải thích **how to convert docx**, trình bày **embed images as base64**, và chỉ cho bạn cách **recover corrupted docx** mà không gặp khó khăn.
@@ -182,8 +178,3 @@ Nếu hình ảnh bị thiếu, hãy kiểm tra lại:
 | **Corrupted DOCX still throws errors** | Đặt `load_options.password` nếu tệp được bảo vệ bằng mật khẩu, hoặc thử mở tệp trong Word và lưu lại. |
 | **Very large images cause huge Markdown files** | Thu nhỏ kích thước hình ảnh trước khi chuyển đổi hoặc sửa đổi callback để giảm kích thước bằng Pillow (`PIL.Image`). |
 | **You need external image files instead of |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

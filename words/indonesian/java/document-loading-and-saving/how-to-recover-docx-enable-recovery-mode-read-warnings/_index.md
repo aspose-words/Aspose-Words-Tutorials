@@ -22,10 +22,6 @@ title: Cara memulihkan docx – Aktifkan Mode Pemulihan & Baca Peringatan
 url: /id/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memulihkan docx – Panduan Lengkap Java
 
 Memulihkan file docx adalah tantangan umum ketika Anda mengotomatiskan alur kerja kantor. Dalam panduan ini kami akan menjelaskan secara tepat **cara mengaktifkan mode pemulihan**, menangkap setiap peringatan yang dilemparkan API, dan akhirnya mengembalikan docx yang rusak menjadi hidup kembali.
@@ -200,8 +196,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 Cobalah dengan `.docx` yang sengaja dirusak dan lihat bagaimana peringatannya muncul. Semakin banyak Anda bereksperimen, semakin baik Anda akan memahami batas pemulihan otomatis dan kapan Anda harus kembali ke perbaikan manual.
 
 Selamat coding, semoga dokumen Anda tetap utuh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

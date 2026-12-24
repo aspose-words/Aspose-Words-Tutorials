@@ -8,12 +8,6 @@ url: /zh/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存带密码的 Word 文档及高级选项 – Aspose.Words for Java
 
 在现代 Java 应用程序中，**保存带密码的 Word** 是保护敏感内容的常见需求。Aspose.Words for Java 不仅可以对文档进行加密，还提供对元文件压缩、图片项目符号以及许多其他保存功能的细粒度控制。在本分步教程中，我们将逐步演示使用 Aspose.Words Java API 可应用的最实用的 *高级保存选项*。
@@ -164,11 +158,3 @@ public void doNotSavePictureBullet() throws Exception {
 **最后更新：** 2026-02-22  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

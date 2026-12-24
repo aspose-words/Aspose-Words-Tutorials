@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparaison des versions de documents
 
 ## Introduction
@@ -27,7 +21,6 @@ Avant de passer au code, assurons-nous que vous avez tout ce dont vous avez beso
 2. Aspose.Words pour Java : téléchargez le [dernière version ici](https://releases.aspose.com/words/java/).  
 3. Environnement de développement intégré (IDE) : utilisez l’IDE Java de votre choix, tel qu’IntelliJ IDEA ou Eclipse.
 4. Licence Aspose : Vous pouvez obtenir une [permis temporaire](https://purchase.aspose.com/temporary-license/) pour toutes les fonctionnalités, ou explorez avec l'essai gratuit.
-
 
 ## Importer des packages
 
@@ -56,7 +49,6 @@ Tout d'abord, vous devez configurer votre projet Java avec Aspose.Words. Suivez 
 
 2. Ouvrez votre projet dans votre IDE et assurez-vous que la bibliothèque Aspose.Words est correctement ajoutée au classpath.
 
-
 ## Étape 2 : Charger les documents Word
 
 Pour comparer deux documents Word, vous devrez les charger dans votre application à l'aide de l' `Document` classe.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Cette variable contient le chemin d'accès au dossier contenant vos documents Word.
 - `DocumentA.doc` et `DocumentB.doc`:Remplacez-les par les noms de vos fichiers réels.
-
 
 ## Étape 3 : Comparer les documents
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Compte le nombre de révisions (différences) entre les documents.
 - En fonction du nombre, la console imprimera si les documents sont identiques ou non.
 
-
 ## Étape 5 : Enregistrer le document comparé (facultatif)
 
 Si vous souhaitez enregistrer le document comparé avec les révisions, vous pouvez le faire facilement.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - Le `save` la méthode écrit les modifications dans un nouveau fichier, en préservant les révisions.
-
 
 ## Conclusion
 
@@ -129,14 +118,3 @@ Non, mais vous pouvez l'explorer avec un [essai gratuit](https://releases.aspose
 
 ### Qu'advient-il des différences de formatage lors de la comparaison ?  
 Aspose.Words peut détecter et marquer les modifications de formatage comme des révisions, en fonction de vos paramètres.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

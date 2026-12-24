@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على المتغيرات
 
 ## مقدمة
@@ -101,7 +95,6 @@ using Aspose.Words;
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 تخيل هذه الخطوة كأنك تقلّب صفحات الكتاب وتدوين جميع الملاحظات المهمة. نستعرض المستند، ونستخرج أزواج المفتاح والقيمة، ونخزنها في سلسلة نصية لعرضها لاحقًا.
 
 ## خاتمة
@@ -124,15 +117,3 @@ using Aspose.Words;
 
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 تحقق من [توثيق Aspose.Words](https://reference.aspose.com/words/net/) لمزيد من الأمثلة والأدلة التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

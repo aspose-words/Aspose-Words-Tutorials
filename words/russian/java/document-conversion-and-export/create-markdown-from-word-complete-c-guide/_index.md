@@ -68,10 +68,6 @@ title: Создать markdown из Word – Полное руководство
 url: /ru/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать markdown из Word – Полное руководство по C#
 
 Когда‑то вам нужно **создать markdown из word**, но вы не знали, с чего начать? В этом руководстве мы пошагово покажем, как преобразовать файл DOCX в Markdown, сохранив уравнения и все мелкие нюансы форматирования, которые обычно теряются.  
@@ -285,11 +281,3 @@ Aspose.Words автоматически обрабатывает пагинац�
 - [Convert Docx To Markdown With Aspose Words Complete Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Convert Docx To Markdown Export Math Equations To Latex With](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How To Export Markdown From Word Step By Step Java Guide](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

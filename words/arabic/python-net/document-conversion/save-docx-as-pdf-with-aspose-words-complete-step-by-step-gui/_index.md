@@ -60,10 +60,6 @@ title: حفظ ملف DOCX كـ PDF باستخدام Aspose.Words – دليل خ
 url: /ar/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ DOCX كـ PDF باستخدام Aspose.Words – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف **تحفظ DOCX كـ PDF** دون فقدان تخطيط الأشكال العائمة؟ لست وحدك—المطورون يواجهون باستمرار مشاكل الرسومات غير الموضعية عندما يستخدمون محولًا عامًا. الخبر السار هو أن Aspose.Words يمنحك تحكمًا دقيقًا بحيث يظهر ملف PDF تمامًا كما هو ملف Word الأصلي.
@@ -235,8 +231,3 @@ print(f"PDF page count: {pdf_doc.pages.count}")
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

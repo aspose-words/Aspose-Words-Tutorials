@@ -61,10 +61,6 @@ title: Aspose.Words ile Word'ü PDF olarak kaydedin – Tam Java Rehberi
 url: /tr/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF Olarak Kaydet – Tam Java Rehberi
 
 Java uygulamasından **Word'ü PDF olarak kaydetmek** gerektiğinde ama hangi kütüphaneye güvenileceğinden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok geliştirici, özellikle yüzen şekiller söz konusu olduğunda, DOCX dosyalarını dönüştürürken düzeni korumakla mücadele ediyor.  
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Java Kullanarak Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java ile Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách kiểm tra ngữ pháp bằng LLM cục bộ trong C#
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách kiểm tra ngữ pháp với LLM cục bộ trong C#
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra ngữ pháp** trong một tài liệu Word mà không gửi văn bản của mình lên đám mây chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển muốn sự riêng tư của một mô hình tự lưu trữ đồng thời vẫn nhận được các đề xuất được hỗ trợ bởi AI. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách đăng ký một LLM tùy chỉnh, cấu hình Aspose.Words để sử dụng nó, và cuối cùng **cách lưu các tệp đã chỉnh sửa** — tất cả bằng C# thuần.
@@ -189,8 +185,3 @@ Các phần mở rộng này cho phép bạn xây dựng một nền tảng “n
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới — tôi sẵn sàng giúp bạn tinh chỉnh cấu hình.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

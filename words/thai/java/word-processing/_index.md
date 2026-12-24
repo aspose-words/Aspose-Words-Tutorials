@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำ
-
 
 Aspose.Words สำหรับ Java เป็นไลบรารีที่มีประสิทธิภาพและหลากหลายซึ่งช่วยให้นักพัฒนา Java สามารถสร้าง แก้ไข จัดการ และจัดการเอกสาร Microsoft Word ได้ด้วยโปรแกรม ด้วย Aspose.Words นักพัฒนาสามารถทำงานประมวลผลคำต่างๆ ได้อย่างง่ายดาย เช่น การสร้างรายงาน การสร้างเอกสารอัตโนมัติ และการดึงข้อมูลจากไฟล์
 
@@ -59,13 +52,3 @@ Aspose.Words สำหรับ Java เป็นไลบรารีที่�
 ### [สร้างเอกสาร Word อย่างเป็นโปรแกรม – คู่มือเต็มขั้นตอน](./create-word-document-programmatically-full-step-by-step-guid/)
 
 เรียนรู้วิธีสร้างเอกสาร Word อย่างอัตโนมัติด้วยโค้ด Java อย่างละเอียดและครบถ้วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Ekspor persamaan ke LaTeX dari Word menggunakan Aspose.Words untuk Python
 url: /id/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor persamaan ke LaTeX dari Word menggunakan Aspose.Words untuk Python
 
 Jika Anda perlu **mengekspor persamaan ke LaTeX** dari file Microsoft Word, panduan ini menunjukkan cara melakukannya dengan Aspose.Words untuk Python. Baik Anda sedang menyiapkan makalah penelitian, membangun generator situs statis, atau mengotomatisasi alur kerja dokumentasi, Anda dapat *mengonversi persamaan Word ke LaTeX* dengan hanya beberapa baris kode.
@@ -192,8 +188,3 @@ Silakan bereksperimen dengan opsi‑opsi yang ada—Aspose.Words menawarkan bany
 Tutorial berikut mencakup topik terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

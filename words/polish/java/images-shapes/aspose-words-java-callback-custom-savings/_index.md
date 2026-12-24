@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć niestandardowe zapisywanie stron i obrazów za pomocą wywołań zwrotnych Aspose.Words w Javie
 
 ## Wstęp
@@ -316,13 +309,3 @@ Wypróbuj nasze rozwiązanie już dziś i przekonaj się na własnej skórze o z
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie wdrożyć niestandardowe funkcje zapisywania dokumentów w swoich aplikacjach Java, używając wywołań zwrotnych Aspose.Words. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

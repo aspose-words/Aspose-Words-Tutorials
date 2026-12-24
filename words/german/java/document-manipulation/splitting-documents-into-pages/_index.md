@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufteilen von Dokumenten in Seiten in Aspose.Words für Java
-
 
 Wenn Sie mit der Dokumentenverarbeitung in Java arbeiten, ist Aspose.Words für Java eine leistungsstarke API, mit der Sie Dokumente effizient in einzelne Seiten aufteilen können. In diesem Schritt-für-Schritt-Tutorial führen wir Sie mithilfe des bereitgestellten Quellcodes durch den Prozess der Dokumentenaufteilung. Am Ende dieses Tutorials können Sie Dokumente problemlos aufteilen und so Ihre Dokumentenverwaltung verbessern.
 
@@ -702,14 +695,3 @@ Aspose.Words für Java legt keine spezifischen Beschränkungen für die Anzahl d
 ### Wie kann ich beim Aufteilen von Dokumenten mit Kopf- und Fußzeilen umgehen?
 
 Kopf- und Fußzeilen können beim Teilen von Dokumenten mithilfe der Bibliothek Aspose.Words für Java verwaltet werden. Sie können Kopf- und Fußzeileninhalte aus dem Originaldokument in die geteilten Dokumente kopieren und so sicherstellen, dass sie korrekt erhalten bleiben. Möglicherweise müssen Sie diesen Prozess an Ihre spezifischen Kopf- und Fußzeilenanforderungen anpassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,13 +26,6 @@ title: docx'i markdown olarak kaydet ve görselleri çıkar – C# rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet & görselleri çıkar – Tam C# rehberi
 
 Hiç **docx'i markdown olarak kaydetmek** ve aynı zamanda Word dosyasının içindeki her resim, diyagram veya SVG'yi korumak zorunda kaldınız mı? Bu soruna yalnızca siz takılmadınız. Birçok projede—statik‑site jeneratörleri, dokümantasyon hatları veya basit not‑alma araçları—**word'u markdown'a dönüştürmek** ve varlıkları korumak zorundayız, aksi takdirde ortaya çıkan dosya bir hayalet kasaba gibi görünür.
@@ -257,8 +250,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Soru | Cevap |
 |------|-------|
 | *Aspose.Words için bir lisansa ihtiyacım var mı?* | Kütüphane, |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

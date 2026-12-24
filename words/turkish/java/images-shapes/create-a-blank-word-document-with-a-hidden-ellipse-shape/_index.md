@@ -63,10 +63,6 @@ title: Gizli bir elips şekliyle boş bir Word belgesi oluştur
 url: /tr/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gizli elips şekilli boş bir Word belgesi oluşturma
 
 Eğer düzen içinde görünmesini istemediğiniz bir şekil içeren **boş bir Word belgesi oluşturma** ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.Words for .NET kullanarak programlı olarak bir elips ekleyebilir ve ardından şekli gizleyerek belgenin görsel olarak boş kalmasını, ancak şekil verisini tutmasını sağlayabilirsiniz.
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Skapa ett tomt Word‑dokument och lägg till skugga på en form i Python
 url: /sv/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument och lägg till skugga på form i Python
 
 Om du behöver **skapa tomt Word-dokument** med Aspose.Words för Python, visar den här guiden de exakta stegen. Du kommer också att upptäcka **lägga till skugga** till en form, **tillämpa skuggeffekt**, och **ändra skuggans opacitet** för ett professionellt utseende.
@@ -206,8 +202,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

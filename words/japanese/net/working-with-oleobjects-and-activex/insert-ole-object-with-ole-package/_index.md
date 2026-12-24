@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole パッケージを使用して Word に Ole オブジェクトを挿入する
 
 ## 導入
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectWithOlePackag
 
 ### Word 文書内に埋め込まれた OLE オブジェクトを編集できますか?
 いいえ、Word内でOLEオブジェクトを直接編集することはできません。ネイティブアプリケーションで開く必要があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

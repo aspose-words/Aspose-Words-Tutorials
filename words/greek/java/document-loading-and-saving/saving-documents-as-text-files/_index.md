@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αρχείο απλού κειμένου με το Aspose.Words για Java
 
 ## Εισαγωγή στην αποθήκευση εγγράφων ως αρχεία κειμένου στο Aspose.Words για Java
@@ -187,11 +181,3 @@ saveOptions.getListIndentation().setCharacter('\t');
 **Τελευταία ενημέρωση:** 2025-12-24  
 **Δοκιμή με:** Aspose.Words for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

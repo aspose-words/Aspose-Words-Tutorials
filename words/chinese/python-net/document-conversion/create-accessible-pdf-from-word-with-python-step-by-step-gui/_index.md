@@ -23,10 +23,6 @@ title: 使用 Python 将 Word 转换为可访问的 PDF – 步骤指南
 url: /zh/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 从 Word 创建可访问的 PDF – 步骤指南
 
 是否曾需要 **创建可访问的 PDF**，但不确定哪个库能够让文档符合可访问性标准？你并不孤单。在本教程中，我们将演示如何使用 Aspose.Words for Python 将 `.docx` 转换为 **PDF/UA‑1** 文档，从而实现 **convert word to pdf**、**save docx as pdf**、**export docx to pdf**，且不破坏可访问性。
@@ -204,8 +200,3 @@ python create_accessible_pdf.py
 ## 结论
 
 我们已经使用 Python **创建了可访问的 PDF**，完整覆盖了从安装到验证的全过程。该脚本展示了如何 **convert word to pdf**、**save docx as pdf**、以及 **export docx to pdf**，同时满足 PDF/UA‑1 标准。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

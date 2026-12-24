@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام واجهة برمجة تطبيقات Word Chart
 
 تُقدم دروس برمجة الرسومات Aspose.Words لـ .NET موردًا شاملًا لتعلم كيفية إنشاء الرسومات ومعالجتها في مستندات Word. تُرشدك هذه الدروس إلى خطوات إضافة المخططات، وتخصيص مظهرها، وتحرير البيانات، والمزيد. سواءً كنت مبتدئًا أو مطورًا خبيرًا، ستساعدك هذه الدروس على إتقان ميزات الرسومات في Aspose.Words.
@@ -22,35 +16,6 @@
 باستخدام هذه الدروس التعليمية، ستتمكن من تحسين مستندات Word الخاصة بك بإضافة رسومات جذابة وغنية بالمعلومات. ستتعلم كيفية الاستفادة من ميزات الرسومات المتقدمة في Aspose.Words لـ .NET ودمجها بفعالية في تطبيقاتك. استكشف هذه الدروس التعليمية لتنمية مهاراتك في الرسومات في Aspose.Words.
 
  ## دروس تعليمية
-
-{{< tutorial-card link="./uniform-data-labels/" title="تعيين تسميات بيانات موحدة في مخطط عمودي باستخدام Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="إعادة تحجيم المخطط بشكل متناسب عند تغيير حجم الصفحة في Word باستخدام Aspose.Words for .NET" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="إدراج مخطط عمودي مخصص في مستند Word باستخدام Aspose.Words for .NET" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="إخفاء حد مساحة الرسم في مخطط عمودي باستخدام Aspose.Words for .NET" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="إزالة سلسلة مخطط من مستند Word باستخدام Aspose.Words for .NET" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="إدراج مخطط عمودي نموذجي في مستند Word باستخدام Aspose.Words for .NET" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="إضافة سلسلة بيانات مسماة إلى مخطط هيستوجرام في Word باستخدام Aspose.Words for .NET" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="تحقق من سلاسل المخطط ونقاط البيانات في مستند Word باستخدام Aspose.Words for .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="تخصيص خطوط شبكة المحور X في مخطط عمودي باستخدام Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="تنسيق محور X الثانوي وتعيين وحدة العرض إلى الآلاف في مخططات Word الخطية باستخدام Aspose.Words for .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="تحديث عنوان المخطط وتبديل إظهار وسيلة الإيضاح في Word باستخدام Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
-
-{{< tutorial-card link="./single-chart-series/" title="تخصيص سلسلة مخطط واحد في مخطط" imgSrc="./single-chart-series/images/thumb.png" >}}
-
 
 | العنوان | الوصف |
 | --- | --- |
@@ -84,13 +49,3 @@
 | [إنشاء مخطط رادار في مستند Word – دليل C# كامل](./create-radar-chart-in-a-word-document-complete-c-guide/) | تعرّف على كيفية إنشاء مخطط رادار في مستند Word باستخدام Aspose.Words لـ .NET مع مثال كامل بلغة C#. |
 | [إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | تعرّف على كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words لـ .NET خطوة بخطوة. |
 | [إنشاء مخطط دائري في Word باستخدام Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | تعلم كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words للـ .NET خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

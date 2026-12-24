@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Designs und Stilen in Word-Dokumenten
 
 Die Aspose.Words für .NET-Tutorials zur Verwendung von Designs und Stilen in Word-Dokumenten bieten eine hervorragende Ressource zum Erlernen der Arbeit mit Stilen und Designs in Word-Dokumenten. Diese ausführlichen Tutorials führen Sie Schritt für Schritt durch verschiedene Aspekte wie das Erstellen, Anwenden und Ändern von Stilen sowie die Verwendung der vordefinierten Designs. Sie erfahren außerdem, wie Sie Stile und Designs anpassen, indem Sie Eigenschaften wie Schriftart, Größe, Farbe, Rahmen und mehr ändern.
@@ -29,14 +23,3 @@ Egal, ob Sie Anfänger oder erfahrener Entwickler sind: Die Aspose.Words für .N
 | [Dokumentdesigneigenschaften in Word abrufen](./get-theme-properties/) Erfahren Sie, wie Sie mit Aspose.Words für .NET auf Dokumentdesigneigenschaften in Word zugreifen und diese verwalten. Lernen Sie mit unserem Leitfaden, Schriftarten und Farben abzurufen. |
 | [Festlegen der Designeigenschaften im Word-Dokument](./set-theme-properties/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Designeigenschaften in Word-Dokumenten festlegen. Folgen Sie unserer Schritt-für-Schritt-Anleitung, um Schriftarten und Farben einfach anzupassen. |
 | [Dokumentformattrennzeichen in Word einfügen](./insert-style-separator/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Dokumentformattrennzeichen in Word einfügen. Diese Anleitung enthält Anweisungen und Tipps zur Verwaltung von Dokumentformaten. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obiettivo di confronto nel documento Word
 
 ## Introduzione
@@ -128,15 +122,3 @@ Assolutamente sì! Aspose.Words offre diverse opzioni per personalizzare il conf
 ### Dove posso trovare una documentazione più dettagliata?
 
 Puoi consultare la documentazione completa [Qui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

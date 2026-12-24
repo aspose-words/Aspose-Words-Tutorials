@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Starta om listan vid varje avsnitt
 
 ## Introduktion
@@ -118,14 +112,3 @@ Ja, du kan använda Aspose.Words för att konvertera Word-dokument till andra fo
 
 ### Hur kan jag få en gratis provversion av Aspose.Words för .NET?
 Du kan få en gratis provperiod från [Aspose-utgåvor](https://releases.aspose.com/) sida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

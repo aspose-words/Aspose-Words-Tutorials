@@ -7,12 +7,7 @@ weight: 11
 url: /ko/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 북마크의 힘 활용
-
 
 ## 소개
 
@@ -158,9 +153,3 @@ else:
 ### Python용 Aspose.Words API 문서는 어디에서 볼 수 있나요?
 
  Python API용 Aspose.Words에 대한 설명서는 다음에서 찾을 수 있습니다.[여기](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

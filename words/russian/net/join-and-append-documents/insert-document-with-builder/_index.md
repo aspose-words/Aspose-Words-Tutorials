@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить документ с помощью Builder
 
 ## Введение
@@ -130,14 +124,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти дополнительные ресурсы и поддержку?  
 Для получения более подробной информации вы можете проверить [документация](https://reference.aspose.com/words/net/), или посетите [форум поддержки](https://forum.aspose.com/c/words/8) за помощь.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la spaziatura delle celle
 
 ## Introduzione
@@ -109,14 +103,3 @@ Non esiste un limite specifico, ma una spaziatura eccessiva potrebbe influire su
 
 ### Posso impostare la spaziatura delle celle utilizzando Microsoft Word?
 Sì, è possibile impostare la spaziatura delle celle in Microsoft Word, ma l'utilizzo di Aspose.Words per .NET consente la manipolazione automatizzata e programmabile dei documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

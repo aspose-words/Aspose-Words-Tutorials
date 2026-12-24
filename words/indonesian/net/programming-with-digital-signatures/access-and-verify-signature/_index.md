@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses dan Verifikasi Tanda Tangan di Dokumen Word
 
 ## Perkenalan
@@ -98,7 +92,6 @@ Kode ini akan mengulang setiap tanda tangan digital dalam dokumen dan mencetak b
 
 Setelah semuanya siap, waktunya menjalankan kode Anda dan melihat hasilnya.
 
-
 1. Tekan F5 atau klik tombol Mulai di Visual Studio untuk menjalankan program Anda.
 2. Jika dokumen Anda ditandatangani secara digital, Anda akan melihat rincian tanda tangan tercetak di konsol.
 
@@ -157,14 +150,3 @@ Anda bisa mendapatkan lisensi sementara untuk Aspose.Words untuk .NET dari [Di S
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Words untuk .NET?
 
 Anda dapat menemukan dokumentasi terperinci untuk Aspose.Words untuk .NET [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

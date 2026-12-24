@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words .NET vizuális oktatóanyagok
  
 Az Aspose.Words for .NET vizuális oktatóanyagok széles választékát kínálja, amelyek segítenek a fejlesztőknek a dokumentumkezelésben a legtöbbet kihozni .NET alkalmazásaikban. Akár most ismerkedik az Aspose-szal, akár csak szeretné fejleszteni a készségeit, ezek a lépésről lépésre bemutatott oktatóanyagok számos témát felölelnek, a Word-dokumentumok létrehozásától és szerkesztésétől kezdve egészen más formátumokba konvertálásig. A vizuális útmutatók egyszerű, könnyen követhető lépésekre bontva megkönnyítik az összetett folyamatok megértését. Minden egyes oktatóanyaggal elsajátíthatja a dokumentumkezelés hatékony megvalósításához szükséges ismereteket a projektjeiben.
  
 Az Aspose.Words for .NET vizuális oktatóanyagok széles körű felhasználási eseteket fednek le, például képek, táblázatok, űrlapmezők beszúrását és különböző forrásokból származó licencek alkalmazását. Ezeket az oktatóanyagokat követve gyorsan megtanulhatja, hogyan automatizálhatja a Word-dokumentumokkal kapcsolatos feladatokat, és hogyan integrálhatja azokat zökkenőmentesen az alkalmazásaiba. Minden oktatóanyag gyakorlati tanulást biztosít, biztosítva, hogy ne csak az elméletet értse meg, hanem gyakorlati tapasztalatokat is szerezzen. A világos utasításoknak és vizuális bemutatóknak köszönhetően ezek az oktatóanyagok felbecsülhetetlen értékű forrást jelentenek a dokumentumfeldolgozási képességeiket fejleszteni kívánó fejlesztők számára.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tartalom hozzáadása a dokumentumszerkesztővel az Aspose.Words for .NET programban ](./add-content-using-document-builder/)
 Ismerje meg, hogyan szúrhat be szöveget, táblázatokat, képeket és egyéb elemeket Word-dokumentumokba programozott módon a Dokumentumszerkesztő osztály használatával.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Hozz létre egy Word dokumentumot táblázattal az Aspose.Words használatával" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Többoldalas Word-dokumentum létrehozása az Aspose.Words segítségével" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Word dokumentum létrehozása lebegő képpel .NET-ben" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Word dokumentum létrehozása vízszintes vonallal .NET-ben" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Beágyazott kép beszúrása Word dokumentumba" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Word dokumentum létrehozása az Aspose.Words for .NET segítségével" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Tartalomjegyzékkel ellátott Word-dokumentum létrehozása .NET-ben" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Táblázatstílusok és formázás használata az Aspose.Words for .NET programban](./working-with-table-styles-and-formatting/)
 Ismerje meg, hogyan hozhat létre, formázhat és testreszabhat táblázatokat Word-dokumentumokban, beleértve a szegélyek, stílusok és cellaközök beállítását.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Vázlatszegély alkalmazása egy táblázatra Wordben" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Sorformázás alkalmazása Word dokumentumokban" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Táblázatszegélyek módosítása a .NET Wordben" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Stílusos táblázatok létrehozása Wordben az Aspose.Words segítségével" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Hozz létre Word táblázatcellát kitöltésekkel az Aspose.Words-ben" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Stílusos táblázat létrehozása Word dokumentumban .NET-hez" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Word dokumentum létrehozása táblázatszegélyekkel és árnyékolással" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Táblázat létrehozása és formázása Word dokumentumban" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Formázott táblázat létrehozása Wordben az Aspose.Words segítségével" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Cím és leírás hozzáadása a táblázathoz Wordben" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Dokumentumformázás az Aspose.Words for .NET segítségével](./document-styling/)
 Ismerje meg, hogyan alkalmazhat különféle formázási beállításokat bekezdésekre, listákra és dokumentumelemekre a Word-fájlok vizuális megjelenésének fokozása érdekében.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Szegélyek és árnyékolás alkalmazása bekezdésre az Aspose.Words-ben" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Word dokumentum létrehozása és formázása az Aspose.Words programban" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Többszintű listák létrehozása Wordben az Aspose.Words segítségével" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Bekezdések formázása" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Diagramok használata az Aspose.Words for .NET programban](./working-with-charts/)
 Tanulja meg, hogyan szúrhat be és szabhat testre különböző típusú diagramokat, például sáv-, vonal- és szórtdiagramokat a Word-dokumentumokban.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Dokumentum létrehozása diagramokkal" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Vonaldiagram létrehozása Wordben" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Területdiagram beszúrása Word dokumentumba" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Buborékdiagram beszúrása Wordben" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Oszlopdiagram beszúrása Wordbe" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Szó szerinti szóródási diagram létrehozása" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Egyszerű oszlopdiagram beszúrása Wordben" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Betűtípusok használata az Aspose.Words for .NET programban](./font-styling/)
 Ismerkedjen meg a betűtípusokkal kapcsolatos funkciókkal, például a betűstílusokkal, sorközökkel, kiemelési jelekkel és egyéb tipográfiai beállításokkal a Word-dokumentumokban.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Betűtípus formázás létrehozása Wordben" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Betűtípus-sorköz beolvasása Word dokumentumban" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Kiemelésjel beállítása Word dokumentumban" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Űrlapmezők használata az Aspose.Words for .NET programban](./working-with-form-fields/)
 Ismerje meg, hogyan szúrhat be és kezelhet űrlapmezőket, például szövegbeviteli mezőket, legördülő listákat és jelölőnégyzeteket a Word-dokumentumokban.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Kombinált lista űrlapmező beszúrása Word dokumentumba" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Fejlécek és láblécek használata az Aspose.Words for .NET programban](./header-footer-formatting/)
 Ismerje meg, hogyan hozhat létre és kezelhet fejléceket és lábléceket, beleértve a képek, oldalszámok és szöveg hozzáadását.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Word dokumentum létrehozása fejléccel és lábléccel" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Kép beszúrása a Word dokumentum fejlécébe" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Szakaszok használata az Aspose.Words for .NET programban](./document-sections/)
 Ismerje meg, hogyan lehet a dokumentumokat szakaszokra bontani, lehetővé téve a különböző fejlécek, láblécek és formázási stílusok használatát.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Új szakasz hozzáadása a Word dokumentumhoz" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Tartalom hozzáfűzése és elejére fűzése Word-dokumentumokban" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Alakzatok használata az Aspose.Words for .NET programban](./working-with-shapes/)
 Ismerje meg, hogyan szúrhat be és kezelhet különféle alakzatokat, beleértve a csoportosított alakzatokat és az előre definiált rajzokat is, Word-dokumentumokban.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Csoportalakzat létrehozása Word dokumentumban" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Alakzatok beszúrása Word dokumentumokba" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Watermark használata az Aspose.Words for .NET programban](./working-with-watermark)
 Ismerje meg, hogyan adhat hozzá szöveges és képes vízjeleket Word-dokumentumokhoz arculattervezési vagy biztonsági célokból.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Szöveges vízjel hozzáadása Word dokumentumban" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Oktatóanyagok
 | Cím | Leírás |
@@ -233,13 +104,3 @@ Ismerje meg, hogyan adhat hozzá szöveges és képes vízjeleket Word-dokumentu
 | [Szövegszerkesztés Txtsaveoptions segítségével](./programming-with-txtsaveoptions/) | Tanuld meg, hogyan programozz szövegfájl-mentési lehetőségekkel az Aspose.Words for .NET programban. Tanuld meg, hogyan adhatsz meg kódolást, formázhatod a szöveget, kezelheted a sortöréseket és sok mást lépésről lépésre bemutató C# oktatóanyagok és mintakód segítségével. |  
 | [Alapvető konverziók](./basic-conversions/) | Tanuljon meg alapvető konverziókat az Aspose.Words for .NET segítségével. Könnyedén konvertálhat Word dokumentumokat más formátumokba, például PDF, HTML, RTF és egyebekbe. |  
 | [Szövegszerkesztés fájlformátummal](./programming-with-fileformat/) | Tanulja meg, hogyan dolgozhat fájlformátumokkal az Aspose.Words for .NET programban. Az oktatóanyagok végigvezetik a különböző funkciókon, például a fájlformátum észlelésén és a formátumok közötti konvertáláson. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

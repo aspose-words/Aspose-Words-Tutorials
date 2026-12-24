@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Styles và Themes trong Aspose.Words cho Java
-
 
 ## Giới thiệu về cách sử dụng Styles và Themes trong Aspose.Words cho Java
 
@@ -121,7 +114,6 @@ Trong đoạn mã này, chúng ta tạo một kiểu đoạn văn tùy chỉnh v
 
 Hướng dẫn này đã đề cập đến những điều cơ bản về cách làm việc với các kiểu và chủ đề trong Aspose.Words for Java. Bạn đã học cách truy xuất và sao chép các kiểu, quản lý chủ đề và chèn các bộ phân cách kiểu để tạo các tài liệu hấp dẫn về mặt thị giác và được định dạng tốt. Hãy thử nghiệm các kỹ thuật này để tùy chỉnh tài liệu của bạn theo yêu cầu của bạn.
 
-
 ## Câu hỏi thường gặp
 
 ### Làm thế nào tôi có thể lấy lại các thuộc tính chủ đề trong Aspose.Words cho Java?
@@ -135,14 +127,3 @@ Bạn có thể thiết lập thuộc tính chủ đề bằng cách sửa đổ
 ### Làm thế nào tôi có thể sử dụng bộ phân cách kiểu để chuyển đổi kiểu trong cùng một đoạn văn?
 
 Bạn có thể chèn các bộ phân cách kiểu bằng cách sử dụng `insertStyleSeparator` phương pháp của `DocumentBuilder` lớp học.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Convert Word to Markdown – Complete Guide with Image Extraction
 url: /net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to Markdown – Complete Guide with Image Extraction
 
 Ever needed to **convert Word to markdown** but worried the pictures would get lost? You're not alone. Many developers hit that snag when migrating documentation or static sites, and the missing images turn the whole thing into a mess.  
@@ -251,8 +247,3 @@ We’ve covered everything you need to **convert word to markdown**, **extract i
 - **Custom markdown styling:** Tweak `MarkdownSaveOptions` (e.g., `ExportHeadersAsHtml`) to match your static‑site generator’s expectations.  
 
 Feel free to experiment, and if you hit any snags, drop a comment below. Happy coding, and enjoy the seamless bridge from Word to markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

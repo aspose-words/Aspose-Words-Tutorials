@@ -66,10 +66,6 @@ title: Convert docx to markdown – teljes Java útmutató
 url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása markdownra – teljes Java útmutató
 
 Ha **convert docx to markdown**‑t kell végrehajtani, és minden egyenletet tökéletesen megjeleníteni szeretnél, jó helyen vagy. Akár a technikai dokumentációt egy statikus weboldalkészítőbe migrálod, tudásbázist építesz, vagy jelentésfeldolgozó csővezetékeket automatizálsz, a matematikai jelölés elvesztése gyakori fájdalomforrás. Ez az útmutató lépésről lépésre megmutatja, hogyan tölts be egy DOCX fájlt, exportáld az Office Math-ot LaTeX‑be, és opcionálisan ments egy hozzáférhető PDF/UA‑t – mindezt tiszta Java és az Aspose.Words segítségével.
@@ -280,8 +276,3 @@ Most már egy teljes, termelésre kész receptet kapsz a DOCX markdownra konvert
 - [Hogyan mentsek dokumentumot Docx‑ként egy Markdown fájlból Java‑ban](/words/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 - [Docx mentése PDF‑ként az Aspose Words teljes Java útmutatóval](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Hogyan exportáljunk LaTeX‑et a Word‑ból a DOCX‑ről markdownra mentéshez](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

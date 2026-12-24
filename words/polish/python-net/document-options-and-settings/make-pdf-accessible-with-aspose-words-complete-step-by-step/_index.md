@@ -60,10 +60,6 @@ title: Uczyń PDF dostępny z Aspose.Words – Kompletny przewodnik krok po krok
 url: /pl/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF dostępny przy użyciu Aspose.Words – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **uczynić PDF dostępnym** bez spędzania godzin na dostosowywaniu ustawień? Nie jesteś sam. Wielu programistów potrzebuje niezawodnego sposobu generowania PDF‑ów spełniających standardy PDF/UA (Universal Accessibility), szczególnie dla portali rządowych lub edukacyjnych.  
@@ -244,8 +240,3 @@ Wypróbuj go, dostosuj opcje do swojego projektu i pozwól, aby Twoje PDF‑y by
 - [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności z PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Zaawansowana manipulacja PDF przy użyciu Aspose.Words dla Pythona: Kompletny przewodnik](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optymalizacja zakładek PDF przy użyciu Aspose.Words dla Pythona](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

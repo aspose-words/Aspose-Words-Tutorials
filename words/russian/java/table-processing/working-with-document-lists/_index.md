@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа со списками документов
-
 
 Вы готовы окунуться в мир обработки документов в Java с Aspose.Words? В этом подробном руководстве мы рассмотрим тонкости работы со списками документов с помощью Aspose.Words для Java. Мы предоставим вам пошаговые инструкции и примеры исходного кода, которые помогут вам использовать всю мощь этого универсального API Java. Давайте начнем!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 В этом всеобъемлющем руководстве мы изучили мир работы со списками документов с помощью Aspose.Words для Java. Вы узнали, как создавать, изменять и извлекать информацию из списков документов, и все это с помощью мощи и гибкости Aspose.Words для Java. Начните внедрять эти методы в свои проекты Java сегодня и оптимизируйте свои задачи по автоматизации документов.
 
-
 ## Часто задаваемые вопросы
 
 ### Как добавить маркеры в список документов?
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### Поддерживает ли Aspose.Words для Java работу с таблицами в документах?
 Да, Aspose.Words для Java обеспечивает расширенную поддержку работы с таблицами, позволяя вам без труда создавать, изменять и извлекать табличные данные.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

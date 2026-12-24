@@ -46,10 +46,6 @@ title: 将 Word 保存为 PDF 并进行形状标记 – 完整 Python 指南
 url: /zh/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 PDF 并进行形状标记 – 完整 Python 指南
 
 是否曾想过在 **将 Word 保存为 PDF** 的同时保持那些漂浮形状可被访问？你并不是唯一有此需求的人。在许多合规性要求严格的环境中，普通的 PDF 并不足够——屏幕阅读器需要正确的标签，尤其是悬浮在文字上方的形状。  
@@ -233,8 +229,3 @@ A: 内联标记会保留原始布局；但如果启用 PDF/A 合规，可能会�
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

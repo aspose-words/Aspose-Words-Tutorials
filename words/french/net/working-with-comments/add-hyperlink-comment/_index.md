@@ -78,23 +78,11 @@ og_description: Apprenez à intégrer un lien cliquable dans un commentaire Word
 og_image_alt: Guide montrant comment ajouter un commentaire avec un hyperlien cliquable à un document Word et l’exporter en tant qu’annotation PDF en utilisant Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un commentaire hyperlien et exporter en tant qu’annotation PDF avec Aspose.Words
 Dans ce tutoriel, vous verrez comment créer un document Word, insérer un commentaire contenant un hyperlien cliquable vers un site Web externe, configurer ce commentaire pour qu’il apparaisse comme une annotation PDF, exporter le document au format PDF et vérifier le fichier PDF résultant. Le code étape par étape vous permet d’ajouter des commentaires riches et activés par des liens et de les conserver lors de la conversion en PDF, ce qui facilite le partage de notes interactives avec les lecteurs.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Oui — chaque `Comment` que vous ajoutez à un paragraphe peut contenir so
 
 **Q: Comment vérifier que l’hyperlien à l’intérieur du commentaire fonctionne réellement après la génération du PDF ?**  
 A: Ouvrez le PDF généré, localisez l’annotation de commentaire (généralement affichée sous forme d’icône de note), cliquez dessus pour révéler le texte du commentaire, puis cliquez sur le lien bleu souligné ; il devrait ouvrir l’URL cible dans un navigateur Web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Aspose.Words for Python ile bozuk docx dosyasını kurtarın
 url: /tr/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk docx dosyasını Aspose.Words for Python ile kurtarın
 
 Eğer **bozuk docx** dosyalarını **kurtarmanız** gerekiyorsa, bu kılavuz Python'da bunu yapmanın güvenilir bir yolunu gösterir. Aspose.Words for Python'ı yapılandırarak *bozuk word dosyasını* güvenli bir şekilde açabilir, kurtarma modunu etkinleştirebilir ve **kelime belgesini otomatik olarak onarabilirsiniz** manuel müdahale olmadan.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Beklenen çıktı** (kurtarma başarılı olduğunda):
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -226,8 +220,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Words for Python Kullanarak Bozuk DOCX Kurtarma – Tam Kılavuz](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Bozuk DOCX Kurtarma – Kurtarma Modunu Etkinleştirme ve Sayfa Alma Tam Kılavuzu](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Aspose.Words (Python) ile Bozuk DOCX Kurtarma ve PDF'ye Dönüştürme](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

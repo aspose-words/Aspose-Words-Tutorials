@@ -7,12 +7,6 @@
 "weight": 1690
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Rtfsaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學課程旨在引導您使用 Aspose.Words for .NET 函式庫，讓您輕鬆有效率地操作和管理 Word 文件。 「使用 RTFSaveOptions 進行文字處理」教學課程教您如何使用不同的選項和設定將 Word 文件儲存為 RTF 格式。您將學習如何自訂轉換、管理圖像、字體等等。請按照逐步說明進行操作，即可獲得專業品質的結果。
@@ -25,14 +19,3 @@ Aspose.Words for .NET 教學課程旨在引導您使用 Aspose.Words for .NET �
 |標題 |描述 |
 | --- | --- |
 | [將影像儲存為 Wmf](./saving-images-as-wmf/) |透過我們詳細的逐步指南了解如何使用 Aspose.Words for .NET 將圖片儲存為 Word 文件中的 WMF。提高文件相容性和影像品質。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

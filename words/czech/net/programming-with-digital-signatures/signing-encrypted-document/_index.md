@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podepisování šifrovaného dokumentu Word
 
 ## Zavedení
@@ -117,14 +111,3 @@ Ano, Aspose.Words umožňuje také přidávat viditelné digitální podpisy.
 
 ### Existuje nějaký způsob, jak ověřit podpis?
 Ano, můžete použít `DigitalSignatureUtil.Verify` metoda pro ověřování podpisů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer la mise en forme des lignes
 
 ## Introduction
@@ -117,14 +111,3 @@ Absolument ! Vous pouvez ajouter des bordures aux lignes en définissant `Borde
 
 ### Comment appliquer une mise en forme conditionnelle aux lignes ?  
 Vous pouvez utiliser la logique conditionnelle dans votre code pour appliquer une mise en forme différente en fonction de conditions spécifiques.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

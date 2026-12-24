@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con Ooxmlsaveoptions
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con OOXMLSaveOptions ofrecen instrucciones paso a paso para manipular las opciones de guardado de OOXML en sus documentos. Estos tutoriales le guiarán por los pasos para personalizar la configuración de las copias de seguridad, como la compatibilidad con versiones anteriores, la compresión de imágenes y la gestión de fuentes incrustadas. Aprenderá a usar estas opciones para obtener resultados de copia de seguridad precisos y optimizados para sus necesidades específicas.
@@ -29,13 +23,3 @@ Ya sea que desee crear documentos compatibles con versiones anteriores de Word, 
 | [Actualizar la última propiedad guardada](./update-last-saved-time-property/) Aprenda a actualizar la propiedad "Última hora guardada" en documentos de Word con Aspose.Words para .NET. Siga nuestra guía detallada paso a paso. |
 | [Mantener los personajes de control heredados](./keep-legacy-control-chars/) | Aprenda a conservar caracteres de control heredados en documentos de Word usando Aspose.Words para .NET con esta guía paso a paso. |
 | [Establecer el nivel de compresión](./set-compression-level/) Aprenda a configurar el nivel de compresión en documentos de Word con Aspose.Words para .NET. Siga nuestra guía paso a paso para optimizar el almacenamiento y el rendimiento de sus documentos. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

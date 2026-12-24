@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afstand tussen tabel en tekst verkrijgen
 
 ## Invoering
@@ -104,14 +98,3 @@ U kunt Aspose.Words voor .NET installeren via NuGet Package Manager in Visual St
 
 ### Zijn er beperkingen aan de documenttypen die Aspose.Words ondersteunt?
 Aspose.Words ondersteunt een breed scala aan documentformaten, waaronder DOCX, DOC, PDF, HTML en meer. Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor een volledige lijst met ondersteunde formaten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

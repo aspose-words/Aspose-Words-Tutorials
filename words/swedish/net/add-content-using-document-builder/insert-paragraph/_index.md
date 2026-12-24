@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med Aspose.Words
 Det här exemplet visar hur man använder Aspose.Words för .NET-biblioteket för att skapa ett Word-dokument programmatiskt. Genom att använda DocumentBuilder-klassen kan du infoga formaterade stycken med anpassade teckensnittsinställningar i ditt dokument. Den här guiden guidar dig genom varje steg och säkerställer att du effektivt kan generera Word-dokument för dina applikationer.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Installera Aspose.Words-biblioteket:
    - Du kan installera Aspose.Words för .NET via NuGet Package Manager i Visual Studio:
@@ -46,13 +34,3 @@ Det här exemplet visar hur man använder Aspose.Words för .NET-biblioteket fö
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

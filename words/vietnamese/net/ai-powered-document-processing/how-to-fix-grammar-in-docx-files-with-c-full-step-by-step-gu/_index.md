@@ -24,10 +24,6 @@ title: Cách sửa ngữ pháp trong tệp DOCX bằng C# – Hướng dẫn chi
 url: /vi/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sửa ngữ pháp trong tệp DOCX bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách sửa ngữ pháp** trong tài liệu Word mà không cần mở Word chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tự động kiểm tra lỗi chính tả cho báo cáo, hợp đồng, hoặc các thư được tạo hàng loạt, và thực hiện thủ công làm mất ý nghĩa của việc tự động hoá.  
@@ -261,8 +257,3 @@ Chạy chương trình (`dotnet run`) và quan sát console liệt kê các vấ
 Bạn giờ đã có một ví dụ toàn diện, đầu‑cuối về **cách sửa ngữ pháp** trong tệp DOCX bằng C#. Bằng cách tải tài liệu, **run grammar checker**, **inspect grammar issues**, áp dụng **c# grammar correction**, và cuối cùng lưu kết quả, bạn có thể tự động hoá việc kiểm tra lỗi cho bất kỳ ứng dụng .NET nào.  
 
 Hãy thử nghiệm, điều chỉnh mô hình AI, hoặc nhúng mã vào dịch vụ tạo tài liệu lớn hơn—trình soạn thảo tự động của bạn đã sẵn sàng. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới; chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목차를 활용한 단어 처리
 
 Aspose.Words for .NET의 목차를 활용한 단어 처리 튜토리얼은 Word 문서에서 목차를 조작하고 사용자 지정하는 방법을 단계별로 안내합니다. 문서 내용을 효과적으로 구성하기 위해 목차를 만들고, 업데이트하고, 사용자 지정하는 방법을 배우게 됩니다.
@@ -26,14 +20,3 @@ Aspose.Words for .NET의 목차를 활용한 단어 처리 튜토리얼은 Word 
 | --- | --- |
 | [Word 문서에서 목차 스타일 변경](./change-style-of-toc-level/) | Aspose.Words for .NET을 사용하여 Word 문서의 목차 스타일을 변경하는 방법을 단계별 가이드를 통해 알아보세요. 목차를 손쉽게 사용자 지정하세요. |
 | [Word 문서에서 목차 탭 정지 변경](./change-toc-tab-stops/) | Aspose.Words for .NET을 사용하여 Word 문서에서 목차 탭 위치를 변경하는 방법을 알아보세요. 이 단계별 가이드는 전문적인 목차를 만드는 데 도움이 될 것입니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Python kullanarak Word denklemlerini LaTeX'e dışa aktar
 url: /tr/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word denklemlerini LaTeX'e Python kullanarak dışa aktar
 
 Eğer **Word denklemlerini LaTeX'e dışa aktarmanız** gerekiyorsa, bu Python öğreticisi bunu üç basit adımda nasıl yapacağınızı gösterir. Ayrıca **Word'ü txt olarak kaydetmeyi** ve **Word matematiğini LaTeX'e dönüştürmeyi** geliştirme ortamınızdan çıkmadan öğrenebileceksiniz.
@@ -179,8 +175,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

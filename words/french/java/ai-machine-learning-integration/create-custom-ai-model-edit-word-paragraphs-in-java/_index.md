@@ -24,10 +24,6 @@ title: Créer un modèle d'IA personnalisé – Modifier les paragraphes Word en
 url: /fr/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un modèle IA personnalisé – Modifier les paragraphes Word en Java
 
 Vous avez déjà eu besoin de **créer un modèle IA personnalisé** capable de peaufiner un paragraphe dans un fichier Word ? Peut‑être avez‑vous un lot de contrats qui sonnent un peu trop familiers, et vous aimeriez rendre le texte plus formel avec une seule ligne de code. Bonne nouvelle : c’est exactement ce que vous pouvez faire—sans services externes, sans SDK lourds, juste Aspose.Words pour Java et un point d’accès compatible OpenAI.
@@ -222,8 +218,3 @@ Comme nous ne remplaçons que le `Run` à l’intérieur du même objet `Paragra
 ## Conclusion
 
 Nous vous avons montré comment **créer un modèle IA personnalisé** avec Aspose.Words, le connecter à un point d’accès compatible OpenAI, puis **edit paragraph with AI** pour **rendre le texte plus formel**. En suivant les six étapes—définir le endpoint, charger le document, initialiser le modèle,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

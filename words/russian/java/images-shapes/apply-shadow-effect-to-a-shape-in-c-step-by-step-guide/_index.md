@@ -24,10 +24,6 @@ title: Применение эффекта тени к фигуре в C# – 
 url: /ru/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффекта тени к фигуре в C# – Пошаговое руководство
 
 Если вам нужно **apply shadow effect to a shape in C#**, вы попали по адресу. Когда‑нибудь задумывались, как *add shadow to shape* без бесконечного изучения документации? Этот учебник предоставляет готовое решение, объясняет, почему каждая строка важна, и показывает, как настроить прозрачность и цвет, чтобы тень выглядела именно так, как вы представляете.
@@ -240,8 +236,3 @@ class ShadowDemo
 ## Заключение
 
 Вы только что узнали, как **apply shadow effect** к фигуре в C# с помощью Aspose.Words, и теперь знаете, как **add shadow to shape**, **change shadow transparency** и **how to change shadow color**. Полный пример демонстрирует практический рабочий процесс, объясняет логику каждой
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: प्रोग्रामेटिक रूप से वर्ड द
 url: /hi/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिकली Word दस्तावेज़ को संपादित करें और एक कमांड बटन जोड़ें
 
 यदि आपको **प्रोग्रामेटिकली Word दस्तावेज़ को संपादित** करने की आवश्यकता है, तो सबसे तेज़ तरीका Aspose.Words API का उपयोग करना है। यह ट्यूटोरियल आपको बिल्कुल **बटन कैसे जोड़ें** दिखाता है, उनके कैप्शन को कॉन्फ़िगर करता है, और **कमांड बटन का नाम सेट** करता है ताकि दस्तावेज़ एक सरल फ़ॉर्म की तरह काम कर सके। अंत तक आपके पास एक पूरी तरह से संपादन योग्य *.docx* होगा जिसमें एक कार्यात्मक कमांड बटन होगा, जो डाउनस्ट्रीम प्रोसेसिंग के लिए तैयार है।
@@ -256,8 +252,3 @@ public class WordButtonDemo {
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

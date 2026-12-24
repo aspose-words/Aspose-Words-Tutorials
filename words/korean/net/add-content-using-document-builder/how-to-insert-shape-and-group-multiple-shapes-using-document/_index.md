@@ -54,10 +54,6 @@ title: C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 여러 �
 url: /ko/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DocumentBuilder를 사용하여 도형 삽입 및 여러 도형 그룹화 방법
 
 Aspose.Words를 사용하여 Word 문서에 **how to insert shape**을(를) 알아야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 **group multiple shapes**를 통해 여러 도형을 단일 객체처럼 동작하도록 하는 방법과 **insert rectangle shape**를 다른 그래픽과 함께 삽입하는 방법도 배울 수 있습니다.
@@ -214,8 +210,3 @@ doc.Save("GroupedShapesDemo.docx");
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

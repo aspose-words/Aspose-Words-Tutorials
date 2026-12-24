@@ -24,10 +24,6 @@ title: Πώς να ελέγξετε τη γραμματική με ένα τοπ
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ελέγξετε τη γραμματική με ένα τοπικό LLM σε C#
 
 Αναρωτηθήκατε ποτέ **πώς να ελέγξετε τη γραμματική** σε ένα έγγραφο Word χωρίς να στέλνετε το κείμενό σας στο cloud; Δεν είστε μόνοι. Πολλοί προγραμματιστές θέλουν την ιδιωτικότητα ενός αυτο‑φιλοξενούμενου μοντέλου ενώ εξακολουθούν να λαμβάνουν προτάσεις με τεχνητή νοημοσύνη. Σε αυτόν τον οδηγό θα περάσουμε από την καταχώριση ενός προσαρμοσμένου LLM, τη διαμόρφωση του Aspose.Words για χρήση του, και τελικά **πώς να αποθηκεύσετε τα διορθωμένα** αρχεία—όλα σε απλό C#.
@@ -193,8 +189,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *Καλό coding! Αν συναντήσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω—είμαι στη διάθεσή σας για να βοηθήσω με τη ρύθμιση.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: ملف PFX للتوقيع الرقمي في جافا – دليل كام�
 url: /ar/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملف توقيع رقمي PFX في جافا – دليل شامل
 
 هل تساءلت يومًا كيف تستخدم **digital signature pfx file** لتوقيع مستند في جافا؟ لست وحدك—العديد من المطورين يواجهون نفس العائق عندما يحتاجون إلى تطبيق توقيع قانوني دون خدمة طرف ثالث. الخبر السار؟ الأمر بسيط جدًا بمجرد أن تتبع الخطوات الصحيحة وتضيف قليلًا من الشيفرة.
@@ -259,8 +255,3 @@ MEUCIQDa1b... (truncated for brevity)
 - [إضافة توقيع رقمي إلى PDF باستخدام Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [اكتشاف توقيع رقمي على مستند Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [إدارة التوقيع الرقمي في Aspose Words Java](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

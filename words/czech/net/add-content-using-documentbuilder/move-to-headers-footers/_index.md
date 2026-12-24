@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout do záhlaví a zápatí v dokumentu Word
 
 ## Zavedení
@@ -125,15 +119,3 @@ vytváření složitých rozvržení můžete použít tabulky, obrázky a různ
 
 ### Kde najdu další příklady a návody?
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) a [fórum podpory](https://forum.aspose.com/c/words/8) pro další příklady a podporu komunity.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

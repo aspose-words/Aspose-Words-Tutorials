@@ -23,10 +23,6 @@ title: Zapisz obrazy z Worda – konwertuj Word na Markdown przy użyciu Aspose
 url: /pl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obrazy z Word – Konwertuj Word do Markdown przy użyciu Aspose
 
 Czy kiedykolwiek potrzebowałeś **zapisania obrazów z Word**, gdy zamieniasz plik `.docx` na Markdown? Nie jesteś sam. Wielu programistów napotyka problem, gdy konwersja umieszcza obrazy w jednym pliku lub, co gorsza, traci je całkowicie.  
@@ -262,8 +258,3 @@ Z tego miejsca możesz:
 Wypróbuj to w rzeczywistym projekcie, dostosuj logikę nazewnictwa do swoich konwencji i pozwól automatyzacji wykonać ciężką pracę. Szczęśliwego kodowania!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

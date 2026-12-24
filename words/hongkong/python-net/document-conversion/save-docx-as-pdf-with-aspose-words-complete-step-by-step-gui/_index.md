@@ -58,10 +58,6 @@ title: 使用 Aspose.Words 將 DOCX 另存為 PDF – 完整逐步指南
 url: /zh-hant/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DOCX 另存為 PDF（使用 Aspose.Words） – 完整步驟指南
 
 有沒有想過如何 **將 DOCX 另存為 PDF** 而不失去浮動圖形的版面配置？你並不是唯一有此疑慮的人——開發人員在僅僅呼叫一般轉換器時，常常會與圖形錯位作鬥爭。好消息是 Aspose.Words 為你提供精細的控制，讓你的 PDF 與原始 Word 檔案完全相同。
@@ -233,8 +229,3 @@ A: `docx2pdf` 依賴於 Windows 上安裝的 Microsoft Word，而 Aspose.Words �
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉換為 Markdown 並另存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [如何載入 HTML 並使用 Aspose.Words for Java 另存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: JavaでAspose.Wordsを使用して矩形シェイプを作成する – �
 url: /ja/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Words で矩形シェイプを作成 – 完全ガイド
 
 低レベルの描画 API と格闘せずに Java で **矩形シェイプを作成** できるか、考えたことはありませんか？ あなたは一人ではありません。多くの開発者は、Word 文書に矩形を手軽に挿入し、さりげない影を付け、透明度を調整し、最終的に PDF として出力したいと考えています。
@@ -240,8 +236,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 - [Word ドキュメント作成 Java – 矩形シェイプに影効果を追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成し、コンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

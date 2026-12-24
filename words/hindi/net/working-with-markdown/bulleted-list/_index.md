@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बुलेटेड सूची
 
 ## परिचय
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // मुख्य सूची स्तर �
 
 ### मैं बहु-स्तंभ बुलेटेड सूची कैसे बना सकता हूँ?
    आप बहु-स्तंभ सूचियाँ बनाने के लिए तालिका स्वरूपण का उपयोग कर सकते हैं, जहाँ प्रत्येक कक्ष में एक अलग बुलेटेड सूची होती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

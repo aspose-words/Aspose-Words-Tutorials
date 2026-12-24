@@ -58,10 +58,6 @@ title: 如何將 Word 另存為 PDF – 完整 Aspose.Words 指南
 url: /zh-hant/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 儲存為 PDF – 完整 Aspose.Words 指南
 
 Ever wondered **how to save Word as PDF** without wrestling with messy third‑party tools? You’re not alone. Many developers hit a wall when they need a reliable, programmatic way to turn a `.docx` file into a polished PDF, especially when the source document contains floating shapes or complex layouts.
@@ -280,8 +276,3 @@ for filename in os.listdir(source_folder):
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

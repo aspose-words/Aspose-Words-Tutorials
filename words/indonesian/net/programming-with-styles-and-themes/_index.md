@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Tema dan Gaya dalam Dokumen Word
 
 Tutorial Aspose.Words untuk .NET tentang Penggunaan Tema dan Gaya dalam Dokumen Word menyediakan sumber yang sangat baik untuk mempelajari cara bekerja dengan gaya dan tema dalam dokumen Word. Tutorial terperinci ini memandu Anda langkah demi langkah melalui berbagai aspek seperti membuat, menerapkan, dan memodifikasi gaya, serta menggunakan tema yang telah ditetapkan sebelumnya. Anda juga akan mempelajari cara menyesuaikan gaya dan tema dengan memodifikasi properti seperti font, ukuran, warna, batas, dan lainnya.
@@ -29,14 +23,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Dapatkan Properti Tema Dokumen di Word](./get-theme-properties/) Temukan cara mengakses dan mengelola properti tema dokumen di Word menggunakan Aspose.Words untuk .NET. Pelajari cara mengambil font dan warna dengan panduan kami. Bahasa Indonesia:
 | [Mengatur Properti Tema di Dokumen Word](./set-theme-properties/) | Pelajari cara mengatur properti tema dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk menyesuaikan font dan warna dengan mudah. Bahasa Indonesia:
 | [Masukkan Pemisah Gaya Dokumen di Word](./insert-style-separator/) | Pelajari cara menyisipkan pemisah gaya dokumen di Word menggunakan Aspose.Words untuk .NET. Panduan ini menyediakan petunjuk dan kiat untuk mengelola gaya dokumen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

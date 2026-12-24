@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phạm vi thẻ tài liệu có cấu trúc Bắt đầu ánh xạ Xml
 
 ## Giới thiệu
@@ -128,14 +122,3 @@ Chắc chắn rồi! Bạn có thể ánh xạ các cấu trúc XML phức tạp
 
 ### Làm thế nào để xóa một phần XML khỏi tài liệu?
 Bạn có thể xóa một phần XML bằng cách gọi `Remove` phương pháp trên `CustomXmlParts` bộ sưu tập, vượt qua `xmlPartId` của phần XML mà bạn muốn xóa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

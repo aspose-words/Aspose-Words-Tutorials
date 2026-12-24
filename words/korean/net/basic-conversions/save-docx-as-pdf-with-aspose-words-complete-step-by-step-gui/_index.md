@@ -55,10 +55,6 @@ title: Aspose.Words로 DOCX를 PDF로 저장하기 – 완전한 단계별 가�
 url: /ko/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words 로 DOCX를 PDF로 저장하기 – 완전 단계별 가이드
 
 복잡한 떠다니는 도형을 잃지 않고 **DOCX를 PDF로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 기업 프로젝트에서 최종 PDF는 원본 Word 파일과 도형까지 정확히 동일하게 보여야 하며, 간단히 구글 검색을 해도 반쯤 완성된 답변만 나오는 경우가 많습니다.  
@@ -253,8 +249,3 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 - [Aspose.Words로 DOCX를 PDF로 저장 – 완전 C# 가이드](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Aspose.Words로 Word를 PDF로 저장 – 완전 C# 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

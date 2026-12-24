@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Dokumen Word Berdasarkan Halaman
 
 ## Perkenalan
@@ -86,14 +80,3 @@ Aspose.Words mempertahankan format dan orientasi asli setiap halaman selama ekst
 
 ### Bisakah saya mengotomatiskan proses ini untuk beberapa dokumen?
 Ya, Anda dapat membuat skrip untuk mengotomatiskan proses pemisahan beberapa dokumen dalam satu direktori.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

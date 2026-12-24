@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen dengan Grafik Menggunakan Aspose.Words
 
 Tutorial ini menunjukkan cara membuat dokumen Word dengan bagan menggunakan Aspose.Words untuk .NET. Anda akan belajar menyisipkan bagan kolom, menghapus rangkaian yang ada, menambahkan data baru, dan menyesuaikan batas sumbu Y. Dengan petunjuk langkah demi langkah, termasuk inisialisasi, manipulasi data, dan penyimpanan dokumen sebagai file DOCX, panduan ini menyederhanakan pekerjaan dengan bagan di Aspose.Words untuk .NET. Baik Anda sedang mengembangkan laporan profesional atau visualisasi data dinamis, contoh ini membantu Anda memulai dengan mudah.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 1. Unduh Aspose.Words untuk .NET  
@@ -48,12 +36,3 @@ Tutorial ini menunjukkan cara membuat dokumen Word dengan bagan menggunakan Aspo
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tabellstil
 
 ## Introduktion
@@ -115,14 +109,3 @@ Ja, du kan anpassa tabellstilar på många sätt, inklusive att ändra bakgrunds
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Du kan hitta mer detaljerad dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

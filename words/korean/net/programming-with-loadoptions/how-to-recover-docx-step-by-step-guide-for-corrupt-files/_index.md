@@ -22,10 +22,6 @@ title: DOCX 복구 방법 – 손상된 파일을 위한 단계별 가이드
 url: /ko/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 복구 방법 – 손상된 파일을 위한 단계별 가이드
 
 DOCX 파일을 열었는데 오류 대화상자가 뜬 적이 있나요? 특히 파일에 몇 주간의 작업이 들어있다면 답답합니다. 좋은 소식은 처음부터 다시 시작할 필요가 없다는 것입니다—Aspose.Words의 복구 모드를 사용하면 **how to recover docx** 파일이 생각보다 쉽습니다. 이 가이드에서는 **recover corrupted word document** 사례, **how to enable recovery**, 그리고 **fix corrupted docx** 파일을 대부분의 내용을 잃지 않고 복구하는 방법도 보여드립니다.
@@ -239,8 +235,3 @@ Recovery process completed.
 다음 단계는? 이 방법을 Aspose.Words의 변환 기능과 결합해 보세요—복구된 DOCX를 PDF, HTML, 혹은 순수 텍스트로 내보낼 수 있습니다. 배치 처리라면 로직을 루프로 감싸고 각 파일의 복구 상태를 로그에 기록하세요.  
 
 문서 복구에 대한 추가 질문이 있거나 사용자 정의 XML 파트 처리와 같은 고급 시나리오를 탐색하고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

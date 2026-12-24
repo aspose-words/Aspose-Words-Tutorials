@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words för .NET visuella handledningar
  
 Aspose.Words för .NET erbjuder ett omfattande bibliotek med visuella handledningar utformade för att hjälpa utvecklare att få ut det mesta av dokumenthantering i sina .NET-applikationer. Oavsett om du är nybörjare på Aspose eller vill förbättra dina färdigheter, täcker dessa steg-för-steg-handledningar olika ämnen, från att skapa och redigera Word-dokument till att konvertera dem till andra format. De visuella guiderna gör det lättare att förstå komplexa processer genom att dela upp dem i enkla, lättförståeliga steg. Med varje handledning får du den kunskap som behövs för att effektivt implementera dokumenthantering i dina projekt.
  
 De visuella handledningarna för Aspose.Words för .NET täcker ett brett spektrum av användningsområden, till exempel att infoga bilder, tabeller, formulärfält och tillämpa licenser från olika källor. Genom att följa dessa handledningar lär du dig snabbt hur du automatiserar Word-dokumentuppgifter och integrerar dem sömlöst i dina applikationer. Varje handledning är utformad för att ge praktisk inlärning, vilket säkerställer att du inte bara förstår teorin utan också får praktisk erfarenhet. Med tydliga instruktioner och visuella demonstrationer är dessa handledningar en ovärderlig resurs för utvecklare som vill förbättra sina dokumentbehandlingsmöjligheter.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Lägg till innehåll med hjälp av dokumentbyggaren i Aspose.Words för .NET ](./add-content-using-document-builder/)
 Lär dig hur du infogar text, tabeller, bilder och andra element i Word-dokument programmatiskt med hjälp av Document Builder-klassen.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Skapa ett Word-dokument med tabell med hjälp av Aspose.Words" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Skapa ett flersidigt Word-dokument med Aspose.Words" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="Skapa Word-dokument med flytande bild i .NET" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="Skapa Word-dokument med horisontell linje i .NET" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Infoga inbäddad bild i Word-dokument" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Skapa Word-dokument med Aspose.Words för .NET" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="Skapa ett Word-dokument med innehållsförteckning i .NET" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med tabellformat och formatering i Aspose.Words för .NET](./working-with-table-styles-and-formatting/)
 Upptäck hur du skapar, formaterar och anpassar tabeller i Word-dokument, inklusive att ange kantlinjer, formatering och cellutfyllnad.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Använda konturkantlinje till en tabell i Word" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Använda radformatering i Word-dokument" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Ändra tabellkanter i Word för .NET" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Skapa formaterade tabeller i Word med Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Skapa en tabellcell i Word med utfyllnad i Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="Skapa en formaterad tabell i ett Word-dokument för .NET" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="Skapa Word-dokument med tabellkanter och skuggning" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Skapa och formatera en tabell i ett Word-dokument" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Skapa en formaterad tabell i Word med Aspose.Words" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Lägg till titel och beskrivning till tabell i Word" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Dokumentformatering med Aspose.Words för .NET](./document-styling/)
 Förstå hur du använder olika formateringsalternativ för stycken, listor och dokumentelement för att förbättra dina Word-filers visuella attraktionskraft.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Använda ramar och skuggning på stycke i Aspose.Words" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Skapa och formatera ett Word-dokument i Aspose.Words" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Skapa listor på flera nivåer i Word med Aspose.Words" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="Formatera stycken" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med diagram i Aspose.Words för .NET](./working-with-charts/)
 Lär dig att infoga och anpassa olika typer av diagram, till exempel stapeldiagram, linjediagram och punktdiagram, i Word-dokument.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="Skapa ett dokument med diagram" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Skapa ett linjediagram i Word" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Infoga ytdiagram i Word-dokument" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Infoga ett bubbeldiagram i Word" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Infoga kolumndiagram i Word" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="Skapa ordsplitterdiagram" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Infoga ett enkelt kolumndiagram i Word" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med teckensnitt i Aspose.Words för .NET](./font-styling/)
 Utforska teckensnittsrelaterade funktioner som teckensnittsstilar, radavstånd, betoningstecken och andra typografiska inställningar i Word-dokument.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Skapa teckensnittsformatering i Word" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Hämta radavstånd för teckensnitt i Word-dokument" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Ställ in betoningstecken i Word-dokument" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med formulärfält i Aspose.Words för .NET](./working-with-form-fields/)
 Ta reda på hur du infogar och hanterar formulärfält som textinmatning, listrutor och kryssrutor i Word-dokument.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Infoga kombinationsruteformulärfält i Word-dokument" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med sidhuvuden och sidfot i Aspose.Words för .NET](./header-footer-formatting/)
 Lär dig hur du skapar och manipulerar sidhuvuden och sidfot, inklusive att lägga till bilder, sidnummer och text.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="Skapa Word-dokument med sidhuvud och sidfot" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Infoga en bild i Word-dokumentets rubrik" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med sektioner i Aspose.Words för .NET](./document-sections/)
 Förstå hur man strukturerar dokument i avsnitt, vilket möjliggör olika sidhuvuden, sidfot och formateringsstilar.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Lägg till ett nytt avsnitt i Word-dokument" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Lägga till och lägga till innehåll före i Word-dokument" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med former i Aspose.Words för .NET](./working-with-shapes/)
 Upptäck hur du infogar och manipulerar olika former, inklusive grupperade former och fördefinierade teckningar, i Word-dokument.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Skapa gruppform i Word-dokument" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Infoga former i Word-dokument" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Arbeta med vattenstämpel i Aspose.Words för .NET](./working-with-watermark)
 Lär dig att lägga till text- och bildvattenstämplar i Word-dokument för varumärkesbyggande eller säkerhetsändamål.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Lägg till vattenstämpel i text i Word-dokument" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Handledningar
 | Titel | Beskrivning |
@@ -233,13 +104,3 @@ Lär dig att lägga till text- och bildvattenstämplar i Word-dokument för varu
 | [Ordbehandling med Txtsaveoptions](./programming-with-txtsaveoptions/) | Lär dig programmera med alternativ för att spara textfiler i Aspose.Words för .NET. Lär dig ange kodning, formatera text, hantera radbrytningar och mer med steg-för-steg-handledningar och exempelkod i C#. |  
 | [Grundläggande konverteringar](./basic-conversions/) | Lär dig grundläggande konverteringar med Aspose.Words för .NET. Konvertera enkelt Word-dokument till andra format som PDF, HTML, RTF med mera. |  
 | [Ordbehandling med filformat](./programming-with-fileformat/) | Lär dig hur du arbetar med filformat i Aspose.Words för .NET. Handledningarna guidar dig genom de olika funktionerna, såsom att identifiera filformat och konvertera mellan format. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

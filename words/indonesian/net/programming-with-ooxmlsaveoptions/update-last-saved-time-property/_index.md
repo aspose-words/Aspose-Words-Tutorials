@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Properti Waktu Terakhir yang Disimpan
 
 ## Perkenalan
@@ -101,15 +95,3 @@ Aspose.Words untuk .NET menawarkan uji coba gratis, tetapi untuk fungsionalitas 
 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?
 Anda dapat menemukan lebih banyak tutorial dan dokumentasi [Di Sini](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

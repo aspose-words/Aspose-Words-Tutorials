@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des sous-ensembles de polices dans un document PDF
 
 ## Introduction
@@ -91,15 +85,3 @@ Aspose.Words pour .NET prend en charge l’incorporation de sous-ensembles pour 
 
 ### Comment puis-je vérifier quelles polices sont intégrées dans mon PDF ?
 Vous pouvez ouvrir le PDF dans Adobe Acrobat Reader et vérifier les propriétés sous l’onglet Polices pour voir les polices intégrées.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

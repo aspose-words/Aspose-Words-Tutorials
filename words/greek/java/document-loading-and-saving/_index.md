@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εικόνων από Word – Φόρτωση και Αποθήκευση Εγγράφων
 
 Aspose.Words for Java καθιστά απλό το **save images from Word** έγγραφα ενώ παρέχει επίσης ισχυρές δυνατότητες φόρτωσης και αποθήκευσης. Σε αυτόν τον οδηγό θα ανακαλύψετε πώς να εξάγετε εικόνες, να φορτώσετε διάφορους τύπους εγγράφων και να αποθηκεύσετε τη δουλειά σας σε μορφές όπως PDF, HTML και άλλα — όλα με σαφείς, βήμα‑βήμα εξηγήσεις.
@@ -218,11 +212,3 @@ Aspose.Words for Java καθιστά απλό το **save images from Word** έ�
 **Τελευταία Ενημέρωση:** 2025-12-19  
 **Δοκιμή με:** Aspose.Words for Java 24.12 (τελευταία)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

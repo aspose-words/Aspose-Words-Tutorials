@@ -36,10 +36,6 @@ title: Create a blank Word document and insert a plain text content control with
 url: /java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create blank Word document with a plain text content control in C#
 
 If you need to **create blank Word document** programmatically, this guide shows you exactly how. Using Aspose.Words for .NET you can start with an empty file, insert a plain‑text StructuredDocumentTag (SDT), give it a title, and add a helpful placeholder—all in a few lines of C#.
@@ -189,12 +185,6 @@ This tutorial walked you through creating a **blank Word document**, inserting a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create new Word document and insert content control in C#]({{< relref "net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/" >}})
-- [Create word document programmatically – add content control and placeholder]({{< relref "net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/" >}})
-- [How to Add Content Control and Create Word Document with Aspose – Complete]({{< relref "net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create new Word document and insert content control in C#](../../../net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create word document programmatically – add content control and placeholder](../../../net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](../../../net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

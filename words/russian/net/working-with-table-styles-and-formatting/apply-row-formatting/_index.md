@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение форматирования строк в документах Word с помощью Aspose.Words
 
 Aspose.Words для .NET предлагает мощные инструменты для программного создания и изменения документов Word. В этом примере мы демонстрируем, как применять форматирование строк в документе Word с помощью Aspose.Words. Вы научитесь устанавливать высоту строк, настраивать отступы и применять точное форматирование для создания хорошо структурированных таблиц. Это пошаговое руководство содержит фрагменты кода и инструкции, которые помогут вам быстро реализовать эти функции в ваших приложениях .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы использовать Aspose.Words для .NET в своем проекте, выполните следующие действия:  
 
@@ -53,12 +40,3 @@ Aspose.Words для .NET предлагает мощные инструмент�
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

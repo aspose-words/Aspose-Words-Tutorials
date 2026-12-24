@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विषय सूची पीढ़ी
 
 ## परिचय
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 पहला कदम एक नया दस्तावेज़ बनाना और उसका उपयोग करना है `DocumentBuilder` वर्ग को इसमें हेरफेर करने के लिए।
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## चरण 2: विषय-सूची डालें
 
 अब, दस्तावेज़ के आरंभ में TOC डालें।
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## चरण 3: TOC भरने के लिए शीर्षक जोड़ें
 
 TOC को भरने के लिए, आपको शीर्षक शैलियों के साथ पैराग्राफ जोड़ने की आवश्यकता है।
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 TOC स्तरों को प्रदर्शित करने के लिए, नेस्टेड शीर्षकों को शामिल करें।
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 नवीनतम शीर्षकों को प्रदर्शित करने के लिए TOC फ़ील्ड को अद्यतन किया जाना चाहिए।
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## चरण 6: दस्तावेज़ सहेजें
 
 अंत में, दस्तावेज़ को अपने इच्छित प्रारूप में सहेजें।
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/) अधिक उदाहरण और विवरण के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

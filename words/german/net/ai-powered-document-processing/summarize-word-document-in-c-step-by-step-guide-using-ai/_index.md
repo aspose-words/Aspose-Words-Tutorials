@@ -58,10 +58,6 @@ title: Word‑Dokument in C# zusammenfassen – Schritt‑für‑Schritt‑Anlei
 url: /de/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument in C# zusammenfassen – Schritt‑für‑Schritt‑Anleitung mit KI
 
 Wenn Sie **Word‑Dokument zusammenfassen** programmgesteuert benötigen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie lernen, **docx‑Datei zu laden**, die **KI‑Funktion Zusammenfassen** aufzurufen und eine **schnelle Word‑Zusammenfassung** zu erzeugen, die Sie anzeigen oder speichern können.
@@ -290,8 +286,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Laden mit Kodierung in Word-Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Laden von verschlüsselten Word-Dokumenten](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Verwendung eines temporären Ordners in Word-Dokumenten](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增群組形狀
 
 ## 介紹
@@ -143,14 +137,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddGroupShape.docx");
 
 ### 是否可以根據使用者輸入動態地將形狀分組？
 是的，您可以透過相應地調整屬性和方法，根據使用者輸入動態地建立和分組形狀。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

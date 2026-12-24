@@ -49,10 +49,6 @@ title: 如何在 Java 中簽署 docx 檔案 – 步驟指南
 url: /zh-hant/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中簽署 docx – 步驟指南
 
 如果您需要在 Java 應用程式中 **how to sign docx** 檔案，本指南將帶您完成整個流程。您將學習如何使用 PFX 憑證和 XAdES EPES 簽署等級以程式方式簽署 Word 文件。
@@ -212,8 +208,3 @@ if (cert.getNotAfter().before(new Date())) {
 - [Aspose Words Java 數位簽章管理](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [使用 Aspose.Words for Java 在唯讀文件中建立可編輯範圍](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [使用 Aspose.Words Java 載入 Word 文件：完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

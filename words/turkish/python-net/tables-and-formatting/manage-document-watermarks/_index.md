@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Estetiği İçin Filigran Oluşturma ve Biçimlendirme
-
 
 Filigranlar, belgelerde incelikli ama etkili bir unsur olarak hizmet eder ve bir profesyonellik ve estetik katmanı ekler. Aspose.Words for Python ile, belgelerinizin görsel çekiciliğini artırmak için filigranları kolayca oluşturabilir ve biçimlendirebilirsiniz. Bu eğitim, Aspose.Words for Python API'sini kullanarak belgelerinize filigran eklemenin adım adım sürecinde size rehberlik edecektir.
 
@@ -154,14 +147,3 @@ Filigranlar tam olarak korunamasa da, şeffaflıklarını ve yerleşimlerini aya
 Evet, Aspose.Words for Python hem Windows hem de Linux ortamlarıyla uyumludur.
 
 Daha fazla ayrıntı ve kapsamlı API referansları için Aspose.Words belgelerini ziyaret edin: [Aspose.Words for Python API Referansları](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan konfiguráljuk az LLM-et – Szöveg cseréje DOCX-ben AI-val
 url: /hu/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konfiguráljuk az LLM-et – Szöveg cseréje DOCX-ben AI-val
 
 Valaha is elgondolkodtál **hogyan konfiguráljuk az LLM-et**, hogy szerkeszthesse a Word fájlt helyetted? Nem vagy egyedül. Sok fejlesztő elakad, amikor programozottan kell egy kifejezést kicserélni egy `.docx`‑ben anélkül, hogy megnyitná a Microsoft Word‑öt. A jó hír? Egy helyi LLM‑mel és egy apró Document AI burkolóval néhány Java sorral kicserélheted a szöveget egy DOCX fájlban.
@@ -224,8 +220,3 @@ Most, hogy már **tudod, hogyan cserélj szöveget DOCX‑ben AI‑val**, érdem
 - **Kötegelt feldolgozás**: egy könyvtár DOCX fájljainak bejárása és ugyanazon csere alkalmazása.  
 
 Ezek mind ugyanazon `AiModelConfig` és `DocumentAi` alapokon nyugszanak, így nem kell a nulláról kezdened.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /el/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξερεύνηση υποσημειώσεων και σημειώσεων τέλους σε έγγραφα του Word
-
 
 Οι υποσημειώσεις και οι σημειώσεις τέλους είναι βασικά στοιχεία στα έγγραφα του Word που σας επιτρέπουν να παρέχετε πρόσθετες πληροφορίες ή αναφορές χωρίς να διακόπτετε την κύρια ροή του περιεχομένου σας. Αυτά τα εργαλεία χρησιμοποιούνται συνήθως στην ακαδημαϊκή, επαγγελματική, ακόμη και στη δημιουργική γραφή για να ενισχύσουν τη σαφήνεια και την αξιοπιστία της δουλειάς σας. Σε αυτόν τον οδηγό, θα διερευνήσουμε πώς να χρησιμοποιείτε αποτελεσματικά τις υποσημειώσεις και τις σημειώσεις τέλους στα έγγραφα του Word χρησιμοποιώντας το Aspose.Words for Python API.
 
@@ -113,9 +108,3 @@ document.save("modified_document.docx")
 ### Μπορώ να μετατρέψω τις υποσημειώσεις σε σημειώσεις τέλους;
 
 Ναι, μπορείτε να μετατρέψετε τις υποσημειώσεις σε σημειώσεις τέλους χρησιμοποιώντας το Aspose.Words for Python αφαιρώντας την υποσημείωση και δημιουργώντας μια αντίστοιχη σημείωση τέλους στη θέση της.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

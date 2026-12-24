@@ -52,10 +52,6 @@ title: Formen in Word gruppieren und ein Rechteck mit Aspose.Words hinzufügen
 url: /de/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppieren von Formen in Word und Hinzufügen eines Rechtecks mit Aspose.Words
 
 Wenn Sie **Formen in Word gruppieren** müssen, während Sie programmgesteuert ein Rechteck hinzufügen, bietet Ihnen dieser Leitfaden eine vollständige, sofort ausführbare Lösung. Sie sehen genau, wie man ein Gruppen‑Shape einfügt, ein Rechteck‑Shape hinzufügt, die Größe des Shapes festlegt und schließlich das Dokument speichert, damit Sie das Ergebnis sofort ansehen können.
@@ -192,8 +188,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word‑Dokument mit Java erstellen – Rechteck‑Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Wie man Word in PDF mit Aspose.Words für Java konvertiert](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

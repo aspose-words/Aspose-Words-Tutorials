@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Pengaturan Font Fallback
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Berkas XML dapat dibuat menggunakan penyunting teks apa pun. Berkas ini harus me
 ### Q5: Apakah ada dukungan yang tersedia untuk Aspose.Words?
 
 Ya, Anda dapat menemukan dukungan di [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

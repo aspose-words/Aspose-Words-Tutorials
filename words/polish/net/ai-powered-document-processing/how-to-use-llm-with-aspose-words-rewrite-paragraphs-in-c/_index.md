@@ -24,10 +24,6 @@ title: Jak używać LLM z Aspose.Words – Przepisz akapity w C#
 url: /pl/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać LLM z Aspose.Words – Przepisanie akapitów w C#
 
 Zastanawiałeś się kiedyś **jak używać LLM**, aby dopracować dokument Word bez ręcznego otwierania? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą *zastąpić tekst akapitu* programowo, ale brakuje im czystego, opartego na AI przepływu pracy.  
@@ -268,8 +264,3 @@ Teraz, gdy opanowałeś **how to use llm** dla pojedynczego akapitu, rozważ nas
 Przeszliśmy cały proces **how to use llm** z Aspose.Words: ładowanie dokumentu, **connect to local llm**, wyodrębnianie akapitu, **rewrite text using ai**, **replace paragraph text**, a na końcu zapisanie wyniku. Kod jest samodzielny, działa od razu i pokazuje praktyczny sposób łączenia AI z tradycyjną automatyzacją dokumentów.
 
 Wypróbuj go, dostosuj prompty i pozwól
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

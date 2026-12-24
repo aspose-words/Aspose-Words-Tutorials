@@ -23,10 +23,6 @@ title: 'Iteruj ostrzeżenia dokumentu: wykryj brakujące czcionki w Javie'
 url: /pl/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterowanie ostrzeżeń dokumentu – wykrywanie brakujących czcionek w Javie
 
 Czy kiedykolwiek musiałeś **iterować ostrzeżenia dokumentu** przy otwieraniu pliku Word i zastanawiałeś się, które czcionki są brakujące? Nie jesteś sam. Brakujące czcionki mogą zepsuć wygląd raportu, a bez możliwości ich wykrycia możesz wydać dokument, który nie przypomina oryginału.  
@@ -149,8 +145,3 @@ Właśnie nauczyłeś się, jak **iterować ostrzeżenia dokumentu** w Aspose.Wo
 Następnie możesz zbadać, jak **załadować dokument Word** z własnymi źródłami czcionek (np. dodając folder z firmowymi czcionkami) lub jak osadzić brakujące czcionki bezpośrednio w pliku, aby zachować układ na wszystkich maszynach. Oba tematy naturalnie rozwijają to, co tutaj omówiliśmy.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają dokładnie tak, jak tego oczekujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 將 Word 方程式轉換為 LaTeX – 儲存為 .md
 url: /zh-hant/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 方程式轉換為 LaTeX – 儲存為 .md
 
 有沒有想過如何 **將 Word 方程式轉換為 LaTeX**，而不必手動複製每一個公式？你並不是唯一有此需求的人。在許多技術文件中，方程式都寫在 *.docx* 檔案裡，但最終需要的是一個包含 LaTeX 片段的 Markdown 檔案。好消息是，只要幾行 Python 程式碼加上 Aspose.Words，就可以 **將 Word 文件儲存為 .md**，讓程式庫幫你完成繁重的工作。
@@ -301,8 +297,3 @@ python convert_word_to_latex_md.py
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

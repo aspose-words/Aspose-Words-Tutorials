@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wort ersetzen Text mit Metazeichen
 
 ## Einführung
@@ -131,14 +125,3 @@ Ja, Sie können Schriftarten und andere Formatierungsoptionen anpassen, indem Si
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Besuchen Sie die [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/) für weitere Details und Beispiele.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

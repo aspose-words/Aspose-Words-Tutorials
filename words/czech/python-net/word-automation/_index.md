@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace slov
 
 ## Výukové programy pro automatizaci textu pomocí Aspose.Words pro Python
@@ -42,13 +36,3 @@ Naučte se, jak pomocí Aspose.Words pro Python nahradit text v souborech DOCX a
 Naučte se, jak pomocí Aspose.Words pro Python automatizovat kontrolu a opravu gramatických chyb ve vašich dokumentech.
 ### [Vytvořte prázdný dokument Word s tvarem se stínem v Pythonu](./create-blank-word-document-with-shadowed-shape-in-python/)
 Vytvořte prázdný dokument Word a přidejte do něj tvar se stínem pomocí Aspose.Words pro Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

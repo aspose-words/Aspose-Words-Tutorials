@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ qua văn bản bên trong Xóa bản sửa đổi
 
 ## Giới thiệu
@@ -93,15 +87,3 @@ Aspose.Words cho .NET được tối ưu hóa để xử lý hiệu quả các t
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể khám phá tài liệu toàn diện và nhận hỗ trợ từ cộng đồng Aspose.Words cho .NET tại [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

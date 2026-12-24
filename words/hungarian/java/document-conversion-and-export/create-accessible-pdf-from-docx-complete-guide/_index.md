@@ -69,10 +69,6 @@ title: Docx to pdf java – hozzáférhető PDF létrehozása DOCX-ből
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to pdf java – hozzáférhető PDF létrehozása DOCX-ből
 
 Ha **hozzáférhető PDF-et** szeretne létrehozni egy Word dokumentumból Java alkalmazásban, jó helyen jár. Ez az útmutató végigvezeti a pontos lépéseken a **docx to pdf java** konvertáláshoz, hozzáadja a szükséges PDF/UA‑2 címkéket, és finomhangolja a kimenetet a `PdfSaveOptions` segítségével. A végére egy kész Java kódrészletet kap, amely megfelel a hozzáférhetőségi szabványoknak, és bármely Maven vagy Gradle projektben használható.
@@ -232,11 +228,3 @@ Document securedDoc = new Document("protected.docx", loadOpts);
 - [Hozzáférhető PDF generálása Word-ből Aspose Java-val](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
 - [PDF létrehozása Word-ből vonalkód generálással – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Word konvertálása PDF-re SharePointban az Aspose.Words for Java használatával](/words/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

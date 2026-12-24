@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlécek és láblécek másolása az előző szakaszból
 
 ## Bevezetés
@@ -115,14 +109,3 @@ A páros és páratlan oldalakhoz eltérő fejléceket és lábléceket állíth
 ### Van ingyenes próbaverzió az Aspose.Words for .NET-hez?
 
 Igen, letölthetsz egy ingyenes próbaverziót innen: [letöltési oldal](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

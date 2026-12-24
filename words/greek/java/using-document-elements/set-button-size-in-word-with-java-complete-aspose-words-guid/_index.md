@@ -57,10 +57,6 @@ title: Ορισμός μεγέθους κουμπιού στο Word με Java �
 url: /el/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Μεγέθους Κουμπιού σε Word με Java – Πλήρης Οδηγός Aspose.Words
 
 Αναρωτηθήκατε ποτέ πώς να **set button size** μέσα σε ένα αρχείο Word χωρίς να ανοίξετε το UI; Δεν είστε ο μόνος. Όταν χρειάζεται να δημιουργήσετε ένα έγγραφο με συμπληρωμένες φόρμες άμεσα—π.χ., ένα πακέτο ενσωμάτωσης με κουμπί “Submit”—η προγραμματιστική προσέγγιση εξοικονομεί ώρες χειροκίνητης εργασίας.
@@ -234,8 +230,3 @@ public class InsertCommandButtonDemo {
 - [Πώς να ορίσετε LoadOptions στο Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Πώς να αφαιρέσετε υποσέλιδα από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

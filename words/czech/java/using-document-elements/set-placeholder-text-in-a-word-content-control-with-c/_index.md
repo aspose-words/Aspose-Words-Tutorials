@@ -38,10 +38,6 @@ title: Nastavte zástupný text v ovládacím prvku Word pomocí C#
 url: /cs/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte text zástupného znaku v ovládacím prvku obsahu Word pomocí C#
 
 Pokud potřebujete **nastavit text zástupného znaku** v dokumentu Word programově, tento průvodce vám přesně ukáže, jak na to. Pomocí Aspose.Words pro .NET můžete vytvořit vlastní značku, vložit ovládací prvek prostého textu a přidat zástupný znak ke značce, aby byl dokument připraven pro vstup uživatele.
@@ -227,7 +223,6 @@ Run the program with `dotnet run`. After execution, open `output.docx` to verify
 * **Přizpůsobte vzhled** – Použijte `sdt.Font` ke změně velikosti písma, barvy nebo stylu uvnitř ovládacího prvku.  
 * **Vazba na XML data** – Prozkoumejte `sdt.XmlMapping`, pokud potřebujete, aby se ovládací prvek mapoval
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -235,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Vytvořte dokument Word programově – přidejte ovládací prvek a zástupný znak](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Nastavte text zástupného znaku v Aspose.Words – kompletní průvodce pro C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Vytvořte nový dokument Word a vložte ovládací prvek v C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

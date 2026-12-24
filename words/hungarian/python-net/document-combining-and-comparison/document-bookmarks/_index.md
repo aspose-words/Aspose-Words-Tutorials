@@ -7,12 +7,7 @@ weight: 11
 url: /hu/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A dokumentum-könyvjelzők erejének kihasználása
-
 
 ## Bevezetés
 
@@ -158,9 +153,3 @@ Teljesen! Szöveg és egyéb tartalmak kinyerhetők a könyvjelzőkből, ami kü
 ### Hol érhetem el az Aspose.Words for Python API dokumentációját?
 
  Az Aspose.Words for Python API dokumentációját itt találja[itt](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

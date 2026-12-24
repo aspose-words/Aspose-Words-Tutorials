@@ -36,10 +36,6 @@ title: Hur man skapar ett tomt Word‑dokument och grupperar flera former
 url: /sv/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word-dokument och grupperar flera former
 
 Om du behöver **create blank Word document** programatiskt, visar den här handledningen exakt hur. Du kommer att se hur du infogar en gruppform, sedan **add rectangle** till den gruppen, vilket täcker hela arbetsflödet från ett tomt dokument till en grupperad ritning.
@@ -159,8 +155,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man skapar ett tomt Word-dokument och grupperar former i C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Hur man grupperar former i Word och lägger till former i Word-dokument](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

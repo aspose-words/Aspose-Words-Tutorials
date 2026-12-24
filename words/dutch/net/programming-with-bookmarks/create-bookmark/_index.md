@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzer maken in Word-document
 
 ## Invoering
@@ -142,14 +136,3 @@ Ja, Aspose.Words ondersteunt bladwijzers in verschillende formaten, waaronder DO
 ### Hoe kan ik ervoor zorgen dat de bladwijzers correct in de PDF worden weergegeven?
 
 Zorg ervoor dat u de `BookmarksOutlineLevels` goed in de `PdfSaveOptions`Zo weet u zeker dat de bladwijzers in de PDF-contour worden opgenomen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

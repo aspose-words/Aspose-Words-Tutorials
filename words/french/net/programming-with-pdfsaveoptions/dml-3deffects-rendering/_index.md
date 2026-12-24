@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu 3D DML 3DEffects dans un document PDF
 
 ## Introduction
@@ -101,14 +95,3 @@ Absolument ! Aspose.Words offre un large éventail d'options pour personnaliser
 ### Où puis-je trouver une documentation plus détaillée ?
 
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

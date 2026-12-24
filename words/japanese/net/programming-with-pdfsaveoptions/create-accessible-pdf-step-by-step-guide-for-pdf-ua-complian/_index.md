@@ -21,10 +21,6 @@ title: アクセシブルなPDFを作成する – PDF/UA準拠のステップ�
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセシブルPDFの作成 – 完全チュートリアル
 
 Word 文書からサードパーティツールに悩まされることなく **アクセシブルPDFを作成** したいと思ったことはありませんか？ 多くの開発者が、特に政府契約やインクルーシブなウェブポータル向けに PDF/UA（Universal Accessibility）標準に準拠した PDF を作成する必要があります。このガイドでは、**アクセシブルPDFを生成** する正確な手順を解説し、**コンプライアンスの設定方法** を示し、さらに Aspose.Words for .NET を使用した **PDF/UA の作成** までカバーします。
@@ -174,8 +170,3 @@ Aspose.Words を使用して Word から **アクセシブルPDFを作成** す�
 次は何をしますか？ カスタムメタデータを追加したり、PDF/UA 対応フォントを埋め込んだり、フォルダー全体をバッチ処理したりしてみてください。同じ原則が適用され、ユーザーは本当にインクルーシブなコンテンツを手に入れることができます。
 
 質問や問題があればコメントで教えてください。また、このワークフローをプロジェクトで拡張した事例もぜひ共有してください。コーディングを楽しみながら、PDF をアクセシブルに保ちましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

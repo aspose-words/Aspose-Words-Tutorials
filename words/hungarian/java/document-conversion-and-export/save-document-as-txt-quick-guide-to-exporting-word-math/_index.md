@@ -23,10 +23,6 @@ title: Dokumentum mentése TXT‑ként – Gyors útmutató a Word‑matematika 
 url: /hu/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT‑ként – Gyors útmutató a Word matematikák exportálásához
 
 Valaha szükséged volt **save document as txt**-re, de nem tudtad, hogyan tartsd meg a matematikai egyenleteket érintetlenül? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor megpróbál egy gazdag Word fájlt egyszerű szöveggé alakítani, különösen, ha a fájlok Office Math‑ot tartalmaznak.
@@ -224,8 +220,3 @@ Ha mélyebbre szeretnél menni, próbáld megcserélni a `OfficeMathExportMode.T
 * **How to save txt** egyedi sorvégekkel Windows és Unix esetén.  
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg saját tippjeidet a bonyolult egyenletek kezeléséről. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

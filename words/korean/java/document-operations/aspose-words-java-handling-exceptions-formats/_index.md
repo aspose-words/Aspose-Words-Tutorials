@@ -13,12 +13,6 @@ url: /ko/java/document-operations/aspose-words-java-handling-exceptions-formats/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java로 디지털 서명 검증 및 예외와 포맷 처리
 
 ## 소개
@@ -255,11 +249,3 @@ A: 예, 각 Aspose 라이브러리(Words, PDF, Cells 등)는 자체 라이선스
 **마지막 업데이트:** 2026-02-06  
 **테스트 환경:** Aspose.Words 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

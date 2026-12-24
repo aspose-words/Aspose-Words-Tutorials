@@ -23,10 +23,6 @@ title: تطبيق تأثير الظل على شكل في C# – دليل خطو�
 url: /ar/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثير الظل على شكل في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تطبيق تأثير الظل على شكل في C#**، فأنت في المكان الصحيح. هل تساءلت يومًا كيف *تضيف ظلًا إلى الشكل* دون الغوص في مستندات لا تنتهي؟ يقدم هذا الدرس حلاً جاهزًا للتنفيذ، يشرح لماذا كل سطر مهم، ويظهر لك كيفية تعديل الشفافية واللون بحيث يبدو الظل تمامًا كما تتخيله.
@@ -239,8 +235,3 @@ class ShadowDemo
 ## الخلاصة
 
 لقد تعلمت الآن كيفية **تطبيق تأثير الظل** على شكل في C# باستخدام Aspose.Words، وتعرف الآن على **إضافة ظل إلى الشكل**، **تغيير شفافية الظل**، و**كيفية تغيير لون الظل**. المثال الكامل يوضح سير عمل عملي، ويشرح السبب وراء كل خطوة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

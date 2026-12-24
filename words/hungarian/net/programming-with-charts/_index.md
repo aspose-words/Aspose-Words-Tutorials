@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Chart API használata
 
 Az Aspose.Words .NET grafikus programozási oktatóanyagok átfogó forrást kínálnak a Word-dokumentumokban található grafikák létrehozásának és kezelésének elsajátításához. Az oktatóanyagok végigvezetik a diagramok hozzáadásának, megjelenésük testreszabásának, az adatok szerkesztésének és egyebeknek a lépésein. Akár kezdő, akár tapasztalt fejlesztő vagy, ezek az oktatóanyagok segítenek elsajátítani az Aspose.Words grafikai funkcióit.
@@ -22,31 +16,6 @@ Ezekben az oktatóanyagokban megtanulod, hogyan hozhatsz létre különböző t�
 Ezekkel az oktatóanyagokkal vizuálisan vonzó és informatív grafikákkal gazdagíthatod Word-dokumentumaidat. Megtanulod, hogyan használd ki az Aspose.Words for .NET fejlett grafikai funkcióit, és hogyan integráld azokat hatékonyan az alkalmazásaidba. Tekintsd át ezeket az oktatóanyagokat, hogy bővítsd grafikai ismereteidet az Aspose.Words-ben.
 
  ## Oktatóanyagok
-
-{{< tutorial-card link="./uniform-data-labels/" title="Egységes adatcímkék beállítása oszlopdiagramon az Aspose.Words for .NET használatával" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Diagram arányos átméretezése Wordben oldalméret változtatásakor az Aspose.Words for .NET használatával" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Egyéni oszlopdiagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Plot terület keretének elrejtése oszlopdiagramon az Aspose.Words for .NET segítségével" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Chart sorozat eltávolítása Word dokumentumból az Aspose.Words for .NET használatával" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Minta oszlopdiagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Címkézett adat sorozat hozzáadása egy hisztogram diagramhoz Word-ben az Aspose.Words for .NET használatával" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="X tengely rácsvonalak testreszabása oszlopdiagramon az Aspose.Words for .NET használatával" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Másodlagos X‑tengely formázása és a megjelenítési egységek ezrekre állítása Word vonaldiagramokban az Aspose.Words for .NET használatával" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Diagramcím frissítése és a jelmagyarázat láthatóságának váltása Word-ben az Aspose.Words for .NET használatával" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-
-
-
-
 
 | Cím | Leírás |
 | --- | --- |
@@ -78,13 +47,3 @@ Ezekkel az oktatóanyagokkal vizuálisan vonzó és informatív grafikákkal gaz
 | [Kördiagram létrehozása Word dokumentumban az Aspose.Words használatával](./create-pie-chart-word-document-with-aspose-words/) | Tanulja meg, hogyan hozhat kördiagramot Word dokumentumban az Aspose.Words for .NET használatával. |
 | [Radar diagram létrehozása és hozzáadása Word dokumentumba C#-ban](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Tanulja meg, hogyan hozhat létre radar diagramot és adja hozzá Word dokumentumhoz C#-ban az Aspose.Words for .NET segítségével. |
 | [Kördiagram létrehozása Wordben az Aspose.Words segítségével](./create-pie-chart-in-word-with-aspose-words/) | Tanulja meg, hogyan hozhat kördiagramot Word dokumentumban az Aspose.Words for .NET használatával. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

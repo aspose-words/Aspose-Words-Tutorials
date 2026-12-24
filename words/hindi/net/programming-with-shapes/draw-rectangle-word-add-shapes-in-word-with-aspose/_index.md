@@ -36,10 +36,6 @@ title: वर्ड में आयत बनाएं – Aspose के सा
 url: /hi/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Word में Shapes जोड़ने की पूरी गाइड
 
 क्या आप कभी सोचते रहे हैं कि **draw rectangle word** दस्तावेज़ बिना हर बार UI खोले कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को तुरंत Word फ़ाइलें जेनरेट करनी होती हैं, और सबसे आसान तरीका है कि एक लाइब्रेरी को यह काम करने दें। इस ट्यूटोरियल में हम आपको बिल्कुल दिखाएंगे **shapes कैसे जोड़ें**—विशेष रूप से एक rectangle और एक line—Aspose.Words for .NET का उपयोग करके, और हम *draw rectangle word* वाक्यांश पर ध्यान केंद्रित रखेंगे ताकि आप कभी खो न जाएँ।
@@ -208,8 +204,3 @@ Aspose.Words पुराने `.doc` फॉर्मेट में सेव
 
 - [Aspose.Words के साथ Word में rectangle shape बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ों में Shapes डालें](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

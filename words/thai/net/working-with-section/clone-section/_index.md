@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโคลนส่วนในเอกสาร Word
-
 
 ## การแนะนำ
 
@@ -169,14 +162,3 @@ doc.Save(dataDir + "ClonedDocument.docx");
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words ได้จากที่ใด
 
 หากต้องการข้อมูลเพิ่มเติมสามารถเยี่ยมชมได้ที่ [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) หรือว่า [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) เพื่อขอความช่วยเหลือและการหารือ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

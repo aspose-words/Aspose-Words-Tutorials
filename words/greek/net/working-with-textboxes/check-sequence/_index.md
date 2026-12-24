@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος ακολουθίας πλαισίου κειμένου στο Word
 
 ## Εισαγωγή
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### Πού μπορώ να βρω περισσότερους πόρους για την εργασία με πλαίσια κειμένου στο Aspose.Words;
 Για περισσότερες πληροφορίες, ανατρέξτε στο [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

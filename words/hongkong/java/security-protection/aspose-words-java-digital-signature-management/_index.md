@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java：管理數位簽名
 
 ## 介紹
@@ -212,13 +205,3 @@ if (!expectedSubjectName.equals(signature.getSubjectName())) {
 
 ## 結論
 現在，您應該對如何使用 Aspose.Words for Java 管理數位簽章有了深入的了解。此功能對於確保應用程式文件處理過程的安全性和完整性至關重要。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

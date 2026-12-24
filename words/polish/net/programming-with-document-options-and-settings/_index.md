@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie tekstu z opcjami i ustawieniami dokumentu
 
 Samouczki Aspose.Words for .NET „Words Processing with Document Options and Settings” przeprowadzą Cię przez różne funkcje i techniki manipulowania opcjami i ustawieniami dokumentu w Aspose.Words for .NET. Te samouczki pomogą Ci zrozumieć, jak dostosować ustawienia przesyłania, zarządzać czcionkami, formatami dokumentów, szablonami i nie tylko.
@@ -31,14 +25,3 @@ Samouczki wyjaśniają, jak dostosować opcje ładowania dokumentu. Dowiesz się
 | [Dodaj język japoński jako język edycji](./add-japanese-as-editing-languages/) Dowiedz się, jak dodać język japoński jako język edycji w dokumentach za pomocą Aspose.Words dla platformy .NET, korzystając z tego szczegółowego przewodnika krok po kroku. |
 | [Ustaw rosyjski jako domyślny język edycji](./set-russian-as-default-editing-language/) | Dowiedz się, jak ustawić język rosyjski jako domyślny język edycji w dokumentach Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać szczegółowe instrukcje. |
 | [Ustaw ustawienia strony i formatowanie sekcji](./set-page-setup-and-section-formatting/) | Dowiedz się, jak ustawić ustawienia strony i formatowanie sekcji w dokumentach Word za pomocą Aspose.Words dla .NET dzięki naszemu przewodnikowi krok po kroku. Ulepsz prezentację swojego dokumentu bez wysiłku. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

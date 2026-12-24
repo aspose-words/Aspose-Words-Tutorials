@@ -24,10 +24,6 @@ title: Aspose.Words के साथ Word को PDF में सहेजे�
 url: /hi/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word को PDF में सहेजें – पूर्ण Java ट्यूटोरियल
 
 क्या आपको कभी **save word as pdf** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल आपके लेआउट को बरकरार रखेगा? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या तब आती है जब उनके DOCX में फ़्लोटिंग इमेज या टेक्स्ट बॉक्स होते हैं, और डिफ़ॉल्ट कन्वर्ज़न या तो उन शैप्स को हटा देता है या उन्हें गलत जगह रख देता है।  
@@ -206,8 +202,3 @@ public static void verifyPdf(String pdfPath) {
 बिना झिझक प्रयोग करें: `BLOCK` को `INLINE` से बदलें, PDF/A अनुपालन सक्षम करें, या Word फ़ाइलों के फ़ोल्डर को बैच‑प्रोसेस करें। यही पैटर्न आसानी से स्केल करता है।
 
 क्या आपके पास Aspose.Words की अन्य सुविधाओं—जैसे हाइपरलिंक को संरक्षित करना या फ़ॉन्ट एम्बेड करना—के बारे में प्रश्न हैं? टिप्पणी छोड़ें, और हम साथ मिलकर गहराई में जाएंगे। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

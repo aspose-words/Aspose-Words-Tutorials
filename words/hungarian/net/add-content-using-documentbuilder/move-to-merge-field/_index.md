@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áthelyezés az egyesítési mezőbe Word-dokumentumban
 
 ## Bevezetés
@@ -127,14 +121,3 @@ Ideiglenes jogosítványt igényelhetsz [ezt a linket](https://purchase.aspose.c
 
 ### Hol találok további példákat és támogatást az Aspose.Words for .NET-hez?
 További példákért és támogatásért látogassa meg a [Aspose.Words .NET fórumhoz](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java로 docx를 txt로 내보내기 – 완전 프로그래밍 가이드
 url: /ko/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 docx를 txt로 내보내기 – 완전 프로그래밍 가이드
 
 특수 문자가 사라질까 걱정하면서 **export docx to txt**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. Word 문서를 일반 텍스트 파일로 변환하면 Unicode 기호, 표, 심지어 간단한 서식까지 마법처럼 사라질 수 있습니다.  
@@ -229,8 +225,3 @@ public class BatchExport {
 - [Docx를 Txt로 변환](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Docx를 마크다운으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 빈 워드 문서 만들기 및 도형에 그림자 추가 – 전체 튜
 url: /ko/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서 만들기 및 도형에 그림자 추가 – 전체 튜토리얼
 
 Ever needed to **create blank Word document** and then make a shape pop with a subtle shadow? You're not the only one. In many reports, flyers, or internal dashboards a little depth can turn a flat rectangle into a visual cue that draws the eye.  
@@ -247,8 +243,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words로 Word에 사각형 도형 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

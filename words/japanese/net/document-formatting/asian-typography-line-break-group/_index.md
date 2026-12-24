@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書におけるアジア系タイポグラフィの改行グループ
 
 ## 導入
@@ -109,15 +103,3 @@ Visual Studio が推奨されますが、C# と .NET をサポートする任意
 
 ### Aspose.Words for .NET に関するその他のリソースはどこで入手できますか?
 包括的なドキュメントが見つかります [ここ](https://reference.aspose.com/words/net/)ご質問があれば、サポートフォーラムが非常に役立ちます [ここ](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

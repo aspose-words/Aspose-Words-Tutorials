@@ -58,10 +58,6 @@ title: Aspose.Words के साथ DOCX को PDF में बदलें �
 url: /hi/python/document-conversion/convert-docx-to-pdf-with-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को PDF में Aspose.Words के साथ बदलें – गाइड
 
 क्या आपको कभी **convert docx to pdf** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि फ़्लोटिंग शैप्स को सही दिखाया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को समस्या आती है जब PDF संस्करण में कोई डायग्राम गायब हो जाता है या टेक्स्टबॉक्स एक बिखरी हुई लाइन में बदल जाता है।  
@@ -221,8 +217,3 @@ for docx_file in source_folder.glob("*.docx"):
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Java में DOCX को PDF में बदलें](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose.Words for Java के साथ Word को PDF में बदलें](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

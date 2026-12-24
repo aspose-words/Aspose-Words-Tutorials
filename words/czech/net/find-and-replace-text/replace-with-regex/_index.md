@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit regulárním výrazem
 
 ## Zavedení
@@ -111,14 +105,3 @@ I když Aspose.Words neposkytuje funkci přímého náhledu, můžete si před p
 
 ### Mohu používat Aspose.Words pro .NET ve webových aplikacích?  
 Ano, Aspose.Words pro .NET je všestranný a lze jej použít v různých typech aplikací, včetně webových, desktopových a cloudových aplikací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

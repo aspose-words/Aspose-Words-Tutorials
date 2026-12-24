@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collegamento
 
 ## Introduzione
@@ -89,14 +83,3 @@ Sì, puoi creare collegamenti ipertestuali e-mail utilizzando `mailto:` protocol
 
 ### Cosa succede se ho bisogno di collegarmi a un documento archiviato in un servizio cloud?
 È possibile creare un collegamento a qualsiasi URL, compresi quelli che puntano a documenti archiviati nei servizi cloud, purché l'URL sia accessibile.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

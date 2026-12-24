@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用字型進行文字處理
-
 
 使用字體進行文字處理教學將引導您完成使用字體進行文字處理的各個方面，使您能夠執行諸如更改字體格式、從特定目錄加載字體、管理替換字體等操作。
 
@@ -71,13 +64,3 @@
 | [使用 Aspose.Words 將 docx 另存為 pdf 並偵測缺失字型](./save-docx-as-pdf-detect-missing-fonts-using-aspose-words/) |本教學示範如何使用 Aspose.Words for .NET 將 DOCX 轉換為 PDF，並在過程中偵測缺失的字型。 |
 
 | [如何在文件中使用 C# 執行字體替換](./how-to-perform-font-substitution-in-document-with-c/) |了解如何使用 Aspose.Words for .NET 在 C# 中執行字體替換，以確保文件顯示正確。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

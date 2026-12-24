@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोड प्रकार का उपयोग करें
 
 ## परिचय
@@ -88,14 +82,3 @@ The `NodeType` गुण दस्तावेज़ के भीतर नो�
 ### मैं .NET के लिए Aspose.Words पर अधिक जानकारी कहां पा सकता हूं?
 
 आप अधिक जानकारी यहां पा सकते हैं [प्रलेखन](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

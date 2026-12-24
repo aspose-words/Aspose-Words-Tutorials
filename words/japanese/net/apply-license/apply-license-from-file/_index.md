@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルからライセンスを適用
 
 ## 導入
@@ -106,14 +100,3 @@ else
 
 ### ライセンス ファイルはマシン固有ですか?  
 いいえ、ライセンスファイルは特定のマシンに限定されません。ライセンス契約の条件を満たしていれば、どのマシンでもご利用いただけます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

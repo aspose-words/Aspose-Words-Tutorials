@@ -27,10 +27,6 @@ title: 如何使用 IWarningCallback – 使用 Aspose.Words 偵測缺少字型
 url: /zh-hant/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 IWarningCallback – 偵測 Aspose.Words 中缺失的字型
 
 在使用 Aspose.Words 並且需要在 DOCX 檔案中 **偵測缺失字型** 時，如何使用 **IWarningCallback** 是必備的。本指南將逐步示範完整的可直接複製貼上的範例，說明如何使用 IWarningCallback 捕捉字型替代警告、為何重要，以及取得警告後該怎麼處理。
@@ -199,8 +195,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

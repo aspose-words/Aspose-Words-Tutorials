@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить системные и пользовательские папки шрифтов
 
 ## Введение
@@ -119,14 +113,3 @@ Aspose.Words поддерживает различные форматы, вкл�
 ### Как обрабатывать уведомления о замене шрифтов?
 
 Вы можете обрабатывать уведомления о замене шрифтов с помощью `FontSettings` классы `FontSubstitutionWarning` событие.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

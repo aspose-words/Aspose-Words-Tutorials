@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट इनपुट फ़ॉर्म फ़ील्ड को टेक्स्ट के रूप में निर्यात करें
 
 ## परिचय
@@ -137,15 +131,3 @@ doc.Save(dataDir + "ExportedDocument.html", saveOptions);
 ### क्या Aspose.Words .NET कोर के साथ संगत है?
 
 हां, Aspose.Words .NET Core, .NET Framework और अन्य .NET प्लेटफॉर्म के साथ संगत है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

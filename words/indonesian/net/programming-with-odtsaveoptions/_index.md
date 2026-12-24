@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Odtsaveoptions
 
 Tutorial Aspose.Words untuk .NET merupakan sumber yang berharga untuk mempelajari cara memanipulasi dan memanfaatkan sepenuhnya fitur perangkat lunak dalam proyek pengembangan Anda. Tutorial "Pengolahan Kata dengan OdtSaveOptions" memandu Anda langkah demi langkah melalui penggunaan kelas OdtSaveOptions untuk menyimpan dan mengonversi dokumen Word ke format ODT (Open Document Text). Anda akan mempelajari cara menentukan berbagai opsi cadangan, seperti kompresi gambar, manajemen font, opsi pemformatan teks, dan banyak lagi.
@@ -25,14 +19,3 @@ Baik Anda perlu mengonversi dokumen, memanipulasi konten, mengelola format, atau
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Satuan Ukuran](./measure-unit/) | Pelajari cara mengonfigurasi fitur unit pengukuran di Aspose.Words untuk .NET guna mempertahankan format dokumen selama konversi ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

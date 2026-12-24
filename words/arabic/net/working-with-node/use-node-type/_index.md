@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام نوع العقدة
 
 ## مقدمة
@@ -88,14 +82,3 @@ Console.WriteLine("The NodeType of the document is: " + type);
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟
 
 يمكنك العثور على مزيد من المعلومات في [التوثيق](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

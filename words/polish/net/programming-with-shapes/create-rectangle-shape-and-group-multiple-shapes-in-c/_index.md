@@ -35,10 +35,6 @@ title: Utwórz kształt prostokąta i grupuj wiele kształtów w C#
 url: /pl/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz prostokątny kształt i grupuj wiele kształtów w C#
 
 Jeśli potrzebujesz **create rectangle shape** w dokumencie Word, ten tutorial pokazuje pełne rozwiązanie. Zobaczysz, jak **add multiple shapes**, **add shapes to a group** i **insert group shape** przy użyciu Aspose.Words API dla .NET.
@@ -230,8 +226,3 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **positioning shap
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

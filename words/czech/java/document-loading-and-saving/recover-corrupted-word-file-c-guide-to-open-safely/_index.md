@@ -21,10 +21,6 @@ title: Obnovení poškozeného souboru Word – Průvodce C# pro bezpečné otev
 url: /cs/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovení poškozeného souboru Word – Kompletní C# tutoriál
 
 Už jste někdy zkoušeli **obnovit poškozený soubor Word** a skončili jste před kryptickou chybovou zprávou? Nejste v tom sami. V mnoha kancelářích může jediný poškozený *.docx* zastavit termín, a obvyklý trik „prostě otevřít“ často selže.  
@@ -289,8 +285,3 @@ Nyní máte pevný základ pro zpracování poškozených Word dokumentů v jak�
 <img src="recover-word.png" alt="Ilustrace obnovení poškozeného souboru Word">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Αποθήκευση του Word ως PDF – Μετατροπή σχημ
 url: /el/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF – Μετατροπή Σχημάτων σε Inline με το Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε Word ως PDF** διατηρώντας εκείνα τα επίμονα αιωρούμενα σχήματα ακριβώς εκεί που τα θέλετε; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν πρόβλημα όταν ένα DOCX με εικόνες, πλαίσια κειμένου ή διαγράμματα καταλήγει με ακατάστατο περιεχόμενο στο παραγόμενο PDF.  
@@ -223,8 +219,3 @@ doc = aw.Document(source_path, load_opts)
 
 - [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Schatten zu einer Form in Python hinzufügen – Vollständiger Programmi
 url: /de/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatten zu Form in Python hinzufügen – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man einem Word-Dokument einen Formschatten** hinzufügt, wenn Sie Berichte automatisieren? Sie sind nicht der Einzige. Das Hinzufügen eines dezenten Schlagschatten kann ein Rechteck hervorheben und einen langweiligen Textblock in einen visuellen Hinweis verwandeln, der das Auge des Lesers anzieht.  
@@ -206,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Word‑Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

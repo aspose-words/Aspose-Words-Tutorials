@@ -22,10 +22,6 @@ title: إنشاء PDF من الصفحات – دليل استخراج صفحات
 url: /ar/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من الصفحات – دليل استخراج صفحات محددة
 
 هل احتجت يومًا إلى **إنشاء PDF من الصفحات** لكن لم تكن متأكدًا من أي استدعاءات API تُخرج الجزء الصحيح من مستند كبير؟ لست وحدك. في العديد من المشاريع—مثل حزم قانونية، مولدات تقارير، أو مقسمات الكتب الإلكترونية—نحتاج إلى **استخراج صفحات محددة** من ملف المصدر وتحويلها إلى PDF جديد تمامًا.  
@@ -178,8 +174,3 @@ customExtract.Save("custom-extract.pdf");
 عرضنا كيفية **إنشاء PDF من الصفحات** عبر تحميل مستند مصدر، تكوين `PageExtractOptions`، استخراج الجزء المطلوب، وحفظه كملف PDF جديد. نفس النمط يعمل مع **استخراج صفحات محددة**، **استخراج صفحات متعددة**، وأي سيناريو **استخراج نطاق من الصفحات** قد تواجهه. احصل على الشيفرة، عدّل الخيارات حسب احتياجاتك، وستحصل على أداة تقسيم صفحات موثوقة في دقائق.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

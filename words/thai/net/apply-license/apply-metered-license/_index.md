@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมัครใบอนุญาตมิเตอร์
 
 ## การแนะนำ
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### ฉันจะตรวจสอบได้อย่างไรว่าใบอนุญาตแบบวัดปริมาณถูกใช้ถูกต้องแล้ว?
 คุณสามารถตรวจสอบใบอนุญาตแบบคิดค่าบริการตามการใช้งานโดยดำเนินการใดๆ กับเอกสาร Word (เช่น การพิมพ์จำนวนหน้า) และตรวจสอบให้แน่ใจว่าดำเนินการโดยไม่มีข้อผิดพลาดด้านใบอนุญาต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

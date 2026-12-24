@@ -21,10 +21,6 @@ title: حفظ مستند Word كملف PDF باستخدام Aspose.Words – د�
 url: /ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ PDF باستخدام Aspose.Words – دليل كامل
 
 هل تساءلت يومًا كيف **save Word as PDF** دون فقدان تخطيط الصور أو المخططات العائمة؟ لست الوحيد. يواجه العديد من المطورين مشكلة عندما يحتوي ملف DOCX على أشكال تقفز فجأة في ملف PDF الناتج.  
@@ -177,8 +173,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### برمجة سعيدة!
 
 إذا واجهت أي مشاكل أثناء محاولة **save Word as PDF**، اترك تعليقًا أدناه. سأساعدك بسرور في استكشاف الأخطاء. وتذكر—بمجرد إتقانك لهذا المقتطف، يصبح تحويل العشرات من ملفات DOCX إلى PDFs نقية أمرًا سهلًا. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

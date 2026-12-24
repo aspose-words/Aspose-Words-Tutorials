@@ -23,10 +23,6 @@ title: Belgeyi TXT Olarak Kaydet – Aspose.Words ile Word Matematiğini LaTeX'e
 url: /tr/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi TXT Olarak Kaydet – Word Math'i LaTeX'e Aktar Aspose.Words ile
 
 Hiç **belgeyi txt olarak kaydetmek** istediğinizde Office Math denklemlerinizin karışık bir hâle dönüşeceğinden endişe ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, *Word'ü txt'ye dönüştürürken* denklemleri okunabilir tutmakta zorlanıyor. İyi haber? Aspose.Words for Python ile bu denklemleri temiz LaTeX olarak dışa aktarabilir, ortaya çıkan metin dosyasını hem insan‑dostu hem de sonraki işlemler için hazır hâle getirebilirsiniz.
@@ -197,8 +193,3 @@ Başka formatlardan *math export* hakkında sorularınız mı var ya da scripti 
 ![Saving a Word document as a TXT file with LaTeX math export](https://example.com/images/save-doc-txt-latex.png "Image showing the output.txt file with LaTeX equations after conversion – save document as txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

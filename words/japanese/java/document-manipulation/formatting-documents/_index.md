@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でドキュメントをフォーマットする
-
 
 ## Aspose.Words for Java でのドキュメントの書式設定の概要
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## 結論
 
 この記事では、Aspose.Words for Javaにおけるドキュメントの書式設定の様々な側面について解説しました。これらの知見を活用することで、Javaアプリケーション向けに美しく書式設定されたドキュメントを作成できるようになります。 [Aspose.Words for Java ドキュメント](https://reference.aspose.com/words/java/) より詳しいガイダンスについては、こちらをご覧ください。
@@ -190,14 +182,3 @@ Aspose.Words for Javaは以下からダウンロードできます。 [このリ
 ### アジア言語のテキストの段落間隔を最適化するにはどうすればよいですか?
 
 Aspose.Words for Java の関連設定を調整することで、アジア言語のテキストの段落間隔を微調整できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak policzyć strony w dokumencie Word – odzyskaj i policz
 url: /pl/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak policzyć strony w dokumencie Word – odzyskiwanie i liczenie
 
 Zastanawiałeś się kiedyś **jak policzyć strony** w pliku Word, który odmawia otwarcia? Być może dokument jest uszkodzony lub po prostu potrzebujesz liczby stron bez uruchamiania Microsoft Word. Nie jesteś sam — programiści często napotykają ten problem przy budowaniu silników raportujących lub narzędzi migracyjnych.  
@@ -241,8 +237,3 @@ Taka jasna informacja zwrotna jest dokładnie tym, dlaczego podkreśliliśmy zna
 ---
 
 ## Podsumowanie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

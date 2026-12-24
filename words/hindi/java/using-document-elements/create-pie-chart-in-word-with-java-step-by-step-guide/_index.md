@@ -60,10 +60,6 @@ title: जावा के साथ वर्ड में पाई चार�
 url: /hi/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Word में पाई चार्ट बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से **Word में पाई चार्ट बनाना** है, तो यह गाइड आपको Java और Aspose.Words के साथ इसे कैसे करना है, बिल्कुल दिखाता है। आप पूरी कार्यप्रवाह सीखेंगे, चार्ट डालने से लेकर डेटा पॉइंट जोड़ने और पहली स्लाइस को घुमाने तक।
@@ -199,8 +195,3 @@ public class PieChartInWord {
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कनवर्ट करें](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

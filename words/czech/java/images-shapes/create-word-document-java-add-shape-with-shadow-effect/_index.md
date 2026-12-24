@@ -42,10 +42,6 @@ title: Vytvořit Word dokument v Javě – Přidat tvar se stínovým efektem
 url: /cs/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu v Javě – Přidání tvaru se stínovým efektem
 
 Už jste někdy potřebovali **create word document java** kód, který nakreslí obdélník a přidá mu jemný stín? Nejste v tom sami. Ať už generujete zprávy, faktury nebo jednoduchý leták, schopnost **add shape to word document** programově vám ušetří hodiny ruční úpravy.  
@@ -219,7 +215,6 @@ Přístup je úmyslně jednoduchý, aby jej bylo možné přizpůsobit složitě
 
 Zkusili jste nějaký vlastní obrat? Možná jste za obdélník umístili obrázek nebo přidali tabulku uvnitř tvaru. Zanechte komentář níže; rád slyším, jak vývojáři posouvají tyto příklady dál. Šťastné kódování
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -227,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Javu | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

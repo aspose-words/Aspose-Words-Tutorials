@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce číslování s bílými znaky
 
 ## Zavedení
@@ -116,16 +110,3 @@ Tato specifická funkce je přizpůsobena pro Aspose.Words pro .NET a je navrže
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Words pro .NET?
 Dočasné povolení můžete získat od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/) strana.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

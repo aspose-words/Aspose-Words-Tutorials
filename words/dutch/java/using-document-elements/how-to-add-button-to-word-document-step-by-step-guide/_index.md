@@ -46,10 +46,6 @@ title: Hoe een knop aan een Word‑document toe te voegen – Stapsgewijze handl
 url: /nl/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een knop toe te voegen aan Word-document – Complete Aspose.Words tutorial
 
 Heb je je ooit afgevraagd **hoe je een knop aan een Word-document kunt toevoegen** zonder de UI te openen en te klikken? Je bent niet de enige. Veel ontwikkelaars moeten programmatisch interactieve besturingselementen insluiten—denk aan een “Submit” knop in een sjabloon die later door een eindgebruiker wordt ingevuld. Het goede nieuws? Met Aspose.Words for Java kun je dit in een handvol regels doen.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formulier velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Inline afbeelding invoegen in Word-document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Groepvorm maken in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

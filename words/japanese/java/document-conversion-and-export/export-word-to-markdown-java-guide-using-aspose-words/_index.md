@@ -50,10 +50,6 @@ title: Aspose.Words を使用した Java で Word から markdown をエクス�
 url: /ja/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した Java での Word から Markdown へのエクスポート方法
 
 Word を **markdown にエクスポート**したいと思ったことはありませんか？画像や破損したファイルで壁にぶつかっていませんか？あなただけではありません。多くのプロジェクトで、開発者は `.docx` を静的サイトジェネレータ、ドキュメントパイプライン、あるいはチャットボットのナレッジベース向けのクリーンな markdown に変換する必要があります。
@@ -291,10 +287,3 @@ Aspose.Words for Java を使用して **Word を markdown にエクスポート*
 - [Aspose Words で Docx ファイルをステップバイステップで復元する方法](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [画像抽出付き Docx から Markdown への Java ガイド](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Word から LaTeX をエクスポートし、Docx を Markdown に変換して保存する方法](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

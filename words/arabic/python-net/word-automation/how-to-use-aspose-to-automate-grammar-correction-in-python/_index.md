@@ -30,10 +30,6 @@ title: كيفية استخدام Aspose لأتمتة تصحيح القواعد �
 url: /ar/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لأتمتة تصحيح القواعد في Python
 
 هل تساءلت يومًا **how to use aspose** لتنظيف مستند دون فتح Word يدويًا؟ لست وحدك—المطورون يطرحون باستمرار سؤالًا: “هل هناك طريقة لتشغيل فحص القواعد برمجيًا والسماح للذكاء الاصطناعي بإصلاح الأخطاء؟” الخبر السار هو أن Aspose.Words for Python، مقترنًا بنموذج OpenAI، يمكنه القيام بذلك بالضبط.  
@@ -228,8 +224,3 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 - [تلخيص وترجمة AI في Python: دليل Aspose.Words وOpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [كيفية إدارة متغيرات المستند باستخدام Aspose.Words في Python: دليل كامل](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: कस्टम LLM व्याकरण जांच के साथ �
 url: /hi/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम LLM व्याकरण जांच के साथ जावा में वर्ड दस्तावेज़ बनाएं
 
 क्या आपने कभी सोचा है कि **create word document java** प्रोजेक्ट्स को इस तरह बनाया जाए कि वे खुद ही प्रूफ़रीड भी कर सकें? आप अकेले नहीं हैं—कई डेवलपर्स एक ही पाइपलाइन चाहते हैं जो कई टूल्स को संभाले बिना एक पॉलिश्ड *.docx* फ़ाइल आउटपुट करे। इस ट्यूटोरियल में हम बिल्कुल यही करेंगे, आपको दिखाएंगे **how to create docx** फ़ाइलें Aspose.Words के साथ कैसे बनाएं, एक लोकली होस्टेड LLM को कैसे जोड़ें, और अंत में **how to check grammar** को ऑटोमैटिकली कैसे लागू करें। अंत तक आपके पास एक सेल्फ‑कंटेन्ड जावा प्रोग्राम होगा जो वर्ड दस्तावेज़ लिखता, वैलिडेट करता और सेव करता है—साथ ही **using custom LLM** एंडपॉइंट्स को आप नियंत्रित करेंगे।
@@ -194,8 +190,3 @@ builder.endTable();
 | `Connection refused` error | LLM सर्वर नहीं चल रहा या पोर्ट गलत है | Ollama (`ollama serve`) शुरू करें और `http://localhost:11434/api/generate` को `curl` से जांचें। |
 | Response JSON missing `completion` field | मॉडल नाम मेल नहीं खा रहा | सुनिश्चित करें कि आप जिस मॉडल को सेट कर रहे हैं (`llama3.1:8b`) वह इंस्टॉल है (`ollama list`)। |
 | Grammar check returns the original text unchanged | प्रॉम्प्ट LLM द्वारा पहचाना नहीं गया | मॉडल की सिस्टम को समायोजित करें |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

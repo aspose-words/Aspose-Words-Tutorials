@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント分割
-
 
 ドキュメント分割は、ワードプロセッサや文書処理において非常に重要な要素であり、大きなドキュメントを扱いやすい小さな部分に分割することができます。Aspose.Words for Java は、ドキュメント分割に関する包括的なチュートリアルを提供しており、開発者が特定の基準に基づいて効率的にドキュメントを分割できるようにします。
 
@@ -43,13 +36,3 @@ Aspose.Words for Javaを使用してドキュメントのページ分割を行�
 Aspose.Words for Javaを使って、ページ単位でドキュメントのコンテンツを抽出する方法を学びましょう。ソースコード付きのこのステップバイステップガイドで、あっという間にエキスパートになれます。
 ### [文書の分割と抽出技術](./document-splitting-extraction-techniques/)
 Aspose.Words for Javaを使ったドキュメントの分割と抽出方法を学びましょう。効率的な操作のためのソースコード付きのステップバイステップガイド。Asposeのパワーを解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

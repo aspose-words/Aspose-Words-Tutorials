@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metafájlok konvertálása SVG-vé
 
 ## Bevezetés
@@ -119,15 +113,3 @@ Igen, az Aspose.Words támogatja a különféle képformátumok, beleértve a me
 
 ### Hol találom az Aspose.Words for .NET dokumentációját?
 Részletes dokumentációt találhat a [Aspose dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

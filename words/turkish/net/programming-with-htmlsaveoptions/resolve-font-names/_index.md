@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Adlarını Çöz
 
 ## giriiş
@@ -108,14 +102,3 @@ Bu, yazı tipleri dönüştürme sırasında düzgün bir şekilde çözülmezse
 
 ### Aspose.Words for .NET için desteği nereden alabilirim?
 Destek alabilirsiniz [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

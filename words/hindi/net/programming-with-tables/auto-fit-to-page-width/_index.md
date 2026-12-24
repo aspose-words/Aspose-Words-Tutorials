@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विंडो पर ऑटो फिट
 
 ## परिचय
@@ -109,14 +103,3 @@ Aspose.Words मुख्य रूप से Word दस्तावेज़�
 
 ### मैं Aspose.Words का परीक्षण संस्करण कैसे प्राप्त कर सकता हूँ?  
 आप एक निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

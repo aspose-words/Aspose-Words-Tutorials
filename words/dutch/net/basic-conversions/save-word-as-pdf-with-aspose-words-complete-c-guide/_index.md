@@ -22,10 +22,6 @@ title: Word opslaan als PDF met Aspose.Words – Complete C#‑gids
 url: /nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als PDF met Aspose.Words – Complete C#‑gids
 
 Heb je ooit **Word als PDF moeten opslaan** maar wist je niet welke bibliotheek de juiste toegankelijkheids‑compliance biedt? Je bent niet de enige. Of je nu een document‑beheersportaal bouwt of een geautomatiseerde rapportage‑engine, het converteren van een DOCX‑bestand naar een PDF die voldoet aan de PDF/UA‑1‑normen is een veelvoorkomende eis.
@@ -234,8 +230,3 @@ Probeer het, experimenteer met de optionele instellingen, en al snel converteer 
 Veel programmeerplezier, en moge je PDF’s altijd toegankelijk zijn! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

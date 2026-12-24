@@ -7,12 +7,7 @@ weight: 14
 url: /cs/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumání poznámek pod čarou a vysvětlivky v dokumentech aplikace Word
-
 
 Poznámky pod čarou a vysvětlivky jsou základními prvky v dokumentech aplikace Word, které vám umožňují poskytovat další informace nebo odkazy, aniž byste narušili hlavní tok vašeho obsahu. Tyto nástroje se běžně používají v akademickém, profesionálním a dokonce i kreativním psaní, aby zvýšily jasnost a důvěryhodnost vaší práce. V této příručce prozkoumáme, jak efektivně používat poznámky pod čarou a vysvětlivky v dokumentech aplikace Word pomocí rozhraní Aspose.Words for Python API.
 
@@ -113,9 +108,3 @@ Pořadí poznámek pod čarou nebo vysvětlivky můžete změnit programově úp
 ### Mohu převést poznámky pod čarou na vysvětlivky?
 
 Ano, poznámky pod čarou můžete převést na vysvětlivky pomocí Aspose.Words pro Python odstraněním poznámky pod čarou a vytvořením odpovídající vysvětlivky na jejím místě.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

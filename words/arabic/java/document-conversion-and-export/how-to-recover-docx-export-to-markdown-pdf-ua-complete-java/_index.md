@@ -23,10 +23,6 @@ title: كيفية استعادة ملفات DOCX، وتصديرها إلى Markd
 url: /ar/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة DOCX، التصدير إلى Markdown & PDF/UA – دليل Java الكامل
 
 هل تساءلت يومًا **كيفية استعادة docx** التي قد تكون تالفة؟ ربما حاولت فتح مستند Word لتظهر لك رسالة “الملف تالف” المخيفة. في تجربتي، يمكن تجنب ألم DOCX المكسور ببضع أسطر من كود Java — خاصةً عندما تستخدم مكتبة تدعم وضع الاستعادة.  
@@ -208,8 +204,3 @@ public class LatestFeaturesDemo {
 | **هل يمكنني التصدير إلى نكهات markdown أخرى؟** | نعم — `MarkdownSaveOptions` يدعم أيضًا markdown بنكهة GitHub عبر `setSaveFormat(SaveFormat.MARKDOWN)`. يبقى تصدير LaTeX كما هو. |
 | **هل يجب تعيين نص بديل للصور لتلبية PDF/UA؟** | بالتأكيد. بعد التحميل، قم بتكرار عقد `Shape` من النوع `IMAGE` واستدعِ `setAlternativeText("Description")`. هذا يضمن أن ينجح PDF في اختبار *النص البديل*. |
 | **كيف أتعامل مع مستندات كبيرة دون استهلاك الذاكرة؟** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

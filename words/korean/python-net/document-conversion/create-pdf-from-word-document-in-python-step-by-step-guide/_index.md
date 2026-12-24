@@ -53,10 +53,6 @@ title: Python으로 워드 문서에서 PDF 만들기 – 단계별 가이드
 url: /ko/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Word 문서에서 PDF 만들기 – 완전 가이드
 
 완벽하게 다듬은 레이아웃을 잃지 않고 **Word 문서에서 PDF 만들기**가 궁금하셨나요? 당신만 그런 것이 아닙니다. 보고서 자동 생성이든, 단 한 번의 변환이든, 특히 원본 *.docx*와 똑같이 보이길 원한다면 과정이 다소 신비롭게 느껴질 수 있습니다.
@@ -261,8 +257,3 @@ Python을 사용해 **create PDF from Word document** 하는 데 필요한 모�
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

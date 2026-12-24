@@ -79,10 +79,6 @@ title: Hogyan állítsuk be a gomb pozícióját egy Word-dokumentumban Java-val
 url: /hu/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a gomb pozícióját egy Word dokumentumban Java-val
 
 Ha **gomb pozícióját** kell beállítania egy Word fájlban, ez az útmutató egy teljes, futtatható megoldást mutat be. Akár olyan sablont épít, amely felhasználói interakciót igényel, akár egy űrlapot automatizál, pontosan megtanulja, **hogyan szúrjon be gombot** az Aspose.Words for Java segítségével, és hogyan szabályozza annak elhelyezését.
@@ -292,8 +288,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

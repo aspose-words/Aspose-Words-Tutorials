@@ -7,12 +7,7 @@ weight: 13
 url: /sv/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda SDT (Structured Document Tags) för strukturerad data
-
 
 ## Introduktion till strukturerade dokumenttaggar (SDT)
 
@@ -160,9 +155,3 @@ Från och med nu stöder Microsoft Word en fördefinierad uppsättning SDT-typer
 ### Hur kan jag ta bort en SDT från ett dokument?
 
 Du kan ta bort en SDT från ett dokument genom att välja SDT och trycka på "Delete"-tangenten eller använda lämplig metod i Aspose.Words API.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

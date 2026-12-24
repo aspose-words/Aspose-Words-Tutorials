@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Devolución de llamada de separación de palabras
-
 
 ## Introducción
 
@@ -155,14 +148,3 @@ Puede descargar diccionarios de separación de palabras de varios recursos en l�
 
 ### ¿Qué pasa si falta un diccionario de separación de palabras?
 Si falta un diccionario, el `RequestDictionary` El método lanza una excepción, que puedes manejar para informar al usuario o proporcionar una alternativa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

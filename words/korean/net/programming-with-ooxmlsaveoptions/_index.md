@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxmlsaveoptions를 사용한 단어 처리
 
 OOXMLSaveOptions를 사용한 단어 처리에 대한 Aspose.Words for .NET 튜토리얼은 문서에서 OOXML 저장 옵션을 조작하는 단계별 지침을 제공합니다. 이 튜토리얼에서는 이전 버전과의 호환성, 이미지 압축, 내장 글꼴 처리 등 백업 설정을 사용자 지정하는 방법을 단계별로 안내합니다. 이러한 옵션을 사용하여 특정 요구 사항에 최적화된 정확한 백업 결과를 얻는 방법을 배우게 됩니다.
@@ -29,13 +23,3 @@ OOXMLSaveOptions를 사용한 단어 처리에 대한 Aspose.Words for .NET 튜�
 | [마지막으로 저장된 시간 속성 업데이트](./update-last-saved-time-property/) | Aspose.Words for .NET을 사용하여 Word 문서에서 마지막으로 저장된 시간 속성을 업데이트하는 방법을 알아보세요. 자세한 단계별 가이드를 따라해 보세요. |
 | [레거시 제어 문자 유지](./keep-legacy-control-chars/) | 이 단계별 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서에서 레거시 제어 문자를 보존하는 방법을 알아보세요. |
 | [압축 레벨 설정](./set-compression-level/) | Aspose.Words for .NET을 사용하여 Word 문서의 압축 수준을 설정하는 방법을 알아보세요. 단계별 가이드를 따라 문서 저장 및 성능을 최적화하세요. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak nastavit možnosti v Aspose.Words pro Javu – kompletní průvodce
 url: /cs/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce
 
 Pokud potřebujete **jak nastavit možnosti** pro načítání staršího souboru Word v Javě, tento tutoriál ukazuje přesné kroky. Naučíte se, jak změnit kódování dokumentu, nakonfigurovat source encoding java a nakonec **uložit jako docx** v moderním formátu souboru.
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

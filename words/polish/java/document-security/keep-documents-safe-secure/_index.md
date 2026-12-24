@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapewnić bezpieczeństwo dokumentów
-
 
 tej cyfrowej erze, w której informacja jest kluczowa, zachowanie bezpieczeństwa dokumentów ma ogromne znaczenie. Niezależnie od tego, czy są to pliki osobiste, dokumenty biznesowe czy poufne dane, ochrona przed nieautoryzowanym dostępem i potencjalnymi zagrożeniami ma kluczowe znaczenie. W tym kompleksowym przewodniku przeprowadzimy Cię przez proces zabezpieczania dokumentów za pomocą Aspose.Words for Java, potężnej biblioteki do przetwarzania tekstu i manipulacji dokumentami.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Konwersja zabezpieczonych dokumentów do innych formatów
 
 Aspose.Words for Java umożliwia również konwersję zabezpieczonych dokumentów do różnych formatów, takich jak PDF lub HTML:
@@ -200,13 +192,3 @@ Nie, Aspose.Words nie oferuje funkcji odzyskiwania haseł. Upewnij się, że Two
 
 ### Czy mogę dostosować wygląd znaków wodnych?
 Tak, możesz w pełni dostosować wygląd znaków wodnych, łącznie z tekstem, czcionką, kolorem, rozmiarem i obrotem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

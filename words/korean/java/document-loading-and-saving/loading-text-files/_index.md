@@ -9,12 +9,6 @@ url: /ko/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java로 방향 설정 및 텍스트 파일 로드 방법
 
 ## Aspose.Words for Java로 텍스트 파일 로드 소개
@@ -226,11 +220,3 @@ Aspose.Words for Java는 개발자가 Java 애플리케이션에서 프로그래
 **마지막 업데이트:** 2025-12-27  
 **테스트 환경:** Aspose.Words for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

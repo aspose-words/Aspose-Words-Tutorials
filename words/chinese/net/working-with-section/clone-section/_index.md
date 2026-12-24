@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档中的克隆部分
-
 
 ## 介绍
 
@@ -169,14 +162,3 @@ Word 文档中的节是指可以拥有自己的布局和格式（例如页眉、
 ### 在哪里可以找到有关 Aspose.Words 的更多资源？
 
 欲了解更多信息，请访问 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 或 [支持论坛](https://forum.aspose.com/c/words/8) 寻求帮助和讨论。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

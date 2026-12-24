@@ -52,10 +52,6 @@ title: Cách chỉnh sửa dấu phân cách chú thích trong Java bằng Aspos
 url: /vi/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa dấu phân cách chú thích trong Java với Aspose.Words
 
 Nếu bạn cần **chỉnh sửa dấu phân cách chú thích** trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Java. Dù bạn muốn **thay đổi dấu phân cách chú thích** thành dấu gạch ngang, dấu sao, hoặc bất kỳ **từ phân cách tùy chỉnh** nào, các bước dưới đây sẽ bao gồm mọi thứ bạn cần.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn Dấu Phân Cách Kiểu Tài Liệu trong Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Lấy Dấu Phân Cách Kiểu Đoạn trong Tài Liệu Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Cách Tải Tài Liệu Word với Aspose.Words Java: Hướng Dẫn Toàn Diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

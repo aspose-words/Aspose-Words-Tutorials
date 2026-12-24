@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Revisionen
 
 Die Tutorials zur Textverarbeitung mit Revisionen führen Sie durch die Funktionen der Textverarbeitung mit Revisionen in Aspose.Words für .NET. Diese Tutorials zeigen Ihnen, wie Sie Revisionen in einem Word-Dokument hinzufügen, akzeptieren, ablehnen und anzeigen. Sie lernen außerdem, wie Sie Revisionen durchsuchen, detaillierte Informationen zu jeder Revision abrufen und erweiterte Vorgänge wie das Zusammenführen von Revisionen durchführen.
@@ -33,14 +27,3 @@ Egal, ob Sie Anfänger oder erfahrener Entwickler sind, diese Tutorials helfen I
 | [Zugriff auf die überarbeitete Version](./access-revised-version/) Erfahren Sie, wie Sie mit Aspose.Words für .NET auf die überarbeitete Version eines Dokuments zugreifen und diese anzeigen. Folgen Sie unserer Schritt-für-Schritt-Anleitung für nahtloses Dokumentenmanagement. |
 | [Knoten im verfolgten Dokument verschieben](./move-node-in-tracked-document/) | Erfahren Sie in unserer detaillierten Schritt-für-Schritt-Anleitung, wie Sie Knoten in einem verfolgten Word-Dokument mit Aspose.Words für .NET verschieben. Perfekt für Entwickler. |
 | [Formrevision](./shape-revision/) | Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.Words für .NET Formänderungen in Word-Dokumenten vornehmen. Meistern Sie das Verfolgen von Änderungen, das Einfügen von Formen und vieles mehr. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换文档中的字段
 
 ## 介绍
@@ -98,14 +92,3 @@ Aspose.Words for .NET 支持多种 Word 文档格式，确保与各种版本的 
 
 ### 在哪里可以找到更多有关 Aspose.Words for .NET 的教程和示例？
 您可以在 [Aspose.Words for .NET 文档](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose.Words를 사용하여 Word를 Markdown으로 변환 – 전체 C# 
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드를 마크다운으로 변환 – 완전한 C# 튜토리얼
 
 워드를 마크다운으로 변환해야 할 때, 이미지가 손상되지 않도록 하는 방법을 몰라 고민한 적이 있나요? 이 튜토리얼에서는 **워드에서 이미지 추출**과 **워드를 마크다운으로 내보내기**를 동시에 할 수 있는 완전한 C# 솔루션을 단계별로 안내합니다.  
@@ -265,8 +261,3 @@ class Program
 
 1. **Missing Images** – 문서가 삭제된 이미지를 참조하면 콜백이 실행되지 않습니다. 생성된 마크다운에 깨진 링크가 포함됩니다. 쓰기 전에 `args.Stream.Length`를 확인하여 이를 방지할 수 있습니다.  
 2. **File Name Length
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

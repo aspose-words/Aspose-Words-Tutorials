@@ -22,10 +22,6 @@ title: كيفية ضبط الدقة عند تحويل Word إلى PNG – دلي
 url: /ar/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الدقة عند تحويل Word إلى PNG – دليل كامل
 
 هل تساءلت يومًا **كيف يتم ضبط الدقة** لتصدير PNG وتنتهي بصورة ضبابية؟ لست وحدك. في هذا الدليل سنستعرض الخطوات الدقيقة **لتحويل word إلى png** بجودة واضحة كالكريستال، باستخدام Aspose.Words for .NET.  
@@ -246,8 +242,3 @@ dotnet run
 في هذا الدليل أجبنا على **كيف يتم ضبط الدقة** لتصدير PNG، وعرضنا سير عمل كامل لـ **convert word to png**، وأظهرنا لك **export word as image** باستخدام تخطيط **Grid**. سواء كنت تبني خدمة معاينة مستندات، أو خط أنابيب تقارير آلية، أو تحتاج فقط إلى لقطة سريعة لملف Word، فإن الخطوات أعلاه تمنحك التحكم الكامل في DPI، والتخطيط، والتنسيق.
 
 هل أنت مستعد للتحدي التالي؟ جرّب **convert docx to image** في خيوط متوازية للوظائف الضخمة، أو جرب خيارات `PageLayout` المختلفة مثل `SinglePage` و `Flow`. يمكنك أيضًا دمج ذلك في API بـ ASP.NET Core بحيث يستطيع المستخدمون رفع DOCX والحصول على الصورة فورًا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,23 +49,11 @@ og_description: 使用 Aspose.Words for .NET 開啟並自訂 Word 圖表主要 X
 og_image_alt: 本指南示範使用 Aspose.Words for .NET 的 Word 文件與直條圖，將主要 X 軸格線以自訂顏色突顯。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 自訂直條圖的 X 軸格線
 在本教學中，您將學習如何建立 Word 文件、插入直條圖、取代其預設資料，然後啟用主要 X 軸的格線。您還會看到如何將格線的線條顏色更改為符合設計風格。依循一步一步的程式碼，即可精確控制 X 軸格線的可見性與樣式。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: 使用 `horizontalAxis.Format.Stroke.Weight`，並指定雙精度數值（例
 
 **Q: 我可以變更 X 軸主要格線的虛線樣式嗎？**  
 A: 可以，將 `horizontalAxis.Format.Stroke.DashStyle` 設為 `DashStyle` 列舉值，例如 `DashStyle.Dash` 或 `DashStyle.Dot`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

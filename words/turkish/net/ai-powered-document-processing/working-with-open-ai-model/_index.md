@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açık AI Modeli ile Çalışma
 
 ## giriiş
@@ -152,14 +146,3 @@ Visual Studio'daki NuGet Paket Yöneticisi'ni kullanarak "Aspose.Words" ifadesin
 
 ### Aspose.Words için ücretsiz deneme sürümü var mı?  
 Evet, Aspose.Words'ün ücretsiz deneme sürümüne şu adresten erişebilirsiniz: [web sitesi](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

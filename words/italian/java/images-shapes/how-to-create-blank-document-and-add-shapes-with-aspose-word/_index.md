@@ -37,10 +37,6 @@ title: Come creare un documento vuoto e aggiungere forme con Aspose.Words in C#
 url: /it/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento vuoto e aggiungere forme con Aspose.Words in C#
 
 Se hai bisogno di **creare un documento vuoto** e popolarlo con elementi grafici, questa guida ti mostra esattamente come fare. Vedrai come **inserire una forma rettangolare**, aggiungere altri oggetti di disegno e poi **raggruppare più forme** affinché si comportino come un’unica unità.
@@ -183,14 +179,8 @@ Pronto a esplorare di più? Prova ad aggiungere una forma immagine al gruppo, sp
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

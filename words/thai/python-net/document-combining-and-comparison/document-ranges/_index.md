@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำทางช่วงเอกสารเพื่อการแก้ไขที่แม่นยำ
-
 
 ## การแนะนำ
 
@@ -159,14 +152,3 @@ pip install aspose-words
 ### ฉันสามารถเข้าถึงเอกสาร Aspose.Words สำหรับ Python ได้ที่ไหน
 
 สำหรับเอกสารและเอกสารอ้างอิงโดยละเอียด โปรดไปที่ [ที่นี่](https://reference-aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

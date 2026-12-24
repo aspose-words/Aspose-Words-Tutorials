@@ -52,10 +52,6 @@ title: Afbeelding invoegen in Word – Aspose.Words stapsgewijze handleiding
 url: /nl/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding invoegen in Word – Aspose.Words Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding in Word kunt invoegen** terwijl je het bestand netjes houdt? Misschien heb je een logo nodig dat verborgen moet blijven tenzij iemand het expliciet onthult. In deze tutorial laten we je precies dat zien—hoe je een afbeelding in een Word‑document invoegt en vervolgens de vorm verbergt zodat deze de lay-out niet vervuilt.  
@@ -204,8 +200,6 @@ Stel simpelweg `picture.setHidden(false)` in en sla opnieuw op. Als je de zichtb
 
 Hieronder staat de volledige, zelfstandige Java‑klasse die je kunt kopiëren‑plakken in elke IDE. Hij bevat alle imports, foutafhandeling en de verificatiestap.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -213,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Inline‑afbeelding invoegen in Word‑document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Zwevende afbeelding invoegen in Word‑document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

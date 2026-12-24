@@ -24,10 +24,6 @@ title: Simpan docx sebagai PDF dengan Shape Export – Panduan Lengkap
 url: /id/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai pdf – Tutorial Full‑stack (C#)
 
 Pernahkah Anda perlu **save docx as pdf** dan menjaga diagram mengambang tetap persis sama? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika bentuk Word menghilang atau rusak setelah konversi. Kabar baiknya? Dengan beberapa baris C# Anda dapat memberi tahu perpustakaan untuk memperlakukan setiap bentuk sebagai elemen tingkat‑blok, dan hasilnya adalah replika PDF yang setia.
@@ -177,8 +173,3 @@ Kami telah membahas **how to save docx as pdf** sambil menjaga setiap bentuk men
 - Jelajahi format output lain (mis., XPS, HTML) menggunakan objek `Document` yang sama; satu‑satunya perubahan adalah argumen format pada metode `Save`.
 
 Ada pertanyaan lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

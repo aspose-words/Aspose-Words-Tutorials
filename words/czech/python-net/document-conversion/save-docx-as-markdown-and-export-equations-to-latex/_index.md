@@ -68,10 +68,6 @@ title: Uložit docx jako markdown a exportovat rovnice do LaTeXu
 url: /cs/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako markdown a exportujte rovnice do LaTeXu
 
 Pokud potřebujete **save docx as markdown** a zachovat složité rovnice Office Math, tento průvodce vám přesně ukáže, jak na to. Nastavením správného režimu exportu můžete **convert word equations to latex** a vytvořit čistý soubor Markdown, který funguje s jakýmkoli generátorem statických stránek nebo dokumentačním kanálem.  
@@ -241,9 +237,3 @@ Nyní víte, jak **save docx as markdown** a spolehlivě **convert word equation
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

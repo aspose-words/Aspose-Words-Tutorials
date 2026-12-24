@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Non salvare il punto elenco dell'immagine
 
 ## Introduzione
@@ -103,15 +97,3 @@ Sì, puoi ottenere una prova gratuita [Qui](https://releases.aspose.com/).
 
 ### Come posso acquistare una licenza per Aspose.Words per .NET?
 È possibile acquistare una licenza da [Negozio Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

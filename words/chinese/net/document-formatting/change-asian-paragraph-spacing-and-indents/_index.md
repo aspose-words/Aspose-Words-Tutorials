@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 Word 文档中的亚洲段落间距和缩进
 
 ## 介绍
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### 如果我遇到问题或有疑问怎么办？
 如果您遇到任何问题或有其他疑问， [Aspose.Words 支持论坛](https://forum.aspose.com/c/words/8) 是寻求帮助的好地方。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

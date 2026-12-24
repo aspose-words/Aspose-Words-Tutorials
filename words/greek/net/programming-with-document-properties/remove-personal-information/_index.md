@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση προσωπικών πληροφοριών
 
 ## Εισαγωγή
@@ -97,14 +91,3 @@ doc.Save(dataDir + "DocumentPropertiesAndVariables.RemovePersonalInformation.doc
 ### Ποιες άλλες δυνατότητες προσφέρει το Aspose.Words;
 
 Το Aspose.Words είναι γεμάτο με λειτουργίες. Μπορείτε να δημιουργήσετε, να επεξεργαστείτε, να μετατρέψετε και να χειριστείτε έγγραφα με πολλούς τρόπους. Για μια πλήρη λίστα, δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

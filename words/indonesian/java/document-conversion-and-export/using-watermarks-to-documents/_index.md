@@ -9,13 +9,6 @@ url: /id/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen dengan watermark menggunakan Aspose.Words untuk Java
 
 Dalam tutorial ini Anda akan **membuat dokumen dengan watermark** menggunakan API Aspose.Words untuk Java. Watermark—baik berupa teks maupun gambar—membantu Anda memberi label pada file sebagai rahasia, draf, atau disetujui, dan dapat diterapkan secara programatik pada dokumen Word apa pun. Kami akan memandu Anda menyiapkan pustaka, menambahkan watermark teks dan gambar, menyesuaikan tampilannya, serta menghapusnya ketika tidak lagi diperlukan.
@@ -151,14 +144,6 @@ A: Setel `options.setSemitransparent(true)` pada `TextWatermarkOptions`. Untuk g
 
 **Q: Bisakah saya menambahkan watermark ke bagian tertentu dari dokumen?**  
 A: Ya. Iterasi melalui `doc.getSections()` dan tambahkan watermark hanya pada bagian yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

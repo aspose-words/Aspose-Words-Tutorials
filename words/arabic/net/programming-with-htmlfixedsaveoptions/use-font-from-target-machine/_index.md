@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الخط من الجهاز المستهدف
 
 ## مقدمة
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### هل يمكنني تخصيص إخراج HTML بشكل أكبر؟
 بالتأكيد! `HtmlFixedSaveOptions` توفر الفئة خصائص متنوعة لتخصيص مخرجات HTML. استكشف [التوثيق](https://reference.aspose.com/words/net/) لجميع الخيارات المتاحة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

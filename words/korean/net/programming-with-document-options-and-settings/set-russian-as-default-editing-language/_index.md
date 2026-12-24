@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기본 편집 언어로 러시아어 설정
 
 ## 소개
@@ -122,15 +116,3 @@ Aspose.Words for .NET을 다음에서 다운로드할 수 있습니다. [Aspose 
 ### Aspose.Words for .NET에 대한 지원은 어떻게 받을 수 있나요?
 
 당신은에서 지원을 받을 수 있습니다 [Aspose 지원](https://forum.aspose.com/c/words/8) 질문을 하고 커뮤니티와 Aspose 개발자에게 도움을 받을 수 있는 포럼입니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

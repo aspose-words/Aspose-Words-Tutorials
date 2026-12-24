@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 插入作者字段
 
 ## 介绍
@@ -151,14 +145,3 @@ Aspose.Words 提供免费试用，但如需完整功能和商业用途，则需�
 ### 如果遇到问题，我可以在哪里找到支持？
 
 您可以在 Aspose.Words 论坛上找到支持 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

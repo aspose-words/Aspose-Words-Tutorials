@@ -26,10 +26,6 @@ title: Aspose.Words के साथ क्षतिग्रस्त docx क�
 url: /hi/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्षतिग्रस्त docx को पुनर्प्राप्त करें – Aspose.Words रिकवरी मोड का पूर्ण गाइड
 
 क्या आपने कभी **क्षतिग्रस्त docx** फ़ाइल का सामना किया है जो नहीं खुल रही है? आप अकेले नहीं हैं—भ्रष्ट Word दस्तावेज़ अक्सर अचानक शटडाउन या नेटवर्क गड़बड़ी के बाद सामने आते हैं। अच्छी खबर? Aspose.Words के साथ आप कुछ ही C# लाइनों में **क्षतिग्रस्त docx** फ़ाइलों को **पुनर्प्राप्त** कर सकते हैं, और आप तुरंत संपादन पर वापस आ जाएंगे।
@@ -218,8 +214,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 ---
 
 ![Aspose LoadOptions का उपयोग करके क्षतिग्रस्त docx पुनर्प्राप्त करें](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

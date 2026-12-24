@@ -37,10 +37,6 @@ title: cmake build x64 – Complete gids voor het genereren en bouwen van VS 2
 url: /nl/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Complete gids voor het genereren en bouwen van VS 2022-projecten
 
 Heb je je ooit afgevraagd **how to use CMake** om een 64‑bit Visual Studio‑oplossing te maken zonder je haar uit te trekken? Je bent niet de enige. In deze tutorial lopen we een **cmake build x64** workflow door die de bronmap instelt, de generator voor Visual Studio 2022 uitvoert, en uiteindelijk het VS‑project bouwt — allemaal met een paar nette Bash‑commando's.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tabel bouwen](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Tabel bouwen met stijl](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Tabel bouwen met randen](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

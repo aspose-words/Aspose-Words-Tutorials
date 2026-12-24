@@ -24,10 +24,6 @@ title: Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung fü
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accessible PDF erstellen – Komplettes C#‑Tutorial
 
 Haben Sie sich schon einmal gefragt, wie man **zugängliche PDF**‑Dateien erstellt, ohne stundenlang Spezifikationen zu studieren? Sie sind nicht allein. Viele Entwickler müssen **PDFs barrierefrei** machen, damit Screen‑Reader‑Nutzer sie verwenden können, doch die APIs fühlen sich oft wie ein Labyrinth an.  
@@ -223,8 +219,3 @@ Von hier aus können Sie:
 Probieren Sie es aus, experimentieren Sie mit ein paar PDFs und sehen Sie, wie schnell Sie die PDF/UA‑Prüfungen bestehen. Wenn Sie auf ein Problem stoßen, sind die Fehlermeldungen von `PdfValidator` in der Regel kristallklar – folgen Sie einfach den Hinweisen und Sie sind wieder auf Kurs.
 
 **Bereit, Ihre Dokumenten‑Pipeline zu verbessern?** Hinterlassen Sie einen Kommentar mit Ihrem Anwendungsfall oder teilen Sie ein Snippet eines kniffligen PDFs, das Sie barrierefrei machen möchten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

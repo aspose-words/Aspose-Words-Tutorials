@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вертикальный якорь
 
 ## Введение
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithShapes.VerticalAnchor.docx");
 
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 Проверьте [Документация Aspose.Words](https://reference.aspose.com/words/net/) для получения более подробной информации и руководств.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

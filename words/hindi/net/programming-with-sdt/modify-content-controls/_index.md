@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री नियंत्रण संशोधित करें
 
 ## परिचय
@@ -148,7 +142,6 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 
 सुनिश्चित करें कि SDT छिपा हुआ या सुरक्षित नहीं है। दस्तावेज़ सेटिंग जांचें और सुनिश्चित करें कि आपका कोड SDT प्रकार को सही ढंग से लक्षित कर रहा है।
 
-
 ### .NET के लिए Aspose.Words का उपयोग करके सामग्री नियंत्रण संशोधित करने के लिए उदाहरण स्रोत कोड 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 बस! आपने Aspose.Words for .NET का उपयोग करके अपने Word दस्तावेज़ में विभिन्न प्रकार के सामग्री नियंत्रणों को सफलतापूर्वक संशोधित कर लिया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Javaで影付きの空白文字を作成する – 完全ガイド
 url: /ja/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で空白の Word に影を付ける – 完全ガイド
 
 コードから **空白の Word** ファイルを作成し、少しだけリッチにしたいことはありませんか？レポートやテンプレート生成プロジェクトでは、最初に空の Word ドキュメントを作成し、そこに影付きのシェイプを配置して仕上げ感を出すことがよくあります。
@@ -180,8 +176,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - 線のスタイル、塗りつぶし色、グラデーションなど、他の書式設定オプションも探索する – Aspose.Words は豊富な API を提供しています
 
 ぼかし半径、オフセット、色を自由に調整して、ドキュメントのデザイン言語に最適な影を作りましょう。コーディングを楽しんで、生成した Word ファイルがいつも少しだけ洗練されたものになるように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

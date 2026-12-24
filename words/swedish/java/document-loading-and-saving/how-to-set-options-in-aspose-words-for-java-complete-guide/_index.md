@@ -56,10 +56,6 @@ title: Hur man ställer in alternativ i Aspose.Words för Java – komplett guid
 url: /sv/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in alternativ i Aspose.Words för Java – komplett guide
 
 Om du behöver **hur man ställer in alternativ** för att läsa in en äldre Word‑fil i Java, visar den här handledningen de exakta stegen. Du kommer att lära dig hur du ändrar dokumentkodning, konfigurerar source encoding java, och slutligen **save as docx** med ett modernt filformat.
@@ -235,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

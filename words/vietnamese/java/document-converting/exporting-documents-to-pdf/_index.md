@@ -10,12 +10,6 @@ url: /vi/java/document-converting/exporting-documents-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF với Aspose.Words cho Java
 
 ## Câu trả lời nhanh
@@ -109,11 +103,3 @@ A: Có. Đặt `saveOptions.setCompliance(PdfCompliance.PdfA1b)` để tạo cá
 **Cập nhật lần cuối:** 2025-12-18  
 **Kiểm thử với:** Aspose.Words cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

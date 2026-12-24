@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الدليل الشامل لمراجعة المستندات
 
-
 في عالمنا المتسارع، تُعدّ إدارة المستندات والتعاون فيها جانبين أساسيين في مختلف القطاعات. سواءً كان عقدًا قانونيًا أو تقريرًا فنيًا أو بحثًا أكاديميًا، فإن القدرة على تتبع المراجعات وإدارتها بكفاءة أمرٌ بالغ الأهمية. يوفر Aspose.Words for Java حلاً فعّالاً لإدارة مراجعات المستندات، وقبول التغييرات، وفهم أنواع المراجعات المختلفة، والتعامل مع معالجة النصوص والمستندات. في هذا الدليل الشامل، سنشرح لك خطوة بخطوة كيفية استخدام Aspose.Words for Java لإدارة مراجعات المستندات بفعالية.
-
 
 ## فهم مراجعة المستندات
 
@@ -212,14 +204,3 @@ doc.save("path/to/modified/document.docx");
 
 ### هل برنامج Aspose.Words مناسب للتعامل مع المستندات الكبيرة ذات المراجعات العديدة؟
    - بالتأكيد! صُمم Aspose.Words للتعامل مع المستندات الكبيرة بكفاءة، وإدارة العديد من المراجعات بفعالية دون التأثير على الأداء.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

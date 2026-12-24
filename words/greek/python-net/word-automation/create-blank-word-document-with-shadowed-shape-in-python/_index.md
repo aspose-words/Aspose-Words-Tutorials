@@ -37,10 +37,6 @@ title: Δημιουργία κενού εγγράφου Word με σχήμα μ�
 url: /el/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word με σχήμα σκιάς σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε κενό έγγραφο Word** και να προσθέσετε ένα προσαρμοσμένο γραφικό, αυτός ο οδηγός σας καλύπτει. Θα σας καθοδηγήσουμε πώς να **εισάγετε σχήμα στο Word**, να εφαρμόσετε ένα **σχήμα εξωτερικής σκιάς**, και τελικά **να αποθηκεύσετε ως PDF χρησιμοποιώντας Python**.
@@ -193,8 +189,3 @@ PDF generated at: output/shape_with_shadow.pdf
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία PDF από Word – Πλήρης Οδηγός Python με Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

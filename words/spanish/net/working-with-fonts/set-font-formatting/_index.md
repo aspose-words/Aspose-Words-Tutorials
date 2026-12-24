@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el formato de fuente
 
 ## Introducción
@@ -110,14 +104,3 @@ Puede obtener soporte de la comunidad y el equipo de soporte de Aspose [aquí](h
 
 ### ¿Puedo formatear partes específicas del texto de forma diferente?
 Sí, puedes aplicar diferentes formatos a partes específicas del texto ajustando el `Font` propiedades de la `DocumentBuilder` según sea necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

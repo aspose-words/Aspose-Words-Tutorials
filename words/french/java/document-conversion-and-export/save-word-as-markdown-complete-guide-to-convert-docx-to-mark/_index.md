@@ -65,10 +65,6 @@ title: Enregistrer Word au format Markdown – Guide complet pour convertir DOCX
 url: /fr/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en Markdown – Guide complet pour convertir DOCX en Markdown
 
 Vous vous êtes déjà demandé comment **enregistrer Word en markdown** sans vous arracher les cheveux ? Vous n'êtes pas le seul. De nombreux développeurs doivent prendre un fichier .docx—peut‑être une spécification technique ou un brief marketing—et le transformer en markdown propre pour des sites statiques, des pipelines de documentation ou des blogs versionnés. Bonne nouvelle ? En quelques lignes de Java et Aspose.Words, vous pouvez **convertir docx en markdown**, contrôler la qualité des images et garder vos équations nettes.
@@ -274,14 +270,8 @@ Des questions supplémentaires ? Laissez un commentaire, testez le code, et di
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

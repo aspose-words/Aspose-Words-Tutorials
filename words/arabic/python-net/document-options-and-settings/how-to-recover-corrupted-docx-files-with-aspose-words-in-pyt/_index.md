@@ -61,10 +61,6 @@ title: كيفية استعادة ملفات docx التالفة باستخدام
 url: /ar/python/document-options-and-settings/how-to-recover-corrupted-docx-files-with-aspose-words-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words في Python
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، يوضح لك هذا الدليل طريقة موثوقة للقيام بذلك. باستخدام Aspose.Words for Python يمكنك تمكين وضع الاستعادة الصامت، إصلاح أضرار ملف docx، ومتابعة معالجة المستند دون تدخل يدوي.
@@ -238,7 +234,6 @@ Repaired document saved to YOUR_DIRECTORY/repaired.docx
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -246,8 +241,3 @@ Repaired document saved to YOUR_DIRECTORY/repaired.docx
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

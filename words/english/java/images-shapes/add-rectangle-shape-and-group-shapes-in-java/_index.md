@@ -52,10 +52,6 @@ title: Add rectangle shape and group shapes in Java
 url: /java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add rectangle shape and group shapes in Java
 
 If you need to **add rectangle shape** to a Word document with Java, this guide walks you through the exact steps. You’ll also learn how to **set shape size**, **group multiple shapes**, and **append shape to group** without leaving the IDE.
@@ -232,17 +228,10 @@ From here you can explore:
 
 Feel free to experiment with different dimensions, colors, and additional shape types. Mastering shape manipulation opens the door to automated report generation, dynamic diagrams, and rich document experiences—all directly from Java code.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

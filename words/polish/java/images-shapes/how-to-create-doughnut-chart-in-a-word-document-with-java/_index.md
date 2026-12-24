@@ -36,10 +36,6 @@ title: Jak stworzyć wykres pierścieniowy w dokumencie Word przy użyciu Javy
 url: /pl/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć wykres pierścieniowy w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **create doughnut chart** wewnątrz pliku Word, ten samouczek pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **insert pie chart**, przekształcić go w wykres pierścieniowy, **rotate pie chart** dla lepszego zbalansowania oraz **format pie chart**, aby dopasować go do Twojej marki. Po zakończeniu będziesz mieć profesjonalny dokument Word, który można używać w raportach, pulpitach nawigacyjnych lub jako automatyczne załączniki e‑mail.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wstaw wykres słupkowy w dokumencie Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Wstaw wykres punktowy w dokumencie Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

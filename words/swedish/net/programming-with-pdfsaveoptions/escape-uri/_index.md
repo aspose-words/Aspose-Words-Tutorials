@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Escape-URI i PDF-dokument
 
 ## Introduktion
@@ -107,15 +101,3 @@ Du kan få en gratis provperiod [här](https://releases.aspose.com/).
 ### Var kan jag hitta mer detaljerad dokumentation om Aspose.Words för .NET?
 
 Du hittar den detaljerade dokumentationen [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

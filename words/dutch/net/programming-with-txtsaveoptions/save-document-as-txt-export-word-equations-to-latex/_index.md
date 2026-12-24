@@ -23,10 +23,6 @@ title: Document opslaan als TXT – Word‑vergelijkingen exporteren naar LaTeX
 url: /nl/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als TXT – Word‑vergelijkingen exporteren naar LaTeX
 
 Heb je ooit moeten **save document as txt** maar maak je je zorgen dat je mooie Word‑vergelijkingen verdwijnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze platte‑tekst uit een .docx willen halen die Office Math‑objecten bevat. Het goede nieuws? Met Aspose.Words kun je **save document as txt** *en* elke vergelijking behouden in schone LaTeX‑syntaxis.
@@ -195,8 +191,3 @@ Probeer het, speel met de export‑modus, en laat de platte‑tekst LaTeX‑best
 ---
 
 *Happy coding, and may your equations always render beautifully!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

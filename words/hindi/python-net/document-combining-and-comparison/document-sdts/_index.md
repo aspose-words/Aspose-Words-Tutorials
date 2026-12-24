@@ -7,12 +7,7 @@ weight: 13
 url: /hi/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरचित डेटा के लिए संरचित दस्तावेज़ टैग (SDT) का उपयोग करना
-
 
 ## संरचित दस्तावेज़ टैग (एसडीटी) का परिचय
 
@@ -160,9 +155,3 @@ SDT का उपयोग करते समय इन सर्वोत्�
 ### मैं किसी दस्तावेज़ से SDT कैसे हटा सकता हूँ?
 
 आप SDT का चयन करके और "हटाएँ" कुंजी दबाकर या Aspose.Words API में उपयुक्त विधि का उपयोग करके किसी दस्तावेज़ से SDT को हटा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingerückter Code
 
 ## Einführung
@@ -104,14 +98,3 @@ Ja, Sie können den Stil mit verschiedenen Formatierungsoptionen anpassen, einsc
 
 ### Wie öffne ich das gespeicherte Dokument nach der Erstellung?  
 Sie können das Dokument mit einem beliebigen Textverarbeitungsprogramm wie Microsoft Word oder einer kompatiblen Software öffnen, um den formatierten Inhalt anzuzeigen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word'ü Markdown'a Dönüştür – Görsel Çıkarma İçeren Tam Rehber
 url: /tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a Dönüştür – Görsel Çıkarma ile Tam Kılavuz
 
 Word'ü **markdown'a dönüştürmek** istediğinizde görsellerin kaybolacağından mı korkuyorsunuz? Yalnız değilsiniz. Birçok geliştirici, belgeleri veya statik siteleri taşırken bu sorunu yaşıyor ve eksik görseller tüm süreci berbat hâle getiriyor.  
@@ -248,8 +244,3 @@ Programı çalıştırın, `Output\Doc.md` dosyasını açın ve tüm resimler e
 - **Özel markdown stillendirme:** `MarkdownSaveOptions` (ör. `ExportHeadersAsHtml`) ayarlarını statik site jeneratörünüzün beklentilerine göre özelleştirin.  
 
 Deney yapmaktan çekinmeyin; bir sorunla karşılaşırsanız aşağıya yorum bırakın. İyi kodlamalar ve Word'den markdown'a sorunsuz geçişin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

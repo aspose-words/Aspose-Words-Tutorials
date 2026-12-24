@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή στυλ παραγράφου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -109,15 +103,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyParagraphStyle.docx");
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Words για .NET;
 
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

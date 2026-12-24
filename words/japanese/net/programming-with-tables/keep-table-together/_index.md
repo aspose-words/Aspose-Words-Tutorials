@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブルを一緒に保つ
 
 ## 導入
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### テーブルをまとめたまま、他の書式設定を適用できますか?  
 もちろんです！表を 1 ページにまとめたまま、必要に応じて書式設定できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge İzinlerini Yönetme
-
 
 ## giriiş
 
@@ -102,13 +95,3 @@ Belge izinlerini yönetmek, belgelerinizin gizliliğini ve bütünlüğünü kor
 Artık Aspose.Words for Java kullanarak belge izinlerini yönetme konusunda sağlam bir anlayışa sahip olduğunuza göre, bu bilgiyi pratiğe dökmenin zamanı geldi. Belge yönetim süreçlerinizi geliştirin ve verilerinizi kolaylıkla koruyun.
 
 Unutmayın, belge güvenliği devam eden bir süreçtir, bu nedenle dikkatli olun ve değerli belgelerinizi korumak için Aspose.Words for Java'nın sunduğu güçlü özelliklerden yararlanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

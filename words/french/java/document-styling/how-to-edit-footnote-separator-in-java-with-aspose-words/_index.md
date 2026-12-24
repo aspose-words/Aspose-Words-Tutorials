@@ -52,10 +52,6 @@ title: Comment modifier le séparateur de notes de bas de page en Java avec Aspo
 url: /fr/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier le séparateur de note de bas de page en Java avec Aspose.Words
 
 Si vous devez **modifier le séparateur de note de bas de page** dans un document Word, ce guide vous montre exactement comment le faire en Java. Que vous souhaitiez **changer le séparateur de note de bas de page** en un tiret, une étoile ou tout **mot séparateur personnalisé**, les étapes ci‑dessous couvrent tout ce dont vous avez besoin.
@@ -261,8 +257,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer un séparateur de style de document dans Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Obtenir le séparateur de style de paragraphe dans un document Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

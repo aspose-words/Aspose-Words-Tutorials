@@ -62,10 +62,6 @@ title: Word को Markdown के रूप में सहेजें – As
 url: /hi/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown के रूप में सहेजें – Aspose.Words का उपयोग करके पूर्ण गाइड
 
 यदि आपको **Word को Markdown के रूप में सहेजना** है, तो यह गाइड आपको तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि **docx को markdown में कैसे बदलें**, तालिकाओं को HTML के रूप में निर्यात कैसे कॉन्फ़िगर करें, और एक ही API कॉल से एक साफ़ Markdown फ़ाइल कैसे बनाएं।
@@ -303,8 +299,3 @@ saveOpts.setExportAsHtml(MarkdownExportAsHtml.TABLES_AS_MARKDOWN);
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

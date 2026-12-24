@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu thành các trang HTML
-
 
 Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách chia tài liệu thành các trang HTML bằng Aspose.Words for Java. Aspose.Words là một API Java mạnh mẽ cho phép các nhà phát triển làm việc với các tài liệu Word theo chương trình. Chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình, đồng thời cung cấp các ví dụ về mã nguồn trong suốt quá trình.
 
@@ -24,7 +17,6 @@ Trước khi tìm hiểu sâu hơn về mã, hãy đảm bảo bạn đã đáp 
 
 - Bộ công cụ phát triển Java (JDK) được cài đặt trên hệ thống của bạn.
 - Aspose.Words cho thư viện Java. Bạn có thể tải xuống từ [đây](https://releases.aspose.com/words/java/).
-
 
 ## Giới thiệu
 
@@ -97,15 +89,4 @@ Có, bạn có thể chuyển đổi các trang HTML trở lại tài liệu Wor
 
 Bạn có thể tìm thấy tài liệu chi tiết và ví dụ mã trên trang tài liệu Aspose.Words cho Java [đây](https://reference.aspose.com/words/java/).
 
-
 Bây giờ bạn đã hiểu rõ cách chia tài liệu Word thành các trang HTML bằng Aspose.Words for Java, bạn có thể bắt đầu triển khai tính năng này trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: C#로 Word에 사각형 도형 삽입하기 – 완전 가이드
 url: /ko/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word에 사각형 도형 삽입 – 완전 가이드
 
 C#를 사용하여 Word 문서에 **사각형 도형을 삽입**해야 하는 경우, 이 가이드는 정확한 단계들을 보여줍니다. 또한 **도형 숨기기** 방법을 배워 최종 파일에 표시되지 않도록 할 수 있으며, 이는 일반적인 질문인 **Word에서 도형 숨기기**에 대한 답변이자 **숨겨진 도형 만들기**를 프로그래밍 방식으로 시연합니다.
@@ -217,8 +213,3 @@ foreach (Shape shp in document.GetChildNodes(NodeType.Shape, true))
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words를 사용하여 Word에 사각형 도형 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

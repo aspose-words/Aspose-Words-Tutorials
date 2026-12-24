@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Тип флажка Контроль содержимого
 
 ## Введение
@@ -108,15 +102,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/words/8) за помощь.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

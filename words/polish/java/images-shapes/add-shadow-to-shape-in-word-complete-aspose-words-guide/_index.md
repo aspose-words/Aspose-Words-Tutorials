@@ -21,10 +21,6 @@ title: Dodaj cień do kształtu w Word – Kompletny przewodnik Aspose.Words
 url: /pl/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj cień do kształtu w Word – Kompletny przewodnik Aspose.Words
 
 Kiedykolwiek potrzebowałeś **dodać cień do kształtu** w dokumencie Word, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — programiści często pytają *jak zmienić kolor cienia w Word*, gdy chcą uzyskać dodatkowy efekt wizualny.  
@@ -247,8 +243,3 @@ Gotowy na kolejny wyzwanie? Spróbuj zastosować różne kolory do poszczególny
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem, dodaj gwiazdkę do repozytorium Aspose.Words lub zostaw komentarz z własnymi eksperymentami. Szczęśliwego kodowania!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

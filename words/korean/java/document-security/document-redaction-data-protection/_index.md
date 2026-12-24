@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 편집 및 데이터 보호
-
 
 오늘날 디지털 시대에는 민감한 정보와 데이터 프라이버시 보호가 무엇보다 중요합니다. 법률 문서, 재무 보고서, 의료 기록 등 어떤 작업을 하든 기밀 정보를 안전하게 보호하는 것은 필수적입니다. 이 단계별 가이드는 Word 문서를 손쉽게 조작할 수 있는 강력한 Java API인 Aspose.Words for Java를 사용하여 문서 편집 및 데이터 보호 프로세스를 안내합니다.
 
@@ -107,14 +100,3 @@ A: 네, Aspose.Words for Java는 상업적 용도로 유효한 라이선스가 �
 A: Aspose.Words for Java 설명서를 방문하세요. [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) 포괄적인 리소스와 가이드를 확인하세요.
 
 Aspose.Words for Java로 문서 보안과 데이터 보호를 강화하세요. 지금 바로 민감한 정보를 보호하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

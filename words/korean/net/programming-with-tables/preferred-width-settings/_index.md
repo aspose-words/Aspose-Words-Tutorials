@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선호하는 너비 설정
 
 ## 소개
@@ -137,14 +131,3 @@ Aspose.Words for .NET에서 원하는 너비 설정으로 표를 만드는 것�
 
 ### 표의 전체 너비가 모든 셀 너비의 합보다 작으면 어떻게 되나요?
 표는 사용 가능한 공간에 맞게 셀 너비를 자동으로 조절하는데, 이로 인해 일부 셀이 줄어들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

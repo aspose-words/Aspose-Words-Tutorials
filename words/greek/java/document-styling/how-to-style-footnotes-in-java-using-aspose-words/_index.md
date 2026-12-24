@@ -50,10 +50,6 @@ title: πώς να μορφοποιήσετε τις υποσημειώσεις 
 url: /el/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να μορφοποιήσετε υποσημειώσεις σε Java με Aspose.Words
 
 Αν χρειάζεστε να μορφοποιήσετε υποσημειώσεις σε ένα έγγραφο Word χρησιμοποιώντας Java, αυτός ο οδηγός σας δείχνει **πώς να μορφοποιήσετε υποσημειώσεις** με το Aspose.Words. Θα μάθετε πώς να αλλάζετε το διαχωριστικό υποσημειώσεων, να επεξεργάζεστε τη μορφοποίηση του διαχωριστικού και να αποθηκεύετε το τροποποιημένο έγγραφο σε λίγα σαφή βήματα.
@@ -244,8 +240,3 @@ public class FootnoteStyler {
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

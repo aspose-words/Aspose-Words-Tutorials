@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλάγιο κείμενο
 
 ## Εισαγωγή
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### Τι γίνεται αν θέλω να χρησιμοποιήσω πλάγιο κείμενο σε συγκεκριμένο μέγεθος ή χρώμα γραμματοσειράς;
 Μπορείτε να ορίσετε επιπλέον ιδιότητες όπως `builder.Font.Size = 14;` ή `builder.Font.Color = Color.Red;` για να προσαρμόσετε περαιτέρω την εμφάνιση του κειμένου.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

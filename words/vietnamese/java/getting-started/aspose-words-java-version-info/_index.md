@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách hiển thị thông tin phiên bản Aspose.Words trong Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -164,14 +157,3 @@ A5: Đảm bảo của bạn `build.gradle` tệp bao gồm dòng triển khai c
 - **Dùng thử miễn phí**: [Bắt đầu ngay bây giờ](https://releases.aspose.com/words/java/)
 - **Giấy phép tạm thời**: [Đến đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

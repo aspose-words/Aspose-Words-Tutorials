@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل قاموس الوصل للغة
 
 ## مقدمة
@@ -117,14 +111,3 @@ doc.Save(dataDir + "ProcessingByBreakingWithDictionary.pdf");
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Words؟
 
 نعم، يتطلب Aspose.Words ترخيصًا للاستفادة من جميع وظائفه. يمكنك شراء ترخيص. [هنا](https://purchase.aspose.com/buy) أو الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschlüsseltes PDF laden
 
 ## Einführung
@@ -117,15 +111,3 @@ Ohne das richtige Passwort lässt sich die PDF-Datei leider nicht entschlüsseln
 
 ### Wie erhalte ich eine kostenlose Testversion von Aspose.Words für .NET?
 Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

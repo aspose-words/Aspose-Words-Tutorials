@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar bladwijzer Einde in Word-document
 
 ## Invoering
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Stap 5: Tekst invoegen aan het einde van de bladwijzer
 
-
 Zodra je aan het einde van de bladwijzer bent, kun je tekst of andere inhoud invoegen. Laten we een eenvoudige tekstregel toevoegen:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 En dat is alles! Je bent succesvol naar het einde van een bladwijzer gegaan en hebt daar tekst ingevoegd.
 
 ## Stap 6: Sla het document op
-
 
 Vergeet ten slotte niet uw wijzigingen op te slaan:
 
@@ -155,15 +147,3 @@ U kunt een tijdelijke vergunning krijgen bij de [Aspose-website](https://purchas
 ### 5. Is Aspose.Words voor .NET gratis?
 
 Aspose.Words voor .NET is een commercieel product, maar u kunt een gratis proefversie krijgen van de [Aspose-website](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

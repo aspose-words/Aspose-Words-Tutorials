@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Список перезапуска в каждом разделе
 
 ## Введение
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkingWithList.RestartListAtEachSection.docx", options);
 
 ### Как получить бесплатную пробную версию Aspose.Words для .NET?
 Вы можете получить бесплатную пробную версию [Релизы Aspose](https://releases.aspose.com/) страница.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

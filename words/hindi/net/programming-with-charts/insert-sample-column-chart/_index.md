@@ -62,23 +62,11 @@ og_description: Aspose.Words for .NET के साथ कुछ ही मि�
 og_image_alt: स्क्रीनशॉट जिसमें Aspose.Words for .NET का उपयोग करके डाला गया सैंपल कॉलम चार्ट वाला Word दस्तावेज़ दिखाया गया है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में सैंपल कॉलम चार्ट डालें।
 यह ट्यूटोरियल आपको नया Word दस्तावेज़ बनाने और DocumentBuilder.InsertChart के साथ डिफ़ॉल्ट कॉलम चार्ट डालने की प्रक्रिया से परिचित कराता है। आप यह भी देखेंगे कि एम्बेडेड Chart ऑब्जेक्ट को आगे की हेरफेर के लिए कैसे प्राप्त किया जाए। अंत में, गाइड दिखाता है कि दस्तावेज़ को .docx फ़ाइल के रूप में कैसे सहेजा जाए।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: सिर्फ `InsertChart` कॉल में `ChartType.Column` को �
 
 **Q: क्या दस्तावेज़ सहेजने से पहले चार्ट को एम्बेड करने के लिए कोई अतिरिक्त मेथड कॉल करने की आवश्यकता है?**  
 A: नहीं—`docBuilder.InsertChart` स्वतः ही चार्ट को एक `Shape` में एम्बेड कर देता है; `wordDoc.Save` कॉल करने से चार्ट दस्तावेज़ के साथ सहेजा जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

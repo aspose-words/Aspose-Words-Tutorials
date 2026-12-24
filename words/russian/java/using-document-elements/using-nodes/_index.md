@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование узлов в Aspose.Words для Java
 
 В этом всеобъемлющем руководстве мы погрузимся в мир работы с узлами в Aspose.Words для Java. Узлы являются фундаментальными элементами структуры документа, и понимание того, как ими манипулировать, имеет решающее значение для задач обработки документов. Мы рассмотрим различные аспекты, включая получение родительских узлов, перечисление дочерних узлов, а также создание и добавление узлов абзацев.
@@ -129,15 +123,3 @@ Aspose.Words для Java — это библиотека Java, которая п
 Для поддержки и обсуждений посетите [Форум Aspose.Words для Java](https://forum.aspose.com/).
 
 Начните работу с Aspose.Words для Java прямо сейчас и раскройте весь потенциал обработки документов!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

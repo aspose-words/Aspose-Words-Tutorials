@@ -33,10 +33,6 @@ title: Vytvořit Word dokument programově a přidat tvar v Javě
 url: /cs/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu programově a přidání tvaru v Javě
 
 Pokud potřebujete **vytvořit Word dokument programově**, tento tutoriál vám přesně ukáže, jak to provést, přidat tvar a poté objekt ve Wordu skrýt. Ať už vytváříte generátor zpráv nebo automatizovaný systém smluv, získáte kompletní, připravené řešení během několika minut.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit prázdný Word dokument pomocí Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Jak skrýt tvar ve Word dokumentu pomocí Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: สร้างแผนภูมิวงกลมใน Word ด้ว�
 url: /th/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลมใน Word ด้วย Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **create pie chart in Word** อย่างอัตโนมัติ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดด้วย Java และ Aspose.Words คุณจะได้เรียนรู้กระบวนการทำงานครบถ้วน ตั้งแต่การแทรกแผนภูมิ การเพิ่มจุดข้อมูล ไปจนถึงการหมุนชิ้นแรกของแผนภูมิ
@@ -196,8 +192,3 @@ public class PieChartInWord {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

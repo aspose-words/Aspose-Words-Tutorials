@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalmentés visszahívása
 
 ## Bevezetés
@@ -113,14 +107,3 @@ Nagy dokumentumok esetén érdemes kötegelt oldalakat feldolgozni a memóriahas
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?  
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) átfogó útmutatókért és példákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

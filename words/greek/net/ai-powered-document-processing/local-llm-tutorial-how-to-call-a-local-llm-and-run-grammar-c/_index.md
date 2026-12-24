@@ -56,10 +56,6 @@ title: Τοπικό Σεμινάριο LLM – Πώς να Κλήσετε ένα
 url: /el/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τοπικό LLM Tutorial – Κλήση Τοπικού LLM και Εκτέλεση Ελέγχου Γραμματικής
 
 Έχετε αναρωτηθεί ποτέ πώς να **εκτελέσετε έλεγχο γραμματικής** σε ένα αρχείο Word χωρίς να στέλνετε τίποτα στο cloud; Σε αυτό το **τοπικό llm tutorial** θα συνδέσουμε ένα αυτο‑φιλοξενούμενο μεγάλο μοντέλο γλώσσας, θα φορτώσουμε ένα αρχείο `.docx` και θα αφήσουμε το AI να τακτοποιήσει το κείμενο. Χωρίς κλειδιά API, χωρίς εξωτερική κίνηση—μόνο ο δικός σας υπολογιστής να κάνει τη σκληρή δουλειά.
@@ -262,8 +258,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Φόρτωση με Κωδικοποίηση σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Φόρτωση Κρυπτογραφημένου σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

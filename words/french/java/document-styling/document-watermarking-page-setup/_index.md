@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filigrane de documents et mise en page
 
 ## Introduction
@@ -149,14 +143,3 @@ Vous pouvez aligner le texte au centre dans l'en-tête ou le pied de page en uti
 Dans ce guide complet, nous avons exploré l'art du filigrane et de la mise en page de documents avec Aspose.Words pour Java. Grâce aux extraits de code source et aux conseils fournis, vous disposez désormais des outils nécessaires pour manipuler et mettre en forme vos documents avec finesse. Aspose.Words pour Java vous permet de créer des documents professionnels et personnalisés, adaptés à vos besoins.
 
 Maîtriser la manipulation de documents est une compétence précieuse pour les développeurs, et Aspose.Words pour Java est votre fidèle compagnon dans cette aventure. Créez des documents époustouflants dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

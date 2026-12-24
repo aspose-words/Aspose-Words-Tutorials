@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế siêu liên kết
 
 ## Giới thiệu
@@ -101,13 +95,3 @@ Có thể xin được giấy phép tạm thời [đây](https://purchase.aspose
 
 ### Có những tùy chọn hỗ trợ nào cho Aspose.Words dành cho .NET?
 Bạn có thể nhận được sự hỗ trợ của cộng đồng hoặc gửi câu hỏi trên [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

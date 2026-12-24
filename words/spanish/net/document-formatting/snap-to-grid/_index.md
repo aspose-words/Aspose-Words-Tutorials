@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar a la cuadrícula en un documento de Word
 
 ## Introducción
@@ -146,14 +140,3 @@ No, habilitar Ajustar a la cuadrícula no afecta significativamente el rendimien
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 Visita el [documentación](https://reference.aspose.com/words/net/) para obtener información detallada y ejemplos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

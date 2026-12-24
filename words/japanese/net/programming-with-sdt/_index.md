@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sdtによるワードプロセッシング
 
 Aspose.Words for .NET のチュートリアルでは、ライブラリの機能を詳細に理解し、構造化コンテンツ コントロール (SDT) を使用して Word の構造化コンテンツをプログラミングする方法を学習できます。これらのステップバイステップのチュートリアルでは、Word 文書内の SDT コントロールの作成、操作、およびデータの抽出に必要な手順を順を追って説明します。
@@ -44,12 +38,3 @@ Aspose.Words for .NET のチュートリアルでは、ライブラリの機能�
 | [Aspose.Words を使用して Word 文書にコンテンツ コントロール ワードを追加する方法](./how-to-add-content-control-word-in-a-word-document-using-asp/) Aspose.Words を使用して Word 文書にコンテンツ コントロールを追加する手順を解説します。 |
 | [C# でコンテンツ コントロールを使用した Word 文書の作成方法](./how-to-create-word-document-with-content-controls-in-c/) Aspose.Words for .NET を使って、C# でコンテンツ コントロール付きの Word 文書を作成する手順を解説します。 |
 | [C# と Aspose.Words を使用してプレーンテキスト コントロール付きの Word 文書を作成する](./create-word-document-with-a-plain-text-control-in-c-using-as/) |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

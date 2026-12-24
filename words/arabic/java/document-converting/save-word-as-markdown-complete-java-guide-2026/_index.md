@@ -22,10 +22,6 @@ title: حفظ Word كـ Markdown – دليل Java الكامل (2026)
 url: /ar/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ Markdown – دليل Java كامل
 
 هل احتجت يوماً إلى **حفظ Word كـ markdown** لكن لم تكن متأكدًا من أي مكتبة تثق بها؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون لنقل الوثائق من .docx إلى صيغة خفيفة للمواقع الثابتة أو الويكيات.  
@@ -231,8 +227,3 @@ Second paragraph.
 ![لقطة شاشة لملف output.md بعد حفظ Word كـ markdown](/images/save-word-as-markdown-example.png "مثال حفظ Word كـ markdown")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

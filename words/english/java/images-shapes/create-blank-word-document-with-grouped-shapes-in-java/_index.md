@@ -35,10 +35,6 @@ title: Create blank Word document with grouped shapes in Java
 url: /java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank Word document with grouped shapes in Java
 
 If you need to **create blank Word document** that contains several shapes arranged as a single unit, this tutorial shows you exactly how. You’ll see a complete, runnable example that demonstrates **how to group shape** objects, adjust their dimensions, and **add shapes to Word** using Aspose.Words for Java.
@@ -190,17 +186,10 @@ From here you can explore more advanced features such as grouping charts, applyi
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

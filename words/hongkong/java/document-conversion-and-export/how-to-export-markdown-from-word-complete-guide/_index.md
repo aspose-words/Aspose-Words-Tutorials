@@ -22,10 +22,6 @@ title: 如何從 Word 匯出 Markdown – 完整指南
 url: /zh-hant/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 Markdown – 完整指南
 
 有沒有想過 **如何從 Word 文件匯出 markdown** 而不遺失任何內嵌圖片？你並不是唯一有此疑問的人。許多開發者在需要乾淨的 Markdown 檔案以及整齊的圖片資料夾，以供靜態網站產生器、文件站或 GitHub README 使用時，常會卡關。  
@@ -235,8 +231,3 @@ public class Main {
 ---  
 
 ![說明如何從 Word 匯出 markdown 的圖示 – 從 DOCX 到 Markdown 的流程，圖片位於子資料夾](https://example.com/placeholder.png "如何匯出 markdown 圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.Words ile programlı olarak Word belgesi nasıl oluşturulur
 url: /tr/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile programatik olarak Word belgesi nasıl oluşturulur
 
 Eğer **programatik olarak Word belgesi oluşturmanız** gerekiyorsa, bu öğretici size tamamen çalıştırılabilir bir çözüm gösterir. Boş bir Word dosyasından başlayıp bir içerik kontrolü (Structured Document Tag olarak da bilinir) ekleyecek ve son olarak **belgeyi docx olarak kaydedecek** Aspose.Words kütüphanesini kullanacağız.
@@ -242,17 +238,10 @@ Bu rehberde **programatik olarak Word belgesi oluşturduk**, Aspose.Words kullan
 
 `SdtType` değerleri, özel XML eşlemeleri veya koşullu biçimlendirme gibi farklı senaryoları deneyin—Aspose.Words her durumu mümkün kılar. Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中创建和管理列表
-
 
 列表是许多文档的基本组成部分，它提供了一种结构化且有组织的信息呈现方式。使用 Aspose.Words for Python，您可以在 Word 文档中无缝创建和管理列表。在本教程中，我们将指导您使用 Aspose.Words Python API 处理列表。
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### 创建列表后如何保存文档？
 您可以使用 `doc.save()` 方法并指定所需的输出格式，例如 DOCX 或 PDF。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

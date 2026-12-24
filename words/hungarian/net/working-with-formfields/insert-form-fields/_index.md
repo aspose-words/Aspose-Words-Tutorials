@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmezők beszúrása
 
 ## Bevezetés
@@ -41,7 +35,6 @@ Most pedig nézzük meg a lépésről lépésre bemutatott útmutatót egy kombi
 ## 1. lépés: Új dokumentum létrehozása
 
 Először létre kell hoznod egy új Word dokumentumot. Ez a dokumentum fog alapul szolgálni az űrlapmezők hozzáadásához.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Igen, az Aspose.Words for .NET különféle űrlapmezőket támogat, beleértve 
 ### Hogyan próbálhatom ki az Aspose.Words for .NET-et vásárlás előtt?
 
 Ingyenes próbaverziót tölthet le innen [itt](https://releases.aspose.com/) és kérjen ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

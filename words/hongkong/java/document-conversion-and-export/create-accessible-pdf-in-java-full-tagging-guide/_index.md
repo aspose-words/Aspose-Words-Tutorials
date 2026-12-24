@@ -43,10 +43,6 @@ title: 使用 Java 建立無障礙 PDF – 完整標籤指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立可存取的 PDF – 完整標記指南
 
 有沒有想過如何直接從 Java 程式碼**建立可存取的 PDF**檔案？你並不孤單。許多開發者需要為依賴螢幕閱讀器的使用者提供服務，而普通 PDF 與可存取 PDF 之間的差異可能相當巨大。在本教學中，我們將逐步說明**如何為可存取性標記 PDF**，示範如何使用 Aspose PDF for Java **建立已標記的 PDF**，並揭示**將可存取性標籤加入 PDF**的具體步驟，讓每位讀者都能取得相同資訊。
@@ -223,15 +219,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 完整可執行範例（直接複製貼上）
 
-
-
 ## 相關教學
 
 - [從 Word 建立可存取 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

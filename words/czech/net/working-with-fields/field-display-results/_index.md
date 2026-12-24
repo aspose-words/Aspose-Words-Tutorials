@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výsledky zobrazení pole
 
 ## Zavedení
@@ -106,14 +100,3 @@ Pole vyžadující vstup od uživatele (například pole formuláře) bude nutn�
 
 ### Je možné zobrazit výsledky pole v jiném formátu?  
 Ten/Ta/To `DisplayResult` Vlastnost poskytuje formátovaný výstup. Pokud potřebujete jiný formát, zvažte další zpracování na základě vašich požadavků.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

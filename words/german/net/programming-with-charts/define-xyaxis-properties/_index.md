@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieren der XY-Achseneigenschaften in einem Diagramm
 
 ## Einführung
@@ -135,15 +129,3 @@ Ja, Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 
 ### Wo finde ich weitere Tutorials und Dokumentationen?
 Weitere Tutorials und ausführliche Dokumentation finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

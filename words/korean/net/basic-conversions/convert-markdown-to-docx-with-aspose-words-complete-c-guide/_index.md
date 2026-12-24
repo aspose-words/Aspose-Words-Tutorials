@@ -51,10 +51,6 @@ title: Aspose.Words로 마크다운을 DOCX로 변환 – 완전 C# 가이드
 url: /ko/net/basic-conversions/convert-markdown-to-docx-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Markdown을 DOCX로 변환 – 완전한 C# 가이드
 
 서드파티 변환기와 씨름하거나 명령줄 도구를 다루지 않고 **convert markdown to docx** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 가벼운 markdown 메모를 깔끔한 Word 문서로 바꿔야 합니다—예를 들어 계약서, 보고서, 혹은 전자책까지.
@@ -242,8 +238,3 @@ From here you might:
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

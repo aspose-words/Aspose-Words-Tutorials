@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felder löschen
 
 ## Einführung
@@ -109,15 +103,3 @@ Ja, die hier gezeigte Methode zielt speziell nur auf Felder ab und lässt andere
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Words?
 Besuchen Sie die [Aspose.Words für .NET API-Dokumentation](https://reference.aspose.com/words/net/) und die [Aspose.Words-Forum](https://forum.aspose.com/c/words/8) für weitere Unterstützung.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تحويل docx إلى txt – دليل شامل لتحويل معادل�
 url: /ar/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى txt – دليل C# الكامل
 
 هل احتجت إلى **convert docx to txt** لكن لم تكن متأكدًا من كيفية الحفاظ على معادلات الرياضيات قابلة للقراءة؟ لست وحدك. يواجه العديد من المطورين عائقًا عندما يحاولون استخراج النص العادي من مستند Word يحتوي على كائنات Office Math. الخبر السار؟ ببضع أسطر من C# والخيارات المناسبة للحفظ، يمكنك ليس فقط الحصول على *plain text from Word* بل أيضًا تصدير تلك المعادلات كـ LaTeX.
@@ -191,8 +187,3 @@ class DocxToTxtConverter
 ### TL;DR
 
 أنت الآن تعرف بالضبط **how to convert docx to txt** في C#، بما في ذلك الخطوة الحاسمة لـ **convert word math** إلى LaTeX. الحل مكتمل ذاتيًا، يعمل مع أحدث مكتبة Aspose.Words، ويتعامل مع الحالات الخاصة الشائعة مثل الترميز وتنسيق الجداول. لا تتردد في التجربة—غيّر وضع التصدير، عدّل الترميز، أو دمج الكود في خط أنابيب أتمتة أكبر. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

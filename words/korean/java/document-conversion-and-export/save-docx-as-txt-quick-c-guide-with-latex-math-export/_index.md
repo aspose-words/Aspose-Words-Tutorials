@@ -23,10 +23,6 @@ title: docx를 txt로 저장 – LaTeX 수식 내보내기가 포함된 빠른 C
 url: /ko/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – 완전한 C# 튜토리얼 (LaTeX 수식 내보내기 포함)
 
 시간을 들여 입력한 수식을 잃지 않고 **docx를 txt로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 파일의 순수 텍스트 덤프와 내부 수식의 깔끔한 LaTeX 표현을 모두 필요로 합니다. 이 가이드에서는 두 가지를 모두 수행하는 간결하고 프로덕션에 적합한 솔루션을 단계별로 살펴보겠습니다.
@@ -187,8 +183,3 @@ A: 최신 Aspose 릴리스에서 제공되는 `MarkdownSaveOptions`를 사용하
 다음 단계는? 이 변환을 정적 사이트 생성기와 연결해 LaTeX 준비 문서를 자동으로 구축하거나, TXT 출력을 맞춤 파서에 전달해 수식만 추출해 수학 중심 데이터베이스에 저장해 보세요. 또한 다국어 말뭉치를 위해 **워드 파일 txt 변환**을 탐색하거나, 복잡한 연구 논문에 `convert word math latex` 플래그를 실험해 볼 수 있습니다.
 
 문제가 발생하면 언제든 댓글을 남기거나 직접 수정한 내용을 공유해 주세요. 즐거운 코딩 되시길 바라며, 텍스트 파일은 언제나 깔끔하고 LaTeX는 완벽하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect Numbering With Whitespaces
 
 ## Introduction
@@ -117,16 +110,3 @@ This specific feature is tailored for Aspose.Words for .NET, designed to handle 
 
 ### How can I get a temporary license for Aspose.Words for .NET?
 You can obtain a temporary license from the [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) page.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

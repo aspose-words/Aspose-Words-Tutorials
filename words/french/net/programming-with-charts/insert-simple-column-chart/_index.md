@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un graphique à colonnes simple dans un document Word
 
 ## Introduction
@@ -103,14 +97,3 @@ Oui, Aspose.Words pour .NET vous permet de remplir dynamiquement des graphiques 
 
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Words pour .NET ?
 Visitez le [Documentation Aspose.Words pour .NET](https://reference.aspose.com/words/net/) pour des références API détaillées et des exemples. Pour obtenir de l'aide, vous pouvez également consulter le [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

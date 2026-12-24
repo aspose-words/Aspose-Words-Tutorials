@@ -48,10 +48,6 @@ title: Создание прямоугольной фигуры в докуме�
 url: /ru/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной формы в Java Word Document – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **create rectangle shape** в Java Word документе, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при программной генерации отчетов или счетов. В этом руководстве мы подробно покажем, как **create rectangle shape**, применить аккуратную тень и точно настроить расстояние тени, чтобы результат выглядел профессионально.
@@ -255,8 +251,3 @@ Aspose.Words поддерживает только одну тень на фор
 - [Создать документ Word на Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Создать PDF из Word с генерацией штрихкода – Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

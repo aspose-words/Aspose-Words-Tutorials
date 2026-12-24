@@ -24,10 +24,6 @@ title: วิธีส่งออก LaTeX จาก Word – แปลง DOCX
 url: /th/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก LaTeX จาก Word – แปลง DOCX เป็น TXT พร้อมสมการ
 
 เคยสงสัย **วิธีส่งออก LaTeX** จากเอกสาร Word โดยไม่ต้องคัดลอกสูตรแต่ละสูตรด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องดึงสมการออกจากไฟล์ *.docx* แล้วส่งต่อไปยัง pipeline ที่รองรับ LaTeX  
@@ -216,8 +212,3 @@ Aspose ไม่ได้มีตัวเขียน `.tex` โดยตร�
 ---
 
 ![แผนภาพแสดงกระบวนการ: DOCX → Aspose.Words → TXT พร้อมสมการ LaTeX](https://example.com/flow-diagram.png "แผนภาพการส่งออก latex")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

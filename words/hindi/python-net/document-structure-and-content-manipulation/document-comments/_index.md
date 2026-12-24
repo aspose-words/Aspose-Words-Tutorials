@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में टिप्पणी सुविधाओं का उपयोग करना
-
 
 टिप्पणियाँ दस्तावेज़ों के सहयोग और समीक्षा में महत्वपूर्ण भूमिका निभाती हैं, जिससे कई व्यक्ति Word दस्तावेज़ में अपने विचार और सुझाव साझा कर सकते हैं। Aspose.Words for Python एक शक्तिशाली API प्रदान करता है जो डेवलपर्स को Word दस्तावेज़ों में टिप्पणियों के साथ आसानी से काम करने में सक्षम बनाता है। इस लेख में, हम यह पता लगाएंगे कि Aspose.Words for Python का उपयोग करके Word दस्तावेज़ों में टिप्पणी सुविधाओं का उपयोग कैसे करें।
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### क्या पायथन के लिए Aspose.Words पाठ की विशिष्ट श्रेणियों में टिप्पणियाँ जोड़ने का समर्थन करता है?
 
 बिल्कुल, आप पायथन के समृद्ध एपीआई के लिए Aspose.Words का उपयोग करके दस्तावेज़ के भीतर पाठ की विशिष्ट श्रेणियों में टिप्पणियां जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

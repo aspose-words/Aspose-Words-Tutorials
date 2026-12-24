@@ -19,10 +19,6 @@ title: 設定復原模式以修復損毀的 Word 文件
 url: /zh-hant/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定復原模式 – 使用 Aspose.Words 復原損毀的 Word 文件
 
 有沒有試過打開一個突然無法載入的 Word 檔案？你可能正面對一個損毀的 *.docx*，並在想是否需要從頭開始。好消息是？Aspose.Words 中的 **set recovery mode** 為你提供了一種優雅的方式來 *load document with recovery*，並保留大部分內容。
@@ -167,8 +163,3 @@ public class RecoverWordDocument {
 準備好接受下一個挑戰了嗎？試著將 **set recovery mode** 與 Aspose.Words 的 **document cleaning** API 結合——移除隱藏段落、修復損毀的超連結，甚至一次性將復原檔案轉換為 PDF。可能性無窮，而你現在已具備穩固的基礎，能直接應對損毀的 Word 檔案。
 
 祝程式開發順利，願你的文件保持健康！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

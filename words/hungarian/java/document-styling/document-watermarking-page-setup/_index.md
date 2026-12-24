@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum vízjelezése és oldalbeállítás
 
 ## Bevezetés
@@ -149,14 +143,3 @@ A fejlécben vagy láblécben lévő szöveget középre igazíthatja a fejléce
 Ebben a kiterjedt útmutatóban az Aspose.Words for Java segítségével felfedeztük a dokumentumok vízjelezésének és oldalbeállításának művészetét. A mellékelt forráskódrészletekkel és elemzésekkel felvértezve most már rendelkezel azokkal az eszközökkel, amelyekkel kifinomultan kezelheted és formázhatod a dokumentumaidat. Az Aspose.Words for Java lehetővé teszi, hogy professzionális, márkás dokumentumokat hozz létre, amelyek pontosan az igényeidre vannak szabva.
 
 A dokumentumkezelés elsajátítása értékes készség a fejlesztők számára, és az Aspose.Words for Java a megbízható társad ezen az úton. Kezdj el lenyűgöző dokumentumokat készíteni még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

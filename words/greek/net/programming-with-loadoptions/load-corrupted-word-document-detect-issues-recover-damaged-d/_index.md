@@ -26,10 +26,6 @@ title: Φόρτωση κατεστραμμένου εγγράφου Word – Ε�
 url: /el/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση κατεστραμμένου εγγράφου Word – Ανίχνευση προβλημάτων & Ανάκτηση κατεστραμμένου docx
 
 Έχετε προσπαθήσει ποτέ να ανοίξετε ένα αρχείο Word που ξαφνικά αρνείται να φορτωθεί, ρίχνοντας ασαφείς σφάλματα; Δεν είστε μόνοι. **Load corrupted word document** είναι ένα σενάριο που αντιμετωπίζουν πολλοί προγραμματιστές όταν διαχειρίζονται μεταφορτώσεις χρηστών, αυτοματοποιημένες γραμμές παραγωγής ή παλαιά αρχεία. Τα καλά νέα; Με το Aspose.Words μπορείτε τόσο να **detect corrupted word file** άμεσα όσο και να αποφασίσετε αν θα ακυρώσετε ή θα προσπαθήσετε μια διόρθωση. Σε αυτό το tutorial θα περάσουμε από *how to recover damaged docx* χρησιμοποιώντας το `LoadOptions` — χωρίς εξωτερικά εργαλεία.
@@ -256,8 +252,3 @@ class RecoverDocx
 - **Advanced recovery** – χρησιμοποιήστε το `DocumentVisitor` για να διασχίσετε το επισκευασμένο έγγραφο και να συλλέξετε μόνο τα στοιχεία που σας ενδιαφέρουν (πίνακες, εικόνες κ.λπ.).
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές ανάκτησης στο σενάριό σας, και αφήστε τη βιβλιοθήκη να κάνει το σκληρό έργο. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο ή ελέγξτε την αναφορά API του Aspose.Words για πιο βαθιά προσαρμογή. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

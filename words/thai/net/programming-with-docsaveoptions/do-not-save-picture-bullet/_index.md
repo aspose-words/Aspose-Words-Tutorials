@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อย่าบันทึกภาพ Bullet
 
 ## การแนะนำ
@@ -103,15 +97,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Words สำหรับ .NET ได้อย่างไร
 คุณสามารถซื้อใบอนุญาตได้จาก [ร้านอาโพส](https://purchase-aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

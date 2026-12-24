@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nachverfolgen und Verwalten von Dokumentrevisionen
-
 
 ## Einführung
 
@@ -132,14 +125,3 @@ Sie können Aspose.Words für Java von der Website unter herunterladen [https://
 ## Abschluss
 
 In diesem umfassenden Leitfaden haben wir untersucht, wie Sie Dokumentrevisionen mit Aspose.Words für Java verfolgen und verwalten. Von den Grundlagen von Aspose.Words für Java über die Aktivierung der Revisionsverfolgung bis hin zur Verwaltung von Dokumentversionen verfügen Sie nun über das Wissen, um das Dokumentrevisionsmanagement in Ihren Projekten effektiv zu gestalten. Aspose.Words für Java ist ein leistungsstarkes Tool, das den Prozess vereinfacht, egal ob Sie Anfänger oder erfahrener Entwickler sind. Nutzen Sie es noch heute und optimieren Sie Ihre Dokumentenverwaltung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

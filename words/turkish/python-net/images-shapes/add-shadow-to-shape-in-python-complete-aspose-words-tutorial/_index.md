@@ -52,10 +52,6 @@ title: Python'da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi
 url: /tr/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi
 
 Aspose.Words for Python ile bir belge oluştururken **şekle gölge eklemeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Bir rapor şablonu, bir pazarlama broşürü ya da teknik bir diyagram oluşturuyor olun, ince bir gölge bir dikdörtgeni öne çıkarır ve daha profesyonel görünmesini sağlar.  
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 
 - [Set Up Aspose.Words License in Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıştan Lisans Uygula
 
 ## giriiş
@@ -106,15 +100,3 @@ Bunu proje dizininizdeki güvenli bir yerde saklayın ve uygulamanızın erişeb
 
 ###5. Lisansı web akışı gibi başka kaynaklardan uygulayabilir miyim?
 Evet, aynı prensip geçerlidir. Sadece akışın lisans dosyası verilerini içerdiğinden emin olun.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

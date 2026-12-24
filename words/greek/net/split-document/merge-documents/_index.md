@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση εγγράφων του Word
 
 ## Εισαγωγή
@@ -120,14 +114,3 @@ doc.Save(dataDir + "MergedDocumentInstance.docx");
 ### Μπορώ να συγχωνεύσω άλλες μορφές αρχείων με το Aspose.Words για .NET;
 
 Ναι, το Aspose.Words υποστηρίζει τη συγχώνευση διαφόρων μορφών αρχείων, συμπεριλαμβανομένων των DOCX, PDF και HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

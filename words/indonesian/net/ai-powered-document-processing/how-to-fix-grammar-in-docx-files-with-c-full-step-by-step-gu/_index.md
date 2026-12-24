@@ -25,10 +25,6 @@ title: Cara Memperbaiki Tata Bahasa pada File DOCX dengan C# – Panduan Lengkap
 url: /id/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memperbaiki Tata Bahasa pada File DOCX dengan C# – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya‑tanya **cara memperbaiki tata bahasa** dalam dokumen Word tanpa harus membuka Word sendiri? Anda tidak sendirian. Banyak pengembang perlu mengotomatisasi pemeriksaan tata bahasa untuk laporan, kontrak, atau surat yang dihasilkan secara massal, dan melakukannya secara manual menghilangkan manfaat otomatisasi.  
@@ -262,8 +258,3 @@ Jalankan program (`dotnet run`) dan saksikan konsol menampilkan semua masalah se
 Anda kini memiliki contoh end‑to‑end yang solid tentang **cara memperbaiki tata bahasa** dalam file DOCX menggunakan C#. Dengan memuat dokumen, **menjalankan pemeriksa tata bahasa**, **memeriksa masalah tata bahasa**, menerapkan **koreksi tata bahasa c#**, dan akhirnya menyimpan hasilnya, Anda dapat mengotomatisasi proofreading untuk aplikasi .NET apa pun.  
 
 Cobalah, sesuaikan model AI, atau sambungkan kode ke layanan generasi dokumen yang lebih besar—editor otomatis Anda sudah siap. Jika mengalami kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

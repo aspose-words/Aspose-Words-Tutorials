@@ -24,10 +24,6 @@ title: PDF mentési beállítások – DOCX konvertálása PDF‑be Java‑ban t
 url: /hu/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX átalakítása PDF-re Java-ban
 
 Volt már szükséged **pdf save options**-ra, amikor egy Word fájlt PDF‑re konvertálsz? Lehet, hogy gyors exportot próbáltál, és észrevetted, hogy a űrlapmezők eltűntek vagy a átlátszóság megszűnt. Ez frusztráló, különösen, ha ügyfél‑kész dokumentumot kell szállítanod.  
@@ -197,8 +193,3 @@ Nyugodtan kísérletezz—cseréld le a `setPreserveGraphicsState(false)`-t, és
 ---
 
 *Boldog kódolást! Ha ez az útmutató hasznos volt, csillagozd meg a repót, oszd meg egy csapattaggal, vagy hagyj alább egy megjegyzést.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

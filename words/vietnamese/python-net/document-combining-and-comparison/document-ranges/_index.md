@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều hướng các phạm vi tài liệu để chỉnh sửa chính xác
-
 
 ## Giới thiệu
 
@@ -159,14 +152,3 @@ Bạn có thể điều hướng đến từng phần đầu trang và chân tra
 ### Tôi có thể truy cập tài liệu về Aspose.Words for Python ở đâu?
 
 Để biết tài liệu và tham khảo chi tiết, hãy truy cập [đây](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

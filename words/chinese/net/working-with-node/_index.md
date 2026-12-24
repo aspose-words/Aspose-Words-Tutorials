@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Node 进行文字处理
 
 Aspose.Words for .NET 中的节点代表 Word 文档的各种元素，例如段落、表格、图像等。通过操作这些节点，开发人员可以以编程方式修改 Word 文档的内容和格式。节点为文档提供了层次结构，方便导航和操作特定元素。
@@ -28,14 +22,3 @@ Aspose.Words for .NET 中的节点代表 Word 文档的各种元素，例如段�
 | [枚举子节点](./enumerate-child-nodes/) 通过本分步教程了解如何使用 Aspose.Words for .NET 枚举 Word 文档中的子节点。|
 | [类型访问](./typed-access/) 了解如何使用 Aspose.Words for .NET 中的 Typed Access 轻松操作表格和行等文档元素。本分步指南将简化您的工作流程。|
 | [创建并添加段落节点](./create-and-add-paragraph-node/) 通过这个详细的分步教程了解如何使用 Aspose.Words for .NET 在文档中创建和添加段落节点。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

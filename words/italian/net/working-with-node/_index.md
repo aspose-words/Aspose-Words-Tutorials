@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con Node
 
 nodi in Aspose.Words per .NET rappresentano i vari elementi di un documento Word, come paragrafi, tabelle, immagini e altro ancora. Manipolando questi nodi, gli sviluppatori possono modificare programmaticamente il contenuto e la formattazione di un documento Word. I nodi forniscono una struttura gerarchica al documento, consentendo una facile navigazione e manipolazione di elementi specifici.
@@ -28,14 +22,3 @@ Per lavorare con i nodi in Aspose.Words per .NET, gli sviluppatori possono utili
 | [Enumerare i nodi figlio](./enumerate-child-nodes/) | Scopri come enumerare i nodi figlio in un documento Word utilizzando Aspose.Words per .NET con questa guida dettagliata.
 | [Accesso digitato](./typed-access/) | Scopri come utilizzare l'accesso tipizzato in Aspose.Words per .NET per manipolare facilmente elementi del documento come tabelle e righe. Questa guida passo passo semplifica il tuo flusso di lavoro. |
 | [Crea e aggiungi nodo paragrafo](./create-and-add-paragraph-node/) | Scopri come creare e aggiungere un nodo paragrafo in un documento utilizzando Aspose.Words per .NET con questo tutorial dettagliato e passo dopo passo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中显示隐藏书签
 
 ## 介绍
@@ -158,9 +154,3 @@ Aspose.Words for .NET 是一个强大的文档处理库，允许开发人员以�
 
 ### 如果我遇到问题，如何获得支持？
 您可以从 Aspose 社区获得支持[这里](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /sv/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utforska fotnoter och slutnoter i Word-dokument
-
 
 Fotnoter och slutnoter är viktiga element i Word-dokument som gör att du kan tillhandahålla ytterligare information eller referenser utan att störa huvudflödet av ditt innehåll. Dessa verktyg används ofta i akademiskt, professionellt och till och med kreativt skrivande för att öka tydligheten och trovärdigheten i ditt arbete. I den här guiden kommer vi att utforska hur du effektivt använder fotnoter och slutnoter i dina Word-dokument med Aspose.Words för Python API.
 
@@ -113,9 +108,3 @@ Du kan ordna om fotnoter eller slutnoter programmatiskt genom att manipulera der
 ### Kan jag konvertera fotnoter till slutnoter?
 
 Ja, du kan konvertera fotnoter till slutnoter med Aspose.Words för Python genom att ta bort fotnoten och skapa en motsvarande slutnot i dess ställe.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

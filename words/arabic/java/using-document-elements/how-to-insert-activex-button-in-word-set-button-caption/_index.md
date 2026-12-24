@@ -33,10 +33,6 @@ title: كيفية إدراج زر ActiveX في Word – تعيين تسمية ا
 url: /ar/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج زر ActiveX في Word – تعيين تسمية الزر
 
 هل تساءلت يومًا **كيفية إدراج ActiveX** في ملفات Word دون فتح الواجهة؟ لست وحدك. في العديد من التطبيقات المؤسسية تحتاج إلى زر قابل للنقر يشغّل ماكرو، والقيام بذلك برمجيًا يوفر ساعات. يوضح لك هذا الدليل بالضبط **كيفية إدراج ActiveX** CommandButton باستخدام Aspose.Words for Java، و—نعم—كيفية **تعيين تسمية الزر** حتى يعرف المستخدم ما الذي يجب النقر عليه.
@@ -205,8 +201,3 @@ public class ActiveXButtonDemo {
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini Sayfaya Göre Böl
 
 ## giriiş
@@ -86,14 +80,3 @@ Aspose.Words, çıkarma sırasında her sayfanın orijinal biçimlendirmesini ve
 
 ### Bu süreci birden fazla belge için otomatikleştirebilir miyim?
 Evet, bir dizindeki birden fazla belge için bölme işlemini otomatikleştirecek bir betik oluşturabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

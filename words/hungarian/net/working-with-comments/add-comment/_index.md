@@ -71,23 +71,11 @@ og_description: Adjon hozzá egy szerzői megjegyzést egy adott bekezdéshez, �
 og_image_alt: Útmutató, amely bemutatja, hogyan adhatunk megjegyzést egy bekezdéshez egy Word dokumentumban az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szúrjon be egy Comment-et egy adott bekezdésbe egy Word dokumentumban az Aspose.Words for .NET használatával.
 Az Aspose.Words for .NET segítségével programozottan hozzáadhatunk megjegyzéseket Word fájlokhoz. Ez a bemutató végigvezet egy új dokumentum létrehozásán, három bekezdés beszúrásán, a második bekezdés megtalálásán, és egy szerző- és dátuminformációkat tartalmazó megjegyzés csatolásán. Végül a dokumentumot DOCX fájlként menti, megőrizve a megjegyzést.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -127,12 +115,3 @@ A: Ebben a kódrészletben a megjegyzés az egész `Paragraph`-hez van kapcsolva
 
 **Q: Kézzel kell beillesztenem a megjegyzés jelölőket, vagy az `AppendChild` gondoskodik erről?**  
 A: Az `AppendChild` hozzáadja a `Comment` csomópontot a bekezdés gyermekgyűjteményéhez, és az Aspose.Words automatikusan előállítja a szükséges megjegyzés kezdő/vég jelölőket a dokumentum mentésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: जावा का उपयोग करके वर्ड दस्�
 url: /hi/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में फुटनोट फ़ॉर्मेटिंग कैसे बदलें Java का उपयोग करके
 
 यदि आपको Word दस्तावेज़ में **फुटनोट फ़ॉर्मेटिंग** बदलनी है, तो यह ट्यूटोरियल Aspose.Words for Java का उपयोग करके सटीक चरणों के माध्यम से आपका मार्गदर्शन करता है। चाहे आप एक प्रकाशन पाइपलाइन बना रहे हों या केवल प्रोग्रामेटिक रूप से **फुटनोट को कैसे संपादित करें** दिखावट की आवश्यकता हो, नीचे दिया गया समाधान फ़ाइल लोड करने से लेकर अपडेटेड संस्करण को सहेजने तक सब कुछ कवर करता है।
@@ -199,8 +195,3 @@ footnoteSeparator.appendChild(customRun);
 - [फ़ुटनोट और एंडनोट के साथ शब्द प्रोसेसिंग](/words/english/net/working-with-footnote-and-endnote/)
 - [फ़ुटनोट और एंडनोट पोज़ीशन सेट करें](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Java में Aspose.Words संस्करण जानकारी कैसे प्रदर्शित करें: एक व्यापक गाइड](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

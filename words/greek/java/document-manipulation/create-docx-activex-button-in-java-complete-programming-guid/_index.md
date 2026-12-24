@@ -57,10 +57,6 @@ title: Δημιουργία κουμπιού ActiveX σε docx με Java – π�
 url: /el/java/document-manipulation/create-docx-activex-button-in-java-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κουμπιού ActiveX σε αρχείο docx με Java – πλήρης οδηγός προγραμματισμού
 
 Αν χρειάζεστε **να δημιουργήσετε κουμπί ActiveX σε docx** με Java, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα σε όλη τη διαδικασία. Θα δείτε πώς να προσθέσετε ένα κουμπί φόρμας στο Word, να ρυθμίσετε τις ιδιότητές του και να παραγάγετε ένα έτοιμο προς χρήση .docx αρχείο.
@@ -248,8 +244,3 @@ public class ActiveXButtonDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

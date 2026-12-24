@@ -22,10 +22,6 @@ title: Tạo tài liệu Word – Cách thêm hình chữ nhật và bóng
 url: /vi/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word – Cách Thêm Hình Chữ Nhật và Đổ Bóng
 
 Bạn đã bao giờ cần **create word document** một cách lập trình và tự hỏi nên bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một rào cản khi họ lần đầu cố gắng tạo một tệp .docx chứa đồ họa tùy chỉnh. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — cách thêm shape, cụ thể là **add rectangle shape**, tạo cho nó một **add shadow to shape** phong cách, và cuối cùng **save document as docx**.  
@@ -231,8 +227,3 @@ Nếu bạn muốn tiến xa hơn, hãy thử thay hình chữ nhật bằng m�
 Có câu hỏi về các loại shape khác hoặc cần hỗ trợ tích hợp vào dịch vụ ASP.NET Core? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

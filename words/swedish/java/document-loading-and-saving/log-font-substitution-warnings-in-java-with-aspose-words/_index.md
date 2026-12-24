@@ -47,10 +47,6 @@ title: Logga varningar för teckensnittssubstitution i Java med Aspose.Words
 url: /sv/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Logga varningar för teckensnittssubstitution i Java – Komplett guide
 
 Har du någonsin undrat hur du **loggar varningar för teckensnittssubstitution** när ett Word‑dokument hämtar ett teckensnitt som du inte har på servern? Du är inte den enda som kliar sig i huvudet över saknade teckensnitt som tyst byts ut. Den goda nyheten? Aspose.Words for Java ger dig ett rent sätt att fånga dessa substitutioner i samma ögonblick som ett dokument laddas.
@@ -278,8 +274,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

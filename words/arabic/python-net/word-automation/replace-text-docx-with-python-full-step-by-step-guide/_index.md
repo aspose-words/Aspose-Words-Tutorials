@@ -49,10 +49,6 @@ title: استبدال نص docx باستخدام Python – دليل كامل خ
 url: /ar/python/word-automation/replace-text-docx-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال نص docx باستخدام Python – دليل كامل خطوة بخطوة
 
 هل تحتاج إلى **replace text docx** ملفات برمجيًا؟ في هذا الدليل سنوضح لك كيفية **replace text docx** باستخدام Python ومكتبة Aspose.Words القوية. سواءً كنت تقوم بتنظيف مجموعة من العقود أو تعديل قالب لدمج البريد، فإن التقنية التي سنغطيها موثوقة وسهلة التكيف.
@@ -231,8 +227,3 @@ for filename in os.listdir(folder):
 - [مستند Word - البحث والاستبدال النصي](/words/english/net/find-and-replace-text/)
 - [بحث واستبدال نص بسيط في Word](/words/english/net/find-and-replace-text/simple-find-replace/)
 - [تحسين مستندات Word باستخدام Aspose.Words للـ Python: دليل كامل لإعدادات التوافق](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

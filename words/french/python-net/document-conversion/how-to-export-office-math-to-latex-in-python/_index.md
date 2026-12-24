@@ -36,10 +36,6 @@ title: Comment exporter les formules Office en LaTeX avec Python
 url: /fr/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Office Math en LaTeX avec Python
 
 Si vous devez exporter Office Math en LaTeX, ce guide vous montre comment exporter les équations depuis Word en utilisant Aspose.Words pour Python. Vous verrez un exemple complet et exécutable qui convertit un fichier `.docx` contenant des objets Office Math en code LaTeX en texte brut.
@@ -150,8 +146,6 @@ Gérer ces cas limites garantit que **comment exporter Office Math en LaTeX** fo
 
 Ci‑dessous se trouve le script Python complet et autonome que vous pouvez copier, coller et exécuter. Il comprend la gestion des erreurs et des commentaires pour plus de clarté.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -159,8 +153,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Enregistrer docx en txt – Exporter les équations en LaTeX avec Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Comment exporter LaTeX depuis Word – Convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,23 +69,11 @@ og_description: Étiquetez rapidement une série de graphique dans Word avec Asp
 og_image_alt: Capture d’écran montrant un document Word avec un graphique histogramme incluant une série de données étiquetée créée avec Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une série de données nommée à un graphique histogramme dans Word en utilisant Aspose.Words
 Ce tutoriel montre comment créer un document Word avec Aspose.Words for .NET, insérer un graphique histogramme et ajouter une série de données étiquetée en utilisant la surcharge ChartSeriesCollection.Add qui accepte un nom et des valeurs. En nommant la série, vous pouvez identifier clairement chaque jeu de données dans le graphique, ce qui rend la sortie visuelle plus facile à lire et à interpréter.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: La surcharge attend un `double[]` ; si vous avez un `int[]` ou d’autres t
 
 **Q: Le nom de série que je fournis apparaîtra‑t‑il automatiquement dans le graphique ?**  
 A: La chaîne passée en premier argument (par ex., "Demo Series") est utilisée comme titre de la série et est affichée dans la légende du graphique par défaut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

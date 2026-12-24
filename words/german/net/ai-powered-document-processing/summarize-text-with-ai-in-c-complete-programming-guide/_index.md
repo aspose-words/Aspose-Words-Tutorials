@@ -36,10 +36,6 @@ title: Text mit KI in C# zusammenfassen – Vollständiger Programmierleitfaden
 url: /de/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text mit KI in C# zusammenfassen – Vollständiger Programmierleitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **Text mit KI zusammenfassen** kann, ohne die IDE zu verlassen? Vielleicht haben Sie einen Stapel Berichte im *.docx*-Format und benötigen schnell ein executive summary. Die gute Nachricht: Das geht alles in C# – das Word‑Dokument laden, einen KI‑Zusammenfasser aufrufen und eine kompakte Übersicht von fünf Sätzen ausgeben.
@@ -292,14 +288,8 @@ Wenn Sie `options.Model` zu `SummarizationModel.Google` ändern, erhalten Sie ei
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -83,23 +83,11 @@ og_description: Stapsgewijze handleiding om een kolomgrafiek toe te voegen, de r
 og_image_alt: Handleiding die laat zien hoe je grafiekreeksen en gegevenspunten valideert in een Word-document met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekreeksen en gegevenspunten valideren in een Word Document met Aspose.Words voor .NET
 In deze tutorial leer je hoe je een Word-document genereert dat een kolomgrafiek bevat, programmatically de gewenste gegevensreeksen toevoegt, en verifieert dat de grafiek het verwachte aantal reeksen en gegevenspunten bevat voordat je opslaat. Dit zorgt ervoor dat je gegenereerde grafieken compleet en nauwkeurig zijn.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Vervang de constante `requiredPointsPerSeries` door een per‑reeks controle 
 
 **Q: Als ik een document laad dat al een grafiek met vooraf ingevulde reeksen bevat, moet ik ze dan nog steeds wissen?**  
 A: Alleen als de bestaande reeksen ervoor zouden zorgen dat `chartObj.Series.Count` de verwachte `requiredSeriesCount` overschrijdt; anders kun je ze behouden en `requiredSeriesCount` aanpassen zodat het overeenkomt met het daadwerkelijke aantal reeksen dat je wilt valideren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

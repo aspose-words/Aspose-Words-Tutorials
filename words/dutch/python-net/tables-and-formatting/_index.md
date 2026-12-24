@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen en opmaak
-
-
 
 ## Inleiding tot tabellen en opmaak in Aspose.Words-zelfstudies
 
@@ -48,13 +40,3 @@ Leer hoe je watermerken in documenten kunt maken en opmaken met Aspose.Words voo
 Leer hoe u tabellen optimaliseert voor gegevenspresentatie in Word-documenten met Aspose.Words voor Python. Verbeter de leesbaarheid en visuele aantrekkingskracht met stapsgewijze instructies en broncodevoorbeelden.
 ### [Documenttabelstijlen en opmaak](./document-table-styles-formatting/)
 Leer hoe u documenttabellen kunt stylen en opmaken met Aspose.Words voor Python. Maak, pas aan en exporteer tabellen met stapsgewijze handleidingen en codevoorbeelden. Verbeter uw documentpresentaties vandaag nog! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

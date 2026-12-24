@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल से लाइसेंस लागू करें
 
 ## परिचय
@@ -106,14 +100,3 @@ else
 
 ### क्या लाइसेंस फ़ाइल मशीन-विशिष्ट है?  
 नहीं, लाइसेंस फ़ाइल किसी विशिष्ट मशीन से जुड़ी नहीं है। आप इसे किसी भी मशीन पर इस्तेमाल कर सकते हैं, बशर्ते यह लाइसेंस समझौते की शर्तों के अंतर्गत हो।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

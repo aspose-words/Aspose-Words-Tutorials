@@ -57,10 +57,6 @@ title: docx mentése txt formátumba LaTeX matematikai exportálással – Telje
 url: /hu/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése TXT-ként LaTeX matematikai exportálással – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan lehet a docx‑t txt‑ként menteni**, miközben a makacs egyenletek érintetlenek maradnak? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor egy Word‑fájl Office Math objektumokat tartalmaz, és a egyszerű szöveges export csak érthetetlen szöveget ad.
@@ -232,8 +228,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words használatával](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Dokumentum mentése TXT‑ként – Teljes C# útmutató a DOCX egyszerű szöveggé konvertálásához](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

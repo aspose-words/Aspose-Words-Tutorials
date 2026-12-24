@@ -53,10 +53,6 @@ title: Dokumentumösszefoglaló létrehozása Pythonban – Teljes útmutató az
 url: /hu/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumösszefoglaló létrehozása Pythonban – Teljes útmutató az Aspose.Words AI használatával
 
 Gondolkodtál már azon, hogyan lehet **create document summary python**‑stílusban, anélkül, hogy manuálisan lapozgatnál? Nem vagy egyedül. Ha egy hatalmas jelentésed, éves áttekintésed vagy jogi összefoglalód van, az utolsó dolog, amit szeretnél, hogy soronként olvasd, csak hogy megértsd a lényeget. Szerencsére az Aspose.Words for Python az Anthropic Claude modellel együtt egy könnyű feladat.
@@ -313,8 +309,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Az Aspose.Words Markdown betöltési beállításainak mesteri használata Pythonban a fejlett dokumentumfeldolgozáshoz](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words Pythonban: Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [A dokumentumautomatizálás erejének feloldása: Biztonságos és megfelelõ DOCX fájlok létrehozása az Aspose.Words Pythonban](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

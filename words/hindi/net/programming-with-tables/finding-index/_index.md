@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूचकांक ढूँढना
 
 ## परिचय
@@ -105,14 +99,3 @@ Aspose.Words बड़ी संख्या में तालिकाओं 
 
 ### क्या मैं किसी विशिष्ट सेल के गुणों को उसके इंडेक्स का उपयोग करके संशोधित कर सकता हूँ?
 हां, एक बार जब आपके पास सेल इंडेक्स हो जाए, तो आप आसानी से इसके गुणों जैसे टेक्स्ट, फ़ॉर्मेटिंग आदि को संशोधित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo phạm vi có thể chỉnh sửa trong tài liệu chỉ đọc với Aspose.Words cho Java
 
 Tạo các phạm vi có thể chỉnh sửa trong các tài liệu chỉ đọc là một tính năng mạnh mẽ cho phép bạn bảo vệ thông tin nhạy cảm trong khi cho phép người dùng hoặc nhóm cụ thể thực hiện thay đổi. Hướng dẫn này sẽ hướng dẫn bạn cách triển khai và quản lý các phạm vi có thể chỉnh sửa này bằng Aspose.Words for Java, bao gồm việc tạo, lồng nhau, hạn chế quyền chỉnh sửa và xử lý các ngoại lệ.
@@ -189,13 +182,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách qu�
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/words/10)
 
 Hãy bắt đầu triển khai các phạm vi có thể chỉnh sửa trong tài liệu của bạn ngay hôm nay để hợp lý hóa quy trình chỉnh sửa cho những người dùng hoặc nhóm cụ thể!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

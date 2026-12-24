@@ -69,10 +69,6 @@ title: Aspose.Words Java ile Belgeyi PDF Olarak Kaydet – Tam Erişilebilirlik 
 url: /tr/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java ile Belgeyi PDF Olarak Kaydet – Tam Erişilebilirlik Rehberi
 
 Ekran okuyucular için erişilebilirliği korurken **belgeyi PDF olarak kaydetmeyi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici *convert docx to pdf* yapmalı ve PDF/UA‑2 standartlarını karşılamalı, özellikle kaynak yatay çizgiler içeriyorsa ve bunların doğru şekilde etiketlenmesi gerekiyorsa. Bu öğreticide, Aspose.Words for Java kullanarak **belgeyi PDF olarak kaydetmek**, otomatik olarak **PDF'ye erişilebilirlik eklemek** ve her yatay çizginin **artifact** olarak **etiketlenmesini** adım adım göstereceğiz.
@@ -270,8 +266,3 @@ PDF/UA uyumluluğu, lisanslama veya diğer Word öğeleriyle ilgili sorularını
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java kullanarak Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Java'da DOCX'i PDF'e Dönüştür](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

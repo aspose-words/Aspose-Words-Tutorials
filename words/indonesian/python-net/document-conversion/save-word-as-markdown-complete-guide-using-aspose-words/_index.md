@@ -31,10 +31,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap Menggunakan Aspose.Words
 url: /id/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Tutorial Lengkap Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **menyimpan Word sebagai Markdown** tanpa kehilangan persamaan rumit? Anda bukan satu‑satunya. Pengembang sering menemui kendala ketika file DOCX berisi matematika, dan konverter biasa mengubah rumus menjadi gambar atau teks biasa. Kabar baiknya? Dengan Aspose.Words Anda dapat **menyimpan Word sebagai Markdown** dan mempertahankan setiap persamaan dalam sintaks LaTeX yang bersih.
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

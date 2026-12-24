@@ -21,10 +21,6 @@ title: Tambahkan bayangan pada bentuk di Word – Panduan Lengkap Aspose.Words
 url: /id/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan bayangan ke bentuk di Word – Panduan Lengkap Aspose.Words
 
 Pernahkah Anda perlu **menambahkan bayangan ke bentuk** dalam dokumen Word tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang sering bertanya *bagaimana cara mengubah warna bayangan di Word* ketika mereka menginginkan sentuhan visual tambahan.  
@@ -241,8 +237,3 @@ Siap untuk tantangan berikutnya? Cobalah menerapkan warna berbeda pada bentuk in
 Jika Anda menemukan panduan ini berguna, bagikan kepada rekan tim, beri bintang pada repo Aspose.Words, atau tinggalkan komentar dengan eksperimen Anda sendiri. Selamat coding!  
 
 ![Bentuk Word dengan bayangan biru – contoh menambahkan bayangan ke bentuk](https://example.com/images/shape-shadow.png "contoh menambahkan bayangan ke bentuk")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

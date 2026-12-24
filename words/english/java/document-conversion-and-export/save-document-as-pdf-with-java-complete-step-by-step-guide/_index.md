@@ -21,10 +21,6 @@ title: Save Document as PDF with Java – Complete Step‑by‑Step Guide
 url: /java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF with Java – Complete Step‑by‑Step Guide
 
 Ever needed to **save document as PDF** from a Java application but weren't sure which API call to use? You're not alone; many developers hit that wall when automating reports, invoices, or any Word‑based workflow. The good news? With a few lines of code you can **convert Word to PDF** instantly, and you’ll also get control over how floating shapes are rendered.
@@ -208,8 +204,3 @@ Ready for the next challenge? Try adding a watermark, encrypting the PDF, or sti
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

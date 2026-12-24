@@ -53,10 +53,6 @@ title: Rechteckform hinzufügen und Formen gruppieren in Java
 url: /de/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform hinzufügen und Formen gruppieren in Java
 
 Wenn Sie **eine Rechteckform** zu einem Word‑Dokument mit Java hinzufügen möchten, führt Sie diese Anleitung Schritt für Schritt durch den Vorgang. Sie erfahren außerdem, wie Sie **die Formgröße festlegen**, **mehrere Formen gruppieren** und **eine Form zur Gruppe hinzufügen** können, ohne die IDE zu verlassen.
@@ -235,14 +231,8 @@ Experimentieren Sie gern mit unterschiedlichen Abmessungen, Farben und zusätzli
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slimme stijlgedrag
 
 ## Invoering
@@ -138,15 +132,3 @@ Deze tutorial is specifiek voor Word-documenten (.docx). Voor andere formaten he
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 Voor eventuele problemen kunt u terecht op de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

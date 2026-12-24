@@ -23,10 +23,6 @@ title: 将 docx 保存为 markdown – 完整的 C# 指南（使用 Aspose.Words
 url: /zh/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 markdown – 完整的 C# 指南（使用 Aspose.Words）
 
 是否曾经需要 **将 docx 保存为 markdown**，却不确定哪个库能够在不进行大量手动操作的情况下完成？你并不孤单。在许多项目中，我们必须把 Word 报告转换为轻量级的 Markdown 文件，保留图片，并且仍然保持原始布局。好消息是？使用 Aspose.Words，你可以 **将 word 转换为 markdown**，提取文档中的每张图片，并在一次整洁的操作中 **导出 docx 为 markdown**。
@@ -246,8 +242,3 @@ class Program
 现在，你已经掌握了一套经过实战检验的模式，能够使用 Aspose.Words **将 docx 保存为 markdown**，并通过回调 **从 word 中提取图片** 并存入整洁的 `assets` 目录。无论是构建文档生成器、静态站点流水线，还是仅仅需要将报告归档为轻量级的 Markdown，这种方法都具备良好的可扩展性。
 
 记住，你可以 **将 word 转换为 markdown** 整个文件夹，调整回调以任意方式重命名文件，甚至替换
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh để bằng nhau trong tài liệu Word
 
 ## Giới thiệu
@@ -99,15 +93,3 @@ Bạn có thể lưu tài liệu bằng cách sử dụng `Save` phương pháp 
 
 ### Aspose.Words cho .NET có hỗ trợ so sánh bằng các ngôn ngữ khác ngoài tiếng Anh không?
 Có, Aspose.Words for .NET hỗ trợ so sánh tài liệu bằng nhiều ngôn ngữ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

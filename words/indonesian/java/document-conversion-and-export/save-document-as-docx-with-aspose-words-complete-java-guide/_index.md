@@ -54,10 +54,6 @@ title: Simpan Dokumen sebagai DOCX dengan Aspose.Words – Panduan Lengkap Java
 url: /id/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai DOCX dengan Aspose.Words – Panduan Lengkap Java
 
 Pernah bertanya-tanya bagaimana cara **save document as docx** sambil menambahkan sentuhan visual pada bentuk Anda? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan cara cepat untuk menghasilkan file Word dengan sebuah persegi panjang yang memiliki warna isi khusus dan bayangan halus. Dalam tutorial ini kami akan membahas secara detail—cara menyisipkan bentuk persegi panjang, mengatur warna isi, menyesuaikan transparansinya, dan akhirnya **save document as docx** dengan satu baris kode.
@@ -248,11 +244,6 @@ Jalankan program, buka file yang dihasilkan, dan kagumi hasilnya. 🎉
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 

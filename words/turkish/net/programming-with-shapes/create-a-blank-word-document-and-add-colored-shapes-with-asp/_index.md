@@ -38,10 +38,6 @@ title: Boş bir Word belgesi oluşturun ve Aspose.Words ile renkli şekiller ekl
 url: /tr/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve renkli şekiller ekleyin (Aspose.Words)
 
 Programatik olarak **boş bir Word belgesi oluşturmanız** gerektiğinde, bu kılavuz Aspose.Words ile nasıl yapılacağını gösterir. **Şekil boyutunu ayarlama**, **şekil konumunu ayarlama**, **şekil rengini ayarlama** ve sonunda **docx dosyasını kaydetme** işlemlerini IDE’nizden çıkmadan öğrenmiş olacaksınız.
@@ -253,8 +249,3 @@ Farklı renkler, boyutlar ve düzen mantıklarıyla deneyler yaparak raporlama v
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenumbruch in ein Word‑Dokument einfügen mit Aspose.Words für .NET
 In diesem interaktiven Tutorial lernen Sie, wie Sie programmgesteuert Seitenumbrüche zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen. Durch das Erstellen eines Document‑Objekts und die Verwendung von DocumentBuilder können Sie steuern, wo neue Seiten beginnen, was für die Formatierung von Berichten, Rechnungen oder jedem mehrteiligen Dokument unerlässlich ist. Folgen Sie dem Schritt‑für‑Schritt‑Beispiel, um den Code in Aktion zu sehen und die resultierende Datei vorzuschauen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Fehlt in dataDir ein abschließender Schrägstrich, wird der Dateiname direkt
 
 **Q: Kann ich dieselbe DocumentBuilder‑Instanz wiederverwenden, um im gesamten Dokument mehrere Umbrüche einzufügen?**
 A: Ja, derselbe DocumentBuilder kann wiederholt verwendet werden; jeder Aufruf von InsertBreak fügt einen Umbruch an der aktuellen Cursorposition des Builders ein.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

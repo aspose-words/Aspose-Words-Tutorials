@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الحقل
 
 ## مقدمة
@@ -96,14 +90,3 @@ doc.Save(dataDir + "WorkingWithFields.RemoveField.docx");
 
 ### هل تعمل هذه الطريقة مع كافة تنسيقات مستند Word؟
 نعم، فهو يعمل مع DOCX، وDOC، وتنسيقات Word الأخرى التي يدعمها Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

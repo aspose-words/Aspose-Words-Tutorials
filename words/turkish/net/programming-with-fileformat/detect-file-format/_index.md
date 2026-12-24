@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Dosya Biçimini Algıla
 
 ## giriiş
@@ -180,15 +174,3 @@ Geçici bir lisansı şuradan alabilirsiniz: [Aspose Satın Alma](https://purcha
 
 ### Aspose.Words'ün dokümanlarını nerede bulabilirim?
 Aspose.Words için belgeler şurada bulunabilir: [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

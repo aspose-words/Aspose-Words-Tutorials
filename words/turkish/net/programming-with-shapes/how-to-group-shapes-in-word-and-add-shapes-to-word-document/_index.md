@@ -63,10 +63,6 @@ title: Word'de şekilleri gruplama ve Word belgesine şekil ekleme
 url: /tr/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de şekilleri gruplama ve Word belgesine şekil ekleme
 
 Eğer **Word'de şekilleri nasıl gruplandıracağınızı** öğrenmeniz gerekiyorsa, bu kılavuz Aspose.Words for .NET kullanarak tam süreci adım adım gösterir. Ayrıca **Word belgesine şekil ekleme**yi birkaç satır C# kodu ile öğreneceksiniz, böylece sonuç herhangi bir raporlama veya şablonlama senaryosu için hazır olur.
@@ -251,8 +247,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

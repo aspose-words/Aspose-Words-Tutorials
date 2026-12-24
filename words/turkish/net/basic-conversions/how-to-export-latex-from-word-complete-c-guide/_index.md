@@ -25,10 +25,6 @@ title: Word'den LaTeX Nasıl Dışa Aktarılır – Tam C# Rehberi
 url: /tr/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX Nasıl Dışa Aktarılır – Tam C# Rehberi
 
 Microsoft Word dosyasından **LaTeX nasıl dışa aktarılır** sorusunu hiç merak ettiniz mi, her denklemi manuel olarak kopyalamadan? Tek başınıza değilsiniz. Birçok geliştirici, matematik ağırlıklı belgeleri LaTeX‑dostu iş akışlarına taşımak zorunda—araştırma makaleleri, ödev çözümleri veya otomatik rapor hatları gibi.
@@ -206,8 +202,3 @@ Bundan sonra şunları yapabilirsiniz:
 * Bu yaklaşımı bir Markdown üreticisiyle birleştirerek tam donanımlı dokümantasyon siteleri oluşturun.
 
 Kendi projenizde bir deneme yapın—belki Word'de yaşayan bir tez, her denklemi yeniden yazmadan LaTeX'te yaşayabilir. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın; mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

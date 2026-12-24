@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中创建字体格式
 
 本指南提供了一个使用 Aspose.Words for .NET 创建和格式化 Word 文档的简单示例。您将学习如何自定义字体属性（例如大小、样式和颜色），以及如何将文本写入文档。分步说明使初学者和经验丰富的开发人员都可以轻松地将 Aspose.Words 集成到他们的应用程序中。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明 
 1. 先决条件：确保您的机器上安装了 .NET。
 2. 安装 Aspose.Words： 
@@ -37,13 +25,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

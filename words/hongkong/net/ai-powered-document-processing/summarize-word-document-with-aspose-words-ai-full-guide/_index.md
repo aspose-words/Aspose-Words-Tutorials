@@ -54,10 +54,6 @@ title: 使用 Aspose.Words AI 概括 Word 文件 – 完整指南
 url: /zh-hant/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words AI 摘要 Word 文件 – 完整指南
 
 是否曾需要 **摘要 Word 文件** 內容卻不想自行複製貼上？你並不是唯一有此需求的人。在本指南中，我們將一步步示範如何使用 Aspose.Words AI **摘要 Word 文件**，同時說明如何 **設定 API 金鑰環境** 變數，讓引擎能與 OpenAI 或 Google 溝通。完成後，你只需幾行 C# 程式碼即可 **從報告檔案中擷取摘要**。
@@ -295,8 +291,3 @@ A: 目前 `DocumentSummarizer` 只接受句數與語言設定，若想調整語�
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

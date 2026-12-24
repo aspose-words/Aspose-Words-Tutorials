@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání webových rozšíření v Aspose.Words pro Javu
-
 
 ## Úvod do používání webových rozšíření v Aspose.Words pro Javu
 
@@ -112,14 +105,3 @@ Ačkoli Aspose.Words pro Javu poskytuje robustní podporu pro webová rozšíře
 ### Jak mohu najít více informací a zdrojů o používání webových rozšíření v Aspose.Words pro Javu?
 
 Podrobnou dokumentaci a zdroje o používání webových rozšíření v Aspose.Words pro Javu naleznete v dokumentaci k Aspose na adrese [zde](https://reference.aspose.com/words/java/)Poskytuje podrobné informace, příklady a pokyny pro práci s webovými rozšířeními, které vylepší funkčnost vašeho dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

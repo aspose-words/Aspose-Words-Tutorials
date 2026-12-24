@@ -35,10 +35,6 @@ title: Criar forma de retângulo e agrupar múltiplas formas em C#
 url: /pt/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar forma retangular e agrupar várias formas em C#
 
 Se você precisa **criar forma retangular** em um documento Word, este tutorial mostra uma solução completa. Você verá como **adicionar várias formas**, **adicionar formas a um grupo** e **inserir forma de grupo** usando a API Aspose.Words para .NET.
@@ -230,8 +226,3 @@ Em seguida, explore tópicos relacionados, como **posicionar formas em relação
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

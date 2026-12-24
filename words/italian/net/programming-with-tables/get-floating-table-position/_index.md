@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la posizione della tabella mobile
 
 ## Introduzione
@@ -118,14 +112,3 @@ Assolutamente sì! Aspose.Words per .NET è progettato per l'automazione documen
 
 ### Dove posso trovare maggiori informazioni e risorse su Aspose.Words per .NET?
 Puoi trovare documentazione e risorse dettagliate su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

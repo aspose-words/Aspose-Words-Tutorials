@@ -42,10 +42,6 @@ title: Java에서 Word를 Markdown으로 내보내기 – 문서를 Markdown으�
 url: /ko/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Word를 Markdown으로 내보내기 – 문서를 Markdown으로 저장
 
 Word를 **markdown으로 내보내**야 하는데 이미지 정리를 어떻게 해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 파이프라인, 혹은 빠른 프로토타입 등 많은 프로젝트에서 *.docx* 파일을 깔끔한 *.md* 파일로 변환하는 것은 큰 시간 절약이 됩니다.  
@@ -270,8 +266,3 @@ public class WordToMarkdown {
 - [Aspose.Words for Java로 Markdown 내보내기 방법](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [docx를 markdown으로 변환 – Aspose.Words로 수식(LaTeX) 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [markdown에 이미지 삽입 – Word 문서 변환 완전 가이드](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

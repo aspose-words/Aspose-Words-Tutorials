@@ -7,12 +7,7 @@ weight: 11
 url: /ar/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعزيز تأثير المستندات باستخدام صور الوسائط الغنية
-
 
 ## مقدمة
 
@@ -168,9 +163,3 @@ if __name__ == "__main__":
 ### كيف يمكنني التأكد من أن حجم ملف المستند الخاص بي لا يصبح كبيرًا جدًا؟
 
 لإدارة حجم الملف، ضع في اعتبارك تحسين الصور للويب واستخدام إعدادات الضغط المناسبة عند حفظ المستند.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

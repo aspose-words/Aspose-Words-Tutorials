@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unindo e anexando documentos no Aspose.Words para Java
-
 
 ## Introdução à junção e anexação de documentos no Aspose.Words para Java
 
@@ -149,14 +142,3 @@ Definir `importFormatOptions.setIgnoreTextBoxes(false)` para incluir caixas de t
 ### se eu quiser vincular/desvincular cabeçalhos e rodapés entre documentos?
 
 Você pode vincular cabeçalhos e rodapés com `linkToPrevious(true)` ou desvinculá-los com `linkToPrevious(false)` conforme necessário.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

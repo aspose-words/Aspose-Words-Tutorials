@@ -7,12 +7,7 @@ weight: 20
 url: /pl/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zrozumienie i nawigacja po węzłach dokumentu
-
 
 Przetwarzanie dokumentów jest podstawowym aspektem wielu aplikacji, a Aspose.Words for Python udostępnia potężne API do programowego manipulowania dokumentami Word. Ten samouczek przeprowadzi Cię przez proces zrozumienia i nawigacji po węzłach dokumentu za pomocą Aspose.Words for Python. Pod koniec tego przewodnika będziesz w stanie wykorzystać możliwości tego API, aby ulepszyć swoje zadania związane z manipulowaniem dokumentami.
 
@@ -217,9 +212,3 @@ Oczywiście, możesz wyodrębnić tekst z określonych sekcji, akapitów, a nawe
 ### Gdzie mogę uzyskać dostęp do większej ilości materiałów i dokumentacji?
 
  Aby uzyskać pełną dokumentację i przykłady, odwiedź stronę[Aspose.Words dla API Pythona Odwołania](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

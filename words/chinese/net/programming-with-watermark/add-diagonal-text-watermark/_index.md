@@ -45,23 +45,11 @@ og_description: 学习在几分钟内将倾斜的文本水印与自定义字体�
 og_image_alt: 指南展示如何使用 Aspose.Words for .NET 为 Word 文档添加自定义字体的对角文本水印
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中创建自定义字体的对角文本水印
 本教程将手把手教您创建全新的 Word 文档，使用您选择的字体设置配置对角文本水印，通过 Document.Watermark.SetText API 应用水印，并将结果保存为 .docx 文件。完成后，您将拥有一个专业的带水印文档，展示您的品牌或所有权。逐步代码已准备好，可直接复制到任何 .NET 项目中。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: Word 会回退使用其默认字体来渲染水印，因此文本仍会显示
 
 **Q: 是否可以向已有的 `.docx` 文件添加水印，而不是创建新文件？**  
 A: 使用 `Document document = new Document("Existing.docx");` 加载已有文件，然后配置 `TextWatermarkOptions` 并如示例所示调用 `document.Watermark.SetText`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

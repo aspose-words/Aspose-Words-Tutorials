@@ -33,10 +33,6 @@ title: Создать документ Word программно и добави
 url: /ru/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ Word программно и добавить форму в Java
 
 Если вам нужно **создать документ Word программно**, этот учебник покажет вам точно, как это сделать, добавить форму и затем скрыть объект в Word. Независимо от того, создаёте ли вы генератор отчетов или автоматизированную систему контрактов, вы получите полное, готовое к запуску решение всего за несколько минут.
@@ -207,8 +203,3 @@ Document created successfully.
 - [Как создать пустой документ Word с помощью Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Как скрыть форму в документе Word, используя Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Создать документ Word на Java – добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

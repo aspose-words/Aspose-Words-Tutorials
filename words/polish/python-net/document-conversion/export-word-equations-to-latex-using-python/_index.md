@@ -34,10 +34,6 @@ title: Eksportuj równania z Worda do LaTeXa przy użyciu Pythona
 url: /pl/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj równania Word do LaTeX przy użyciu Pythona
 
 Jeśli potrzebujesz **export Word equations to LaTeX**, ten tutorial w Pythonie pokaże Ci, jak zrobić to w trzech prostych krokach. Dowiesz się także, jak **save Word as txt** i **convert Word math LaTeX** bez opuszczania środowiska programistycznego.
@@ -180,8 +176,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [zapisz docx jako txt – Eksportuj Word Math do LaTeX przy użyciu Pythona](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Konwertuj docx do txt i eksportuj równania Word do LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Zapisz dokument jako TXT – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

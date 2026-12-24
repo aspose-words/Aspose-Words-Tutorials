@@ -31,10 +31,6 @@ title: C#でドキュメントテンプレートを生成し、データで埋�
 url: /ja/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でドキュメントテンプレートを生成し、データで埋める方法
 
 If you need to **generate document template** files that can be reused for invoices, contracts, or reports, this guide shows you exactly how. You’ll learn to **populate word template** placeholders, replace them with real values, and finally **fill docx template** files programmatically.
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Word ドキュメント - テキストの検索と置換](/words/english/net/find-and-replace-text/)
 - [Word ドキュメントの生成](/words/english/java/word-processing/generate-word-document/)
 - [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

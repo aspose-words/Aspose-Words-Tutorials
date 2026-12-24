@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar PDF criptografado
 
 ## Introdução
@@ -117,15 +111,3 @@ Infelizmente, sem a senha correta, o PDF não poderá ser descriptografado. Mant
 
 ### Como obtenho uma avaliação gratuita do Aspose.Words para .NET?
 Você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ละเว้นการแก้ไขข้อความภายในแทรก
 
 ## การแนะนำ
@@ -101,14 +95,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### มีฟอรัมชุมชนสำหรับพูดคุยเกี่ยวกับ Aspose.Words สำหรับคำถามที่เกี่ยวข้องกับ .NET หรือไม่
 ใช่ครับ สามารถเข้าไปเยี่ยมชมได้ [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8) สำหรับการสนับสนุนและการหารือของชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

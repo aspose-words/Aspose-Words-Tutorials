@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستند
-
 
 ## مقدمة
 
@@ -108,14 +101,3 @@ Aspose.Words لـ .NET مكتبة فعّالة تُمكّن المطورين م�
 ### 5. هل يمكنني إضافة مستندات بتنسيقات مختلفة؟
 
 نعم، يدعم Aspose.Words تنسيقات مختلفة، ويمكنك إضافة مستندات بتنسيقات مختلفة، مثل DOCX، وDOC، وRTF، وما إلى ذلك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

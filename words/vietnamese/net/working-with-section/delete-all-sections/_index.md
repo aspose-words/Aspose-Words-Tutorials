@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả các phần
 
 ## Giới thiệu
@@ -81,14 +75,3 @@ Có, bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose 
 
 ### Nếu tôi cần giấy phép tạm thời thì sao?
 Bạn có thể nhận được giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

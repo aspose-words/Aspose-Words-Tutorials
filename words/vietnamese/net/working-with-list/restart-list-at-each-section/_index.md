@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi động lại danh sách tại mỗi phần
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Có, bạn có thể sử dụng Aspose.Words để chuyển đổi tài liệu 
 
 ### Làm thế nào tôi có thể dùng thử miễn phí Aspose.Words cho .NET?
 Bạn có thể nhận được bản dùng thử miễn phí từ [Aspose phát hành](https://releases.aspose.com/) trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

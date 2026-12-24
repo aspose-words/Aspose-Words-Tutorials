@@ -57,10 +57,6 @@ title: C# में DocumentBuilder का उपयोग करके आक�
 url: /hi/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder का उपयोग करके C# में शैप कैसे इन्सर्ट करें और कई शैप्स को ग्रुप करें
 
 यदि आपको **शैप को इन्सर्ट करने** का तरीका Aspose.Words के साथ जानना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी सीखेंगे कि **कई शैप्स को ग्रुप** कैसे करें ताकि वे एक ही ऑब्जेक्ट की तरह व्यवहार करें, और **रेक्टैंगल शैप** को अन्य ग्राफिक्स के साथ कैसे इन्सर्ट करें।
@@ -219,8 +215,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

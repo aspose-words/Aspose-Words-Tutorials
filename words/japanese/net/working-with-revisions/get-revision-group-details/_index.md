@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リビジョングループの詳細を取得
 
 ## 導入
@@ -115,14 +109,3 @@ foreach (Revision revision in doc.Revisions)
 
 ### Aspose.Words for .NET に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントが利用可能です [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

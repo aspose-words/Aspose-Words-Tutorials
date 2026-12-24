@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők használata az Aspose.Words fájlban Java-ban
 
- 
 ## Bevezetés a mezők használatába az Aspose.Words Java-ban
 
 Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan használhatsz mezőket az Aspose.Words for Java programban. A mezők hatékony helyőrzők, amelyek dinamikusan képesek adatokat beszúrni a dokumentumokba. Különböző forgatókönyveket fogunk áttekinteni, beleértve az alapvető mezőegyesítést, a feltételes mezőket, a képekkel való munkát és a váltakozó sorformázást. Java kódrészleteket és magyarázatokat biztosítunk minden forgatókönyvhöz.
@@ -128,14 +121,3 @@ Ha segítségre van szüksége, kérdése van, vagy problémákba ütközik az A
 ### Kompatibilis az Aspose.Words for Java különböző Java IDE-kkel?
 
 Igen, az Aspose.Words for Java kompatibilis számos Java integrált fejlesztői környezettel (IDE), mint például az Eclipse, az IntelliJ IDEA és a NetBeans. Integrálhatja a kívánt IDE-be a dokumentumfeldolgozási feladatok egyszerűsítése érdekében.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

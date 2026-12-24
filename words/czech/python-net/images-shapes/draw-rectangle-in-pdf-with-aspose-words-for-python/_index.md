@@ -36,10 +36,6 @@ title: Nakreslete obdélník v PDF pomocí Aspose.Words pro Python
 url: /cs/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nakreslit obdélník v PDF pomocí Aspose.Words pro Python
 
 Pokud potřebujete **nakreslit obdélník v PDF** při práci v Pythonu, tento průvodce vám poskytne kompletní, připravené řešení. Uvidíte přesně, jak **přidat stín k tvaru**, nakonfigurovat tento stín a nakonec **uložit dokument jako PDF** pro distribuci nebo archivaci.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

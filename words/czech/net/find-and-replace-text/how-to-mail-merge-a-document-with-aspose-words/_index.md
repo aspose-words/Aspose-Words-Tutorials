@@ -53,10 +53,6 @@ title: Jak provést hromadnou korespondenci dokumentu pomocí Aspose.Words
 url: /cs/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést hromadnou korespondenci dokumentu pomocí Aspose.Words
 
 Pokud potřebujete **jak provést hromadnou korespondenci** dat do šablony Word, tento průvodce vám ukáže kompletní end‑to‑end řešení. Naučíte se, jak vytvořit sloučené soubory dokumentů, nahradit hromadné zástupné znaky a rozdělit velký DOCX podle nadpisů – vše pomocí Aspose.Words LowCode API.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nahradit zástupné znaky v souborech docx pomocí Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Jak provést hromadnou korespondenci a převést DOCX do PDF v C# – Kompletní průvodce Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Jak sloučit více souborů DOCX pomocí Aspose.Words pro Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Créer une forme rectangulaire en Python – Guide complet d'Aspose.Words
 url: /fr/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme rectangulaire en Python – Guide complet Aspose.Words
 
 Vous êtes-vous déjà demandé comment **créer une forme rectangulaire** dans un document Word en utilisant Python ? Peut‑être avez‑vous besoin d’une boîte d’appel en gras, d’un repère visuel pour un diagramme, ou simplement d’un joli rectangle pour un rapport. Quoi qu’il en soit, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons l’ensemble du processus : insertion du rectangle, ajout d’une ombre subtile, réglage de l’angle de l’ombre, puis **enregistrement du document au format PDF** afin de pouvoir le partager avec n’importe qui.
@@ -258,15 +254,8 @@ Vous avez essayé une variante ? Partagez‑la dans les commentaires, ou posez
 
 ![Forme rectangulaire avec ombre – exemple de création d’une forme rectangulaire en Python](/images/rectangle-shadow.png)
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer un document Word en Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

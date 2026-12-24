@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la position des notes de bas de page et de fin
 
 ## Introduction
@@ -102,14 +96,3 @@ Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 
 Une documentation détaillée est disponible [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

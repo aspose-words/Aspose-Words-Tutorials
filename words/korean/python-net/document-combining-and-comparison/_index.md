@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 결합 및 비교
 
 ## Aspose.Words를 사용한 문서 결합 및 비교 소개
@@ -48,13 +42,3 @@ Aspose.Words for Python을 사용하여 독자 친화적인 목차를 만들어 
 Python용 Aspose.Words를 사용하여 고급 보안 기능으로 문서를 보호하세요. 비밀번호 추가, 콘텐츠 암호화, 디지털 서명 적용 등의 방법을 알아보세요.
 ### [디지털 서명 및 진위성 관리](./manage-digital-signatures/)
 Aspose.Words for Python을 사용하여 디지털 서명을 관리하고 문서의 진위성을 보장하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

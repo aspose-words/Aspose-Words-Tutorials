@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 业主文件
 
 ## 介绍
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### 如果我将节点添加到不同的文档会发生什么？  
 一个节点只能属于一个文档。如果您尝试将其添加到另一个文档，则需要在新文档中创建一个新节点。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

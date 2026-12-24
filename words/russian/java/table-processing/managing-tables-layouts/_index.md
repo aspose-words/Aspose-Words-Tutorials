@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление таблицами и макетами в документах
-
 
 ## Введение
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## Заключение
 
 В этом всеобъемлющем руководстве мы изучили все тонкости управления таблицами и макетами в документах с помощью Aspose.Words для Java. От создания базовых таблиц до расширенной манипуляции макетами, теперь у вас есть знания и примеры исходного кода для улучшения ваших возможностей обработки документов. Помните, что эффективная компоновка документа необходима для создания профессионально выглядящих документов, и Aspose.Words предоставляет вам инструменты для достижения именно этого.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

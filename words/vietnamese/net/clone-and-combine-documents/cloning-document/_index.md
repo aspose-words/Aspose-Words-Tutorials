@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép một tài liệu Word
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Mặc dù bạn có thể sử dụng Aspose.Words cho .NET với bản dùng th
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Words cho .NET ở đâu?
 
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) và [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/words/8) để có thêm tài nguyên và hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

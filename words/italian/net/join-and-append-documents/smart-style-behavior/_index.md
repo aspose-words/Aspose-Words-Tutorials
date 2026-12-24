@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comportamento di stile intelligente
 
 ## Introduzione
@@ -138,15 +132,3 @@ Questo tutorial è specifico per i documenti Word (.docx). Per altri formati, po
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Per qualsiasi problema, visita il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

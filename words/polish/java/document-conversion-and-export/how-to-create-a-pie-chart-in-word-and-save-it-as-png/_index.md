@@ -51,10 +51,6 @@ title: Jak stworzyć wykres kołowy w Wordzie i zapisać go jako PNG
 url: /pl/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy w Wordzie i zapisać go jako PNG
 
 Jeśli potrzebujesz **utworzyć wykres kołowy** w pliku Microsoft Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Javie. Dowiesz się również, jak **dodać serie danych** do wykresu oraz **zapisać wykres jako PNG**, aby wizualizacja mogła być używana poza Wordem.
@@ -206,7 +202,6 @@ public class PieChartGenerator {
         String outputPath = "YOUR_DIRECTORY/output.docx";
 ```
 
-
 ## Co warto nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -216,8 +211,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utwórz wykres punktowy w Wordzie przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Wstaw wykres słupkowy w Wordzie przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

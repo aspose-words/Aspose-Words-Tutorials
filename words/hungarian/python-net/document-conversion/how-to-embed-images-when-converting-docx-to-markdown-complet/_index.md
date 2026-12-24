@@ -25,10 +25,6 @@ title: Hogyan ágyazzunk be képeket a DOCX Markdown-re konvertálásakor – Te
 url: /hu/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket a DOCX Markdown‑ra konvertálásakor – Teljes útmutató
 
 Gondoltad már valaha, **hogyan ágyazzunk be képeket** egy Markdown fájlba, amely egy Word dokumentumból származik? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja a DOCX‑et Markdown‑ra konvertálni, és megtörött kép hivatkozásokkal végződik. A jó hír? Néhány Python‑sor és az Aspose.Words segítségével minden képet érintetlenül megtarthatsz, még Base64 data‑URI‑ként is.
@@ -252,8 +248,3 @@ Szeretnél tovább menni? Próbáld ki a következő lépéseket:
 Nyugodtan kísérletezz – lehet, hogy a Base64 beágyazást CDN‑URL‑re cseréled nagy fájlok esetén, vagy OCR‑t adsz hozzá a beolvasott képekhez. A lehetőségek végtelenek, és most már egy szilárd alapod van.
 
 Ha bármilyen problémába ütközöl, ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

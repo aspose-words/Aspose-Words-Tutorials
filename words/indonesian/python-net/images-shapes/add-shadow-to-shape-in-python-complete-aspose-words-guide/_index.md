@@ -57,10 +57,6 @@ title: Menambahkan bayangan pada bentuk di Python – panduan lengkap Aspose.Wor
 url: /id/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan bayangan ke bentuk di Python – panduan lengkap Aspose.Words
 
 Jika Anda perlu **add shadow to shape** dalam dokumen Word, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk Python. Baik Anda sedang membangun generator laporan atau layanan templat dokumen, Anda akan belajar menambahkan bayangan pada bentuk, menerapkan blur pada bentuk, dan menyesuaikan tampilan bayangan hanya dengan beberapa baris kode.
@@ -279,8 +275,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

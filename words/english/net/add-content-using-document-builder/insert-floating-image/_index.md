@@ -7,24 +7,12 @@ keywords: [Aspose.Words, .NET, Word document, insert image, floating layout, Doc
 url: /net/add-content-using-document-builder/insert-floating-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document with Floating Image
 
 This example demonstrates how to create a Word document using Aspose.Words for .NET and insert an image with a floating layout. The provided code initializes a Document and DocumentBuilder, inserts an image with specified dimensions and positioning, and finally saves the document. This guide is ideal for developers looking to enhance their document generation capabilities using Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-floating-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Install Aspose.Words: Add the Aspose.Words NuGet package to your .NET project. You can do this by running the following command in the Package Manager Console:
    ```
@@ -40,13 +28,3 @@ This example demonstrates how to create a Word document using Aspose.Words for .
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

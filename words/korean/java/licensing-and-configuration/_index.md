@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라이센싱 및 구성
 
 Java 문서 처리 분야에서 Aspose.Words는 강력한 툴킷으로 자리매김했습니다. 숙련된 개발자든 Java 프로그래밍 세계에 막 입문한 초보자든 Aspose.Words의 라이선스 및 구성에 대한 미묘한 차이를 이해하는 것은 매우 중요합니다. 이 글에서는 Java용 Aspose.Words의 라이선스 및 구성에 대한 포괄적인 가이드를 제공하여 Aspose.Words의 잠재력을 완벽하게 활용할 수 있도록 도와드립니다.
@@ -51,13 +45,3 @@ Aspose.Words for Java에 라이선스를 적용하는 방법을 단계별로 알
 
 ### [Java에서 DocumentConfig 생성 – 누락된 글꼴 추적 (Aspose.Words)](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Java에서 DocumentConfig를 사용해 누락된 글꼴을 감지하고 보고하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить разделы в Word
-
 
 ## Введение
 
@@ -138,14 +131,3 @@ doc.Save("YourPath/YourDocument.docx");
 ### Где я могу найти больше ресурсов по Aspose.Words?
 
 Для получения более подробной информации вы можете посетить [Документация Aspose.Words](https://reference.aspose.com/words/net/) или [форум поддержки](https://forum.aspose.com/c/words/8) за помощь и обсуждения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

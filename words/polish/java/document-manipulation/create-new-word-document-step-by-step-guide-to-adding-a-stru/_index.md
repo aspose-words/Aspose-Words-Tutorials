@@ -47,10 +47,6 @@ title: Utwórz nowy dokument Word – Przewodnik krok po kroku, jak dodać struk
 url: /pl/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy dokument Word – Dodawanie znacznika strukturalnego dokumentu
 
 Zastanawiałeś się kiedyś, jak **utworzyć nowy dokument Word**, który już zawiera gotowy do użycia placeholder dla danych wprowadzanych przez użytkownika? Nie jesteś sam. W wielu aplikacjach biznesowych potrzebny jest plik Word z kontrolką — pomyśl o polu formularza, które wyświetla „Wpisz tekst tutaj”, dopóki użytkownik nie wpisze czegokolwiek.  
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

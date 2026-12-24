@@ -61,10 +61,6 @@ title: Criar gráfico de pizza no Word com Aspose.Words
 url: /pt/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico de pizza no Word com Aspose.Words
 
 Se você precisa **create pie chart in Word**, este guia mostra os passos exatos para gerar um gráfico com aparência profissional diretamente de C#. Você também aprenderá como **add leader lines to chart**, o que melhora a legibilidade dos rótulos, e verá como incorporar o gráfico dentro de um documento Word.
@@ -265,8 +261,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

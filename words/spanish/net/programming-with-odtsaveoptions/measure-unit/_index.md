@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unidad de medida
 
 ## Introducción
@@ -101,15 +95,3 @@ Puede acceder a la documentación completa de Aspose.Words para .NET en [este en
 
 ### ¿Cómo puedo obtener soporte para Aspose.Words para .NET?
 Para obtener ayuda, puede visitar el foro de Aspose.Words en [este enlace](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

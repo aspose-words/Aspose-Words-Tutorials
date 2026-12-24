@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ว่างพร้�
 url: /th/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word เปล่าพร้อมรูปทรงที่จัดกลุ่ม
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** ที่มีกราฟิกแบบกำหนดเอง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้การ **แทรกรูปสี่เหลี่ยม**, **จัดกลุ่มรูปหลายรูป**, และ **เพิ่มรูปเข้าไปในกลุ่ม** ด้วย Aspose.Words for .NET.
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [แทรกรูปในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

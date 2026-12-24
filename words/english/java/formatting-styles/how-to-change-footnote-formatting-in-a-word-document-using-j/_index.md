@@ -35,10 +35,6 @@ title: How to change footnote formatting in a Word document using Java
 url: /java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to change footnote formatting in a Word document using Java
 
 If you need to **change footnote formatting** in a Word document, this tutorial walks you through the exact steps using Aspose.Words for Java. Whether you are building a publishing pipeline or just need to **how to edit footnote** appearance programmatically, the solution below covers everything from loading the file to saving the updated version.
@@ -193,17 +189,10 @@ Open the resulting file in Microsoft Word or LibreOffice Writer to verify the ch
 | Font changes are not visible | The document uses a theme that overrides direct formatting. | Set `font.setThemeFont(null)` or apply a custom style instead of direct formatting. |
 | Saved file does not reflect changes | The original file is still open in Word, locking the output path. | Close any instances of the file before running the program, or
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

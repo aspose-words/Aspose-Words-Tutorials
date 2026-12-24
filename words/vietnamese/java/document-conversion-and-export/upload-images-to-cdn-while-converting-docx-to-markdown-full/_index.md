@@ -25,10 +25,6 @@ title: Tải ảnh lên CDN khi chuyển DOCX sang Markdown – Hướng dẫn J
 url: /vi/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Ảnh Lên CDN Khi Chuyển Đổi DOCX Sang Markdown
 
 Bạn đã bao giờ cần **tải ảnh lên CDN** như một phần của quá trình chuyển đổi DOCX‑to‑Markdown chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi markdown được tạo ra lại trỏ tới các tệp ảnh cục bộ mà không bao giờ xuất hiện trong môi trường production. Tin tốt là gì? Với Aspose.Words for Java, bạn có thể kiểm soát chính xác nơi mỗi ảnh sẽ được lưu — dù là trong thư mục “imgs” cục bộ hay được đẩy lên CDN mà bạn chọn.
@@ -225,8 +221,3 @@ Nếu bạn gặp khó khăn hoặc phát hiện cách tối ưu thú vị, hãy
 ---
 
 ![Sơ đồ minh họa quy trình tải ảnh lên CDN trong quá trình chuyển đổi DOCX sang Markdown](upload-images-to-cdn-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

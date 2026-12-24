@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar diccionario de separación de palabras para el idioma
 
 ## Introducción
@@ -117,14 +111,3 @@ Aspose.Words permite guardar documentos en varios formatos, incluidos PDF, DOCX,
 ### ¿Necesito una licencia para utilizar Aspose.Words?
 
 Sí, Aspose.Words requiere una licencia para funcionar completamente. Puedes adquirir una licencia. [aquí](https://purchase.aspose.com/buy) o obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Dokument als TXT speichern – Word‑Gleichungen nach LaTeX exportieren
 url: /de/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument als TXT speichern – Word‑Gleichungen nach LaTeX exportieren
 
 Haben Sie jemals **save document as txt** gebraucht, aber befürchtet, dass Ihre schönen Word‑Gleichungen verschwinden würden? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn sie versuchen, Klartext aus einer .docx‑Datei zu extrahieren, die Office‑Math‑Objekte enthält. Die gute Nachricht? Mit Aspose.Words können Sie **save document as txt** *und* jede Gleichung in sauberer LaTeX‑Syntax behalten.
@@ -195,8 +191,3 @@ Von hier aus können Sie:
 Probieren Sie es aus, spielen Sie mit dem Export‑Modus und lassen Sie die Klartext‑LaTeX‑Dateien die schwere Arbeit für Ihr nächstes Forschungspapier oder Dokumentationsprojekt übernehmen.
 
 *Viel Spaß beim Coden und möge Ihre Gleichungen stets schön gerendert werden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

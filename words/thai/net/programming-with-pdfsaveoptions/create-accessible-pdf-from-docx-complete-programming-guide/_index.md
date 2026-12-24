@@ -45,10 +45,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก DOCX
 url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF ที่เข้าถึงได้** จากไฟล์ Word แต่ไม่แน่ใจว่าจะปรับตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องทำให้เอกสารเป็นไปตามข้อกำหนดการเข้าถึง ข่าวดีคือ ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถแปลง DOCX ให้เป็นเอกสาร PDF/UA‑2 ที่เต็มรูปแบบได้ และคุณยังจะได้เรียนรู้วิธี **บันทึก Word เป็น PDF** และ **ทำให้ PDF เข้าถึงได้** โดยไม่ต้องพึ่งพาเครื่องมือของบุคคลที่สาม
@@ -273,8 +269,3 @@ A: UI ของ Word สามารถสร้าง PDF ที่เข้า
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

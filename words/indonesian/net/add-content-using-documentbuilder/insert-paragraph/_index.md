@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Paragraf Dalam Dokumen Word
 
 ## Perkenalan
@@ -96,15 +90,3 @@ Ya, Anda dapat mengenkripsi dan mengamankan dokumen Anda secara terprogram mengg
 
 ### Di mana saya dapat menemukan bantuan dan dukungan lebih lanjut untuk Aspose.Words untuk .NET?
 Kunjungi [Forum Aspose.Words](https://forum.aspose.com/c/words/8) untuk dukungan dan diskusi komunitas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

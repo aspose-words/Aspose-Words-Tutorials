@@ -37,10 +37,6 @@ title: Cách lưu tài liệu dưới dạng PDF với khả năng truy cập b�
 url: /vi/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tài liệu dưới dạng PDF với khả năng truy cập bằng Aspose.Words
 
 Nếu bạn cần **lưu tài liệu dưới dạng PDF** đồng thời đáp ứng các tiêu chuẩn truy cập PDF/UA, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách tạo một PDF có khả năng truy cập từ tệp Word trong Python, sử dụng các tính năng tích hợp sẵn của Aspose.Words.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

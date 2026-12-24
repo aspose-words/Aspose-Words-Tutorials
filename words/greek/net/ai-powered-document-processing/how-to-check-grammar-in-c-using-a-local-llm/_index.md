@@ -23,10 +23,6 @@ title: Πώς να ελέγξετε τη γραμματική σε C# χρησι
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-in-c-using-a-local-llm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε τη Γραμματική σε C# Χρησιμοποιώντας ένα Τοπικό LLM
 
 Έχετε αναρωτηθεί ποτέ **πώς να ελέγξετε τη γραμματική** σε ένα έγγραφο Word χωρίς να αφήσετε το έργο C#; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς, “Μπορώ να αυτοματοποιήσω τον έλεγχο ορθογραφίας με τον ίδιο κώδικα που τροφοδοτεί τα chatbots;” Η σύντομη απάντηση είναι ναι. Φορτώνοντας ένα DOCX, εξάγοντας το κείμενό του και τροφοδοτώντας το σε ένα τοπικά φιλοξενούμενο μεγάλο μοντέλο γλώσσας (LLM), μπορείτε να λάβετε άμεσες διορθώσεις γραμματικής και να γράψετε το τελειοποιημένο αποτέλεσμα κατευθείαν πίσω στο αρχείο.
@@ -275,8 +271,3 @@ Writing corrected text to new document...
 ## Pro Tips & Best Practices
 
 - **Cache the client**: Η επαναχρήση της ίδιας `HttpClient` instance αποφεύγει
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص سمات المستندات
-
 
 ## مقدمة
 
@@ -131,14 +124,3 @@ doc.save("customized_fonts.docx");
 يُمكّنك تخصيص سمات المستندات باستخدام Aspose.Words لجافا من إنشاء مستندات جذابة بصريًا ومتناسقة في تطبيقات جافا. في هذا الدليل، تناولنا أساسيات تخصيص السمات، بما في ذلك تغيير الألوان والخطوط. باتباع الأمثلة وأفضل الممارسات المُقدمة، يمكنك إتقان فن تخصيص سمات المستندات.
 
 الآن وقد أصبحت لديك المعرفة والبرمجيات اللازمة، حسّن قدراتك في معالجة مستندات جافا باستخدام Aspose.Words. أنشئ مستندات رائعة تلفت انتباه المستخدمين وتبهرهم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

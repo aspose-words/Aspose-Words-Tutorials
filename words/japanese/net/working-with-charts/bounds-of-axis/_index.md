@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用してグラフ付きのドキュメントを作成する
 
 このチュートリアルでは、Aspose.Words for .NET を使用してグラフ付きのWord文書を作成する方法を説明します。縦棒グラフの挿入、既存の系列の消去、新しいデータの追加、Y軸の境界のカスタマイズ方法を学習します。初期化、データ操作、ドキュメントをDOCXファイルとして保存する手順など、ステップバイステップの手順を解説することで、Aspose.Words for .NETでのグラフ操作を簡素化します。本格的なレポートを作成する場合でも、動的なデータ視覚化を作成する場合でも、この例を参考にすれば、簡単に使い始めることができます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 1. Aspose.Words for .NET をダウンロード  
@@ -48,12 +36,3 @@
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de TextBox Sıra Kontrolü
 
 ## giriiş
@@ -160,14 +154,3 @@ Evet, her metin kutusundaki metni bağımsız olarak biçimlendirebilirsiniz; bu
 
 ### Aspose.Words'de metin kutularıyla çalışma hakkında daha fazla kaynağı nerede bulabilirim?
 Daha fazla bilgi için şuraya bakın: [Aspose.Words belgeleri](https://reference.aspose.com/words/net/) Ve [destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

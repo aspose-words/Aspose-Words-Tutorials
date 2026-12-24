@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadź czcionki w dokumencie PDF
 
 ## Wstęp
@@ -102,14 +96,3 @@ Aspose.Words for .NET oferuje bezpłatną wersję próbną, ale aby korzystać z
 
 ### Czy mogę osadzać czcionki w innych formatach dokumentów za pomocą Aspose.Words dla .NET?
 Tak, Aspose.Words dla platformy .NET obsługuje różne formaty dokumentów, a w wielu z nich można osadzać czcionki.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

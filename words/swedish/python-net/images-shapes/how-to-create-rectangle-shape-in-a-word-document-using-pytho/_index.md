@@ -36,10 +36,6 @@ title: Hur man skapar en rektangel i ett Word‑dokument med Python
 url: /sv/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en rektangelform i ett Word-dokument med Python
 
 Om du behöver **create rectangle shape** i en Word‑fil, visar den här guiden en komplett, körbar lösning. Du får se hur du lägger till formen, applicerar en skuggeffekt, justerar suddigheten och slutligen **save Word with shape** så att resultatet kan öppnas i Microsoft Word eller någon kompatibel visare.
@@ -201,8 +197,3 @@ Känn dig fri att anpassa koden för dina egna rapporterings‑ eller mallbehov,
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

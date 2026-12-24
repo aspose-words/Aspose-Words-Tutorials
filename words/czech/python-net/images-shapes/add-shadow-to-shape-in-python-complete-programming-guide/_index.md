@@ -49,10 +49,6 @@ title: Přidání stínu k tvaru v Pythonu – Kompletní programovací průvodc
 url: /cs/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání stínu k tvaru v Pythonu – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli **jak přidat stín tvaru** do dokumentu Word při automatizaci reportů? Nejste v tom sami. Přidání jemného vrženého stínu může způsobit, že obdélník vynikne, promění nudný blok textu na vizuální nápovědu, která upoutá pozornost čtenáře.  
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – Průvodce krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vytvoření Word dokumentu v Java – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

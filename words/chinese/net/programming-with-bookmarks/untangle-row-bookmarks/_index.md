@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解开 Word 文档中的行书签
 
 ## 介绍
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### 使用此方法有什么限制吗？
 
 此方法假设书签在表格单元格内定义明确。如果书签放置在单元格之外或意外位置，则解开过程可能无法按预期进行。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

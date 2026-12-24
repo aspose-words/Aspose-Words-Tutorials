@@ -63,10 +63,6 @@ title: C#でdocxをMarkdownに変換する – 完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で docx を markdown に変換する – 完全ガイド
 
 髪の毛を引っ張るほど苦労せずに **convert docx to markdown** できる方法を考えたことがありますか？ あなただけではありません。多くのプロジェクト—例えば静的サイトジェネレーター、ドキュメンテーションパイプライン、またはクイックプレビュー—では、Word ファイルをきれいな Markdown に変換し、すべての画像を正しい場所に保つ必要があります。
@@ -262,8 +258,3 @@ class Program
 
 - [docx を markdown として保存 – 画像抽出付き完全 C# ガイド](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [docx を markdown に変換する – ステップバイステップ C# ガイド](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

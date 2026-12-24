@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 섹션 복제
-
 
 ## 소개
 
@@ -169,14 +162,3 @@ Word 문서의 섹션은 머리글, 바닥글, 열 등 자체 레이아웃과 �
 ### Aspose.Words에 대한 더 많은 자료는 어디에서 찾을 수 있나요?
 
 자세한 내용은 다음을 방문하세요. [Aspose.Words 문서](https://reference.aspose.com/words/net/) 또는 [지원 포럼](https://forum.aspose.com/c/words/8) 도움과 토론을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

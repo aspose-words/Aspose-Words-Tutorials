@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定字體資料夾
 
 ## 介紹
@@ -111,14 +105,3 @@ Aspose.Words 支援多種檔案格式，包括 DOCX、DOC、PDF、TXT、HTML 等
 ### 如何取得 Aspose.Words 的臨時授權？
 
 您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 從 Aspose 網站試用 Aspose.Words 的完整功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

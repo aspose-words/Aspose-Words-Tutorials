@@ -66,23 +66,11 @@ og_description: Fügen Sie in wenigen Minuten ein fertiges Säulendiagramm zu ei
 og_image_alt: Screenshot, der ein Word‑Dokument mit einem eingefügten Beispiel‑Säulendiagramm zeigt, erstellt mit Aspose.Words für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beispiel‑Säulendiagramm in ein Word‑Dokument einfügen mit Aspose.Words für .NET
 Dieses Tutorial führt Sie Schritt für Schritt durch das Erstellen eines neuen Word‑Dokuments und das Einfügen eines Standard‑Säulendiagramms mit DocumentBuilder.InsertChart. Sie sehen außerdem, wie das eingebettete Chart‑Objekt für weitere Manipulationen abgerufen wird. Abschließend zeigt die Anleitung, wie das Dokument als .docx‑Datei gespeichert wird.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Ersetzen Sie einfach `ChartType.Column` durch einen anderen Enum‑Wert wie `
 
 **Q: Muss ich vor dem Speichern des Dokuments eine zusätzliche Methode aufrufen, um das Diagramm einzubetten?**  
 A: Nein – `docBuilder.InsertChart` bettet das Diagramm automatisch in eine `Shape` ein; ein Aufruf von `wordDoc.Save` schreibt das Diagramm zusammen mit dem Dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

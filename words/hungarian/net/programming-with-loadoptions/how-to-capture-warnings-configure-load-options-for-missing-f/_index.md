@@ -26,10 +26,6 @@ title: Hogyan rögzítsünk figyelmeztetéseket – konfiguráljuk a hiányzó b
 url: /hu/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan rögzítsük a figyelmeztetéseket – betöltési beállítások konfigurálása hiányzó betűtípusokhoz
 
 Gondoltad már, **hogyan rögzítsük a figyelmeztetéseket**, amelyek akkor jelennek meg, amikor egy dokumentum olyan betűtípust próbál használni, amely nincs telepítve a gépeden? Ez a helyzet sok fejlesztőt megzavar a Word‑feldolgozó könyvtárakkal dolgozva, különösen akkor, amikor **hiányzó betűtípusok** észlelésére van szükség, mielőtt azok tönkretennék a PDF export folyamatodat.
@@ -216,8 +212,3 @@ Tedd a következő lépést, és integráld ezt a logikát a PDF konverziós fol
 - **Automatizáld a tesztelést** – írj egységteszteket, amelyek ismert hiányzó betűtípusokkal töltenek be dokumentumokat, és ellenőrzik, hogy a figyelmeztetési lista tartalmazza a várt üzeneteket.
 
 Ha bármilyen problémába ütközöl vagy van ötleted a fejlesztéshez, nyugodtan hagyj egy megjegyzést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

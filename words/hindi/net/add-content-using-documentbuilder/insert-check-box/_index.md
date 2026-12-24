@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET के साथ Word दस्तावेज़ में एक Check Box Form Field जोड़ें
 यह ट्यूटोरियल दिखाता है कि कैसे एक नया Word दस्तावेज़ बनाया जाए और Aspose.Words for .NET के DocumentBuilder का उपयोग करके एक चेक बॉक्स फ़ॉर्म फ़ील्ड डाला जाए। चरणों का पालन करके आप इंटरैक्टिव एलिमेंट जोड़ने के लिए आवश्यक सटीक कोड देखेंगे और फिर दस्तावेज़ को फ़ाइल में सहेजेंगे। यह प्रोग्रामेटिक रूप से सरल फ़ॉर्म-सक्षम Word फ़ाइलें बनाने का एक तेज़ तरीका है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: पहले दस्तावेज़ लोड करें (उदा., 
 
 **Q: दस्तावेज़ सहेजने के बाद डाले गए चेक बॉक्स की स्थिति कैसे पढ़ूँ?**
 A: `doc.Range.FormFields["CheckBox"]` के माध्यम से फ़ॉर्म फ़ील्ड प्राप्त करें और उसकी `Checked` प्रॉपर्टी को जांचें कि वह चेक किया गया है या नहीं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

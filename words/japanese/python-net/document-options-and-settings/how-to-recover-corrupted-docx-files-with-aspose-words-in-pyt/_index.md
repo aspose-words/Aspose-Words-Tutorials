@@ -61,10 +61,6 @@ title: PythonでAspose.Wordsを使用して破損したdocxファイルを復元
 url: /ja/python/document-options-and-settings/how-to-recover-corrupted-docx-files-with-aspose-words-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用した破損した docx ファイルの復元方法
 
 破損した **recover corrupted docx** ファイルを復元したい場合、このガイドでは信頼できる方法を示します。Aspose.Words for Python を使用すると、サイレントリカバリーモードを有効にし、docx ファイルの損傷を修復し、手動介入なしでドキュメントの処理を続行できます。
@@ -243,8 +239,3 @@ API は .NET、Java、Python で同一です。重要なのは `LoadOptions` を
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

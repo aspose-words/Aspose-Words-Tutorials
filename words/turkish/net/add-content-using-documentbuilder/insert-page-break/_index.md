@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET ile bir Word belgesine Sayfa Sonu ekleyin
 Bu etkileşimli öğreticide, Aspose.Words for .NET kullanarak bir Word belgesine programlı olarak sayfa sonları eklemeyi öğreneceksiniz. Bir Document nesnesi oluşturarak ve DocumentBuilder kullanarak, yeni sayfaların nerede başlayacağını kontrol edebilirsiniz; bu, raporlar, faturalar veya çok bölümlü herhangi bir belgeyi biçimlendirmek için önemlidir. Kodu çalışırken görmek ve ortaya çıkan dosyayı ön izlemek için adım adım örneği izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: dataDir sonunda bir eğik çizgi (slash) yoksa dosya adı doğrudan birleşti
 
 **Q: Belge boyunca birden fazla kesinti eklemek için aynı DocumentBuilder örneğini yeniden kullanabilir miyim?**
 A: Evet, aynı DocumentBuilder tekrar tekrar kullanılabilir; InsertBreak'in her çağrısı, builder'ın mevcut imleç konumunda bir kesinti ekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

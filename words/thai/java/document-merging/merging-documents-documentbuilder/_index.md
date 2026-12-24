@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานเอกสารด้วย DocumentBuilder
-
 
 ## บทนำเกี่ยวกับการผสานเอกสารด้วย DocumentBuilder
 
@@ -102,14 +95,3 @@ doc.save("merged_document.docx");
 ### ฉันสามารถหาเอกสารและทรัพยากรเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารและทรัพยากรที่ครอบคลุมสำหรับ Aspose.Words สำหรับ Java ได้ที่เว็บไซต์ Aspose: [เอกสาร Aspose.Words สำหรับ Java](https://reference-aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: ลงนามเอกสาร Word ด้วย Java และ Aspose
 url: /th/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลงนามเอกสาร Word ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **sign word document** แต่ไม่แน่ใจว่าจะทำอย่างไรใน Java หรือไม่? คุณไม่ได้อยู่คนเดียว ในแอปพลิเคชันระดับองค์กรหลายแห่งคุณต้องพิสูจน์ความสมบูรณ์ของเอกสาร และการทำแบบอัตโนมัติช่วยประหยัดเวลาหลายชั่วโมงจากการทำด้วยมือ  
@@ -229,8 +225,3 @@ public class XadesEpesSignatureDemo {
 - [ลงนามเอกสาร Word](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word แปลงเป็น PDF – แปลง DOCX เป็น PDF ใน Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

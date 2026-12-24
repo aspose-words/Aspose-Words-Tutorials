@@ -47,10 +47,6 @@ title: Cara membuat grafik di Word dengan Java dan Aspose.Words
 url: /id/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat chart di Word dengan Java dan Aspose.Words
 
 Jika Anda perlu **create chart in Word** dari aplikasi Java, panduan ini akan memandu Anda melalui proses lengkap. Anda akan melihat cara menambahkan radial chart, secara opsional mengisi serinya, dan akhirnya **save document as docx** menggunakan library Aspose.Words for Java.
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

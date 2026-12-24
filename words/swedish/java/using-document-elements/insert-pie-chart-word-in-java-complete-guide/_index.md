@@ -67,10 +67,6 @@ title: Infoga cirkeldiagramord i Java – komplett guide
 url: /sv/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga cirkeldiagram ord i Java – komplett guide
 
 Om du behöver **infoga cirkeldiagram ord** i en DOCX‑fil, visar den här handledningen exakt hur du gör det med Aspose.Words för Java. Du får se hela arbetsflödet från att skapa dokumentet till att anpassa diagrammet så att segmentet exploderas, hålstorleken sätts till noll och segmentet markeras.
@@ -212,17 +208,10 @@ Om du stöter på problem, kontrollera att du använder en kompatibel version av
 
 Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

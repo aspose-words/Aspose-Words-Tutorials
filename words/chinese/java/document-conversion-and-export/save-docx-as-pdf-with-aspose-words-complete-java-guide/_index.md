@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 docx 保存为 PDF – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南
 
 是否曾经需要 **save docx as pdf**，但不确定哪个库能提供细粒度的控制？你并不孤单。在 Java 领域，Aspose.Words 是将 Word 文档转换为 PDF 的首选工具，它甚至可以让你决定浮动形状的渲染方式。  
@@ -243,8 +239,3 @@ public class PdfFloatingShapeTagTutorial {
 - 将 **java convert word pdf** 与 OCR 结合，以提取可搜索文本。  
 
 运行代码，尝试不同的 `PdfSaveOptions` 设置，让库来完成繁重的工作。祝编码愉快，愿你的 PDF 始终如你所愿渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

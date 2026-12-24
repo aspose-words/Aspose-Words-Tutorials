@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों को रूपांतरित करने के लिए शैलियाँ और थीम लागू करना
-
 
 ## शैलियों और विषयों का परिचय
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### क्या मेरे दस्तावेज़ से फ़ॉर्मेटिंग साफ़ करना संभव है?
 
 हां, आप इसका उपयोग करके आसानी से स्वरूपण और शैलियों को हटा सकते हैं `clear_formatting()` पायथन के लिए Aspose.Words द्वारा प्रदान की गई विधि।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

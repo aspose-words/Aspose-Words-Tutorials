@@ -32,10 +32,6 @@ title: DOCX Dosyalarını Nasıl Kurtarılır – Aspose.Words ile Tam Kılavuz
 url: /tr/python/document-operations/how-to-recover-docx-files-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Dosyalarını Kurtarma – Aspose.Words ile Tam Kılavuz
 
 DOCX dosyalarını kurtarmak, en az bir kez karşılaştığımız bir baş ağrısıdır—özellikle kritik bir rapor açılmadığında. Bozuk bir Word belgesini, içine harcadığınız emeği kaybetmeden nasıl kurtarabileceğinizi merak ettiyseniz, doğru yerdesiniz. Bu öğreticide **docx dosyalarını nasıl kurtarılır** konusunu adım adım inceleyecek, **bozuk dosyaları nasıl ele alınır** gösterecek ve dosya yeniden kullanılabilir hale geldiğinde **kelime sayfa sayısını nasıl görüntülenir** örnekleyeceğiz.
@@ -204,17 +200,10 @@ Burada ele alınmayan bir senaryo mı var? Yorum bırakın, birlikte daha derine
 
 ![Diagram showing recovery flow for a corrupted DOCX file](recovery_flow.png "Recovery flow for how to
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

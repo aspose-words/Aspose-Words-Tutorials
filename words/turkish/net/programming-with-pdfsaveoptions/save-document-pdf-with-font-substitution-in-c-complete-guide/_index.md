@@ -32,10 +32,6 @@ title: C#'ta Yazı Tipi Değişimi ile PDF Belge Kaydetme – Tam Kılavuz
 url: /tr/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yazı Tipi Değiştirme ile PDF Belge Kaydetme – Tam Kılavuz
 
 Bir Word dosyasından **save document PDF** kaydetmeniz gerektiğinde, ancak son PDF'de yazı tipleri yanlış göründüğünde hiç yalnız değilsiniz—yazı tipi uyuşmazlıkları yaygın bir sorun, özellikle hedef makinede orijinal tipografi yüklü değilse.  
@@ -233,17 +229,10 @@ class Program
 
 Programı çalıştırın, `vf.pdf` dosyasını açın; orijinal *MyFont* kullanılan her yerde yeni yazı tipinin uygulandığını göreceksiniz.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

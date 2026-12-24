@@ -35,10 +35,6 @@ title: C#'ta çevirmen kullanarak belge çevirisini otomatikleştirme
 url: /tr/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta belge çevirisini otomatikleştirmek için çevirmeni nasıl kullanılır
 
 Hızlı ve güvenilir bir dil dönüşümü için **how to use translator**'a ihtiyacınız varsa, bu kılavuz tam olarak bunu gösterir. Google'ın üretken modeli kullanarak bir DOCX dosyasını İspanyolcaya nasıl çevireceğinizi göreceksiniz ve manuel kopyala‑yapıştır iş akışını tamamen otomatik bir belge çevirisi hattına dönüştüreceksiniz.
@@ -197,8 +193,3 @@ Diğer dillerle denemeler yapmaktan, hata yönetimi eklemekten veya kodu daha b�
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Сохранение Word в PDF с помощью Aspose.Words – по�
 url: /ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF с Aspose.Words – Полный учебник
 
 Задумывались ли вы когда‑нибудь, как **save Word as PDF** без потери макета плавающих изображений или диаграмм? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда DOCX содержит фигуры, которые внезапно перемещаются в получаемом PDF.  
@@ -177,8 +173,3 @@ foreach (string docxPath in Directory.GetFiles(sourceFolder, "*.docx"))
 ### Приятного кодинга!
 
 Если вы столкнулись с какими‑либо странностями при попытке **save Word as PDF**, оставьте комментарий ниже. Я с радостью помогу разобраться. И помните — как только вы освоите этот фрагмент, конвертация десятков DOCX‑файлов в безупречные PDF станет проще простого. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 패딩 설정
 
 ## 소개
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### Microsoft Word를 사용하여 셀 패딩을 설정할 수 있나요?
 네, Microsoft Word에서 셀 패딩을 설정할 수 있지만 .NET용 Aspose.Words를 사용하면 자동화되고 프로그래밍 가능한 문서 조작이 가능합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

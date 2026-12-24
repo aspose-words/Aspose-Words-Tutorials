@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký số vào PDF bằng cách sử dụng Certificate Holder
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Aspose.Words cho .NET là một sản phẩm thương mại, nhưng bạn có th
 
 ### Tôi có thể sử dụng Aspose.Words cho .NET để ký các loại tài liệu khác không?
 Có, Aspose.Words for .NET có thể được sử dụng để ký nhiều loại tài liệu khác nhau, không chỉ riêng PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

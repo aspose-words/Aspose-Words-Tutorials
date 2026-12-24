@@ -25,10 +25,6 @@ title: Belgeyi TXT Olarak Kaydet – Word Denklemlerini LaTeX'e Aktar
 url: /tr/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi TXT Olarak Kaydet – Word Denklemlerini LaTeX'e Aktar
 
 Hiç **save document as txt** yapmak zorunda kaldınız mı ama güzel Word denklemlerinizin kaybolacağından endişe mi ettiniz? Tek başınıza değilsiniz. Birçok geliştirici, Office Math nesneleri içeren bir .docx dosyasından düz‑metin çıkarmaya çalıştığında bu sorunla karşılaşıyor. İyi haber? Aspose.Words ile **save document as txt** *ve* her denklemi temiz LaTeX sözdiziminde tutabilirsiniz.
@@ -197,8 +193,3 @@ Deneyin, dışa aktarma modunu oynayın ve düz‑metin LaTeX dosyalarının bir
 ---
 
 *Kodlamaktan keyif alın, ve denklemleriniz her zaman güzel render olsun!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: 在 C# 中使用 Aspose.Words 爆炸式顯示圓餅圖切片 – 完整�
 url: /zh-hant/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 使用 Aspose.Words 爆炸式餅圖切片 – 完整指南
 
 有沒有想過要在 Word 文件中 **爆炸式餅圖切片**（explode pie chart slice）？不只你有這個需求。無論是製作銷售簡報或視覺化調查結果，將切片拉開都能把目光聚焦在你想要的地方。本教學將一步步說明整個流程——載入文件、取得圖表、爆炸第一個切片、調整甜甜圈孔大小，甚至變更圖表資料點。
@@ -250,8 +246,3 @@ Aspose.Words 以 double 儲存數值，與本機語系無關，無需擔心逗�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

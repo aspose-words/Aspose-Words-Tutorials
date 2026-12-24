@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perilaku Gaya Cerdas
 
 ## Perkenalan
@@ -138,15 +132,3 @@ Tutorial ini khusus untuk dokumen Word (.docx). Untuk format lain, Anda mungkin 
 
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Untuk masalah apa pun, kunjungi [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

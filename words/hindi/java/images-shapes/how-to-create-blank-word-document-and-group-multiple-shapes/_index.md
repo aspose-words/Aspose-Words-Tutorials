@@ -36,10 +36,6 @@ title: खाली Word दस्तावेज़ कैसे बनाए�
 url: /hi/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खाली Word दस्तावेज़ कैसे बनाएं और कई शैप्स को समूहित करें
 
 यदि आपको प्रोग्रामेटिक रूप से **खाली Word दस्तावेज़ बनाना** है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। आप देखेंगे कि कैसे एक समूह शैप डालें, फिर उस समूह में **आयत (rectangle)** जोड़ें, और एक खाली दस्तावेज़ से लेकर समूहित ड्राइंग तक का पूरा वर्कफ़्लो।
@@ -159,8 +155,3 @@ class Program
 
 - [C# में खाली Word दस्तावेज़ बनाना और शैप्स को समूहित करना](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Word में शैप्स को समूहित करना और दस्तावेज़ में शैप्स जोड़ना](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

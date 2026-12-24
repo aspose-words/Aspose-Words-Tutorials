@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文档列表
-
 
 您准备好使用 Aspose.Words 深入 Java 文档操作的世界了吗？在本指南中，我们将深入探讨使用 Aspose.Words for Java 处理文档列表的复杂细节。我们将提供分步说明和源代码示例，帮助您充分发挥这款功能强大的 Java API 的强大功能。让我们开始吧！
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 在本指南中，我们探索了如何使用 Aspose.Words for Java 处理文档列表。您学习了如何利用 Aspose.Words for Java 的强大功能和灵活性，创建、修改和提取文档列表中的信息。立即开始在您的 Java 项目中运用这些技术，简化您的文档自动化任务。
 
-
 ## 常见问题解答
 
 ### 如何向文档列表添加项目符号？
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### Aspose.Words for Java 是否支持处理文档中的表格？
 是的，Aspose.Words for Java 为处理表格提供了广泛的支持，使您可以轻松地创建、修改和提取表格数据。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

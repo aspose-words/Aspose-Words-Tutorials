@@ -39,10 +39,6 @@ title: Hogyan rejtsünk el egy alakzatot egy Word-dokumentumban Java-val
 url: /hu/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rejtsünk el egy alakzatot egy Word dokumentumban Java segítségével
 
 Ha el kell rejtenie egy alakzatot egy Word fájlban, ez az útmutató pontosan megmutatja, hogyan **rejtsünk el egy alakzatot** programozottan. Akár jelentéseket generál, sablonokat tisztít, vagy megfelelőségre készít dokumentumokat, alakzatot láthatatlanná tehet anélkül, hogy eltávolítaná a fájl struktúrájából.
@@ -221,8 +217,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Téglalap alakzat létrehozása Wordben Java‑val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: How to translate docx to French in C# – step‑by‑step guide
 url: /net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # translate docx to french in C# – step‑by‑step guide
 
 If you need to **translate docx to french** programmatically, this tutorial shows you exactly how to do it. You’ll see a complete, runnable example that loads a Word file, translates the **entire document**, and then **saves the translated document** on disk.
@@ -235,17 +231,10 @@ You now know how to **translate docx to french** in C# end‑to‑end: load the 
 
 Happy coding, and feel free to experiment with other languages or add post‑translation proofreading steps to improve quality!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

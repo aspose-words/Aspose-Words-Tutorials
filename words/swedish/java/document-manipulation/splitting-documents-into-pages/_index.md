@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp dokument i sidor i Aspose.Words för Java
-
 
 Om du arbetar med dokumenthantering i Java är Aspose.Words för Java ett kraftfullt API som kan hjälpa dig att dela upp dokument i separata sidor effektivt. I den här steg-för-steg-handledningen guidar vi dig genom processen att dela dokument med hjälp av den medföljande källkoden. I slutet av handledningen kommer du att kunna dela upp dokument med lätthet och förbättra dina dokumenthanteringsfunktioner.
 
@@ -702,14 +695,3 @@ Aspose.Words för Java har inga specifika begränsningar för antalet sidor du k
 ### Hur kan jag hantera sidhuvuden och sidfot när jag delar dokument?
 
 Sidhuvuden och sidfot kan hanteras vid delning av dokument med hjälp av Aspose.Words för Java-biblioteket. Du kan kopiera innehållet i sidhuvuden och sidfoten från originaldokumentet till de delade dokumenten och säkerställa att de bevaras korrekt. Du kan behöva anpassa den här processen baserat på dina specifika krav för sidhuvuden och sidfoten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

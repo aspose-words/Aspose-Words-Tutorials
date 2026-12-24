@@ -57,10 +57,6 @@ title: Word‑Dokument programmgesteuert bearbeiten und eine Befehlsschaltfläch
 url: /de/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen
 
 Wenn Sie **Word-Dokument programmgesteuert bearbeiten** müssen, ist der schnellste Weg die Verwendung der Aspose.Words API. Dieses Tutorial zeigt Ihnen genau **wie man Schaltfläche hinzufügt**, deren Beschriftung konfiguriert und **den Befehlsbutton-Namen festlegt**, sodass das Dokument als einfaches Formular fungieren kann. Am Ende haben Sie ein vollständig editierbares *.docx*, das einen funktionalen Befehlsbutton enthält, bereit für die nachgelagerte Verarbeitung.
@@ -257,8 +253,3 @@ Fühlen Sie sich frei, mit der Größe, Position und Ereignisbehandlung der Scha
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Word‑Dokument programmgesteuert erstellen und ActiveX‑Button hinzufügen](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

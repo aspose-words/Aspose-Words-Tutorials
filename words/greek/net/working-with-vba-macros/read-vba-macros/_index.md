@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση μακροεντολών VBA από ένα έγγραφο του Word
 
 ## Εισαγωγή
@@ -145,14 +139,3 @@ End Sub
 
 ### Πού μπορώ να αγοράσω το Aspose.Words για .NET;  
 Μπορείτε να αγοράσετε το Aspose.Words για .NET από το [επίσημη σελίδα αγορών](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

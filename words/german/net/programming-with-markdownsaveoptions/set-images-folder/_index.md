@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilderordner festlegen
 
 ## Einführung
@@ -121,15 +115,3 @@ Die Testversion hat einige Einschränkungen, wie z. B. Wasserzeichen in den Ausg
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Words?
 
 Eine ausführliche Dokumentation und Beispiele finden Sie auf der [Aspose-Website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

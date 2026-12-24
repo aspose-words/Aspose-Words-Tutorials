@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit KI-Modellen
 
 ## Einführung
@@ -140,14 +134,3 @@ Aspose bietet eine kostenlose Testversion an, mit der Sie die Funktionen testen 
 
 ### Wo finde ich weitere Ressourcen für Aspose.Words?
 Sie können die Dokumentation überprüfen [Hier](https://reference.aspose.com/words/net/) für umfassende Anleitungen und Einblicke.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnquelle verwenden
 
 ## Einführung
@@ -114,14 +108,3 @@ Ja, Sie können die Warnungsbehandlung anpassen, indem Sie Folgendes implementie
 
 ### Wie speichere ich mit Aspose.Words ein Dokument in verschiedenen Formaten?
 Sie können ein Dokument in verschiedenen Formaten (wie DOCX, PDF, Markdown) speichern, indem Sie `Save` Methode der `Document` Klasse und geben Sie das gewünschte Format als Parameter an.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

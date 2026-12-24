@@ -23,10 +23,6 @@ title: Сохранить docx как txt – Краткое руководст
 url: /ru/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Полный учебник C#
 
 Когда‑нибудь вам нужно было **save docx as txt**, но вы не были уверены, как сохранить уравнения нетронутыми? Вы не одиноки. Во многих конвейерах автоматизации нам приходится **convert Word to txt**, сохраняя разметку формул, и обычный приём копировать‑вставить просто не работает.  
@@ -176,8 +172,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 Не стесняйтесь экспериментировать с настройками `TxtSaveOptions`, чтобы точно настроить кодировку, разрывы строк или даже пользовательские разделители. И если возникнут проблемы, форумы сообщества Aspose — надёжное место для получения помощи.
 
 Счастливого кодинга, и пусть ваши текстовые экспорты будут чистыми, а уравнения — красиво отрисованными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

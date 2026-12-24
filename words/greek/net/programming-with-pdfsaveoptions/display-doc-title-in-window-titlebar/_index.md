@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση τίτλου εγγράφου στη γραμμή τίτλου παραθύρου
 
 ## Εισαγωγή
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DisplayDocTitleInWindowTitlebar.pd
 
 ### Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8) για βοήθεια σε τυχόν προβλήματα ή απορίες που μπορεί να έχετε.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

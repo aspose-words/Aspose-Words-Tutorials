@@ -23,10 +23,6 @@ title: Recover Corrupted DOCX & Convert Word to Markdown
 url: /python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recover Corrupted DOCX & Convert Word to Markdown
 
 Ever struggled to **recover corrupted docx** files and wondered if you could also turn them into clean Markdown? You're not alone. In many real‑world pipelines a busted Word document shows up, and you need to salvage the content, embed the pictures, and even export the math as LaTeX—sometimes all while also needing a PDF/UA version.
@@ -205,8 +201,3 @@ You’ve just learned how to **recover corrupted docx**, **convert word to markd
 Next steps? Try swapping `MarkdownSaveOptions` for `HtmlSaveOptions` if you need HTML instead of Markdown, or explore `PdfSaveOptions` flags for encryption and digital signatures. The same recovery mode works for `.dotx` and `.rtf` files, so you can broaden the scope of your document‑repair toolbox.
 
 Got a twist you’d like to share—maybe a custom resource‐saving callback for SVGs? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

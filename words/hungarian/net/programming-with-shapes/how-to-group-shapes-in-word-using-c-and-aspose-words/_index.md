@@ -36,10 +36,6 @@ title: Hogyan csoportosítsuk a formákat a Wordben C# és az Aspose.Words haszn
 url: /hu/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csoportosítsunk alakzatokat a Wordben C# és Aspose.Words segítségével
 
 Ha programozott módon **csoportosítani szeretnél alakzatokat a Wordben**, ez az útmutató pontosan megmutatja, hogyan. Meg fogod látni, hogyan adsz hozzá egy téglalapot, egy ellipszist, majd hogyan kombinálod őket egyetlen csoportos alakzattá az Aspose.Words .NET könyvtár segítségével.
@@ -209,8 +205,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

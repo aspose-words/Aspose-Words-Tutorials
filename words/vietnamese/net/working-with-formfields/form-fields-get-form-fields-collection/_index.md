@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trường biểu mẫu Nhận Bộ sưu tập Trường biểu mẫu
 
 ## Giới thiệu
@@ -105,14 +99,3 @@ Tài liệu về Aspose.Words cho .NET có thể được tìm thấy [đây](ht
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Words dành cho .NET?
 Bạn có thể nhận được hỗ trợ cho Aspose.Words cho .NET thông qua diễn đàn hỗ trợ của họ [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

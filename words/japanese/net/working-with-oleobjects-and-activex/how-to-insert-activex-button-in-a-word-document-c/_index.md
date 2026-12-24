@@ -54,10 +54,6 @@ title: Word文書にActiveXボタンを挿入する方法（C#）
 url: /ja/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントに ActiveX ボタンを挿入する方法 (C#)
 
 Word ファイルに **ActiveX を挿入する方法** を知りたい場合は、このガイドで Aspose.Words for .NET を使用した正確な手順を示します。**コマンドボタンを追加し**、**ボタンのキャプションを設定**、そしてドキュメントを開いたときに機能する **インタラクティブなボタンを生成** します。
@@ -243,8 +239,3 @@ ActiveX 挿入方法と **Word ドキュメントにボタンを作成** のサ�
 
 - [Aspose.Words を使用した Word ドキュメントへの ActiveX ボタンの追加方法](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX ボタン付き Word ドキュメントの作成 – C# ガイド](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

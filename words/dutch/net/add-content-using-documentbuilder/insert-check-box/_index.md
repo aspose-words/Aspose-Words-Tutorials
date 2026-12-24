@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een Check Box Form Field toe aan een Word-document met Aspose.Words
 Deze tutorial laat zien hoe je een nieuw Word-document maakt en de DocumentBuilder van Aspose.Words for .NET gebruikt om een selectievakje-formulierveld in te voegen. Door de stappen te volgen, zie je de exacte code die nodig is om het interactieve element toe te voegen en vervolgens het document naar een bestand op te slaan. Het is een snelle manier om via code eenvoudige, formulier‑ondersteunde Word‑bestanden te bouwen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Laad eerst het document (bijv. `Document doc = new Document(\"Existing.docx\"
 
 **Q: Hoe kan ik de status van het ingevoegde selectievakje lezen nadat het document is opgeslagen?**
 A: Haal het formulierveld op via `doc.Range.FormFields[\"CheckBox\"]` en inspecteer de `Checked`‑eigenschap om te zien of het aangevinkt was.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

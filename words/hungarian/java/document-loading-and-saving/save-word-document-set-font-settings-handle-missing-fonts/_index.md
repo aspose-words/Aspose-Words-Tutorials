@@ -24,10 +24,6 @@ title: Word-dokumentum mentése – Betűtípus beállítások, Hiányzó betűt
 url: /hu/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum mentése – Betűtípus beállítások megadása, Hiányzó betűtípusok kezelése
 
 Volt már szükséged **Word dokumentum mentésére**, de a forrásfájl olyan betűtípusokat használ, amelyek nincsenek a szervereden? Ez egy gyakori akadály, ami egy sima automatizálási folyamatot fejfájássá változtathat.  
@@ -208,8 +204,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Futtasd a programot, figyeld a konzolt bármilyen **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

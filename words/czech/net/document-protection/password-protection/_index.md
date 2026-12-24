@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana heslem v dokumentu Word
 
 ## Zavedení
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Nakonec uložme náš chráněný dokument do zadaného adresáře.
 
-
 Použijte `Save` metodu uložení dokumentu. Zadejte cestu, kam chcete dokument uložit, spolu s názvem souboru.
 
 ```csharp
@@ -119,15 +112,3 @@ Rozhodně! Existující dokument můžete načíst pomocí `Document` třídu a 
 ### Kde najdu další dokumentaci k Aspose.Words?
 
 Více dokumentace naleznete na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

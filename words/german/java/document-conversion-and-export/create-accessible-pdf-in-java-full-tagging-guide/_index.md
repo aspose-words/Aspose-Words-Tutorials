@@ -45,10 +45,6 @@ title: Barrierefreies PDF in Java erstellen – Vollständiger Tagging‑Leitfad
 url: /de/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von barrierefreiem PDF in Java – Vollständiger Tagging-Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **create accessible PDF**-Dateien direkt aus Java-Code erstellt? Sie sind nicht allein. Viele Entwickler müssen Nutzer unterstützen, die auf Screenreader angewiesen sind, und der Unterschied zwischen einem einfachen PDF und einem barrierefreien kann enorm sein. In diesem Tutorial führen wir Sie durch **how to tag PDF for accessibility**, zeigen Ihnen **how to create tagged PDF** mit Aspose PDF for Java und enthüllen die genauen Schritte, um **add accessibility tags to PDF** hinzuzufügen, damit jeder Leser dieselben Informationen erhält.
@@ -227,15 +223,8 @@ Falls einer dieser Punkte fehlt, überprüfen Sie die obigen Schritte erneut –
 
 ## Vollständiges funktionierendes Beispiel (Copy‑Paste‑bereit)
 
-
-
 ## Verwandte Tutorials
 
 - [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Erstelle barrierefreies PDF aus DOCX – Komplettanleitung](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

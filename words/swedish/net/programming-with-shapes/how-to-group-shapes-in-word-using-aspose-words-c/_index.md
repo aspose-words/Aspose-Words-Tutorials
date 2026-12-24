@@ -56,10 +56,6 @@ title: Hur man grupperar former i Word med Aspose.Words C#
 url: /sv/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man grupperar former i Word med Aspose.Words C#
 
 Om du behöver **gruppera former i Word** för en rapport, flyer eller ett automatiserat dokument, ger den här guiden dig en färdig‑till‑körning‑lösning. Med Aspose.Words C# API kan du skapa vilken kombination som helst av rektanglar, ellipser eller anpassade ritningar och sedan samla dem i en enda gruppform som beter sig som en enhet.
@@ -272,8 +268,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

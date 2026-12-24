@@ -83,23 +83,11 @@ og_description: Пошаговое руководство по добавлен�
 og_image_alt: Руководство, показывающее, как проверять серии диаграммы и точки данных в документе Word с использованием Aspose.Words для .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка серий диаграммы и точек данных в документе Word с использованием Aspose.Words для .NET
 В этом учебнике вы узнаете, как создать документ Word, содержащий столбчатую диаграмму, программно добавить нужные серии данных и проверить, что диаграмма содержит ожидаемое количество серий и точек данных перед сохранением. Это гарантирует, что созданные вами диаграммы будут полными и точными.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Замените константу `requiredPointsPerSeries` проверк�
 
 **Q: Если я загружаю документ, который уже содержит диаграмму с заранее заполненными сериями, нужно ли их всё равно очищать?**  
 A: Только если существующие серии приведут к тому, что `chartObj.Series.Count` превысит ожидаемое `requiredSeriesCount`; в противном случае их можно оставить и скорректировать `requiredSeriesCount`, чтобы он соответствовал фактическому количеству серий, которые вы собираетесь проверять.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /tr/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zengin Medya Görüntüleriyle Belge Etkisini Artırma
-
 
 ## giriiş
 
@@ -168,9 +163,3 @@ Kesinlikle! Aspose.Words, zengin medya görüntüleri içeren belgeler oluşturm
 ### Belgemin dosya boyutunun çok büyük olmamasını nasıl sağlayabilirim?
 
 Dosya boyutunu yönetmek için, görüntüleri web için optimize etmeyi ve belgeyi kaydederken uygun sıkıştırma ayarlarını kullanmayı düşünün.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

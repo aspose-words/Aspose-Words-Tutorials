@@ -44,23 +44,11 @@ og_description: 使用 Aspose.Words for .NET 的逐步指南，剥离 Word 图�
 og_image_alt: 指南展示了如何使用 Aspose.Words for .NET 从 Word 文档中的柱形图删除特定数据系列
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 从 Word 文档中删除图表系列
 本教程展示了如何创建 Word 文档，使用 DocumentBuilder 添加柱形图，然后通过 ChartSeriesCollection.RemoveAt 方法删除该图表中的特定数据系列。完成后，您将得到一个已保存的文档，其中不需要的系列已被移除，从而可以直接在 .NET 代码中精确控制图表内容。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -100,12 +88,3 @@ A: 该代码适用于任何支持 `Series` 集合的图表类型；只需在插�
 
 **Q: 如果我删除图表中唯一的系列，图表还能正确保存吗？**  
 A: 即使没有任何系列的图表仍然是有效的 `Shape`，会被保存，但在生成的文档中会显示为空。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,23 +63,11 @@ og_description: 수직으로 회전된 텍스트와 정확한 행 높이를 가�
 og_image_alt: Aspose.Words for .NET을 사용하여 만든 고정 열 너비, 셀 내 회전 텍스트 및 정의된 행 높이를 가진 테이블이 포함된 Word 문서의 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 회전 텍스트 테이블 만들기
 이 튜토리얼은 Word 문서를 생성하고 열이 고정 너비를 가지고 행이 정확한 높이를 가지며 셀 텍스트가 수직으로 회전된 테이블을 추가하는 방법을 보여줍니다. 수직 정렬 설정, 텍스트 방향 적용, 각 셀에 내용을 채우는 방법을 배우고 최종적으로 Aspose.Words for .NET을 사용해 문서를 저장합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: 예—각 `builder.EndRow();` 호출 전에 `builder.RowFormat.Height`와 `bu
 
 **Q: `TextOrientation.Upward` 또는 `Downward`를 사용한 후 텍스트 방향을 기본값으로 되돌리려면 어떻게 해야 하나요?**  
 A: 다음 셀에 쓰기 전에 `builder.CellFormat.Orientation = TextOrientation.Horizontal;`을 할당하여 방향을 초기화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

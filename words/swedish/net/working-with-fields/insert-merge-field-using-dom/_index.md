@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kopplingsfält med DOM
 
 ## Introduktion
@@ -129,14 +123,3 @@ Aspose.Words stöder flera versioner av .NET, inklusive .NET Framework, .NET Cor
 
 ###  Var kan jag hitta API-dokumentationen för Aspose.Words?
 API-dokumentationen finns tillgänglig [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

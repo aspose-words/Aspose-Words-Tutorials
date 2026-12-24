@@ -57,10 +57,6 @@ title: Come impostare le opzioni in Aspose.Words per Java – guida completa
 url: /it/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare le opzioni in Aspose.Words per Java – guida completa
 
 Se hai bisogno di **impostare le opzioni** per caricare un file Word legacy in Java, questo tutorial mostra i passaggi esatti. Imparerai come modificare la codifica del documento, configurare la source encoding java e, infine, **salvare come docx** con un formato di file moderno.
@@ -236,8 +232,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Utilizzare le opzioni e le impostazioni del documento in Aspose.Words per Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

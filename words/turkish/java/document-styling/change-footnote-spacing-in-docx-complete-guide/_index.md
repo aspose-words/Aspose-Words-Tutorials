@@ -37,10 +37,6 @@ title: DOCX'te dipnot aralığını değiştir – Tam Kılavuz
 url: /tr/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'te Dipnot Boşluğunu Değiştirme – Tam Kılavuz
 
 Bir Word belgesinde **dipnot boşluğunu değiştirme** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Tezi mükemmelleştiriyor ya da bir sözleşmeyi düzenliyorsanız, dipnot ayırıcıyı doğru ayarlamak büyük bir fark yaratabilir.  
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

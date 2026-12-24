@@ -53,10 +53,6 @@ title: Java का उपयोग करके Word दस्तावेज़
 url: /hi/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके Word दस्तावेज़ में चार्ट को कैसे संपादित करें
 
 यदि आपको Word फ़ाइल में **चार्ट को कैसे संपादित करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप सीखेंगे कि चार्ट सेटिंग्स को कैसे अपडेट करें, चार्ट ग्रिडलाइन सक्षम करें, चार्ट विकल्प बदलें, और अंत में **अपडेटेड दस्तावेज़ को सहेजें** बिना किसी फ़ॉर्मेटिंग को खोए।
@@ -274,8 +270,3 @@ Aspose.Words फ़ाइल फ़ॉर्मेट को एब्स्ट�
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [चार्ट में डेटा लेबल्स के लिए डिफ़ॉल्ट विकल्प सेट करें](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

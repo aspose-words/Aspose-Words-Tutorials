@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Paragraf Dalam Dokumen Word
 
 ## Perkenalan
@@ -116,14 +110,3 @@ Tentu saja! Aspose.Words untuk .NET mendukung berbagai pilihan format, yang memu
 
 ### Di mana saya dapat menemukan dokumentasi dan dukungan yang lebih rinci?
 Anda dapat mengakses dokumentasi terperinci [Di Sini](https://reference.aspose.com/words/net/) dan mencari dukungan [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

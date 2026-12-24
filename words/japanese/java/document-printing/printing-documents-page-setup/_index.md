@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページ設定を使用して文書を印刷する
-
 
 ## 導入
 
@@ -100,14 +93,3 @@ job.print();
 ### 印刷した文書を PDF として保存するにはどうすればよいですか?
 
 印刷した文書を PDF として保存するには、Aspose.Words for Java を使用して、印刷後に文書を PDF ファイルとして保存します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

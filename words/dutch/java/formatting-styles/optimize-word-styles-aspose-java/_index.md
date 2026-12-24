@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer Word-stijlen met Aspose.Words Java: ongebruikte en dubbele stijlen verwijderen
 
 ## Invoering
@@ -176,13 +169,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Words voor Java kunt 
 - **Gratis proefperiode**: [Ontvang een gratis licentie](https://releases.aspose.com/words/java/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Spara dokument som TXT – Exportera Word‑ekvationer till LaTeX
 url: /sv/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som TXT – Exportera Word‑ekvationer till LaTeX
 
 Har du någonsin behövt **save document as txt** men oroat dig för att dina vackra Word‑ekvationer skulle försvinna? Du är inte ensam. Många utvecklare stöter på detta problem när de försöker extrahera ren text från en .docx som innehåller Office Math‑objekt. Den goda nyheten? Med Aspose.Words kan du **save document as txt** *och* behålla varje ekvation i ren LaTeX‑syntax.
@@ -195,8 +191,3 @@ Prova det, lek med exportläget, och låt de rena LaTeX‑filerna göra det tung
 ---
 
 *Lycklig kodning, och må dina ekvationer alltid renderas vackert!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

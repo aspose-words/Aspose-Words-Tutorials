@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιγράμματος περιγράμματος
 
 ## Εισαγωγή
@@ -138,14 +132,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyOutlineBorder.docx"
 
 ### Πώς μπορώ να στοιχίσω τον πίνακα στο κέντρο οριζόντια;  
 Ο `table.Alignment = TableAlignment.Center;` Η γραμμή στον κώδικα κεντράρει τον πίνακα οριζόντια στη σελίδα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

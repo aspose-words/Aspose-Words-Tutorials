@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OleObjects 및 ActiveX를 사용한 단어 처리
-
 
 Aspose.Words for .NET 자습서에서는 OLE 및 ActiveX 개체를 사용한 워드 프로세싱을 통해 Word 문서에서 OLE 및 ActiveX 개체를 효과적으로 조작하는 다양한 기능과 기법을 안내합니다. 이 자습서에서는 차트, 스프레드시트, ActiveX 컨트롤과 같은 OLE 및 ActiveX 개체를 Word 문서에 삽입, 체크 아웃, 업데이트 및 삭제하는 방법을 배웁니다. 또한 이러한 개체의 모양과 동작을 사용자 지정하는 방법과 OLE 및 ActiveX 개체와 관련된 오류 및 예외를 처리하는 방법도 알아봅니다.
 
@@ -37,12 +30,3 @@ Aspose.Words for .NET 자습서에서는 OLE 및 ActiveX 개체를 사용한 워
 | [프로그래밍으로 워드 문서를 만들고 ActiveX 버튼 추가](./create-word-document-programmatically-and-add-activex-button/) | Aspose.Words for .NET을 사용하여 프로그래밍으로 워드 문서를 생성하고 ActiveX 버튼을 삽입하는 방법을 단계별로 안내합니다. |
 | [C#와 Aspose.Words를 사용하여 Word에 Forms2Ole 컨트롤 삽입하는 방법](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Aspose.Words for .NET을 활용해 C#로 Word 문서에 Forms2Ole 컨트롤을 삽입하는 단계별 가이드 |
 | [C#를 사용하여 Word 문서에 ActiveX 버튼 삽입하는 방법](./how-to-insert-activex-button-in-a-word-document-c/) | Aspose.Words for .NET을 사용해 C#로 Word 문서에 ActiveX 버튼을 삽입하는 단계별 가이드 |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

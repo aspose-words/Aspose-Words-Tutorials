@@ -32,10 +32,6 @@ title: Aspose के साथ Word से PDF निर्यात करन�
 url: /hi/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export PDF from Word with Aspose – Full Step‑by‑Step Guide
 
 क्या आपने कभी **Word फ़ाइल से PDF एक्सपोर्ट** करने के बारे में सोचा है बिना लेआउट या फ़्लोटिंग इमेजेज़ खोए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे ऑटोमेटेड रिपोर्टिंग, इनवॉइस जेनरेशन, या ई‑लर्निंग कंटेंट—.docx से भरोसेमंद PDF निकालना रोज़ का दर्द बिंदु है।  
@@ -196,15 +192,9 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![how to export pdf using Aspose.Words – inline figure tags for shapes](/images/how-to-export-pdf-aspose.png)
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों से निकटता से जुड़े हैं। प्रत्येक रिसोर्स में पूरा कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनैशन शामिल है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

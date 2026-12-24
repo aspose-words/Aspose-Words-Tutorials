@@ -35,10 +35,6 @@ title: How to add leader lines to pie chart in Java with the Chart API
 url: /java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add leader lines to pie chart in Java with the Chart API
 
 If you need to **add leader lines to pie chart** in Java, this guide walks you through the complete process. You’ll see how to insert a pie chart, explode a slice for emphasis, change its color, and finally enable leader lines that label the exploded segment.
@@ -206,17 +202,10 @@ Next, consider exploring related topics such as **pie chart explosion Java**, **
 
 Feel free to experiment with different slice indices, colors, and leader‑line styles—your charts will become more informative and visually appealing with each tweak. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

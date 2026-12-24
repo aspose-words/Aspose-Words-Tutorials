@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace odkazu na obsah
 
 ## Zavedení
@@ -104,15 +98,3 @@ Aspose.Words pro .NET je komerční produkt, ale můžete začít s bezplatnou z
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 Podporu pro Aspose.Words pro .NET můžete získat na [Fórum podpory Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

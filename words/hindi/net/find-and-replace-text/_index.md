@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ - टेक्स्ट ढूंढें और बदलें
 
 टेक्स्ट ढूँढें और बदलें ट्यूटोरियल बताता है कि अपने Word दस्तावेज़ों में त्वरित और कुशल संपादन करने के लिए टेक्स्ट ढूँढें और बदलें सुविधाओं का उपयोग कैसे करें। आप सीखेंगे कि विशिष्ट शब्दों, वाक्यांशों या पैटर्न की खोज कैसे करें और उन्हें नई सामग्री से कैसे बदलें। इन तकनीकों के साथ, आप टेक्स्ट संपादन कार्यों को स्वचालित कर सकते हैं, समय बचा सकते हैं और अपने दस्तावेज़ प्रसंस्करण वर्कफ़्लो की दक्षता में सुधार कर सकते हैं।
@@ -38,13 +32,3 @@
 | [C# में दस्तावेज़ टेम्प्लेट बनाकर डेटा से भरें](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | C# में दस्तावेज़ टेम्प्लेट बनाकर डेटा से भरने का तरीका सीखें। |
 | [Aspose.Words के साथ docx फ़ाइलों में प्लेसहोल्डर बदलें](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Aspose.Words का उपयोग करके docx फ़ाइलों में प्लेसहोल्डर को बदलने की चरण‑दर‑चरण गाइड। |
 | [Aspose.Words के साथ दस्तावेज़ को मेल मर्ज कैसे करें](./how-to-mail-merge-a-document-with-aspose-words/) | Aspose.Words का उपयोग करके दस्तावेज़ में डेटा को मर्ज करने की प्रक्रिया सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

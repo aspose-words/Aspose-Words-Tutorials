@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'ID del fornitore della firma nel documento Word
 
 ## Introduzione
@@ -124,15 +118,3 @@ Sì, puoi scorrere più documenti e applicare a ciascuno di essi lo stesso proce
 ### Cosa succede se nel mio documento non è presente una riga per la firma?
 
 Per prima cosa devi inserire una riga per la firma. Aspose.Words fornisce metodi per aggiungere righe per la firma a livello di codice.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

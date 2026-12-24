@@ -47,10 +47,6 @@ title: Πώς να προσθέσετε κουμπί σε έγγραφο Word �
 url: /el/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κουμπί σε Έγγραφο Word – Πλήρες Tutorial Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε κουμπί σε έγγραφο Word** χωρίς να ανοίξετε το UI και να κάνετε κλικ; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να ενσωματώνουν προγραμματιστικά διαδραστικούς ελέγχους — σκεφτείτε ένα κουμπί “Submit” σε ένα πρότυπο που αργότερα θα συμπληρωθεί από τον τελικό χρήστη. Τα καλά νέα; Με το Aspose.Words for Java μπορείτε να το κάνετε σε λίγες γραμμές.
@@ -242,8 +238,3 @@ public class AddButtonExample {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

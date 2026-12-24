@@ -50,10 +50,6 @@ title: 修復受損 DOCX – 使用 Aspose 開啟 Word 檔案的完整指南
 url: /zh-hant/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 復原損毀的 DOCX – 使用 Aspose 開啟 Word 檔案的完整指南
 
 有沒有試過 **recover corrupted DOCX** 檔案卻只收到一堆錯誤訊息？你並非第一個遇到這種情況的人。無論檔案是在網路傳輸過程中受損，或是因為突發斷電而損毀，只要掌握正確技巧，仍然可以抽取大部分內容。在本教學中，我們將會示範如何 **set recovery mode**、**open Word with recovery**，甚至在文件載入後 **get page count aspose**。
@@ -225,8 +221,3 @@ Aspose.Words 物件預設並非執行緒安全。如果需要平行處理大量�
 
 - [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [復原損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

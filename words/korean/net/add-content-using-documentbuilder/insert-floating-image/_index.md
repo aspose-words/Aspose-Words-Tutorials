@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 떠 있는 이미지 삽입
 
 ## 소개
@@ -151,14 +145,3 @@ Aspose.Words는 다음과 같은 다양한 래핑 유형을 지원합니다. `In
 ### Aspose.Words for .NET의 무료 평가판을 받으려면 어떻게 해야 하나요?
 
 무료 체험판을 받아보실 수 있습니다. [Aspose 무료 체험 페이지](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

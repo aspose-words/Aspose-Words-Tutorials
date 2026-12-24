@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rappel d'enregistrement de page
 
 ## Introduction
@@ -113,14 +107,3 @@ Pour les documents volumineux, envisagez de traiter les pages par lots pour gér
 
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?  
 Découvrez le [documentation](https://reference.aspose.com/words/net/) pour des guides et des exemples complets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

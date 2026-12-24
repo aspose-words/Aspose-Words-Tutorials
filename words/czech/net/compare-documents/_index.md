@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnání dokumentů
-
 
 Porovnání dokumentů je komplexní tutoriál o porovnávání dokumentů pomocí Aspose.Words pro .NET. Tento tutoriál poskytuje podrobné informace o různých metodách a funkcích dostupných pro porovnávání dokumentů, včetně nastavení možností porovnání, analýzy výsledků a zpracování zjištěných rozdílů. Součástí je spousta ukázek kódu a snímků obrazovky pro snazší pochopení. Ať už jste začátečník nebo zkušený vývojář, tento zdroj vás krok za krokem provede procesem porovnávání dokumentů pomocí Aspose.Words pro .NET.
 
@@ -26,13 +19,3 @@ Porovnání dokumentů je komplexní tutoriál o porovnávání dokumentů pomoc
 | [Cíl porovnání v dokumentu Word](./comparison-target/) | Snadno porovnávejte dokumenty Wordu pomocí Aspose.Words pro .NET s tímto podrobným návodem krok za krokem. Ušetřete čas a zvyšte přesnost při porovnávání dokumentů. |
 | [Porovnání granularity v dokumentu Word](./comparison-granularity/) | Naučte se porovnávat podrobnosti v dokumentech Word v Aspose.Words pro .NET, která umožňuje porovnávat dokumenty znak po znaku a hlásit provedené změny. |
 | [Jak porovnat dva dokumenty Word a detekovat změny](./how-to-compare-two-word-documents-and-detect-changes/) | Naučte se porovnat dva dokumenty Word a zjistit provedené změny pomocí Aspose.Words pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

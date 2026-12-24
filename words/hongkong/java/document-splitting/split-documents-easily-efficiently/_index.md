@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輕鬆有效率地拆分文檔
-
 
 在本逐步指南中，我們將探討如何使用 Aspose.Words for Java 輕鬆有效率地分割文件。 Aspose.Words for Java 是一個功能強大的文字處理和文檔處理庫，允許開發人員以程式設計方式處理 Word 文檔，提供廣泛的功能來無縫操作和管理文件。
 
@@ -140,15 +133,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 ### Aspose.Words for Java 適合企業級文件處理嗎？
 
 絕對地！ Aspose.Words for Java 因其穩健性和豐富的功能集而被廣泛應用於企業級應用程式中的各種文件處理任務。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

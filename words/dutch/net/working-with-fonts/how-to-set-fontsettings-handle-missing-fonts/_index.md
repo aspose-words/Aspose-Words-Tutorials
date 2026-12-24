@@ -28,10 +28,6 @@ title: Hoe FontSettings instellen – Ontbrekende lettertypen afhandelen
 url: /nl/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe FontSettings in te stellen – Ontbrekende lettertypen afhandelen
 
 Heb je je ooit afgevraagd **hoe je FontSettings moet instellen** bij het werken met Aspose.Words en plotseling een document tegenkomt dat verwijst naar een lettertype dat je niet geïnstalleerd hebt? Het is een veelvoorkomend probleem, vooral bij het verwerken van door klanten aangeleverde bestanden op een server met slechts een minimale set lettertypen. Het goede nieuws? Je kunt die leemtes opvangen en **ontbrekende lettertypen afhandelen** zonder dat je app crasht of lelijke PDF‑s produceert.
@@ -205,8 +201,3 @@ Heb je vragen over edge‑cases, zoals het afhandelen van rechts‑naar‑links 
 ## Wat moet je hierna leren?
 
 - [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

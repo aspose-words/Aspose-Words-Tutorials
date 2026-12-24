@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка фигур в документы Word с помощью Aspose.Words
 В этом руководстве показано, как использовать Aspose.Words для .NET для вставки и управления фигурами, такими как текстовые поля, в документах Word. Вы узнаете, как позиционировать фигуры абсолютно или относительно, устанавливать углы поворота и сохранять документ в формате ISO 29500:2008 Transitional DOCX с помощью `OoxmlSaveOptions`. Этот пример упрощает работу с фигурами в документах Word, позволяя разработчикам с легкостью создавать визуально привлекательный контент.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 1. Загрузите Aspose.Words для .NET:  
    Получите последнюю версию Aspose.Words для .NET с сайта [страница загрузки](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

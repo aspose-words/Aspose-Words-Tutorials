@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare la fonte di avviso
 
 ## Introduzione
@@ -114,14 +108,3 @@ Sì, è possibile personalizzare la gestione degli avvisi implementando `IWarnin
 
 ### Come posso salvare un documento in formati diversi utilizzando Aspose.Words?
 È possibile salvare un documento in vari formati (come DOCX, PDF, Markdown) utilizzando `Save` metodo del `Document` classe, specificando il formato desiderato come parametro.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: जावा में चार्ट API का उपयोग कर�
 url: /hi/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Chart API के साथ पाई चार्ट में लीडर लाइन्स कैसे जोड़ें
 
 यदि आपको जावा में **पाई चार्ट में लीडर लाइन्स जोड़ें** हैं, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप देखेंगे कि पाई चार्ट कैसे डालें, ज़ोर देने के लिए एक स्लाइस को एक्सप्लोड करें, उसका रंग बदलें, और अंत में लीडर लाइन्स सक्षम करें जो एक्सप्लोड किए गए भाग को लेबल करती हैं। यह उदाहरण कई जावा रिपोर्टिंग लाइब्रेरीज़ में पाए जाने वाले मानक Chart API का उपयोग करता है। कोई बाहरी टूल आवश्यक नहीं है, और कोड किसी भी JDK 8+ वातावरण पर चलता है।
@@ -208,8 +204,3 @@ public class AddLeaderLinesDemo {
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [चार्ट की एक्सिस में डेट टाइम वैल्यूज जोड़ें](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Aspose.Words for .NET का उपयोग करके वर्ड में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

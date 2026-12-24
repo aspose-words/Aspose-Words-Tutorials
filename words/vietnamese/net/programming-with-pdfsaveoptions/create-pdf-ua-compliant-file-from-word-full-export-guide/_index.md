@@ -53,10 +53,6 @@ title: Tạo tệp PDF/UA tuân thủ từ Word – Hướng dẫn xuất đầy
 url: /vi/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tệp PDF/UA Tuân Thủ – Hướng Dẫn Xuất Hoàn Chỉnh
 
 Bạn đã bao giờ cần **tạo tệp PDF/UA tuân thủ** nhưng không chắc phải bật cài đặt nào không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi chuyển đổi tài liệu Word thành PDF *có khả năng truy cập*, đặc biệt khi việc tuân thủ PDF/UA (Universal Accessibility) là bắt buộc.  
@@ -265,16 +261,9 @@ Có thêm câu hỏi nào về việc tạo PDF có khả năng truy cập khôn
 
 ![Sơ đồ mô tả luồng từ tài liệu Word đến tệp PDF/UA tuân thủ](/images/create-pdf-ua-compliant-file-diagram.png "create pdf/ua compliant file flow diagram")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo PDF Có Khả Năng Truy Cập từ Word – Hướng Dẫn Hoàn Chỉnh](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Tạo PDF Có Khả Năng Truy Cập trong C# – Hướng Dẫn Truy Cập PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

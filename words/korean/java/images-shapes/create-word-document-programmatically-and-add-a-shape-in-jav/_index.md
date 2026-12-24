@@ -33,10 +33,6 @@ title: Java로 워드 문서를 프로그래밍 방식으로 생성하고 도형
 url: /ko/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 프로그래밍으로 Word 문서 만들기 및 도형 추가
 
 프로그램으로 **Word 문서를 만들** 필요가 있다면, 이 튜토리얼은 정확히 어떻게 수행하고, 도형을 추가한 뒤 Word에서 객체를 숨기는지 보여줍니다. 보고서 생성기나 자동 계약 시스템을 구축하든, 몇 분 안에 완전하고 바로 실행 가능한 솔루션을 얻을 수 있습니다.
@@ -207,8 +203,3 @@ Document created successfully.
 - [Aspose.Words for Java로 빈 Word 문서 만들기](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Java를 사용해 Word 문서에서 도형 숨기기](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Java Word Document – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

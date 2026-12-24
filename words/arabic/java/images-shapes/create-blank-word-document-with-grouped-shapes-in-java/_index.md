@@ -35,10 +35,6 @@ title: إنشاء مستند Word فارغ مع أشكال مجمعة في Java
 url: /ar/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع أشكال مجمعة في Java
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** يحتوي على عدة أشكال مرتبة كوحدة واحدة، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. سترى مثالًا كاملاً قابلاً للتنفيذ يوضح **كيفية تجميع الشكل** وتعديل أبعاده، و**إضافة أشكال إلى Word** باستخدام Aspose.Words for Java.
@@ -193,8 +189,3 @@ public class GroupShapeDemo {
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [إدراج أشكال في مستندات Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

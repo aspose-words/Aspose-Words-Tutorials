@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grup Şekli Ekle
 
 ## giriiş
@@ -143,14 +137,3 @@ Evet, şekillere metin ekleyebilirsiniz. `AppendChild` bir yöntem eklemek için
 
 ### Kullanıcı girdisine göre şekilleri dinamik olarak gruplamak mümkün müdür?
 Evet, kullanıcı girdisine göre özellikleri ve yöntemleri buna göre ayarlayarak şekilleri dinamik olarak oluşturabilir ve gruplayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

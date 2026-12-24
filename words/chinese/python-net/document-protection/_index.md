@@ -7,10 +7,6 @@ weight: 14
 url: /zh/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档保护
 
 文档保护对于保护敏感信息和确保文档安全至关重要。Aspose.Words for Python 提供有关文档保护的全面教程，使开发人员能够实施强大的安全措施并控制对其文档的访问。
@@ -30,9 +26,3 @@ url: /zh/python-net/document-protection/
 ## 使用 Python 进行文档保护
 ### [使用 Python 实现文档安全 - 分步指南](./document-security-python/)
 使用 Aspose.Words for Python 保护您的敏感文档！以编程方式加密、保护和控制对您的 Word 文件的访问。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

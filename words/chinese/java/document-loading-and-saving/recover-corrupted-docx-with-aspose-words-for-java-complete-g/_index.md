@@ -27,10 +27,6 @@ title: 使用 Aspose.Words for Java 恢复损坏的 DOCX – 完整指南
 url: /zh/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-for-java-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 恢复损坏的 DOCX – 完整指南
 
 是否曾需要 **恢复损坏的 DOCX** 文件，却不知从何入手？你并不孤单——破损的 Word 文档出现的频率往往超出我们的预期，尤其是在系统突发崩溃或上传未完成时。好消息是，Aspose.Words for Java 提供了内置方式，从残骸中提取出可用的文件。
@@ -232,8 +228,3 @@ Successfully recovered and saved to: YOUR_DIRECTORY/Recovered.docx
 - [恢复损坏的 docx – 完整指南：修复和处理文档](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Ekspor persamaan Word ke LaTeX dengan Aspose.Words – panduan langkah de
 url: /id/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export word equations latex dengan Aspose.Words – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **export word equations latex**, tutorial ini menunjukkan secara tepat cara melakukannya. Anda juga akan belajar cara **convert word math latex** dan mengekstrak representasi LaTeX yang mendasari setiap persamaan dalam file Word.
@@ -213,8 +209,3 @@ Silakan bereksperimen dengan pengaturan dan mengintegrasikan skrip ke dalam pipe
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

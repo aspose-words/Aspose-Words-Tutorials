@@ -21,10 +21,6 @@ title: تعيين رد النداء للتحذير في C# – دليل شامل
 url: /ar/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رد نداء التحذير في C# – دليل شامل لمعالجة الخطوط
 
 هل احتجت يوماً إلى **تعيين رد نداء التحذير** عند تحميل مستند Word وتساءلت كيف يمكنك *تكوين الخط الافتراضي* في الوقت نفسه؟ لست وحدك. في العديد من المشاريع الواقعية—مثل مولدات التقارير الآلية أو خطوط تحويل المستندات—يمكن أن تتسبب الخطوط المفقودة في كسر التخطيط بصمت، والطريقة الوحيدة لاكتشاف هذه المشكلات هي **مراقبة تغيّر الخطوط** عبر رد نداء التحذير.
@@ -237,8 +233,3 @@ PDF saved to C:\MyProject\output.pdf
 - **معالجة مستندات متوازية** حيث يحصل كل خيط على `LoadOptions` خاص به لتجنب التداخل.
 
 لا تتردد في التجربة، وتكييف الكود مع بنية مشروعك، ومشاركة أي اكتشافات في التعليقات. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

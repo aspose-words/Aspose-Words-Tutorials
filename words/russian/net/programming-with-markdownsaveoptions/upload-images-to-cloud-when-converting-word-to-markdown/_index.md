@@ -23,10 +23,6 @@ title: Загрузка изображений в облако при конве
 url: /ru/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка изображений в облако при конвертации Word в Markdown
 
 Когда‑нибудь нужно было **загрузить изображения в облако** при преобразовании файла Word в markdown? Вы не одиноки — разработчики постоянно балансируют между конвертацией документов и управлением ресурсами, а объединить оба процесса в едином плавном потоке бывает как попытка поймать движущийся объект.  
@@ -241,8 +237,3 @@ class Program
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

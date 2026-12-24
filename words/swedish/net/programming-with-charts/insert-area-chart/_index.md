@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga ytdiagram i ett Word-dokument
 
 ## Introduktion
@@ -124,14 +118,3 @@ Ja, Aspose.Words för .NET stöder olika diagramtyper inklusive stapeldiagram, l
 
 ### Var kan jag få en tillfällig licens för Aspose.Words för .NET?
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

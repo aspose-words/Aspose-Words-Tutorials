@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 비교 세분성
 
 다음은 Aspose.Words for .NET의 Word 문서에서 세분성 비교 기능을 사용하는 아래의 C# 소스 코드를 설명하는 단계별 가이드입니다.
@@ -115,14 +109,3 @@ A: Aspose.Words for .NET은 세 가지 수준의 비교 세분성을 제공합�
 #### 질문: 문자 수준의 세분성을 적용한 비교 결과를 어떻게 해석할 수 있나요?
 
 A: 문자 단위 세분성을 사용하면 비교 대상 문서의 각 문자에 대한 차이점을 분석합니다. 비교 결과에는 추가, 삭제, 수정을 포함한 개별 문자 단위의 변경 사항이 표시됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

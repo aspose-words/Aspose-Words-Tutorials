@@ -57,10 +57,6 @@ title: Zapisz DOCX jako PDF przy użyciu Aspose.Words – Kompletny przewodnik k
 url: /pl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz DOCX jako PDF przy użyciu Aspose.Words – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **zapisz DOCX jako PDF** bez utraty trudnych do obsłużenia kształtów? Nie jesteś sam. W wielu projektach korporacyjnych ostateczny PDF musi wyglądać dokładnie tak jak oryginalny plik Word, łącznie z kształtami, a szybkie wyszukiwanie w Google często prowadzi do półrozwiązanych odpowiedzi.  
@@ -249,16 +245,9 @@ Co dalej? Wypróbuj:
 
 ![Diagram przedstawiający przepływ od DOCX do PDF przy użyciu Aspose.Words – diagram przepływu zapisu docx jako pdf](/images/save-docx-as-pdf-flow.png "diagram przepływu zapisu docx jako pdf")
 
-
 ## Co warto się nauczyć dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
 - [zapisz docx jako pdf z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

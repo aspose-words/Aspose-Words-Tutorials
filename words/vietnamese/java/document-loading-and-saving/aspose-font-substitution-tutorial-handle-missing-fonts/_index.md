@@ -24,10 +24,6 @@ title: Hướng dẫn Thay thế Phông chữ Aspose – Xử lý Phông chữ t
 url: /vi/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Thay thế Phông chữ Aspose – Xử lý Phông chữ Thiếu
 
 Bạn đã bao giờ cần một **hướng dẫn thay thế phông chữ Aspose** vì một tệp DOCX bạn tải lên đột nhiên hiển thị sai? Bạn không phải là người duy nhất—các phông chữ thiếu là nguồn gây lỗi tinh vi có thể biến một báo cáo được định dạng hoàn hảo thành một mớ hỗn độn. Tin tốt là Aspose.Words cung cấp cho bạn một cách sạch sẽ để **handle missing fonts** trước khi chúng phá vỡ bố cục của bạn.
@@ -165,8 +161,3 @@ Từ đây bạn có thể khám phá:
 - Mở rộng callback để thu thập thống kê qua một lô tài liệu.
 
 Hãy thử nghiệm, điều chỉnh các phông chữ thay thế, và để tài liệu của bạn luôn đẹp mắt ngay cả khi các kiểu chữ gốc biến mất. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

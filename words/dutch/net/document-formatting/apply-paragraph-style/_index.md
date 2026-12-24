@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alineastijl toepassen in Word-document
 
 ## Invoering
@@ -109,15 +103,3 @@ Ja, Aspose.Words voor .NET is compatibel met alle .NET-talen, zoals VB.NET, F#, 
 ### Is er een gratis proefversie beschikbaar voor Aspose.Words voor .NET?
 
 Ja, u kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

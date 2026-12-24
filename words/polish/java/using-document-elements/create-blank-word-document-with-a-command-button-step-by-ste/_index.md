@@ -46,10 +46,6 @@ title: Utwórz pusty dokument Word z przyciskiem polecenia – przewodnik krok p
 url: /pl/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word z przyciskiem polecenia – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word**, który zawiera interaktywny przycisk, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words dla .NET. Nauczysz się **wstawiać przycisk polecenia**, dostosowywać jego wygląd i sprawić, by był klikalny — wszystko w kilku linijkach C#.
@@ -228,8 +224,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

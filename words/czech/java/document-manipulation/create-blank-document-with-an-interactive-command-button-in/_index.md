@@ -53,10 +53,6 @@ title: Vytvořte prázdný dokument s interaktivním tlačítkem příkazu ve Wo
 url: /cs/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument s interaktivním tlačítkem příkazu ve Wordu pomocí Javy
 
 Pokud potřebujete **vytvořit prázdný dokument**, který obsahuje klikatelné tlačítko, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Words for Java. Naučíte se vytvořit interaktivní formulář, přidat tlačítko ActiveX a nakonec uložit soubor Word – vše během několika stručných kroků.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vytvořit VBA projekt ve Word dokumentu](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

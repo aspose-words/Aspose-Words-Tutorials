@@ -34,10 +34,6 @@ title: Jak přidat stín k tvaru ve Word dokumentu pomocí Pythonu
 url: /cs/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat stín k tvaru ve Word dokumentu pomocí Pythonu
 
 Pokud potřebujete **přidat stín k tvaru** ve Word dokumentu, tento průvodce vám ukáže kompletní, spustitelný řešení. Uvidíte, jak vytvořit soubor Word, vložit obdélníkový tvar a aplikovat 30 % průhledný stín – vše pomocí knihovny Aspose.Words pro Python.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obdélníkový tvar ve Word dokumentu pomocí Pythonu](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Vytvořit prázdný Word dokument a přidat stín k tvaru – Kompletní průvodce pro Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

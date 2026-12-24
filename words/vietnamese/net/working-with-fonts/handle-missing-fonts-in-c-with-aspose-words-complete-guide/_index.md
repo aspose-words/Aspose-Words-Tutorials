@@ -25,10 +25,6 @@ title: Xử lý phông chữ thiếu trong C# với Aspose.Words – Hướng d�
 url: /vi/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý phông chữ thiếu trong C# với Aspose.Words – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **xử lý phông chữ thiếu** khi tải một tài liệu Word trong C# và tự hỏi tại sao kết quả lại trông lạ không? Bạn không phải là người duy nhất. Khi một tệp nguồn tham chiếu đến một phông chữ không được cài đặt trên máy, Aspose.Words sẽ âm thầm thay thế bằng một phông chữ khác, điều này có thể làm hỏng bố cục hoặc thương hiệu của bạn.  
@@ -225,8 +221,3 @@ Bây giờ bạn đã biết **cách xử lý phông chữ thiếu** trong C# b�
 Từ đây bạn có thể khám phá **việc nhúng phông chữ thiếu** (`FontSettings.SubstitutionSettings`) hoặc **tự động tải chúng từ máy chủ phông chữ của công ty**—cả hai đều là mở rộng tự nhiên của mẫu chúng ta vừa xây dựng.
 
 Có thêm câu hỏi về **cảnh báo phông chữ Aspose.Words**, **C# LoadOptions**, hoặc **tải tài liệu với phông chữ thiếu**? Để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

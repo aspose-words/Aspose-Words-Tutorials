@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セルの書式を変更する
 
 ## 導入
@@ -123,14 +117,3 @@ Aspose.Words for .NET は C# などの .NET 言語向けに設計されていま
 
 ### より詳細なドキュメントはどこで見つかりますか?
 完全なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

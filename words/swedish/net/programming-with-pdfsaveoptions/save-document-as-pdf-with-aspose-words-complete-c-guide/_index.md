@@ -22,10 +22,6 @@ title: Spara dokument som PDF med Aspose.Words – Komplett C#‑guide
 url: /sv/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som PDF med Aspose.Words – Komplett C#‑guide
 
 Har du någonsin behövt **spara dokument som PDF** men varit osäker på hur du behåller varje teckensnitt intakt? Du är inte ensam. I många företagsprojekt refererar Word‑filerna vi får till teckensnitt som helt enkelt inte är installerade på servern, och konverteringen byter tyst ut dem.  
@@ -212,8 +208,3 @@ Vi har just gått igenom ett **save document as PDF**‑arbetsflöde som inte ba
 För att sammanfatta i en mening: *Läs in Word‑filen, anslut en varningssamling, spara som PDF, och iterera sedan varningarna för att logga eventuella teckensnittsersättningar.*  
 
 Om du vill **convert Word to PDF** i andra sammanhang, överväg att utforska Aspose.Words avancerade alternativ som `PdfSaveOptions` för bildkomprimering, PDF/A‑efterlevnad eller digitala signaturer
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

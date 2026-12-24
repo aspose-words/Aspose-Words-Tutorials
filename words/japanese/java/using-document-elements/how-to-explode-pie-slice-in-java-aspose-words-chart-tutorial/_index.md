@@ -33,10 +33,6 @@ title: Javaで円グラフのスライスを引き離す方法 – Aspose.Words 
 url: /ja/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to explode pie slice in Java – Aspose.Words chart tutorial
 
 Java で Word 文書内の **円グラフのスライスを分離（explode）** する方法を知りたい方のためのチュートリアルです。また、**円グラフにリーダーラインを追加** する方法、**java create word chart** オブジェクトの作成方法、そして **円グラフのスライスをカスタマイズ** して洗練された結果を得る方法も紹介します。このガイドの最後まで読むと、任意の Java プロジェクトに組み込める完全な実行可能サンプルが手に入ります。
@@ -235,7 +231,6 @@ public class PieChartDemo {
 </dependency>
 ```
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -243,8 +238,3 @@ public class PieChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

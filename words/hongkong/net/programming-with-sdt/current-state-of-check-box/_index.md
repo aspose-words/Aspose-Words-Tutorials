@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複選框的目前狀態
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 可讓您操作各種文件元素，包括段落、表格�
 
 ### 如何取得 Aspose.Words for .NET 的臨時授權？
 您可以從 [Aspose購買頁面](https://purchase.aspose.com/temporary-license/)，它允許您評估該庫的全部功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

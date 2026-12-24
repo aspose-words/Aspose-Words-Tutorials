@@ -36,10 +36,6 @@ title: 如何使用 Aspose.Words（Python）將 DOCX 另存為 PDF
 url: /zh-hant/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words (Python) 從 DOCX 儲存 PDF
 
 如果您需要 **how to save pdf** 從 DOCX 檔案，本指南提供完整、可直接執行的解決方案。無論您是建立文件產生服務或自動化報表匯出，您都將學會如何 **save docx as pdf**、控制圖形處理，並以乾淨的 PDF 輸出作結。您將看到完整的工作流程——從載入來源 Word 文件到設定決定 **how to export shapes** 的 PDF 儲存選項——最後將 PDF 檔寫入磁碟。除了 Aspose.Words for Python 套件外，無需其他外部工具。
@@ -214,8 +210,3 @@ python convert_docx_to_pdf.py
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

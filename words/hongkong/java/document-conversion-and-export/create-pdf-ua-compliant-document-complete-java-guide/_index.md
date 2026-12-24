@@ -41,10 +41,6 @@ title: 創建符合 PDF/UA 標準的文件 – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立符合 PDF/UA 標準的文件 – 完整 Java 指南
 
 有沒有想過如何在不翻閱無盡 API 文件的情況下 **建立符合 PDF/UA 標準的文件**？你並不是唯一有此疑問的人。許多開發者在需要一個不僅外觀正確，且符合嚴格 PDF/UA‑1 可及性標準的 PDF 時，常會卡關。
@@ -219,8 +215,3 @@ public class AccessiblePdfCreator {
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

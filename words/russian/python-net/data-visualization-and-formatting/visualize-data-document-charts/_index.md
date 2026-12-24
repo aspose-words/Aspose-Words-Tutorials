@@ -7,12 +7,7 @@ weight: 10
 url: /ru/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Визуализация данных с помощью динамических диаграмм документов
-
 
 ## Введение
 
@@ -125,9 +120,3 @@ doc.save("dynamic_chart_document.pdf", aw.SaveFormat.PDF)
 
 ### Где я могу получить доступ к ресурсам Aspose.Words?
  Доступ к ресурсам и документации Aspose.Words осуществляется по адресу:[здесь](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

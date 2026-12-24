@@ -22,10 +22,6 @@ title: 製作可存取 PDF – 從 Word 轉換為 PDF 的逐步指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取 PDF – 完整指南
 
 曾經需要從 Word 文件 **建立可存取 PDF**，卻不確定哪些 API 設定能真正保證 PDF/UA 相容性嗎？你並不孤單。在許多企業中，法務團隊會拒絕未加上可存取標籤的 PDF，即使其視覺版面看起來完美無缺。  
@@ -197,8 +193,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 有什麼特殊需求想分享嗎？或許你需要嵌入數位簽章或附加 JavaScript 動作？歡迎留言，我們一起持續討論。祝開發愉快！
 
 ![在 Adobe Acrobat 中開啟的可存取 PDF 截圖，顯示文件屬性中的 PDF/UA 標籤](/images/accessible-pdf-properties.png){: .center-image alt="在 Acrobat 中的 create accessible pdf 範例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

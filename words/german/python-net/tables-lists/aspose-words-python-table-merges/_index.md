@@ -5,9 +5,7 @@
 "url": "/de/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Master-Tabellenzusammenführungen in Aspose.Words für Python
 
 ## Einführung
@@ -215,7 +213,3 @@ Möchten Sie Ihre Fähigkeiten erweitern? Tauchen Sie tiefer ein und erkunden Si
 - [Kostenlose Testversion](https://releases.aspose.com/words/python/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

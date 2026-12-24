@@ -59,10 +59,6 @@ title: 在 Java 中插入群組形狀 – 完整指南
 url: /zh-hant/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中插入群組形狀 – 完整指南
 
 有沒有想過 **如何在 Word 文件中使用 Java 插入群組形狀**？你並不是唯一有此疑問的人。無論你是在打造報告產生器或是動態傳單產生器，將形狀群組化都能讓版面保持整潔，程式碼也更易於管理。
@@ -226,8 +222,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並新增內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [在 Word 中使用 Aspose.Words 建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

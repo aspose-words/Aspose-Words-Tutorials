@@ -25,10 +25,6 @@ title: वर्ड दस्तावेज़ सहेजें – फ़ॉ
 url: /hi/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ सहेजें – फ़ॉन्ट सेटिंग्स सेट करें, लापता फ़ॉन्ट्स को संभालें
 
 क्या आपको कभी **Word दस्तावेज़ सहेजना** पड़ा है लेकिन स्रोत फ़ाइल में ऐसे फ़ॉन्ट्स हैं जो आपके सर्वर पर नहीं हैं? यह एक सामान्य समस्या है जो एक सुगम ऑटोमेशन पाइपलाइन को सिरदर्द में बदल सकती है।  
@@ -209,8 +205,3 @@ public class SaveWordWithFontHandling {
 ```
 
 प्रोग्राम चलाएँ, कंसोल में किसी भी **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

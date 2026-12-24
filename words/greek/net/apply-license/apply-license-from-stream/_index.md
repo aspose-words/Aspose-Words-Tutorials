@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή άδειας χρήσης από ροή
 
 ## Εισαγωγή
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. Μπορώ να εφαρμόσω την άδεια χρήσης από άλλες πηγές, όπως μια διαδικτυακή ροή;
 Ναι, ισχύει η ίδια αρχή. Απλώς βεβαιωθείτε ότι η ροή περιέχει τα δεδομένα του αρχείου άδειας χρήσης.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

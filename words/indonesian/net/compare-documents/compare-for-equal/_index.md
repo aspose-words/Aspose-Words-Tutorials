@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Untuk Persamaan Dalam Dokumen Word
 
 ## Perkenalan
@@ -99,15 +93,3 @@ Anda dapat menyimpan dokumen menggunakan `Save` metode, dan revisi akan disorot 
 
 ### Apakah Aspose.Words untuk .NET mendukung perbandingan dalam bahasa selain bahasa Inggris?
 Ya, Aspose.Words untuk .NET mendukung perbandingan dokumen dalam berbagai bahasa.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

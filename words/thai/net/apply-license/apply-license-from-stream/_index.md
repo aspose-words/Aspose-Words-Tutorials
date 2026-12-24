@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมัครใบอนุญาตจากสตรีม
 
 ## การแนะนำ
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. ฉันสามารถใช้ใบอนุญาตจากแหล่งอื่น เช่น เว็บสตรีม ได้หรือไม่
 ใช่ หลักการเดียวกันนี้ใช้ได้ เพียงแต่ให้แน่ใจว่าสตรีมมีข้อมูลไฟล์ใบอนุญาต
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

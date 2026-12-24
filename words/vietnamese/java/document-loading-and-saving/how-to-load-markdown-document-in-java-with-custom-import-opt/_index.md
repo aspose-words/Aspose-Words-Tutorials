@@ -51,10 +51,6 @@ title: Cách tải tài liệu markdown trong Java với các tùy chọn nhập
 url: /vi/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu markdown trong Java với các tùy chọn nhập tùy chỉnh
 
 Nếu bạn cần **tải tài liệu markdown** trong khi giữ nguyên định dạng cụ thể, hướng dẫn này sẽ cho bạn một giải pháp ngắn gọn, sẵn sàng cho môi trường sản xuất. Bằng cách cấu hình một thể hiện `LoadOptions` bạn có thể kiểm soát cách định dạng gạch chân và các tính năng khác được nhập từ tệp nguồn.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải gạch chân markdown trong Java – hướng dẫn lập trình đầy đủ](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Cách tải Markdown trong Java – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Cách đọc và tải tệp Markdown trong Java với Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

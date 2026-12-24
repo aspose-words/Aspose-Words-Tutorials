@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Pdfloadoptions 進行文字處理
 
 Aspose.Words for .NET 教學中關於使用 PDFLoadOptions 進行文字處理的教學對於在其應用程式中使用 PDF 文件進行文字處理的開發人員來說是寶貴的資源。這些教學課程提供了使用 PDFLoadOptions 類別自訂 PDF 檔案載入的詳細概述。
@@ -26,14 +20,3 @@ Aspose.Words for .NET 教學中關於使用 PDFLoadOptions 進行文字處理的
 | --- | --- |
 | [載入加密的 PDF](./load-encrypted-pdf/) |透過我們的逐步教學了解如何使用 Aspose.Words for .NET 載入加密的 PDF。立即掌握 PDF 加密與解密。 |
 | [載入 PDF 頁面範圍](./load-page-range-of-pdf/) |在本全面的逐步教學中了解如何使用 Aspose.Words for .NET 從 PDF 載入特定頁面範圍。非常適合 .NET 開發人員。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

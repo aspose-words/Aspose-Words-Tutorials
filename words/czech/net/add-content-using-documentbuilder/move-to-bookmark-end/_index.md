@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout na konec záložky v dokumentu Word
 
 ## Zavedení
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Krok 5: Vložení textu na konec záložky
 
-
 Jakmile se dostanete na konec záložky, můžete vložit text nebo jakýkoli jiný obsah. Přidejme jednoduchý řádek textu:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 A to je vše! Úspěšně jste se přesunuli na konec záložky a vložili tam text.
 
 ## Krok 6: Uložte dokument
-
 
 Nakonec nezapomeňte uložit změny:
 
@@ -155,15 +147,3 @@ Dočasné povolení můžete získat od [Webové stránky Aspose](https://purcha
 ### 5. Je Aspose.Words pro .NET zdarma?
 
 Aspose.Words pro .NET je komerční produkt, ale můžete si ho zdarma vyzkoušet na [Webové stránky Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

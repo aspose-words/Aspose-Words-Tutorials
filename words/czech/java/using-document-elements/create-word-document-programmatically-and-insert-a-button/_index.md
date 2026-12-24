@@ -36,10 +36,6 @@ title: Vytvořit dokument Word programově a vložit tlačítko
 url: /cs/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Word dokument programově a vložit tlačítko
 
 Pokud potřebujete **vytvořit Word dokument programově**, Aspose.Words poskytuje plynulé API, které vám umožní přidávat interaktivní ovládací prvky, jako je CommandButton. Tento tutoriál také vysvětluje **jak používat DocumentBuilder**, jak **uložit tlačítko Word dokumentu**, a jak **nastavit popisek tlačítka**, tak aby se tlačítko zobrazovalo přesně tak, jak očekáváte, uvnitř souboru .docx.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

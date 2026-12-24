@@ -57,23 +57,11 @@ og_description: Turn on and color‑customize the primary X‑axis gridlines of 
 og_image_alt: Guide showing a Word document with a column chart where the primary X‑axis major gridlines are highlighted in a custom color using Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customize X Axis Gridlines in a Column Chart Using Aspose.Words
 In this tutorial you’ll learn how to create a Word document, insert a column chart, replace its default data, and then enable the major gridlines on the primary X axis. You’ll also see how to change the gridlines’ line color to match your design. Follow the step‑by‑step code to get precise control over X‑axis gridline visibility and styling.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: Use `horizontalAxis.Format.Stroke.Weight` and assign a double value (e.g., `0
 
 **Q: Can I change the dash pattern of the X‑axis major gridlines?**  
 A: Yes, set `horizontalAxis.Format.Stroke.DashStyle` to a `DashStyle` enum value such as `DashStyle.Dash` or `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

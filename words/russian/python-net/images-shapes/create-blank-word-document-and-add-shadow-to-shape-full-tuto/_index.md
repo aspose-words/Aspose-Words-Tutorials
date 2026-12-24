@@ -58,10 +58,6 @@ title: Создайте пустой документ Word и добавьте �
 url: /ru/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word и добавление тени к фигуре – Полный учебник
 
 Когда‑нибудь вам нужно было **создать пустой документ Word** и затем заставить форму выделяться с помощью тонкой тени? Вы не одиноки. Во многих отчетах, листовках или внутренних панелях небольшая глубина может превратить плоский прямоугольник в визуальный элемент, привлекающий внимание.  
@@ -249,8 +245,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Создание прямоугольной фигуры в Word с помощью Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantener la mesa unida
 
 ## Introducción
@@ -101,14 +95,3 @@ Puedes empezar con una prueba gratuita desde [aquí](https://releases.aspose.com
 
 ### ¿Puedo aplicar otro formato a la tabla manteniéndola unida?  
 ¡Por supuesto! Puedes formatear tu tabla como necesites, asegurándote de que se mantenga unida en una sola página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

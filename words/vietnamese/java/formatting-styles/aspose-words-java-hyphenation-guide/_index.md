@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc ngắt dòng với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Để tối ưu hóa hiệu suất khi sử dụng tính năng ngắt dòng của Aspose.Words:
 - **Bộ nhớ đệm tập tin từ điển**: Lưu trữ các tập tin từ điển trong bộ nhớ nếu chúng được sử dụng thường xuyên.
 - **Quản lý luồng**: Quản lý luồng hiệu quả để tránh sử dụng tài nguyên không cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

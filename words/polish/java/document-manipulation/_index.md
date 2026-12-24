@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja dokumentami
-
-
 
 Chcesz opanować sztukę manipulacji dokumentami w Javie? Nie szukaj dalej! W tym artykule przeprowadzimy Cię przez świat samouczków Aspose.Words for Java, wyposażając Cię w wiedzę i umiejętności potrzebne do osiągnięcia doskonałości w przetwarzaniu dokumentów.
 
@@ -164,13 +156,3 @@ Dowiedz się, jak dodawać kontrolki ActiveX w C# — wstaw kontrolkę ActiveX, 
 
 ### [Wstaw przycisk polecenia do dokumentu przy użyciu kontrolek ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Wstaw przycisk polecenia do dokumentu za pomocą ActiveX. Dowiedz się, jak dodać interaktywny przycisk, ustawić tekst przycisku i dodać kontrolkę ActiveX w kilku krokach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

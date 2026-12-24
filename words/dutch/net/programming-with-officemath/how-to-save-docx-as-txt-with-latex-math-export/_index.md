@@ -22,10 +22,6 @@ title: Hoe DOCX als TXT op te slaan met LaTeX-wiskunde-export
 url: /nl/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een DOCX opslaan als TXT met LaTeX‑wiskunde‑export
 
 Heb je je ooit afgevraagd **hoe je docx**‑bestanden kunt opslaan als platte tekst terwijl de wiskundige vergelijkingen leesbaar blijven? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze een lichte `.txt`‑versie van een Word‑document nodig hebben voor versiebeheer of zoekindexering.  
@@ -189,8 +185,3 @@ Volgende stappen?
 - Ontdek andere Aspose.Words‑exportformaten (HTML, PDF) om te zien hoe ze omgaan met afbeeldingen en opmaak.  
 
 Voel je vrij om de code aan te passen, je eigen tips in de reacties te delen, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

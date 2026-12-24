@@ -86,23 +86,11 @@ og_description: Добавьте вторичную ось X к линейной
 og_image_alt: Руководство, показывающее, как добавить вторичную ось X к линейной диаграмме Word и отформатировать её метки для отображения единиц в тысячах с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование вторичной оси X и установка единиц отображения в тысячи в линейных диаграммах Word с использованием Aspose.Words
 В этом учебном материале пошагово показано, как создать документ Word, содержащий линейную диаграмму, добавить вторичную ось X и настроить её отображение значений в тысячах. Вы также узнаете, как применить пользовательский числовой формат к меткам вторичной оси, получив точный контроль над представлением данных. Следуйте инструкциям, чтобы повысить читаемость многосевых диаграмм в ваших отчётах Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Нет — код формата применяется только к ос�
 
 **Q: Что произойдёт, если я забуду очистить демонстрационную серию с помощью `lineChart.Series.Clear();`?**  
 A: Диаграмма будет содержать стандартную демонстрационную серию вместе с добавленными вами, что может привести к лишним линиям и несоответствующим категориям; очистка коллекции гарантирует, что отображаются только ваши данные.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

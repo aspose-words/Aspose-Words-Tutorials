@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Penyimpanan Halaman dan Gambar Kustom dengan Panggilan Balik Aspose.Words di Java
 
 ## Perkenalan
@@ -316,13 +309,3 @@ Cobalah menerapkan solusinya hari ini dan rasakan manfaat ekspor dokumen yang di
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Dengan mengikuti panduan ini, Anda dapat secara efektif menerapkan fitur penyimpanan dokumen kustom dalam aplikasi Java Anda menggunakan panggilan balik Aspose.Words. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

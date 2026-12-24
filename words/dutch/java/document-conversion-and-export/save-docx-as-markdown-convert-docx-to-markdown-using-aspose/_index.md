@@ -29,10 +29,6 @@ title: 'Docx opslaan als markdown: Docx converteren naar markdown met Aspose.Wor
 url: /nl/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als markdown – Complete Java-gids
 
 Heb je ooit **docx opslaan als markdown** moeten doen maar wist je niet welke bibliotheek dat kon doen zonder lege alinea's te verwijderen? Je bent niet de enige. In veel documentatie‑pijplijnen is het omzetten van Word‑bestanden naar Markdown terwijl de visuele witruimte behouden blijft een dagelijks pijnpunt. Gelukkig kun je met een paar regels Java‑code **docx naar markdown converteren**, lege regels behouden en Word naar Markdown exporteren in één enkele, nette bewerking.  
@@ -209,8 +205,3 @@ Als alles correct is geconfigureerd, zie je een bevestigingsbericht en is het Ma
 
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [DOCX naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

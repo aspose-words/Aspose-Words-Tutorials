@@ -51,10 +51,6 @@ title: Μετατροπή docx σε markdown με εξισώσεις LaTeX χρ�
 url: /el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε markdown με εξισώσεις LaTeX χρησιμοποιώντας το Aspose.Words
 
 Αν χρειάζεστε **convert docx to markdown** και θέλετε τα μαθηματικά να φαίνονται τέλεια, βρίσκεστε στο σωστό μέρος. Τα αντικείμενα Office Math στο Word συχνά μετατρέπονται σε μη αναγνώσιμα σύμβολα όταν εκτελείται μια αφελής μετατροπή, αφήνοντας το Markdown σας ημιτελές. Σε αυτό το tutorial θα μάθετε έναν αξιόπιστο τρόπο για **convert docx to markdown** επιλέγοντας αν οι εξισώσεις θα γίνουν LaTeX ή απλό κείμενο, όλα με ένα μόνο πρόγραμμα Java.
@@ -314,8 +310,3 @@ A: Αντικαταστήστε το `MarkdownSaveOptions` με `HtmlSaveOptions
 - [Μετατροπή Docx σε Markdown με εξαγωγή μαθηματικών – Πλήρης οδηγός Java](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Αποθήκευση Docx ως Markdown σε Java – Πλήρης οδηγός βήμα-βήμα](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Πώς να εξάγετε Markdown από Word – Οδηγός Java βήμα-βήμα](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 권한 관리
-
 
 ## 소개
 
@@ -102,13 +95,3 @@ Java용 Aspose.Words를 사용하면 보호 설정과 액세스 제어 옵션을
 이제 Aspose.Words for Java를 사용하여 문서 권한을 관리하는 방법을 확실히 이해하셨으니, 이 지식을 실제로 적용해 보세요. 문서 관리 프로세스를 개선하고 데이터를 손쉽게 보호하세요.
 
 문서 보안은 지속적인 프로세스이므로 항상 경계하고 Aspose.Words for Java가 제공하는 강력한 기능을 활용하여 귀중한 문서를 보호하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

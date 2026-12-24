@@ -5,13 +5,6 @@ weight: 5
 url: "/java/tables-lists/"
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tables & Lists Tutorials for Aspose.Words Java
 
 Explore comprehensive step-by-step guides for tables & lists operations using Aspose.Words for Java. These tutorials include complete code examples and detailed explanations.
@@ -53,13 +46,3 @@ Learn how to resolve list numbering clashes during document merging with Aspose.
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

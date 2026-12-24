@@ -25,10 +25,6 @@ title: Jak převést rovnice ve Wordu do LaTeXu – uložit jako TXT
 url: /cs/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést rovnice ve Wordu na LaTeX – Uložit jako TXT
 
 Jak převést rovnice z dokumentu Word do značkovacího jazyka LaTeX je běžná potřeba pro vývojáře pracující s vědeckými články, e‑learningovým obsahem nebo jakýmkoli pracovním postupem, který propojuje Microsoft Office a LaTeX. Už jste někdy měli potíže s kopírováním složitého bloku Office Math a skončili s poškozenými symboly? Nejste v tom sami.  
@@ -202,8 +198,3 @@ Nyní máte solidní, end‑to‑end recept na **jak převést rovnice** z Word 
 Odtud můžete chtít prozkoumat **jak exportovat matematiku** do jiných formátů (HTML, Markdown) nebo automatizovat **uložení docx jako txt** pro velké korpusy vědeckých článků. Stejný vzor – načíst, nakonfigurovat, uložit – platí všude, takže klidně experimentujte.
 
 Máte další scénáře, o které máte zájem? Zanechte komentář nebo mě kontaktujte na GitHubu. Šťastné převádění!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

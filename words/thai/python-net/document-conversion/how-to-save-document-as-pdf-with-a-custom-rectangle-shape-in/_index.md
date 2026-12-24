@@ -57,10 +57,6 @@ title: วิธีบันทึกเอกสารเป็น PDF พร�
 url: /th/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสารเป็น PDF พร้อมรูปสี่เหลี่ยมแบบกำหนดเองใน Python
 
 หากคุณต้องการ **save document as PDF** พร้อมเพิ่มกราฟิกแบบกำหนดเอง คู่มือนี้จะแสดงวิธีทำ เราจะเดินผ่านการสร้างไฟล์ Word เปล่า, **drawing a rectangle shape**, ตั้งขนาด, ใส่เงาที่มองเห็นได้, และสุดท้าย **export Word to PDF** ด้วยไลบรารี Aspose.Words for Python.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
 - [บันทึกเอกสารเป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

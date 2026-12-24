@@ -22,10 +22,6 @@ title: Cómo incrustar imágenes en Markdown desde DOCX
 url: /es/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar imágenes en Markdown desde DOCX
 
 ¿Alguna vez te has preguntado **cómo incrustar imágenes** al convertir un archivo Word en un documento Markdown limpio? No eres el único—los desarrolladores constantemente se topan con el problema cuando las imágenes se pierden o se ven borrosas después de la conversión. ¿La buena noticia? Con unas pocas líneas de C# puedes mantener cada imagen nítida, exportar matemáticas como LaTeX y obtener un archivo `.md` listo para publicar.
@@ -218,8 +214,3 @@ Si estás listo para ir más allá, considera:
 Pruébalo, ajusta las opciones y haz que tus documentos Markdown luzcan tan pulidos como los archivos Word originales. ¿Tienes preguntas o un caso límite curioso? Deja un comentario—¡feliz codificación!  
 
 ![ejemplo de cómo incrustar imágenes](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

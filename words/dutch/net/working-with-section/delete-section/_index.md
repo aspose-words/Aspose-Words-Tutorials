@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sectie verwijderen
 
 ## Invoering
@@ -55,7 +49,6 @@ Zodra het gedeelte is geïdentificeerd, is het tijd om het te verwijderen.
 doc.FirstSection.Remove();
 ```
 
-
 ## Conclusie
 
 Het programmatisch bewerken van Word-documenten kan je veel tijd en moeite besparen. Met Aspose.Words voor .NET worden taken zoals het verwijderen van secties een fluitje van een cent. Vergeet niet de uitgebreide [documentatie](https://reference.aspose.com/words/net/) om nog krachtigere functies te ontgrendelen. Veel plezier met coderen!
@@ -76,14 +69,3 @@ Absoluut! Aspose.Words ondersteunt verschillende formaten, waaronder DOCX, PDF, 
 
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

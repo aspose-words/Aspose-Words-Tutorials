@@ -23,10 +23,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /pl/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt prostokąta w Wordzie przy użyciu C# – Kompletny samouczek programistyczny
 
 Czy kiedykolwiek potrzebowałeś **create rectangle shape** w pliku Word, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy zagłębia się w programowe generowanie dokumentów. Dobrą wiadomością jest to, że kilkoma wierszami C# możesz wstawić prostokąt, **add shadow to shape**, i **apply shadow effect** bez otwierania Worda. W tym przewodniku przeprowadzimy Cię przez cały proces, od świeżego **create blank document** po zapisanie końcowego **save word document** na dysku.
@@ -198,8 +194,3 @@ Gdy otworzysz *shadowed_rectangle.docx* w Microsoft Word, zobaczysz niebiesko ob
 Właśnie **create rectangle shape**, **add shadow to shape** i **apply shadow effect** w pliku Word przy użyciu C#. Postępując zgodnie z pięcioma zwięzłymi krokami, masz teraz wzorzec, który można ponownie wykorzystać w dowolnym scenariuszu automatyzacji dokumentów, i wiesz, jak **save word document** niezawodnie. Śmiało modyfikuj wymiary, kolory lub nawet zamień prostokąt na inną geometrię — Aspose.Words sprawia, że wszystko jest proste.
 
 Jeśli ten samouczek okazał się pomocny, wystaw mu gwiazdkę na GitHubie lub podziel się własnymi wariantami w komentarzach. Szczęśliwego kodowania i niech Twoje dokumenty zawsze wyglądają tak dopracowanie jak ten prostokąt z cieniem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

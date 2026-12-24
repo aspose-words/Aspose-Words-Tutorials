@@ -45,10 +45,6 @@ title: Cách chuyển đổi docx sang pdf với khả năng truy cập trong Py
 url: /vi/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang pdf với khả năng truy cập trong Python
 
 Nếu bạn cần **convert docx to pdf** và đảm bảo rằng tệp kết quả đáp ứng các tiêu chuẩn truy cập, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Words for Python, bạn có thể tạo một PDF tuân theo các quy tắc PDF/UA mà không cần cấu hình thêm.
@@ -203,8 +199,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 
 - [Chuyển đổi docx sang pdf – Hướng dẫn đầy đủ cho PDF có khả năng truy cập](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Tạo PDF có khả năng truy cập – Chuyển đổi Word sang PDF với khả năng truy cập](/words/english/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

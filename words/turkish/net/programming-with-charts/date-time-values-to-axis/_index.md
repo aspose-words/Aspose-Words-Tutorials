@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grafiğin Eksenine Tarih Saat Değerleri Ekleme
 
 ## giriiş
@@ -134,14 +128,3 @@ Kesinlikle! Grafiğinize birden fazla seriyi, `Series.Add` Yöntemi farklı veri
 ### Aspose.Words for .NET için daha detaylı dokümanları nerede bulabilirim?
 
 Daha detaylı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

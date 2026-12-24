@@ -33,10 +33,6 @@ title: 如何在 Python 中使用 Aspose.Words 將 DOCX 轉換為 PDF
 url: /zh-hant/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Python 中將 DOCX 轉換為 PDF
 
 當你想知道 **how to convert docx to pdf python** 時，答案就是使用 Aspose.Words for Python via .NET。本教學提供可直接執行的解決方案，說明每一步的意義，並示範如何避免常見的陷阱。完成後，你將得到與原始 Word 版面相同的 PDF，適合用於發佈或歸檔。
@@ -235,7 +231,6 @@ if __name__ == "__main__":
 
 現在你已掌握使用 Aspose.Words **how to convert docx to pdf python** 的方法。此指南
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並探索在專案中實作的其他方式。
@@ -243,8 +238,3 @@ if __name__ == "__main__":
 - [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

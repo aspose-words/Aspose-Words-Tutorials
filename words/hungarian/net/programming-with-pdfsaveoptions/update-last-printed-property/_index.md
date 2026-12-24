@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum utolsó nyomtatott tulajdonságának frissítése
 
 ## Bevezetés
@@ -92,14 +86,3 @@ Az Aspose.Words for .NET ingyenes próbaverziót kínál, amelyet letölthet [it
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációt az Aspose.Words for .NET oldalon talál. [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mhtml Kaynakları İçin Cid URL'lerini Dışa Aktar
 
 ## giriiş
@@ -114,14 +108,3 @@ Kesinlikle! Birden fazla belge için süreci otomatikleştirmek üzere bir betik
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Desteğe ihtiyacınız varsa Aspose destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/words/8) Topluluktan ve Aspose geliştiricilerinden yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Cara menambahkan garis penunjuk ke diagram lingkaran di Java dengan Chart
 url: /id/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan leader lines ke pie chart di Java dengan Chart API
 
 Jika Anda perlu **menambahkan leader lines ke pie chart** di Java, panduan ini akan memandu Anda melalui proses lengkap. Anda akan melihat cara menyisipkan pie chart, meledakkan sebuah irisan untuk penekanan, mengubah warnanya, dan akhirnya mengaktifkan leader lines yang memberi label pada segmen yang meledak.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat column chart menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Menambahkan Nilai Date Time ke Axis Sebuah Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Menyisipkan Column Chart di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /cs/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru ve Wordu pomocí C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **create rectangle shape** v souboru Word, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé začnou programově generovat dokumenty. Dobrou zprávou je, že s několika řádky C# můžete vložit obdélník, **add shadow to shape** a **apply shadow effect**, aniž byste museli Word otevírat. V tomto průvodci projdeme celý proces, od čerstvého **create blank document** až po uložení finálního **save word document** na disk.
@@ -218,8 +214,3 @@ Závěr
 Právě jsme **create rectangle shape**, **add shadow to shape** a **apply shadow effect** v souboru Word pomocí C#. Dodržením pěti stručných kroků máte nyní znovupoužitelný vzor pro jakýkoli scénář automatizace dokumentů a víte, jak spolehlivě **save word document**. Klidně upravujte rozměry, barvy nebo dokonce vyměňte obdélník za jinou geometrickou podobu – Aspose.Words to vše usnadňuje.
 
 Pokud se vám tento tutoriál líbil, dejte mu hvězdičku na GitHubu nebo sdílejte své vlastní varianty v komentářích. Šťastné programování a ať vaše dokumenty vždy vypadají tak uhlazeně jako tento stínovaný obdélník!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

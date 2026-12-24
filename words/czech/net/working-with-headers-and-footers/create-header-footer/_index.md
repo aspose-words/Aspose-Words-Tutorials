@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit záhlaví a zápatí
 
 ## Zavedení
@@ -196,15 +190,3 @@ Komplexní dokumentaci naleznete na [Stránka s dokumentací k API Aspose.Words]
 ### Je k dispozici podpora pro Aspose.Words?
 
 Ano, Aspose nabízí podporu prostřednictvím svých [fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 간단한 텍스트 찾기 및 바꾸기
 
 ## 소개
@@ -123,14 +117,3 @@ Aspose.Words for .NET은 무료 평가판을 제공하지만, 모든 기능을 �
 
 ### Aspose.Words는 다른 텍스트 조작 기능을 지원합니까?
 네, Aspose.Words는 다양한 텍스트 조작 및 문서 처리 기능을 지원하는 강력한 라이브러리입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

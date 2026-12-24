@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Ta bort kommentar Svara
 
 ## Introduktion
@@ -102,14 +96,3 @@ Ja, du kan navigera genom dokumentets avsnitt och komma åt kommentarer inom var
 ### Har Aspose.Words för .NET stöd för andra kommentarsrelaterade funktioner?
 
 Ja, Aspose.Words för .NET erbjuder omfattande stöd för olika kommentarsrelaterade funktioner, inklusive att lägga till nya kommentarer, ställa in kommentaregenskaper och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

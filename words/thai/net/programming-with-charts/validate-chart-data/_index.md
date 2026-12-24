@@ -62,23 +62,11 @@ og_description: คำแนะนำแบบขั้นตอนต่อข�
 og_image_alt: คู่มือแสดงวิธีตรวจสอบชุดข้อมูลและจุดข้อมูลของแผนภูมิในเอกสาร Word ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบชุดข้อมูลและจุดข้อมูลของแผนภูมิในเอกสาร Word ด้วย Aspose.Words
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีสร้างเอกสาร Word ที่มีแผนภูมิคอลัมน์, เพิ่มชุดข้อมูลที่ต้องการโดยโปรแกรม, และตรวจสอบว่าแผนภูมิมีจำนวนชุดข้อมูลและจุดข้อมูลตามที่คาดหวังก่อนบันทึก ซึ่งจะทำให้แผนภูมิที่สร้างขึ้นสมบูรณ์และแม่นยำ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: แทนที่ค่าคงที่ `requiredPointsPerSeries` ด้�
 
 **Q: หากฉันโหลดเอกสารที่มีแผนภูมิพร้อมชุดข้อมูลที่เติมไว้ล่วงหน้า ฉันยังต้องลบชุดข้อมูลเหล่านั้นหรือไม่?**  
 A: เฉพาะเมื่อชุดข้อมูลที่มีอยู่ทำให้ `chartObj.Series.Count` เกินค่า `requiredSeriesCount` ที่คาดไว้; หากไม่เช่นนั้นคุณสามารถเก็บไว้และปรับค่า `requiredSeriesCount` ให้ตรงกับจำนวนชุดข้อมูลจริงที่ต้องการตรวจสอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

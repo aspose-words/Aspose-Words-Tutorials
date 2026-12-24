@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование функций комментариев в документах Word
-
 
 Комментарии играют важную роль в совместной работе и рецензировании документов, позволяя нескольким людям обмениваться мыслями и предложениями в документе Word. Aspose.Words для Python предоставляет мощный API, который позволяет разработчикам без труда работать с комментариями в документах Word. В этой статье мы рассмотрим, как использовать функции комментариев в документах Word с помощью Aspose.Words для Python.
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Поддерживает ли Aspose.Words для Python добавление комментариев к определенным диапазонам текста?
 
 Конечно, вы можете добавлять комментарии к определенным фрагментам текста в документе, используя богатый API Aspose.Words для Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何建立空白 Word 文件並將多個形狀群組
 url: /zh-hant/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立空白 Word 文件並群組多個圖形
 
 如果您需要以程式方式 **create blank Word document**，本教學會完整示範。您將看到如何插入群組圖形，然後 **add rectangle** 到該群組，涵蓋從空白文件到群組圖形的完整工作流程。
@@ -155,8 +151,3 @@ class Program
 
 - [如何在 C# 中建立空白 Word 文件並群組圖形](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [如何在 Word 中群組圖形並將圖形加入 Word 文件](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как установить разрешение при сохранен�
 url: /ru/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить разрешение при сохранении Word в Markdown
 
 Когда‑нибудь задумывались **как установить разрешение** для изображений, которые появляются в файле Markdown, сгенерированном из документа Word? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда изображения математических формул по умолчанию выглядят размытыми, особенно на экранах с высоким DPI.  
@@ -179,8 +175,3 @@ Aspose.Words применяет DPI глобально через `setImageResol
 Если этот гид оказался полезным, поставьте звёздочку на GitHub, поделитесь им с коллегами или оставьте комментарий ниже со своими советами. Счастливого кодинга!  
 
 ![Пример установки разрешения](resolution.png "Как установить разрешение при сохранении Word в Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام التعليقات في Aspose.Words للغة Java
-
 
 في عالم معالجة المستندات، تُعدّ إضافة التعليقات إلى مستنداتك ميزةً أساسية. فهي تتيح التعاون، وتقديم الملاحظات، وإضافة التعليقات التوضيحية على المحتوى. يوفر Aspose.Words لـ Java واجهة برمجة تطبيقات قوية ومتعددة الاستخدامات للعمل مع المستندات، وفي هذا البرنامج التعليمي التفصيلي، سنستكشف كيفية استخدام التعليقات في Aspose.Words لـ Java.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. الخاتمة
 في هذا البرنامج التعليمي، تعلمنا كيفية استخدام التعليقات في Aspose.Words لجافا. يمكنك الآن إنشاء مستندات ديناميكية مع شروحات وتعليقات توضيحية، مما يعزز التعاون ويزيد من وضوح المستندات.
 
@@ -96,15 +88,3 @@ doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ### 5. أين يمكنني الوصول إلى Aspose.Words لـ Java؟
 
 الآن وقد اكتسبتَ فهمًا شاملًا لكيفية التعامل مع التعليقات في Aspose.Words لجافا، يمكنك البدء بإنشاء مستندات ديناميكية وغنية بالمعلومات بسهولة. برمجة ممتعة!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

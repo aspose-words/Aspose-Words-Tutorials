@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de conteúdo do tipo caixa de seleção
 
 ## Introdução
@@ -108,15 +102,3 @@ Sim, você pode baixar uma versão de teste gratuita do [Site Aspose](https://re
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/words/8) para assistência.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

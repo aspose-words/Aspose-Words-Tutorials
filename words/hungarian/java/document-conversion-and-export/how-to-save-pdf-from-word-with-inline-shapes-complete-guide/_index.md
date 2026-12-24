@@ -49,10 +49,6 @@ title: Hogyan menthetünk PDF-et a Wordből beágyazott alakzatokkal – Teljes 
 url: /hu/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk PDF-et Word-ből beágyazott alakzatokkal – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan mentsünk PDF-et** egy Word fájlból anélkül, hogy elveszítenénk a lebegő képek elrendezését? Nem vagy egyedül. Sok jelentés- vagy számlázó alkalmazásban ezek a lebegő alakzatok – gondolj szövegdobozokra, felhívásokra vagy díszítő ikonokra – gyakran elmozdulnak, ha egyszerűen csak a „Mentés PDF-ként” gombot nyomod.  
@@ -239,8 +235,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [aspose word to pdf – DOCX konvertálása PDF-be Java-ban](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Teljes C# útmutató](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

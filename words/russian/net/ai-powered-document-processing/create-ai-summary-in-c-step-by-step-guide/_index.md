@@ -36,10 +36,6 @@ title: Создайте AI‑резюме на C# – пошаговое рук�
 url: /ru/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание AI‑резюме на C# – пошаговое руководство
 
 Если вам нужно **создать AI‑резюме** большого файла Word, это руководство покажет, как сделать это с помощью C# и GroupDocs AI SDK. Вы узнаете, как **резюмировать содержимое Word‑документа**, **установить ключ OpenAI API** и **автоматизировать резюмирование документов** для повторяемых рабочих процессов.
@@ -254,8 +250,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

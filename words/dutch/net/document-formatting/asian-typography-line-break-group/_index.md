@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aziatische typografie regeleindegroep in Word-document
 
 ## Invoering
@@ -109,15 +103,3 @@ Hoewel Visual Studio wordt aanbevolen, kunt u elke ontwikkelomgeving gebruiken d
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/)en voor eventuele vragen is het ondersteuningsforum erg behulpzaam [hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

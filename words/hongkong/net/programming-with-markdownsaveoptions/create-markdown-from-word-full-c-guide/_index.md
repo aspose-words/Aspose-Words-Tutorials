@@ -23,10 +23,6 @@ title: 從 Word 產生 Markdown – 完整 C# 指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立 Markdown – 完整 C# 教程
 
 有沒有曾經需要**從 Word 建立 markdown**卻不知從何下手？你並不孤單；許多開發者在嘗試將 .docx 檔案內容搬移到靜態網站產生器或文件倉庫時，都會碰到這個問題。好消息是？使用 Aspose.Words 你可以**將 docx 轉換為 markdown**，將原始檔案中的所有圖片抽取出來，並且精確控制這些資源的存放位置——只需一個簡單的回呼(callback)。
@@ -244,8 +240,3 @@ namespace WordToMarkdown
 ---
 
 ![Word 轉 Markdown 轉換流程圖](image.png "從 Word 產生 markdown 圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何创建带有组合形状的空白 Word 文档
 url: /zh/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建带有分组形状的空白 Word 文档
 
 如果您需要 **创建空白 Word 文档** 并在其中包含自定义图形，本指南将为您详细演示。您将学习如何使用 Aspose.Words for .NET **插入矩形形状**、**分组多个形状**，以及 **向组中添加形状**。
@@ -213,8 +209,3 @@ namespace GroupShapeDemo
 
 - [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

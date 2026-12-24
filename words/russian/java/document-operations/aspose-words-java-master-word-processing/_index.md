@@ -12,12 +12,6 @@ url: /ru/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загружать документы Word с помощью Aspose.Words Java
 
 **Введение**  
@@ -192,11 +186,3 @@ doc.getCustomDocumentProperties().add("Location of writing", "123 Main St, Londo
 **Последнее обновление:** 2026-02-06  
 **Тестировано с:** Aspose.Words for Java 25.3  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta dikdörtgen şekli oluşturma ve gölge ekleme
 url: /tr/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta dikdörtgen şekli oluşturma ve gölge ekleme
 
 Bir Word belgesinde **dikdörtgen şekli oluşturma** ihtiyacınız oldu ama ona ince bir gölge nasıl ekleyeceğinizi bilmiyor muydunuz? Yalnız değilsiniz. Birçok raporlama veya marka oluşturma senaryosunda, yumuşak, yarı saydam bir gölgeye sahip basit bir dikdörtgen, çok çaba harcamadan düzenin daha profesyonel görünmesini sağlar.
@@ -161,8 +157,3 @@ Tüm bunlar sadece birkaç satır kodla gerçekleştirildi; bu da karmaşık gö
 Bulanıklaştırma yarıçapını, rengi ya da saydamlığı tasarım dilinize uygun olana kadar ayarlamaktan çekinmeyin. API affedicidir ve değişiklikler, konsol uygulamasını yeniden çalıştırdığınızda anında görülür.
 
 Kodlamanın tadını çıkarın, belgeleriniz her zaman ekstra bir derinlik dokunuşuna sahip olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SDT를 사용자 정의 XML 부분에 바인딩
 
 ## 소개
@@ -119,14 +113,3 @@ XML 데이터는 다음에 액세스하여 업데이트할 수 있습니다. `Cu
 
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 Aspose.Words for .NET에 대한 포괄적인 문서는 다음에서 찾을 수 있습니다. [Aspose.Words 문서](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

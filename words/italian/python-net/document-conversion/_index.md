@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione dei documenti
-
 
 La conversione dei documenti è un aspetto cruciale della gestione dei documenti e dell'elaborazione di documenti Word. Aspose.Words per Python offre tutorial completi sulla conversione dei documenti, consentendo agli sviluppatori di convertire senza problemi i documenti tra diversi formati.
 
@@ -409,11 +402,3 @@ Esporta le equazioni di Word in LaTeX usando Python. Questa guida mostra come sa
 
 ### [Come convertire docx in pdf con accessibilità usando Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 converti docx in pdf mantenendo l'accessibilità. Impara a esportare un documento Word in pdf con conformità PDF/UA in Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

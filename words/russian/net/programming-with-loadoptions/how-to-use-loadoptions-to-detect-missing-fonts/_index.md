@@ -58,10 +58,6 @@ title: Как использовать LoadOptions для обнаружения
 url: /ru/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать LoadOptions для обнаружения отсутствующих шрифтов
 
 Когда‑нибудь задумывались **как использовать LoadOptions** при загрузке Word‑документа с Aspose.Words? В этом руководстве мы покажем, **как использовать LoadOptions** для **обнаружения отсутствующих шрифтов** и их корректной обработки. Будь то сервис конвертации документов или движок отчетности, отсутствие шрифтов может привести к неожиданным изменениям разметки, поэтому их нужно ловить заранее.
@@ -269,8 +265,3 @@ Document loaded successfully.
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /it/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare segnalibri in PDF con Aspose.Words per Java
 
 ## Introduzione
@@ -260,11 +256,3 @@ R: Sì, puoi usare Aspose.PDF per Java per modificare, aggiungere o rimuovere se
 - [Aggiungi segnalibri Word con Aspose.Words per Java – Inserisci, Aggiorna, Elimina](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Salva Word come PDF con Aspose Words Guida passo passo Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Converti Word in PDF con Aspose.Words per Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

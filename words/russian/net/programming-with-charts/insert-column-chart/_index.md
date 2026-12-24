@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить столбчатую диаграмму в документ Word
 
 ## Введение
@@ -94,16 +88,3 @@ doc.Save(dataDir + "InsertColumnChart.docx");
 
 ### Где я могу получить дополнительную поддержку или помощь по Aspose.Words for .NET?
 Для получения дополнительной помощи посетите [Форум Aspose.Words для .NET](https://forum.aspose.com/c/words/8) или обратитесь в службу поддержки Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

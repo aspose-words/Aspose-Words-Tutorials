@@ -21,10 +21,6 @@ title: 使用 Aspose.Words 將 Word 另存為 PDF – 完整 C# 指南
 url: /zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 PDF（使用 Aspose.Words）— 完整 C# 指南
 
 是否曾需要 **將 Word 儲存為 PDF**，卻不確定哪個函式庫能提供正確的無障礙合規性？您並不孤單。無論您是在建置文件管理入口網站或自動化報告引擎，將 DOCX 檔案轉換為符合 PDF/UA‑1 標準的 PDF 都是常見需求。
@@ -233,8 +229,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 祝開發順利，願您的 PDF 永遠保持可存取！ 🚀
 
 ![將 Word 儲存為 PDF 範例](https://example.com/images/save-word-as-pdf.png "螢幕截圖顯示 DOCX 轉換為無障礙 PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

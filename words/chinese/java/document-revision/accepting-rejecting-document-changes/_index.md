@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 接受和拒绝文档更改
-
 
 ## Aspose.Words for Java简介
 
@@ -102,14 +95,3 @@ doc.save("document_with_accepted_changes.docx");
 ### 在哪里可以找到有关 Aspose.Words for Java 的更多信息和文档？
 
 如需详细文档和示例，请访问 [Aspose.Words for Java API参考](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

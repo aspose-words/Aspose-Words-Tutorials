@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort personlig information
 
 ## Introduktion
@@ -97,14 +91,3 @@ Du kan besöka Aspose.Words [supportforum](https://forum.aspose.com/c/words/8) f
 ### Vilka andra funktioner erbjuder Aspose.Words?
 
 Aspose.Words är fullspäckat med funktioner. Du kan skapa, redigera, konvertera och manipulera dokument på många olika sätt. För en fullständig lista, kolla in [dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

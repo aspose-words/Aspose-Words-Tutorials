@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블 위치 가져오기
 
 ## 소개
@@ -110,14 +104,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.Words for .NET을 �
 ### 체험판이 있나요?
 
 네, 당신은 얻을 수 있습니다 [무료 체험](https://releases.aspose.com/) 또는 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose.Words for .NET을 사용해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

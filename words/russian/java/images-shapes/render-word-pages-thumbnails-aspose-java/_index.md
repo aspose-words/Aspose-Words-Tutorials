@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как визуализировать страницы документа в виде миниатюр с помощью Aspose.Words для Java
 
 ## Введение
@@ -215,13 +208,3 @@ A3: Да, установив подсказки по рендерингу, та�
 
 **В4: Какие проблемы чаще всего возникают при обработке документов?**
 A4: Распространенные проблемы включают неправильные пути к документам, недостаточные разрешения или ограничения памяти. Убедитесь, что ваша среда правильно настроена для оптимальной производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

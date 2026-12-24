@@ -57,10 +57,6 @@ title: Rechteckform in Word mit C# einfügen – vollständige Anleitung
 url: /de/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Word mit C# einfügen – vollständige Anleitung
 
 Wenn Sie **eine Rechteckform** in ein Word‑Dokument mit C# einfügen möchten, zeigt Ihnen diese Anleitung die genauen Schritte. Sie erfahren außerdem **wie man eine Form ausblendet**, sodass sie in der finalen Datei nicht erscheint – das beantwortet die häufige Frage **hide shape in Word** und demonstriert, wie man **create hidden shape** programmgesteuert erzeugt.
@@ -214,15 +210,8 @@ Als nächstes könnten Sie **how to hide shape** basierend auf Benutzereingaben 
 
 Experimentieren Sie gern mit unterschiedlichen Abmessungen, Farben und Sichtbarkeitseinstellungen. Bei Problemen schauen Sie noch einmal die obigen Schritte durch oder konsultieren Sie die Aspose.Words‑Dokumentation für tiefere API‑Details. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

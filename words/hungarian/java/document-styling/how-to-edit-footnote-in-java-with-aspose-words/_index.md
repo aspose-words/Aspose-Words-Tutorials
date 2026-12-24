@@ -68,10 +68,6 @@ title: Hogyan szerkesszünk lábjegyzetet Java-ban az Aspose.Words segítségév
 url: /hu/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk lábjegyzetet Java-val az Aspose.Words segítségével
 
 Ha **hogyan szerkesszünk lábjegyzetet** szeretnél egy Word dokumentumban Java használatával, ez az útmutató bemutatja a teljes munkafolyamatot. Megtanulod, hogyan adj hozzá egy egyedi kötőjelet, módosítsd a lábjegyzet vonalát, és állíts be bekezdésigazítást, hogy a lábjegyzet elválasztó professzionálisnak tűnjön.
@@ -219,8 +215,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Lábjegyzet és végjegyzet pozíció beállítása](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [LoadOptions beállítása az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

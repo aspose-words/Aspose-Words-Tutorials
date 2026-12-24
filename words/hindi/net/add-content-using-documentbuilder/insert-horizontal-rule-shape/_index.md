@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में Horizontal Rule Shape सम्मिलित करें।
 इस ट्यूटोरियल में आप सीखेंगे कि Aspose.Words for .NET के साथ प्रोग्रामेटिकली एक क्षैतिज रूल शेप को Word दस्तावेज़ में कैसे सम्मिलित किया जाए। Document और DocumentBuilder क्लासेज़ का उपयोग करके हम एक नया दस्तावेज़ बनाते हैं, टेक्स्ट का एक पैराग्राफ जोड़ते हैं, और फिर इच्छित स्थान पर एक क्षैतिज रेखा शेप रखते हैं। क्षैतिज रूल एक दृश्य विभाजक प्रदान करता है जो सेक्शन ब्रेक या दृश्य ज़ोर देने के लिए उपयोगी हो सकता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: बिल्कुल; रूल .docx फ़ाइल के अंदर �
 
 **Q: यदि `doc.Save(...)` कॉल करने से पहले `dataDir` फ़ोल्डर मौजूद नहीं है तो क्या होता है?**  
 A: `doc.Save` एक `DirectoryNotFoundException` फेंकेगा; सुनिश्चित करें कि लक्ष्य डायरेक्टरी मौजूद है या सहेजने से पहले प्रोग्रामेटिकली इसे बनाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

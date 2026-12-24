@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Pengaturan Fallback Noto
 
 ## Perkenalan
@@ -111,14 +105,3 @@ Anda dapat menginstal Aspose.Words untuk .NET melalui NuGet Package Manager di V
 
 ### Apakah ada uji coba gratis untuk Aspose.Words untuk .NET?
 Ya, Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

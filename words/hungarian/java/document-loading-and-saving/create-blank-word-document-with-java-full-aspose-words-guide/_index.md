@@ -55,10 +55,6 @@ title: Üres Word-dokumentum létrehozása Java-val – Teljes Aspose.Words útm
 url: /hu/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word-dokumentum létrehozása Java‑val – Teljes Aspose.Words útmutató
 
 Gondolkodtál már azon, **hogyan hozhatsz létre programozottan üres Word‑dokumentumot**, miközben a formák láthatóságát is szabályozod? Nem vagy egyedül. Legyen szó egy jelentés sablon tiszta vásznáról vagy egy levél‑összeállító motor építéséről, egy üres dokumentummal kezdve az első lépés minden Word‑automatizálási projekt felé.
@@ -249,15 +245,9 @@ Most már van egy szilárd, vég‑től‑végig tartó példád, amely **üres 
 
 Nyugodtan módosítsd a méreteket, színeket, vagy rejts el több objektumot – a Word‑automatizálási kalandod most kezdődik. Van valami saját trükköd? Oszd meg a kommentekben, és jó kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódnak a bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási módok felfedezését segítik projektekben.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

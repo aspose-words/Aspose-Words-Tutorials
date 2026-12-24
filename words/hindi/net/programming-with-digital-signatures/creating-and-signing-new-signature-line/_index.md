@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नई हस्ताक्षर लाइन बनाना और हस्ताक्षर करना
 
 ## परिचय
@@ -123,14 +117,3 @@ DigitalSignatureUtil.Sign(dataDir + "SignDocuments.SignatureLine.docx",
 
 ### मैं दस्तावेज़ में डिजिटल हस्ताक्षर का सत्यापन कैसे करूँ?
 आप हस्ताक्षरित दस्तावेज़ को वर्ड में खोल सकते हैं और हस्ताक्षर की प्रामाणिकता और अखंडता को सत्यापित करने के लिए हस्ताक्षर विवरण पर जा सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

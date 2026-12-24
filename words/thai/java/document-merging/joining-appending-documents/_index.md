@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าร่วมและการผนวกเอกสาร
-
 
 ## การแนะนำ
 
@@ -104,14 +97,3 @@ doc1.save("joined_document.docx");
 ### ฉันจำเป็นต้องเสียค่าลิขสิทธิ์เพื่อใช้ Aspose.Words สำหรับ Java หรือไม่
 
 ใช่ Aspose.Words สำหรับ Java ต้องมีใบอนุญาตที่ถูกต้องสำหรับการใช้งานเชิงพาณิชย์ คุณสามารถขอรับใบอนุญาตได้จากเว็บไซต์ Aspose [Aspose.Words สำหรับเอกสาร Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

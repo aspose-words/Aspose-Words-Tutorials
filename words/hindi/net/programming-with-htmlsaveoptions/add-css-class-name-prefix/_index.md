@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सीएसएस क्लास नाम उपसर्ग जोड़ें
 
 ## परिचय
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 अंत में, आइए दस्तावेज़ को हमारे कॉन्फ़िगर किए गए विकल्पों के साथ HTML फ़ाइल के रूप में सहेजें।
 
-
 आउटपुट HTML फ़ाइल पथ निर्दिष्ट करें और दस्तावेज़ को सहेजें.
 
 ```csharp
@@ -135,14 +128,3 @@ The `CssClassNamePrefix` प्रॉपर्टी बाहरी CSS के 
 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

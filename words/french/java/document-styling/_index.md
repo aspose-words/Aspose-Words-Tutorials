@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style de document
-
 
 Aspose.Words pour Java offre de puissants outils de stylisation de documents, permettant aux développeurs d'améliorer facilement l'apparence et la mise en page de leurs documents. Dans ces tutoriels complets, nous explorerons l'art de la stylisation de documents avec Aspose.Words pour Java, en nous concentrant sur les différentes options de mise en forme pour créer des documents attrayants et professionnels. Du réglage des styles, des couleurs et des tailles de police à la personnalisation de l'espacement et de l'alignement des paragraphes, ces tutoriels couvrent l'ensemble des possibilités de stylisation de documents. Que vous soyez débutant ou développeur expérimenté, ces guides étape par étape vous permettront de maîtriser la stylisation de documents et d'améliorer vos compétences en traitement de documents.
 
@@ -59,13 +52,3 @@ Apprenez à appliquer des styles aux notes de bas de page dans les documents Wor
 Apprenez à ajuster l'espacement des notes de bas de page dans les fichiers DOCX avec Aspose.Words pour Java. Guide complet avec exemples de code.
 ### [Comment modifier une note de bas de page en Java avec Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Apprenez à modifier les notes de bas de page dans vos documents Java avec Aspose.Words. Guide étape par étape avec exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

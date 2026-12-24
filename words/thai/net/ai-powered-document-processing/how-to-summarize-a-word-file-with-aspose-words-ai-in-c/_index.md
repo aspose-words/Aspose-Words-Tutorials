@@ -71,10 +71,6 @@ title: วิธีสรุปไฟล์ Word ด้วย Aspose.Words.AI �
 url: /th/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสรุปไฟล์ Word ด้วย Aspose.Words.AI ใน C#
 
 หากคุณต้องการ **สรุปไฟล์ Word** อย่างรวดเร็วและเชื่อถือได้ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด โดยใช้ Aspose.Words.AI ร่วมกับเอนจินสรุปของ OpenAI คุณยังสามารถ **สรุปเอกสารขนาดใหญ่ด้วย AI** ได้โดยไม่ต้องเขียนโค้ด NLP เอง
@@ -324,8 +320,3 @@ A: เปิดใช้งาน `options.PreserveNumberedLists = true` ตั�
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

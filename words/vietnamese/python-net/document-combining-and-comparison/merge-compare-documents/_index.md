@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất và so sánh các tài liệu trong Word
-
 
 ## Giới thiệu về Aspose.Words cho Python
 
@@ -116,14 +109,3 @@ Có, bạn có thể hợp nhất bất kỳ số lượng tài liệu nào bằ
 ### Tôi có thể truy cập thư viện và tài nguyên ở đâu?
 
 Truy cập thư viện và tìm hiểu thêm tại [đây](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

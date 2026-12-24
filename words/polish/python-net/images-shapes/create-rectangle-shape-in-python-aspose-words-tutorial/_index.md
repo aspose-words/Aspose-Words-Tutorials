@@ -31,10 +31,6 @@ title: Utwórz prostokątny kształt w Pythonie – samouczek Aspose.Words
 url: /pl/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie prostokątnego kształtu w Python – samouczek Aspose.Words
 
 Zastanawiałeś się kiedyś **jak stworzyć prostokątny kształt** w dokumencie Word, pisząc w Pythonie? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy potrzebują szybkiego elementu wizualnego — np. kolorowego pola z delikatnym cieniem — i chcą wyeksportować całość jako PDF.  
@@ -230,8 +226,3 @@ Przeszliśmy przez każdy krok potrzebny do **tworzenia prostokątnego kształtu
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

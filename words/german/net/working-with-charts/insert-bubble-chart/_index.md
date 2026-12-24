@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Words ein Blasendiagramm in Word ein
 
 Fügen Sie Ihrem Word-Dokument mit Aspose.Words für .NET ganz einfach ein Blasendiagramm hinzu! Diese Anleitung führt Sie durch das Erstellen eines neuen Dokuments, das Einfügen eines Blasendiagramms, das Hinzufügen von Datenreihen mit X-, Y- und Größenwerten und das Speichern des Dokuments. Mit Aspose.Words war die programmgesteuerte Bearbeitung von Word-Dokumenten noch nie so einfach.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 1. Laden Sie Aspose.Words für .NET herunter  
@@ -46,12 +34,3 @@ Fügen Sie Ihrem Word-Dokument mit Aspose.Words für .NET ganz einfach ein Blase
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

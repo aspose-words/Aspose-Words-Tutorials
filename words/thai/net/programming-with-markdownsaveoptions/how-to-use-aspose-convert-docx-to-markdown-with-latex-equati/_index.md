@@ -22,10 +22,6 @@ title: วิธีใช้ Aspose – แปลง DOCX เป็น Markdown 
 url: /th/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ aspose – แปลง DOCX เป็น Markdown พร้อมสมการ LaTeX
 
 เคยสงสัย **วิธีใช้ aspose** เพื่อแปลงไฟล์ Word ให้เป็น Markdown ที่สะอาดหรือไม่? บางทีคุณอาจมองไฟล์ .docx ที่เต็มไปด้วยสมการอยู่ และตัวเลือกการส่งออกเดียวที่เห็นคือ PNG ที่ดูแสบตา นั่นเป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อคุณต้องการให้ผลลัพธ์อยู่ภายใต้การควบคุมเวอร์ชันหรือใช้กับ static‑site generator
@@ -224,8 +220,3 @@ class Program
 Happy coding, and may your Markdown always render beautifully!  
 
 ![วิธีใช้ aspose เพื่อแปลง docx เป็น markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

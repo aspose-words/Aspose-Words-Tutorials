@@ -55,10 +55,6 @@ title: Comment travailler avec des formes personnalisées Word en C#
 url: /fr/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment travailler avec des formes personnalisées Word en C#
 
 Si vous devez travailler avec des formes personnalisées Word dans un fichier .docx, ce guide vous montre le processus complet. Vous apprendrez comment insérer une forme rectangulaire, regrouper plusieurs formes et masquer une forme Word à l’aide d’Aspose.Words pour .NET.
@@ -268,17 +264,10 @@ Vous savez maintenant comment utiliser **des formes personnalisées Word** en C#
 
 N’hésitez pas à expérimenter avec le code, à ajuster les dimensions ou à ajouter du texte à l’intérieur des formes. Maîtriser les formes personnalisées Word ouvre la porte à une automatisation Word sophistiquée qui dépasse le texte brut. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut du code complet fonctionnel avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

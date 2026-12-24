@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图元文件转换为 Emf 或 Wmf
 
 ## 介绍
@@ -115,14 +109,3 @@ Aspose.Words for .NET 支持多个 .NET Framework 版本，但为了获得最佳
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多资源和支持？
 您可以找到全面的文档 [这里](https://reference.aspose.com/words/net/) 并获得 Aspose 社区的支持 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

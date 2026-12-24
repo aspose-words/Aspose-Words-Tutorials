@@ -33,10 +33,6 @@ title: Utwórz folder zasobów dla konwersji Word na Markdown
 url: /pl/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz folder zasobów dla konwersji Word do Markdown
 
 Czy kiedykolwiek potrzebowałeś **utworzyć folder zasobów** podczas **konwersji Word do Markdown**? Jeśli wyciągasz obrazy z pliku DOCX, prawidłowe skonfigurowanie tego folderu jest pierwszym krokiem do płynnej konwersji.  
@@ -233,8 +229,3 @@ Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poni
 
 - [Zapisz obrazy Word – Konwertuj Word do Markdown przy użyciu Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Konwertuj Word do Markdown w C# – Pełny przewodnik z wyodrębnianiem obrazów](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

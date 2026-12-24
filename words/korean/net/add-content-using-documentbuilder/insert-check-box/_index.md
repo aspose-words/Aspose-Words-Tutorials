@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에 체크 박스 양식 필드를 추가합니다.
 이 튜토리얼에서는 새 Word 문서를 만들고 Aspose.Words for .NET의 DocumentBuilder를 사용하여 체크 박스 양식 필드를 삽입하는 방법을 보여줍니다. 단계별로 진행하면 인터랙티브 요소를 추가하고 문서를 파일로 저장하는 데 필요한 정확한 코드를 확인할 수 있습니다. 프로그래밍으로 간단한 양식 지원 Word 파일을 빠르게 구축하는 방법입니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 먼저 문서를 로드합니다(예: `Document doc = new Document(\"Existing
 
 **Q: 문서를 저장한 후 삽입된 체크 박스의 상태를 어떻게 읽을 수 있나요?**
 A: `doc.Range.FormFields[\"CheckBox\"]`를 통해 양식 필드를 가져오고, 해당 필드의 `Checked` 속성을 확인하여 체크 여부를 확인합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

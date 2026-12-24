@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keadaan Kotak Centang Saat Ini
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Tentu saja. Anda dapat membaca status kotak centang dengan mengakses `Checked` m
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words untuk .NET?
 Anda dapat memperoleh lisensi sementara dari [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/), yang memungkinkan Anda mengevaluasi fungsionalitas penuh pustaka.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

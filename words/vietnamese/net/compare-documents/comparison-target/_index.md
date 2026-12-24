@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mục tiêu so sánh trong tài liệu Word
 
 ## Giới thiệu
@@ -128,15 +122,3 @@ Chắc chắn rồi! Aspose.Words cung cấp nhiều tùy chọn để điều c
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 
 Bạn có thể kiểm tra tài liệu toàn diện [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

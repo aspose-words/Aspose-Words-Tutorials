@@ -24,10 +24,6 @@ title: A docx mentése txt formátumba és a Word egyenletek exportálása LaTeX
 url: /hu/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et txt-ként és exportálja a Word egyenleteket LaTeX-be
 
 Valaha is szüksége volt **save docx as txt**-re, de közben meg akarta tartani a makacs Word egyenleteket is? Ön sem egyedül kapja fejét ezzel. Sok automatizálási folyamatban szükség van egy egyszerű szöveges kiíratásra a további feldolgozáshoz, ám az egyenleteknek meg kell maradniuk – lehetőleg LaTeX formátumban, hogy később megjeleníthetők legyenek.
@@ -189,8 +185,3 @@ Megvan az alap? Ezután még:
 * Automatizálhat kötegelt konverziókat egy mappában lévő dokumentumok számára.  
 
 Nyugodtan kísérletezzen a fent bemutatott opcionális beállításokkal, és hagyjon megjegyzést, ha elakad. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

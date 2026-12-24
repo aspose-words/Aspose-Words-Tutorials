@@ -7,13 +7,6 @@ weight: 1590
 url: /net/programming-with-tables/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Words Processing with Tables
 
 Aspose.Words for .NET tutorials on Words Processing with tables will guide you through the various features and techniques for manipulating tables in your Word documents. You will learn how to create, modify and format tables, as well as how to add cells, rows and columns dynamically. These tutorials will provide you with detailed step-by-step instructions, clear code examples, and explanations to help you master table manipulation in Aspose.Words for .NET.
@@ -49,14 +42,3 @@ By following these tutorials, you will be able to fully exploit the table manipu
 | [Floating Table Position](./floating-table-position/) | Learn how to control the floating position of tables in Word documents using Aspose.Words for .NET with our detailed, step-by-step guide. |
 | [Set Relative Horizontal Or Vertical Position](./set-relative-horizontal-or-vertical-position/) | Learn how to set relative horizontal and vertical positions for tables in Word documents using Aspose.Words for .NET with this step-by-step guide. |
 | [Hide Row in Table with C# – Simple Guide to Removing Table Rows](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Learn how to hide/remove rows in Word tables using Aspose.Words for .NET with C#. Follow this simple step-by-step guide. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

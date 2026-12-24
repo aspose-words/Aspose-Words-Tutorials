@@ -21,10 +21,6 @@ title: Nastavit režim obnovy k obnovení poškozeného dokumentu Word
 url: /cs/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Jak obnovit poškozený Word dokument pomocí Aspose.Words
 
 Už jste někdy zkusili otevřít soubor Word, který najednou odmítá načíst? Můžete se dívat na poškozený *.docx* a přemýšlet, jestli musíte začít od nuly. Dobrá zpráva? **set recovery mode** v Aspose.Words vám poskytuje elegantní způsob, jak *load document with recovery* a zachovat většinu obsahu nedotčenou.  
@@ -171,8 +167,3 @@ Probrali jsme vše, co potřebujete k **set recovery mode** v Aspose.Words, od v
 Připraveni na další výzvu? Zkuste kombinovat **set recovery mode** s API pro **document cleaning** v Aspose.Words – odstraňování skrytých odstavců, opravu poškozených hypertextových odkazů nebo dokonce převod obnoveného souboru do PDF v jednom kroku. Možnosti jsou neomezené a nyní máte solidní základ pro řešení poškozených Word souborů naplno.
 
 Šťastné programování a ať vaše dokumenty zůstávají zdravé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

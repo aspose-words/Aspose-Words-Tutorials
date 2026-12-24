@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forrásszámozás megtartása
 
 ## Bevezetés
@@ -99,15 +93,3 @@ try-catch blokkok segítségével kezelheti az importálási folyamat során ese
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-ről?
 Látogassa meg a [dokumentáció](https://reference.aspose.com/words/net/) átfogó útmutatókért és API-referenciákért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

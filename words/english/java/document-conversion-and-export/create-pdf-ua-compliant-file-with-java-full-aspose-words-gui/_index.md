@@ -71,10 +71,6 @@ title: Create PDF/UA Compliant File with Java – Full Aspose.Words Guide
 url: /java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF/UA Compliant File with Java – Full Aspose.Words Guide
 
 Ever needed to **create pdf/ua compliant file** but weren’t sure which library would give you both speed and full accessibility support? You’re not alone. Many Java developers hit a wall when they discover that a regular PDF export often skips the accessibility tags required by PDF/UA 1.0.  
@@ -308,17 +304,10 @@ We’ve just demonstrated how to **create pdf/ua compliant file** in Java using 
 
 Ready for the next step? Try adding custom language tags, experiment with image alt‑text injection, or integrate this conversion into a web service that processes user‑uploaded Word
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

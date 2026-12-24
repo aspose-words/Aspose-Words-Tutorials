@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générateur de documents : insérer un signet dans un document Word
 
 ## Introduction
@@ -121,14 +115,3 @@ Absolument ! Vous pouvez ajouter du texte, des tableaux, des images ou tout aut
 
 ### L'utilisation d'Aspose.Words pour .NET est-elle gratuite ?
 Aspose.Words pour .NET est un produit commercial, mais vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

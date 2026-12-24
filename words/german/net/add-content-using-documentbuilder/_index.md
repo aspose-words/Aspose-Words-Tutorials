@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Inhalten mit DocumentBuilder
-
 
 „Inhalt hinzufügen mit DocumentBuilder“ ist eine umfassende Ressource, die Sie durch den Prozess des Hinzufügens von Inhalten zu Ihren Word-Dokumenten mithilfe der DocumentBuilder-Klasse aus der Aspose.Words-Bibliothek für .NET führt. Schritt-für-Schritt-Tutorials bieten Ihnen Schritt-für-Schritt-Anleitungen, umfassende Codebeispiele und Schritt-für-Schritt-Erklärungen zum Erstellen von Absätzen, Einfügen von Text, Formatieren von Text, Hinzufügen von Bildern, Tabellen und mehr. Darüber hinaus ist diese Ressource unverzichtbar für Entwickler, die die Erstellung von Word-Dokumenten mit Aspose.Words für .NET automatisieren und einfach benutzerdefinierte Inhalte hinzufügen möchten, um ihre spezifischen Anforderungen zu erfüllen.
 
  ## Anleitungen
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Horizontale Regel‑Form in ein Word-Dokument einfügen mit Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="HTML mit Ausrichtung in ein Word-Dokument einfügen mit Aspose.Words für .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Titel | Beschreibung |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [In Tabellenzelle im Word-Dokument verschieben](./move-to-table-cell/) | Erfahren Sie in dieser umfassenden Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET zu einer Tabellenzelle in einem Word-Dokument wechseln. Perfekt für Entwickler. |
 | [An das Lesezeichenende im Word-Dokument verschieben](./move-to-bookmark-end/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET zum Ende eines Lesezeichens in einem Word-Dokument gelangen. Folgen Sie unserer detaillierten Schritt-für-Schritt-Anleitung für präzise Dokumentbearbeitung. |
 | [In ein Seriendruckfeld im Word-Dokument verschieben](./move-to-merge-field/) Erfahren Sie in unserer umfassenden Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET zu einem Seriendruckfeld in einem Word-Dokument wechseln. Perfekt für .NET-Entwickler. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

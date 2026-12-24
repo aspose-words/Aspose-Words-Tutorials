@@ -53,10 +53,6 @@ title: C#'ta Mail Merge Nasıl Yapılır ve DOCX PDF'ye Dönüştürülür – T
 url: /tr/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Mail Merge Nasıl Yapılır ve DOCX PDF’ye Nasıl Dönüştürülür – Tam Aspose Rehberi
 
 Bir Word şablonunu **mail merge** ile birleştirip sonucu bir PDF’ye dönüştürürken birden fazla kütüphaneyle uğraşmak zorunda kalıp kalmadığınızı hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, hem dinamik bir belge (mail‑merge sayesinde) **hem** de alt sistemler için temiz bir PDF çıktısına ihtiyaç duyduklarında bir çıkmaza giriyor.  
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

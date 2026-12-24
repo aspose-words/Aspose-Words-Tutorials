@@ -24,10 +24,6 @@ title: Cách Lưu Word thành Markdown – Hướng Dẫn Toàn Diện C#
 url: /vi/net/programming-with-markdownsaveoptions/how-to-save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Word thành Markdown – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu Word thành Markdown** mà không mất bất kỳ hình ảnh, đoạn âm thanh hay tài nguyên nhúng nào không? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn này khi cần một phiên bản nhẹ, sẵn sàng cho web của tệp Word.  
@@ -251,8 +247,3 @@ namespace WordToMarkdownDemo
 
                 // Update the Markdown
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

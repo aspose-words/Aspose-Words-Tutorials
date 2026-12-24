@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить текстовый водяной знак с определенными параметрами
 
 ## Введение
@@ -118,14 +112,3 @@ The `WatermarkLayout` свойство определяет ориентацию
 ### Что делать, если мне нужен полупрозрачный водяной знак?
 
 Установите `IsSemitrasparent` собственность `true` чтобы сделать водяной знак полупрозрачным.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

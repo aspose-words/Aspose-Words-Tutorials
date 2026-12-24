@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Başlığını ve Açıklamasını Ayarla
 
 ## giriiş
@@ -102,14 +96,3 @@ Kesinlikle! Tablolarınızın ve belgelerinizin hemen hemen her yönünü özell
 
 ### Belgeyi farklı bir biçimde kaydetmek istersem ne olur?
 Aspose.Words, PDF, HTML ve daha birçok farklı formatta kaydetmeyi destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

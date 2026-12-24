@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt mit OLE-Paket in Word einfügen
 
 ## Einführung
@@ -110,14 +104,3 @@ Ja, Aspose.Words unterstützt sowohl .NET Framework als auch .NET Core.
 
 ### Kann ich das eingebettete OLE-Objekt im Word-Dokument bearbeiten?
 Nein, Sie können das OLE-Objekt nicht direkt in Word bearbeiten. Sie müssen es in der nativen Anwendung öffnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية تعيين اسم العلامة وإضافة SDT في مست�
 url: /ar/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين اسم العلامة وإضافة SDT في مستند Word باستخدام C#
 
 إذا كنت بحاجة إلى **تعيين اسم العلامة** لـ StructuredDocumentTag (SDT) أثناء العمل مع ملفات Word، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ **ينشئ عنصر تحكم محتوى**، يكتب نصًا إلى العلامة، و**يعدل مستند Word** من البداية إلى النهاية.
@@ -221,8 +217,3 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 - [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [مستند Word - كيفية إزالة المحتوى](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

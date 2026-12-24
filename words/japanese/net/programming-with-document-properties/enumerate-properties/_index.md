@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロパティの列挙
 
 ## 導入
@@ -121,15 +115,3 @@ Asposeコミュニティからサポートを受けることができます [こ
 
 ### さらに例はどこで見つかりますか?
 チェックしてください [Aspose.Words for .NET ドキュメント](https://reference.aspose.com/words/net/) さらに多くの例と詳細な情報については、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

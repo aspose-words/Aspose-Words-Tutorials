@@ -25,10 +25,6 @@ title: Jak zapisać DOCX jako tekst – Kompletny przewodnik konwersji DOCX do T
 url: /pl/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać DOCX – Kompletny przewodnik konwertowania DOCX na TXT i eksportowania równań
 
 Zastanawiałeś się kiedyś, **jak zapisać docx** jako czysty, przeszukiwalny plik tekstowy bez utraty osadzonych równań? Być może potrzebujesz wprowadzić zawartość do indeksu wyszukiwania, potoku uczenia maszynowego lub po prostu chcesz szybko uzyskać zwykły tekst z dokumentu Word. Z mojego doświadczenia najłatwiejszą drogą jest użycie dedykowanej biblioteki, która potrafi obsługiwać obiekty Office Math i daje możliwość eksportu ich jako LaTeX.  
@@ -226,8 +222,3 @@ Jeśli nadal interesują Cię pokrewne tematy, spróbuj zbadać **convert word t
 3. Zapoznaj się z wyliczeniem `SaveFormat` w Aspose.Words, jeśli kiedykolwiek będziesz potrzebować **convert docx to txt** w innych kodowaniach (UTF‑8, UTF‑16).
 
 Masz pytania lub trudny plik DOCX, którego nie możesz rozgryźć? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

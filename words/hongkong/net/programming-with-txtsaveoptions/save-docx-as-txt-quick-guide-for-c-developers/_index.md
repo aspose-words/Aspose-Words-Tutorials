@@ -20,10 +20,6 @@ title: 將 docx 另存為 txt – C# 開發者快速指南
 url: /zh-hant/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 完整 C# 教程
 
 曾經需要 **save docx as txt**，但不確定如何保持公式完整嗎？你並不孤單。在許多自動化流程中，我們必須 **convert Word to txt** 同時保留數學標記，而一般的複製貼上方法根本無法應付。  
@@ -161,8 +157,3 @@ txtOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 隨意嘗試 `TxtSaveOptions` 設定，以微調編碼、換行或自訂分隔符。若遇到問題，Aspose 社群論壇是尋求協助的好去處。
 
 祝開發順利，願你的文字匯出乾淨，公式渲染優美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

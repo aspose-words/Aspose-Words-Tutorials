@@ -36,10 +36,6 @@ title: Hur man formaterar serier i ett Word‑linjediagram med C#
 url: /sv/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man formaterar serier i ett Word‑linjediagram med C#
 
 Om du behöver **formatera serier** i ett Word‑linjediagram, ger den här guiden en komplett, färdig‑körbar lösning. Du kommer att se hur du **skapar ett Word‑dokument**, **infogar linjediagram**, och **tillämpa anpassat talformat** på Y‑värdena — allt med Aspose.Words för .NET.
@@ -180,8 +176,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

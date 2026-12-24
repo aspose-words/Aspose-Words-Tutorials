@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संयोजन और तुलना
 
 ## दस्तावेज़ संयोजन का परिचय और Aspose.Words के साथ तुलना
@@ -48,13 +42,3 @@ Python के लिए Aspose.Words के साथ दस्तावेज�
 Python के लिए Aspose.Words का उपयोग करके अपने दस्तावेज़ों को उन्नत सुरक्षा के साथ सुरक्षित करें। पासवर्ड जोड़ने, सामग्री एन्क्रिप्ट करने, डिजिटल हस्ताक्षर लागू करने आदि के बारे में जानें।
 ### [डिजिटल हस्ताक्षर और प्रामाणिकता का प्रबंधन](./manage-digital-signatures/)
 पायथन के लिए Aspose.Words का उपयोग करके डिजिटल हस्ताक्षरों को प्रबंधित करना और दस्तावेज़ की प्रामाणिकता सुनिश्चित करना सीखें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

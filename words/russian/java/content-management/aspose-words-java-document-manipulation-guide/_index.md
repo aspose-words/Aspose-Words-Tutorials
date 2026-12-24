@@ -13,12 +13,6 @@ url: /ru/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить цвет фона страницы с помощью Aspose.Words for Java
 
 В этом руководстве вы узнаете **как установить цвет фона страницы** с помощью Aspose.Words for Java и изучите связанные задачи, такие как **изменение цвета страниц в документах Word**, **объединение разделов документа**, **создание фоновых изображений документа** и **импорт раздела из документа**. К концу вы получите надёжный, готовый к продакшн процесс настройки внешнего вида и структуры файлов Word программно.
@@ -267,11 +261,3 @@ A: Загрузите документ с помощью `new Document("file.doc
 **Последнее обновление:** 2025-11-26  
 **Тестировано с:** Aspose.Words for Java 25.3  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

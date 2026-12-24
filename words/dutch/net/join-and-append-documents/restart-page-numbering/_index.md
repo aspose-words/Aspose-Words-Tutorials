@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummering opnieuw starten
 
 ## Invoering
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Dit codefragment importeert de `Aspose.Words` naamruimte, die toegang biedt tot kernklassen voor documentmanipulatie. Daarnaast importeren we de `Aspose.Words.Settings` naamruimte, die opties biedt voor het aanpassen van het gedrag van documenten.
-
 
 Laten we nu eens kijken naar de praktische stappen voor het opnieuw starten van de paginanummering in uw documenten:
 
@@ -118,14 +111,3 @@ Absoluut! Aspose.Words biedt uitgebreide controle over paginanummeringsformaten.
 ### Waar kan ik verdere informatie of hulp vinden?
 
 Aspose biedt een uitgebreid documentatieportaal [Documentatielink](https://reference.aspose.com/words/net/) die dieper ingaat op de functionaliteit van paginanummering en andere Aspose.Words-functies. Daarnaast is hun actieve forum [Ondersteuningslink](https://forum.aspose.com/c/words/8) is een geweldig platform om in contact te komen met de ontwikkelaarscommunity en hulp te krijgen bij specifieke uitdagingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Configurar LoadOptions para Avisos – Guia Completo de Java
 url: /pt/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar LoadOptions para Avisos – Guia Completo em Java
 
 Já precisou **configurar LoadOptions para avisos** ao abrir um documento Word com Aspose.Words for Java? Você não está sozinho. Muitos desenvolvedores se deparam com um problema quando uma fonte ausente é substituída silenciosamente, fazendo o PDF final ficar fora da identidade visual. A boa notícia? Ao conectar um **callback de aviso Java** ao seu `LoadOptions`, você pode capturar cada alerta de substituição de fonte no instante em que ocorre.
@@ -236,17 +232,10 @@ Experimente, ajuste a tabela de substituição para combinar com as fontes da su
 
 ![Diagrama mostrando o fluxo de configuração de LoadOptions para avisos, carregamento de um documento, captura de eventos de substituição de fonte e salvamento da saída](configure-loadoptions-for-warnings-diagram.png "Fluxo de Configuração de LoadOptions para avisos")
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Como Definir LoadOptions no Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Como Carregar Documentos RTF Configurando Opções de Carregamento RTF no Aspose.Words para Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

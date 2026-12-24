@@ -21,10 +21,6 @@ title: Cách Đếm Số Trang trong Tài liệu Word – Khôi phục & Đếm
 url: /vi/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đếm Số Trang Trong Tài Liệu Word – Khôi Phục & Đếm
 
 Bạn đã bao giờ tự hỏi **cách đếm số trang** trong một tệp Word mà không thể mở được chưa? Có thể tài liệu bị hỏng, hoặc bạn chỉ cần tổng số trang mà không muốn khởi chạy Microsoft Word. Bạn không đơn độc—các nhà phát triển thường gặp phải vấn đề này khi xây dựng các công cụ báo cáo hoặc di chuyển dữ liệu.  
@@ -240,8 +236,3 @@ Phản hồi rõ ràng này chính là lý do chúng tôi nhấn mạnh chế đ
 ---
 
 ## Kết Luận
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

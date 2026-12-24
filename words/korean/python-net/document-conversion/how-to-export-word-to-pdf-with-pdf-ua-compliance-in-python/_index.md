@@ -34,10 +34,6 @@ title: Python으로 PDF/UA 준수를 만족하는 Word를 PDF로 내보내는 �
 url: /ko/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 PDF/UA 준수를 만족하는 Word를 PDF로 내보내기
 
 PDF/UA 표준을 충족하는 파일을 보장하면서 **Word를 PDF로 내보내야** 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. **준수 설정 방법**, **PDF/UA를 준수하도록 만들기**, 그리고 Aspose.Words for Python을 사용해 **PDF/UA 문서 생성** 방법을 단계별로 안내합니다.
@@ -154,8 +150,3 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 - [Word에서 PDF 만들기 – Aspose.Words와 함께하는 완전한 Python 가이드](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Python으로 Word에서 접근성 PDF 만들기 – 단계별 가이드](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มข้อความที่คั่นหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการผนวกข้อความจากบุ๊กมาร์กไปยังส่วนใหม่?
 คุณสามารถสร้างส่วนใหม่ในเอกสารปลายทางและผนวกข้อความไว้ที่นั่นได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

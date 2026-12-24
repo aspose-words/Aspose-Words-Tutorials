@@ -61,10 +61,6 @@ title: Cómo crear un control ActiveX en un documento de Word usando C#
 url: /es/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un control ActiveX en un documento Word usando C#
 
 Si necesita **crear un control ActiveX** dentro de un archivo Microsoft Word, esta guía le muestra exactamente cómo hacerlo. Verá cómo **agregar un botón a Word**, establecer las dimensiones del botón y hacer que el control sea clicable, todo con un programa C# breve y autocontenido.
@@ -259,8 +255,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word con imagen flotante en .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Crear PDF accesible desde Word – Guía completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

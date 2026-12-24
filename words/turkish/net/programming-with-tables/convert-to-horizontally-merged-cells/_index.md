@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yatay Olarak Birleştirilmiş Hücrelere Dönüştür
 
 ## giriiş
@@ -89,14 +83,3 @@ Evet, Aspose.Words for .NET, hem bir dosyadan hem de bir akıştan lisans uygula
 
 ### Aspose.Words for .NET başka hangi özellikleri sunuyor?  
 Aspose.Words for .NET, belge oluşturma, düzenleme, dönüştürme ve işleme dahil olmak üzere geniş bir özellik yelpazesi sunar. Şuraya göz atın [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı bilgi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Uložte dokument jako Markdown pomocí C# – Kompletní průvodce
 url: /cs/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte dokument jako Markdown – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **uložit dokument jako markdown**, ale nebyli jste si jisti, jak správně umístit obrázky, CSS soubory a další externí zdroje? Nejste v tom sami. V mnoha projektech vývojáři exportují obsah z Wordu nebo HTML do Markdownu a pak narazí na nefunkční odkazy, protože zdroje nebyly uloženy nebo jejich URI nebyly přepsány.
@@ -243,8 +239,3 @@ Pokud jste připraveni na další krok, zkuste experimentovat s:
 Šťastné kódování a ať vám Markdown vždy zůstane úhledný! 
 
 ![Diagram zobrazující tok od zdrojového dokumentu k Markdownu se složkou zdrojů – Uložení dokumentu jako Markdown](https://example.com/placeholder-diagram.png "Diagram toku Uložení dokumentu jako Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

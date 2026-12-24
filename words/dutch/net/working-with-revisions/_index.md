@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met revisies
 
 De tutorials 'Tekstverwerking met revisies' leiden je door de functies van Tekstverwerking met revisies in Aspose.Words voor .NET. Deze tutorials laten je zien hoe je revisies toevoegt, accepteert, afwijst en bekijkt in een Word-document. Je leert ook hoe je door revisies bladert, gedetailleerde informatie over elke revisie opvraagt en geavanceerde bewerkingen uitvoert, zoals het samenvoegen van revisies.
@@ -33,14 +27,3 @@ Of u nu een beginner of een ervaren ontwikkelaar bent, deze tutorials helpen u d
 | [Toegang tot herziene versie](./access-revised-version/) Leer hoe u de herziene versie van een document kunt openen en weergeven met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding voor naadloos documentbeheer. |
 | [Knooppunt verplaatsen in bijgehouden document](./move-node-in-tracked-document/) | Leer hoe je knooppunten in een bijgehouden Word-document kunt verplaatsen met Aspose.Words voor .NET met onze gedetailleerde, stapsgewijze handleiding. Perfect voor ontwikkelaars. |
 | [Vormrevisie](./shape-revision/) | Leer hoe u vormwijzigingen in Word-documenten kunt verwerken met Aspose.Words voor .NET met deze uitgebreide handleiding. Leer wijzigingen bijhouden, vormen invoegen en meer. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

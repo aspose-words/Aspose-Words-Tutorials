@@ -51,10 +51,6 @@ title: Jak odzyskać uszkodzony dokument Word i zapisać odzyskany plik Word prz
 url: /pl/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odzyskać uszkodzony dokument Word i zapisać odzyskany plik Word
 
 Jeśli potrzebujesz **odtworzyć uszkodzony dokument Word**, ten tutorial pokazuje dokładnie, jak to zrobić przy użyciu Aspose.Words for Python. Dowiesz się również, jak zalecaną metodą **zapisać odzyskany plik Word**, aby móc kontynuować jego przetwarzanie bez ręcznych napraw.
@@ -250,8 +246,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

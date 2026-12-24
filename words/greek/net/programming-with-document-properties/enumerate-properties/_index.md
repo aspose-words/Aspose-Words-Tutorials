@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απαρίθμηση Ιδιοτήτων
 
 ## Εισαγωγή
@@ -121,15 +115,3 @@ foreach (DocumentProperty prop in doc.CustomDocumentProperties)
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα;
 Δείτε το [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/) για περισσότερα παραδείγματα και λεπτομερείς πληροφορίες.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

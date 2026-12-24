@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Pemformatan Font
 
 ## Perkenalan
@@ -110,14 +104,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dan tim dukungan [Di Sini](
 
 ### Bisakah saya memformat bagian tertentu dari teks secara berbeda?
 Ya, Anda dapat menerapkan format berbeda ke bagian teks tertentu dengan menyesuaikan `Font` properti dari `DocumentBuilder` sesuai kebutuhan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 應用樣式和主題來轉換文檔
-
 
 ## 樣式和主題簡介
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### 是否可以清除我的文件的格式？
 
 是的，您可以使用 `clear_formatting()` Aspose.Words for Python 提供的方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

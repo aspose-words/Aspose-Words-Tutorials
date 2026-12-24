@@ -41,10 +41,6 @@ title: Tạo tệp PDF/UA‑1 tuân thủ với Java – Hướng dẫn chi ti�
 url: /vi/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tập Tin Tuân Thủ PDF/UA‑1 với Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo tập tin tuân thủ PDF/UA‑1** từ một tài liệu Word nhưng không chắc chắn những cài đặt nào cần điều chỉnh? Bạn không phải là người duy nhất. Khả năng truy cập là yêu cầu pháp lý và đạo đức đối với nhiều ngành, và PDF/UA‑1 là tiêu chuẩn ISO đảm bảo các PDF của bạn có thể được đọc bởi trình đọc màn hình, công nghệ hỗ trợ và các công cụ kiểm tra tuân thủ.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Tạo PDF Có Khả Năng Truy Cập từ DOCX – Hướng Dẫn Toàn Diện](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

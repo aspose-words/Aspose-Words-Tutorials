@@ -22,11 +22,6 @@ title: JavaでWordに長方形の図形を作成する – 完全ガイド
 url: /ja/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordに矩形シェイプを作成 – 完全ガイド
 
 Word文書で **矩形シェイプを作成** したいと思ったことはありませんか？最初はどこから始めればいいか分からないことが多いです。多くの開発者がプログラムでWordにグラフィックを描く際に壁にぶつかります。良いニュースは、Aspose.Words for Java を使えば、ページに矩形を配置し、きれいな影を付け、数秒でファイルを保存できることです。このチュートリアルでは、**影の追加方法**、**影の色の設定**、そして **Word文書の作成** をゼロから詳しく解説します。
@@ -210,8 +205,3 @@ private static void applyStandardShadow(Shape shape) {
 * **テキストランの影の色を設定** – タイトルに微妙な立体感を付与します。
 * **表や画像を含む Word 文書の作成** – シェイプと他コンテンツを組み合わせます。
 * **Word の組み込み機能を使ったシェイプ アニメーションの作成**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

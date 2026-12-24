@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pencereye Otomatik Uyum
 
 ## giriiş
@@ -109,14 +103,3 @@ Aspose.Words öncelikle Word belgelerini (.docx) destekler. Diğer biçimler iç
 
 ### Aspose.Words'ün deneme sürümünü nasıl edinebilirim?  
 Ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

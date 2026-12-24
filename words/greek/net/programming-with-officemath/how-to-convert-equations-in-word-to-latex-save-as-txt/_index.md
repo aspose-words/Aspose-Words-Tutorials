@@ -25,10 +25,6 @@ title: Πώς να μετατρέψετε εξισώσεις στο Word σε La
 url: /el/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε Εξισώσεις στο Word σε LaTeX – Αποθήκευση ως TXT
 
 Η μετατροπή εξισώσεων από ένα έγγραφο Word σε σήμανση LaTeX είναι μια συχνή ανάγκη για προγραμματιστές που εργάζονται με επιστημονικά άρθρα, περιεχόμενο e‑learning ή οποιαδήποτε ροή εργασίας που συνδέει το Microsoft Office με το LaTeX. Έχετε αντιμετωπίσει ποτέ το πρόβλημα του αντιγραφής ενός πολύπλοκου μπλοκ Office Math και του τελικού αποτελέσματος με ακατάστατα σύμβολα; Δεν είστε μόνοι.
@@ -202,8 +198,3 @@ class EquationConverter
 Από εδώ μπορείτε να εξερευνήσετε **πώς να εξάγετε μαθηματικά** σε άλλες μορφές (HTML, Markdown) ή να αυτοματοποιήσετε **αποθήκευση docx ως txt** για μεγάλες συλλογές επιστημονικών άρθρων. Το ίδιο μοτίβο—φόρτωση, ρύθμιση, αποθήκευση—εφαρμόζεται παντού, οπότε νιώστε ελεύθεροι να πειραματιστείτε.
 
 Έχετε περισσότερα σενάρια που σας ενδιαφέρουν; Αφήστε ένα σχόλιο ή στείλτε μου μήνυμα στο GitHub. Καλή μετατροπή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

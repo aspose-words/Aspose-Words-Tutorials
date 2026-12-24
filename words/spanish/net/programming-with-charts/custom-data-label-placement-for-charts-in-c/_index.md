@@ -38,10 +38,6 @@ title: Colocación personalizada de etiquetas de datos para gráficos en C#
 url: /es/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colocación personalizada de etiquetas de datos para gráficos en C#
 
 **Colocación personalizada de etiquetas de datos para gráficos** le permite controlar exactamente dónde aparece cada etiqueta en un gráfico dentro de un documento de Word. En este tutorial aprenderá a centrar todas las etiquetas de datos en cada porción usando C# y la API de gráficos de Aspose.Words.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

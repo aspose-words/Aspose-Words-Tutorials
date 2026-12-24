@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu điều khiển ưa thích trong tài liệu Word
 
 ## Giới thiệu
@@ -119,15 +113,3 @@ Bạn có thể tìm thấy tài liệu chi tiết và ví dụ trên [Trang tà
 
 ### Có bản dùng thử miễn phí Aspose.Words dành cho .NET không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

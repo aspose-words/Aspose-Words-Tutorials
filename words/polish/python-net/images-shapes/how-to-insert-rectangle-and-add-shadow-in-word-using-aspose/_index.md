@@ -53,10 +53,6 @@ title: Jak wstawić prostokąt i dodać cień w Wordzie przy użyciu Aspose
 url: /pl/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić prostokąt i dodać cień w Wordzie przy użyciu Aspose
 
 Zastanawiałeś się kiedyś **jak wstawić prostokąt** do pliku Word bez otwierania interfejsu? Nie jesteś sam. Wielu programistów musi generować raporty, faktury lub certyfikaty w locie, a narysowanie prostego prostokąta z ładnym cieniem może sprawić, że wynik będzie wyglądał profesjonalnie. W tym samouczku przeprowadzimy Cię przez dokładne kroki tworzenia dokumentu Word, wstawienia kształtu prostokąta i zastosowania realistycznego cienia przy użyciu Aspose.Words dla Pythona.
@@ -222,12 +218,6 @@ Uruchomienie tego skryptu generuje dokładnie ten sam dokument, o którym rozmaw
 
 **Q: Czy działa to na Linuxie?**
 
-
 ## Co powinieneś nauczyć się dalej?
 
 - [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

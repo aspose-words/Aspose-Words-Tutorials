@@ -53,10 +53,6 @@ title: Create Blank Word Document with Java – Full Aspose.Words Guide
 url: /java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Blank Word Document with Java – Full Aspose.Words Guide
 
 Ever wondered **how to create blank Word document** programmatically while also controlling the visibility of shapes? You're not the only one. Whether you need a clean canvas for a report template or you’re building a mail‑merge engine, starting with a blank document is the first step toward any Word automation project.
@@ -247,16 +243,9 @@ You now have a solid, end‑to‑end example that **creates blank word document*
 
 Feel free to tweak the dimensions, colors, or even hide multiple objects—your Word automation adventures have just begun. Got a twist you tried? Share it in the comments, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 从 Word 创建符合 PDF/UA 标准的文件 – 完整导出指南
 url: /zh/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建符合 PDF/UA 标准的文件 – 完整导出教程
 
 是否曾经需要**创建符合 PDF/UA 标准的文件**却不确定该切换哪些设置？你并不孤单。许多开发者在将 Word 文档转换为*可访问*的 PDF 时会遇到困难，尤其是当必须符合 PDF/UA（通用可访问性）时。
@@ -267,15 +263,9 @@ dotnet run
 
 ![显示从 Word 文档到 PDF/UA 合规文件流程的图示](/images/create-pdf-ua-compliant-file-diagram.png "创建 pdf/ua 合规文件流程图")
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每个资源都包含完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [从 Word 创建可访问 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [在 C# 中创建可访问 PDF – PDF 可访问性教程](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

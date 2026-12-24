@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání a začátek obsahu v dokumentech Word
 
 Aspose.Words pro .NET je výkonná knihovna pro vytváření, manipulaci a transformaci dokumentů Word v aplikacích .NET. Tento příklad ukazuje, jak přidávat a zahajovat obsah z jedné sekce do druhé v dokumentu Word. Pomocí jednoduchých a intuitivních rozhraní API můžete bez problémů manipulovat se sekcemi, slučovat obsah a provádět pokročilé úlohy úpravy dokumentů. Ať už vytváříte automatizované pracovní postupy nebo vlastní editory dokumentů, Aspose.Words zjednodušuje váš proces vývoje.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 Chcete-li použít Aspose.Words pro .NET, postupujte takto:  
@@ -51,16 +39,6 @@ Chcete-li použít Aspose.Words pro .NET, postupujte takto:
      ```  
    - Pro vyhodnocení nebo testování si můžete vyžádat [bezplatná dočasná licence](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

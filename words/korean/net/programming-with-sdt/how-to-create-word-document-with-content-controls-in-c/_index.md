@@ -34,10 +34,6 @@ title: C#로 콘텐츠 컨트롤이 포함된 워드 문서 만드는 방법
 url: /ko/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 콘텐츠 컨트롤이 포함된 워드 문서 만드는 방법
 
 구조화된 콘텐츠 컨트롤이 포함된 **워드 문서**를 만들어야 하는 경우, 이 가이드는 Aspose.Words for .NET을 사용하여 일반 텍스트 태그를 추가하고, **플레이스홀더 텍스트를 설정**하며, **docx 형식으로 저장**하는 방법을 보여줍니다. 예제는 완전하게 실행 가능하며 프로그래밍 방식 워드 생성에 권장되는 접근 방식을 시연합니다.
@@ -242,8 +238,3 @@ class Program
 - [Aspose.Words for .NET을 사용하여 워드 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words를 사용하여 표가 포함된 워드 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
 - [Aspose.Words를 사용하여 머리글 및 바닥글이 포함된 워드 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

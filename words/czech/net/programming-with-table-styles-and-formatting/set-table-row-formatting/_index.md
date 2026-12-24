@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátování řádků tabulky
 
 ## Zavedení
@@ -118,15 +112,3 @@ Ano, buňky můžete sloučit pomocí `CellFormat.HorizontalMerge` a `CellFormat
 
 ### Existuje způsob, jak stylizovat tabulku pomocí předdefinovaných stylů?
 Ano, Aspose.Words pro .NET umožňuje použít předdefinované styly tabulek pomocí `Table.Style` vlastnictví.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

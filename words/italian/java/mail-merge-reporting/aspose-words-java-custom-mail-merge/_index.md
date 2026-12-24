@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la stampa unione con origini dati personalizzate in Aspose.Words per Java
 
 ## Introduzione
@@ -260,13 +253,3 @@ Pronti a creare documenti sofisticati? Iniziate integrando Aspose.Words nei vost
    - È un'implementazione di `IMailMergeDataSource` consentendo di utilizzare oggetti Java personalizzati per le unioni di posta in Aspose.Words.
 2. **Come si gestiscono le strutture dati annidate nelle unioni di posta?**
    - Utilizzare il `getChildDataSource` nelle classi delle origini dati per gestire efficacemente le relazioni gerarchiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

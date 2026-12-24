@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifrelenmiş Word Belgesini İmzalama
 
 ## giriiş
@@ -117,14 +111,3 @@ Evet, Aspose.Words görünür dijital imzalar eklemenize de olanak tanır.
 
 ### İmzayı doğrulamanın bir yolu var mı?
 Evet, kullanabilirsiniz `DigitalSignatureUtil.Verify` İmzaları doğrulama yöntemi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

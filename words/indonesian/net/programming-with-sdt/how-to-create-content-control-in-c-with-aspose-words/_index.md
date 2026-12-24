@@ -57,10 +57,6 @@ title: Cara membuat kontrol konten di C# dengan Aspose.Words
 url: /id/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat content control di C# dengan Aspose.Words
 
 Jika Anda perlu **cara membuat content control** dalam dokumen Word secara programatis, panduan ini menunjukkan hal tersebut secara tepat. Anda akan melihat cara menambahkan SDT, mengatur placeholder, menulis teks default, dan menyisipkan kontrol plain‑text—semua dengan Aspose.Words untuk .NET.
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

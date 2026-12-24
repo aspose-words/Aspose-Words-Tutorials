@@ -52,10 +52,6 @@ title: Sérült Word-dokumentum helyreállítása az Aspose.Words segítségéve
 url: /hu/python/document-options-and-settings/recover-corrupted-word-document-with-aspose-words-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word-dokumentum helyreállítása Aspose.Words‑szel – lépésről‑lépésre Python útmutató
 
 Ha **sérült Word-dokumentumot** kell gyorsan helyreállítani, ez a tutorial pontosan megmutatja, hogyan teheted meg az Aspose.Words for Python segítségével. A megfelelő betöltési beállítások konfigurálásával és a megfelelő helyreállítási mód kiválasztásával megnyithatod a sérült .docx fájlt, és folytathatod a feldolgozását.
@@ -201,15 +197,9 @@ Következő lépések, amelyeket érdemes felfedezni:
 
 Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz, és oszd meg tapasztalataidat a kommentekben vagy az Aspose fórumokon. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

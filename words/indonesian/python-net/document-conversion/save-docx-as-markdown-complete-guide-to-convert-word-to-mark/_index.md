@@ -48,10 +48,6 @@ title: Simpan docx sebagai markdown – Panduan Lengkap Mengonversi Word ke Mark
 url: /id/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Panduan Lengkap Mengonversi Word ke Markdown
 
 Pernah bertanya‑tanya **cara mengonversi file docx** menjadi Markdown yang bersih dan mudah dibaca? Mungkin Anda memiliki laporan teknis yang penuh dengan persamaan Office Math dan Anda memerlukan formula‑formula tersebut dalam LaTeX untuk generator situs statis. **Simpan docx sebagai markdown** adalah jawabannya, dan dengan Aspose.Words untuk Python Anda dapat melakukannya hanya dengan beberapa baris kode.
@@ -200,15 +196,8 @@ Punya file Word rumit yang membuat Anda bingung? Tinggalkan komentar di bawah, d
 
 ![Diagram showing the flow from a .docx file to a Markdown file with LaTeX equations – illustrating how to save docx as markdown](/images/save-docx-as-markdown-flow.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

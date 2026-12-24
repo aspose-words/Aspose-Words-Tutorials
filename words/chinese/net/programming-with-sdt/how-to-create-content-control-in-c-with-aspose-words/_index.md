@@ -53,10 +53,6 @@ title: 如何使用 Aspose.Words 在 C# 中创建内容控件
 url: /zh/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Words 创建内容控件
 
 如果您需要以编程方式在 Word 文档中 **如何创建内容控件**，本指南将为您展示完整步骤。您将看到如何添加 SDT、设置占位符、写入默认文本以及插入纯文本控件——全部使用 Aspose.Words for .NET。
@@ -219,8 +215,3 @@ Aspose.Words 支持下拉列表、日期选择器和富文本控件。将 `SdtTy
 - [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

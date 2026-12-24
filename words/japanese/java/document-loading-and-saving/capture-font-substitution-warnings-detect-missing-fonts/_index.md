@@ -17,10 +17,6 @@ title: フォント置換警告の取得 – 欠損フォントの検出
 url: /ja/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント置換警告の取得 – 欠落フォントを検出する
 
 Word ファイルを開くときに **フォント置換警告を取得** したいが、重要なフォントが欠けていることに気付いたことはありませんか？ あなたは一人ではありません。多くのエンタープライズワークフローでは、欠落フォントが完璧にフォーマットされたレポートを文字化けさせ、開発者のほとんどが目にしない静かな警告だけが手がかりとなります。
@@ -175,8 +171,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **フォルダ全体をスキャン** – 複数文書の欠落フォントを検出し、サマリーレポートを作成。
 
 以上です。コーディングを楽しんで、常に正しいフォントで文書が表示されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /de/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Lesezeichen in PDF mit Aspose.Words für Java erstellt
 
 ## Einleitung
@@ -260,10 +256,3 @@ A: Ja, Sie können Aspose.PDF für Java nutzen, um Lesezeichen in einer bestehen
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/java/document-converting/convert-word-to-pdf-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

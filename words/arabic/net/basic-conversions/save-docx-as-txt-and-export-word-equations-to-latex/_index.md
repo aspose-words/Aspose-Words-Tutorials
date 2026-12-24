@@ -22,10 +22,6 @@ title: حفظ ملف docx كملف txt وتصدير معادلات Word�
 url: /ar/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt وتصدير معادلات Word إلى LaTeX
 
 هل احتجت يومًا إلى **حفظ docx كملف txt** مع الحفاظ على تلك المعادلات المزعجة في Word؟ لست وحدك في هذا الإحباط. في العديد من خطوط الأتمتة، يُطلب تفريغ النص العادي للمعالجة اللاحقة، لكن يجب أن تبقى المعادلات – ويفضل أن تكون بصيغة LaTeX لتتمكن من عرضها لاحقًا.
@@ -183,8 +179,3 @@ File.WriteAllText(outputPath, txt);
 * أتمتة التحويلات الدفعية عبر مجلد من المستندات.  
 
 لا تتردد في تجربة الإعدادات الاختيارية أعلاه، وشاركنا تعليقًا إذا واجهت أي صعوبة. برمجة سعيدة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 Word 保存为 PDF – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 PDF – 完整的 Java 教程（使用 Aspose.Words）
 
 是否曾经需要 **save word as pdf**，但结果却把所有浮动图片或文本框弄得乱七八糟？你并不是唯一遇到这种情况的人。在许多项目中，尤其是自动生成报告时，形状布局往往是成败的关键。
@@ -179,8 +175,3 @@ public class PdfFloatingShapeTutorial {
 动手试一试，调整 `ExportFloatingShapesAsInlineTag` 设置，观察输出的变化。如果遇到特殊情况，Aspose 社区论坛和 API 文档是提问的好去处。
 
 祝编码愉快，尽情享受将 Word 文档转换为完美 PDF 的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

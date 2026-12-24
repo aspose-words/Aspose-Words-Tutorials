@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างสมาร์ทแท็กใน Aspose.Words Java: คู่มือฉบับสมบูรณ์
 
 การสร้างและจัดการสมาร์ทแท็กในแวดวงของการทำงานอัตโนมัติของเอกสารถือเป็นเครื่องมือสำคัญ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Words สำหรับ Java เพื่อสร้าง ลบ และจัดการสมาร์ทแท็ก และปรับปรุงเอกสารของคุณด้วยองค์ประกอบแบบไดนามิก เช่น วันที่หรือราคาหุ้น
@@ -219,13 +212,3 @@ A: แม้ว่า Aspose.Words จัดการเอกสารขนา
 
 **ถาม: ฟีเจอร์ขั้นสูงของ Aspose.Words Java มีอะไรบ้าง**
 A: สำรวจการปรับแต่งเอกสาร การรวมเข้ากับซอฟต์แวร์อื่น และอื่นๆ เพื่อความสามารถที่เพิ่มขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

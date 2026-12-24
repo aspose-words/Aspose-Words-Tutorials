@@ -24,10 +24,6 @@ title: Zapisz docx jako txt – Eksportuj matematykę Worda do LaTeX w C#
 url: /pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Eksportuj matematyki Word do LaTeX w C#
 
 Czy kiedykolwiek potrzebowałeś **save docx as txt**, ale obawiałeś się, że twoje równania znikną lub zamienią się w nieczytelny bełkot? Nie jesteś jedyny. Wielu programistów napotyka ten problem, gdy próbują **convert word to txt** dla dalszego przetwarzania, szczególnie w aplikacjach naukowych lub edukacyjnych, gdzie niezbędne są formuły gotowe do LaTeX.
@@ -204,8 +200,3 @@ Teraz, gdy opanowałeś tę konwersję, dlaczego nie zbadać pokrewnych tematów
 Spróbuj, dostosuj kod do własnego środowiska i daj nam znać, jak poszło. Szczęśliwego kodowania i niech Twój LaTeX zawsze kompiluje się za pierwszym razem!
 
 ![Zrzut ekranu pliku txt wygenerowanego przez zapis docx jako txt, pokazujący równania LaTeX](/images/save-docx-as-txt-latex.png "przykład zapisu docx jako txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

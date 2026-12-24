@@ -35,10 +35,6 @@ title: Aspose.Words를 사용해 빈 Word 문서를 만들고 색상 도형 추�
 url: /ko/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 Aspose.Words로 색상 도형 추가하기
 
 프로그램matically **빈 Word 문서를 만들**어야 할 때, 이 가이드는 Aspose.Words를 사용한 방법을 보여줍니다. **도형 크기 설정**, **도형 위치 설정**, **도형 색상 설정**, 그리고 마지막으로 **docx 파일 저장**을 IDE를 떠나지 않고 수행하는 방법을 배울 수 있습니다.
@@ -250,8 +246,3 @@ class Program
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

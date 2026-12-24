@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인라인 코드
 
 ## 소개
@@ -121,14 +115,3 @@ Aspose.Words에서는 한 번에 하나의 스타일만 적용할 수 있습니�
 
 ### 다른 문서 형식에도 Aspose.Words를 사용할 수 있나요?
 Aspose.Words는 Word 문서용으로 특별히 설계되었습니다. 다른 형식의 문서의 경우, 다른 라이브러리를 사용하거나 문서를 호환되는 형식으로 변환해야 할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

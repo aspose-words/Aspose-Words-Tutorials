@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése jelszóval és haladó beállítások – Aspose.Words for Java
 
 A modern Java alkalmazásokban a **Word mentése jelszóval** védelem gyakori követelmény az érzékeny tartalom védelméhez. Az Aspose.Words for Java nem csak a dokumentumok titkosítását teszi lehetővé, hanem finomhangolt vezérlést biztosít a metafájl tömörítés, képes felsorolásjelölők és számos egyéb mentési funkció felett. Ebben a lépésről‑lépésre útmutatóban áttekintjük a leghasznosabb *haladó mentési beállításokat*, amelyeket az Aspose.Words Java API-val alkalmazhat.
@@ -166,11 +160,3 @@ A: Igen, a `DocSaveOptions` működik az Aspose.Words által támogatott összes
 **Utoljára frissítve:** 2026-02-22  
 **Tesztelve a következővel:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

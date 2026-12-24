@@ -23,10 +23,6 @@ title: 'Aspose teckensnittssubstitution: Upptäck saknade teckensnitt i Word-dok
 url: /sv/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Upptäck saknade teckensnitt i Word-dokument
 
 Har du någonsin undrat varför ett Word-dokument ser felaktigt ut på en annan maskin? Ofta är boven ett saknat teckensnitt, och **Aspose font substitution** är verktyget som låter dig upptäcka dessa luckor innan de blir en visuell katastrof. I den här handledningen går vi igenom hur du **upptäcker saknade teckensnitt** så snart du **laddar ett Word-dokument**, och sedan **hämtar information om saknade teckensnitt** så att du kan åtgärda eller ersätta dem.
@@ -257,8 +253,3 @@ Redo att ta nästa steg? Försök integrera denna logik i en större dokument‑
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

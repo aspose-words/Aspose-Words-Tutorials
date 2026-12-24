@@ -54,10 +54,6 @@ title: Schatten zu einer Form in Python hinzufügen – Vollständiges Aspose.Wo
 url: /de/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatten zu Form in Python hinzufügen – Komplettes Aspose.Words Tutorial
 
 Haben Sie sich jemals gefragt, wie man **Schatten zu einer Form hinzufügen** kann, wenn man ein Dokument mit Aspose.Words für Python erzeugt? Sie sind nicht allein. Egal, ob Sie eine Berichtsvorlage, einen Marketing‑Flyer oder ein technisches Diagramm erstellen, ein dezenter Schatten kann ein Rechteck hervorheben und professioneller wirken lassen.  
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Aspose.Words Lizenz in Python einrichten](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

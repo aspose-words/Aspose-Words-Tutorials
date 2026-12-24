@@ -34,10 +34,6 @@ title: Maak een rechthoekvorm en groepeer meerdere vormen in C#
 url: /nl/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken en meerdere vormen groeperen in C#
 
 Als u een **create rectangle shape** in een Word‑document moet maken, toont deze tutorial een volledige oplossing. U ziet hoe u **add multiple shapes**, **add shapes to group**, en **insert group shape** kunt gebruiken met de Aspose.Words API voor .NET.
@@ -229,8 +225,3 @@ Vervolgens kunt u gerelateerde onderwerpen verkennen, zoals **positioning shapes
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
 - [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

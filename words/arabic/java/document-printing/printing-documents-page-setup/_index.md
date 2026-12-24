@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات باستخدام إعداد الصفحة
-
 
 ## مقدمة
 
@@ -100,14 +93,3 @@ job.print();
 ### كيف أحفظ المستند المطبوع بصيغة PDF؟
 
 لحفظ المستند المطبوع بتنسيق PDF، يمكنك استخدام Aspose.Words for Java لحفظ المستند بتنسيق PDF بعد الطباعة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

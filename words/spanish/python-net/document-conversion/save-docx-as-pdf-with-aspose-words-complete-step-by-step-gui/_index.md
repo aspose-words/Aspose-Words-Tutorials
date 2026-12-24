@@ -61,10 +61,6 @@ title: Guardar DOCX como PDF con Aspose.Words – Guía completa paso a paso
 url: /es/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar DOCX como PDF con Aspose.Words – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **guardar DOCX como PDF** sin perder el diseño de tus formas flotantes? No eres el único; los desarrolladores luchan constantemente con gráficos descolocados cuando simplemente llaman a un conversor genérico. La buena noticia es que Aspose.Words te brinda un control fino para que tu PDF se vea exactamente como el archivo Word original.
@@ -236,8 +232,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo exportar LaTeX desde Word: Convertir DOCX a Markdown y guardar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

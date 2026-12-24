@@ -35,10 +35,6 @@ title: Cómo guardar Word como markdown con soporte de tablas usando Aspose.Word
 url: /es/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Word como markdown con soporte de tablas usando Aspose.Words
 
 Si necesitas **guardar Word como markdown** mientras preservas el diseño de las tablas, esta guía te muestra exactamente cómo. Configurando las opciones de guardado de Markdown también puedes **exportar tablas como HTML**, obteniendo un archivo markdown limpio que renderiza las tablas correctamente en la mayoría de los visores de markdown.
@@ -165,8 +161,3 @@ Ahora sabes cómo **guardar Word como markdown**, configurar la exportación par
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

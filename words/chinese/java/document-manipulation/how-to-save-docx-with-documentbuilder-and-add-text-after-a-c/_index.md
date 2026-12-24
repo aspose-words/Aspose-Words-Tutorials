@@ -46,10 +46,6 @@ title: 如何使用 DocumentBuilder 保存 docx 并在控件后添加文本
 url: /zh/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 DocumentBuilder 保存 docx 并在控件后添加文本
 
 如果您需要 **使用 DocumentBuilder 保存 docx**，本教程将准确演示如何操作。您将看到如何 **插入纯文本控件**，设置其标题和占位符，然后 **在控件后添加文本**，使最终文档自然流畅。
@@ -269,8 +265,3 @@ public class DocxBuilderDemo {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Java 将 docx 保存为 pdf – 完整分步指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [使用 Java 将 docx 保存为 markdown – 完整分步指南](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

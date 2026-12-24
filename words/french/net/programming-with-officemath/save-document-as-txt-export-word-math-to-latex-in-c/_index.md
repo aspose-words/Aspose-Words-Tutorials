@@ -23,10 +23,6 @@ title: Enregistrer le document au format TXT – Exporter les formules Word en L
 url: /fr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document en TXT – Exporter les équations Word en LaTeX en C#
 
 Vous avez déjà eu besoin de **enregistrer le document en txt** tout en conservant vos belles équations intactes ? Vous n'êtes pas le seul. La fonction intégrée de Word « Enregistrer sous texte brut » supprime Office Math, vous laissant avec du charabia illisible. Et si vous pouviez garder ces équations, mais sous forme de LaTeX propre ?
@@ -227,8 +223,3 @@ R : Par défaut, `TxtSaveOptions` écrit en UTF‑8, ce qui est sûr pour la p
 Vous savez maintenant comment **enregistrer le document en txt** tout en conservant chaque équation sous forme de balisage LaTeX propre. Cette approche vous permet de **convertir Word en LaTeX** sans outils tiers, et elle s’étend d’un seul fichier à des dossiers entiers. Ensuite, vous pourriez explorer **convertir les équations Word en LaTeX** pour le traitement par lots, ou plonger dans **exporter les mathématiques Word en LaTeX** pour des pipelines HTML ou Markdown.
 
 N’hésitez pas à expérimenter—remplacez `OfficeMathExportMode` par MathML, ajustez la gestion des sauts de ligne, ou intégrez cet extrait dans un flux de génération de documents plus vaste. Bon codage, et que vos équations s’affichent toujours parfaitement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

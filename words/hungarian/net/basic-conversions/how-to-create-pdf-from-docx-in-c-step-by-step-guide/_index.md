@@ -24,10 +24,6 @@ title: PDF létrehozása DOCX-ből C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et DOCX-ből C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF-et** egy Word dokumentumból anélkül, hogy bonyolult parancssori eszközökkel kellene küzdened? Nem vagy egyedül. Sok vállalati alkalmazásban szükség van arra, hogy a `.docx` fájlokat helyben PDF‑vé alakítsuk – gondolj csak a számlákra, jelentésekre vagy jogi szerződésekre. A jó hír? Néhány C# sorral és az Aspose.Words könyvtárral a teljes folyamat gyerekjáték.
@@ -196,8 +192,3 @@ Ezután érdemes lehet felfedezni:
 Próbáld ki, finomhangold a beállításokat, és hagyd, hogy a könyvtár végezze a nehéz munkát. Boldog kódolást!
 
 ![hogyan hozzunk létre pdf-et Aspose.Words használatával C#-ban](path/to/image.png "hogyan hozzunk létre pdf-et Aspose.Words használatával C#-ban")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

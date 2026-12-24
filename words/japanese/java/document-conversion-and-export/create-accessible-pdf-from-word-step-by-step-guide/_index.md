@@ -49,10 +49,6 @@ title: Word からアクセシブルな PDF を作成 – ステップバイス�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – ステップバイステップ ガイド
 
 Word 文書から **アクセシブルな PDF** を作成したいと思ったことはありますか、しかしどの設定を変更すべきか分からなかったことはありませんか？ あなたは一人ではありません。多くのプロジェクトでは PDF が PDF/UA（PDF/Universal Accessibility）チェックに合格する必要があり、フラグが欠けていると、完璧にフォーマットされたレポートがスクリーンリーダーユーザーにとっての障壁になることがあります。
@@ -244,11 +240,3 @@ doc.Save(outputPath, opt);
 - [Word を PDF に変換してアクセシブルな PDF を生成](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [Java で PDF UA を作成して Docx を PDF に変換](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word を PDF に変換して Docx を Java で PDF に変換](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

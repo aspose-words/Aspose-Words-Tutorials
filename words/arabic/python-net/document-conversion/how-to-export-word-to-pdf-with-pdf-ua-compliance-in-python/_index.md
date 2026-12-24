@@ -35,10 +35,6 @@ title: كيفية تصدير Word إلى PDF مع توافق PDF/UA في باي�
 url: /ar/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Word إلى PDF مع توافق PDF/UA في Python
 
 إذا كنت بحاجة إلى **تصدير Word إلى PDF** مع ضمان أن الملف يلتزم بمعايير PDF/UA، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سنستعرض **كيفية ضبط الامتثال**، وكيفية **جعل PDF/UA متوافقًا**، وكيفية **إنشاء مستندات PDF/UA** باستخدام Aspose.Words for Python.
@@ -155,8 +151,3 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 - [إنشاء PDF من Word – دليل Python كامل مع Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [إنشاء PDF قابل للوصول من Word باستخدام Python – دليل خطوة بخطوة](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản với Macro VBA của Word
 
 Words Processing với macro VBA là một nguồn tài nguyên giá trị cho các nhà phát triển. Các hướng dẫn này sẽ hướng dẫn bạn từng bước để thao tác và quản lý macro VBA trong tài liệu Word của bạn. Bạn sẽ học cách thêm, xóa, sao chép và sửa đổi các mô-đun VBA, cũng như cách tải và lưu tài liệu có chứa macro. Các ví dụ mã rõ ràng và giải thích chi tiết sẽ cho phép bạn thành thạo các kỹ thuật thao tác macro VBA trong Aspose.Words cho .NET một cách hiệu quả.
@@ -29,14 +23,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ học cách sử d�
 | [Sửa đổi Macro VBA](./modify-vba-macros/) Tìm hiểu cách sửa đổi macro VBA trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn chi tiết, từng bước của chúng tôi để tự động hóa tài liệu liền mạch! |
 | [Dự án Clone VBA](./clone-vba-project/) | Tìm hiểu cách sao chép các dự án VBA trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để thao tác tài liệu liền mạch!|
 | [Mô-đun Clone VBA](./clone-vba-module/) | Sao chép các mô-đun VBA trong tài liệu Word một cách dễ dàng với Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để thao tác tài liệu liền mạch! |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

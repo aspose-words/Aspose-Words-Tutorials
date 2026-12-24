@@ -63,10 +63,6 @@ title: 如何在 C# 中将 docx 翻译成法语 – 步骤指南
 url: /zh/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 翻译成法语的 C# – 步骤指南
 
 如果您需要以编程方式 **translate docx to french**，本教程将准确展示如何操作。您将看到一个完整、可运行的示例，加载 Word 文件，翻译 **entire document**，然后 **saves the translated document** 到磁盘。
@@ -238,8 +234,3 @@ Translated file saved as: C:\Projects\TranslateDemo\output_fr.docx
 - [如何将 DOCX 翻译成法语并实现文档翻译自动化](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [创建空白 Word 文档并将其翻译成法语](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

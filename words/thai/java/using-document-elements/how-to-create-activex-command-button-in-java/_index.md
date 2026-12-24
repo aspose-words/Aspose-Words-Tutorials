@@ -56,10 +56,6 @@ title: วิธีสร้างปุ่มคำสั่ง ActiveX ใน 
 url: /th/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างปุ่มคำสั่ง ActiveX ใน Java
 
 หากคุณต้องการ **สร้างปุ่มคำสั่ง ActiveX** ในเอกสาร Word ด้วย Java คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ที่ **เพิ่มปุ่มคำสั่งโดยโปรแกรม** ตั้งตำแหน่งด้วย `setLeft` และ `setTop` และบันทึกผลลัพธ์เป็นไฟล์ `.docx`
@@ -228,8 +224,3 @@ public class ActiveXButtonDemo {
 - [ฝัง OLE Objects และ ActiveX Controls ในเอกสาร Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Java – คู่มือเต็ม](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टिप्पणियाँ हटाएँ
 
 ## परिचय
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 आइए सबसे पहले उस दस्तावेज़ को लोड करें जिसमें टिप्पणियाँ हैं। यह दस्तावेज़ उस निर्देशिका में संग्रहीत होना चाहिए जिस तक आपकी पहुँच हो।
 
-
 ```csharp
 // दस्तावेज़ निर्देशिका का पथ.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## चरण 3: दस्तावेज़ को PDF के रूप में सहेजें
 
 अंत में, हम संशोधित दस्तावेज़ को PDF के रूप में सहेजते हैं। यह चरण सुनिश्चित करता है कि आउटपुट फ़ाइल में हमारी टिप्पणियाँ हटा दी गई हैं।
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### मैं Aspose.Words के लिए लाइसेंस कैसे खरीद सकता हूं?
 आप यहां से लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

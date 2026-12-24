@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị các trang tài liệu dưới dạng hình ảnh
-
 
 ## Giới thiệu về Aspose.Words cho Java
 
@@ -101,14 +94,3 @@ Có, Aspose.Words rất phù hợp để xử lý hàng loạt tài liệu. Bạ
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Để biết tài liệu và ví dụ toàn diện, hãy truy cập Tài liệu tham khảo API Aspose.Words cho Java tại [đây](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

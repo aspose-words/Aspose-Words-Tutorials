@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कॉम्बो बॉक्स सामग्री नियंत्रण
 
 ## परिचय
@@ -122,14 +116,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 
 ### मैं .NET के लिए Aspose.Words पर अधिक विस्तृत दस्तावेज़ कहां पा सकता हूं?
 विस्तृत दस्तावेज़ीकरण के लिए, कृपया देखें [.NET दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

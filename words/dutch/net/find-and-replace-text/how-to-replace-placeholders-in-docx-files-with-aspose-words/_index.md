@@ -31,10 +31,6 @@ title: Hoe placeholders in docx‑bestanden te vervangen met Aspose.Words
 url: /nl/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe placeholders in docx‑bestanden te vervangen met Aspose.Words
 
 Als je **placeholders in docx**‑bestanden moet **vervangen**, laat deze gids je zien hoe je dat doet met Aspose.Words voor .NET. Je leert ook hoe je een **word‑sjabloon vult met gegevens** zodat je automatisch gepersonaliseerde documenten kunt genereren.
@@ -268,17 +264,10 @@ Je weet nu hoe je **placeholders in docx**‑bestanden kunt **vervangen** en een
 
 Voel je vrij om te experimenteren met extra placeholders, conditionele secties of het invoegen van afbeeldingen om de mogelijkheden van je Word‑automatiseringsworkflow uit te breiden. Veel plezier met coderen!
 
-
 ## What Should You Learn Next?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

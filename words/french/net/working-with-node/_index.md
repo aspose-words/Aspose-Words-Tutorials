@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Node
 
 Les nœuds d'Aspose.Words pour .NET représentent les différents éléments d'un document Word, tels que les paragraphes, les tableaux, les images, etc. En manipulant ces nœuds, les développeurs peuvent modifier par programmation le contenu et la mise en forme d'un document Word. Les nœuds fournissent une structure hiérarchique au document, facilitant la navigation et la manipulation d'éléments spécifiques.
@@ -28,14 +22,3 @@ Pour travailler avec les nœuds dans Aspose.Words pour .NET, les développeurs p
 | [Énumérer les nœuds enfants](./enumerate-child-nodes/) | Apprenez à énumérer les nœuds enfants dans un document Word à l'aide d'Aspose.Words pour .NET avec ce didacticiel étape par étape. |
 | [Accès typé](./typed-access/) | Apprenez à utiliser l'accès typé dans Aspose.Words pour .NET pour manipuler facilement des éléments de document comme des tableaux et des lignes. Ce guide étape par étape simplifie votre flux de travail. |
 | [Créer et ajouter un nœud de paragraphe](./create-and-add-paragraph-node/) | Apprenez à créer et à ajouter un nœud de paragraphe dans un document à l'aide d'Aspose.Words pour .NET avec ce didacticiel détaillé, étape par étape. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Utwórz pusty dokument, dodaj kontrolkę ActiveX z podsumowaniem AI
 url: /pl/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument, dodaj kontrolkę ActiveX z podsumowaniem AI
 
 Jeśli potrzebujesz **utworzyć pusty dokument** i osadzić elementy interaktywne, ten przewodnik pokaże Ci, jak **dodać kontrolkę ActiveX**, uruchomić **podsumowanie AI**, **przetłumaczyć tekst na hiszpański** oraz ostatecznie **zapisz dokument Word**. Zobaczysz kompletny, gotowy do uruchomienia program w C#, który wykorzystuje Aspose.Words, Aspose.Words.AI oraz wymagane klucze w chmurze.
@@ -78,16 +74,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

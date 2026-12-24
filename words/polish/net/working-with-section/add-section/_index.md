@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie sekcji w programie Word
-
 
 ## Wstęp
 
@@ -138,14 +131,3 @@ Nie, sekcje nie mogą być zagnieżdżone jedna w drugiej. Możesz jednak mieć 
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words?
 
 Więcej informacji można znaleźć na stronie [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) lub [forum wsparcia](https://forum.aspose.com/c/words/8) po pomoc i dyskusję.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

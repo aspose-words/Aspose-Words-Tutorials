@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σελιδοδείκτη σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -142,14 +136,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.CreateBookmark.pdf", options);
 ### Πώς μπορώ να διασφαλίσω ότι οι σελιδοδείκτες εμφανίζονται σωστά στο PDF;
 
 Φροντίστε να ορίσετε το `BookmarksOutlineLevels` σωστά στο `PdfSaveOptions`Αυτό διασφαλίζει ότι οι σελιδοδείκτες περιλαμβάνονται στο περίγραμμα του PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

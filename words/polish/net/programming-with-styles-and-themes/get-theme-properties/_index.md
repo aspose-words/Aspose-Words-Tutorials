@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz właściwości motywu dokumentu w programie Word
 
 ## Wstęp
@@ -121,14 +115,3 @@ Aby zastosować nowy motyw, musisz ustawić właściwości motywu w swoim `Docum
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words dla .NET?
 
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8) gdzie możesz zadać pytania i znaleźć rozwiązania typowych problemów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

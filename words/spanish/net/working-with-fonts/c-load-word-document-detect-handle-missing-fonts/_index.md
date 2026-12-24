@@ -22,10 +22,6 @@ title: c# cargar documento Word – detectar y manejar fuentes faltantes
 url: /es/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detectar y manejar fuentes faltantes
 
 ¿Alguna vez necesitaste **c# load word document** y te preguntaste si cada fuente se renderizará correctamente? No eres el único. Las fuentes faltantes son un culpable silencioso que puede convertir un informe perfectamente formateado en un desastre ilegible.  
@@ -204,8 +200,3 @@ Próximos pasos que podrías explorar:
 - **Integración con ASP.NET Core:** Exponer un endpoint API que acepte un archivo Word, ejecute la rutina de detección y devuelva un informe JSON.
 
 Prueba esas ideas y te convertirás en la persona de referencia para la renderización fiable de documentos en tu equipo. ¡Feliz codificación, y que siempre encuentres tus fuentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

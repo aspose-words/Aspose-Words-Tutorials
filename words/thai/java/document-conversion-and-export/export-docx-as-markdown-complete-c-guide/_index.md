@@ -23,10 +23,6 @@ title: ส่งออก DOCX เป็น Markdown – คู่มือ C# �
 url: /th/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export DOCX as Markdown – Complete C# Guide
 
 เคยต้องการ **export DOCX as markdown** แต่ไม่แน่ใจว่าจะใช้ API call ไหนไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการตัวแทนไฟล์ Word ที่สะอาดและเหมาะกับการควบคุมเวอร์ชัน  
@@ -226,8 +222,3 @@ A: Aspose.Words offers fine‑grained control via `MarkdownSaveOptions`, native 
 พร้อมจะก้าวต่อ? ลองแปลง DOCX ที่มีตารางซับซ้อน แล้วทดลอง `ExportTableAsHtml` เพื่อดูความแตกต่าง, หรือส่ง markdown ที่ได้เข้าไปใน static site generator อย่าง Hugo. ความเป็นไปได้ไม่มีที่สิ้นสุด และกระบวนการทำงานของคุณจะลื่นไหลยิ่งขึ้นในแต่ละรอบ
 
 Happy coding, and may your markdown always be as clean as your code!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

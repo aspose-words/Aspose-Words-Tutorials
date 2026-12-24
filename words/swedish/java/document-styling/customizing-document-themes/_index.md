@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa dokumentteman
-
 
 ## Introduktion
 
@@ -131,14 +124,3 @@ Aspose.Words för Java tillhandahåller en uppsättning fördefinierade teman so
 Genom att anpassa dokumentteman med Aspose.Words för Java kan du skapa visuellt tilltalande och konsekventa dokument i dina Java-applikationer. I den här guiden har vi gått igenom det viktigaste för temaanpassning, inklusive att ändra färger och teckensnitt. Genom att följa de medföljande exemplen och bästa praxisen kan du bemästra konsten att anpassa dokumentteman.
 
 Nu när du har kunskapen och koden till ditt förfogande kan du fortsätta förbättra dina Java-dokumenthanteringsfunktioner med Aspose.Words. Skapa fantastiska dokument som sticker ut och imponerar på dina användare.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

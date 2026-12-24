@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าโฟลเดอร์แบบอักษรเป็นค่าเริ่มต้น
 
 ## การแนะนำ
@@ -100,14 +94,3 @@ Aspose.Words รองรับรูปแบบต่างๆ รวมถึ
 
 ### จะเกิดอะไรขึ้นถ้าไม่พบแบบอักษรในโฟลเดอร์ที่ระบุ?
 Aspose.Words จะใช้แบบอักษรสำรองถ้าไม่พบแบบอักษรที่ระบุ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

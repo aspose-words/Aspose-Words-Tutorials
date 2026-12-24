@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文档中创建表格和行
-
 
 ## 介绍
 在文档中创建表格和行是文档处理的一个基本方面，而 Aspose.Words for Java 使这项任务变得前所未有的简单。在本分步指南中，我们将探索如何利用 Aspose.Words for Java 在文档中创建表格和行。无论您是构建报告、生成发票，还是创建任何需要结构化数据呈现的文档，本指南都能满足您的需求。
@@ -127,14 +120,3 @@ Aspose.Words for Java 允许您将文档保存为多种格式，包括 DOCX、PD
 
 ## 结论
 使用 Aspose.Words for Java 在文档中创建表格和行是一项强大的文档自动化功能。本指南提供源代码和指导，助您充分发挥 Aspose.Words for Java 在 Java 应用程序中的潜力。无论您是创建报表、文档还是演示文稿，只需编写一段代码，即可轻松实现结构化数据呈现。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

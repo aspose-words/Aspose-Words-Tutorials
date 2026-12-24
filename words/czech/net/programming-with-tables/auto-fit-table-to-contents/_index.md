@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení tabulky obsahu
 
 ## Zavedení
@@ -109,14 +103,3 @@ Ano, ale ujistěte se, že máte potřebná oprávnění k úpravě dokumentu.
 
 ### Jak zjistím, zda automatické přizpůsobení proběhlo úspěšně?
 Otevřete uložený dokument a zkontrolujte rozvržení tabulky. Mělo by se přizpůsobit obsahu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

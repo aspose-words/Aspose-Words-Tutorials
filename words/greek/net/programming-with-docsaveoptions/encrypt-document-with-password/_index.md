@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση εγγράφου με κωδικό πρόσβασης
 
 ## Εισαγωγή
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithDocSaveOptions.EncryptDocumentWithPassword.docx",
 
 ### Πόσο ασφαλής είναι η κρυπτογράφηση που παρέχεται από το Aspose.Words για .NET;
 Το Aspose.Words για .NET χρησιμοποιεί ισχυρά πρότυπα κρυπτογράφησης, διασφαλίζοντας ότι τα έγγραφά σας προστατεύονται καλά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

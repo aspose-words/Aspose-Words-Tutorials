@@ -62,10 +62,6 @@ title: Pulihkan DOCX yang Rusak – Panduan Python Lengkap
 url: /id/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan DOCX Rusak – Panduan Lengkap Python
 
 Pernah mencoba **memulihkan DOCX yang rusak** dan merasa terjebak? Anda tidak sendirian. Dalam banyak proyek dunia nyata, sebuah DOCX dapat rusak karena crash, unggahan yang terputus, atau macro yang nakal, dan konstruktor `Document` biasanya hanya melempar pengecualian. Untungnya, Aspose.Words for Python menyediakan mode pemulihan yang memungkinkan kita **membuka DOCX yang rusak** tanpa seluruh proses gagal.
@@ -208,8 +204,6 @@ Angka‑angka ini memungkinkan Anda memutuskan apakah dokumen yang dihasilkan me
 
 Berikut adalah skrip lengkap yang siap disalin‑tempel yang menggabungkan semuanya. Ganti `YOUR_DIRECTORY` dengan jalur sebenarnya tempat file Anda berada.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -217,8 +211,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

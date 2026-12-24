@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulisci stili ed elenchi inutilizzati
 
 ## Introduzione
@@ -108,15 +102,3 @@ Sì, Aspose.Words per .NET richiede una licenza per la piena funzionalità. Puoi
 
 ### Dove posso trovare maggiori informazioni e supporto?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/) e ottenere supporto da [Forum di Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

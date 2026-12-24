@@ -35,10 +35,6 @@ title: Jak použít překladač k automatizaci překladu dokumentů v C#
 url: /cs/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít překladač k automatizaci překladu dokumentů v C#
 
 Pokud potřebujete **how to use translator** pro rychlou, spolehlivou konverzi jazyků, tento průvodce vám přesně ukáže, jak na to. Uvidíte, jak přeložit soubor DOCX do španělštiny pomocí generativního modelu Google, a převést manuální workflow kopírování‑vkládání na plně automatizovanou pipeline překladu dokumentů.
@@ -195,8 +191,3 @@ Neváhejte experimentovat s dalšími jazyky, přidat ošetření chyb nebo inte
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

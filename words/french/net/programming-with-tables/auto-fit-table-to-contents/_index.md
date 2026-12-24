@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster automatiquement la table des matières
 
 ## Introduction
@@ -109,14 +103,3 @@ Oui, mais assurez-vous de disposer des autorisations nécessaires pour modifier 
 
 ### Comment savoir si l’ajustement automatique a réussi ?
 Ouvrez le document enregistré et vérifiez la disposition du tableau. Elle devrait s'adapter au contenu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

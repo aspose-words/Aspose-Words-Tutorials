@@ -54,10 +54,6 @@ title: Αποθήκευση Word ως Markdown, εξαγωγή εξισώσεω�
 url: /el/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown, εξαγωγή εξισώσεων σε LaTeX (Python)
 
 Αν χρειάζεστε να **αποθηκεύσετε Word ως Markdown** διατηρώντας τις σύνθετες εξισώσεις ανέπαφες, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **μετατρέπετε docx σε markdown** και να εξάγετε κάθε αντικείμενο Office Math ως LaTeX, ώστε το παραγόμενο αρχείο `.md` να μπορεί να αποδοθεί από οποιαδήποτε μηχανή Markdown που υποστηρίζει μαθηματικά LaTeX.
@@ -176,8 +172,3 @@ for filename in os.listdir(source_dir):
 Οι παρακάτω οδηγοί καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να Αποθηκεύσετε Markdown από Word – Πλήρης Οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

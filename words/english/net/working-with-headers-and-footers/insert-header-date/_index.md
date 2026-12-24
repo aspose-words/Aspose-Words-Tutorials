@@ -62,23 +62,11 @@ og_description: Step‑by‑step guide to embed a live date field in your Word h
 og_image_alt: Screenshot showing how to insert a dynamic DATE field into a Word document header using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Dynamic Header Date in Word Document Using Aspose.Words
 This tutorial demonstrates how to use the Document and DocumentBuilder classes in Aspose.Words for .NET to insert a dynamic DATE field into the primary header of a Word document. The added field automatically updates to the current date each time the document is opened, ensuring your header always reflects the latest date. Follow the step‑by‑step code to add the field and save the updated file.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Replace `HeaderFooterType.HeaderPrimary` with `HeaderFooterType.HeaderFirst` 
 
 **Q: Does the DATE field automatically update when the document is opened later?**  
 A: The field is inserted with the `\@` switch only, which tells Word to display the current date each time the field is refreshed (e.g., on opening the file or when you press Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

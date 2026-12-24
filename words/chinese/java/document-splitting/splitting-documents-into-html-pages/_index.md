@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档拆分为 HTML 页面
-
 
 在本指南中，我们将探索如何使用 Aspose.Words for Java 将文档拆分为 HTML 页面。Aspose.Words 是一个功能强大的 Java API，允许开发人员以编程方式处理 Word 文档。我们将逐步指导您完成整个过程，并提供源代码示例。
 
@@ -24,7 +17,6 @@
 
 - 您的系统上安装了 Java 开发工具包 (JDK)。
 - Aspose.Words for Java 库。您可以从 [这里](https://releases。aspose.com/words/java/).
-
 
 ## 介绍
 
@@ -97,15 +89,4 @@ for (int i = 0; i < pages.size(); i++) {
 
 您可以在 Aspose.Words for Java 文档页面上找到详细的文档和代码示例 [这里](https://reference。aspose.com/words/java/).
 
-
 现在您已经掌握了如何使用 Aspose.Words for Java 将 Word 文档拆分为 HTML 页面，可以开始在项目中实现此功能了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

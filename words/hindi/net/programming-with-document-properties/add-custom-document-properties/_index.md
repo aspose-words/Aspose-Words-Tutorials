@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम दस्तावेज़ गुण जोड़ें
 
 ## परिचय
@@ -141,15 +135,3 @@ customDocumentProperties.Add("Authorized Amount", 123.45);
 
 ### क्या दस्तावेज़ों को फ़िल्टर करने के लिए कस्टम गुणों का उपयोग किया जा सकता है?
 बिल्कुल! कस्टम गुण विशिष्ट मेटाडेटा के आधार पर दस्तावेजों को वर्गीकृत और फ़िल्टर करने के लिए उत्कृष्ट हैं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

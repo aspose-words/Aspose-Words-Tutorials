@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst preferovaný typ šířky
 
 ## Zavedení
@@ -127,14 +121,3 @@ Tento tutoriál se konkrétně zabývá dokumenty aplikace Word. Pro ostatní ty
 ### Potřebuji licenci k používání Aspose.Words pro .NET?
 
 Ano, Aspose.Words pro .NET je licencovaný produkt. Můžete získat bezplatnou zkušební verzi. [zde](https://releases.aspose.com/) nebo dočasné povolení [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

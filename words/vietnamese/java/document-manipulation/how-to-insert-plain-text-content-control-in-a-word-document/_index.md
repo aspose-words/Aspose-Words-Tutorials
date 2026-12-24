@@ -60,10 +60,6 @@ title: Cách chèn điều khiển nội dung văn bản thuần trong tài li�
 url: /vi/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn kiểm soát nội dung văn bản thuần trong tài liệu Word bằng C#
 
 Nếu bạn cần **chèn kiểm soát nội dung văn bản thuần** vào một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng cách sử dụng Aspose.Words for .NET. Dù bạn đang xây dựng dịch vụ tạo tài liệu tự động hay tự động hoá việc tạo biểu mẫu, các bước dưới đây cho phép bạn thêm một vùng có thể tái sử dụng, có thể chỉnh sửa mà người dùng cuối có thể điền.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo kiểm soát nội dung trong C# với Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Tạo tài liệu Word mới và chèn kiểm soát nội dung trong C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Thêm nội dung bằng Document Builder trong Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose.Words AI を使用して Word 文書の文法チェックと要約
 url: /ja/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI を使用して Word 文書の文法チェックと要約を行う方法
 
 ファイルをサードパーティのサービスに送らずに Word 文書の **how to check grammar**（文法チェック）を行いたいと思ったことはありませんか？レポート用にすばやく要約を取得したいということもあるでしょう—まさに開発者の定番ジレンマです。このチュートリアルでは、2つの問題を同時に解決します。Aspose.Words AI を使って **check grammar**（文法チェック）を行い、続いて **summarize word document**（文書要約）を実行します。すべてシンプルな C# コンソール アプリからです。
@@ -234,8 +230,3 @@ AI サーバがダウンしている場合は要約の代わりにエラーメ�
 次のステップに進みませんか？ローカルエンドポイントをクラウドベースのモデルに置き換えたり、カスタムプロンプトでより詳細な要約を試したり、文法チェックと自動修正フローを連結したりしてみてください。Aspose.Words と最新 AI を組み合わせれば、可能性は無限大です。
 
 Happy coding、そして結果はコメントでぜひシェアしてください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

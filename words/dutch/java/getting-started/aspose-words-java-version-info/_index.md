@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Aspose.Words-versie-informatie in Java kunt weergeven: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -164,14 +157,3 @@ A5: Zorg ervoor dat uw `build.gradle` Controleer of het bestand de juiste implem
 - **Gratis proefperiode**: [Begin nu](https://releases.aspose.com/words/java/)
 - **Tijdelijke licentie**: [Kom hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

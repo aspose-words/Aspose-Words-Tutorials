@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word trống và nhóm nhiều hình dạng
 url: /vi/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống và nhóm nhiều hình dạng
 
 Nếu bạn cần **tạo tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách chèn một nhóm hình, sau đó **thêm hình chữ nhật** vào nhóm đó, bao quát toàn bộ quy trình từ tài liệu rỗng đến bản vẽ đã nhóm.
@@ -158,8 +154,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

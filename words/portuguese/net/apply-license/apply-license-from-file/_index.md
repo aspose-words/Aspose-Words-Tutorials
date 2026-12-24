@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licença do arquivo
 
 ## Introdução
@@ -106,14 +100,3 @@ Você pode obter uma licença temporária no [Site Aspose](https://purchase.aspo
 
 ### O arquivo de licença é específico da máquina?  
 Não, o arquivo de licença não está vinculado a uma máquina específica. Você pode usá-lo em qualquer máquina, desde que esteja dentro dos termos do contrato de licença.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

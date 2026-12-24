@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء القوائم وإدارتها في مستندات Word
-
 
 تُعد القوائم جزءًا أساسيًا من العديد من المستندات، إذ تُوفر طريقة منظمة لعرض المعلومات. مع Aspose.Words لبايثون، يمكنك إنشاء قوائم وإدارتها بسلاسة في مستندات Word. في هذا البرنامج التعليمي، سنرشدك خلال عملية العمل مع القوائم باستخدام واجهة برمجة تطبيقات Aspose.Words لبايثون.
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### كيف يمكنني حفظ مستندي بعد إنشاء القوائم؟
 يمكنك حفظ مستندك باستخدام `doc.save()` الطريقة وتحديد تنسيق الإخراج المطلوب، مثل DOCX أو PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

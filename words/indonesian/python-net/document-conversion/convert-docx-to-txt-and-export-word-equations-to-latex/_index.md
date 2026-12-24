@@ -45,10 +45,6 @@ title: Ubah docx ke txt dan ekspor persamaan Word ke LaTeX
 url: /id/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke txt dan mengekspor persamaan Word ke LaTeX
 
 Jika Anda perlu **mengonversi docx ke txt** sambil mempertahankan konten matematika, panduan ini menunjukkan solusi lengkap yang siap‑dijalankan. Anda juga akan belajar **cara mengonversi persamaan word ke LaTeX** dan **menyimpan dokumen word sebagai teks biasa** dalam satu langkah, sehingga Anda dapat memasukkan output ke dalam pipeline ilmiah atau generator situs statis.
@@ -187,8 +183,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Mengonversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Biasa](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Mengonversi docx ke markdown – Mengekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

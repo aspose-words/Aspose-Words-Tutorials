@@ -24,10 +24,6 @@ title: 'Conservar saltos de línea: Convertir DOCX a Markdown'
 url: /es/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserve Line Breaks: Convert DOCX to Markdown
 
 ¿Alguna vez necesitaste **preservar los saltos de línea** al convertir un archivo DOCX a Markdown? Es un problema frecuente: tu hermoso documento de Word termina como un bloque de texto y esas líneas en blanco intencionales desaparecen. ¿La buena noticia? Puedes mantener cada salto de línea, incluso los párrafos vacíos, con unas pocas configuraciones sencillas.
@@ -223,8 +219,3 @@ Ejecutar esto antes del paso de guardado te da la confianza de que la conversió
 ## Common Pitfalls & Pro Tips
 
 - **Pitfall:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

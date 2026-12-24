@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj rzeczywiste punkty granic kształtu
 
 ## Wstęp
@@ -99,14 +93,3 @@ Ustawić `shape.AspectRatioLocked = true;` aby zachować oryginalne proporcje po
 
 ### Czy można uzyskać ograniczenia w innych jednostkach niż punkty?
 Tak, możesz przeliczyć punkty na inne jednostki, takie jak cale lub centymetry, stosując odpowiednie współczynniki konwersji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

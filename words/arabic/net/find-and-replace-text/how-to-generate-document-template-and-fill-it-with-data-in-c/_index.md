@@ -33,10 +33,6 @@ title: كيفية إنشاء قالب مستند وتعبئته بالبيانا
 url: /ar/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قالب مستند وتعبئته بالبيانات في C#
 
 إذا كنت بحاجة إلى **generate document template** ملفات يمكن إعادة استخدامها للفواتير أو العقود أو التقارير، فإن هذا الدليل يوضح لك بالضبط كيف تفعل ذلك. ستتعلم كيفية **populate word template** العناصر النائبة، استبدالها بالقيم الحقيقية، وأخيرًا **fill docx template** الملفات برمجيًا.
@@ -223,8 +219,3 @@ Verification – name found: True
 - [مستند Word - البحث والاستبدال النص](/words/english/net/find-and-replace-text/)
 - [إنشاء مستند Word](/words/english/java/word-processing/generate-word-document/)
 - [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

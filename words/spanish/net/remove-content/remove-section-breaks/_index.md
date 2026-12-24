@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar saltos de sección en un documento de Word
 
 ## Introducción
@@ -115,14 +109,3 @@ No, Aspose.Words puede manejar documentos con una gran cantidad de secciones.
 Generalmente no. Sin embargo, revise siempre su documento después de realizar modificaciones para asegurarse de que el formato permanezca intacto.
 
 ### Código fuente de ejemplo para eliminar saltos de sección con Aspose.Words para .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

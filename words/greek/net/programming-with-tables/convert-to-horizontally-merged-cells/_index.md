@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε οριζόντια συγχωνευμένα κελιά
 
 ## Εισαγωγή
@@ -89,14 +83,3 @@ table.ConvertToHorizontallyMergedCells();
 
 ### Ποιες άλλες δυνατότητες προσφέρει το Aspose.Words για .NET;  
 Το Aspose.Words για .NET προσφέρει ένα ευρύ φάσμα λειτουργιών, όπως δημιουργία, χειρισμό, μετατροπή και απόδοση εγγράφων. Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Thiết lập văn bản chỗ giữ trong điều khiển nội dung Wor
 url: /vi/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt văn bản placeholder trong một Word content control bằng C#
 
 Nếu bạn cần **đặt văn bản placeholder** trong tài liệu Word một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Sử dụng Aspose.Words cho .NET, bạn có thể tạo một thẻ tùy chỉnh, chèn một content control dạng plain‑text, và thêm placeholder vào thẻ để tài liệu sẵn sàng cho người dùng nhập dữ liệu.
@@ -234,8 +230,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

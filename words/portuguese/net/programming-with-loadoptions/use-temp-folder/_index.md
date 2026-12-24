@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar pasta temporária em documento do Word
 
 ## Introdução
@@ -86,14 +80,3 @@ Sim, ele pode melhorar significativamente o desempenho ao transferir parte do us
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Você pode consultar o [documentação](https://reference.aspose.com/words/net/) para mais detalhes e exemplos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

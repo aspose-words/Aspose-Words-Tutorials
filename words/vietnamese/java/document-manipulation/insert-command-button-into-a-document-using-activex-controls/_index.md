@@ -34,10 +34,6 @@ title: Chèn nút lệnh vào tài liệu bằng điều khiển ActiveX
 url: /vi/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn nút lệnh vào tài liệu bằng điều khiển ActiveX
 
 Nếu bạn cần **chèn nút lệnh** vào tài liệu, hướng dẫn này sẽ trình bày toàn bộ quy trình. Bạn sẽ thấy cách thêm một nút tương tác, đặt chú thích của nó, và nhúng điều khiển ActiveX chỉ với vài dòng mã.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách chèn nút ActiveX vào Word – Đặt Caption cho nút](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Cách đặt vị trí nút trong tài liệu Word bằng Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Tạo tài liệu Word trống và thêm nút ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

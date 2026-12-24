@@ -45,10 +45,6 @@ title: แปลงสมการ Word เป็น LaTeX – คู่มื�
 url: /th/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสมการ Word เป็น LaTeX – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **แปลงสมการ Word เป็น LaTeX** แต่ไม่แน่ใจว่า API ใดจะทำงานหนักให้? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องดึงวัตถุ OfficeMath จากไฟล์ *.docx* แล้วแปลงเป็นโค้ด LaTeX ที่สะอาด  
@@ -175,8 +171,3 @@ using (MemoryStream ms = new MemoryStream())
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

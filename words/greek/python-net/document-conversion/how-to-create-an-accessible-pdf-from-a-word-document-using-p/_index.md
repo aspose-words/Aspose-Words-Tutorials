@@ -57,10 +57,6 @@ title: Πώς να δημιουργήσετε ένα προσβάσιμο PDF α
 url: /el/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα προσβάσιμο PDF από έγγραφο Word χρησιμοποιώντας Python
 
 Αν χρειάζεστε **δημιουργία προσβάσιμων PDF** αρχείων από το Microsoft Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να **μετατρέψετε docx σε pdf**, **αποθηκεύετε το word ως pdf**, και **προσθέτετε προσβασιμότητα σε pdf** με μία μόνο κλήση βιβλιοθήκης.
@@ -206,17 +202,10 @@ if __name__ == "__main__":
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Δημιουργία προσβάσιμου PDF – Οδηγός βήμα‑βήμα για συμμόρφωση PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

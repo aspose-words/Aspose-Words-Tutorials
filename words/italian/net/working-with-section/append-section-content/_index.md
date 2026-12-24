@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi contenuto parola sezione
 
 ## Introduzione
@@ -133,13 +127,3 @@ Puoi ottenere supporto visitando il [Forum di supporto di Aspose](https://forum.
 ## 5. Posso manipolare altri tipi di documenti con Aspose.Words per .NET?
 
 Sì, Aspose.Words per .NET supporta vari formati di documenti, tra cui DOCX, DOC, RTF, HTML, PDF e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Word'deki Denklemleri LaTeX'e Dönüştürme – TXT Olarak Kaydet
 url: /tr/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Denklemleri LaTeX'e Dönüştürme – TXT Olarak Kaydet
 
 Word belgesindeki denklemleri LaTeX işaretlemesine dönüştürmek, bilimsel makaleler, e‑öğrenme içeriği veya Microsoft Office ile LaTeX'i birleştiren herhangi bir iş akışıyla uğraşan geliştiriciler için yaygın bir ihtiyaçtır. Karmaşık bir Office Math bloğunu kopyalamaya çalışıp bozuk sembollerle mi karşılaştınız? Yalnız değilsiniz.  
@@ -202,8 +198,3 @@ Artık bir Word belgesindeki denklemleri LaTeX'e dönüştürmek ve **Word'ü me
 Bundan sonra **matematik dışa aktarımı** diğer formatlara (HTML, Markdown) keşfetmek veya büyük bir bilimsel makale koleksiyonu için **docx'i txt olarak kaydetme** otomatikleştirmek isteyebilirsiniz. Aynı desen—yükle, yapılandır, kaydet—her yerde geçerlidir, bu yüzden deney yapmaktan çekinmeyin.
 
 Daha fazla senaryo merak ediyorsanız? Bir yorum bırakın ya da GitHub'da bana mesaj atın. İyi dönüşümler!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

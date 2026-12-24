@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Builder: Lesezeichen in Word-Dokument einfügen
 
 ## Einführung
@@ -121,14 +115,3 @@ Absolut! Sie können Text, Tabellen, Bilder oder andere Elemente in ein Lesezeic
 
 ### Ist die Nutzung von Aspose.Words für .NET kostenlos?
 Aspose.Words für .NET ist ein kommerzielles Produkt, aber Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

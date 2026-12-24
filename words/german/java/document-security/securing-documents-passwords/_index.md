@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumente mit Passwörtern sichern
 
-
 Nutzen Sie die Leistungsfähigkeit von Aspose.Words für Java, um Ihre Dokumente mit Passwörtern zu schützen. In dieser umfassenden Anleitung führen wir Sie Schritt für Schritt durch und stellen Ihnen Quellcode und Expertenwissen zur Verfügung. Schützen Sie Ihre sensiblen Daten mühelos mit Aspose.Words für Java.
-
 
 ## Einführung
 
@@ -94,14 +86,3 @@ Ja, Sie können den Kennwortanwendungsprozess mithilfe von Skripten oder Ihrer b
 Die Sicherung Ihrer Dokumente mit Passwörtern ist ein grundlegender Schritt zum Datenschutz. Aspose.Words für Java vereinfacht diesen Prozess und macht ihn für Entwickler zugänglich. Mit dieser Schritt-für-Schritt-Anleitung und dem bereitgestellten Quellcode können Sie Ihre wertvollen Dokumente zuverlässig schützen.
 
 Schützen Sie Ihre Daten mit Aspose.Words für Java und verbessern Sie noch heute die Sicherheit Ihrer Dokumente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

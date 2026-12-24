@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wypełnienie komórki
 
 ## Wstęp
@@ -109,14 +103,3 @@ Nie ma konkretnego limitu, ale nadmierne wypełnienie może mieć wpływ na ukł
 
 ### Czy mogę ustawić odstępy między komórkami za pomocą programu Microsoft Word?
 Tak, w programie Microsoft Word można ustawić odstępy między komórkami, ale użycie Aspose.Words for .NET umożliwia automatyczną i programowalną manipulację dokumentem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

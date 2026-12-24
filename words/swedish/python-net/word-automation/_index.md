@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordautomatisering
 
 ## Handledningar för ordautomatisering med Aspose.Words för Python
@@ -42,13 +36,3 @@ Lär dig hur du ersätter text i DOCX-filer med Python med en detaljerad steg‑
 
 ### [Hur du använder Aspose för att automatisera grammatikkorrigering i Python](./how-to-use-aspose-to-automate-grammar-correction-in-python/)
 Lär dig automatisera grammatikkorrigering i dina dokument med Aspose och Python för förbättrad textkvalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

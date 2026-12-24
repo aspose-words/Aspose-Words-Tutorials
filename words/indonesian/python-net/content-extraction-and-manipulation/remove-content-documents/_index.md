@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghapus dan Menyempurnakan Konten dalam Dokumen Word
-
 
 ## Pengantar Penghapusan dan Penyempurnaan Konten dalam Dokumen Word
 
@@ -150,14 +143,3 @@ Gunakan `save` metode pada objek dokumen, yang menentukan jalur file keluaran, u
 ### Di mana saya dapat mengakses dokumentasi Aspose.Words untuk Python?
 
 Anda dapat menemukan dokumentasi terperinci dan referensi API di [Aspose.Words untuk Dokumentasi Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

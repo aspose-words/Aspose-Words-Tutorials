@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 目錄生成
 
 ## 介紹
@@ -42,7 +36,6 @@ import com.aspose.words.*;
 
 第一步是建立一個新文件並使用 `DocumentBuilder` 類別來操作它。
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## 第 2 步：插入目錄
 
 現在，讓我們將目錄插入文件的開頭。
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## 步驟 3：新增標題以填滿目錄
 
 要填滿目錄，您需要新增具有標題樣式的段落。
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 為了展示目錄級別，請包含嵌套標題。
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 必須更新 TOC 欄位以顯示最新標題。
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## 步驟6：儲存文檔
 
 最後，將文件儲存為您想要的格式。
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
 
 ### 在哪裡可以找到更多文件？
 查看 [Aspose.Words for Java 文檔](https://reference.aspose.com/words/java/) 了解更多範例和詳細資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

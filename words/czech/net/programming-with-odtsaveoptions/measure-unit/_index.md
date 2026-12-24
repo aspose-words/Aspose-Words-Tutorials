@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Měrná jednotka
 
 ## Zavedení
@@ -101,15 +95,3 @@ Komplexní dokumentaci k Aspose.Words pro .NET naleznete na adrese [tento odkaz]
 
 ### Jak mohu získat podporu pro Aspose.Words pro .NET?
 Pro podporu můžete navštívit fórum Aspose.Words na adrese [tento odkaz](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

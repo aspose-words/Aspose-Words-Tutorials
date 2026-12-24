@@ -48,10 +48,6 @@ title: สร้าง PDF ที่เข้าถึงได้ – แปล
 url: /th/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ – แปลง Word เป็น PDF ด้วย Python
 
 เคยสงสัยหรือไม่ว่าจะ **สร้าง PDF ที่เข้าถึงได้** อย่างไรโดยตรงจากเอกสาร Word โดยไม่ต้องต่อสู้กับการตั้งค่าที่ซับซ้อน? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องปฏิบัติตามมาตรฐาน PDF/UA‑2 สำหรับสัญญารัฐบาลหรือแค่ต้องการให้ทุกคนอ่านรายงานของคุณได้อย่างไม่มีอุปสรรค กระบวนการนี้อาจง่ายกว่าที่คิดอย่างมาก
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

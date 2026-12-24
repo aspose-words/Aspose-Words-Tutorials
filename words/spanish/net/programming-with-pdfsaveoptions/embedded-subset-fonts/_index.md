@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar subconjuntos de fuentes en un documento PDF
 
 ## Introducción
@@ -91,15 +85,3 @@ Aspose.Words para .NET admite la incrustación de subconjuntos para todas las fu
 
 ### ¿Cómo puedo verificar qué fuentes están incrustadas en mi PDF?
 Puede abrir el PDF en Adobe Acrobat Reader y verificar las propiedades en la pestaña Fuentes para ver las fuentes incorporadas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

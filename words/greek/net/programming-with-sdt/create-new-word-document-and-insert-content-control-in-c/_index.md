@@ -51,10 +51,6 @@ title: Δημιουργήστε νέο έγγραφο Word και εισάγετ
 url: /el/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου εγγράφου Word και εισαγωγή ελέγχου περιεχομένου σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε νέο έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for .NET. Θα μάθετε να **εισάγετε έλεγχο περιεχομένου**, να ορίσετε **κείμενο placeholder**, και τελικά **αποθηκεύσετε έγγραφο Word C#** κώδικα που μπορείτε να αντιγράψετε στο έργο σας.
@@ -231,8 +227,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [Δημιουργία νέου εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

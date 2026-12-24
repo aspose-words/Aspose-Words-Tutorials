@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان علامات التبويب في مستندات Word باستخدام Aspose.Words لـ Java
 
 ## مقدمة
@@ -203,13 +196,3 @@ public void useDocumentBuilder() throws Exception {
 - **شراء**: [شراء Aspose.Words](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [طلب ترخيص مؤقت](https://releases.aspose.com/words/java/)
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

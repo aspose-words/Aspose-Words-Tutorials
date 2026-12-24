@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriedades do documento e gerenciamento de metadados
-
 
 ## Introdução às Propriedades do Documento e Metadados
 
@@ -148,14 +141,3 @@ Para proteger informações confidenciais em metadados, você pode remover propr
 - Utilize propriedades personalizadas para contexto adicional.
 - Revise e atualize regularmente os metadados.
 - Proteja informações confidenciais contidas em metadados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에 문서 스타일 구분 기호 삽입
 
 ## 소개
@@ -147,14 +141,3 @@ Aspose.Words for .NET을 다음에서 다운로드하여 설치할 수 있습니
 
 ### Aspose.Words에 대한 지원은 어디에서 받을 수 있나요?
 지원을 찾고 질문할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

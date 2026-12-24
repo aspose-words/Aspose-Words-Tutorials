@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूची संख्या पुनः आरंभ करें
 
 ## परिचय
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### यदि मैं पुनः आरंभ करने के बजाय पिछली सूची से क्रमांकन जारी रखना चाहूँ तो क्या होगा?
 
 यदि आप क्रमांकन जारी रखना चाहते हैं, तो आपको सूची की प्रतिलिपि बनाने की आवश्यकता नहीं है। बस मूल सूची में आइटम जोड़ना जारी रखें।
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

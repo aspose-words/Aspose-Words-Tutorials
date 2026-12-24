@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit řetězcem
-
 
 ## Zavedení
 
@@ -111,14 +104,3 @@ Pokud slovo není nalezeno, operace nahrazení jednoduše nic nezmění. Žádn�
 
 ### Jak získám podporu pro Aspose.Words pro .NET?
 Podporu můžete získat od [Komunita Aspose](https://forum.aspose.com/c/words/8) nebo si v případě potřeby zakupte prémiovou podporu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

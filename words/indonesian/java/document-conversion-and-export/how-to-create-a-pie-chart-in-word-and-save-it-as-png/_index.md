@@ -51,10 +51,6 @@ title: Cara membuat diagram lingkaran di Word dan menyimpannya sebagai PNG
 url: /id/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram pai di Word dan menyimpannya sebagai PNG
 
 Jika Anda perlu **membuat diagram pai** di dalam file Microsoft Word, panduan ini menunjukkan secara tepat cara melakukannya dengan Java. Anda juga akan belajar cara **menambahkan seri data** ke diagram dan **menyimpan diagram sebagai PNG** sehingga visual tersebut dapat digunakan kembali di luar Word.
@@ -167,8 +163,6 @@ Salin kelas berikut ke dalam proyek Anda, sesuaikan jalur file, dan jalankan. Pr
 3. **Menyimpan diagram sebagai PNG** (`radial.png`).
 4. Menyimpan file Word yang dimodifikasi sebagai `output.docx`.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -176,8 +170,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

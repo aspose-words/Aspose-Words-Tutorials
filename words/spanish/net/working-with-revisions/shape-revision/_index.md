@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisión de la forma
 
 ## Introducción
@@ -135,14 +129,3 @@ Sí, Aspose.Words para .NET proporciona métodos para aceptar o rechazar revisio
 
 ### ¿Puedo usar Aspose.Words para .NET con otros lenguajes .NET además de C#?
 ¡Por supuesto! Aspose.Words para .NET se puede usar con cualquier lenguaje .NET, incluyendo VB.NET y F#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

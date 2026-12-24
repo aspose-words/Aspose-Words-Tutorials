@@ -7,12 +7,7 @@ weight: 14
 url: /th/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสำรวจเชิงอรรถและเชิงอรรถท้ายเรื่องในเอกสาร Word
-
 
 เชิงอรรถและเชิงท้ายเป็นองค์ประกอบสำคัญในเอกสาร Word ที่ช่วยให้คุณใส่ข้อมูลเพิ่มเติมหรืออ้างอิงได้โดยไม่รบกวนเนื้อหาหลักของคุณ เครื่องมือเหล่านี้มักใช้ในงานเขียนเชิงวิชาการ เชิงอาชีพ และแม้แต่งานเขียนเชิงสร้างสรรค์เพื่อเพิ่มความชัดเจนและความน่าเชื่อถือให้กับงานของคุณ ในคู่มือนี้ เราจะสำรวจวิธีการใช้เชิงอรรถและเชิงท้ายอย่างมีประสิทธิภาพในเอกสาร Word ของคุณโดยใช้ Aspose.Words for Python API
 
@@ -113,9 +108,3 @@ Aspose.Words ช่วยให้คุณปรับแต่งลักษ�
 ### ฉันสามารถแปลงเชิงอรรถเป็นเชิงอรรถตอนท้ายได้หรือไม่
 
 ใช่ คุณสามารถแปลงเชิงอรรถเป็นเชิงอรรถตอนท้ายได้โดยใช้ Aspose.Words สำหรับ Python โดยการลบเชิงอรรถและสร้างเชิงอรรถที่สอดคล้องแทนที่
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση στο τέλος του σελιδοδείκτη στο έγγραφο του Word
 
 ## Εισαγωγή
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Βήμα 5: Εισαγωγή κειμένου στο τέλος του σελιδοδείκτη
 
-
 Μόλις φτάσετε στο τέλος του σελιδοδείκτη, μπορείτε να εισαγάγετε κείμενο ή οποιοδήποτε άλλο περιεχόμενο. Ας προσθέσουμε μια απλή γραμμή κειμένου:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Και αυτό είναι όλο! Μετακινηθήκατε με επιτυχία στο τέλος ενός σελιδοδείκτη και εισαγάγατε κείμενο εκεί.
 
 ## Βήμα 6: Αποθήκευση του εγγράφου
-
 
 Τέλος, μην ξεχάσετε να αποθηκεύσετε τις αλλαγές σας:
 
@@ -155,15 +147,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 5. Είναι το Aspose.Words για .NET δωρεάν;
 
 Το Aspose.Words για .NET είναι ένα εμπορικό προϊόν, αλλά μπορείτε να λάβετε μια δωρεάν δοκιμαστική έκδοση από το [Ιστότοπος Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

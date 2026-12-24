@@ -52,10 +52,6 @@ title: Java 将 docx 转换为 PDF – 使用 Aspose.Words 生成可访问的 PD
 url: /zh/java/document-conversion-and-export/java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java docx 转 PDF – 使用 Aspose.Words 生成可访问的 PDF
 
 是否曾想过如何在保持结果完全可访问的情况下 **java docx to pdf**？你并不是唯一有此需求的人。许多开发者需要将 Word 文件转换为通过可访问性审计的 PDF——比如屏幕阅读器、键盘导航以及 PDF/UA 合规性。  
@@ -228,8 +224,3 @@ public class PdfUaDemo {
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

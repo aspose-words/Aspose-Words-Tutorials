@@ -55,10 +55,6 @@ title: Jak ustawić cień na wykresie w Wordzie przy użyciu Aspose.Words dla Ja
 url: /pl/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić cień na wykresie Word przy użyciu Aspose.Words for Java
 
 Jeśli potrzebujesz **jak ustawić cień na wykresie Word** szybko, ten przewodnik pokaże Ci dokładne kroki przy użyciu Aspose.Words for Java. Nauczysz się **załadować dokument Word**, pobrać pierwszy wykres, a następnie zastosować zarówno efekt cienia, jak i niestandardową ramkę.
@@ -230,8 +226,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

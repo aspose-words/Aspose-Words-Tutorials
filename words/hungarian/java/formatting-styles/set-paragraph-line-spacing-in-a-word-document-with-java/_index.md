@@ -50,10 +50,6 @@ title: Beállítani a bekezdés sortávolságát egy Word-dokumentumban Java-val
 url: /hu/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítani a bekezdés sortávolságát Word dokumentumban Java-val
 
 Ha **be kell állítania a bekezdés sortávolságát** egy Word dokumentumban, ez a bemutató megmutatja, hogyan teheti ezt Java és az Aspose.Words segítségével. Emellett megtanulja, **hogyan állíthat be sortávolságot** a lábjegyzet elválasztók számára – ami gyakori igény a professzionális dokumentumok formázásakor.
@@ -216,8 +212,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

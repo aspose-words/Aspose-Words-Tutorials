@@ -53,10 +53,6 @@ title: Jak vložit obdélník a přidat stín ve Wordu pomocí Aspose
 url: /cs/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obdélník a přidat stín ve Wordu pomocí Aspose
 
 Už jste se někdy zamysleli, **how to insert rectangle** do souboru Word bez otevření uživatelského rozhraní? Nejste v tom sami. Mnoho vývojářů potřebuje za běhu generovat zprávy, faktury nebo certifikáty a nakreslení jednoduchého obdélníku s pěkným stínem může výstup vypadat profesionálně. V tomto tutoriálu vás provedeme přesné kroky k vytvoření dokumentu Word, vložení tvaru obdélníku a aplikaci realistického stínu pomocí Aspose.Words pro Python.
@@ -225,8 +221,3 @@ Spuštění tohoto skriptu vytvoří přesně stejný dokument, o kterém jsme m
 ## Co byste se měli naučit dál?
 
 - [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

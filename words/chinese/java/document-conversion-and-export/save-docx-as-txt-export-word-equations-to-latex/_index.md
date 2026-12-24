@@ -22,10 +22,6 @@ title: 将 docx 保存为 txt — 导出 Word 方程为 LaTeX
 url: /zh/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 txt – 导出 Word 方程为 LaTeX
 
 是否曾经想过如何 **将 docx 保存为 txt** 而不丢失你在 Word 中辛苦输入的数学公式？你并不孤单。许多开发者需要将 Word 文件导出为纯文本，同时保持公式可读，而普通的复制粘贴方式会把符号弄得一团糟。
@@ -209,8 +205,3 @@ mvn compile exec:java -Dexec.mainClass=TxtMathExport
 如果遇到问题，欢迎在下方留言或查阅 Aspose 官方文档——文档相当详尽，涵盖了大量真实场景。
 
 祝编码愉快，尽情享受将丰富的 Word 文件转化为轻量、LaTeX‑ready 文本的简便吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

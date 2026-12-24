@@ -36,10 +36,6 @@ title: Come creare un tag di documento strutturato in Java usando Aspose.Words
 url: /it/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un tag di documento strutturato in Java con Aspose.Words
 
 Se devi **creare un tag di documento strutturato** in un file Word, questa guida ti mostra esattamente come farlo con Java. Imparerai a **aggiungere un controllo di contenuto plain‑text**, a dargli un titolo descrittivo e a **salvare il documento Word in una cartella specifica**—tutto in pochi passaggi concisi.
@@ -210,17 +206,10 @@ Sperimenta con diversi tipi di tag, titoli e posizioni di file. L'API Aspose.Wor
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Create New Word Document – Guida passo‑a‑passo per aggiungere un Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

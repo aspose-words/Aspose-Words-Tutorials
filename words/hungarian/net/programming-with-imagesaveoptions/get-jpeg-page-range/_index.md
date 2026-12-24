@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG oldaltartomány beolvasása
 
 ## Bevezetés
@@ -92,14 +86,3 @@ Mivel az Aspose.Words nem rendelkezik beépített előnézeti funkcióval, kül�
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words-höz?
 Kérhet egy [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

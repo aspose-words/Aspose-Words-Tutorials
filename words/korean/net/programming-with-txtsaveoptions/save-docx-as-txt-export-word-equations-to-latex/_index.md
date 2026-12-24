@@ -22,10 +22,6 @@ title: DOCX를 TXT로 저장 – Word 수식을 LaTeX로 내보내기
 url: /ko/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 TXT로 저장 – Word 수식을 LaTeX로 내보내기
 
 **save docx as txt**가 필요했지만 복잡한 수식이 사라질까 걱정되셨나요? 혼자가 아닙니다. 많은 개발자들이 Word 파일에서 순수 텍스트를 추출하면서도 하위 도구가 이해할 수 있는 수식 형식을 유지하려고 할 때 이 문제에 부딪힙니다.  
@@ -216,8 +212,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## 전체 엔드‑투‑엔드 샘플 (누락된 부분 없이)
 
 아래는 **entire** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

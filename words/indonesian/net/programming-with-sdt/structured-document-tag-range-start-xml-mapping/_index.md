@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rentang Tag Dokumen Terstruktur Mulai Pemetaan XML
 
 ## Perkenalan
@@ -128,14 +122,3 @@ Tentu saja! Anda dapat memetakan struktur XML yang kompleks ke SDT dengan menggu
 
 ### Bagaimana cara menghapus bagian XML dari sebuah dokumen?
 Anda dapat menghapus bagian XML dengan memanggil `Remove` metode pada `CustomXmlParts` koleksi, melewati `xmlPartId` bagian XML yang ingin Anda hapus.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

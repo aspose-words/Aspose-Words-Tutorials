@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị tiêu đề tài liệu trong thanh tiêu đề cửa sổ
 
 ## Giới thiệu
@@ -94,15 +88,3 @@ Có, bạn có thể chuyển đổi nhiều định dạng tệp khác nhau nh�
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) để được hỗ trợ giải quyết mọi vấn đề hoặc thắc mắc mà bạn có thể gặp phải.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

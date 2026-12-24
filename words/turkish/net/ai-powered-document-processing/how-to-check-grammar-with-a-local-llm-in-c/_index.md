@@ -22,10 +22,6 @@ title: C#'ta yerel bir LLM ile dilbilgisi nasıl kontrol edilir
 url: /tr/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yerel bir LLM ile dilbilgisi nasıl kontrol edilir
 
 Metninizi buluta göndermeden bir Word belgesinde **dilbilgisini nasıl kontrol edeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, AI destekli önerileri alırken aynı zamanda kendi kendine barındırılan bir modelin gizliliğini istiyor. Bu rehberde özel bir LLM kaydetmeyi, Aspose.Words'u onu kullanacak şekilde yapılandırmayı ve sonunda **düzeltmeleri kaydetme** dosyalarını nasıl kaydedeceğinizi adım adım göstereceğiz — hepsi saf C# ile.
@@ -189,8 +185,3 @@ Bu eklentiler, altyapınızdan çıkmadan tam özellikli bir “dilbilgisi‑ser
 ---
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—kurulumu ince ayarlamanıza yardımcı olmaktan memnuniyet duyarım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

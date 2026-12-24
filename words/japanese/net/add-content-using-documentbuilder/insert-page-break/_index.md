@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書に改ページを挿入する
 このインタラクティブチュートリアルでは、Aspose.Words for .NET を使用してプログラムから Word 文書に改ページを追加する方法を学びます。Document オブジェクトを作成し DocumentBuilder を使用することで、新しいページが開始される位置を制御でき、レポートや請求書、マルチセクション文書の書式設定に不可欠です。ステップバイステップの例に従ってコードの動作を確認し、生成されたファイルをプレビューしてください。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: dataDir に末尾のスラッシュがないと、ファイル名が直接連
 
 **Q: 同じ DocumentBuilder インスタンスを再利用して、文書全体に複数のブレークを挿入できますか？**
 A: はい、同じ DocumentBuilder を繰り返し使用できます。InsertBreak を呼び出すたびに、ビルダーの現在のカーソル位置にブレークが挿入されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

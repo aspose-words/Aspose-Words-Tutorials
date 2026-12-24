@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムドキュメントプロパティを追加する
 
 ## 導入
@@ -141,15 +135,3 @@ Aspose.Words for .NET をマスターするには、練習が鍵です。様々�
 
 ### ドキュメントのフィルタリングにカスタム プロパティを使用できますか?
 もちろんです！カスタム プロパティは、特定のメタデータに基づいてドキュメントを分類およびフィルタリングするのに最適です。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

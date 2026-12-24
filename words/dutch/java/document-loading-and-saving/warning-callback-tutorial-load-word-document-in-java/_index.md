@@ -21,10 +21,6 @@ title: Waarschuwing callback tutorial – Laad Word‑document in Java
 url: /nl/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – Laad Word-document in Java
 
 Heb je ooit geprobeerd een **.docx**-bestand in Java te laden en kreeg je een cryptische waarschuwing over ontbrekende lettertypen? Je bent niet de enige. In deze **warning callback tutorial** lopen we een compleet, kant‑klaar voorbeeld door dat niet alleen een Word‑document laadt, maar ook font‑substitutie‑waarschuwingen opvangt zodat je er programmatisch op kunt reageren.
@@ -242,8 +238,3 @@ Probeer die ideeën uit, en je zult snel zien hoe krachtig een goed geplaatste w
 ### Vragen?
 
 Voel je vrij om hieronder een reactie achter te laten of me te ping op GitHub. Veel plezier met coderen, en moge je documenten altijd renderen met de lettertypen die je verwacht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

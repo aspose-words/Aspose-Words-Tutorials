@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 체크박스 유형 콘텐츠 컨트롤
 
 ## 소개
@@ -108,15 +102,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.Words for .NET을 �
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/words/8) 도움이 필요하면.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

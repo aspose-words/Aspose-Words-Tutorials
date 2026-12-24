@@ -24,10 +24,6 @@ title: Word'ü PNG'ye Dönüştürürken DPI Nasıl Ayarlanır – Tam C# Rehber
 url: /tr/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PNG'ye Dönüştürürken DPI Nasıl Ayarlanır – Tam C# Kılavuzu
 
 Hiç **DPI nasıl ayarlanır** diye merak ettiniz mi, bir Word belgesini PNG'ye dönüştürürken? Belki bir sunum için net ekran görüntülerine ihtiyacınız var ya da 300 dpi'de keskin görünmesi gereken baskı materyalleri üretiyorsunuz. Hangi durumda olursanız olun, doğru yerdesiniz. Bu öğreticide çok sayfalı bir `.docx` dosyasını yüksek çözünürlüklü PNG görüntülerine dönüştürmeyi Aspose.Words ile adım adım gösterecek ve çıktının bulanık olmaması için görüntü çözünürlüğünün nasıl ayarlanacağını anlatacağız.
@@ -225,8 +221,3 @@ Sonraki adım? Farklı DPI değerleriyle denemeler yapın, ayrı‑dosya dışa 
 Kodlamanın tadını çıkarın, PNG'leriniz her zaman bıçak gibi keskin olsun! 
 
 ![Word'ü PNG'ye dönüştürürken DPI nasıl ayarlanır – örnek çıktı](/images/how-to-set-dpi-word-to-png.png "dpi nasıl ayarlanır")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

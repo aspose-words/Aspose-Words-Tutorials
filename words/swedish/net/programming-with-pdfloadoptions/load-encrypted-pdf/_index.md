@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda krypterad PDF
 
 ## Introduktion
@@ -117,15 +111,3 @@ Tyvärr kan PDF-filen inte dekrypteras utan rätt lösenord. Förvara alltid din
 
 ### Hur får jag en gratis provversion av Aspose.Words för .NET?
 Du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂圖表資料標籤
 
 ## 介紹
@@ -141,15 +135,3 @@ Aspose.Words for .NET 是一個強大的文件處理庫，允許開發人員以�
 
 ### 在哪裡可以獲得 Aspose.Words for .NET 的支援？
 您可以訪問 [支援論壇](https://forum.aspose.com/c/words/8) 尋求 Aspose 社區和專家的幫助和協助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: PDF/UA‑konforme Datei aus Word erstellen – Vollständige Exportanleit
 url: /de/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA‑konforme Datei erstellen – Vollständiges Export‑Tutorial
 
 Haben Sie schon einmal **eine PDF/UA‑konforme Datei** erstellen müssen, wussten aber nicht, welche Einstellungen Sie ändern müssen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie ein Word‑Dokument in ein *barrierefreies* PDF umwandeln, insbesondere wenn die Einhaltung von PDF/UA (Universal Accessibility) zwingend erforderlich ist.  
@@ -270,16 +266,9 @@ Weitere Fragen zur Erstellung barrierefreier PDFs? Hinterlassen Sie einen Kommen
 
 ![Diagramm, das den Ablauf vom Word-Dokument zur PDF/UA‑konformen Datei zeigt](/images/create-pdf-ua-compliant-file-diagram.png "Diagramm des PDF/UA‑konformen Dateiablaufs")
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungs‑Ansätze in eigenen Projekten erkunden können.
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Java를 사용하여 Word 문서에서 각주 서식을 변경하는 방�
 url: /ko/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word 문서에서 각주 서식 변경 방법
 
 Word 문서에서 **각주 서식 변경**이 필요하다면, 이 튜토리얼은 Aspose.Words for Java를 사용한 정확한 단계들을 안내합니다. 퍼블리싱 파이프라인을 구축 중이든, 아니면 프로그래밍 방식으로 **각주 편집 방법**을 필요로 하든, 아래 솔루션은 파일 로드부터 업데이트된 버전 저장까지 모든 과정을 다룹니다.
@@ -199,8 +195,3 @@ footnoteSeparator.appendChild(customRun);
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

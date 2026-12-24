@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Ole 套件在 Word 中插入 Ole 對象
 
 ## 介紹
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectWithOlePackag
 
 ### 我可以編輯 Word 文件中嵌入的 OLE 物件嗎？
 不，您不能在 Word 中直接編輯 OLE 物件。您需要在其本機應用程式中開啟它。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

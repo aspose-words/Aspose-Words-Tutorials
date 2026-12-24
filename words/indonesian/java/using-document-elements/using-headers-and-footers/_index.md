@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Header dan Footer di Aspose.Words untuk Java
-
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses bekerja dengan header dan footer di Aspose.Words untuk Java. Header dan footer merupakan elemen penting dalam pemformatan dokumen, dan Aspose.Words menyediakan alat yang hebat untuk membuat dan menyesuaikannya sesuai dengan kebutuhan Anda.
 
@@ -235,14 +228,3 @@ Ya, Anda bisa menggunakannya `PageSetup.OddAndEvenPagesHeaderFooter` untuk menen
 
 ### 5. Bagaimana cara memulai dengan Aspose.Words untuk Java?
 Untuk memulai, kunjungi [Dokumentasi Java Aspose.Words](https://reference.aspose.com/words/java/) untuk panduan lengkap tentang penggunaan API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

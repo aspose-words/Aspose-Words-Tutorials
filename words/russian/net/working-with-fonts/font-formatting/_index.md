@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование шрифта
 
 ## Введение
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.FontFormatting.docx");
 
 ### Поддерживает ли Aspose.Words for .NET другие форматы документов, помимо DOCX?
 Да, он поддерживает множество форматов, включая PDF, HTML, EPUB и другие. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

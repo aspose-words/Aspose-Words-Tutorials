@@ -24,10 +24,6 @@ title: एक्सेसिबल PDF बनाएं – वर्ड को P
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सुलभ PDF बनाएं – पूर्ण मार्गदर्शिका
 
 क्या आपको कभी **Word दस्तावेज़ से सुलभ PDF बनाना** पड़ा, लेकिन यह नहीं पता था कि कौन‑से API सेटिंग्स वास्तव में PDF/UA अनुपालन की गारंटी देती हैं? आप अकेले नहीं हैं। कई एंटरप्राइज़ में, कानूनी टीम उस PDF को अस्वीकार कर देती है जो एक्सेसिबिलिटी के लिए टैग नहीं किया गया है, भले ही दृश्य लेआउट बिल्कुल सही हो।
@@ -203,8 +199,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="Acrobat में खुला सुलभ PDF, दस्तावेज़ गुणों में PDF/UA टैग दिखाते हुए"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

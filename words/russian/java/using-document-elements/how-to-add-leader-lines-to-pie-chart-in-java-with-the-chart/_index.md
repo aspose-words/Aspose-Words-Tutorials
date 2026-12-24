@@ -37,10 +37,6 @@ title: Как добавить линии‑выноски к круговой �
 url: /ru/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить направляющие линии к круговой диаграмме в Java с помощью Chart API
 
 Если вам нужно **добавить направляющие линии к круговой диаграмме** в Java, это руководство проведёт вас через весь процесс. Вы увидите, как вставить круговую диаграмму, «взорвать» сектор для акцента, изменить его цвет и, наконец, включить направляющие линии, которые подпишут взорванный сегмент.
@@ -215,8 +211,3 @@ public class AddLeaderLinesDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

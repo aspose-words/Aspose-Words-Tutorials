@@ -33,10 +33,6 @@ title: Buat Folder Aset untuk Mengonversi Word ke Markdown
 url: /id/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Folder Assets untuk Mengonversi Word ke Markdown
 
 Pernah perlu **membuat folder assets** saat Anda **mengonversi Word ke Markdown**? Jika Anda mengekstrak gambar dari DOCX, menyiapkan folder tersebut dengan benar adalah langkah pertama untuk konversi yang lancar.  
@@ -229,13 +225,7 @@ Siap untuk langkah selanjutnya? Cobalah menyesuaikan callback untuk mengganti na
 
 Jika Anda mengalami kendala atau memiliki ide untuk perbaikan, tinggalkan komentar di bawah
 
-
 ## Related Tutorials
 
 - [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Konversi Word ke Markdown dalam C# – Panduan Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重点
 
 ## 介绍
@@ -132,14 +126,3 @@ builder.Document.Save(dataDir + "WorkingWithMarkdown.Emphases.md");
 
 ### 如何获得 Aspose.Words for .NET 的临时许可证？
 您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 评估图书馆的全部功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Odtsaveoptions
 
 Учебники Aspose.Words для .NET являются ценным ресурсом для изучения того, как манипулировать и полностью использовать возможности программного обеспечения в ваших проектах разработки. Учебник "Обработка слов с помощью OdtSaveOptions" шаг за шагом проведет вас через использование класса OdtSaveOptions для сохранения и преобразования документов Word в формат ODT (Open Document Text). Вы узнаете, как указать различные параметры резервного копирования, такие как сжатие изображений, управление шрифтами, параметры форматирования текста и многое другое.
@@ -25,14 +19,3 @@
 | Название | Описание |
 | --- | --- |
 | [Единица измерения](./measure-unit/) | Узнайте, как настроить функцию единиц измерения в Aspose.Words для .NET, чтобы сохранить форматирование документа во время преобразования ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

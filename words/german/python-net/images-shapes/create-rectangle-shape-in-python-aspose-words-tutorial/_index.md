@@ -31,10 +31,6 @@ title: Rechteckform in Python erstellen – Aspose.Words‑Tutorial
 url: /de/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in Python erstellen – Aspose.Words‑Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man eine Rechteckform** in einem Word‑Dokument erstellt, während Sie in Python programmieren? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie ein schnelles visuelles Element benötigen – etwa ein farbiger Kasten mit einem dezenten Schatten – und das Ganze anschließend als PDF exportieren wollen.  
@@ -229,12 +225,6 @@ Wir haben jeden Schritt durchgearbeitet, der nötig ist, um **eine Rechteckform*
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

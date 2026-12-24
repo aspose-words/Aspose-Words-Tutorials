@@ -67,23 +67,11 @@ og_description: Aktivieren und farblich anpassen der primären X‑Achsen‑Gitt
 og_image_alt: Leitfaden, der ein Word‑Dokument mit einem Säulendiagramm zeigt, bei dem die Hauptgitternetzlinien der primären X‑Achse mit einer benutzerdefinierten Farbe hervorgehoben werden, unter Verwendung von Aspose.Words für .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen der X‑Achsen‑Gitternetzlinien in einem Säulendiagramm mit Aspose.Words für .NET
 In diesem Tutorial lernen Sie, wie man ein Word‑Dokument erstellt, ein Säulendiagramm einfügt, dessen Standarddaten ersetzt und anschließend die Hauptgitternetzlinien auf der primären X‑Achse aktiviert. Außerdem erfahren Sie, wie Sie die Linienfarbe der Gitternetzlinien an Ihr Design anpassen. Folgen Sie dem Schritt‑für‑Schritt‑Code, um die Sichtbarkeit und das Styling der X‑Achsen‑Gitternetzlinien präzise zu steuern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Verwenden Sie `horizontalAxis.Format.Stroke.Weight` und weisen Sie einen doub
 
 **Q: Kann ich das Strichmuster der X‑Achsen‑Hauptgitternetzlinien ändern?**  
 A: Ja, setzen Sie `horizontalAxis.Format.Stroke.DashStyle` auf einen `DashStyle`‑Enum‑Wert wie `DashStyle.Dash` oder `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

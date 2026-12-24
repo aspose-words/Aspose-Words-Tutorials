@@ -57,10 +57,6 @@ title: 將 Word 另存為 PDF – 使用 Aspose.Words 產生可存取的 PDF/A�
 url: /zh-hant/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 另存為 PDF – 使用 Aspose.Words 產生符合 PDF/A‑2U 的可存取 PDF
 
 是否曾需要 **將 Word 另存為 PDF**，同時確保產生的檔案符合可存取性標準？你並不孤單——許多開發者在發現普通 PDF 無法滿足螢幕閱讀器或法律存檔需求時，都會碰到這個問題。
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

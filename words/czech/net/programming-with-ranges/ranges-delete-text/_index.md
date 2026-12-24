@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozsahy Odstranění textu v dokumentu Word
 
 ## Zavedení
@@ -110,14 +104,3 @@ Pokud jste dokument po smazání textu neuložili, můžete jej znovu načíst a
 ### Mohu smazat text z více sekcí najednou?
 
 Ano, můžete procházet více sekcí a použít `Range.Delete` metoda pro odstranění textu z každé sekce.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

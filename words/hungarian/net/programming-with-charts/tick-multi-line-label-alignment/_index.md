@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölje be a többsoros címke igazítását egy diagramban
 
 ## Bevezetés
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## 1. lépés: Dokumentumkönyvtár beállítása
 
 Először is meg kell adnunk a dokumentumkönyvtár elérési útját. Ide lesz mentve a Word-dokumentum.
-
 
 Definiáljuk a dokumentumkönyvtár elérési útját. Cserélje ki `"YOUR DOCUMENT DIRECTORY"` a dokumentum tényleges mentési útvonalával.
 
@@ -133,14 +126,3 @@ Támogatást kaphatsz a [Aspose közösségi fórum](https://forum.aspose.com/c/
 ### Milyen rendszerkövetelményekkel rendelkezik az Aspose.Words for .NET?
 
 Az Aspose.Words .NET-hez .NET környezetet igényel. A konkrét rendszerkövetelményeket a [dokumentáció](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บันทึก docx เป็น markdown – คู่มือ C# �
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือ C# ฉบับสมบูรณ์พร้อมการดึงภาพ
 
 เคยสงสัยไหมว่าจะแปลง **save docx as markdown** อย่างไรโดยไม่สูญเสียรูปภาพที่ฝังอยู่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการดึงเนื้อหา Word ไปยังเว็บไซต์สถิตย์, กระบวนการเอกสาร, หรือ Headless CMSs, และเทคนิคคัดลอก‑วางทั่วไปก็ไม่เพียงพอ  
@@ -231,8 +227,3 @@ Callback จะใช้ค่า `args.Index` ซึ่งเป็นค่า
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองแปลงชุดไฟล์ DOCX ในลูป, หรือทดลองใช้ flag `ExportImagesAsBase64` เพื่อฝังรูปภาพโดยตรงใน Markdown – ทั้งสองทำได้เพียงไม่กี่บรรทัด หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลังเลที่จะแบ่งปัน, ให้ดาวน์โหลด repository ที่คุณเก็บโค้ด snippet, หรือแสดงความคิดเห็นพร้อมการปรับแต่งของคุณเอง. Happy coding!
 
 ![แผนภาพการทำงานแสดงกระบวนการ save docx as markdown](https://example.com/placeholder.png "workflow save docx as markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

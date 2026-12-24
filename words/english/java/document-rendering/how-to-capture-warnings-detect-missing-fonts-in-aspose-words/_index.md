@@ -22,10 +22,6 @@ title: How to Capture Warnings – Detect Missing Fonts in Aspose.Words
 url: /java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Capture Warnings – Detect Missing Fonts in Aspose.Words
 
 Ever wondered **how to capture warnings** when a Word document loads and some fonts aren’t available on the machine? You’re not alone. In many real‑world projects, missing fonts cause silent layout shifts, and the only way to know what happened is by listening to the warning stream that Aspose.Words emits.  
@@ -204,8 +200,3 @@ You now know **how to capture warnings** in Aspose.Words for Java, **detect miss
 Ready for the next step? Try extending this pattern to **detect missing images**, **track unsupported features**, or even **auto‑embed missing fonts** into the output file. The same warning‑capture approach works for many other document‑processing scenarios, making your code robust and future‑proof.
 
 Happy coding, and may your documents always render beautifully!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

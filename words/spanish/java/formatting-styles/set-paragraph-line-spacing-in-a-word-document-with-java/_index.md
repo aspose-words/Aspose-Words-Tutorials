@@ -50,10 +50,6 @@ title: Establecer el interlineado de párrafo en un documento Word con Java
 url: /es/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el interlineado de párrafo en un documento Word con Java
 
 Si necesitas **establecer el interlineado de párrafo** en un documento Word, este tutorial te muestra cómo hacerlo con Java y Aspose.Words. También aprenderás **cómo establecer el interlineado** para los separadores de notas al pie, un requisito frecuente al formatear documentos profesionales.
@@ -216,8 +212,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer opciones en Aspose.Words for Java – guía completa](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Cómo establecer LoadOptions en Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Cambiar el espaciado y sangrías de párrafos asiáticos en un documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

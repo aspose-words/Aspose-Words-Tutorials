@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj znaku spacji na każdym poziomie do wcięcia listy
 
 ## Wstęp
@@ -113,14 +107,3 @@ Tak, możesz zmienić formatowanie listy i ustawienia wcięć w dowolnym momenci
 
 ### Jakie inne formaty dokumentów obsługują ustawienia wcięć listy?
 Oprócz plików tekstowych ustawienia wcięć listy można stosować także do innych formatów, takich jak DOCX, PDF i HTML, podczas korzystania z Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 머리글과 바닥글이 있는 Word 문서 만들기
 
 이 예제는 Aspose.Words for .NET을 사용하여 기본 머리글과 바닥글이 있는 Word 문서를 만드는 방법을 보여줍니다. 이 가이드에서는 새 문서 초기화, 머리글 및 바닥글 섹션으로 이동, 사용자 지정 텍스트 추가, DOCX 형식으로 문서 저장 과정을 안내합니다. Aspose.Words는 강력한 DocumentBuilder 클래스를 통해 Word 문서 조작을 원활하고 효율적으로 수행할 수 있도록 지원합니다. 브랜딩 요소나 페이지 번호를 추가하는 경우, 이 예제는 Word 문서를 프로그래밍 방식으로 사용자 지정할 수 있는 기반을 제공합니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 1. Aspose.Words for .NET 다운로드: 다음에서 최신 버전을 받으세요. [Aspose 릴리스 페이지](https://releases.aspose.com/words/net/).  
 2. Aspose.Words를 설치하세요:  
@@ -40,12 +28,3 @@
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

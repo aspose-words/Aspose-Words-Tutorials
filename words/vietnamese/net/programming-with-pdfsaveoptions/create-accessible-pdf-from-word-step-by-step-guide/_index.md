@@ -24,10 +24,6 @@ title: Tạo PDF Truy cập được từ Word – Hướng dẫn từng bước
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được từ Word – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** ngay từ tài liệu Word nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một khó khăn khi các quy định về khả năng truy cập xuất hiện trong danh sách kiểm tra của dự án. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Words, bạn có thể chuyển đổi *.docx* sang PDF đáp ứng tiêu chuẩn PDF/UA‑1, và bạn cũng sẽ học **cách làm cho PDF truy cập được** cho người dùng trình đọc màn hình.
@@ -230,8 +226,3 @@ Bạn giờ đã biết cách **tạo PDF truy cập được** từ Word bằng
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm tuân thủ PDF/A‑2b cho mục đích lưu trữ, hoặc thử nghiệm bảo vệ PDF bằng mật khẩu trong khi giữ nguyên các thẻ. Mẫu tương tự vẫn áp dụng—chỉ cần hoán đổi các thuộc tính phù hợp trong `PdfSaveOptions`.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một sao, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các mẹo của bạn. Chúc lập trình vui vẻ, và tiếp tục làm cho web trở nên dễ tiếp cận hơn—một PDF mỗi lần!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

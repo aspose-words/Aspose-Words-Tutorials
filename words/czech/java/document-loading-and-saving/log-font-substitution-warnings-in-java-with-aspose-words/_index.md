@@ -47,10 +47,6 @@ title: Zaznamenání varování o nahrazení písma v Javě pomocí Aspose.Words
 url: /cs/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaznamenávání varování o náhradě fontů v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **zaznamenávat varování o náhradě fontů**, když Word dokument načte font, který na serveru nemáte? Nejste jediní, kdo se trápí s chybějícími fonty, které jsou tiše nahrazeny. Dobrá zpráva? Aspose.Words for Java vám poskytuje čistý způsob, jak zachytit tyto náhrady v okamžiku načtení dokumentu.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

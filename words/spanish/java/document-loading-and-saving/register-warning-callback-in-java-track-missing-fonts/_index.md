@@ -56,10 +56,6 @@ title: Registrar callback de advertencia en Java – Rastrear fuentes faltantes
 url: /es/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrar callback de advertencia en Java – Rastrear fuentes faltantes
 
 ¿Alguna vez te has preguntado cómo **rastrear fuentes faltantes** al cargar un documento Word con Aspose.Words para Java? Tal vez hayas visto esas sustituciones silenciosas de fuentes y pensado: “¿Qué le pasó a mi diseño?”. La buena noticia es que no tienes que adivinar. Al **registrar un callback de advertencia**, puedes capturar cada evento de sustitución de fuente en el momento en que se lee el documento, y también puedes **personalizar la carga del documento** para adaptarla a tu flujo de trabajo.
@@ -250,14 +246,8 @@ Acabas de aprender cómo **registrar un callback de advertencia** en Java, rastr
 
 ![Diagrama de registro de callback de advertencia](register-warning-callback.png "Flujo de registro de callback de advertencia")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

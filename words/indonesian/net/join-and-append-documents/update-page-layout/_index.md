@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Tata Letak Halaman
 
 ## Perkenalan
@@ -115,7 +109,6 @@ Operasi penyimpanan terakhir ini akan menangkap perubahan yang Anda buat dan men
 
 Memperbarui tata letak halaman dalam dokumen Word dengan Aspose.Words for .NET merupakan cara yang ampuh untuk memastikan dokumen Anda terlihat persis seperti yang Anda inginkan. Dengan mengikuti langkah-langkah ini, Anda dapat memuat dokumen, menerapkan modifikasi, memperbarui tata letak, dan menyimpan perubahan dengan lancar. Baik Anda menyesuaikan font, mengubah orientasi, atau mengubah margin, proses ini membantu menjaga integritas visual dokumen Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Untuk apa Aspose.Words for .NET digunakan?  
@@ -132,14 +125,3 @@ Aspose menawarkan versi uji coba gratis dari perpustakaan, yang dapat Anda perol
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?  
 Anda bisa mendapatkan dukungan melalui [Forum dukungan Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

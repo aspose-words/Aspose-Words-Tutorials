@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti i campi nel paragrafo
 
 ## Introduzione
@@ -99,14 +93,3 @@ Il metodo semplicemente non apporterà alcuna modifica, poiché non ci sono camp
 
 ### Posso annullare le modifiche dopo aver scollegato i campi?
 No, una volta scollegati e convertiti in testo normale, i campi non possono più essere riconvertiti in campi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

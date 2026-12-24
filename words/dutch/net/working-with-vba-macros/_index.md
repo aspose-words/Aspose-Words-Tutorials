@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Word VBA-macro's
 
 Tekstverwerking met VBA-macro's is een waardevolle bron voor ontwikkelaars. Deze tutorials leiden u door de stappen voor het bewerken en beheren van VBA-macro's in uw Word-documenten. U leert hoe u VBA-modules kunt toevoegen, verwijderen, klonen en wijzigen, en hoe u documenten met macro's kunt laden en opslaan. De duidelijke codevoorbeelden en gedetailleerde uitleg stellen u in staat om VBA-macromanipulatietechnieken in Aspose.Words voor .NET effectief onder de knie te krijgen.
@@ -29,14 +23,3 @@ Door deze tutorials te volgen, leert u hoe u Aspose.Words voor .NET effectief ku
 | [VBA-macro's wijzigen](./modify-vba-macros/) Leer hoe u VBA-macro's in Word-documenten kunt wijzigen met Aspose.Words voor .NET. Volg onze gedetailleerde, stapsgewijze handleiding voor naadloze documentautomatisering! |
 | [Kloon VBA-project](./clone-vba-project/) | Leer hoe u VBA-projecten in Word-documenten kunt klonen met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding voor naadloze documentbewerking!|
 | [Kloon VBA-module](./clone-vba-module/) | Kloon moeiteloos VBA-modules in Word-documenten met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding voor naadloze documentbewerking!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Menyisipkan Gambar dalam Markdown dari DOCX – Panduan Lengkap
 url: /id/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyisipkan gambar di Markdown dari DOCX – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menyisipkan gambar** di Markdown saat mengonversi file DOCX? Panduan ini menunjukkan **cara menyisipkan gambar** menggunakan Python dan Aspose.Words, dan melakukannya dengan cara yang tetap berfungsi meskipun dokumen sumber sebagian rusak. Kami juga akan membahas **convert docx to markdown**, menjelaskan **how to convert docx**, mendemonstrasikan **embed images as base64**, serta menunjukkan cara **recover corrupted docx** tanpa kesulitan.
@@ -186,8 +182,3 @@ Jika gambar tidak muncul, periksa kembali:
 | **Corrupted DOCX still throws errors** | Set `load_options.password` jika file dilindungi kata sandi, atau coba buka file di Word dan simpan kembali. |
 | **Very large images cause huge Markdown files** | Ubah ukuran gambar sebelum konversi atau modifikasi callback untuk memperkecil menggunakan Pillow (`PIL.Image`). |
 | **You need external image files instead of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

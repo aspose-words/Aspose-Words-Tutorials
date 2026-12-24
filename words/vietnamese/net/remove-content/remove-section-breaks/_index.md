@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa ngắt phần trong tài liệu Word
 
 ## Giới thiệu
@@ -115,14 +109,3 @@ Hoàn toàn được! Bạn có thể tạo một tập lệnh để lặp lại
 Nói chung là không. Tuy nhiên, hãy luôn xem lại tài liệu của bạn sau khi sửa đổi để đảm bảo định dạng vẫn còn nguyên vẹn.
 
 ### Mã nguồn mẫu để Xóa ngắt phần bằng Aspose.Words cho .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

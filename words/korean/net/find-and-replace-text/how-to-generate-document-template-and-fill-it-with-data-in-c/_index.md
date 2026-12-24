@@ -33,10 +33,6 @@ title: C#에서 문서 템플릿을 생성하고 데이터를 채우는 방법
 url: /ko/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서 템플릿을 생성하고 데이터를 채우는 방법
 
 청구서, 계약서 또는 보고서에 재사용할 수 있는 **document template** 파일을 생성해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. **word template** 자리표시자를 채우고, 실제 값으로 교체하며, 마지막으로 프로그래밍 방식으로 **docx template** 파일을 **fill** 하는 방법을 배웁니다.
@@ -218,7 +214,6 @@ Microsoft Word에서 `FilledTemplate.docx`를 열어 개인화된 텍스트를 �
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -226,8 +221,3 @@ Microsoft Word에서 `FilledTemplate.docx`를 열어 개인화된 텍스트를 �
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

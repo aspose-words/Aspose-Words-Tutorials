@@ -43,10 +43,6 @@ title: Создать txt из документа на C# – Экспорт у�
 url: /ru/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать txt из документа в C# – Экспорт уравнений в LaTeX
 
 Задумывались ли вы когда‑нибудь, как **create txt from document** без потери математических формул, которые вы часами набирали? Вы не одиноки. Во многих конвейерах отчетности вам нужна версия Word‑файла в виде простого текста, но при этом вы хотите, чтобы уравнения были представлены в виде LaTeX, чтобы последующие инструменты могли их обрабатывать.  
@@ -257,7 +253,6 @@ Found 3 equation(s).
 
 ---
 
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -265,8 +260,3 @@ Found 3 equation(s).
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

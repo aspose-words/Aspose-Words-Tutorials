@@ -50,10 +50,6 @@ title: Criar Gráfico de Pizza com Aspose.Words Java – Guia Completo Passo a P
 url: /pt/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Gráfico de Pizza com Aspose.Words Java – Guia Completo Passo a Passo
 
 Já se perguntou como **criar um gráfico de pizza** programaticamente em Java sem lutar com APIs de desenho de baixo nível? Você não está sozinho. Muitos desenvolvedores precisam de uma visualização rápida para relatórios, painéis ou documentos automatizados, e recorrem ao Aspose.Words porque ele cuida do trabalho pesado.  
@@ -199,8 +195,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como criar gráfico de colunas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Como Criar Documentos PDF com Aspose.Words para Java | Document Processing API](/words/english/java/)
 - [Como Adicionar Marca d'Água a Documentos Usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

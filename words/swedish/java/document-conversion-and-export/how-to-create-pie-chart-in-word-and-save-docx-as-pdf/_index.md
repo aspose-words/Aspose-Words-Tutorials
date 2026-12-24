@@ -36,10 +36,6 @@ title: Hur man skapar ett cirkeldiagram i Word och sparar docx som PDF
 url: /sv/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett cirkeldiagram i Word och sparar docx som PDF
 
 Om du behöver **skapa ett cirkeldiagram** i ett Word‑dokument och sedan **spara docx som PDF**, visar den här handledningen exakt hur du gör. Du får se ett komplett, körbart exempel som konverterar en .docx‑fil till en PDF samtidigt som ett cirkeldiagram bäddas in, så att du kan svara på “hur man lägger till diagram” utan att leta efter spridda kodsnuttar.
@@ -188,17 +184,10 @@ Härifrån kan du utforska:
 
 Känn dig fri att experimentera med olika dataset, stilalternativ eller till och med bädda in flera diagram per sida. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man infogar ett cirkeldiagram i ett Word-dokument med Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Hur man sparar word som pdf och skapar en tillgänglig PDF i Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Hur man skapar diagram i Word med Java och Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

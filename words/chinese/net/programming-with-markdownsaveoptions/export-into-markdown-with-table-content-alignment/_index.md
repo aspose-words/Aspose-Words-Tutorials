@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出到 Markdown 格式并对齐表格内容
 
 ## 介绍
@@ -123,15 +117,3 @@ Aspose.Words for .NET 是一个强大的库，使开发人员能够以编程方�
 
 ### 如果遇到问题，我可以在哪里获得支持？
 您可以从 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

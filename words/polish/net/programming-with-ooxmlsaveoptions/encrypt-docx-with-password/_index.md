@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaszyfruj Docx hasłem
 
 ## Wstęp
@@ -100,15 +94,3 @@ Jeśli zapomnisz hasła, nie ma możliwości odzyskania zaszyfrowanego dokumentu
 ### Czy Aspose.Words dla platformy .NET obsługuje szyfrowanie wsadowe wielu dokumentów?
 
 Tak, możesz napisać skrypt, który przejdzie przez wiele dokumentów i zaszyfruje każdy z nich, stosując te same kroki, które opisano w tym samouczku.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

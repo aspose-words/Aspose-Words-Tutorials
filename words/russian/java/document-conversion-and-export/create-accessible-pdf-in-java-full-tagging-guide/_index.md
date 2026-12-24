@@ -43,10 +43,6 @@ title: Создание доступного PDF в Java — Полное р
 url: /ru/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF в Java – Полное руководство по тегированию
 
 Вы когда‑нибудь задумывались, как **создать доступный PDF** напрямую из кода Java? Вы не одиноки. Многие разработчики должны обслуживать пользователей, использующих программы чтения с экрана, и разница между обычным PDF и доступным может быть огромной. В этом руководстве мы пройдёмся по **тегированию PDF для доступности**, покажем, как **создать тегированный PDF** с помощью Aspose PDF for Java, и раскроем точные шаги по **добавлению тегов доступности в PDF**, чтобы каждый читатель получал одинаковую информацию.
@@ -211,15 +207,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## Полный рабочий пример (готов к копированию и вставке)
 
-
-
 ## Связанные руководства
 
 - [Создать доступный PDF из Word – Конвертация в PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Создать доступный PDF из DOCX – Полное руководство](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

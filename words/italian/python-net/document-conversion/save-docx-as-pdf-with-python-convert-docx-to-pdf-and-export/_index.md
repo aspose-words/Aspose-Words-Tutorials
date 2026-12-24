@@ -30,10 +30,6 @@ title: salva docx come pdf con Python – converti docx in pdf ed esporta forme
 url: /it/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salva docx come pdf – Guida completa Python
 
 Ti sei mai chiesto **come salvare docx come pdf** senza perdere quelle forme fluttuanti difficili? Forse hai provato un rapido copia‑incolla e ti è venuto fuori un PDF incasinato, o il controllore di accessibilità ha iniziato a urlare. Non sei l’unico a scontrarsi con questo ostacolo.  
@@ -199,14 +195,8 @@ Se incontri difficoltà o hai idee per ampliare questa guida—magari vuoi **sal
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

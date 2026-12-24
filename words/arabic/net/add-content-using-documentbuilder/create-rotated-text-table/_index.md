@@ -70,23 +70,11 @@ og_description: كود خطوة بخطوة لبناء جدول بعرض ثابت
 og_image_alt: لقطة شاشة تُظهر مستند Word يحتوي على جدول بأعمدة ذات عرض ثابت، نص مائل في الخلايا، وارتفاعات صفوف محددة، تم إنشاؤه باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول نص مائل في مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word وإضافة جدول تكون أعمدته ذات عرض ثابت، وصفوفه ذات ارتفاعات دقيقة، والنص داخل الخلايا مائل عموديًا. ستتعلم ضبط المحاذاة العمودية، تطبيق توجيه النص، ملء كل خلية بالمحتوى، وأخيرًا حفظ المستند — كل ذلك باستخدام Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: نعم—عيّن `builder.RowFormat.Height` و`builder.RowFormat.HeightRule 
 
 **Q: كيف أُعيد توجيه النص إلى الوضع الافتراضي بعد استخدام `TextOrientation.Upward` أو `Downward`؟**  
 A: أعد تعيين التوجيه بتعيين `builder.CellFormat.Orientation = TextOrientation.Horizontal;` قبل الكتابة إلى الخلية التالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

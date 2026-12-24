@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ वॉटरमार्किंग और पृष्ठ सेटअप
 
 ## परिचय
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 इस विस्तृत गाइड में, हमने Aspose.Words for Java का उपयोग करके दस्तावेज़ वॉटरमार्किंग और पेज सेटअप की कला का पता लगाया है। प्रदान किए गए स्रोत कोड स्निपेट और अंतर्दृष्टि से लैस, अब आपके पास अपने दस्तावेज़ों को कुशलता से हेरफेर करने और प्रारूपित करने के लिए उपकरण हैं। Aspose.Words for Java आपको अपने सटीक विनिर्देशों के अनुरूप पेशेवर, ब्रांडेड दस्तावेज़ बनाने की शक्ति देता है।
 
 दस्तावेज़ हेरफेर में महारत हासिल करना डेवलपर्स के लिए एक मूल्यवान कौशल है, और इस यात्रा में Aspose.Words for Java आपका भरोसेमंद साथी है। आज ही शानदार दस्तावेज़ बनाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

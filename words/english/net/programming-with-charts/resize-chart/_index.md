@@ -73,23 +73,11 @@ og_description: Keep your chart proportional by auto‑resizing it after changin
 og_image_alt: Screenshot showing a column chart automatically resized to fit an A4‑sized Word document using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resize Chart Proportionally When Changing Page Size in Word Using Aspose.Words
 This tutorial shows how to insert a column chart into a Word document, switch the document's page size to A4, and have the chart automatically resize so it remains proportional to the new page width. By following the steps, you’ll see the chart adjust its dimensions without manual scaling, ensuring a consistent layout across different page formats.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: The `if (chartContainer.HasChart)` guard prevents the code from assigning `Wi
 
 **Q: Can I change the 80 % scaling factor to a different value?**  
 A: Absolutely—replace the `0.8` multiplier with any proportion you prefer; the rest of the resizing logic will still preserve the original aspect ratio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

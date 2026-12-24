@@ -24,12 +24,6 @@ title: Készítsen hozzáférhető PDF-et Wordből – Lépésről lépésre út
 url: /hu/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Word-ből – Lépésről‑lépésre útmutató
 
 Valaha is szüksége volt **akadálymentes PDF** létrehozására egy Word‑dokumentumból, de nem tudta, mely beállításokat kell módosítani? Nem egyedül van. Sok vállalati környezetben a hozzáférhetőség nem csak egy plusz funkció – kötelező, különösen, ha a PDF/UA‑2 szabványoknak kell megfelelni.  
@@ -207,8 +201,3 @@ Ha más szituációkban is **word‑t pdf‑ként szeretne menteni** – példá
 Készen áll a következő kihívásra? Próbálja ki a **docx exportálását pdf‑re** vízjelek hozzáadásával, vagy kísérletezzen a **word‑t pdf‑re konvertálással** egy web‑API‑ban, amely a PDF‑et bájt‑tömbként adja vissza. A lehetőségek határtalanok, és most már szilárd alapja van az akadálymentes dokumentumfolyamatok építéséhez.
 
 *Boldog kódolást, és legyenek a PDF‑jei mindig olvashatóak!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

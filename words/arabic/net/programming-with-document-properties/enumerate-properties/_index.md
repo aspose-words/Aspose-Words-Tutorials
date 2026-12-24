@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعداد الخصائص
 
 ## مقدمة
@@ -121,15 +115,3 @@ foreach (DocumentProperty prop in doc.CustomDocumentProperties)
 
 ### أين يمكنني العثور على المزيد من الأمثلة؟
 تحقق من [وثائق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) لمزيد من الأمثلة والمعلومات التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

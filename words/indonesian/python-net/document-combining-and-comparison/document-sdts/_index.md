@@ -7,12 +7,7 @@ weight: 13
 url: /id/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanfaatkan Tag Dokumen Terstruktur (SDT) untuk Data Terstruktur
-
 
 ## Pengantar Tag Dokumen Terstruktur (SDT)
 
@@ -160,9 +155,3 @@ Saat ini, Microsoft Word mendukung serangkaian tipe SDT yang telah ditetapkan se
 ### Bagaimana cara menghapus SDT dari dokumen?
 
 Anda dapat menghapus SDT dari dokumen dengan memilih SDT dan menekan tombol "Hapus" atau menggunakan metode yang sesuai di API Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

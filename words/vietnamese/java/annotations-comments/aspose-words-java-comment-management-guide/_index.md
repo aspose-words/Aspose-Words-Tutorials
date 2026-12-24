@@ -12,12 +12,6 @@ url: /vi/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Bình Luận Java với Aspose.Words
 
 Quản lý bình luận một cách lập trình trong tài liệu Word có thể giống như đi trong mê cung, đặc biệt khi bạn cần **how to add comment java** một cách sạch sẽ và có thể lặp lại. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình thêm bình luận, trả lời, in, xóa, đánh dấu đã hoàn thành, và thậm chí trích xuất dấu thời gian UTC — tất cả đều sử dụng Aspose.Words cho Java. Khi kết thúc, bạn cũng sẽ biết **how to delete comment replies** khi cần dọn dẹp tài liệu.
@@ -222,11 +216,3 @@ A: Iterate through the comment collection, extract properties (author, text, dat
 **Last Updated:** 2025-11-25 → **Cập nhật lần cuối:** 2025-11-25  
 **Tested With:** Aspose.Words for Java 25.3 → **Kiểm thử với:** Aspose.Words for Java 25.3  
 **Author:** Aspose → **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione di elenchi multilivello nel documento Word
 
 ## Introduzione
@@ -137,15 +131,3 @@ Sì, puoi continuare la numerazione utilizzando il `ListFormat.List` proprietà 
 
 ### Posso creare elenchi multilivello in altri formati di documento come PDF?
 Sì, Aspose.Words supporta il salvataggio di documenti in vari formati, incluso PDF, mantenendone la formattazione.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

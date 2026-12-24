@@ -22,10 +22,6 @@ title: How to Handle Fonts in Java with Aspose.Words – Complete Guide
 url: /java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Handle Fonts in Java – Complete Guide
 
 Ever wondered **how to handle fonts** when a Word document references a typeface that isn’t installed on your server? It’s a scenario that trips up many developers, especially when you’re automating document generation or conversion with Aspose.Words. The good news? You can catch every font‑substitution event and react to it—no guesswork required.
@@ -229,8 +225,3 @@ By following these steps you gain full visibility into missing fonts, can enforc
 Ready for the next challenge? Try swapping the callback to log *all* warnings, experiment with `FontSettings` for custom substitution rules, or integrate this logic into a Spring‑Boot microservice that processes documents on the fly.
 
 Happy coding, and may your documents always render with the right typeface!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

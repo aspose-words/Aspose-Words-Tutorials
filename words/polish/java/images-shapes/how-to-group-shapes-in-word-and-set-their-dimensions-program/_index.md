@@ -54,10 +54,6 @@ title: Jak grupować kształty w Wordzie i programowo ustawiać ich wymiary
 url: /pl/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak grupować kształty w Wordzie i programowo ustawiać ich wymiary
 
 Jeśli potrzebujesz **jak grupować kształty w Wordzie** i kontrolować ich dokładny rozmiar, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Korzystając z Aspose.Words for Java możesz utworzyć prostokąt, elipsę, dodać je do `GroupShape`, a następnie **jak ustawić wymiary kształtu** takie jak szerokość i wysokość w jednym pliku DOCX.
@@ -221,8 +217,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak utworzyć pusty dokument Word i grupować kształty w Javie](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [Jak grupować kształty w Wordzie przy użyciu Javy – kompletny przewodnik](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

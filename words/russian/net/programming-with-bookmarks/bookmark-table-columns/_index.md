@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить закладки в столбцы таблицы в документе Word
 
 ## Введение
@@ -133,15 +127,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 
 ### Доступна ли пробная версия Aspose.Words для .NET?
 Да, вы можете получить бесплатную пробную версию от [здесь](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

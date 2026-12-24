@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el estilo de control de contenido
 
 ## Introducción
@@ -112,14 +106,3 @@ Sí, puedes guardar el estilo original antes de realizar cambios y volver a apli
 
 ### ¿Aspose.Words es compatible con otras plataformas además de .NET?  
 Sí, Aspose.Words está disponible para Java, C++ y otras plataformas. Consulta sus [documentación](https://reference.aspose.com/words/net/) Para más detalles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

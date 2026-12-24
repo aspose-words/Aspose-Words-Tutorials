@@ -56,10 +56,6 @@ title: Hur man skapar ett cirkeldiagram i ett Word‑dokument med Aspose.Words
 url: /sv/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett cirkeldiagram i ett Word-dokument med Aspose.Words
 
 Om du behöver **create pie chart** programatiskt, gör Aspose.Words det enkelt. I den här handledningen kommer du att se hur du **insert chart into Word**, konfigurerar serierna, **add data labels to pie chart**, och slutligen **show percentages on pie chart** så att visualiseringen förmedlar exakta värden. I slutet har du ett komplett, körbart exempel som du kan lägga in i vilket .NET‑projekt som helst.
@@ -288,8 +284,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผลลัพธ์การแสดงภาคสนาม
 
 ## การแนะนำ
@@ -106,14 +100,3 @@ foreach (Field field in document.Range.Fields)
 
 ### สามารถแสดงผลลัพธ์ภาคสนามในรูปแบบอื่นได้หรือไม่  
 การ `DisplayResult` คุณสมบัตินี้ให้ผลลัพธ์ตามรูปแบบ หากคุณต้องการรูปแบบอื่น โปรดพิจารณาการประมวลผลเพิ่มเติมตามความต้องการของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

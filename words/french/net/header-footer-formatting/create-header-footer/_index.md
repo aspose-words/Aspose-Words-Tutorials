@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word avec en-tête et pied de page à l'aide d'Aspose.Words
 
 Cet exemple montre comment utiliser Aspose.Words pour .NET pour créer un document Word avec un en-tête et un pied de page principaux. Ce guide vous guide pas à pas dans l'initialisation d'un nouveau document, le passage aux sections d'en-tête et de pied de page, l'ajout de texte personnalisé et l'enregistrement du document au format DOCX. Grâce à sa puissante classe DocumentBuilder, Aspose.Words simplifie et optimise la manipulation des documents Word. Que vous ajoutiez des éléments de marque ou des numéros de page, cet exemple fournit les bases de la personnalisation programmatique des documents Word.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 1. Téléchargez Aspose.Words pour .NET : obtenez la dernière version à partir du [Page de publication d'Aspose](https://releases.aspose.com/words/net/).  
 2. Installer Aspose.Mots :  
@@ -40,12 +28,3 @@ Cet exemple montre comment utiliser Aspose.Words pour .NET pour créer un docume
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

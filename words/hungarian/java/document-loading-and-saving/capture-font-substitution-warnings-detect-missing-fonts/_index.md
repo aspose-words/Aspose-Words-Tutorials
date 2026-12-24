@@ -22,10 +22,6 @@ title: Betűtípus‑helyettesítési figyelmeztetések rögzítése – Hiányz
 url: /hu/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészlet helyettesítési figyelmeztetések rögzítése – Hiányzó betűkészletek észlelése
 
 Valaha is szükséged volt **betűkészlet helyettesítési figyelmeztetések rögzítésére** egy Word fájl megnyitásakor, csak hogy rájöjj, hogy egy fontos betűtípus hiányzik? Nem vagy egyedül. Sok vállalati munkafolyamatban egy hiányzó betűkészlet tökéletesen formázott jelentést is összezavarhat, és az egyetlen jelzés egy csendes figyelmeztetés, amit a legtöbb fejlesztő soha nem lát.
@@ -180,8 +176,3 @@ Szeretnél továbbmenni? Próbáld ki:
 * **Egy teljes mappát átvizsgálni** a dokumentumokban a hiányzó betűkészletekért, és egy összefoglaló jelentést készíteni.
 
 Ez egyelőre minden—boldog kódolást, és legyenek a dokumentumaid mindig a megfelelő betűtípussal megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

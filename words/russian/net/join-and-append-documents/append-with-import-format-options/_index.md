@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить с параметрами формата импорта
 
 ## Введение
@@ -112,14 +106,3 @@ Aspose.Words предназначен специально для докумен
 
 ###мент перед сохранением?
 Вы можете преобразовать документ в поток или использовать средство просмотра в своем приложении для его предварительного просмотра.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

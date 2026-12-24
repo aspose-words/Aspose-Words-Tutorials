@@ -74,23 +74,11 @@ og_description: Add a secondary X‑axis to a Word line chart and format its lab
 og_image_alt: Guide showing how to add a secondary X‑axis to a Word line chart and format its labels to display units in thousands using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Secondary X‑Axis and Set Display Units to Thousands in Word Line Charts Using Aspose.Words
 This tutorial walks you through creating a Word document that contains a line chart, adding a secondary X‑axis, and configuring that axis to show values in thousands. You’ll also learn how to apply a custom numeric format to the secondary axis labels, giving you precise control over how data is presented. Follow the steps to enhance the readability of multi‑axis charts in your Word reports.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: No – the format code is applied only to the axis you modify (`secondaryGrou
 
 **Q: What happens if I forget to clear the demo series with `lineChart.Series.Clear();`?**  
 A: The chart will contain the default demo series in addition to the ones you add, which can lead to extra lines and mismatched categories; clearing the collection ensures only your intended data appears.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

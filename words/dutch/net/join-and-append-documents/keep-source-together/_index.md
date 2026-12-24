@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Houd de tafel bij elkaar
 
 ## Invoering
@@ -139,14 +133,3 @@ Ja! Aspose.Words voor .NET ondersteunt veel formaten, zoals DOC, DOCX, PDF en an
 ### Is Aspose.Words voor .NET een gratis bibliotheek?
 
 Aspose.Words voor .NET biedt een gratis proefperiode, maar voor volledige toegang tot alle functies moet u een licentie aanschaffen. U kunt de licentieopties bekijken op de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

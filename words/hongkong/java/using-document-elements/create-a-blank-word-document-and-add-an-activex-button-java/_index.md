@@ -30,10 +30,6 @@ title: 建立空白 Word 文件並加入 ActiveX 按鈕（Java）
 url: /zh-hant/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並加入 ActiveX 按鈕（Java）
 
 如果您需要以程式方式 **建立空白 Word 文件**，本指南將示範如何使用 Java 與 Aspose.Words 完成。您亦會學習如何 **加入 ActiveX 按鈕**、**設定按鈕標題**，以及 **設定按鈕尺寸**，讓控制項呈現如您所預期的樣子。
@@ -191,8 +187,3 @@ public class ActiveXButtonDemo {
 - [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Aspose.Words for Java 為文件新增浮水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

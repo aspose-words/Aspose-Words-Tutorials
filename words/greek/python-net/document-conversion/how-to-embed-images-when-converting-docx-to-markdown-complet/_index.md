@@ -25,10 +25,6 @@ title: Πώς να ενσωματώσετε εικόνες κατά τη μετ�
 url: /el/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες κατά τη μετατροπή DOCX σε Markdown – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε εικόνες** σε ένα αρχείο Markdown που προέρχεται από έγγραφο Word; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να μετατρέψουν DOCX σε Markdown και καταλήγουν με σπασμένους συνδέσμους εικόνων. Τα καλά νέα; Με λίγες γραμμές Python και Aspose.Words μπορείτε να διατηρήσετε κάθε εικόνα άθικτη, ακόμη και ως Base64 data‑URI.
@@ -252,8 +248,3 @@ print("   Images are now inline Base64 data‑URIs.")
 Πειραματιστείτε ελεύθερα—ίσως αντικαταστήσετε την ενσωμάτωση Base64 με URL CDN για τεράστια αρχεία, ή προσθέσετε OCR για σαρωμένες εικόνες. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση.
 
 Αν αντιμετωπίσετε κάποιο σ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

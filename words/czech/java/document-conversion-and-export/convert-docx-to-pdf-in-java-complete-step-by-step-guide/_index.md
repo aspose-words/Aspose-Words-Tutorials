@@ -30,10 +30,6 @@ title: Převod docx na pdf v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na pdf v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **převést docx na pdf** bez placení drahé služby třetí strany? Nejste sami. Mnoho vývojářů potřebuje **uložit word jako pdf** za běhu – například automatické generátory reportů, fakturační enginy nebo jednoduché prohlížeče dokumentů. V tomto tutoriálu projdeme čistý, bez zbytečných okolků přístup, který nejen převádí, ale také zajistí, že vaše plovoucí tvary si zachovají rozvržení.
@@ -211,8 +207,3 @@ Vyzkoušejte to, upravte `PdfSaveOptions` podle svých potřeb a brzy budete př
 - [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown & Uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [aspose word to pdf – Převést DOCX na PDF v Javě](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

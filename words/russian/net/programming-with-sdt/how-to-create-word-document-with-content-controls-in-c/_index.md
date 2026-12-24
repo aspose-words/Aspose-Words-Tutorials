@@ -36,10 +36,6 @@ title: Как создать документ Word с элементами уп�
 url: /ru/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ Word с элементами управления содержимым в C#
 
 Если вам нужно **создать документ Word**, который включает структурированные элементы управления содержимым, это руководство покажет, как добавить тег простого текста, **установить текст заполнителя**, и **сохранить документ как docx** с помощью Aspose.Words for .NET. Пример полностью исполняемый и демонстрирует рекомендуемый подход к программной генерации Word.
@@ -242,8 +238,3 @@ class Program
 - [Создать документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Создать документ Word с таблицей, используя Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Создать документ Word с верхним и нижним колонтитулом, используя Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiemelésjel beállítása Word dokumentumban az Aspose.Words használatával
 
 kiemelésjelek Word-dokumentumokban történő beállítása kiváló módja annak, hogy kiemeljünk bizonyos szövegrészeket, biztosítva, hogy azok kitűnjenek a tartalomból. Az Aspose.Words for .NET segítségével könnyedén alkalmazhatunk kiemelésjeleket, például egy folytonos kört, néhány sornyi kóddal. Ez a példa bemutatja, hogyan kell használni a `DocumentBuilder` osztály Word dokumentumok kezeléséhez, szöveg formázásához kiemelésjelekkel és az eredmény DOCX formátumban történő mentéséhez. Kövesse ezt az útmutatót a dokumentumformázási feladatok professzionális pontossággal történő egyszerűsítéséhez.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 A megadott kódpélda futtatásához és az Aspose.Words for .NET használatához kövesse az alábbi lépéseket:  
 
@@ -51,12 +39,3 @@ A megadott kódpélda futtatásához és az Aspose.Words for .NET használatáho
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

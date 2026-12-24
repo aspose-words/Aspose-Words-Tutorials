@@ -34,10 +34,6 @@ title: Aspose.Words for Python에서 도형에 그림자 설정하는 방법
 url: /ko/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python에서 도형에 그림자 설정하는 방법
 
 그리기 개체에 **그림자 설정 방법**이 필요하다면, 이 가이드는 전체 과정을 보여줍니다. 도형에 그림자를 추가하고, 그림자의 흐림, 오프셋 및 색상을 구성하며, 코드를 떠나지 않고 업데이트된 문서를 저장하는 방법을 확인할 수 있습니다.
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Word에서 도형에 그림자 추가 – 완전 Aspose.Words 가이드](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

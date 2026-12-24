@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione efficiente dei contenuti nei documenti Word
-
 
 ## Introduzione
 
@@ -122,14 +115,3 @@ Sì, puoi estrarre il contenuto sia dalle intestazioni che dai piè di pagina ut
 ### Dove posso trovare maggiori informazioni su Aspose.Words per Python?
 
 Per una documentazione completa e riferimenti, visitare [Qui](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Erstellen Sie ein barrierefreies PDF aus Word – Schritt‑für‑Schrit
 url: /de/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer barrierefreien PDF aus Word – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **eine barrierefreie PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie ändern müssen? Sie sind nicht allein. In vielen Projekten muss die PDF die PDF/UA‑Prüfungen (PDF/Universal Accessibility) bestehen, und ein fehlendes Flag kann einen perfekt formatierten Bericht zu einer Barriere für Screen‑Reader‑Nutzer machen.
@@ -253,11 +249,3 @@ Haben Sie Fragen zu Randfällen, Lizenzen oder der Integration in einen ASP.NET 
 - [Word zu PDF konvertieren – Barrierefreie PDF erzeugen](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [PDF‑UA in Java erstellen – DOCX zu PDF konvertieren](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word zu PDF – DOCX zu PDF in Java konvertieren](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

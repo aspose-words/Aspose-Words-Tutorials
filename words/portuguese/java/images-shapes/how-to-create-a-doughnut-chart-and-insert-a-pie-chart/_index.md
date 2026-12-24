@@ -33,10 +33,6 @@ title: Como criar um gráfico de rosca e inserir um gráfico de pizza
 url: /pt/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um gráfico de rosca e inserir um gráfico de pizza
 
 Se você precisa **criar um gráfico de rosca** em Java, este tutorial o guiará passo a passo. Também mostraremos como **inserir um gráfico de pizza** usando a mesma API de builder, para que você possa alternar entre estilos visuais sem esforço. Ao final do guia, você terá um programa completo e executável que produz ambos os tipos de gráfico e demonstra personalizações comuns.
@@ -192,8 +188,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar um gráfico de rosca em um documento Word com Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Salvar documento Word após editar gráfico de rosca em Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Inserir gráfico de pizza em Java – Explodir, girar e destacar fatias](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

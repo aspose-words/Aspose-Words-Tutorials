@@ -37,10 +37,6 @@ title: Come nascondere una forma in un documento Word usando Java
 url: /it/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come nascondere una forma in un documento Word usando Java
 
 Se hai bisogno di nascondere una forma in un file Word, questa guida ti mostra esattamente **come nascondere una forma** in modo programmatico. Che tu stia generando report, pulendo template o preparando documenti per la conformità, puoi rendere una forma invisibile senza rimuoverla dalla struttura del file.
@@ -219,8 +215,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea forma rettangolare in Word con Java – Guida completa](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Aggiungi ombra a una forma in Word – Guida completa Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

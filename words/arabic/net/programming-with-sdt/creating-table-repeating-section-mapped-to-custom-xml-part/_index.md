@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قسم متكرر في الجدول مرتبط بجزء XML مخصص
 
 ## مقدمة
@@ -128,14 +122,3 @@ SDT، المعروف أيضًا باسم عنصر التحكم في المحتو
 
 ### كيف أضيف المزيد من الصفوف إلى القسم المتكرر؟
 يقوم القسم المتكرر بتكرار بنية الصف تلقائيًا لكل عنصر في مسار XML المحدد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

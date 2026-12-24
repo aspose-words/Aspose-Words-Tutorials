@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Revizyonlarının İzlenmesi ve Yönetilmesi
-
 
 ## giriiş
 
@@ -132,14 +125,3 @@ Aspose.Words for Java'yı şu web sitesinden indirebilirsiniz: [https://releases
 ## Çözüm
 
 Bu kapsamlı kılavuzda, Aspose.Words for Java kullanarak belge revizyonlarını nasıl izleyeceğinizi ve yöneteceğinizi inceledik. Aspose.Words for Java'nın temellerini anlamaktan revizyon izlemeyi etkinleştirmeye ve belge sürümlerini yönetmeye kadar, artık projelerinizde belge revizyon yönetimini etkili bir şekilde ele almak için gereken bilgiye sahipsiniz. Aspose.Words for Java, ister yeni başlayan ister deneyimli bir geliştirici olun, süreci basitleştiren güçlü bir araçtır. Bugün kullanmaya başlayın ve belge yönetimi görevlerinizi kolaylaştırın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

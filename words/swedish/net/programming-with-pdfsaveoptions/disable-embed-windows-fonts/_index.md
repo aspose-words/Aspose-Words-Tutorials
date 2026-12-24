@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minska PDF-storleken genom att inaktivera inbäddade teckensnitt
 
 ## Introduktion
@@ -94,15 +88,3 @@ Ja, Aspose.Words för .NET tillhandahåller den funktionalitet som behövs för 
 
 ### Hur får jag support om jag stöter på problem?
 Du kan besöka [Supportforum](https://forum.aspose.com/c/words/8) för hjälp med eventuella problem du stöter på.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

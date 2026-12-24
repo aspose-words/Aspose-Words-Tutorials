@@ -7,15 +7,7 @@ weight: 23
 url: /java/document-manipulation/splitting-documents-into-pages/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Splitting Documents into Pages in Aspose.Words for Java
-
 
 If you're working with document processing in Java, Aspose.Words for Java is a powerful API that can help you split documents into separate pages efficiently. In this step-by-step tutorial, we will guide you through the process of splitting documents using the provided source code. By the end of this tutorial, you'll be able to split documents with ease, improving your document management capabilities.
 
@@ -703,14 +695,3 @@ Aspose.Words for Java does not impose specific limitations on the number of page
 ### How can I handle headers and footers when splitting documents?
 
 Headers and footers can be handled when splitting documents by using the Aspose.Words for Java library. You can copy header and footer content from the original document to the split documents, ensuring that they are preserved correctly. You may need to customize this process based on your specific header and footer requirements.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: DOCX mentése Markdown formátumba az Aspose.Words segítségével – Te
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése Markdown formátumba – Teljes Aspose.Words útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a DOCX-et markdown formátumba** anélkül, hogy elveszítenéd a matematikát? Nem vagy egyedül. Sok fejlesztő akad el, amikor olyan dokumentációt kell szállítania, amely gazdag szöveget kever egyenletekkel, és a szokásos másol‑beillesztés trükkök egyszerűen nem elegendőek.  
@@ -259,8 +255,3 @@ Van kérdésed egy konkrét egyenlettípussal vagy egy másik kimeneti formátum
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word képek mentése – Word konvertálása Markdownba az Aspose segítségével](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

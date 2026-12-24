@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خيارات المخطط التفصيلي في مستند PDF
 
 ## مقدمة
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.SetOutlineOptions.pdf", saveOption
 ### ما هي خيارات حفظ PDF الأخرى التي يمكنني تكوينها باستخدام Aspose.Words؟
 
 يوفر Aspose.Words خيارات مختلفة مثل ضبط مستوى توافق PDF، وتضمين الخطوط، وضبط جودة الصورة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

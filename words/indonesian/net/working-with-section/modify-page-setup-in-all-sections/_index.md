@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Pengaturan Halaman Word Di Semua Bagian
 
 ## Perkenalan
@@ -120,14 +114,3 @@ Dukungan tersedia melalui [Forum dukungan Aspose](https://forum.aspose.com/c/wor
 ### 5. Dapatkah saya memanipulasi format dokumen lain dengan Aspose.Words untuk .NET?
 
 Ya, Aspose.Words mendukung berbagai format dokumen, termasuk DOCX, DOC, RTF, HTML, dan PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

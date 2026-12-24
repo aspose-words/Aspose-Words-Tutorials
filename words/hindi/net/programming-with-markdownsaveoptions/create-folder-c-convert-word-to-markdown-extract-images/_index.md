@@ -24,10 +24,6 @@ title: फ़ोल्डर बनाएं C# – वर्ड को मा�
 url: /hi/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ोल्डर बनाएं C# – Word को Markdown में बदलें और चित्र निकालें
 
 क्या आपको कभी **create folder C#** करने की ज़रूरत पड़ी है जबकि साथ ही Word दस्तावेज़ को markdown में बदलना और हर चित्र को निकालना? आप अकेले नहीं हैं जो इस पर सिर खुजला रहे हैं। कई ऑटोमेशन पाइपलाइन में आपको फ़ाइल सिस्टम के काम, फ़ॉर्मेट रूपांतरण, और बाइनरी डेटा हैंडलिंग—सब एक साथ संभालना पड़ता है।  
@@ -255,8 +251,3 @@ markdown को किसी भी व्यूअर (VS Code, GitHub, य�
 | प्रश्न | उत्तर |
 |----------|--------|
 | **यदि लक्ष्य फ़ोल्डर में पहले से फ़ाइलें हैं तो क्या होगा?** | `Directory.CreateDirectory` ओवरराइट नहीं करेगा। यदि आपको साफ़ रन चाहिए, तो डिलीट करें |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

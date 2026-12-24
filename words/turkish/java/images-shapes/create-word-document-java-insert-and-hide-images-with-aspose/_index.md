@@ -70,10 +70,6 @@ title: Java ile Word Belgesi Oluştur – Aspose.Words ile Görselleri Ekle ve G
 url: /tr/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Oluşturma Java – Aspose.Words ile Görüntü Ekleme ve Gizleme
 
 Hiç **create Word document java** projelerinde bir logoyu gömüp okuyucuya görünmez kılmayı düşündünüz mü? Yalnız değilsiniz. Sözleşmeler, raporlar ya da birleştirme mektupları oluştururken, **insert image into docx** ve ardından **hide image in word** yeteneği gerçek bir kurtarıcı olabilir.
@@ -277,7 +273,6 @@ Denemeler yapın, snippet'i kendi senaryonuza uyarlayın ve gizli logonun sahne 
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -285,8 +280,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Word Belgesi İşleme İçin Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose.Words for Java Kullanarak Word'ü PDF'ye Nasıl Dönüştürürsünüz](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

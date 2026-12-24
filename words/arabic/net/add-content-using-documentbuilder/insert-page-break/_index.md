@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج فاصل صفحة في مستند Word باستخدام Aspose.Words
 في هذا البرنامج التعليمي التفاعلي ستتعلم كيفية إضافة فواصل الصفحات برمجيًا إلى مستند Word باستخدام Aspose.Words for .NET. من خلال إنشاء كائن Document واستخدام DocumentBuilder، يمكنك التحكم في مكان بدء الصفحات الجديدة، وهو أمر أساسي لتنسيق التقارير أو الفواتير أو أي مستند متعدد الأقسام. اتبع المثال خطوة بخطوة لرؤية الشيفرة تعمل ومعاينة الملف الناتج.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: إذا كان dataDir يفتقر إلى الشرطة المائلة النه�
 
 **Q: هل يمكنني إعادة استخدام نفس مثيل DocumentBuilder لإدراج فواصل متعددة في جميع أنحاء المستند؟**
 A: نعم، يمكن استخدام نفس DocumentBuilder بشكل متكرر؛ كل استدعاء لـ InsertBreak يُدخل فاصلًا في موضع المؤشر الحالي للـ builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

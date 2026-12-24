@@ -25,10 +25,6 @@ title: Hoe de resolutie in te stellen bij het opslaan van Word als Markdown
 url: /nl/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe resolutie instellen bij het opslaan van Word als Markdown
 
 Heb je je ooit afgevraagd **hoe je de resolutie** instelt voor afbeeldingen die verschijnen in een Markdown‑bestand dat is gegenereerd vanuit een Word‑document? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de standaard gerasterde wiskunde‑afbeeldingen er wazig uitzien, vooral op high‑DPI‑schermen.  
@@ -179,8 +175,3 @@ Klaar voor de volgende stap? Probeer deze aanpak te combineren met Aspose.PDF om
 Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met teamgenoten, of laat een reactie achter hieronder met je eigen tips. Veel plezier met coderen!  
 
 ![Voorbeeld van resolutie‑instelling](resolution.png "Hoe resolutie in te stellen bij het opslaan van Word als Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

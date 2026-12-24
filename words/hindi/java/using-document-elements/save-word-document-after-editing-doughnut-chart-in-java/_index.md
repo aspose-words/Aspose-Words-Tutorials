@@ -38,10 +38,6 @@ title: जावा में डोनट चार्ट को संपा�
 url: /hi/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में डोनट चार्ट को संपादित करने के बाद Word दस्तावेज़ को सहेजें
 
 यदि आपको एक कस्टमाइज़्ड डोनट चार्ट वाला **Word दस्तावेज़ सहेजें** है, तो यह गाइड आपको बिल्कुल बताता है कैसे। केवल कुछ ही जावा लाइनों में आप डोनट होल बदल सकते हैं, डोनट चार्ट को घुमा सकते हैं, और फिर परिणाम को डिस्क पर लिख सकते हैं।
@@ -185,8 +181,3 @@ public class DoughnutChartEditor {
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java का उपयोग करके पासवर्ड के साथ Word सहेजें](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

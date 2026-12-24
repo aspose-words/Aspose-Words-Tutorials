@@ -47,10 +47,6 @@ title: जावा और Aspose.Words के साथ Word में चा�
 url: /hi/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java और Aspose.Words के साथ Word में चार्ट कैसे बनाएं
 
 यदि आपको Java एप्लिकेशन से **create chart in Word** बनाना है, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप देखेंगे कि कैसे एक radial chart जोड़ें, वैकल्पिक रूप से उसकी series को populate करें, और अंत में Aspose.Words for Java लाइब्रेरी का उपयोग करके **save document as docx** करें।
@@ -205,8 +201,3 @@ Word में `RadialChartDemo.docx` खोलें:
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words के साथ खाली Word दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Word दस्तावेज़ Java बनाएं – शैडो इफ़ेक्ट के साथ रेक्टैंगल शेप जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

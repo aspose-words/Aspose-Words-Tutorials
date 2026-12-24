@@ -25,10 +25,6 @@ title: Cách xuất LaTeX từ Word – Chuyển DOCX sang TXT kèm công thức
 url: /vi/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word – Chuyển DOCX sang TXT với các Phương trình
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tài liệu Word mà không cần sao chép thủ công từng công thức chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi cần lấy các phương trình ra khỏi một *.docx* và đưa chúng vào một pipeline hỗ trợ LaTeX.  
@@ -217,8 +213,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử **lưu docx thành txt** ch
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

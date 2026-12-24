@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों के लिए व्यापक विषय-सूची तैयार करना
-
 
 ## विषय-सूची का परिचय
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### मैं अपने दस्तावेज़ से विषय-सूची कैसे हटाऊं?
 
 यदि आप विषय-सूची को हटाने का निर्णय लेते हैं, तो बस विषय-सूची वाले अनुभाग को हटा दें। परिवर्तनों को दर्शाने के लिए शेष पृष्ठ संख्याओं को अपडेट करना न भूलें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Registrar devolución de llamada de advertencia en Java – Guía complet
 url: /es/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrar Callback de Advertencia en Java – Guía Completa de Programación
 
 ¿Alguna vez necesitaste **registrar un callback de advertencia** en Java pero no estabas seguro de cómo detectar problemas de fuentes faltantes? No estás solo. Cuando los documentos dependen de tipografías personalizadas, las sustituciones silenciosas de fuentes pueden arruinar el diseño, y la única forma fiable de detectarlas es escuchando las advertencias. En esta guía recorreremos una solución práctica que no solo **registra un callback de advertencia**, sino que también **detecta fuentes faltantes** antes de que rompan silenciosamente tu salida.
@@ -239,8 +235,3 @@ Con este conocimiento puedes proteger tus pipelines de procesamiento de document
 
 - [Capturar Advertencias de Sustitución de Fuentes en Java con Aspose.Words – Guía Completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Callback de Advertencia en Documento Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

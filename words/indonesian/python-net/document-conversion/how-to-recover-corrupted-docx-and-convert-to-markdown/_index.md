@@ -35,10 +35,6 @@ title: Cara memulihkan docx yang rusak dan mengonversinya ke markdown
 url: /id/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memulihkan docx yang rusak dan mengonversi ke markdown
 
 Jika Anda perlu **memulihkan docx yang rusak**, panduan ini menunjukkan cara yang dapat diandalkan untuk melakukannya dengan Aspose.Words for Python. Selain itu, Anda akan belajar cara **mengonversi docx ke markdown**, menghasilkan PDF dengan bentuk inline, dan menyesuaikan tampilan bentuk pertama.
@@ -179,8 +175,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [Cara mengonversi DOCX ke PDF dalam Python menggunakan Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Cara menyimpan Word sebagai PDF dan mengonversi DOCX ke Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

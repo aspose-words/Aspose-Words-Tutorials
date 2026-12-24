@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संशोधनों पर नज़र रखना और उनकी समीक्षा करना
-
 
 दस्तावेज़ संशोधन और ट्रैकिंग सहयोगी कार्य वातावरण के महत्वपूर्ण पहलू हैं। Aspose.Words for Python दस्तावेज़ संशोधनों की कुशल ट्रैकिंग और समीक्षा को सुविधाजनक बनाने के लिए शक्तिशाली उपकरण प्रदान करता है। इस व्यापक गाइड में, हम चरण दर चरण Aspose.Words for Python का उपयोग करके इसे प्राप्त करने का तरीका जानेंगे। इस ट्यूटोरियल के अंत तक, आपको अपने Python अनुप्रयोगों में संशोधन ट्रैकिंग क्षमताओं को एकीकृत करने के तरीके की ठोस समझ हो जाएगी।
 
@@ -131,14 +124,3 @@ Aspose.Words for Python दस्तावेज़ संशोधन और �
 ### मैं प्रोग्रामेटिक रूप से संशोधनों को कैसे स्वीकार या अस्वीकार कर सकता हूँ?
 
 आप संशोधन संग्रह के माध्यम से पुनरावृति कर सकते हैं और Aspose.Words के API फ़ंक्शन का उपयोग करके प्रत्येक संशोधन को प्रोग्रामेटिक रूप से स्वीकार या अस्वीकार कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

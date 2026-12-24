@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสารที่เข้ารหัสใน Word
 
 ## การแนะนำ
@@ -78,15 +72,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.LoadAndSaveEncryptedOdt.odt", new Odt
 
 ### มีข้อจำกัดเกี่ยวกับขนาดของเอกสารที่สามารถเข้ารหัสได้หรือไม่?
 ไม่ Aspose.Words สามารถจัดการเอกสารทุกขนาด ขึ้นอยู่กับข้อจำกัดของหน่วยความจำของระบบของคุณ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

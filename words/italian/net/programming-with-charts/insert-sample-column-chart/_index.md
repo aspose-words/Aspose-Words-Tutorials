@@ -61,23 +61,11 @@ og_description: Aggiungi un grafico a colonne pronto all'uso a un documento Word
 og_image_alt: Screenshot che mostra un documento Word con un grafico a colonne di esempio inserito utilizzando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci un grafico a colonne di esempio in un documento Word utilizzando Aspose.Words per .NET
 Questo tutorial ti guida nella creazione di un nuovo documento Word e nell'inserimento di un grafico a colonne predefinito con DocumentBuilder.InsertChart. Vedrai anche come recuperare l'oggetto Chart incorporato per ulteriori manipolazioni. Infine, la guida mostra come salvare il documento come file .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Sostituisci semplicemente `ChartType.Column` con un altro valore enum, come `
 
 **Q: Devo chiamare qualche metodo aggiuntivo per incorporare il grafico prima di salvare il documento?**  
 A: No—`docBuilder.InsertChart` incorpora automaticamente il grafico in una `Shape`; chiamare `wordDoc.Save` scrive il grafico insieme al documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

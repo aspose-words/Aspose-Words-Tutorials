@@ -7,12 +7,7 @@ weight: 13
 url: /tr/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yapılandırılmış Veriler için Yapılandırılmış Belge Etiketlerinin (SDT'ler) Kullanılması
-
 
 ## Yapılandırılmış Belge Etiketlerine (SDT'ler) Giriş
 
@@ -160,9 +155,3 @@ Microsoft Word şu an için önceden tanımlanmış bir SDT türü kümesini des
 ### Bir belgeden SDT'yi nasıl kaldırabilirim?
 
 Bir SDT'yi bir belgeden kaldırmak için SDT'yi seçip "Sil" tuşuna basabilir veya Aspose.Words API'sindeki uygun yöntemi kullanabilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

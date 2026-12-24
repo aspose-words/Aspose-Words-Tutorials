@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Danh sách Giữ Định dạng Nguồn
 
 ## Giới thiệu
@@ -94,14 +88,3 @@ Aspose.Words cung cấp các API hiệu quả để xử lý tài liệu, đư�
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể khám phá thêm các ví dụ và tài liệu chi tiết tại [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

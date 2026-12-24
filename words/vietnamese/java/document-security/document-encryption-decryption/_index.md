@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa và giải mã tài liệu
 
 Chắc chắn rồi! Sau đây là hướng dẫn từng bước về cách thực hiện mã hóa và giải mã tài liệu bằng Aspose.Words cho Java.
@@ -110,13 +104,3 @@ Chúng tôi bắt đầu bằng cách thiết lập dự án Java của mình v�
 Bằng cách làm theo các bước được nêu trong hướng dẫn này, bạn có thể tăng cường tính bảo mật cho các ứng dụng Java và bảo vệ thông tin nhạy cảm trong tài liệu của mình một cách hiệu quả.
 
 Aspose.Words for Java đơn giản hóa quá trình xử lý và bảo mật tài liệu, giúp các nhà phát triển tạo ra các ứng dụng mạnh mẽ đáp ứng nhu cầu xử lý tài liệu của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

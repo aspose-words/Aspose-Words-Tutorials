@@ -51,10 +51,6 @@ title: Hogyan menthetünk Word-dokumentumot SDT-vel az Aspose.Words segítségé
 url: /hu/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a Word dokumentumot SDT-vel az Aspose.Words használatával C#-ban
 
 Ha **hogyan mentse el a Word dokumentumot SDT-vel**, ez a tutorial egy kész‑a‑futtatás megoldást nyújt. Megmutatjuk, hogyan hozhat létre Structured Document Tag (SDT) elemet, adjon hozzá alapértelmezett tartalmat, és mentse el a változásokat a lemezre – mindezt az Aspose.Words for .NET segítségével.
@@ -238,8 +234,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Word mentése PDF-be az Aspose.Words használatával – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

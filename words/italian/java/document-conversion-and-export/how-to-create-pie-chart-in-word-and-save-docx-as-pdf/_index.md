@@ -36,10 +36,6 @@ title: Come creare un grafico a torta in Word e salvare il file docx in PDF
 url: /it/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a torta in Word e salvare il docx come PDF
 
 Se hai bisogno di **create pie chart** all'interno di un documento Word e poi **save docx as PDF**, questo tutorial ti mostra esattamente come fare. Vedrai un esempio completo e eseguibile che converte un file .docx in PDF incorporando un grafico a torta, così potrai rispondere a “how to add chart” senza cercare frammenti sparsi.
@@ -193,8 +189,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

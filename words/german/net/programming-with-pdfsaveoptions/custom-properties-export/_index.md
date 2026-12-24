@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren benutzerdefinierter Eigenschaften in ein PDF-Dokument
 
 ## Einführung
@@ -95,15 +89,3 @@ Aspose.Words für .NET unterstützt den Export in verschiedene Formate, darunter
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Für Unterstützung besuchen Sie bitte die [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8) um Hilfe.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

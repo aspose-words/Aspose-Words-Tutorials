@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển đến trường hợp nhập trong tài liệu Word
 
 ## Giới thiệu
@@ -127,14 +121,3 @@ Bạn có thể xin giấy phép tạm thời từ [liên kết này](https://pu
 
 ### Tôi có thể tìm thêm ví dụ và hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 Để biết thêm ví dụ và hỗ trợ, hãy truy cập [Diễn đàn Aspose.Words cho .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

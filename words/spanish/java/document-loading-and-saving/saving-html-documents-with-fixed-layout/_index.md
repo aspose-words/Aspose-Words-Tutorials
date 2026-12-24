@@ -10,12 +10,6 @@ url: /es/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML con diseño fijo usando Aspose.Words para Java
 
 En este tutorial descubrirá **cómo guardar html** documentos con un diseño fijo mientras preserva el formato original de Word. Ya sea que necesite **convertir Word a HTML**, **exportar Word HTML** para visualización web, o simplemente **guardar documento como html** para archivado, los pasos a continuación le guiarán a través de todo el proceso usando Aspose.Words para Java.
@@ -114,11 +108,3 @@ Ahora sabe **cómo guardar html** documentos con un diseño fijo usando Aspose.W
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

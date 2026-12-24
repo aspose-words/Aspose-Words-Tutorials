@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desembaraçar marcadores de linha em documento do Word
 
 ## Introdução
@@ -142,9 +138,3 @@ Atualmente, o código se concentra em desemaranhar marcadores que se estendem po
 ### Há alguma limitação para usar essa abordagem?
 
 Essa abordagem pressupõe que os marcadores estejam bem definidos nas células da tabela. Se os marcadores forem colocados fora das células ou em locais inesperados, o processo de desembaraçar poderá não funcionar conforme o esperado.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

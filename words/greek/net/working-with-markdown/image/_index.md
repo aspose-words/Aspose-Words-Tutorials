@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικών
 
 ## Εισαγωγή
@@ -84,14 +78,3 @@ shape.ImageData.Title = "Your Image Title";
 
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Words για .NET;  
 Μπορείτε να λάβετε μια δωρεάν δοκιμή από το [Ιστότοπος Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

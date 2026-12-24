@@ -21,10 +21,6 @@ title: 使用本地大型語言模型摘要 Word 文件 – C# 步驟指南
 url: /zh-hant/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用本地 LLM 摘要 Word 文件 – 完整 C# 教學
 
 曾經需要 **自動摘要 Word 文件**，但公司又不允許把資料傳到雲端嗎？你並不孤單。在許多受規範限制的環境中，唯一安全的做法就是 **在本機執行 LLM**，讓它在本地端完成繁重的運算。本教學將一步步示範如何 **連接本地 LLM**、將 Word 檔案交給 Aspose.Words，並在幾行 C# 程式碼內 **產生文件摘要**。
@@ -218,8 +214,3 @@ doc.Save("output_with_summary.docx");
 接下來可以嘗試將 `Summarize` 改為 `ExtractKeyPhrases` 或 `TranslateDocument`——這兩個功能同樣在 `DocumentAI` 中提供。也可以換用不同的 LLM（例如 `phi‑3`、`gemma‑2b`）比較品質與延遲。流程不變：載入 → 連線 → 呼叫 → 消費。
 
 祝開發順利，歡迎在留言區分享使用心得或提出後續問題！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

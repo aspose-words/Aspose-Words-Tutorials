@@ -37,10 +37,6 @@ title: Hoe maak je een Word‑document met een aangepast taartdiagram in C#
 url: /nl/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word‑document te maken met een aangepast taartdiagram in C#
 
 Als je **een Word‑document** programmatisch moet **maken**, laat deze tutorial je zien hoe je een **taartdiagram** kunt **invoegen** en de gegevenslabels kunt aanpassen met Aspose.Words for .NET. Je leert ook hoe je een **Word‑bestand** kunt **genereren** dat een volledig gestileerd diagram bevat, van projectopzet tot het opslaan van het uiteindelijke document.
@@ -172,8 +168,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

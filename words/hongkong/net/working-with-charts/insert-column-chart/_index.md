@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中插入長條圖
 
 Aspose.Words for .NET 讓以程式設計方式建立和操作 Word 文件變得非常容易。本範例示範如何僅用幾行程式碼將長條圖插入 Word 文件。使用強大的 API，您可以新增圖表、定義類別和值，並以所需的格式儲存文件。請按照本指南了解直接從 .NET 應用程式產生專業圖表是多麼簡單。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 
 1. 下載 Aspose.Words for .NET  
@@ -47,12 +35,3 @@ Aspose.Words for .NET 讓以程式設計方式建立和操作 Word 文件變得�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

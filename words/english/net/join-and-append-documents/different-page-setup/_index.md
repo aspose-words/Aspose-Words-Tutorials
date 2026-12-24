@@ -7,13 +7,6 @@ weight: 10
 url: /net/join-and-append-documents/different-page-setup/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Different Page Setup
 
 ## Introduction
@@ -146,15 +139,3 @@ Yes, the `ImportFormatMode.KeepSourceFormatting` option ensures that styles from
 
 ### Where can I get more help with Aspose.Words?
 Check out the [Aspose.Words documentation](https://reference.aspose.com/words/net/) or visit their [support forum](https://forum.aspose.com/c/words/8) for more assistance.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Rejestrowanie ostrzeżeń o podstawianiu czcionek w Javie przy użyciu As
 url: /pl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przechwytywanie ostrzeżeń o zastępowaniu czcionek – Pełny samouczek Java
 
 Czy kiedykolwiek potrzebowałeś **przechwytywać ostrzeżenia o zastępowaniu czcionek** przy otwieraniu dokumentu Word z brakującymi czcionkami? To powszechny problem, szczególnie gdy generujesz PDF‑y lub drukujesz na serwerze, który nie ma zainstalowanych wszystkich krojów pisma. Dobra wiadomość? Aspose.Words for Java robi to bezproblemowo — wystarczy skonfigurować obiekt `LoadOptions` i podłączyć callback ostrzeżeń. W tym przewodniku pokażemy dokładnie, jak to zrobić, dlaczego ma to znaczenie i czego można się spodziewać, gdy ostrzeżenie zostanie wywołane.
@@ -218,8 +214,3 @@ Teraz wiesz, jak **przechwytywać ostrzeżenia o zastępowaniu czcionek** przy u
 Śmiało modyfikuj callback, kieruj ostrzeżenia do frameworka logowania lub nawet rzucaj własny wyjątek, jeśli krytyczna czcionka jest nieobecna. Niebo jest granicą, a Ty masz solidne podstawy, na których możesz budować.
 
 Miłego kodowania i niech Twoje dokumenty zawsze renderują się dokładnie tak, jak tego oczekujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

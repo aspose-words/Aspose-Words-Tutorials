@@ -21,10 +21,6 @@ title: สร้างคอลแบ็กเตือนสำหรับก�
 url: /th/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการแจ้งเตือน callback – โหลดเอกสาร Word และตรวจจับฟอนต์ที่หายไป
 
 เคยต้อง **สร้าง warning callback** ขณะโหลดเอกสาร Word แล้วสงสัยว่าทำไมฟอนต์บางตัวถึงหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันระดับองค์กรหลายแห่ง ฟอนต์ที่หายไปทำให้การจัดหน้าเสียหาย และหากไม่มี callback ที่เหมาะสม คุณอาจไม่สังเกตปัญหาเลย  
@@ -260,8 +256,3 @@ namespace FontWarningDemo
 ---
 
 ![สร้างการแจ้งเตือน callback diagram](https://example.com/images/create-warning-callback.png "สร้างการแจ้งเตือน callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Word mentése szövegként – Egyenletek exportálása LaTeX-be az Aspos
 url: /hu/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése szövegként – Egyenletek exportálása LaTeX-be az Aspose.Words segítségével
 
 Szükséged van arra, hogy **save Word as text** legyen, miközben a makacs matematikai képletek érintetlenek maradnak? Nem vagy egyedül. Sok tudományos munkafolyamatban a végső kimenet egy egyszerű szövegfájl, amely még mindig LaTeX‑kész egyenleteket tartalmaz. Szerencsére az Aspose.Words for Java megkönnyíti ezt – csak állítsd be a megfelelő beállításokat, és hagyd, hogy a könyvtár végezze a nehéz munkát.
@@ -155,8 +151,3 @@ Időnként egy egyenlet olyan funkciót használ, amelyet a LaTeX exportáló m�
 Ezután érdemes lehet felfedezni a **export word equations latex** lehetőséget más formátumokhoz, például HTML‑hez vagy Markdown‑hez, vagy kísérletezni az `OMathXml` móddal egyedi egyenletfeldolgozáshoz. Bármelyik úton is jársz, most már van egy megbízható alapod a gazdag Word dokumentumok könnyű, LaTeX‑kész szövegfájlokká alakításához.
 
 Van kérdésed, vagy egy makacs egyenlettel akadtál el, amely nem renderelődik? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

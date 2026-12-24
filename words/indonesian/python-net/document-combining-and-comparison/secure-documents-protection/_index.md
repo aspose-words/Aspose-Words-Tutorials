@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengamankan Dokumen dengan Teknik Perlindungan Canggih
-
 
 ## Perkenalan
 
@@ -45,7 +38,6 @@ Anda dapat menambahkan kata sandi ke dokumen Anda untuk membatasi akses:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Mengenkripsi Isi Dokumen
 
@@ -100,14 +92,3 @@ Tanda tangan digital memastikan keaslian dan integritas dokumen, sehingga memper
 ### Bagaimana cara menghapus informasi sensitif secara permanen dari sebuah dokumen?
 
 Manfaatkan fitur redaksi untuk menghapus informasi sensitif secara permanen dari suatu dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

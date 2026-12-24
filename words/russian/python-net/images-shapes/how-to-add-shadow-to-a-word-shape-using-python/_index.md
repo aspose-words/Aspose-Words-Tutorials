@@ -56,10 +56,6 @@ title: Как добавить тень к фигуре Word с помощью P
 url: /ru/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить тень к фигуре Word с помощью Python
 
 Если вам нужно **how to add shadow** к фигуре внутри документа Word, это руководство покажет точные шаги. Вы узнаете, как применить эффект тени, создать эффект тени и сохранить документ Word, не покидая вашу IDE.
@@ -220,8 +216,3 @@ shape = doc.inline_shapes[0]._inline
 
 - [Создать документ Word на Java – добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Как сохранить Markdown из Word – полное руководство на Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

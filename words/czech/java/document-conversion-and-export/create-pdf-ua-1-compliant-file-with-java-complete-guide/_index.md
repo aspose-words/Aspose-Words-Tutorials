@@ -40,10 +40,6 @@ title: Vytvořte soubor splňující PDF/UA‑1 v Javě – kompletní průvodce
 url: /cs/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru kompatibilního s PDF/UA‑1 pomocí Javy – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit soubor kompatibilní s PDF/UA‑1** z dokumentu Word, ale nebyli jste si jisti, která nastavení upravit? Nejste v tom sami. Přístupnost je právní i etická povinnost pro mnoho odvětví a PDF/UA‑1 je standard ISO, který zaručuje, že vaše PDF lze číst čtečkami obrazovky, asistenční technikou i nástroji pro kontrolu shody.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Vytvořit přístupné PDF z DOCX – Kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Jak převést Word do PDF pomocí Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

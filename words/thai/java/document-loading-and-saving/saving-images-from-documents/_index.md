@@ -10,12 +10,6 @@ url: /th/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกหน้าเป็น JPEG และสกัดภาพจากเอกสารใน Aspose.Words for Java
 
 ในบทแนะนำนี้คุณจะได้ค้นพบวิธี **save page as jpeg** จากเอกสาร Word และวิธี **extract images from Word** ด้วย Aspose.Words for Java เราจะพาไปผ่านสถานการณ์จริง เช่น การตั้งค่าความสว่างของภาพ, การปรับความละเอียดของภาพใน Java, และการสร้างไฟล์ TIFF หลายหน้า แต่ละขั้นตอนจะมีโค้ดตัวอย่างที่พร้อมรันเพื่อให้คุณคัดลอก วาง และดูผลลัพธ์ได้ทันที.
@@ -241,11 +235,3 @@ private static class HandlePageSavingCallback implements IPageSavingCallback {
 **อัปเดตล่าสุด:** 2025-12-27  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

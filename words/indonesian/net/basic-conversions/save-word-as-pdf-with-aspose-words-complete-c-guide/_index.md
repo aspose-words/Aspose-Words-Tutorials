@@ -23,10 +23,6 @@ title: Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#
 url: /id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **save Word as PDF** tetapi tidak yakin perpustakaan mana yang memberikan kepatuhan aksesibilitas yang tepat? Anda tidak sendirian. Baik Anda sedang membangun portal manajemen dokumen atau mesin pelaporan otomatis, mengonversi file DOCX ke PDF yang memenuhi standar PDF/UA‑1 adalah kebutuhan yang sering muncul.
@@ -235,8 +231,3 @@ Cobalah, bereksperimenlah dengan pengaturan opsional, dan segera Anda akan mengo
 Selamat coding, semoga PDF Anda selalu dapat diakses! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обратный вызов переноса
-
 
 ## Введение
 
@@ -155,14 +148,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Что произойдет, если словарь переносов отсутствует?
 Если словарь отсутствует, `RequestDictionary` метод выдает исключение, которое вы можете обработать, чтобы информировать пользователя или предоставить запасной вариант.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

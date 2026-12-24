@@ -54,10 +54,6 @@ title: C# ile bir sütun grafiği ve biçimlendirilmiş etiketler içeren Word b
 url: /tr/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Sütun Grafiği ve Biçimlendirilmiş Etiketler İçeren Word Belgesi Nasıl Oluşturulur
 
 If you need to **create Word document C#** that includes a chart, this guide shows you exactly how to do it. You’ll learn how to insert a column chart, position its data label, and display the label’s values—all with Aspose.Words for .NET.
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for .NET Kullanarak Word'de Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET Kullanarak Word'de Basit Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

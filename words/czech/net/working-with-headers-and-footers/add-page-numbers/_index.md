@@ -56,23 +56,11 @@ og_description: Krok za krokem kód pro přidání živých čísel stránek do 
 og_image_alt: Návod ukazující, jak přidat automatická čísla stránek do zápatí Word dokumentu pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte čísla stránek do zápatí Word dokumentu pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak použít Aspose.Words Document a DocumentBuilder k vložení automaticky aktualizujících čísel stránek do primárního zápatí Word dokumentu. Přidáním čísel stránek programově zajistíte konzistentní číslování po celém souboru bez ruční úpravy. Ukázkový kód je připraven ke spuštění v .NET prostředí.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: `InsertField` přijímá kód pole a volitelný výsledek pole; předání `n
 
 **Q: Mohu umístit stejná pole "Page X of Y" do záhlaví místo zápatí?**  
 A: Ano — nahraďte `HeaderFooterType.FooterPrimary` za `HeaderFooterType.HeaderPrimary` (nebo jiný typ záhlaví) před vložením polí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

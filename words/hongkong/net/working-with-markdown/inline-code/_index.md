@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 內聯程式碼
 
 ## 介紹
@@ -121,14 +115,3 @@ builder.Writeln("Text with InlineCode style with 3 backticks");
 
 ### 我可以將 Aspose.Words 用於其他文件格式嗎？
 Aspose.Words 是專為 Word 文件設計的。對於其他格式，您可能需要使用不同的程式庫或將文件轉換為相容的格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

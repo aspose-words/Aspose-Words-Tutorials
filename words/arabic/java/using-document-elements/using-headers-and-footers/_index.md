@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الرؤوس والتذييلات في Aspose.Words لـ Java
-
 
 في هذا الدليل الشامل، سنشرح لك كيفية استخدام الرؤوس والتذييلات في Aspose.Words لجافا. تُعدّ الرؤوس والتذييلات عناصر أساسية في تنسيق المستندات، ويوفر Aspose.Words أدوات فعّالة لإنشائها وتخصيصها وفقًا لاحتياجاتك.
 
@@ -235,14 +228,3 @@ builder.moveToHeaderFooter(HeaderFooterType.FOOTER_PRIMARY);
 
 ### 5. كيف أبدأ باستخدام Aspose.Words لـ Java؟
 للبدء، قم بزيارة [توثيقات Aspose.Words بلغة جافا](https://reference.aspose.com/words/java/) للحصول على إرشادات شاملة حول استخدام واجهة برمجة التطبيقات (API).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gabungkan Baris
 
 ## Perkenalan
@@ -121,14 +115,3 @@ Tentu saja! Anda dapat membuat skrip untuk mengotomatiskan proses ini untuk bebe
 ### Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?
 
 Itu [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8) adalah tempat yang bagus untuk mendapatkan bantuan dan menemukan solusi untuk masalah umum.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

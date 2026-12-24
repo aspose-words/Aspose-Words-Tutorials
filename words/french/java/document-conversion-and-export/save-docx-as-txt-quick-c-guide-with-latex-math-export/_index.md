@@ -24,10 +24,6 @@ title: Enregistrer le docx en txt – Guide rapide C# avec exportation LaTeX des
 url: /fr/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en txt – Tutoriel complet C# (incluant l'exportation de formules LaTeX)
 
 Vous vous êtes déjà demandé comment **enregistrer docx en txt** sans perdre les formules que vous avez passées des heures à taper ? Vous n'êtes pas seul. De nombreux développeurs ont besoin d'un dump en texte brut d'un fichier Word *et* d'une représentation LaTeX propre des équations qu'il contient. Dans ce guide, nous allons parcourir une solution concise, prête pour la production, qui fait les deux.
@@ -188,8 +184,3 @@ Nous venons de démontrer comment **save docx as txt** tout en conservant chaque
 Prochaines étapes ? Essayez d’enchaîner cette conversion avec un générateur de site statique pour créer automatiquement une documentation prête pour LaTeX, ou alimentez la sortie TXT dans un analyseur personnalisé qui extrait uniquement les équations pour une base de données centrée sur les mathématiques. Vous pouvez également explorer **convert word file txt** pour des corpus multilingues, ou expérimenter le drapeau `convert word math latex` sur des articles de recherche complexes.
 
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème, ou à partager vos propres ajustements. Bon codage, et que vos fichiers texte restent toujours propres et votre LaTeX impeccable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

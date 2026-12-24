@@ -35,10 +35,6 @@ title: C#에서 AI로 텍스트 요약 – 완전한 프로그래밍 가이드
 url: /ko/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI를 사용한 텍스트 요약 (C#) – 완전 프로그래밍 가이드
 
 IDE를 떠나지 않고 **AI로 텍스트 요약**을 할 수 있을까 궁금하지 않으셨나요? *.docx* 형식의 보고서가 산더미처럼 쌓여 있고, 빠르게 임원용 요약본이 필요할 때가 있죠. 좋은 소식은 C#만으로 모든 작업을 할 수 있다는 겁니다—Word 문서를 로드하고, AI 요약 서비스를 호출하고, 깔끔한 다섯 문장 개요를 출력하는 것이죠.
@@ -298,8 +294,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

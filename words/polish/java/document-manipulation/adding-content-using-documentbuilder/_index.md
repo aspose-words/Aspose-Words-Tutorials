@@ -11,12 +11,6 @@ url: /pl/java/document-manipulation/adding-content-using-documentbuilder/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie treści przy użyciu DocumentBuilder w Aspose.Words dla Javy
 
 ## Wprowadzenie do dodawania treści przy użyciu DocumentBuilder w Aspose.Words dla Javy
@@ -351,11 +345,3 @@ Te odpowiedzi obejmują najczęstsze scenariusze pracy z `DocumentBuilder` w Asp
 **Ostatnia aktualizacja:** 2026-01-01  
 **Testowane z:** Aspose.Words dla Javy 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: How to Summarize Word Documents – Complete C# Guide
 url: /net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Summarize Word Documents – Complete C# Guide
 
 Ever wondered **how to summarize word** files without copying and pasting paragraphs into a notes app? You're not the only one. In many projects—legal reviews, research digests, or quick status reports—getting a concise overview of a large `.docx` is a daily pain point.  
@@ -208,8 +204,3 @@ Give it a spin, tweak the temperature, and watch your Word files become instantl
 --- 
 
 *Ready to explore more? Check out our tutorials on “**generate PDF with Aspose.Words**” and “**integrate Azure OpenAI with C#**” for deeper dives into document automation.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer vers une cellule de tableau dans un document Word
 
 ## Introduction
@@ -103,16 +97,3 @@ Oui, `DocumentBuilder` vous permet d'insérer des images, des tableaux et d'autr
 
 ### Comment enregistrer le document modifié ?
 Utilisez le `Save` méthode de la `Document` pour enregistrer vos modifications. Par exemple : `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

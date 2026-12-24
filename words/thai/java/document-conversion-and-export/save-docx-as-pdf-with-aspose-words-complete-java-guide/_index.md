@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น pdf ด้วย Aspose.
 url: /th/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ Java ฉบับเต็ม
 
 เคยต้องการ **save docx as pdf** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้การควบคุมระดับละเอียด? คุณไม่ได้เป็นคนเดียว ในโลกของ Java, Aspose.Words เป็นเครื่องมือหลักสำหรับแปลงเอกสาร Word เป็น PDF, และยังให้คุณกำหนดวิธีการแสดงผลของรูปร่างลอยได้อีกด้วย.
@@ -243,8 +239,3 @@ Run it, and you’ve just **saved docx as pdf** พร้อมควบคุ�
 - ใช้ **java convert word pdf** ร่วมกับ OCR เพื่อสกัดข้อความที่ค้นหาได้.
 
 ลองรันโค้ด, ทดลองตั้งค่า `PdfSaveOptions` ต่าง ๆ, แล้วให้ไลบรารีทำงานหนักให้คุณ. ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ PDF ของคุณแสดงผลตามที่คุณต้องการเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

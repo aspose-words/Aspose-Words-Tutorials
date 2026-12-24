@@ -23,10 +23,6 @@ title: Cách Khôi Phục Tệp DOCX – Hướng Dẫn Java Từng Bước
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục Tệp DOCX – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách khôi phục docx** khi chúng không mở được chưa? Có thể đồng nghiệp của bạn đã gửi một tài liệu Word trông bình thường trong trình duyệt tệp nhưng lại làm Word bị treo ngay lập tức. Đó là một tình huống gây bực bội, đặc biệt khi nội dung có tính thời gian quan trọng. Tin tốt là gì? Với Aspose.Words for Java, bạn có thể **đặt chế độ khôi phục**, **sửa chữa tệp Word bị hỏng**, và **lưu tài liệu đã khôi phục** mà không gặp khó khăn.
@@ -185,8 +181,3 @@ Sẵn sàng đưa vào sản xuất? Tải JAR Aspose.Words mới nhất, thay t
 *Chúc lập trình vui vẻ, và chúc mọi tệp DOCX của bạn luôn khỏe mạnh!* 
 
 ![cách khôi phục docx](/images/how-to-recover-docx.png "Minh hoạ cách khôi phục docx bằng Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

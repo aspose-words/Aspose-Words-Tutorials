@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titkosított Word-dokumentum betöltése
 
 ## Bevezetés
@@ -78,15 +72,3 @@ Igen, az Aspose.Words különféle lehetőségeket kínál a dokumentumok titkos
 
 ### Van-e korlátozás a titkosítható dokumentum méretére vonatkozóan?
 Nem, az Aspose.Words bármilyen méretű dokumentumot képes kezelni, a rendszermemória korlátaitól függően.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

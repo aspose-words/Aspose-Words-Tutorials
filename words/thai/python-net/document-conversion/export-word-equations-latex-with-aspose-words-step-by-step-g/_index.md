@@ -58,10 +58,6 @@ title: ส่งออกสมการ LaTeX จาก Word ด้วย Aspos
 url: /th/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกสมการ Word เป็น LaTeX ด้วย Aspose.Words – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **export word equations latex** นี้ คู่มือจะสาธิตวิธีทำอย่างละเอียด คุณยังจะได้เรียนรู้วิธี **convert word math latex** และดึงการแสดงผล LaTeX ที่อยู่เบื้องหลังของแต่ละสมการในไฟล์ Word
@@ -213,8 +209,3 @@ for filename in os.listdir(source_dir):
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [บันทึก docx เป็น txt – ส่งออก Word Math ไปยัง LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

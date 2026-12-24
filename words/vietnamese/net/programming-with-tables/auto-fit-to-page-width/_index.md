@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động phù hợp với cửa sổ
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Aspose.Words chủ yếu hỗ trợ các tài liệu Word (.docx). Đối với 
 
 ### Làm thế nào tôi có thể nhận được phiên bản dùng thử của Aspose.Words?  
 Bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cách tải phông chữ trong .NET – Thiết lập cài đặt phông 
 url: /vi/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải phông chữ trong .NET – Cài đặt Font & Cảnh báo
 
 Bạn đã bao giờ tự hỏi **cách tải phông chữ** trong tài liệu .NET mà không phải rối rắm? Bạn không phải là người duy nhất. Các glyph bị thiếu, fallback im lặng và những cảnh báo khó hiểu có thể biến một trình tạo báo cáo đơn giản thành cơn ác mộng.  
@@ -245,13 +241,7 @@ Chúng ta đã bao quát **cách tải phông chữ** trong .NET bằng cách:
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

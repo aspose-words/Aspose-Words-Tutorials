@@ -47,10 +47,6 @@ title: Cómo crear un gráfico en Word con Java y Aspose.Words
 url: /es/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico en Word con Java y Aspose.Words
 
 Si necesitas **create chart in Word** desde una aplicación Java, esta guía te lleva a través del proceso completo. Verás cómo agregar un gráfico radial, opcionalmente poblar sus series y finalmente **save document as docx** usando la biblioteca Aspose.Words for Java.
@@ -207,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Crear documento Word en blanco con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

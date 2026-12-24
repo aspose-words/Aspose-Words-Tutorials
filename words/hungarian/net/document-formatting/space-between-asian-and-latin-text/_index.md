@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Térköz az ázsiai és a latin szöveg között a Word dokumentumban
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Abszolút! Az Aspose.Words for .NET széleskörű formázási lehetőségeket k�
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 
 Az Aspose közösség támogatását a következő címen kaphatod: [fórumok](https://forum.aspose.com/c/words/8)Segítőkész közösséggel és elkötelezett támogató csapattal rendelkeznek, akik segítenek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

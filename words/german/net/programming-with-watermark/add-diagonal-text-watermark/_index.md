@@ -65,23 +65,11 @@ og_description: Lernen Sie, in wenigen Minuten ein schräges Text‑Wasserzeiche
 og_image_alt: Anleitung, die zeigt, wie man ein diagonales Text‑Wasserzeichen mit benutzerdefinierter Schrift zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle ein diagonales Text‑Wasserzeichen mit benutzerdefinierter Schrift in einem Word‑Dokument mit Aspose.Words für .NET
 Dieses Tutorial führt Sie Schritt für Schritt durch das Erstellen eines neuen Word‑Dokuments, das Konfigurieren eines diagonalen Text‑Wasserzeichens mit Ihren gewünschten Schriftarteinstellungen, das Anwenden über die Document.Watermark.SetText‑API und das Speichern des Ergebnisses als .docx‑Datei. Am Ende besitzen Sie ein professionell wasserzeichenversehendes Dokument, das Ihre Markenidentität oder Eigentümerschaft präsentiert. Der Schritt‑für‑Schritt‑Code ist bereit, in jedes .NET‑Projekt kopiert zu werden.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Word greift auf die Standardschrift für das Wasserzeichen zurück, sodass de
 
 **Q: Ist es möglich, einem bestehenden `.docx`‑Datei ein Wasserzeichen hinzuzufügen, anstatt eine neue zu erstellen?**  
 A: Laden Sie die vorhandene Datei mit `Document document = new Document("Existing.docx");`, konfigurieren Sie anschließend `TextWatermarkOptions` und rufen Sie `document.Watermark.SetText` wie gezeigt auf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Insertar botón de comando en un documento usando controles ActiveX
 url: /es/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar botón de comando en un documento usando controles ActiveX
 
 Si necesitas **insertar botón de comando** en un documento, este tutorial muestra el proceso completo. Verás cómo agregar un botón interactivo, establecer su leyenda y incrustar el control ActiveX con solo unas pocas líneas de código.
@@ -200,8 +196,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo insertar botón ActiveX en Word – Establecer leyenda del botón](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Cómo establecer la posición del botón en un documento Word con Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Crear un documento Word en blanco y agregar un botón ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

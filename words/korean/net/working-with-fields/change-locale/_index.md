@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로케일 변경
 
 ## 소개
@@ -122,14 +116,3 @@ Word 문서에서 로캘을 변경하는 것은 특히 해외 고객이나 프�
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 Aspose 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

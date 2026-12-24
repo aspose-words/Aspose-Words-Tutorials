@@ -35,10 +35,6 @@ title: Jak uložit Word jako PDF s označováním tvarů v Pythonu
 url: /cs/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF s označováním tvarů v Pythonu
 
 Pokud potřebujete **uložit Word jako PDF** a zachovat každé kreslení přesně na svém místě, tento návod vám ukáže spolehlivý způsob, jak to provést pomocí Aspose.Words pro Python. Také se naučíte **jak exportovat tvary** a **jak označovat tvary**, aby se plovoucí objekty během konverze staly inline elementy.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

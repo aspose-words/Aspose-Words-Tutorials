@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control de contenido de tipo casilla de verificación
 
 ## Introducción
@@ -108,15 +102,3 @@ Sí, puedes descargar una versión de prueba gratuita desde [Sitio web de Aspose
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/words/8) para obtener ayuda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

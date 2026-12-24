@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج فقرة في مستند Word
 
 ## مقدمة
@@ -96,15 +90,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertParagraph.docx");
 
 ### أين يمكنني العثور على مزيد من المساعدة والدعم لـ Aspose.Words لـ .NET؟
 قم بزيارة [منتدى Aspose.Words](https://forum.aspose.com/c/words/8) لدعم المجتمع والمناقشات.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

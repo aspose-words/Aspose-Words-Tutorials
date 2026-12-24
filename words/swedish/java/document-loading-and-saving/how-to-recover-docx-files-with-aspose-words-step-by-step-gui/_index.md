@@ -24,10 +24,6 @@ title: Hur man återställer DOCX-filer med Aspose.Words – Steg‑för‑steg�
 url: /sv/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så återställer du DOCX‑filer med Aspose.Words – Komplett guide
 
 Har du någonsin öppnat ett Word‑dokument och mötts av ett kryptiskt felmeddelande? Om du behöver **återställa en DOCX**‑fil som vägrar att laddas, är det snabbaste sättet att lära dig **hur du återställer DOCX** med Aspose.Words. I den här handledningen går vi igenom ett praktiskt exempel som **återställer ett Word‑dokument** samtidigt som du får full kontroll över återställningsläget.
@@ -245,8 +241,3 @@ Du vet nu **hur du återställer DOCX**‑filer med Aspose.Words, hur du **sätt
 Nästa steg? Prova att byta ut utdataformatet till PDF, HTML eller till och med ren text för att se hur återställningen beter sig över konverteringar. Du kan också utforska `DocumentBuilder`‑klassen för att programatiskt fixa vanliga problem (t.ex. lägga till saknade rubriker) innan du sparar.
 
 Känn dig fri att experimentera, dela dina resultat eller ställa följdfrågor i kommentarerna. Lycka till med kodandet, och må dina dokument förbli friska!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

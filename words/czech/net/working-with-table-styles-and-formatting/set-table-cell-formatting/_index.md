@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte a naformátujte tabulku v dokumentu Word pomocí Aspose.Words
 
 Aspose.Words pro .NET zjednodušuje manipulaci s dokumenty Wordu a usnadňuje úkoly, jako je vytváření a formátování tabulek. Použití výkonného `DocumentBuilder` Díky této třídě mohou vývojáři snadno vytvářet tabulky, upravovat formátování buněk a programově vkládat obsah. Tento tutoriál krok za krokem ukazuje, jak vytvořit tabulku, nastavit vlastnosti buněk, jako je odsazení a šířka, a přidat do buněk text. Ať už automatizujete sestavy nebo generujete dokumenty, tato příručka vám pomůže odemknout plný potenciál Aspose.Words pro formátování tabulek ve Wordu. Ponořte se do toho a vylepšete své automatizované projekty ve Wordu ještě dnes!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Pro instalaci a použití Aspose.Words pro .NET ve vašem projektu postupujte takto:  
 
@@ -57,12 +45,3 @@ Pro instalaci a použití Aspose.Words pro .NET ve vašem projektu postupujte ta
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

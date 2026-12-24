@@ -28,10 +28,6 @@ title: Javaで文法チェッカーを作る – 完全ステップバイステ�
 url: /ja/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで文法チェッカーを構築 – 完全ステップバイステップガイド
 
 テキストをサードパーティのAPIに送信せずにローカルで実行できる **build grammar checker java** を作りたくなったことはありませんか？ あなただけではありません。多くの企業ではデータを社外に持ち出すことができないため、セルフホスト型の言語モデルが唯一の実現可能な方法です。このチュートリアルでは、Wordドキュメントの読み込み方法、カスタムLLMプロバイダーの組み込み方法、そして純粋なJavaだけでAI駆動の文法チェックを実行する方法をステップバイステップで示します。
@@ -324,8 +320,3 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 - [Aspose.Words for Javaで方向を設定しテキストファイルをロードする方法](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Aspose.Wordsを使用したJavaでUTF-8エンコーディングのRTFドキュメントのロード方法](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java：Wordドキュメント処理の包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

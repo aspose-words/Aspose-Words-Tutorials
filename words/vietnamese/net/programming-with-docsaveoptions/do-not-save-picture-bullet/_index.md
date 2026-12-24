@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Không Lưu Hình Ảnh Bullet
 
 ## Giới thiệu
@@ -103,15 +97,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 
 ### Làm thế nào để mua giấy phép Aspose.Words cho .NET?
 Bạn có thể mua giấy phép từ [Cửa hàng Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

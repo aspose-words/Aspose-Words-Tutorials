@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 범위로 텍스트 삭제
 
 ## 소개
@@ -110,14 +104,3 @@ Aspose.Words for .NET은 Word 문서 처리를 위한 클래스 라이브러리�
 ### 여러 섹션의 텍스트를 한 번에 삭제할 수 있나요?
 
 예, 여러 섹션을 반복하고 사용할 수 있습니다. `Range.Delete` 각 섹션에서 텍스트를 삭제하는 방법입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

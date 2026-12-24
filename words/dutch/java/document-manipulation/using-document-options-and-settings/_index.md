@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentopties en -instellingen gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van documentopties en -instellingen in Aspose.Words voor Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Bewerkingstalen spelen een cruciale rol in documentverwerking. Met Aspose.Words voor Java kunt u bewerkingstalen instellen en aanpassen aan de taalkundige behoeften van uw document.
 
-
 ## Conclusie
 
 In deze handleiding hebben we ons verdiept in de verschillende documentopties en -instellingen die beschikbaar zijn in Aspose.Words voor Java. Van optimalisatie en foutweergave tot stijlopschoning en weergaveopties: deze krachtige bibliotheek biedt uitgebreide mogelijkheden voor het beheren en aanpassen van uw documenten.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

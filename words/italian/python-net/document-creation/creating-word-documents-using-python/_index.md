@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guida completa - Creazione di documenti Word con Python
 
 ## Introduzione
@@ -172,14 +166,3 @@ Sì, Aspose.Words per Python supporta la funzionalità di stampa unione. Questa 
 ### 8. Aspose.Words per Python è adatto alla generazione di documenti complessi con più sezioni e intestazioni?
 
 Sì, Aspose.Words per Python è progettato per gestire documenti complessi con più sezioni, intestazioni, piè di pagina e impostazioni di pagina. È possibile creare e modificare la struttura del documento a livello di codice, secondo necessità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مجلد خطوط True Type
 
 ## مقدمة
@@ -103,14 +97,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetTrueTypeFontsFolder.pdf");
 
 ### ما هي التنسيقات التي يمكنني حفظ مستندي بها؟
 يدعم Aspose.Words مجموعة متنوعة من التنسيقات بما في ذلك PDF وDOCX وHTML والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

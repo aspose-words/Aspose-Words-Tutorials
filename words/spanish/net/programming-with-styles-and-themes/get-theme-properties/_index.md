@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener propiedades del tema del documento en Word
 
 ## Introducción
@@ -121,14 +115,3 @@ Para aplicar un nuevo tema, deberá configurar las propiedades del tema en su `D
 ### ¿Dónde puedo obtener soporte para Aspose.Words para .NET?
 
 Para obtener ayuda, puede visitar el sitio [Foro de soporte de Aspose](https://forum.aspose.com/c/words/8) Donde podrás hacer preguntas y encontrar soluciones a problemas comunes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

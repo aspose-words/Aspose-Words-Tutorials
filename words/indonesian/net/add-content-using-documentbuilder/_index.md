@@ -7,26 +7,13 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Konten Menggunakan DocumentBuilder
-
 
 Menambahkan Konten Menggunakan DocumentBuilder adalah sumber daya lengkap yang memandu Anda melalui proses penambahan konten ke dokumen Word Anda menggunakan kelas DocumentBuilder dari pustaka Aspose.Words untuk .NET. Tutorial langkah demi langkah memberi Anda petunjuk langkah demi langkah, contoh kode yang lengkap, dan penjelasan langkah demi langkah tentang cara membuat paragraf, menyisipkan teks, memformat teks, menambahkan gambar, tabel, dan banyak lagi. Selain itu, sumber daya ini penting bagi pengembang yang ingin mengotomatiskan pembuatan dokumen Word menggunakan Aspose.Words untuk .NET dan dengan mudah menambahkan konten khusus untuk memenuhi kebutuhan spesifik mereka.
 
  ## Tutorial
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Sisipkan Bentuk Garis Horizontal dalam Dokumen Word Menggunakan Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Menyisipkan HTML Beralign ke Dokumen Word Menggunakan Aspose.Words untuk .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | [Buat Dokumen Word Baru](./create-new-document/) Pelajari cara membuat dokumen Word menggunakan Aspose.Words untuk .NET. Panduan langkah demi langkah ini akan memandu Anda melalui prosesnya, sehingga memudahkan otomatisasi dokumen. Bahasa Indonesia:
 | [Pembuat Dokumen Sisipkan Penanda Buku Dalam Dokumen Word](./document-builder-insert-bookmark/) | Pelajari cara menyisipkan bookmark dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan terperinci dan langkah demi langkah ini. Sempurna untuk otomatisasi dokumen. Bahasa Indonesia:
@@ -52,14 +39,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Pindahkan Ke Sel Tabel Di Dokumen Word](./move-to-table-cell/) | Pelajari cara berpindah ke sel tabel dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah yang komprehensif ini. Sempurna untuk pengembang. Bahasa Indonesia:
 | [Pindahkan Ke Penanda Akhir Di Dokumen Word](./move-to-bookmark-end/) | Pelajari cara memindahkan ke akhir penanda halaman dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan terperinci kami, langkah demi langkah untuk manipulasi dokumen yang tepat. Bahasa Indonesia:
 | [Pindahkan Untuk Menggabungkan Bidang Dalam Dokumen Word](./move-to-merge-field/) Pelajari cara berpindah ke bidang gabungan dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah kami yang komprehensif. Sempurna untuk pengembang .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

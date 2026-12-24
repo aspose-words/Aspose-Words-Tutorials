@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Footer di Dokumen Word
 
 ## Perkenalan
@@ -113,14 +107,3 @@ Aspose.Words mendukung berbagai versi kerangka .NET, termasuk .NET Core.
 
 ### Di mana saya dapat menemukan dokumentasi dan dukungan yang lebih rinci?
 Anda dapat mengakses detailnya [dokumentasi](https://reference.aspose.com/words/net/) dan mendapatkan dukungan pada [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

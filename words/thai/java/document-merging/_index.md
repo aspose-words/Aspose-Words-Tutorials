@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานเอกสาร
-
 
 การรวมเอกสารเป็นส่วนสำคัญของการประมวลผลคำและเอกสาร ซึ่งช่วยให้ผู้ใช้สามารถรวมเอกสารหลายฉบับเข้าเป็นไฟล์เดียวที่เชื่อมโยงกันได้ Aspose.Words สำหรับ Java เป็นไลบรารีที่มีประสิทธิภาพและหลากหลายที่ช่วยให้การรวมเอกสารในแอปพลิเคชัน Java ราบรื่น ในบทความนี้ เราจะเจาะลึกถึงพื้นฐานของการรวมเอกสารและสำรวจว่า Aspose.Words ทำให้กระบวนการนี้ง่ายขึ้นสำหรับนักพัฒนา Java ได้อย่างไร
 
@@ -42,13 +35,3 @@
 เรียนรู้วิธีเปรียบเทียบเอกสารเพื่อดูความแตกต่างโดยใช้ Aspose.Words ใน Java คำแนะนำทีละขั้นตอนของเราจะช่วยให้การจัดการเอกสารมีความแม่นยำ
 ### [การผสานเอกสารด้วย DocumentBuilder](./merging-documents-documentbuilder/)
 เรียนรู้วิธีการจัดการเอกสาร Word ด้วย Aspose.Words สำหรับ Java สร้าง แก้ไข รวม และแปลงเอกสารด้วยโปรแกรมใน Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

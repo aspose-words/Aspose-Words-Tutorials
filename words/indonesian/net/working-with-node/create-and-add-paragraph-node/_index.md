@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Menambahkan Node Paragraf
 
 ## Perkenalan
@@ -90,14 +84,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dan tim dukungan mereka mel
 
 ### Bisakah Aspose.Words untuk .NET menangani dokumen besar?
 Tentu saja! Aspose.Words untuk .NET dirancang untuk menangani dokumen besar secara efisien, sehingga ideal untuk aplikasi tingkat perusahaan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

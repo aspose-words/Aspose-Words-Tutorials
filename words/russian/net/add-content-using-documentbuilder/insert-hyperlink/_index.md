@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить гиперссылку в документ Word
 
 ## Введение
@@ -131,14 +125,3 @@ The `InsertHyperlink` Метод не проверяет URL-адреса, по�
 ### Можно ли удалить гиперссылку после ее вставки?
 
 Да, вы можете удалить гиперссылку, перейдя по ссылке `FieldHyperlink` и звонок `Remove` метод.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

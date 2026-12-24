@@ -61,10 +61,6 @@ title: Hogyan fordítsuk le a docx-et franciára AI segítségével C#-ban
 url: /hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fordítsunk docx fájlt franciára AI segítségével C#-ban
 
 Ha gyorsan és megbízhatóan kell **translate docx to French** gyorsan és megbízhatóan, ez a bemutató egy teljes megoldást mutat be egy AI‑alapú fordítási szolgáltatáson. A útmutató végére képes leszel **translate the entire document**, kezelni a gyakori széljegyeket, és elmenteni az eredményt anélkül, hogy elhagynád a C# projektedet.
@@ -296,8 +292,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Dokumentum mentése TXT‑ként – Teljes C# útmutató a DOCX egyszerű szöveggé konvertálásához](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [DOCX konvertálása Markdown‑ra – Teljes útmutató Aspose.Words használatával](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

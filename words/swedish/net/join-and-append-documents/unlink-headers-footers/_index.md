@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort länkar till sidhuvuden och sidfot
 
 ## Introduktion
@@ -109,15 +103,3 @@ Absolut! Aspose.Words för .NET kan användas med alla .NET-språk, inklusive VB
 
 ### Var kan jag hitta mer dokumentation och support för Aspose.Words för .NET?  
 Du kan hitta omfattande dokumentation om [Dokumentationssida för Aspose.Words för .NET](https://reference.aspose.com/words/net/), och support finns tillgänglig på [Aspose-forumet](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

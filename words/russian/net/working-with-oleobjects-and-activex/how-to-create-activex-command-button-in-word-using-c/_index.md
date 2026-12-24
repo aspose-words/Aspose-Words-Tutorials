@@ -39,10 +39,6 @@ title: Как создать кнопку ActiveX в Word с помощью C#
 url: /ru/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать кнопку ActiveX в Word с помощью C#
 
 Если вам нужно **создать кнопку ActiveX** внутри файла Word, это руководство покажет точные шаги. С помощью Aspose.Words for .NET вы можете добавить, разместить и настроить кнопку полностью из кода C#.
@@ -209,8 +205,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [Создание Word‑документа с Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Создание прямоугольной фигуры в Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Создание Word‑документа с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

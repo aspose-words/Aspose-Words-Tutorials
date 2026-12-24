@@ -25,10 +25,6 @@ title: Πώς να ενσωματώσετε εικόνες σε Markdown από 
 url: /el/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ενσωματώσετε εικόνες σε Markdown από DOCX – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **how to embed images** σε Markdown κατά τη μετατροπή ενός αρχείου DOCX; Αυτός ο οδηγός σας δείχνει ακριβώς **how to embed images** χρησιμοποιώντας Python και Aspose.Words, και το κάνει με τρόπο που λειτουργεί ακόμη και όταν το πηγαίο έγγραφο είναι μερικώς κατεστραμμένο. Θα καλύψουμε επίσης **convert docx to markdown**, θα εξηγήσουμε **how to convert docx**, θα δείξουμε **embed images as base64**, και θα σας δείξουμε πώς να **recover corrupted docx** αρχεία χωρίς κανένα πρόβλημα.
@@ -182,8 +178,3 @@ print("✅ Conversion complete! Find your Markdown at YOUR_DIRECTORY/output.md")
 | **Corrupted DOCX εξακολουθεί να προκαλεί σφάλματα** | Ορίστε `load_options.password` αν το αρχείο είναι προστατευμένο με κωδικό, ή δοκιμάστε να ανοίξετε το αρχείο στο Word και να το αποθηκεύσετε ξανά. |
 | **Πολύ μεγάλες εικόνες προκαλούν τεράστια αρχεία Markdown** | Αλλάξτε το μέγεθος των εικόνων πριν τη μετατροπή ή τροποποιήστε την callback για να μειώσετε την ανάλυση χρησιμοποιώντας Pillow (`PIL.Image`). |
 | **You need external image files instead of** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

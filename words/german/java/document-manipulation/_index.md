@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentmanipulation
-
-
 
 Möchten Sie die Kunst der Dokumentenbearbeitung in Java meistern? Dann sind Sie hier richtig! In diesem Artikel führen wir Sie durch die Welt der Aspose.Words für Java-Tutorials und vermitteln Ihnen das Wissen und die Fähigkeiten, die Sie für die Dokumentenverarbeitung benötigen.
 
@@ -159,13 +151,3 @@ Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑S
 
 ### [Befehlsschaltfläche in ein Dokument einfügen mit ActiveX‑Steuerelementen](./insert-command-button-into-a-document-using-activex-controls/)
 Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein. Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

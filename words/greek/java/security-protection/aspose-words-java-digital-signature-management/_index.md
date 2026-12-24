@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words για Java: Διαχείριση Ψηφιακών Υπογραφών
 
 ## Εισαγωγή
@@ -212,13 +205,3 @@ if (!expectedSubjectName.equals(signature.getSubjectName())) {
 
 ## Σύναψη
 Μέχρι τώρα, θα πρέπει να έχετε μια καλή κατανόηση του τρόπου διαχείρισης ψηφιακών υπογραφών χρησιμοποιώντας το Aspose.Words για Java. Αυτή η δυνατότητα είναι απαραίτητη για τη διασφάλιση της ασφάλειας και της ακεραιότητας των διαδικασιών χειρισμού εγγράφων των εφαρμογών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

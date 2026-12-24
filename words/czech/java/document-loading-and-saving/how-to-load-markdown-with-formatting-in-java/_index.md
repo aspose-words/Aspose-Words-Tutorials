@@ -34,10 +34,6 @@ title: Jak načíst markdown s formátováním v Javě
 url: /cs/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst markdown s formátováním v Javě
 
 Pokud potřebujete **jak načíst markdown** a zachovat jeho vizuální styly, tento tutoriál vám poskytne připravené řešení. Uvidíte přesně, jak **číst markdown s formátováním** jako podtržený text, aby vykreslený dokument odpovídal původnímu zdroji.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst markdown dokument v Javě s vlastními možnostmi importu](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Jak číst a načíst Markdown soubor v Javě s Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Jak načíst Markdown v Javě – Kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

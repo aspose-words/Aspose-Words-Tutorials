@@ -38,10 +38,6 @@ title: Jak nastavit skrytou vlastnost tvaru v Aspose.Words pro C#
 url: /cs/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit vlastnost skrytí tvaru v Aspose.Words pro C#
 
 Pokud potřebujete **nastavit vlastnost skrytí tvaru** v dokumentu Word, tento tutoriál vám ukáže přesné kroky pomocí Aspose.Words pro .NET. Ať už vytváříte šablonový engine, generujete zprávy nebo vkládáte logo, které má zůstat neviditelné, naučíte se, jak vložit obrázek a skrýt tvar, aby se nikdy neobjevil v uživatelském rozhraní ani v tisku.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte obdélníkový tvar ve Wordu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Vytvořte skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vložte inline obrázek do dokumentu Word pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

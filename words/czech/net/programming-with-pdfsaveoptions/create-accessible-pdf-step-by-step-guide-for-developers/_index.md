@@ -22,10 +22,6 @@ title: Vytvořte přístupný PDF – krok za krokem průvodce pro vývojáře
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte přístupný PDF – Kompletní C# tutoriál
 
 Už jste se někdy ptali, jak **vytvořit přístupné PDF** soubory, aniž byste strávili hodiny studiem specifikací? Nejste v tom sami. Mnoho vývojářů potřebuje **udělat PDF přístupným** pro uživatele čteček obrazovky, ale API často působí jako bludiště.  
@@ -221,8 +217,3 @@ Od sem můžete dále zkoumat:
 Vyzkoušejte to, pošlápněte pár PDF a uvidíte, jak rychle můžete dosáhnout úspěšných PDF/UA kontrol. Pokud narazíte na problém, chybové zprávy z `PdfValidator` jsou obvykle naprosto jasné – stačí se řídit jejich pokyny a budete zpět na správné cestě.
 
 **Chcete posunout svůj dokumentační řetězec na vyšší úroveň?** Zanechte komentář s vaším případem použití nebo sdílejte útržek obtížného PDF, které se snažíte učinit přístupným. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

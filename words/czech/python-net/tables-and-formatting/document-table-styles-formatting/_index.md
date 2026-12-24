@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styly a formátování tabulek dokumentů pomocí Aspose.Words v Pythonu
-
 
 Tabulky dokumentů hrají klíčovou roli v prezentaci informací organizovaným a vizuálně atraktivním způsobem. Aspose.Words pro Python poskytuje výkonnou sadu nástrojů, které vývojářům umožňují efektivně pracovat s tabulkami a přizpůsobovat jejich styly a formátování. V tomto článku se podíváme na to, jak manipulovat s tabulkami dokumentů a vylepšovat je pomocí API Aspose.Words pro Python. Pojďme se do toho pustit!
 
@@ -205,15 +198,3 @@ Tabulky můžete exportovat do různých formátů, jako je PDF nebo DOCX, pomoc
 ### Kde se mohu dozvědět více o Aspose.Words pro Python?
 
 Pro úplnou dokumentaci a reference navštivte [Aspose.Words pro reference Python API](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

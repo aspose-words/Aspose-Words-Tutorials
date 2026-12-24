@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff İkilileştirme İçin Eşik Kontrolünü Açığa Çıkarın
 
 ## giriiş
@@ -107,15 +101,3 @@ Aspose.Words for .NET ticari bir kütüphanedir, ancak özelliklerini değerlend
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Aspose.Words for .NET için kapsamlı belgeleri şu adreste bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

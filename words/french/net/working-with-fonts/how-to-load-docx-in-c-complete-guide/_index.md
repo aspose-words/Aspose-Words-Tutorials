@@ -24,10 +24,6 @@ title: Comment charger un DOCX en C# – Guide complet
 url: /fr/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un DOCX en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment charger des docx** dans une application .NET sans perdre patience à cause des polices manquantes ? Vous n'êtes pas le seul. Dans de nombreux projets réels, un document Word arrive avec une poignée de polices personnalisées qui ne sont pas installées sur le serveur, et tout se casse ou a un rendu affreux.  
@@ -237,10 +233,3 @@ Vous pouvez désormais charger en toute confiance des **documents Word** dans n�
 N’hésitez pas à expérimenter, partager vos découvertes ou poser des questions dans les commentaires. Bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

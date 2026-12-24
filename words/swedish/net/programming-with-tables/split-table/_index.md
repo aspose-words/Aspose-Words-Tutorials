@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delad tabell
 
 ## Introduktion
@@ -128,14 +122,3 @@ Ja, Aspose.Words för .NET stöder även operationer på kapslade tabeller.
 
 ### Kan jag automatisera den här processen för flera dokument?
 Absolut! Du kan skapa ett skript eller en applikation för att automatisera tabelldelningsprocessen för flera dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

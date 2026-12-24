@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Words Java do zapisywania dokumentów XAML o stałej formie
 
 ## Wstęp
@@ -228,13 +221,3 @@ Otocz bloki kodu poleceniami try-catch, aby skutecznie zarządzać i rejestrowa�
 
 **3. Czy mogę używać Aspose.Words dla Java bez licencji?**
 Tak, ale napotkasz ograniczenia, takie jak znaki wodne na dokumentach. Rozważ złożenie wniosku o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) w razie potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

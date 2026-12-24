@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-sdt/set-content-control-color/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Content Control Color
 
 ## Introduction
@@ -103,14 +96,3 @@ Aspose.Words does not directly support event handling for SDTs. However, you can
 ### Is it possible to remove an SDT from the document?
 
 Yes, you can remove an SDT by calling the `Remove()` method on the parent node of the SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

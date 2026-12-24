@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj metapliki do SVG
 
 ## Wstęp
@@ -119,15 +113,3 @@ Tak, Aspose.Words obsługuje konwersję różnych formatów obrazów, w tym meta
 
 ### Gdzie mogę znaleźć dokumentację Aspose.Words dla .NET?
 Szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

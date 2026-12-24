@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกไฮเปอร์ลิงก์ในเอกสาร Word
 
 ## การแนะนำ
@@ -131,14 +125,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHyperlink.docx");
 ### สามารถลบไฮเปอร์ลิงก์ออกหลังจากที่แทรกเข้าไปแล้วได้หรือไม่?
 
 ใช่ คุณสามารถลบไฮเปอร์ลิงก์ได้โดยเข้าถึง `FieldHyperlink` และโทรไปที่ `Remove` วิธี.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

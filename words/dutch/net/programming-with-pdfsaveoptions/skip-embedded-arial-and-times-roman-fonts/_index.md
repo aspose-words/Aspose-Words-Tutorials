@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimaliseer de PDF-grootte met Skip Embedded Arial- en Times Roman-lettertypen
 
 ## Invoering
@@ -93,14 +87,3 @@ Aspose.Words voor .NET biedt een gratis proefversie die u kunt downloaden [hier]
 
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 U kunt uitgebreide documentatie en tutorials vinden [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word
 url: /id/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word
 
 Jika Anda perlu **how to group shapes in Word**, panduan ini akan memandu Anda melalui proses lengkap menggunakan Aspose.Words for .NET. Anda juga akan mempelajari **add shapes to Word document** dengan beberapa baris kode C#, sehingga hasilnya siap untuk skenario pelaporan atau templat apa pun.
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

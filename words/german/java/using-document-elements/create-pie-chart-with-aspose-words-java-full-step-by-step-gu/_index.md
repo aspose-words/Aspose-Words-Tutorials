@@ -50,10 +50,6 @@ title: Erstellen Sie ein Kreisdiagramm mit Aspose.Words Java – Vollständige S
 url: /de/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm mit Aspose.Words Java – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **Kreisdiagramme** programmgesteuert in Java erstellt, ohne sich mit Low‑Level‑Zeichnungs‑APIs herumzuschlagen? Sie sind nicht allein. Viele Entwickler benötigen eine schnelle Visualisierung für Berichte, Dashboards oder automatisierte Dokumente und greifen zu Aspose.Words, weil es die schwere Arbeit übernimmt.  
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
 - [Wie man Wasserzeichen zu Dokumenten mit Aspose.Words für Java hinzufügt](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

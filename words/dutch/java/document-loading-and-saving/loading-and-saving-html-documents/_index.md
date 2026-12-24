@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java
 
 ## Introductie tot het laden en opslaan van HTML-documenten met Aspose.Words voor Java
@@ -132,11 +126,3 @@ Je kunt de volledige API‑referentie en extra tutorials verkennen op de Aspose.
 **Laatst bijgewerkt:** 2025-12-20  
 **Getest met:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

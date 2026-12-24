@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή σελιδοδεικτών κεφαλίδας, υποσέλιδου εγγράφου Word σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### Μπορώ να χρησιμοποιήσω αυτήν τη μέθοδο για άλλους τύπους εγγράφων όπως DOCX ή RTF;
 
 Ναι, το Aspose.Words για .NET υποστηρίζει διάφορους τύπους εγγράφων, συμπεριλαμβανομένων των DOCX, RTF και άλλων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

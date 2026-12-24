@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列舉屬性
 
 ## 介紹
@@ -121,15 +115,3 @@ Aspose.Words 提供 [免費試用](https://releases.aspose.com/) 和不同的 [�
 
 ### 在哪裡可以找到更多範例？
 查看 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/) 了解更多範例和詳細資訊。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

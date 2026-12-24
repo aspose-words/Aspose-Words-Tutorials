@@ -67,10 +67,6 @@ title: Cara menerjemahkan teks dengan Google Translate API di C# – panduan lan
 url: /id/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerjemahkan teks dengan Google Translate API di C# – panduan langkah demi langkah
 
 Jika Anda perlu **how to translate text** dalam aplikasi .NET, Google Cloud Translation API menawarkan solusi yang handal dan tidak bergantung pada bahasa. Dalam tutorial ini Anda akan melihat **Google Translate example** yang menerjemahkan string sederhana, memperluas menjadi **translate multiple languages**, dan mengikuti praktik terbaik untuk kunci API serta penanganan error.
@@ -307,8 +303,3 @@ Selamat coding, dan nikmati membangun aplikasi yang dapat diakses secara global!
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara menyimpan dokumen Word yang diterjemahkan di C# dengan Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cara membuat shape tersembunyi di docx dengan Aspose.Words dalam C#
 url: /id/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat hidden shape docx dengan Aspose.Words di C#
 
 Jika Anda perlu **create hidden shape docx** secara programatis, tutorial ini menunjukkan langkah‑langkah tepat menggunakan Aspose.Words untuk .NET. Anda akan melihat cara **set shape fill color** sehingga shape terlihat saat mengedit, dan kemudian **hide shape in Word document** sehingga pengguna akhir tidak pernah melihatnya kecuali objek tersembunyi ditampilkan.
@@ -166,8 +162,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

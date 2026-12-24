@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε ένα διάγραμμα δακτ
 url: /el/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε doughnut chart και να εισάγετε pie chart
 
 Αν χρειάζεστε **create doughnut chart** σε Java, αυτό το tutorial σας καθοδηγεί βήμα‑βήμα. Θα δείξουμε επίσης πώς να **insert pie chart** χρησιμοποιώντας το ίδιο builder API, ώστε να μπορείτε να εναλλάσσετε εύκολα μεταξύ των δύο στυλ. Στο τέλος του οδηγού θα έχετε ένα πλήρες, εκτελέσιμο πρόγραμμα που παράγει και τους δύο τύπους διαγραμμάτων και παρουσιάζει κοινές προσαρμογές.
@@ -194,8 +190,3 @@ Happy charting!
 - [Πώς να δημιουργήσετε doughnut chart σε έγγραφο Word με Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Αποθήκευση εγγράφου Word μετά την επεξεργασία doughnut chart σε Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

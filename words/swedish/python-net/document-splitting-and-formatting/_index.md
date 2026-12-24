@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentdelning och formatering
-
 
 ## Introduktion till dokumentdelning och formatering med Aspose.Words handledningar
 
@@ -50,13 +43,3 @@ Lär dig hur du effektivt kombinerar och klonar dokument med Aspose.Words för P
 Lär dig hur du effektivt jämför dokumentversioner med Aspose.Words för Python. Steg-för-steg-guide med källkod för revisionskontroll. Förbättra samarbetet och förebygg fel.
 ### [Behärska dokumentformateringstekniker för visuell effekt](./document-formatting-techniques/)
 Lär dig bemästra dokumentformatering med Aspose.Words för Python. Skapa visuellt tilltalande dokument med teckensnitt, tabeller, bilder och mer. Steg-för-steg-guide med kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

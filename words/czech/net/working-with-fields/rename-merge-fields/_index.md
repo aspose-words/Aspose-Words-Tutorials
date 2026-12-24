@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přejmenování slučovacích polí
 
 ## Zavedení
@@ -112,14 +106,3 @@ Aspose.Words pro .NET je komerční produkt, ale můžete použít [bezplatná z
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cara membuat dokumen Word dengan diagram lingkaran di Java
 url: /id/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word dengan diagram lingkaran di Java
 
 Jika Anda perlu **membuat dokumen Word** yang memvisualisasikan data, panduan ini menunjukkan cara melakukannya dengan Aspose.Words for Java. Anda akan belajar cara menyisipkan diagram lingkaran, meledakkan satu irisan, memutar diagram, dan akhirnya **menghasilkan file Word** yang dapat Anda buka di Microsoft Word.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

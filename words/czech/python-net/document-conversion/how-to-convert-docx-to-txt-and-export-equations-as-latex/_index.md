@@ -35,10 +35,6 @@ title: Jak převést docx na txt a exportovat rovnice jako LaTeX
 url: /cs/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést docx na txt a exportovat rovnice jako LaTeX
 
 Pokud potřebujete **convert docx to txt** a zachovat každou rovnici ve formátu LaTeX, tento průvodce vás provede kompletním procesem. Naučíte se, jak **extract text from Word**, nakonfigurovat možnosti uložení a nakonec **save Word as txt** s čistým LaTeX značkováním.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [převést docx na txt a exportovat rovnice z Wordu jako LaTeX – Kompletní průvodce](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [uložit docx jako txt – Exportovat Word Math do LaTeXu pomocí Pythonu](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [uložit docx jako txt – Kompletní průvodce exportem rovnic Wordu](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

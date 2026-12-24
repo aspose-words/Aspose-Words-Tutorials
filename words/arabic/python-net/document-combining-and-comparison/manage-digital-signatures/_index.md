@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة التوقيعات الرقمية والمصداقية
 
 ## مقدمة عن التوقيعات الرقمية
@@ -105,14 +99,3 @@ sign_options.sign_time = datetime.datetime.now()
 ### هل التوقيعات الرقمية صالحة قانونيا؟
 
 نعم، تعتبر التوقيعات الرقمية صالحة قانونيًا في العديد من البلدان وغالبًا ما تعتبر معادلة للتوقيعات المكتوبة بخط اليد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 영역 차트 삽입
 
 ## 소개
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertAreaChart.docx");
 
 ### Aspose.Words for .NET에 대한 임시 라이선스는 어디서 구할 수 있나요?
 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

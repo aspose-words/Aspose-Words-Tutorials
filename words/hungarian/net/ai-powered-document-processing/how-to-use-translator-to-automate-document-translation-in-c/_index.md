@@ -36,10 +36,6 @@ title: Hogyan használjuk a fordítót a dokumentumfordítás automatizálásáh
 url: /hu/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a translator-t a dokumentumfordítás automatizálásához C#-ban
 
 Ha gyors, megbízható nyelvi átalakításhoz **how to use translator**-re van szükséged, ez az útmutató pontosan ezt mutatja be. Megmutatjuk, hogyan lehet egy DOCX fájlt spanyolra fordítani a Google generatív modelljével, átalakítva a manuális másolás‑beillesztés munkafolyamatot egy teljesen automatizált dokumentumfordítási csővezetékké.
@@ -196,8 +192,3 @@ Nyugodtan kísérletezz más nyelvekkel, adj hozzá hibakezelést, vagy integrá
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

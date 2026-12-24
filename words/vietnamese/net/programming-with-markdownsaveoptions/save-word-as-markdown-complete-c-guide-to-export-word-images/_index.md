@@ -21,10 +21,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn C# toàn diện đ�
 url: /vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành Markdown – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ **lưu Word thành markdown** nhưng không chắc làm sao để giữ nguyên hình ảnh? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi chuyển đổi tệp DOCX sang markdown và vẫn muốn các hình ảnh gốc hiển thị đúng cách.  
@@ -262,8 +258,3 @@ Chúng ta vừa tìm hiểu cách **lưu Word thành markdown** đồng thời b
 Từ đây, bạn có thể mở rộng — có thể tạo blog tĩnh, đưa markdown vào công cụ tạo tài liệu, hoặc tích hợp chuyển đổi vào pipeline CI. Nếu bạn cần **chuyển đổi docx sang markdown** nhanh cho hàng chục tệp, chỉ cần bọc mã trong một vòng lặp và mọi thứ sẽ sẵn sàng.
 
 Có câu hỏi thêm về Aspose.Words, xử lý bảng, hoặc tùy chỉnh cú pháp markdown? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

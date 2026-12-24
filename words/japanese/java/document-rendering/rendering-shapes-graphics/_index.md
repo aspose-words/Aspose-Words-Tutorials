@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント内の図形とグラフィックのレンダリング
 
 ## 導入
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### 図形を特定の順序で並べるにはどうすればよいでしょうか?
 
 Zオーダープロパティを使用して図形の順序を制御できます。 `ZOrder` 図形のプロパティを使用して、図形のスタック内での位置を決定します。値が小さいものは後ろに、値が大きいものは前に移動されます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

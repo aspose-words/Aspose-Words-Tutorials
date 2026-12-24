@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abschnittsumbrüche im Word-Dokument entfernen
 
 ## Einführung
@@ -115,14 +109,3 @@ Absolut! Sie können ein Skript erstellen, um mehrere Dokumente zu durchlaufen u
 Im Allgemeinen ist dies nicht der Fall. Überprüfen Sie Ihr Dokument jedoch nach Änderungen immer, um sicherzustellen, dass die Formatierung erhalten bleibt.
 
 ### Beispielquellcode zum Entfernen von Abschnittsumbrüchen mit Aspose.Words für .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

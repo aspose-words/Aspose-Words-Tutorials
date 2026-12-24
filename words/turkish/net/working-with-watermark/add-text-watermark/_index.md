@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word Belgesine Metin Filigranı Ekleme
 Bir Word belgesine metin filigranı eklemek, Aspose.Words for .NET kullanarak basit bir işlemdir. Bu eğitim, belgenize özelleştirilebilir bir metin filigranının nasıl uygulanacağını gösterir. Yazı tipi ailesi, boyut, renk, düzen ve şeffaflık denetimi gibi özelliklerle filigranı tam ihtiyaçlarınıza göre uyarlayabilirsiniz. İster markalaşma, ister gizlilik, ister estetik olsun, Aspose.Words belgelerinizi profesyonel filigranlarla geliştirmeyi kolaylaştırır.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 1. .NET için Aspose.Words'ü indirin:  
    En son sürümü şu adresten edinin: [Aspose İndirmeler sayfası](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Bir Word belgesine metin filigranı eklemek, Aspose.Words for .NET kullanarak ba
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

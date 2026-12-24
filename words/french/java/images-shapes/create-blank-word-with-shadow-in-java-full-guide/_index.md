@@ -23,10 +23,6 @@ title: Créer un mot vierge avec ombre en Java – Guide complet
 url: /fr/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec ombre en Java – Guide complet
 
 Vous avez déjà eu besoin de **créer un document Word vierge** à partir du code et de le rendre un peu plus élégant ? Vous n'êtes pas le seul. Dans de nombreux projets de reporting ou de génération de modèles, la première chose que l’on fait est de créer un document Word vide, puis d’ajouter une forme avec une ombre pour lui donner cet aspect soigné.  
@@ -179,8 +175,3 @@ Nous avons commencé par **créer un document Word vierge** avec `new Document()
 - **Explorez d’autres options de formatage** telles que le style de ligne, la couleur de remplissage ou les remplissages dégradés—Aspose.Words propose une API riche pour tout cela.
 
 N’hésitez pas à ajuster le rayon du flou, les décalages ou les couleurs jusqu’à ce que l’ombre corresponde parfaitement au langage de conception de votre document. Bon codage, et que vos fichiers Word générés soient toujours un peu plus soignés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

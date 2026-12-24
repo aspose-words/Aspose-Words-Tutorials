@@ -49,10 +49,6 @@ title: تحميل تسطير ماركداون في جافا – دليل برم�
 url: /ar/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل تسطير markdown في Java – دليل برمجة شامل
 
 إذا كنت بحاجة إلى **تحميل تسطير markdown** أثناء تحويل ملف Markdown إلى كائن `Document`، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم أيضًا كيفية **تحميل markdown إلى المستند** دون فقدان أي تنسيق تسطير، مما يضمن الحفاظ الكامل على تنسيق Markdown الأصلي.
@@ -208,8 +204,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [إتقان خيارات تحميل Markdown مع Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [إتقان خيارات تحميل Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

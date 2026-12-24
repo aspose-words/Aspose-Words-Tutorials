@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentpagina-instelling
 
 ## Invoering
@@ -103,14 +97,3 @@ Het ondersteunt een breed scala aan talen, waaronder Aziatische talen als Chinee
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

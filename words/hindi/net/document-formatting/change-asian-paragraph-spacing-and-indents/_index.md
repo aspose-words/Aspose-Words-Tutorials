@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में एशियाई पैराग्राफ स्पेसिंग और इंडेंट बदलें
 
 ## परिचय
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### यदि मुझे कोई समस्या आए या मेरे पास कोई प्रश्न हो तो क्या होगा?
 यदि आपको कोई समस्या आती है या आपके पास और प्रश्न हैं, तो [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8) सहायता प्राप्त करने के लिए एक बेहतरीन स्थान है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un graphique en nuage de points dans un document Word
 
 ## Introduction
@@ -94,14 +88,3 @@ Absolument, vous pouvez mettre à jour les données du graphique de manière dyn
 
 ### Où puis-je obtenir une assistance ou un support supplémentaire pour Aspose.Words ?
 Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

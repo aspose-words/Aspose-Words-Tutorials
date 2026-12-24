@@ -57,10 +57,6 @@ title: Aspose.Words kullanarak docx'i LaTeX ile markdown olarak nasıl kaydederi
 url: /tr/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak LaTeX ile docx'i markdown olarak kaydetme
 
 Eğer **docx'i markdown olarak kaydetmek** ve karmaşık denklemleri bozulmadan tutmak istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca **Word'ü markdown'a dönüştürme** ve **matematiği LaTeX formatında dışa aktarma** işlemlerini birkaç satır Python kodu ile keşfedeceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

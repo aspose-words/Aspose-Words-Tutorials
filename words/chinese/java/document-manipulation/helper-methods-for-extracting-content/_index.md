@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java 中提取内容的辅助方法
-
 
 ## Aspose.Words for Java 中提取内容的辅助方法简介
 
@@ -171,14 +164,3 @@ public static Document generateDocument(Document srcDoc, ArrayList<Node> nodes) 
 ### 在哪里可以找到有关 Aspose.Words for Java 的更多文档和示例？
 
 您可以在 Aspose 网站上找到 Aspose.Words for Java 的详尽文档和示例。请访问 [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) 以获取详细的文档和资源。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

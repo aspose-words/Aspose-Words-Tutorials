@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki İçindekiler Tablosunu Kaldır
 
 ## giriiş
@@ -110,14 +104,3 @@ Geliştirme kolaylığı açısından Visual Studio şiddetle önerilse de, .NET
 ### Aspose.Words hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha ayrıntılı belgeler için şu adresi ziyaret edin: [Aspose.Words for .NET API belgeleri](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

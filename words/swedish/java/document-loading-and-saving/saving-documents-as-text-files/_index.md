@@ -10,12 +10,6 @@ url: /sv/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create plain text file with Aspose.Words for Java
 
 ## Introduction to Saving Documents as Text Files in Aspose.Words for Java
@@ -188,11 +182,3 @@ Stöder API:et att spara direkt till en ström istället för en fil? Ja, du kan
 **Last Updated:** 2025-12-24  
 **Tested With:** Aspose.Words for Java 24.12 (senaste)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

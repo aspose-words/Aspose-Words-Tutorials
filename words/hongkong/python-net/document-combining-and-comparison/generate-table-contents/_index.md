@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為Word文檔製作全面的目錄
-
 
 ## 目錄簡介
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### 如何從我的文件中刪除目錄？
 
 如果您決定刪除目錄，只需刪除包含目錄的部分即可。不要忘記更新剩餘的頁碼以反映變更。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

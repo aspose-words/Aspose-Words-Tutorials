@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中加载编码
 
 ## 介绍
@@ -96,15 +90,3 @@ Aspose.Words 提供免费试用版，您可以下载 [这里](https://releases.a
 
 ### 如果遇到问题，我可以在哪里获得支持？
 您可以访问 [Aspose.Words 支持论坛](https://forum.aspose.com/c/words/8) 寻求社区和 Aspose 支持团队的帮助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

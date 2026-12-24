@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση παραγράφων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -116,14 +110,3 @@ doc.Save(dataDir + "DocumentFormatting.ParagraphFormatting.docx");
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση και υποστήριξη;
 Μπορείτε να αποκτήσετε πρόσβαση στην λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/) και ζητήστε υποστήριξη [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

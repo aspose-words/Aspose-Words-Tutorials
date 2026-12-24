@@ -22,10 +22,6 @@ title: Aspose를 사용하여 Word에서 접근성 있는 PDF 만들기 – 단�
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Word에서 접근성 PDF 만들기 – 완전 가이드
 
 Word 문서에서 **접근성 PDF 만들기**가 필요했지만 어떤 라이브러리가 규정 준수를 처리할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 화면 판독기 및 기타 보조 기술에서 파일을 사용할 수 있도록 *Word를 PDF로 변환*하는 신뢰할 수 있는 방법을 찾기 위해 애쓰고 있습니다.  
@@ -255,8 +251,3 @@ pdfOptions.Metadata = new PdfMetadata
 - 이 변환을 웹 API와 결합해 사용자가 DOCX 파일을 업로드하면 즉시 접근성 PDF를 받을 수 있도록 하세요.
 
 추가 질문이 있나요? 댓글을 남기거나 고급 시나리오에 대한 Aspose 공식 문서를 확인하세요. 즐거운 코딩 되시고, 모든 PDF가 접근 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

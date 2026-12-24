@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çocuk Düğümlerini Say
 
 ## giriiş
@@ -111,15 +105,3 @@ Evet, şekiller, yorumlar ve daha fazlası gibi çeşitli düğüm türlerini ko
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Ziyaret edin [Aspose.Words for .NET API belgeleri](https://reference.aspose.com/words/net/) Daha fazla örnek ve detaylı dokümanlar için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

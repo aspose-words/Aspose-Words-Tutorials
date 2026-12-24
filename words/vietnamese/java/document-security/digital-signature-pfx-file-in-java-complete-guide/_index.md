@@ -34,10 +34,6 @@ title: Tệp PFX Chữ ký số trong Java – Hướng dẫn toàn diện
 url: /vi/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tệp PFX Chữ ký số trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để sử dụng **digital signature pfx file** để ký một tài liệu trong Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một trở ngại khi họ cần áp dụng chữ ký pháp lý mà không có dịch vụ bên thứ ba. Tin tốt? Thực tế thì khá đơn giản một khi bạn có các bước đúng và một chút mã.
@@ -281,8 +277,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

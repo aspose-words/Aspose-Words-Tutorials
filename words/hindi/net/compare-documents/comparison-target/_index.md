@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में तुलना लक्ष्य
 
 ## परिचय
@@ -128,15 +122,3 @@ docA.Save(dataDir + "ComparedDocument.docx");
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 
 आप विस्तृत दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

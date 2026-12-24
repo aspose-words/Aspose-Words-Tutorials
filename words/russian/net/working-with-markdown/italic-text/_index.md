@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Курсивный текст
 
 ## Введение
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### Что делать, если я хочу сделать текст курсивом определенного размера или цвета?
 Вы можете установить дополнительные свойства, такие как `builder.Font.Size = 14;` или `builder.Font.Color = Color.Red;` для дальнейшей настройки внешнего вида текста.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

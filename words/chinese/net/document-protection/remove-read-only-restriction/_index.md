@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除只读限制
 
 ## 介绍
@@ -122,14 +116,3 @@ doc.Save(dataDir + "DocumentProtection.RemoveReadOnlyRestriction.docx");
 ### 如果文档受密码保护而我不知道密码怎么办？
 
 很遗憾，您需要知道密码才能解除任何限制。没有密码，您将无法修改保护设置。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Mengonversi docx ke txt dan mengekspor persamaan dari Word sebagai LaTeX 
 url: /id/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konversi docx ke txt – Ekspor Persamaan Word ke LaTeX
 
 Pernah perlu **convert docx to txt** tetapi khawatir persamaan rumit Anda akan hilang? Anda tidak sendirian. Banyak pengembang mengalami masalah ini ketika mencoba mengekstrak teks biasa dari file Word yang berisi Office Math. Kabar baik? Dengan beberapa baris Python dan Aspose.Words Anda dapat **export equations from word** sebagai LaTeX bersih, lalu **save word as txt** tanpa kehilangan satu simbol pun.
@@ -225,8 +221,3 @@ Selamat coding, semoga LaTeX Anda selalu berhasil dikompilasi pada percobaan per
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan Dokumen sebagai Txt – Ekspor Word Math ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

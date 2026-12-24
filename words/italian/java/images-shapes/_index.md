@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial su immagini e forme per Aspose.Words Java
 
 Esplora guide complete e dettagliate per le operazioni su immagini e forme utilizzando Aspose.Words per Java. Questi tutorial includono esempi di codice completi e spiegazioni dettagliate.
@@ -30,7 +24,6 @@ Nell'ambito dell'elaborazione dei documenti, l'integrazione di immagini e forme 
 
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
-
 ### [Create a blank Word document and add a rectangle shape](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 
 ### [Create rectangle shape in a Word document using Java](./create-rectangle-shape-in-a-word-document-using-java/)
@@ -42,7 +35,6 @@ Crea una forma rettangolare in un documento Word usando Java
 ### [Come nascondere una forma in Word usando Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Salvataggio di pagine e immagini personalizzate in Java con callback di Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutorial sul codice per Aspose.Words Java
@@ -199,7 +191,6 @@ Impara a generare un documento Word vuoto e inserire forme personalizzate usando
 ### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 ### [Come raggruppare le forme in Word e impostare le loro dimensioni programmaticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 Impara a raggruppare forme e definire le dimensioni in modo programmatico.
-
 
 ### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
@@ -401,11 +392,3 @@ Inserisci una forma usando DocumentBuilder in C# per creare forme raggruppate in
 
 ### [Come lavorare con forme personalizzate di Word in C#](./how-to-work-with-custom-shapes-word-in-c/)
 Impara come utilizzare le forme personalizzate di Word in C# per inserire una forma rettangolare, raggruppare più forme e nascondere una forma di Word in un documento Word.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

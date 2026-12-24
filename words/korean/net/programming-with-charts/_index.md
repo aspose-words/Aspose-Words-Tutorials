@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Chart API 사용
 
 Aspose.Words for .NET 그래픽 프로그래밍 자습서는 Word 문서에서 그래픽을 만들고 조작하는 방법을 배우는 데 필요한 포괄적인 리소스를 제공합니다. 이 자습서는 차트 추가, 모양 사용자 지정, 데이터 편집 등의 단계를 안내합니다. 초보자든 숙련된 개발자든 이 자습서를 통해 Aspose.Words의 그래픽 기능을 완벽하게 익힐 수 있습니다.
@@ -22,33 +16,6 @@ Aspose.Words for .NET 그래픽 프로그래밍 자습서는 Word 문서에서 �
 이 튜토리얼을 통해 시각적으로 매력적이고 유익한 그래픽을 추가하여 Word 문서를 더욱 풍성하게 만들 수 있습니다. Aspose.Words for .NET의 고급 그래픽 기능을 활용하고 애플리케이션에 효과적으로 통합하는 방법을 배우게 됩니다. 이 튜토리얼을 통해 Aspose.Words에서 그래픽 활용 능력을 향상시켜 보세요.
 
  ## 튜토리얼
-
-{{< tutorial-card link="./uniform-data-labels/" title="Aspose.Words for .NET을 사용하여 열 차트에 균일한 데이터 레이블 설정" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Aspose.Words for .NET을 사용하여 Word에서 페이지 크기를 변경할 때 차트를 비례적으로 크기 조정하기" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Aspose.Words for .NET을 사용하여 Word 문서에 사용자 정의 열 차트 삽입" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Aspose.Words for .NET을 사용하여 컬럼 차트의 플롯 영역 테두리 숨기기" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Aspose.Words for .NET을 사용하여 Word 문서에서 차트 시리즈 제거" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Aspose.Words for .NET을 사용하여 Word 문서에 샘플 열 차트를 삽입합니다." imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Aspose.Words for .NET을 사용하여 Word의 히스토그램 차트에 명명된 데이터 시리즈를 추가합니다." imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Aspose.Words for .NET을 사용하여 Word 문서에서 차트 시리즈 및 데이터 포인트를 검증합니다." imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Aspose.Words for .NET을 사용하여 열 차트의 X 축 격자선을 사용자 지정합니다." imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Aspose.Words for .NET을 사용하여 Word 선 차트에서 보조 X축을 서식 지정하고 표시 단위를 천 단위로 설정합니다." imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Aspose.Words for .NET을 사용하여 Word에서 차트 제목을 업데이트하고 범례 표시 여부를 전환하기" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Aspose.Words를 사용하여 Word 문서에 파이 차트 만들기" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
-
-
-
 
 | 제목 | 설명 |
 | --- | --- |
@@ -81,13 +48,3 @@ Aspose.Words for .NET 그래픽 프로그래밍 자습서는 Word 문서에서 �
 | [Word 문서에 레이더 차트 만들기 – 완전 C# 가이드](./create-radar-chart-in-a-word-document-complete-c-guide/) | Aspose.Words for .NET을 사용하여 Word 문서에 레이더 차트를 삽입하고 사용자 지정하는 전체 단계별 C# 가이드입니다. |
 | [C#를 사용하여 레이더 차트를 만들고 Word에 차트 추가](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Aspose.Words for .NET을 활용해 레이더 차트를 생성하고 Word 문서에 삽입하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용하여 Word 문서에 파이 차트 만들기](./create-pie-chart-in-word-with-aspose-words/) | Aspose.Words를 사용하여 Word 문서에 파이 차트를 삽입하고 사용자 지정하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

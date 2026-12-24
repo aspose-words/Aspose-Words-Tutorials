@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью таблицы содержания
 
 Учебники Aspose.Words for .NET по обработке Words с оглавлением проведут вас по шагам для управления и настройки оглавлений в документах Word. Вы узнаете, как создавать, обновлять и настраивать оглавления для эффективной организации содержимого ваших документов.
@@ -26,14 +20,3 @@
 | --- | --- |
 | [Изменить стиль оглавления в документе Word](./change-style-of-toc-level/) | Узнайте, как изменить стиль TOC в документах Word с помощью Aspose.Words для .NET с помощью этого пошагового руководства. Настройте свой TOC без усилий. |
 | [Изменение позиций табуляции оглавления в документе Word](./change-toc-tab-stops/) | Узнайте, как изменить позиции табуляции TOC в документах Word с помощью Aspose.Words для .NET. Это пошаговое руководство поможет вам создать профессионально выглядящее оглавление. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

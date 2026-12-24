@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handtekeningprovider-ID instellen in Word-document
 
 ## Invoering
@@ -124,15 +118,3 @@ Ja, u kunt door meerdere documenten bladeren en op elk document hetzelfde ondert
 ### Wat als ik geen handtekeningregel in mijn document heb?
 
 Je moet eerst een handtekeningregel invoegen. Aspose.Words biedt methoden om programmatisch handtekeningregels toe te voegen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

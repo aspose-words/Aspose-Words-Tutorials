@@ -10,12 +10,6 @@ url: /hu/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni az Aspose.Words for Java segítségével
 
 ## Hogyan lehet szöveget kinyerni az Aspose.Words for Java segítségével
@@ -270,11 +264,3 @@ A: Igen, de érdemes `LoadOptions`‑t használni a `LoadFormat`‑mal és a `Me
 **Utoljára frissítve:** 2026-01-01  
 **Tesztelve a következővel:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

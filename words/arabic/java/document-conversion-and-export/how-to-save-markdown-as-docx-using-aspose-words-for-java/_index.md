@@ -36,10 +36,6 @@ title: كيفية حفظ ملف ماركداون كملف DOCX باستخدام 
 url: /ar/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Markdown كـ DOCX باستخدام Aspose.Words للـ Java
 
 إذا كنت بحاجة إلى **حفظ Markdown كـ DOCX**، فإن هذا الدرس يوضح لك الشيفرة الدقيقة لإجراء التحويل باستخدام Aspose.Words للـ Java. سواءً كنت تبني خط أنابيب توثيق أو تقوم بأتمتة إنشاء التقارير، ستتعرف على كيفية استيراد Markdown، الحفاظ على تنسيق الخط السفلي، وإنتاج مستند Word في بضع أسطر من الشيفرة.
@@ -235,8 +231,3 @@ public class MarkdownToDocx {
 
 - [تحويل DOCX إلى Markdown – دليل كامل باستخدام Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية إضافة توقيع رقمي إلى مستند Word
 url: /ar/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة توقيع رقمي إلى مستند Word
 
 إذا كنت بحاجة إلى كلمة توقيع رقمي لعقد أو تقرير أو أي مستند رسمي، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعلم كيفية توقيع ملف Word باستخدام شهادة، وتكوين خيارات XAdES‑EPES، وحفظ المستند الموقع دون مغادرة مشروع Java الخاص بك.
@@ -205,8 +201,3 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 - [اكتشاف التوقيع الرقمي على مستند Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [التحقق من التوقيع الرقمي باستخدام Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [إدارة التوقيع الرقمي في Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

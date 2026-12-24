@@ -21,10 +21,6 @@ title: Markdown 圖片相對路徑 – 將 Word 轉換成 Markdown
 url: /zh-hant/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image 相對路徑 – 將 Word 轉換為 Markdown
 
 有沒有曾經在 **convert Word to markdown** 時需要 **markdown image relative path**？你並不孤單。大多數開發者在生成的 Markdown 指向平面資料夾中的圖片時會卡住，導致在靜態網站或 GitHub 倉庫中預期的相對連結結構被破壞。
@@ -176,8 +172,3 @@ And a picture inside a table:
 接下來的步驟？試著將產生的 markdown 輸入 Hugo 或 Jekyll 等靜態網站產生器，或是實驗回呼以直接將圖片嵌入為 Base64 字串。如果遇到特殊情況——例如 SVG 圖片或異常大的檔案——請回顧「常見陷阱」表格；通常只要微調即可解決。
 
 祝程式開發愉快，願你的 markdown 永遠指向正確的資料夾！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Πώς να μετατρέψετε το word σε pdf και να δημ�
 url: /el/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε το word σε pdf και να δημιουργήσετε PDF UA σε Java
 
 Η μετατροπή ενός εγγράφου Word σε PDF ενώ εξασφαλίζεται η προσβασιμότητα PDF/UA 1.0 είναι πιο εύκολη απ' ό,τι μπορεί να νομίζετε. Σε αυτόν τον οδηγό θα **μετατρέψετε το word σε pdf**, **αποθηκεύσετε το docx ως pdf**, και **δημιουργήσετε προσβάσιμα pdf** αρχεία χρησιμοποιώντας το Aspose.Words for Java, όλα σε λίγες γραμμές κώδικα. Στο τέλος θα γνωρίζετε επίσης **πώς να ορίσετε τη συμμόρφωση** σωστά, ώστε το παραγόμενο PDF να περνάει τους αυστηρούς ελέγχους επικύρωσης PDF/UA που απαιτούνται για κυβερνητικές συμβάσεις ή ενσωματωμένη ψηφιακή έκδοση.
@@ -180,11 +176,6 @@ public class PdfUaGenerator {
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance
         PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
@@ -252,11 +243,3 @@ public class PdfUaGenerator {
 - [Οδηγός Δημιουργίας PDF από Word Βήμα-Βήμα για Προγραμματιστές Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [Οδηγός Αποθήκευσης Word ως PDF με Aspose Words Βήμα-Βήμα για Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Οδηγός Μετατροπής Docx σε PDF σε Java Βήμα-Βήμα](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus formázásának beállítása
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Támogatást kaphatsz az Aspose közösségtől és a támogató csapattól [itt
 
 ### Formázhatom a szöveg egyes részeit másképp?
 Igen, a szöveg egyes részeire eltérő formázást alkalmazhat a `Font` a tulajdonságai `DocumentBuilder` szükség szerint.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Cara menyimpan Markdown dari file DOCX menggunakan Aspose.Words untuk Pyt
 url: /id/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Markdown dari file DOCX menggunakan Aspose.Words untuk Python
 
 Jika Anda perlu **cara menyimpan markdown** dari dokumen Word, tutorial ini menunjukkan langkah‑langkah tepat dengan Aspose.Words untuk Python. Baik Anda sedang membangun generator situs statis, menyiapkan dokumentasi, atau mengekstrak konten untuk basis pengetahuan, Anda dapat mengonversi docx ke markdown, mempertahankan persamaan, dan mengontrol output dengan beberapa baris kode.
@@ -198,8 +194,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara mengonversi docx ke markdown dengan Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Cara mengekspor markdown dari DOCX menggunakan Aspose.Words untuk Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Cara menyimpan Word sebagai markdown dan mempertahankan persamaan dengan Aspose.Words untuk Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Tutorial sul callback di avviso – Caricare documento Word in Java
 url: /it/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial sul callback di avviso – Caricare un documento Word in Java
 
 Hai mai provato a caricare un file **.docx** in Java solo per vedere un avviso criptico sui caratteri mancanti? Non sei l'unico. In questo **warning callback tutorial**, ti guideremo attraverso un esempio completo, pronto‑da‑eseguire, che non solo carica un documento Word ma cattura anche gli avvisi di sostituzione dei caratteri in modo da poter reagire programmaticamente.
@@ -242,8 +238,3 @@ Prova queste idee e vedrai rapidamente quanto potente possa essere un warning ca
 ### Hai domande?
 
 Sentiti libero di lasciare un commento qui sotto o contattarmi su GitHub. Buona programmazione, e che i tuoi documenti vengano sempre visualizzati con i caratteri che ti aspetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

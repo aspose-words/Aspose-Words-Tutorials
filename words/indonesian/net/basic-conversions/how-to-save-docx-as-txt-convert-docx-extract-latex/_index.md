@@ -24,10 +24,6 @@ title: cara menyimpan docx sebagai txt – konversi docx, ekstrak LaTeX
 url: /id/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyimpan docx sebagai txt – panduan lengkap C# walkthrough
 
 Pernah bertanya-tanya **cara menyimpan docx** sebagai teks biasa sambil mempertahankan persamaan yang disematkan dalam bentuk LaTeX? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan cara cepat dan programatik untuk mengubah dokumen Word menjadi file `.txt` **dan** mempertahankan markup matematika untuk pemrosesan lebih lanjut.  
@@ -133,8 +129,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Tempatkan ini
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

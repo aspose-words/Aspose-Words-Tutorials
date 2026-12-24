@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ένας οδηγός για την εκτύπωση εγγράφων
-
 
 ## Εισαγωγή
 
@@ -181,8 +174,6 @@ try {
 
 ### Ενσωμάτωση εκτύπωσης εγγράφων σε εφαρμογές Java
 
-
-
 Οι προγραμματιστές μπορούν να ενσωματώσουν την εκτύπωση εγγράφων στις εφαρμογές Java, διευκολύνοντας τους χρήστες να δημιουργούν εκτυπωμένα αντίγραφα σημαντικών εγγράφων.
 
 ### Αυτοματοποιημένη εκτύπωση εγγράφων
@@ -214,13 +205,3 @@ try {
 ### Υποστηρίζει το Aspose.Words για Java την εκτύπωση διπλής όψης;
 
 Ναι, το Aspose.Words για Java παρέχει επιλογές για εκτύπωση διπλής όψης, επιτρέποντάς σας να εκτυπώνετε και στις δύο πλευρές του χαρτιού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tuân thủ Ooxml ISO 29500_2008_Strict
 
 ## Giới thiệu
@@ -110,15 +104,3 @@ Mặc dù không bắt buộc, việc tối ưu hóa cho một phiên bản Word
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thêm tài nguyên và tài liệu [đây](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

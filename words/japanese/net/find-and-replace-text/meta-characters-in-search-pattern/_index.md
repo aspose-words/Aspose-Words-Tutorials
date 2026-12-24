@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 検索パターンのメタ文字
 
 ## 導入
@@ -122,14 +116,3 @@ Aspose.Words for .NETは、C#などの.NET言語向けに特別に設計され�
 
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントは以下でご覧いただけます。 [Aspose ドキュメントページ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

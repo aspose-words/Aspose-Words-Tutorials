@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn toàn diện - Tạo tài liệu Word bằng Python
 
 ## Giới thiệu
@@ -172,14 +166,3 @@ Có, Aspose.Words for Python hỗ trợ chức năng trộn thư. Tính năng n�
 ### 8. Aspose.Words for Python có phù hợp để tạo các tài liệu phức tạp với nhiều phần và tiêu đề không?
 
 Có, Aspose.Words for Python được thiết kế để xử lý các tài liệu phức tạp với nhiều phần, tiêu đề, chân trang và cài đặt trang. Bạn có thể lập trình để tạo và sửa đổi cấu trúc của tài liệu khi cần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

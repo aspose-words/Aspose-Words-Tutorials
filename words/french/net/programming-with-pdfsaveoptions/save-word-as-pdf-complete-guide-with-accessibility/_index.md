@@ -44,10 +44,6 @@ title: Enregistrer Word en PDF – Guide complet avec accessibilité
 url: /fr/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF – Guide complet avec accessibilité  
 
 Vous avez déjà eu besoin de **save Word as PDF** mais aussi de vous assurer que le fichier résultant soit utilisable par les lecteurs d'écran ? Vous n'êtes pas seul. Dans de nombreux projets d'entreprise et du secteur public, nous devons **convert docx to PDF** et garantir que le résultat respecte les exigences PDF/UA (PDF for Universal Accessibility).  
@@ -176,8 +172,3 @@ Essayez, ajustez les options, et laissez vos PDF parler à tout le monde—lecte
 ## Tutoriels associés
 
 - [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

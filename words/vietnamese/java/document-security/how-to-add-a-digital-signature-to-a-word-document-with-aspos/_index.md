@@ -51,10 +51,6 @@ title: Cách thêm chữ ký số vào tài liệu Word bằng Aspose.Words
 url: /vi/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký số vào tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần một **digital signature word** trong tệp Word, hướng dẫn này sẽ chỉ cho bạn cách nhúng chữ ký dựa trên chứng chỉ bằng RSA‑SHA256. Khi kết thúc tutorial, bạn sẽ có một tệp *.docx* đã ký có thể được xác thực trong Microsoft Word hoặc bất kỳ trình xem tương thích nào. Giải pháp hoạt động với Aspose.Words for Java, vì vậy bạn có thể tích hợp nó vào các ứng dụng phía máy chủ hoặc desktop mà không cần phụ thuộc native bổ sung.
@@ -206,8 +202,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Xác minh chữ ký số với Aspose.Words cho Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Quản lý chữ ký số Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Quản lý chữ ký số Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

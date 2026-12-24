@@ -61,10 +61,6 @@ title: วิธีสร้างเอกสาร Word ว่างและ�
 url: /th/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ว่างและเพิ่มแผนภูมิเรดาร์ใน C#
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** และฝังแผนภูมิเรดาร์ (radial) บทแนะนำนี้จะมอบวิธีแก้ไขที่พร้อมใช้งาน คุณจะได้เห็นวิธีใช้ Aspose.Words .NET เพื่อสร้างไฟล์ แทรกแผนภูมิ และบันทึกผลลัพธ์—ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -268,8 +264,3 @@ class RadarChartDemo
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [สร้างแผนภูมิสแคตเตอร์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

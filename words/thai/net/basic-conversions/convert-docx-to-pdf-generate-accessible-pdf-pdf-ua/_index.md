@@ -22,10 +22,6 @@ title: แปลง DOCX เป็น PDF – สร้าง PDF ที่เ�
 url: /th/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น PDF – สร้าง PDF ที่เข้าถึงได้ (PDF/UA)
 
 เคยต้องการ **แปลง DOCX เป็น PDF** แต่ต้องปฏิบัติตามมาตรฐานการเข้าถึงหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนพบอุปสรรคเมื่อพบว่า PDF ธรรมดาไม่เพียงพอสำหรับผู้ใช้ที่พึ่งพาโปรแกรมอ่านหน้าจอ  
@@ -201,8 +197,3 @@ namespace DocxToPdfDemo
 - เพิ่มลายเซ็นดิจิทัลด้วย `PdfSignatureOptions`  
 - รวมหลายไฟล์ DOCX เป็น PDF/UA เดียว  
 - ทำอัตโนมัติขั้นตอนตรวจสอบด้วย `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

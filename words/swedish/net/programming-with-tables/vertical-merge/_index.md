@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikal sammanslagning
 
 ## Introduktion
@@ -124,14 +118,3 @@ Nej, Aspose.Words för .NET fungerar oberoende av Microsoft Word. Du behöver in
 
 ### Kan jag använda Aspose.Words för .NET för att manipulera befintliga Word-dokument?
 Absolut! Med Aspose.Words för .NET kan du enkelt skapa, ändra och hantera befintliga Word-dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

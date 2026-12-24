@@ -58,10 +58,6 @@ title: Sammanfatta Word-dokument med Aspose.Words AI – Fullständig guide
 url: /sv/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfatta Word-dokument med Aspose.Words AI – Fullständig guide
 
 Har du någonsin behövt **summarize Word document**-innehåll utan att själv kopiera och klistra in rader? Du är inte ensam. I den här guiden går vi igenom ett rent, end‑to‑end‑sätt att **summarize Word document**-filer med Aspose.Words AI, och vi visar också hur du **set API key environment** variabler så att motorn kan kommunicera med OpenAI eller Google. I slutet kommer du kunna **extract summary from report** filer med bara några rader C#.
@@ -296,8 +292,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

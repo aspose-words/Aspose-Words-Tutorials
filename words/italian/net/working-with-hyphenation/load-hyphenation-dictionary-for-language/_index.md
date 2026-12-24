@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica dizionario di sillabazione per la lingua
 
 ## Introduzione
@@ -117,14 +111,3 @@ Aspose.Words supporta il salvataggio di documenti in vari formati, tra cui PDF, 
 ### Ho bisogno di una licenza per utilizzare Aspose.Words?
 
 Sì, Aspose.Words richiede una licenza per funzionare correttamente. Puoi acquistare una licenza. [Qui](https://purchase.aspose.com/buy) o ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

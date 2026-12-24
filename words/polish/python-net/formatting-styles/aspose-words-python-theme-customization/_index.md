@@ -5,9 +5,7 @@
 "url": "/pl/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Opanowanie dostosowywania motywów za pomocą Aspose.Words w Pythonie
 
 ## Wstęp
@@ -167,7 +165,3 @@ A: Choć rozbudowane, niektóre zaawansowane funkcje programu Word mogą nie by�
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/words/python/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

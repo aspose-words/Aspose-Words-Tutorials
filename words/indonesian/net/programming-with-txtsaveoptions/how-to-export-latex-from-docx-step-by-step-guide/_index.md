@@ -25,12 +25,6 @@ title: Cara Mengekspor LaTeX dari DOCX – Panduan Langkah demi Langkah
 url: /id/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari DOCX – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **cara mengekspor LaTeX** dari dokumen Word tanpa membuat rambut rontok? Anda tidak sendirian. Banyak pengembang perlu mengekstrak persamaan dari file *.docx* dan memasukkannya ke dalam alur kerja teks biasa, dan cara salin‑tempel biasanya menjadi mimpi buruk.
@@ -174,8 +168,3 @@ Kami telah membahas **cara mengekspor latex** dari file DOCX menggunakan Aspose.
 - Lihat fitur **MailMerge** Aspose.Words untuk menghasilkan banyak file DOCX secara programatis, lalu batch‑konversi mereka dengan pendekatan yang ditunjukkan di sini.
 
 Masih ada pertanyaan? Tinggalkan komentar, bereksperimen, dan biarkan LaTeX mengalir! Selamat coding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

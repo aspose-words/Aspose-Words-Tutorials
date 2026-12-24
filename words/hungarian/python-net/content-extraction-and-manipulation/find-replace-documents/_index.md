@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális keresési és csere technikák Word dokumentumokban
-
 
 ## Bevezetés a Word-dokumentumokban használható speciális keresési és csere technikákba
 
@@ -127,14 +120,3 @@ Igen, helyettesítő karaktereket és reguláris kifejezéseket használhat spec
 ### Lecserélhetem a szöveget, miközben nyomon követem a végrehajtott módosításokat?
 
 Igen, a változtatásokat a következővel követheti nyomon: `revision` Az Aspose.Words funkciója. Lehetővé teszi a dokumentumon végrehajtott összes módosítás nyomon követését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

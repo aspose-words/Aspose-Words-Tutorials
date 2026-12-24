@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फॉर्म फ़ील्ड्स गुणों के साथ काम करें
 
 ## परिचय
@@ -130,14 +124,3 @@ Aspose.Words for .NET निःशुल्क परीक्षण प्र�
 
 ### मैं .NET के लिए Aspose.Words का दस्तावेज़ कहां पा सकता हूं?
 आप सम्पूर्ण दस्तावेज यहाँ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

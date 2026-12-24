@@ -69,10 +69,6 @@ title: Sérült DOCX helyreállítása és PDF-re konvertálása az Aspose.Words
 url: /hu/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibás DOCX helyreállítása és PDF-re konvertálása Aspose.Words (Python) segítségével
 
 Volt már szükséged **hibás DOCX** fájlok helyreállítására, amelyek nem nyílnak meg a Wordben? Nem vagy egyedül – a sérült dokumentumok gyakrabban jelentkeznek, mint szeretnénk, különösen automatizált folyamatok vagy felhasználói feltöltések esetén. Ebben az útmutatóban megmutatjuk, hogyan mentheted meg egy sérült DOCX-et, majd **DOCX konvertálása PDF‑re**, **árnyék alkalmazása alakzatra**, **DOCX mentése Markdown‑ként**, és végül **egyenletek exportálása LaTeX‑be** – mindezt egyetlen, rendezett Python szkripttel.
@@ -306,8 +302,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hibás DOCX helyreállítása és Word konvertálása Markdown‑ra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Hibás DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Hogyan exportáljunk LaTeX‑et Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

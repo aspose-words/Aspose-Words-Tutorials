@@ -56,10 +56,6 @@ title: Hoe grammatica te controleren met Aspose.Words AI – Complete gids
 url: /nl/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grammatica te controleren met Aspose.Words AI – Complete gids
 
 Hoe je grammatica in een Word‑document controleert met Aspose.Words AI is makkelijker dan je denkt. Als je je ooit hebt afgevraagd of een zelf‑gehost model realtime grammatica‑validatie kan leveren, ben je hier op het juiste adres. In deze tutorial lopen we stap voor stap door het laden van een .docx‑bestand, het configureren van een lokaal LLM‑endpoint, en uiteindelijk het uitvoeren van de ingebouwde `GrammarChecker`. Aan het einde weet je precies **hoe je GrammarChecker gebruikt** in een productie‑klare C#‑app—zonder cloud‑sleutels.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

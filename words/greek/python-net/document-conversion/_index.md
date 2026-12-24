@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εγγράφων
-
 
 Η μετατροπή εγγράφων είναι μια κρίσιμη πτυχή της διαχείρισης εγγράφων και της επεξεργασίας εγγράφων Word. Το Aspose.Words για Python προσφέρει ολοκληρωμένα εκπαιδευτικά σεμινάρια σχετικά με τη μετατροπή εγγράφων, επιτρέποντας στους προγραμματιστές να μετατρέπουν απρόσκοπτα έγγραφα μεταξύ διαφόρων μορφών.
 
@@ -197,11 +190,3 @@
 
 ### [Πώς να μετατρέψετε το docx σε pdf με προσβασιμότητα χρησιμοποιώντας την Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Μετατρέψτε docx σε pdf διατηρώντας την προσβασιμότητα. Μάθετε πώς να εξάγετε έγγραφο Word ως pdf με συμμόρφωση PDF/UA σε Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

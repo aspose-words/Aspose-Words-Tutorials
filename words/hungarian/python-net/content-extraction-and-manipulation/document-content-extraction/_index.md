@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony tartalomkinyerés Word dokumentumokban
-
 
 ## Bevezetés
 
@@ -122,14 +115,3 @@ Igen, a fejlécekből és a láblécekből is kinyerhet tartalmat megfelelő kó
 ### Hol találok további információt az Aspose.Words for Pythonról?
 
 Átfogó dokumentációért és referenciákért látogasson el a következő oldalra: [itt](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

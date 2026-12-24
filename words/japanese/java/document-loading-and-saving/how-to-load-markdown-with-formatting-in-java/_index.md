@@ -31,10 +31,6 @@ title: Javaで書式付きMarkdownを読み込む方法
 url: /ja/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで書式付きMarkdownをロードする方法
 
 視覚的スタイルを保持したまま **markdown をロードする方法** が必要な場合、このチュートリアルはすぐに実行できるソリューションを提供します。下線付きテキストなど、**書式付き markdown を読み取る方法** を正確に確認でき、レンダリングされたドキュメントが元のソースと一致します。
@@ -232,8 +228,3 @@ Rendered HTML snippet:
 - [カスタムインポートオプションで Java の markdown ドキュメントをロードする方法](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Aspose.Words を使用して Java で Markdown ファイルを読み込み・ロードする方法](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Java で Markdown をロードする方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

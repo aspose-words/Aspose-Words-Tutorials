@@ -88,23 +88,11 @@ og_description: Ajoutez un axe X secondaire à un graphique en courbes Word et f
 og_image_alt: Guide montrant comment ajouter un axe X secondaire à un graphique en courbes Word et formater ses étiquettes pour afficher les unités en milliers en utilisant Aspose.Words pour .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater l’axe X secondaire et définir les unités d’affichage en milliers dans les graphiques en courbes Word avec Aspose.Words pour .NET
 Ce tutoriel vous guide dans la création d’un document Word contenant un graphique en courbes, l’ajout d’un axe X secondaire et la configuration de cet axe pour afficher les valeurs en milliers. Vous apprendrez également à appliquer un format numérique personnalisé aux étiquettes de l’axe secondaire, ce qui vous donne un contrôle précis sur la présentation des données. Suivez les étapes pour améliorer la lisibilité des graphiques à axes multiples dans vos rapports Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -144,12 +132,3 @@ A: Non – le code de format est appliqué uniquement à l’axe que vous modifi
 
 **Q: Que se passe-t-il si j’oublie de vider la série de démonstration avec `lineChart.Series.Clear();` ?**  
 A: Le graphique contiendra la série de démonstration par défaut en plus de celles que vous ajoutez, ce qui peut entraîner des lignes supplémentaires et des catégories incohérentes ; vider la collection garantit que seules les données prévues apparaissent.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

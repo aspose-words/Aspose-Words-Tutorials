@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verknüpfen von Textfeldern in Word mit Aspose.Words
 
 ## Einführung
@@ -144,14 +138,3 @@ Ja, Sie können die Verknüpfung von Textfeldern aufheben, indem Sie die `Next` 
 
 ### Wo finde ich weitere Tutorials zu Aspose.Words für .NET?
 Weitere Tutorials und Ressourcen finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

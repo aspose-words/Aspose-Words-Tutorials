@@ -7,17 +7,9 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Word 文档中的 VBA 宏解锁高级自动化
 
-
 在当今科技飞速发展的时代，自动化已成为各领域效率的基石。在处理和操作 Word 文档方面，Aspose.Words for Python 与 VBA 宏的集成提供了强大的解决方案，可实现高级自动化。在本指南中，我们将深入探讨 Aspose.Words Python API 和 VBA 宏，探索如何将它们无缝结合，实现卓越的文档自动化。通过分步说明和详尽的源代码，您将深入了解如何充分利用这些工具的潜力。
-
 
 ## 介绍
 
@@ -135,14 +127,3 @@ Aspose.Words for Python 与 VBA 宏的融合，为 Word 文档的高级自动化
 
 ### 在哪里可以找到更多有关 Aspose.Words Python 的资源和示例？
 您可以在 [Aspose.Words Python API 参考](https://reference.aspose.com/words/python-net/) 页。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

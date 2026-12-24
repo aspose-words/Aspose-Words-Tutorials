@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üst Düğümü Al
 
 ## giriiş
@@ -87,14 +81,3 @@ Evet, tam işlevsellik için bir lisansa ihtiyacınız var. Değerlendirme amaç
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิกระจายคำโดยใช้ Aspose.Words
 
 Aspose.Words สำหรับ .NET ช่วยให้การสร้างและจัดการเอกสาร Word ด้วยโปรแกรมเป็นเรื่องง่าย ตัวอย่างนี้แสดงวิธีการแทรกแผนภูมิแบบกระจายลงในเอกสาร Word โดยการเริ่มต้นเอกสารโดยใช้ `DocumentBuilder` สำหรับการสร้างเนื้อหาและการแทรกข้อมูลแผนภูมิด้วยโปรแกรม คุณสามารถเพิ่มแผนภูมิแบบกระจายระดับมืออาชีพลงในเอกสารของคุณได้อย่างมีประสิทธิภาพ ด้วย API ที่ใช้งานง่าย Aspose.Words ช่วยเพิ่มประสิทธิภาพการทำงานอัตโนมัติของเอกสารสำหรับนักพัฒนา .NET ช่วยประหยัดเวลาและความพยายาม  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเรียกใช้ตัวอย่างนี้ ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -49,12 +37,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การสร้า�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

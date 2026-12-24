@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit vodorovnou linii do dokumentu Word
 
 ## Zavedení
@@ -134,14 +128,3 @@ Ten/Ta/To [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) 
 ### Jak mohu získat podporu, pokud narazím na problémy?
 
 Podporu můžete získat návštěvou [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用形狀進行文字處理
 
 Aspose.Words for .NET 教學中關於使用形狀進行文字處理的教學提供了操作和管理 Word 文件中形狀的全面指南。這些教學逐步說明如何建立、修改和刪除形狀，以及如何自訂它們的顏色、大小、位置和其他屬性。教程包括清晰的程式碼範例和逐步解釋，以便於理解和實施。
@@ -59,10 +53,3 @@ Aspose.Words for .NET 教學中關於使用形狀進行文字處理的教學提�
 | [使用 Aspose.Words 建立空白 Word 文件並新增彩色形狀](./create-a-blank-word-document-and-add-colored-shapes-with-aspose/) |  |
 | [如何使用 Aspose.Words 在 C# 中建立隱藏形狀的 docx](./how-to-create-hidden-shape-docx-with-aspose-words-in-c/) |了解如何在 C# 使用 Aspose.Words 建立包含隱藏形狀的 docx 文件。 |
 | [以程式方式在 C# 中建立 Word 文件並加入形狀](./programmatically-create-word-document-with-shapes-in-c/) | |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

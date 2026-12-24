@@ -7,13 +7,6 @@ weight: 24
 url: /python-net/document-structure-and-content-manipulation/document-sections/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing Document Sections and Layout
 
 In the realm of document manipulation, Aspose.Words for Python stands as a powerful tool to effortlessly manage document sections and layout. This tutorial will guide you through the essential steps of utilizing the Aspose.Words Python API to manipulate document sections, change layouts, and enhance your document processing workflow.
@@ -109,14 +102,3 @@ You can use the `Shape` class to add images to headers or footers. Check the API
 
 ### Where can I download the latest version of Aspose.Words for Python?
 You can download the latest version of Aspose.Words for Python from the [Aspose.Words releases page](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

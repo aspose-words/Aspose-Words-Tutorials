@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить строку по закладке в документе Word
 
 ## Введение
@@ -98,14 +92,3 @@ doc.Save("output-document.docx");
 
 ### Подходит ли этот метод для всех типов документов Word?
 Этот метод работает для документов, совместимых с Aspose.Words for .NET. Убедитесь, что формат вашего документа поддерживается.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

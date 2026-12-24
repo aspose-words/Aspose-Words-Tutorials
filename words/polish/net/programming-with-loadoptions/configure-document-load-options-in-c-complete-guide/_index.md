@@ -73,10 +73,6 @@ title: Skonfiguruj opcje ładowania dokumentu w C# – Kompletny przewodnik
 url: /pl/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja opcji ładowania dokumentu w C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **konfigurować opcje ładowania dokumentu** w C#, ponieważ domyślne zachowanie ładowania po prostu nie wystarczało? Być może widzisz nieoczekiwane podstawienia czcionek lub chcesz rejestrować każde ostrzeżenie, które pojawia się podczas importu pliku. W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, które nie tylko ustawia te opcje, ale także demonstruje **callback ostrzeżenia** dla ostrzeżeń o podstawieniu czcionki.
@@ -270,8 +266,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Opanuj opcje ładowania Markdown w Aspose.Words w Pythonie dla zaawansowanego przetwarzania dokumentów](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optymalizacja ładowania dokumentów przy użyciu opcji HTML, RTF i TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Używanie opcji i ustawień dokumentu w Aspose.Words dla Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

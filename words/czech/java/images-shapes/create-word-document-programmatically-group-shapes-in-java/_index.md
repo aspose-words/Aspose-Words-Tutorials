@@ -37,10 +37,6 @@ title: Vytvořit Word dokument programově, seskupit tvary v Javě
 url: /cs/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Word dokumentu programově, seskupení tvarů v Javě
 
 Pokud potřebujete **vytvořit Word dokument programově**, tento průvodce vás provede kompletním řešením. Uvidíte, jak **seskupit tvary ve Wordu**, vložit obdélník, nastavit jeho velikost a přidat další tvary — vše pomocí Javy a knihovny Aspose.Words for Java.
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Vytvoření obdélníkového tvaru ve Wordu s Javou – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

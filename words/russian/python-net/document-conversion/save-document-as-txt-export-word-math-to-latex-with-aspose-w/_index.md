@@ -23,10 +23,6 @@ title: Сохранить документ как TXT – экспортиро�
 url: /ru/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как TXT – экспортировать математические формулы Word в LaTeX с помощью Aspose.Words
 
 Когда‑нибудь вам нужно было **сохранить документ как txt**, но вы боялись, что ваши уравнения Office Math превратятся в нечитаемый набор символов? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются *convert Word to txt* и сохранить уравнения читаемыми. Хорошие новости? С Aspose.Words for Python вы можете экспортировать эти уравнения в чистый LaTeX, делая полученный текстовый файл удобным для человека и готовым к дальнейшей обработке.
@@ -175,8 +171,3 @@ if __name__ == "__main__":
 Есть дополнительные вопросы о *how to export math* из других форматов или нужна помощь в настройке скрипта под ваш конкретный рабочий процесс? Оставьте комментарий, и удачной разработки!
 
 ![Сохранение документа Word как файла TXT с экспортом математических формул LaTeX](https://example.com/images/save-doc-txt-latex.png "Изображение, показывающее файл output.txt с уравнениями LaTeX после конвертации – save document as txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

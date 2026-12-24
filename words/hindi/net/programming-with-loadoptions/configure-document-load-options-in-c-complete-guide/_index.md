@@ -73,10 +73,6 @@ title: C# में दस्तावेज़ लोड विकल्प क
 url: /hi/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ लोड विकल्प कॉन्फ़िगर करें – पूर्ण गाइड
 
 क्या आपको कभी C# में **configure document load options** करने की ज़रूरत पड़ी है क्योंकि डिफ़ॉल्ट लोडिंग व्यवहार पर्याप्त नहीं था? शायद आप अनपेक्षित फ़ॉन्ट प्रतिस्थापन देख रहे हैं या आप फ़ाइल आयात के दौरान उत्पन्न होने वाली हर चेतावनी को लॉग करना चाहते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, अंत‑से‑अंत समाधान के माध्यम से चलेंगे जो न केवल इन विकल्पों को सेट करता है बल्कि फ़ॉन्ट प्रतिस्थापन चेतावनियों के लिए एक **warning callback** भी प्रदर्शित करता है।
@@ -270,8 +266,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [Python में Aspose.Words Markdown Load Options को मास्टर करें उन्नत दस्तावेज़ प्रोसेसिंग के लिए](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [HTML, RTF, और TXT विकल्पों के साथ दस्तावेज़ लोडिंग को ऑप्टिमाइज़ करना](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Aspose.Words for Java में Document Options और Settings का उपयोग](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

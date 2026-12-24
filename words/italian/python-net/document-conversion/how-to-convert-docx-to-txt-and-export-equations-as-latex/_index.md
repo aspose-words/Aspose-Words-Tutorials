@@ -36,10 +36,6 @@ title: Come convertire docx in txt ed esportare le equazioni in LaTeX
 url: /it/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire docx in txt ed esportare le equazioni come LaTeX
 
 Se hai bisogno di **convertire docx in txt** e mantenere ogni equazione in formato LaTeX, questa guida ti accompagna attraverso l’intero processo. Imparerai come **estrarre il testo da Word**, configurare le opzioni di salvataggio e, infine, **salvare Word come txt** con markup LaTeX pulito.
@@ -207,8 +203,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

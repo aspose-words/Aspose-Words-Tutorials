@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz dokument
-
 
 ## Wstęp
 
@@ -108,14 +101,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose](https://foru
 ### 5. Czy mogę dołączać dokumenty w różnych formatach?
 
 Tak, Aspose.Words obsługuje różne formaty, dzięki czemu można dołączać dokumenty w różnych formatach, takich jak DOCX, DOC, RTF itp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

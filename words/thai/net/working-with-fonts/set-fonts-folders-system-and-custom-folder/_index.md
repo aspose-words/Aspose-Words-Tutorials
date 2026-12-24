@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าระบบโฟลเดอร์แบบอักษรและโฟลเดอร์ที่กำหนดเอง
 
 ## การแนะนำ
@@ -119,14 +113,3 @@ Aspose.Words รองรับรูปแบบต่างๆ รวมถึ
 ### ฉันจะจัดการการแจ้งเตือนการแทนที่แบบอักษรได้อย่างไร
 
 คุณสามารถจัดการการแจ้งเตือนการแทนที่แบบอักษรได้โดยใช้ `FontSettings` ชั้นเรียน `FontSubstitutionWarning` เหตุการณ์.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

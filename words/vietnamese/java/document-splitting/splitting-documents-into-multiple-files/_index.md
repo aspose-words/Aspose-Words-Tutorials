@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu thành nhiều tệp
 
 ## Giới thiệu
@@ -93,14 +87,3 @@ Tải xuống thư viện từ [đây](https://releases.aspose.com/words/java/) 
 
 ### Tôi có thể sử dụng mã này trong ứng dụng web không?
 Chắc chắn rồi! Chỉ cần đảm bảo các quyền cần thiết cho hoạt động I/O tệp được cấu hình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

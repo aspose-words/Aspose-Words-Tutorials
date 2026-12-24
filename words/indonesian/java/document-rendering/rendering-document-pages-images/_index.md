@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Halaman Dokumen sebagai Gambar
-
 
 ## Pengantar Aspose.Words untuk Java
 
@@ -101,14 +94,3 @@ Ya, Aspose.Words sangat cocok untuk pemrosesan dokumen batch. Anda dapat mengoto
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Untuk dokumentasi dan contoh yang lengkap, kunjungi Referensi API Aspose.Words untuk Java di [Di Sini](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

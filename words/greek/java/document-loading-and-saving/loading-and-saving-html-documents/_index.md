@@ -10,12 +10,6 @@ url: /el/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε HTML και να το αποθηκεύσετε ως DOCX με Aspose.Words for Java
 
 ## Γρήγορες Απαντήσεις
@@ -122,11 +116,3 @@ doc.save("Your Directory Path" + "WorkingWithHtmlLoadOptions.PreferredControlTyp
 **Τελευταία ενημέρωση:** 2026-02-24  
 **Δοκιμή με:** Aspose.Words for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

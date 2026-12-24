@@ -37,10 +37,6 @@ title: Hoe voeg je een ActiveX‑besturingselement toe in Word met C#
 url: /nl/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ActiveX control word toe te voegen in Word met C#
 
 Als je een **ActiveX control word** in een Microsoft Word‑bestand moet insluiten, laat deze gids je precies zien hoe je dat doet. Je ziet een volledig, uitvoerbaar voorbeeld dat een klikbare knop invoegt, het document opslaat en werkt met de nieuwste Aspose.Words voor .NET.
@@ -202,17 +198,10 @@ Je weet nu hoe je een **ActiveX control word** aan een Word‑document kunt toev
 
 *Volgende stappen*: verken **hoe andere soorten ActiveX**‑controls in te voegen, leer **hoe je event‑handlers voor commandobuttons** via VBA toe te voegen, en lees over **beste praktijken voor het invoegen van ActiveX‑knoppen** voor cross‑platform compatibiliteit.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

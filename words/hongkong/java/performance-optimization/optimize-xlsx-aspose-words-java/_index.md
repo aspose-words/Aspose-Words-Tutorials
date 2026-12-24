@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words for Java 優化 Excel 檔案：高效壓縮和分割工作簿
 
 ## 介紹
@@ -185,13 +178,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 - **支援論壇：** [Aspose 社群論壇](https://forum.aspose.com/c/words/10)
 
 透過利用這些資源，您可以進一步增強對 Aspose.Words for Java 的理解和利用。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo dei contenuti chiari
 
 ## Introduzione
@@ -117,15 +111,3 @@ I tag di documento strutturato (SDT) sono controlli di contenuto nei documenti W
 ### Dove posso trovare la documentazione per Aspose.Words?
 
 La documentazione è disponibile [Qui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

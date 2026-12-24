@@ -45,10 +45,6 @@ title: วิธีสร้างแผนภูมิคอลัมน์ใ�
 url: /th/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิคอลัมน์ใน Python ด้วย Aspose.Words
 
 หากคุณต้องการสร้างแผนภูมิคอลัมน์ใน Python คู่มือนี้จะแสดงโค้ดและเหตุผลที่คุณต้องการอย่างครบถ้วน โดยใช้ Aspose.Words chart API คุณสามารถกำหนดขนาดที่แม่นยำ ใช้สไตล์ที่มีให้ในตัว และส่งออกผลลัพธ์ได้โดยไม่ต้องออกจาก Python
@@ -183,8 +179,3 @@ enumeration `SaveFormat` มี PNG, JPEG, BMP และอื่น ๆ ให�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kode Lapangan
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Aspose.Words mendukung berbagai jenis bidang, seperti bookmark, gabungan surat, 
 ### Di mana saya bisa mendapatkan informasi lebih lanjut tentang Aspose.Words?
 
 Untuk dokumentasi terperinci, tutorial, dan dukungan, kunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/)Bahasa Indonesia: [Halaman unduhan](https://releases.aspose.com/words/net/), atau [Forum Dukungan](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

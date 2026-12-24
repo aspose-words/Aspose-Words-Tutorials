@@ -48,10 +48,6 @@ title: 如何在 Java 中使用 Aspose.Words 編輯腳註分隔線
 url: /zh-hant/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Words 編輯腳註分隔線
 
 如果您需要在 Word 文件中**編輯腳註分隔線**，本指南將向您展示如何在 Java 中完成此操作。無論您想將**腳註分隔線**改為破折號、星號或任何**自訂分隔字詞**，以下步驟都能滿足您的需求。
@@ -257,8 +253,3 @@ public class EditFootnoteSeparator {
 - [在 Word 中插入文件樣式分隔線](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [取得 Word 文件段落樣式分隔線](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [使用 Aspose.Words Java 載入 Word 文件：完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

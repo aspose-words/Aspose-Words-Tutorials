@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목록 유지 소스 서식
 
 ## 소개
@@ -94,14 +88,3 @@ Aspose.Words는 대용량 문서에서도 성능이 최적화되어 문서 조�
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 더 많은 예제와 자세한 설명서를 다음에서 살펴보실 수 있습니다. [Aspose.Words 문서](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Grafiğini Word Belgesine Ekleme
 
 ## giriiş
@@ -124,14 +118,3 @@ Evet, Aspose.Words for .NET çubuk, çizgi, pasta ve daha fazlası dahil olmak �
 
 ### Aspose.Words for .NET için geçici lisansı nereden alabilirim?
 Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

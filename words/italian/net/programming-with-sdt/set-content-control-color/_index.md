@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il colore del controllo del contenuto
 
 ## Introduzione
@@ -102,14 +96,3 @@ Aspose.Words non supporta direttamente la gestione degli eventi per gli SDT. Tut
 ### È possibile rimuovere un SDT dal documento?
 
 Sì, puoi rimuovere un SDT chiamando il `Remove()` metodo sul nodo padre dell'SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

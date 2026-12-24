@@ -55,10 +55,6 @@ title: Grupowanie kształtów w Wordzie przy użyciu Javy – Kompletny przewodn
 url: /pl/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie kształtów w Wordzie przy użyciu Java – Kompletny przewodnik krok po kroku
 
 Jeśli potrzebujesz **grupować kształty w Wordzie** przy pomocy Java, ten przewodnik ma wszystko, czego potrzebujesz. Niezależnie od tego, czy tworzysz generator raportów, czy dynamiczny silnik szablonów, grupowanie kształtów sprawia, że dokumenty wyglądają profesjonalnie i utrzymuje powiązane grafiki razem.
@@ -270,8 +266,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

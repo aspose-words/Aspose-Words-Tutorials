@@ -26,10 +26,6 @@ title: Enregistrer le document au format TXT – Exporter les formules Word en L
 url: /fr/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format TXT – Exporter les formules Word Math en LaTeX avec Aspose.Words
 
 Vous avez déjà eu besoin d'**enregistrer un document au format txt** mais vous craigniez que vos équations Office Math ne deviennent un fouillis illisible ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de *convertir Word en txt* tout en conservant la lisibilité des équations. La bonne nouvelle ? Avec Aspose.Words for Python, vous pouvez exporter ces équations en LaTeX propre, rendant le fichier texte résultant à la fois lisible par l'homme et prêt pour un traitement ultérieur.
@@ -200,8 +196,3 @@ Vous avez d’autres questions sur *comment exporter les formules* depuis d’au
 ![Enregistrement d'un document Word au format TXT avec exportation des formules LaTeX](https://example.com/images/save-doc-txt-latex.png "Image montrant le fichier output.txt avec des équations LaTeX après conversion – enregistrer le document au format txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

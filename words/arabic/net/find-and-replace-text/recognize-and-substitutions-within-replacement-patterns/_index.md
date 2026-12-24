@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على الاستبدالات ضمن أنماط الاستبدال
 
 ## مقدمة
@@ -120,15 +114,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### كيف أحصل على الدعم لـ Aspose.Words لـ .NET؟
 يمكنك الحصول على الدعم من منتديات مجتمع Aspose [هنا](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

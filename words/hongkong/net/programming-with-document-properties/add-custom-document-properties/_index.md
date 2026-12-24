@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增自訂文件屬性
 
 ## 介紹
@@ -141,15 +135,3 @@ customDocumentProperties.Add("Authorized Amount", 123.45);
 
 ### 自訂屬性可用於過濾文件嗎？
 絕對地！自訂屬性非常適合根據特定元資料對文件進行分類和過濾。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

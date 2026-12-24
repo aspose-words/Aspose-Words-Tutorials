@@ -10,12 +10,6 @@ url: /zh/java/content-management/create-custom-building-blocks-aspose-words-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 在 Microsoft Word 中创建自定义构建块
 
 ## 介绍
@@ -242,11 +236,3 @@ A: 将 Aspose.Words 调用包装在 try‑catch 块中，记录异常细节，�
 **最后更新：** 2025-12-10  
 **测试环境：** Aspose.Words for Java 25.3  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

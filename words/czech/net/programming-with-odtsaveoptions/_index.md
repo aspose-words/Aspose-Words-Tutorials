@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s Odtsaveoptions
 
 Výukové programy Aspose.Words pro .NET jsou cenným zdrojem pro učení se, jak manipulovat s funkcemi softwaru a plně je využívat ve vašich vývojových projektech. Výukový program „Zpracování textu pomocí OdtSaveOptions“ vás krok za krokem provede používáním třídy OdtSaveOptions k ukládání a převodu dokumentů Word do formátu ODT (Open Document Text). Naučíte se, jak nastavit různé možnosti zálohování, jako je komprese obrázků, správa písem, možnosti formátování textu a další.
@@ -25,14 +19,3 @@ Ať už potřebujete převádět dokumenty, manipulovat s obsahem, spravovat for
 | Název | Popis |
 | --- | --- |
 | [Měrná jednotka](./measure-unit/) | Naučte se, jak nakonfigurovat funkci měrných jednotek v Aspose.Words pro .NET pro zachování formátování dokumentu během převodu ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cara menata catatan kaki di Java menggunakan Aspose.Words
 url: /id/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menata catatan kaki di Java menggunakan Aspose.Words
 
 Jika Anda perlu menata catatan kaki dalam dokumen Word menggunakan Java, panduan ini menunjukkan **cara menata catatan kaki** dengan Aspose.Words. Anda akan belajar cara mengubah pemisah catatan kaki, mengedit format pemisah catatan kaki, dan menyimpan dokumen yang telah dimodifikasi dalam beberapa langkah jelas.
@@ -241,8 +237,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara Mengubah Batas Sel di Tabel – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Cara Menambahkan Watermark – Konversi Dokumen dan Ekspor dengan Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

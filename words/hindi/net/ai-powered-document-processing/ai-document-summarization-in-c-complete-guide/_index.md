@@ -57,10 +57,6 @@ title: C# में एआई दस्तावेज़ सारांश –
 url: /hi/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में AI दस्तावेज़ सारांश – पूर्ण गाइड
 
 यदि आपको Word फ़ाइल के लिए **ai document summarization** चाहिए, तो यह ट्यूटोरियल आपको दिखाएगा कि इसे C# में शुरू से अंत तक कैसे किया जाए। आप सीखेंगे कि **load a docx file** कैसे किया जाता है, सारांश विकल्प कैसे कॉन्फ़िगर किए जाते हैं, और OpenAI या Google को **summarize text openai**‑स्टाइल या **summarize docx google**‑स्टाइल कैसे कॉल किया जाए।
@@ -254,8 +250,3 @@ namespace DocumentSummarizerDemo
 - [रेंजेज़ से वर्ड दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [वर्ड दस्तावेज़ में एन्कोडिंग के साथ लोड करें](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

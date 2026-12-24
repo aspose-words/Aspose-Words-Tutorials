@@ -64,10 +64,6 @@ title: Aspose.Words Python के साथ PDF/UA अनुरूप दस्�
 url: /hi/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Python के साथ pdfua अनुपालन दस्तावेज़ बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **pdfua अनुपालन** वाली फ़ाइलें बनाते समय एक्सेसिबिलिटी टैग्स से जूझने में घंटों क्यों नहीं लगाते? आप अकेले नहीं हैं। कई डेवलपर्स को कानूनी या सरकारी सबमिशन के लिए PDF/UA‑1‑तैयार दस्तावेज़ चाहिए होता है, और अधिकांश PDF लाइब्रेरी या तो पर्याप्त समर्थन नहीं देतीं या मैन्युअल टैग हैंडलिंग की जटिल प्रक्रिया की मांग करती हैं।
@@ -258,8 +254,3 @@ Successfully created PDF/UA‑1 file at: YOUR_DIRECTORY/UA_Compliant.pdf
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

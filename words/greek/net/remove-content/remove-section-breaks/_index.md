@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αλλαγών ενότητας σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 Γενικά, δεν συμβαίνει αυτό. Ωστόσο, να ελέγχετε πάντα το έγγραφό σας μετά από τροποποιήσεις για να βεβαιωθείτε ότι η μορφοποίηση παραμένει άθικτη.
 
 ### Δείγμα πηγαίου κώδικα για την αφαίρεση αλλαγών ενότητας χρησιμοποιώντας το Aspose.Words για .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

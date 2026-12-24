@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Dokumentbereichen in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von Dokumentbereichen in Aspose.Words für Java
 
@@ -82,14 +75,3 @@ Absolut! Dokumentbereiche sind praktisch, um Text aus bestimmten Teilen eines Do
 ### Wo finde ich die Aspose.Words-Bibliothek für Java?
 
 Sie können die Aspose.Words für Java-Bibliothek von der Aspose-Website herunterladen [Hier](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

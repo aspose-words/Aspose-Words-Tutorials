@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 수직 병합
 
 ## 소개
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### Aspose.Words for .NET을 사용하여 기존 Word 문서를 조작할 수 있나요?
 물론입니다! Aspose.Words for .NET을 사용하면 기존 Word 문서를 쉽게 만들고, 수정하고, 관리할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

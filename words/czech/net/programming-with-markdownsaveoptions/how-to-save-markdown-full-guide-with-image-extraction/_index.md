@@ -22,10 +22,6 @@ title: Jak uložit Markdown – Kompletní průvodce s extrakcí obrázků
 url: /cs/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Markdown – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli **jak uložit markdown** a přitom zachovat všechny vložené obrázky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich knihovna ukládá obrázky do náhodné složky nebo je dokonce vůbec neukládá. Dobrá zpráva? Několika řádky C# a Aspose.Words můžete dokument exportovat do markdownu, extrahovat každý obrázek a přesně určit, kam se každý soubor uloží.
@@ -243,8 +239,3 @@ Vyzkoušejte to, upravte logiku složek podle potřeb projektu a nechte výstup 
 --- 
 
 ![příklad jak uložit markdown](/assets/how-to-save-markdown.png "příklad jak uložit markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

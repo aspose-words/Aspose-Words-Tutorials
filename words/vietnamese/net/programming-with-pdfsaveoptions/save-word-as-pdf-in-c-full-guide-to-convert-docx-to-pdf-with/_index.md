@@ -25,10 +25,6 @@ title: Lưu Word dưới dạng PDF trong C# – Hướng dẫn đầy đủ chu
 url: /vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành PDF trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **save Word as PDF** từ một ứng dụng .NET nhưng không chắc làm sao để giữ các hình ảnh nổi ở đúng vị trí? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi chuyển đổi một DOCX chứa hình ảnh, hộp văn bản hoặc biểu đồ—các thành phần này hoặc biến mất hoặc dịch sang trang mới.  
@@ -211,8 +207,3 @@ Lấy đoạn mã này, điều chỉnh các tùy chọn cho nhu cầu của b�
 Tiếp theo, bạn có thể khám phá **convert word pdf c#** cho các định dạng đầu ra khác (HTML, XPS) hoặc tìm hiểu các tính năng PDF nâng cao như chữ ký số. Các khả năng là vô hạn, và mẫu cốt lõi vẫn giữ nguyên: load → configure → save.  
 
 Có một cách tiếp cận bạn muốn chia sẻ? Để lại bình luận, hoặc tạo Pull Request trên gist GitHub được liên kết bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

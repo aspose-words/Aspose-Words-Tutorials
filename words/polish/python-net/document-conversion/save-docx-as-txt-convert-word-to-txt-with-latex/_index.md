@@ -30,10 +30,6 @@ title: zapisz docx jako txt – konwertuj Word na TXT przy użyciu LaTeX
 url: /pl/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – konwertuj Word do TXT z LaTeX
 
 Czy kiedykolwiek potrzebowałeś **save docx as txt**, ale obawiałeś się, że twoje równania zostaną utracone w tłumaczeniu? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy próbują **convert word to txt** i zachować matematykę w nienaruszonym stanie.  
@@ -206,8 +202,3 @@ Masz własny pomysł, którym chciałbyś się podzielić — może eksport do C
 
 - [Zapisz docx jako txt – eksportuj Word Math do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Jak eksportować LaTeX z Word: konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

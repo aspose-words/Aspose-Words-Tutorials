@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licencia desde Stream
 
 ## Introducción
@@ -106,15 +100,3 @@ Guárdelo en una ubicación segura dentro del directorio de su proyecto y asegú
 
 ###5. ¿Puedo aplicar la licencia desde otras fuentes como una transmisión web?
 Sí, se aplica el mismo principio. Solo asegúrese de que la transmisión contenga los datos del archivo de licencia.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een afbeelding invoegen in de koptekst van een Word-document
 
 Aspose.Words voor .NET vereenvoudigt de verwerking van Word-documenten door ontwikkelaars in staat te stellen taken zoals het invoegen van afbeeldingen in headers te automatiseren. Deze tutorial laat zien hoe u de klassen Document en DocumentBuilder kunt gebruiken om een afbeelding met nauwkeurige uitlijnings-, afmetings- en omloopopties toe te voegen aan de primaire header van een Word-document. Het proces is eenvoudig, waardoor het ideaal is voor ontwikkelaars die documentsjablonen dynamisch willen verbeteren. Met gedetailleerde stappen en voorbeeldcode kunt u deze functionaliteit moeiteloos integreren in uw .NET-applicaties.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze eenvoudige stappen:  
@@ -51,12 +39,3 @@ Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze eenvoudige stapp
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

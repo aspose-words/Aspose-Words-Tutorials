@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramokat tartalmazó dokumentum létrehozása az Aspose.Words használatával
 
 Ez az oktatóanyag bemutatja, hogyan hozhatsz létre diagrammal ellátott Word-dokumentumot az Aspose.Words for .NET segítségével. Megtanulod, hogyan szúrhatsz be oszlopdiagramot, hogyan törölhetsz meglévő sorozatokat, hogyan adhatsz hozzá új adatokat, és hogyan szabhatod testre az Y tengely határait. Lépésről lépésre bemutatjuk az inicializálást, az adatkezelést és a dokumentum DOCX fájlként való mentését, így leegyszerűsítve a diagramokkal való munkát az Aspose.Words for .NET programban. Akár professzionális jelentéseket, akár dinamikus adatvizualizációkat fejlesztesz, ez a példa segít a zökkenőmentes indulásban.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 1. Aspose.Words letöltése .NET-hez  
@@ -48,12 +36,3 @@ Ez az oktatóanyag bemutatja, hogyan hozhatsz létre diagrammal ellátott Word-d
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl záhlaví a zápatí dokumentu
 
 Chcete si vylepšit dovednosti formátování dokumentů v Javě? V této komplexní příručce vás provedeme procesem stylování záhlaví a zápatí dokumentů pomocí Aspose.Words pro Javu. Ať už jste zkušený vývojář, nebo s tím teprve začínáte, naše podrobné pokyny a příklady zdrojového kódu vám pomohou zvládnout tento klíčový aspekt zpracování dokumentů.
-
 
 ## Zavedení
 
@@ -132,13 +125,3 @@ V této rozsáhlé příručce jsme prozkoumali umění stylování záhlaví a 
 Nezapomeňte si tyto dovednosti procvičovat a experimentovat s různými styly, abyste našli ten nejlepší pro vaše dokumenty. Aspose.Words pro Javu vám umožňuje převzít plnou kontrolu nad formátováním dokumentů a otevírá nekonečné možnosti pro vytváření úžasného obsahu.
 
 Takže se pusťte do tvorby dokumentů, které zanechají trvalý dojem. Vaše nově nabyté znalosti ve stylování záhlaví a zápatí dokumentů vás nepochybně nasměrují na cestu k dokonalosti dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

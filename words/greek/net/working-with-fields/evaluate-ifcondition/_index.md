@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αξιολόγηση της συνθήκης IF
 
 ## Εισαγωγή
@@ -108,14 +102,3 @@ Console.WriteLine(actualResult);
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;
 Για περισσότερες πληροφορίες, μπορείτε να επισκεφθείτε την [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/)ή εξερευνήστε πρόσθετους πόρους και επιλογές υποστήριξης που παρέχονται από την Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

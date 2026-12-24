@@ -62,10 +62,6 @@ title: Cara membuat dokumen Word kosong dan menambahkan diagram radar di C#
 url: /id/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dan menambahkan diagram radar di C#
 
 Jika Anda perlu **membuat dokumen Word kosong** dan menyematkan diagram radar (radial), tutorial ini menyediakan solusi siap‑jalankan. Anda akan melihat cara menggunakan Aspose.Words .NET untuk menghasilkan file, menyisipkan diagram, dan menyimpan hasilnya—semua dalam beberapa langkah singkat.
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

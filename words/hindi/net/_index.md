@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET विज़ुअल ट्यूटोरियल के लिए Aspose.Words
  
 Aspose.Words for .NET विज़ुअल ट्यूटोरियल की एक विस्तृत लाइब्रेरी प्रदान करता है जिसे डेवलपर्स को उनके .NET अनुप्रयोगों में दस्तावेज़ हेरफेर से अधिकतम लाभ उठाने में मदद करने के लिए डिज़ाइन किया गया है। चाहे आप Aspose के लिए नए हों या अपने कौशल में सुधार करना चाहते हों, ये चरण-दर-चरण ट्यूटोरियल Word दस्तावेज़ बनाने और संपादित करने से लेकर उन्हें अन्य प्रारूपों में परिवर्तित करने तक विभिन्न विषयों को कवर करते हैं। विज़ुअल गाइड जटिल प्रक्रियाओं को सरल, आसानी से पालन किए जाने वाले चरणों में विभाजित करके उन्हें समझना आसान बनाते हैं। प्रत्येक ट्यूटोरियल के साथ, आप अपनी परियोजनाओं में दस्तावेज़ प्रबंधन को कुशलतापूर्वक लागू करने के लिए आवश्यक ज्ञान प्राप्त करेंगे।
  
 Aspose.Words for .NET विज़ुअल ट्यूटोरियल कई तरह के उपयोग के मामलों को कवर करते हैं, जैसे कि इमेज, टेबल, फ़ॉर्म फ़ील्ड डालना और अलग-अलग स्रोतों से लाइसेंस लागू करना। इन ट्यूटोरियल का पालन करके, आप जल्दी से सीखेंगे कि Word दस्तावेज़ कार्यों को कैसे स्वचालित किया जाए और उन्हें अपने अनुप्रयोगों में सहजता से एकीकृत किया जाए। प्रत्येक ट्यूटोरियल को व्यावहारिक शिक्षा प्रदान करने के लिए डिज़ाइन किया गया है, यह सुनिश्चित करते हुए कि आप न केवल सिद्धांत को समझें बल्कि व्यावहारिक अनुभव भी प्राप्त करें। स्पष्ट निर्देशों और विज़ुअल प्रदर्शनों के साथ, ये ट्यूटोरियल उन डेवलपर्स के लिए एक अमूल्य संसाधन हैं जो अपनी दस्तावेज़-प्रसंस्करण क्षमताओं को बढ़ाना चाहते हैं।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में दस्तावेज़ बिल्डर का उपयोग करके सामग्री जोड़ें ](./add-content-using-document-builder/)
 डॉक्यूमेंट बिल्डर क्लास का उपयोग करके प्रोग्रामेटिक रूप से वर्ड दस्तावेज़ों में टेक्स्ट, तालिकाएँ, चित्र और अन्य तत्वों को सम्मिलित करना सीखें।
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Aspose.Words का उपयोग करके टेबल के साथ एक वर्ड दस्तावेज़ बनाएँ" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Aspose.Words के साथ एक बहु-पृष्ठ वर्ड दस्तावेज़ बनाएँ" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title=".NET में फ्लोटिंग इमेज के साथ वर्ड डॉक्यूमेंट बनाएं" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title=".NET में क्षैतिज नियम के साथ वर्ड दस्तावेज़ बनाएँ" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="वर्ड दस्तावेज़ में इनलाइन छवि डालें" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title=".NET के लिए Aspose.Words के साथ Word दस्तावेज़ बनाएँ" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title=".NET में विषय-सूची के साथ एक वर्ड दस्तावेज़ बनाएँ" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में तालिका शैलियों और स्वरूपण के साथ कार्य करना](./working-with-table-styles-and-formatting/)
 जानें कि Word दस्तावेज़ों में तालिकाएँ कैसे बनाएँ, प्रारूपित करें और अनुकूलित करें, जिसमें बॉर्डर, शैलियाँ और सेल पैडिंग सेट करना शामिल है।
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="वर्ड में किसी टेबल पर आउटलाइन बॉर्डर लागू करें" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Word दस्तावेज़ों में पंक्ति स्वरूपण लागू करें" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title=".NET के लिए Word में तालिका बॉर्डर संशोधित करें" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Aspose.Words के साथ Word में स्टाइल्ड टेबल बनाएं" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Aspose.Words में पैडिंग के साथ वर्ड टेबल सेल बनाएं" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title=".NET के लिए Word दस्तावेज़ में स्टाइल्ड तालिका बनाएँ" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="टेबल बॉर्डर और शेडिंग के साथ वर्ड डॉक्यूमेंट बनाएं" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Word दस्तावेज़ में तालिका बनाएँ और फ़ॉर्मेट करें" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Aspose.Words के साथ Word में एक स्वरूपित तालिका बनाएँ" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Word में तालिका में शीर्षक और विवरण जोड़ें" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words के साथ दस्तावेज़ स्वरूपण](./document-styling/)
 अपने वर्ड फ़ाइलों के दृश्य आकर्षण को बढ़ाने के लिए पैराग्राफ, सूचियों और दस्तावेज़ तत्वों पर विभिन्न स्वरूपण विकल्पों को लागू करने का तरीका समझें।
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Aspose.Words में पैराग्राफ़ पर बॉर्डर और शेडिंग लागू करें" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Aspose.Words में Word दस्तावेज़ बनाएँ और उसे स्टाइल करें" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Aspose.Words के साथ Word में बहुस्तरीय सूचियाँ बनाएँ" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="पैराग्राफ़ का प्रारूप" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में चार्ट के साथ कार्य करना](./working-with-charts/)
 Word दस्तावेज़ों में विभिन्न प्रकार के चार्ट, जैसे बार, लाइन और स्कैटर चार्ट, सम्मिलित करना और अनुकूलित करना सीखें।
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="चार्ट के साथ दस्तावेज़ बनाएँ" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="वर्ड में लाइन चार्ट बनाएं" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="वर्ड दस्तावेज़ में क्षेत्र चार्ट सम्मिलित करें" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="वर्ड में बबल चार्ट डालें" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="वर्ड में कॉलम चार्ट डालें" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="वर्ड स्कैटर चार्ट बनाएं" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="वर्ड में एक सरल कॉलम चार्ट डालें" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में फ़ॉन्ट्स के साथ कार्य करना](./font-styling/)
 Word दस्तावेज़ों में फ़ॉन्ट-संबंधी सुविधाओं जैसे फ़ॉन्ट शैलियाँ, पंक्ति रिक्ति, ज़ोर चिह्न और अन्य टाइपोग्राफी सेटिंग्स का अन्वेषण करें।
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="वर्ड में फ़ॉन्ट फ़ॉर्मेटिंग बनाएँ" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="वर्ड दस्तावेज़ में फ़ॉन्ट लाइन स्पेसिंग प्राप्त करें" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="वर्ड दस्तावेज़ में जोर चिह्न सेट करें" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में फ़ॉर्म फ़ील्ड के साथ कार्य करना](./working-with-form-fields/)
 जानें कि Word दस्तावेज़ों में टेक्स्ट इनपुट, ड्रॉप-डाउन सूचियाँ और चेकबॉक्स जैसे फ़ॉर्म फ़ील्ड कैसे डालें और प्रबंधित करें।
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="वर्ड डॉक्यूमेंट में कॉम्बो बॉक्स फॉर्म फ़ील्ड डालें" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में हेडर और फूटर के साथ कार्य करना](./header-footer-formatting/)
 हेडर और फूटर बनाने और उनमें बदलाव करने का तरीका जानें, जिसमें चित्र, पृष्ठ संख्या और पाठ जोड़ना शामिल है।
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="हेडर और फूटर के साथ वर्ड डॉक्यूमेंट बनाएं" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="वर्ड डॉक्यूमेंट हेडर में एक छवि डालें" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में अनुभागों के साथ कार्य करना](./document-sections/)
 समझें कि दस्तावेज़ों को अनुभागों में कैसे संरचित किया जाए, विभिन्न शीर्षलेखों, पादलेखों और स्वरूपण शैलियों की अनुमति कैसे दी जाए।
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Word दस्तावेज़ में नया अनुभाग जोड़ें" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="वर्ड दस्तावेज़ों में सामग्री जोड़ें और जोड़ें" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में आकृतियों के साथ कार्य करना](./working-with-shapes/)
 जानें कि Word दस्तावेज़ों में समूहीकृत आकृतियों और पूर्वनिर्धारित रेखाचित्रों सहित विभिन्न आकृतियों को कैसे सम्मिलित और परिवर्तित किया जाए।
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="वर्ड दस्तावेज़ में समूह आकार बनाएँ" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="वर्ड दस्तावेज़ों में आकृतियाँ सम्मिलित करें" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Words में वॉटरमार्क के साथ कार्य करना](./working-with-watermark)
 ब्रांडिंग या सुरक्षा उद्देश्यों के लिए वर्ड दस्तावेज़ों में टेक्स्ट और छवि वॉटरमार्क जोड़ना सीखें।
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="वर्ड दस्तावेज़ में टेक्स्ट वॉटरमार्क जोड़ें" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## ट्यूटोरियल
 | शीर्षक | विवरण |
@@ -233,13 +104,3 @@ Word दस्तावेज़ों में फ़ॉन्ट-संबं
 | [Txtsaveoptions के साथ शब्द प्रसंस्करण](./programming-with-txtsaveoptions/) | .NET के लिए Aspose.Words में टेक्स्ट फ़ाइल सेविंग विकल्पों के साथ प्रोग्राम करना सीखें। C# में चरण-दर-चरण ट्यूटोरियल और सैंपल कोड के साथ एन्कोडिंग निर्दिष्ट करना, टेक्स्ट फ़ॉर्मेट करना, लाइन ब्रेक प्रबंधित करना और बहुत कुछ सीखें। |  
 | [बुनियादी रूपांतरण](./basic-conversions/) | .NET के लिए Aspose.Words के साथ बुनियादी रूपांतरण सीखें। Word दस्तावेज़ों को आसानी से PDF, HTML, RTF और अन्य जैसे अन्य प्रारूपों में बदलें। |  
 | [फ़ाइलफ़ॉर्मेट के साथ शब्द प्रसंस्करण](./programming-with-fileformat/) | .NET के लिए Aspose.Words में फ़ाइल स्वरूपों के साथ काम करना सीखें। ट्यूटोरियल आपको फ़ाइल स्वरूप का पता लगाने, स्वरूपों के बीच रूपांतरण जैसी विभिन्न सुविधाओं के बारे में बताते हैं। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

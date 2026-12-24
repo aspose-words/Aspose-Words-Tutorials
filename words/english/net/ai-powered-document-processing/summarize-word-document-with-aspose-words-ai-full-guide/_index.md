@@ -56,10 +56,6 @@ title: Summarize Word Document with Aspose.Words AI – Full Guide
 url: /net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Summarize Word Document with Aspose.Words AI – Full Guide
 
 Ever needed to **summarize Word document** content without copying and pasting lines yourself? You’re not the only one. In this guide we’ll walk you through a clean, end‑to‑end way to **summarize Word document** files using Aspose.Words AI, and we’ll also show you how to **set API key environment** variables so the engine can talk to OpenAI or Google. By the end you’ll be able to **extract summary from report** files in just a few lines of C#.
@@ -288,16 +284,9 @@ A: Increase the `maxSentences` argument. Keep in mind that longer outputs consum
 
 **Q: Is there a way to control the tone (formal vs. casual)?
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

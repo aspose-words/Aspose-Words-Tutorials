@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan Horisontal
 
 ## Perkenalan
@@ -124,14 +118,3 @@ Anda dapat menjelajahi dokumentasi terperinci [Di Sini](https://reference.aspose
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?
 Untuk pertanyaan atau masalah apa pun, Anda dapat mengunjungi forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

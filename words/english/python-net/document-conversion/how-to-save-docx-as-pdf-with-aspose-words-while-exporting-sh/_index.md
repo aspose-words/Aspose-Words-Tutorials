@@ -51,10 +51,6 @@ title: How to save docx as pdf with Aspose.Words while exporting shapes
 url: /python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save docx as pdf with Aspose.Words while exporting shapes
 
 If you need to **save docx as pdf** and keep every floating shape exactly where it belongs, this guide shows you the complete process. By the end of the tutorial you will be able to convert a Word document to a PDF file, export shapes correctly, and understand why each setting matters.
@@ -193,17 +189,10 @@ Next, explore related topics such as **adding watermarks to PDFs**, **compressin
 
 Happy coding, and enjoy the seamless PDF results!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

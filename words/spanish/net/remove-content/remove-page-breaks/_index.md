@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar saltos de página en un documento de Word
 
 ## Introducción
@@ -125,14 +119,3 @@ Puede obtener soporte de la comunidad y los foros de Aspose en [Soporte de Aspos
 
 ### ¿Qué formatos de archivos admite Aspose.Words?
 Aspose.Words admite numerosos formatos de archivo, como DOCX, DOC, PDF, HTML y más. Puede encontrar la lista completa en [Documentación de Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

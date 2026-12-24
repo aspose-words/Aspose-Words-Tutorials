@@ -53,10 +53,6 @@ title: Cách chèn hình dạng bằng DocumentBuilder trong C#
 url: /vi/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình dạng bằng DocumentBuilder trong C#
 
 Nếu bạn cần **insert shape using DocumentBuilder** trong một tệp .docx, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác với Aspose.Words for .NET. Dù bạn đang tạo hợp đồng, báo cáo, hay sơ đồ tùy chỉnh, bạn sẽ học cách tạo một group shape, thêm một rectangle, và lưu kết quả—tất cả trong vài dòng C# ngắn gọn.
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

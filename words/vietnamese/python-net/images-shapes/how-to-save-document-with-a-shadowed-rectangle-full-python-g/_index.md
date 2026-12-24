@@ -31,10 +31,6 @@ title: Cách Lưu Tài Liệu với Hình Chữ Nhật Có Bóng – Hướng D�
 url: /vi/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Tài Liệu với Hình Chữ Nhật Có Bóng – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu tài liệu** có chứa một hình chữ nhật được tạo bóng đẹp mắt chưa? Có thể bạn đang xây dựng một trình tạo báo cáo và cần một chút sức mạnh trực quan—bạn không phải là người duy nhất. Trong tutorial này chúng ta sẽ đi qua **cách thêm bóng** vào một hình dạng, **cách tạo hình chữ nhật**, **cách áp dụng bóng**, và cuối cùng **cách đặt độ trong suốt** trước khi thực sự **lưu tài liệu**.
@@ -204,13 +200,7 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại bình luận n
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

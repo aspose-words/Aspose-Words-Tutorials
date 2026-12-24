@@ -85,23 +85,11 @@ og_description: Halten Sie Ihr Diagramm proportional, indem Sie es nach dem Wech
 og_image_alt: Screenshot, der ein Säulendiagramm zeigt, das automatisch auf die Größe eines A4‑Word‑Dokuments angepasst wurde, mithilfe von Aspose.Words für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm proportional skalieren beim Ändern der Seitengröße in Word mit Aspose.Words für .NET
 Dieses Tutorial zeigt, wie man ein Säulendiagramm in ein Word‑Dokument einfügt, die Seitengröße des Dokuments auf A4 umstellt und das Diagramm automatisch so skaliert, dass es proportional zur neuen Seitenbreite bleibt. Wenn Sie den Schritten folgen, sehen Sie, wie das Diagramm seine Abmessungen ohne manuelle Skalierung anpasst, wodurch ein konsistentes Layout über verschiedene Seitenformate hinweg gewährleistet wird.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -144,12 +132,3 @@ A: Die Bedingung `if (chartContainer.HasChart)` verhindert, dass der Code `Width
 
 **Q: Kann ich den Skalierungsfaktor von 80 % auf einen anderen Wert ändern?**  
 A: Auf jeden Fall – ersetzen Sie den Multiplikator `0.8` durch einen beliebigen gewünschten Prozentsatz; der Rest der Skalierungslogik bewahrt weiterhin das ursprüngliche Seitenverhältnis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

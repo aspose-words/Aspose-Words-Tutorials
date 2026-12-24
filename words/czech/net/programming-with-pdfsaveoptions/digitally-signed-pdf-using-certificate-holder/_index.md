@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání digitálního podpisu do PDF pomocí držitele certifikátu
 
 ## Zavedení
@@ -103,14 +97,3 @@ Aspose.Words pro .NET je komerční produkt, ale bezplatnou zkušební verzi si 
 
 ### Mohu použít Aspose.Words pro .NET k podepisování jiných typů dokumentů?
 Ano, Aspose.Words pro .NET lze použít k podepisování různých typů dokumentů, nejen PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

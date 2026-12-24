@@ -24,10 +24,6 @@ title: Aspose.Words ile DOCX Dosyalarını Kurtarma – Adım Adım Rehber
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Dosyalarını Aspose.Words ile Nasıl Kurtarılır – Tam Kılavuz
 
 Hiç bir Word belgesi açtığınızda karanlık bir hata mesajı ile karşılandınız mı? Yüklenmeyi reddeden bir **DOCX** dosyasını **kurtarmanız** gerekiyorsa, Aspose.Words ile **DOCX nasıl kurtarılır** öğrenmek en hızlı yoldur. Bu öğreticide, **bir Word belgesini kurtaran** ve kurtarma modunu tam kontrol etmenizi sağlayan pratik bir örnek üzerinden ilerleyeceğiz.
@@ -243,8 +239,3 @@ Artık Aspose.Words ile **DOCX dosyalarını nasıl kurtaracağınızı**, senar
 Sonraki adımlar? Çıktı formatını PDF, HTML ya da düz metin gibi başka bir formata dönüştürmeyi deneyin ve kurtarmanın dönüşümler sırasında nasıl davrandığını görün. Kaydetmeden önce yaygın sorunları programatik olarak düzeltmek için `DocumentBuilder` sınıfını da keşfedebilirsiniz (ör. eksik başlıkları eklemek).
 
 Denemekten çekinmeyin, bulgularınızı paylaşın ya da yorumlarda takip soruları sorun. Kodlamaktan keyif alın ve belgeleriniz sağlıklı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

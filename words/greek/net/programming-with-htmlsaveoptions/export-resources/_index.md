@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγικοί Πόροι
 
 ## Εισαγωγή
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportResources.html", saveOption
 
 ### Πού μπορώ να βρω περισσότερη υποστήριξη και πόρους;
 Για περισσότερη βοήθεια, επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8)Μπορείτε επίσης να βρείτε λεπτομερή τεκμηρίωση και παραδείγματα στο [Ιστότοπος Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java와 Aspose.Words를 사용한 글꼴 대체 경고 캡처 – 완전 
 url: /ko/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체 경고 캡처 – 전체 Java 튜토리얼
 
 Word 문서를 열 때 누락된 글꼴이 있을 경우 **capture font substitution warnings** 를 캡처해야 했던 적이 있나요? 특히 PDF를 생성하거나 모든 글꼴이 설치되지 않은 서버에서 인쇄할 때 흔히 겪는 문제입니다. 좋은 소식은 Aspose.Words for Java 를 사용하면 간단히 `LoadOptions` 객체를 설정하고 경고 콜백을 연결하기만 하면 된다는 것입니다. 이 가이드에서는 정확히 어떻게 하는지, 왜 중요한지, 경고가 발생했을 때 어떤 결과가 나오는지를 보여드립니다.
@@ -217,8 +213,3 @@ public class FontSubstitutionInfo {
 콜백을 자유롭게 커스터마이징하고, 경고를 로깅 프레임워크로 라우팅하거나, 중요한 글꼴이 누락되면 사용자 정의 예외를 발생시키는 등 다양한 활용이 가능합니다. 이제 탄탄한 기반을 갖추었으니, 원하는 대로 확장해 보세요.
 
 행복한 코딩 되시고, 문서가 언제나 기대한 대로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

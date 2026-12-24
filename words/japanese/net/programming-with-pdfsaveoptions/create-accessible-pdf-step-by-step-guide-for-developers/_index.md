@@ -21,10 +21,6 @@ title: アクセシブルPDFの作成 – 開発者向けステップバイス�
 url: /ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセシブルな PDF を作成 – 完全 C# チュートリアル
 
 PDF を **アクセシブルに作成** する方法を、仕様書を何時間も読まずに知りたくありませんか？ あなたは一人ではありません。多くの開発者がスクリーンリーダー利用者向けに **PDF をアクセシブルに** したいと考えていますが、API が迷路のように感じられます。  
@@ -220,8 +216,3 @@ namespace AccessiblePdfDemo
 ぜひ試してみて、PDF をいくつか壊してみて、どれだけ早く PDF/UA チェックを通過できるか体感してください。`PdfValidator` のエラーメッセージは概ね分かりやすいので、指示に従えばすぐに復旧できます。
 
 **ドキュメントパイプラインを次のレベルへ引き上げる準備はできましたか？** ご自身のユースケースをコメントで教えていただくか、アクセシブル化に苦戦している PDF のコードスニペットを共有してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra och hantera dokumentrevisioner
-
 
 ## Introduktion
 
@@ -132,14 +125,3 @@ Du kan ladda ner Aspose.Words för Java från webbplatsen på [https://releases.
 ## Slutsats
 
 I den här omfattande guiden har vi utforskat hur man spårar och hanterar dokumentrevisioner med Aspose.Words för Java. Från att förstå grunderna i Aspose.Words för Java till att aktivera revisionsspårning och hantering av dokumentversioner, har du nu kunskapen för att effektivt hantera dokumentrevisionshantering i dina projekt. Aspose.Words för Java är ett kraftfullt verktyg som förenklar processen, oavsett om du är nybörjare eller en erfaren utvecklare. Börja använda det idag och effektivisera dina dokumenthanteringsuppgifter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

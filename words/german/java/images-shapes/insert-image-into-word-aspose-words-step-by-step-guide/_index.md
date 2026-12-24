@@ -52,10 +52,6 @@ title: Bild in Word einfügen – Aspose.Words Schritt‑für‑Schritt‑Anleit
 url: /de/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Word einfügen – Aspose.Words Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man ein Bild in Word einfügt**, während die Datei ordentlich bleibt? Vielleicht benötigen Sie ein Logo, das verborgen bleiben soll, bis es ausdrücklich angezeigt wird. In diesem Tutorial zeigen wir genau das – wie man ein Bild in ein Word‑Dokument einfügt und anschließend die Form ausblendet, damit das Layout nicht überladen wird.  
@@ -204,8 +200,6 @@ Einfach `picture.setHidden(false)` setzen und erneut speichern. Wenn Sie die Sic
 
 Unten finden Sie die vollständige, eigenständige Java‑Klasse, die Sie in jede IDE kopieren können. Sie enthält alle Importe, Fehlerbehandlung und den Verifizierungsschritt.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -213,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

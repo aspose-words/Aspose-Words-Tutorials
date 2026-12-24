@@ -72,10 +72,6 @@ title: Hoe Word als PDF op te slaan en een toegankelijke PDF te maken in Java
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word opslaan als pdf en een toegankelijke PDF maken in Java
 
 Ever needed to **create accessible PDF** from a Word document but weren’t sure which API to pick? You’re not alone—accessibility is a must‑have these days, and the right code makes it a piece of cake. In this tutorial we’ll walk through converting a DOCX to an accessible PDF using Java, with a focus on PDF/UA‑2 compliance.
@@ -288,11 +284,3 @@ A: Wanneer `PdfCompliance.PDF_UA_2` is ingesteld, maakt Aspose.Words een conform
 - [Docx opslaan als Pdf met Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx naar Pdf Complete gids voor het maken van toegankelijke Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Docx naar Pdf converteren in Java Stapsgewijze gids](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

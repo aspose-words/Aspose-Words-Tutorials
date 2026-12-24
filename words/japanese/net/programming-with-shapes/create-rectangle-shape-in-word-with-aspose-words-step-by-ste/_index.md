@@ -20,10 +20,6 @@ title: Aspose.WordsでWordに矩形シェイプを作成する – ステップ�
 url: /ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使って Word に矩形シェイプを作成する – ステップバイステップガイド
 
 Word ファイルに **矩形シェイプを作成** したいけど、どこから始めればいいか分からないことはありませんか？ 開発者はよく「シェイプに影を付けて、なおかつ文書を編集可能にしたい」と質問します。このチュートリアルではその疑問に答えると同時に、**影の付け方**、**シェイプサイズの設定**、**Word 文書の保存** を一連の流れで紹介します。
@@ -205,8 +201,3 @@ Aspose.Words を使って Word ファイルに **矩形シェイプを作成** �
 次の課題に挑戦してみませんか？矩形を角丸シェイプに置き換えたり、異なる影の色を試したり、テーブルセル内にシェイプを埋め込んでみたり。各変更は本ガイドで学んだコア概念を強化します。
 
 本ガイドが役立ったらシェアしたり、コメントで独自のバリエーションを共有したり、画像挿入やテーブル生成など他の Aspose.Words チュートリアルもぜひご覧ください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

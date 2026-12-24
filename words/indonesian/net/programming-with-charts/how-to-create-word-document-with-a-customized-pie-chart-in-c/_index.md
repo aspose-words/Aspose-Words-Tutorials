@@ -37,10 +37,6 @@ title: Cara membuat dokumen Word dengan diagram pai yang disesuaikan di C#
 url: /id/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word dengan diagram pai yang disesuaikan di C#
 
 Jika Anda perlu **membuat dokumen Word** secara programatis, tutorial ini menunjukkan cara **menyisipkan diagram pai** dan menyesuaikan label data-nya menggunakan Aspose.Words untuk .NET. Anda juga akan belajar cara **menghasilkan file Word** yang berisi diagram yang sepenuhnya bergaya, mencakup semua hal mulai dari penyiapan proyek hingga menyimpan dokumen akhir.
@@ -170,8 +166,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Area ke dalam Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Sisipkan Diagram Sebar dalam Dokumen Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

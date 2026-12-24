@@ -22,10 +22,6 @@ title: Hur man laddar DOCX i C# – Komplett guide
 url: /sv/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du DOCX i C# – Komplett guide
 
 Har du någonsin funderat **hur man laddar docx**‑filer i en .NET‑applikation utan att rycka ur håret över saknade teckensnitt? Du är inte ensam. I många verkliga projekt anländer ett Word‑dokument med ett antal anpassade teckensnitt som inte är installerade på servern, och hela grejen kraschar eller ser fruktansvärd ut.  
@@ -237,8 +233,3 @@ Känn dig fri att experimentera, dela dina fynd eller ställa frågor i kommenta
 ---
 
 ![Diagram som visar hur man laddar docx med anpassade teckensnittsinställningar](/images/how-to-load-docx.png "exempel på hur man laddar docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

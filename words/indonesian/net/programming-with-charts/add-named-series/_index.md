@@ -63,23 +63,11 @@ og_description: Berikan label pada seri diagram di Word dengan cepat menggunakan
 og_image_alt: Tangkapan layar yang menunjukkan dokumen Word dengan diagram histogram yang mencakup seri data berlabel yang dibuat menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Seri Data Bernama ke Diagram Histogram di Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara membuat dokumen Word dengan Aspose.Words untuk .NET, menyisipkan diagram histogram, dan menambahkan seri data berlabel menggunakan overload ChartSeriesCollection.Add yang menerima nama dan nilai. Dengan memberi nama pada seri, Anda dapat dengan jelas mengidentifikasi setiap kumpulan data dalam diagram, sehingga output visual lebih mudah dibaca dan dipahami.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Overload mengharapkan `double[]`; jika Anda memiliki `int[]` atau array numer
 
 **Q: Apakah nama seri yang saya berikan akan muncul secara otomatis di diagram?**  
 A: String yang diberikan sebagai argumen pertama (misalnya "Demo Series") digunakan sebagai judul seri dan ditampilkan di legenda diagram secara default. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

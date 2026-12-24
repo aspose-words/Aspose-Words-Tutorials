@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj z kodowaniem w dokumencie Word
 
 ## Wstęp
@@ -96,15 +90,3 @@ Oczywiście! Aspose.Words obsługuje ładowanie dokumentów ze strumieni. Wystar
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz odwiedzić [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) Aby uzyskać pomoc, skontaktuj się ze społecznością i zespołem wsparcia Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

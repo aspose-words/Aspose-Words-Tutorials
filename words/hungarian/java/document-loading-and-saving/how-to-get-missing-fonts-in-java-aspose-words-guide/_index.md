@@ -24,10 +24,6 @@ title: Hogyan szerezhetünk hiányzó betűtípusokat Java-ban – Aspose.Words 
 url: /hu/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezhetők meg a hiányzó betűkészletek Java‑ban – Aspose.Words útmutató
 
 Már előfordult már, hogy Java‑ban megnyitott egy Word‑dokumentumot, és furcsa betűcsere‑helyettesítéseket látott, és azon tűnődött, **hogyan szerezhetők meg a hiányzó betűkészletek**? Nem Ön az első, aki ezzel a meglepetéssel szembesül. Sok vállalati alkalmazásban a hiányzó betűkészlet‑figyelmeztetések tönkretehetik a jelentések, szerződések vagy marketing anyagok vizuális hitelességét.
@@ -257,8 +253,3 @@ Megválaszoltuk a legfontosabb kérdést: **hogyan szerezhetők meg a hiányzó 
 Mi a következő lépés? Próbálja meg közvetlenül a helyettesített betűkészleteket beágyazni a dokumentumba (`doc.getFontInfos().add(...)`), hogy a végső fájl valóban önálló legyen, vagy integrálja a figyelmeztetési jelentést egy felügyeleti műszerfalba. Érdemes tovább kutatni a **document processing Java**, **Aspose.Words font substitution warning**, és **Java LoadOptions warning callback** témákat, hogy mélyítse tudását.
 
 Boldog kódolást, és legyenek a dokumentumai mindig a várt betűkkel renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

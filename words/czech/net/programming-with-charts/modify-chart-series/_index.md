@@ -64,23 +64,11 @@ og_description: Průvodce krok za krokem, jak změnit hodnoty řad grafu v soubo
 og_image_alt: Průvodce ukazující dokument Word se sloupcovým grafem před a po aktualizaci dat jeho řad pomocí Aspose.Words pro .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace dat řad grafu v dokumentu Word pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak vytvořit dokument Word obsahující sloupcový graf, poté soubor znovu otevřít, získat existující řady grafu, upravit jejich datové body a dokument uložit tak, aby graf zobrazoval nové hodnoty. Postupujte podle krok‑za‑krokem kódu a uvidíte, jak snadné je programově upravit data grafu pomocí Aspose.Words pro .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Pokus o přístup k neexistující řadě vyvolá `ArgumentOutOfRangeExceptio
 
 **Q: Musím po úpravě grafu znovu uložit původní `document`, nebo je uložení `openedDoc` dostačující?**  
 A: Uložení `openedDoc` stačí, protože jde o instanci dokumentu, která obsahuje upravený graf; původní `document` byl použit jen k vytvoření počátečního souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

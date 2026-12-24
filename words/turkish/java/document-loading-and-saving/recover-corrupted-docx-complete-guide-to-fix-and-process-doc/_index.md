@@ -26,10 +26,6 @@ title: Bozuk docx dosyalarını kurtarın – Belgeleri düzeltme ve işleme kon
 url: /tr/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk docx Dosyalarını Kurtarma – Belgeleri Düzeltme ve İşleme İçin Tam Kılavuz
 
 Hiç bir DOCX dosyasını açmaya çalıştınız ve aniden yüklenmedi mi? Saatlerce çalışmanızı kaybetmeden **bozuk docx** dosyalarını nasıl **kurtaracağınızı** merak ediyor olabilirsiniz. Gerçek dünyadaki birçok projede kırık bir belge tüm iş akışını durdurabilir, ancak iyi haber şu ki Aspose.Words, **kurtarma modunu etkinleştirmek** ve dosyanızı yeniden çalışır hâle getirmek için yerleşik bir yol sunar.
@@ -214,8 +210,3 @@ Farklı `RecoveryMode` seçenekleri (`STRICT`, `IGNORE`) ile denemeler yapmaktan
 Sorularınız mı var? Yorum bırakın veya topluluk tarafından sağlanan örnekler için Aspose'un resmi forumlarını kontrol edin. Kodlamanın tadını çıkarın ve DOCX dosyalarınızın sağlıklı kalmasını dileriz!  
 
 ![bozuk docx dosyasını kurtarma](/images/recover-corrupted-docx.png "bozuk docx örnek görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

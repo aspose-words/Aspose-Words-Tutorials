@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποδοχή αναθεωρήσεων
 
 ## Εισαγωγή
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithRevisions.AcceptRevisions.docx");
 ### Πού μπορώ να κατεβάσω το Aspose.Words για .NET;
 
 Μπορείτε να κατεβάσετε το Aspose.Words για .NET από το [σύνδεσμος λήψης](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

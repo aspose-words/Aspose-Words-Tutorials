@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cel porównania w dokumencie Word
 
 ## Wstęp
@@ -128,15 +122,3 @@ Oczywiście! Aspose.Words oferuje wiele opcji, aby dostosować porównanie do Tw
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 
 Możesz sprawdzić kompleksową dokumentację [Tutaj](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

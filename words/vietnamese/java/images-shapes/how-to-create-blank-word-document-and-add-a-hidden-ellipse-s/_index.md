@@ -49,10 +49,6 @@ title: Cách tạo tài liệu Word trống và thêm hình ellipse ẩn trong C
 url: /vi/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống và thêm hình ellipse ẩn trong C#
 
 Nếu bạn cần **tạo tài liệu Word trống** có chứa một đồ họa vô hình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc tutorial, bạn sẽ có một tệp .docx trông như rỗng nhưng thực tế lưu trữ một hình ellipse đã được ẩn khỏi bố cục.
@@ -229,8 +225,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

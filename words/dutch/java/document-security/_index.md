@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbeveiliging
-
 
 Het waarborgen van documentbeveiliging is van cruciaal belang bij tekstverwerking en documentverwerking. Aspose.Words voor Java biedt uitgebreide tutorials over documentbeveiliging, waarin verschillende aspecten van documentbeveiliging worden behandeld. Ontwikkelaars leren hoe ze robuuste beveiligingsmaatregelen kunnen implementeren om gevoelige informatie te beschermen en ongeautoriseerde toegang te voorkomen.
 
@@ -59,13 +52,3 @@ Leer hoe u Word-documenten digitaal ondertekent met Aspose.Words voor Java, incl
 Leer hoe u PFX-bestanden gebruikt voor digitale handtekeningen in Java met Aspose.Words. Volledige stapsgewijze gids.
 ### [Hoe u docx in Java ondertekent – stap‑voor‑stap gids](./how-to-sign-docx-in-java-step-by-step-guide/)
 Leer hoe u docx‑bestanden in Java kunt ondertekenen met Aspose.Words, inclusief voorbeeldcode en stapsgewijze instructies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

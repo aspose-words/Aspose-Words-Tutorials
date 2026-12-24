@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier le texte marqué d'un signet dans un document Word
 
 ## Introduction
@@ -130,14 +124,3 @@ Il n'y a pas de limite spécifique, mais les performances peuvent varier avec de
 
 ### Puis-je copier du texte entre différents formats de documents Word ?
 Oui, Aspose.Words prend en charge différents formats Word et la méthode fonctionne sur ces formats.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

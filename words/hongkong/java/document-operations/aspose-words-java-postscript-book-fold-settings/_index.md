@@ -10,12 +10,6 @@ url: /zh-hant/java/document-operations/aspose-words-java-postscript-book-fold-se
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 的摺頁設定將 Word 轉換為 PostScript
 
 了解如何輕鬆 **將 Word 轉換為 PostScript**，並使用 Aspose.Words for Java 產生專業外觀的小冊子。本步驟指南將帶您設定 Java 環境、配置必要的儲存選項，並套用摺頁列印設定，以取得高品質的輸出。
@@ -228,11 +222,3 @@ Aspose.Words 是一個強大的函式庫，用於在 Java 應用程式中建立�
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

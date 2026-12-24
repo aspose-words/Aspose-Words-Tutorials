@@ -25,10 +25,6 @@ title: Lưu docx thành txt – Hướng dẫn nhanh C# với xuất LaTeX cho c
 url: /vi/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Hướng dẫn C# đầy đủ (kèm xuất LaTeX Math)
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save docx as txt** mà không mất đi các công thức mà bạn đã tốn hàng giờ để nhập? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một bản sao plain‑text của tệp Word *và* một biểu diễn LaTeX sạch sẽ của các phương trình bên trong. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp ngắn gọn, sẵn sàng cho môi trường production, thực hiện cả hai.
@@ -189,8 +185,3 @@ Chúng tôi vừa trình diễn cách **save docx as txt** đồng thời bảo 
 Bước tiếp theo? Hãy thử nối chuyển đổi này với một static‑site generator để tự động xây dựng tài liệu sẵn sàng LaTeX, hoặc đưa đầu ra TXT vào một parser tùy chỉnh chỉ trích xuất các phương trình cho cơ sở dữ liệu tập trung vào toán học. Bạn cũng có thể khám phá **convert word file txt** cho các corpora đa ngôn ngữ, hoặc thử nghiệm cờ `convert word math latex` trên các bài báo nghiên cứu phức tạp.
 
 Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc chia sẻ các cải tiến của mình. Chúc lập trình vui vẻ, và mong các tệp văn bản của bạn luôn sạch sẽ, LaTeX luôn hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

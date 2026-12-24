@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wortverarbeitung mit Formen
 
 Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit Formen bieten eine umfassende Anleitung zur Bearbeitung und Verwaltung von Formen in Word-Dokumenten. Diese Tutorials erklären Schritt für Schritt, wie Sie Formen erstellen, ändern und löschen sowie deren Farbe, Größe, Position und andere Attribute anpassen. Die Tutorials enthalten anschauliche Codebeispiele und Schritt-für-Schritt-Erklärungen für ein einfaches Verständnis und eine einfache Implementierung.
@@ -60,10 +54,3 @@ Mit Aspose.Words für .NET und diesen Tutorials meistern Sie die Bearbeitung von
 | [Leeres Word-Dokument erstellen und Rechteckform hinzufügen](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Word-Dokument erstellen und eine Rechteckform hinzufügen. |
 
 | [Programmgesteuert ein Word-Dokument mit Formen in C# erstellen](./programmatically-create-word-document-with-shapes-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET programmgesteuert ein Word-Dokument mit Formen in C# erstellen. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

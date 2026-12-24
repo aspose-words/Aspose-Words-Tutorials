@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकृति डालें
 
 ## परिचय
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithShapes.InsertShape.docx", saveOptions);
 
 ### क्या मैं एकाधिक आकृतियों को एक साथ समूहीकृत कर सकता हूँ?
 हां, Aspose.Words for .NET आपको आकृतियों को समूहीकृत करने की अनुमति देता है `GroupShape` कक्षा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

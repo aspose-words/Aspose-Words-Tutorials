@@ -23,10 +23,6 @@ title: Rechthoekvorm maken in Word met C# – Stapsgewijze handleiding
 url: /nl/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een rechthoekige vorm in Word met C# – Complete programmeertutorial
 
 Heb je ooit **create rectangle shape** nodig gehad in een Word‑bestand maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst duiken in programmatische documentgeneratie. Het goede nieuws is dat je met een paar regels C# een rechthoek kunt invoegen, **add shadow to shape**, en **apply shadow effect** zonder Word zelf ooit te openen. In deze gids lopen we het volledige proces door, van een verse **create blank document** tot het opslaan van het uiteindelijke **save word document** op schijf.
@@ -198,8 +194,3 @@ Wanneer je *shadowed_rectangle.docx* opent in Microsoft Word, zie je een blauw�
 We hebben zojuist **create rectangle shape**, **add shadow to shape**, en **apply shadow effect** in een Word‑bestand met C#. Door de vijf beknopte stappen te volgen, heb je nu een herbruikbaar patroon voor elke document‑automatiseringsscenario, en weet je hoe je **save word document** betrouwbaar kunt uitvoeren. Voel je vrij om afmetingen, kleuren aan te passen, of zelfs de rechthoek te vervangen door een andere geometrie—Aspose.Words maakt alles eenvoudig.
 
 Als je deze tutorial nuttig vond, geef hem een ster op GitHub, of deel je eigen variaties in de reacties. Veel plezier met coderen, en moge je documenten er altijd net zo gepolijst uitzien als deze schaduwrijke rechthoek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

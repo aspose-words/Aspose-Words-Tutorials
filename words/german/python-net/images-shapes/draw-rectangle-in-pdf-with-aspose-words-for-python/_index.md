@@ -37,10 +37,6 @@ title: Rechteck in PDF mit Aspose.Words für Python zeichnen
 url: /de/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteck in PDF mit Aspose.Words für Python zeichnen
 
 Wenn Sie **ein Rechteck in PDF** in Python zeichnen müssen, bietet Ihnen diese Anleitung eine komplette, sofort ausführbare Lösung. Sie sehen genau, wie Sie **einem Shape Schatten hinzufügen**, diesen Schatten konfigurieren und schließlich **das Dokument als PDF speichern** für Verteilung oder Archivierung.
@@ -206,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF-Lesezeichen optimieren mit Aspose.Words für Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [PDF‑Laden optimieren – Bilder überspringen mit Aspose.Words für Python](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF‑Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

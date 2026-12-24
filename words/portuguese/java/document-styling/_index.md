@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estilo de documento
-
 
 Aspose.Words para Java oferece ferramentas poderosas para estilização de documentos, permitindo que desenvolvedores aprimorem a aparência e o layout de seus documentos com facilidade. Nestes tutoriais abrangentes, nos aprofundaremos na arte da estilização de documentos usando o Aspose.Words para Java, com foco em diversas opções de formatação para criar documentos visualmente atraentes e profissionais. Desde o ajuste de estilos, cores e tamanhos de fonte até a personalização do espaçamento e alinhamento de parágrafos, estes tutoriais abrangem todo o espectro de possibilidades de estilização de documentos. Seja você um desenvolvedor iniciante ou experiente, estes guias passo a passo o capacitarão a dominar a estilização de documentos e elevar suas habilidades de processamento de documentos a um novo patamar.
 
@@ -59,13 +52,3 @@ Aprenda a explodir fatias de gráficos no Word e personalizar sua aparência usa
 Aprenda a modificar o espaçamento de notas de rodapé em documentos DOCX usando Aspose.Words para Java. Guia completo com exemplos de código.
 ### [Como editar nota de rodapé em Java com Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Aprenda a editar notas de rodapé em documentos usando Aspose.Words para Java. Guia passo a passo com exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

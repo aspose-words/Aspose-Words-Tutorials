@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 開放式特徵
 
 ## 介紹
@@ -118,14 +112,3 @@ Aspose.Words 支援各種 .NET 版本，包括 .NET Framework、.NET Core 和 .N
 
 ### 購買前如何試用 Aspose.Words？
 您可以從 [Aspose 網站](https://releases.aspose.com/) 並申請臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách Nhúng Hình Ảnh Khi Chuyển Đổi Word Sang Markdown – Hư�
 url: /vi/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Hình Ảnh Khi Chuyển Đổi Word Sang Markdown – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** trong một tệp Markdown mà bạn tạo từ tài liệu Word chưa? Có thể bạn đã thử xuất nhanh, nhưng chỉ nhận được một loạt các tệp hình ảnh rời rạc và các liên kết bị hỏng. Đó là một vấn đề phổ biến—đặc biệt khi bạn cần một tệp `.md` duy nhất, di động mà bạn có thể đưa vào một static‑site generator hoặc README trên GitHub.
@@ -243,8 +239,3 @@ public class WordToMarkdownWithEmbeddedImages {
 Chắc chắn. `ResourceSavingCallback` tương tự hoạt động cho `HtmlSaveOptions`. Chỉ cần thay đổi lớp tùy chọn và giữ lại logic Base64.
 
 ## 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

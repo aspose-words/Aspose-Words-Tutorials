@@ -32,10 +32,6 @@ title: Hoe docx opslaan als pdf met Aspose.Words in Python
 url: /nl/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx opslaan als pdf met Aspose.Words in Python
 
 Als je programmatically **docx als pdf wilt opslaan**, maakt Aspose.Words for Python het werk eenvoudig. Deze tutorial laat je precies zien hoe je **Word naar pdf kunt converteren** terwijl je controle hebt over het omgaan met zwevende vormen, beeldkwaliteit en andere conversie‑nuances.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

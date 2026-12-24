@@ -35,10 +35,6 @@ title: كيفية إنشاء مستند Word مع مخطط دائري مخصص �
 url: /ar/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word مع مخطط دائري مخصص في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** برمجيًا، يوضح لك هذا الدرس كيفية **إدراج مخطط دائري** وتخصيص تسميات البيانات الخاصة به باستخدام Aspose.Words for .NET. ستتعلم أيضًا كيفية **إنشاء ملف Word** يحتوي على مخطط مُنسق بالكامل، بدءًا من إعداد المشروع وحتى حفظ المستند النهائي.
@@ -170,8 +166,3 @@ class Program
 - [إدراج مخطط عمودي في مستند Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [إدراج مخطط مساحي في مستند Word](/words/english/net/programming-with-charts/insert-area-chart/)
 - [إدراج مخطط مبعثر في مستند Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

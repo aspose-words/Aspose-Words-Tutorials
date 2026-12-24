@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás hozzáadása PDF-hez a tanúsítványtulajdonos használatával
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Az Aspose.Words for .NET egy kereskedelmi termék, de letölthet egy ingyenes pr
 
 ### Használhatom az Aspose.Words for .NET-et más típusú dokumentumok aláírására?
 Igen, az Aspose.Words for .NET különféle típusú dokumentumok aláírására használható, nem csak PDF-ek aláírására.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

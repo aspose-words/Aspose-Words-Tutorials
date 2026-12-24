@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakaszok használata az Aspose.Words Java-ban
 
-
 Ha Java-alkalmazásaidban az Aspose.Words segítségével szeretnél szekciókat manipulálni és kezelni, jó helyen jársz. Ebben az átfogó útmutatóban lépésről lépésre végigvezetünk a folyamaton, a mellékelt forráskód segítségével.
-
 
 ## Bevezetés
 
@@ -127,15 +119,3 @@ Támogatásért és segítségért látogassa meg az Aspose.Words for Java fóru
 Vásárolhat Aspose.Words licencet Java-hoz [itt](https://purchase.aspose.com/buy).
 
 Kezdje el az Aspose.Words for Java használatát még ma, és fejlessze dokumentumfeldolgozási képességeit!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

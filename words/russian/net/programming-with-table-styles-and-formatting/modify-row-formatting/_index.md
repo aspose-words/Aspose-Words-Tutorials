@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить форматирование строки
 
 ## Введение
@@ -121,14 +115,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Можно ли применить разное форматирование к разным частям документа?
 Конечно! Aspose.Words для .NET обеспечивает расширенную поддержку форматирования отдельных разделов, абзацев и элементов в документе.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Thuộc tính Chủ đề trong Tài liệu Word
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Bạn có thể tham khảo [Tài liệu Aspose.Words](https://reference.aspose.
 
 ### Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?  
 Aspose cung cấp một [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) nơi bạn có thể nhận được sự trợ giúp từ cộng đồng và nhóm Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

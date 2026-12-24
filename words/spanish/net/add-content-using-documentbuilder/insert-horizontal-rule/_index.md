@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar regla horizontal en un documento de Word
 
 ## Introducción
@@ -134,14 +128,3 @@ El [Documentación de Aspose.Words](https://reference.aspose.com/words/net/) Es 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 
 Puede obtener ayuda visitando el [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: DOCX를 PDF로 변환 – 접근 가능한 PDF 생성 (PDF/UA)
 url: /ko/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 PDF로 변환 – 접근성 PDF (PDF/UA) 생성
 
 **DOCX를 PDF로 변환**해야 하는데 접근성 표준도 충족해야 한다면? 혼자가 아닙니다. 많은 개발자들이 일반 PDF만으로는 스크린 리더를 사용하는 사용자에게 충분하지 않다는 것을 알게 되면서 난관에 봉착합니다.  
@@ -215,8 +211,3 @@ namespace DocxToPdfDemo
 - `PdfSignatureOptions`를 사용해 디지털 서명 추가  
 - 여러 DOCX 파일을 하나의 PDF/UA 문서로 병합  
 - `verap` 등을 이용해 검증 단계를 자동화  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

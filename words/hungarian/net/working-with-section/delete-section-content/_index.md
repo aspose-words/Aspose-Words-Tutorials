@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasz tartalmának törlése
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Igen, az Aspose.Words számos Word formátumot támogat, beleértve a DOC, DOCX,
 ### Kipróbálhatom ingyen az Aspose.Words for .NET-et?
 
 Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

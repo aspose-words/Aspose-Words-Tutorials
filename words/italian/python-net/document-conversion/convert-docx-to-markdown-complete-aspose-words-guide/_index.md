@@ -52,10 +52,6 @@ title: Converti docx in markdown – Guida completa ad Aspose.Words
 url: /it/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti docx in markdown – Guida completa ad Aspose.Words
 
 Ti sei mai chiesto come **convertire docx in markdown** senza perdere la qualità delle immagini? Non sei l'unico. Che tu stia migrando una knowledge base o esportando report, ottenere markdown pulito da un file Word è un punto dolente comune. La buona notizia? Con poche righe di Python e Aspose.Words puoi **salvare Word come markdown** e persino controllare il DPI delle immagini — sì, puoi **impostare la risoluzione dell'immagine a 300 dpi** per foto incorporate nitide.
@@ -222,17 +218,10 @@ Pronto a spingerti oltre? Prova a convertire tabelle, preservare note a piè di 
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [save docx as markdown – Guida completa C# con estrazione immagini](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Converti Word in Markdown in C# – Guida completa con estrazione immagini](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Salva immagini Word – Converti Word in Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

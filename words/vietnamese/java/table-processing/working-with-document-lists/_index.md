@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với danh sách tài liệu
-
 
 Bạn đã sẵn sàng để khám phá thế giới thao tác tài liệu trong Java với Aspose.Words chưa? Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá những điều phức tạp khi làm việc với danh sách tài liệu bằng Aspose.Words cho Java. Chúng tôi sẽ cung cấp cho bạn hướng dẫn từng bước và ví dụ về mã nguồn để giúp bạn khai thác toàn bộ sức mạnh của Java API đa năng này. Hãy bắt đầu nào!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá thế giới làm việc với danh sách tài liệu bằng Aspose.Words for Java. Bạn đã học cách tạo, sửa đổi và trích xuất thông tin từ danh sách tài liệu, tất cả đều có sức mạnh và tính linh hoạt của Aspose.Words for Java. Bắt đầu triển khai các kỹ thuật này trong các dự án Java của bạn ngay hôm nay và hợp lý hóa các tác vụ tự động hóa tài liệu của bạn.
 
-
 ## Câu hỏi thường gặp
 
 ### Làm thế nào để thêm dấu đầu dòng vào danh sách tài liệu?
@@ -120,14 +112,3 @@ Chắc chắn rồi! Aspose.Words for Java hỗ trợ nhiều định dạng tà
 
 ### Aspose.Words for Java có hỗ trợ làm việc với bảng trong tài liệu không?
 Có, Aspose.Words for Java cung cấp hỗ trợ toàn diện cho việc làm việc với bảng, cho phép bạn tạo, sửa đổi và trích xuất dữ liệu bảng một cách dễ dàng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

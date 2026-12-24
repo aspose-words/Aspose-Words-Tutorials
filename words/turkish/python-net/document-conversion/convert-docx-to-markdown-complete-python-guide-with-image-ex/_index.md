@@ -45,10 +45,6 @@ title: docx'i markdown'a dönüştür – Görüntü Çıkarma ile Tam Python Re
 url: /tr/python/document-conversion/convert-docx-to-markdown-complete-python-guide-with-image-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown'e dönüştür – Görüntü Çıkarma ile Tam Python Rehberi
 
 Word dosyanıza gömülü resimleri kaybetmeden **docx'i markdown'e dönüştürmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dönüşüm sırasında resimler kaybolduğunda, markdown'un kırık linklerle ya da daha kötüsü hiç resim olmadan kalmasıyla karşılaşıyor.  
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Word'den Markdown Kaydetme – Tam Python Rehberi](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Docx Dosyasını Markdown'a Dönüştür](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

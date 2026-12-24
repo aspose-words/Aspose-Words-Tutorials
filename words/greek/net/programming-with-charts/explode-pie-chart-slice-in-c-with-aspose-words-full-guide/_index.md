@@ -66,10 +66,6 @@ title: Αποσπασμένη Φέτα Διαγράμματος Πίτας σε 
 url: /el/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκρήγνυμε το Τμήμα Πίτας σε C# με Aspose.Words – Πλήρης Οδηγός
 
 Σας έχει αναρωτηθεί ποτέ πώς να **εκρήγνυτε τμήμα πίτας** σε ένα έγγραφο Word χρησιμοποιώντας C#; Δεν είστε ο μόνος. Είτε προετοιμάζετε μια παρουσίαση πωλήσεων είτε οπτικοποιείτε αποτελέσματα έρευνας, ένα εκραγμένο τμήμα μπορεί να τραβήξει τα βλέμματα ακριβώς εκεί που θέλετε. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — φόρτωση εγγράφου, ανάκτηση του διαγράμματος, εκρήγνυση του πρώτου τμήματος, ρύθμιση της τρύπας του δακτυλίου και ακόμη αλλαγή των σημείων δεδομένων του διαγράμματος.
@@ -254,8 +250,3 @@ Console.WriteLine("Document saved successfully with exploded pie chart slice.");
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

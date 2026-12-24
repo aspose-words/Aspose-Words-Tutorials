@@ -71,10 +71,6 @@ title: สร้างไฟล์ที่เป็นไปตามมาต�
 url: /th/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PDF/UA ที่เป็นไปตามมาตรฐานด้วย Java – คู่มือเต็ม Aspose.Words
 
 เคยต้อง **สร้างไฟล์ pdf/ua ที่เป็นไปตามมาตรฐาน** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ความเร็วและการสนับสนุนการเข้าถึงเต็มรูปแบบ? คุณไม่ได้อยู่คนเดียว นักพัฒนา Java จำนวนมากเจออุปสรรคเมื่อพบว่าการส่งออก PDF ปกติมักข้ามแท็กการเข้าถึงที่จำเป็นตาม PDF/UA 1.0  
@@ -315,8 +311,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過不嵌入核心字體來減少 PDF 文件大小
 
 ## 介紹
@@ -104,14 +98,3 @@ Aspose.Words for .NET 需要授權。您可以免費試用 [這裡](https://rele
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多文件？
 您可以找到詳細的文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

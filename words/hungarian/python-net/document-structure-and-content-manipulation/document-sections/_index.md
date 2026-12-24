@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumszakaszok és elrendezés kezelése
 
 A dokumentumkezelés birodalmában az Aspose.Words for Python egy hatékony eszköz a dokumentumszakaszok és az elrendezés egyszerű kezeléséhez. Ez az oktatóanyag végigvezeti Önt az Aspose.Words Python API használatának alapvető lépésein, amelyekkel manipulálhatja a dokumentumszakaszokat, módosíthatja az elrendezéseket és javíthatja a dokumentumfeldolgozási munkafolyamatot.
@@ -108,14 +102,3 @@ Használhatod a `Shape` osztály képek fejlécekhez vagy láblécekhez adásáh
 
 ### Hol tudom letölteni az Aspose.Words legújabb verzióját Pythonhoz?
 Az Aspose.Words legújabb Python verzióját letöltheted innen: [Aspose.Words kiadási oldal](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Java'da Aspose.Words ile Yazı Tipi Değiştirme Uyarılarını Yakalama 
 url: /tr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Değiştirme Uyarılarını Yakalama – Tam Java Öğreticisi
 
 Hiç eksik yazı tipleri içeren bir Word belgesi açarken **yazı tipi değiştirme uyarılarını yakalamak** gerekti mi? Bu, özellikle PDF oluştururken veya her bir tipografinin yüklü olmadığı bir sunucuda yazdırma yaparken sık karşılaşılan bir sorundur. İyi haber? Aspose.Words for Java bunu zahmetsiz hâle getiriyor—sadece bir `LoadOptions` nesnesi yapılandırın ve bir uyarı geri araması ekleyin. Bu rehberde tam olarak nasıl yapılacağını, neden önemli olduğunu ve uyarı tetiklendiğinde ne bekleyeceğinizi göreceksiniz.
@@ -219,8 +215,3 @@ Artık Aspose.Words for Java kullanarak **yazı tipi değiştirme uyarılarını
 Geri aramayı istediğiniz gibi özelleştirmekten, uyarıları bir kayıt çerçevesine yönlendirmekten veya kritik bir yazı tipi eksikse özel bir istisna fırlatmaktan çekinmeyin. Gökyüzü sınırdır ve şimdi üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 İyi kodlamalar, ve belgeleriniz her zaman beklediğiniz gibi render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

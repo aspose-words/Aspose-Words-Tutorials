@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einen neuen Abschnitt zum Word-Dokument hinzufügen
 
 Aspose.Words für .NET vereinfacht die Arbeit mit Word-Dokumenten durch leistungsstarke APIs zur Verarbeitung komplexer Dokumentstrukturen. Dieses Tutorial führt Sie durch das programmgesteuerte Hinzufügen eines neuen Abschnitts zu einem Word-Dokument. Mit dem `Document` Und `DocumentBuilder` In diesen Kursen lernen Sie, ein Dokument zu initialisieren, Text hinzuzufügen und einen neuen Abschnitt anzuhängen. Ideal für Entwickler, die die Erstellung und Bearbeitung von Word-Dokumenten präzise automatisieren möchten.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen für Aspose.Words für .NET  
 
 1. Laden Sie Aspose.Words für .NET herunter:  
@@ -48,12 +36,3 @@ Aspose.Words für .NET vereinfacht die Arbeit mit Word-Dokumenten durch leistung
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

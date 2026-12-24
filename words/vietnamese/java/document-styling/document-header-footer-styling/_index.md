@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu dáng của Đầu trang và Chân trang Tài liệu
 
 Bạn có muốn nâng cao kỹ năng định dạng tài liệu của mình bằng Java không? Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình định dạng tiêu đề và chân trang tài liệu bằng Aspose.Words for Java. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu hành trình của mình, hướng dẫn từng bước và ví dụ về mã nguồn của chúng tôi sẽ giúp bạn nắm vững khía cạnh quan trọng này của quá trình xử lý tài liệu.
-
 
 ## Giới thiệu
 
@@ -132,13 +125,3 @@ Trong hướng dẫn mở rộng này, chúng tôi đã khám phá nghệ thuậ
 Hãy nhớ thực hành các kỹ năng này và thử nghiệm với nhiều phong cách khác nhau để tìm ra phong cách phù hợp nhất với tài liệu của bạn. Aspose.Words for Java cho phép bạn kiểm soát hoàn toàn định dạng tài liệu của mình, mở ra vô số khả năng để tạo ra nội dung ấn tượng.
 
 Vì vậy, hãy tiếp tục và bắt đầu tạo các tài liệu để lại ấn tượng lâu dài. Chuyên môn mới tìm thấy của bạn về kiểu dáng tiêu đề và chân trang tài liệu chắc chắn sẽ đưa bạn đến con đường hoàn thiện tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

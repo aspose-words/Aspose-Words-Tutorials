@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Kontrolünü Temizle
 
 ## giriiş
@@ -117,15 +111,3 @@ Yapılandırılmış Belge Etiketleri (SDT'ler), Word belgelerindeki belirli iç
 ### Aspose.Words'ün dokümanlarını nerede bulabilirim?
 
 Belgeler mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

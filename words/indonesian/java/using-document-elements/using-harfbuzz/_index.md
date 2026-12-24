@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan HarfBuzz di Aspose.Words untuk Java
-
 
 Aspose.Words untuk Java adalah API canggih yang memungkinkan pengembang bekerja dengan dokumen Word dalam aplikasi Java. API ini menyediakan berbagai fitur untuk memanipulasi dan membuat dokumen Word, termasuk pembentukan teks. Dalam tutorial langkah demi langkah ini, kita akan mempelajari cara menggunakan HarfBuzz untuk pembentukan teks di Aspose.Words untuk Java.
 
@@ -99,14 +92,3 @@ Ya, HarfBuzz kompatibel dengan aplikasi Java dan dapat dengan mudah diintegrasik
 Anda dapat menemukan dokumentasi dan sumber daya terperinci untuk Aspose.Words untuk Java di [Dokumentasi API Aspose.Words](https://reference.aspose.com/words/java/).
 
 Sekarang setelah Anda memiliki pemahaman menyeluruh tentang penggunaan HarfBuzz di Aspose.Words untuk Java, Anda dapat mulai menggabungkan fitur pembentukan teks tingkat lanjut ke dalam aplikasi Java Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trang khác nhau
 
 ## Giới thiệu
@@ -145,15 +139,3 @@ Vâng, `ImportFormatMode.KeepSourceFormatting` Tùy chọn này đảm bảo r�
 
 ### Tôi có thể nhận thêm trợ giúp về Aspose.Words ở đâu?
 Kiểm tra các [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) hoặc ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8) để được hỗ trợ thêm.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

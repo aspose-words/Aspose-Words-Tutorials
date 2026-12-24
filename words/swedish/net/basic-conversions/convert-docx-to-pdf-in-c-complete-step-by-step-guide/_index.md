@@ -58,10 +58,6 @@ title: Konvertera docx till pdf i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/basic-conversions/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till pdf i C# – Komplett steg‑för‑steg guide
 
 Har du någonsin undrat hur man **convert docx to pdf** utan att öppna Word manuellt? Du är inte ensam. Oavsett om du bygger en fakturagenerator, en rapportexportör, eller bara behöver en batch‑konverterare för ett dokumentarkiv, kan möjligheten att **save Word document as pdf** från kod spara dig timmar av klickande.
@@ -273,8 +269,3 @@ Har du ett scenario som inte täcks här? Lämna en kommentar så felsöker vi t
 ## Vad bör du lära dig härnäst?
 
 - [Konvertera Word‑fil till PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

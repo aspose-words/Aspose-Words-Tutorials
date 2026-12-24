@@ -69,10 +69,6 @@ title: Crea un grafico a torta con dimensioni personalizzate, etichette dei dati
 url: /it/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico a torta con dimensioni personalizzate, etichette dati e rotazione in Java
 
 Se hai bisogno di **create pie chart** in Java, questa guida ti accompagna passo passo attraverso l'intero processo. Imparerai come **set chart size**, abilitare **show percentages pie chart**, aggiungere **data labels pie chart** e **rotate pie chart slice** in modo che la prima fetta inizi con un angolo di 45 gradi.
@@ -248,8 +244,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [come inserire un grafico a torta in Word – aggiungere etichetta dati percentuale](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Come esplodere una fetta di torta in Java – tutorial grafico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Inserire un grafico a torta in Java – Esplodi, ruota e evidenzia le fette](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

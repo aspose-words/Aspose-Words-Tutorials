@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düğüm Türünü Kullan
 
 ## giriiş
@@ -88,14 +82,3 @@ Bir belgedeki düğümler arasında yineleme yapabilir ve bunları kendi değerl
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha fazla bilgiyi şurada bulabilirsiniz: [belgeleme](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

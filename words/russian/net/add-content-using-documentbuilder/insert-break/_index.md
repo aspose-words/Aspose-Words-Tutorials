@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить разрыв в документ Word
 
 ## Введение
@@ -136,14 +130,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 
 ### Могу ли я автоматизировать сложные задачи по работе с документами с помощью Aspose.Words?
 Конечно! Aspose.Words предназначен для решения сложных задач автоматизации документооборота, что делает его мощным инструментом для разработчиков.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

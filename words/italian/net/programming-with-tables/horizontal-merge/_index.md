@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unione orizzontale
 
 ## Introduzione
@@ -124,14 +118,3 @@ Puoi esplorare la documentazione dettagliata [Qui](https://reference.aspose.com/
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?
 Per qualsiasi domanda o problema, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: DOCX konvertálása PNG-re – Teljes lépésről lépésre útmutató
 url: /hu/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to png – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **convert docx to png**-ra, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor Word jelentésekhez kell bélyegképeket generálni vagy oldalankénti képeket beágyazni egy web galériába.  
@@ -215,8 +211,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan állítsd be a DPI-t Word PNG konvertálásakor – Teljes C# útmutató](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Word képek mentése – Word Markdown konvertálás Aspose-szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Hogyan konvertálj DOCX-et PNG-re Java‑ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: บันทึกไฟล์ Word เป็น PDF ด้วย Aspose�
 url: /th/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF ด้วย Aspose Words – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น PDF** อย่างไรโดยไม่เสียความแม่นยำของเลย์เอาต์? บางทีคุณอาจลองใช้ตัวแปลงฟรีหลายตัวแล้วเจอภาพที่ตำแหน่งผิดหรือ ตารางที่เสียหาย ความหงุดหงิดนี้เกิดบ่อยมาก โดยเฉพาะเมื่อเจอรูปทรงลอยที่ชอบกระโดดไปมา  
@@ -197,8 +193,3 @@ A: มีครับ ใช้ `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFi
 คุณสามารถปรับแต่งโค้ด เพิ่มการบันทึกล็อกของคุณเอง หรือรวมเข้าใน Web API ได้ตามต้องการ ท้องฟ้าเป็นขอบเขตเมื่อคุณมีพื้นฐานมั่นคงสำหรับงาน *convert word document pdf*
 
 ขอให้เขียนโค้ดอย่างสนุกและขอให้ PDF ของคุณแสดงผลตรงตามที่คาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

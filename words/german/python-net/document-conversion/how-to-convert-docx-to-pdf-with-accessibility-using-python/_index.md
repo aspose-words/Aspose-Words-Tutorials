@@ -36,10 +36,6 @@ title: Wie man docx mit Barrierefreiheit mittels Python in PDF konvertiert
 url: /de/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx zu pdf mit Barrierefreiheit unter Python konvertiert
 
 Wenn Sie **docx zu pdf konvertieren** und die resultierende Datei barrierefrei halten müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie lernen, wie Sie **Word-Dokument als pdf exportieren** mit PDF/UA‑1‑Konformität mithilfe von Aspose.Words für Python.
@@ -174,8 +170,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [docx als pdf mit Python speichern – docx zu pdf konvertieren und Formen exportieren](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [docx zu pdf konvertieren – Vollständiger Leitfaden für barrierefreie PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [DOCX zu PDF konvertieren – Barrierefreies PDF erzeugen (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

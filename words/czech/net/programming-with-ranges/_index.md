@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování slov s rozsahy
 
 Výukové programy „Zpracování textu s rozsahy“ v Aspose.Words pro .NET jsou komplexním zdrojem informací o manipulaci a práci s rozsahy textu v dokumentech Word. Tyto výukové programy vás provedou praktickými příklady a ukážou vám, jak vybírat, kopírovat, přesouvat a mazat rozsahy textu a také jak na tyto rozsahy aplikovat specifické formátování.
@@ -26,14 +20,3 @@ Ať už jste začátečník nebo zkušený vývojář, tyto tutoriály vám pomo
 | --- | --- |
 | [Rozsahy Odstranění textu v dokumentu Word](./ranges-delete-text/) | Naučte se, jak odstranit text z oblasti v dokumentu Word pomocí Aspose.Words pro .NET v tomto podrobném tutoriálu. Ideální pro vývojáře v C#. |
 | [Rozsahy Načíst text v dokumentu Word](./ranges-get-text/) | Snadno extrahujte text z dokumentů Wordu pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu a snadno začněte. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

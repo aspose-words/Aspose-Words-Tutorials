@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение и сравнение документов
 
 ## Введение в объединение и сравнение документов с помощью Aspose.Words
@@ -48,13 +42,3 @@
 Защитите свои документы с помощью расширенной защиты с помощью Aspose.Words для Python. Узнайте, как добавлять пароли, шифровать контент, применять цифровые подписи и многое другое.
 ### [Управление цифровыми подписями и подлинностью](./manage-digital-signatures/)
 Узнайте, как управлять цифровыми подписями и обеспечивать подлинность документов с помощью Aspose.Words для Python. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ حفظ الصفحات والصور المخصصة باستخدام استدعاءات Aspose.Words في Java
 
 ## مقدمة
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/words/10)
 
 باتباع هذا الدليل، يمكنك تطبيق ميزات حفظ المستندات المخصصة بفعالية في تطبيقات جافا باستخدام استدعاءات Aspose.Words. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

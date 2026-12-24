@@ -12,12 +12,6 @@ url: /ar/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # non breaking space java: إتقان أحرف التحكم مع Aspose.Words for Java
 
 ## Introduction
@@ -240,11 +234,3 @@ A: زر وثائق Aspose.Words والمرجع الرسمي لواجهة برم�
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

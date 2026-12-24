@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ölçülü Lisans Uygula
 
 ## giriiş
@@ -116,13 +110,3 @@ Anahtarlar yanlışsa, lisans uygulanmayacak ve uygulamanız bir istisna atacakt
 
 ### Ölçülü lisansın doğru uygulandığını nasıl doğrularım?
 Ölçülen lisansı, Word belgesinde herhangi bir işlem yaparak (örneğin sayfa sayısını yazdırma) ve lisanslama hataları olmadan yürütüldüğünden emin olarak doğrulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

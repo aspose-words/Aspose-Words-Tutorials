@@ -41,10 +41,6 @@ title: إنشاء DocumentConfig في Java – تتبع الخطوط المفق�
 url: /ar/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء DocumentConfig في Java – تتبع الخطوط المفقودة باستخدام Aspose.Words
 
 **Create DocumentConfig in Java** لمراقبة تحذيرات استبدال الخطوط عند تحميل مستند Word. هل تساءلت يومًا لماذا تبدو بعض الأحرف غريبة بعد فتح ملف DOCX؟ من المحتمل أن الخط الأصلي غير موجود على الجهاز، وأن Aspose.Words يستبدله بصمت. في هذا الدرس سنوضح لك بالضبط كيفية **تتبع الخطوط المفقودة** حتى لا تتفاجأ بحرف غريب مرة أخرى.
@@ -226,8 +222,3 @@ public class FontSubstitutionDiagnostics {
 - [استخدام الخطوط في Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | واجهة برمجة معالجة المستندات](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

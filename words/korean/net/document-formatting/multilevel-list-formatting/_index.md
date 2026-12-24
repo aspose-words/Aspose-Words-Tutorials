@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 다단계 목록 서식
 
 ## 소개
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### PDF 등 다른 문서 형식으로 다단계 목록을 만들 수 있나요?
 네, Aspose.Words는 PDF를 포함한 다양한 형식의 문서를 서식을 유지한 채 저장할 수 있도록 지원합니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

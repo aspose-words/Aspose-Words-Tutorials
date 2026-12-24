@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit zaškrtávací políčko do formuláře v dokumentu Word
 
 ## Zavedení
@@ -119,15 +113,3 @@ Rozhodně! Aspose.Words pro .NET nabízí různé parametry pro přizpůsobení 
 ### Kde najdu další tutoriály o Aspose.Words pro .NET?
 
 Komplexní návody a dokumentaci naleznete na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

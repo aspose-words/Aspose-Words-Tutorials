@@ -63,10 +63,6 @@ title: إنشاء مستندات متوافقة مع PDF/UA باستخدام Asp
 url: /ar/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستندات متوافقة مع PDF/UA باستخدام Aspose.Words Python – دليل كامل
 
 هل تساءلت يومًا كيف **تنشئ ملفات pdfua متوافقة** دون قضاء ساعات في التعامل مع وسوم إمكانية الوصول؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى مستند جاهز لـ PDF/UA‑1 لتقديمات قانونية أو حكومية، وغالبًا ما تفتقر مكتبات PDF المعتادة إلى الدعم المناسب أو تتطلب متاهة من معالجة الوسوم يدويًا.
@@ -257,8 +253,3 @@ Successfully created PDF/UA‑1 file at: YOUR_DIRECTORY/UA_Compliant.pdf
 - [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [تحسين تحميل PDF في Python مع Aspose Words وتخطي الصور](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

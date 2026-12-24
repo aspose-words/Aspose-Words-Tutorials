@@ -52,10 +52,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **สร้างรูปสี่เหลี่ยม** ภายในไฟล์ Word คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ทำด้วย Java อย่างชัดเจน คุณจะได้เรียนรู้วิธี **เพิ่มรูปทรงลงใน Word**, ควบคุม **การตั้งค่าขนาดรูปทรง**, และสุดท้าย **บันทึกเอกสาร Word** โดยไม่ต้องออกจาก IDE ของคุณ  
@@ -233,8 +229,3 @@ public class RectangleShapeDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

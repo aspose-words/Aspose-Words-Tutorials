@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar una imagen en el encabezado de un documento de Word
 
 Aspose.Words para .NET simplifica el procesamiento de documentos de Word, permitiendo a los desarrolladores automatizar tareas como la inserción de imágenes en los encabezados. Este tutorial muestra cómo usar las clases Document y DocumentBuilder para agregar una imagen con alineación, dimensiones y opciones de ajuste precisas al encabezado principal de un documento de Word. El proceso es sencillo, ideal para desarrolladores que buscan mejorar dinámicamente las plantillas de documentos. Con pasos detallados y código de ejemplo, podrá integrar esta funcionalidad en sus aplicaciones .NET sin esfuerzo.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 Para comenzar a utilizar Aspose.Words para .NET, siga estos sencillos pasos:  
@@ -51,12 +39,3 @@ Para comenzar a utilizar Aspose.Words para .NET, siga estos sencillos pasos:
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

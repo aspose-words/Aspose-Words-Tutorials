@@ -47,10 +47,6 @@ title: Hur man skapar diagram i Word med Java och Aspose.Words
 url: /sv/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du diagramm i Word med Java och Aspose.Words
 
 Om du behöver **create chart in Word** från en Java‑applikation, guidar den här handledningen dig genom hela processen. Du kommer att se hur du lägger till ett radiellt diagram, eventuellt fyller i dess serier, och slutligen **save document as docx** med Aspose.Words for Java‑biblioteket.
@@ -205,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Skapa tomt Word‑dokument med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

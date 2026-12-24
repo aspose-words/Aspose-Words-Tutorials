@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körlevelezési mezőnevek lekérése
 
 ## Bevezetés
@@ -118,14 +112,3 @@ Támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.asp
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words-höz?
 Ideiglenes jogosítványt igényelhet a következő címen: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Tạo tài liệu trống, thêm điều khiển ActiveX với tóm tắt
 url: /vi/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu trống, thêm điều khiển ActiveX với tóm tắt AI
 
 Nếu bạn cần **tạo tài liệu trống** và nhúng các yếu tố tương tác, hướng dẫn này sẽ chỉ cho bạn cách **thêm điều khiển ActiveX**, chạy một **trình tóm tắt AI**, **dịch văn bản sang tiếng Tây Ban Nha**, và cuối cùng **lưu tài liệu Word**. Bạn sẽ thấy một chương trình C# đầy đủ, có thể chạy được, sử dụng Aspose.Words, Aspose.Words.AI và các khóa đám mây cần thiết.
@@ -78,15 +74,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo tài liệu Word mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tạo tài liệu Word với bảng bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

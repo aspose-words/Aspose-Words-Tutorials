@@ -46,10 +46,6 @@ title: Aspose.Words Javaで円グラフを作成する – 完全ステップバ
 url: /ja/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Javaで円グラフを作成 – 完全ステップバイステップガイド
 
 Javaで低レベルの描画 API と格闘せずにプログラムで **円グラフを作成** したいと思ったことはありませんか？ あなただけではありません。多くの開発者がレポートやダッシュボード、あるいは自動生成ドキュメントのためにすぐに使えるビジュアルを必要としており、重い作業を Aspose.Words に任せています。
@@ -195,8 +191,3 @@ Word ファイルを開くと、チャートは概ね以下のようになりま
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

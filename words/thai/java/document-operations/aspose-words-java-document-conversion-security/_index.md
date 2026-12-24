@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลงเอกสารและการรักษาความปลอดภัยด้วย Aspose.Words Java
 
 ## การแนะนำ
@@ -206,13 +199,3 @@ A: ใช่ ตั้งหน่วยการวัดเป็น `OdtSaveO
 
 **ถาม: ฉันจะแก้ไขปัญหาในการโหลดเอกสารเข้ารหัสได้อย่างไร**
 ก: ตรวจสอบให้แน่ใจว่าใช้รหัสผ่านที่ถูกต้องเมื่อโหลดเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

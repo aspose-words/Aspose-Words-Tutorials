@@ -22,10 +22,6 @@ title: Cách lưu PDF từ Word trong C# – Hướng dẫn đầy đủ
 url: /vi/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PDF từ Word trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to save PDF** trực tiếp từ một tài liệu Word mà không cần mở Microsoft Word trước không? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên hỏi điều này khi họ cần tự động tạo báo cáo, tạo hoá đơn, hoặc bất kỳ nhiệm vụ xử lý hàng loạt nào. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ cho bạn **how to save PDF** mà còn bao gồm **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, và **add tags to pdf** bằng thư viện Aspose.Words.
@@ -187,8 +183,3 @@ Bây giờ bạn đã có một câu trả lời toàn diện, đầu‑cuối�
 Sẵn sàng cho bước tiếp theo? Hãy thử tích hợp đoạn mã này vào một API ASP.NET Core để người dùng có thể tải lên tệp DOCX và nhận PDF có thẻ ngay lập tức. Hoặc khám phá các tính năng khác của Aspose.Words—như watermark, chữ ký số, hoặc OCR—toàn diện hơn quy trình tài liệu của bạn.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn vừa đẹp *vừa* có khả năng truy cập!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

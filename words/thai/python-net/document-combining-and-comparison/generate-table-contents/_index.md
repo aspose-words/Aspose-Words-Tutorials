@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การร่างสารบัญที่ครอบคลุมสำหรับเอกสาร Word
-
 
 ## บทนำสู่สารบัญ
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### ฉันจะลบสารบัญออกจากเอกสารของฉันได้อย่างไร
 
 หากคุณตัดสินใจที่จะลบสารบัญ เพียงลบส่วนที่มีสารบัญ อย่าลืมอัปเดตหมายเลขหน้าที่เหลือเพื่อสะท้อนถึงการเปลี่ยนแปลง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení tvaru vodorovné čáry do Word dokumentu pomocí Aspose.Words pro .NET
 V tomto tutoriálu se naučíte, jak programově vložit tvar vodorovné čáry do Word dokumentu pomocí Aspose.Words pro .NET. Pomocí tříd Document a DocumentBuilder vytvoříme nový dokument, přidáme odstavec textu a poté umístíme tvar vodorovné čáry na požadované místo. Vodorovná čára poskytuje vizuální oddělovač, který může být užitečný pro oddělení sekcí nebo vizuální zdůraznění.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Rozhodně; čára je uložena jako tvar uvnitř souboru .docx, takže Word ji
 
 **Q: Co se stane, pokud složka `dataDir` neexistuje před voláním `doc.Save(...)`?**  
 A: `doc.Save` vyhodí výjimku `DirectoryNotFoundException`; ujistěte se, že cílový adresář existuje, nebo jej vytvořte programově před uložením.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@ weight: 23
 url: /python-net/document-structure-and-content-manipulation/document-revisions/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracking and Reviewing Document Revisions
-
 
 Document revision and tracking are crucial aspects of collaborative work environments. Aspose.Words for Python provides powerful tools to facilitate efficient tracking and reviewing of document revisions. In this comprehensive guide, we'll explore how to achieve this using Aspose.Words for Python step by step. By the end of this tutorial, you'll have a solid understanding of how to integrate revision tracking capabilities into your Python applications.
 
@@ -132,14 +124,3 @@ Yes, revision histories are preserved when you convert your document to differen
 ### How can I programmatically accept or reject revisions?
 
 You can iterate through the revisions collection and programmatically accept or reject each revision using Aspose.Words' API functions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

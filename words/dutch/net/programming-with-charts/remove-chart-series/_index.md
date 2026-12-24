@@ -65,23 +65,11 @@ og_description: Stapsgewijze handleiding om een gegevensreeks uit een Word‑gra
 og_image_alt: Gids die laat zien hoe je een specifieke gegevensreeks uit een kolomgrafiek in een Word‑document verwijdert met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder een Chart Series uit een Word Document met Aspose.Words
 Deze tutorial laat zien hoe je een Word‑document maakt, een kolomgrafiek toevoegt met DocumentBuilder, en vervolgens een specifieke gegevensreeks uit die grafiek verwijdert met de ChartSeriesCollection.RemoveAt‑methode. Aan het einde heb je een opgeslagen document waarin de ongewenste reeks is verwijderd, waardoor je directe en nauwkeurige controle over de grafiekinhoud vanuit .NET‑code krijgt.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: De code werkt voor elk grafiektype dat een `Series`‑collectie ondersteunt; 
 
 **Q: Als ik de enige reeks in een grafiek verwijder, wordt de grafiek dan nog correct opgeslagen?**  
 A: Een grafiek zonder reeksen is nog steeds een geldige `Shape` en wordt opgeslagen, maar zal leeg verschijnen in het resulterende document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

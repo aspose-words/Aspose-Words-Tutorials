@@ -24,10 +24,6 @@ title: DOCX átalakítása PDF-be – Teljes útmutató az akadálymentes PDF-ek
 url: /hu/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása pdf‑re – Teljes útmutató az akadálymentes PDF‑ekhez
 
 Valaha szükséged volt **convert docx to pdf**-ra, de nem tudtad, melyik API biztosít valóban akadálymentes kimenetet? Nem vagy egyedül. Sok vállalati projektben a PDF‑nek meg kell felelnie a PDF/UA validációnak, különben elbukik az akadálymentességi audit.
@@ -188,8 +184,3 @@ Most már egy stabil, termelésre kész módszerrel rendelkezel a **convert docx
 Készen állsz a következő lépésre? Próbáld ki a **export docx to pdf**‑t vízjelek hozzáadásával, vagy fedezd fel az Aspose.Words API‑t, hogy több Word fájlt egyetlen akadálymentes PDF‑be egyesíts. A lehetőségek végtelenek, és ezzel az alapokkal bármilyen PDF‑generálási kihívást meg tudsz oldani.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

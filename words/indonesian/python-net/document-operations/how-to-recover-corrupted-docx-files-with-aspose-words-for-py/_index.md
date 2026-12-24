@@ -37,10 +37,6 @@ title: Cara memulihkan file docx yang rusak dengan Aspose.Words untuk Python
 url: /id/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memulihkan file docx yang rusak dengan Aspose.Words untuk Python
 
 Jika Anda perlu **memulihkan docx yang rusak**, Aspose.Words untuk Python mempermudahnya. Tutorial ini menunjukkan cara **mengaktifkan mode pemulihan**, memuat dokumen yang rusak, dan **memeriksa jumlah halaman** untuk mengonfirmasi operasi **memulihkan dokumen Word** berhasil.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Memulihkan DOCX Rusak – Panduan Lengkap Mengaktifkan Mode Pemulihan & Mendapatkan Halaman](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [cara memulihkan docx – mengatur mode pemulihan & membuka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Cara memulihkan docx – Aktifkan Mode Pemulihan & Baca Peringatan](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

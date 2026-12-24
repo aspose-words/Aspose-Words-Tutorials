@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Woordautomatisering eenvoudig gemaakt
 
 ## Invoering
@@ -185,14 +179,3 @@ Absoluut! Met Aspose.Words kun je tekst uit Word-documenten halen, wat handig is
 
 ### Biedt Aspose.Words ondersteuning voor cloudgebaseerde documentmanipulatie?
 Ja, Aspose.Words kan naadloos worden geïntegreerd met cloudplatformen, waardoor het een uitstekende keuze is voor cloudgebaseerde applicaties.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

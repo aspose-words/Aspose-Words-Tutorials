@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -91,14 +85,3 @@ doc.Save(dataDir + "InsertInlineImage.docx");
 
 ### Μπορώ να ενσωματώσω εικόνες από διευθύνσεις URL σε ένα έγγραφο του Word χρησιμοποιώντας το Aspose.Words για .NET;
 Ναι, μπορείτε να κατεβάσετε εικόνες από διευθύνσεις URL χρησιμοποιώντας βιβλιοθήκες .NET και στη συνέχεια να τις εισαγάγετε σε ένα έγγραφο του Word χρησιμοποιώντας το Aspose.Words για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

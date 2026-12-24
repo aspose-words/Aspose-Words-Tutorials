@@ -22,10 +22,6 @@ title: كيفية تعيين الظل على شكل في C# – إضافة ظل 
 url: /ar/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الظل على شكل في C# – إضافة ظل الشكل بسهولة
 
 هل تساءلت يومًا **كيفية تعيين الظل** على شكل دون الغوص في وثائق API اللامتناهية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ظل خفيف لإبراز المخطط، ومع ذلك لا يستطيعون العثور على مثال واضح يُظهر *كلا* من “ما هو” و “لماذا”.  
@@ -259,8 +255,3 @@ shadow.Color = Color.FromArgb(128, 255, 0, 0); // 50 % transparent red
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذه التقنية مع **تدوير الشكل**، أو أنشئ تقريرًا كاملًا حيث يحصل كل مخطط على ظله المميز. الاحتمالات لا حصر لها، والكود الذي تعلمته الآن هو نقطة انطلاق مثالية.
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في وضع نجمة على المستودع، ترك تعليق، أو مشاركة حيلك الخاصة في تعديل الظلال أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

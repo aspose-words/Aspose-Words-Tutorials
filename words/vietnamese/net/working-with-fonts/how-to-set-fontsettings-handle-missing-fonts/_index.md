@@ -29,10 +29,6 @@ title: Cách thiết lập FontSettings – Xử lý phông chữ thiếu
 url: /vi/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập FontSettings – Xử lý phông chữ thiếu
 
 Bạn đã bao giờ tự hỏi **cách thiết lập FontSettings** khi làm việc với Aspose.Words và đột nhiên gặp phải một tài liệu tham chiếu tới một phông chữ mà bạn không cài đặt không? Đó là một vấn đề phổ biến, đặc biệt khi xử lý các tệp do khách hàng cung cấp trên một máy chủ chỉ có một bộ phông chữ tối thiểu. Tin tốt là gì? Bạn có thể bắt các khoảng trống đó và **xử lý phông chữ thiếu** mà không làm ứng dụng của bạn bị sập hoặc tạo ra các PDF xấu xí.
@@ -206,8 +202,3 @@ Có câu hỏi về các trường hợp đặc biệt, chẳng hạn xử lý s
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

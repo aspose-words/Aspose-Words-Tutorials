@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワードプロセッシング
-
 
 Aspose.Words for Javaは、Java開発者がMicrosoft Word文書をプログラムで作成、編集、操作、管理できるようにする、強力で多用途なライブラリです。Aspose.Wordsを使用すると、開発者はレポートの生成、ドキュメント作成の自動化、ファイルからのデータの抽出など、幅広いワードプロセッシングタスクを簡単に実行できます。
 
@@ -52,13 +45,3 @@ JavaでWord文書を最初から作成する手順を詳細に解説します。
 ### [Javaでラジアルチャートを作成し、Wordにチャートを挿入する](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Javaを使用してラジアルチャートを作成し、Aspose.WordsでWord文書に挿入する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

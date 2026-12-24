@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words
 
 Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa ett Word-dokument med ett primärt sidhuvud och en sidfot. Guiden vägleder dig genom att initiera ett nytt dokument, gå vidare till sidhuvud- och sidfotssektionerna, lägga till anpassad text och spara dokumentet i DOCX-format. Med sin kraftfulla DocumentBuilder-klass gör Aspose.Words hantering av Word-dokument sömlös och effektiv. Oavsett om du lägger till varumärkeselement eller sidnummer ger det här exemplet grunden för att anpassa Word-dokument programmatiskt.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 1. Ladda ner Aspose.Words för .NET: Hämta den senaste versionen från [Aspose-utgåvorsida](https://releases.aspose.com/words/net/).  
 2. Installera Aspose.Words:  
@@ -40,12 +28,3 @@ Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa 
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書内の表のセルに移動する
 
 ## 導入
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### 変更したドキュメントを保存するにはどうすればよいですか?
 使用 `Save` の方法 `Document` クラスを使用して変更を保存します。例: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

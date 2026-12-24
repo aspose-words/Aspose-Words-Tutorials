@@ -44,10 +44,6 @@ title: Cách AI tóm tắt tài liệu Word bằng Aspose.Words
 url: /vi/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách AI tóm tắt tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **ai summarize word document** nhanh chóng, hướng dẫn này sẽ đưa bạn qua một giải pháp C# hoàn chỉnh. Dù bạn đang xây dựng một công cụ trích xuất kiến thức hay một tính năng xem trước nội dung, bạn sẽ học cách **summarize docx file** tự động với ít mã nhất.
@@ -236,8 +232,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

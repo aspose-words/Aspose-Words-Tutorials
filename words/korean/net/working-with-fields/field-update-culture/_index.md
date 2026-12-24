@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 현장 업데이트 문화
 
 ## 소개
@@ -164,14 +158,3 @@ Word 문서에서 필드 업데이트 문화권 구성은 복잡해 보일 수 �
 ### 문제가 발생할 경우 자세한 정보를 찾거나 도움을 받을 수 있는 곳은 어디인가요?
 
 자세한 문서 및 지원은 다음을 방문하세요. [Aspose 문서](https://reference.aspose.com/words/net/) 그리고 [Aspose 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

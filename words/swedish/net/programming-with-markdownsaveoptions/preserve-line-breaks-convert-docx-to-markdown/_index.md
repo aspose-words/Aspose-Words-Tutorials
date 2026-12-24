@@ -23,10 +23,6 @@ title: 'Bevara radbrytningar: Konvertera DOCX till Markdown'
 url: /sv/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara radbrytningar: Konvertera DOCX till Markdown
 
 Har du någonsin behövt **bevara radbrytningar** när du konverterar en DOCX‑fil till Markdown? Det är ett vanligt problem—ditt vackra Word‑dokument blir en textmassa, och de avsiktliga tomma raderna försvinner. Den goda nyheten? Du kan behålla varje radbrytning, även de tomma styckena, med några enkla inställningar.
@@ -222,8 +218,3 @@ Att köra detta före sparsteg ger dig förtroende för att konverteringen hante
 ## Vanliga fallgropar & proffstips
 
 - **Fallgrop:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

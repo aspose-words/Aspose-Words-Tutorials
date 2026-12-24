@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des options et paramètres du document dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des options et paramètres de document dans Aspose.Words pour Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Les langues d'édition jouent un rôle essentiel dans le traitement des documents. Avec Aspose.Words pour Java, vous pouvez définir et personnaliser les langues d'édition en fonction des besoins linguistiques de votre document.
 
-
 ## Conclusion
 
 Dans ce guide, nous avons exploré les différentes options et paramètres de document disponibles dans Aspose.Words pour Java. De l'optimisation et de l'affichage des erreurs au nettoyage des styles et aux options d'affichage, cette puissante bibliothèque offre de nombreuses fonctionnalités pour gérer et personnaliser vos documents.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#로 문서를 마크다운으로 저장하기 – 전체 가이드
 url: /ko/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as Markdown – Complete Programming Tutorial
 
 문서를 **마크다운으로 저장**해야 하는데 이미지, CSS 파일 및 기타 외부 자산을 올바른 위치에 두는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 개발자는 Word 또는 HTML 콘텐츠를 마크다운으로 내보낸 뒤, 리소스가 저장되지 않았거나 URI가 재작성되지 않아 링크가 깨지는 상황을 겪습니다.
@@ -243,8 +239,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 즐거운 코딩 되시고, 여러분의 Markdown이 언제나 깔끔하게 유지되길 바랍니다! 
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

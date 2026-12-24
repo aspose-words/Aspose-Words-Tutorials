@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words สำหรับ Java: การจัดการลายเซ็นดิจิทัล
 
 ## การแนะนำ
@@ -212,13 +205,3 @@ if (!expectedSubjectName.equals(signature.getSubjectName())) {
 
 ## บทสรุป
 ตอนนี้คุณควรมีความเข้าใจอย่างถ่องแท้เกี่ยวกับวิธีการจัดการลายเซ็นดิจิทัลโดยใช้ Aspose.Words สำหรับ Java แล้ว ความสามารถนี้มีความจำเป็นสำหรับการรับรองความปลอดภัยและความสมบูรณ์ของกระบวนการจัดการเอกสารของแอปพลิเคชันของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Aspose.Words for Java के साथ Word दस्तावेज़�
 url: /hi/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ Word दस्तावेज़ में shape कैसे जोड़ें
 
 यदि आपको प्रोग्रामेटिकली **Word** दस्तावेज़ों में **shape जोड़ना** है, तो Aspose.Words for Java इसे सरल बनाता है। इस गाइड में आप सीखेंगे **shape कैसे डालें**, उसकी दृश्यता को नियंत्रित करें, और **shape को कैसे छिपाएँ** ताकि अंतिम फ़ाइल बिल्कुल वही दिखे जिसकी आप अपेक्षा करते हैं।
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं, shape जोड़ें और छिपाएँ](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Java का उपयोग करके Word दस्तावेज़ में shape को कैसे छिपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Aspose.Words के साथ एक खाली .docx Word दस्तावेज़ बनाएं और छिपा हुआ आयताकार shape जोड़ें](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

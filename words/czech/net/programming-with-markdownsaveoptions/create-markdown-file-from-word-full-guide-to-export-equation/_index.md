@@ -23,10 +23,6 @@ title: Vytvořte markdown soubor z Wordu – Kompletní průvodce exportem rovni
 url: /cs/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření markdown souboru z Wordu – Kompletní průvodce
 
 Už jste někdy potřebovali **create markdown file** z dokumentu Word, ale nebyli jste si jisti, jak zachovat rovnice neporušené? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží **convert word markdown** a zachovat matematický obsah, zejména když cílová platforma očekává LaTeX nebo MathML.  
@@ -213,8 +209,3 @@ Další kroky? Zkuste vložit vygenerovaný `.md` do statického generátoru str
 ![Create markdown file example](/images/create-markdown-file.png "Screenshot of the generated markdown file showing LaTeX equations")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

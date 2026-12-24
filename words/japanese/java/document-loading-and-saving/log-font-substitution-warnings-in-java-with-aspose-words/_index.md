@@ -45,10 +45,6 @@ title: Java と Aspose.Words におけるフォント置換警告のログ
 url: /ja/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでフォント置換警告をログに記録する – 完全ガイド
 
 サーバーにインストールされていないフォントがWord文書に取り込まれたときに、**フォント置換警告をログに記録**する方法を考えたことはありますか？ 静かに置き換えられる欠損フォントに頭を抱えているのはあなただけではありません。良いニュースは、Aspose.Words for Java が文書がロードされた瞬間にその置換を捕捉するクリーンな方法を提供してくれることです。
@@ -264,8 +260,3 @@ Document has 3 sections.
 
 - [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

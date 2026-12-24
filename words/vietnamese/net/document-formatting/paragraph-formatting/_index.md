@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng đoạn văn trong tài liệu Word
 
 ## Giới thiệu
@@ -116,14 +110,3 @@ Chắc chắn rồi! Aspose.Words for .NET hỗ trợ nhiều tùy chọn địn
 
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ chi tiết ở đâu?
 Bạn có thể truy cập tài liệu chi tiết [đây](https://reference.aspose.com/words/net/) và tìm kiếm sự hỗ trợ [đây](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

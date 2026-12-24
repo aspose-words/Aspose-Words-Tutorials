@@ -43,10 +43,6 @@ title: Сохранить документ как PDF в C# – экспорт
 url: /ru/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как PDF в C# – экспорт встроенных фигур
 
 Когда‑нибудь задумывались, как **save document as PDF** напрямую из C# без потери макета плавающих изображений? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда файл Word содержит картинки или текстовые поля, плавающие над текстом — эти элементы часто исчезают или смещаются, если просто вызвать `doc.Save("output.pdf")`.  
@@ -224,8 +220,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Сохранить docx как pdf с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Сохранить Word как PDF с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

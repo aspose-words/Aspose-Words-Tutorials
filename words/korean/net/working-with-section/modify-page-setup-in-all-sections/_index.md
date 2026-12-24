@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 섹션에서 Word 페이지 설정 수정
 
 ## 소개
@@ -120,14 +114,3 @@ Aspose.Words를 사용하면 방향, 여백, 용지 크기 등 다양한 페이�
 ### 5. Aspose.Words for .NET을 사용하여 다른 문서 형식을 조작할 수 있나요?
 
 네, Aspose.Words는 DOCX, DOC, RTF, HTML, PDF 등 다양한 문서 형식을 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

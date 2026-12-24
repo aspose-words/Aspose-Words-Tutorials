@@ -35,10 +35,6 @@ title: Word belgesini programlı olarak oluştur – içerik denetimi ve yer tut
 url: /tr/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesini programlı olarak oluşturun – içerik denetimi ve yer tutucu ekleyin
 
 Programlı olarak **create word document programmatically** gerektiğinde, bu öğretici size eksiksiz, doğrudan çalıştırılabilir bir çözüm gösterir. **add content control to word** nasıl yapılacağını, ona anlamlı bir başlık vermeyi ve **set placeholder text word** nasıl ayarlanacağını göreceksiniz, böylece son kullanıcılar daha sonra veri girebilir.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

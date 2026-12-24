@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini Bölümlere Göre Böl HTML
 
 ## giriiş
@@ -107,14 +101,3 @@ Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose.Words for .NET dokümantasyo
 ### Word belgelerini hangi başka biçimlere dönüştürebilirim?
 
 Aspose.Words for .NET, PDF, DOCX, TXT ve daha birçok formatı destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

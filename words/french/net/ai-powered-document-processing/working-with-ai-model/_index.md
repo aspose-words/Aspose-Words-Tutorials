@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec un modèle d'IA
 
 ## Introduction
@@ -140,14 +134,3 @@ Aspose propose un essai gratuit pour tester ses fonctionnalités. Vous pouvez le
 
 ### Où puis-je trouver plus de ressources pour Aspose.Words ?
 Vous pouvez consulter la documentation [ici](https://reference.aspose.com/words/net/) pour des guides et des informations complets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

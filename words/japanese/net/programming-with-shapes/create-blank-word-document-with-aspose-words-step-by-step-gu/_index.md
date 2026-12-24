@@ -21,10 +21,6 @@ title: Aspose.Wordsで空白のWord文書を作成する – ステップバイ�
 url: /ja/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空の Word 文書を作成 – 完全 C# チュートリアル
 
 Microsoft Word を開かずに **空の Word 文書をプログラムで作成** したいと思ったことはありませんか？ 多くの自動化プロジェクトでは、新しい .docx ファイルが必要で、そこに図形を配置し、影を付けて、後で使えるように **形状付きの Word を保存** したいものです。  
@@ -210,8 +206,3 @@ rectangleShape.FillColor = Color.LightBlue;
 質問があればコメントで教えてください。ハッピーコーディング！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

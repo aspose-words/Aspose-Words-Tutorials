@@ -36,10 +36,6 @@ title: πώς να εισάγετε διάγραμμα πίτας στο Word �
 url: /el/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εισάγετε διάγραμμα πίτας στο Word – προσθήκη ποσοστού ετικέτας δεδομένων
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε διάγραμμα πίτας** σε ένα έγγραφο Word χωρίς να παλεύετε με το UI; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς χρειάζεται να *προσθέσετε διάγραμμα πίτας στο Word* και, πιο σημαντικό, **να εμφανίσετε το ποσοστό στο διάγραμμα πίτας** ώστε οι αναγνώστες να κατανοήσουν άμεσα την κατανομή των δεδομένων.
@@ -208,8 +204,3 @@ public class PieChartExample {
 - [Εισαγωγή Διάγραμμα Στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Εισαγωγή Διάγραμμα Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Εισαγωγή Διάγραμμα Φούσκας σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

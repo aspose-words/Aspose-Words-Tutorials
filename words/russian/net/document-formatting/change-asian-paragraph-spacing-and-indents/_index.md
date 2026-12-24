@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение интервала и отступов в азиатских абзацах в документе Word
 
 ## Введение
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### Что делать, если у меня возникнут проблемы или вопросы?
 Если у вас возникнут какие-либо проблемы или возникнут дополнительные вопросы, [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8) — отличное место, где можно обратиться за помощью.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

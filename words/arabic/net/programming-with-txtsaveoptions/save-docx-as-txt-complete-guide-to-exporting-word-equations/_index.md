@@ -24,10 +24,6 @@ title: حفظ ملف docx كملف txt – دليل كامل لتصدير 
 url: /ar/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف docx كـ txt – تصدير معادلات Word إلى LaTeX
 
 هل احتجت يومًا إلى **حفظ ملف docx كـ txt** لكنك خفت من فقدان الرياضيات المتقدمة الموجودة داخل ملف Word؟ لست وحدك. في العديد من سير عمل البحث العلمي يكون الإصدار النصي البسيط للمستند أمرًا ضروريًا، ومع ذلك تريد أن تبقى المعادلات على شكل ترميز LaTeX نظيف.  
@@ -239,8 +235,3 @@ class Program
 إذا واجهتك أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع ببساطة تحويل معادلات Word إلى LaTeX نظيف! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

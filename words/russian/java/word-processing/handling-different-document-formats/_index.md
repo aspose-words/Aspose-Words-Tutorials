@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка различных форматов документов
-
 
 В сфере обработки и манипуляции документами Aspose.Words for Java блистает как универсальный и мощный API. Это пошаговое руководство проведет вас через процесс обработки различных форматов документов с помощью Aspose.Words for Java. От понимания основ до выполнения сложных операций — мы вам поможем.
 
@@ -138,14 +131,3 @@ Aspose.Words для Java — это надежный инструмент для
 ### Где я могу найти полную документацию по Aspose.Words для Java?
 
 Подробную документацию и справочные материалы по API для Aspose.Words для Java можно изучить по адресу [Ссылки на API Aspose.Words для Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

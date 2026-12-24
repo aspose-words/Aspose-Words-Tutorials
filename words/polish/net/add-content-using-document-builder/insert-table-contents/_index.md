@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word ze spisem treści
 Ten przykład pokazuje, jak użyć Aspose.Words dla .NET do utworzenia dokumentu Word, który zawiera interaktywny spis treści (TOC) wygenerowany przy użyciu klasy DocumentBuilder. Kod ilustruje, jak wstawiać nagłówki różnych poziomów, formatować je i zapisywać wynikowy dokument jako plik .docx. Wykonaj poniższe kroki, aby uzyskać łatwą implementację.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-table-contents" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Wymagania wstępne: Upewnij się, że na Twoim komputerze jest zainstalowany .NET.
 2. Zainstaluj Aspose.Words: 
@@ -34,13 +22,3 @@ Ten przykład pokazuje, jak użyć Aspose.Words dla .NET do utworzenia dokumentu
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

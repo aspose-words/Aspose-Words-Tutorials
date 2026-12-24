@@ -72,23 +72,11 @@ og_description: Veja como aplicar automaticamente uma marca d'água diagonal ver
 og_image_alt: Guia que mostra como adicionar uma marca d'água de texto diagonal vermelha a documentos Word usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Marca d'Água de Texto Diagonal Vermelha a Documentos Word Usando Aspose.Words para .NET
 Este tutorial demonstra como incorporar automaticamente uma marca d'água de texto diagonal vermelha em cada documento Word criado durante a geração de relatórios em lote. Usando as classes Document e DocumentBuilder do Aspose.Words para .NET, a marca d'água é aplicada programaticamente à medida que os arquivos são produzidos, garantindo que cada documento carregue a mesma identidade visual ou aviso de confidencialidade sem esforço manual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: O trecho cria uma nova instância de **Document**, mas você pode abrir qualq
 
 **Q: Como posso usar uma cor RGB personalizada para a marca d'água em vez do **Color.Red** predefinido?**  
 A: Atribua uma cor personalizada com **Color.FromArgb(red, green, blue)** à propriedade **Color** de **TextWatermarkOptions**, por exemplo, `Color = Color.FromArgb(128, 0, 128)` para roxo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

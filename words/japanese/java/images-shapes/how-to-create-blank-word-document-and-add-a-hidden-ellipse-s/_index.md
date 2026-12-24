@@ -47,10 +47,6 @@ title: C#で空白のWord文書を作成し、非表示の楕円形を追加す�
 url: /ja/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で空白のWord文書を作成し、非表示の楕円形を追加する方法
 
 空白のWord文書に見えないグラフィックを含める必要がある場合、このガイドがその手順を正確に示します。チュートリアルの最後までに、.docx ファイルは見た目は空ですが、レイアウトからは隠された楕円形が格納されている状態になります。
@@ -227,8 +223,3 @@ Happy coding!
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Uložte dokument jako PDF pomocí Aspose.Words Java – Kompletní průvo
 url: /cs/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF pomocí Aspose.Words Java – Kompletní průvodce přístupností
 
 Už jste se někdy zamýšleli, jak **uložit dokument jako PDF** a zároveň zachovat přístupnost pro čtečky obrazovky? Nejste v tom sami. Mnoho vývojářů potřebuje *convert docx to pdf* a zároveň splnit standardy PDF/UA‑2, zejména když zdroj obsahuje vodorovné čáry, které musí být správně označeny. V tomto tutoriálu vás provedeme přesné kroky k **uložení dokumentu jako PDF** pomocí Aspose.Words pro Java, automatickému **přidání přístupnosti do PDF** a zajištění, že každá vodorovná čára je **označena** jako artefakt.
@@ -272,8 +268,3 @@ Máte otázky ohledně shody s PDF/UA, licencování nebo zpracování dalších
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

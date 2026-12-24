@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw znak podkreślenia czcionki
 
 ## Wstęp
@@ -112,14 +106,3 @@ Możesz uzyskać pomoc od społeczności Aspose i zespołu wsparcia, odwiedzają
 ### Czy mogę używać Aspose.Words dla .NET z innymi frameworkami .NET?
 
 Tak, Aspose.Words dla .NET jest kompatybilny z różnymi platformami .NET, w tym .NET Core i .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

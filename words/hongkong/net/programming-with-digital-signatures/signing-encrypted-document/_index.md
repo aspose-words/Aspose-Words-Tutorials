@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 簽署加密的 Word 文件
 
 ## 介紹
@@ -117,14 +111,3 @@ DigitalSignatureUtil.Sign(
 
 ### 有沒有辦法驗證簽名？
 是的，您可以使用 `DigitalSignatureUtil.Verify` 方法來驗證簽名。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

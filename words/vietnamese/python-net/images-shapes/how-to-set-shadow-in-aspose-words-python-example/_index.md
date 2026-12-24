@@ -50,10 +50,6 @@ title: Cách thiết lập bóng trong Aspose.Words – Ví dụ Python
 url: /vi/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Bóng Đổ trong Aspose.Words – Ví Dụ Python
 
 Bạn đã bao giờ tự hỏi **cách đặt bóng đổ** cho một hình dạng Word mà không cần mở tài liệu thủ công chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo hoặc tạo mẫu đồng nhất với thương hiệu. Tin tốt là gì? Với Aspose.Words cho Python, bạn có thể điều chỉnh bóng, độ mờ, độ mờ Gaussian và khoảng cách của một shape chỉ trong vài dòng mã.
@@ -263,8 +259,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 
 - [Cách triển khai bình luận và trả lời trong tài liệu Word bằng Aspose.Words cho Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Cách quản lý biến tài liệu với Aspose.Words trong Python: Hướng dẫn đầy đủ](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

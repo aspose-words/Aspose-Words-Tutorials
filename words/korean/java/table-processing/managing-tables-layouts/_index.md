@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서에서 테이블 및 레이아웃 관리
-
 
 ## 소개
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## 결론
 
 이 종합 가이드에서는 Aspose.Words for Java를 사용하여 문서의 표와 레이아웃을 관리하는 방법을 자세히 살펴보았습니다. 기본적인 표 생성부터 고급 레이아웃 조작까지, 이제 문서 처리 능력을 향상시키는 데 필요한 지식과 소스 코드 예제를 갖추게 되었습니다. 효과적인 문서 레이아웃은 전문적인 문서를 만드는 데 필수적이며, Aspose.Words는 바로 이러한 작업을 위한 도구를 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

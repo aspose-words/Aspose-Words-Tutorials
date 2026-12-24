@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu bảng tài liệu và định dạng sử dụng Aspose.Words Python
-
 
 Bảng tài liệu đóng vai trò quan trọng trong việc trình bày thông tin theo cách có tổ chức và hấp dẫn về mặt trực quan. Aspose.Words for Python cung cấp một bộ công cụ mạnh mẽ cho phép các nhà phát triển làm việc hiệu quả với các bảng và tùy chỉnh kiểu dáng và định dạng của chúng. Trong bài viết này, chúng ta sẽ khám phá cách thao tác và cải thiện các bảng tài liệu bằng cách sử dụng API Aspose.Words for Python. Hãy cùng tìm hiểu!
 
@@ -205,15 +198,3 @@ Bạn có thể xuất bảng của mình sang các định dạng khác nhau nh
 ### Tôi có thể tìm hiểu thêm về Aspose.Words cho Python ở đâu?
 
 Để có tài liệu và tham khảo đầy đủ, hãy truy cập [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

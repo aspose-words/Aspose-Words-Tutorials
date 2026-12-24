@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書のブックマークを表示/非表示
 
 ## 導入
@@ -158,9 +154,3 @@ Aspose.Words for .NET は、開発者がプログラムによって Word ドキ�
 
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
  Asposeコミュニティからサポートを受けることができます[ここ](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

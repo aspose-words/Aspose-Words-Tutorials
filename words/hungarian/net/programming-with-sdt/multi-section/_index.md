@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több szakasz
 
 ## Bevezetés
@@ -109,8 +103,6 @@ Különböző típusú SDT-ket szűrhet és kérhet le a beállítások módosí
 ### Hol kaphatok további segítséget az Aspose.Words for .NET-tel kapcsolatban?
 További támogatásért látogassa meg a következőt: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
 
-
-
 ### Példa forráskód a Multi Sectionhez az Aspose.Words for .NET használatával 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Ennyi! Sikeresen lekérted és feldolgoztad a többszakaszos strukturált dokumentumcímkéket a Word-dokumentumodban az Aspose.Words for .NET használatával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Előnyben részesített szélességtípus lekérése
 
 ## Bevezetés
@@ -127,14 +121,3 @@ Ez az oktatóanyag kifejezetten a Word dokumentumokkal foglalkozik. Más dokumen
 ### Szükségem van licencre az Aspose.Words for .NET használatához?
 
 Igen, az Aspose.Words for .NET licencelt termék. Ingyenes próbaverziót igényelhet. [itt](https://releases.aspose.com/) vagy ideiglenes jogosítvány [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

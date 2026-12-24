@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 文件頁首頁腳書籤匯出為 PDF 文檔
 
 ## 介紹
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### 我可以將此方法用於其他文件類型（例如 DOCX 或 RTF）嗎？
 
 是的，Aspose.Words for .NET 支援各種文件類型，包括 DOCX、RTF 等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

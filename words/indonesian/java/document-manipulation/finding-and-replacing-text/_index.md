@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menemukan dan Mengganti Teks di Aspose.Words untuk Java
-
 
 ## Pengantar Menemukan dan Mengganti Teks di Aspose.Words untuk Java
 
@@ -364,14 +357,3 @@ Ya, Anda dapat mengganti teks di dalam header dan footer dokumen Word Anda. Cuku
 ### Apa fungsi opsi UseLegacyOrder?
 
 Itu `UseLegacyOrder` pilihan di `FindReplaceOptions` memungkinkan Anda menggunakan perintah lama saat melakukan operasi pencarian dan penggantian. Ini dapat berguna dalam skenario tertentu di mana perilaku perintah lama diinginkan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar el formato de fila
 
 ## Introducción
@@ -121,14 +115,3 @@ Sí, puedes establecer una altura fija mediante el uso del `HeightRule` propieda
 
 ### ¿Es posible aplicar diferentes formatos a distintas partes del documento?
 ¡Por supuesto! Aspose.Words para .NET ofrece una amplia compatibilidad para formatear secciones, párrafos y elementos individuales dentro de un documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ja/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用した方向設定とテキストファイルの読み込み方法
 
 ## Aspose.Words for Java でテキストファイルを読み込む概要
@@ -224,11 +218,3 @@ A: はい。個人利用・商用利用の両方に対応したライセンス�
 **最終更新日:** 2025-12-27  
 **テスト環境:** Aspose.Words for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

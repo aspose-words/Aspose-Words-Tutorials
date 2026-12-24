@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書で解読する
 
 ## 導入
@@ -118,14 +112,3 @@ Aspose.Words for .NET を使って Word 文書内のブックマークを整理�
 ### Aspose.Words for .NET を使用するにはライセンスが必要ですか?
 
 はい、Aspose.Words for .NETの全機能を使用するにはライセンスが必要です。ライセンスをご購入いただけます。 [ここ](https://purchase.aspose.com/buy) またはリクエスト [一時ライセンス](https://purchase.aspose.com/temporary-license) 評価目的のため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

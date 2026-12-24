@@ -38,10 +38,6 @@ title: Odzyskaj uszkodzony plik docx przy użyciu Aspose.Words dla Pythona
 url: /pl/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskaj uszkodzony plik docx przy użyciu Aspose.Words for Python
 
 Jeśli potrzebujesz **odzyskać uszkodzone pliki docx**, ten przewodnik pokaże Ci niezawodny sposób wykonania tego w Pythonie. Konfigurując Aspose.Words for Python możesz *bezpiecznie otworzyć uszkodzony plik Word*, włączyć tryb odzyskiwania i **automatycznie naprawić dokument Word** bez ręcznej interwencji.
@@ -219,8 +215,6 @@ if __name__ == "__main__":
 
 **Oczekiwany wynik** (gdy odzyskiwanie się powiedzie):
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -228,8 +222,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

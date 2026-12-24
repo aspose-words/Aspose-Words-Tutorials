@@ -35,10 +35,6 @@ title: Aspose.Words kullanarak Java'da yapılandırılmış belge etiketi nasıl
 url: /tr/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Aspose.Words ile yapılandırılmış belge etiketi nasıl oluşturulur
 
 Bir Word dosyasında **structured document tag** oluşturmanız gerekiyorsa, bu rehber Java ile bunu tam olarak nasıl yapacağınızı gösterir. **plain‑text content control** eklemeyi, ona dostça bir başlık vermeyi ve **Word belgesini belirli bir klasöre kaydetmeyi** öğreneceksiniz — birkaç kısa adımda.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Yeni Word Belgesi Oluştur – Structured Tag Eklemek İçin Adım‑Adım Kılavuz](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Plain text content control ile Word belgesi oluştur](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Aspose.Words ile Word belgesine content control ekle](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

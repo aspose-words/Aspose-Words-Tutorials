@@ -25,10 +25,6 @@ title: Αποθήκευση Word ως Markdown με το Aspose.Words – Πλή
 url: /el/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε Word ως markdown** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν προσπαθούν να μετατρέψουν ένα πλούσιο .docx σε ένα καθαρό .md ενώ διατηρούν τις εικόνες ζωντανές. Τα καλά νέα; Με το Aspose.Words μπορείτε να μετατρέψετε το word σε markdown με λίγες γραμμές, να εξάγετε εικόνες από το word και ακόμη να στείλετε αυτές τις εικόνες σε ένα CDN για γρήγορη παράδοση.
@@ -190,8 +186,3 @@ sourceDoc.Save(@"C:\MyProjects\Docs\output.md", markdownOptions);
 - Επεκτείνετε το callback για να δημιουργήσετε μικρογραφίες ή να προσθέσετε μεταδεδομένα εικόνας.
 
 Δοκιμάστε το, προσαρμόστε το callback ώστε να ταιριάζει στην υποδομή σας, και αφήστε το markdown output να κάνει το σκληρό έργο για τις στατικές σας ιστοσελίδες ή τις γραμμές παραγωγής τεκμηρίωσης. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

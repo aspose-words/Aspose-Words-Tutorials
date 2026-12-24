@@ -9,12 +9,6 @@ url: /nl/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst extraheren met Aspose.Words voor Java
 
 ## Hoe tekst extraheren met Aspose.Words voor Java
@@ -269,11 +263,3 @@ A: Ja, maar overweeg het gebruik van `LoadOptions` met `LoadFormat` en `MemoryOp
 **Laatst bijgewerkt:** 2026-01-01  
 **Getest met:** Aspose.Words for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

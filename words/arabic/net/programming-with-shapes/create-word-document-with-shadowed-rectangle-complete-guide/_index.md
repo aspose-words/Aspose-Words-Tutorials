@@ -22,10 +22,6 @@ title: إنشاء مستند Word مع مستطيل مظلل – دليل شام
 url: /ar/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع مستطيل ظل – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء مستند Word** يبدو أكثر صقلاً من صفحة نص عادية؟ ربما تقوم بإنشاء قالب تقرير أو نشرة إعلانية، ومستطيل بسيط بظل خفيف قد يكون الحل. في هذا الدرس سنستعرض ذلك بالضبط — كيفية إدراج شكل مستطيل، تفعيل الظل، وتخصيص لونه، وضبابه، وإزاحاته — كل ذلك باستخدام C# و Aspose.Words.
@@ -162,8 +158,3 @@ class ShadowRectangleDemo
 - حفظنا الملف، جاهز للتوزيع.
 
 الآن لديك أساس قوي لإضافة لمسة بصرية لأي مشروع أتمتة Word. هل لديك أفكار أخرى؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

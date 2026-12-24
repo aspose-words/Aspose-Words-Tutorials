@@ -22,10 +22,6 @@ title: Hur man återställer docx – Aktivera återställningsläge & Läs varn
 url: /sv/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du återställer docx – Komplett Java‑guide
 
 Att återställa docx‑filer är ett vanligt hinder när du automatiserar kontorsarbetsflöden. I den här guiden går vi igenom exakt **hur du aktiverar återställningsläge**, fångar varje varning som API:et kastar, och slutligen får en korrupt docx att återfå liv.
@@ -200,8 +196,3 @@ Nästa steg du kan utforska:
 Prova med en medvetet korrupt `.docx` och se hur varningarna dyker upp. Ju mer du experimenterar, desto bättre förstår du gränserna för automatisk återställning och när du måste falla tillbaka på manuella lösningar.
 
 Lycka till med kodningen, och må dina dokument förbli intakta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

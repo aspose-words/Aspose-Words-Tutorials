@@ -36,10 +36,6 @@ title: Cách tạo biểu đồ radar và chèn biểu đồ vào Word bằng C#
 url: /vi/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ radar và chèn biểu đồ vào Word bằng C#
 
 Nếu bạn cần **tạo biểu đồ radar** trong một tệp Word, hướng dẫn này sẽ chỉ cho bạn quy trình đầy đủ. Bạn sẽ học cách **tạo tài liệu word trống**, chèn một biểu đồ radar, **đặt kích thước biểu đồ trong word**, và bật các đánh dấu trục—tất cả chỉ với vài dòng mã C#.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và xây dựng trên các
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

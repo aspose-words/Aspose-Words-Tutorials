@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Birleştir ve Ekle
 
 Aspose.Words for .NET eğitimleri, uygulamalarınızda Word belgeleriyle Word İşleme için farklı özellikler ve teknikler konusunda size yol gösterir. Bu eğitimlerden biri, birden fazla Word belgesini nasıl birleştireceğinizi gösteren "Belgeleri Birleştir ve Birleştir"dir. `Document` belgeleri açmak ve düzenlemek için sınıf ve ayrıca `AppendDocument` bir belgenin içeriğini diğerine ekleme yöntemi. Bu eğitim, bu işlemi kolaylıkla gerçekleştirmeniz için adım adım talimatlar verir.
@@ -48,14 +42,3 @@ Bu Aspose.Words for .NET eğitimleri, uygulamalarınızda Word belgeleriyle Word
 | [Bağlantı Başlıkları Altbilgileri](./link-headers-footers/) | Aspose.Words for .NET'te belgeler arasında üstbilgi ve altbilgileri nasıl bağlayacağınızı öğrenin. Tutarlılığı ve biçimlendirme bütünlüğünü zahmetsizce sağlayın. |
 | [Kaynak Başlıklarını ve Altbilgilerini Kaldır](./remove-source-headers-footers/) | Aspose.Words for .NET kullanarak Word belgelerindeki başlıkları ve alt bilgileri nasıl kaldıracağınızı öğrenin. Adım adım kılavuzumuzla belge yönetiminizi basitleştirin. |
 | [Başlıklar Altbilgilerin Bağlantısını Kaldır](./unlink-headers-footers/) Aspose.Words for .NET kullanarak Word belgelerindeki başlıkları ve alt bilgileri nasıl ayıracağınızı öğrenin. Belge düzenlemede ustalaşmak için ayrıntılı, adım adım kılavuzumuzu izleyin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

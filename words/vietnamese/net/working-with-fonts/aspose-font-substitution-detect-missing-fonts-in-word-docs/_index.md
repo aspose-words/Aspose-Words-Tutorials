@@ -22,10 +22,6 @@ title: 'Thay thế phông chữ Aspose: Phát hiện phông chữ thiếu trong 
 url: /vi/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Thế Phông Chữ Aspose – Phát Hiện Phông Chữ Thiếu Trong Tài Liệu Word
 
 Bạn đã bao giờ tự hỏi tại sao một tài liệu Word lại hiển thị sai trên máy khác chưa? Thường thì nguyên nhân là phông chữ thiếu, và **Aspose font substitution** là công cụ giúp bạn phát hiện những khoảng trống này trước khi chúng trở thành thảm họa về mặt hình ảnh. Trong hướng dẫn này, chúng ta sẽ đi qua cách **phát hiện phông chữ thiếu** ngay khi bạn **tải một tài liệu Word**, và sau đó **lấy thông tin phông chữ thiếu** để bạn có thể sửa hoặc thay thế chúng.
@@ -274,8 +270,3 @@ Sẵn sàng bước tiếp theo? Hãy thử tích hợp logic này vào một pi
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

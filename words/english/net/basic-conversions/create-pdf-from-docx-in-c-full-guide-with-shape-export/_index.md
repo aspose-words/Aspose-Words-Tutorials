@@ -22,10 +22,6 @@ title: Create PDF from DOCX in C# – Full Guide with Shape Export
 url: /net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from DOCX in C# – Full Guide with Shape Export
 
 Ever needed to **create PDF from DOCX** in a .NET project but weren't sure where to start? You can do it in just a few lines using the powerful Aspose.Words library. In this tutorial we’ll walk through converting a Word document to PDF, handling floating shapes, and making sure the output looks exactly like the source.
@@ -248,8 +244,3 @@ Next, you might explore:
 - **Integrating this logic into an ASP.NET Core API** so users can upload DOCX files and receive PDFs on the fly.
 
 Give those a try, and you’ll have a robust document‑processing pipeline ready for production. Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

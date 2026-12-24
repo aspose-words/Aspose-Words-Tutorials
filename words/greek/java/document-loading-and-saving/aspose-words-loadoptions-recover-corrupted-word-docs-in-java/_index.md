@@ -25,10 +25,6 @@ title: aspose words loadoptions – Ανάκτηση Κατεστραμμένω�
 url: /el/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Ανάκτηση Κατεστραμμένων Εγγράφων Word σε Java
 
 Ποτέ προσπαθήσατε να ανοίξετε ένα αρχείο Word που ξαφνικά αρνείται να φορτωθεί; Είναι εκείνη η αίσθηση χτυπήματος στην κοιλιά όταν ένας πελάτης σας στέλνει ένα **corrupted docx** και δεν έχετε ιδέα αν μπορείτε να το σώσετε. Τα καλά νέα; Με **aspose words loadoptions** μπορείτε να πείτε στην Aspose.Words ακριβώς πώς να συμπεριφέρεται όταν ένα έγγραφο είναι κατεστραμμένο, είτε να ρίξει μια εξαίρεση είτε να επιχειρήσει μια σιωπηλή διόρθωση.  
@@ -175,8 +171,3 @@ try {
 Έτοιμοι να προχωρήσετε παραπέρα; Δοκιμάστε να αλλάξετε το `RecoveryMode.STRICT` σε `REPAIR` σε μια εργασία batch, ή επεκτείνετε το παράδειγμα ώστε να αποθηκεύει αυτόματα το διορθωμένο αρχείο σε ασφαλή φάκελο. Οι δυνατότητες είναι ατελείωτες, και με την Aspose.Words είστε εξοπλισμένοι να αντιμετωπίσετε ακόμη και τα πιο επίμονα σφάλματα αρχείων Word.
 
 Καλή προγραμματιστική, και εύχομαι τα έγγραφά σας πάντα να φορτώνουν καθαρά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

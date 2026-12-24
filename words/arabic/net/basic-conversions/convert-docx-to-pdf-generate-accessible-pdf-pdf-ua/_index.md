@@ -22,10 +22,6 @@ title: تحويل DOCX إلى PDF – إنشاء PDF قابل للوصول (PDF/
 url: /ar/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل DOCX إلى PDF – إنشاء PDF قابل للوصول (PDF/UA)
 
 هل احتجت يوماً إلى **convert DOCX to PDF** ولكن أيضاً كان عليك الالتزام بمعايير الوصول؟ أنت لست وحدك. يواجه العديد من المطورين عقبة عندما يكتشفون أن ملف PDF عادي ليس كافياً للمستخدمين الذين يعتمدون على قارئات الشاشة.  
@@ -199,8 +195,3 @@ namespace DocxToPdfDemo
 - إضافة توقيعات رقمية باستخدام `PdfSignatureOptions`.  
 - دمج ملفات DOCX متعددة في مستند PDF/UA واحد.  
 - أتمتة خطوة التحقق باستخدام `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

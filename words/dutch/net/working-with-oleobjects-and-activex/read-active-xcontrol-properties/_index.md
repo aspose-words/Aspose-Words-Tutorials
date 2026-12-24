@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actieve XControl-eigenschappen lezen uit een Word-bestand
 
 ## Invoering
@@ -129,14 +123,3 @@ Ja, Aspose.Words voor .NET kan gebruikt worden met iedere .NET-taal, inclusief V
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

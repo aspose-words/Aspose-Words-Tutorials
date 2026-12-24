@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带边框的表格
 
 ## 介绍
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### 在设置新边界之前是否有必要清除现有边界？
 虽然不是强制性的，但在设置新边框之前清除现有边框可确保应用新的边框设置而不会受到以前样式的任何干扰。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

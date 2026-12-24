@@ -10,12 +10,6 @@ url: /es/java/document-converting/exporting-documents-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Word a PDF con Aspose.Words para Java
 
 En esta guía paso a paso, aprenderás **cómo convertir Word a PDF** usando Aspose.Words para Java. Ya sea que estés construyendo un servicio de automatización de documentos, una solución de archivado o un motor de generación de informes, este tutorial te guía a través de todo lo que necesitas saber para realizar una exportación fiable a PDF en Java con solo unas pocas líneas de código.
@@ -111,11 +105,3 @@ A: Sí. Establece `saveOptions.setCompliance(PdfCompliance.PdfA1b)` para generar
 **Última actualización:** 2025-12-18  
 **Probado con:** Aspose.Words para Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

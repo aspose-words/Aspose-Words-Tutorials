@@ -58,10 +58,6 @@ title: Resumir documento Word com Aspose.Words AI – Guia completo
 url: /pt/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resumir Documento Word com Aspose.Words AI – Guia Completo
 
 Já precisou **resumir o conteúdo de um documento Word** sem copiar e colar linhas manualmente? Você não está sozinho. Neste guia vamos percorrer um método limpo e de ponta a ponta para **resumir arquivos Word** usando Aspose.Words AI, e também mostrar como **definir variáveis de ambiente da chave API** para que o motor possa se comunicar com OpenAI ou Google. Ao final, você será capaz de **extrair resumo de relatórios** em apenas algumas linhas de C#.
@@ -297,8 +293,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

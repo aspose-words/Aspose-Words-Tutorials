@@ -47,10 +47,6 @@ title: Aspose.Words for Python का उपयोग करके Word को m
 url: /hi/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को markdown के रूप में सहेजें और Aspose.Words for Python के साथ समीकरणों को संरक्षित रखें
 
 यदि आपको सभी गणितीय समीकरणों को बरकरार रखते हुए **Word को markdown के रूप में सहेजना** है, तो यह गाइड आपको ठीक‑ठीक बताता है। चाहे आप तकनीकी ब्लॉग प्रकाशित कर रहे हों, स्थैतिक‑साइट दस्तावेज़ बना रहे हों, या पुरानी रिपोर्टों को माइग्रेट कर रहे हों, आप कुछ ही मिनटों में **docx को markdown में बदलना** और **Word समीकरणों को LaTeX में निर्यात करना** सीखेंगे।
@@ -187,8 +183,3 @@ for filename in os.listdir(input_dir):
 
 - [Word से Markdown सहेजने का पूर्ण Python गाइड](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Aspose.Words API for .NET के साथ MarkdownSaveOptions का उपयोग करके Word दस्तावेज़ों को Markdown में निर्यात करें](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

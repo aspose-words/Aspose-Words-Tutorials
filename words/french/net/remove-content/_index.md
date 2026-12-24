@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Word : Comment supprimer du contenu
 
 Supprimer du contenu d'un document vous guide étape par étape pour comprendre comment utiliser la bibliothèque Aspose.Words afin de supprimer du contenu spécifique, comme du texte, des images ou des tableaux, d'un document Word. Vous apprendrez à utiliser les fonctionnalités de recherche et de suppression d'Aspose.Words pour simplifier la manipulation des documents et améliorer l'automatisation de vos tâches.
@@ -29,13 +23,3 @@ Que vous ayez besoin de manipuler, créer, convertir ou générer des documents 
 | [Supprimer les pieds de page dans un document Word](./remove-footers/) Apprenez à supprimer les pieds de page des documents Word à l'aide d'Aspose.Words pour .NET avec ce guide complet étape par étape. |
 | [Supprimer la table des matières dans un document Word](./remove-table-of-contents/) | Apprenez à supprimer la table des matières dans un document Word à l'aide d'Aspose.Words pour .NET. |
 | [Comment appeler un LLM en C# – Guide complet avec modèle local](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Apprenez à intégrer un modèle de langage local dans vos applications C# grâce à ce guide complet étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

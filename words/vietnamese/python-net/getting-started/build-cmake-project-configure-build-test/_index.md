@@ -29,10 +29,6 @@ title: 'Xây dựng dự án CMake: Cấu hình, Xây dựng & Kiểm thử'
 url: /vi/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng dự án CMake: Cấu hình, Xây dựng & Kiểm thử
 
 Bạn đã bao giờ tự hỏi làm thế nào để **build CMake project** mà không phải mất hàng giờ tìm kiếm trên StackOverflow? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp khó khăn tương tự khi họ cố chuyển từ một `CMakeLists.txt` đơn giản sang một pipeline xây dựng có thể tái tạo.
@@ -160,8 +156,3 @@ Chúc bạn build vui vẻ, và mong các build CMake của bạn luôn có th�
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách hiển thị phiên bản Aspose.Words trong Python và .NET: Hướng dẫn từng bước](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

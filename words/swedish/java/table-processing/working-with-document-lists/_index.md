@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med dokumentlistor
-
 
 Är du redo att dyka in i dokumenthanteringens värld i Java med Aspose.Words? I den här omfattande guiden utforskar vi hur det är att arbeta med dokumentlistor med Aspose.Words för Java. Vi ger dig steg-för-steg-instruktioner och källkodsexempel som hjälper dig att utnyttja den fulla kraften i detta mångsidiga Java API. Nu sätter vi igång!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 I den här omfattande guiden har vi utforskat hur man arbetar med dokumentlistor med hjälp av Aspose.Words för Java. Du har lärt dig hur du skapar, ändrar och extraherar information från dokumentlistor, allt med kraften och flexibiliteten hos Aspose.Words för Java. Börja implementera dessa tekniker i dina Java-projekt idag och effektivisera dina dokumentautomatiseringsuppgifter.
 
-
 ## Vanliga frågor
 
 ### Hur lägger jag till punktlistor i en dokumentlista?
@@ -120,14 +112,3 @@ För att konvertera en dokumentlista till PDF, ladda helt enkelt dokumentet med 
 
 ### Har Aspose.Words för Java stöd för att arbeta med tabeller i dokument?
 Ja, Aspose.Words för Java erbjuder omfattande stöd för att arbeta med tabeller, vilket gör att du enkelt kan skapa, ändra och extrahera tabelldata.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

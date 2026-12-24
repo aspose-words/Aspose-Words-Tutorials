@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man renderar dokumentsidor som miniatyrer med Aspose.Words för Java
 
 ## Introduktion
@@ -215,13 +208,3 @@ A3: Ja, genom att ställa in renderingstips som textantialiasing och använda h�
 
 **F4: Vilka är några vanliga problem vid rendering av dokument?**
 A4: Vanliga problem inkluderar felaktiga dokumentsökvägar, otillräckliga behörigheter eller minnesbegränsningar. Se till att din miljö är korrekt konfigurerad för optimal prestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

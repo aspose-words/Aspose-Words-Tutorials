@@ -37,10 +37,6 @@ title: Sérült docx helyreállítása az Aspose.Words segítségével – lép�
 url: /hu/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült docx helyreállítása Aspose.Words segítségével – lépésről‑lépésre útmutató
 
 Ha **recover corrupted docx** fájlokat kell helyreállítania, ez a tutorial pontosan megmutatja, hogyan teheti ezt meg az Aspose.Words for .NET segítségével. Akár a dokumentum egy átvitel során sérült, egy instabil szerkesztőből mentett, vagy egy összeomlás miatt csonkolt, biztonságosan megnyithatja a fájlt, és a könyvtár megpróbálja az automatikus javítást.
@@ -270,8 +266,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [hogyan állítsuk helyre a docx-et – állítsuk be a recovery módot & nyissuk meg a sérült Word fájlokat](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [sérült docx helyreállítása Aspose.Words segítségével – recovery mód és load options beállítása](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

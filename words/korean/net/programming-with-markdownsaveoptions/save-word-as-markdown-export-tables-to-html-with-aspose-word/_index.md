@@ -73,10 +73,6 @@ title: Word를 Markdown으로 저장 – Aspose.Words로 표를 HTML로 내보�
 url: /ko/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 마크다운으로 저장 – Aspose.Words로 테이블을 HTML로 내보내기
 
 원본 `.docx`와 똑같은 모양의 테이블을 유지하면서 **Word를 마크다운으로 저장**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 마크다운 형식은 버전 관리에 최적이지만, 기본 제공 마크다운 변환기는 테이블을 제거하거나 일반 텍스트로 바꿔버립니다.  
@@ -272,8 +268,3 @@ A: `ExportAsHtml = MarkdownExportAsHtml.None` 으로 설정하면 Aspose.Words�
 
 - [Word에서 Markdown 내보내기 – 완전한 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

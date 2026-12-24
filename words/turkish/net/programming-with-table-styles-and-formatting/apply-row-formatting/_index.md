@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır Biçimlendirmesini Uygula
 
 ## giriiş
@@ -117,14 +111,3 @@ Kesinlikle! Satırlara kenarlıklar eklemek için şunu ayarlayabilirsiniz: `Bor
 
 ### Koşullu biçimlendirmeyi satırlara nasıl uygularım?  
 Belirli koşullara bağlı olarak farklı biçimlendirmeler uygulamak için kodunuzda koşullu mantığı kullanabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

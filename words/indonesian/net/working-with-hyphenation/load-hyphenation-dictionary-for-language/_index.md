@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Kamus Pemenggalan Kata untuk Bahasa
 
 ## Perkenalan
@@ -117,14 +111,3 @@ Aspose.Words mendukung penyimpanan dokumen dalam berbagai format, termasuk PDF, 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Words?
 
 Ya, Aspose.Words memerlukan lisensi untuk fungsionalitas penuh. Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy) atau dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

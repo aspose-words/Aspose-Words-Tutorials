@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan dan Menambahkan Dokumen di Aspose.Words untuk Java
-
 
 ## Pengantar Penggabungan dan Penambahan Dokumen di Aspose.Words untuk Java
 
@@ -149,14 +142,3 @@ Mengatur `importFormatOptions.setIgnoreTextBoxes(false)` untuk menyertakan kotak
 ### Bagaimana jika saya ingin menautkan/melepas tautan header dan footer antar dokumen?
 
 Anda dapat menghubungkan header dan footer dengan `linkToPrevious(true)` atau putuskan tautannya dengan `linkToPrevious(false)` sesuai kebutuhan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

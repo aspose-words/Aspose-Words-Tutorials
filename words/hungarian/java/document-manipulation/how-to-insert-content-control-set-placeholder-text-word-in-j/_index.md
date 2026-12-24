@@ -31,10 +31,6 @@ title: Hogyan szúrjunk be tartalomvezérlőt, és állítsunk be helyőrző sz�
 url: /hu/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be tartalomvezérlőt, állítsunk be helyőrző szöveget Java-ban
 
 Ha **how to insert content control**-ra van szükséged egy Word fájlban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan adj hozzá egy szerkeszthető StructuredDocumentTag-et, hogyan adj neki értelmes címet, és **set placeholder text word**-t, amely akkor jelenik meg, amikor a címke üres.
@@ -183,8 +179,6 @@ A „Enter text here” helyőrző világosszürke színben jelenik meg. A doboz
 
 ## A teljes megoldás összefoglalása
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -192,8 +186,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Tartalomvezérlő hozzáadása Word dokumentumhoz Aspose.Words segítségével](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Üres Word dokumentum létrehozása és egyszerű szöveges vezérlő beszúrása](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [Hogyan mentsünk DOCX fájlt Java-val – Tartalomvezérlő beszúrási útmutató](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

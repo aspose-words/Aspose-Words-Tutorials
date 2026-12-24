@@ -57,10 +57,6 @@ title: 'Java: конвертация Markdown в Word – Markdown в DOCX на
 url: /ru/java/document-converting/java-convert-markdown-to-word-markdown-to-docx-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Convert Markdown to Word – Полный учебник
 
 Когда-нибудь задумывались, как **java convert markdown to word** без того, чтобы терять волосы из‑за громоздких библиотек? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить обычный текстовый файл *.md* в отшлифованный *.docx* для клиентов, отчётов или внутренней документации. Хорошая новость? С Aspose.Words for Java весь процесс проходит как по маслу, и вы можете получить готовый Word‑файл всего в три строки кода.
@@ -219,15 +215,8 @@ markdownDocument.save("custom_styled.docx");
 
 Ниже приведена полная, автономная Java‑программа, которую вы можете скопировать в файл `Main.java` и запустить. Предполагается, что вы уже добавили зависимость Maven.
 
-
-
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
 - [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Конвертировать HTML в DOCX с помощью Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
 - [Как конвертировать DOCX в PNG на Java — Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

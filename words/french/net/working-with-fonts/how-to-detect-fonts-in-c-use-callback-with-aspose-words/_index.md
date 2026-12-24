@@ -24,10 +24,6 @@ title: Comment détecter les polices dans C# – Utiliser un rappel avec Aspose.
 url: /fr/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment détecter les polices en C# – Utiliser un rappel avec Aspose.Words
 
 Vous avez déjà eu besoin de **comment détecter les polices** dans un document Word de façon programmatique et vous vous êtes demandé pourquoi certains caractères apparaissent étranges après conversion ? Vous n'êtes pas seul. Dans de nombreux projets réels – générateurs de factures, exportateurs de rapports ou pipelines de traitement par lots – l'absence de polices entraîne des défauts de mise en page silencieux difficiles à déboguer.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Conclusion
 
 Nous avons parcouru **comment détecter les polices** dans un document Word en branchant un rappel d’avertissement personnalisé dans Aspose.Words. Cette approche est légère, ne nécessite que peu de code et vous permet de :
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

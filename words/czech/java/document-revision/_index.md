@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revize dokumentu
-
 
 Revize dokumentů jsou klíčovým aspektem textového editoru a zpracování dokumentů, který zajišťuje, že dokumenty procházejí důkladnou kontrolou a aktualizací. Aspose.Words pro Javu nabízí komplexní návody na revize dokumentů, které vývojářům umožňují efektivně spravovat revize a udržovat kontrolu verzí.
 
@@ -45,13 +38,3 @@ Naučte se, jak snadno spravovat změny v dokumentech s Aspose.Words pro Javu. B
 Naučte se efektivní správu verzí dokumentů pomocí Aspose.Words pro Javu. Spravujte změny, bezproblémově spolupracujte a sledujte revize bez námahy.
 ### [Spolupráce a revize dokumentů](./document-collaboration-review/)
 Získejte efektivní spolupráci a kontrolu dokumentů s Aspose.Words pro Javu. Naučte se, jak sledovat změny, sdílet dokumenty a zefektivnit pracovní postupy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

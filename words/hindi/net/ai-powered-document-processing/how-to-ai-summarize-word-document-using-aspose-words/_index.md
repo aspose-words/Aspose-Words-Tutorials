@@ -46,10 +46,6 @@ title: Aspose.Words का उपयोग करके AI द्वारा Wo
 url: /hi/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to AI summarize Word document using Aspose.Words
 
 यदि आपको **ai summarize word document** जल्दी चाहिए, तो यह गाइड आपको एक पूर्ण C# समाधान के माध्यम से ले जाता है। चाहे आप एक नॉलेज‑बेस एक्सट्रैक्टर बना रहे हों या कंटेंट‑प्रिव्यू फीचर, आप न्यूनतम कोड के साथ **summarize docx file** को स्वचालित रूप से करना सीखेंगे।
@@ -238,8 +234,3 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

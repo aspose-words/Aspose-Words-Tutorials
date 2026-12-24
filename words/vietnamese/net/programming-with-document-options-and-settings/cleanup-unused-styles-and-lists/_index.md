@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dọn dẹp các kiểu và danh sách không sử dụng
 
 ## Giới thiệu
@@ -108,15 +102,3 @@ Có, Aspose.Words cho .NET yêu cầu giấy phép để có đầy đủ chức
 
 ### Tôi có thể tìm thêm thông tin và hỗ trợ ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/words/net/) và nhận được sự hỗ trợ từ [Diễn đàn Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

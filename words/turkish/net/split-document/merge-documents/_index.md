@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerini Birleştir
 
 ## giriiş
@@ -120,14 +114,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](http
 ### Aspose.Words for .NET ile diğer dosya formatlarını birleştirebilir miyim?
 
 Evet, Aspose.Words DOCX, PDF ve HTML dahil olmak üzere çeşitli dosya formatlarının birleştirilmesini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

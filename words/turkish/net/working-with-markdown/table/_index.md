@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masa
 
 ## giriiş
@@ -100,13 +94,3 @@ Evet, farklı stilleri, bunlara erişmek için tek tek hücrelere uygulayabilirs
 
 ### Tablodan sınırları nasıl kaldırabilirim?
 Kenarlık stilini şu şekilde ayarlayarak kenarlıkları kaldırabilirsiniz: `LineStyle.None` her sınır türü için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

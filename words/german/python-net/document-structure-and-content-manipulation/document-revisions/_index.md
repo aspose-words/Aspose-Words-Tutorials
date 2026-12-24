@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verfolgen und Überprüfen von Dokumentrevisionen
-
 
 Die Überarbeitung und Nachverfolgung von Dokumenten ist ein entscheidender Aspekt kollaborativer Arbeitsumgebungen. Aspose.Words für Python bietet leistungsstarke Tools zur effizienten Nachverfolgung und Überprüfung von Dokumentrevisionen. In dieser umfassenden Anleitung erfahren Sie Schritt für Schritt, wie Sie dies mit Aspose.Words für Python erreichen. Am Ende dieses Tutorials verfügen Sie über ein fundiertes Verständnis für die Integration von Revisionsverfolgungsfunktionen in Ihre Python-Anwendungen.
 
@@ -131,14 +124,3 @@ Ja, Revisionshistorien bleiben erhalten, wenn Sie Ihr Dokument mit Aspose.Words 
 ### Wie kann ich Revisionen programmgesteuert annehmen oder ablehnen?
 
 Sie können die Revisionssammlung durchlaufen und jede Revision mithilfe der API-Funktionen von Aspose.Words programmgesteuert akzeptieren oder ablehnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cách tạo tài liệu Word bằng cách lập trình với Aspose.Words
 url: /vi/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word bằng chương trình với Aspose.Words
 
 Nếu bạn cần **tạo tài liệu word bằng chương trình**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách bắt đầu từ một tệp Word trống, chèn một content control (còn gọi là Structured Document Tag), và cuối cùng **lưu tài liệu dưới dạng docx** bằng thư viện Aspose.Words.
@@ -249,8 +245,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

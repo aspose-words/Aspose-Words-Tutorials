@@ -58,10 +58,6 @@ title: Criar um Documento Word em Branco com uma Forma de Elipse Oculta – Guia
 url: /pt/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar um Documento Word em Branco com uma Forma de Elipse Oculta – Guia Completo em C#
 
 Já precisou criar um **documento Word em branco** e depois ocultar uma forma dentro dele? Talvez você esteja gerando um modelo onde certos marcadores precisam permanecer invisíveis até uma etapa posterior. Neste tutorial vamos percorrer exatamente **como ocultar forma**, como **criar objeto oculto**, e até como **criar forma de elipse** usando Aspose.Words para .NET. Ao final, você terá um trecho de C# pronto‑para‑executar que produz um arquivo DOCX contendo uma elipse invisível.
@@ -229,8 +225,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Criar forma de retângulo no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

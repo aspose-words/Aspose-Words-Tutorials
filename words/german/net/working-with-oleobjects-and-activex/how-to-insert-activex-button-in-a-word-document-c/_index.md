@@ -58,10 +58,6 @@ title: Wie man eine ActiveX‑Schaltfläche in ein Word‑Dokument einfügt (C#)
 url: /de/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie eine ActiveX‑Schaltfläche in ein Word‑Dokument ein (C#)
 
 Wenn Sie wissen möchten, **wie man ActiveX**‑Steuerelemente in eine Word‑Datei einfügt, zeigt Ihnen diese Anleitung die genauen Schritte mit Aspose.Words für .NET. Sie **fügen eine Command‑Button‑Schaltfläche hinzu**, **setzen die Beschriftung der Schaltfläche** und **erzeugen eine interaktive Schaltfläche**, die beim Öffnen des Dokuments funktioniert.
@@ -243,13 +239,7 @@ Jetzt, wo Sie **wie man ActiveX einfügt** kennen und ein funktionierendes **Cre
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man eine ActiveX‑Schaltfläche in ein Word‑Dokument mit Aspose.Words einfügt](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Word‑Dokument mit ActiveX‑Button erstellen – C#‑Leitfaden](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

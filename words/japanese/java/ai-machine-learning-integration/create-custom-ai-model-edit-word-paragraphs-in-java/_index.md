@@ -22,10 +22,6 @@ title: カスタムAIモデルの作成 – JavaでWordの段落を編集
 url: /ja/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム AI モデルの作成 – Java で Word の段落を編集する
 
 Word ファイル内の段落を磨き上げる **create custom AI model** が必要だったことはありませんか？たとえば、すべてが少しカジュアルすぎる契約書のバッチがあり、コード一行でテキストをよりフォーマルにしたいと考えているかもしれません。良いニュースは、外部サービスや重量級 SDK は不要で、Aspose.Words for Java と OpenAI 互換エンドポイントさえあれば、まさにそれが実現できるということです。
@@ -220,8 +216,3 @@ public class LlmDemo {
 ## Conclusion
 
 本稿では Aspose.Words を使って **create custom AI model** を構築し、OpenAI 互換エンドポイントに接続して **edit paragraph with AI** によりテキストをよりフォーマルに書き換える方法を示しました。エンドポイントの定義、ドキュメントの読み込み、モデルの初期化、段落取得と書き換え、保存という 6 ステップを順に実行すれば、実用的な AI 補助編集ツールが完成します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

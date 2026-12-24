@@ -30,10 +30,6 @@ title: Hoe LaTeX vanuit Word exporteren – Complete gids voor het exporteren va
 url: /nl/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-complete-guide-to-export-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LaTeX exporteren vanuit Word – Complete gids voor LaTeX exporteren
 
 Heb je je ooit afgevraagd **hoe je LaTeX kunt exporteren** vanuit een Word‑document zonder handmatig elke vergelijking te kopiëren? Je bent niet de enige. Veel ontwikkelaars moeten een `.docx` vol OfficeMath omzetten naar een platte‑tekst‑bestand dat al LaTeX‑opmaak bevat, en ze willen een betrouwbare, programmeerbare manier om dit te doen.
@@ -205,8 +201,3 @@ Heb je een lastig document of een vraag over licenties? Laat een reactie achter 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Docx opslaan als txt – Word‑wiskunde exporteren naar LaTeX met C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

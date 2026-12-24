@@ -37,10 +37,6 @@ title: Cara menambahkan SDT di C# – panduan lengkap untuk placeholder Word
 url: /id/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan SDT di C# – panduan lengkap untuk placeholder Word
 
 Jika Anda perlu **how to add sdt** dalam file Word, tutorial ini menunjukkan langkah‑langkah tepat menggunakan Aspose.Words untuk .NET. Pada akhir panduan, Anda akan dapat **create word placeholder** tag yang memungkinkan pengguna akhir mengetik langsung ke dalam dokumen, dan Anda akan memahami cara **insert plain text control** dengan andal.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya‑Baca Menggunakan Aspose.Words untuk Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

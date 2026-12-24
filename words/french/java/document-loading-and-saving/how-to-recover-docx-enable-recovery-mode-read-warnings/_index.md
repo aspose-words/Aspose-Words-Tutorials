@@ -23,10 +23,6 @@ title: Comment récupérer un docx – Activer le mode de récupération et lire
 url: /fr/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer un docx – Guide complet Java
 
 Récupérer des fichiers docx est un obstacle fréquent lorsque vous automatisez les flux de travail Office. Dans ce guide, nous expliquerons exactement **comment activer le mode de récupération**, capturer chaque avertissement généré par l'API, et enfin redonner vie à un docx corrompu.
@@ -201,8 +197,3 @@ Les prochaines étapes que vous pourriez explorer :
 Essayez avec un `.docx` délibérément corrompu et observez comment les avertissements apparaissent. Plus vous expérimentez, mieux vous comprendrez les limites de la récupération automatique et quand il faut revenir à des corrections manuelles.
 
 Bon codage, et que vos documents restent intacts !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

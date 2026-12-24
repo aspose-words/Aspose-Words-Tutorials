@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorer l'en-tête et le pied de page
 
 ## Introduction
@@ -134,15 +128,3 @@ Oui, vous pouvez ajouter plusieurs documents dans une boucle en répétant l'op�
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.Words pour .NET ?
 
 Vous trouverez une documentation complète et des exemples sur le [Site Web d'Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

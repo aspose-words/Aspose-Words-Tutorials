@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licences et configuration
 
 Dans le domaine du traitement de documents Java, Aspose.Words constitue une formidable boîte à outils. Que vous soyez un développeur expérimenté ou que vous débutiez dans la programmation Java, comprendre les subtilités des licences et de la configuration d'Aspose.Words est essentiel. Cet article vous propose un guide complet sur les licences et la configuration d'Aspose.Words pour Java, vous permettant ainsi d'exploiter pleinement son potentiel.
@@ -51,13 +45,3 @@ Découvrez comment appliquer une licence à Aspose.Words pour Java, étape par �
 
 ### [Créer DocumentConfig en Java – Suivre les polices manquantes avec Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Apprenez à créer un DocumentConfig pour détecter les polices manquantes lors du traitement de documents avec Aspose.Words en Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

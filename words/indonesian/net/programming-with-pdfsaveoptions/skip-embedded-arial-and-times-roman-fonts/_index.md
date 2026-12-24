@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Ukuran PDF dengan Melewati Font Arial & Times Roman yang Tertanam
 
 ## Perkenalan
@@ -93,14 +87,3 @@ Aspose.Words untuk .NET menawarkan uji coba gratis yang dapat Anda unduh [Di Sin
 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi dan tutorial yang lengkap [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

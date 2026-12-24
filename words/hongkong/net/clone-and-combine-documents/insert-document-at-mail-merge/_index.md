@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在郵件合併中插入文檔
 
 ## 介紹
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### 如何處理文件插入過程中的錯誤？
 在回調處理程序中實作錯誤處理來管理可能發生的任何異常。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

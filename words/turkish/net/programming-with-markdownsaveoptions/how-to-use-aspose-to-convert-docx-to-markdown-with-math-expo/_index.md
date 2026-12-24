@@ -23,10 +23,6 @@ title: Aspose ile Matematik Dışa Aktarımıyla DOCX'i Markdown'a Dönüştürm
 url: /tr/net/programming-with-markdownsaveoptions/how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Kullanarak DOCX'i Matematik Dışa Aktarımlı Markdown'a Dönüştürme
 
 Hiç **how to use Aspose**'ı, bir Word dosyasındaki denklemlerle dolu bir dosyayı temiz Markdown'a dönüştürmeyi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *convert docx to markdown*'ı, bu zor matematik nesnelerini koruyarak güvenilir bir şekilde yapmanın yolunu arıyor. İyi haber? Aspose.Words for .NET ile bunu sadece birkaç C# satırıyla yapabilirsiniz.
@@ -206,8 +202,3 @@ Programı çalıştırın, `output.md` dosyasını açın ve orijinal Word metni
 Deneyin, iş akışınıza uygun olacak şekilde `MarkdownSaveOptions`'ı ayarlayın ve Aspose'un gücünün zor işleri halletmesine izin verin. Herhangi bir tuhaflıkla karşılaşırsanız, Aspose topluluk forumları ve API referansı daha derine inmek için mükemmel yerlerdir.
 
 Kodlamaktan keyif alın, ve denklemleriniz her zaman güzel render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

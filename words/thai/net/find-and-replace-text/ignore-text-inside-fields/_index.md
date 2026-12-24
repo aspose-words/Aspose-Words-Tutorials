@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ละเว้นข้อความภายในฟิลด์
 
 ## การแนะนำ
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Words ได้อย่างไร
 สำหรับความช่วยเหลือด้านเทคนิค โปรดไปที่ [ฟอรั่มสนับสนุน Aspose.Words](https://forum.aspose.com/c/words/8) ซึ่งคุณสามารถโพสต์คำถามของคุณและโต้ตอบกับชุมชนได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

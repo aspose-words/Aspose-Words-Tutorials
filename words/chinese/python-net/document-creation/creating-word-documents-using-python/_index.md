@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 综合指南 - 使用 Python 创建 Word 文档
 
 ## 介绍
@@ -172,14 +166,3 @@ Aspose.Words for Python 提供了广泛的功能，包括：
 ### 8. Aspose.Words for Python 是否适合生成具有多个部分和标题的复杂文档？
 
 是的，Aspose.Words for Python 旨在处理包含多个章节、页眉、页脚和页面设置的复杂文档。您可以根据需要以编程方式创建和修改文档结构。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

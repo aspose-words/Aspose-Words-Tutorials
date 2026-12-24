@@ -35,10 +35,6 @@ title: Jak přidat stín k tvaru ve Wordu pomocí Pythonu
 url: /cs/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat stín k tvaru ve Wordu pomocí Pythonu
 
 Pokud potřebujete **jak přidat stín k tvaru ve Wordu**, tento průvodce vám ukáže přesné kroky s Aspose.Words pro Python. Na konci tutoriálu budete mít dokument Word, kde první tvar zobrazuje černý stín s vlastním posunem a rozostřením.
@@ -153,8 +149,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění zápatí v dokumentu Word
 
 ## Zavedení
@@ -113,14 +107,3 @@ Aspose.Words podporuje různé verze frameworku .NET, včetně .NET Core.
 
 ### Kde najdu podrobnější dokumentaci a podporu?
 Můžete získat přístup k podrobným [dokumentace](https://reference.aspose.com/words/net/) a získejte podporu na [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

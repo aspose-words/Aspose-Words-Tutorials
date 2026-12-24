@@ -25,10 +25,6 @@ title: jak przechwytywać ostrzeżenia – skonfiguruj opcje ładowania brakują
 url: /pl/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak przechwytywać ostrzeżenia – konfigurowanie opcji ładowania dla brakujących czcionek
 
 Zastanawiałeś się kiedyś **jak przechwytywać ostrzeżenia**, które pojawiają się, gdy dokument próbuje użyć czcionki, której nie masz zainstalowanej? To sytuacja, która sprawia trudności wielu programistom pracującym z bibliotekami do przetwarzania tekstu, szczególnie gdy musisz **wykrywać brakujące czcionki**, zanim zepsują one Twój pipeline eksportu PDF.  
@@ -231,8 +227,3 @@ Zrób kolejny krok, integrując tę logikę z pipeline'em konwersji do PDF, doda
 - **Automatyzuj testy** – napisz testy jednostkowe, które ładują dokumenty ze znanymi brakującymi czcionkami i asercjonują, że lista ostrzeżeń zawiera oczekiwane komunikaty.  
 
 Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na ulepszenia, zostaw komentarz. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

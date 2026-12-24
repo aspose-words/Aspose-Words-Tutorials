@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 單元格佈局
 
 ## 介紹
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### 如何從文件中去除浮水印？
 您可以透過在文件的形狀集合中找到浮水印並調用 `Remove` 方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

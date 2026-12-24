@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatierung auf Zellen und Zeilen aus Stil erweitern
 
 ## Einführung
@@ -118,14 +112,3 @@ Sobald die Formatvorlagen erweitert sind, werden sie direkt auf die Zellen angew
 
 ### Funktioniert diese Methode mit allen Versionen von Aspose.Words für .NET?
 Ja, die `ExpandTableStylesToDirectFormatting` Methode ist in neueren Versionen von Aspose.Words für .NET verfügbar. Überprüfen Sie immer die [Dokumentation](https://reference.aspose.com/words/net/) für die neuesten Updates.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

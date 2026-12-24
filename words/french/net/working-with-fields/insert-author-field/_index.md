@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer le champ Auteur
 
 ## Introduction
@@ -151,14 +145,3 @@ Oui, Aspose.Words prend en charge différents types de champs, notamment la date
 ### Où puis-je trouver de l’aide si je rencontre des problèmes ?
 
 Vous pouvez trouver du soutien sur le forum Aspose.Words [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando fontes no Aspose.Words para Java
-
 
 No mundo do processamento de documentos, o Aspose.Words para Java se destaca como uma ferramenta poderosa que permite aos desenvolvedores criar e manipular documentos do Word com facilidade. Um dos aspectos essenciais da formatação de documentos é trabalhar com fontes e, neste tutorial passo a passo, exploraremos como usar fontes de forma eficaz no Aspose.Words para Java.
 
@@ -99,14 +92,3 @@ A: Você pode usar o `Font.setColor()` método para definir a cor da fonte.
 
 ### P: Há alguma limitação quanto ao número de fontes que posso usar em um documento?
 R: O Aspose.Words para Java suporta uma ampla variedade de fontes e geralmente não há limitações rígidas quanto ao número de fontes que você pode usar em um documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

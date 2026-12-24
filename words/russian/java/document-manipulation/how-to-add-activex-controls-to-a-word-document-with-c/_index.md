@@ -56,10 +56,6 @@ title: Как добавить элементы управления ActiveX в 
 url: /ru/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить элементы управления ActiveX в документ Word с помощью C#
 
 Если вам нужно **how to add activex** в файл Microsoft Word, это руководство покажет вам точные шаги. Вы увидите, как вставить элемент управления ActiveX, добавить кнопку команды и, наконец, **save document as docx** без выхода из IDE.
@@ -238,8 +234,3 @@ Document created successfully: ActiveXExample.docx
 - [Как добавить элемент управления ActiveX в Word с помощью C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Как программно добавить кнопку команды в документ Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Создать документ Word программно и добавить кнопку ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

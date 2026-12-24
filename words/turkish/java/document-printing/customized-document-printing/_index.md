@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özelleştirilmiş Belge Baskısı
-
 
 ## giriiş
 
@@ -93,14 +86,3 @@ Belge yazdırmayla ilgili sorunlarla karşılaşırsanız sorun giderme kılavuz
 ### Aspose.Words for Java'nın deneme sürümü mevcut mu?
 
 Evet, Aspose.Words for Java'nın deneme sürümüne web sitelerinden erişebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

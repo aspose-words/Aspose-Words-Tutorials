@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 들여쓰기 코드
 
 ## 소개
@@ -104,14 +98,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 들여쓰기된 코드 블�
 
 ### 문서를 만든 후 저장된 문서를 어떻게 열 수 있나요?  
 Microsoft Word나 호환 소프트웨어와 같은 Word 프로세서를 사용하여 문서를 열면 스타일이 적용된 콘텐츠를 볼 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

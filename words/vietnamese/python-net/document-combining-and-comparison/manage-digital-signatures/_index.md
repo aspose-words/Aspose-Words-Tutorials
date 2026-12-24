@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý chữ ký số và xác thực
 
 ## Giới thiệu về chữ ký số
@@ -105,14 +99,3 @@ Aspose.Words hỗ trợ chứng chỉ X.509, bao gồm các tệp PFX, thường
 ### Chữ ký số có giá trị pháp lý không?
 
 Có, chữ ký số có giá trị pháp lý ở nhiều quốc gia và thường được coi là tương đương với chữ ký viết tay.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

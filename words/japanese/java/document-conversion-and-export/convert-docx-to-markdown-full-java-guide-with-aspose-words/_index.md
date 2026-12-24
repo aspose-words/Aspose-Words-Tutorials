@@ -50,10 +50,6 @@ title: docx を markdown に変換する際の解像度設定方法
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換する際の解像度設定方法
 
 Ever needed to **convert docx to markdown** but weren’t sure which library could handle equations, images, and formatting without a headache? You’re not alone. In many projects—static site generators, documentation pipelines, or simply moving content to a version‑control‑friendly format—turning a Word file into clean Markdown is a frequent requirement.
@@ -247,11 +243,3 @@ A: Office Math の LaTeX エクスポートはバージョン 22.9 以降でサ�
 - [Aspose Words for Java を使用して Docx を Markdown に変換する方法](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Docx を Markdown に変換し、数式を LaTeX にエクスポートする方法](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [画像抽出付き Docx から Markdown への Java ガイド](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

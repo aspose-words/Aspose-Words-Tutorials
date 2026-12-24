@@ -50,10 +50,6 @@ title: 从 DOCX 创建可访问的 PDF – 完整编程指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 DOCX 创建可访问 PDF – 完整编程指南
 
 如果您需要 **从 Microsoft Word 文档创建可访问的 PDF** 文件，您来对地方了。无论您是在构建合规性要求严格的门户，还是仅仅希望每位读者——包括使用屏幕阅读器的用户——都能访问您的内容，本教程将手把手教您将 DOCX 转换为符合 PDF/UA‑1 标记标准的 PDF。
@@ -220,11 +216,6 @@ class Program
 **测试环境：** Aspose.Words 23.12 for .NET  
 **作者：** Aspose  
 
-
-
-
-
-
 ## 常见问题
 
 **问：我可以在 Web 应用中使用此方法吗？**  
@@ -280,11 +271,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Convert Docx To Pdf In Java Complete Step By Step Guide](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Save Document As Pdf With Java Complete Step By Step Guide](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Create Pdf From Word Step By Step Guide For Java Developers](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 建立一個空白的 Word 文件，並將其翻譯成法文
 url: /zh-hant/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並將其翻譯成法文
 
 如果您需要 **建立空白 Word 文件**，然後 **將文字翻譯成法文**，本指南將示範如何僅用幾行 C# 程式碼透過 Aspose.Words AI 同時完成這兩項工作。最終您會得到一個包含 Rich‑Text StructuredDocumentTag 以及任意輸入字串的法文翻譯的 Word 檔案。
@@ -226,8 +222,3 @@ namespace AsposeDemo
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 建立多頁 Word 文件](/words/english/net/add-content-using-document-builder/insert-break/)
 - [在 Aspose.Words for .NET 中建立與樣式化 Word 文件](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

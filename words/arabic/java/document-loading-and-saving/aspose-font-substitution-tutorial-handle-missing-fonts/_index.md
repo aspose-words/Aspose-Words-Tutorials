@@ -22,10 +22,6 @@ title: دليل استبدال الخطوط في Aspose – التعامل مع 
 url: /ar/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Aspose لاستبدال الخطوط – التعامل مع الخطوط المفقودة
 
 هل احتجت إلى **دروس استبدال الخطوط في Aspose** لأن ملف DOCX تقوم بتحميله يظهر بشكل غير صحيح فجأة؟ لست وحدك—الخطوط المفقودة مصدر خفي للأخطاء يمكن أن يحول تقريرًا منسقًا إلى فوضى مشوشة. الخبر السار هو أن Aspose.Words يوفّر لك طريقة نظيفة **للتعامل مع الخطوط المفقودة** قبل أن تُفسد التخطيط.
@@ -163,8 +159,3 @@ for (FontInfo fontInfo : doc.getFontInfos()) {
 - توسيع الـ Callback لجمع إحصائيات عبر دفعة من المستندات.
 
 جرّبه، عدّل الخطوط البديلة، ودع مستنداتك تظل جميلة حتى عندما تختفي الخطوط الأصلية. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

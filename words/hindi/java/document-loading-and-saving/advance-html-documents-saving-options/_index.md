@@ -9,12 +9,6 @@ url: /hi/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java के साथ HTML निर्यात कैसे करें: उन्नत विकल्प
 
 इस ट्यूटोरियल में आप **HTML निर्यात** को Aspose.Words for Java का उपयोग करके Word दस्तावेज़ों से कैसे प्राप्त किया जाए, यह जानेंगे। चाहे आपको वेब प्रकाशन के लिए **Word को HTML के रूप में सहेजना** हो या डाउनस्ट्रीम प्रोसेसिंग के लिए **Word को HTML में बदलना** हो, उन्नत सहेजने के विकल्प आपको आउटपुट पर सूक्ष्म नियंत्रण प्रदान करते हैं। हम प्रत्येक विकल्प को चरण‑दर‑चरण देखेंगे, यह बताएँगे कि कब उपयोग करना है, और वास्तविक‑दुनिया के परिदृश्य दिखाएँगे जहाँ ये सेटिंग्स अंतर पैदा करती हैं।
@@ -248,11 +242,3 @@ A: सभी संसाधनों को सीधे ई‑मेल बॉ
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

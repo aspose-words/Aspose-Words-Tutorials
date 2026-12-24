@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ बिल्डर Word दस्तावेज़ में बुकमार्क डालें
 
 ## परिचय
@@ -121,14 +115,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.DocumentBuilderInsertBookmark
 
 ### क्या .NET के लिए Aspose.Words का उपयोग निःशुल्क है?
 Aspose.Words for .NET एक वाणिज्यिक उत्पाद है, लेकिन आप यहां से एक निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

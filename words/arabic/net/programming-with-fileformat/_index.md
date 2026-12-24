@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Fileformat
 
 تُقدم دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام تنسيق الملفات موردًا شاملًا للمطورين الراغبين في التعامل مع تنسيقات ملفات مختلفة في تطبيقاتهم. تُغطي هذه الدروس جوانب مُختلفة من معالجة النصوص باستخدام تنسيقات الملفات، بما في ذلك قراءة مستندات Word وكتابتها وتحويلها ومعالجتها.
@@ -27,14 +21,3 @@
 | [الكشف عن تنسيق ملف المستند](./detect-file-format/) |تعرف على كيفية اكتشاف تنسيقات ملفات المستندات باستخدام Aspose.Words لـ .NET باستخدام هذا الدليل الشامل خطوة بخطوة. |
 | [الكشف عن التوقيع الرقمي في مستند Word](./detect-document-signatures/) |تعرف على كيفية اكتشاف التوقيعات الرقمية في مستندات Word باستخدام Aspose.Words for .NET من خلال دليلنا خطوة بخطوة. |
 | [التحقق من مستند Word المشفر](./verify-encrypted-document/) |تعرف على كيفية التحقق من حالة تشفير مستند Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل خطوة بخطوة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

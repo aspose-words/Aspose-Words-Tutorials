@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงและตรวจสอบลายเซ็นในเอกสาร Word
 
 ## การแนะนำ
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 เมื่อทุกอย่างตั้งค่าเสร็จเรียบร้อยแล้ว ก็ถึงเวลาที่จะรันโค้ดของคุณและดูผลลัพธ์
 
-
 1. กด F5 หรือคลิกปุ่มเริ่มใน Visual Studio เพื่อเรียกใช้โปรแกรมของคุณ
 2. หากเอกสารของคุณมีลายเซ็นดิจิทัล คุณจะเห็นรายละเอียดลายเซ็นพิมพ์ในคอนโซล
 
@@ -157,14 +150,3 @@ Aspose.Words สำหรับ .NET รองรับเอกสาร Micros
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารรายละเอียดสำหรับ Aspose.Words สำหรับ .NET ได้ [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Hoe bewerk je een voetnoot in Java met Aspose.Words
 url: /nl/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voetnoot bewerken in Java met Aspose.Words
 
 Als je **hoe voetnoot te bewerken** in een Word‑document met Java nodig hebt, laat deze gids de volledige workflow zien. Je leert een aangepaste streep toe te voegen, de voetnootlijn te wijzigen en de alinea‑uitlijning in te stellen zodat de voetnootscheiding er professioneel uitziet.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Voetnoot- en eindnootpositie instellen](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

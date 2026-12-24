@@ -25,10 +25,6 @@ title: Hogyan állítsuk be a felbontást a Word Markdown formátumba mentéseko
 url: /hu/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a felbontást a Word markdownként mentésekor
 
 Gondolkodtál már azon, **hogyan állítsuk be a felbontást** a Word dokumentumból generált Markdown fájlban megjelenő képekhez? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett rasterizált matematikai képek homályosak, különösen a nagy DPI‑s képernyőkön.  
@@ -179,8 +175,3 @@ Készen állsz a következő lépésre? Próbáld ki ezt a megközelítést az A
 Ha hasznosnak találtad a leírást, csillagozd a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést alább a saját tippeiddel. Boldog kódolást!  
 
 ![Felbontás beállításának példája](resolution.png "Felbontás beállítása Word markdownként mentésekor")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

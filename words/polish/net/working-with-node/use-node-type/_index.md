@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj typu węzła
 
 ## Wstęp
@@ -88,14 +82,3 @@ Możesz iterować po węzłach w dokumencie i liczyć je na podstawie ich `NodeT
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?
 
 Więcej informacji znajdziesz w [dokumentacja](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: วิธีสร้างรูปสี่เหลี่ยมแล�
 url: /th/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรูปสี่เหลี่ยมและจัดกลุ่มรูปใน Word ด้วย C#
 
 หากคุณต้องการ **สร้างรูปสี่เหลี่ยม** ในเอกสาร Word, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นวิธีตั้งขนาดรูป, ตั้งตำแหน่งรูป, และจัดกลุ่มรูปใน Word ให้ทำงานเป็นวัตถุเดียว
@@ -244,8 +240,3 @@ class ShapeDemo
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hoe ActiveX toe te voegen en een taartdiagram in een Word‑document in t
 url: /nl/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ActiveX toe te voegen en een taartdiagram in een Word‑document in te voegen
 
 Als je **hoe ActiveX toe te voegen** besturingselementen en een diagram in een Word‑document wilt insluiten, laat deze tutorial je een volledige, uitvoerbare oplossing zien. Met Aspose.Words kun je een ActiveX CommandButton plaatsen, een taartdiagram maken, een partitie laten uitbarsten voor nadruk, en tenslotte **opslaan als DOCX** in slechts een paar regels C#.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Eenvoudig kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Bubbeldiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

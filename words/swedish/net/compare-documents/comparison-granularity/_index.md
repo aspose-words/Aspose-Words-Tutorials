@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämförelsegranularitet i Word-dokument
 
 Här är en steg-för-steg-guide som förklarar C#-källkoden nedan, som använder funktionen Jämför granularitet i Word-dokument i Aspose.Words för .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words för .NET erbjuder tre nivåer av jämförelsegranularitet:
 #### F: Hur kan jag tolka jämförelseresultaten med granularitet på teckennivå?
 
 A: Med granularitet på teckennivå analyseras varje tecken i de jämförda dokumenten för skillnader. Jämförelseresultaten visar förändringar på individuell teckennivå, inklusive tillägg, borttagningar och ändringar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

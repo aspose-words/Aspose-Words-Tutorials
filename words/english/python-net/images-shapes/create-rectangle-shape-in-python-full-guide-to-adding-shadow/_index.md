@@ -24,10 +24,6 @@ title: Create rectangle shape in Python – Full Guide to Adding Shadows & Savin
 url: /python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create rectangle shape – Complete Tutorial for Python Developers
 
 Ever needed to **create rectangle shape** in a Word document and wonder how to give it a polished shadow? Maybe you’re building a report generator and the visual polish matters—especially when the final output is a PDF. The good news? With Aspose.Words for Python you can not only **how to add shape** but also tweak every shadow property, from colour to distance, and then **save document as pdf** in one smooth flow.
@@ -204,8 +200,3 @@ Run the script, open the resulting `ShadowedShape.pdf`, and you’ll see a crisp
 Feel free to experiment—change the `blur_radius`, play with `direction`, or swap `gray` for a brand‑specific hue. The API is flexible enough that a few tweaks can dramatically change the visual impact.
 
 Got questions or a tricky scenario? Drop a comment below or ping the Aspose community forums. Happy coding, and enjoy those beautifully shadowed rectangles!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

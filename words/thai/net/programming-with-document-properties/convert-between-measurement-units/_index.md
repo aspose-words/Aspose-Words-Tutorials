@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงระหว่างหน่วยการวัด
 
 ## การแนะนำ
@@ -108,14 +102,3 @@ doc.Save("ConvertedDocument.docx");
 
 ### Aspose.Words มีฟีเจอร์อื่น ๆ อะไรอีกบ้าง?
 Aspose.Words รองรับฟีเจอร์ต่างๆ มากมาย เช่น การแปลงเอกสาร การผสานจดหมาย และตัวเลือกการจัดรูปแบบมากมาย ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

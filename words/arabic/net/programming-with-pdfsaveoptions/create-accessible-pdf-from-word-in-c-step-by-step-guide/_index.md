@@ -22,10 +22,6 @@ title: إنشاء ملف PDF سهل الوصول من Word باستخدام�
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه من Word باستخدام C# – دليل كامل
 
 هل تحتاج إلى **إنشاء PDF يمكن الوصول إليه** من ملف Word؟ في هذا الدرس سنوضح لك كيفية **تحويل Word إلى PDF** باستخدام Aspose.Words مع الالتزام بمعيار الوصول الصارم PDF/UA‑1. سواءً كنت تبني بوابة تركّز على الامتثال أو تريد فقط أن يتمكن كل مستخدم من قراءة مستنداتك، فإن الخطوات أدناه تنقلك من .docx إلى PDF مُوسوم بالكامل في بضع أسطر من C#.
@@ -198,8 +194,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا بنصائحك، أو استكشف باقي دروس Aspose.Words حول **saving Word as PDF**, **PDF/UA validation**, و **document automation**. برمجة سعيدة، واستمتع بإنشاء مستندات فعلًا يمكن الوصول إليها!  
 
 ![مثال على إنشاء PDF يمكن الوصول إليه](image-placeholder.png "مثال على إنشاء PDF يمكن الوصول إليه")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

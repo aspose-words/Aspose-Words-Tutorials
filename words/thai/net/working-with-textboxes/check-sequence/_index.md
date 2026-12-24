@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบลำดับของกล่องข้อความใน Word
 
 ## การแนะนำ
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับการทำงานกับกล่องข้อความใน Aspose.Words ได้จากที่ไหน
 สำหรับข้อมูลเพิ่มเติมโปรดดูที่ [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/net/) และ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

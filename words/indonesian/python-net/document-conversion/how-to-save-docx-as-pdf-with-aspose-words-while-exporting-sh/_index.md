@@ -52,10 +52,6 @@ title: Cara menyimpan docx sebagai PDF dengan Aspose.Words sambil mengekspor sha
 url: /id/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan docx sebagai pdf dengan Aspose.Words sambil mengekspor bentuk
 
 Jika Anda perlu **save docx as pdf** dan menjaga setiap bentuk mengambang tepat di tempatnya, panduan ini menunjukkan proses lengkapnya. Pada akhir tutorial Anda akan dapat mengonversi dokumen Word menjadi file PDF, mengekspor bentuk dengan benar, dan memahami mengapa setiap pengaturan penting.
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara menyimpan docx sebagai pdf dengan Aspose.Words di Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Simpan Word sebagai PDF di C# – Panduan Lengkap Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Simpan docx sebagai pdf & deteksi font yang hilang menggunakan Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

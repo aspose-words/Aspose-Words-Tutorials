@@ -35,10 +35,6 @@ title: Kép elrejtése Wordben – lépésről lépésre Java útmutató az Aspo
 url: /hu/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép elrejtése Word-ben – lépésről‑lépésre Java útmutató az Aspose-szal
 
 Ha programozott módon **kép elrejtésére Word-ben** van szükséged, ez az útmutató a teljes megoldást mutatja be. Megmutatjuk, hogyan találj meg egy képet, alkalmazd a rejtett jelzőt, és írd vissza a frissített fájlt a lemezre.
@@ -175,8 +171,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Diagram tengely elrejtése Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Könyvjelzővel jelölt tartalom megjelenítése/elrejtése Word dokumentumban](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

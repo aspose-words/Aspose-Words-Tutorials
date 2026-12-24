@@ -63,10 +63,6 @@ title: แทรกรูปสี่เหลี่ยมผืนผ้าใ�
 url: /th/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปสี่เหลี่ยมผืนผ้าใน C# ด้วย Aspose.Words – คู่มือทีละขั้นตอน
 
 หากคุณต้องการ **insert rectangle shape** ในเอกสาร Word จาก C# คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไร คุณจะได้เห็นวิธีตั้งค่าสีเติม, ซ่อนรูปเพื่อไม่ให้ปรากฏในเลย์เอาต์สุดท้าย, และบันทึกไฟล์—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -274,8 +270,3 @@ class InsertRectangleShapeDemo
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何從 DOCX 匯出 LaTeX – Word 轉 TXT 指南
 url: /zh-hant/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 DOCX 匯出 LaTeX – Word 轉 TXT 教學
 
 有沒有想過 **如何從 Word 檔案匯出 LaTeX**，同時不失去那些精美的公式？你並不是唯一有此需求的人。在許多科研專案中，原始文件是 *.docx*，而後續工作流程卻需要將 LaTeX 片段放入純文字檔。好消息是，只要幾行 C# 程式碼，就能 **將 docx 轉成 txt**，把每個 Word 公式轉成乾淨的 LaTeX，最終得到可直接使用的 *.txt* 檔案。
@@ -163,8 +159,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 - **探索其他格式：** Aspose.Words 也支援 `HtmlSaveOptions`、`MarkdownSaveOptions` 等，若需要在網路上呈現內容相當方便。
 
 盡情實驗、調整 `TxtSaveOptions`，並分享你的成果。若遇到奇怪的情況或有改進想法，歡迎在下方留言。祝開發順利，享受 Word 與 LaTeX 之間的無縫橋樑！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

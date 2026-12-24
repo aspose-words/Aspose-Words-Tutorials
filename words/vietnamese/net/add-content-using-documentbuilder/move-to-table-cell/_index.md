@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển đến ô bảng trong tài liệu Word
 
 ## Giới thiệu
@@ -103,16 +97,3 @@ Chắc chắn rồi! Sử dụng `DocumentBuilder` các phương pháp như `Fon
 
 ### Làm thế nào để lưu tài liệu đã sửa đổi?
 Sử dụng `Save` phương pháp của `Document` lớp để lưu các thay đổi của bạn. Ví dụ: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

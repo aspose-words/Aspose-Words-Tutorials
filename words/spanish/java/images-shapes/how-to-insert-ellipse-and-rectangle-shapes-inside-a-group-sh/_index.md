@@ -37,10 +37,6 @@ title: Cómo insertar formas de elipse y rectángulo dentro de un grupo de forma
 url: /es/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar formas de elipse y rectángulo dentro de una forma de grupo con Aspose.Words
 
 Si necesitas saber **cómo insertar una elipse** en un documento Word de forma programática, esta guía muestra el proceso completo. También verás **cómo agregar una forma de rectángulo**, aprenderás a **mover el cursor a la forma** y descubrirás **cómo crear una forma de grupo** que contiene varios objetos de dibujo.
@@ -172,8 +168,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cómo crear un documento Word en blanco y agregar una forma de elipse oculta en C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Cómo crear un docx con forma de grupo y agregar controles interactivos en C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

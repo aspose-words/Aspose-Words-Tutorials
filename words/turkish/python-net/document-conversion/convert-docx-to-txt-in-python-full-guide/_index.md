@@ -50,10 +50,6 @@ title: Python’da docx’i txt’ye dönüştürme – tam rehber
 url: /tr/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da docx’i txt’ye dönüştürme – tam kılavuz
 
 Programlı bir şekilde **docx’i txt’ye dönüştürmeniz** gerekiyorsa, bu kılavuz Python ve Aspose.Words kütüphanesini kullanarak tüm süreci adım adım gösterir. İster bir belge‑işleme hattı oluşturuyor olun, ister analiz için docx dosyalarından metin çıkarmanız gerekiyor olsun, kelimeyi düz metin olarak kaydetmeyi ve hatta **kelime denklemlerini LaTeX’e aktarmayı** öğreneceksiniz.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [docx’i txt’ye dönüştür – Word’ü Düz Metin Olarak Kaydetme Tam Kılavuzu](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [docx’i txt olarak kaydet – Word Math’i C# ile LaTeX’e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Aspose.Words for Java로 문서를 로드할 때 인코딩 지정 방법
 url: /ko/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java로 문서를 로드할 때 인코딩 지정 방법
 
 Java에서 소스 파일의 **인코딩 지정 방법**이 필요하다면, 이 튜토리얼이 정확한 단계를 보여줍니다. 문서가 Big5, UTF‑8 또는 다른 문자 집합을 사용하든 `LoadOptions`를 통해 읽기 과정을 제어할 수 있습니다. 가이드를 끝까지 읽으면 문자 인코딩이 왜 중요한지, `setEncoding` 메서드를 어떻게 적용하는지, 그리고 문서가 올바르게 로드됐는지 확인하는 방법을 이해하게 됩니다.
@@ -269,8 +265,3 @@ Happy coding!
 - [Aspose.Words를 사용한 Java에서 UTF‑8 인코딩으로 RTF 텍스트 변환 방법](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words for Java 옵션 설정 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words LoadOptions를 활용한 손상된 DOCX Word 문서 복구 – Java 가이드](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

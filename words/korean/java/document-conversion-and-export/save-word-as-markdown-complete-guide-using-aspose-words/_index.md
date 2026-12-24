@@ -60,10 +60,6 @@ title: Aspose.Words를 이용한 Word를 Markdown으로 저장하기 – 완전 
 url: /ko/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 저장 – Aspose.Words 사용 완전 가이드
 
 Word를 **Markdown으로 저장**해야 한다면, 이 가이드는 바로 실행 가능한 솔루션을 보여줍니다. **docx를 markdown으로 변환**하는 방법, 테이블을 HTML로 내보내는 설정, 그리고 단일 API 호출로 깔끔한 Markdown 파일을 생성하는 방법을 확인할 수 있습니다.
@@ -301,8 +297,3 @@ saveOpts.setExportAsHtml(MarkdownExportAsHtml.TABLES_AS_MARKDOWN);
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Πώς να προσθέσετε ένα διάγραμμα πίτας σ�
 url: /el/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαγράμματος πίτας σε έγγραφο Word – πλήρης οδηγός Java
 
 Αν χρειάζεται να **προσθέσετε ένα διάγραμμα πίτας σε έγγραφο Word** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Java. Θα δείτε ολόκληρη τη ροή εργασίας: φόρτωση ενός DOCX, δημιουργία διαγράμματος πίτας, «έκρηξη» του πρώτου κομματιού και μετατροπή του διαγράμματος σε δακτύλιο ορίζοντας το μέγεθος της τρύπας.
@@ -320,8 +316,3 @@ public class AddPieChart {
 
 - [Πώς να εκρηγνύετε κομμάτι πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Δημιουργία διαγράμματος πίτας με Aspose.Words Java – πλήρης οδηγός βήμα‑βήμα](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

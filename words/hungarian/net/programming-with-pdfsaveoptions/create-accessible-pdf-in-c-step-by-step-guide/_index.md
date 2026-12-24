@@ -23,10 +23,6 @@ title: Hozzon létre hozzáférhető PDF-et C#‑ban – Lépésről lépésre �
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szüksége volt **akadálymentes PDF** fájlok létrehozására egy C# alkalmazásból, de nem tudta, hol kezdje? Tapasztalatom szerint a legnagyobb akadály az, hogy a PDF megfeleljen a PDF/UA szabványnak, miközben pontosan úgy néz ki, mint az eredeti dokumentum.  
@@ -265,8 +261,3 @@ Most **akadálymentes PDF** fájlokat hoztunk létre C#‑ban a nulláról, megt
 * Építse fel a tartalmát az Aspose magas szintű objektumaival (címsorok, táblázatok), hogy a könyvtár automatikusan kezelje a címkézést.
 
 Ezután érdemes lehet képeket alternatív szöveggel hozzáadni, PDF/UA‑kompatibilis betűtípusokat beágyazni, vagy több száz jelentés kötegelt feldolgozását automatizálni. Mindezek a forgatókönyvek az általunk felvázolt mintát követik – csak a mentési beállításokat vagy a címkefát kell szükség szerint módosítani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

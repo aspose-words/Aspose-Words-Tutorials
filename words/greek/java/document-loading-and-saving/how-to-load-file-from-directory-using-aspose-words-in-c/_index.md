@@ -34,10 +34,6 @@ title: Πώς να φορτώσετε αρχείο από φάκελο χρησ�
 url: /el/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε αρχείο από κατάλογο χρησιμοποιώντας το Aspose.Words σε C#
 
 Εάν χρειάζεται να **φορτώσετε αρχείο από κατάλογο** σε μια ροή επεξεργασίας Word, το Aspose.Words το κάνει απλό. Αυτός ο οδηγός δείχνει πώς να χρησιμοποιήσετε τις **προεπιλεγμένες επιλογές φόρτωσης**, **να ορίσετε την κωδικοποίηση του εγγράφου**, και **να ορίσετε επιλογές φόρτωσης** ώστε να ταιριάζουν στο συγκεκριμένο σενάριό σας.
@@ -261,8 +257,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole Paketi ile Word'e Ole Nesnesi Ekleme
 
 ## giriiş
@@ -110,14 +104,3 @@ Evet, Aspose.Words hem .NET Framework'ü hem de .NET Core'u destekler.
 
 ### Word belgesindeki gömülü OLE nesnesini düzenleyebilir miyim?
 Hayır, OLE nesnesini doğrudan Word içinde düzenleyemezsiniz. Bunu kendi yerel uygulamasında açmanız gerekir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

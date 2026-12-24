@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập được gõ
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Hoàn toàn đúng! Typed Access được thiết kế để xử lý hiệu qu�
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể truy cập tài liệu chi tiết [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

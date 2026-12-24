@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effiziente Inhaltsextraktion in Word-Dokumenten
-
 
 ## Einführung
 
@@ -122,14 +115,3 @@ Ja, Sie können mithilfe des entsprechenden Codes Inhalte sowohl aus Kopf- als a
 ### Wo finde ich weitere Informationen zu Aspose.Words für Python?
 
 Umfassende Dokumentation und Referenzen finden Sie unter [Hier](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

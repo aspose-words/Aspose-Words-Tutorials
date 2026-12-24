@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 셀 서식 설정
 
 ## 소개
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableC
 
 ### 표 셀에 테두리를 추가하는 방법이 있나요?
 예, 다음을 설정하여 표 셀에 테두리를 추가할 수 있습니다. `Borders` 의 재산 `CellFormat` 수업.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /ru/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать столбчатую диаграмму с помощью Aspose.Words для Java
 
 В этом руководстве вы **создадите столбчатую диаграмму** непосредственно в документах Word, используя Aspose.Words для Java. Мы пройдемся по созданию разных типов диаграмм, добавлению нескольких рядов, форматированию подписей данных, изменению типа оси и даже скрытию оси диаграммы, когда нужен более чистый вид. К концу вы получите надёжный, готовый к продакшну подход для встраивания богатых диаграмм в ваши документы.
@@ -179,11 +173,3 @@ doc.save("Your Directory Path" + "WorkingWithCharts.NumberFormatForAxis.docx");
 **Последнее обновление:** 2025-12-13  
 **Тестировано с:** Aspose.Words for Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Words ile Word Birleştirme Alanlarının Adını Nasıl Değiştirirsiniz: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -221,13 +214,3 @@ Aspose.Words for Java kullanarak Word belgelerindeki birleştirme alanlarını y
 - **Destek**: [Yardım Alın](https://forum.aspose.com/c/words/10)
 
 Bu öğreticiyi takip ederek, Aspose.Words for Java kullanarak Word belgelerindeki birleştirme alanlarını yeniden adlandırmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

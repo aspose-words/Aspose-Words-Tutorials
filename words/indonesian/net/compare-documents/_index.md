@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Dokumen
-
 
 Compare Documents adalah tutorial lengkap tentang membandingkan dokumen menggunakan Aspose.Words untuk .NET. Tutorial ini menyediakan informasi terperinci tentang berbagai metode dan fitur yang tersedia untuk membandingkan dokumen, termasuk pengaturan opsi perbandingan, analisis hasil, dan penanganan perbedaan yang terdeteksi. Tutorial ini dilengkapi dengan banyak contoh kode dan tangkapan layar agar lebih mudah dipahami. Baik Anda seorang pemula atau pengembang berpengalaman, sumber daya ini akan memandu Anda langkah demi langkah melalui proses perbandingan dokumen dengan Aspose.Words untuk .NET.
 
@@ -26,14 +19,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Target Perbandingan Dalam Dokumen Word](./comparison-target/) | Bandingkan dokumen Word dengan mudah menggunakan Aspose.Words untuk .NET dengan panduan terperinci langkah demi langkah ini. Hemat waktu dan tingkatkan akurasi dalam perbandingan dokumen. Bahasa Indonesia:
 | [Perbandingan Granularitas Dalam Dokumen Word](./comparison-granularity/) | Pelajari perbandingan granularitas dalam fitur dokumen Word Aspose.Words untuk .NET yang memungkinkan dokumen dibandingkan karakter demi karakter, melaporkan perubahan yang dibuat. |
 | [Cara Membandingkan Dua Dokumen Word dan Mendeteksi Perubahan](./how-to-compare-two-word-documents-and-detect-changes/) | Pelajari cara membandingkan dua dokumen Word serta mendeteksi perubahan menggunakan Aspose.Words untuk .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

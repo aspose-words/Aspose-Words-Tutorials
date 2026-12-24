@@ -32,10 +32,6 @@ title: วิธีสร้างกลุ่มรูปทรงใน docx �
 url: /th/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง group shape docx และเพิ่มการควบคุมแบบโต้ตอบใน C#
 
 หากคุณต้องการ **create group shape docx** ไฟล์โดยอัตโนมัติ คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นวิธี **insert ActiveX command button** ควบคุมและ **load Markdown into a Word document** โดยไม่สูญเสียการจัดรูปแบบขีดเส้นใต้ ในตอนท้ายของบทเรียนคุณจะได้ไฟล์ `.docx` ที่ทำงานเต็มรูปแบบซึ่งรวมกราฟิกเวกเตอร์, องค์ประกอบ UI แบบโต้ตอบ, และเนื้อหาแบบ markdown
@@ -296,8 +292,3 @@ class Program
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [สร้าง markdown จาก Word – คู่มือ C# ฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

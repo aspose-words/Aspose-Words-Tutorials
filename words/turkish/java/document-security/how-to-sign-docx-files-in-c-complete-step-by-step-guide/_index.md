@@ -68,10 +68,6 @@ title: C# ile DOCX Dosyalarını Nasıl İmzalarız – Tam Adım Adım Kılavuz
 url: /tr/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile DOCX Dosyalarını İmzalama – Tam Adım‑Adım Kılavuz
 
 Programlı olarak **how to sign docx** dosyalarını imzalamayı hiç merak ettiniz mi? Belki bir sözleşme‑otomasyon servisi geliştiriyorsunuz ya da raporlara manuel tıklama olmadan yasal bir mühür eklemeniz gerekiyor. Tek başınıza değilsiniz—birçok geliştirici **digitally sign word document** dosyalarına ilk ihtiyaç duyduklarında bu engelle karşılaşıyor.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Word Belgesini İmzala](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/english/net/remove-content/)
 - [Belgeyi İmzala](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

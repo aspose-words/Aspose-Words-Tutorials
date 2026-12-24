@@ -22,10 +22,6 @@ title: Word から LaTeX をエクスポートする方法 – ステップバ�
 url: /ja/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法 – 完全 C# チュートリアル
 
 Word から LaTeX をエクスポートする方法 (**how to export LaTeX from Word**) を、各数式を手動でコピーせずに知りたくなったことはありませんか？ あなただけではありません。`.docx` ファイルに埋め込まれた数式の基になる LaTeX コードが必要になると、多くの開発者が壁にぶつかります。良いニュースは、C# の数行と Aspose.Words ライブラリさえあれば、Word を TXT に変換し、LaTeX を自動的に抽出できることです。
@@ -214,8 +210,3 @@ A: `TxtSaveOptions` はあえてプレーンテキスト用に設計されてい
 次の課題に挑戦してみませんか？研究論文のフォルダー全体を変換したり、テキストと数式の両方を含む完全な LaTeX レポートを生成するようコードを拡張したりしてください。可能性は無限で、今や信頼できるツールが手元にあります。
 
 コーディングを楽しんで、LaTeX のエクスポートがエラーなく行われますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

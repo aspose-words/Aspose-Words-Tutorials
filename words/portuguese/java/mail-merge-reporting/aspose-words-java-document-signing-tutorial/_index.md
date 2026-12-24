@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize a assinatura de documentos em Java com Aspose.Words: um guia completo
 
 ## Introdução
@@ -244,13 +237,3 @@ Neste tutorial, você aprendeu a automatizar a criação e assinatura de documen
 - Explore recursos adicionais do Aspose.Words, como mala direta ou geração de relatórios.
 - Confira a documentação do Aspose para guias detalhados e referências de API.
 - Experimente diferentes formatos de documentos suportados pelo Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

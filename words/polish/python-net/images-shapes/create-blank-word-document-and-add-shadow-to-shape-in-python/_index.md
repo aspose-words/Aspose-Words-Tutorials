@@ -36,10 +36,6 @@ title: Utwórz pusty dokument Word i dodaj cień do kształtu w Pythonie
 url: /pl/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word i dodaj cień do kształtu w Pythonie
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** przy użyciu Aspose.Words for Python, ten przewodnik pokaże Ci dokładne kroki. Odkryjesz także **jak dodać cień** do kształtu, **zastosować efekt cienia** oraz **zmienić krycie cienia**, aby uzyskać profesjonalny wygląd.
@@ -206,8 +202,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

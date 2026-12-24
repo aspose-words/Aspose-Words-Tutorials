@@ -56,10 +56,6 @@ title: Aspose를 사용하여 docx를 txt로 변환하고 LaTeX 수식 포함하
 url: /ko/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 LaTeX 수식이 포함된 docx를 txt로 변환하는 방법
 
 Word .docx 파일을 평문 텍스트로 변환하면서 모든 수식을 깔끔한 LaTeX 형태로 보존하는 **Aspose 사용 방법**을 찾고 있다면, 바로 여기가 정답입니다. 이 튜토리얼에서는 정확한 C# 단계들을 안내하고, 각 설정이 왜 중요한지 설명하며, 데이터 분석 파이프라인이나 정적 사이트 생성기와 같은 실제 프로젝트에 적용할 수 있는 실용적인 팁을 제공합니다.
@@ -257,10 +253,3 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - [Aspose Words 완전 가이드로 Docx를 Markdown으로 변환](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Java로 Markdown을 Word(Docx)로 변환하여 문서 저장](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose Words를 사용한 Java 가이드: Word를 Markdown으로 내보내기](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

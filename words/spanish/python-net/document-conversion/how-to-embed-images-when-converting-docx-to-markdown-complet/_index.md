@@ -25,10 +25,6 @@ title: Cómo incrustar imágenes al convertir DOCX a Markdown – Guía completa
 url: /es/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar imágenes al convertir DOCX a Markdown – Guía completa
 
 ¿Alguna vez te has preguntado **cómo incrustar imágenes** en un archivo Markdown que proviene de un documento Word? No eres el único. Muchos desarrolladores se topan con un muro al intentar convertir DOCX a Markdown y terminan con enlaces de imágenes rotos. ¿La buena noticia? Con unas pocas líneas de Python y Aspose.Words puedes mantener cada imagen intacta, incluso como un URI de datos Base64.
@@ -252,8 +248,3 @@ Hemos cubierto **cómo incrustar imágenes** cuando **conviertes docx a markdown
 Siéntete libre de experimentar—quizá reemplaces la incrustación Base64 por una URL de CDN para archivos masivos, o añadas OCR para imágenes escaneadas. El cielo es el límite, y ahora tienes una base sólida.
 
 If you hit any sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

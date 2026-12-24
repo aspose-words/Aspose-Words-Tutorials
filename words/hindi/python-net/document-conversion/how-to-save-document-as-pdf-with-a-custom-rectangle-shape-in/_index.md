@@ -58,10 +58,6 @@ title: Python में कस्टम आयताकार आकार क�
 url: /hi/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कस्टम आयताकार आकार के साथ दस्तावेज़ को PDF के रूप में सहेजें
 
 यदि आपको कस्टम ग्राफ़िक्स जोड़ते हुए **save document as PDF** करना है, तो यह गाइड आपको दिखाएगा कैसे। हम एक खाली Word फ़ाइल बनाने, **drawing a rectangle shape** करने, उसका आकार सेट करने, एक दृश्यमान शैडो लागू करने, और अंत में Aspose.Words for Python लाइब्रेरी का उपयोग करके **export Word to PDF** करने की प्रक्रिया से गुजरेंगे।
@@ -220,8 +216,3 @@ if __name__ == "__main__":
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
 
 - [Aspose.Words के साथ दस्तावेज़ को PDF के रूप में सहेजें – पूर्ण C# गाइड](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerde Şekil ve Grafiklerin İşlenmesi
 
 ## giriiş
@@ -173,14 +167,3 @@ Evet, bir şeklin içine metin ekleyebilirsiniz. `getTextPath` Metni ayarlamak v
 ### Şekilleri belirli bir sıraya nasıl yerleştirebilirim?
 
 Z-order özelliğini kullanarak şekillerin sırasını kontrol edebilirsiniz. `ZOrder` bir şeklin şekil yığınındaki konumunu belirleme özelliği. Daha düşük değerler arkaya gönderilirken, daha yüksek değerler öne getirilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

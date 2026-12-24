@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản với Officemath
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với OfficeMath sẽ hướng dẫn bạn sử dụng chức năng OfficeMath để thao tác và định dạng các phương trình toán học trong tài liệu Word của bạn. Bạn sẽ học cách tạo, sửa đổi và xóa các phương trình toán học, cũng như cách áp dụng các kiểu và định dạng cụ thể. Các hướng dẫn này sẽ cung cấp cho bạn hiểu biết sâu sắc về cách thao tác các phương trình toán học trong tài liệu Word của bạn.
@@ -35,13 +29,3 @@ Hướng dẫn Aspose.Words for .NET về Xử lý Words với OfficeMath sẽ h
 | [Chuyển đổi công thức Word sang LaTeX – Hướng dẫn đầy đủ C#](./convert-word-equations-to-latex-complete-c-guide/) | Hướng dẫn chi tiết cách chuyển các công thức Word sang LaTeX bằng C#. |
 
 | [Lưu docx thành txt – Xuất công thức Word sang MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | Hướng dẫn lưu tài liệu docx dưới dạng txt và xuất các công thức Word sang định dạng MathML bằng C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

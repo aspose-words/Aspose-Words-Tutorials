@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la restriction de lecture seule
 
 ## Introduction
@@ -122,14 +116,3 @@ Oui, vous pouvez parcourir plusieurs documents et appliquer la même méthode à
 ### Que faire si le document est protégé par un mot de passe et que je ne connais pas le mot de passe ?
 
 Malheureusement, vous devez connaître le mot de passe pour supprimer les restrictions. Sans mot de passe, vous ne pourrez pas modifier les paramètres de protection.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

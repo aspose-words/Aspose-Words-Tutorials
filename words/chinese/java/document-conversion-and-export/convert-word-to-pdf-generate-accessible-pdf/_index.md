@@ -21,10 +21,6 @@ title: 将 Word 转换为 PDF – 生成可访问的 PDF
 url: /zh/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 转换为 PDF – 生成可访问的 PDF
 
 是否曾经需要**将 Word 转换为 PDF**，并且想知道生成的文件是否能通过可访问性检查？你并不孤单。许多开发者交付的 PDF 看起来不错，但因为缺少正确的标签或合规设置，导致屏幕阅读器无法正常读取。
@@ -186,8 +182,3 @@ namespace WordToPdfAccessible
 尽情实验——更换源文档、尝试不同的合规级别，或添加封面页。你对 API 的熟练程度越高，就越能在任何项目中**save as accessible pdf**。
 
 祝编码愉快，愿你的 PDF 永远可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ด้วยเลย์เอาต์คงที่โดยใช้ Aspose.Words สำหรับ Java
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีบันทึก html** เอกสารด้วยเลย์เอาต์คงที่พร้อมคงรูปแบบ Word ดั้งเดิม ไม่ว่าคุณต้องการ **แปลง Word เป็น HTML**, **ส่งออก Word HTML** เพื่อแสดงบนเว็บ, หรือเพียง **บันทึกเอกสารเป็น html** เพื่อเก็บรักษา ขั้นตอนต่อไปนี้จะพาคุณผ่านกระบวนการทั้งหมดโดยใช้ Aspose.Words สำหรับ Java
@@ -113,11 +107,3 @@ doc.save("Your Directory Path" + "FixedLayoutDocument.html", saveOptions);
 **อัปเดตล่าสุด:** 2025-12-27  
 **ทดสอบกับ:** Aspose.Words สำหรับ Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

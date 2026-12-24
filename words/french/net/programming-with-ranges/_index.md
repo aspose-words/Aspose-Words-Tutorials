@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de mots avec plages
 
 Les tutoriels Aspose.Words pour .NET « Traitement de texte avec plages » constituent une ressource complète pour apprendre à manipuler et exploiter des plages de texte dans des documents Word. Ces tutoriels vous présenteront des exemples pratiques, vous montrant comment sélectionner, copier, déplacer et supprimer des plages de texte, ainsi que comment leur appliquer une mise en forme spécifique.
@@ -26,14 +20,3 @@ Que vous soyez débutant ou développeur expérimenté, ces tutoriels vous aider
 | --- | --- |
 | [Plages Supprimer du texte dans un document Word](./ranges-delete-text/) | Apprenez à supprimer du texte d'une plage dans un document Word avec Aspose.Words pour .NET grâce à ce tutoriel étape par étape. Idéal pour les développeurs C#. |
 | [Les plages obtiennent du texte dans un document Word](./ranges-get-text/) | Extrayez facilement du texte de documents Word grâce à Aspose.Words pour .NET. Suivez notre guide détaillé pour démarrer facilement. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

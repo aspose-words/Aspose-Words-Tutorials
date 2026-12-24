@@ -57,10 +57,6 @@ title: Tạo tài liệu Word trống và chèn một điều khiển văn bản
 url: /vi/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống và chèn điều khiển văn bản thuần
 
 Nếu bạn cần **create blank Word document** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C#. Bạn sẽ học cách **insert plain text control**, **set placeholder text**, **add placeholder name**, và cuối cùng **save document as docx**. Các bước đều tự chứa, vì vậy bạn có thể sao chép mã vào bất kỳ dự án .NET nào và chạy ngay lập tức.
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chèn trường biểu mẫu nhập văn bản trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Tạo tài liệu Word với bảng bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

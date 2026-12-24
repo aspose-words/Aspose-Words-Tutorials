@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφή αριθμών για άξονα σε διάγραμμα
 
 ## Εισαγωγή
@@ -128,15 +122,3 @@ doc.Save(dataDir + "WorkingWithCharts.NumberFormatForAxis.docx");
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Λεπτομερής τεκμηρίωση είναι διαθέσιμη στο [Aspose.Words για τη σελίδα τεκμηρίωσης .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /nl/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De kracht van documentbladwijzers benutten
-
 
 ## Invoering
 
@@ -158,9 +153,3 @@ Absoluut! Je kunt tekst en andere content uit bladwijzers halen, wat vooral hand
 ### Waar kan ik de Aspose.Words voor Python API-documentatie vinden?
 
  De documentatie voor de Aspose.Words voor Python API vindt u op[hier](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ordner erstellen in C# – Word in Markdown konvertieren & Bilder extrahi
 url: /de/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordner erstellen C# – Word in Markdown konvertieren & Bilder extrahieren
 
 Haben Sie jemals **create folder C#** benötigt, während Sie gleichzeitig ein Word‑Dokument in Markdown umwandeln und jedes Bild daraus extrahieren? Sie sind nicht der Einzige, der sich darüber den Kopf zerbricht. In vielen Automatisierungspipelines jonglieren Sie mit Dateisystemaufgaben, Formatkonvertierung und der Verarbeitung binärer Daten – alles in einem Schritt.  
@@ -255,8 +251,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | Frage | Antwort |
 |----------|--------|
 | **Was passiert, wenn das Zielverzeichnis bereits Dateien enthält?** | `Directory.CreateDirectory` überschreibt nicht. Wenn Sie einen sauberen Durchlauf benötigen, löschen Sie |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

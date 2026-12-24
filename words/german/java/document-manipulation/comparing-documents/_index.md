@@ -9,12 +9,6 @@ url: /de/java/document-manipulation/comparing-documents/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man zwei Word-Dateien mit Aspose.Words für Java vergleicht
 
 ## Einführung in den Dokumentvergleich
@@ -151,11 +145,3 @@ Für zusätzliche Ressourcen und ausführliche Dokumentation zu Aspose.Words fü
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Words for Java latest stable release  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

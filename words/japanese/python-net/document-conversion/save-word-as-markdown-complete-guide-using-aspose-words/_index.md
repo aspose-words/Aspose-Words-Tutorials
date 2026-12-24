@@ -30,10 +30,6 @@ title: Word を Markdown に保存 – Aspose.Words を使用した完全ガイ�
 url: /ja/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – 完全な Aspose.Words チュートリアル
 
 Word の **save Word as Markdown** を、きれいな数式を失わずに行える方法を考えたことはありますか？ あなただけではありません。開発者は DOCX に数式が含まれると壁にぶつかりがちで、従来のコンバータは数式を画像やプレーンテキストに平坦化してしまいます。朗報です！ Aspose.Words を使えば **save Word as Markdown** が可能で、すべての数式をクリーンな LaTeX 構文で保持できます。
@@ -205,8 +201,3 @@ print(f"Found {len(latex_eqs) + len(display_eqs)} LaTeX equations.")
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Tạo tệp txt từ tài liệu trong C# – Xuất các phương trình
 url: /vi/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo txt từ tài liệu trong C# – Xuất phương trình sang LaTeX
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create txt from document** mà không mất đi các công thức toán học mà bạn đã tốn hàng giờ để gõ? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bạn cần một phiên bản plain‑text của tệp Word, nhưng vẫn muốn các phương trình được hiển thị dưới dạng LaTeX để các công cụ downstream có thể xử lý chúng.  
@@ -257,7 +253,6 @@ Dù bước tiếp theo là gì, bạn đã có một nền tảng vững chắc
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -265,8 +260,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

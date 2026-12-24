@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmniejsz rozmiar pliku PDF, wyłączając osadzone czcionki
 
 ## Wstęp
@@ -94,15 +88,3 @@ Tak, Aspose.Words for .NET zapewnia funkcjonalność potrzebną do konfigurowani
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz odwiedzić [Forum wsparcia](https://forum.aspose.com/c/words/8) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

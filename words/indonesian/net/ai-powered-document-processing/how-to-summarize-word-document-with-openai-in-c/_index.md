@@ -36,10 +36,6 @@ title: Cara merangkum dokumen Word dengan OpenAI di C#
 url: /id/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merangkum dokumen Word dengan OpenAI di C#
 
 Jika Anda perlu **merangkum dokumen Word** dengan cepat dan akurat, panduan ini menunjukkan cara melakukannya menggunakan OpenAI di C#. Kami akan membahas cara memuat dokumen besar, **menghasilkan ringkasan OpenAI** dengan summarizer bawaan, dan **menulis file ringkasan** ke disk sehingga proses dapat sepenuhnya otomatis.
@@ -237,15 +233,8 @@ class Program
 
 Saat Anda menjalankan program (misalnya, `dotnet run`), Anda akan melihat sesuatu yang mirip dengan:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

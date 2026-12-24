@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Şifrelenmiş Olarak Yükle
 
 ## giriiş
@@ -78,15 +72,3 @@ Evet, Aspose.Words, farklı şifreleme algoritmaları türlerini belirtmek de da
 
 ### Şifrelenebilecek belgenin boyutu için bir sınır var mı?
 Hayır, Aspose.Words sisteminizin belleğinin sınırlamalarına tabi olarak her boyuttaki belgeyi işleyebilir.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

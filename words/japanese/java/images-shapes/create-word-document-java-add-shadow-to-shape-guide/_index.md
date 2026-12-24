@@ -29,10 +29,6 @@ title: JavaでWord文書を作成 – シェイプに影を付けるガイド
 url: /ja/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメント Java 作成 – 形状に影を付けるガイド
 
 Microsoft Word を開かずに、洗練された DOCX ファイルを生成する **create word document java** コードが必要だったことはありませんか？ 多くのエンタープライズアプリでは、レポートや請求書、証明書などをその場で作成する必要があり、Java から直接行うことで時間とライセンスコストを削減できます。  
@@ -192,17 +188,10 @@ public class ShadowEffectDemo {
 
 ![Create word document java with shadow shape](/images/create-word-document-java-shadow.png "create word document java example")
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

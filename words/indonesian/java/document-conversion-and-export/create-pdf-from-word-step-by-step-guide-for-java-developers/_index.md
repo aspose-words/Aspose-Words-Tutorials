@@ -24,10 +24,6 @@ title: Buat PDF dari Word – Panduan Langkah demi Langkah untuk Pengembang Java
 url: /id/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari Word – Panduan Konversi Java Lengkap
 
 Pernahkah Anda perlu **create PDF from Word** tetapi tidak yakin panggilan API mana yang akan menjaga tata letak Anda tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika dokumen Word mereka berisi gambar mengambang atau kotak teks, dan konversi default entah menghilangkannya atau memindahkannya ke samping.  
@@ -186,8 +182,3 @@ Kami baru saja menunjukkan cara **create PDF from Word** menggunakan Aspose.Word
 Sekarang Anda dapat dengan percaya diri **convert docx to pdf**, **save document as pdf**, atau **save docx as pdf** dalam proyek Java apa pun—baik itu alat batch desktop atau layanan web. Jangan ragu bereksperimen dengan opsi tambahan yang tercantum di FAQ, dan biarkan konversi PDF menjadi sangat mudah dalam alur kerja Anda.
 
 Masih ada pertanyaan? Tinggalkan komentar, atau lihat dokumentasi Aspose.Words Java untuk penjelasan lebih mendalam tentang fitur lanjutan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

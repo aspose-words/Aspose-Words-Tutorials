@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Versi dan Riwayat Dokumen
-
 
 ## Perkenalan
 
@@ -103,14 +96,3 @@ Tentu saja, Aspose.Words untuk Java dapat dengan mudah diintegrasikan dengan pus
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi?
 
 Anda dapat mengakses dokumentasi lengkap dan sumber daya tambahan untuk Aspose.Words untuk Java di [Di Sini](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

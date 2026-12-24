@@ -7,13 +7,6 @@ weight: 10
 url: /java/document-styling/applying-styles-fonts/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Styles and Fonts in Documents
 
 In the world of document processing, Aspose.Words for Java stands out as a powerful tool for manipulating and formatting documents. If you're looking to create documents with custom styles and fonts, you've come to the right place. This comprehensive guide will walk you through the process step by step, complete with source code examples. By the end of this article, you'll have the expertise to apply styles and fonts to your documents with ease.
@@ -124,14 +117,3 @@ Aspose.Words for Java can handle documents of varying sizes and complexity. Howe
 ## Conclusion
 
 In this comprehensive guide, we've explored the art of applying styles and fonts in documents using Aspose.Words for Java. Whether you're creating business reports, generating invoices, or crafting beautiful documents, mastering document formatting is crucial. With the power of Aspose.Words for Java, you have the tools to make your documents shine.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

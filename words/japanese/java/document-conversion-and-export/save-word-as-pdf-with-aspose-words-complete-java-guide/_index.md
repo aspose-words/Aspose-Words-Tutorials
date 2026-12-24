@@ -59,10 +59,6 @@ title: Aspose.WordsでWordをPDFに保存 – 完全なJavaガイド
 url: /ja/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PDF に保存 – 完全な Java ガイド
 
 Java アプリから **Word を PDF に保存** したいと思ったことはありませんか？ どのライブラリを信頼すべきか分からないことも多いでしょう。多くの開発者が、特に浮動形状が含まれる場合に、レイアウトを保持しながら DOCX ファイルを変換することに苦労しています。  
@@ -251,8 +247,3 @@ public class PdfFloatingShapeTagDemo {
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java で Word を PDF に変換する](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

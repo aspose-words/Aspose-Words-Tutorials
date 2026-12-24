@@ -23,10 +23,6 @@ title: Aspose.Words와 LLM 사용 방법 – C#에서 단락 재작성
 url: /ko/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words와 LLM 사용 방법 – C#에서 단락 재작성
 
 수동으로 열지 않고 Word 문서를 다듬기 위해 **LLM을 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 프로그래밍으로 *단락 텍스트를 교체*해야 할 때 깨끗한 AI 기반 워크플로우가 없어 난관에 부딪히곤 합니다.  
@@ -267,8 +263,3 @@ Document saved as output.docx
 우리는 **LLM을 어떻게 사용하는지** Aspose.Words와 함께하는 전체 흐름을 살펴보았습니다: 문서 로드, **로컬 LLM에 연결**, 단락 추출, **AI를 사용하여 텍스트 재작성**, **단락 텍스트 교체**, 그리고 최종 저장. 코드는 독립적이며 바로 실행 가능하고, AI와 전통적인 문서 자동화를 결합하는 실용적인 방법을 보여줍니다.
 
 한 번 실행해 보고, 프롬프트를 조정하고, 그리고 let
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

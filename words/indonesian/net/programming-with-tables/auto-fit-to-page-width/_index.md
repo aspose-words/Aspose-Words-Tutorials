@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Otomatis ke Jendela
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Aspose.Words terutama mendukung dokumen Word (.docx). Untuk format lain, Anda mu
 
 ### Bagaimana saya bisa mendapatkan versi uji coba Aspose.Words?  
 Anda dapat mengunduh versi uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

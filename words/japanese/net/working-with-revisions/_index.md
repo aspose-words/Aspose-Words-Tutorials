@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修正機能付きワードプロセッシング
 
 Words Processing with Revisionsチュートリアルでは、Aspose.Words for .NETのWords Processing with Revisionsの機能について解説します。これらのチュートリアルでは、Word文書のリビジョンを追加、承認、拒否、表示する方法を説明します。また、リビジョンの参照方法、各リビジョンの詳細情報の取得方法、リビジョンのマージなどの高度な操作の実行方法も学習します。
@@ -33,14 +27,3 @@ Words Processing with Revisionsチュートリアルでは、Aspose.Words for .N
 | [改訂版にアクセス](./access-revised-version/) Aspose.Words for .NET を使用して、ドキュメントの修正版にアクセスし、表示する方法を学習します。シームレスなドキュメント管理を実現するステップバイステップガイドをご覧ください。 |
 | [追跡ドキュメント内のノードを移動](./move-node-in-tracked-document/) Aspose.Words for .NET を使用して追跡されたWord文書内のノードを移動する方法を、詳細なステップバイステップガイドで学習します。開発者に最適です。 |
 | [形状修正](./shape-revision/) この包括的なガイドでは、Aspose.Words for .NET を使用して Word 文書内の図形の修正を処理する方法を学びます。変更の追跡、図形の挿入などをマスターしましょう。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit rozteč buněk
 
 ## Zavedení
@@ -138,14 +132,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.
 ### Kde najdu další dokumentaci k Aspose.Words pro .NET?
 
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

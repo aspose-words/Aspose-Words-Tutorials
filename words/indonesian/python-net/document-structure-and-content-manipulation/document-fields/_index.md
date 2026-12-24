@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Bidang dan Data dalam Dokumen Word
-
 
 Bidang dan manipulasi data dalam dokumen Word dapat meningkatkan otomatisasi dokumen dan representasi data secara signifikan. Dalam panduan ini, kita akan menjelajahi cara bekerja dengan bidang dan data menggunakan API Aspose.Words untuk Python. Mulai dari memasukkan konten dinamis hingga mengekstrak data, kita akan membahas langkah-langkah penting beserta contoh kode.
 
@@ -135,14 +128,3 @@ Ya, bidang dapat ditumpuk satu sama lain untuk membuat konten dinamis yang kompl
 ## Akses Lebih Banyak Sumber Daya
 
 Untuk informasi lebih rinci dan contoh kode, kunjungi [Aspose.Words untuk referensi API Python](https://reference.aspose.com/words/python-net/)Untuk mengunduh versi terbaru perpustakaan, kunjungi [Halaman unduhan Aspose.Words untuk Python](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

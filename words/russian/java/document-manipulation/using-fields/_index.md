@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование полей в Aspose.Words для Java
 
- 
 ## Введение в использование полей в Aspose.Words для Java
 
 В этом пошаговом руководстве мы рассмотрим, как использовать поля в Aspose.Words для Java. Поля — это мощные заполнители, которые могут динамически вставлять данные в ваши документы. Мы рассмотрим различные сценарии, включая базовое слияние полей, условные поля, работу с изображениями и чередующееся форматирование строк. Мы предоставим фрагменты кода Java и пояснения для каждого сценария.
@@ -128,14 +121,3 @@ Aspose.Words for Java предоставляет мощные функции д�
 ### Совместим ли Aspose.Words для Java с различными Java IDE?
 
 Да, Aspose.Words for Java совместим с различными интегрированными средами разработки Java (IDE), такими как Eclipse, IntelliJ IDEA и NetBeans. Вы можете интегрировать его в предпочитаемую вами IDE, чтобы оптимизировать задачи по обработке документов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

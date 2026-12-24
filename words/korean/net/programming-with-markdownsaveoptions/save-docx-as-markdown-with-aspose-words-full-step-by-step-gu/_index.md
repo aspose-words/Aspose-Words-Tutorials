@@ -66,10 +66,6 @@ title: Aspose.Words로 DOCX를 Markdown으로 저장하기 – 전체 단계별 
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 저장 – 완전한 Aspose.Words 튜토리얼
 
 수학을 잃지 않고 **DOCX를 markdown으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 풍부한 텍스트와 수식을 혼합한 문서를 배포해야 할 때 많은 개발자들이 벽에 부딪히며, 일반적인 복사‑붙여넣기 방법은 통하지 않습니다.  
@@ -251,15 +247,8 @@ Aspose.Words를 사용해 **DOCX를 markdown으로 저장**하는 방법을 처�
 
 특정 수식 유형이나 다른 출력 형식에 대해 궁금한 점이 있으면 아래 댓글로 남겨 주세요. 함께 이야기를 이어가며 해결해 나갑시다. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
-
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

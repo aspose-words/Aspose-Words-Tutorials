@@ -22,10 +22,6 @@ title: Word에서 LaTeX 내보내는 방법 – Word를 TXT로 변환
 url: /ko/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내는 방법 – Word를 TXT로 변환
 
 머리카락을 뽑지 않고 **Word에서 LaTeX를 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.docx` 파일에서 수식을 추출해 LaTeX 파이프라인에 넣어야 하는데, 가장 쉬운 방법은 라이브러리에 OfficeMath 객체에 대한 LaTeX를 출력하도록 지시하면서 **Word를 TXT로 변환**하는 것입니다.
@@ -207,8 +203,3 @@ A: Use `HtmlSaveOptions` and set `OfficeMathExportMode = OfficeMathExportMode.La
 다음 과제에 도전해 보세요. 이 유틸리티를 PDF 생성기와 연결하거나, 학술 논문 폴더 전체를 일괄 처리해 보는 것입니다. `OfficeMathExportMode` 값을 `MathML`, `Image` 등으로 바꿔 보면서 파이프라인에 가장 적합한 포맷을 찾아볼 수도 있습니다.
 
 이 튜토리얼이 도움이 되었다면 GitHub에 별을 달고, 팀원과 공유하거나 아래 댓글에 여러분만의 팁을 남겨 주세요. 즐거운 코딩 되시고, 수식이 언제나 첫 번째 시도에 컴파일되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

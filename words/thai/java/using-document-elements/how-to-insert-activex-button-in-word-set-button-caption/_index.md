@@ -33,10 +33,6 @@ title: วิธีแทรกปุ่ม ActiveX ใน Word – ตั้ง
 url: /th/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกปุ่ม ActiveX ใน Word – ตั้งค่าคำบรรยายปุ่ม
 
 เคยสงสัย **how to insert ActiveX** คอนโทรลลงในไฟล์ Word โดยไม่ต้องเปิด UI ไหม? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันระดับองค์กรหลายแห่งคุณต้องการปุ่มที่คลิกได้ซึ่งเรียกแมโครและการทำเช่นนี้โดยโปรแกรมช่วยประหยัดเวลาหลายชั่วโมง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **how to insert ActiveX** CommandButton ด้วย Aspose.Words for Java และ—ใช่—วิธี **set button caption** เพื่อให้ผู้ใช้รู้ว่าจะต้องคลิกอะไร
@@ -205,8 +201,3 @@ public class ActiveXButtonDemo {
 - [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [แทรกภาพอินไลน์ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [แทรกภาพลงในส่วนหัวของเอกสาร Word | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

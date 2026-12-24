@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Versleuteld Word-document ondertekenen
 
 ## Invoering
@@ -117,14 +111,3 @@ Ja, met Aspose.Words kunt u ook zichtbare digitale handtekeningen toevoegen.
 
 ### Is er een manier om de handtekening te verifiëren?
 Ja, u kunt de `DigitalSignatureUtil.Verify` Methode om handtekeningen te verifiëren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

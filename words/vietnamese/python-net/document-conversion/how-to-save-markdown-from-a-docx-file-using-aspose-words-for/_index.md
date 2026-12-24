@@ -38,10 +38,6 @@ title: Cách lưu Markdown từ tệp DOCX bằng Aspose.Words cho Python
 url: /vi/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Markdown từ tệp DOCX bằng Aspose.Words cho Python
 
 Nếu bạn cần **cách lưu markdown** từ tài liệu Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác với Aspose.Words cho Python. Dù bạn đang xây dựng một trình tạo trang tĩnh, chuẩn bị tài liệu, hay trích xuất nội dung cho cơ sở kiến thức, bạn có thể chuyển đổi docx sang markdown, giữ lại các phương trình, và kiểm soát đầu ra chỉ với vài dòng mã.
@@ -198,8 +194,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

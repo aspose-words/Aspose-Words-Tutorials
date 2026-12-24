@@ -62,10 +62,6 @@ title: บันทึก Word เป็น Markdown – คู่มือค�
 url: /th/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – คู่มือเต็มสำหรับแปลง DOCX เป็น Markdown
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น markdown** อย่างไรโดยไม่ต้องบิดผม? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้องการนำไฟล์ .docx—อาจเป็นสเปคเทคนิคหรือสรุปการตลาด—และแปลงเป็น markdown ที่สะอาดสำหรับเว็บไซต์สเตติก, pipeline เอกสาร, หรือบล็อกที่ควบคุมเวอร์ชัน ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Java และ Aspose.Words คุณสามารถ **แปลง docx เป็น markdown**, ควบคุมคุณภาพภาพ, และทำให้สมการของคุณคมชัด
@@ -276,8 +272,3 @@ A: ได้. ไลบรารีเป็นแบบ platform‑agnostic; �
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

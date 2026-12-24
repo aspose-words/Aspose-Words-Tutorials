@@ -62,10 +62,6 @@ title: Bilder als Base64 einbetten beim Konvertieren von DOCX zu Markdown in Jav
 url: /de/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder als Base64 einbetten beim Konvertieren von DOCX zu Markdown in Java
 
 Haben Sie jemals **embed images as base64** müssen, während Sie eine Word DOCX‑Datei zu Markdown konvertieren? Sie sind nicht der Einzige. Viele Entwickler stoßen auf ein Problem, wenn das erzeugte Markdown externe Bilddateien referenziert, was die Portabilität für Static‑Site‑Generatoren oder Dokumentations‑Pipelines beeinträchtigt.  
@@ -293,10 +289,3 @@ Viel Spaß beim Coden, und möge Ihre Dokumentation stets portabel und wundersch
 - [Wie man Bilder in Markdown einbettet beim Konvertieren von Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Bilder zu CDN hochladen beim Konvertieren von Docx zu Markdown – Vollversion](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Docx zu Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

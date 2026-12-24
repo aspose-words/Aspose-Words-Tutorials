@@ -62,10 +62,6 @@ title: Hur man skapar forms2olecontrol i kod med Aspose.Words
 url: /sv/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här skapar du forms2olecontrol i kod med Aspose.Words
 
 Om du behöver **create forms2olecontrol in code**, visar den här guiden exakt hur du gör det med Aspose.Words .NET API. Oavsett om du automatiserar en mall som kräver en ActiveX‑knapp eller bara vill berika ett Word‑dokument programmässigt, täcker stegen nedan allt från att infoga kontrollen till att konfigurera dess utseende.
@@ -285,8 +281,3 @@ De följande tutorialerna behandlar närliggande ämnen som bygger på teknikern
 - [Hur du skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Skapa rektangel‑form i Word med Aspose.Words – steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

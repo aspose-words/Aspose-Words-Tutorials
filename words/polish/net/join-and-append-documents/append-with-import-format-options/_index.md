@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz z opcjami formatu importu
 
 ## Wstęp
@@ -112,14 +106,3 @@ Obrazy zazwyczaj są obsługiwane bezproblemowo, ale należy upewnić się, że 
 
 ###ment przed zapisaniem?
 Możesz wygenerować dokument w postaci strumienia lub wyświetlić jego podgląd za pomocą przeglądarki w swojej aplikacji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

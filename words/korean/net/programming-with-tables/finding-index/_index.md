@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인덱스 찾기
 
 ## 소개
@@ -105,14 +99,3 @@ Aspose.Words는 많은 수의 표를 처리할 수 있지만, 성능은 문서�
 
 ### 인덱스를 사용하여 특정 셀의 속성을 수정할 수 있나요?
 네, 셀 인덱스가 있으면 텍스트, 서식 등의 속성을 쉽게 수정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

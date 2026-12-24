@@ -38,10 +38,6 @@ title: Как форматировать серии в линейной диаг
 url: /ru/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отформатировать серии в линейной диаграмме Word с помощью C#
 
 Если вам нужно **как отформатировать серии** в линейной диаграмме Word, это руководство предоставляет готовое решение, которое можно сразу запустить. Вы увидите, как **создать документ Word**, **вставить линейную диаграмму** и **применить пользовательский числовой формат** к значениям Y — все это с помощью Aspose.Words for .NET.
@@ -182,8 +178,3 @@ class Program
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

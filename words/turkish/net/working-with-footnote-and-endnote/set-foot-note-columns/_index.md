@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dipnot Sütunlarını Ayarla
 
 ## giriiş
@@ -89,14 +83,3 @@ Hayır, dipnot sütunlarını ayarlamak yalnızca dipnot alanını etkiler. Ana 
 
 ### Belgeyi kaydetmeden önce değişiklikleri önizleyebilir miyim?  
 Evet, belgeyi önizlemek için Aspose.Words'ün işleme seçeneklerini kullanabilirsiniz. Ancak bunun için ek adımlar ve kurulum gerekir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

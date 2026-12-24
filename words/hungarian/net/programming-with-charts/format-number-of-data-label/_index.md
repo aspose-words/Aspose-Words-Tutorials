@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az adatcímke számának formázása egy diagramban
 
 ## Bevezetés
@@ -140,15 +134,3 @@ Igen, az adatfeliratokat csatolhatja a forráscellákhoz, így a számformátum 
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-hez?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

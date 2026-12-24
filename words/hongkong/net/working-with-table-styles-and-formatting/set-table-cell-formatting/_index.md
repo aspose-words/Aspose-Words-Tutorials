@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文件中建立並格式化表格
 
 Aspose.Words for .NET 簡化了 Word 文件操作，讓建立和格式化表格等任務變得簡單。使用強大的 `DocumentBuilder` 類，開發人員可以輕鬆地建立表格，調整單元格格式，並以程式方式插入內容。本教學逐步示範如何建立表格、設定儲存格屬性（如填滿和寬度）以及為儲存格新增文字。無論您是自動執行報告還是產生文檔，本指南都可以幫助您充分發揮 Aspose.Words 對 Word 表格格式化的潛力。立即深入研究並增強您的 Word 自動化專案！
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 請依照下列步驟在您的專案中安裝和使用 Aspose.Words for .NET：  
 
@@ -57,12 +45,3 @@ Aspose.Words for .NET 簡化了 Word 文件操作，讓建立和格式化表格�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

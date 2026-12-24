@@ -22,10 +22,6 @@ title: Cómo agregar sombra en C# – Guía completa de programación
 url: /es/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar sombra en C# – Guía completa de programación
 
 Agregar sombra en C# es una necesidad común cuando deseas que tus gráficos resalten en la página. En este tutorial recorreremos los pasos exactos para configurar la sombra de una forma, incluyendo cómo establecer la distancia de la sombra, ajustar el desenfoque y elegir el color correcto.  
@@ -250,8 +246,3 @@ Ahora que dominas los conceptos básicos, prueba a experimentar:
 Cada variación refuerza los mismos conceptos básicos, por lo que te sentirás cómodo personalizando sombras para cualquier escenario.  
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

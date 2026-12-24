@@ -35,10 +35,6 @@ title: Aspose.Words를 사용하여 표 지원이 포함된 Word를 마크다운
 url: /ko/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 테이블 지원이 포함된 Word를 markdown으로 저장하는 방법
 
 Word를 **markdown으로 저장**하면서 테이블 레이아웃을 유지해야 한다면, 이 가이드를 따라 하면 됩니다. Markdown 저장 옵션을 설정하면 **테이블을 HTML로 내보낼** 수도 있어, 대부분의 markdown 뷰어에서 테이블이 올바르게 표시되는 깔끔한 markdown 파일을 얻을 수 있습니다.
@@ -164,12 +160,6 @@ md_opts.markdown_export_as_html = aw.saving.MarkdownExportAsHtml.NONE
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

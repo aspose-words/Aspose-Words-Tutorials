@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文档中创建样式表
 
 在本教程中，我们将引导您使用 Aspose.Words for .NET 创建包含自定义表格的 Word 文档。您将学习如何初始化新文档、插入表格行和列，以及如何应用具有特定边框和内边距设置的自定义表格样式。最终，您将能够保存一个格式完整、符合您需求的 Word 文档，其中包含样式化的表格。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：
 要开始使用 Aspose.Words for .NET，请按照以下步骤操作：
 
@@ -43,12 +31,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Comment enregistrer Word en markdown avec prise en charge des tableaux à
 url: /fr/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Word au format markdown avec prise en charge des tableaux en utilisant Aspose.Words
 
 Si vous devez **enregistrer Word au format markdown** tout en conservant la mise en page des tableaux, ce guide vous montre exactement comment procéder. En configurant les options d’enregistrement Markdown, vous pouvez également **exporter les tableaux en HTML**, ce qui vous donne un fichier markdown propre qui rend les tableaux correctement dans la plupart des visionneuses markdown.
@@ -171,8 +167,3 @@ Vous savez maintenant comment **enregistrer Word au format markdown**, configure
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

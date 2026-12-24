@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablolar ve Biçimlendirme
-
-
 
 ## Aspose.Words'de Tablolara ve Biçimlendirmeye Giriş Eğitimleri
 
@@ -48,13 +40,3 @@ Python için Aspose.Words kullanarak belgelerde filigran oluşturmayı ve biçim
 Python için Aspose.Words'ü kullanarak Word belgelerinde veri sunumu için tabloları nasıl optimize edeceğinizi öğrenin. Adım adım rehberlik ve kaynak kodu örnekleriyle okunabilirliği ve görsel çekiciliği artırın.
 ### [Belge Tablo Stilleri ve Biçimlendirme](./document-table-styles-formatting/)
 Aspose.Words for Python kullanarak belge tablolarını nasıl biçimlendireceğinizi ve biçimlendireceğinizi öğrenin. Adım adım kılavuzlar ve kod örnekleriyle tablolar oluşturun, özelleştirin ve dışa aktarın. Belge sunumlarınızı bugün geliştirin! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

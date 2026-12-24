@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole bloku adresu korespondencji seryjnej za pomocą DOM
 
 ## Wstęp
@@ -131,14 +125,3 @@ Możesz uzyskać wsparcie od społeczności Aspose i zespołu technicznego [Tuta
 
 ### Czy mogę zautomatyzować inne aspekty dokumentów Word za pomocą Aspose.Words?
 Oczywiście! Aspose.Words dla .NET oferuje szeroki zakres funkcji do automatyzacji generowania, edytowania, konwersji i innych czynności w dokumentach. Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) po więcej szczegółów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

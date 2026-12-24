@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campos de formulário
 
 ## Introdução
@@ -41,7 +35,6 @@ Agora, vamos mergulhar no guia passo a passo para inserir um campo de formulári
 ## Etapa 1: Criar um novo documento
 
 Primeiro, você precisa criar um novo documento do Word. Este documento servirá como tela para adicionar os campos do seu formulário.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Sim, o Aspose.Words para .NET oferece suporte a vários tipos de campos de formu
 ### Como posso testar o Aspose.Words para .NET antes de comprar?
 
 Você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/) e solicitar uma licença temporária de [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Créer un document Word en Java – masquer la forme et définir la coule
 url: /fr/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word Java – masquer la forme et définir la couleur de remplissage
 
 Si vous devez **create word document java** avec une gestion programmatique des formes, ce tutoriel vous montre comment procéder. Vous apprendrez à insérer une forme, à définir sa couleur de remplissage et à masquer la forme dans Word en utilisant Aspose.Words for Java.
@@ -147,8 +143,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

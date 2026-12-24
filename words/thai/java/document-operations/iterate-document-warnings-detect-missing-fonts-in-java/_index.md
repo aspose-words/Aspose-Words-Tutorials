@@ -22,10 +22,6 @@ title: 'วนลูปคำเตือนเอกสาร: ตรวจจ�
 url: /th/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วนซ้ำคำเตือนเอกสาร – ตรวจจับฟอนต์ที่หายไปใน Java
 
 เคยต้องการ **วนซ้ำคำเตือนเอกสาร** ขณะเปิดไฟล์ Word แล้วสงสัยว่าฟอนต์ใดหายไปบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปอาจทำให้รูปแบบของรายงานเสียหาย และหากไม่มีวิธีตรวจจับคุณอาจส่งเอกสารที่ดูไม่เหมือนต้นฉบับเลย  
@@ -148,8 +144,3 @@ Substituted with: Liberation Sans
 ต่อไปคุณอาจอยากสำรวจวิธี **load word document** ด้วยแหล่งฟอนต์กำหนดเอง (เช่นเพิ่มโฟลเดอร์ฟอนต์ของบริษัท) หรือวิธีฝังฟอนต์ที่หายไปโดยตรงลงในไฟล์เพื่อรักษาเลย์เอาต์ข้ามเครื่อง ทั้งสองหัวข้อสร้างต่อเนื่องจากสิ่งที่เราได้ครอบคลุมไว้ที่นี่  
 
 Happy coding, and may your PDFs always look exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: فتح ملف Word تالف في C# – دليل شامل
 url: /ar/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملف Word تالف في C# – دليل كامل
 
 هل احتجت يومًا إلى **فتح ملف Word تالف** في مشروع .NET وتساءلت ما إذا كان الملف لا يمكن إصلاحه؟ لست الوحيد—تظهر فساد المستندات أكثر مما تتصور، خاصةً عندما تنتقل الملفات عبر شبكات غير مستقرة أو يتم تعديلها بواسطة إصدارات Office القديمة.
@@ -246,15 +242,8 @@ namespace OpenCorruptedWordFileDemo
 
 **الناتج المتوقع (عند إمكانية فتح الملف):**
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
 - [كيفية استعادة docx – تعيين وضع الاسترداد وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

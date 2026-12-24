@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir metarchivos a EMF o WMF
 
 ## Introducción
@@ -115,14 +109,3 @@ La conversión de SVG a EMF o WMF garantiza que los gráficos vectoriales se con
 
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Words para .NET?
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/words/net/) y obtenga apoyo de la comunidad Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

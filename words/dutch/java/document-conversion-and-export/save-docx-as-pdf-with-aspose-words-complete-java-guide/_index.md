@@ -23,10 +23,6 @@ title: Docx opslaan als pdf met Aspose.Words – Complete Java-gids
 url: /nl/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als PDF met Aspose.Words – Complete Java-gids
 
 Heb je ooit moeten **docx opslaan als pdf** maar wist je niet welke bibliotheek je fijne controle geeft? Je bent niet de enige. In de Java-wereld is Aspose.Words de go‑to tool voor het converteren van Word‑documenten naar PDF, en laat het zelfs toe hoe zwevende vormen worden gerenderd.  
@@ -244,8 +240,3 @@ Als je nieuwsgierig bent naar de volgende stappen, overweeg dan:
 - Gebruik **java convert word pdf** in combinatie met OCR om doorzoekbare tekst te extraheren.  
 
 Probeer de code, experimenteer met verschillende `PdfSaveOptions`‑instellingen, en laat de bibliotheek het zware werk doen. Veel programmeerplezier, en moge je PDF‑bestanden altijd precies renderen zoals je wilt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

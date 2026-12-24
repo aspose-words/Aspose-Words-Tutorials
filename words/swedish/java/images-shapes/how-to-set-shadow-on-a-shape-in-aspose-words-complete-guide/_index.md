@@ -24,10 +24,6 @@ title: Hur man ställer in skugga på en form i Aspose.Words – Komplett guide
 url: /sv/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till skugga på en form i Aspose.Words – Komplett guide
 
 Har du någonsin funderat **hur man sätter skugga** på en form utan att gräva igenom oändliga API‑dokument? Du är inte ensam. Många utvecklare stöter på problem när de behöver en subtil drop‑shadow för ett diagram, en logotyp eller en anmärkning i ett Word‑dokument. Den goda nyheten? Det är en barnlek med Aspose.Words för Java, och du kan göra det på bara några få rader.
@@ -229,8 +225,3 @@ Redo för nästa utmaning? Prova att kombinera dessa skugginställningar med **g
 Om du fann den här guiden hjälpsam, lämna en kommentar, dela dina egna varianter, eller utforska våra andra handledningar om **shape formatting**, **text effects**, och **document conversion**. Lycka till med kodandet!
 
 ![exempel på hur man sätter skugga på en form](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

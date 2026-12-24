@@ -35,10 +35,6 @@ title: إضافة عنصر تحكم محتوى في مستند Word باستخد
 url: /ar/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر تحكم المحتوى في مستند Word باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إضافة عنصر تحكم المحتوى في مستند Word** برمجياً، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Words لـ .NET. سواءً كنت تبني خدمة توليد مستندات أو تقوم بأتمتة إنشاء النماذج، ستتعلم كيفية إدراج Structured Document Tag (SDT) نصي عادي ومنحه عنوانًا ذا معنى.
@@ -225,8 +221,3 @@ Document saved to ContentControlExample.docx
 - [إضافة محتوى باستخدام Document Builder في Aspose.Words لـ .NET](/words/english/net/add-content-using-document-builder/)
 - [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

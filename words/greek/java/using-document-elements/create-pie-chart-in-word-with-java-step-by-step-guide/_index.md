@@ -61,10 +61,6 @@ title: Δημιουργία διαγράμματος πίτας στο Word με
 url: /el/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διαγράμματος πίτας στο Word με Java – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **δημιουργήσετε διάγραμμα πίτας στο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με Java και Aspose.Words. Θα μάθετε τη πλήρη ροή εργασίας, από την εισαγωγή του διαγράμματος μέχρι την προσθήκη σημείων δεδομένων και την περιστροφή του πρώτου τμήματος.
@@ -200,8 +196,3 @@ public class PieChartInWord {
 - [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

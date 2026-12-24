@@ -23,10 +23,6 @@ title: إنشاء ملف ماركداون من Word باستخدام Aspose.Word
 url: /ar/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء markdown من word – دليل C# الكامل  
 
 هل احتجت يومًا إلى **إنشاء markdown من word** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون نفس المشكلة عندما يتطلب مشروع نسخة نظيفة من Markdown لملف .docx، مع الصور في المجلد الصحيح.  
@@ -207,8 +203,3 @@ dotnet run
 برمجة سعيدة!  
 
 ![مخطط يوضح خط أنابيب التحويل من DOCX إلى Markdown مع تخزين الصور في مجلد img – إنشاء markdown من word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να συνοψίσετε ένα έγγραφο Word με το Ope
 url: /el/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνοψίσετε ένα έγγραφο Word με το OpenAI σε C#
 
 Αν χρειάζεστε να **συνοψίσετε ένα έγγραφο Word** γρήγορα και ακριβώς, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το OpenAI σε C#. Θα περάσουμε από τη φόρτωση ενός μεγάλου εγγράφου, **να δημιουργήσουμε σύνοψη OpenAI** χρησιμοποιώντας έναν ενσωματωμένο συνοψιστή, και **να γράψουμε το αρχείο σύνοψης** στο δίσκο ώστε η διαδικασία να μπορεί να αυτοματοποιηθεί πλήρως.
@@ -237,15 +233,8 @@ class Program
 
 Όταν εκτελέσετε το πρόγραμμα (π.χ., `dotnet run`), θα πρέπει να δείτε κάτι παρόμοιο με:
 
-
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδηγός με χρήση AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

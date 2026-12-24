@@ -60,23 +60,11 @@ og_description: Aktifkan dan sesuaikan warna garis kisi utama sumbu X pada chart
 og_image_alt: Panduan yang menampilkan dokumen Word dengan diagram kolom di mana garis kisi utama sumbu X utama disorot dengan warna khusus menggunakan Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Garis Kisi Sumbu X pada Diagram Kolom Menggunakan Aspose.Words
 Dalam tutorial ini Anda akan belajar cara membuat dokumen Word, menyisipkan diagram kolom, mengganti data defaultnya, dan kemudian mengaktifkan garis kisi utama pada sumbu X utama. Anda juga akan melihat cara mengubah warna garis kisi agar sesuai dengan desain Anda. Ikuti kode langkah‑demi‑langkah untuk mendapatkan kontrol yang tepat atas visibilitas dan penataan garis kisi sumbu X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Gunakan `horizontalAxis.Format.Stroke.Weight` dan berikan nilai double (misal
 
 **Q: Bisakah saya mengubah pola dash pada garis kisi utama sumbu X?**  
 A: Ya, atur `horizontalAxis.Format.Stroke.DashStyle` ke nilai enum `DashStyle` seperti `DashStyle.Dash` atau `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

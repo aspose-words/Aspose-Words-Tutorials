@@ -23,15 +23,6 @@ title: Stel waarschuwingscallback in C# – Complete gids voor lettertypebeheer
 url: /nl/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingscallback instellen in C# – Complete gids voor lettertypebeheer
 
 Heb je ooit moeten **set warning callback** bij het laden van een Word‑document en je afgevraagd hoe je tegelijk *configure default font* kunt instellen? Je bent niet de enige. In veel real‑world projecten—zoals geautomatiseerde rapportgeneratoren of documentconversiepijplijnen—kunnen ontbrekende lettertypen stilletjes de lay‑out breken, en de enige manier om die problemen te detecteren is door **monitor font changes** via een waarschuwingscallback.
@@ -244,8 +235,3 @@ Klaar voor de volgende stap? Probeer deze aanpak te combineren met:
 - **Parallel document processing** waarbij elke thread zijn eigen `LoadOptions` krijgt om kruis‑talk te voorkomen.
 
 Voel je vrij om te experimenteren, de code aan je eigen architectuur aan te passen, en eventuele ontdekkingen te delen in de reacties. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

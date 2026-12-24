@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz vom Stream anwenden
 
 ## Einführung
@@ -106,15 +100,3 @@ Speichern Sie es an einem sicheren Ort in Ihrem Projektverzeichnis und stellen S
 
 ###5. Kann ich die Lizenz von anderen Quellen wie einem Web-Stream anwenden?
 Ja, das gleiche Prinzip gilt. Stellen Sie einfach sicher, dass der Stream die Lizenzdateidaten enthält.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

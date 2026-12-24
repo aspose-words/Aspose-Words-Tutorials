@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 文档克隆 Vba 项目
-
 
 ## 介绍
 
@@ -122,14 +115,3 @@ Word 文档中的 VBA 通常用于自动执行任务、创建自定义宏以及�
 
 ### 在哪里可以买到 Aspose.Words for .NET？  
 您可以从 [Aspose.购买](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

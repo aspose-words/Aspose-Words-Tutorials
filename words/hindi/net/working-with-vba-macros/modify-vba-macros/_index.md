@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # किसी Word दस्तावेज़ के Vba मैक्रोज़ को संशोधित करें
 
 ## परिचय
@@ -138,14 +132,3 @@ Aspose.Words for .NET एक व्यापक लाइब्रेरी ह�
 
 ### मैं .NET के लिए Aspose.Words कहां से खरीद सकता हूं?  
 आप .NET के लिए Aspose.Words को यहाँ से खरीद सकते हैं। [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

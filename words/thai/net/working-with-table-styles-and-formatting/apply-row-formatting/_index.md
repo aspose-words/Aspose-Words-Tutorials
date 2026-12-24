@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำการจัดรูปแบบแถวไปใช้ในเอกสาร Word ด้วย Aspose.Words
 
 Aspose.Words สำหรับ .NET นำเสนอเครื่องมืออันทรงพลังสำหรับการสร้างและแก้ไขเอกสาร Word ด้วยโปรแกรม ในตัวอย่างนี้ เราจะสาธิตวิธีการใช้การจัดรูปแบบแถวในเอกสาร Word โดยใช้ Aspose.Words คุณจะได้เรียนรู้วิธีตั้งค่าความสูงของแถว กำหนดค่าการเติมช่องว่าง และจัดรูปแบบที่แม่นยำเพื่อสร้างตารางที่มีโครงสร้างที่ดี คู่มือทีละขั้นตอนนี้ประกอบด้วยตัวอย่างโค้ดและคำแนะนำเพื่อช่วยให้คุณนำคุณลักษณะเหล่านี้ไปใช้ในแอปพลิเคชัน .NET ของคุณได้อย่างรวดเร็ว
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 ในการใช้ Aspose.Words สำหรับ .NET ในโปรเจ็กต์ของคุณ ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -53,12 +40,3 @@ Aspose.Words สำหรับ .NET นำเสนอเครื่องม�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

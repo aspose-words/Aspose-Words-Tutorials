@@ -20,10 +20,6 @@ title: Aspose.Words を使用して C# で影付きの長方形シェイプを�
 url: /ja/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Words で影付きの長方形シェイプを作成する
 
 Word 文書に **長方形シェイプ** を作成したいが、さりげないドロップシャドウの付け方が分からない…という経験はありませんか？同じ壁にぶつかる開発者は多いです。このガイドでは Aspose.Words を使って **シェイプに影を追加する** 方法をステップバイステップで解説し、途中で “**影の付け方**”、 “**長方形の作り方**”、 “**影の設定方法**” についても答えていきます。
@@ -176,8 +172,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 ---
 
 コーディングを楽しんでください！問題があれば下のコメント欄に書き込むか、Aspose.Words フォーラムをチェックしてください。コミュニティが迅速にサポートしてくれます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

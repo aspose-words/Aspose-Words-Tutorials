@@ -64,23 +64,11 @@ og_description: Stapsgewijze gids om een live datumveld in je Word‑koptekst in
 og_image_alt: Schermafbeelding die laat zien hoe je een dynamisch DATE‑veld in de koptekst van een Word‑document invoegt met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg dynamische kopdatum in Word‑document in met Aspose.Words
 Deze tutorial toont hoe je de Document- en DocumentBuilder-klassen in Aspose.Words for .NET gebruikt om een dynamisch DATE‑veld in de primaire koptekst van een Word‑document in te voegen. Het toegevoegde veld werkt automatisch bij naar de huidige datum elke keer dat het document wordt geopend, zodat je koptekst altijd de laatste datum weergeeft. Volg de stap‑voor‑stap‑code om het veld toe te voegen en het bijgewerkte bestand op te slaan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Vervang `HeaderFooterType.HeaderPrimary` door `HeaderFooterType.HeaderFirst` 
 
 **Q: Werkt het DATE‑veld automatisch bij wanneer het document later wordt geopend?**  
 A: Het veld wordt alleen ingevoegd met de `\@`‑switch, die Word vertelt de huidige datum weer te geven elke keer dat het veld wordt vernieuwd (bijv. bij het openen van het bestand of wanneer je Ctrl+Alt+F9 indrukt).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

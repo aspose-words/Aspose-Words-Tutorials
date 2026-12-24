@@ -37,10 +37,6 @@ title: Buat dokumen kosong, tambahkan kontrol ActiveX dengan ringkasan AI
 url: /id/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen kosong, tambahkan kontrol ActiveX dengan ringkasan AI
 
 Jika Anda perlu **membuat dokumen kosong** dan menyematkan elemen interaktif, panduan ini menunjukkan cara **menambahkan kontrol ActiveX**, menjalankan **AI summarizer**, **menerjemahkan teks ke bahasa Spanyol**, dan akhirnya **menyimpan dokumen Word**. Anda akan melihat program C# lengkap yang dapat dijalankan yang menggunakan Aspose.Words, Aspose.Words.AI, dan kunci cloud yang diperlukan.
@@ -85,8 +81,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik ya
 
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

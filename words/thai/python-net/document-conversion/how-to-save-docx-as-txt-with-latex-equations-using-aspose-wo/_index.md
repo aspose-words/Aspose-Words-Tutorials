@@ -62,10 +62,6 @@ title: วิธีบันทึกไฟล์ docx เป็น txt พร�
 url: /th/python/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ docx เป็น txt พร้อมสมการ LaTeX ด้วย Aspose.Words
 
 หากคุณต้องการ **บันทึก docx เป็น txt** พร้อมคงสมการคณิตศาสตร์เป็น LaTeX คู่มือนี้จะแสดงวิธีทำอย่างละเอียดใน Python คุณจะได้เห็นสคริปต์ที่ทำงานได้เต็มรูปแบบซึ่งโหลดเอกสาร Word ตั้งค่าตัวเลือกการส่งออก และเขียนไฟล์ข้อความธรรมดาที่มีสมการแสดงในรูปแบบ LaTeX  
@@ -249,8 +245,3 @@ Happy coding!
 
 - [แปลง docx เป็น txt พร้อมสมการ LaTeX – คู่มือ Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
 - [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

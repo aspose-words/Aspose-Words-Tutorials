@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control de contenido de cuadro de texto enriquecido
 
 ## Introducción
@@ -129,15 +123,3 @@ Puedes crear varios `StructuredDocumentTag` instancias y agregarlas secuencialme
 
 ### ¿Puedo usar Aspose.Words para modificar documentos existentes?
 Sí, Aspose.Words le permite abrir, modificar y guardar documentos de Word existentes, incluso agregar o actualizar SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

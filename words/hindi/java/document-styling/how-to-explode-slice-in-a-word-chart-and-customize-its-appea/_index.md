@@ -35,10 +35,6 @@ title: Word चार्ट में स्लाइस को एक्सप�
 url: /hi/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word चार्ट में स्लाइस को एक्सप्लोड कैसे करें और उसकी उपस्थिति को कस्टमाइज़ करें
 
 यदि आपको Word चार्ट में **स्लाइस को एक्सप्लोड** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। चाहे आप बिक्री प्रस्तुति तैयार कर रहे हों या वित्तीय रिपोर्ट, पाई‑चार्ट की स्लाइस को एक्सप्लोड करना या डोनट होल को समायोजित करना सबसे महत्वपूर्ण डेटा को उजागर कर सकता है। अगले सेक्शनों में आप **Word में चार्ट को मॉडिफ़ाइ** करना, **पाई चार्ट स्लाइस को एक्सप्लोड** करना, **डोनट चार्ट का आकार बदलना**, और Aspose.Words for Java का उपयोग करके **पाई चार्ट वाले Word** दस्तावेज़ को कस्टमाइज़ करना सीखेंगे।
@@ -221,8 +217,3 @@ public class ChartExploder {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

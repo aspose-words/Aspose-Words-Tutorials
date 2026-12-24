@@ -55,10 +55,6 @@ title: DOCX mentése markdownként – Teljes útmutató LaTeX egyenletekkel
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Teljes útmutató LaTeX egyenletekkel
 
 Elgondolkodtál már azon, hogyan **mentheted a docx fájlt markdownként** anélkül, hogy elveszítenéd a matematikai képleteket? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy tiszta Markdown fájlra van szüksége, amely még mindig tiszteletben tartja az OfficeMath egyenleteket. Ebben az útmutatóban egy egyszerű megoldáson vezetünk végig, amely **docx‑et markdown‑ra konvertál**, a képleteket LaTeX‑ben tartja, és bármely .NET projekttel működik.
@@ -194,8 +190,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word képek mentése – Word konvertálása markdownra az Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

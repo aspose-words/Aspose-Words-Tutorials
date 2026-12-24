@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bidang Formulir Dapatkan Koleksi Bidang Formulir
 
 ## Perkenalan
@@ -105,14 +99,3 @@ Dokumentasi untuk Aspose.Words untuk .NET dapat ditemukan [Di Sini](https://refe
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Words untuk .NET?
 Anda bisa mendapatkan dukungan untuk Aspose.Words untuk .NET melalui forum dukungan mereka [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

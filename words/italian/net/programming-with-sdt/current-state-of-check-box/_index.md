@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stato attuale della casella di controllo
 
 ## Introduzione
@@ -110,14 +104,3 @@ Assolutamente. Puoi leggere lo stato di una casella di controllo accedendo a `Ch
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words per .NET?
 È possibile ottenere una licenza temporanea dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/), che consente di valutare la piena funzionalità della libreria.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

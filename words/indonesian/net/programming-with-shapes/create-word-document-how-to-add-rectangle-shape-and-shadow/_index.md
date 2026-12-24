@@ -23,10 +23,6 @@ title: Buat Dokumen Word – Cara Menambahkan Bentuk Persegi Panjang dan Bayanga
 url: /id/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word – Cara Menambahkan Bentuk Persegi Panjang dan Bayangan
 
 Pernah membutuhkan untuk **create word document** secara programatis dan bertanya‑tanya dari mana harus memulai? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika pertama kali mencoba menghasilkan file .docx yang berisi grafik khusus. Dalam tutorial ini kami akan membahas seluruh proses—cara menambahkan bentuk, khususnya **add rectangle shape**, memberi gaya **add shadow to shape**, dan akhirnya **save document as docx**.  
@@ -232,8 +228,3 @@ Jika Anda siap melangkah lebih jauh, coba ganti persegi panjang dengan gambar kh
 Ada pertanyaan tentang tipe bentuk lain atau butuh bantuan mengintegrasikan ini ke layanan ASP.NET Core? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

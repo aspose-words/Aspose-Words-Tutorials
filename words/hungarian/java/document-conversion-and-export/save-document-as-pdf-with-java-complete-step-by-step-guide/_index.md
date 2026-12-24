@@ -23,10 +23,6 @@ title: Dokumentum mentése PDF‑ként Java‑val – Teljes lépésről‑lép�
 url: /hu/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF‑ként Java‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **save document as PDF** egy Java‑alkalmazásból, de nem tudtad, melyik API‑hívást kell használni? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával jelentések, számlák vagy bármilyen Word‑alapú munkafolyamat automatizálásakor. A jó hír? Néhány sor kóddal **convert Word to PDF** azonnal megteheted, és emellett irányítást kapsz a lebegő alakzatok megjelenítése felett.
@@ -196,8 +192,3 @@ Készen állsz a következő kihívásra? Próbálj meg vízjelet hozzáadni, ti
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

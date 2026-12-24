@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Words AI 检查语法 – 完整指南
 url: /zh/net/ai-powered-document-processing/how-to-check-grammar-with-aspose-words-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words AI 检查语法 – 完整指南
 
 使用 Aspose.Words AI 检查 Word 文档中的语法比你想象的更简单。如果你曾好奇自托管语言模型是否能够实现实时语法校验，那么你来对地方了。在本教程中，我们将演示如何加载 .docx 文件、配置本地 LLM 端点，最后运行内置的 `GrammarChecker`。完成后，你将清楚地了解 **如何在生产级 C# 应用中使用 GrammarChecker**——无需云端密钥。
@@ -250,8 +246,3 @@ Issues found: 3 (processed in 1.42s)
 
 - [如何在 Java 中将 AI 与 Aspose.Words 集成 – AI 与机器学习](/words/english/java/ai-machine-learning-integration/)
 - [如何在 Java 中加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

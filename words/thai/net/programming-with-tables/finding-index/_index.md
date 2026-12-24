@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาดัชนี
 
 ## การแนะนำ
@@ -105,14 +99,3 @@ Aspose.Words สามารถจัดการตารางจำนวน�
 
 ### ฉันสามารถปรับเปลี่ยนคุณสมบัติของเซลล์เฉพาะโดยใช้ดัชนีได้หรือไม่
 ใช่ เมื่อคุณมีดัชนีเซลล์แล้ว คุณสามารถปรับเปลี่ยนคุณสมบัติต่างๆ เช่น ข้อความ การจัดรูปแบบ และอื่นๆ ได้อย่างง่ายดาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

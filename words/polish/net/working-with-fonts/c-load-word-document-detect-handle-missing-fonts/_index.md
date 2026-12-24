@@ -23,10 +23,6 @@ title: c# ładowanie dokumentu Word – wykrywanie i obsługa brakujących czcio
 url: /pl/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Wykrywanie i obsługa brakujących czcionek
 
 Czy kiedykolwiek potrzebowałeś **c# load word document** i zastanawiałeś się, czy każda czcionka zostanie poprawnie wyrenderowana? Nie jesteś jedyny. Brakujące czcionki to cichy winowajca, który może zamienić perfekcyjnie sformatowany raport w nieczytelny bałagan.  
@@ -205,8 +201,3 @@ Następne kroki, które możesz rozważyć:
 - **Integracja z ASP.NET Core:** Udostępnij punkt końcowy API, który przyjmuje plik Word, uruchamia procedurę wykrywania i zwraca raport w formacie JSON.
 
 Wypróbuj te pomysły, a staniesz się osobą, do której zespół zwróci się po niezawodne renderowanie dokumentów. Szczęśliwego kodowania i niech Twoje czcionki zawsze będą znajdowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

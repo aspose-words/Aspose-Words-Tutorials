@@ -26,10 +26,6 @@ title: Comment enregistrer un DOCX au format texte – Guide complet pour conver
 url: /fr/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un DOCX – Guide complet pour convertir DOCX en TXT et exporter les mathématiques
 
 Vous vous êtes déjà demandé **comment enregistrer un docx** en un fichier texte propre et consultable sans perdre les équations intégrées ? Peut-être devez‑vous alimenter le contenu dans un index de recherche, un pipeline d’apprentissage automatique, ou simplement vous voulez un moyen rapide d’extraire le texte brut d’un document Word. D’après mon expérience, la voie la plus simple consiste à utiliser une bibliothèque dédiée qui sait gérer les objets Office Math et vous offre la possibilité de les exporter en LaTeX.  
@@ -227,8 +223,3 @@ Si vous êtes encore curieux des sujets connexes, essayez d’explorer **convert
 3. Examinez l’énumération `SaveFormat` d’Aspose.Words si vous avez besoin de **convertir docx en txt** dans d’autres encodages (UTF‑8, UTF‑16).
 
 Des questions ou un fichier DOCX difficile à décoder ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

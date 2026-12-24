@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вертикальное слияние
 
 ## Введение
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### Могу ли я использовать Aspose.Words for .NET для работы с существующими документами Word?
 Конечно! Aspose.Words для .NET позволяет вам с легкостью создавать, изменять и управлять существующими документами Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

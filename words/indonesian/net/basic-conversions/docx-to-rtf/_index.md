@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Docx ke Rtf
 
 ## Perkenalan
@@ -112,15 +106,3 @@ Tentu saja! Integrasikan kode ini ke dalam aplikasi atau skrip Anda untuk mengot
 
 ### Di mana saya dapat menemukan bantuan lebih lanjut jika saya mengalami masalah?
 Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/words/8) untuk bantuan dan dukungan komunitas terkait Aspose.Words.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

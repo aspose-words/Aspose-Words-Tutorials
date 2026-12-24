@@ -46,10 +46,6 @@ title: Hoe maak je een kolomgrafiek in Python met Aspose.Words
 url: /nl/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een kolomgrafiek maken in Python met Aspose.Words
 
 Als je een kolomgrafiek in Python moet maken, laat deze gids de exacte code en redenering zien die je nodig hebt. Met de Aspose.Words chart API kun je precieze afmetingen definiëren, een ingebouwde stijl toepassen en het resultaat exporteren zonder Python te verlaten.
@@ -182,8 +178,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een kolomgrafiek maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Een eenvoudige kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

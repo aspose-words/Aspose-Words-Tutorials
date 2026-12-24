@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 Ole 개체 삽입
 
 ## 소개
@@ -83,14 +77,3 @@ HTML 파일, Excel 스프레드시트, PowerPoint 프레젠테이션 및 기타 
 
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

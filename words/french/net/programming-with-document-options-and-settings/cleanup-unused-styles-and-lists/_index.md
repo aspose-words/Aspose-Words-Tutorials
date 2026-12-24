@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nettoyer les styles et les listes inutilisés
 
 ## Introduction
@@ -108,15 +102,3 @@ Oui, Aspose.Words pour .NET nécessite une licence pour bénéficier de toutes s
 
 ### Où puis-je trouver plus d’informations et de soutien ?
 Vous pouvez trouver une documentation détaillée [ici](https://reference.aspose.com/words/net/) et obtenez le soutien du [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

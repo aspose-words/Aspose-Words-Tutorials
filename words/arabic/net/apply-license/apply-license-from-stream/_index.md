@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الترخيص من البث
 
 ## مقدمة
@@ -106,15 +100,3 @@ catch (Exception e)
 
 ###5. هل يمكنني تطبيق الترخيص من مصادر أخرى مثل بث الويب؟
 نعم، ينطبق المبدأ نفسه. فقط تأكد من احتواء التدفق على بيانات ملف الترخيص.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

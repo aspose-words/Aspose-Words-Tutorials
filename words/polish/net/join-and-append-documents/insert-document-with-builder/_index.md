@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw dokument za pomocą kreatora
 
 ## Wstęp
@@ -130,14 +124,3 @@ Oczywiście! Opisaną metodę można włączyć do większych aplikacji w celu a
 
 ### Gdzie mogę znaleźć więcej materiałów i wsparcia?  
 Aby uzyskać więcej informacji, sprawdź [dokumentacja](https://reference.aspose.com/words/net/)lub odwiedź [forum wsparcia](https://forum.aspose.com/c/words/8) po pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

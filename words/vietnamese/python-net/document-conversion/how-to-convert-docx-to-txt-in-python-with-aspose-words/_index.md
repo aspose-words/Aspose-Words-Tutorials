@@ -33,10 +33,6 @@ title: Cách chuyển đổi docx sang txt trong Python với Aspose.Words
 url: /vi/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang txt trong Python với Aspose.Words
 
 Nếu bạn cần **convert docx to txt** nhanh chóng, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh trong Python. Bạn sẽ học cách **load word document python**, cấu hình mã hóa UTF‑8, và **export word document txt** chỉ với vài dòng mã.
@@ -183,8 +179,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Chuyển đổi docx sang txt – Hướng dẫn đầy đủ để lưu Word dưới dạng Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Hướng dẫn Word sang PDF: Chuyển đổi DOCX sang PDF với Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

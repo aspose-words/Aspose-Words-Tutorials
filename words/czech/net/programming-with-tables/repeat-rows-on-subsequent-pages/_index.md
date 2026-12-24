@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opakování řádků na následujících stránkách
 
 ## Zavedení
@@ -127,14 +121,3 @@ Ano, existující tabulky můžete upravovat přístupem k nim prostřednictvím
 
 ### Jaké další možnosti formátování tabulek jsou k dispozici v Aspose.Words pro .NET?
 Aspose.Words pro .NET nabízí širokou škálu možností formátování tabulek, včetně slučování buněk, nastavení ohraničení a zarovnání tabulky. Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro více informací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 主文檔渲染
-
 
 在這個全面的逐步教學中，我們將深入研究使用 Aspose.Words for Java 進行文件渲染和文字處理的世界。文件渲染是許多應用程式的重要方面，它允許使用者無縫地查看和操作文件。無論您使用的是內容管理系統、報告工具或任何以文件為中心的應用程序，了解文件呈現都至關重要。在本教程中，我們將為您提供使用 Aspose.Words for Java 掌握文件渲染所需的知識和原始程式碼。
 
@@ -214,7 +207,6 @@ saveOptions.setPageSet(new PageSet(tableIndex));
 doc.save("output.png", saveOptions);
 ```
 
-
 ## 結論
 
 掌握文件渲染對於建立能夠有效處理文件的強大應用程式至關重要。使用 Aspose.Words for Java，您可以使用強大的工具集來無縫地操作和呈現文件。在本教程中，我們介紹了文件渲染的基礎知識、文件佈局的使用、各種輸出格式的渲染以及高級渲染技術。透過利用 Aspose.Words for Java 的廣泛 API，您可以創建引人入勝的以文檔為中心的應用程序，提供卓越的用戶體驗。
@@ -240,14 +232,3 @@ Aspose.Words 可讓您對呈現的文件套用密碼保護以保護其內容。
 ### Aspose.Words 可以用多種語言呈現文件嗎？
 
 是的，Aspose.Words 支援以各種語言呈現文檔，並無縫處理具有不同字元編碼的文字。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

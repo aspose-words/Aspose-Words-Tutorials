@@ -35,10 +35,6 @@ title: C#'ta dikdörtgen şekli oluştur ve birden çok şekli grupla
 url: /tr/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta dikdörtgen şekli oluşturma ve birden fazla şekli gruplama
 
 Bir Word belgesinde **create rectangle shape** oluşturmanız gerekiyorsa, bu öğretici tam bir çözüm sunar. **add multiple shapes**, **add shapes to a group** ve **insert group shape** işlemlerinin Aspose.Words API for .NET kullanarak nasıl yapılacağını göreceksiniz.
@@ -230,8 +226,3 @@ Sonra, **positioning shapes relative to text**, **applying text wrapping**, ve *
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Word Belgesinde Grup Şekli Oluşturma – Aspose.Words for .NET Kullanarak](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

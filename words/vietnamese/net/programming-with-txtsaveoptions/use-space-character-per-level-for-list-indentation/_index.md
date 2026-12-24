@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng ký tự khoảng trắng cho mỗi cấp độ để thụt lề danh sách
 
 ## Giới thiệu
@@ -113,14 +107,3 @@ Có, bạn có thể sửa đổi định dạng danh sách và cài đặt th�
 
 ### Những định dạng tài liệu nào khác hỗ trợ cài đặt thụt lề danh sách?
 Bên cạnh các tệp văn bản, cài đặt thụt lề danh sách có thể được áp dụng cho các định dạng khác như DOCX, PDF và HTML khi sử dụng Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

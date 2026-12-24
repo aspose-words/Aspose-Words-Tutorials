@@ -23,10 +23,6 @@ title: Cách thiết lập tùy chọn PDF trong C# – Chuyển đổi Word san
 url: /vi/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập tùy chọn PDF trong C# – Chuyển đổi Word sang PDF
 
 Bạn đã bao giờ tự hỏi **cách thiết lập PDF** trong C# để một tài liệu Word trở thành PDF tuân thủ và có khả năng truy cập? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn cần **chuyển đổi Word sang PDF** ngay lập tức, và thường kết quả phải vượt qua các kiểm tra khả năng truy cập (PDF/UA‑2).  
@@ -270,8 +266,3 @@ A: Có—`Document` tự động phát hiện định dạng, vì vậy cùng m�
 Chúng tôi đã đề cập **cách thiết lập PDF** trong C# để **chuyển đổi Word sang PDF**, **xuất docx sang PDF**, và **lưu word as pdf** đồng thời đảm bảo tệp là một **PDF có khả năng truy cập**. Điểm quan trọng là thuộc tính `PdfSaveOptions.Compliance`—không có nó, việc tuân thủ khả năng truy cập chỉ là ước mơ.  
 
 Bây giờ bạn có thể tích hợp đoạn mã này vào dịch vụ web, công việc nền, hoặc công cụ desktop. Muốn tiến xa hơn? Hãy thử thêm lớp OCR, chữ ký số, hoặc hợp nhất nhiều PDF—mỗi chủ đề đó dựa trên nền tảng chúng ta đã xây dựng hôm nay
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

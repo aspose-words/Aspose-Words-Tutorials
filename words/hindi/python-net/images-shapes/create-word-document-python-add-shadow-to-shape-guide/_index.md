@@ -46,10 +46,6 @@ title: Python से Word दस्तावेज़ बनाना – आक
 url: /hi/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Document Python बनाएं – Shape में Shadow जोड़ने की गाइड
 
 क्या आपने कभी सोचा है कि **Word document python बनाएं** कोड कैसे लिखा जाए जो न केवल एक shape डालता है बल्कि उसे एक सुडौल shadow भी देता है? आप अकेले नहीं हैं। कई रिपोर्टों, इनवॉइसों या मार्केटिंग फ़्लायर्स में, एक हल्का shadow rectangle को ऐसा महसूस करा सकता है जैसे वह पेज से उठ रहा हो, बिना अतिरिक्त ग्राफ़िक्स के गहराई जोड़ता है।
@@ -210,8 +206,3 @@ Happy coding, और आपके दस्तावेज़ हमेशा �
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -79,23 +79,11 @@ og_description: Se hur du programatiskt lägger till kommentarer och ger dem en 
 og_image_alt: Skärmbild som visar ett Word‑dokument med formaterad kommentarstext skapat med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa anpassad stil på kommentarstext i Word‑dokument med Aspose.Words för .NET
 Denna handledning visar hur du använder Aspose.Words för .NET för att programatiskt lägga till kommentarer i en Word‑fil och sedan tillämpa en anpassad styckeformatmall på varje kommentarsstycke. Genom att formatera kommentarstexten kan du säkerställa att alla anmärkningar följer ditt företags varumärke utan manuell formatering. Exemplet täcker skapande av kommentarer, definition av en stil och tilldelning av den stilen till varje kommentarsblock.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: Den returnerar varje `Comment`‑nod i dokumentträdet, inklusive nästlade s
 
 **Q: Om jag kör koden flera gånger på samma dokument, kommer dubbletter av stilen "BrandComment" att skapas?**  
 A: Nej, `document.Styles.Add` skapar en stil endast om en stil med det namnet ännu inte finns; efterföljande körningar återanvänder den befintliga "BrandComment"‑stilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

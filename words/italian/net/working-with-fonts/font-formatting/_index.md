@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione dei caratteri
 
 ## Introduzione
@@ -98,14 +92,3 @@ Utilizzare più `DocumentBuilder` istanze o cambia le impostazioni del carattere
 
 ### Aspose.Words per .NET supporta altri formati di documento oltre a DOCX?
 Sì, supporta numerosi formati, tra cui PDF, HTML, EPUB e altri. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan készítsünk kördiagramot a Wordben, és mentsük a docx fájlt 
 url: /hu/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk kördiagramot Word-ben és mentsük a docx-et PDF-ként
 
 Ha **kördiagramot** kell létrehoznod egy Word dokumentumban, majd **docx-et PDF-ként menteni**, ez a bemutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely egy .docx fájlt PDF-re konvertál, miközben beágyaz egy kördiagramot, így a “hogyan adjunk hozzá diagramot” kérdésre válaszolhatsz anélkül, hogy szétszórt kódrészleteket kellene keresned.
@@ -195,8 +191,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan illesszünk be kördiagramot egy Word dokumentumba Java használatával](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Hogyan mentsünk Word dokumentumot PDF-ként és hozzunk létre hozzáférhető PDF-et Java-ban](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Hogyan készítsünk diagramot Word-ben Java és Aspose.Words segítségével](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

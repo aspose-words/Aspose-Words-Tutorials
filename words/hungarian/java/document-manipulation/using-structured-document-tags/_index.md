@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturált dokumentumcímkék (SDT) használata az Aspose.Words Java-ban
-
 
 ## Bevezetés a strukturált dokumentumcímkék (SDT) használatába az Aspose.Words Java-ban
 
@@ -248,14 +241,3 @@ Igen, egyéni XML adatokhoz köthetsz egy SDT-t, ami lehetővé teszi a dinamiku
 ### Mik azok az ismétlődő szakaszok az SDT-kben?
 
 Az SDT-k ismétlődő szakaszai lehetővé teszik dinamikus adatokkal rendelkező táblázatok létrehozását, ahol a sorok a leképezett XML adatok alapján ismétlődhetnek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít zdroj varování
 
 ## Zavedení
@@ -114,14 +108,3 @@ Ano, zpracování varování si můžete přizpůsobit implementací `IWarningCa
 
 ### Jak uložím dokument v různých formátech pomocí Aspose.Words?
 Dokument můžete uložit v různých formátech (například DOCX, PDF, Markdown) pomocí `Save` metoda `Document` třídu s určením požadovaného formátu jako parametru.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

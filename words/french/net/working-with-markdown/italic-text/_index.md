@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte en italique
 
 ## Introduction
@@ -97,14 +91,3 @@ Absolument ! Utilisez le même `DocumentBuilder` techniques de formatage du text
 
 ### Que faire si je souhaite mettre du texte en italique dans une taille de police ou une couleur spécifique ?
 Vous pouvez définir des propriétés supplémentaires telles que `builder.Font.Size = 14;` ou `builder.Font.Color = Color.Red;` pour personnaliser davantage l'apparence du texte.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

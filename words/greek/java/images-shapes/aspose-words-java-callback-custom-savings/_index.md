@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε την αποθήκευση προσαρμοσμένων σελίδων και εικόνων με τις επανακλήσεις Aspose.Words σε Java
 
 ## Εισαγωγή
@@ -316,13 +309,3 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/words/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να εφαρμόσετε αποτελεσματικά προσαρμοσμένες λειτουργίες αποθήκευσης εγγράφων στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Words callbacks. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

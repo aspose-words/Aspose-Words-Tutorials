@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط التشتت في مستند Word
 
 ## مقدمة
@@ -94,14 +88,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertScatterChart.docx");
 
 ### أين يمكنني الحصول على مزيد من المساعدة أو الدعم لـ Aspose.Words؟
 لمزيد من المساعدة، قم بزيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

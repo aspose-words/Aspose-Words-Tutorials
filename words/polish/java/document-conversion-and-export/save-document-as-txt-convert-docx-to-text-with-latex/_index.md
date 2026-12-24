@@ -24,10 +24,6 @@ title: Zapisz dokument jako TXT – konwertuj DOCX na tekst przy użyciu LaTeX
 url: /pl/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako TXT – konwertuj DOCX na tekst z LaTeX
 
 Kiedykolwiek potrzebowałeś **save document as txt**, ale nie wiedziałeś, jak zachować równania? Nie jesteś sam. W wielu projektach — pomyśl o pipeline'ach data‑science lub generatorach stron statycznych — będziesz chciał wersję tekstową pliku Word, a także chcesz, aby równania przetrwały konwersję.  
@@ -225,8 +221,3 @@ Uruchom program, otwórz `output.txt` i zobaczysz oryginalną treść plus równ
 ## Podsumowanie
 
 Właśnie pokazaliśmy, jak **save document as txt**, **convert docx to txt**, i **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

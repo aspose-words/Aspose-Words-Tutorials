@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng chú thích trong Aspose.Words cho Java
-
 
 Trong thế giới xử lý tài liệu, việc thêm chú thích vào tài liệu của bạn có thể là một tính năng thiết yếu. Nó cho phép cộng tác, phản hồi và chú thích vào nội dung. Aspose.Words for Java cung cấp API mạnh mẽ và linh hoạt để làm việc với tài liệu và trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng chú thích trong Aspose.Words for Java.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Kết luận
 Trong hướng dẫn này, chúng ta đã học cách sử dụng chú thích trong Aspose.Words for Java. Bây giờ bạn có thể tạo tài liệu động với các giải thích và chú thích, tăng cường sự cộng tác và tính rõ ràng của tài liệu.
 
@@ -96,15 +88,3 @@ Aspose.Words for Java cho phép bạn thêm các bình luận có độ dài kh�
 ### 5. Tôi có thể truy cập Aspose.Words cho Java ở đâu?
 
 Bây giờ bạn đã hiểu toàn diện về cách làm việc với chú thích trong Aspose.Words for Java, bạn có thể bắt đầu tạo các tài liệu năng động và nhiều thông tin một cách dễ dàng. Chúc bạn viết mã vui vẻ!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

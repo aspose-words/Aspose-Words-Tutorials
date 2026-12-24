@@ -54,10 +54,6 @@ title: Hur man använder Aspose för att infoga en bild och dölja den i ett Wor
 url: /sv/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Aspose för att infoga bild och dölja den i ett Word-dokument
 
 Om du behöver **aspose insert image** i en Word‑fil samtidigt som du håller bilden osynlig, visar den här guiden exakt hur du gör. Du får ett komplett Java‑exempel som infogar en bild, markerar den som dold och sparar dokumentet utan att påverka layouten.  
@@ -213,8 +209,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man infogar bild i docx och döljer bild i Word med Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Skapa Word‑dokument med en dold bild i Java med Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

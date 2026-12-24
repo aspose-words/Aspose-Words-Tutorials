@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Opsi Dalam Dokumen Word
 
 ## Perkenalan
@@ -138,14 +132,3 @@ Ya, tetapi Anda perlu membuka kunci dokumen terlebih dahulu menggunakan kata san
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?  
 Anda dapat menemukan lebih banyak contoh dan dokumentasi terperinci di [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

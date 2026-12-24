@@ -7,12 +7,7 @@ weight: 12
 url: /zh/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用办公数学进行高级数学表达
-
 
 ## 办公室数学简介
 
@@ -163,9 +158,3 @@ download_link = "https://releases.aspose.com/words/python/" + save_response.save
 ### 在哪里可以找到有关使用 Aspose.Words for Python 的更多资源？
 
 有关更详细的文档和示例，请访问[Aspose.Words for Python API 参考](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Uložit docx jako txt – Kompletní C# návod na export Word Math do LaT
 url: /cs/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako txt – Kompletní C# průvodce exportem Word Math jako LaTeX
 
 Už jste někdy potřebovali **save docx as txt**, ale zároveň zachovat ty otravné rovnice? Nejste v tom sami. V mnoha projektech — ať už budujete prohledávatelný archiv, napájíte pipeline strojového učení, nebo jen potřebujete rychlý výpis do prostého textu — ztráta matematických symbolů je skutečná bolest.  
@@ -183,8 +179,3 @@ Pamatujte:
 Nebojte se experimentovat: zkuste export do Markdownu (`.md`) změnou přípony souboru a úpravou `TxtSaveOptions`, nebo zkombinujte tento přístup s generováním PDF pro dvojí výstupní workflow. Možnosti jsou neomezené a Aspose.Words se postará o těžkou část, abyste se mohli soustředit na logiku vaší aplikace.
 
 Máte otázky ohledně zpracování tabulek, obrázků nebo vlastního číslování rovnic? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

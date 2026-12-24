@@ -49,10 +49,6 @@ title: Zapisz Word jako PDF z tagowaniem kształtów – Pełny przewodnik Pytho
 url: /pl/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Word jako PDF z tagowaniem kształtów – Pełny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak **zapisz Word jako PDF** zachowując dostępność unoszących się kształtów? Nie jesteś jedyny. W wielu środowiskach o wysokich wymaganiach zgodności zwykły PDF nie wystarcza — czytniki ekranu potrzebują odpowiednich tagów, szczególnie dla kształtów, które unoszą się nad tekstem.  
@@ -236,8 +232,3 @@ Właśnie omówiliśmy, jak **save Word as PDF** zapewniając, że unoszące si�
 
 - [Utwórz dostępny PDF z Worda – Konwersja do PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

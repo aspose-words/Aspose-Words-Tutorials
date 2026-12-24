@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام HarfBuzz في Aspose.Words للغة Java
-
 
 Aspose.Words for Java هي واجهة برمجة تطبيقات فعّالة تُمكّن المطورين من العمل مع مستندات Word في تطبيقات Java. تُوفّر ميزات مُتنوّعة لمعالجة وإنشاء مستندات Word، بما في ذلك تشكيل النصوص. في هذا البرنامج التعليمي المُفصّل، سنستكشف كيفية استخدام HarfBuzz لتشكيل النصوص في Aspose.Words for Java.
 
@@ -99,14 +92,3 @@ HarfBuzz هو محرك تشكيل نصوص مفتوح المصدر يدعم ال
 يمكنك العثور على وثائق وموارد مفصلة لـ Aspose.Words for Java على [وثائق واجهة برمجة التطبيقات Aspose.Words](https://reference.aspose.com/words/java/).
 
 الآن وقد فهمتَ استخدام HarfBuzz في Aspose.Words لجافا فهمًا شاملًا، يمكنك البدء بدمج ميزات تشكيل النصوص المتقدمة في تطبيقات جافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

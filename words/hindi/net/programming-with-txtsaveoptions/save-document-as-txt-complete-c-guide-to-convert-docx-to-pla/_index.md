@@ -25,10 +25,6 @@ title: दस्तावेज़ को TXT के रूप में सह�
 url: /hi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को TXT के रूप में सहेजें – DOCX को प्लेन टेक्स्ट में बदलने के लिए पूर्ण C# गाइड
 
 क्या आपको कभी **save document as txt** करने की ज़रूरत पड़ी है लेकिन आप इन परेशान करने वाले समीकरणों को बरकरार रखने के बारे में अनिश्चित थे? आप अकेले नहीं हैं। कई डेवलपर्स को **convert docx to txt** करने पर समस्या आती है क्योंकि Word की बिल्ट‑इन “Save As” या तो गणित को बिगाड़ देती है या पूरी तरह हटा देती है।  
@@ -185,8 +181,3 @@ LaTeX एक्सपोर्ट Aspose.Words 20.10 में पेश कि�
 क्या आपके पास दस्तावेज़ कन्वर्ज़न, लाइसेंसिंग, या बैच प्रोसेसिंग के बारे में और सवाल हैं? नीचे टिप्पणी करें, और हैप्पी कोडिंग! 
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

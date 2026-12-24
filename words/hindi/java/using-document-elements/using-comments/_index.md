@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में टिप्पणियों का उपयोग करना
-
 
 दस्तावेज़ प्रसंस्करण की दुनिया में, अपने दस्तावेज़ों में टिप्पणियाँ जोड़ना एक आवश्यक विशेषता हो सकती है। यह सामग्री पर सहयोग, प्रतिक्रिया और एनोटेशन की अनुमति देता है। Aspose.Words for Java दस्तावेज़ों के साथ काम करने के लिए एक मजबूत और बहुमुखी API प्रदान करता है, और इस चरण-दर-चरण ट्यूटोरियल में, हम यह पता लगाएंगे कि Aspose.Words for Java में टिप्पणियों का उपयोग कैसे करें।
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. निष्कर्ष
 इस ट्यूटोरियल में, हमने सीखा कि जावा के लिए Aspose.Words में टिप्पणियों का उपयोग कैसे करें। अब आप स्पष्टीकरण और एनोटेशन के साथ गतिशील दस्तावेज़ बना सकते हैं, जिससे सहयोग और दस्तावेज़ स्पष्टता बढ़ जाती है।
 
@@ -96,15 +88,3 @@ doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ### 5. मैं Java के लिए Aspose.Words तक पहुंच कहां से प्राप्त कर सकता हूं?
 
 अब जब आपको Aspose.Words for Java में टिप्पणियों के साथ काम करने की व्यापक समझ हो गई है, तो आप आसानी से गतिशील और सूचनात्मक दस्तावेज़ बनाना शुरू कर सकते हैं। हैप्पी कोडिंग!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

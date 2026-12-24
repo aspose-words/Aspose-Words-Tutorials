@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İmleç Konumu
 
 ## giriiş
@@ -145,15 +139,3 @@ Evet, Aspose.Words .NET Core ile tam uyumludur ve platformlar arası uygulamalar
 ### Aspose.Words'ün dokümanlarını nerede bulabilirim?
 
 Aspose.Words for .NET için kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

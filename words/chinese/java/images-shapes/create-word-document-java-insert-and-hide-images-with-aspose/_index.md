@@ -66,10 +66,6 @@ title: 使用 Aspose.Words 在 Java 中创建 Word 文档 – 插入并隐藏图
 url: /zh/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Word 文档 Java – 使用 Aspose.Words 插入并隐藏图像
 
 是否曾想过如何在需要嵌入徽标但又希望对读者不可见的 **create Word document java** 项目中实现这一点？您并不孤单。无论是生成合同、报告，还是邮件合并信件，能够 **insert image into docx** 然后 **hide image in word** 都是一个真正的救星。
@@ -271,7 +267,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
@@ -279,8 +274,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java：Word 文档处理全面指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

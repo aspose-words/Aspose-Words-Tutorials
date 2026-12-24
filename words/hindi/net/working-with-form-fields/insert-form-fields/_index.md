@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में कॉम्बो बॉक्स फॉर्म फ़ील्ड डालें
 
 Aspose.Words for .NET Word दस्तावेज़ों को प्रोग्रामेटिक रूप से बनाना और उनमें हेरफेर करना आसान बनाता है। इस उदाहरण में, आप सीखेंगे कि Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड कैसे डालें। कॉम्बो बॉक्स में डिफ़ॉल्ट चयन सेट के साथ "एक," "दो," और "तीन" जैसे पूर्वनिर्धारित आइटम शामिल हैं। यह चरण-दर-चरण ट्यूटोरियल के उपयोग को दर्शाता है `DocumentBuilder` गतिशील, इंटरैक्टिव वर्ड दस्तावेज़ों को आसानी से बनाने के लिए। अनुकूलन योग्य वर्ड फ़ॉर्म के साथ अपने .NET अनुप्रयोगों को बेहतर बनाने की चाह रखने वाले डेवलपर्स के लिए बिल्कुल सही।  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 उदाहरण का उपयोग करने के लिए, आपको अपने विकास परिवेश में Aspose.Words for .NET स्थापित करना होगा। इन चरणों का पालन करें:  
@@ -49,12 +37,3 @@ Aspose.Words for .NET Word दस्तावेज़ों को प्रो
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

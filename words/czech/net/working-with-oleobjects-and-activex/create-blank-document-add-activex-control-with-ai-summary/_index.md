@@ -37,10 +37,6 @@ title: Vytvořte prázdný dokument, přidejte ActiveX ovládací prvek s AI sou
 url: /cs/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument, přidejte ActiveX ovládací prvek s AI souhrnem
 
 Pokud potřebujete **vytvořit prázdný dokument** a vložit interaktivní prvky, tento návod vám ukáže, jak **přidat ActiveX ovládací prvek**, spustit **AI souhrn**, **přeložit text do španělštiny** a nakonec **uložit Word dokument**. Uvidíte kompletní, spustitelný C# program, který používá Aspose.Words, Aspose.Words.AI a potřebné cloudové klíče.
@@ -79,16 +75,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Co se naučíte dál?
-
 
 Následující návody se zabývají úzce souvisejícími tématy, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Vytvořte nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

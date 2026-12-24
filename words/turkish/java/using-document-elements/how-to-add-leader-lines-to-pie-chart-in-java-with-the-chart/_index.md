@@ -38,10 +38,6 @@ title: Java'da Chart API ile pasta grafiğine lider çizgileri nasıl eklenir
 url: /tr/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Chart API ile pasta grafiğine lider çizgileri ekleme
 
 Java'da **pasta grafiğine lider çizgileri ekle**meniz gerekiyorsa, bu kılavuz size tüm süreci adım adım gösterir. Bir pasta grafiği eklemeyi, bir dilimi vurgulamak için patlatmayı, rengini değiştirmeyi ve sonunda patlatılan bölümü etiketleyen lider çizgileri etkinleştirmeyi göreceksiniz.
@@ -214,8 +210,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
 - [Bir grafiğin eksenine tarih saat değerleri ekleme](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [.NET için Aspose.Words kullanarak Word'e sütun grafiği ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

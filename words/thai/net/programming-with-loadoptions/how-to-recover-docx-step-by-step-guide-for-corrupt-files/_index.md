@@ -22,10 +22,6 @@ title: วิธีกู้คืนไฟล์ DOCX – คู่มือข
 url: /th/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืน DOCX – คู่มือขั้นตอนสำหรับไฟล์เสีย
 
 เคยลองเปิดไฟล์ DOCX แล้วเจอกับกล่องโต้ตอบแสดงข้อผิดพลาดหรือไม่? มันทำให้หงุดหงิดโดยเฉพาะเมื่อไฟล์นั้นมีงานหลายสัปดาห์ที่ทำไว้ ข่าวดีคือคุณไม่จำเป็นต้องเริ่มจากศูนย์—**how to recover docx** ง่ายกว่าที่คิดเมื่อใช้โหมดการกู้คืนของ Aspose.Words ในคู่มือนี้เราจะสาธิตวิธี **recover corrupted word document** , **how to enable recovery**, และแม้กระทั่ง **fix corrupted docx** โดยไม่สูญเสียเนื้อหาส่วนใหญ่
@@ -239,8 +235,3 @@ Recovery process completed.
 ขั้นตอนต่อไป? ลองผสานวิธีนี้กับฟีเจอร์การแปลงของ Aspose.Words—ส่งออก DOCX ที่ซ่อมแล้วเป็น PDF, HTML หรือแม้แต่ข้อความธรรมดา หากคุณทำการประมวลผลเป็นชุด ให้ใส่ตรรกะในลูปและบันทึกสถานะการกู้คืนของแต่ละไฟล์  
 
 มีคำถามเพิ่มเติมเกี่ยวกับการกู้คืนเอกสารหรืออยากสำรวจสถานการณ์ขั้นสูงเช่นการจัดการส่วน XML แบบกำหนดเอง? แสดงความคิดเห็นได้เลย และขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

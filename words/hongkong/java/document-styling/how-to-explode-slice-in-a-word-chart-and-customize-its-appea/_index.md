@@ -31,10 +31,6 @@ title: 如何在 Word 圖表中將切片拉開並自訂外觀
 url: /zh-hant/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 圖表中炸開切片並自訂外觀
 
 如果您需要 **how to explode slice** 在 Word 圖表中，本指南會精確說明做法。無論您是在準備銷售簡報或財務報告，炸開餅圖切片或調整甜甜圈孔都能讓最重要的資料脫穎而出。在以下章節中，您還會學習如何 **modify chart in Word**、**explode pie chart slice**、**change doughnut chart size**，以及使用 Aspose.Words for Java **customize pie chart word** 文件。
@@ -217,8 +213,3 @@ public class ChartExploder {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

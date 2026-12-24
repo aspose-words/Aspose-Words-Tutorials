@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta till sidhuvuden och sidfot i Word-dokument
 
 ## Introduktion
@@ -125,15 +119,3 @@ Du kan använda tabeller, bilder och olika formateringsalternativ som tillhandah
 
 ### Var kan jag hitta fler exempel och handledningar?
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) och den [supportforum](https://forum.aspose.com/c/words/8) för fler exempel och stöd från samhället.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de mise en forme et de styles pour Aspose.Words Java
 
 Découvrez des guides détaillés et détaillés sur les opérations de formatage et de style avec Aspose.Words pour Java. Ces tutoriels incluent des exemples de code complets et des explications détaillées.
@@ -64,13 +58,3 @@ Apprenez à définir l’interligne des paragraphes dans un document Word à l�
 - [Forum Aspose.Words](https://forum.aspose.com/c/words)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

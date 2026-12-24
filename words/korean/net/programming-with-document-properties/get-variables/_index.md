@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 변수 가져오기
 
 ## 소개
@@ -101,7 +95,6 @@ Word 문서를 애플리케이션에 로드해 보겠습니다. 간단한 `Docum
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 이 단계는 책을 훑어보며 중요한 메모를 모두 적는 것과 같습니다. 문서를 훑어보면서 키-값 쌍을 추출하고, 나중에 표시할 문자열로 저장하는 것입니다.
 
 ## 결론
@@ -124,15 +117,3 @@ Word 문서를 애플리케이션에 로드해 보겠습니다. 간단한 `Docum
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [Aspose.Words 문서](https://reference.aspose.com/words/net/) 더 많은 예와 자세한 가이드를 보려면 여기를 클릭하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

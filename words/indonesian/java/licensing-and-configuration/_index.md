@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi dan Konfigurasi
 
 Dalam ranah pemrosesan dokumen Java, Aspose.Words merupakan perangkat yang tangguh. Baik Anda seorang pengembang berpengalaman atau baru memulai perjalanan Anda di dunia pemrograman Java, memahami nuansa lisensi dan konfigurasi untuk Aspose.Words sangatlah penting. Artikel ini akan memberi Anda panduan lengkap tentang lisensi dan konfigurasi Aspose.Words untuk Java, memastikan Anda memanfaatkan potensi penuhnya dengan lancar.
@@ -51,13 +45,3 @@ Pelajari cara menerapkan lisensi ke Aspose.Words untuk Java langkah demi langkah
 
 ### [Buat DocumentConfig di Java – Lacak Font yang Hilang dengan Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Pelajari cara membuat DocumentConfig di Java untuk melacak font yang hilang menggunakan Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

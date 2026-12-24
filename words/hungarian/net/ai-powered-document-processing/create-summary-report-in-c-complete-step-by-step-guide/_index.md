@@ -44,10 +44,6 @@ title: Összefoglaló jelentés létrehozása C#‑ban – Teljes lépésről‑
 url: /hu/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglaló jelentés létrehozása C#‑ban – Teljes lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan lehet automatikusan összefoglalni Word** dokumentumokat anélkül, hogy kézzel másolnád a bekezdéseket? Nem vagy egyedül. Akár egy hosszú jelentés gyors összefoglalójára van szükséged, akár egy irányítópultba szeretnél tömör betekintéseket betáplálni, a **summary report létrehozása** programozottan órákat spórolhat meg a kézi munkából.
@@ -324,8 +320,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

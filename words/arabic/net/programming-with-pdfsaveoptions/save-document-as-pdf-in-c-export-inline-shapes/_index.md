@@ -42,10 +42,6 @@ title: حفظ المستند كملف PDF في C# – تصدير الأشكال 
 url: /ar/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF في C# – تصدير الأشكال المضمنة
 
 هل تساءلت يومًا كيف **تحفظ المستند كملف PDF** مباشرةً من C# دون فقدان تنسيق الصور العائمة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يحتوي ملف Word على صور أو صناديق نصية عائمة فوق النص — غالبًا ما تختفي هذه العناصر أو تتحرك عندما تقوم ببساطة باستدعاء `doc.Save("output.pdf")`.  
@@ -247,8 +243,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

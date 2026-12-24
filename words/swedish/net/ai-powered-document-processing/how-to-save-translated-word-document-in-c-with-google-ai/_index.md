@@ -36,10 +36,6 @@ title: Hur man sparar ett översatt Word‑dokument i C# med Google AI
 url: /sv/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du översatt Word-dokument i C# med Google AI
 
 Om du behöver **spara ett översatt Word-dokument** programatiskt, visar den här guiden exakt hur. Du laddar ett befintligt .docx, skickar dess stycke‑text till Googles AI‑översättningstjänst, ersätter det ursprungliga innehållet och slutligen **sparar det översatta Word-dokumentet** på disk.
@@ -279,8 +275,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar Word-dokument med SDT med Aspose.Words i C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Infoga dynamiskt rubrikdatum i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

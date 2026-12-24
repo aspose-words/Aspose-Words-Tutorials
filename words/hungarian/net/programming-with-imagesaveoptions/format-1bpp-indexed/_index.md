@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátum: 1Bpp Indexelt
 
 ## Bevezetés
@@ -100,15 +94,3 @@ Az Aspose.Words számos képformátumot támogat, beleértve a JPEG, BMP és TIF
 
 ### Hol találok további dokumentációt az Aspose.Words for .NET-ről?
 Részletes dokumentációt találhat a [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

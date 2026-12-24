@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függőleges horgony
 
 ## Bevezetés
@@ -111,14 +105,3 @@ Feltétlenül! Csak használd `TextBoxAnchor.Center` szöveg függőleges közé
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 Nézd meg a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) további részletekért és útmutatókért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

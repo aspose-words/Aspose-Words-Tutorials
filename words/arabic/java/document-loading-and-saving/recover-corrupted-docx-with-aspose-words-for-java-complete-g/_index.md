@@ -29,10 +29,6 @@ title: استعادة ملفات DOCX التالفة باستخدام Aspose.Wor
 url: /ar/java/document-loading-and-saving/recover-corrupted-docx-with-aspose-words-for-java-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات DOCX التالفة باستخدام Aspose.Words for Java – دليل كامل
 
 هل احتجت يومًا إلى **استعادة ملفات DOCX التالفة** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—تظهر مستندات Word المكسورة أكثر مما نحب، خاصةً بعد تعطل النظام المفاجئ أو التحميل غير الكامل. الخبر السار؟ Aspose.Words for Java يوفر لك طريقة مدمجة لاستخراج ملف قابل للاستخدام من الفوضى.
@@ -218,8 +214,3 @@ Successfully recovered and saved to: YOUR_DIRECTORY/Recovered.docx
 - [استعادة docx التالف – دليل كامل لإصلاح ومعالجة المستندات](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

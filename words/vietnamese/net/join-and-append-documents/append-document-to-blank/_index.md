@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài liệu vào chỗ trống
 
 ## Giới thiệu
@@ -143,14 +137,3 @@ Có, Aspose.Words hỗ trợ nhiều định dạng tài liệu khác nhau và b
 ### Tôi có thể khắc phục sự cố như thế nào nếu tài liệu được thêm vào trông không đúng?
 
 Kiểm tra xem tài liệu đích có hoàn toàn trống không trước khi thêm vào. Bất kỳ nội dung còn sót lại nào cũng có thể gây ra sự cố định dạng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

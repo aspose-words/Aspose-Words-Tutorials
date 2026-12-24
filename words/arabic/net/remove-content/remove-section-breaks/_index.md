@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة فواصل الأقسام في مستند Word
 
 ## مقدمة
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 عمومًا، لا ينطبق هذا. مع ذلك، راجع مستندك دائمًا بعد التعديلات لضمان بقاء التنسيق سليمًا.
 
 ### عينة من كود المصدر لإزالة فواصل الأقسام باستخدام Aspose.Words لـ .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

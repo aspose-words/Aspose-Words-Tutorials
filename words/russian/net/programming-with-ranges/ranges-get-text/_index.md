@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диапазоны Получить Текст В Документе Word
 
 ## Введение
@@ -115,14 +109,3 @@ Aspose.Words для .NET — это мощная библиотека для р�
 ### Как получить поддержку по Aspose.Words для .NET?
 
 Для получения поддержки вы можете посетить форум Aspose.Words. [здесь](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

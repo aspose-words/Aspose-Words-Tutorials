@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ソースヘッダーフッターを削除
 
 ## 導入
@@ -107,15 +101,3 @@ Aspose.Words for .NET を使って Word 文書からヘッダーとフッター�
 
 ### Aspose.Words for .NET に関するその他のリソースやサポートはどこで入手できますか?
 訪問 [Aspose.Words for .NET ドキュメント](https://reference.aspose.com/words/net/) 詳細な API リファレンスと例については、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

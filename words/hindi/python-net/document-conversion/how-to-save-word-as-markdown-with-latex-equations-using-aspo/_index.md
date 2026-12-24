@@ -64,10 +64,6 @@ title: Aspose.Words for Python का उपयोग करके Word को L
 url: /hi/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python का उपयोग करके Word को LaTeX समीकरणों के साथ Markdown में कैसे सहेजें
 
 यदि आपको **Word को Markdown के रूप में सहेजना** है और जटिल समीकरणों को बनाए रखना है, तो यह गाइड आपको ठीक‑ठीक दिखाता है। `MarkdownSaveOptions` को कॉन्फ़िगर करके आप **Word समीकरणों को LaTeX में निर्यात** भी कर सकते हैं, जिससे आपको एक साफ़, पोर्टेबल Markdown फ़ाइल मिलती है जो किसी भी LaTeX‑सक्षम व्यूअर में गणित को सही ढंग से रेंडर करती है।
@@ -250,8 +246,3 @@ python convert_to_md.py
 - [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

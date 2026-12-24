@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連結頁眉頁腳
 
 ## 介紹
@@ -101,14 +95,3 @@ Aspose.Words支援各種版本的.NET Framework和.NET Core，確保跨平台相
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？
 訪問 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/) 以獲得全面的指南和 API 參考。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

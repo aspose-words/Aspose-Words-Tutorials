@@ -52,10 +52,6 @@ title: Cómo editar el separador de notas al pie en Java con Aspose.Words
 url: /es/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar el separador de notas al pie en Java con Aspose.Words
 
 Si necesitas **editar el separador de notas al pie** en un documento Word, esta guía te muestra exactamente cómo hacerlo en Java. Ya sea que quieras **cambiar el separador de notas al pie** por un guion, una estrella o cualquier **palabra separadora personalizada**, los pasos a continuación cubren todo lo que necesitas.
@@ -263,8 +259,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

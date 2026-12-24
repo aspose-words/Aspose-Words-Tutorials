@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में पृष्ठ विराम हटाएँ
 
 ## परिचय
@@ -125,14 +119,3 @@ Aspose.Words निःशुल्क परीक्षण प्रदान �
 
 ### Aspose.Words किस फ़ाइल स्वरूपों का समर्थन करता है?
 Aspose.Words कई फ़ाइल स्वरूपों का समर्थन करता है, जिसमें DOCX, DOC, PDF, HTML, और बहुत कुछ शामिल है। आप पूरी सूची यहाँ पा सकते हैं [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

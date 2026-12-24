@@ -52,10 +52,6 @@ title: Zapisz jako PDF przy użyciu Aspose.Words – Kompletny przewodnik progra
 url: /pl/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz jako PDF przy użyciu Aspose.Words – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **save as PDF** z dokumentu Word, ale martwiłeś się o dostępność lub utratę skomplikowanych równań? Nie jesteś jedyny. W tym samouczku przeprowadzimy Cię przez realistyczny scenariusz: wczytanie potencjalnie uszkodzonego *.docx*, konwersję go do dostępnego PDF, przekształcenie tego samego pliku do Markdown przy **export equations latex**, oraz dodanie własnego kształtu z cieniem do końcowego PDF.  
@@ -249,7 +245,6 @@ Uruchomienie skryptu generuje trzy pliki:
 | *Co jeśli mój źródłowy DOCX nie zawiera równań?* | Eksporter Markdown po prostu pomija krok LaTeX; nadal otrzymujesz czysty plik `.md`. |
 | *Czy mogę zmienić poziom zgodności na PDF/A?* | Tak – ustaw `pdf_options.compliance = aw.saving.PdfCompliance.PDF_A_1B` dla PDF/A‑1b. |
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -257,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować LaTeX z Word: konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Zapisz docx jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

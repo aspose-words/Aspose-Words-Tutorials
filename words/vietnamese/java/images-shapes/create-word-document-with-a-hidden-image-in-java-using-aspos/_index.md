@@ -33,10 +33,6 @@ title: Tạo tài liệu Word với hình ảnh ẩn trong Java bằng Aspose.Wo
 url: /vi/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với hình ảnh ẩn trong Java bằng Aspose.Words
 
 Nếu bạn cần **tạo tài liệu Word** một cách lập trình, Aspose.Words for Java giúp thực hiện một cách đơn giản. Hướng dẫn này cho thấy **cách ẩn hình ảnh**, **thêm hình ảnh vào Word**, và **chèn hình ảnh ẩn** trong một tài liệu duy nhất đồng thời giữ bố cục sạch sẽ.
@@ -179,8 +175,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Chèn hình ảnh nổi trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

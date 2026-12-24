@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine las conversiones de márgenes en Aspose.Words para Java: Guía completa para la configuración de páginas
 
 ## Introducción
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Esta guía ofrece una descripción general completa de la conversión de márgenes de página con Aspose.Words para Java. Siguiendo el enfoque estructurado y los ejemplos, podrá gestionar eficientemente el diseño de documentos en sus aplicaciones.
 
 **Próximos pasos:** Explore las características adicionales de Aspose.Words para mejorar aún más sus capacidades de procesamiento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

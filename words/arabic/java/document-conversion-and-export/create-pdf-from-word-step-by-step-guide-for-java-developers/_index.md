@@ -22,10 +22,6 @@ title: إنشاء PDF من Word – دليل خطوة بخطوة لمطوري Ja
 url: /ar/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من Word – دليل التحويل الكامل لجافا
 
 هل احتجت يوماً إلى **إنشاء PDF من Word** لكنك لم تكن متأكدًا أي استدعاء API سيحافظ على تنسيق المستند؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما تحتوي مستندات Word على صور عائمة أو صناديق نصية، حيث إن التحويل الافتراضي إما يتجاهلها أو يدفعها إلى الجانب.  
@@ -184,8 +180,3 @@ public class WordToPdfConverter {
 الآن يمكنك بثقة **تحويل docx إلى pdf**، **حفظ المستند كملف pdf**، أو **حفظ docx كملف pdf** في أي مشروع جافا—سواء كان أداة سطح مكتب لمعالجة دفعات أو خدمة ويب. لا تتردد في تجربة الخيارات الإضافية المذكورة في الأسئلة المتكررة، ودع عملية تحويل PDF تصبح سهلة في سير عملك.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، أو اطلع على وثائق Aspose.Words Java لمزيد من التفاصيل المتعمقة. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Beschädigte Word-Datei wiederherstellen – Vollständige Anleitung zum 
 url: /de/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschädigte Word-Datei wiederherstellen – Vollständiger Leitfaden zum Einstellen des Wiederherstellungsmodus
 
 Schon mal eine **Word**‑Datei geöffnet, die sich wegen Beschädigung nicht laden ließ? Sie sind nicht allein. Szenarien wie **Recover damaged word file** tauchen ständig auf – sei es durch einen Absturz, eine fehlerhafte Netzwerksynchronisation oder ein schelmisches Makro. Die gute Nachricht? Mit dem richtigen Wiederherstellungsmodus können Sie das Dokument oft wieder zum Leben erwecken, ohne manuelle Reparatur.
@@ -261,14 +257,8 @@ Passen Sie das Beispiel gern an, fügen Sie Logging hinzu oder verpacken Sie die
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man docx wiederherstellt – Wiederherstellungsmodus festlegen & beschädigte Word‑Dateien öffnen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

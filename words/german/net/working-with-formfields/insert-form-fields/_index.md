@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfelder einfügen
 
 ## Einführung
@@ -41,7 +35,6 @@ Lassen Sie uns nun in die Schritt-für-Schritt-Anleitung zum Einfügen eines Kom
 ## Schritt 1: Erstellen Sie ein neues Dokument
 
 Erstellen Sie zunächst ein neues Word-Dokument. Dieses dient als Vorlage für Ihre Formularfelder.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Ja, Aspose.Words für .NET unterstützt verschiedene Arten von Formularfeldern, 
 ### Wie kann ich Aspose.Words für .NET vor dem Kauf testen?
 
 Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/) und fordern Sie eine temporäre Lizenz an von [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

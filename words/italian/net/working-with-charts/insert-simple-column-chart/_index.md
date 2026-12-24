@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un semplice grafico a colonne in Word utilizzando Aspose.Words
 
 Aspose.Words per .NET semplifica la creazione di documenti Word professionali con contenuti avanzati. In questo tutorial, imparerai come inserire un semplice grafico a colonne in un documento Word tramite codice. Analizzeremo ogni passaggio, dall'inizializzazione del documento alla personalizzazione delle serie di grafici e al salvataggio del file. Che tu stia generando report o visualizzando dati, questa guida fornisce tutti i dettagli necessari per padroneggiare l'inserimento di grafici utilizzando Aspose.Words per .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per utilizzare questo esempio, assicurati di aver installato Aspose.Words per .NET. Segui questi passaggi:  
 
@@ -49,12 +37,3 @@ Per utilizzare questo esempio, assicurati di aver installato Aspose.Words per .N
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

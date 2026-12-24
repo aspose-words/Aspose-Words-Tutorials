@@ -35,10 +35,6 @@ title: Как экспортировать математические форм
 url: /ru/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать офисную математику в LaTeX с помощью Python
 
 Если вам нужно экспортировать офисную математику в LaTeX, это руководство покажет, как экспортировать уравнения из Word с помощью Aspose.Words for Python. Вы увидите полный, исполняемый пример, который преобразует файл `.docx`, содержащий объекты Office Math, в обычный текстовый код LaTeX.
@@ -149,8 +145,6 @@ with open(out_path, "r", encoding="utf-8") as f:
 
 Ниже представлен полный, автономный Python‑скрипт, который вы можете скопировать, вставить и запустить. В нём реализована обработка ошибок и комментарии для ясности.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -158,8 +152,3 @@ with open(out_path, "r", encoding="utf-8") as f:
 - [Преобразовать docx в markdown – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Сохранить docx как txt – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Как экспортировать LaTeX из Word – преобразовать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 손상된 DOCX 로드하기 – Aspose.Words 완전 가이드
 url: /ko/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 DOCX 로드 – 완전한 Aspose.Words 가이드
 
 손상된 **docx 로드**를 시도하고 앱이 즉시 충돌하는 모습을 본 적이 있나요? 파일의 나머지 부분은 완벽한데 이런 상황은 매우 답답합니다. 좋은 소식은? Aspose.Words는 손상된 부분을 처리하는 방법에 대해 세밀한 제어를 제공하므로 여전히 사용할 수 있는 데이터를 추출할 수 있습니다.
@@ -296,8 +292,3 @@ class LoadCorruptedDocxDemo
 질문이 있거나 협조하지 않는 까다로운 파일이 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 드리겠습니다. 즐거운 코딩 되세요!  
 
 ![Diagram showing the load corrupted docx workflow](/images/load-corrupted-docx-workflow.png "load corrupted docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hur man sparar PNG och lägger till skugga på en form med Aspose.Words
 url: /sv/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar PNG och lägger till skugga på en form med Aspose.Words
 
 Om du behöver **how to save PNG** från en Word‑fil, ger den här guiden dig en komplett, körbar lösning. Du kommer också att se hur du **add shadow to shape**, **save document as PDF** och **export Word to PNG** utan att lämna Aspose.Words‑miljön.
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

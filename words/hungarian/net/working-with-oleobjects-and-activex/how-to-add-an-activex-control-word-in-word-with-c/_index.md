@@ -35,10 +35,6 @@ title: Hogyan adjon hozzá egy ActiveX vezérlőt a Wordben C#‑al
 url: /hu/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá ActiveX vezérlő szót a Word dokumentumhoz C#‑al
 
 Ha be kell ágyaznia egy **ActiveX vezérlő szót** egy Microsoft Word fájlba, ez az útmutató pontosan megmutatja, hogyan teheti meg. Látni fog egy teljes, futtatható példát, amely egy kattintható gombot szúr be, elmenti a dokumentumot, és a legújabb Aspose.Words for .NET‑et használja.
@@ -200,7 +196,6 @@ Most már tudja, hogyan adjon hozzá egy **ActiveX vezérlő szót** egy Word do
 
 *Következő lépések*: fedezze fel **hogyan szúrjon be más típusú ActiveX** vezérlőket, tanulja meg **hogyan adjon hozzá parancsgomb eseménykezelőket VBA‑val**, és olvassa el a **ActiveX gomb beszúrása** legjobb gyakorlatait a kereszt‑platform kompatibilitás érdekében.
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -208,8 +203,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Combo Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Check Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

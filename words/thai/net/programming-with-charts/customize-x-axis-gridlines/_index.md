@@ -55,23 +55,11 @@ og_description: เปิดและปรับสีเส้นกริด�
 og_image_alt: คู่มือที่แสดงเอกสาร Word พร้อมแผนภูมิคอลัมน์ที่เส้นกริดหลักของแกน X ถูกเน้นด้วยสีที่กำหนดเองโดยใช้ Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งเส้นกริดแกน X ในแผนภูมิคอลัมน์โดยใช้ Aspose.Words
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีสร้างเอกสาร Word, แทรกแผนภูมิคอลัมน์, แทนที่ข้อมูลเริ่มต้นของมัน, แล้วเปิดใช้งานเส้นกริดหลักบนแกน X หลัก คุณยังจะได้เห็นวิธีเปลี่ยนสีเส้นของกริดให้ตรงกับการออกแบบของคุณ ตามโค้ดขั้นตอนต่อขั้นตอนเพื่อควบคุมการมองเห็นและการจัดรูปแบบของเส้นกริดแกน X อย่างแม่นยำ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: ใช้ `horizontalAxis.Format.Stroke.Weight` และกำหนดค�
 
 **Q: ฉันสามารถเปลี่ยนรูปแบบเส้นประของเส้นกริดหลักของแกน X ได้หรือไม่?**  
 A: ได้, ตั้งค่า `horizontalAxis.Format.Stroke.DashStyle` เป็นค่า enum ของ `DashStyle` เช่น `DashStyle.Dash` หรือ `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

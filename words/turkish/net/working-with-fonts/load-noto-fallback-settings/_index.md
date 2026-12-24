@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Noto Yedek Ayarlarını Yükle
 
 ## giriiş
@@ -111,14 +105,3 @@ Aspose.Words for .NET'i Visual Studio'daki NuGet Paket Yöneticisi aracılığı
 
 ### Aspose.Words for .NET için ücretsiz deneme sürümü var mı?
 Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

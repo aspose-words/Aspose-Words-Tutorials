@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποιήστε το μέγεθος PDF με παράλειψη ενσωματωμένων γραμματοσειρών Arial & Times Roman
 
 ## Εισαγωγή
@@ -93,14 +87,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.SkipEmbeddedArialAndTimesRomanFont
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Words για .NET;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και εκπαιδευτικά βίντεο [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

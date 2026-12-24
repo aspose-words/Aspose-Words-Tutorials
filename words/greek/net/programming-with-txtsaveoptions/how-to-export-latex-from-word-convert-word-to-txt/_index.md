@@ -24,10 +24,6 @@ title: Πώς να εξάγετε LaTeX από το Word – Μετατροπή 
 url: /el/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε LaTeX από το Word – Μετατροπή Word σε TXT
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX από το Word** χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζεται να εξάγουν εξισώσεις από αρχεία `.docx` και να τις τροφοδοτήσουν σε pipelines LaTeX, και ο πιο εύκολος τρόπος είναι να **μετατρέψετε το Word σε TXT** ενώ λέτε στη βιβλιοθήκη να εκτυπώσει LaTeX για αντικείμενα OfficeMath.
@@ -209,8 +205,3 @@ class Program
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να συνδέσετε αυτό το εργαλείο με έναν δημιουργό PDF, ή να επεξεργαστείτε παρτίδα ολόκληρου φακέλου ακαδημαϊκών εργασιών. Μπορείτε επίσης να πειραματιστείτε με διαφορετικές τιμές `OfficeMathExportMode` (`MathML`, `Image`) για να δείτε ποια μορφή ταιριάζει καλύτερα στη ροή εργασίας σας.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο παρακάτω με τις δικές σας συμβουλές. Καλό προγραμματισμό, και εύχομαι οι εξισώσεις σας να μεταγλωττίζονται πάντα με την πρώτη προσπάθεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

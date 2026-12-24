@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formatação de linha
 
 ## Introdução
@@ -117,14 +111,3 @@ Com certeza! Você pode adicionar bordas às linhas definindo o `Borders` propri
 
 ### Como aplico formatação condicional às linhas?  
 Você pode usar lógica condicional no seu código para aplicar formatações diferentes com base em condições específicas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

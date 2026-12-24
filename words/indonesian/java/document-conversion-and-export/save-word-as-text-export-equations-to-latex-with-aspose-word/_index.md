@@ -23,10 +23,6 @@ title: Simpan Word sebagai Teks – Ekspor Persamaan ke LaTeX dengan Aspose.Word
 url: /id/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Teks – Ekspor Persamaan ke LaTeX dengan Aspose.Words
 
 Perlu **menyimpan Word sebagai teks** sambil mempertahankan rumus matematika yang mengganggu itu? Anda tidak sendirian. Dalam banyak alur kerja ilmiah, hasil akhir adalah file teks biasa yang masih berisi persamaan siap‑LaTeX. Untungnya, Aspose.Words untuk Java mempermudah hal ini—cukup atur opsi yang tepat dan biarkan perpustakaan melakukan pekerjaan berat.
@@ -153,8 +149,3 @@ Kami telah menelusuri solusi lengkap, mandiri untuk **menyimpan Word sebagai tek
 Selanjutnya, Anda mungkin ingin menjelajahi **ekspor persamaan word ke latex** untuk format lain, seperti HTML atau Markdown, atau bereksperimen dengan mode `OMathXml` untuk pemrosesan persamaan khusus. Bagaimanapun, Anda kini memiliki fondasi yang dapat diandalkan untuk mengubah dokumen Word yang kaya menjadi file teks ringan yang siap‑LaTeX.
 
 Ada pertanyaan atau menemukan persamaan aneh yang menolak untuk dirender? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

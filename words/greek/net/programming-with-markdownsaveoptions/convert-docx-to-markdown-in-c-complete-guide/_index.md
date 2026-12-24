@@ -20,10 +20,6 @@ title: Μετατροπή DOCX σε Markdown σε C# – Πλήρης Οδηγό
 url: /el/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DOCX σε Markdown με Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **μετατρέψετε DOCX σε markdown** αλλά δεν ήξερες πώς να διατηρήσετε τις ενσωματωμένες εικόνες; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να μεταφέρουν περιεχόμενο Word σε έναν static‑site generator ή σε ένα αποθετήριο τεκμηρίωσης.  
@@ -269,8 +265,3 @@ Another paragraph with **bold** text.
 
 **Είναι το `ResourceSavingCallback` thread‑safe;**  
 Το Aspose.Words καλεί το callback διαδοχικά για κάθε πόρο, έτσι
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

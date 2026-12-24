@@ -61,10 +61,6 @@ title: Hoe maak je een Word‑document met placeholders en lijsten
 url: /nl/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word‑document met placeholders en lijsten te maken
 
 Als je programmatically **een Word‑document moet maken**, laat deze gids je precies zien hoe. We lopen door **placeholder‑tekst instellen**, **lijstitems toevoegen**, en **hoe je SDT** (Structured Document Tag) besturingselementen gebruikt met Aspose.Words voor .NET.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word‑document maken met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word‑document maken met kop‑ en voettekst met Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Gestylede tabel maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

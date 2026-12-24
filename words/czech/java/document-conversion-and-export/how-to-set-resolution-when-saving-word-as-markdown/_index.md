@@ -23,10 +23,6 @@ title: Jak nastavit rozlišení při ukládání Wordu jako Markdown
 url: /cs/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit rozlišení při ukládání Wordu jako Markdown
 
 Už jste se někdy zamýšleli **jak nastavit rozlišení** pro obrázky, které se objevují v Markdown souboru vygenerovaném z dokumentu Word? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výchozí rasterizované matematické obrázky vypadají rozmazaně, zejména na obrazovkách s vysokým DPI.
@@ -167,8 +163,3 @@ Jste připraveni na další krok? Zkuste kombinovat tento přístup s Aspose.PDF
 Pokud vám tento návod přišel užitečný, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář níže s vašimi tipy. Šťastné kódování!  
 
 ![Příklad nastavení rozlišení](resolution.png "Jak nastavit rozlišení při ukládání Wordu jako Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

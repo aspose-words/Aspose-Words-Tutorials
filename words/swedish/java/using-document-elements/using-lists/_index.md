@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda listor i Aspose.Words för Java
-
 
 den här omfattande handledningen utforskar vi hur man effektivt använder listor i Aspose.Words för Java, ett kraftfullt API för att arbeta programmatiskt med Microsoft Word-dokument. Listor är viktiga för att strukturera och organisera innehåll i dina dokument. Vi kommer att gå igenom två viktiga aspekter av att arbeta med listor: att starta om listor i varje avsnitt och att ange listnivåer. Nu kör vi!
 
@@ -242,15 +235,3 @@ Absolut! Aspose.Words för Java stöder avancerad dokumentformatering, inklusive
 
 ### Var kan jag få en tillfällig licens för Aspose.Words för Java?
 Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: जावा के साथ PDF/UA अनुपालन वाली �
 url: /hi/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ PDF/UA अनुपालन फ़ाइल बनाएं – पूर्ण Aspose.Words गाइड
 
 क्या आपको कभी **create pdf/ua compliant file** बनानी पड़ी लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको गति और पूर्ण एक्सेसिबिलिटी सपोर्ट दोनों देगी? आप अकेले नहीं हैं। कई Java डेवलपर्स को तब समस्या आती है जब वे पाते हैं कि सामान्य PDF निर्यात अक्सर PDF/UA 1.0 द्वारा आवश्यक एक्सेसिबिलिटी टैग को छोड़ देता है।  
@@ -315,8 +311,3 @@ A: लॉजिक को एक लूप में लपेटें जो `
 - [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में बदलना](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

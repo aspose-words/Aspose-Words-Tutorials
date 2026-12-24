@@ -36,10 +36,6 @@ title: Dibujar rectángulo en Word – Añadir formas en Word con Aspose
 url: /es/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Guía completa para agregar formas en Word
 
 ¿Alguna vez te has preguntado cómo **draw rectangle word** documentos sin abrir la interfaz cada vez? No estás solo. Muchos desarrolladores necesitan generar archivos Word al vuelo, y la forma más fácil es dejar que una biblioteca haga el trabajo pesado. En este tutorial te mostraremos exactamente **cómo agregar formas** —específicamente un rectángulo y una línea— usando Aspose.Words para .NET, y mantendremos el foco en la frase *draw rectangle word* para que nunca te pierdas.
@@ -208,8 +204,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Crear forma de rectángulo en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insertar formas en documentos Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

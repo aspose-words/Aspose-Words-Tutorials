@@ -36,10 +36,6 @@ title: Cómo cargar un docx y traducirlo al francés en C#
 url: /es/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar docx y traducirlo al francés en C#
 
 Si necesitas **cargar docx** y traducirlos a otro idioma, esta guía muestra el flujo de trabajo completo. Verás un ejemplo práctico de *traducir documento de Word* que se ejecuta con un único programa en C#, para que puedas automatizar contenido multilingüe sin salir de tu IDE.
@@ -270,8 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [How to Load DOCX in C# – Complete Guide](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [How to Rewrite Document in C# – Load, Extract, and Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

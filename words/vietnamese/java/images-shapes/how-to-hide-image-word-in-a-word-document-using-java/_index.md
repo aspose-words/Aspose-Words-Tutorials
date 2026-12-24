@@ -34,10 +34,6 @@ title: Cách ẩn hình ảnh trong tài liệu Word bằng Java
 url: /vi/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ẩn image word trong tài liệu Word bằng Java
 
 Nếu bạn cần **hide image word** trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Java. Bạn cũng sẽ học **how to hide picture** một cách lập trình, xem **hide picture code**, và hiểu cách **remove image word** hoặc **make shape invisible** khi cần.
@@ -190,8 +186,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create new Word document with a hidden picture – step‑by‑step guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

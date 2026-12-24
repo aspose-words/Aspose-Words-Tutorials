@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texteingabeformularfeld als Text exportieren
 
 ## Einführung
@@ -137,15 +131,3 @@ Absolut! Aspose.Words bietet verschiedene Optionen zur Anpassung der HTML-Ausgab
 ### Ist Aspose.Words mit .NET Core kompatibel?
 
 Ja, Aspose.Words ist mit .NET Core, .NET Framework und anderen .NET-Plattformen kompatibel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

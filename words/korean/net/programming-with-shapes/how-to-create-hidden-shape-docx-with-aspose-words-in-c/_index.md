@@ -35,10 +35,6 @@ title: C#에서 Aspose.Words를 사용해 숨겨진 도형이 포함된 docx 만
 url: /ko/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 C#에서 숨겨진 도형 docx 만들기
 
 프로그래밍 방식으로 **숨겨진 도형 docx** 파일을 생성해야 하는 경우, 이 튜토리얼에서는 Aspose.Words for .NET을 사용한 정확한 단계를 보여줍니다. **도형 채우기 색상**을 설정하여 편집 중에 도형을 확인할 수 있게 하고, 이후 **Word 문서에서 도형 숨기기**를 적용하여 사용자가 숨긴 개체를 표시하도록 설정하지 않는 한 도형을 볼 수 없게 합니다.
@@ -166,8 +162,3 @@ Word를 열지 않고도 도형이 실제로 숨겨졌는지 확인하려면, �
 
 - [Aspose.Words로 Word에서 사각형 도형 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET을 사용한 Word 문서에 그룹 도형 추가](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

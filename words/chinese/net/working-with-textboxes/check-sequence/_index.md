@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 中的文本框序列检查
 
 ## 介绍
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### 在哪里可以找到有关在 Aspose.Words 中使用文本框的更多资源？
 欲了解更多信息，请查看 [Aspose.Words 文档](https://reference.aspose.com/words/net/) 和 [支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

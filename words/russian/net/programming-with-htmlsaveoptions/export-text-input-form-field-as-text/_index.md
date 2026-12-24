@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспортировать поле формы ввода текста как текст
 
 ## Введение
@@ -137,15 +131,3 @@ doc.Save(dataDir + "ExportedDocument.html", saveOptions);
 ### Совместим ли Aspose.Words с .NET Core?
 
 Да, Aspose.Words совместим с .NET Core, .NET Framework и другими платформами .NET.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

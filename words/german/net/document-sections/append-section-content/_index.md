@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhängen und Voranstellen von Inhalten in Word-Dokumenten
 
 Aspose.Words für .NET ist eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Transformieren von Word-Dokumenten in .NET-Anwendungen. Dieses Beispiel zeigt, wie Sie Inhalte in einem Word-Dokument an einen anderen Abschnitt anhängen und voranstellen. Mithilfe einfacher und intuitiver APIs können Sie Abschnitte bearbeiten, Inhalte zusammenführen und erweiterte Dokumentbearbeitungsaufgaben nahtlos durchführen. Ob Sie Automatisierungs-Workflows oder benutzerdefinierte Dokumenteditoren erstellen – Aspose.Words vereinfacht Ihren Entwicklungsprozess.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 Um Aspose.Words für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
@@ -51,16 +39,6 @@ Um Aspose.Words für .NET zu verwenden, führen Sie die folgenden Schritte aus:
      ```  
    - Zur Evaluierung oder zum Testen können Sie eine [kostenlose temporäre Lizenz](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

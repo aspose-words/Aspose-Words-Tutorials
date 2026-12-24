@@ -47,10 +47,6 @@ title: Abrir archivo Word corrupto en C# – Guía completa
 url: /es/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir archivo Word corrupto en C# – Guía completa
 
 ¿Alguna vez necesitaste **abrir archivo Word corrupto** en un proyecto .NET y te preguntaste si el archivo está más allá de la reparación? No eres el primero: la corrupción de documentos aparece más a menudo de lo que piensas, especialmente cuando los archivos viajan por redes inestables o son editados por versiones antiguas de Office.  
@@ -251,15 +247,8 @@ namespace OpenCorruptedWordFileDemo
 
 **Salida esperada (cuando el archivo puede abrirse):**
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

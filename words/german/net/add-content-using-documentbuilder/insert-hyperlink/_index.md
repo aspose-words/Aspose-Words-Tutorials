@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink in Word-Dokument einfügen
 
 ## Einführung
@@ -131,14 +125,3 @@ Der `InsertHyperlink` Die Methode validiert keine URLs. Daher ist es wichtig, vo
 ### Ist es möglich, einen Hyperlink nach dem Einfügen zu entfernen?
 
 Ja, Sie können einen Hyperlink entfernen, indem Sie auf die `FieldHyperlink` und ruft die `Remove` Verfahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Word에서 LaTeX 내보내기 및 DOCX를 Markdown으로 변환하는 방
 url: /ko/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 및 DOCX를 Markdown으로 변환하는 방법
 
 If you need to **how to export latex** from a Microsoft Word file, this guide shows you the exact steps. You’ll learn how to convert a DOCX that contains equations into a clean Markdown file where every equation is rendered as LaTeX. The solution works with Aspose.Words for Python via `pip`.
@@ -205,8 +201,3 @@ By mastering **how to export latex**, you unlock a fast, reliable way to **conve
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects. → 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Word에서 LaTeX 내보내기 – Word를 TXT로 변환](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

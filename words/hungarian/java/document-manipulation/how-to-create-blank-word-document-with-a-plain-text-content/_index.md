@@ -40,10 +40,6 @@ title: Hogyan hozhatunk létre üres Word-dokumentumot egyszerű szöveges tarta
 url: /hu/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres Word dokumentumot egyszerű szöveges tartalomvezérlővel C#‑ban
 
 Ha **programozottan szeretnél üres Word dokumentumot létrehozni**, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.Words for .NET segítségével elindulhatsz egy üres fájlból, beszúrhatsz egy plain‑text StructuredDocumentTag‑et (SDT), megadhatsz neki egy címet, és hozzáadhatsz egy hasznos helyőrzőt – mindezt néhány C# sorban.
@@ -191,14 +187,8 @@ Ez a tutorial végigvezette a **blank Word document** létrehozásán, egy **pla
 
 ## Mit érdemes még megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Basit Sütun Grafiği Ekleme
 
 ## giriiş
@@ -103,14 +97,3 @@ Evet, Aspose.Words for .NET, veritabanları veya API'ler gibi harici kaynaklarda
 
 ### Aspose.Words for .NET için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edin [Aspose.Words .NET Belgeleri için](https://reference.aspose.com/words/net/) Ayrıntılı API referansları ve örnekleri için. Destek için ayrıca şu adresi ziyaret edebilirsiniz: [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

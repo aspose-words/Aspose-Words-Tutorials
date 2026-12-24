@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 단락에 테두리 및 음영 적용
 
 ## 소개
@@ -131,15 +125,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyBordersAndShadingToParagraph.doc");
 
 ### 여러 문단에 대해 이 과정을 자동화할 수 있나요?  
 물론입니다! 문단을 반복하면서 동일한 테두리와 음영 설정을 프로그래밍 방식으로 적용할 수 있습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

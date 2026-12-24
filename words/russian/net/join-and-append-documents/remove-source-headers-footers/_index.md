@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить исходные заголовки и нижние колонтитулы
 
 ## Введение
@@ -107,15 +101,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.RemoveSourceHeadersFooters.docx");
 
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Words для .NET?
 Посетите [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/) для получения подробных ссылок и примеров API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

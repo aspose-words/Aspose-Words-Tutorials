@@ -35,10 +35,6 @@ title: How to perform font substitution in document with C#
 url: /net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font substitution in document – complete C# tutorial
 
 If you need **font substitution in document** to render legacy Chinese files correctly, this guide shows you exactly how to do it. By configuring the proper text encoding and swapping an outdated font for a modern one, you guarantee that the final DOCX displays as intended.
@@ -231,16 +227,9 @@ Feel free to experiment with different target fonts or embed custom fonts for fu
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

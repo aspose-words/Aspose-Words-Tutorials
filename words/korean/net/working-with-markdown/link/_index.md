@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 링크
 
 ## 소개
@@ -89,14 +83,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 하이퍼링크를 삽입�
 
 ### 클라우드 서비스에 저장된 문서에 링크해야 하는 경우는 어떻게 되나요?
 클라우드 서비스에 저장된 문서를 가리키는 URL을 포함하여 모든 URL에 링크할 수 있으며, 해당 URL에 액세스할 수 있어야 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

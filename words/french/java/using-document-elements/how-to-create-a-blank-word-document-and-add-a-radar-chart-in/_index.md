@@ -63,10 +63,6 @@ title: Comment créer un document Word vierge et ajouter un graphique radar en C
 url: /fr/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word vierge et y ajouter un graphique radar en C#
 
 Si vous devez **créer un document Word vierge** et y intégrer un graphique radar (radial), ce tutoriel vous fournit une solution prête à l’emploi. Vous verrez comment utiliser Aspose.Words .NET pour générer le fichier, insérer le graphique et enregistrer le résultat — le tout en quelques étapes concises.
@@ -263,17 +259,10 @@ Vous savez maintenant comment **créer un document Word vierge**, **insérer un 
 
 N’hésitez pas à expérimenter avec le code, à ajuster les dimensions ou à remplacer les données d’exemple par de véritables indicateurs métier. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

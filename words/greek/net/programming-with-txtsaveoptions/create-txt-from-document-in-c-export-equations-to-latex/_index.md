@@ -43,10 +43,6 @@ title: Δημιουργία txt από έγγραφο σε C# – Εξαγωγή
 url: /el/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία txt από έγγραφο σε C# – Εξαγωγή εξισώσεων σε LaTeX
 
 Έχετε αναρωτηθεί ποτέ πώς να **create txt from document** χωρίς να χάσετε τα μαθηματικά που πληκτρολόγησατε για ώρες; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφορών χρειάζεστε μια έκδοση plain‑text ενός αρχείου Word, αλλά θέλετε ακόμα οι εξισώσεις να αποδίδονται ως LaTeX ώστε τα επόμενα εργαλεία να μπορούν να τις επεξεργαστούν.  
@@ -264,8 +260,3 @@ Found 3 equation(s).
 - [Αποθήκευση Εγγράφου ως Txt – Εξαγωγή Μαθηματικών Word σε LaTeX σε C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Αποθήκευση docx ως txt – Εξαγωγή Μαθηματικών Word σε LaTeX με C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

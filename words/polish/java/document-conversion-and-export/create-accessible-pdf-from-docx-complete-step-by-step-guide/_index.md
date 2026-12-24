@@ -53,10 +53,6 @@ title: Tworzenie dostępnego PDF z DOCX – Kompletny przewodnik krok po kroku
 url: /pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF z DOCX – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dostępny PDF** z dokumentu Word, ale nie byłeś pewien, które ustawienia naprawdę sprawiają, że plik jest czytelny dla czytników ekranu? Nie jesteś sam. W wielu projektach opartych na zgodności, samo przekształcenie *.docx* na PDF nie wystarcza — musisz poinformować silnik PDF, jak tagować zawartość, jaki poziom zgodności wybrać i nawet jak traktować elementy wizualne, takie jak poziome linie.
@@ -217,8 +213,3 @@ Masz pytania lub chcesz podzielić się własną historią sukcesu w zakresie do
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Создать пустой документ с интерактивно�
 url: /ru/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ с интерактивной кнопкой команды в Word с помощью Java
 
 Если вам нужно **создать пустой документ**, содержащий кликабельную кнопку, это руководство покажет, как сделать это с помощью Aspose.Words for Java. Вы научитесь создавать интерактивную форму, добавлять кнопку ActiveX и, наконец, сохранять файл Word — всё за несколько лаконичных шагов.
@@ -224,8 +220,3 @@ Document created: CommandButton.docx
 - [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Создание проекта VBA в документе Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Создание нового документа Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,23 +84,11 @@ og_description: Δείτε πώς να προσθέτετε προγραμματ
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει ένα έγγραφο Word με στυλιζαρισμένο κείμενο σχολίου που δημιουργήθηκε χρησιμοποιώντας Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμόστε Προσαρμοσμένο Στυλ στο Κείμενο Σχολίου σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το Aspose.Words for .NET για να προσθέσετε προγραμματιστικά σχόλια σε ένα αρχείο Word και στη συνέχεια να εφαρμόσετε ένα προσαρμοσμένο στυλ παραγράφου σε κάθε παράγραφο σχολίου. Με το στυλ του κειμένου σχολίου μπορείτε να διασφαλίσετε ότι όλες οι παρατηρήσεις ακολουθούν το εταιρικό branding σας χωρίς χειροκίνητη μορφοποίηση. Το παράδειγμα καλύπτει τη δημιουργία σχολίων, τον ορισμό στυλ και την ανάθεση αυτού του στυλ σε κάθε μπλοκ σχολίου.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -143,12 +131,3 @@ A: Επιστρέφει κάθε κόμβο `Comment` στο δέντρο του
 
 **Q: Αν εκτελέσω τον κώδικα πολλές φορές στο ίδιο έγγραφο, θα δημιουργηθούν διπλότυπα στυλ "BrandComment";**  
 A: Όχι, το `document.Styles.Add` δημιουργεί ένα στυλ μόνο αν δεν υπάρχει ήδη στυλ με αυτό το όνομα· οι επόμενες εκτελέσεις θα χρησιμοποιήσουν ξανά το υπάρχον στυλ "BrandComment".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

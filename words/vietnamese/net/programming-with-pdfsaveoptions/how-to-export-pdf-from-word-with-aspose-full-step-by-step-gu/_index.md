@@ -32,10 +32,6 @@ title: Cách xuất PDF từ Word bằng Aspose – Hướng dẫn chi tiết t�
 url: /vi/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất PDF từ Word bằng Aspose – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách xuất PDF** từ một tệp Word mà không mất bố cục hay các hình ảnh nổi chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như báo cáo tự động, tạo hoá đơn, hoặc nội dung e‑learning—việc có được một PDF đáng tin cậy từ .docx là một vấn đề thường gặp.  
@@ -196,15 +192,9 @@ Got questions about edge cases—like handling macros, encrypted Word files, or 
 
 ![cách xuất pdf bằng Aspose.Words – thẻ figure nội tuyến cho các hình dạng](/images/how-to-export-pdf-aspose.png)
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวมและการเปรียบเทียบเอกสาร
 
 ## บทนำสู่การรวมเอกสารและการเปรียบเทียบกับ Aspose.Words
@@ -48,13 +42,3 @@
 รักษาความปลอดภัยเอกสารของคุณด้วยการป้องกันขั้นสูงโดยใช้ Aspose.Words สำหรับ Python เรียนรู้วิธีการเพิ่มรหัสผ่าน เข้ารหัสเนื้อหา ใช้ลายเซ็นดิจิทัล และอื่นๆ อีกมากมาย
 ### [การจัดการลายเซ็นดิจิทัลและความถูกต้อง](./manage-digital-signatures/)
 เรียนรู้วิธีจัดการลายเซ็นดิจิทัลและรับรองความถูกต้องของเอกสารโดยใช้ Aspose.Words สำหรับ Python คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

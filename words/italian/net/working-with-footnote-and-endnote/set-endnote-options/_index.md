@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le opzioni delle note di chiusura
 
 ## Introduzione
@@ -100,14 +94,3 @@ Le note di chiusura sono riferimenti o note inserite alla fine di una sezione o 
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 La documentazione dettagliata è disponibile su [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

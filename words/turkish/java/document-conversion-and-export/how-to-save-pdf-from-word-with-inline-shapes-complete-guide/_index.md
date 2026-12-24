@@ -49,10 +49,6 @@ title: Word'den Satır İçi Şekillerle PDF Kaydetme – Tam Rehber
 url: /tr/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten İç İçe Şekillerle PDF Kaydetme – Tam Kılavuz
 
 Word dosyasından **PDF nasıl kaydedilir** sorusunu hiç merak ettiniz mi ve kayan görüntülerin düzenini kaybetmeden? Tek başınıza değilsiniz. Birçok raporlama veya fatura uygulamasında, o kayan şekiller—metin kutuları, açıklama balonları veya dekoratif simgeler gibi—sadece “Save As PDF” (PDF Olarak Kaydet) tuşuna bastığınızda sık sık yanlış konumlanır.  
@@ -252,14 +248,8 @@ Kodunuzu deneyin, seçenekleri ayarlayın ve geliştiricilerin **save word pdf i
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

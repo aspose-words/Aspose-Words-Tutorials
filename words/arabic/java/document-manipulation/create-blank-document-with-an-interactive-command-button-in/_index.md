@@ -50,10 +50,6 @@ title: إنشاء مستند فارغ مع زر أمر تفاعلي في Word ب
 url: /ar/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند فارغ مع زر أمر تفاعلي في Word باستخدام Java
 
 إذا كنت بحاجة إلى **create blank document** يحتوي على زر قابل للنقر، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Words for Java. ستتعلم كيفية بناء نموذج تفاعلي، إضافة زر ActiveX، وأخيرًا حفظ ملف Word — كل ذلك في بضع خطوات مختصرة.
@@ -225,8 +221,3 @@ Document created: CommandButton.docx
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إنشاء مشروع VBA في مستند Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

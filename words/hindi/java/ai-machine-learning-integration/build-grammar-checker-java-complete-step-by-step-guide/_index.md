@@ -32,10 +32,6 @@ title: जावा में व्याकरण जांचकर्ता 
 url: /hi/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रैमर चेकर जावा – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते थे कि **build grammar checker java** को स्थानीय रूप से कैसे चलाया जाए बिना आपके टेक्स्ट को थर्ड‑पार्टी API पर भेजे? आप अकेले नहीं हैं। कई एंटरप्राइज़ में डेटा परिसर से बाहर नहीं जा सकता, इसलिए एक सेल्फ‑होस्टेड लैंग्वेज मॉडल ही एकमात्र व्यावहारिक विकल्प है। यह ट्यूटोरियल आपको दिखाता है कि कैसे एक Word दस्तावेज़ लोड करें, एक कस्टम LLM प्रोवाइडर को प्लग इन करें, और AI‑पावर्ड ग्रैमर चेक चलाएँ—सब कुछ शुद्ध जावा में।
@@ -329,8 +325,3 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 - [Aspose.Words for Java के साथ दिशा सेट करना और टेक्स्ट फ़ाइलें लोड करना](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Aspose.Words का उपयोग करके जावा में UTF-8 एन्कोडिंग के साथ RTF दस्तावेज़ लोड करना](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

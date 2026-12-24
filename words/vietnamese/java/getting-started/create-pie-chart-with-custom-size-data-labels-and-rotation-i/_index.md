@@ -67,10 +67,6 @@ title: Tạo biểu đồ tròn với kích thước tùy chỉnh, nhãn dữ li
 url: /vi/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ tròn với kích thước tùy chỉnh, nhãn dữ liệu và xoay trong Java
 
 Nếu bạn cần **create pie chart** trong Java, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn sẽ học cách **set chart size**, bật **show percentages pie chart**, thêm **data labels pie chart**, và **rotate pie chart slice** để lát cắt đầu tiên bắt đầu ở góc 45 độ.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [cách chèn biểu đồ tròn trong Word – thêm nhãn dữ liệu phần trăm](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Cách tách lát cắt biểu đồ tròn trong Java – hướng dẫn biểu đồ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Chèn biểu đồ tròn trong Java – Tách, Xoay & Đánh dấu các lát cắt](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

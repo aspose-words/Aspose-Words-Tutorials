@@ -24,10 +24,6 @@ title: Aspose Lettertypevervanging – Hoe lettertype‑instellingen in C# te co
 url: /nl/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Complete Gids voor het Configureren van Font-instellingen
 
 Kom je ooit een document tegen dat plotseling je aangepaste lettertype vervangt door iets generieks? Dat is **aspose font substitution** die zijn werk doet—ontbrekende lettertypen vervangt door de dichtstbijzijnde match die het kan vinden. Het is handig, maar als je *exact* wilt weten welk lettertype is vervangen, moet je gebruikmaken van het waarschuwingssysteem van de bibliotheek en de font‑instellingen zelf configureren.
@@ -230,8 +226,3 @@ Veel programmeerplezier, en moge je documenten altijd weergeven met het juiste l
 ---  
 
 ![Diagram dat Aspose.Words een document laadt, FontSettings aanroept, een waarschuwings‑callback triggert en substitutie‑informatie output geeft](image-placeholder.png "aspose font substitutie workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

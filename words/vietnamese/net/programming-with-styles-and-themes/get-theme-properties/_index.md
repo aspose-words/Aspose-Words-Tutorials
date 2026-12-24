@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Thuộc Tính Chủ Đề Tài Liệu Trong Word
 
 ## Giới thiệu
@@ -121,14 +115,3 @@ Có, bạn có thể lấy các thuộc tính chủ đề từ cả tài liệu 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words dành cho .NET ở đâu?
 
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8) nơi bạn có thể đặt câu hỏi và tìm giải pháp cho những vấn đề thường gặp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

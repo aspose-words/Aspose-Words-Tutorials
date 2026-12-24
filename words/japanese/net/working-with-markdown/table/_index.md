@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブル
 
 ## 導入
@@ -100,13 +94,3 @@ Aspose.Words for .NET での表の作成とカスタマイズは、一度コツ�
 
 ### 表から境界線を削除するにはどうすればよいですか?
 境界線スタイルを次のように設定すると境界線を削除できます。 `LineStyle.None` 各境界線の種類ごとに。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

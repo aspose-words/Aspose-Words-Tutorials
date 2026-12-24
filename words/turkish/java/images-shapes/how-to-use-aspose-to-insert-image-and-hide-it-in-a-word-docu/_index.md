@@ -54,10 +54,6 @@ title: Aspose kullanarak bir Word belgesine resim ekleme ve gizleme
 url: /tr/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose kullanarak bir Word belgesine resim ekleme ve gizleme nasıl yapılır
 
 Bir Word dosyasına **aspose insert image** eklemeniz ve resmi görünmez tutmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Resmi ekleyen, gizli olarak işaretleyen ve belgeyi düzeni etkilemeden kaydeden tam bir Java örneği göreceksiniz.  
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile docx'e resim ekleme ve Word'de resmi gizleme nasıl yapılır](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Aspose.Words kullanarak Java'da gizli bir resimle Word belgesi oluşturma](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

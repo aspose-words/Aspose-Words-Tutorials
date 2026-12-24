@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimisez la taille de votre PDF en ignorant les polices Arial et Times Roman intégrées
 
 ## Introduction
@@ -93,14 +87,3 @@ Aspose.Words pour .NET propose un essai gratuit que vous pouvez télécharger [i
 
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words pour .NET ?
 Vous pouvez trouver une documentation complète et des tutoriels [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

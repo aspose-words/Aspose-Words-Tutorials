@@ -60,10 +60,6 @@ title: Tworzenie podsumowania dokumentu w C# – Kompletny przewodnik OpenAI
 url: /pl/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie streszczenia dokumentu w C# – Kompletny przewodnik OpenAI
 
 Zastanawiałeś się kiedyś, jak **utworzyć streszczenie dokumentu** z ogromnego pliku Word bez organizowania całonocnego hackathonu? Nie jesteś jedyny. Niezależnie od tego, czy potrzebujesz szybkiego briefingu dla klienta, czy zautomatyzowanego podsumowania dla potoku raportowania, przekształcenie `.docx` w zwięzły fragment tekstu to powszechny problem.
@@ -304,8 +300,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na zwykły tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Zapisz dokument jako Txt – Eksportuj równania Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cara menyisipkan gambar dalam Markdown dari DOCX
 url: /id/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan gambar dalam Markdown dari DOCX
 
 Pernah bertanya-tanya **cara menyisipkan gambar** saat mengubah file Word menjadi dokumen Markdown yang bersih? Anda bukan satu‑satunya—para pengembang sering menemui masalah ketika gambar hilang atau tampak buram setelah konversi. Kabar baiknya? Dengan beberapa baris C# Anda dapat menjaga setiap gambar tetap tajam, mengekspor matematika sebagai LaTeX, dan menghasilkan file `.md` siap‑terbit.
@@ -226,8 +222,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 Cobalah, sesuaikan opsi, dan biarkan dokumen Markdown Anda tampak semenarik dokumen Word aslinya. Ada pertanyaan atau kasus tepi yang unik? Tinggalkan komentar—selamat coding!  
 
 ![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C# में कंटेंट कंट्रोल्स के सा
 url: /hi/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कंटेंट कंट्रोल्स के साथ वर्ड दस्तावेज़ कैसे बनाएं
 
 यदि आपको संरचित कंटेंट कंट्रोल्स वाला **वर्ड दस्तावेज़** बनाना है, तो यह गाइड दिखाता है कि कैसे एक plain‑text टैग जोड़ें, **प्लेसहोल्डर टेक्स्ट सेट करें**, और Aspose.Words for .NET का उपयोग करके **दस्तावेज़ को docx के रूप में सहेजें**। उदाहरण पूरी तरह चलाने योग्य है और प्रोग्रामेटिक वर्ड जनरेशन के लिए अनुशंसित दृष्टिकोण को प्रदर्शित करता है।
@@ -241,8 +237,3 @@ class Program
 - [Aspose.Words for .NET के साथ वर्ड दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words के साथ टेबल का उपयोग करके वर्ड दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
 - [Aspose.Words के साथ हेडर और फुटर का उपयोग करके वर्ड दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

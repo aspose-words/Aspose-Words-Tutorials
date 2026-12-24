@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signatures numériques dans les documents
 
 ## Introduction
@@ -157,14 +151,3 @@ Oui, les signatures numériques fournissent une couche de sécurité, garantissa
 
 ### Où puis-je en savoir plus sur Aspose.Words ?
 Vous pouvez explorer le [Documentation d'Aspose.Words](https://reference.aspose.com/words/java/) pour plus de détails et de fonctionnalités avancées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

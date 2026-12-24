@@ -24,10 +24,6 @@ title: Buat Markdown dari Word dengan Aspose — Panduan Langkah demi Langkah
 url: /id/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Markdown dari Word – Tutorial Lengkap Aspose.Words
 
 Pernah membutuhkan untuk **create markdown from word** tetapi terus menemui hambatan dengan gambar yang menghilang atau format yang rusak? Anda bukan satu-satunya. Dalam banyak proyek—generator situs statis, pipeline dokumentasi, bahkan catatan cepat—mengubah `.docx` menjadi Markdown bersih sangat menghemat waktu.  
@@ -256,8 +252,3 @@ Langkah selanjutnya? Coba:
 * Mengintegrasikan konverter ke generator situs statis seperti Hugo atau MkDocs untuk mengotomatisasi pembuatan dokumentasi.
 
 Ada pertanyaan tentang **how to use aspose** untuk format lain (PDF, HTML, EPUB) atau ingin menyesuaikan skema penamaan gambar? Tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat mengonversi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

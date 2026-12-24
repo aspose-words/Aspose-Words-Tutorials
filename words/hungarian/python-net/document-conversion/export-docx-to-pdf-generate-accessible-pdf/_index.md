@@ -34,10 +34,6 @@ title: docx exportálása pdf-be – hozzáférhető PDF generálása
 url: /hu/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # export docx to pdf – generate accessible PDF
 
 Ha **docx-et pdf‑be kell exportálni** és a dokumentumot teljesen hozzáférhetően szeretnéd megtartani, ez az útmutató egy komplett megoldást nyújt. Megtanulod, hogyan generálj olyan PDF‑et, amely megfelel a PDF/A‑1a és PDF/UA szabványoknak, biztosítva a Word‑ról‑PDF‑re hozzáférhetőséget a képernyőolvasó felhasználók számára.
@@ -145,16 +141,9 @@ From here you can explore additional PDF/A flavors, add encryption, or integrate
 
 Happy coding, and remember: accessibility is a feature, not an afterthought.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

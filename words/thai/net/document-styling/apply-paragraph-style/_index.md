@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและปรับแต่งเอกสาร Word ใน Aspose.Words
 Aspose.Words สำหรับ .NET ช่วยให้นักพัฒนาสามารถสร้าง แก้ไข และจัดรูปแบบเอกสาร Word ได้อย่างง่ายดายด้วยโปรแกรม ตัวอย่างนี้แสดงให้เห็นวิธีการง่ายๆ แต่ทรงพลังในการสร้างเอกสาร Word ใช้รูปแบบย่อหน้า "ชื่อเรื่อง" และบันทึกเป็นรูปแบบ .docx ไม่ว่าคุณจะกำลังสร้างโซลูชันอัตโนมัติของเอกสารหรือเพียงแค่สำรวจคุณลักษณะของ Aspose.Words คู่มือนี้จะเป็นจุดเริ่มต้นที่สมบูรณ์แบบ ปฏิบัติตามขั้นตอนด้านล่างเพื่อเริ่มต้นการจัดรูปแบบเอกสารใน .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET:  
    รับเวอร์ชันล่าสุดได้จาก [หน้าดาวน์โหลด Aspose.Words สำหรับ .NET](https://releases-aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words สำหรับ .NET ช่วยให้นักพัฒน�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

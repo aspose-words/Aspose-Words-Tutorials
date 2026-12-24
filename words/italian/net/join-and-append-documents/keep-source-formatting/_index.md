@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantieni la formattazione originale
 
 ## Introduzione
@@ -103,14 +97,3 @@ Aspose.Words fornisce API efficienti per lavorare con documenti di grandi dimens
 
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Words?
 Visita il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/) per riferimenti API dettagliati, esempi e guide.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

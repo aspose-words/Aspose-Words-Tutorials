@@ -50,10 +50,6 @@ title: Hoe een opdrachtknop in een Word‑document in te voegen met Java
 url: /nl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een commandoknop in een Word‑document invoegen met Java
 
 Als je een **command button** in een Word‑bestand moet invoegen, toont deze tutorial een volledige oplossing met Aspose.Words for Java. Je ziet hoe je een form control toevoegt, de bijschrift configureert en de knopnaam instelt zonder je IDE te verlaten.
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Combo‑box formveld invoegen in Word‑document](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Selectievakje formveld invoegen in Word‑document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

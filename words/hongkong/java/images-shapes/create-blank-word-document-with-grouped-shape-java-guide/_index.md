@@ -50,10 +50,6 @@ title: 建立帶有群組圖形的空白 Word 文件 – Java 指南
 url: /zh-hant/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並加入群組圖形 – Java 指南
 
 有沒有想過如何 **建立空白 Word 文件**，同時已經包含一個精美的群組圖形？也許你正在製作報告範本，或是需要一個放置商標與說明文字的佔位區。無論哪種情況，這都是常見的需求：先從空檔開始，接著加入群組、在裡面放入矩形，最後嵌入圖片——全部以程式方式完成。
@@ -192,8 +188,3 @@ public class GroupShapeExample {
 - [建立 Word 文件 Java – 加入帶陰影效果的矩形圖形](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /vi/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa chân trang khỏi tài liệu Word bằng Aspose.Words cho Java
 
 ## Giới thiệu về Aspose.Words cho Java
@@ -141,11 +135,3 @@ Chúng tôi đã trình bày mọi thứ bạn cần để **xóa chân trang kh
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

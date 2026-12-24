@@ -66,10 +66,6 @@ title: กู้ไฟล์ DOCX ที่เสียหายและแป�
 url: /th/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนไฟล์ DOCX ที่เสียหายและแปลงเป็น PDF ด้วย Aspose.Words (Python)
 
 เคยต้อง **recover corrupted DOCX** ไฟล์ที่เปิดใน Word ไม่ได้หรือไม่? คุณไม่ได้เป็นคนเดียว—เอกสารที่เสียหายมักปรากฏบ่อยกว่าที่เราต้องการ โดยเฉพาะเมื่อทำงานกับ pipeline อัตโนมัติหรือการอัปโหลดของผู้ใช้ ในบทเรียนนี้เราจะสาธิตวิธีช่วยเหลือ DOCX ที่เสียหาย แล้ว **convert DOCX to PDF**, **apply shadow to shape**, **save DOCX as Markdown**, และสุดท้าย **export equations to LaTeX**—ทั้งหมดด้วยสคริปต์ Python เพียงไฟล์เดียวที่เรียบร้อย
@@ -303,8 +299,3 @@ print("All operations completed successfully.")
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

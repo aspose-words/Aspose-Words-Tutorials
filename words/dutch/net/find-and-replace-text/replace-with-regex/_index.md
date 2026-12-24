@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervangen met Regex
 
 ## Invoering
@@ -111,14 +105,3 @@ Hoewel Aspose.Words geen directe voorvertoning biedt, kunt u altijd een kopie va
 
 ### Kan ik Aspose.Words voor .NET gebruiken in webapplicaties?  
 Ja, Aspose.Words voor .NET is veelzijdig en kan worden gebruikt in verschillende soorten toepassingen, waaronder web-, desktop- en cloudgebaseerde toepassingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

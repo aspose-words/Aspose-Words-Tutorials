@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع نموذج الذكاء الاصطناعي من Google
 
 ## مقدمة
@@ -134,15 +128,3 @@ Aspose.Words هي مكتبة قوية لإنشاء وتعديل وتحويل م�
 
 ### أين يمكنني العثور على المزيد من الموارد Aspose.Words؟
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) لمزيد من الأمثلة والتوجيهات.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

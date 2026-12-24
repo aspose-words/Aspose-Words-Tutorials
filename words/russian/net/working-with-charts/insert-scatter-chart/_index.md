@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте диаграмму рассеяния слов с помощью Aspose.Words
 
 Aspose.Words for .NET упрощает создание и обработку документов Word программным способом. Этот пример демонстрирует, как вставить точечную диаграмму в документ Word. Инициализируя документ, используя `DocumentBuilder` для создания контента и программной вставки данных диаграмм вы можете эффективно добавлять профессиональные диаграммы рассеивания в свои документы. Благодаря интуитивно понятному API, Aspose.Words упрощает автоматизацию документов для разработчиков .NET, экономя время и усилия.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы запустить этот пример, выполните следующие действия:  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET упрощает создание и обработку д
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

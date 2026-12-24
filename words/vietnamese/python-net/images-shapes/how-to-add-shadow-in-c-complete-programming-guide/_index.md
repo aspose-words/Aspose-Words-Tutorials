@@ -21,10 +21,6 @@ title: Cách Thêm Bóng Đổ trong C# – Hướng Dẫn Lập Trình Toàn Di
 url: /vi/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Bóng Đổ trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Cách thêm bóng đổ trong C# là nhu cầu phổ biến khi bạn muốn đồ họa của mình nổi bật hơn trên trang. Trong hướng dẫn này, chúng ta sẽ đi qua các bước thiết lập bóng cho một hình dạng, bao gồm cách đặt khoảng cách bóng, điều chỉnh độ mờ và chọn màu phù hợp.  
@@ -249,8 +245,3 @@ Bây giờ bạn đã nắm vững các kiến thức cơ bản, hãy thử nghi
 Mỗi biến thể đều củng cố các khái niệm cốt lõi, giúp bạn tự tin tùy chỉnh bóng cho bất kỳ tình huống nào.  
 
 Có câu hỏi thêm? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

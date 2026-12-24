@@ -34,10 +34,6 @@ title: How to create word document with content controls in C#
 url: /net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create word document with content controls in C#
 
 If you need to **create word document** that includes structured content controls, this guide shows you how to add a plain‑text tag, **set placeholder text**, and **save document as docx** using Aspose.Words for .NET. The example is fully runnable and demonstrates the recommended approach for programmatic Word generation.
@@ -233,17 +229,10 @@ Next steps you might explore include:
 
 Experiment with different tag types and placeholder messages to match the workflow of your application. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

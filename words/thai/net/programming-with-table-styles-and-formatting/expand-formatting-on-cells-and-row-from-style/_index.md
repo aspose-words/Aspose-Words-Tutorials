@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขยายการจัดรูปแบบในเซลล์และแถวจากสไตล์
 
 ## การแนะนำ
@@ -118,14 +112,3 @@ Aspose.Words สำหรับ .NET เป็น API อันทรงพล�
 
 ### วิธีนี้ใช้ได้กับ Aspose.Words ทุกเวอร์ชันสำหรับ .NET หรือไม่
 ใช่ครับ `ExpandTableStylesToDirectFormatting` วิธีการนี้มีอยู่ใน Aspose.Words เวอร์ชันล่าสุดสำหรับ .NET ตรวจสอบเสมอ [เอกสารประกอบ](https://reference.aspose.com/words/net/) เพื่อรับการอัปเดตล่าสุด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

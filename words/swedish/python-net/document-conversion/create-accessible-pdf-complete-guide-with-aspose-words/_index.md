@@ -29,10 +29,6 @@ title: Skapa tillgänglig PDF – Komplett guide med Aspose.Words
 url: /sv/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # skapa tillgänglig pdf – Komplett guide med Aspose.Words
 
 Har du någonsin behövt **create accessible pdf** filer men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma problem när deras PDF-filer måste klara tillgänglighetsgranskningar. Lyckligtvis kan du med Aspose.Words för Python **make pdf accessible** på bara några rader, och du kommer också att lära dig **how to set pdf/ua** korrekt.
@@ -183,8 +179,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑kompatibilitet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

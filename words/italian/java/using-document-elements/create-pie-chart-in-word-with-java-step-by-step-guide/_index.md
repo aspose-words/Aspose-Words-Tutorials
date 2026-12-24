@@ -61,10 +61,6 @@ title: Crea un grafico a torta in Word con Java – guida passo passo
 url: /it/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico a torta in Word con Java – guida passo‑passo
 
 Se hai bisogno di **creare un grafico a torta in Word** programmaticamente, questa guida ti mostra esattamente come farlo con Java e Aspose.Words. Imparerai l'intero flusso di lavoro, dall'inserimento del grafico all'aggiunta dei punti dati e alla rotazione della prima fetta.
@@ -200,8 +196,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Come creare campi modulo e aggiungere contenuti usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

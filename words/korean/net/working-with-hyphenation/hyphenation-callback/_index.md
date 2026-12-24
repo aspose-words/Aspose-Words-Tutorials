@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 하이픈 콜백
-
 
 ## 소개
 
@@ -155,14 +148,3 @@ Aspose.Words는 무료 체험판을 제공합니다. [여기](https://releases.a
 
 ### 하이픈 사전이 없으면 어떻게 되나요?
 사전이 누락된 경우 `RequestDictionary` 이 메서드는 예외를 발생시키고, 이를 처리하여 사용자에게 알리거나 대체 방안을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

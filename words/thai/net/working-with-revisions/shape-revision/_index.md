@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแก้ไขรูปร่าง
 
 ## การแนะนำ
@@ -135,14 +129,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET กับภาษา .NET อื่นๆ นอกเหนือจาก C# ได้หรือไม่
 แน่นอน! Aspose.Words สำหรับ .NET สามารถใช้ได้กับภาษา .NET ใดๆ ก็ได้ รวมถึง VB.NET และ F#
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

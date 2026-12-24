@@ -24,10 +24,6 @@ title: Utwórz opcje ładowania w Javie – wykryj brakujące czcionki i jak za�
 url: /pl/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz opcje ładowania w Javie – wykrywanie brakujących czcionek i jak ładować DOCX
 
 Zastanawiałeś się kiedyś, jak **utworzyć opcje ładowania**, które nie tylko odczytują plik DOCX, ale także informują, gdy brakuje czcionki? Nie jesteś jedyny. Brakujące czcionki mogą zamienić perfekcyjnie sformatowany dokument w nieczytelny bałagan, a ich wczesne wykrycie oszczędza godziny debugowania. W tym samouczku przejdziemy przez dokładne kroki, aby **wykrywać brakujące czcionki**, jednocześnie pokazując **jak ładować pliki DOCX** z własnym callbackiem ostrzeżeń.
@@ -179,8 +175,3 @@ Wielu programistów po prostu otacza `new Document(...)` blokiem try‑catch, li
 Pokazaliśmy, jak **utworzyć opcje ładowania** w Javie, skonfigurować callback, który **wykrywa brakujące czcionki**, oraz jak **bezpiecznie załadować plik DOCX**. W trzech zwięzłych krokach masz teraz wzorzec, który można wstawić do dowolnego projektu Aspose.Words.
 
 Masz pytania dotyczące innych formatów plików lub potrzebujesz pomocy w dostosowaniu callbacku do swojego środowiska? Zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

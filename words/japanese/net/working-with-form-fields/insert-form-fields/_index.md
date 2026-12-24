@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にコンボボックスフォームフィールドを挿入する
 
 Aspose.Words for .NET を使えば、Word 文書をプログラムで簡単に作成・操作できます。この例では、Word 文書にコンボボックスのフォームフィールドを挿入する方法を学びます。コンボボックスには、「1」、「2」、「3」といった定義済みの項目と、デフォルトの選択セットが含まれています。このステップバイステップのチュートリアルでは、 `DocumentBuilder` ダイナミックでインタラクティブなWord文書を簡単に作成できます。カスタマイズ可能なWordフォームで.NETアプリケーションを強化したい開発者に最適です。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 この例を使用するには、開発環境にAspose.Words for .NETがインストールされている必要があります。以下の手順に従ってください。  
@@ -49,12 +37,3 @@ Aspose.Words for .NET を使えば、Word 文書をプログラムで簡単に�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

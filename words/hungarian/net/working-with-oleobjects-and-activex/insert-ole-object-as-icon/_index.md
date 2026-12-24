@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole objektum beszúrása ikonként Word dokumentumba
 
 ## Bevezetés
@@ -98,14 +92,3 @@ Igen, az Aspose.Words for .NET licencet igényel. Megvásárolhatja a következ�
 ### Hol találok további oktatóanyagokat az Aspose.Words for .NET-ről?
 
 További oktatóanyagokat és dokumentációt találhat a következő címen: [Aspose dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

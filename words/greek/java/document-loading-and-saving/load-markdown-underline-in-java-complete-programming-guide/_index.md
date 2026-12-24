@@ -50,10 +50,6 @@ title: Φόρτωση υπογράμμισης markdown σε Java – πλήρη
 url: /el/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση υπογράμμισης markdown σε Java – πλήρης οδηγός προγραμματισμού
 
 Αν χρειάζεστε να **φορτώσετε υπογράμμιση markdown** κατά τη μετατροπή ενός αρχείου Markdown σε αντικείμενο `Document`, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε επίσης πώς να **φορτώσετε markdown σε έγγραφο** χωρίς να χάσετε οποιοδήποτε στυλ υπογράμμισης, εξασφαλίζοντας ότι η αρχική μορφοποίηση του Markdown διατηρείται πλήρως.
@@ -207,8 +203,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Κατακτήστε τις Επιλογές Φόρτωσης Markdown με Aspose.Words για Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

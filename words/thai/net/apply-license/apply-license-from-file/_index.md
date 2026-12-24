@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมัครใบอนุญาตจากไฟล์
 
 ## การแนะนำ
@@ -106,14 +100,3 @@ else
 
 ### ไฟล์ลิขสิทธิ์เป็นแบบเฉพาะเครื่องหรือเปล่า?  
 ไม่ ไฟล์ลิขสิทธิ์ไม่ได้ผูกติดกับเครื่องใดเครื่องหนึ่ง คุณสามารถใช้ไฟล์ลิขสิทธิ์ได้บนเครื่องใดก็ได้ตราบใดที่ไฟล์ลิขสิทธิ์อยู่ในเงื่อนไขของข้อตกลงลิขสิทธิ์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

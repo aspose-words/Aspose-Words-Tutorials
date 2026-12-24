@@ -25,10 +25,6 @@ title: Sérült Word-dokumentum helyreállítása – Teljes C# útmutató
 url: /hu/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word-dokumentum helyreállítása – Teljes C# útmutató
 
 Próbált már **helyreállítani egy sérült Word-dokumentumot**, és egy olyan hibával találkozott, ami olyan, mint egy téglafal? Nem egyedül van. Sok projektben egy sérült .docx pont akkor bukkan fel, amikor a legnagyobb szükség van rá, és a szokásos „a fájl olvashatatlan” üzenet úgy hat, mint egy zsákutca. A jó hír? Az Aspose.Words beépített módot biztosít a **open corrupted docx** fájlok megnyitására anélkül, hogy kifulladna.
@@ -243,8 +239,3 @@ Most lefedtük mindazt, amire szüksége van a **recover corrupted Word document
 Van még kérdése a konkrét sérülési minták kezelésével kapcsolatban? Hagyjon megjegyzést alább, és jó kódolást! 
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

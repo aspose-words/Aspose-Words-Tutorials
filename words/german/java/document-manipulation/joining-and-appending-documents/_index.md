@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenfügen und Anhängen von Dokumenten in Aspose.Words für Java
-
 
 ## Einführung in das Zusammenfügen und Anhängen von Dokumenten in Aspose.Words für Java
 
@@ -149,14 +142,3 @@ Satz `importFormatOptions.setIgnoreTextBoxes(false)` um beim Anhängen Textfelde
 ### Was ist, wenn ich Kopf- und Fußzeilen zwischen Dokumenten verknüpfen/aufheben möchte?
 
 Sie können Kopf- und Fußzeilen verknüpfen mit `linkToPrevious(true)` oder trennen Sie die Verknüpfung mit `linkToPrevious(false)` nach Bedarf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

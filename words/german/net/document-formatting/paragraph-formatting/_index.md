@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absatzformatierung im Word-Dokument
 
 ## Einführung
@@ -116,14 +110,3 @@ Absolut! Aspose.Words für .NET unterstützt eine breite Palette an Formatierung
 
 ### Wo finde ich ausführlichere Dokumentation und Support?
 Sie können auf die ausführliche Dokumentation zugreifen [Hier](https://reference.aspose.com/words/net/) und suche Unterstützung [Hier](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

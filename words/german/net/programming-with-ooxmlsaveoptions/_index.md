@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Ooxmlsaveoptions
 
 Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit OOXMLSaveOptions bieten Schritt-für-Schritt-Anleitungen zur Bearbeitung der OOXML-Speicheroptionen in Ihren Dokumenten. Diese Tutorials führen Sie durch die Schritte zum Anpassen von Sicherungseinstellungen, wie z. B. Abwärtskompatibilität, Bildkomprimierung und eingebetteter Schriftartenverarbeitung. Sie lernen, wie Sie diese Optionen nutzen, um präzise, auf Ihre spezifischen Anforderungen optimierte Sicherungsergebnisse zu erzielen.
@@ -29,13 +23,3 @@ Ob Sie Dokumente erstellen möchten, die mit älteren Word-Versionen kompatibel 
 | [Eigenschaft „Letzte Speicherungszeit aktualisieren“](./update-last-saved-time-property/) | Erfahren Sie, wie Sie die Eigenschaft „Zuletzt gespeicherte Zeit“ in Word-Dokumenten mit Aspose.Words für .NET aktualisieren. Folgen Sie unserer detaillierten Schritt-für-Schritt-Anleitung. |
 | [Behalten Sie die alten Steuerzeichen bei](./keep-legacy-control-chars/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET alte Steuerzeichen in Word-Dokumenten beibehalten. |
 | [Komprimierungsstufe festlegen](./set-compression-level/) | Erfahren Sie, wie Sie die Komprimierungsstufe in Word-Dokumenten mit Aspose.Words für .NET einstellen. Folgen Sie unserer Schritt-für-Schritt-Anleitung, um Ihre Dokumentenspeicherung und -leistung zu optimieren. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

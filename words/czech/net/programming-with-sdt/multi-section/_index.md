@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Více sekcí
 
 ## Zavedení
@@ -109,8 +103,6 @@ Různé typy SDT můžete filtrovat a načítat úpravou `NodeType` parametr v `
 ### Kde mohu získat další pomoc s Aspose.Words pro .NET?
 Pro další podporu můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Příklad zdrojového kódu pro vícesekční práci s použitím Aspose.Words pro .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 To je vše! Úspěšně jste načetli a zpracovali vícesekční strukturované tagy dokumentů ve vašem dokumentu Word pomocí Aspose.Words pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

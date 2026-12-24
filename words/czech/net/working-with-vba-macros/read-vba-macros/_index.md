@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení maker VBA z dokumentu Word
 
 ## Zavedení
@@ -145,14 +139,3 @@ Aspose.Words pro .NET je kompatibilní s širokou škálou verzí Wordu, což za
 
 ### Kde mohu koupit Aspose.Words pro .NET?  
 Aspose.Words pro .NET si můžete zakoupit od [oficiální stránka nákupu](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 使用 Aspose.Words for Java 載入文件時如何指定編碼
 url: /zh-hant/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中載入文件時如何指定編碼
 
 如果你需要在 Java 中 **指定編碼** 來源檔案，本教學會示範完整步驟。無論文件使用 Big5、UTF‑8 或其他字元集，都可以透過 `LoadOptions` 來控制讀取過程。閱讀完本指南後，你將了解為何字元編碼很重要、如何使用 `setEncoding` 方法，以及如何驗證文件是否正確載入。
@@ -267,8 +263,3 @@ Apache POI 會自行偵測舊版二進位格式的字元集，但提供字元集
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Lưu Word thành PDF với Aspose.Words – Hướng dẫn Java đầy đ
 url: /vi/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu word thành pdf – Hướng dẫn Java đầy đủ với Aspose.Words
 
 Bạn đã bao giờ cần **lưu word thành pdf** nhưng kết quả lại bị lỗi các hình ảnh hoặc hộp văn bản nổi? Bạn không phải là người duy nhất. Trong nhiều dự án, đặc biệt là khi tự động tạo báo cáo, bố cục các hình dạng là yếu tố quyết định.
@@ -198,8 +194,3 @@ Từ đây, bạn có thể khám phá các kịch bản nâng cao của **aspos
 Hãy thử, điều chỉnh thiết lập `ExportFloatingShapesAsInlineTag`, và quan sát cách đầu ra thay đổi. Nếu gặp trường hợp khó, diễn đàn cộng đồng Aspose và tài liệu API là những nơi tuyệt vời để đặt câu hỏi tiếp theo.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến tài liệu Word thành PDF hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

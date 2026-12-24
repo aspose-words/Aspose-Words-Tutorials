@@ -60,10 +60,6 @@ title: DOCX를 마크다운으로 내보내기 – 완전한 Java 가이드
 url: /ko/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 내보내기 – 완전한 Java 가이드
 
 워드 문서에 포함된 그림을 하나도 놓치지 않고 **DOCX를 markdown으로 내보내는** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기를 만들든, 보고서의 읽기 쉬운 텍스트 버전이 필요하든, Word 문서를 markdown으로 변환하면 수작업 복사‑붙여넣기를 크게 줄일 수 있습니다.
@@ -231,8 +227,3 @@ java -cp ".:aspose-words-23.10.jar" MarkdownExport
 ## What Should You Learn Next?
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: วิธีสร้างคอนโทรล ActiveX ในเอก�
 url: /th/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง ActiveX control ในเอกสาร Word ด้วย C#
 
 หากคุณต้องการ **สร้าง ActiveX control** ภายในไฟล์ Microsoft Word คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธี **เพิ่มปุ่มลงใน Word**, ตั้งค่าขนาดของปุ่ม, และทำให้คอนโทรลสามารถคลิกได้—ทั้งหมดด้วยโปรแกรม C# สั้น ๆ ที่ทำงานอิสระ
@@ -258,8 +254,3 @@ for (int i = 0; i < 3; i++)
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

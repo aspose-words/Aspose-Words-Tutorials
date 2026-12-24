@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buscar y reemplazar texto simple en Word
 
 ## Introducción
@@ -123,14 +117,3 @@ Puede recorrer varios documentos y aplicar la funcionalidad de búsqueda y reemp
 
 ### ¿Aspose.Words admite otras funciones de manipulación de texto?
 Sí, Aspose.Words es una potente biblioteca que admite diversas funciones de manipulación de texto y procesamiento de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

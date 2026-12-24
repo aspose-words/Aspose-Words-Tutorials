@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veld invoegen Inclusief tekst zonder documentbouwer
 
 ## Invoering
@@ -119,14 +113,3 @@ Ja, Aspose.Words voor .NET ondersteunt .NET Framework, .NET Core en .NET 5/6.
 
 ### Hoe kan ik een gratis proefversie van Aspose.Words voor .NET krijgen?  
 U kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

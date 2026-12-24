@@ -21,10 +21,6 @@ title: DOCXの復元、MarkdownとPDF/UAへのエクスポート – 完全Java�
 url: /ja/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX の復元、Markdown と PDF/UA へのエクスポート – 完全 Java ガイド
 
 DOCX ファイルが破損しているかもしれないとき、**DOCX を復元する方法**を考えたことはありませんか？Word 文書を開こうとして「ファイルが破損しています」というメッセージが出たことがあるかもしれません。実際、復元モードをサポートするライブラリを使用すれば、数行の Java コードで壊れた DOCX の痛みを回避できます。
@@ -206,8 +202,3 @@ IDE もしくはコマンドラインからこのクラスを実行してくだ�
 | **他の Markdown フレーバーにエクスポートできますか？** | はい。`MarkdownSaveOptions` は `setSaveFormat(SaveFormat.MARKDOWN)` を使って GitHub Flavored Markdown などもサポートします。LaTeX エクスポートは同じです。 |
 | **PDF/UA に合格させるために画像に alt テキストは必要ですか？** | 必須です。ロード後に `IMAGE` タイプの `Shape` ノードを走査し、`setAlternativeText("説明文")` を呼び出してください。これにより PDF の *代替テキスト* チェックを通過します。 |
 | **大容量ドキュメントでメモリを圧迫しない方法は？** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: كيفية إدراج عنصر تحكم المحتوى وتعيين نص 
 url: /ar/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج عنصر تحكم محتوى، وتعيين كلمة نص العنصر النائب في Word باستخدام Java
 
 إذا كنت بحاجة إلى **كيفية إدراج عنصر تحكم محتوى** في ملف Word، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم كيفية إضافة StructuredDocumentTag قابل للتحرير، ومنحه عنوانًا ذا معنى، و**تعيين كلمة نص العنصر النائب** التي تظهر عندما يكون العنصر فارغًا.
@@ -182,8 +178,6 @@ public class ContentControlDemo {
 
 ## ملخص الحل الكامل
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -191,8 +185,3 @@ public class ContentControlDemo {
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

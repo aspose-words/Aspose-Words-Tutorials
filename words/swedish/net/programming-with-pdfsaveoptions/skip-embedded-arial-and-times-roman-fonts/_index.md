@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimera PDF-storleken med att hoppa över inbäddade Arial- och Times Roman-teckensnitt
 
 ## Introduktion
@@ -93,14 +87,3 @@ Aspose.Words för .NET erbjuder en gratis provversion som du kan ladda ner [här
 
 ### Var kan jag hitta fler handledningar om Aspose.Words för .NET?
 Du hittar omfattande dokumentation och handledningar [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

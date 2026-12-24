@@ -60,10 +60,6 @@ title: Hoe een platte‑tekstinhoudsbesturingselement in een Word‑document in 
 url: /nl/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platte‑tekst content control invoegen in een Word‑document met C#
 
 Als je **platte‑tekst content control** in een Word‑bestand wilt invoegen, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor .NET. Of je nu een document‑generatieservice bouwt of formulier‑creatie automatiseert, de onderstaande stappen laten je een herbruikbaar, bewerkbaar gebied toevoegen dat eindgebruikers kunnen invullen.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

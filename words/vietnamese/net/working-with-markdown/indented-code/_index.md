@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã thụt lề
 
 ## Giới thiệu
@@ -104,14 +98,3 @@ Có, bạn có thể tùy chỉnh kiểu chữ bằng nhiều tùy chọn địn
 
 ### Làm thế nào để mở tài liệu đã lưu sau khi tạo?  
 Bạn có thể mở tài liệu bằng bất kỳ trình xử lý Word nào như Microsoft Word hoặc phần mềm tương thích để xem nội dung đã định dạng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

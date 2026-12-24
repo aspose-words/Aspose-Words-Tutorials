@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 关联
 
 ## 介绍
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com", 假);
 
 ### 如果我需要链接到存储在云服务中的文档怎么办？
 您可以链接到任何 URL，包括指向存储在云服务中的文档的 URL，只要该 URL 可访问。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

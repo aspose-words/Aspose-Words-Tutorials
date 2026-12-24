@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando intervalos de documentos no Aspose.Words para Java
-
 
 ## Introdução ao uso de intervalos de documentos no Aspose.Words para Java
 
@@ -82,14 +75,3 @@ Com certeza! Intervalos de documentos são úteis para extrair texto de partes e
 ### Onde posso encontrar a biblioteca Aspose.Words para Java?
 
 Você pode baixar a biblioteca Aspose.Words para Java no site da Aspose [aqui](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

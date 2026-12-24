@@ -24,10 +24,6 @@ title: वर्ड से मार्कडाउन कैसे सहेज
 url: /hi/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Markdown from Word – Complete Guide
 
 क्या आपने कभी सोचा है **कि Word फ़ाइल से सीधे markdown कैसे सेव करें** बिना आपके समीकरणों या छवियों को खोए? आप अकेले नहीं हैं। कई डेवलपर्स को समृद्ध Word सामग्री को हल्के Markdown वर्कफ़्लो में ले जाने पर दिक्कत होती है। अच्छी खबर? कुछ ही Java लाइनों और Aspose.Words लाइब्रेरी के साथ, आप `.docx` को `.md` में एक्सपोर्ट कर सकते हैं, हर Office Math ऑब्जेक्ट को साफ़ LaTeX में बदल सकते हैं, और एम्बेडेड चित्रों के लिए इमेज रेज़ोल्यूशन भी निर्धारित कर सकते हैं।
@@ -186,8 +182,3 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 अगला कदम? इस स्निपेट को CI/CD जॉब में इंटीग्रेट करें जो स्वचालित रूप से Word फ़ाइलों को आपके साइट के Markdown सोर्स में बदल दे। या `MarkdownSaveOptions` को अन्य क्लासेज़ (HTML, PDF, plain text) से बदलकर अलग‑अलग एक्सपोर्ट फ़ॉर्मेट आज़माएँ। Aspose.Words की लचीलापन आपको एक ही स्रोत (Word फ़ाइल) को कई प्लेटफ़ॉर्म पर प्रकाशित करने की सुविधा देता है।
 
 कोई प्रश्न या edge case के बारे में चर्चा करना चाहते हैं, या इमेज रिज़ोल्यूशन को कस्टमाइज़ किया है? नीचे कमेंट करें, और खुशहाल कोडिंग! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

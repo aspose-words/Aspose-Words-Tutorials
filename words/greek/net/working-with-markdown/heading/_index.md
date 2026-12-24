@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικεφαλίδα
 
 ## Εισαγωγή
@@ -99,14 +93,3 @@ builder.Writeln("Details");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και υποστήριξη;
 
 Για λεπτομερή τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [εδώ](https://reference.aspose.com/words/net/)Για υποστήριξη, ανατρέξτε στο [δικαστήριο](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

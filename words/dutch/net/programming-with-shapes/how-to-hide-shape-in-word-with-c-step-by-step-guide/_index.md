@@ -47,10 +47,6 @@ title: Hoe een vorm verbergen in Word met C# – Stapsgewijze handleiding
 url: /nl/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Vorm te Verbergen in Word – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je een vorm** in een Word‑bestand kunt verbergen zonder deze handmatig te verwijderen? Je bent niet de enige. In veel geautomatiseerde rapportagescenario's wil je een tijdelijke afbeelding behouden voor lay‑outdoeleinden, maar voorkomen dat deze verschijnt in de uiteindelijke PDF of DOCX die je naar klanten verzendt.  
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Rechthoekige vorm maken in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

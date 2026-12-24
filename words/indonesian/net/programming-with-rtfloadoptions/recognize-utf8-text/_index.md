@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks Utf8
 
 ## Perkenalan
@@ -106,14 +100,3 @@ Ya, Aspose.Words untuk .NET kompatibel dengan .NET Core, membuatnya serbaguna un
 ### Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut?
 
 Untuk dokumentasi lebih lanjut, kunjungi [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/)Jika Anda membutuhkan dukungan, lihat [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

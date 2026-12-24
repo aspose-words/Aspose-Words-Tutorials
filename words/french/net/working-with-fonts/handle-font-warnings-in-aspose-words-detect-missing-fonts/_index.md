@@ -22,10 +22,6 @@ title: Gérer les avertissements de police dans Aspose.Words – Détecter les p
 url: /fr/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les avertissements de police dans Aspose.Words – Détecter les polices manquantes
 
 Vous avez déjà eu besoin de **gérer les avertissements de police** lors du chargement d’un document Word et vous vous êtes demandé pourquoi certains textes apparaissent étranges ? Vous n’êtes pas seul. Les polices manquantes déclenchent des avertissements de substitution qui peuvent corrompre silencieusement la mise en page visuelle, et si vous ne **détectez pas les polices manquantes** vous ne saurez jamais ce qui s’est passé.
@@ -214,8 +210,3 @@ Chacune de ces extensions s’appuie sur l’idée centrale de **gérer les aver
 ---
 
 *Bon codage ! Si vous rencontrez des particularités en essayant de **détecter les polices manquantes**, laissez un commentaire ci‑dessous. Je serai ravi de vous aider à résoudre le problème.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

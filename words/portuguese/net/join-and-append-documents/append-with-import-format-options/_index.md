@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar com opções de formato de importação
 
 ## Introdução
@@ -112,14 +106,3 @@ As imagens geralmente são manipuladas sem problemas, mas certifique-se de que o
 
 ###mento antes de salvar?
 Você pode renderizar o documento em um fluxo ou usar um visualizador em seu aplicativo para visualizá-lo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

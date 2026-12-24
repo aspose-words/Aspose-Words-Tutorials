@@ -33,10 +33,6 @@ title: C#でMarkdownをdocxに変換する方法 – ステップバイステッ
 url: /ja/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で markdown を docx に変換 – 完全プログラミングガイド
 
 markdown を **docx に変換** する必要がある場合、このガイドでは C# での具体的な手順を示します。`LoadOptions` を設定して下線フォーマットを保持し、ロードしたコンテンツを保存するだけで、たった 3 行のコードで **markdown を .docx として保存** できます。
@@ -213,8 +209,3 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 - [ドキュメントを DOCX として保存 – Java で Markdown を Word に変換](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose.Words for Java を使用して docx を markdown に変換する方法](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Word を PDF として保存し、DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

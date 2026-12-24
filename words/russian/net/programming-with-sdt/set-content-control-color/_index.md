@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить цвет элемента управления содержимым
 
 ## Введение
@@ -102,14 +96,3 @@ Aspose.Words не поддерживает обработку событий д�
 ### Можно ли удалить SDT из документа?
 
 Да, вы можете удалить SDT, позвонив по телефону `Remove()` метод на родительском узле SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

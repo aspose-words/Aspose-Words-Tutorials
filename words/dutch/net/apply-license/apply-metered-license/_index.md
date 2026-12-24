@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metered-licentie aanvragen
 
 ## Invoering
@@ -116,13 +110,3 @@ Als de sleutels onjuist zijn, wordt de licentie niet toegepast en genereert uw a
 
 ### Hoe controleer ik of de gemeten licentie correct is toegepast?
 U kunt de gemeten licentie controleren door een willekeurige bewerking uit te voeren op een Word-document (zoals het afdrukken van het aantal pagina's) en te controleren of deze wordt uitgevoerd zonder licentiefouten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

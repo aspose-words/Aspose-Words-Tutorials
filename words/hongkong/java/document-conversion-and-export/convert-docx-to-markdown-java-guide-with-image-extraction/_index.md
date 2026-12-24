@@ -47,10 +47,6 @@ title: Docx to markdown java：將 DOCX 轉換為 Markdown 並提取圖片
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx 轉 markdown java：將 DOCX 轉換為 Markdown 並提取圖片
 
 是否曾需要在 Java 中將 DOCX 轉換為 Markdown，但不確定如何保留圖片完整？你並不孤單——許多開發者在將文件從 Word 移至靜態網站時都會遇到這個問題。這篇 **docx to markdown java** 指南將示範如何使用 Aspose.Words 將 Word 文件轉換為乾淨的 Markdown **並** 自動提取所有內嵌圖片。無需外部服務，無需命令列技巧——只要純粹的 Java 程式碼即可放入任何 Maven 或 Gradle 專案。
@@ -260,10 +256,3 @@ A: 任何 20.12 之後的版本皆支援 Markdown 匯出與 `IResourceSavingCall
 - [從 Word 儲存圖片 – Aspose.Words for Java 指南](/words/java/document-loading-and-saving/)
 - [精通 Aspose.Words Markdown 轉換：表格與圖片指南](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [在 Java 中逐步將 Docx 轉換為 Pdf 教學](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

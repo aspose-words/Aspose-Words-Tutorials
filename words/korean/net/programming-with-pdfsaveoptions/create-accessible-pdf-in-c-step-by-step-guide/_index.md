@@ -21,10 +21,6 @@ title: C#로 접근 가능한 PDF 만들기 – 단계별 가이드
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 접근 가능한 PDF 만들기 – 단계별 가이드
 
 C# 애플리케이션에서 **접근 가능한 PDF** 파일을 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 제 경험상 가장 큰 장애물은 PDF가 PDF/UA 표준을 준수하면서도 원본 문서와 정확히 동일하게 보이도록 하는 것입니다.  
@@ -260,8 +256,3 @@ class AccessiblePdfDemo
 * Aspose의 고수준 객체(heading, table 등)로 콘텐츠를 구성하면 라이브러리가 자동으로 태깅을 처리합니다.  
 
 다음 단계로는 대체 텍스트가 포함된 이미지 추가, PDF/UA‑호환 폰트 삽입, 혹은 수백 개 보고서의 배치 처리 자동화 등을 탐색해볼 수 있습니다. 모든 시나리오는 여기서 제시한 저장 옵션이나 태그 트리를 조정하는 동일한 패턴을 따릅니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

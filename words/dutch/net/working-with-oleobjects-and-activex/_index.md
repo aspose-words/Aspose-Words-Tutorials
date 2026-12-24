@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met OleObjects en ActiveX
-
 
 De Aspose.Words voor .NET-zelfstudies over tekstverwerking met OLE- en ActiveX-objecten leiden u door de verschillende functies en technieken voor het effectief bewerken van OLE- en ActiveX-objecten in uw Word-documenten. In deze zelfstudies leert u hoe u OLE- en ActiveX-objecten, zoals grafieken, spreadsheets en ActiveX-besturingselementen, in uw Word-documenten kunt invoegen, uitchecken, bijwerken en verwijderen. U leert ook hoe u de weergave en het gedrag van deze objecten kunt aanpassen en hoe u fouten en uitzonderingen met betrekking tot OLE- en ActiveX-objecten kunt afhandelen.
 
@@ -37,13 +30,3 @@ Deze tutorials bieden u een praktische, stapsgewijze aanpak voor tekstverwerking
 | [Leeg document maken, ActiveX-besturingselement toevoegen met AI‑samenvatting](./create-blank-document-add-activex-control-with-ai-summary/) | Leer hoe u een leeg document maakt en een ActiveX-besturingselement met AI‑samenvatting toevoegt met Aspose.Words voor .NET. |
 | [Hoe Forms2Ole-besturingselement in Word invoegen met C# en Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Leer hoe u een Forms2Ole-besturingselement in een Word-document invoegt met C# en Aspose.Words. |
 | [Hoe een ActiveX‑knop in een Word‑document invoegen (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Leer hoe u een ActiveX‑knop in een Word‑document invoegt met C# en Aspose.Words voor .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

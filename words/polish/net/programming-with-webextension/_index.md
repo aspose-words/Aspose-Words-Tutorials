@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z rozszerzeniem Webextension
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów z rozszerzeniami internetowymi przeprowadzą Cię przez zaawansowane funkcje przetwarzania słów z rozszerzeniami internetowymi w dokumentach Word. Samouczki szczegółowo opisują, jak używać interfejsów API Aspose.Words do tworzenia, edytowania i usuwania rozszerzeń internetowych, a także interakcji z kodem JavaScript osadzonym w dokumentach Word.
@@ -25,14 +19,3 @@ Postępując zgodnie z tymi samouczkami, będziesz w stanie w pełni wykorzysta�
 | Tytuł | Opis |
 | --- | --- |
 | [Korzystanie z paneli zadań rozszerzeń internetowych](./using-web-extension-task-panes/) | Dowiedz się, jak dodawać i konfigurować panele zadań rozszerzeń internetowych w dokumentach programu Word przy użyciu Aspose.Words dla platformy .NET, korzystając ze szczegółowego samouczka krok po kroku. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

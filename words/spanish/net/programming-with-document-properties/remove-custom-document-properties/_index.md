@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar propiedades personalizadas del documento
 
 ## Introducción
@@ -116,14 +110,3 @@ Echa un vistazo a la [documentación](https://reference.aspose.com/words/net/) p
 
 ### 5. ¿Cómo puedo comprar una licencia para Aspose.Words para .NET?
 Puede [comprar una licencia](https://purchase.aspose.com/buy) directamente desde el sitio web de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

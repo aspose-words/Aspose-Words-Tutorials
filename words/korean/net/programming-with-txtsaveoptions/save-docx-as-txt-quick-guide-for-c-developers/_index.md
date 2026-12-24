@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – C# 개발자를 위한 빠른 가이드
 url: /ko/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – 완전한 C# 튜토리얼
 
 문서를 **save docx as txt** 해야 하는데 수식을 온전하게 유지하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 파이프라인에서 **convert Word to txt** 하면서 수학 마크업을 보존해야 하는데, 일반적인 복사‑붙여넣기 방식은 통하지 않습니다.  
@@ -161,8 +157,3 @@ What’s next?
 `TxtSaveOptions` 설정을 실험해 인코딩, 줄 바꿈, 혹은 사용자 정의 구분자를 미세 조정해 보세요. 문제가 발생하면 Aspose 커뮤니티 포럼에서 도움을 받을 수 있습니다.
 
 코딩을 즐기세요. 텍스트 내보내기가 깔끔하고 수식이 아름답게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

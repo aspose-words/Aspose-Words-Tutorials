@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Markdownsaveoptions
-
 
 Traitement de texte avec MarkdownSaveOptions est une ressource approfondie qui vous guide dans le traitement de texte avec MarkdownSaveOptions à l'aide de la bibliothèque Aspose.Words pour .NET. Les tutoriels vous proposent des explications étape par étape, le code source complet et des exemples pratiques pour comprendre et utiliser MarkdownSaveOptions afin d'exporter des documents Word au format Markdown. Vous apprendrez à personnaliser les options d'exportation, telles que la gestion des images, l'alignement du contenu des tableaux, la conversion des styles, etc. Cette ressource est essentielle pour les développeurs souhaitant intégrer la fonctionnalité d'exportation Markdown à leurs applications utilisant Aspose.Words pour .NET.
 
@@ -30,9 +23,7 @@ Traitement de texte avec MarkdownSaveOptions est une ressource approfondie qui v
 | [Convertir docx en markdown et enregistrer les images depuis docx](./convert-docx-to-markdown-save-images-from-docx/) | Apprenez à convertir des fichiers DOCX en Markdown tout en enregistrant les images extraites du document. |
 | [Enregistrer le Markdown – Guide complet avec extraction d'images](./how-to-save-markdown-full-guide-with-image-extraction/) | Apprenez à enregistrer du contenu Markdown en extrayant les images avec Aspose.Words pour .NET. |
 
-
 Apprenez à enregistrer un document Word en PDF, à récupérer un fichier Word corrompu et à le convertir en Markdown en utilisant C# et Aspose.Words.
-
 
 Apprenez à créer des PDF accessibles et à convertir des documents Word en Markdown avec un guide complet en C#.
 
@@ -40,23 +31,17 @@ Apprenez à créer des PDF accessibles et à convertir des documents Word en Mar
 
 ### [Enregistrer docx en markdown – Guide étape par étape C#](./save-docx-as-markdown-step-by-step-c-tutorial/)
 
-
 Apprenez à convertir des fichiers DOCX en Markdown en suivant un guide complet avec Aspose.Words pour .NET.
 
-
 Apprenez à convertir des fichiers DOCX en Markdown avec Aspose.Words grâce à un guide complet en C#.
-
 
 ### [Enregistrer docx en markdown – Guide complet C# avec extraction d'images](./save-docx-as-markdown-complete-c-guide-with-image-extraction/)
 
 Apprenez à enregistrer des fichiers DOCX en Markdown tout en conservant les équations LaTeX avec Aspose.Words pour .NET.
 
-
 Apprenez à enregistrer des fichiers DOCX en Markdown tout en conservant les équations LaTeX avec Aspose.Words pour .NET.
 
-
 Apprenez à convertir des fichiers DOCX en Markdown tout en exportant les équations grâce à Aspose.Words pour .NET.
-
 
 Apprenez à enregistrer des fichiers DOCX en Markdown en utilisant Aspose.Words avec un guide complet en C#.
 
@@ -83,20 +68,13 @@ Apprenez à convertir des documents Word en Markdown tout en exportant un PDF co
 ### [Comment enregistrer Word en Markdown – Guide complet C#](./how-to-save-word-as-markdown-complete-c-guide/)
 ### [Créer du markdown depuis Word – Guide complet C#](./create-markdown-from-word-full-c-guide/)
 
-
-
-
 Apprenez à exporter les équations LaTeX d’un document Word vers Markdown en utilisant Aspose.Words pour .NET.
 
 Apprenez à enregistrer un document Word au format Markdown avec un guide complet en C# utilisant Aspose.Words.
 
-
 Apprenez à enregistrer un document Word au format Markdown avec un guide complet utilisant Aspose.Words.
 
-
 Apprenez à enregistrer le Markdown depuis Word, extraire les images et convertir des fichiers DOCX avec Aspose.Words pour .NET.
-
-
 
 ### [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](./save-word-images-convert-word-to-markdown-with-aspose/)
 
@@ -112,12 +90,9 @@ Apprenez à exporter des fichiers DOCX en Markdown avec un guide complet en C#.
 
 ### [Enregistrer docx en markdown – Guide C# avec extraction d'images](./save-docx-as-markdown-extract-images-c-guide/)
 
-
 ### [Convertir DOCX en Markdown – Guide complet avec Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
 
 Apprenez à convertir des fichiers DOCX en Markdown avec un guide complet utilisant Aspose.Words pour .NET.
-
-
 
 ### [Comment intégrer des images dans Markdown depuis DOCX](./how-to-embed-images-in-markdown-from-docx/)
 
@@ -125,32 +100,21 @@ Apprenez à convertir des fichiers DOCX en Markdown avec un guide complet utilis
 
 Apprenez à enregistrer des documents Word en Markdown avec extraction d'images grâce à Aspose.Words pour .NET.
 
-
 Apprenez à enregistrer un document Word en Markdown tout en extriquant les images du fichier DOCX grâce à Aspose.Words pour .NET.
 
 ### [Conserver les sauts de ligne : convertir DOCX en Markdown](./preserve-line-breaks-convert-docx-to-markdown/)
 
 Apprenez à préserver les sauts de ligne lors de la conversion de fichiers DOCX en Markdown avec Aspose.Words pour .NET.
 
-
 ### [Déterminer l'extension de fichier lors de la conversion DOCX en Markdown – Guide complet](./determine-file-extension-while-converting-docx-to-markdown-c/)
 
 ### [Convertir Word en Markdown – Extraire les images en C#](./convert-word-to-markdown-extract-images-in-c/)
 
-
-
-
 ### [Convertir Word en Markdown en C# – Exporter les équations en LaTeX](./convert-word-to-markdown-in-c-export-equations-as-latex/)
-
-
-
 
 ### [Créer du Markdown à partir de Word avec Aspose – Guide étape par étape](./create-markdown-from-word-with-aspose-step-by-step-guide/)
 
-
-
 ### [Convertir Word en Markdown – Guide complet avec extraction d'images](./convert-word-to-markdown-full-guide-with-image-extraction/)
-
 
 ### [Enregistrer Word en Markdown avec Aspose.Words – Guide complet C#](./save-word-as-markdown-with-aspose-words-full-c-guide/)
 
@@ -166,11 +130,7 @@ Apprenez à convertir des documents Word en Markdown avec Aspose.Words grâce à
 
 ### [Créer un dossier d'actifs et convertir DOCX en Markdown avec Aspose.Words](./create-assets-folder-and-convert-docx-to-markdown-with-aspos/)
 
-
-
-
 Apprenez à enregistrer des fichiers DOCX en Markdown tout en conservant les paragraphes vides grâce à Aspose.Words pour .NET.
-
 
 Apprenez à exporter les liens d'un document DOCX vers Markdown en utilisant C# et Aspose.Words.
 ### [Chemin relatif d'image Markdown – Convertir Word en Markdown](./markdown-image-relative-path-convert-word-to-markdown/)
@@ -186,13 +146,10 @@ Apprenez à convertir des fichiers DOCX en Markdown avec C#, grâce à un guide 
 
 Apprenez à enregistrer des fichiers DOCX en Markdown tout en conservant les équations LaTeX avec Aspose.Words pour .NET.
 
-
 Apprenez à convertir des fichiers DOCX en Markdown en C# grâce à un guide complet de programmation avec Aspose.Words.
 ### [Enregistrer docx en markdown – Guide complet avec équations LaTeX](./save-docx-as-markdown-complete-guide-with-latex-equations/)
 
-
 Apprenez à récupérer un document Word corrompu et à le restaurer en utilisant Aspose.Words avec un guide complet en C#.
-
 
 Apprenez à exporter des documents Word en Markdown tout en conservant les ombres de formes et à générer des PDF/UA conformes.
 
@@ -220,15 +177,4 @@ Apprenez à convertir un fichier Markdown en document Word (docx) en C# avec un 
 
 Apprenez à convertir des fichiers DOCX en Markdown et à extraire les images avec Aspose.Words pour .NET.
 
-
 Apprenez à convertir des fichiers DOCX en Markdown tout en gérant les ombres de formes et en récupérant les documents corrompus grâce à Aspose.Words pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

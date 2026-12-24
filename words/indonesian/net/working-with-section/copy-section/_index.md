@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Bagian
-
 
 ## Perkenalan
 
@@ -122,14 +115,3 @@ Untuk informasi lebih lanjut, Anda dapat mengunjungi [Dokumentasi API Aspose.Wor
 ### Dapatkah saya mencoba Aspose.Words untuk .NET secara gratis?
 
 Ya, Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

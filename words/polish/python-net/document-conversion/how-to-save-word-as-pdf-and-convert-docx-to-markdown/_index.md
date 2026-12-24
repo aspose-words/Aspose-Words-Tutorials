@@ -39,10 +39,6 @@ title: Jak zapisać Worda jako PDF i przekonwertować DOCX na Markdown
 url: /pl/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Word jako PDF i przekonwertować DOCX na Markdown
 
 Jeśli potrzebujesz **zapisać Word jako PDF** jednocześnie konwertując ten sam plik DOCX na Markdown, ten tutorial pokazuje jednorazowy, powtarzalny przepływ pracy. Zobaczysz, jak Aspose.Words for Python może obsługiwać uszkodzone pliki źródłowe, eksportować równania jako LaTeX oraz zapewnić precyzyjną kontrolę nad pływającymi kształtami w wyjściowym PDF.
@@ -210,8 +206,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować LaTeX z Word: konwertuj DOCX na Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Zapisz Word jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z eksportem kształtów](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Jak wyeksportować LaTeX z Word i konwertować DOCX na Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Maak een toegankelijke PDF – Stapsgewijze gids voor het converteren van
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegankelijke PDF maken – Complete gids
 
 Heb je ooit **toegankelijke PDF** moeten maken vanuit een Word‑document, maar wist je niet welke API‑instellingen daadwerkelijk PDF/UA‑conformiteit garanderen? Je bent niet de enige. In veel bedrijven zal het juridische team een PDF afwijzen die niet getagd is voor toegankelijkheid, zelfs als de visuele lay-out er perfect uitziet.  
@@ -204,8 +200,3 @@ Heb je een variatie die je wilt delen? Misschien moet je een digitale handtekeni
 ![Schermafbeelding van een toegankelijke PDF geopend in Adobe Acrobat met de PDF/UA‑tag in de documenteigenschappen](/images/accessible-pdf-properties.png){: .center-image alt="voorbeeld van toegankelijke pdf in Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

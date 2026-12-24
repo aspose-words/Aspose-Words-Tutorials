@@ -20,10 +20,6 @@ title: C# में शैडो कैसे जोड़ें – पूर�
 url: /hi/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Shadow in C# – Complete Programming Guide
 
 C# में शैडो जोड़ना एक आम आवश्यकता है जब आप चाहते हैं कि आपके ग्राफ़िक्स पेज से बाहर निकल कर दिखें। इस ट्यूटोरियल में हम एक आकार (shape) की शैडो सेट करने के सटीक चरणों को देखेंगे, जिसमें शैडो दूरी (shadow distance) सेट करना, ब्लर (blur) समायोजित करना, और सही रंग चुनना शामिल है।  
@@ -248,8 +244,3 @@ dotnet run
 हर वैरिएशन समान कोर कॉन्सेप्ट को reinforce करता है, इसलिए आप किसी भी सीनारियो के लिए शैडो कस्टमाइज़ करने में सहज हो जाएंगे।  
 
 और सवाल हैं? कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

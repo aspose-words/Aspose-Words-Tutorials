@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten combineren en klonen
-
 
 ## Invoering
 
@@ -157,14 +150,3 @@ Absoluut! Met Aspose.Words kun je aangepaste styling en opmaak toepassen op gekl
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Words voor Java?
 
 Uitgebreide documentatie en aanvullende bronnen voor Aspose.Words voor Java vindt u op [hier](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

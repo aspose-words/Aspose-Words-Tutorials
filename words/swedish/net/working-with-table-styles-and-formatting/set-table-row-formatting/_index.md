@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en formaterad tabell i Word med Aspose.Words
 
 Det här exemplet visar hur man skapar ett Word-dokument som innehåller en formaterad tabell med hjälp av Aspose.Words för .NET. Du kommer att lära dig att initiera ett nytt dokument, konfigurera en tabell med specifik radformatering och utfyllnad, och spara dokumentet till en angiven sökväg. Den här guiden är idealisk för utvecklare som vill förbättra sina dokumentgenereringsmöjligheter med Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Installera Aspose.Words för .NET: Använd NuGet Package Manager för att installera Aspose.Words. Du kan köra följande kommando i Package Manager-konsolen:
    ```
@@ -39,12 +27,3 @@ Det här exemplet visar hur man skapar ett Word-dokument som innehåller en form
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

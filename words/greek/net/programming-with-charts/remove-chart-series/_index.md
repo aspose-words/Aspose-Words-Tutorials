@@ -66,23 +66,11 @@ og_description: Οδηγός βήμα‑βήμα για την αφαίρεση 
 og_image_alt: Οδηγός που δείχνει πώς να διαγράψετε μια συγκεκριμένη σειρά δεδομένων από ένα γράφημα στήλης σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση σειράς γραφήματος (Chart Series) από έγγραφο Word χρησιμοποιώντας το Aspose.Words για .NET
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word, να προσθέσετε ένα γράφημα στήλης με το DocumentBuilder και στη συνέχεια να διαγράψετε μια συγκεκριμένη σειρά δεδομένων από το γράφημα χρησιμοποιώντας τη μέθοδο ChartSeriesCollection.RemoveAt. Στο τέλος, θα έχετε ένα αποθηκευμένο έγγραφο με την ανεπιθύμητη σειρά αφαιρεμένη, παρέχοντάς σας ακριβή έλεγχο του περιεχομένου του γραφήματος απευθείας από κώδικα .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: Ο κώδικας λειτουργεί για οποιονδήποτε τύπ
 
 **Q: Αν αφαιρέσω τη μοναδική σειρά σε ένα γράφημα, θα αποθηκευτεί το γράφημα σωστά;**  
 A: Ένα γράφημα με μηδενικές σειρές παραμένει έγκυρο `Shape` και θα αποθηκευτεί, αλλά θα εμφανίζεται κενό στο τελικό έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

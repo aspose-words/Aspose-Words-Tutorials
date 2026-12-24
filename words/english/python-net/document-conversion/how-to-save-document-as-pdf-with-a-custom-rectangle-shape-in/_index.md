@@ -57,10 +57,6 @@ title: How to save document as PDF with a custom rectangle shape in Python
 url: /python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save document as PDF with a custom rectangle shape in Python
 
 If you need to **save document as PDF** while adding custom graphics, this guide shows you how. We’ll walk through creating a blank Word file, **drawing a rectangle shape**, setting its size, applying a visible shadow, and finally **export Word to PDF** using the Aspose.Words for Python library.
@@ -214,15 +210,8 @@ These extensions follow the same pattern: create a shape, configure its properti
 
 **Summary:** This tutorial showed you how to **save document as PDF** while **add rectangle shape**, **set rectangle dimensions**, and apply a custom shadow using Aspose.Words for Python. The complete script is ready to copy, run, and adapt to your own document‑automation pipelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Document as PDF with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

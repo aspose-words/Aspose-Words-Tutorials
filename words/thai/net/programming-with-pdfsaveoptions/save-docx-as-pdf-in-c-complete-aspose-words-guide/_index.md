@@ -22,10 +22,6 @@ title: บันทึก DOCX เป็น PDF ใน C# – คู่มือ
 url: /th/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก DOCX เป็น PDF ใน C# – คู่มือ Aspose.Words ฉบับสมบูรณ์  
 
 เคยสงสัยไหมว่า **บันทึก docx เป็น pdf** อย่างไรโดยไม่เสียรูปแบบ? บางทีคุณอาจลองใช้ไลบรารีหลายตัวแล้วเจอปัญหารูปภาพลอย และคิดว่า “ต้องมีวิธีที่ง่ายกว่านี้แน่ๆ” ข่าวดีคือ Aspose.Words ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย ในบทเรียนนี้เราจะอธิบายขั้นตอนการแปลงเอกสาร Word ไปเป็น PDF ปรับ **Aspose PDF save options** และแม้กระทั่งส่งออกรูปแบบลอยเป็นแท็กอินไลน์  
@@ -225,8 +221,3 @@ doc.FirstSection.PageSetup.Orientation = Orientation.Landscape;
 พร้อมก้าวต่อไปหรือยัง? ลองส่งออกเป็นรูปแบบอื่น (เช่น XPS, HTML) ด้วยตัวเลือกคล้ายกัน หรือสำรวจความสามารถ **PDF conversion** ของ Aspose เพื่อรวมหลายไฟล์ DOCX เป็น PDF ไฟล์เดียว ความเป็นไปได้ไม่มีที่สิ้นสุด และพื้นฐานที่คุณสร้างไว้ที่นี่จะช่วยคุณในทุกโครงการประมวลผลเอกสาร  
 
 ขอให้โค้ดของคุณทำงานได้อย่างราบรื่น และหากเจออุปสรรคใด ๆ อย่าลังเลที่จะแสดงความคิดเห็น — มีวิธีแก้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

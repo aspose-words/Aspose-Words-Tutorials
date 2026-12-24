@@ -34,10 +34,6 @@ title: كيفية تحميل ملف docx وترجمته إلى الفرنسية 
 url: /ar/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف docx وترجمته إلى الفرنسية في C#
 
 إذا كنت بحاجة إلى **how to load docx** ملفات وترجمتها إلى لغة أخرى، يوضح هذا الدليل سير العمل الكامل. سترى مثالًا عمليًا على *translate word document* يعمل ببرنامج C# واحد، بحيث يمكنك أتمتة المحتوى متعدد اللغات دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -266,8 +262,3 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 - [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [How to Load DOCX in C# – Complete Guide](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [How to Rewrite Document in C# – Load, Extract, and Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

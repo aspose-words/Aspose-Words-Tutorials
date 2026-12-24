@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg paginabreak in een Word-document in met Aspose.Words
 In deze interactieve tutorial leer je hoe je programmatisch paginabreaks aan een Word-document kunt toevoegen met Aspose.Words for .NET. Door een Document-object te maken en DocumentBuilder te gebruiken, kun je bepalen waar nieuwe pagina's beginnen, wat essentieel is voor het opmaken van rapporten, facturen of elk document met meerdere secties. Volg het stapsgewijze voorbeeld om de code in actie te zien en een voorbeeld van het resulterende bestand te bekijken.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Als dataDir geen afsluitende slash heeft, wordt de bestandsnaam direct aaneen
 
 **Q: Kan ik dezelfde DocumentBuilder‑instantie hergebruiken om meerdere breaks door het document heen in te voegen?**
 A: Ja, dezelfde DocumentBuilder kan herhaaldelijk worden gebruikt; elke aanroep van InsertBreak voegt een break in op de huidige cursorpositie van de builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

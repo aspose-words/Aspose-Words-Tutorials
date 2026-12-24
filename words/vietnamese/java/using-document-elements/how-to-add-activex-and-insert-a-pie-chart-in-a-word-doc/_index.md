@@ -35,10 +35,6 @@ title: Cách thêm ActiveX và chèn biểu đồ tròn trong tài liệu Word
 url: /vi/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm ActiveX và chèn biểu đồ tròn trong tài liệu Word
 
 Nếu bạn cần **cách thêm ActiveX** và nhúng biểu đồ vào tài liệu Word, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Sử dụng Aspose.Words, bạn có thể đặt một ActiveX CommandButton, tạo biểu đồ tròn, tách một lát để nhấn mạnh, và cuối cùng **lưu dưới dạng DOCX** chỉ trong vài dòng C#.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

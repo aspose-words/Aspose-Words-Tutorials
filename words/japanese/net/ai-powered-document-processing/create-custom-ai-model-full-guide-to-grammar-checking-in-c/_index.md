@@ -50,10 +50,6 @@ title: カスタムAIモデルの作成 – C#で文法チェックを行う完�
 url: /ja/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム AI モデルの作成 – C# における文法チェックの完全ガイド
 
 Word 文書の文法エラーを検出できる **カスタム AI モデル** を作りたいと思ったことはありませんか？ あなたは一人ではありません。多くのプロジェクトで **AI で文法をチェック** したいケースが出てきますが、従来のクラウドサービスは重く、コストが高く感じられます。
@@ -294,8 +290,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose Load Options – カスタムフォント設定で DOCX をロード](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Docx ファイルを Markdown に変換](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

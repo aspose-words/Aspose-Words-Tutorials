@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szó szerinti szóródási diagram létrehozása az Aspose.Words használatával
 
 Az Aspose.Words for .NET leegyszerűsíti a Word-dokumentumok programozott létrehozását és kezelését. Ez a példa bemutatja, hogyan lehet pontdiagramot beszúrni egy Word-dokumentumba. A dokumentum inicializálásával a `DocumentBuilder` Tartalomkészítéshez és diagramadatok programozott beszúrásához hatékonyan adhat hozzá professzionális minőségű pontdiagramokat a dokumentumaihoz. Intuitív API-jával az Aspose.Words leegyszerűsíti a dokumentumautomatizálást a .NET-fejlesztők számára, időt és energiát takarítva meg.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 A példa futtatásához kövesse az alábbi lépéseket:  
 
@@ -49,12 +37,3 @@ A példa futtatásához kövesse az alábbi lépéseket:
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

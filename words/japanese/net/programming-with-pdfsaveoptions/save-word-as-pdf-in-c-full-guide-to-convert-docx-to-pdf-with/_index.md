@@ -22,10 +22,6 @@ title: C#でWordをPDFとして保存 – Shapeエクスポート付きDOCXか�
 url: /ja/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word を PDF に保存する完全ガイド
 
 .NET アプリから **Word を PDF に保存** したいと思ったことはありませんか？ ただし、浮動画像の位置を正しく保つ方法が分からないこともあるでしょう。あなたは一人ではありません。画像、テキストボックス、チャートなどを含む DOCX を変換すると、これらの要素が消えてしまったり、別のページにずれたりして、開発者はよく壁にぶつかります。
@@ -208,8 +204,3 @@ namespace WordToPdfDemo
 次のステップとして、**convert word pdf c#** を他の出力形式（HTML、XPS）に拡張したり、デジタル署名など高度な PDF 機能に挑戦したりしてみてください。可能性は無限大で、基本パターンは変わりません：ロード → 設定 → 保存。
 
 何か独自の工夫や質問があればコメントを残すか、下記の GitHub gist にプルリクエストを送ってください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

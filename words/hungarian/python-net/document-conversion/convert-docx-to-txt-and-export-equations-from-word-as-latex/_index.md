@@ -56,10 +56,6 @@ title: docx konvertálása txt-re és egyenletek exportálása Wordből LaTeX-be
 url: /hu/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása txt-re – Word egyenletek exportálása LaTeX-be
 
 Valaha is szükséged volt **convert docx to txt**-re, de aggódtál, hogy a bonyolult egyenletek eltűnnek? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor megpróbálja a sima szöveget kinyerni egy Office Math-ot tartalmazó Word fájlból. A jó hír? Néhány Python sorral és az Aspose.Words segítségével **export equations from word**-t tiszta LaTeX‑ként exportálhatod, majd **save word as txt**-et anélkül, hogy egyetlen szimbólumot is elveszítenél.
@@ -225,8 +221,3 @@ Boldog kódolást, és legyen a LaTeX‑ed mindig az első próbálkozásra ford
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Dokumentum mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

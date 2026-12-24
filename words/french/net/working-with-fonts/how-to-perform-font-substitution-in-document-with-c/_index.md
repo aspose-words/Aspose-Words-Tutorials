@@ -37,10 +37,6 @@ title: Comment effectuer la substitution de police dans un document avec C#
 url: /fr/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substitution de police dans le document – tutoriel complet C#
 
 Si vous avez besoin de **font substitution in document** pour rendre correctement les fichiers chinois anciens, ce guide vous montre exactement comment procéder. En configurant le bon encodage de texte et en remplaçant une police obsolète par une police moderne, vous garantissez que le DOCX final s’affiche comme prévu.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Journaliser les avertissements de substitution de police – Guide complet Aspose.Words](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Charger avec encodage dans un document Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

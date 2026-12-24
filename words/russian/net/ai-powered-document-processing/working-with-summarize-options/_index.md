@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с параметрами резюмирования
 
 ## Введение
@@ -124,14 +118,3 @@ Aspose.Words в основном работает с документами Word
 
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникли какие-либо проблемы или есть вопросы, посетите [форум поддержки](https://forum.aspose.com/c/words/8/) для руководства.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

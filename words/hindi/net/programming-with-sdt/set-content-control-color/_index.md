@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री नियंत्रण रंग सेट करें
 
 ## परिचय
@@ -102,14 +96,3 @@ Aspose.Words SDTs के लिए इवेंट हैंडलिंग क�
 ### क्या दस्तावेज़ से SDT को हटाना संभव है?
 
 हां, आप कॉल करके SDT हटा सकते हैं `Remove()` SDT के मूल नोड पर विधि।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

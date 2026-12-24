@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des notes de bas de page et de fin dans Aspose.Words pour Java
-
 
 Dans ce tutoriel, nous vous expliquerons comment utiliser les notes de bas de page et de fin dans Aspose.Words pour Java. Les notes de bas de page et de fin sont des éléments essentiels à la mise en forme des documents, souvent utilisés pour les citations, les références et les informations complémentaires. Aspose.Words pour Java offre des fonctionnalités robustes pour une utilisation fluide des notes de bas de page et de fin.
 
@@ -134,14 +127,3 @@ Oui, vous pouvez personnaliser la mise en forme des notes de bas de page et des 
 Oui, les notes de bas de page et les notes de fin sont essentielles pour fournir des références et des informations supplémentaires dans les documents.
 
 N'hésitez pas à explorer les autres fonctionnalités d'Aspose.Words pour Java et à améliorer vos capacités de création de documents. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

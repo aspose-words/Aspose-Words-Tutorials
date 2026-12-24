@@ -23,10 +23,6 @@ title: Återställ trasigt Word-dokument – Komplett Java-guide
 url: /sv/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återställ skadat Word-dokument – Komplett Java-guide
 
 Har du någonsin stirrat på en **återställa skadat Word-dokument** och funderat på om du måste skriva om allt? Du är inte ensam. Korrupta *.docx*‑filer dyker upp när en skrivoperation avbryts, en hårddisk hackar eller när en e‑postbilaga blir förvanskad. Den goda nyheten? Du behöver inte kasta bort filen. I den här handledningen går vi igenom ett praktiskt sätt att **öppna korrupta docx**‑filer och **återställa skadat Word**‑dokument med Aspose.Words för Java.
@@ -181,8 +177,3 @@ Har du fler frågor om dokumentåterställning, eller vill du se en demo med bat
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

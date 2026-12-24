@@ -58,10 +58,6 @@ title: Imposta la dimensione del pulsante in Word con Java – Guida completa ad
 url: /it/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la Dimensione del Pulsante in Word con Java – Guida Completa a Aspose.Words
 
 Ti sei mai chiesto come **impostare la dimensione del pulsante** all'interno di un file Word senza aprire l'interfaccia utente? Non sei l'unico. Quando devi generare un documento compilato al volo—ad esempio, un pacchetto di onboarding con un pulsante “Submit”—farlo programmaticamente fa risparmiare ore di lavoro manuale.
@@ -236,8 +232,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Come rimuovere i piè di pagina dai documenti Word usando Aspose.Words per Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java: Guida Completa all'Elaborazione di Documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

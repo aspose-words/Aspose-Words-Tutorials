@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cabeçalho Setext
 
 ## Introdução
@@ -150,14 +144,3 @@ A Aspose oferece uma [teste gratuito](https://releases.aspose.com/) que você po
 
 ### Onde posso obter suporte para o Aspose.Words para .NET?
 Você pode obter suporte da comunidade Aspose em seu [fórum de suporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

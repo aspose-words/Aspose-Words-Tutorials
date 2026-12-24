@@ -20,10 +20,6 @@ title: 如何在 C# 中检测字体 – 使用 Aspose.Words 的回调
 url: /zh/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中检测字体 – 使用 Aspose.Words 的回调
 
 是否曾经需要**检测 Word 文档中的字体**，并且在转换后发现某些字符显示异常？你并不孤单。在许多实际项目中——发票生成器、报表导出器或批处理流水线——缺失的字体会导致静默的布局错误，难以调试。
@@ -314,8 +310,3 @@ No missing fonts detected.
 ## 小结
 
 我们已经通过将自定义警告回调接入 Aspose.Words，完整演示了**如何检测 Word 文档中的字体**。这种方法轻量、易于实现，只需
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

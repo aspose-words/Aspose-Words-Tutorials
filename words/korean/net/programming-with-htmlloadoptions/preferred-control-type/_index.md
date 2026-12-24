@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 선호하는 컨트롤 유형
 
 ## 소개
@@ -119,15 +113,3 @@ Aspose.Words for .NET은 복잡한 요소를 포함한 HTML에 대한 포괄적�
 
 ### Aspose.Words for .NET에 대한 무료 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

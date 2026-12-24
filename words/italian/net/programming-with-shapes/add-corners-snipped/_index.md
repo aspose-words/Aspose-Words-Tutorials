@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi angoli tagliati
 
 ## Introduzione
@@ -106,14 +100,3 @@ Sebbene sia possibile utilizzare una versione di prova gratuita o una licenza te
 
 ### Aspose.Words è compatibile con altri formati?
 Sì, Aspose.Words supporta numerosi formati di documenti, tra cui DOCX, PDF, HTML e altri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

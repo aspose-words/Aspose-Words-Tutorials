@@ -22,10 +22,6 @@ title: जावा में वर्ड दस्तावेज़ बना
 url: /hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट जावा बनाएं – शैडो इफ़ेक्ट के साथ रेक्टेंगल शेप जोड़ें
 
 क्या आपको कभी **create word document java** बनाना पड़ा और उसे थोड़ा ज़्यादा प्रोफेशनल दिखाना था? शायद आप एक रिपोर्ट जेनरेटर बना रहे हैं और साधारण पेज काफी नहीं है। अच्छी खबर? Aspose.Words for Java के साथ आप डॉक्यूमेंट में एक रेक्टेंगल शेप जोड़ सकते हैं, उसे कलर दे सकते हैं, और यहाँ तक कि एक हल्का शैडो भी लगा सकते हैं—सिर्फ़ कुछ लेडीज़ में।
@@ -206,8 +202,3 @@ public class ShadowEffectDemo {
 अगला क्या? कई shapes को लेयर करें, `ShadowStyle.ETCHED` के साथ अलग visual feel आज़माएँ, या इसे table generation के साथ मिलाकर पूरी‑फ़ीचर वाली रिपोर्ट बनाएं। संभावनाएँ केवल आपकी कल्पना (और शायद Aspose license tier) तक सीमित हैं।
 
 यदि आपको कोई समस्या आती है या आगे की सुधारों के लिए विचार हैं, तो नीचे कमेंट करें। Happy coding, और अपने Word दस्तावेज़ों को थोड़ा कम बोरिंग बनाते रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

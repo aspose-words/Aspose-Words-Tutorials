@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отобразить информацию о версии Aspose.Words в Java: руководство разработчика
 
 ## Введение
@@ -164,14 +157,3 @@ A5: Убедитесь, что ваш `build.gradle` файл содержит �
 - **Бесплатная пробная версия**: [Начать сейчас](https://releases.aspose.com/words/java/)
 - **Временная лицензия**: [Получить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

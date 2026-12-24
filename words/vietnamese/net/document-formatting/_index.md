@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng tài liệu
-
 
 Hướng dẫn này bao gồm nhiều khía cạnh khác nhau như định dạng văn bản, đoạn văn, bảng, hình ảnh và nhiều hơn nữa. Hướng dẫn này cung cấp các ví dụ mã rõ ràng và giải thích từng bước để hướng dẫn bạn thực hiện quy trình định dạng tài liệu bằng Aspose.Words. Cho dù bạn là người mới bắt đầu hay là nhà phát triển có kinh nghiệm, hướng dẫn này sẽ là nguồn tài nguyên có giá trị để cải thiện kỹ năng định dạng tài liệu của bạn bằng Aspose.Words cho .NET.
 
@@ -30,14 +23,3 @@ Hướng dẫn này bao gồm nhiều khía cạnh khác nhau như định dạn
 | [Thay đổi khoảng cách đoạn văn và thụt lề theo kiểu Châu Á trong tài liệu Word](./change-asian-paragraph-spacing-and-indents/) | Tìm hiểu cách thay đổi khoảng cách đoạn văn và thụt lề theo kiểu Châu Á trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước toàn diện này. |
 | [Chèn vào lưới trong tài liệu Word](./snap-to-grid/) | Tìm hiểu cách bật Snap to Grid trong tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn chi tiết này bao gồm các điều kiện tiên quyết, hướng dẫn từng bước và Câu hỏi thường gặp. |
 | [Nhận phân cách kiểu đoạn văn trong tài liệu Word](./get-paragraph-style-separator/) Tìm hiểu cách xác định và xử lý các dấu phân cách kiểu đoạn văn trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn toàn diện, từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

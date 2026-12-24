@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerdeki Paragrafları ve Metni Şekillendirme
 
 ## giriiş
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Alt kenar boşluğu puan olarak
 Bu kapsamlı kılavuzda, belgelerdeki paragrafları ve metni biçimlendirmek için Aspose.Words for Java'nın güçlü yeteneklerini inceledik. Temel metin düzenlemesinden gelişmiş özelliklere kadar belgelerinizi programatik olarak nasıl oluşturacağınızı, biçimlendireceğinizi ve geliştireceğinizi öğrendiniz. Aspose.Words for Java, geliştiricilerin belge biçimlendirme görevlerini verimli bir şekilde otomatikleştirmesini sağlar. Aspose.Words for Java ile belge biçimlendirmede uzmanlaşmak için farklı özelliklerle pratik yapmaya ve denemeler yapmaya devam edin.
 
 Artık Aspose.Words for Java kullanarak belgelerdeki paragrafları ve metinleri nasıl biçimlendireceğiniz konusunda sağlam bir anlayışa sahip olduğunuza göre, özel ihtiyaçlarınıza göre uyarlanmış, güzelce biçimlendirilmiş belgeler oluşturmaya hazırsınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

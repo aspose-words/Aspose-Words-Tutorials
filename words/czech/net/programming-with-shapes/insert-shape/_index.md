@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit tvar
 
 ## Zavedení
@@ -127,14 +121,3 @@ Použijte `RelativeHorizontalPosition` a `RelativeVerticalPosition` vlastnosti p
 
 ### Mohu seskupit více tvarů dohromady?
 Ano, Aspose.Words pro .NET umožňuje seskupovat tvary pomocí `GroupShape` třída.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

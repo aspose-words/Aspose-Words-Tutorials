@@ -59,10 +59,6 @@ title: Αποθήκευση Word ως PDF – Δημιουργία προσβά�
 url: /el/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF – Δημιουργία Προσβάσιμου PDF/A‑2U με Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε Word ως PDF** αλλά επίσης να εγγυηθείτε ότι το παραγόμενο αρχείο πληροί τα πρότυπα προσβασιμότητας; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν ανακαλύπτουν ότι ένα απλό PDF δεν αρκεί για προγράμματα ανάγνωσης οθόνης ή νομική αρχειοθέτηση.  
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 
 - [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hoe een leeg document te maken en vormen toe te voegen met Aspose.Words i
 url: /nl/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg document te maken en vormen toe te voegen met Aspose.Words in C#
 
 Als je een **leeg document moet maken** en dit wilt vullen met grafische elementen, laat deze gids je precies zien hoe. Je ziet hoe je een **rechthoekvorm kunt invoegen**, andere tekenobjecten kunt toevoegen, en vervolgens **meerdere vormen kunt groeperen** zodat ze zich als één geheel gedragen.
@@ -189,8 +185,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Leeg Word‑document maken met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

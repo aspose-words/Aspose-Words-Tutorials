@@ -21,10 +21,6 @@ title: 从Word创建可访问的PDF – 完整指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建可访问的 PDF – 完整指南
 
 是否曾需要 **创建可访问的 PDF**，但不确定该调整哪些设置？你并不孤单。许多开发者在发现普通的 PDF 导出往往让屏幕阅读器用户无法获取信息时，都会卡住。
@@ -195,8 +191,3 @@ namespace AccessiblePdfDemo
 请记住，可访问的 PDF 不仅是锦上添花——它是包容性软件的必需品。尝试一下，根据项目需求调整选项，让用户享受对所有人都友好的内容。
 
 祝编码愉快，愿你的 PDF 始终可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

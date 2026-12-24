@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中嵌入子集字體
 
 ## 介紹
@@ -91,15 +85,3 @@ Aspose.Words for .NET 支援文件中使用的所有 TrueType 字體的子集嵌
 
 ### 我如何驗證我的 PDF 中嵌入了哪些字體？
 您可以在 Adobe Acrobat Reader 中開啟 PDF，並檢查「字型」標籤下的屬性以查看嵌入的字型。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

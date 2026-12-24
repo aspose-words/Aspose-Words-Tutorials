@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中使用主题和样式
 
 Aspose.Words for .NET 教程：Word 文档中主题和样式的使用，是学习如何在 Word 文档中使用样式和主题的绝佳资源。这些详细的教程将逐步指导您完成各个方面，例如创建、应用和修改样式，以及使用预定义主题。您还将学习如何通过修改字体、大小、颜色、边框等属性来自定义样式和主题。
@@ -29,14 +23,3 @@ Aspose.Words for .NET 教程：Word 文档中主题和样式的使用，是学�
 | [在 Word 中获取文档主题属性](./get-theme-properties/) 了解如何使用 Aspose.Words for .NET 访问和管理 Word 中的文档主题属性。通过我们的指南学习如何检索字体和颜色。|
 | [在 Word 文档中设置主题属性](./set-theme-properties/) 了解如何使用 Aspose.Words for .NET 在 Word 文档中设置主题属性。按照我们的分步指南轻松自定义字体和颜色。|
 | [在 Word 中插入文档样式分隔符](./insert-style-separator/) 了解如何使用 Aspose.Words for .NET 在 Word 中插入文档样式分隔符。本指南提供管理文档样式的说明和技巧。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

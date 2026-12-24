@@ -49,10 +49,6 @@ title: 'บันทึกเอกสารเป็นภาพ: แปลง 
 url: /th/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็นภาพ: แปลง DOCX เป็น PNG ด้วย Python
 
 หากคุณต้องการ **บันทึกเอกสารเป็นภาพ** และสร้างการพรีวิวแบบเดียวสำหรับไฟล์ Word ที่มีหลายหน้า คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Words for Python คุณยังจะได้เรียนรู้วิธี **แปลง DOCX เป็น PNG** ในขั้นตอนเดียวที่ง่ายดาย
@@ -199,8 +195,3 @@ print(f"Document successfully saved as image: {output_path}")
 - [เพิ่มประสิทธิภาพการจัดการภาพ RTF ใน Python ด้วย Aspose.Words API: บันทึกเป็น WMF และรับรองความเข้ากันได้](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [แปลง DOCX เป็น XAML แบบ Fixed-Form ใน Python ด้วย Aspose.Words: คู่มือครบถ้วน](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

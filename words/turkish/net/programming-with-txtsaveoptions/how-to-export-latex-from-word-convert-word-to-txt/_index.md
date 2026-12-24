@@ -22,10 +22,6 @@ title: Word'den LaTeX Nasıl Dışa Aktarılır – Word'ü TXT'ye Dönüştür
 url: /tr/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX Nasıl Dışa Aktarılır – Word'ü TXT'ye Dönüştürme
 
 Hiç **Word'den LaTeX nasıl dışa aktarılır** diye merak ettiniz mi? Saçınızı yolmak zorunda kalmadan! Tek başınıza değilsiniz. Birçok geliştirici `.docx` dosyalarındaki denklemleri alıp LaTeX boru hatlarına beslemek zorunda ve en kolay yol **Word'ü TXT'ye dönüştürmek** ve kütüphaneye OfficeMath nesneleri için LaTeX üretmesini söylemek.
@@ -207,8 +203,3 @@ C: `HtmlSaveOptions` kullanın ve `OfficeMathExportMode = OfficeMathExportMode.L
 Bir sonraki meydan okumaya hazır mısınız? Bu aracı bir PDF oluşturucu ile zincirleyin ya da akademik makalelerden oluşan bir klasörü toplu işleyin. Ayrıca `OfficeMathExportMode` değerlerini (`MathML`, `Image`) deneyerek hangi formatın boru hattınıza daha uygun olduğunu görebilirsiniz.
 
 Bu öğreticiyi faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın ya da kendi ipuçlarınızı yorum olarak bırakın. Mutlu kodlamalar ve denklemlerinizin ilk denemede derlenmesi dileğiyle! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

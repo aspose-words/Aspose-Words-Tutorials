@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in tabel vervangen
 
 ## Invoering
@@ -111,14 +105,3 @@ Met Aspose.Words voor .NET kunt u geavanceerde methoden gebruiken om tekst te ve
 
 ### Wat als de te vervangen tekst speciale tekens bevat?
 Speciale tekens moeten worden geëscaped of correct worden verwerkt met behulp van de juiste methoden die Aspose.Words voor .NET biedt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

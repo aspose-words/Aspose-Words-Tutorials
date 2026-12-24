@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen opslaan als WMF
 
 ## Invoering
@@ -90,14 +84,3 @@ Zeker weten! Aspose biedt uitgebreide ondersteuning via hun forums. Je kunt cont
 
 ### Zijn er specifieke systeemvereisten voor Aspose.Words voor .NET?
 Aspose.Words voor .NET is compatibel met .NET Framework, .NET Core en .NET Standard. Zorg ervoor dat uw ontwikkelomgeving aan deze vereisten voldoet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

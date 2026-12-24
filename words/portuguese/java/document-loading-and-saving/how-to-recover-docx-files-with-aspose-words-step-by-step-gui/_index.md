@@ -24,10 +24,6 @@ title: Como Recuperar Arquivos DOCX com Aspose.Words – Guia Passo a Passo
 url: /pt/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recuperar Arquivos DOCX com Aspose.Words – Guia Completo
 
 Já abriu um documento Word e foi recebido por uma mensagem de erro críptica? Se você precisa **recuperar um DOCX** que se recusa a carregar, aprender **como recuperar DOCX** com Aspose.Words é a rota mais rápida. Neste tutorial, vamos percorrer um exemplo prático que **recupera um documento Word** enquanto lhe dá controle total sobre o modo de recuperação.
@@ -245,8 +241,3 @@ Agora você sabe **como recuperar DOCX** com Aspose.Words, como **definir o modo
 Próximos passos? Experimente trocar o formato de saída para PDF, HTML ou até texto simples para ver como a recuperação se comporta nas conversões. Você também pode explorar a classe `DocumentBuilder` para corrigir programaticamente problemas comuns (por exemplo, adicionar cabeçalhos ausentes) antes de salvar.
 
 Sinta-se à vontade para experimentar, compartilhar suas descobertas ou fazer perguntas de follow‑up nos comentários. Boa codificação, e que seus documentos permaneçam saudáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

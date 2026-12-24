@@ -7,12 +7,7 @@ weight: 11
 url: /de/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Die Leistungsfähigkeit von Dokumentlesezeichen nutzen
-
 
 ## Einführung
 
@@ -158,9 +153,3 @@ Auf jeden Fall! Sie können Text und andere Inhalte aus Lesezeichen extrahieren,
 ### Wo kann ich auf die Aspose.Words-API-Dokumentation für Python zugreifen?
 
  Die Dokumentation zur Aspose.Words für Python-API finden Sie unter[Hier](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

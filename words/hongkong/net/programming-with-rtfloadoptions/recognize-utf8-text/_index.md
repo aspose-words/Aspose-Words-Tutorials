@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 識別 Utf8 文本
 
 ## 介紹
@@ -106,14 +100,3 @@ UTF-8 是一種字元編碼標準，可以表示 Unicode 標準中的任何字�
 ### 在哪裡可以找到更多文件和支援？
 
 如需更多文檔，請訪問 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/)。如果您需要支持，請查看 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

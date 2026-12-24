@@ -44,10 +44,6 @@ title: تحويل ملف docx إلى txt وتصدير معادلات W
 url: /ar/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل docx إلى txt وتصدير معادلات Word إلى LaTeX
 
 إذا كنت بحاجة إلى **convert docx to txt** مع الحفاظ على المحتوى الرياضي، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم أيضًا **how to convert word equations to LaTeX** و **save word document as plain text** في خطوة واحدة، بحيث يمكنك إدخال الناتج في خطوط الأنابيب العلمية أو مولّدات المواقع الثابتة.
@@ -186,8 +182,3 @@ print("Conversion complete: DOCX → TXT with LaTeX equations.")
 
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

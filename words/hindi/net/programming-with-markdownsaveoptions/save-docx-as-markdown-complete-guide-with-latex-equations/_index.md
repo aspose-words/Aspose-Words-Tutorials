@@ -55,10 +55,6 @@ title: docx को markdown में सहेजें – LaTeX समीक�
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – LaTeX समीकरणों के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **docx को markdown के रूप में सहेजें** बिना अपनी गणितीय समीकरणों को खोए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें एक साफ़ Markdown फ़ाइल चाहिए होती है जो OfficeMath समीकरणों को भी बरकरार रखे। इस ट्यूटोरियल में हम एक सीधा‑सादा समाधान देखेंगे जो **docx को markdown में बदलता** है, समीकरणों को LaTeX के रूप में रखता है, और किसी भी .NET प्रोजेक्ट के साथ काम करता है।
@@ -194,8 +190,3 @@ foreach (var file in files)
 
 - [docx को markdown में बदलें – Aspose.Words के साथ Math समीकरणों को LaTeX में एक्सपोर्ट करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word इमेजेज़ सहेजें – Aspose के साथ Word को Markdown में बदलें](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

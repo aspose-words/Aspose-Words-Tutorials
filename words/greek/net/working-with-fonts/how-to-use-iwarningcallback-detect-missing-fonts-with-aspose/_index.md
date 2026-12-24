@@ -32,10 +32,6 @@ title: Πώς να χρησιμοποιήσετε το IWarningCallback – Εν
 url: /el/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το IWarningCallback – Εντοπισμός ελλειπόντων γραμματοσειρών με το Aspose.Words
 
 Η χρήση του **IWarningCallback** είναι απαραίτητη όταν εργάζεστε με το Aspose.Words και χρειάζεται να **εντοπίσετε ελλείπουσες γραμματοσειρές** σε ένα αρχείο DOCX. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από ένα πλήρες παράδειγμα αντιγραφής‑και‑επικόλλησης που δείχνει ακριβώς πώς να χρησιμοποιήσετε το IWarningCallback για να συλλάβετε προειδοποιήσεις αντικατάστασης γραμματοσειρών, γιατί είναι σημαντικό και τι να κάνετε μόλις τις καταγράψετε.
@@ -218,8 +214,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

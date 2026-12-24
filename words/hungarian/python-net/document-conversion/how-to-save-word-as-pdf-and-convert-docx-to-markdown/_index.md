@@ -38,10 +38,6 @@ title: Hogyan mentse a Word-öt PDF-ként, és konvertálja a DOCX-et Markdownra
 url: /hu/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot PDF‑ként, és konvertálja a DOCX‑et Markdown‑ra
 
 Ha **Word dokumentumot PDF‑ként** szeretne menteni, miközben ugyanazt a DOCX fájlt Markdown‑ra konvertálja, ez a bemutató egyetlen, újrahasználható munkafolyamatot mutat be. Meg fogja látni, hogyan képes az Aspose.Words for Python a sérült forrásfájlok kezelésére, az egyenletek LaTeX‑ként exportálására, és finomhangolt vezérlést biztosít a lebegő alakzatok felett a PDF kimenetben.
@@ -209,8 +205,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk LaTeX‑et a Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Word mentése PDF‑ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Hogyan exportáljunk LaTeX‑et a Word‑ből és konvertáljuk a DOCX‑et Markdown‑ra](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

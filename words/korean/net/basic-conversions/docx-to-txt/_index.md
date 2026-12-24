@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx를 Txt로 변환
 
 ## 소개
@@ -105,16 +99,3 @@ TXT 파일은 서식 있는 텍스트 형식을 지원하지 않으므로 출력
 ### Aspose.Words for .NET에 대한 추가 튜토리얼과 지원은 어디에서 찾을 수 있나요?
 
 더 많은 튜토리얼은 다음에서 찾을 수 있습니다. [Aspose 문서](https://reference.aspose.com/words/net/), 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

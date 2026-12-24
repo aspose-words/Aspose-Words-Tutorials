@@ -65,10 +65,6 @@ title: Lưu docx thành pdf với Aspose.Words – Hướng dẫn từng bước
 url: /vi/python/document-conversion/save-docx-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành pdf với Aspose.Words – Hướng dẫn toàn diện
 
 Cần **lưu docx thành pdf** mà không mở Microsoft Word? Với Aspose.Words bạn có thể **chuyển đổi Word sang PDF** chỉ bằng hai dòng mã Python. Cho dù bạn đang xây dựng một công cụ báo cáo hay tự động tạo hoá đơn, khả năng xuất tài liệu Word sang PDF là yêu cầu hàng ngày của nhiều nhà phát triển.
@@ -302,8 +298,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Xuất cấu trúc tài liệu Word sang tài liệu PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

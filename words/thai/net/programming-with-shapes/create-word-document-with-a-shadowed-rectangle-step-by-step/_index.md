@@ -22,10 +22,6 @@ title: สร้างเอกสาร Word พร้อมสี่เหล�
 url: /th/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word พร้อมสี่เหลี่ยมเงา – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **create word document** ที่มีสี่เหลี่ยมที่มีเงาสวยงามอยู่บ้างหรือไม่ แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องเริ่มต้นใช้งาน Aspose.Words.  
@@ -212,8 +208,3 @@ A: ใช่ API ไม่ขึ้นกับเวอร์ชัน; เพ�
 ทดลองได้ตามสบาย—การเปลี่ยนสี, ความเบลอ, หรือขนาดของเงาสามารถเปลี่ยนรูปลักษณ์ของเอกสารได้อย่างมาก
 
 *พร้อมนำไปใช้ในผลิตภัณฑ์จริงหรือยัง? ดึงโค้ด, ปรับพารามิเตอร์, แล้วดูไฟล์ Word ของคุณได้รับการตกแต่งระดับมืออาชีพในไม่กี่วินาที*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

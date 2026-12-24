@@ -23,19 +23,6 @@ title: C#'de Belgeyi TXT Olarak Kaydet – DOCX'i TXT'ye Dönüştür
 url: /tr/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi TXT Olarak Kaydet – DOCX'i TXT'ye Dönüştür
 
 Kaynak dosyanız bir Word dosyası iken **belgeyi txt olarak kaydet**meniz gerektiğinde hiç yalnız değilsiniz. Birçok otomasyon hattında DOCX raporları alıyoruz, ancak sonraki sistemler sadece düz metni anlayabiliyor. İyi haber? Birkaç satır C# koduyla **docx'i txt'ye dönüştürebilir**, Unicode karakterlerini koruyabilir ve hatta Office Math'i okunabilir semboller olarak dışa aktarabilirsiniz—IDE'nizden çıkmadan.
@@ -209,8 +196,3 @@ Bu maddeler, **save document as txt** temel fikri üzerine inşa edilerek belge 
 **Özetle:** Artık C#'ta *belgeyi txt olarak kaydet*, *docx'i txt'ye dönüştür*, *kodlamayı nasıl ayarlarsınız* ve *matematiği düz metin olarak dışa aktar* yöntemlerini biliyorsunuz. Kodu projenize ekleyin, ortamınıza göre seçenekleri ayarlayın ve düz metin dışa aktarmalarını bir profesyonel gibi yönetin.
 
 Sorularınız mı var ya da işbirliği yapmayan zor bir DOCX mi var? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

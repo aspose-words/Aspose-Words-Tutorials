@@ -32,10 +32,6 @@ title: 如何使用 Python 为 Word 文档中的形状添加阴影
 url: /zh/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 为 Word 文档中的形状添加阴影
 
 如果你需要 **为形状添加阴影**，本指南提供了一个完整、可运行的解决方案。你将看到如何创建 Word 文件、插入矩形形状，并使用 Aspose.Words for Python 库应用 30 % 透明度的阴影。
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [How to create rectangle shape in a Word document using Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

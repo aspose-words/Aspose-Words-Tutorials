@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création d'une section répétitive de tableau mappée sur une partie XML personnalisée
 
 ## Introduction
@@ -128,14 +122,3 @@ Oui, vous pouvez structurer votre partie XML personnalisée avec n’importe que
 
 ### Comment ajouter plus de lignes à la section répétitive ?
 La section répétitive réplique automatiquement la structure de ligne pour chaque élément du chemin XML mappé.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

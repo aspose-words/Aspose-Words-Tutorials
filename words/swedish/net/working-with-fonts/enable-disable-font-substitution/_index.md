@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera Inaktivera teckensnittsersättning
 
 ## Introduktion
@@ -122,14 +116,3 @@ Ja, Aspose.Words tillhandahåller metoder för att logga och spåra teckensnitts
 ### Kan jag använda den här metoden för andra dokumentformat förutom DOCX?
 
 Absolut! Aspose.Words stöder olika format, och du kan tillämpa dessa teckensnittsinställningar på alla format som stöds.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

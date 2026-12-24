@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نوع الحماية في مستند Word
 
 ## مقدمة
@@ -93,14 +87,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح لك بإنشاء مست
 
 ### هل Aspose.Words متوافق مع .NET Core؟
 نعم، Aspose.Words متوافق مع كل من .NET Framework و.NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

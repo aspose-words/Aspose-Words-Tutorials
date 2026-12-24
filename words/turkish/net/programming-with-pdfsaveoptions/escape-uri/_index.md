@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde URI'den Kaçış
 
 ## giriiş
@@ -107,15 +101,3 @@ Kesinlikle! Aspose.Words, dahili belge bağlantıları, yer imleri ve harici URL
 ### Aspose.Words for .NET hakkında daha detaylı dokümanları nerede bulabilirim?
 
 Ayrıntılı dokümantasyonu bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

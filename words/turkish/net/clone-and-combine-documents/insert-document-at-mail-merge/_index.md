@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Posta Birleştirmede Ekle
 
 ## giriiş
@@ -160,14 +154,3 @@ Evet, Aspose.Words DOCX, PDF ve daha fazlası dahil olmak üzere çeşitli dosya
 
 ### Belge ekleme işlemi sırasında oluşan hataları nasıl çözebilirim?
 Oluşabilecek istisnaları yönetmek için geri çağırma işleyicinizde hata işlemeyi uygulayın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

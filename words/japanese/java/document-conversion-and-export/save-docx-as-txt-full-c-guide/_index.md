@@ -22,10 +22,6 @@ title: docx を txt に保存 – 完全 C# ガイド
 url: /ja/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – 完全な C# チュートリアル
 
 Ever needed to **save docx as txt** but weren’t sure how to keep your equations intact? You’re not alone. Many developers hit a wall when plain‑text output strips out the math, leaving a jumble of symbols.  
@@ -271,8 +267,3 @@ If you’re curious about the other export modes, try swapping `OfficeMathExport
 Got questions about **export latex equations** or need help tweaking the process for your specific workflow? Drop a comment below, and happy coding!  
 
 **export latex equations** に関する質問や、特定のワークフロー向けにプロセスを調整する手助けが必要ですか？以下にコメントを残してください。ハッピーコーディング！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

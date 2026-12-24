@@ -53,10 +53,6 @@ title: Crear documento de Word en blanco con forma agrupada – Guía de Java
 url: /es/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de Word en blanco con forma agrupada – Guía de Java
 
 ¿Alguna vez te has preguntado cómo **crear un documento de Word en blanco** que ya contenga una forma agrupada de forma elegante? Tal vez estés creando una plantilla de informe, o necesites un marcador de posición para un logotipo y una leyenda. De cualquier manera, el problema es común: comienzas con un archivo vacío, luego debes agregar un grupo, colocar un rectángulo dentro y, finalmente, incrustar una imagen, todo de forma programática.
@@ -201,8 +197,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear documento de Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cómo crear documentos PDF con Aspose.Words para Java | API de procesamiento de documentos](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

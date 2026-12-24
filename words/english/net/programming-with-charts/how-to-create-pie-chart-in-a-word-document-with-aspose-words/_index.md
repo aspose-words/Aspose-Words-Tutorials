@@ -55,10 +55,6 @@ title: How to create pie chart in a Word document with Aspose.Words
 url: /net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create pie chart in a Word document with Aspose.Words
 
 If you need to **create pie chart** programmatically, Aspose.Words makes it straightforward. In this tutorial you’ll see how to **insert chart into Word**, configure the series, **add data labels to pie chart**, and finally **show percentages on pie chart** so the visual conveys exact values. By the end you’ll have a complete, runnable example that you can drop into any .NET project.
@@ -284,17 +280,10 @@ Next, explore related topics such as **how to display percentages in chart** leg
 
 Happy charting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

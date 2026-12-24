@@ -22,10 +22,6 @@ title: Markdown画像の相対パス – WordをMarkdownに変換
 url: /ja/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Word を Markdown に変換
 
 Word を markdown に変換する際に **markdown image relative path** が必要になったことはありませんか？ あなただけではありません。生成された Markdown がフラットなフォルダー内の画像を指してしまい、静的サイトや GitHub リポジトリで期待する相対リンク構造が壊れるという問題に多くの開発者が直面しています。
@@ -195,8 +191,3 @@ And a picture inside a table:
 次のステップは？ 生成された markdown を Hugo や Jekyll などの静的サイトジェネレータに流し込んでみるか、コールバックを試して画像を直接 Base64 文字列として埋め込んでみてください。SVG 画像や異常に大きなファイルなどのエッジケースに直面した場合は、上記の「よくある落とし穴」表を参照してください。小さな調整で問題は解決できることが多いです。
 
 コーディングを楽しんで、markdown が常に正しいフォルダーを指すように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak získat oddělovač ve Word dokumentech pomocí Javy
 url: /cs/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak získat oddělovač v dokumentech Word pomocí Javy
 
 Pokud potřebujete **how to get separator** z Word souboru, tento průvodce vám ukáže přesné kroky v Javě. Naučíte se, jak **load a Word document**, najít první poznámku pod čarou, získat její znak oddělovače a **display footnote separator** v konzoli.
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst dokumenty Word pomocí Aspose.Words Java: Komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Jak odstranit zápatí z dokumentů Word pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

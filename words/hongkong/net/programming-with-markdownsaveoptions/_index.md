@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Markdownsaveoptions 進行文字處理
-
 
 使用 MarkdownSaveOptions 進行文字處理是一種深入的資源，它將指導您使用 .NET 的 Aspose.Words 函式庫透過 MarkdownSaveOptions 進行文字處理。教學課程為您提供逐步說明、完整的原始程式碼和實際範例，以幫助您瞭解並使用 MarkdownSaveOptions 將 Word 文件匯出為 Markdown 格式。您將學習如何自訂匯出選項，例如管理圖片、對齊表格內容、轉換樣式等。對於希望使用 Aspose.Words for .NET 將 Markdown 匯出功能整合到其應用程式中的開發人員來說，此資源至關重要。
 
@@ -71,13 +64,3 @@
 | [將文件儲存為 markdown – 完整 C# 指南](./save-document-as-markdown-with-c-full-guide/) |示範如何使用 Aspose.Words for .NET 在 C# 中完整將文件儲存為 Markdown，提供完整步驟與範例程式碼。 |
 | [將 Markdown 儲存為 DOCX（C#） – 步驟說明指南](./save-markdown-as-docx-in-c-step-by-step-guide/) | |
 | [Aspose docx 轉 markdown – 完整指南：轉換與提取圖像](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) |示範如何使用 Aspose.Words for .NET 在 C# 中將 DOCX 轉換為 Markdown，並提取圖像。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

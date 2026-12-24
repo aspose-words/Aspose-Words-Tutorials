@@ -61,23 +61,11 @@ og_description: Dodaj gotowy wykres słupkowy do dokumentu Word za pomocą Aspos
 og_image_alt: Zrzut ekranu przedstawiający dokument Word z wstawionym przykładowym wykresem słupkowym przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw przykładowy wykres słupkowy do dokumentu Word przy użyciu Aspose.Words
 Ten samouczek przeprowadza Cię przez proces tworzenia nowego dokumentu Word i wstawiania domyślnego wykresu słupkowego przy użyciu DocumentBuilder.InsertChart. Zobaczysz również, jak pobrać osadzony obiekt Chart w celu dalszej manipulacji. Na koniec przewodnik pokazuje, jak zapisać dokument jako plik .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Wystarczy zamienić `ChartType.Column` na inną wartość wyliczenia, taką j
 
 **Q: Czy muszę wywołać dodatkową metodę, aby osadzić wykres przed zapisaniem dokumentu?**  
 A: Nie — `docBuilder.InsertChart` automatycznie osadza wykres w obiekcie `Shape`; wywołanie `wordDoc.Save` zapisuje wykres razem z dokumentem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

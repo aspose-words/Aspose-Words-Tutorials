@@ -32,10 +32,6 @@ title: 使用 Aspose.Words 恢复损坏的 docx – 步骤指南
 url: /zh/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 恢复损坏的 docx – 步骤指南
 
 如果您需要 **恢复损坏的 docx** 文件，本教程将向您展示如何使用 Aspose.Words for .NET 完成此操作。无论文档是在传输过程中受损、从不稳定的编辑器保存，还是因崩溃而被截断，您都可以安全地打开文件并让库尝试自动修复。
@@ -259,15 +255,9 @@ Missing images  : False
 
 欢迎尝试不同的恢复设置，将其与密码处理结合，或扩展验证逻辑以满足项目需求。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，提供完整的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

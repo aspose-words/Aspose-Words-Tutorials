@@ -54,10 +54,6 @@ title: สร้างเอกสาร Word ว่างพร้อมรู�
 url: /th/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างพร้อมรูปร่างวงรีที่ซ่อนอยู่ – คู่มือ C# ฉบับเต็ม
 
 เคยต้องสร้าง **เอกสาร Word ว่าง** แล้วซ่อนรูปร่างไว้ภายในหรือไม่? บางทีคุณอาจกำลังสร้างเทมเพลตที่ต้องการให้เครื่องหมายบางอย่างมองไม่เห็นจนถึงขั้นตอนต่อไป ในบทแนะนำนี้เราจะอธิบายอย่างละเอียดว่า **วิธีซ่อนรูปร่าง**, **วิธีสร้างวัตถุที่ซ่อน**, และแม้กระทั่ง **วิธีสร้างรูปร่างวงรี** โดยใช้ Aspose.Words for .NET. เมื่อเสร็จคุณจะได้สคริปต์ C# ที่พร้อมรันซึ่งสร้างไฟล์ DOCX ที่มีวงรีที่มองไม่เห็น
@@ -225,8 +221,3 @@ class HiddenEllipseDemo
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [สร้างรูปร่างสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,23 +84,11 @@ og_description: Gardez votre diagramme proportionnel en le redimensionnant autom
 og_image_alt: Capture d'écran montrant un diagramme en colonnes redimensionné automatiquement pour s'adapter à un document Word au format A4 avec Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionner le diagramme proportionnellement lors du changement de taille de page dans Word avec Aspose.Words
 Ce tutoriel montre comment insérer un diagramme en colonnes dans un document Word, passer la taille de page du document à A4 et faire en sorte que le diagramme se redimensionne automatiquement afin de rester proportionnel à la nouvelle largeur de page. En suivant les étapes, vous verrez le diagramme ajuster ses dimensions sans mise à l'échelle manuelle, garantissant une mise en page cohérente sur différents formats de page.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -143,12 +131,3 @@ A: La condition `if (chartContainer.HasChart)` empêche le code d'assigner `Widt
 
 **Q: Puis‑je modifier le facteur d'échelle de 80 % à une autre valeur ?**  
 A: Absolument — remplacez le multiplicateur `0.8` par n'importe quelle proportion que vous préférez ; le reste de la logique de redimensionnement préservera toujours le ratio d'aspect original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisiegroepen ophalen
 
 ## Invoering
@@ -110,14 +104,3 @@ Ja, u kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.as
 ### Hoe kan ik Aspose.Words voor .NET kopen?
 
 U kunt Aspose.Words voor .NET kopen [hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

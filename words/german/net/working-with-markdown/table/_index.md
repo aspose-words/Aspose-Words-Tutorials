@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisch
 
 ## Einführung
@@ -100,13 +94,3 @@ Ja, Sie können einzelne Zellen mit unterschiedlichen Stilen versehen, indem Sie
 
 ### Wie entferne ich Ränder aus der Tabelle?
 Sie können Rahmen entfernen, indem Sie den Rahmenstil auf `LineStyle.None` für jeden Randtyp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

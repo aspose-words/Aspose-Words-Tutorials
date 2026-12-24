@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить свойства темы документа в Word
 
 ## Введение
@@ -121,14 +115,3 @@ Aspose.Words for .NET — мощная библиотека для управл�
 ### Где я могу получить поддержку по Aspose.Words для .NET?
 
 Для получения поддержки вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/words/8) где вы можете задать вопросы и найти решения распространенных проблем.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

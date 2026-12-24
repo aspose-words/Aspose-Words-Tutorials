@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกและการจัดรูปแบบเอกสาร
-
 
 ## บทนำสู่การแยกและจัดรูปแบบเอกสารด้วย Aspose.Words
 
@@ -50,13 +43,3 @@
 เรียนรู้วิธีการเปรียบเทียบเวอร์ชันเอกสารอย่างมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Python คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการควบคุมการแก้ไข ปรับปรุงการทำงานร่วมกันและป้องกันข้อผิดพลาด
 ### [การเรียนรู้เทคนิคการจัดรูปแบบเอกสารเพื่อสร้างผลกระทบทางภาพ](./document-formatting-techniques/)
 เรียนรู้วิธีการจัดรูปแบบเอกสารอย่างเชี่ยวชาญโดยใช้ Aspose.Words สำหรับ Python สร้างเอกสารที่ดึงดูดสายตาด้วยรูปแบบฟอนต์ ตาราง รูปภาพ และอื่นๆ อีกมากมาย คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podział dokumentów
-
 
 Podział dokumentów jest kluczowym aspektem przetwarzania tekstu i dokumentów, umożliwiającym użytkownikom dzielenie dużych dokumentów na mniejsze, łatwiejsze w zarządzaniu części. Aspose.Words for Java oferuje kompleksowe samouczki dotyczące podziału dokumentów, umożliwiając programistom wydajne dzielenie dokumentów na podstawie określonych kryteriów.
 
@@ -43,13 +36,3 @@ Dowiedz się, jak wykonać rozdzielenie stron dokumentu za pomocą Aspose.Words 
 Dowiedz się, jak wyodrębnić zawartość dokumentu według stron za pomocą Aspose.Words dla Java. Ten przewodnik krok po kroku z kodem źródłowym w mgnieniu oka uczyni z Ciebie eksperta.
 ### [Techniki podziału i ekstrakcji dokumentów](./document-splitting-extraction-techniques/)
 Naucz się dzielić i wyodrębniać dokumenty za pomocą Aspose.Words dla Java. Przewodnik krok po kroku z kodem źródłowym do wydajnej manipulacji. Odblokuj moc Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

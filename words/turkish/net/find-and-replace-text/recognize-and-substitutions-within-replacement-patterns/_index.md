@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Değiştirme Modelleri İçindeki Yer Değiştirmeleri Tanıyın ve Değiştirin
 
 ## giriiş
@@ -120,15 +114,3 @@ Evet, Aspose.Words, bulma ve değiştirme işlemleri için düzenli ifadeleri de
 
 ### Aspose.Words for .NET desteğini nasıl alabilirim?
 Aspose topluluk forumlarından destek alabilirsiniz [Burada](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

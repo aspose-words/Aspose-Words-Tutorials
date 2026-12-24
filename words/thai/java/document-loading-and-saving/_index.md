@@ -10,12 +10,6 @@ url: /th/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพจาก Word – การโหลดและบันทึกเอกสาร
 
 Aspose.Words for Java ทำให้การ **บันทึกภาพจาก Word** เป็นเรื่องง่าย พร้อมด้วยความสามารถในการโหลดและบันทึกที่ทรงพลัง ในคู่มือนี้คุณจะได้เรียนรู้วิธีการดึงภาพ, โหลดประเภทเอกสารต่าง ๆ, และบันทึกงานของคุณในรูปแบบเช่น PDF, HTML, และอื่น ๆ — ทั้งหมดด้วยคำอธิบายที่ชัดเจนและเป็นขั้นตอน
@@ -153,11 +147,3 @@ Aspose.Words for Java ทำให้การ **บันทึกภาพจ�
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

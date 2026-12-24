@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unisciti alla nuova pagina
 
 ## Introduzione
@@ -103,14 +97,3 @@ Aspose.Words supporta l'aggiunta di macro e campi modulo ai documenti, mantenend
 
 ### Posso automatizzare le attività di aggiunta di documenti in un processo batch utilizzando Aspose.Words?
 Aspose.Words per .NET consente di automatizzare le attività di aggiunta di documenti in processi batch, migliorando la produttività nella gestione dei documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

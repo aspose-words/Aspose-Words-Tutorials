@@ -54,10 +54,6 @@ title: Πώς να χρησιμοποιήσετε έναν AI συνοψιστή
 url: /el/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε έναν ai document summarizer σε C#
 
 Αν χρειάζεστε έναν **ai document summarizer** για αρχεία .docx, αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε μια σύνοψη από το Word χρησιμοποιώντας C#. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που λειτουργεί είτε με OpenAI είτε με Google, παρέχοντάς σας μια λύση **ai powered summarization** σε λίγα λεπτά.
@@ -323,8 +319,3 @@ Save the file as `Program.cs`, place an `
 
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία και Στυλιζάρισμα Εγγράφου Word σε Aspose.Words για .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

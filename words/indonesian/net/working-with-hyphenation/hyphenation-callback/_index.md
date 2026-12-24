@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panggilan Balik Pemenggalan Kata
-
 
 ## Perkenalan
 
@@ -155,14 +148,3 @@ Anda dapat mengunduh kamus pemenggalan kata dari berbagai sumber daring atau mem
 
 ### Apa yang terjadi jika kamus pemenggalan kata tidak ada?
 Jika kamus tidak ada, `RequestDictionary` metode ini melempar pengecualian, yang dapat Anda tangani untuk memberi tahu pengguna atau menyediakan solusi sementara.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki Yer İşareti Verilerini Güncelle
 
 ## giriiş
@@ -132,14 +126,3 @@ Evet, Aspose.Words şunları sağlar: `Remove` yöntem üzerinde `Bookmarks` yer
 ### Yer imi içeriğinde herhangi bir sınırlama var mı?
 
 Yer imlerine metin ve hatta biçimlendirilmiş HTML ekleyebilirsiniz ancak resim veya tablo gibi karmaşık nesnelerle ilgili sınırlamalar olabilir. Belirli ayrıntılar için belgelere bakın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

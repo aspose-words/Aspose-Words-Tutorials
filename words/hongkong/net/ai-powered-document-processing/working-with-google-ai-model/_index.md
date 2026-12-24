@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Google AI 模型
 
 ## 介紹
@@ -134,15 +128,3 @@ Aspose.Words 是一個功能強大的函式庫，可以使用 .NET 建立、修�
 
 ### 在哪裡可以找到更多 Aspose.Words 資源？
 查看 [文件](https://reference.aspose.com/words/net/) 以獲取更多範例和指導。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

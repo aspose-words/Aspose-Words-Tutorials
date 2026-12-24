@@ -31,10 +31,6 @@ title: Hoe een contentcontrol in te voegen en placeholder‑tekst in te stellen 
 url: /nl/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een content control in te voegen en placeholder‑tekstwoord in te stellen in Java
 
 Als je een **content control wilt invoegen** in een Word‑bestand, laat deze tutorial je een complete, kant‑klaar werkende oplossing zien. Je leert hoe je een bewerkbare StructuredDocumentTag toevoegt, deze een betekenisvolle titel geeft, en **placeholder‑tekstwoord instelt** dat verschijnt wanneer de tag leeg is.
@@ -183,8 +179,6 @@ De placeholder “Enter text here” verschijnt in lichtgrijs. Klikken in het va
 
 ## Samenvatting van de volledige oplossing
 
-
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -192,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Content control toevoegen in Word‑document met Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Leeg Word‑document maken en een plain‑text control invoegen](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [DOCX‑bestand opslaan met Java – Gids voor het invoegen van een content control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

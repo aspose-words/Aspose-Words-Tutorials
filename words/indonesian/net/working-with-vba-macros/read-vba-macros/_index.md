@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Makro VBA dari Dokumen Word
 
 ## Perkenalan
@@ -145,14 +139,3 @@ Aspose.Words untuk .NET kompatibel dengan berbagai versi Word, memastikan dokume
 
 ### Di mana saya dapat membeli Aspose.Words untuk .NET?  
 Anda dapat membeli Aspose.Words untuk .NET dari [halaman pembelian resmi](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

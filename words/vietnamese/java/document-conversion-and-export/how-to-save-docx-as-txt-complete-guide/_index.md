@@ -22,10 +22,6 @@ title: Cách lưu DOCX thành TXT – Hướng dẫn toàn diện
 url: /vi/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu DOCX thành TXT – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu docx** thành tệp văn bản thuần mà không mất các phương trình toán học mà bạn đã nhập công sức? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần đưa các tài liệu Word vào các pipeline hạ nguồn chỉ chấp nhận `.txt`, nhưng vẫn muốn các công thức toán học được giữ lại—có thể dưới dạng LaTeX, MathML, hoặc thậm chí là văn bản đơn giản.  
@@ -254,8 +250,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nối chuỗi quy trình này v�
 ![Sơ đồ cách lưu docx thành txt](https://example.com/placeholder.png "Sơ đồ minh họa luồng quá trình lưu docx thành txt")
 
 *Văn bản thay thế hình ảnh:* **Sơ đồ cho thấy cách lưu docx thành txt bằng Aspose.Words, làm nổi bật từng bước từ tải tài liệu đến xuất công thức dưới dạng MathML.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

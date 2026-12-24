@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera till horisontellt sammanfogade celler
 
 ## Introduktion
@@ -89,14 +83,3 @@ Ja, Aspose.Words för .NET låter dig tillämpa en licens från både en fil och
 
 ### Vilka andra funktioner erbjuder Aspose.Words för .NET?  
 Aspose.Words för .NET erbjuder ett brett utbud av funktioner, inklusive dokumentgenerering, manipulation, konvertering och rendering. Kolla in [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

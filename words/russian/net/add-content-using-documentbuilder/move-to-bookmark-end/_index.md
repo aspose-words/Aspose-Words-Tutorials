@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Переместить в конец закладки в документе Word
 
 ## Введение
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Шаг 5: Вставьте текст в конец закладки
 
-
 Когда вы окажетесь в конце закладки, вы можете вставить текст или любой другой контент. Давайте добавим простую строку текста:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Вот и всё! Вы успешно переместились в конец закладки и вставили туда текст.
 
 ## Шаг 6: Сохраните документ.
-
 
 Наконец, не забудьте сохранить изменения:
 
@@ -155,15 +147,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 5. Является ли Aspose.Words для .NET бесплатным?
 
 Aspose.Words для .NET — это коммерческий продукт, но вы можете получить бесплатную пробную версию на сайте [Сайт Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

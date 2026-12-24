@@ -49,10 +49,6 @@ title: วิธีสร้างแผนภูมิวงกลมใน Wor
 url: /th/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิวงกลมใน Word และบันทึกเป็น PNG
 
 หากคุณต้องการ **สร้างแผนภูมิวงกลม** ภายในไฟล์ Microsoft Word คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดด้วย Java คุณยังจะได้เรียนรู้วิธี **เพิ่มชุดข้อมูล** ลงในแผนภูมิและ **บันทึกแผนภูมิเป็น PNG** เพื่อให้ภาพสามารถนำไปใช้ซ้ำนอก Word ได้
@@ -167,8 +163,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **บันทึกแผนภูมิเป็น PNG** (`radial.png`)
 4. บันทึกไฟล์ Word ที่แก้ไขแล้วเป็น `output.docx`
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโครงการของคุณเอง
@@ -176,8 +170,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [สร้างแผนภูมิกระจายใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [แทรกแผนภูมิคอลัมน์ใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

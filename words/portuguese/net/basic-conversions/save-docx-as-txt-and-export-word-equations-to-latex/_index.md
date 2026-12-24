@@ -23,10 +23,6 @@ title: Salvar docx como txt e exportar equações do Word para LaTeX
 url: /pt/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar docx como txt e exportar equações do Word para LaTeX
 
 Já precisou **salvar docx como txt** mas também manter aquelas irritantes equações do Word intactas? Você não é o único a ficar coçando a cabeça com isso. Em muitos pipelines de automação, um despejo de texto simples é necessário para o processamento posterior, porém as equações precisam sobreviver – de preferência como LaTeX para que possam ser renderizadas depois.
@@ -184,8 +180,3 @@ Entendeu o básico? Próximos passos podem ser:
 * Automatizar conversões em lote em uma pasta de documentos.  
 
 Sinta‑se à vontade para experimentar as configurações opcionais mostradas acima e deixe um comentário se encontrar algum obstáculo. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आदेशित सूची
 
 ## परिचय
@@ -103,14 +97,3 @@ The `ListIndent` विधि सूची को इंडेंट करत�
 
 ### मैं सूची प्रारूप को कैसे हटा सकता हूं?  
 आप कॉल करके सूची प्रारूप को हटा सकते हैं `ListFormat.RemoveNumbers()`इससे सूची आइटम पुनः नियमित पैराग्राफ में बदल जाएंगे।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

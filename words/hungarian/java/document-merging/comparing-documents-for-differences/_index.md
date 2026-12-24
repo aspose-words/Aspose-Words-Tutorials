@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összehasonlítása a különbségek szempontjából
 
 ## Bevezetés
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Győződjön meg arról, hogy ezek a csomagok megfelelően vannak hozzáadva a projekt függőségeihez.
 
-
 Ebben a részben egyszerű lépésekre bontjuk a folyamatot.
-
 
 ## 1. lépés: Dokumentumok beállítása
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Ez két dokumentumot hoz létre a memóriában alapvető tartalommal. A meglévő Word-dokumentumokat is betöltheti a következővel: `new Document("path/to/document.docx")`.
 
-
 ## 2. lépés: Létező verziók ellenőrzése
 
 A Word-dokumentumokban a módosítások követett változtatásokat jelentenek. Összehasonlítás előtt győződjön meg arról, hogy egyik dokumentum sem tartalmaz korábbi módosításokat:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Ha vannak módosítások, érdemes lehet elfogadni vagy elutasítani azokat a folytatás előtt.
 
-
 ## 3. lépés: Hasonlítsa össze a dokumentumokat
 
 Használd a `compare` módszer a különbségek keresésére. Ez a módszer összehasonlítja a céldokumentumot (`doc2`) a forrásdokumentummal (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Itt:
 - Az AuthorName a módosításokat végző személy neve.
 - A dátum az összehasonlítás időbélyege.
-
 
 ## 4. lépés: A folyamat felülvizsgálata
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Ez a ciklus részletes információkat nyújt az egyes módosításokról, például a módosítás típusáról és az érintett szövegről.
 
-
 ## 5. lépés: Az összes módosítás elfogadása
 
 Ha a forrásdokumentumot szeretnéd (`doc1`) a céldokumentumnak való megfelelés érdekében (`doc2`), fogadja el az összes módosítást:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Ez a frissítés `doc1` hogy tükrözze az összes végrehajtott változtatást `doc2`.
-
 
 ## 6. lépés: Mentse el a frissített dokumentumot
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## 7. lépés: A dokumentumok egyenrangúságának ellenőrzése
 
 A dokumentumok azonosságának biztosítása érdekében hasonlítsa össze a szövegüket:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Ha a szövegek egyeznek, gratulálunk – sikeresen összehasonlította és szinkronizálta a dokumentumokat!
-
 
 ## Következtetés
 
@@ -163,14 +148,3 @@ Igen, az Aspose.Words lehetővé teszi a módosítások megjelenítésének test
 
 ### Ez a funkció más programozási nyelvekben is elérhető?  
 Igen, az Aspose.Words több nyelvet is támogat, beleértve a .NET-et és a Pythont.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

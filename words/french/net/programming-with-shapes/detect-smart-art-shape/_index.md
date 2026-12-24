@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter la forme d'une œuvre d'art intelligente
-
 
 ## Introduction
 
@@ -111,14 +104,3 @@ Vous pouvez obtenir de l'aide en visitant le [Forum d'assistance Aspose](https:/
 ### 5. Puis-je manipuler les formes SmartArt par programmation ?
 
 Oui, Aspose.Words vous permet de manipuler les formes SmartArt par programmation. Vérifiez [documentation](https://reference.aspose.com/words/net/) pour des instructions détaillées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

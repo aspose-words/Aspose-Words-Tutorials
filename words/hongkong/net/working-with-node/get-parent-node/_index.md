@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得父節點
 
 ## 介紹
@@ -87,14 +81,3 @@ Console.WriteLine("Section parent is the document: " + (doc == section.ParentNod
 
 ### 在哪裡可以找到更詳細的文件？
 您可以找到全面的文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

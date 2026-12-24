@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 글꼴 줄 간격 가져오기
 Aspose.Words for .NET은 Word 문서 생성 및 조작을 간소화합니다. 이 예제는 Word 문서를 초기화하고, 사용자 지정 글꼴을 설정하고, 특정 글꼴의 줄 간격을 가져오는 방법을 보여줍니다. 문서 생성을 자동화하거나 텍스트 스타일을 분석하는 경우, 이 가이드는 목표를 효율적으로 달성할 수 있도록 명확한 지침과 실용적인 코드 조각을 제공합니다. Aspose.Words for .NET은 C# 또는 VB.NET으로 Word 문서를 작업하는 개발자를 위한 강력한 라이브러리입니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 이 예를 사용하려면 다음 단계를 따르세요.  
 1. Aspose.Words for .NET을 다운로드하고 설치하세요  
@@ -45,12 +33,3 @@ Aspose.Words for .NET은 Word 문서 생성 및 조작을 간소화합니다. �
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

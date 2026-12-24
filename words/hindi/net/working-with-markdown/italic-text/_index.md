@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इटैलिक पाठ
 
 ## परिचय
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### यदि मैं किसी विशिष्ट फ़ॉन्ट आकार या रंग में इटैलिक पाठ बनाना चाहूँ तो क्या होगा?
 आप अतिरिक्त गुण सेट कर सकते हैं जैसे `builder.Font.Size = 14;` या `builder.Font.Color = Color.Red;` पाठ के स्वरूप को और अधिक अनुकूलित करने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

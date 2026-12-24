@@ -36,10 +36,6 @@ title: Cách tạo shape ẩn trong docx bằng Aspose.Words trong C#
 url: /vi/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu docx có hình ẩn bằng Aspose.Words trong C#
 
 Nếu bạn cần **tạo file docx có hình ẩn** một cách lập trình, hướng dẫn này sẽ chỉ ra các bước chính xác bằng cách sử dụng Aspose.Words cho .NET. Bạn sẽ thấy cách **đặt màu nền cho hình** để hình có thể nhìn thấy khi chỉnh sửa, và sau đó **ẩn hình trong tài liệu Word** để người dùng cuối không bao giờ thấy nó trừ khi bật hiển thị các đối tượng ẩn.
@@ -167,8 +163,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 
 - [Tạo hình chữ nhật trong Word bằng Aspose.Words – Hướng dẫn chi tiết](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

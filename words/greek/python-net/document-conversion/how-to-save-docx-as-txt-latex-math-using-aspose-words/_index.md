@@ -62,10 +62,6 @@ title: Πώς να αποθηκεύσετε docx ως txt LaTeX μαθηματι
 url: /el/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε docx ως txt με LaTeX μαθηματικά χρησιμοποιώντας Aspose.Words
 
 Αν χρειάζεστε **αποθήκευση docx ως txt** διατηρώντας τις εξισώσεις σας αναγνώσιμες, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Ρυθμίζοντας το Aspose.Words για Python μπορείτε επίσης να απαντήσετε στο *πώς να εξάγετε μαθηματικά* ως LaTeX, κάτι ιδανικό για επεξεργασία ή δημοσίευση.
@@ -179,8 +175,3 @@ A = \pi r^2
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

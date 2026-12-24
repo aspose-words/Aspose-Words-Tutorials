@@ -35,10 +35,6 @@ title: जावा में पाई चार्ट कैसे बना�
 url: /hi/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पाई चार्ट बनाना, उसे डालना और अभिविन्यास को कस्टमाइज़ करना
 
 यदि आपको Word दस्तावेज़ के भीतर **पाई चार्ट बनाना** है, तो यह गाइड आपको ठीक‑ठीक बताता है कि कैसे करना है। आप देखेंगे कि **पाई चार्ट कैसे डालें**, ज़ोर देने के लिए एक स्लाइस को कैसे एक्सप्लोड करें, और सरल रोटेशन के साथ **चार्ट अभिविन्यास कैसे बदलें**।
@@ -191,8 +187,3 @@ public class PieChartDemo {
 
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar campos sujos em documento do Word
-
 
 ## Introdução
 
@@ -101,15 +94,3 @@ Sim, o Aspose.Words é uma biblioteca poderosa que simplifica o processo de mani
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words?
 Confira o [documentação](https://reference.aspose.com/words/net/) para guias e exemplos detalhados.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

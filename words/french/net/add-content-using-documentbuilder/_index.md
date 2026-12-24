@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du contenu à l'aide de DocumentBuilder
-
 
 L'ajout de contenu avec DocumentBuilder est une ressource complète qui vous guide pas à pas dans l'ajout de contenu à vos documents Word grâce à la classe DocumentBuilder de la bibliothèque Aspose.Words pour .NET. Des tutoriels pas à pas vous proposent des instructions détaillées, des exemples de code complets et des explications détaillées sur la création de paragraphes, l'insertion et la mise en forme de texte, l'ajout d'images, de tableaux, etc. De plus, cette ressource est essentielle pour les développeurs qui souhaitent automatiser la génération de documents Word avec Aspose.Words pour .NET et ajouter facilement du contenu personnalisé pour répondre à leurs besoins spécifiques.
 
  ## Tutoriels
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Insérer une forme de règle horizontale dans un document Word avec Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Insérer du HTML aligné dans un document Word avec Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Titre | Description |
 | --- | --- |
@@ -52,14 +39,3 @@ L'ajout de contenu avec DocumentBuilder est une ressource complète qui vous gui
 | [Déplacer vers une cellule de tableau dans un document Word](./move-to-table-cell/) | Apprenez à accéder à une cellule de tableau dans un document Word avec Aspose.Words pour .NET grâce à ce guide complet, étape par étape. Idéal pour les développeurs. |
 | [Déplacer vers la fin du signet dans le document Word](./move-to-bookmark-end/) | Apprenez à déplacer un signet vers la fin d'un document Word avec Aspose.Words pour .NET. Suivez notre guide détaillé, étape par étape, pour une manipulation précise du document. |
 | [Déplacer vers le champ de fusion dans le document Word](./move-to-merge-field/) Découvrez comment déplacer un champ de fusion dans un document Word avec Aspose.Words pour .NET grâce à notre guide complet étape par étape. Idéal pour les développeurs .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

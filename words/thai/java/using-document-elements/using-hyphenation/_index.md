@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้การแบ่งคำใน Aspose.Words สำหรับ Java
-
 
 ในโลกของการประมวลผลเอกสาร ความแม่นยำและความสวยงามมีบทบาทสำคัญ เมื่อต้องสร้างเอกสารในภาษาต่างๆ การใช้เครื่องหมายยัติภังค์จึงมีความสำคัญอย่างยิ่ง การใช้เครื่องหมายยัติภังค์ช่วยให้คำต่างๆ ถูกแบ่งอย่างถูกต้องที่ท้ายบรรทัด ช่วยให้เอกสารอ่านง่ายและดูดีขึ้น ในบทช่วยสอนนี้ เราจะมาเรียนรู้วิธีใช้เครื่องหมายยัติภังค์ใน Aspose.Words สำหรับ Java เพื่อปรับปรุงคุณภาพของเอกสารของคุณ
 
@@ -85,14 +78,3 @@ doc.save(outPath + "WorkingWithHyphenation.LoadHyphenationDictionaryForLanguage.
 ### 5. ฉันจะเข้าถึง Aspose.Words สำหรับ Java ได้อย่างไร
 
 หากต้องการเข้าถึง Aspose.Words สำหรับ Java [คลิกที่นี่](https://purchase.aspose.com/buy)สัมผัสประสบการณ์พลังของการประมวลผลเอกสารในแอปพลิเคชัน Java ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

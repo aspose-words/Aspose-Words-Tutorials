@@ -24,12 +24,6 @@ title: docx を markdown に保存し、画像を抽出する – C# ガイド
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown として保存 & 画像を抽出 – 完全 C# ガイド
 
 Word ファイル内にあるすべての画像、図、SVG を保持しながら **docx を markdown として保存** したことがありますか？ 同じ壁にぶつかっているのはあなただけではありません。多くのプロジェクト—静的サイトジェネレータ、ドキュメントパイプライン、シンプルなメモツール—では、**word を markdown に変換** しつつアセットを保持しなければ、生成されたファイルはまるでゴーストタウンのようになってしまいます。
@@ -254,8 +248,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | 質問 | 回答 |
 |------|------|
 | *Aspose.Words のライセンスは必要ですか？* | The library works in |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

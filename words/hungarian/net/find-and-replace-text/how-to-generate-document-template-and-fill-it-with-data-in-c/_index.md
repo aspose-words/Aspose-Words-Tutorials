@@ -34,10 +34,6 @@ title: Hogyan generáljunk dokumentumsablont, és töltsük fel adatokkal C#-ban
 url: /hu/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk dokumentumsablont és töltsük fel adatokkal C#-ban
 
 Ha **generate document template** fájlokat kell generálnod, amelyeket számlák, szerződések vagy jelentések esetén újra fel lehet használni, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan **populate word template** helyőrzőket töltsd fel valós értékekkel, és végül **fill docx template** fájlokat programozott módon.
@@ -224,8 +220,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Word dokumentum – Szöveg keresése és cseréje](/words/english/net/find-and-replace-text/)
 - [Word dokumentum generálása](/words/english/java/word-processing/generate-word-document/)
 - [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

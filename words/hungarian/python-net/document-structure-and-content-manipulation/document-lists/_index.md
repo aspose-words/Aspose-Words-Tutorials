@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listák létrehozása és kezelése Word-dokumentumokban
-
 
 A listák számos dokumentum alapvető részét képezik, strukturált és szervezett módot biztosítva az információk bemutatására. Az Aspose.Words for Python segítségével zökkenőmentesen hozhat létre és kezelhet listákat a Word-dokumentumokban. Ebben az oktatóanyagban végigvezetjük Önt a listákkal való munka folyamatán az Aspose.Words Python API használatával.
 
@@ -131,14 +124,3 @@ Igen, az Aspose.Words Python metódusokat biztosít a sima szöveg listákká el
 
 ### Hogyan menthetem el a dokumentumomat listák létrehozása után?
 A dokumentumot a következővel mentheti el: `doc.save()` metódust, és adja meg a kívánt kimeneti formátumot, például DOCX vagy PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

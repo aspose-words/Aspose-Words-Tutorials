@@ -49,10 +49,6 @@ title: วิธีแก้ไขตัวคั่นเชิงอรรถ�
 url: /th/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขตัวคั่นเชิงอรรถใน Java ด้วย Aspose.Words
 
 หากคุณต้องการ **แก้ไขตัวคั่นเชิงอรรถ** ในเอกสาร Word คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรใน Java ไม่ว่าคุณต้องการ **เปลี่ยนตัวคั่นเชิงอรรถ** เป็นเครื่องหมายขีด, ดาว, หรือ **คำตัวคั่นที่กำหนดเอง** ขั้นตอนต่อไปนี้ครอบคลุมทุกอย่างที่คุณต้องการ
@@ -258,8 +254,3 @@ public class EditFootnoteSeparator {
 - [แทรกตัวคั่นสไตล์เอกสารใน Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [รับตัวคั่นสไตล์ย่อหน้าในเอกสาร Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

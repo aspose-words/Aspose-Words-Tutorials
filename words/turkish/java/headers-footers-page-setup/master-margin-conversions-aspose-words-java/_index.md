@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Words'de Ana Marj Dönüşümleri: Sayfa Kurulumuna İlişkin Tam Kılavuz
 
 ## giriiş
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Bu kılavuz, Aspose.Words for Java kullanarak sayfa kenar boşluklarını dönüştürmeye ilişkin kapsamlı bir genel bakış sağladı. Yapılandırılmış yaklaşımı ve örnekleri izleyerek, uygulamalarınızdaki belge düzenlerini verimli bir şekilde yönetebilirsiniz.
 
 **Sonraki Adımlar:** Belge işleme yeteneklerinizi daha da geliştirmek için Aspose.Words'ün ek özelliklerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

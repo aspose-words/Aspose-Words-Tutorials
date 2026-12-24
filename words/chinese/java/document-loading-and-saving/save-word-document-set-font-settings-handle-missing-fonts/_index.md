@@ -21,10 +21,6 @@ title: 保存 Word 文档 – 设置字体选项，处理缺失字体
 url: /zh/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 Word 文档 – 设置字体设置，处理缺失字体
 
 是否曾经需要**保存 Word 文档**，但源文件使用了服务器上没有的字体？这是一种常见的麻烦，可能会把顺畅的自动化流水线变成头疼的问题。  
@@ -205,8 +201,3 @@ public class SaveWordWithFontHandling {
 ```
 
 运行程序，观察控制台是否出现任何 **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

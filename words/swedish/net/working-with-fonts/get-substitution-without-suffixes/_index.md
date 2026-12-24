@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta substitution utan suffix
 
 ## Introduktion
@@ -129,14 +123,3 @@ För support, besök [Aspose.Words supportforum](https://forum.aspose.com/c/word
 ### Är det möjligt att köpa en tillfällig licens?
 
 Ja, du kan få ett tillfälligt körkort från [sida om tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

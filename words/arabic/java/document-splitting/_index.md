@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات
-
 
 يُعد تقسيم المستندات جانبًا أساسيًا في معالجة النصوص والمستندات، إذ يُمكّن المستخدمين من تقسيم المستندات الكبيرة إلى أجزاء أصغر وأسهل إدارة. يُقدم Aspose.Words for Java دروسًا تعليمية شاملة حول تقسيم المستندات، مما يُمكّن المطورين من تقسيمها بكفاءة بناءً على معايير محددة.
 
@@ -43,13 +36,3 @@
 تعلّم كيفية استخراج محتوى المستندات حسب الصفحات باستخدام Aspose.Words لجافا. هذا الدليل المفصل مع الكود المصدري سيجعلك خبيرًا في وقت قصير.
 ### [تقنيات تقسيم المستندات واستخراجها](./document-splitting-extraction-techniques/)
 تعلم تقسيم واستخراج المستندات باستخدام Aspose.Words لجافا. دليل خطوة بخطوة مع شفرة المصدر لمعالجة فعّالة. اكتشف قوة Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

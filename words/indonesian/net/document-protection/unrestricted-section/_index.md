@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagian Tidak Terbatas Dalam Dokumen Word
 
 ## Perkenalan
@@ -150,14 +144,3 @@ Ya, Anda dapat melindungi dokumen tanpa menentukan kata sandi.
 
 ### Bagaimana saya dapat memeriksa apakah suatu bagian dilindungi?
 Anda dapat memeriksa `ProtectedForForms` properti suatu bagian untuk menentukan apakah bagian tersebut dilindungi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

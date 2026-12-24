@@ -45,10 +45,6 @@ title: Export Word do Markdown – Kompletní Java průvodce
 url: /cs/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Word do Markdown – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli, jak **exportovat Word do markdown** bez ztráty vašich složitých rovnic? Nejste v tom sami. Mnoho vývojářů potřebuje převést obsah ze souboru `.docx` do čistého, verzovacímu systému přátelského markdown formátu, zejména když jejich dokumentace žije na GitHubu nebo ve statickém generátoru stránek.  
@@ -229,14 +225,8 @@ Dále můžete zkoumat **převod docx do markdown** pro jiné jazyky (C#, Python
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## Co byste se měli naučit dál?
 
 - [Převést docx do markdown – Export rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Uložit obrázky z Wordu – Převést Word do Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Obnovit poškozený DOCX a převést Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

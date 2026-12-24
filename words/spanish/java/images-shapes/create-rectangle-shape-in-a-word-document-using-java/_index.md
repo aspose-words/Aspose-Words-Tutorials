@@ -54,10 +54,6 @@ title: Crear forma de rectángulo en un documento de Word usando Java
 url: /es/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear forma de rectángulo en un documento Word usando Java
 
 Si necesitas **crear forma de rectángulo** dentro de un archivo Word, esta guía te muestra exactamente cómo hacerlo con Java. Verás cómo **añadir formas a Word**, controlar el **establecer dimensiones de la forma**, y finalmente **guardar documento Word** sin salir de tu IDE.
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Crear forma de rectángulo en documento Word Java – Guía completa paso a paso](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Crear documento Word Java – ocultar forma y establecer color de relleno](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

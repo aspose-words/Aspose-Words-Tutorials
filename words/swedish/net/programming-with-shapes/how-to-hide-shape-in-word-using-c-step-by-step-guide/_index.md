@@ -33,10 +33,6 @@ title: hur man döljer en form i Word med C# – steg-för-steg guide
 url: /sv/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man döljer en form i Word med C# – komplett programmeringsguide
 
 Om du behöver **hur man döljer en form** i en Microsoft Word‑fil, visar den här guiden de exakta stegen i C#. Du kommer att se hur du laddar ett Word‑dokument, hittar den första formen, sätter dess Hidden‑egenskap och sparar den uppdaterade filen – allt med ett enda körbart exempel.
@@ -203,8 +199,3 @@ Happy coding!
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

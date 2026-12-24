@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código recuado
 
 ## Introdução
@@ -104,14 +98,3 @@ Sim, você pode personalizar o estilo com várias opções de formatação, incl
 
 ### Como abro o documento salvo depois de criá-lo?  
 Você pode abrir o documento usando qualquer processador de texto, como o Microsoft Word ou software compatível, para visualizar o conteúdo estilizado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 워드에서 인라인 도형을 사용해 PDF 저장하는 방법 – �
 url: /ko/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워드에서 인라인 도형으로 PDF 저장하기 – 완전 가이드
 
 워드 파일을 PDF로 저장할 때 떠다니는 이미지 레이아웃이 깨지는 **PDF 저장 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고서나 청구서 애플리케이션에서 텍스트 상자, 콜아웃, 장식 아이콘과 같은 떠다니는 도형은 “PDF로 저장”만 클릭하면 위치가 어긋나는 경우가 많습니다.  
@@ -255,8 +251,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

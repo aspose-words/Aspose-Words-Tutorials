@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드 내부의 텍스트 무시
 
 ## 소개
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### Aspose.Words에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 기술 지원이 필요하면 다음을 방문하세요. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8) 여러분의 질문을 게시하고 커뮤니티와 소통할 수 있는 곳입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

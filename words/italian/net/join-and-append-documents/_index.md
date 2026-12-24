@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unisci e aggiungi documenti
 
 tutorial di Aspose.Words per .NET illustrano diverse funzionalità e tecniche per l'elaborazione di testi con documenti Word nelle applicazioni. Uno di questi tutorial è "Unire e unire documenti", che mostra come unire più documenti Word in uno solo. Imparerai a utilizzare `Document` classe per aprire e manipolare documenti, nonché `AppendDocument` Metodo per aggiungere il contenuto di un documento a un altro. Questo tutorial fornisce istruzioni dettagliate per eseguire questa operazione con facilità.
@@ -48,14 +42,3 @@ Questi tutorial su Aspose.Words per .NET offrono risorse preziose per padroneggi
 | [Intestazioni dei link Piè di pagina](./link-headers-footers/) | Scopri come collegare intestazioni e piè di pagina tra documenti in Aspose.Words per .NET. Garantisci coerenza e integrità di formattazione senza sforzo. |
 | [Rimuovi intestazioni e piè di pagina della fonte](./remove-source-headers-footers/) | Scopri come rimuovere intestazioni e piè di pagina dai documenti Word utilizzando Aspose.Words per .NET. Semplifica la gestione dei documenti con la nostra guida passo passo. |
 | [Scollega intestazioni e piè di pagina](./unlink-headers-footers/) Scopri come scollegare intestazioni e piè di pagina nei documenti Word utilizzando Aspose.Words per .NET. Segui la nostra guida dettagliata e passo passo per padroneggiare la manipolazione dei documenti. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

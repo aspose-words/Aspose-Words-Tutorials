@@ -70,10 +70,6 @@ title: Membuat Dokumen Word Java – Menyisipkan dan Menyembunyikan Gambar denga
 url: /id/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Java – Sisipkan dan Sembunyikan Gambar dengan Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **create Word document java** proyek yang perlu menyematkan logo tetapi tetap tidak terlihat oleh pembaca? Anda tidak sendirian. Baik Anda membuat kontrak, laporan, atau surat mail‑merge, kemampuan untuk **insert image into docx** dan kemudian **hide image in word** dapat menjadi penyelamat.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Docx σε Txt
 
 ## Εισαγωγή
@@ -105,16 +99,3 @@ doc.Save(dataDir + "BaseConversions.DocxToTxt.txt");
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο και υποστήριξη για το Aspose.Words για .NET;
 
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά βίντεο στο [Τεκμηρίωση Aspose](https://reference.aspose.com/words/net/)και για υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

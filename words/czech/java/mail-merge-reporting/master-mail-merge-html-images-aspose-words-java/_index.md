@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí hromadné korespondence s HTML a obrázky pomocí Aspose.Words pro Javu
 
 ## Zavedení
@@ -235,13 +228,3 @@ Nyní jste prozkoumali, jak využít Aspose.Words pro Javu k provádění pokro�
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/words/10)
 
 Dodržováním tohoto průvodce budete dobře vybaveni k používání Aspose.Words pro Javu ve vašich projektech hromadné korespondence, což vám umožní snadno vytvářet bohaté a dynamické dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

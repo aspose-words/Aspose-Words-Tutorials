@@ -25,10 +25,6 @@ title: Schaduw‑effect toepassen op een vorm in C# – Stapsgewijze handleiding
 url: /nl/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduw-effect toepassen op een vorm in C# – Stapsgewijze handleiding
 
 Als je **schaduw-effect wilt toepassen op een vorm in C#**, ben je hier op de juiste plek. Heb je je ooit afgevraagd hoe je *schaduw aan een vorm* kunt toevoegen zonder eindeloze documentatie door te ploeteren? Deze tutorial biedt je een kant-en-klare oplossing, legt uit waarom elke regel belangrijk is, en laat zien hoe je transparantie en kleur kunt aanpassen zodat de schaduw er precies uitziet zoals jij je voorstelt.
@@ -241,8 +237,3 @@ Wanneer je het opgeslagen document opent, moet de eerste vorm een **rode, half�
 ## Conclusie
 
 Je hebt zojuist geleerd hoe je **schaduw‑effect** kunt toepassen op een vorm in C# met Aspose.Words, en je weet nu hoe je **schaduw aan een vorm** kunt toevoegen, **schaduwtransparantie** kunt wijzigen, en **hoe je de schaduwkleur kunt veranderen**. Het volledige voorbeeld toont een praktische workflow en legt de redenatie achter elke stap uit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

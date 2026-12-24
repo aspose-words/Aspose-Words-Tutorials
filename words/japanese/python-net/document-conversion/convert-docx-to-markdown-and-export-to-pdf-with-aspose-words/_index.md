@@ -33,10 +33,6 @@ title: Aspose.WordsでdocxをMarkdownに変換し、PDFにエクスポートす�
 url: /ja/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to markdown and export to PDF with Aspose.Words
 
 **docx を markdown に変換** する必要がある場合、Aspose.Words for Python を使えばパイプライン全体をワンライナーで実現できます。このガイドでは、DOCX ファイルの読み込み、破損している場合のリカバリ、Office Math 方程式を LaTeX としてエクスポート、そして最終的に形状を正しく扱った PDF を生成する手順を示します。
@@ -201,16 +197,9 @@ You now have a robust, end‑to‑end solution to **convert docx to markdown**, 
 - Explore other `SaveOptions` such as `HtmlSaveOptions` or `EpubSaveOptions`.  
 - Combine this pipeline with a batch processor to convert entire document libraries
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [Convert docx to markdown and extract images with Aspose.Words – Complete C# guide](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

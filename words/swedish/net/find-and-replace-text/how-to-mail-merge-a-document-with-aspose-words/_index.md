@@ -51,10 +51,6 @@ title: Hur man utför en kopplad utskick av ett dokument med Aspose.Words
 url: /sv/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför en mail merge av ett dokument med Aspose.Words
 
 Om du behöver **mail merge** data till en Word‑mall, visar den här guiden en komplett end‑to‑end‑lösning. Du kommer att lära dig hur du skapar sammanslagna dokumentfiler, ersätter massiva platshållare och delar upp en stor DOCX efter rubrik – allt med Aspose.Words LowCode‑API.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ersätter platshållare i docx‑filer med Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Hur man mail merge‑ar och konverterar DOCX till PDF i C# – Komplett Aspose‑guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Hur man slår ihop flera DOCX‑filer med Aspose.Words för Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

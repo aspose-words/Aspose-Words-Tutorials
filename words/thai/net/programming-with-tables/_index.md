@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยตาราง
 
 บทช่วยสอน Aspose.Words for .NET เกี่ยวกับการประมวลผลคำด้วยตารางจะแนะนำคุณเกี่ยวกับคุณลักษณะและเทคนิคต่างๆ ในการจัดการตารางในเอกสาร Word ของคุณ คุณจะได้เรียนรู้วิธีการสร้าง แก้ไข และจัดรูปแบบตาราง รวมถึงวิธีการเพิ่มเซลล์ แถว และคอลัมน์แบบไดนามิก บทช่วยสอนเหล่านี้จะให้คำแนะนำทีละขั้นตอนโดยละเอียด ตัวอย่างโค้ดที่ชัดเจน และคำอธิบายเพื่อช่วยให้คุณเชี่ยวชาญการจัดการตารางใน Aspose.Words for .NET
@@ -48,13 +42,3 @@
 | [ตำแหน่งโต๊ะลอย](./floating-table-position/) | เรียนรู้วิธีการควบคุมตำแหน่งลอยตัวของตารางในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนโดยละเอียดของเรา
 - [ตั้งค่าตำแหน่งสัมพันธ์แนวนอนหรือแนวตั้ง](./set-relative-horizontal-or-vertical-position/) เรียนรู้วิธีการตั้งค่าตำแหน่งแนวนอนและแนวตั้งสัมพันธ์สำหรับตารางในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้
 - [ซ่อนแถวในตารางด้วย C# – คู่มือแบบง่ายในการลบแถวตาราง](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | เรียนรู้วิธีซ่อนหรือเอาแถวออกจากตารางในเอกสาร Word ด้วย Aspose.Words for .NET และ C# อย่างง่าย -
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

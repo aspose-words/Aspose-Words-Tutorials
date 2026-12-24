@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijsten gebruiken in Aspose.Words voor Java
-
 
 In deze uitgebreide tutorial onderzoeken we hoe je lijsten effectief kunt gebruiken in Aspose.Words voor Java, een krachtige API voor het programmatisch werken met Microsoft Word-documenten. Lijsten zijn essentieel voor het structureren en organiseren van de inhoud van je documenten. We behandelen twee belangrijke aspecten van het werken met lijsten: het opnieuw starten van lijsten bij elke sectie en het specificeren van lijstniveaus. Laten we beginnen!
 
@@ -242,15 +235,3 @@ Absoluut! Aspose.Words voor Java ondersteunt geavanceerde documentopmaak, inclus
 
 ### Waar kan ik een tijdelijke licentie voor Aspose.Words voor Java krijgen?
 U kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

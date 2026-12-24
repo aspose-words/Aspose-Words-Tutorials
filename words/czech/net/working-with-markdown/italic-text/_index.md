@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurzíva
 
 ## Zavedení
@@ -97,14 +91,3 @@ Rozhodně! Použijte stejný `DocumentBuilder` techniky formátování textu v t
 
 ### Co když chci kurzívu napsat v určité velikosti nebo barvě písma?
 Můžete nastavit další vlastnosti, jako například `builder.Font.Size = 14;` nebo `builder.Font.Color = Color.Red;` pro další přizpůsobení vzhledu textu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Jak podepisovat soubory DOCX v C# – kompletní průvodce krok za krokem
 url: /cs/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podepsat soubory DOCX v C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, **jak podepsat docx** soubory programově? Možná budujete službu pro automatizaci smluv nebo potřebujete vložit právní razítko do zpráv bez ručního klikání. Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé potřebují **digitálně podepsat word dokument** soubory.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

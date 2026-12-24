@@ -32,10 +32,6 @@ title: C#で空白のWord文書を作成し、シェイプをグループ化す�
 url: /ja/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で空白の Word 文書を作成し、図形をグループ化する方法
 
 プログラムで **空白の Word 文書を作成** する必要がある場合、このガイドが手順をすべて示します。**矩形図形の追加**、**画像図形の挿入**、そして複数の図形を **グループ化** して、後で **Word に画像を追加** したときに単一のオブジェクトとして扱えるようにする方法が分かります。
@@ -225,8 +221,3 @@ class Program
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

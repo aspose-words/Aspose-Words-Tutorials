@@ -45,10 +45,6 @@ title: Ativar modo de recuperação – Recuperar documento Word corrompido
 url: /pt/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ativar modo de recuperação – Recuperar documento Word corrompido
 
 Já tentou abrir um **docx corrompido** e viu a caixa de diálogo de erro encarando você? É frustrante, especialmente quando o arquivo contém semanas de trabalho. Felizmente, o Aspose.Words oferece uma forma de *ativar o modo de recuperação* para que você possa tentar salvar o conteúdo sem copiar‑colar manualmente.
@@ -244,8 +240,3 @@ Acabamos de mostrar como **ativar o modo de recuperação** no Aspose.Words, car
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [como recuperar docx – definir modo de recuperação e abrir arquivos Word corrompidos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

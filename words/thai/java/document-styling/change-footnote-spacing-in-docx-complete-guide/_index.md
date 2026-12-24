@@ -35,10 +35,6 @@ title: เปลี่ยนระยะห่างของเชิงอร�
 url: /th/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนระยะห่างของเชิงอรรถใน DOCX – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **เปลี่ยนระยะห่างของเชิงอรรถ** ในเอกสาร Word แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังปรับแต่งวิทยานิพนธ์หรือแก้ไขสัญญา การทำให้ตัวคั่นเชิงอรรถพอดีอาจสร้างความแตกต่างอย่างมาก  
@@ -219,8 +215,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียนในเอกสาร Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

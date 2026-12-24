@@ -48,10 +48,6 @@ title: استعادة مستند Word تالف باستخدام Aspose.Words Pyt
 url: /ar/python/document-operations/recover-corrupted-word-document-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مستند Word التالف – دليل Python الكامل
 
 هل تساءلت يومًا كيف تستعيد مستند Word تالف عندما يرسل لك عميلك ملف DOCX معطوب؟ لست وحدك. في العديد من المشاريع الواقعية يمكن لملف تالف أن يوقف سير العمل، لكن الخبر السار هو أن Aspose.Words for Python يجعل الإصلاح سهلًا بشكل مفاجئ.
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [كيفية تنفيذ التعليقات والردود في مستندات Word باستخدام Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

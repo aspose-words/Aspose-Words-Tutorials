@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neukládat obrázkovou odrážku
 
 ## Zavedení
@@ -103,15 +97,3 @@ Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.
 
 ### Jak si zakoupím licenci pro Aspose.Words pro .NET?
 Licenci si můžete zakoupit od [Obchod Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

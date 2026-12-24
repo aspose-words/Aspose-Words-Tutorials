@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 現場顯示結果
 
 ## 介紹
@@ -106,14 +100,3 @@ foreach (Field field in document.Range.Fields)
 
 ### 是否可以以不同的格式顯示欄位結果？  
 這 `DisplayResult` 屬性提供格式化的輸出。如果您需要不同的格式，請根據您的要求考慮進行額外的處理。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

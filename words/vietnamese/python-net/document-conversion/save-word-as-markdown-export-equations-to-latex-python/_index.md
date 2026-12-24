@@ -55,10 +55,6 @@ title: Lưu Word thành Markdown, xuất các phương trình sang LaTeX (Python
 url: /vi/python/document-conversion/save-word-as-markdown-export-equations-to-latex-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown, xuất phương trình sang LaTeX (Python)
 
 Nếu bạn cần **lưu Word dưới dạng Markdown** đồng thời giữ nguyên các phương trình phức tạp, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **chuyển đổi docx sang markdown** và xuất mọi đối tượng Office Math dưới dạng LaTeX, để tệp `.md` kết quả có thể được hiển thị bởi bất kỳ công cụ Markdown nào hỗ trợ toán học LaTeX.
@@ -177,8 +173,3 @@ Hãy tự do thử nghiệm các gói LaTeX khác nhau hoặc các trình hiển
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách lưu Markdown từ Word – Hướng dẫn Python đầy đủ](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,11 +21,6 @@ title: บันทึกไฟล์ docx เป็น markdown ด้วย As
 url: /th/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **save docx as markdown** แต่ไม่แน่ใจว่าห้องสมุดใดจะรักษาสมการของคุณให้คงเดิม? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อย้ายเนื้อหาแบบ Word ไปยัง static‑site generators หรือ documentation portals.  
@@ -204,8 +199,3 @@ A: ใช่ ตราบใดที่คุณสร้างอินสแ�
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้เอกสารของคุณอยู่ในความสอดคล้องเสมอ!  
 
 ![ตัวอย่างการบันทึก docx เป็น markdown](https://example.com/images/save-docx-as-markdown.png "ภาพแสดงไฟล์ Word ที่ถูกแปลงเป็น markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

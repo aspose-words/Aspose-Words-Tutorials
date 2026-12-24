@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선호하는 너비 유형 검색
 
 ## 소개
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### Aspose.Words for .NET을 사용하려면 라이선스가 필요합니까?
 
 네, Aspose.Words for .NET은 라이선스가 있는 제품입니다. 무료 평가판을 받으실 수 있습니다. [여기](https://releases.aspose.com/) 또는 임시 면허 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

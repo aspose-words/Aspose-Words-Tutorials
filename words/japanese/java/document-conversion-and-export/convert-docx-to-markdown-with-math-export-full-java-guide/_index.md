@@ -64,10 +64,6 @@ title: docx を markdown に変換 – 完全な Java チュートリアル
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – 完全な Java チュートリアル
 
 もし **convert docx to markdown** を行い、すべての数式を完璧にレンダリングしたままにしたいなら、ここが適切な場所です。技術文書を静的サイトジェネレータに移行したり、ナレッジベースを構築したり、レポートパイプラインを自動化したりする際に、数式のマークアップが失われることは一般的な課題です。このチュートリアルでは、DOCX ファイルの読み込み、Office Math を LaTeX にエクスポートし、必要に応じてアクセシブルな PDF/UA を保存する方法を、プレーンな Java と Aspose.Words だけでステップバイステップで示します。
@@ -281,8 +277,3 @@ A: もちろんです。`ResourceSavingCallback` により、画像やその他�
 - [Java で Markdown ファイルから Docx としてドキュメントを保存する方法](/words/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 - [Aspose Words 完全 Java ガイドで Docx を PDF に保存する](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Word から LaTeX をエクスポートして Docx を Markdown に変換して保存する方法](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

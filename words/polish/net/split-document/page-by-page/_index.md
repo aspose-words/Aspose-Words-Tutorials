@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podziel dokument Word według strony
 
 ## Wstęp
@@ -86,14 +80,3 @@ Aspose.Words zachowuje oryginalne formatowanie i orientację każdej strony podc
 
 ### Czy mogę zautomatyzować ten proces dla wielu dokumentów?
 Tak, możesz utworzyć skrypt automatyzujący proces dzielenia wielu dokumentów w katalogu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Alakzatok csoportosítása Wordben C#-val – teljes programozási útmut
 url: /hu/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok csoportosítása Wordben C#‑al – teljes programozási útmutató
 
 Ha **alakzatokat szeretne csoportosítani Wordben** programozott módon, ez az útmutató pontosan megmutatja, hogyan. Az első két mondat után már ismeri a szükséges kódot, a lépések mögötti logikát, és azt, hogyan **adhat alakzatokat a csoporthoz** meglepetések nélkül.
@@ -250,8 +246,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Csoportos alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

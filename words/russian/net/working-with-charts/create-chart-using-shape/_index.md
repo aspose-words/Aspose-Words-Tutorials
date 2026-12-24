@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте линейную диаграмму в Word с помощью Aspose.Words  
 
 Aspose.Words for .NET позволяет разработчикам с легкостью создавать визуально привлекательные и профессиональные документы. Это руководство шаг за шагом проведет вас через создание линейной диаграммы в документе Word с помощью Aspose.Words for .NET. Независимо от того, создаете ли вы отчеты, панели мониторинга или презентации, возможность встраивать динамические диаграммы повышает эффективность ваших документов. Следуйте простому примеру кода, предоставленному для начала работы, дополненному подробными объяснениями, изображениями и советами, чтобы обеспечить бесперебойную интеграцию в ваш проект.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 1. Загрузите Aspose.Words для .NET:  
@@ -38,16 +26,6 @@ Aspose.Words for .NET позволяет разработчикам с легк�
    - Для оценки запросите [временная лицензия](https://purchase.aspose.com/temporary-license/).  
    - Приобретите полную лицензию у [Магазин Aspose](https://purchase.aspose.com/buy).  
 
-
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

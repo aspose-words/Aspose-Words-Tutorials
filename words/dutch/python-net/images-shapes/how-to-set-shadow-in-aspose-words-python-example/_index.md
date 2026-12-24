@@ -50,10 +50,6 @@ title: Hoe schaduw instellen in Aspose.Words – Python-voorbeeld
 url: /nl/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe schaduw instellen in Aspose.Words – Python voorbeeld
 
 Heb je je ooit afgevraagd **hoe je schaduw instelt** op een Word‑vorm zonder het document handmatig te openen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het automatiseren van rapporten of het maken van merkon‑consistent sjablonen. Het goede nieuws? Met Aspose.Words voor Python kun je de schaduw, doorzichtigheid, vervaging en afstand van een vorm aanpassen in slechts een paar regels code.
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe opmerkingen en antwoorden te implementeren in Word‑documenten met Aspose.Words voor Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Hoe documentvariabelen te beheren met Aspose.Words in Python: Een complete gids](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

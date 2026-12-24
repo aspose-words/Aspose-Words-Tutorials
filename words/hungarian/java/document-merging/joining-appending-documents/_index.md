@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok összekapcsolása és hozzáfűzése
-
 
 ## Bevezetés
 
@@ -104,14 +97,3 @@ Bár az Aspose.Words robusztus dokumentumkezelési képességeket kínál, az op
 ### Fizetnem kell a licencért az Aspose.Words for Java használatához?
 
 Igen, az Aspose.Words for Java kereskedelmi célú felhasználásához érvényes licenc szükséges. A licencet az Aspose weboldalán szerezheti be. [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

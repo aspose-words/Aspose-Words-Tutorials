@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpětné volání dělení slov
-
 
 ## Zavedení
 
@@ -155,14 +148,3 @@ Slovníky pro pomlčky si můžete stáhnout z různých online zdrojů nebo si 
 
 ### Co se stane, když chybí slovník pro dělení slov?
 Pokud slovník chybí, `RequestDictionary` Metoda vyvolá výjimku, kterou můžete zpracovat, abyste informovali uživatele nebo poskytli záložní řešení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

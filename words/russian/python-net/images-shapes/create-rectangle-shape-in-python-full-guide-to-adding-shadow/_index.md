@@ -26,10 +26,6 @@ title: Создание прямоугольной формы в Python – П�
 url: /ru/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной формы – Полное руководство для разработчиков на Python
 
 Когда‑нибудь нужно **создать прямоугольную форму** в документе Word и возникает вопрос, как добавить ей изящную тень? Возможно, вы разрабатываете генератор отчётов, и визуальная отделка имеет значение — особенно когда конечный результат — PDF. Хорошая новость: с Aspose.Words for Python вы можете не только **как добавить форму**, но и настроить каждое свойство тени, от цвета до расстояния, а затем **сохранить документ как pdf** в одном плавном процессе.
@@ -206,8 +202,3 @@ print(f"PDF saved to {output_path}")
 Экспериментируйте — меняйте `blur_radius`, играйте с `direction` или заменяйте `gray` на фирменный цвет. API достаточно гибок, чтобы несколько небольших правок существенно изменили визуальное восприятие.
 
 Есть вопросы или сложный сценарий? Оставьте комментарий ниже или обратитесь на форумы сообщества Aspose. Приятного кодинга и наслаждайтесь красиво затенёнными прямоугольниками!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

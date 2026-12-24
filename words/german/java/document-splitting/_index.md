@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belegaufteilung
-
 
 Die Dokumentenaufteilung ist ein wichtiger Aspekt der Textverarbeitung und ermöglicht es Benutzern, große Dokumente in kleinere, handlichere Teile aufzuteilen. Aspose.Words für Java bietet umfassende Tutorials zur Dokumentenaufteilung und ermöglicht Entwicklern, Dokumente effizient nach bestimmten Kriterien aufzuteilen.
 
@@ -43,13 +36,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java eine Dokumentseitentrennung dur
 Erfahren Sie, wie Sie mit Aspose.Words für Java Dokumentinhalte seitenweise extrahieren. Diese Schritt-für-Schritt-Anleitung mit Quellcode macht Sie im Handumdrehen zum Experten.
 ### [Techniken zur Dokumentenaufteilung und -extraktion](./document-splitting-extraction-techniques/)
 Lernen Sie das Aufteilen und Extrahieren von Dokumenten mit Aspose.Words für Java. Schritt-für-Schritt-Anleitung mit Quellcode für effiziente Bearbeitung. Nutzen Sie die Leistungsfähigkeit von Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

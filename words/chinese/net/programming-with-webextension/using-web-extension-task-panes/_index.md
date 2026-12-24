@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Web 扩展任务窗格
 
 ## 介绍
@@ -173,14 +167,3 @@ Web 扩展属性是您可以添加到 Web 扩展以定义其行为或内容的�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多信息？
 您可以找到详细的文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

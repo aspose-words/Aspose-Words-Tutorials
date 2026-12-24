@@ -23,10 +23,6 @@ title: Δημιουργία πλέγματος PNG από έγγραφο Word �
 url: /el/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πλέγματος PNG από Έγγραφο Word – Πλήρης Οδηγός C#
 
 Ποτέ χρειάστηκε να **create png grid** από ένα πολυ‑σελίδες αρχείο Word και αναρωτηθήκατε πώς να το κάνετε χωρίς να συνθέτετε τις εικόνες χειροκίνητα; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς ή αρχειοθέτησης έχετε ένα μεγάλο .docx και θέλετε μια ενιαία εικόνα που να δείχνει πολλές σελίδες ταυτόχρονα—σκεφτείτε ένα φύλλο μικρογραφιών ή μια γρήγορη προεπισκόπηση.
@@ -193,8 +189,3 @@ namespace WordToPngGrid
 Έχετε πλέον μια πλήρη, έτοιμη για παραγωγή μέθοδο να **create png grid** από οποιοδήποτε πολυ‑σελίδες έγγραφο Word. Φορτώνοντας το έγγραφο, διαμορφώνοντας το `ImageSaveOptions` για διάταξη πλέγματος και αποθηκεύοντας με μία κλήση, καλύψατε τα πάντα από **convert word to png** μέχρι **set image resolution** και **save docx as png**.  
 
 Δοκιμάστε το, προσαρμόστε τον αριθμό στηλών, πειραματιστείτε με το DPI, και δείτε πόσο γρήγορα μπορείτε να δημιουργήσετε επαγγελματικές προεπισκοπήσεις. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

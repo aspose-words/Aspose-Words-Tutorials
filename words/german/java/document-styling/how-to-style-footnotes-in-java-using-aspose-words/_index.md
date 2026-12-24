@@ -49,10 +49,6 @@ title: Wie man Fußnoten in Java mit Aspose.Words formatiert
 url: /de/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Fußnoten in Java mit Aspose.Words gestaltet
 
 Wenn Sie Fußnoten in einem Word‑Dokument mit Java gestalten müssen, zeigt Ihnen diese Anleitung **wie man Fußnoten gestaltet** mit Aspose.Words. Sie lernen, wie Sie den Fußnotentrenner ändern, die Formatierung des Fußnotentrenners bearbeiten und das modifizierte Dokument in wenigen klaren Schritten speichern.
@@ -236,17 +232,10 @@ public class FootnoteStyler {
 | *Funktioniert das mit .doc‑Dateien?* | Aspose.Words unterstützt sowohl `.doc` als auch `.docx`. Laden Sie den entsprechenden Pfad und dieselben API‑Aufrufe gelten. |
 | *Wie setze ich die ursprüngliche Formatierung zurück?* | Speichern Sie die ursprüngliche `Font`
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man ein Dokument als PDF speichert mit Aspose.Words für Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Wie man Zellenränder in Tabellen ändert – Aspose.Words für Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Wie man ein Wasserzeichen hinzufügt – Dokumentkonvertierung und Export mit Aspose.Words für Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Tạo biểu đồ tròn và chèn biểu đồ vào Word bằng Java
 url: /vi/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ radial và chèn biểu đồ vào Word bằng Java
 
 Nếu bạn cần **create radial chart** trong một tệp Word bằng Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách **insert chart into Word**, thiết lập kích thước biểu đồ, và tạo một **blank Word document** từ đầu.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Chèn biểu đồ khu vực vào tài liệu Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

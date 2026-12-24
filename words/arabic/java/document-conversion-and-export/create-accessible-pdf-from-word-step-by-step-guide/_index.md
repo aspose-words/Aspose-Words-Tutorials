@@ -49,10 +49,6 @@ title: إنشاء ملف PDF قابل للوصول من Word – دليل خطو
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للوصول من Word – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **create accessible PDF** من مستند Word لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. في العديد من المشاريع يجب أن يجتاز ملف PDF فحوصات PDF/UA (PDF/Universal Accessibility)، ويمكن لعلامة مفقودة أن تحول تقريرًا منسقًا بشكل مثالي إلى عائق لمستخدمي قارئات الشاشة.
@@ -246,10 +242,3 @@ doc.Save(outputPath, opt);
 - [تحويل Word إلى Pdf وإنشاء PDF قابل للوصول](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [إنشاء Pdf Ua في Java وتحويل Docx إلى Pdf](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word إلى Pdf تحويل Docx إلى Pdf في Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Word mentése Markdownként – Teljes Java útmutató (2026)
 url: /hu/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése Markdown formátumba – Teljes Java útmutató
 
 Valaha is szükséged volt **Word mentése markdownként**, de nem tudtad, melyik könyvtárra bízhatod? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor a dokumentációt .docx‑ről egy könnyű formátumba kell áthelyezni statikus oldalak vagy wikipédiák számára.  
@@ -233,8 +229,3 @@ Próbáld ki, finomhangold az üres‑bekezdés módot a stílus útmutatód sze
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

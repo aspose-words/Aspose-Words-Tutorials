@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onbeperkte sectie in Word-document
 
 ## Invoering
@@ -150,14 +144,3 @@ Ja, u kunt een document beveiligen zonder een wachtwoord op te geven.
 
 ### Hoe kan ik controleren of een sectie beveiligd is?
 Je kunt de `ProtectedForForms` eigendom van een sectie om te bepalen of deze beschermd is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

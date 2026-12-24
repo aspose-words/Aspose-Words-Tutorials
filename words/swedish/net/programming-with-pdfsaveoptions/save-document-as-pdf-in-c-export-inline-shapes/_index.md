@@ -43,10 +43,6 @@ title: Spara dokument som PDF i C# – Exportera infogade former
 url: /sv/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som PDF i C# – Exportera inline‑former
 
 Har du någonsin undrat hur man **spara dokument som PDF** direkt från C# utan att förlora layouten för flytande bilder? Du är inte ensam. Många utvecklare stöter på problem när en Word‑fil innehåller bilder eller textrutor som flyter ovanför texten—de elementen försvinner ofta eller förflyttas när du bara anropar `doc.Save("output.pdf")`.  
@@ -248,8 +244,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

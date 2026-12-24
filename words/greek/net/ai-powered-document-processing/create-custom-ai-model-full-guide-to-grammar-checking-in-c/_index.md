@@ -55,10 +55,6 @@ title: Δημιουργία Προσαρμοσμένου Μοντέλου AI –
 url: /el/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσαρμοσμένου Μοντέλου AI – Πλήρης Οδηγός Ελέγχου Γραμματικής σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε προσαρμοσμένο μοντέλο AI** που μπορεί να εντοπίζει γραμματικά λάθη στα έγγραφα Word; Δεν είστε μόνοι. Σε πολλά έργα εμφανίζεται η ανάγκη για **έλεγχο γραμματικής με AI**, αλλά οι συνήθεις υπηρεσίες cloud φαίνονται βαρύβαρα ή κοστοβόρες.  
@@ -299,8 +295,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

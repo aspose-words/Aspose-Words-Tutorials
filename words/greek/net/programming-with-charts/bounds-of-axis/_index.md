@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Όρια άξονα σε ένα διάγραμμα
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ doc.Save(dataDir + "WorkingWithCharts.BoundsOfAxis.docx");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words;
 Μπορείτε να επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

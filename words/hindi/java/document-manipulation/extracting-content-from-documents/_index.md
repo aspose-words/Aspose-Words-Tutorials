@@ -9,12 +9,6 @@ url: /hi/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का उपयोग करके टेक्स्ट कैसे निकालें
 
 ## Aspose.Words for Java का उपयोग करके टेक्स्ट कैसे निकालें
@@ -269,11 +263,3 @@ A: हाँ, लेकिन मेमोरी उपयोग कम कर�
 **अंतिम अपडेट:** 2026-01-01  
 **परीक्षण किया गया:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

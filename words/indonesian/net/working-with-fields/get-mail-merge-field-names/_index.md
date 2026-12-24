@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Nama Bidang Gabungan Surat
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Untuk dukungan, Anda dapat mengunjungi [Forum Aspose](https://forum.aspose.com/c
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.Words?
 Anda dapat mengajukan permohonan lisensi sementara melalui [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

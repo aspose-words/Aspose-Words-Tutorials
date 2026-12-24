@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中將文件分割為頁面
-
 
 如果您使用 Java 進行文件處理，Aspose.Words for Java 是一個強大的 API，可以幫助您有效地將文件分割為單獨的頁面。在本逐步教學中，我們將引導您使用提供的原始程式碼完成分割文件的過程。在本教學結束時，您將能夠輕鬆地拆分文檔，從而提高您的文檔管理能力。
 
@@ -702,14 +695,3 @@ Aspose.Words for Java 對您可以分割的頁面數量沒有特定的限制。�
 ### 拆分文件時如何處理頁首和頁尾？
 
 使用 Aspose.Words for Java 函式庫拆分文件時可以處理頁首和頁尾。您可以將頁首和頁尾內容從原始文檔複製到分割文檔，確保它們正確保存。您可能需要根據您的特定頁首和頁尾要求自訂此流程。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

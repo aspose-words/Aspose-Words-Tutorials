@@ -55,10 +55,6 @@ title: تلخيص المستندات بالذكاء الاصطناعي في C# �
 url: /ar/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص المستندات باستخدام الذكاء الاصطناعي في C# – دليل شامل
 
 إذا كنت بحاجة إلى **تلخيص المستندات باستخدام الذكاء الاصطناعي** لملف Word، يوضح لك هذا البرنامج التعليمي كيفية القيام بذلك في C# من البداية حتى النهاية. ستتعلم كيفية **تحميل ملف docx**، وتكوين خيارات التلخيص، واستدعاء إما OpenAI أو Google لتوليد **ملخص نصي بأسلوب openai** أو **ملخص docx بأسلوب google**.
@@ -252,8 +248,3 @@ namespace DocumentSummarizerDemo
 - [نطاقات الحصول على النص في مستند Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [التحميل مع الترميز في مستند Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bookmark Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -142,14 +136,3 @@ Có, Aspose.Words hỗ trợ dấu trang ở nhiều định dạng khác nhau, 
 ### Làm sao để đảm bảo dấu trang xuất hiện chính xác trong PDF?
 
 Hãy chắc chắn để xác định `BookmarksOutlineLevels` đúng cách trong `PdfSaveOptions`. Điều này đảm bảo các dấu trang được bao gồm trong phần phác thảo của PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

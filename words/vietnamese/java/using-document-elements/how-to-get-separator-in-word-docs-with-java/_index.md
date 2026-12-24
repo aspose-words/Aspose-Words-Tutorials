@@ -54,10 +54,6 @@ title: cách lấy dấu phân cách trong tài liệu Word bằng Java
 url: /vi/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách lấy dấu phân cách trong tài liệu Word bằng Java
 
 Nếu bạn cần **how to get separator** từ một tệp Word, hướng dẫn này sẽ cho bạn các bước chính xác trong Java. Bạn sẽ học cách **load a Word document**, xác định chú thích đầu tiên, lấy ký tự phân cách của nó, và **display footnote separator** trên console.
@@ -297,8 +293,3 @@ Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây
 - [Cách tải tài liệu Word với Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cách xóa footer khỏi tài liệu Word bằng Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

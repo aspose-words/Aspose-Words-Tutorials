@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde zoek- en vervangtechnieken in Word-documenten
-
 
 ## Inleiding tot geavanceerde zoek- en vervangtechnieken in Word-documenten
 
@@ -127,14 +120,3 @@ Ja, u kunt jokers en reguliere expressies gebruiken om geavanceerde zoek- en ver
 ### Kan ik tekst vervangen en tegelijkertijd de gemaakte wijzigingen behouden?
 
 Ja, u kunt wijzigingen volgen met behulp van de `revision` Functie van Aspose.Words. Hiermee kunt u alle wijzigingen in het document bijhouden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

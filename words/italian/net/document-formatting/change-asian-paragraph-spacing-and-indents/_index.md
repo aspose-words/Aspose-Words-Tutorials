@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare la spaziatura e i rientri dei paragrafi asiatici nel documento Word
 
 ## Introduzione
@@ -115,15 +109,3 @@ Assolutamente! Puoi scorrere una raccolta di documenti e applicare queste impost
 
 ### Cosa succede se riscontro problemi o ho domande?
 Se riscontri problemi o hai ulteriori domande, il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8) è un ottimo posto dove cercare aiuto.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

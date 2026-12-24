@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda stilar och teman i Aspose.Words för Java
-
 
 ## Introduktion till att använda stilar och teman i Aspose.Words för Java
 
@@ -121,7 +114,6 @@ den här koden skapar vi en anpassad styckestil och infogar en stilseparator fö
 
 Den här guiden har behandlat grunderna i att arbeta med stilar och teman i Aspose.Words för Java. Du har lärt dig hur du hämtar och kopierar stilar, hanterar teman och infogar stilavgränsare för att skapa visuellt tilltalande och välformaterade dokument. Experimentera med dessa tekniker för att anpassa dina dokument efter dina behov.
 
-
 ## Vanliga frågor
 
 ### Hur kan jag hämta temaegenskaper i Aspose.Words för Java?
@@ -135,14 +127,3 @@ Du kan ange temaegenskaper genom att ändra temaobjektets egenskaper.
 ### Hur kan jag använda stilavgränsare för att växla stilar inom samma stycke?
 
 Du kan infoga stilavgränsare med hjälp av `insertStyleSeparator` metod för `DocumentBuilder` klass.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

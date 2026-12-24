@@ -7,12 +7,7 @@ weight: 11
 url: /ar/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسخير قوة العلامات المرجعية للمستندات
-
 
 ## مقدمة
 
@@ -158,9 +153,3 @@ else:
 ### أين يمكنني الوصول إلى وثائق واجهة برمجة التطبيقات Aspose.Words for Python؟
 
  يمكنك العثور على الوثائق الخاصة بواجهة برمجة تطبيقات Aspose.Words لـ Python على[هنا](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

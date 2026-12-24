@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd radformatering
 
 ## Introduktion
@@ -117,14 +111,3 @@ Absolut! Du kan lägga till ramar runt rader genom att ställa in `Borders` egen
 
 ### Hur använder jag villkorsstyrd formatering på rader?  
 Du kan använda villkorlig logik i din kod för att tillämpa olika formateringar baserat på specifika villkor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

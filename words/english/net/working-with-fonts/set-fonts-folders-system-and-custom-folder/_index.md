@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-fonts/set-fonts-folders-system-and-custom-folder/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Fonts Folders System And Custom Folder
 
 ## Introduction
@@ -120,14 +113,3 @@ Aspose.Words supports various formats, including DOCX, PDF, HTML, and more.
 ### How do I handle font substitution notifications?
 
 You can handle font substitution notifications by using the `FontSettings` class’s `FontSubstitutionWarning` event.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

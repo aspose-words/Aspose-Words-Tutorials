@@ -62,10 +62,6 @@ title: Hogyan hozzunk létre Word-dokumentumot helyettesítőkkel és listákkal
 url: /hu/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Word dokumentumot helyőrzőkkel és listákkal
 
 Ha programozott módon **Word dokumentumot kell létrehozni**, ez az útmutató pontosan megmutatja, hogyan. Áttekintjük a **helyőrző szöveg beállítását**, a **listaelemek hozzáadását**, és a **SDT használatát** (Structured Document Tag) az Aspose.Words for .NET segítségével.
@@ -231,8 +227,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Stílusos táblázat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 使用命令按钮创建空白 Word 文档——逐步指南
 url: /zh/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用命令按钮创建空白 Word 文档 – 分步指南
 
 如果您需要 **创建空白 Word 文档** 并在其中包含交互式按钮，本教程将向您展示如何使用 Aspose.Words for .NET 完成此操作。您将学习 **插入命令按钮**、调整其外观以及使其可点击——只需几行 C# 代码。
@@ -227,8 +223,3 @@ namespace WordButtonDemo
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

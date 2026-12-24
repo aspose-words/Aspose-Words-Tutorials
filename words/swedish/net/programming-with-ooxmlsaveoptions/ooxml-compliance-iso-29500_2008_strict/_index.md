@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ooxml-efterlevnad Iso 29500_2008_Strict
 
 ## Introduktion
@@ -110,15 +104,3 @@ Om dokumentsökvägen är felaktig, `Document` konstruktören kommer att kasta e
 
 ### Var kan jag hitta fler resurser om Aspose.Words för .NET?
 Du kan hitta fler resurser och dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

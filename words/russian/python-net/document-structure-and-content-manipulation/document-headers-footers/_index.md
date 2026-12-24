@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление верхними и нижними колонтитулами в документах Word
 
 Верхние и нижние колонтитулы в документах Word играют важную роль в предоставлении контекста, брендинга и дополнительной информации для вашего контента. Манипулирование этими элементами с помощью API Aspose.Words for Python может значительно улучшить внешний вид и функциональность ваших документов. В этом пошаговом руководстве мы рассмотрим, как работать с верхними и нижними колонтитулами с помощью Aspose.Words for Python.
-
 
 ## Начало работы с Aspose.Words для Python
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### Где я могу узнать больше об Aspose.Words для Python?
 
 Для получения более подробной документации и примеров посетите [Справочник API Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

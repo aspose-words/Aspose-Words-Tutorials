@@ -48,10 +48,6 @@ title: Zapisz jako zwykły tekst – Kompletny przewodnik po eksporcie równań 
 url: /pl/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz jako zwykły tekst – Kompletny samouczek Full‑Stack konwertowania DOCX z równaniami
 
 Czy kiedykolwiek potrzebowałeś **save as plain text**, ale Twój plik Word zawiera formuły matematyczne, które zostają zniekształcone? Nie jesteś jedyny. Niezależnie od tego, czy archiwizujesz artykuły naukowe, wprowadzisz je do indeksu wyszukiwania, czy po prostu potrzebujesz lekkiej wersji umowy, wyzwanie polega na zachowaniu obiektów OfficeMath czytelnych po konwersji.
@@ -218,8 +214,3 @@ Szczęśliwego kodowania i niech Twoje konwersje do zwykłego tekstu będą zaws
 - [Zapisz dokument jako TXT – Szybki przewodnik po eksportowaniu matematyki Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Jak eksportować LaTeX z Word: Konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

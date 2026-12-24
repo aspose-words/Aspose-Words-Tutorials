@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повторить строки на последующих страницах
 
 ## Введение
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### Какие еще параметры форматирования таблиц доступны в Aspose.Words для .NET?
 Aspose.Words для .NET предлагает широкий спектр вариантов форматирования таблиц, включая объединение ячеек, настройки границ и выравнивание таблиц. Ознакомьтесь с [документация](https://reference.aspose.com/words/net/) для более подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

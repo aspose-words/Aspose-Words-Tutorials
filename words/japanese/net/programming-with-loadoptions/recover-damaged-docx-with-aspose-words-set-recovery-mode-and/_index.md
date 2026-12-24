@@ -21,10 +21,6 @@ title: Aspose.Wordsで破損したdocxを復元 – リカバリモードとロ�
 url: /ja/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した docx の復元 – Aspose.Words リカバリーモード 完全ガイド
 **破損したdocx**ファイルが開かないという問題に遭遇したことはありませんか？ あなただけではありません。Word文書の破損は、特に突然のシャットダウンやネットワーク障害の後など、意外と頻繁に発生します。朗報です。Aspose.Wordsを使えば、わずか数行のC#コードで**破損したdocx**ファイルを**修復**でき、すぐに編集作業を再開できます。
 
@@ -38,7 +34,6 @@ url: /ja/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words
 - .NET開発環境（Visual Studio、Rider、またはVS Code）
 - 修復したい**破損したdocx**ファイル（ここでは`input.docx`とします）
 追加のライブラリや複雑な設定は不要です。必要なのは基本機能だけです。
-
 
 ---
 
@@ -211,8 +206,3 @@ Aspose.Words を使用して破損した docx ファイルを復元するため�
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

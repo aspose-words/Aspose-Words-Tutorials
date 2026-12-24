@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Odtsaveoptions
 
 De Aspose.Words voor .NET-tutorials zijn een waardevolle bron om te leren hoe u de functies van de software in uw ontwikkelingsprojecten kunt gebruiken en volledig kunt benutten. De tutorial "Tekstverwerking met OdtSaveOptions" begeleidt u stapsgewijs door het gebruik van de OdtSaveOptions-klasse om Word-documenten op te slaan en te converteren naar ODT-formaat (Open Document Text). U leert hoe u verschillende back-upopties kunt opgeven, zoals afbeeldingscompressie, lettertypebeheer, tekstopmaak en meer.
@@ -25,14 +19,3 @@ Of u nu documenten moet converteren, inhoud moet bewerken, opmaak moet beheren o
 | Titel | Beschrijving |
 | --- | --- |
 | [Maateenheid](./measure-unit/) | Leer hoe u de maateenheidfunctie in Aspose.Words voor .NET configureert om de documentopmaak te behouden tijdens ODT-conversie. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenciamento e Configuração
 
 No âmbito do processamento de documentos Java, o Aspose.Words se destaca como um kit de ferramentas formidável. Seja você um desenvolvedor experiente ou esteja apenas começando sua jornada no mundo da programação Java, entender as nuances do licenciamento e da configuração do Aspose.Words é fundamental. Este artigo fornecerá um guia completo sobre o licenciamento e a configuração do Aspose.Words para Java, garantindo que você aproveite todo o seu potencial sem dificuldades.
@@ -50,13 +44,3 @@ Lembre-se de que, para obter exemplos de código detalhados e orientações adic
 Aprenda como solicitar a licença do Aspose.Words para Java passo a passo. Obtenha acesso agora mesmo e libere todo o seu potencial.
 ### [Criar DocumentConfig em Java – Rastrear Fontes Ausentes com Aspose.Words](./create-documentconfig-in-java-track-missing-fonts-with-aspos/)
 Saiba como usar DocumentConfig para identificar fontes faltantes ao processar documentos com Aspose.Words em Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

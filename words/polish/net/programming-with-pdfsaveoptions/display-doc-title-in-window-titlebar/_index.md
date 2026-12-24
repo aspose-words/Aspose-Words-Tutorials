@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl tytuł dokumentu na pasku tytułowym okna
 
 ## Wstęp
@@ -94,15 +88,3 @@ Tak, możesz konwertować różne formaty plików, takie jak DOCX, RTF, HTML i i
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz odwiedzić [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów lub zapytań.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

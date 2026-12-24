@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enfasi
 
 ## Introduzione
@@ -132,14 +126,3 @@ Assolutamente! Puoi visitare il [Forum di supporto di Aspose.Words](https://foru
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words per .NET?
 Puoi ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per valutare tutte le capacità della biblioteca.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

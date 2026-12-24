@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除Word文档中的目录
 
 ## 介绍
@@ -110,14 +104,3 @@ Aspose.Words for .NET 是一个用于文档操作的强大的 .NET 库，允许�
 ### 在哪里可以找到有关 Aspose.Words 的更多信息？
 
 如需更详细的文档，请访问 [Aspose.Words for .NET API 文档](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

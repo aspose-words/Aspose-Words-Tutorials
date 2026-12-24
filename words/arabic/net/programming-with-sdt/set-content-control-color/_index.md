@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون عنصر التحكم في المحتوى
 
 ## مقدمة
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithSdt.SetContentControlColor.docx");
 ### هل من الممكن إزالة SDT من المستند؟
 
 نعم، يمكنك إزالة SDT عن طريق الاتصال بـ `Remove()` الطريقة على العقدة الأصلية لـ SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

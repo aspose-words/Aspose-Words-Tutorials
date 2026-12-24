@@ -24,10 +24,6 @@ title: Zapisz dokument jako Markdown w C# – pełny przewodnik
 url: /pl/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako Markdown – Kompletny samouczek programistyczny
 
 Kiedykolwiek potrzebowałeś **zapisania dokumentu jako markdown**, ale nie wiedziałeś, jak utrzymać obrazy, pliki CSS i inne zasoby zewnętrzne we właściwych miejscach? Nie jesteś sam. W wielu projektach programiści eksportują zawartość Worda lub HTML do Markdown i napotykają zepsute linki, ponieważ zasoby nie zostały zapisane lub ich URI nie zostały przepisane.
@@ -244,8 +240,3 @@ Jeśli jesteś gotowy na kolejny krok, wypróbuj:
 Miłego kodowania i niech Twój Markdown zawsze pozostaje schludny! 
 
 ![Diagram przedstawiający przepływ od dokumentu źródłowego do Markdown z folderem zasobów – Zapisz dokument jako Markdown](https://example.com/placeholder-diagram.png "Diagram przepływu Zapisz dokument jako Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

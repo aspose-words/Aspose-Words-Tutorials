@@ -52,10 +52,6 @@ title: Πώς να ορίσετε την resolution κατά τη μετατρο
 url: /el/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την ανάλυση κατά τη μετατροπή docx σε markdown
 
 Κάποτε χρειάστηκε να **μετατρέψετε docx σε markdown** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί εξισώσεις, εικόνες και μορφοποίηση χωρίς προβλήματα; δεν είστε μόνοι. Σε πολλά έργα—στατικούς δημιουργούς ιστοσελίδων, pipelines τεκμηρίωσης ή απλώς μεταφορά περιεχομένου σε μορφή φιλική προς τον έλεγχο εκδόσεων—η μετατροπή ενός αρχείου Word σε καθαρό Markdown είναι συχνή απαίτηση.
@@ -248,11 +244,3 @@ public class DocxToMarkdownConverter {
 - [Πώς να μετατρέψετε Docx σε Markdown χρησιμοποιώντας Aspose Words for Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Μετατροπή Docx σε Markdown με εξαγωγή εξισώσεων Math σε LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Οδηγός Java για μετατροπή Docx σε Markdown με εξαγωγή εικόνων](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

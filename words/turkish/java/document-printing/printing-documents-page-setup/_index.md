@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Düzeni ile Belgeleri Yazdırma
-
 
 ## giriiş
 
@@ -100,14 +93,3 @@ Elbette! Belirli bir yazıcıyı belirtmek için şunu kullanabilirsiniz: `setPr
 ### Yazdırılan belgeyi PDF olarak nasıl kaydederim?
 
 Yazdırılan belgeyi PDF olarak kaydetmek için, Java için Aspose.Words'ü kullanarak yazdırdıktan sonra belgeyi PDF dosyası olarak kaydedebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

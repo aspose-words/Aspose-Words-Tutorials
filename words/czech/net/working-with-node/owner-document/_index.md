@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument vlastníka
 
 ## Zavedení
@@ -122,14 +116,3 @@ Ano, pokud uzel patří k dokumentu, můžete upravovat jeho vlastnosti, i když
 
 ### Co se stane, když přidám uzel do jiného dokumentu?  
 Uzel může patřit pouze k jednomu dokumentu. Pokud se ho pokusíte přidat do jiného dokumentu, budete muset v novém dokumentu vytvořit nový uzel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

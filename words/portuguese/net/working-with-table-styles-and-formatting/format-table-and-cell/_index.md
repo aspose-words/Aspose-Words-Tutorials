@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um documento do Word com bordas de tabela e sombreamento personalizados
 
 Este exemplo demonstra como utilizar o Aspose.Words para .NET para criar um documento do Word que inclui uma tabela com bordas e estilos de sombreamento personalizados para suas células. Você aprenderá a inicializar um documento, definir bordas de tabela, aplicar cores de fundo a células individuais e salvar o documento no formato DOCX.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 1. Baixe Aspose.Words para .NET: Visite o [Site Aspose](https://www.aspose.com) e baixe a versão mais recente do Aspose.Words para .NET.
 2. Adicionar referência: no seu projeto .NET, adicione uma referência ao arquivo DLL Aspose.Words.
@@ -43,12 +31,3 @@ Este exemplo demonstra como utilizar o Aspose.Words para .NET para criar um docu
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

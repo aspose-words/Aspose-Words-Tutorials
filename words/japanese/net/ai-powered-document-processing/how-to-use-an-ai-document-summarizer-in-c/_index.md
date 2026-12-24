@@ -52,10 +52,6 @@ title: C#でAI文書要約ツールを使用する方法
 url: /ja/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でAI文書要約ツールを使用する方法
 
 .ai document summarizer が .docx ファイル用に必要な場合、このガイドでは C# を使用して Word から要約を作成する方法を示します。OpenAI または Google のいずれかで動作する完全な実行可能サンプルが確認でき、数分で **ai powered summarization** ソリューションが手に入ります。
@@ -321,8 +317,3 @@ class Program
 
 - [新しい Word 文書を作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET で Word 文書を作成およびスタイル設定](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

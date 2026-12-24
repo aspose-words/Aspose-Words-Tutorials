@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные методы поиска и замены в документах Word
-
 
 ## Введение в расширенные методы поиска и замены в документах Word
 
@@ -127,14 +120,3 @@ doc.save("path/to/save/document.docx")
 ### Могу ли я заменить текст, отслеживая внесенные изменения?
 
 Да, вы можете отслеживать изменения, используя `revision` Функция Aspose.Words. Позволяет отслеживать все изменения, внесенные в документ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

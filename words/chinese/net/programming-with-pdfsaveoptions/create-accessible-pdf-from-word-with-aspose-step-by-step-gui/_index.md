@@ -22,10 +22,6 @@ title: 使用 Aspose 从 Word 创建可访问的 PDF – 步骤指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 从 Word 创建可访问的 PDF – 完整指南
 
 是否曾需要从 Word 文档 **创建可访问的 PDF**，但不确定哪个库能够处理合规细节？你并不孤单。许多开发者都在寻找一种可靠的方式来 *将 Word 转换为 PDF*，同时保持文件能够被屏幕阅读器和其他辅助技术使用。  
@@ -255,8 +251,3 @@ pdfOptions.Metadata = new PdfMetadata
 - 将此转换与 Web API 结合，使用户能够上传 DOCX 文件并即时获得可访问的 PDF。
 
 还有其他问题吗？留下评论，或查看 Aspose 官方文档获取高级场景。祝编码愉快，愿你的所有 PDF 都可访问！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

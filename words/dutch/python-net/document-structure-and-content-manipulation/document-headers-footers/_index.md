@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kop- en voetteksten in Word-documenten manipuleren
 
 Kop- en voetteksten in Word-documenten spelen een cruciale rol bij het bieden van context, branding en aanvullende informatie aan uw content. Door deze elementen te bewerken met de Aspose.Words voor Python API kunt u het uiterlijk en de functionaliteit van uw documenten aanzienlijk verbeteren. In deze stapsgewijze handleiding leggen we uit hoe u met kop- en voetteksten kunt werken met Aspose.Words voor Python.
-
 
 ## Aan de slag met Aspose.Words voor Python
 
@@ -137,15 +130,3 @@ Ja, u kunt de inhoud van kop- en voetteksten wissen om ze effectief te verwijder
 ### Waar kan ik meer leren over Aspose.Words voor Python?
 
 Voor meer gedetailleerde documentatie en voorbeelden, bezoek de [Aspose.Words voor Python API-referentie](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

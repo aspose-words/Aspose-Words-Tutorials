@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přijmout revize
 
 ## Zavedení
@@ -155,14 +149,3 @@ Ano, konkrétní revize můžete odmítnout tak, že na ně přejdete a použije
 ### Kde si mohu stáhnout Aspose.Words pro .NET?
 
 Aspose.Words pro .NET si můžete stáhnout z [odkaz ke stažení](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

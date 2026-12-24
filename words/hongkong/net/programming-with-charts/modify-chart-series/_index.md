@@ -46,23 +46,11 @@ og_description: 使用 Aspose.Words for .NET 在 Word 檔案中變更圖表 seri
 og_image_alt: 說明使用 Aspose.Words for .NET 前後更新 series 資料的 Word 文件與 column chart 的範例。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中更新 Chart 系列資料。
 本教學說明如何建立包含 column chart 的 Word 文件，然後重新開啟檔案、取得現有圖表系列、修改其資料點，並儲存文件，使圖表顯示新數值。請依照一步一步的程式碼，了解使用 Aspose.Words for .NET 以程式方式調整圖表資料是多麼簡單。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: 嘗試存取不存在的 series 會拋出 `ArgumentOutOfRangeException`；在
 
 **Q: 在修改圖表後，我是否需要重新儲存原始的 `document`，或只儲存 `openedDoc` 就足夠？**  
 A: 儲存 `openedDoc` 已足夠，因為它是包含已修改圖表的文件實例；原始的 `document` 只用於建立初始檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

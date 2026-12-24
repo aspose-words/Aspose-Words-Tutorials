@@ -61,10 +61,6 @@ title: Aspose.Words を使用して Word からアクセシブルな PDF を作�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordからAspose.Wordsを使用してアクセシブルなPDFを作成する方法
 
 Word文書からアクセシブルなPDFを作成することは、政府のフォーム、eラーニングコンテンツ、企業レポートなどで一般的な要件です。このガイドでは、Aspose.Words for Java を使用して **アクセシブルなPDFの作成方法** を学び、**WordをPDFに変換**、**DocxをPDFとして保存**、必要なフォントの埋め込み、そして完全な PDF/UA 準拠を実現する方法をカバーします。
@@ -232,11 +228,6 @@ A: 画像圧縮（`setImageCompression`）を有効にし、`setJpegQuality` で
 **テスト環境:** Aspose.Words for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -264,11 +255,3 @@ public class AccessiblePdfDemo {
 - [Aspose.Words for Java のドキュメント変換 API を使用して Word を PDF に変換する](/words/java/document-converting/)
 - [Aspose Words 完全 Java ガイドで Docx を PDF として保存する](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Aspose.Words for Java API を使用して Word ドキュメントを PDF、XPS、HTML にレンダリングする](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

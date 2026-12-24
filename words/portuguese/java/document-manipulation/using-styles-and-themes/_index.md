@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando estilos e temas no Aspose.Words para Java
-
 
 ## Introdução ao uso de estilos e temas no Aspose.Words para Java
 
@@ -121,7 +114,6 @@ Neste código, criamos um estilo de parágrafo personalizado e inserimos um sepa
 
 Este guia abordou os conceitos básicos de como trabalhar com estilos e temas no Aspose.Words para Java. Você aprendeu a recuperar e copiar estilos, gerenciar temas e inserir separadores de estilo para criar documentos visualmente atraentes e bem formatados. Experimente essas técnicas para personalizar seus documentos de acordo com suas necessidades.
 
-
 ## Perguntas frequentes
 
 ### Como posso recuperar propriedades de tema no Aspose.Words para Java?
@@ -135,14 +127,3 @@ Você pode definir propriedades do tema modificando as propriedades do objeto do
 ### Como posso usar separadores de estilo para alternar estilos dentro do mesmo parágrafo?
 
 Você pode inserir separadores de estilo usando o `insertStyleSeparator` método do `DocumentBuilder` aula.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

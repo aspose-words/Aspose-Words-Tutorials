@@ -24,10 +24,6 @@ title: Come verificare la grammatica in C# con Aspose.Words AI
 url: /it/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come controllare la grammatica in C# con Aspose.Words AI
 
 Ti sei mai chiesto **come controllare la grammatica** in un documento Word direttamente dalla tua applicazione C#? Non sei solo: molti sviluppatori si trovano in difficoltà quando devono automatizzare la correzione senza aprire Word manualmente. La buona notizia? Con Aspose.Words AI puoi caricare un .docx, inviare una richiesta di controllo grammaticale a un LLM locale e ricevere immediatamente i suggerimenti.
@@ -273,8 +269,3 @@ Abbiamo coperto **come controllare la grammatica** in un file Word usando Aspose
 - Approfondisci Aspose.Words AI esplorando il controllo di stile, il controllo ortografico o l’integrazione di modelli linguistici personalizzati.
 
 Sentiti libero di modificare il codice, aggiungere logging o integrarlo in un
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

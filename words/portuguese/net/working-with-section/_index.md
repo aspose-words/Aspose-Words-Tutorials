@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de palavras com seção
 
 Processamento de Texto com Seções oferece um recurso valioso para desenvolvedores que desejam dominar o Processamento de Texto com Seções em documentos do Word. Estes tutoriais fornecem instruções passo a passo, códigos de exemplo e explicações passo a passo para ajudar você a entender e usar com eficácia os recursos relacionados a seções no Aspose.Words.
@@ -36,14 +30,3 @@ Seguindo estes tutoriais, você poderá gerenciar seções em seus documentos do
 | [Excluir conteúdo da seção](./delete-section-content/) | Aprenda a excluir conteúdo de seções em documentos do Word usando o Aspose.Words para .NET. Este guia passo a passo garante um gerenciamento eficiente de documentos. |
 | [Modificar a configuração da página do Word em todas as seções](./modify-page-setup-in-all-sections/) Neste tutorial, aprenda como modificar a configuração da página do Word em todas as seções de um documento do Word com o Aspose.Words para .NET. |
 | [Seções Acesso por Índice](./sections-access-by-index/) | Aprenda a acessar e manipular seções em documentos do Word usando o Aspose.Words para .NET. Este guia passo a passo garante um gerenciamento eficiente de documentos. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

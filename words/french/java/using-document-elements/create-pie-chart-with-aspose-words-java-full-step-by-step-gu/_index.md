@@ -52,10 +52,6 @@ title: Créer un diagramme circulaire avec Aspose.Words Java – Guide complet �
 url: /fr/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un diagramme circulaire avec Aspose.Words Java – Guide complet étape par étape
 
 Vous vous êtes déjà demandé comment **créer un diagramme circulaire** programmatique en Java sans vous battre avec des API de dessin bas‑niveau ? Vous n'êtes pas le seul. De nombreux développeurs ont besoin d'un visuel rapide pour des rapports, tableaux de bord ou documents automatisés, et ils se tournent vers Aspose.Words car il gère le gros du travail.  
@@ -201,8 +197,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un graphique en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Comment créer des documents PDF avec Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [Comment ajouter un filigrane aux documents avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

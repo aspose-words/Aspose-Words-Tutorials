@@ -61,10 +61,6 @@ title: C# का उपयोग करके वर्ड दस्तावे
 url: /hi/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Word दस्तावेज़ में ActiveX कंट्रोल कैसे बनाएं
 
 यदि आपको Microsoft Word फ़ाइल के भीतर **ActiveX कंट्रोल** बनाना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि कैसे करना है। आप देखेंगे कि **Word में बटन कैसे जोड़ें**, बटन के आयाम कैसे सेट करें, और कंट्रोल को क्लिक‑योग्य कैसे बनाएं—सभी एक छोटे, स्वतंत्र C# प्रोग्राम के साथ।
@@ -259,8 +255,3 @@ for (int i = 0; i < 3; i++)
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 将 Word 保存为 Markdown – 使用 Aspose.Words 的完整指南
 url: /zh/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – Aspose.Words 完整指南
 
 是否曾经需要**将 Word 保存为 markdown**却不确定使用哪个 API 调用才能实现？你并不是唯一的——开发者们经常询问如何**将 docx 转换为 markdown**而不丢失诸如空段落之类的格式细节。
@@ -289,13 +285,7 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 ![Illustration of a Word document turning into a Markdown file – save word as markdown process](/images/save-word-as-markdown.png "save word as markdown illustration")
 
-
 ## 相关教程
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

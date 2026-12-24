@@ -64,10 +64,6 @@ url: /zh-hant/java/content-management/aspose-words-java-pdf-bookmark-outline-lev
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words for Java 中建立 PDF 書籤
 
 ## 介紹
@@ -258,11 +254,3 @@ A: 可以，使用 Aspose.PDF for Java 可在既有 PDF 中編輯、加入或移
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

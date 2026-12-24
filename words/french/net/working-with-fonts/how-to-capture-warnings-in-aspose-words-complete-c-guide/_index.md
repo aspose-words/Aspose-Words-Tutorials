@@ -24,10 +24,6 @@ title: Comment capturer les avertissements dans Aspose.Words – Guide complet C
 url: /fr/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment capturer les avertissements dans Aspose.Words – Guide complet C#
 
 Vous vous êtes déjà demandé **comment capturer les avertissements** qui apparaissent lorsque vous chargez un document Word avec Aspose.Words ? Peut‑être voyez‑vous des changements de police étranges et vous avez besoin de savoir exactement pourquoi. En bref, vous pouvez vous brancher sur le système d’avertissement de la bibliothèque, **obtenir les messages d’avertissement**, et même **gérer les polices manquantes** avant qu’elles ne gâchent votre mise en page.  
@@ -251,8 +247,3 @@ Ensuite, vous pourriez explorer :
 - Étendre le rappel afin de remplacer automatiquement les polices manquantes par des caractères de marque spécifiques à votre entreprise.
 
 N’hésitez pas à expérimenter : changez la police de secours, ajoutez d’autres documents au lot, ou intégrez le collecteur d’avertissements dans une chaîne CI qui signale les régressions liées aux polices. Bon codage, et que vos documents s’affichent toujours exactement comme vous l’attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

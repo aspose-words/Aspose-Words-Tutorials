@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड में टेक्स्टबॉक्स अनुक्रम जाँच
 
 ## परिचय
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### मैं Aspose.Words में टेक्स्ट बॉक्स के साथ काम करने के लिए और अधिक संसाधन कहां पा सकता हूं?
 अधिक जानकारी के लिए, देखें [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) और [सहयता मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

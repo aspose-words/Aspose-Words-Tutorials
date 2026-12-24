@@ -57,10 +57,6 @@ title: Word दस्तावेज़ में ActiveX बटन कैसे
 url: /hi/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में ActiveX बटन कैसे डालें (C#)
 
 यदि आपको Word फ़ाइल में **ActiveX** कंट्रोल्स डालने का तरीका जानना है, तो यह गाइड Aspose.Words for .NET के साथ सटीक चरण दिखाता है। आप **कमांड बटन जोड़ेंगे**, **बटन कैप्शन सेट करेंगे**, और **इंटरैक्टिव बटन बनाएँगे** जो दस्तावेज़ खोलने पर काम करता है।
@@ -246,8 +242,3 @@ namespace WordActiveXDemo
 
 - [Aspose.Words के साथ Word दस्तावेज़ में ActiveX बटन कैसे जोड़ें](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX बटन के साथ Word दस्तावेज़ बनाएं – C# गाइड](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

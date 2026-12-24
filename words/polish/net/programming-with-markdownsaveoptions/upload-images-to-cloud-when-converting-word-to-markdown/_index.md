@@ -23,10 +23,6 @@ title: Przesyłaj obrazy do chmury przy konwersji Worda na Markdown
 url: /pl/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przesyłanie obrazów do chmury podczas konwersji Worda na Markdown
 
 Kiedykolwiek potrzebowałeś **przesłać obrazy do chmury** podczas konwertowania pliku Word na markdown? Nie jesteś jedyny — programiści nieustannie żonglują konwersją dokumentów i zarządzaniem zasobami, a wykonanie obu rzeczy w jednym płynnym procesie może przypominać gonienie za ruchomym celem.  
@@ -242,7 +238,3 @@ Uruchomienie programu z `sample.docx`, który zawiera dwa obrazy, spowoduje wyge
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

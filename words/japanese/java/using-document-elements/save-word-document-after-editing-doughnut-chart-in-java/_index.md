@@ -36,10 +36,6 @@ title: Javaでドーナツチャートを編集した後にWord文書を保存�
 url: /ja/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでドーナツチャートを編集した後にWord文書を保存する
 
 カスタマイズされたドーナツチャートを含む **Word文書を保存** する必要がある場合、このガイドで具体的な手順を示します。数行のJavaコードでドーナツの穴を変更し、ドーナツチャートを回転させ、結果をディスクに書き戻すことができます。
@@ -183,8 +179,3 @@ public class DoughnutChartEditor {
 - [Aspose.Words for Java を使用した列チャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java を使用したパスワード付き Word の保存](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

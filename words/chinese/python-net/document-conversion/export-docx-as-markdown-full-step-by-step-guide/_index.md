@@ -50,10 +50,6 @@ title: 将 docx 导出为 markdown – 完整分步指南
 url: /zh/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 导出为 markdown – 完整分步指南
 
 是否曾经需要 **export docx as markdown** 却屡屡受阻？也许你尝试过复制粘贴、使用在线转换器，结果仍然格式混乱。好消息是：使用 Aspose.Words for Python，你可以在一次简洁的调用中 **convert Word to markdown**——无需手动清理。
@@ -222,8 +218,3 @@ for filename in os.listdir(source_dir):
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

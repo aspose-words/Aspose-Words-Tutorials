@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档打印指南
-
 
 ## 介绍
 
@@ -181,8 +174,6 @@ try {
 
 ### 在 Java 应用程序中集成文档打印
 
-
-
 开发人员可以将文档打印功能集成到他们的 Java 应用程序中，让用户更轻松地生成重要文档的打印副本。
 
 ### 自动文档打印
@@ -214,13 +205,3 @@ Aspose.Words for Java 允许您指定要打印的页面或页面范围。
 ### Aspose.Words for Java 支持双面打印吗？
 
 是的，Aspose.Words for Java 提供了双面打印选项，使您能够在纸张的两面进行打印。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

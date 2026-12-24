@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Tablo Kenarlıkları ve Gölgelendirme ile Word Belgesi Oluşturun
 
 Bu örnek, hücreleri için özelleştirilmiş kenarlık ve gölgelendirme stilleri içeren bir tablo içeren bir Word belgesi oluşturmak için Aspose.Words for .NET'in nasıl kullanılacağını gösterir. Bir belgeyi başlatmayı, tablo kenarlıklarını ayarlamayı, tek tek hücrelere arka plan renkleri uygulamayı ve belgeyi DOCX biçiminde kaydetmeyi öğreneceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 1. .NET için Aspose.Words'ü indirin: Ziyaret edin [Aspose web sitesi](https://www.aspose.com) ve Aspose.Words for .NET'in en son sürümünü indirin.
 2. Referans Ekle: .NET projenizde Aspose.Words DLL dosyasına bir referans ekleyin.
@@ -43,12 +31,3 @@ Bu örnek, hücreleri için özelleştirilmiş kenarlık ve gölgelendirme still
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

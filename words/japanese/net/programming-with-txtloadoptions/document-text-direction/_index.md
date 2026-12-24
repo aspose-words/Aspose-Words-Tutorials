@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書のテキスト方向
 
 ## 導入
@@ -114,14 +108,3 @@ Aspose.Words for .NET を使えば、Word 文書のテキスト方向を簡単�
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 
 詳細については、 [Aspose.Words for .NET ドキュメント](https://reference.aspose.com/words/net/)次のような追加リソースもご覧ください。 [ダウンロードリンク](https://releases.aspose.com/words/net/)、 [買う](https://purchase.aspose.com/buy)、 [無料トライアル](https://releases.aspose.com/)、 [一時ライセンス](https://purchase.aspose.com/temporary-license/)、 そして [サポート](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

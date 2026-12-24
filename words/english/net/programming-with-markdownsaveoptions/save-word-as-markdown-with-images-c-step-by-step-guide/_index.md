@@ -22,10 +22,6 @@ title: save word as markdown with images – C# step‑by‑step guide
 url: /net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as markdown – Full C# Example
 
 Ever needed to **save word as markdown** but weren’t sure how to keep the embedded pictures intact? You’re not alone. In many projects the quick‑and‑dirty conversion loses the images, leaving you with a barren markdown file.  
@@ -227,8 +223,3 @@ We’ve covered everything you need to **save word as markdown** while keeping e
 Next, you might explore **markdown export with images** for other formats (HTML, PDF) or integrate the converter into an ASP.NET Core API that serves markdown on demand. The same callback pattern works for extracting fonts, stylesheets, or even custom XML parts—just implement the appropriate saving callback and handle the resources accordingly.
 
 Happy coding, and may your markdown always be image‑rich!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

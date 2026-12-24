@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Teks Di Dalam Hapus Revisi
 
 ## Perkenalan
@@ -93,15 +87,3 @@ Aspose.Words untuk .NET dioptimalkan untuk menangani dokumen besar secara efisie
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Words untuk .NET?
 Anda dapat menjelajahi dokumentasi yang komprehensif dan mendapatkan dukungan dari komunitas Aspose.Words untuk .NET di [Forum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

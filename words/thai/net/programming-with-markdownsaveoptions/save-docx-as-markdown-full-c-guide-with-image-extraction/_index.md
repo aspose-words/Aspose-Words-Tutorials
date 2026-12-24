@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น markdown – คู่�
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คอร์ส C# ฉบับสมบูรณ์
 
 เคยต้อง **บันทึก docx เป็น markdown** แต่ไม่แน่ใจว่าจะทำให้รูปภาพที่ฝังอยู่คงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อการแปลงลบรูปภาพ ทำให้ไฟล์ Markdown ดูว่างเปล่า ในคู่มือนี้เราจะพาไปผ่านวิธีแก้ปัญหาที่ใช้งานได้จริง ซึ่งไม่เพียงแต่ **convert word to markdown** แต่ยังแสดง **วิธีดึงรูปภาพ**, สร้างโฟลเดอร์ **Resources** อัตโนมัติ, และกำหนด **วิธีตั้งค่า markdown** ให้ได้ผลลัพธ์ที่สะอาดตามต้องการ
@@ -228,8 +224,3 @@ Aspose ถือ SVG เป็นประเภททรัพยากรแ�
 - ศึกษา format ส่งออกอื่นของ Aspose (HTML, PDF) และดูว่า pattern ของ callback ทำงานอย่างไรในแต่ละกรณี
 
 มีสถานการณ์อื่นที่คุณอยากลอง? แสดงความคิดเห็นหรือเปิด issue ใหม่ในฟอรั่มของ Aspose ได้เลย ขอให้แปลงสำเร็จ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 如何將 Word 中的數學公式匯出為 LaTeX – 完整指南
 url: /zh-hant/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 中的數學公式匯出為 LaTeX – 完整指南
 
 有沒有想過 **如何匯出數學公式** 從 Microsoft Word 檔案而不必手動重新輸入每個方程式？你並不是唯一有此需求的人。在許多科學或學術專案中，將 Word 方程式轉換為 LaTeX 程式碼的需求比想像中更常見。好消息是？只要幾行 C# 程式碼加上合適的函式庫，就能自動化整個流程——不需要複製貼上繁雜的操作。
@@ -234,8 +230,3 @@ System.IO.File.WriteAllText(
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [將文件儲存為 Txt – 在 C# 中將 Word 數學公式匯出為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

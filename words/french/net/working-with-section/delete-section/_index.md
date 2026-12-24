@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la section
 
 ## Introduction
@@ -55,7 +49,6 @@ Une fois la section identifiée, il est temps de la supprimer.
 doc.FirstSection.Remove();
 ```
 
-
 ## Conclusion
 
 La manipulation de documents Word par programmation peut vous faire gagner un temps précieux et vous épargner des efforts considérables. Avec Aspose.Words pour .NET, des tâches comme la suppression de sections deviennent un jeu d'enfant. N'oubliez pas d'explorer les nombreuses fonctionnalités. [documentation](https://reference.aspose.com/words/net/) pour débloquer des fonctionnalités encore plus puissantes. Bon codage !
@@ -76,14 +69,3 @@ Absolument ! Aspose.Words prend en charge de nombreux formats, notamment DOCX, 
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام القوائم في Aspose.Words للغة Java
-
 
 في هذا البرنامج التعليمي الشامل، سنستكشف كيفية استخدام القوائم بفعالية في Aspose.Words لجافا، وهي واجهة برمجة تطبيقات فعّالة للعمل مع مستندات مايكروسوفت وورد برمجيًا. تُعد القوائم أساسية لهيكلة وتنظيم محتوى مستنداتك. سنغطي جانبين رئيسيين من العمل مع القوائم: إعادة تشغيل القوائم في كل قسم، وتحديد مستوياتها. لنبدأ!
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### أين يمكنني الحصول على ترخيص مؤقت لـ Aspose.Words for Java؟
 يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

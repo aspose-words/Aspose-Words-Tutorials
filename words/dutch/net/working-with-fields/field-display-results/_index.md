@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resultaten van veldweergave
 
 ## Invoering
@@ -106,14 +100,3 @@ Velden waarvoor invoer door de gebruiker vereist is (zoals formuliervelden) moet
 
 ### Is het mogelijk om veldresultaten in een ander formaat weer te geven?  
 De `DisplayResult` De eigenschap levert de geformatteerde uitvoer. Als u een ander formaat nodig hebt, overweeg dan aanvullende verwerking op basis van uw vereisten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

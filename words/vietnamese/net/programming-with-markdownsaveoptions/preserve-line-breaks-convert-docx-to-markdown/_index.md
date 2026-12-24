@@ -22,10 +22,6 @@ title: 'Bảo tồn ngắt dòng: Chuyển DOCX sang Markdown'
 url: /vi/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserve Line Breaks: Convert DOCX to Markdown
 
 Bạn đã bao giờ cần **giữ lại các ngắt dòng** khi chuyển một tệp DOCX sang Markdown chưa? Đây là một vấn đề phổ biến—tài liệu Word đẹp mắt của bạn biến thành một khối văn bản dày đặc, và những dòng trống có chủ đích lại biến mất. Tin tốt là gì? Bạn có thể giữ lại mọi ngắt dòng, kể cả các đoạn văn trống, chỉ với một vài cài đặt đơn giản.
@@ -221,8 +217,3 @@ Chạy đoạn mã này trước bước lưu sẽ giúp bạn yên tâm rằng 
 ## Common Pitfalls & Pro Tips
 
 - **Pitfall:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

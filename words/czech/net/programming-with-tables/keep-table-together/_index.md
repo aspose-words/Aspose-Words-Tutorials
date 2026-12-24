@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udržujte stůl pohromadě
 
 ## Zavedení
@@ -101,14 +95,3 @@ Můžete začít s bezplatnou zkušební verzí od [zde](https://releases.aspose
 
 ### Mohu na tabulku použít jiné formátování a zároveň ji zachovat pohromadě?  
 Rozhodně! Tabulku můžete formátovat podle potřeby a zároveň zajistit, aby zůstala pohromadě na jedné stránce.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF opciók beállítása C#-ban – Word PDF-re konvertálása
 url: /hu/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF beállításokat C#‑ban – Word konvertálása PDF‑be
 
 Valaha is elgondolkodtál már azon, **hogyan állítsuk be a PDF** beállításokat C#‑ban, hogy egy Word dokumentum megfeleljen a szabványoknak, és hozzáférhető PDF legyen? Nem vagy egyedül. Sok vállalati alkalmazásban **Word‑t PDF‑be kell konvertálni** valós időben, és gyakran az eredménynek át kell mennie a hozzáférhetőségi auditokon (PDF/UA‑2).  
@@ -256,8 +252,3 @@ A: Igen – a `Document` automatikusan felismeri a formátumot, így ugyanaz a k
 Áttekintettük, **hogyan állítsuk be a PDF** beállításokat C#‑ban a **Word PDF‑be konvertálásához**, **docx exportálásához PDF‑be**, és **word mentését pdf‑ként**, miközben biztosítjuk, hogy a fájl egy **hozzáférhető PDF** legyen. A fő tanulság a `PdfSaveOptions.Compliance` tulajdonság – nélküle a hozzáférhetőségi megfelelőség csak egy álom.  
 
 Most már beépítheted ezt a kódrészletet webszolgáltatásokba, háttérfeladatokba vagy asztali eszközökbe. Szeretnél tovább menni? Próbálj meg OCR rétegeket, digitális aláírásokat hozzáadni, vagy több PDF‑et egyesíteni – ezek a témák mind a ma felállított alapra épülnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

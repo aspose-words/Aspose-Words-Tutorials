@@ -22,10 +22,6 @@ title: Hur man sparar Markdown – Fullständig guide med bildextraktion
 url: /sv/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du Markdown – Komplett C#‑guide
 
 Har du någonsin undrat **hur man sparar markdown** samtidigt som alla inbäddade bilder behålls? Du är inte ensam. Många utvecklare stöter på problem när deras bibliotek placerar bilder i en slumpmässig mapp eller, ännu värre, lämnar dem helt ute. Den goda nyheten? Med några rader C# och Aspose.Words kan du exportera ett dokument till markdown, extrahera varje bild och exakt styra var varje fil hamnar.
@@ -243,8 +239,3 @@ Ge det ett försök, justera mapp‑logiken så den passar ditt projekt, och lå
 --- 
 
 ![exempel på hur man sparar markdown](/assets/how-to-save-markdown.png "exempel på hur man sparar markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

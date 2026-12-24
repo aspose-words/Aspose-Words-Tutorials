@@ -24,10 +24,6 @@ title: DOCX in Markdown konvertieren – Bilder aus DOCX mit Aspose.Words extrah
 url: /de/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX in Markdown konvertieren – Bilder aus DOCX in C# extrahieren
 
 Haben Sie jemals **DOCX in Markdown konvertieren** müssen, aber hatten Probleme, dass die Bilder in der Ausgabe verschwinden? Sie sind nicht allein. In vielen Projekten ist die Markdown‑Version perfekt für Versions‑Control oder Static‑Site‑Generatoren, doch die Bilder bleiben zurück und verwandeln ein reichhaltiges Dokument in eine karge Textdatei.  
@@ -308,8 +304,3 @@ In einem Durchlauf tut der Code:
 From here you can:
 
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

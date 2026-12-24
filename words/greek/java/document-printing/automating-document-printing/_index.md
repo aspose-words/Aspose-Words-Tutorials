@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση εγγράφων
-
 
 ## Εισαγωγή
 
@@ -144,14 +137,3 @@ if (previewDlg.display()) {
 ### 5. Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για Java;
 
 Για αναλυτικές λεπτομέρειες και επιπλέον παραδείγματα, επισκεφθείτε την [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,23 +64,11 @@ og_description: Panduan langkah demi langkah untuk menyematkan field tanggal akt
 og_image_alt: Tangkapan layar yang menunjukkan cara menyisipkan field DATE dinamis ke header dokumen Word menggunakan Aspose.Words untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET
 Tutorial ini menunjukkan cara menggunakan kelas Document dan DocumentBuilder dalam Aspose.Words untuk .NET untuk menyisipkan field DATE dinamis ke header utama sebuah dokumen Word. Field yang ditambahkan secara otomatis memperbarui ke tanggal saat ini setiap kali dokumen dibuka, memastikan header Anda selalu menampilkan tanggal terbaru. Ikuti kode langkah demi langkah untuk menambahkan field dan menyimpan file yang telah diperbarui.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Ganti `HeaderFooterType.HeaderPrimary` dengan `HeaderFooterType.HeaderFirst` 
 
 **Q: Apakah field DATE secara otomatis memperbarui saat dokumen dibuka nanti?**  
 A: Field tersebut disisipkan hanya dengan switch `\\@`, yang memberi tahu Word untuk menampilkan tanggal saat ini setiap kali field disegarkan (mis., saat membuka file atau ketika Anda menekan Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

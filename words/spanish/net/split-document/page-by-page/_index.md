@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir documento de Word por página
 
 ## Introducción
@@ -86,14 +80,3 @@ Aspose.Words conserva el formato y la orientación originales de cada página du
 
 ### ¿Puedo automatizar este proceso para varios documentos?
 Sí, puede crear un script para automatizar el proceso de división de varios documentos en un directorio.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

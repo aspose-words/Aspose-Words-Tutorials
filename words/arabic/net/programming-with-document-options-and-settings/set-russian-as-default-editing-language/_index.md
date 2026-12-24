@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اللغة الروسية كلغة تحرير افتراضية
 
 ## مقدمة
@@ -122,15 +116,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Words لـ .NET؟
 
 يمكنك الحصول على الدعم من [دعم Aspose](https://forum.aspose.com/c/words/8) المنتدى، حيث يمكنك طرح الأسئلة والحصول على المساعدة من المجتمع ومطوري Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

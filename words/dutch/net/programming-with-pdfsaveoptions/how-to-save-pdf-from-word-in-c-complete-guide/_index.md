@@ -23,10 +23,6 @@ title: Hoe PDF opslaan vanuit Word in C# – Complete gids
 url: /nl/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF opslaan vanuit Word in C# – Complete gids
 
 Heb je je ooit afgevraagd **how to save PDF** direct vanuit een Word‑document kunt opslaan zonder Microsoft Word eerst te openen? Je bent niet de enige—ontwikkelaars vragen dit voortdurend wanneer ze rapportgeneratie, factuursamenstelling of een batch‑verwerkingstaak moeten automatiseren. In deze tutorial lopen we een praktische oplossing door die niet alleen laat zien **how to save PDF**, maar ook **convert word to pdf**, **save docx as pdf**, **create accessible pdf**, en **add tags to pdf** behandelt met behulp van de Aspose.Words‑bibliotheek.
@@ -188,8 +184,3 @@ Je hebt nu een solide, end‑to‑end antwoord op **how to save pdf** vanuit een
 Klaar voor de volgende stap? Probeer dit fragment te integreren in een ASP.NET Core‑API zodat gebruikers DOCX‑bestanden kunnen uploaden en direct getagde PDF’s ontvangen. Of verken de andere functies van Aspose.Words—zoals watermerken, digitale handtekeningen of OCR—om je document‑pipeline verder te verrijken.
 
 Veel programmeerplezier, en moge je PDF’s altijd zowel mooi *als* toegankelijk zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

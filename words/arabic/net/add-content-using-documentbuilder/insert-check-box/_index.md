@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حقل نموذج مربع اختيار إلى مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word جديد واستخدام DocumentBuilder الخاص بـ Aspose.Words for .NET لإدراج حقل نموذج مربع اختيار. باتباع الخطوات، ستظهر لك الشيفرة الدقيقة اللازمة لإضافة العنصر التفاعلي ثم حفظ المستند إلى ملف. إنها طريقة سريعة لإنشاء ملفات Word بسيطة تدعم النماذج برمجيًا.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: حمّل المستند أولاً (مثال: `Document doc = new Document(\"
 
 **Q: كيف يمكنني قراءة حالة مربع الاختيار المُدرج بعد حفظ المستند؟**
 A: استرجع حقل النموذج عبر `doc.Range.FormFields[\"CheckBox\"]` وتفقد الخاصية `Checked` لمعرفة ما إذا كان محددًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

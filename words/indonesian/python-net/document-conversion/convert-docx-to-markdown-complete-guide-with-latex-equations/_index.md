@@ -59,10 +59,6 @@ title: Mengonversi docx ke markdown – Panduan Lengkap dengan Persamaan LaTeX
 url: /id/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke markdown – Tutorial Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **convert docx to markdown** tanpa kehilangan persamaan yang mengganggu itu? Anda bukan satu-satunya. Dalam banyak proyek—blog teknis, catatan akademik, atau static‑site generator—memiliki file Markdown bersih yang tetap menampilkan matematika LaTeX adalah kemenangan besar.  
@@ -242,8 +238,3 @@ Ada pertanyaan tentang kasus tepi, lisensi, atau performa pada dokumen besar? Ti
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Simpan Gambar Word – Convert Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

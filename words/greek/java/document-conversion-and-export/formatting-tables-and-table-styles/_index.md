@@ -71,10 +71,6 @@ url: /el/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε τα περιγράμματα στα κελιά πίνακα χρησιμοποιώντας το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -286,10 +282,3 @@ doc.save("BuildTableWithStyle.docx");
 - [Aspose.Words Java Μαθήματα Μορφοποίησης & Στυλ - Βελτιώστε τα Έγγραφά σας](/words/java/formatting-styles/)
 - [Προηγμένα Περιγράμματα Εγγράφου με Aspose.Words για Java: Ένας Πλήρης Οδηγός](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Προσθήκη υδατογραφήματος σε έγγραφο χρησιμοποιώντας Aspose.Words για Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

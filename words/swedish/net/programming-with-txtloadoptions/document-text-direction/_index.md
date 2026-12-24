@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentets textriktning
 
 ## Introduktion
@@ -114,14 +108,3 @@ För dokument med blandade textriktningar kan du behöva hantera formateringen p
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 
 För mer information, kolla in [Aspose.Words för .NET-dokumentation](https://reference.aspose.com/words/net/)Du kan också utforska ytterligare resurser som [Nedladdningslänk](https://releases.aspose.com/words/net/), [Köpa](https://purchase.aspose.com/buy), [Gratis provperiod](https://releases.aspose.com/), [Tillfällig licens](https://purchase.aspose.com/temporary-license/)och [Stöd](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية تلخيص مستند Word باستخدام مزودي الذ�
 url: /ar/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص مستند Word باستخدام مزودي الذكاء الاصطناعي في C#
 
 إذا كنت بحاجة إلى **تلخيص مستند Word** بسرعة، فإن هذا الدليل يوضح لك الخطوات بالضبط. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يتيح لك **اختيار مزود الذكاء الاصطناعي** (OpenAI أو Google) ومعالجة سيناريو **تلخيص مستند كبير** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -234,8 +230,3 @@ options.Timeout = TimeSpan.FromMinutes(2);
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء مستند Word فارغ باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

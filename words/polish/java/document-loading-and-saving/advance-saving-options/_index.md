@@ -10,12 +10,6 @@ url: /pl/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument Word z hasłem i zaawansowanymi opcjami – Aspose.Words for Java
 
 W nowoczesnych aplikacjach Java **zapisz dokument Word z hasłem** jest powszechnym wymaganiem w celu ochrony wrażliwych treści. Aspose.Words for Java nie tylko umożliwia szyfrowanie dokumentów, ale także daje precyzyjną kontrolę nad kompresją metafili, wypunktowaniem obrazkowym i wieloma innymi opcjami zapisu. W tym przewodniku krok po kroku przejdziemy przez najprzydatniejsze *zaawansowane opcje zapisu*, które można zastosować przy użyciu API Aspose.Words Java.
@@ -166,11 +160,3 @@ O: Tak, `DocSaveOptions` działa ze wszystkimi formatami obsługiwanymi przez As
 **Ostatnia aktualizacja:** 2026-02-22  
 **Testowano z:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

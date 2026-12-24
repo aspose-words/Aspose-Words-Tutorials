@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir hiperlink em documento do Word
 
 ## Introdução
@@ -131,14 +125,3 @@ O `InsertHyperlink` O método não valida URLs, por isso é importante garantir 
 ### É possível remover um hiperlink depois que ele foi inserido?
 
 Sim, você pode remover um hiperlink acessando o `FieldHyperlink` e chamando o `Remove` método.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

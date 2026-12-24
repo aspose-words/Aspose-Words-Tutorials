@@ -22,10 +22,6 @@ title: 문서를 TXT로 저장 – Aspose.Words로 Word 수식을 LaTeX로 내�
 url: /ko/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – Aspose.Words를 사용한 Word 수식 LaTeX 내보내기
 
 Ever needed to **save document as txt** but worried that your Office Math equations will turn into a garbled mess? You're not alone. Many developers hit a wall when they try to *convert Word to txt* and keep the equations readable. The good news? With Aspose.Words for Python you can export those equations as clean LaTeX, making the resulting text file both human‑friendly and ready for further processing.
@@ -222,8 +218,3 @@ Got more questions about *how to export math* from other formats, or need help t
 ![LaTeX 수식 내보내기로 Word 문서를 TXT 파일로 저장](https://example.com/images/save-doc-txt-latex.png "변환 후 LaTeX 수식이 포함된 output.txt 파일을 보여주는 이미지 – 문서를 txt로 저장")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

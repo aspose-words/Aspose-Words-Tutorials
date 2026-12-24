@@ -36,10 +36,6 @@ title: 如何修復損毀的 docx 並使用 Aspose.Words 轉換為 Markdown、�
 url: /zh-hant/python/document-conversion/how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 復原損毀的 docx 並轉換為 markdown、純文字與 PDF
 
 如果您需要 **復原損毀的 docx** 檔案，本指南將示範一種可靠且程式化的做法。透過 Aspose.Words for Python，您可以載入受損的 Word 文件、擷取其內容，然後 **將 docx 轉換為 markdown**、**將 docx 轉換為純文字**，甚至將結果儲存為 PDF。
@@ -236,15 +232,9 @@ LaTeX 匯出於 Office Math 是在 22.10 版後加入的功能。若使用較舊
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例：
 
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

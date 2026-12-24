@@ -46,10 +46,6 @@ title: 使用 Aspose.Words Java 建立圓餅圖 – 完整逐步指南
 url: /zh-hant/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Java 建立圓餅圖 – 完整逐步指南
 
 有沒有想過在 Java 中 **程式化建立圓餅圖**，卻不想與低階繪圖 API 纏鬥？你並不是唯一有這個需求的人。許多開發者需要快速的視覺報表、儀表板或自動化文件，而他們會選擇 Aspose.Words，因為它已幫你處理好繁雜的工作。
@@ -195,8 +191,3 @@ Aspose.Words 只需一行程式碼即可插入圖表。這裡我們要求的圓�
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

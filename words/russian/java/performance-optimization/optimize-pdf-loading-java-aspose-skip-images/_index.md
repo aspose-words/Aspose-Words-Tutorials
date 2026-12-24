@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать загрузку PDF-файлов в Java с помощью Aspose.Words: Учебник по пропуску изображений
 
 ## Введение
@@ -162,14 +155,3 @@ public void skipPdfImages(boolean isSkipPdfImages) throws Exception {
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/words/10)
 
 Используя Aspose.Words для Java, вы можете оптимизировать задачи обработки PDF-файлов и повысить производительность приложений. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

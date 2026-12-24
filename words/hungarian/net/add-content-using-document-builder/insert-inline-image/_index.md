@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szúrjon be beágyazott képet Word-dokumentumba az Aspose.Words használatával
 Ez a példa bemutatja, hogyan szúrhatunk be egy beágyazott képet egy Word-dokumentumba az Aspose.Words .NET-hez készült könyvtár használatával. A `DocumentBuilder` osztály segítségével könnyedén elhelyezhet és beszúrhat képeket a dokumentum aktuális kurzorpozíciójába. Ez az útmutató egy egyszerű megvalósítást kínál, amely segít a képek kezelésének megkezdésében a Word dokumentumokban.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-inline-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Telepítse az Aspose.Words programot .NET-hez:
    - Használja a NuGet csomagkezelőt a Visual Studioban.
@@ -38,17 +26,6 @@ Ez a példa bemutatja, hogyan szúrhatunk be egy beágyazott képet egy Word-dok
      using Aspose.Words.Drawing;
      ```
 
-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met HTML-opslaanopties
 
 Aspose.Words voor .NET is een krachtige bibliotheek voor het bewerken en genereren van Word-documenten in .NET-applicaties. De tutorials op de Aspose.Words voor .NET-referentiewebsite vormen een waardevolle bron voor ontwikkelaars die deze bibliotheek onder de knie willen krijgen en de functionaliteit ervan ten volle willen benutten.
@@ -33,14 +27,3 @@ Of u nu Word-documenten wilt converteren naar HTML voor weergave op het web, HTM
 | [Exporteer Cid-URL's voor Mhtml-bronnen](./export-cid-urls-for-mhtml-resources/) | Leer hoe je Cid-URL's voor MHTML-resources exporteert met Aspose.Words voor .NET in deze stapsgewijze tutorial. Perfect voor ontwikkelaars van alle niveaus. |
 | [Lettertypenamen oplossen](./resolve-font-names/) Leer hoe u lettertypenamen in Word-documenten kunt omzetten bij het converteren naar HTML met Aspose.Words voor .NET. Stapsgewijze handleiding met gedetailleerde uitleg. |
 | [Tekstinvoerformulierveld exporteren als tekst](./export-text-input-form-field-as-text/) | Leer hoe u tekstinvoervelden als platte tekst kunt exporteren met Aspose.Words voor .NET met deze uitgebreide, stapsgewijze handleiding. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

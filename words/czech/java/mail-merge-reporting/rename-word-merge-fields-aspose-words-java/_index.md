@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přejmenovat pole pro sloučení slov pomocí Aspose.Words pro Javu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -221,13 +214,3 @@ Přejmenování slučovacích polí v dokumentech Wordu pomocí Aspose.Words pro
 - **Podpora**: [Získejte pomoc](https://forum.aspose.com/c/words/10)
 
 Díky tomuto tutoriálu budete dobře vybaveni k přejmenování slučovacích polí v dokumentech Wordu pomocí Aspose.Words pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

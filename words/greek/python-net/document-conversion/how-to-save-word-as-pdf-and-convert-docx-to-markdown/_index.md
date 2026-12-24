@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε το Word ως PDF και να με�
 url: /el/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως PDF και να μετατρέψετε το DOCX σε Markdown
 
 Αν χρειάζεστε να **αποθηκεύσετε το Word ως PDF** ενώ ταυτόχρονα μετατρέπετε το ίδιο αρχείο DOCX σε Markdown, αυτό το σεμινάριο σας δείχνει μια ενιαία, επαναλήψιμη ροή εργασίας. Θα δείτε πώς το Aspose.Words for Python μπορεί να διαχειριστεί κατεστραμμένα αρχεία προέλευσης, να εξάγει εξισώσεις ως LaTeX και να σας παρέχει λεπτομερή έλεγχο πάνω στα αιωρούμενα σχήματα στην έξοδο PDF.
@@ -209,8 +205,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [Πώς να Εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Πώς να εξάγετε LaTeX από το Word και να μετατρέψετε DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

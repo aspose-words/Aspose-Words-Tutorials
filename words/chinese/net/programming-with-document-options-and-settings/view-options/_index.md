@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 查看选项
 
 ## 介绍
@@ -107,14 +101,3 @@ Aspose.Words for .NET 支持多种视图类型，包括 `PrintLayout`， `WebLay
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更详细文档？
 
 您可以在 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

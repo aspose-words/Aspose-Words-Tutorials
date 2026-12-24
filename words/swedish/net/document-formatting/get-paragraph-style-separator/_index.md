@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta styckeformatseparator i Word-dokument
-
 
 ## Introduktion
 
@@ -108,14 +101,3 @@ Du kan få stöd från [Aspose.Words-forum](https://forum.aspose.com/c/words/8).
 
 ### Kan jag använda Aspose.Words gratis?
 Aspose.Words erbjuder en [gratis provperiod](https://releases.aspose.com/) och ger även [tillfälliga licenser](https://purchase.aspose.com/temporary-license/) för utvärdering.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

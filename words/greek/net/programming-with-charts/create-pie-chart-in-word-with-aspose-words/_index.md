@@ -61,10 +61,6 @@ title: Δημιουργία διαγράμματος πίτας στο Word με
 url: /el/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διαγράμματος πίτας στο Word με το Aspose.Words
 
 Αν χρειάζεστε **create pie chart in Word**, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα για να δημιουργήσετε ένα επαγγελματικό διάγραμμα απευθείας από C#. Θα μάθετε επίσης πώς να **add leader lines to chart**, κάτι που βελτιώνει την αναγνωσιμότητα των ετικετών, και θα δείτε πώς να ενσωματώσετε το διάγραμμα μέσα σε ένα έγγραφο Word.
@@ -267,8 +263,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

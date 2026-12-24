@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java Kullanarak Word Belgelerinde Sekme Duraklarını Yönetme
 
 ## giriiş
@@ -203,13 +196,3 @@ Resmi belgeleri şu adreste ziyaret edin: [Aspose.Words Java Referansı](https:/
 - **Satın almak**: [Aspose.Words'ü satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Geçici Lisans Talebi](https://releases.aspose.com/words/java/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: C# と DocumentBuilder を使用して Word で図形をグループ化�
 url: /ja/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と DocumentBuilder を使用した Word での図形のグループ化方法
 
 C# アプリケーションから **Word で図形をグループ化** する必要がある場合、このチュートリアルでその手順を正確に示します。*矩形の図形を挿入* し、複数の描画を 1 つのグループに結合し、最後に **グループ化されたオブジェクトを含む空の Word ファイルを作成** する方法が分かります。
@@ -288,8 +284,3 @@ static Document CreateBlankWordFile()
 
 - [Aspose.Words for .NET を使用した Word 文書でのグループ形状の作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET を使用した Word 文書への図形挿入](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd kontrolltecken
 
 ## Introduktion
@@ -125,15 +119,3 @@ Grundläggande kunskaper i C# är bra, men biblioteket är utformat för att var
 
 ### Var kan jag hitta mer information eller få stöd?
 Kolla in [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) eller besök [supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

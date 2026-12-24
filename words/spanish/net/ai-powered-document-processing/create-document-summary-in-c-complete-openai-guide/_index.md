@@ -60,10 +60,6 @@ title: Crear resumen de documento en C# – Guía completa de OpenAI
 url: /es/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Resumen de Documento en C# – Guía Completa de OpenAI
 
 ¿Alguna vez te has preguntado cómo **crear un resumen de documento** a partir de un enorme archivo Word sin pasar una hackathon de toda la noche? No eres el único. Ya sea que necesites un briefing rápido para un cliente o un digest automatizado para una canalización de informes, convertir un `.docx` en un fragmento de texto conciso es un punto de dolor común.
@@ -306,8 +302,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

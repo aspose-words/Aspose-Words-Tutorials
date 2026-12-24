@@ -20,10 +20,6 @@ title: 建立帶陰影矩形的 Word 文件 – 步驟指南
 url: /zh-hant/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立帶陰影矩形的 Word 文件 – 步驟說明指南
 
 是否曾需要 **建立 Word 文件**，裡面包含一個漂亮的陰影矩形，但不知從何下手？你並非唯一遇到這個問題的人——許多開發者在第一次使用 Aspose.Words 時都會卡在這裡。
@@ -212,8 +208,3 @@ A: 可以。API 與版本無關，只要引用對應目標框架的 Aspose.Words
 ---
 
 *準備好投入正式環境了嗎？取得程式碼、調整參數，讓你的 Word 文件在數秒內獲得專業的光澤。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

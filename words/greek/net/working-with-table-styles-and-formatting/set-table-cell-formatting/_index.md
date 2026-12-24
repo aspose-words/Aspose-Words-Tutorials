@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και μορφοποίηση πίνακα σε έγγραφο του Word με το Aspose.Words
 
 Το Aspose.Words για .NET απλοποιεί τον χειρισμό εγγράφων Word, καθιστώντας απλές εργασίες όπως η δημιουργία και η μορφοποίηση πινάκων. Χρησιμοποιώντας το ισχυρό `DocumentBuilder` Στην τάξη, οι προγραμματιστές μπορούν εύκολα να δημιουργήσουν πίνακες, να προσαρμόσουν τη μορφοποίηση κελιών και να εισαγάγουν περιεχόμενο μέσω προγραμματισμού. Αυτό το σεμινάριο δείχνει βήμα προς βήμα πώς να δημιουργήσετε έναν πίνακα, να ορίσετε ιδιότητες κελιών όπως συμπλήρωση και πλάτος και να προσθέσετε κείμενο σε κελιά. Είτε αυτοματοποιείτε αναφορές είτε δημιουργείτε έγγραφα, αυτός ο οδηγός σάς βοηθά να ξεκλειδώσετε όλες τις δυνατότητες του Aspose.Words για μορφοποίηση πινάκων στο Word. Βυθιστείτε και βελτιώστε τα έργα αυτοματοποίησης του Word σήμερα!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Ακολουθήστε αυτά τα βήματα για να εγκαταστήσετε και να χρησιμοποιήσετε το Aspose.Words για .NET στο έργο σας:  
 
@@ -57,12 +45,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

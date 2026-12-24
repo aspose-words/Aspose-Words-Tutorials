@@ -59,10 +59,6 @@ title: สร้างแผนภูมิวงกลมใน Word ด้ว�
 url: /th/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลมใน Word ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างแผนภูมิวงกลมใน Word** คู่มือนี้จะแสดงขั้นตอนที่แน่นอนเพื่อสร้างแผนภูมิที่ดูเป็นมืออาชีพโดยตรงจาก C#. คุณยังจะได้เรียนรู้วิธี **เพิ่มเส้นนำไปยังแผนภูมิ** ซึ่งช่วยปรับปรุงความอ่านง่ายของป้ายชื่อ และดูวิธีฝังแผนภูมิลงในเอกสาร Word
@@ -265,8 +261,3 @@ lic.SetLicense("Aspose.Words.lic");
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

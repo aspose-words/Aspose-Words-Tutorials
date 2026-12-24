@@ -10,12 +10,6 @@ url: /ru/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображений из Word – загрузка и сохранение документов
 
 Aspose.Words for Java упрощает **save images from Word** документы, одновременно предоставляя мощные возможности загрузки и сохранения. В этом руководстве вы узнаете, как извлекать изображения, загружать различные типы документов и сохранять свою работу в такие форматы, как PDF, HTML и другие — всё с понятными пошаговыми объяснениями.
@@ -146,11 +140,3 @@ Aspose.Words for Java упрощает **save images from Word** докумен�
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

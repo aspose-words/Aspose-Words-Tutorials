@@ -36,10 +36,6 @@ title: docx'i png olarak kaydet – Python geliştiricileri için adım adım re
 url: /tr/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını png olarak kaydet – eksiksiz Python öğreticisi
 
 Eğer **save docx as png** (docx'i png olarak kaydet) ihtiyacınız varsa, bu kılavuz Aspose.Words for Python kullanarak tüm süreci adım adım gösterir. Bir belge‑önizleme özelliği oluşturuyor ya da bir içerik‑yönetim sistemi için küçük resimler üretiyor olun, **convert word to png** (kelimeyi png'ye dönüştür), çıktı boyutunu kontrol etmeyi ve **export all pages png** (tüm sayfaları png olarak dışa aktar) tek bir çağrı ile nasıl yapacağınızı göreceksiniz.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word'ı PNG'ye Dönüştürürken DPI Ayarlama – Tam C# Kılavuzu](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

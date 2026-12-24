@@ -52,10 +52,6 @@ title: Agrupar formas en Word y agregar un rectángulo con Aspose.Words
 url: /es/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupar formas en Word y agregar un rectángulo con Aspose.Words
 
 Si necesitas **agrupar formas en Word** mientras agregas programáticamente un rectángulo, esta guía te brinda una solución completa, lista‑para‑ejecutar. Verás exactamente cómo insertar una forma de grupo, agregar una forma de rectángulo, establecer el tamaño de la forma y, finalmente, guardar el documento para que puedas ver el resultado al instante.
@@ -200,8 +196,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

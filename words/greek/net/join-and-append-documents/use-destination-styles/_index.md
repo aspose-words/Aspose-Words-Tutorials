@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση στυλ προορισμού
 
 ## Εισαγωγή
@@ -97,14 +91,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.UseDestinationStyles.docx");
 
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Words για .NET;
 Μπορείτε να λάβετε μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

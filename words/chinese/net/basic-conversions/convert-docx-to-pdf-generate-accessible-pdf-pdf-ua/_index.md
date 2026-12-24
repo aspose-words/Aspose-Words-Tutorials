@@ -22,10 +22,6 @@ title: 将 DOCX 转换为 PDF – 生成可访问的 PDF（PDF/UA）
 url: /zh/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DOCX 转换为 PDF – 生成可访问的 PDF（PDF/UA）
 
 是否曾需要 **将 DOCX 转换为 PDF**，但又必须满足可访问性标准？你并不孤单。许多开发者在发现普通 PDF 对依赖屏幕阅读器的用户来说不足时，都会卡住。
@@ -215,8 +211,3 @@ namespace DocxToPdfDemo
 - 使用 `PdfSignatureOptions` 添加数字签名。  
 - 将多个 DOCX 合并为单个 PDF/UA 文档。  
 - 使用 `verap` 自动化验证步骤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firma della riga di firma esistente nel documento Word
 
 ## Introduzione
@@ -115,14 +109,3 @@ Puoi acquistare certificati digitali da diversi fornitori online. Assicurati che
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 
 Puoi trovare una documentazione estesa [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

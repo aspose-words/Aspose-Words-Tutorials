@@ -22,10 +22,6 @@ title: C#에서 Word를 Markdown으로 변환 – 이미지 추출 포함 전체
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드
 
 Word를 **Markdown으로 변환**해야 할 때, 삽입된 그림을 처리하는 데 어려움을 겪은 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변환 과정에서 이미지가 무작위로 흩어져 마크다운 파일에 깨진 링크가 남는 문제에 부딪히곤 합니다.  
@@ -245,8 +241,3 @@ namespace WordToMarkdownDemo
 표 변환, 사용자 정의 스타일 보존, 대량 배치 처리 등 궁금한 시나리오가 있나요? 댓글을 남기거나 **c# convert docx markdown** 및 고급 Aspose.Words 기술에 대한 관련 가이드를 확인해 보세요.
 
 코딩 즐겁게 하시고, 마크다운이 언제나 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

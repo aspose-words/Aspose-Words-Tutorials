@@ -36,10 +36,6 @@ title: Jak vytvořit prázdný dokument Word a seskupit více tvarů
 url: /cs/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument Word a seskupit více tvarů
 
 Pokud potřebujete **vytvořit prázdný dokument Word** programově, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak vložit skupinový tvar a poté **přidat obdélník** do této skupiny, což pokrývá celý pracovní postup od prázdného dokumentu po seskupený výkres.
@@ -159,8 +155,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit prázdný dokument Word a seskupit tvary v C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Jak seskupit tvary ve Wordu a přidat tvary do dokumentu Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

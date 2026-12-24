@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Jenis Lebar Pilihan
 
 ## Perkenalan
@@ -127,14 +121,3 @@ Tutorial ini secara khusus membahas dokumen Word. Untuk jenis dokumen lain, Anda
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Words untuk .NET?
 
 Ya, Aspose.Words untuk .NET adalah produk berlisensi. Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/) atau lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

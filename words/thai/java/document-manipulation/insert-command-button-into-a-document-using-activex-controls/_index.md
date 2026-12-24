@@ -34,10 +34,6 @@ title: แทรกปุ่มคำสั่งลงในเอกสาร�
 url: /th/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกปุ่มคำสั่งลงในเอกสารโดยใช้ ActiveX controls
 
 หากคุณต้องการ **insert command button** ลงในเอกสาร, บทแนะนำนี้แสดงกระบวนการทั้งหมด คุณจะได้เห็นวิธีเพิ่มปุ่มแบบโต้ตอบ, ตั้งค่าข้อความบรรยาย, และฝัง ActiveX control ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -196,8 +192,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [วิธีแทรกปุ่ม ActiveX ใน Word – ตั้งค่า Caption ของปุ่ม](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [วิธีตั้งค่าตำแหน่งปุ่มในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [สร้างเอกสาร Word เปล่าและเพิ่มปุ่ม ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

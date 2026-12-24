@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Folder Gambar
 
 ## Perkenalan
@@ -121,15 +115,3 @@ Versi uji coba memiliki beberapa keterbatasan seperti tanda air di file keluaran
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Words?
 
 Anda dapat menemukan dokumentasi dan contoh terperinci di [Situs web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

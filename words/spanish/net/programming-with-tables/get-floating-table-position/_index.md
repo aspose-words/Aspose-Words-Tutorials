@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener una posición de mesa flotante
 
 ## Introducción
@@ -118,14 +112,3 @@ Sí, al utilizar Aspose.Words para .NET, puede modificar las propiedades de posi
 
 ### ¿Dónde puedo encontrar más información y recursos sobre Aspose.Words para .NET?
 Puede encontrar documentación detallada y recursos en [Página de documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

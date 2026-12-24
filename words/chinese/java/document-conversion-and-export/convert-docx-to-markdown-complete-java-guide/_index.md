@@ -44,10 +44,6 @@ title: 将 docx 转换为 markdown – 完整的 Java 指南
 url: /zh/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 markdown – 完整 Java 指南
 
 是否曾经需要 **将 docx 转换为 markdown**，却不知从何入手？你并不孤单——许多开发者在将丰富的 Word 内容迁移到轻量级 markdown 工作流时都会遇到同样的难题。好消息是，只需几行 Java 代码和 Aspose.Words，你就可以 **导出 Word 为 markdown**，甚至可以精确控制嵌入资源（如图片）的存储方式。
@@ -202,14 +198,8 @@ document.save("YOUR_DIRECTORY/DocWithResources.md", markdownOptions);
 
 对表格、脚注或自定义字体有疑问？在下方留言，让我们继续交流。祝转换愉快！
 
-
 ## 相关教程
 
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

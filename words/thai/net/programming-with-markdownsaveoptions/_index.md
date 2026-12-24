@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Markdownsaveoptions
-
 
 การประมวลผลคำด้วย MarkdownSaveOptions เป็นแหล่งข้อมูลเชิงลึกที่อธิบายการประมวลผลคำด้วย MarkdownSaveOptions โดยใช้ไลบรารี Aspose.Words สำหรับ .NET บทช่วยสอนจะอธิบายทีละขั้นตอน โค้ดต้นฉบับที่สมบูรณ์ และตัวอย่างในทางปฏิบัติสำหรับการทำความเข้าใจและการใช้ MarkdownSaveOptions เพื่อส่งออกเอกสาร Word ไปเป็นรูปแบบ Markdown คุณจะได้เรียนรู้วิธีปรับแต่งตัวเลือกการส่งออก เช่น การจัดการรูปภาพ การจัดแนวเนื้อหาตาราง การแปลงรูปแบบ และอื่นๆ แหล่งข้อมูลนี้จำเป็นสำหรับนักพัฒนาที่ต้องการผสานฟังก์ชันการส่งออก Markdown เข้ากับแอปพลิเคชันของตนโดยใช้ Aspose.Words สำหรับ .NET
 
@@ -27,7 +20,6 @@
 ### [สร้างโฟลเดอร์ Assets สำหรับแปลง Word เป็น Markdown](./create-assets-folder-for-convert-word-to-markdown/)
 วิธีสร้างโฟลเดอร์ Assets เพื่อจัดเก็บไฟล์และรูปภาพเมื่อแปลง Word เป็น Markdown ด้วย Aspose.Words สำหรับ .NET
 
- 
 เรียนรู้วิธีแปลงไฟล์ DOCX เป็น Markdown พร้อมจัดการเงารูปร่างและกู้คืนไฟล์ที่เสียหายด้วย Aspose.Words สำหรับ .NET
 
 สร้าง PDF ที่เข้าถึงได้และแปลงไฟล์ Word เป็น Markdown ด้วย C# อย่างละเอียด
@@ -59,8 +51,6 @@
 
 เรียนรู้วิธีส่งออกไฟล์ DOCX เป็น Markdown พร้อมการสกัดรูปภาพอย่างละเอียดด้วย Aspose.Words สำหรับ .NET
 
-
-
 เรียนรู้วิธีแปลงไฟล์ Word เป็น Markdown พร้อมฝังรูปภาพเป็น Base64ด้วย Aspose.Words สำหรับ .NET
 
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown อย่างละเอียดด้วย C+
@@ -69,9 +59,7 @@
 
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown พร้อมการสกัดรูปภาพและแปลงเป็น DOCX อย่างละเอียด
 
-
 เรียนรู้วิธีตั้งชื่อรูปภาพใหม่ระหว่างการแปลงไฟล์ DOCX ไปเป็น Markdown ด้วย Aspose.Words สำหรับ .NET
-
 
 ### [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](./save-word-images-convert-word-to-markdown-with-aspose/)
 เรียนรู้วิธีบันทึกรูปภาพจากไฟล์ Word และแปลงเป็น Markdown ด้วย Aspose.Words สำหรับ .NET
@@ -110,9 +98,7 @@
 
 ### [บันทึก docx เป็น markdown – คู่มือ C# สกัดรูปภาพ](./save-docx-as-markdown-extract-images-c-guide/)
 
-
 ### [แปลง DOCX เป็น Markdown – คู่มือเต็มโดยใช้ Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
 
 แปลงไฟล์ docx เป็น txt แล้วแปลงเป็น markdown อย่างง่ายด้วย Aspose.Words สำหรับ .NET
 
@@ -121,8 +107,6 @@
 เรียนรู้วิธีกำหนดความละเอียดของภาพขณะแปลง DOCX ไปเป็น Markdown ด้วย Aspose.Words สำหรับ .NET
 
 ### [บันทึก Word เป็น markdown พร้อมรูปภาพ – คู่มือขั้นตอนโดยขั้นตอน C#](./save-word-as-markdown-with-images-c-step-by-step-guide/)
-
-
 
 ### [รักษาการขึ้นบรรทัดใหม่: แปลง DOCX เป็น Markdown](./preserve-line-breaks-convert-docx-to-markdown/)
 เรียนรู้วิธีคงการขึ้นบรรทัดใหม่เมื่อแปลงไฟล์ DOCX เป็น Markdown ด้วย Aspose.Words สำหรับ .NET
@@ -153,7 +137,6 @@
 ### [โฟลเดอร์รูปภาพแบบกำหนดเอง – แปลง Word เป็น Markdown ด้วย Aspose.Words](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/)
 เรียนรู้วิธีตั้งค่าโฟลเดอร์รูปภาพแบบกำหนดเองเมื่อแปลงไฟล์ Word เป็น Markdown ด้วย Aspose.Words
 
-
 ### [บันทึก Word เป็น Markdown ด้วย Aspose.Words – คู่มือเต็ม C#](./save-word-as-markdown-with-aspose-words-full-c-guide/)
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown อย่างละเอียดด้วย Aspose.Words สำหรับ .NET
 
@@ -177,7 +160,6 @@
 เรียนรู้วิธีสร้างไฟล์ markdown จาก Word พร้อมส่งออกสมการอย่างละเอียดด้วย Aspose.Words สำหรับ .NET
 เรียนรู้วิธีลบย่อหน้าว่างจากเอกสาร Word ก่อนแปลงเป็น Markdown ด้วย Aspose.Words สำหรับ .NET
 
-
 ### [แปลง DOCX เป็น Markdown ใน C# – คู่มือเต็ม](./convert-docx-to-markdown-in-c-complete-guide/)
 
 เรียนรู้วิธีบันทึกรูปภาพจากไฟล์ DOCX และแปลงเป็น Markdown ด้วย Aspose.Words สำหรับ .NET
@@ -189,7 +171,6 @@
 เรียนรู้ขั้นตอนการสร้างไฟล์ markdown จาก Word อย่างครบถ้วนด้วย C#
 ### [บันทึก docx เป็น markdown – คู่มือเต็ม C# พร้อม Aspose.Words](./save-docx-as-markdown-complete-c-guide-with-aspose-words/)
 
-
 ### [สร้าง markdown จาก Word ด้วย Aspose.Words – คู่มือเต็ม C#](./create-markdown-from-word-with-aspose-words-full-c-guide/)
 
 ### [วิธีใช้ Aspose แปลง DOCX เป็น Markdown พร้อมการส่งออกคณิตศาสตร์](./how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/)
@@ -198,17 +179,8 @@
 ### [บันทึก Word เป็น Markdown – คู่มือเต็ม C# เพื่อส่งออกรูปภาพจาก Word](./save-word-as-markdown-complete-c-guide-to-export-word-images/)
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown พร้อมการส่งออกรูปภาพด้วย C# อย่างละเอียด
 
-
 ### [แปลง DOCX เป็น Markdown – สกัดรูปภาพจาก DOCX ด้วย Aspose.Words](./convert-docx-to-markdown-extract-images-from-docx-with-aspos/)
 
 แปลงไฟล์ Word เป็น Markdown พร้อมการส่งออก PDF/UA อย่างละเอียด
 
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown โดยกำหนดโฟลเดอร์รูปภาพของคุณเองอย่างละเอียดด้วย Aspose.Words สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

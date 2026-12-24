@@ -24,10 +24,6 @@ title: वर्ड से मार्कडाउन कैसे सेव �
 url: /hi/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Markdown कैसे सहेजें – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है **how to save markdown** को Word दस्तावेज़ से बिना एम्बेडेड चित्रों को खोए कैसे सहेजें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—डॉक्यूमेंटेशन साइट्स, स्थैतिक ब्लॉग, या स्वचालित पाइपलाइन—में हमें `.docx` को साफ़ Markdown में बदलना पड़ता है जबकि विज़ुअल एसेट्स को बरकरार रखना होता है।  
@@ -171,8 +167,3 @@ Aspose.Words डेटा को कुशलता से स्ट्रीम
 अगले कदम के लिए तैयार हैं? फ़ाइलों की एक बैच को लूप में बदलने की कोशिश करें, या इस कोड को CI पाइपलाइन में इंटीग्रेट करें जो स्वचालित रूप से डॉक्यूमेंटेशन जेनरेट करे। यदि आप अन्य फ़ॉर्मैट—HTML, PDF, या plain text—में रुचि रखते हैं, तो Aspose.Words समान पैटर्न के साथ उनका समर्थन करता है, इसलिए आप इस वर्कफ़्लो को बिना नया API सीखे ही विस्तारित कर सकते हैं।
 
 कोडिंग का आनंद लें, और आपका Markdown हमेशा सुंदर रूप से रेंडर हो!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

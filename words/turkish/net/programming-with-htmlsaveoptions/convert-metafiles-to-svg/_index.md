@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meta Dosyalarını Svg'ye Dönüştür
 
 ## giriiş
@@ -119,15 +113,3 @@ Evet, Aspose.Words meta dosyaları da dahil olmak üzere çeşitli resim formatl
 
 ### Aspose.Words for .NET'in belgelerini nerede bulabilirim?
 Ayrıntılı belgeleri şu adreste bulabilirsiniz: [Aspose dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

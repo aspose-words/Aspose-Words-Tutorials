@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till dokument till tomt
 
 ## Introduktion
@@ -143,14 +137,3 @@ Ja, Aspose.Words stöder olika dokumentformat, och du kan lägga till olika type
 ### Hur kan jag felsöka om det bifogade dokumentet inte ser rätt ut?
 
 Kontrollera om måldokumentet är helt tomt innan du lägger till det. Allt kvarvarande innehåll kan orsaka formateringsproblem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

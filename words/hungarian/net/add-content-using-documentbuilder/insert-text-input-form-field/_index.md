@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegbeviteli űrlapmező beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -105,15 +99,3 @@ Az űrlapmezők megjelenését testreszabhatja a különböző tulajdonságok ha
 
 ### Hol találok további oktatóanyagokat az Aspose.Words for .NET-ről?
 További oktatóanyagokat és dokumentációt találhat a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona komplett tabell
 
 ## Introduktion
@@ -133,14 +127,3 @@ Ja, efter kloning kan du ändra formateringen av den klonade tabellen med hjälp
 
 ### Är det möjligt att klona tabeller från andra dokumentformat?
 Aspose.Words stöder olika format, så du kan klona tabeller från format som DOC, DOCX och RTF, förutsatt att de stöds av Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

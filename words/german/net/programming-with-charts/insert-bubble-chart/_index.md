@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blasendiagramm in Word-Dokument einfügen
 
 ## Einführung
@@ -114,14 +108,3 @@ Sie erhalten eine kostenlose Testversion von der [Webseite](https://releases.asp
 ### Wo finde ich weitere Tutorials und Support für Aspose.Words für .NET?
 
 Weitere Tutorials und Support finden Sie im [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

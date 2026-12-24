@@ -24,10 +24,6 @@ title: Utwórz dostępny PDF – Przewodnik krok po kroku konwertowania Worda na
 url: /pl/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dostępnego PDF – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć dostępny PDF** z dokumentu Word, ale nie byłeś pewien, które ustawienia API faktycznie zapewniają zgodność z PDF/UA? Nie jesteś sam. W wielu przedsiębiorstwach zespół prawny odrzuci PDF, który nie jest otagowany pod kątem dostępności, nawet jeśli wizualny układ wygląda perfekcyjnie.  
@@ -203,8 +199,3 @@ Masz własny pomysł, który chciałbyś podzielić? Może potrzebujesz osadzić
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="przykład dostępnego pdf w Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

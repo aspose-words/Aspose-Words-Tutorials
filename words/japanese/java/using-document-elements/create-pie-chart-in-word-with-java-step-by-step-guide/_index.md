@@ -57,10 +57,6 @@ title: JavaでWordに円グラフを作成する – ステップバイステッ
 url: /ja/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordに円グラフを作成する – ステップバイステップガイド
 
 Wordで円グラフをプログラムで作成する必要がある場合、このガイドではJavaとAspose.Wordsを使用して具体的な手順を示します。チャートの挿入からデータポイントの追加、最初のスライスの回転まで、完全なワークフローを学べます。
@@ -196,8 +192,3 @@ Java を使用して **Word に円グラフを作成** する方法、**チャ�
 - [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

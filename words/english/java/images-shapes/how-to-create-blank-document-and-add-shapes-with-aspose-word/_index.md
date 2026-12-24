@@ -37,10 +37,6 @@ title: How to create blank document and add shapes with Aspose.Words in C#
 url: /java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create blank document and add shapes with Aspose.Words in C#
 
 If you need to **create blank document** and populate it with graphics, this guide shows you exactly how. You’ll see how to **insert rectangle shape**, add other drawing objects, and then **group multiple shapes** so they behave as a single unit.
@@ -181,17 +177,10 @@ You now know how to **create blank document**, **insert rectangle shape**, **how
 
 Ready to explore more? Try adding a picture shape to the group, experiment with different fill colors, or generate a multi‑page report where each page contains its own grouped diagram. The same principles apply, so you can scale this pattern to any document‑automation project.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

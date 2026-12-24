@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití stylů a motivů k transformaci dokumentů
-
 
 ## Úvod do stylů a témat
 
@@ -118,14 +111,3 @@ Stylování dokumentů lze použít v různých scénářích, jako je vytváře
 ### Je možné vymazat formátování z mého dokumentu?
 
 Ano, formátování a styly můžete snadno odstranit pomocí `clear_formatting()` metoda poskytovaná Aspose.Words pro Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

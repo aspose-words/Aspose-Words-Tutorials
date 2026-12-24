@@ -69,10 +69,6 @@ title: Hoe DOCX-bestanden te ondertekenen in C# – Complete stap‑voor‑stap 
 url: /nl/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX‑bestanden ondertekenen in C# – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je docx**‑bestanden programmatically kunt ondertekenen? Misschien bouw je een contract‑automatiseringsservice of moet je een juridisch zegel in rapporten verwerken zonder handmatige klikken. Je bent niet de enige – veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze voor het eerst een **digitale handtekening voor Word‑document**‑bestand moeten toevoegen.
@@ -233,14 +229,8 @@ Nu je **hoe je docx ondertekent** onder de knie hebt, kun je wellicht het volgen
 
 ## Wat moet je hierna leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Word‑document ondertekenen](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word‑document – Inhoud verwijderen](/words/english/net/remove-content/)
 - [Document ondertekenen](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

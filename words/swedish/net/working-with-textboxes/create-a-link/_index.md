@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länka textrutor i Word med Aspose.Words
 
 ## Introduktion
@@ -144,14 +138,3 @@ Ja, du kan ta bort länken till textrutor genom att ställa in `Next` egendomen 
 
 ### Var kan jag hitta fler handledningar om Aspose.Words för .NET?
 Du hittar fler handledningar och resurser på [Dokumentationssida för Aspose.Words för .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

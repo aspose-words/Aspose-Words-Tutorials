@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alanların İçindeki Metni Yoksay
 
 ## giriiş
@@ -102,14 +96,3 @@ Ziyaret etmek [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/) 
 
 ### Aspose.Words için teknik destek nasıl alabilirim?
 Teknik yardım için şu adresi ziyaret edin: [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8) Sorularınızı gönderebileceğiniz ve toplulukla etkileşime girebileceğiniz yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

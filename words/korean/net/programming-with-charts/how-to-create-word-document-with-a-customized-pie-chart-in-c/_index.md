@@ -35,10 +35,6 @@ title: C#에서 사용자 지정 파이 차트가 포함된 워드 문서 만드
 url: /ko/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 파이 차트가 포함된 워드 문서 만들기
 
 프로그램matically **워드 문서 만들기**가 필요하다면, 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 **파이 차트 삽입** 및 데이터 레이블을 사용자 정의하는 방법을 보여줍니다. 또한 완전히 스타일이 적용된 차트를 포함하는 **워드 파일 생성** 방법을 배우게 되며, 프로젝트 설정부터 최종 문서 저장까지 모든 과정을 다룹니다.
@@ -168,8 +164,3 @@ class Program
 - [워드 문서에 열 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
 - [워드 문서에 영역 차트 삽입](/words/english/net/programming-with-charts/insert-area-chart/)
 - [워드 문서에 산점도 차트 삽입](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

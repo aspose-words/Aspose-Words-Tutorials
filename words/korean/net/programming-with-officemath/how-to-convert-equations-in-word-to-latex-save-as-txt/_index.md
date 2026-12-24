@@ -23,10 +23,6 @@ title: Word에서 수식을 LaTeX로 변환하는 방법 – TXT로 저장
 url: /ko/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 수식을 LaTeX로 변환하는 방법 – TXT로 저장
 
 Word 문서에서 수식을 LaTeX 마크업으로 변환하는 것은 과학 논문, e‑learning 콘텐츠를 다루는 개발자나 Microsoft Office와 LaTeX를 연결하는 모든 워크플로우에서 흔히 필요한 작업입니다. 복잡한 Office Math 블록을 복사했는데 깨진 기호가 나와서 고민한 적이 있나요? 당신만 그런 것이 아닙니다.  
@@ -200,8 +196,3 @@ class EquationConverter
 여기서부터는 **수식 내보내기**를 다른 형식(HTML, Markdown)으로 확장하거나 대규모 과학 논문 집합에 대해 **docx를 txt로 저장**을 자동화해 볼 수 있습니다. 동일한 패턴—로드, 구성, 저장—이 모든 경우에 적용되니 자유롭게 실험해 보세요.
 
 다른 궁금한 시나리오가 있나요? 댓글을 남기거나 GitHub에서 저에게 알려 주세요. 즐거운 변환 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

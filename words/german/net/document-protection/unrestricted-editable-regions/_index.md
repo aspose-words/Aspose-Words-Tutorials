@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unbeschränkt bearbeitbare Bereiche im Word-Dokument
 
 ## Einführung
@@ -140,15 +134,3 @@ Nein, der Schutz auf Dokumentebene wendet ein einziges Kennwort für das gesamte
 
 ### Wie beantrage ich eine Lizenz für Aspose.Words?
 Sie können eine Lizenz anwenden, indem Sie sie aus einer Datei oder einem Stream laden. Detaillierte Schritte finden Sie in der Dokumentation.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

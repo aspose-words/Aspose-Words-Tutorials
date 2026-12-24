@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan korlátozhatjuk a címsorok szintjét XPS fájlokban az Aspose.Words for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -203,13 +196,3 @@ Most már megtanultad, hogyan szabályozhatod a címsorszinteket Word-dokumentum
 - [Ingyenes próbaverzió](https://releases.aspose.com/words/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

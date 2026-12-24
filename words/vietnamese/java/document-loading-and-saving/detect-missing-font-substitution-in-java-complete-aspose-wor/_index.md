@@ -50,10 +50,6 @@ title: Phát hiện việc thay thế phông chữ bị thiếu trong Java – H
 url: /vi/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # phát hiện việc thay thế phông chữ bị thiếu trong Java – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi cách **phát hiện việc thay thế phông chữ bị thiếu** khi tải một tài liệu Word trong Java chưa? Bạn không phải là người duy nhất. Các phông chữ thiếu có thể âm thầm làm hỏng các tệp PDF hoặc các trang đã render, và việc phát hiện chúng sớm sẽ tiết kiệm hàng giờ gỡ lỗi. Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp thực tế không chỉ tải tài liệu mà còn thông báo cho bạn ngay khi có một lần thay thế phông chữ xảy ra.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Bắt lỗi cảnh báo thay thế phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Sử dụng Document Options và Settings trong Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

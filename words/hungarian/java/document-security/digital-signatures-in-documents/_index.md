@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírások dokumentumokban
 
 ## Bevezetés
@@ -157,14 +151,3 @@ Igen, a digitális aláírások egyfajta biztonsági réteget biztosítanak, biz
 
 ### Hol tudhatok meg többet az Aspose.Words-ről?
 Felfedezheted a [Aspose.Words dokumentáció](https://reference.aspose.com/words/java/) további részletekért és a speciális funkciókért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

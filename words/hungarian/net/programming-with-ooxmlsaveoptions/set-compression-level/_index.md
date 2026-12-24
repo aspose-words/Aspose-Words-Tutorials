@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömörítési szint beállítása
 
 ## Bevezetés
@@ -132,15 +126,3 @@ Igen, az Aspose.Words for .NET támogatja a különféle dokumentumformátumok, 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 
 Az Aspose közösség támogatását az alábbi elérhetőségeken találod: [Támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

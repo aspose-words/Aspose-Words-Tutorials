@@ -24,10 +24,6 @@ title: Zastępowanie czcionek Aspose – Jak skonfigurować ustawienia czcionek 
 url: /pl/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Kompletny przewodnik po konfigurowaniu ustawień czcionek
 
 Czy kiedykolwiek natrafiłeś na dokument, który nagle zamienia twoją niestandardową czcionkę na coś ogólnego? To **aspose font substitution** wykonuje swoją pracę — zastępuje brakujące czcionki najbliższym dopasowaniem, które może znaleźć. To przydatne, ale jeśli musisz dokładnie wiedzieć, która czcionka została zamieniona, musisz skorzystać z systemu ostrzeżeń biblioteki i samodzielnie skonfigurować ustawienia czcionek.
@@ -230,8 +226,3 @@ Miłego kodowania i niech Twoje dokumenty zawsze wyświetlają się z odpowiedni
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

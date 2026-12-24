@@ -65,23 +65,11 @@ og_description: Swap a chart’s default data with your own array and set a titl
 og_image_alt: Screenshot showing a Word document with a custom column chart created using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Custom Column Chart in Word Document Using Aspose.Words
 This tutorial walks you through creating a Word document, inserting a column chart, clearing its default data, and populating the chart with custom values from a two‑dimensional array—mapping each row to a series and each column to a category. You’ll also see how to add a chart title before saving the file. Follow the steps to produce a fully customized chart directly in your Word file.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Adjust the `Width` and `Height` properties of the `Shape` returned by `Insert
 
 **Q: Is there a quick way to show data labels on each column of the chart?**  
 A: Set `chartObj.Series[i].HasDataLabel = true;` for each series after adding it, or loop through `chartObj.Series` and enable `HasDataLabel` to display the values on the chart.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

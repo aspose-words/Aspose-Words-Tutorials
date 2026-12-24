@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Docx เป็นไบต์
 
 ## การแนะนำ
@@ -82,15 +76,3 @@ Document docFromBytes = new Document(inStream);
 
 ### ฉันสามารถทดลองใช้ Aspose.Words สำหรับ .NET ฟรีก่อนซื้อได้หรือไม่
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases.aspose.com/) เพื่อประเมินคุณสมบัติและความสามารถของมัน
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

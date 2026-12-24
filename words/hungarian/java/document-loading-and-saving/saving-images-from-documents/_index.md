@@ -12,12 +12,6 @@ url: /hu/java/document-loading-and-saving/saving-images-from-documents/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal mentése JPEG‑ként és képek kinyerése dokumentumokból az Aspose.Words for Java segítségével
 
 Ebben az útmutatóban megtudhatja, hogyan **mentse el az oldalt JPEG‑ként** egy Word‑dokumentumból, és hogyan **nyerjen ki képeket Word‑fájlokból** az Aspose.Words for Java használatával. Valós példákon keresztül mutatjuk be, hogyan állítható be a kép fényerőssége, a kép felbontása Java‑ban, valamint hogyan hozható létre többoldalas TIFF. Minden lépéshez kész‑kódú példák tartoznak, amelyeket egyszerűen másolhat, beilleszthet és azonnal láthatja az eredményt.
@@ -243,11 +237,3 @@ Most már rendelkezik egy teljes eszköztárral a **saving page as jpeg**, képe
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

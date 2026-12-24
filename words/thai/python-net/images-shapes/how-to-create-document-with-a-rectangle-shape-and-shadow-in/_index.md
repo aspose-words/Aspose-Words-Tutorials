@@ -51,10 +51,6 @@ title: วิธีสร้างเอกสารที่มีรูปส�
 url: /th/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสารที่มีรูปสี่เหลี่ยมและเงาใน Python
 
 หากคุณต้องการ **วิธีสร้างเอกสาร** ที่มีรูปสี่เหลี่ยมที่ออกแบบสวยงาม คู่มือนี้จะให้วิธีแก้ไขที่สมบูรณ์ คุณจะได้เรียนรู้วิธี **เพิ่มเงาให้กับรูปร่าง**, ตั้งค่าสีของเงา, และควบคุมการเยื้องและการเบลอ—all ด้วย Aspose.Words for Python. เมื่อจบบทเรียนแล้วคุณจะสามารถสร้างไฟล์ `.docx` ที่ดูเรียบหรูและพร้อมสำหรับการแจกจ่ายได้
@@ -256,8 +252,3 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

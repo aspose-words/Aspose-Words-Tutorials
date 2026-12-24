@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتوقيع سطر توقيع جديد
 
 ## مقدمة
@@ -123,14 +117,3 @@ DigitalSignatureUtil.Sign(dataDir + "SignDocuments.SignatureLine.docx",
 
 ### كيف يمكنني التحقق من التوقيع الرقمي في المستند؟
 بإمكانك فتح المستند الموقع في Word والانتقال إلى تفاصيل التوقيع للتحقق من صحة وسلامة التوقيع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

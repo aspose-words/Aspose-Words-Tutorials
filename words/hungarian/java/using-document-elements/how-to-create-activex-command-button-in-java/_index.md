@@ -58,10 +58,6 @@ title: Hogyan hozhatunk létre ActiveX parancsgombot Java-ban
 url: /hu/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ActiveX parancsgombot Java-ban
 
 Ha **ActiveX parancsgombot** szeretnél létrehozni egy Word dokumentumban Java segítségével, ez az útmutató pontosan megmutatja, hogyan. Megtekintheted a teljes, futtatható példát, amely **programozottan hozzáad egy parancsgombot**, a `setLeft` és `setTop` metódusokkal pozicionálja, és `.docx` fájlként menti el az eredményt.
@@ -232,8 +228,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Téglalap alakzat létrehozása Word‑ben Java‑val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

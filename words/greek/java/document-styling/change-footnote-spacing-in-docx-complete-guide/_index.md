@@ -37,10 +37,6 @@ title: Αλλαγή απόστασης υποσημειώσεων σε DOCX – 
 url: /el/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή απόστασης υποσημειώσεων σε DOCX – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αλλάξετε την απόσταση υποσημειώσεων** σε ένα έγγραφο Word αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε βελτιώνετε μια διπλωματική εργασία είτε προσαρμόζετε ένα συμβόλαιο, η σωστή ρύθμιση του διαχωριστικού υποσημειώσεων μπορεί να κάνει μεγάλη διαφορά.  
@@ -221,8 +217,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων σε έγγραφο Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

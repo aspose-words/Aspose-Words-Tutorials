@@ -59,10 +59,6 @@ title: Sauvegarder un docx en txt avec exportation LaTeX des formules – Guide 
 url: /fr/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un docx en txt avec exportation de formules LaTeX – Guide complet Java
 
 Vous vous êtes déjà demandé **comment enregistrer un docx en txt** tout en conservant ces équations embêtantes ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'un fichier Word contient des objets Office Math et que l'exportation en texte brut ne produit que du charabia.  
@@ -236,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Enregistrer le document en TXT – Guide complet C# pour convertir DOCX en texte brut](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

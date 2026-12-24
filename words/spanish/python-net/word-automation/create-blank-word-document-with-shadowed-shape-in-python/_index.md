@@ -37,10 +37,6 @@ title: Crear documento Word en blanco con forma sombreada en Python
 url: /es/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word en blanco con forma sombreada en Python
 
 Si necesitas **crear un documento Word en blanco** y añadir un gráfico personalizado, esta guía te cubre. Te guiaremos paso a paso sobre cómo **insertar una forma en Word**, aplicar una **forma con sombra externa**, y finalmente **guardar como PDF usando Python**.
@@ -195,8 +191,3 @@ Desde aquí puedes explorar opciones de estilo más avanzadas, añadir texto den
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear PDF desde Word – Guía completa de Python con Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

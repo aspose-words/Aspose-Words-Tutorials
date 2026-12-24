@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드 디스플레이 결과
 
 ## 소개
@@ -106,14 +100,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 필드 결과를 업데�
 
 ### 필드 결과를 다른 형식으로 표시하는 것이 가능합니까?  
 그만큼 `DisplayResult` 속성은 형식화된 출력을 제공합니다. 다른 형식이 필요한 경우 요구 사항에 따라 추가 처리를 고려해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

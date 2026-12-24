@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 結構化文檔標籤範圍開始 XML 映射
 
 ## 介紹
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.StructuredDocumentTagRangeStartXmlMapping.doc
 
 ### 如何從文件中刪除 XML 部分？
 您可以透過調用 `Remove` 方法 `CustomXmlParts` 收集，傳遞 `xmlPartId` 您想要刪除的 XML 部分。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

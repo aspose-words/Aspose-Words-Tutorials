@@ -12,12 +12,6 @@ url: /zh-hant/java/document-operations/aspose-words-java-handling-exceptions-for
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證數位簽章並處理例外與格式 – 使用 Aspose.Words for Java
 
 ## 簡介
@@ -254,11 +248,3 @@ A: 需要。每個 Aspose 函式庫（Words、PDF、Cells 等）都有自己的�
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

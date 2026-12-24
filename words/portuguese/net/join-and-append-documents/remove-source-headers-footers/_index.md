@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover cabeçalhos e rodapés de origem
 
 ## Introdução
@@ -107,15 +101,3 @@ Sim, o Aspose.Words para .NET permite remover cabeçalhos e rodapés, preservand
 
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Words para .NET?
 Visite o [Documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/) para referências detalhadas de API e exemplos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

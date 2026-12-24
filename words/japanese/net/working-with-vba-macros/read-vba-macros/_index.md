@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書からVBAマクロを読み取る
 
 ## 導入
@@ -145,14 +139,3 @@ Aspose.Words for .NET はさまざまなバージョンの Word と互換性が�
 
 ### Aspose.Words for .NET はどこで購入できますか?  
 Aspose.Words for .NETは以下からご購入いただけます。 [公式購入ページ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

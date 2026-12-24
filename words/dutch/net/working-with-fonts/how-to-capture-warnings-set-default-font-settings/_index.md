@@ -24,10 +24,6 @@ title: Hoe waarschuwingen vastleggen – Standaardlettertype‑instellingen inst
 url: /nl/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Waarschuwingen Vast te Leggen – Standaard Lettertype‑Instellingen Instellen
 
 **Hoe waarschuwingen vast te leggen** is een veelvoorkomende behoefte wanneer je met Aspose.Words werkt, vooral als je documenten afhankelijk zijn van specifieke lettertypen die mogelijk niet op de doelsysteem aanwezig zijn. Heb je ooit een DOCX geopend en je afgevraagd waarom de lay‑out er vreemd uitzag? Het antwoord zit vaak verborgen in een waarschuwing over een ontbrekend lettertype.  
@@ -204,8 +200,3 @@ namespace CaptureWarningsDemo
 |----------|--------------------|-------------------|
 | **Geen waarschuwingen verschijnen** hoewel de lay‑out er verkeerd uitziet | Het document gebruikt *embedded* lettertypen, die Aspose.Words rendert zonder substitutie. | Controleer `Document.HasEmbeddedFonts` en overweeg de ingebedde lettertypen te extraheren als je ze op een andere machine nodig hebt. |
 | **Meerdere waarschuwingen voor de |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

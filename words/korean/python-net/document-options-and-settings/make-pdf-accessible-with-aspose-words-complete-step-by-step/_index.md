@@ -60,10 +60,6 @@ title: Aspose.Words로 PDF를 접근 가능하게 만들기 – 완전 단계별
 url: /ko/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 PDF 접근성 확보 – 완전 단계별 가이드
 
 PDF를 **접근 가능하게 만들**는 방법을 설정을 몇 시간씩 조정하지 않고도 궁금해 본 적 있나요? 혼자가 아닙니다. 많은 개발자들이 특히 정부나 교육 포털을 위해 PDF/UA(Universal Accessibility) 표준을 충족하는 PDF를 생성할 신뢰할 수 있는 방법을 필요로 합니다.  
@@ -252,8 +248,3 @@ A: 물론 가능합니다. 자동 태깅이 충분하지 않을 경우 `pdf_save
 - [접근 가능한 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose.Words for Python으로 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

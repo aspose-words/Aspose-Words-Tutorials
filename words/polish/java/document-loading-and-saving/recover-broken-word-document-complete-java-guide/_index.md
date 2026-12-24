@@ -23,10 +23,6 @@ title: Odzyskaj uszkodzony dokument Word – Kompletny przewodnik Java
 url: /pl/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie uszkodzonego dokumentu Word – Kompletny przewodnik Java
 
 Czy kiedykolwiek patrzyłeś na **odzyskiwanie uszkodzonego dokumentu Word** i zastanawiałeś się, czy będziesz musiał przepisać wszystko od nowa? Nie jesteś sam. Uszkodzone pliki *.docx* pojawiają się, gdy operacja zapisu zostaje przerwana, dysk twardy ma przestój lub nawet gdy załącznik e‑mailowy zostaje zniekształcony. Dobra wiadomość? Nie musisz usuwać pliku. W tym samouczku pokażemy praktyczny sposób **otwieranie uszkodzonego docx** oraz **odzyskiwanie uszkodzonego Word** przy użyciu Aspose.Words for Java.
@@ -181,8 +177,3 @@ Masz więcej pytań dotyczących odzyskiwania dokumentów lub chcesz zobaczyć d
 ![Diagram przedstawiający przepływ odzyskiwania uszkodzonego dokumentu Word](/images/recover-broken-word-document.png "odzyskiwanie uszkodzonego dokumentu Word")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

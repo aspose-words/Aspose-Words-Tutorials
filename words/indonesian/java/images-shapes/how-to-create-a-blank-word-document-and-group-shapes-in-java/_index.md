@@ -37,10 +37,6 @@ title: Cara membuat dokumen Word kosong dan mengelompokkan bentuk di Java
 url: /id/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dan mengelompokkan shape di Java
 
 Jika Anda perlu **membuat dokumen Word kosong** dan kemudian mengatur beberapa objek gambar, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Words for Java Anda dapat menyisipkan group shape, menambahkan rectangle shape, menggambar garis, dan mengontrol ukuran serta posisi setiap shape—semua dalam satu program yang dapat dijalankan.
@@ -202,8 +198,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Membuat rectangle shape di Word dengan Java – Panduan Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Membuat Dokumen Word Java – Tambahkan Rectangle Shape dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

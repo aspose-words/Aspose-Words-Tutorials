@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在每個部分重新啟動列表
 
 ## 介紹
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkingWithList.RestartListAtEachSection.docx", options);
 
 ### 如何免費試用 Aspose.Words for .NET？
 您可以從 [Aspose 版本](https://releases.aspose.com/) 頁。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

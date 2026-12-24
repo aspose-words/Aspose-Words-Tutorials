@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление Smart Art Drawing
 
 ## Введение
@@ -136,14 +130,3 @@ Smart Art — это функция Microsoft Word, которая позвол�
 
 ### Где я могу найти дополнительную документацию по Aspose.Words?
 Вы можете получить доступ к документации [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

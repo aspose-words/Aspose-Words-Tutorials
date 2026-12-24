@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeile erstellen
 
 ## Einführung
@@ -196,15 +190,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose.Words API-Dokumentation
 ### Gibt es Support für Aspose.Words?
 
 Ja, Aspose bietet Support über ihre [Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

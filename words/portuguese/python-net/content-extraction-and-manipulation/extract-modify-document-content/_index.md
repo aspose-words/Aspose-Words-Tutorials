@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraindo e modificando conteúdo em documentos do Word
-
 
 ## Introdução ao Aspose.Words para Python
 
@@ -150,14 +143,3 @@ Com certeza, você pode adicionar hiperlinks ao seu documento usando o `insert_h
 ### Para quais outros formatos posso converter meus documentos do Word?
 
 O Aspose.Words suporta conversão para vários formatos como PDF, HTML, EPUB e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

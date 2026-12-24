@@ -7,12 +7,7 @@ weight: 10
 url: /vi/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trực quan hóa dữ liệu với biểu đồ tài liệu động
-
 
 ## Giới thiệu
 
@@ -125,9 +120,3 @@ Bạn có thể lưu tài liệu của mình ở nhiều định dạng khác nh
 
 ### Tôi có thể truy cập tài nguyên Aspose.Words ở đâu?
  Truy cập tài nguyên và tài liệu Aspose.Words tại:[đây](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

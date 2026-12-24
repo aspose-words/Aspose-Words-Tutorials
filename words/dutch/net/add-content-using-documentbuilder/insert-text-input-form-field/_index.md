@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstinvoerveld invoegen in Word-document
 
 ## Invoering
@@ -105,15 +99,3 @@ U kunt het uiterlijk van formuliervelden aanpassen met behulp van verschillende 
 
 ### Waar kan ik meer tutorials vinden over Aspose.Words voor .NET?
 Meer tutorials en documentatie vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

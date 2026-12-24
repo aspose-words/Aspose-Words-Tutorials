@@ -23,10 +23,6 @@ title: Uyarıları yakalamak – Eksik yazı tipleri için yükleme seçenekleri
 url: /tr/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uyarıları yakalama – eksik yazı tipleri için yükleme seçeneklerini yapılandırma
 
 Hiç bir belgenin yüklü olmayan bir yazı tipini kullanmaya çalıştığında ortaya çıkan **uyarıları yakalama** hakkında merak ettiniz mi? Bu, özellikle PDF dışa aktarma hattınızı bozabilecek **eksik yazı tiplerini tespit etmeniz** gerektiğinde, Word‑işleme kütüphaneleriyle çalışan birçok geliştiriciyi zorlayan bir senaryodur.  
@@ -229,8 +225,3 @@ Bu mantığı PDF dönüştürme hattınıza entegre edin, özel geri dönüş y
 - **Test otomasyonu** – bilinen eksik yazı tiplerine sahip belgeleri yükleyen birim testleri yazın ve uyarı listesinin beklenen mesajları içerdiğini doğrulayın.  
 
 Herhangi bir sorunla karşılaşırsanız veya geliştirme öneriniz varsa, yorum bırakmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

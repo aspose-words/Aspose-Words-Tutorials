@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントテーマのカスタマイズ
-
 
 ## 導入
 
@@ -131,14 +124,3 @@ Aspose.Words for Java には、カスタマイズの出発点として使用で�
 Aspose.Words for Java を使ってドキュメントテーマをカスタマイズすれば、Java アプリケーションで見た目に魅力的で一貫性のあるドキュメントを作成できます。このガイドでは、色やフォントの変更など、テーマカスタマイズの基本を解説しました。提供されている例とベストプラクティスに従うことで、ドキュメントテーマのカスタマイズをマスターできます。
 
 知識とコードを活用できるようになりました。Aspose.Words を使って、Java ドキュメント処理機能を強化しましょう。ユーザーを魅了し、目を引く魅力的なドキュメントを作成しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

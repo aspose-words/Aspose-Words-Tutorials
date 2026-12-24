@@ -22,10 +22,6 @@ title: Jak počítat stránky ve Word dokumentu – Obnovit a spočítat
 url: /cs/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spočítat stránky ve Word dokumentu – Obnovit a spočítat
 
 Už jste se někdy zamysleli nad **tím, jak spočítat stránky** v souboru Word, který se odmítá otevřít? Možná je dokument poškozený, nebo prostě potřebujete celkový počet stránek bez spouštění Microsoft Word. Nejste v tom sami – vývojáři tuto překážku často potkávají při tvorbě reportovacích enginů nebo migračních nástrojů.  
@@ -239,8 +235,3 @@ Tato jasná zpětná vazba je přesně důvod, proč jsme zdůraznili přísnou 
   Rozhodně. Použijte přetížení `new Document(Stream, LoadOptions)`.
 
 ## Shrnutí
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

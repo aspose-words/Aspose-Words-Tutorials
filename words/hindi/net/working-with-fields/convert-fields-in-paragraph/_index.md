@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पैराग्राफ़ में फ़ील्ड परिवर्तित करें
 
 ## परिचय
@@ -99,14 +93,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 
 ### क्या मैं फ़ील्ड्स को अनलिंक करने के बाद परिवर्तनों को पूर्ववत कर सकता हूँ?
 नहीं, एक बार जब फ़ील्ड अनलिंक हो जाते हैं और सादे पाठ में परिवर्तित हो जाते हैं, तो आप उन्हें वापस फ़ील्ड में नहीं बदल सकते।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

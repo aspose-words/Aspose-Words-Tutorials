@@ -47,10 +47,6 @@ title: DOCX konvertálása TXT-re és a Word egyenletek exportálása LaTeX-be
 url: /hu/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása TXT-re és a Word egyenletek exportálása LaTeX-be
 
 Ha szükséged van **docx konvertálásra txt-re** a matematikai tartalom megőrzése mellett, ez az útmutató egy komplett, azonnal futtatható megoldást mutat be. Megtanulod, **hogyan konvertálj Word egyenleteket LaTeX-be** és **mentsd el a Word dokumentumot egyszerű szövegként** egy lépésben, így a kimenetet tudod felhasználni tudományos csővezetékekben vagy statikus weboldalkészítőkkel.
@@ -187,8 +183,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [DOCX konvertálása TXT-re – Teljes útmutató a Word egyszerű szövegként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [DOCX konvertálása Markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

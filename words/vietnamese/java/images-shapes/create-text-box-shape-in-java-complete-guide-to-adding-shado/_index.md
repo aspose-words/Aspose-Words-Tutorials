@@ -64,10 +64,6 @@ title: Tạo Hình Hộp Văn Bản trong Java – Hướng Dẫn Đầy Đủ v
 url: /vi/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Hộp Văn Bản trong Java – Hướng Dẫn Toàn Diện về Thêm Bóng
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create text box shape** trong Java và tạo cho nó một bóng đổ mượt mà? Bạn không phải là người duy nhất. Dù bạn đang tạo báo cáo, thiết kế tờ rơi marketing, hay chỉ đơn giản là thử nghiệm với kiểu dáng tài liệu, một textbox có bóng sẽ làm cho kết quả của bạn trông chuyên nghiệp hơn rất nhiều.
@@ -271,8 +267,3 @@ Chúng tôi vừa đi qua một ví dụ hoàn chỉnh, từ đầu đến cuố
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Tạo Tài Liệu Word Java – Thêm Hình Chữ Nhật với Hiệu Ứng Bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

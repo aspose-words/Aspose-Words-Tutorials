@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj obramowanie konturowe do tabeli w programie Word za pomocą Aspose.Words
 
 Aspose.Words for .NET to potężna biblioteka do przetwarzania dokumentów Word. Ten przykład pokazuje, jak sformatować tabelę, stosując obramowanie konturowe, centrując tabelę i dodając jasnozielone tło do komórek tabeli. Niezależnie od tego, czy pracujesz ze złożonymi dokumentami Word, czy potrzebujesz precyzyjnej kontroli nad formatowaniem, Aspose.Words upraszcza ten proces. Ulepszaj swoje dokumenty Word programowo dzięki solidnym i konfigurowalnym funkcjom udostępnianym przez tę bibliotekę.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 ### Wymagania wstępne  
@@ -48,12 +35,3 @@ Aspose.Words for .NET to potężna biblioteka do przetwarzania dokumentów Word.
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка параметров структуры в документе PDF
 
 ## Введение
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.SetOutlineOptions.pdf", saveOption
 ### Какие еще параметры сохранения PDF-файлов можно настроить с помощью Aspose.Words?
 
 Aspose.Words предоставляет различные возможности, такие как настройка уровня соответствия PDF, внедрение шрифтов и настройка качества изображения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

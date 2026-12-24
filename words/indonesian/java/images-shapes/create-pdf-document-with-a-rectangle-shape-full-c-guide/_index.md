@@ -23,10 +23,6 @@ title: Buat Dokumen PDF dengan Bentuk Persegi Panjang – Panduan Lengkap C#
 url: /id/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen PDF dengan Bentuk Persegi Panjang – Panduan Lengkap C#
 
 Pernah perlu **membuat dokumen PDF** yang berisi bentuk dengan gaya khusus, tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang membangun generator laporan atau selebaran pemasaran, kemampuan untuk menggambar persegi panjang secara programatik, mengatur warna isi, menyesuaikan ukuran, dan bahkan mengatur transparansi dapat membuat PDF Anda tampak jauh lebih profesional.
@@ -226,8 +222,3 @@ Jika Anda merasa panduan ini berguna, beri bintang di GitHub, bagikan kepada rek
 ---
 
 ![membuat dokumen pdf dengan contoh bentuk persegi panjang](/images/rectangle-shadow.png "Tangkapan layar yang menunjukkan PDF yang dibuat dengan persegi panjang kuning dan bayangan luar abu‑abu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

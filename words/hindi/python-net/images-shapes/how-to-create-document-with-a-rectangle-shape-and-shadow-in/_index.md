@@ -53,10 +53,6 @@ title: Python में आयत आकार और छाया के सा
 url: /hi/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में आयताकार आकार और छाया के साथ दस्तावेज़ कैसे बनाएं
 
 यदि आपको एक स्टाइल्ड आयताकार वाला **how to create document** चाहिए, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप देखेंगे कि **add shadow to shape** कैसे किया जाता है, छाया का रंग कैसे सेट किया जाता है, और उसके ऑफ़सेट और ब्लर को कैसे नियंत्रित किया जाता है—सभी Aspose.Words for Python के साथ। ट्यूटोरियल के अंत तक आप एक `.docx` फ़ाइल बना सकते हैं जो परिष्कृत दिखती है और वितरण के लिए तैयार है।
@@ -256,8 +252,3 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
 - [Python में Aspose.Words के साथ दस्तावेज़ वेरिएबल्स प्रबंधित करने का तरीका&#58; एक पूर्ण गाइड](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

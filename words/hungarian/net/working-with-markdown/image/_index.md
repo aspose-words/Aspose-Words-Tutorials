@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép
 
 ## Bevezetés
@@ -84,14 +78,3 @@ Igen, hozzáadhatsz képeket URL-címről, ha megadod az URL-címet a `InsertIma
 
 ### Hogyan szerezhetem meg az Aspose.Words for .NET ingyenes próbaverzióját?  
 Ingyenes próbaverziót kaphatsz a [Aspose weboldal](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

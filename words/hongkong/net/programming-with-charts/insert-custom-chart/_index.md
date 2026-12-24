@@ -54,23 +54,11 @@ og_description: 在數秒內將圖表的預設資料換成自己的陣列，並�
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 建立的、含自訂直條圖的 Word 文件
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入自訂直條圖
 本教學一步步說明如何建立 Word 文件、插入直條圖、清除其預設資料，並以二維陣列的自訂值填入圖表——將每一列對應為一個系列、每一欄對應為一個類別。您還會看到如何在儲存檔案前加入圖表標題。依照步驟操作，即可在 Word 檔案中產生完整的自訂圖表。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: 調整 `InsertChart` 回傳的 `Shape` 之 `Width` 與 `Height` 屬性（例�
 
 **Q: 有沒有快速方式在每根柱狀上顯示資料標籤？**  
 A: 在加入每個系列後，將 `chartObj.Series[i].HasDataLabel = true;` 設為 true，或遍歷 `chartObj.Series` 並啟用 `HasDataLabel`，即可在圖表上顯示數值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

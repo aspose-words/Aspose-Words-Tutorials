@@ -63,10 +63,6 @@ title: Cara Menyisipkan Grup Bentuk di Java – Panduan Lengkap
 url: /id/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyisipkan group shape di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyisipkan group shape** dalam dokumen Word menggunakan Java? Anda bukan satu-satunya. Baik Anda sedang membuat generator laporan atau pembuat flyer dinamis, mengelompokkan shape membuat tata letak Anda rapi dan kode Anda mudah dikelola.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Buat Dokumen Word Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara membuat field formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Buat shape persegi panjang di Word dengan Aspose.Words – Panduan langkah demi langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

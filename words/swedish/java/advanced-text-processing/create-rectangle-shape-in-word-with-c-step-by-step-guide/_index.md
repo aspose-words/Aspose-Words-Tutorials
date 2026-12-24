@@ -22,10 +22,6 @@ title: Skapa rektangelform i Word med C# – Steg‑för‑steg‑guide
 url: /sv/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform i Word med C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **create rectangle shape** i en Word‑fil men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på den muren när de först dyker in i programmatisk dokumentgenerering. Den goda nyheten är att med några rader C# kan du infoga en rektangel, **add shadow to shape**, och **apply shadow effect** utan att någonsin öppna Word själv. I den här guiden går vi igenom hela processen, från en ny **create blank document** till att spara den slutliga **save word document** på disk.
@@ -197,8 +193,3 @@ När du öppnar *shadowed_rectangle.docx* i Microsoft Word kommer du att se en b
 Vi har just **create rectangle shape**, **add shadow to shape**, och **apply shadow effect** i en Word‑fil med C#. Genom att följa de fem kortfattade stegen har du nu ett återanvändbart mönster för alla dokument‑automatiseringsscenarier, och du vet hur du **save word document** på ett pålitligt sätt. Känn dig fri att justera dimensioner, färger eller till och med byta ut rektangeln mot en annan geometri—Aspose.Words gör allt enkelt.
 
 Om du tyckte att den här handledningen var hjälpsam, ge den en stjärna på GitHub, eller dela dina egna variationer i kommentarerna. Lycka till med kodandet, och må dina dokument alltid se lika polerade ut som den här skuggade rektangeln!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

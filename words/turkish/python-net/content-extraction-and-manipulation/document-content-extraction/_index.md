@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Verimli İçerik Çıkarımı
-
 
 ## giriiş
 
@@ -122,14 +115,3 @@ Evet, uygun kodu kullanarak hem üstbilgilerden hem de altbilgilerden içerik ç
 ### Python için Aspose.Words hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Kapsamlı dokümantasyon ve referanslar için şu adresi ziyaret edin: [Burada](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文件中設定強調標記
 
 在 Word 文件中設定強調標記是突出顯示特定文字的絕佳方法，可確保其在內容中脫穎而出。使用 Aspose.Words for .NET，您只需幾行程式碼即可輕鬆套用強調標記，例如實心圓圈。此範例示範如何使用 `DocumentBuilder` 類別來操作 Word 文檔，用強調標記格式化文本，並將結果儲存為 DOCX 格式。按照本指南，您可以以專業的精度簡化文件格式化任務。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要執行提供的程式碼範例並使用 Aspose.Words for .NET，請依照下列步驟操作：  
 
@@ -51,12 +39,3 @@
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

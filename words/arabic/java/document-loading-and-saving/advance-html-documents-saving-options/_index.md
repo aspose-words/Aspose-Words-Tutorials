@@ -9,12 +9,6 @@ url: /ar/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير HTML باستخدام Aspose.Words Java: الخيارات المتقدمة
 
 في هذا البرنامج التعليمي ستكتشف **كيفية تصدير HTML** من مستندات Word باستخدام Aspose.Words for Java. سواء كنت بحاجة إلى **حفظ Word كـ HTML** للنشر على الويب أو **تحويل Word إلى HTML** للمعالجة اللاحقة، فإن خيارات الحفظ المتقدمة تمنحك تحكمًا دقيقًا في الناتج. سنستعرض كل خيار خطوة بخطوة، نشرح متى يُستخدم، ونظهر سيناريوهات واقعية حيث تُحدث هذه الإعدادات فرقًا.
@@ -248,11 +242,3 @@ public void exportTextInputFormFieldAsText() throws Exception {
 **آخر تحديث:** 2025-12-19  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

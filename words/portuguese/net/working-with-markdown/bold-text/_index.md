@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto em negrito
 
 ## Introdução
@@ -78,14 +72,3 @@ Aspose.Words oferece uma ampla gama de opções de formatação de texto, como t
 
 ### Preciso de uma licença para usar o Aspose.Words?
 Você pode usar o Aspose.Words com um teste gratuito ou uma licença temporária, mas para funcionalidade completa, recomenda-se uma licença adquirida. Confira o [comprar](https://purchase.aspose.com/buy) página para mais detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

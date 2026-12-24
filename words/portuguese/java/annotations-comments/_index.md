@@ -51,10 +51,6 @@ url: /pt/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como excluir comentários do Word e gerenciar anotações em Java
 
 Em aplicações modernas centradas em documentos, **excluir comentários do Word** é uma necessidade frequente para desenvolvedores Java. Seja construindo uma ferramenta colaborativa de revisão, um mecanismo automatizado de feedback ou simplesmente precisando organizar um arquivo Word programaticamente, dominar o manuseio de comentários e anotações economiza tempo e reduz erros. Este tutorial orienta você pelas técnicas essenciais—adicionar anotação, inserir comentário, remover anotação, excluir comentários do Word e marcar um comentário como concluído—usando a poderosa biblioteca Aspose.Words for Java.
@@ -216,11 +212,3 @@ A: Processar comentários em lotes, evitar carregar o documento inteiro repetida
 - [Como adicionar comentário Java com Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Salvar Word como PDF com Aspose Words passo a passo Guia Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

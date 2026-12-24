@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าทิศทางและโหลดไฟล์ข้อความด้วย Aspose.Words สำหรับ Java
 
 ## บทนำการโหลดไฟล์ข้อความด้วย Aspose.Words สำหรับ Java
@@ -224,11 +218,3 @@ A: ใช่ มีตัวเลือกการให้ลิขสิท�
 **อัปเดตล่าสุด:** 2025-12-27  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

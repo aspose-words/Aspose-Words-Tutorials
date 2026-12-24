@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にコンテンツを追加または追加する
 
 Aspose.Words for .NETは、.NETアプリケーションでWord文書を作成、操作、変換するための強力なライブラリです。この例では、Word文書内のセクション間でコンテンツを追加または追加する方法を示します。シンプルで直感的なAPIを使用することで、セクションの操作、コンテンツの結合、高度なドキュメント編集タスクをシームレスに実行できます。自動化ワークフローの構築でも、カスタムドキュメントエディターの構築でも、Aspose.Wordsは開発プロセスを簡素化します。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 Aspose.Words for .NET を使用するには、次の手順に従います。  
@@ -51,16 +39,6 @@ Aspose.Words for .NET を使用するには、次の手順に従います。
      ```  
    - 評価やテストのために、 [無料の一時ライセンス](https://purchase。aspose.com/temporary-license/).  
 
-
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Uložte Word jako PDF s označováním tvarů – Kompletní průvodce v 
 url: /cs/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF s označováním tvarů – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak **uložit Word jako PDF** a zároveň zachovat přístupnost těch plovoucích tvarů? Nejste v tom sami. V mnoha prostředích s přísnými požadavky na soulad není obyčejné PDF dostačující — čtečky obrazovky potřebují správné značky, zejména pro tvary, které jsou nad textem.  
@@ -234,8 +230,3 @@ Právě jsme prošli, jak **uložit Word jako PDF** a zároveň zajistit, že pl
 
 - [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce v C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

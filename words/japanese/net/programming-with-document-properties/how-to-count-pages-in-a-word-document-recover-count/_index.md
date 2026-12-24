@@ -20,10 +20,6 @@ title: Word文書のページ数を数える方法 – 復元とカウント
 url: /ja/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントのページ数をカウントする方法 – 復元とカウント
 
 Word ファイルが開けないときに **ページ数をカウントする方法** を考えたことはありませんか？ドキュメントが破損している場合や、Microsoft Word を起動せずにページ総数が必要な場合があります。あなた一人ではありません—開発者はレポートエンジンやマイグレーションツールを構築する際にこの問題に頻繁に直面します。  
@@ -239,8 +235,3 @@ class Program
 ---
 
 ## Wrap‑Up
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

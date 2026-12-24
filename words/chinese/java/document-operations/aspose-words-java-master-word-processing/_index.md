@@ -11,12 +11,6 @@ url: /zh/java/document-operations/aspose-words-java-master-word-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 加载 Word 文档
 
 **介绍**  
@@ -191,11 +185,3 @@ doc.getCustomDocumentProperties().add("Location of writing", "123 Main St, Londo
 **最后更新：** 2026-02-06  
 **测试环境：** Aspose.Words for Java 25.3  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

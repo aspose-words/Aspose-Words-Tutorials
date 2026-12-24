@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása tartalomjegyzékkel
 Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET egy olyan Word-dokumentum létrehozására, amely egy, a DocumentBuilder osztály segítségével generált interaktív tartalomjegyzéket (TOC) tartalmaz. A kód bemutatja, hogyan lehet különböző szintű címsorokat beszúrni, formázni őket, és a kapott dokumentumot .docx fájlként menteni. Az egyszerű megvalósításhoz kövesse az alábbi lépéseket.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-table-contents" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Előfeltételek: Győződjön meg róla, hogy a .NET telepítve van a gépén.
 2. Telepítsd az Aspose.Words-t: 
@@ -34,13 +22,3 @@ Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET egy olyan W
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

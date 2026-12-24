@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مجلدات الخطوط
 
 ## مقدمة
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFolders.pdf");
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Words؟
 
 يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) من موقع Aspose على الويب لتجربة الميزات الكاملة لـ Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

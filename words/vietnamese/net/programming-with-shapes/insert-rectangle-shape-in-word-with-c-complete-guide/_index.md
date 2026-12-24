@@ -55,10 +55,6 @@ title: Chèn hình chữ nhật trong Word bằng C# – hướng dẫn đầy �
 url: /vi/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình chữ nhật trong Word bằng C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **chèn hình chữ nhật** vào tài liệu Word bằng C#, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ học **cách ẩn hình** để nó không xuất hiện trong tệp cuối cùng, trả lời câu hỏi thường gặp **ẩn hình trong Word** và trình bày cách **tạo hình ẩn** một cách lập trình.
@@ -215,8 +211,3 @@ Hãy tự do thử nghiệm với các kích thước, màu sắc và cài đặ
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

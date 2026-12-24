@@ -51,10 +51,6 @@ title: Wie man docx‑Dateien mit Aspose.Words für Python wiederherstellt – S
 url: /de/python/document-operations/how-to-recover-docx-files-with-aspose-words-for-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx-Dateien mit Aspose.Words für Python wiederherstellt – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **docx-Dateien wiederherstellen** müssen, die während des Transfers oder der Bearbeitung beschädigt wurden, zeigt Ihnen dieses Tutorial die genauen Schritte. Mit Aspose.Words für Python können Sie **beschädigte docx**‑Dokumente **öffnen**, den Wiederherstellungsmodus aktivieren und die Verarbeitung fortsetzen, ohne den Rest des Inhalts zu verlieren.
@@ -224,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Beschädigtes DOCX wiederherstellen – Word‑Dokument öffnen & laden](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [docx wiederherstellen – Wiederherstellungsmodus setzen & beschädigte Word‑Dateien öffnen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Wie man DOCX wiederherstellt – Beschädigte Dateien mit Wiederherstellungsoptionen laden](/words/english/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何使用 Java 為 Word 文件進行數位簽署
 url: /zh-hant/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 為 Word 文件進行數位簽署
 
 如果您需要在 Java 應用程式中 **digitally sign Word document**，本指南將向您展示具體步驟。您將看到如何使用 GroupDocs.Signature（或類似的函式庫）為 **digital signature for Word file** 添加簽章，並安全地 **add digital signature to docx**。
@@ -267,8 +263,3 @@ public class WordSigner {
 - [偵測 Word 文件的數位簽章](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [存取與驗證 Word 文件中的簽章](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [在 Word 文件中簽署現有簽章行](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

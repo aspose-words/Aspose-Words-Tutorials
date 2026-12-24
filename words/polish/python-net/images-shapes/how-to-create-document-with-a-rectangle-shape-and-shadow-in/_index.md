@@ -53,10 +53,6 @@ title: Jak stworzyć dokument z prostokątnym kształtem i cieniem w Pythonie
 url: /pl/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument z prostokątnym kształtem i cieniem w Pythonie
 
 Jeśli potrzebujesz **jak utworzyć dokument**, który zawiera stylizowany prostokąt, ten przewodnik zapewnia pełne rozwiązanie. Zobaczysz, jak **dodać cień do kształtu**, ustawić kolor cienia i kontrolować jego przesunięcie oraz rozmycie — wszystko przy użyciu Aspose.Words for Python. Po zakończeniu samouczka będziesz mógł wygenerować plik `.docx`, który wygląda profesjonalnie i jest gotowy do dystrybucji.
@@ -258,8 +254,3 @@ Gotowy, aby zautomatyzować więcej dokumentów Word? Spróbuj dodać tabele, na
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki zaprezentowane w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak zarządzać zmiennymi dokumentu przy użyciu Aspose.Words w Pythonie: kompletny przewodnik](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

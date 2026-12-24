@@ -37,10 +37,6 @@ title: تخصيص موضع تسميات البيانات للمخططات في C
 url: /ar/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص موضع تسمية البيانات للرسوم البيانية في C#
 
 **Custom Data‑Label Placement for Charts** يتيح لك التحكم بدقة في موضع كل تسمية على رسم بياني داخل مستند Word. في هذا الدرس ستتعلم كيفية توسيط جميع تسميات البيانات على كل شريحة باستخدام C# و Aspose.Words chart API.
@@ -218,8 +214,3 @@ class Program
 - [تخصيص تسمية بيانات الرسم البياني](/words/english/net/programming-with-charts/chart-data-label/)
 - [تنسيق عدد تسميات البيانات في الرسم البياني](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [تسمية بيانات الرسم البياني](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

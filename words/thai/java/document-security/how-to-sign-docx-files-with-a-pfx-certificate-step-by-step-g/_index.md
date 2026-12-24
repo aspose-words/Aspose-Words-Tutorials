@@ -53,10 +53,6 @@ title: วิธีลงนามไฟล์ docx ด้วยใบรับ�
 url: /th/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลงนามไฟล์ docx ด้วยใบรับรอง PFX – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **how to sign docx** ไฟล์โดยอัตโนมัติ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้วิธี **sign document pfx** ไฟล์, ตั้งค่า XAdES‑EPES, และสร้างผลลัพธ์ DOCX ที่ตรวจสอบได้—ทั้งหมดด้วย Java ธรรมดา
@@ -248,8 +244,3 @@ Both signatures created successfully.
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

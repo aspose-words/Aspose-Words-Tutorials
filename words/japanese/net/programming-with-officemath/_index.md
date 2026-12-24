@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Officemathを使ったワードプロセッサ
 
 Aspose.Words for .NET の OfficeMath を使った Words Processing チュートリアルでは、OfficeMath の機能を使って Word 文書内の数式を操作および書式設定する方法を解説します。数式の作成、変更、削除方法に加え、特定のスタイルや書式を適用する方法についても学習できます。これらのチュートリアルを通して、Word 文書内の数式操作について深く理解することができます。
@@ -35,13 +29,3 @@ Aspose.Words for .NET の OfficeMath を使った Words Processing チュート�
 | [Office Math LaTeX を保存 – C# で Word の数式を LaTeX にエクスポート](./save-office-math-latex-export-word-equations-to-latex-in-c/) C# を使用して Word 文書の数式を LaTeX 形式でエクスポートする方法を解説します。 |
 | [Word の数式を LaTeX に変換 – 完全 C# ガイド](./convert-word-equations-to-latex-complete-c-guide/) C# を使用して Word 文書内の数式を LaTeX 形式にエクスポートする手順を詳しく解説します。 |
 | [docx を txt に保存 – Word の数式を MathML にエクスポート](./save-docx-as-txt-export-word-equations-to-mathml/) C# を使用して docx ファイルをテキスト形式に変換し、Word の数式を MathML 形式でエクスポートする方法を解説します。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

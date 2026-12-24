@@ -55,10 +55,6 @@ title: كيفية حفظ ملف docx كملف markdown مع LaTeX ب
 url: /ar/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف docx كـ markdown مع LaTeX باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **حفظ ملف docx كـ markdown** مع الحفاظ على المعادلات المعقدة سليمة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستكتشف أيضًا كيفية **تحويل Word إلى markdown** و **تصدير الرياضيات** بصيغة LaTeX، كل ذلك باستخدام بضع أسطر من كود Python.
@@ -235,8 +231,3 @@ python convert_to_markdown.py
 
 - [كيفية حفظ Markdown من Word – دليل Python كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [تحويل DOCX إلى Markdown – دليل كامل باستخدام Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

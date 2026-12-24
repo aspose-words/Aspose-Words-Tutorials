@@ -24,10 +24,6 @@ title: Word'den Erişilebilir PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Erişilebilir PDF Oluşturma – Adım Adım Kılavuz
 
 Word belgesinden doğrudan **erişilebilir PDF** dosyaları oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, erişilebilirlik düzenlemeleri bir projenin kontrol listesine girdiğinde aynı sorunla karşılaşıyor. İyi haber? Birkaç C# satırı ve Aspose.Words ile *.docx* dosyasını PDF/UA‑1 standartlarına uygun bir PDF'ye dönüştürebilir ve **PDF'yi erişilebilir hale getirmeyi** ekran okuyucu kullanıcıları için öğrenebilirsiniz.
@@ -230,8 +226,3 @@ Artık Aspose.Words kullanarak Word'den **erişilebilir PDF** dosyaları oluştu
 Bir sonraki zorluğa hazır mısınız? Arşivleme amaçlı PDF/A‑2b uyumluluğu eklemeyi deneyin ya da etiketleri koruyarak PDF'i şifrelemeyi deneyin. Aynı desen geçerli—sadece uygun `PdfSaveOptions` özelliklerini değiştirin.
 
 Bu kılavuzu faydalı bulduysanız, yıldız verin, ekip arkadaşlarınızla paylaşın veya kendi ipuçlarınızı yorum olarak bırakın. İyi kodlamalar ve web'i daha erişilebilir hâle getirmeye devam edin—her PDF ile bir adım daha! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

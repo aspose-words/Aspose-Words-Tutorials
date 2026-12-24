@@ -57,10 +57,6 @@ title: LoadOptions를 사용해 누락된 글꼴을 감지하는 방법
 url: /ko/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LoadOptions를 사용하여 누락된 글꼴 감지하기
 
 Aspose.Words로 Word 문서를 로드할 때 **LoadOptions를 어떻게 사용하는지** 궁금하셨나요? 이 튜토리얼에서는 **LoadOptions를 어떻게 사용하는지** **누락된 글꼴을 감지**하고 이를 우아하게 처리하는 방법을 정확히 보여드립니다. 문서 변환 서비스나 보고 엔진을 구축하든, 누락된 글꼴은 레이아웃에 예기치 않은 변화를 일으킬 수 있으므로 조기에 포착하는 것이 필수입니다.
@@ -266,8 +262,3 @@ Document loaded successfully.
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

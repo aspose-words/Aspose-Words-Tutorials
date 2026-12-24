@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte skupinový tvar v dokumentu Word pomocí Aspose.Words
 
 Tento tutoriál ukazuje, jak vytvářet a spravovat tvary skupin v dokumentech Wordu pomocí knihovny Aspose.Words pro .NET. S touto výkonnou knihovnou můžete snadno kombinovat více tvarů, například popisek ohraničení s důrazem a akční tlačítko, do jednoho tvaru skupiny. Průvodce zahrnuje všechny kroky, od inicializace dokumentu až po přidání tvarů, úpravu rozměrů a vložení tvaru skupiny do souboru Wordu. Nakonec příklad uloží dokument a ukáže, jak bezproblémově integrovat dynamické tvary do dokumentů Wordu pro dosažení vizuálně atraktivních výsledků.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 1. Stáhněte si Aspose.Words pro .NET:  
@@ -41,12 +29,3 @@ Tento tutoriál ukazuje, jak vytvářet a spravovat tvary skupin v dokumentech W
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

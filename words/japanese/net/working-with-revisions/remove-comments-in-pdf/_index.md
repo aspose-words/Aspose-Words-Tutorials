@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のコメントを削除する
 
 ## 導入
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 まず、コメントを含むドキュメントを読み込みます。このドキュメントは、アクセスできるディレクトリに保存されている必要があります。
 
-
 ```csharp
 // ドキュメント ディレクトリへのパス。
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## ステップ3: ドキュメントをPDFとして保存する
 
 最後に、変更したドキュメントをPDFとして保存します。この手順により、出力ファイルからコメントが削除されることが保証されます。
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### Aspose.Words のライセンスを購入するにはどうすればよいですか?
 ライセンスは以下から購入できます [ここ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

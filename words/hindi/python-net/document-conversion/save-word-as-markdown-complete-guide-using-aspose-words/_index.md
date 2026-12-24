@@ -32,10 +32,6 @@ title: वर्ड को मार्कडाउन के रूप मे�
 url: /hi/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown – Full Aspose.Words Tutorial
 
 क्या आपने कभी सोचा है कि **Word को Markdown में कैसे सहेजें** बिना किसी फैंसी समीकरण को खोए? आप अकेले नहीं हैं। डेवलपर्स अक्सर तब अटक जाते हैं जब DOCX फ़ाइल में गणित होता है, और सामान्य कन्वर्टर फ़ॉर्मूले को इमेज या साधारण टेक्स्ट में बदल देते हैं। अच्छी खबर? Aspose.Words के साथ आप **Word को Markdown में सहेज सकते हैं** और हर समीकरण को साफ़ LaTeX सिंटैक्स में रख सकते हैं।
@@ -201,15 +197,9 @@ print(f"Found {len(latex_eqs) + len(display_eqs)} LaTeX equations.")
 
 *क्या आप अपने Word डॉक्यूमेंट को साफ़, LaTeX‑ready Markdown में बदलने के लिए तैयार हैं? Aspose.Words को प्राप्त करें, ऊपर दिए गए चरणों का पालन करें, और सेकंडों में कन्वर्ज़न देखें। यदि कोई समस्या आती है, तो नीचे कमेंट करें – मैं मदद करने के लिए तैयार हूँ।*
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

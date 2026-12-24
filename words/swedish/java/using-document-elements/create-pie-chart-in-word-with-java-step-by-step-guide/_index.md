@@ -61,10 +61,6 @@ title: Skapa cirkeldiagram i Word med Java – steg‑för‑steg‑guide
 url: /sv/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa pajdiagram i Word med Java – steg‑för‑steg guide
 
 Om du behöver **create pie chart in Word** programatiskt, visar den här guiden exakt hur du gör det med Java och Aspose.Words. Du kommer att lära dig hela arbetsflödet, från att infoga diagrammet till att lägga till datapunkter och rotera den första sektorn.
@@ -200,8 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

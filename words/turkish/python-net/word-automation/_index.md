@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelime Otomasyonu
 
 ## Python için Aspose.Words Kullanarak Kelime Otomasyonu Eğitimleri
@@ -42,13 +36,3 @@ Python kullanarak docx dosyalarındaki metni nasıl değiştireceğinizi adım a
 Python'da Aspose.Words ile metinlerdeki dilbilgisi hatalarını otomatik olarak tespit edip düzeltebilirsiniz.
 ### [Python ile gölgeli şekilli boş Word belgesi oluşturma](./create-blank-word-document-with-shadowed-shape-in-python/)
 Python ve Aspose.Words kullanarak gölgeli bir şekil içeren boş bir Word belgesi oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

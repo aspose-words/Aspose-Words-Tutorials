@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Mengelola Daftar dalam Dokumen Word
-
 
 Daftar merupakan komponen mendasar dari banyak dokumen, yang menyediakan cara terstruktur dan terorganisasi untuk menyajikan informasi. Dengan Aspose.Words untuk Python, Anda dapat membuat dan mengelola daftar dalam dokumen Word Anda dengan mudah. Dalam tutorial ini, kami akan memandu Anda melalui proses bekerja dengan daftar menggunakan API Python Aspose.Words.
 
@@ -131,14 +124,3 @@ Ya, Aspose.Words Python menyediakan metode untuk mengurai dan memformat teks bia
 
 ### Bagaimana cara menyimpan dokumen saya setelah membuat daftar?
 Anda dapat menyimpan dokumen Anda menggunakan `doc.save()` metode dan menentukan format keluaran yang diinginkan, seperti DOCX atau PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

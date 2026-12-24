@@ -20,10 +20,6 @@ title: 建立帶陰影矩形的 Word 文件 – 完整指南
 url: /zh-hant/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用陰影矩形建立 Word 文件 – 完整指南
 
 有沒有需要 **建立 Word 文件**，但希望它看起來比單純的文字頁面更精緻？也許你在製作報告範本或傳單，只要一個帶有細緻陰影的矩形就能達成目的。本教學將一步步說明——如何插入矩形形狀、開啟陰影，並自訂顏色、模糊程度與偏移量，全部使用 C# 與 Aspose.Words。
@@ -160,8 +156,3 @@ A: 插入後設定 `rectangle.FillColor = Color.Transparent;`。陰影仍會顯�
 - 我們儲存檔案，隨時可供分發。
 
 現在你已掌握在任何 Word 自動化專案中加入視覺亮點的基礎。還有其他想法嗎？歡迎留言討論，讓我們持續交流。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

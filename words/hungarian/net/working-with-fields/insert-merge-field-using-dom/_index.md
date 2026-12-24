@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyesítési mező beszúrása DOM használatával
 
 ## Bevezetés
@@ -129,14 +123,3 @@ Az Aspose.Words a .NET több verzióját is támogatja, beleértve a .NET Framew
 
 ###  Hol találom az Aspose.Words API dokumentációját?
 Az API dokumentáció elérhető [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

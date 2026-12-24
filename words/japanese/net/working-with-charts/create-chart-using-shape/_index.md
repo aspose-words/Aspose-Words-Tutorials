@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word で折れ線グラフを作成する  
 
 Aspose.Words for .NET を使えば、開発者は視覚的に魅力的でプロフェッショナルなドキュメントを簡単に作成できます。このチュートリアルでは、Aspose.Words for .NET を使用して Word 文書に折れ線グラフを作成する方法を段階的に説明します。レポート、ダッシュボード、プレゼンテーションなど、どのようなものを作成する場合でも、動的なグラフを埋め込むことでドキュメントのインパクトを高めることができます。簡単なコード例を参考に、詳細な説明、画像、ヒントを駆使して作業を開始すれば、プロジェクトへのスムーズな統合が実現します。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 1. Aspose.Words for .NET をダウンロード:  
@@ -38,16 +26,6 @@ Aspose.Words for .NET を使えば、開発者は視覚的に魅力的でプロ�
    - 評価については、 [一時ライセンス](https://purchase。aspose.com/temporary-license/).  
    - フルライセンスを購入するには [Asposeストア](https://purchase。aspose.com/buy).  
 
-
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 Word 保存为 Markdown – 完整 C# 指南
 url: /zh/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 C# 实战指南
 
 是否曾经想要 **将 Word 保存为 markdown**，却不知从何入手？你并不孤单。许多开发者在尝试把丰富的 .docx 转换为干净的 .md 并保持图片可用时会卡住。好消息是？使用 Aspose.Words，你只需几行代码即可将 Word 转换为 markdown，提取 Word 中的图片，甚至将这些图片推送到 CDN 实现快速分发。
@@ -187,8 +183,3 @@ sourceDoc.Save(@"C:\MyProjects\Docs\output.md", markdownOptions);
 - 扩展回调以生成缩略图或添加图片元数据。
 
 动手试一试，根据你的基础设施调整回调，让 markdown 输出为你的静态站点或文档流水线承担重任。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

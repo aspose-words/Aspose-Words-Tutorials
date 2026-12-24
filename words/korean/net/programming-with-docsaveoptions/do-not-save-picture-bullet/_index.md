@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그림 저장 안 함
 
 ## 소개
@@ -103,15 +97,3 @@ Aspose.Words for .NET은 .NET 애플리케이션 내에서 Word 문서를 만들
 
 ### Aspose.Words for .NET 라이선스를 어떻게 구매합니까?
 라이센스는 다음에서 구매할 수 있습니다. [애스포즈 스토어](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

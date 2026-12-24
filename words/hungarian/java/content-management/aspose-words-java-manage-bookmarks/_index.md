@@ -75,10 +75,6 @@ url: /hu/java/content-management/aspose-words-java-manage-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők hozzáadása Word-ben az Aspose.Words for Java segítségével: beszúrás, frissítés és eltávolítás
 
 ## Bevezetés
@@ -327,10 +323,3 @@ A: Az Aspose.Words for Java támogatja a Java 8‑tól Java 17‑ig terjedő
 - [Tartalomvezérlő hozzáadása Word dokumentumhoz az Aspose Words segítségével](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [hyperlinkek kinyerése Word Java – Hiperhivatkozás-kezelés mestere az Aspose.Words-szal](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder-rel az Aspose.Words for Java-ban](/words/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

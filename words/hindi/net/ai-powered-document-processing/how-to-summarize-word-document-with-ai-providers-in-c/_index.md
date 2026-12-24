@@ -58,10 +58,6 @@ title: C# में AI प्रदाताओं के साथ Word दस�
 url: /hi/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में AI प्रदाताओं के साथ Word दस्तावेज़ का सारांश कैसे बनाएं
 
 यदि आपको **summarize Word document** जल्दी बनाना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो आपको **choose AI provider** (OpenAI या Google) चुनने और **summarize large document** परिदृश्य को बिना IDE छोड़े संभालने की अनुमति देता है।
@@ -235,8 +231,3 @@ Google का Gemini मॉडल बहुभाषी कंटेंट औ�
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Aspose.Words के साथ खाली Word दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

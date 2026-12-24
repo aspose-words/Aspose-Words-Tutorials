@@ -61,23 +61,11 @@ og_description: คงอัตราส่วนของแผนภูมิ�
 og_image_alt: ภาพหน้าจอแสดงแผนภูมิคอลัมน์ที่ปรับขนาดอัตโนมัติเพื่อให้พอดีกับเอกสาร Word ขนาด A4 ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดแผนภูมิให้สัดส่วนเท่าเดิมเมื่อเปลี่ยนขนาดหน้าใน Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีแทรกแผนภูมิคอลัมน์ลงในเอกสาร Word, เปลี่ยนขนาดหน้าของเอกสารเป็น A4, และให้แผนภูมปรับขนาดโดยอัตโนมัติเพื่อคงอัตราส่วนกับความกว้างหน้าที่ใหม่ โดยทำตามขั้นตอนคุณจะเห็นว่าแผนภูมิปรับขนาดโดยไม่ต้องสเกลด้วยตนเอง, ทำให้เลเอาต์คงที่ในรูปแบบหน้าต่างๆ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: เงื่อนไข `if (chartContainer.HasChart)` ป้องกัน
 
 **Q: ฉันสามารถเปลี่ยนตัวคูณการสเกล 80 % เป็นค่าต่าง ๆ ได้หรือไม่?**  
 A: แน่นอน — แทนที่ตัวคูณ `0.8` ด้วยอัตราส่วนใดก็ได้ที่คุณต้องการ; ส่วนที่เหลือของตรรกะการปรับขนาดยังคงคงอัตราส่วนเดิมไว้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

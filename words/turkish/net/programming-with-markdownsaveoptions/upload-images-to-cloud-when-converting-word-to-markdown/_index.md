@@ -24,10 +24,6 @@ title: Word'ü Markdown'a Dönüştürürken Görselleri Buluta Yükle
 url: /tr/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten Markdown'e Dönüştürürken Görselleri Buluta Yükleme
 
 Bir Word dosyasını markdown'a çevirirken **görselleri buluta yükleme** ihtiyacı hiç duydunuz mu? Tek başınıza değilsiniz—geliştiriciler sürekli belge dönüşümü ve varlık yönetimini aynı anda halletmeye çalışıyor ve ikisini de sorunsuz bir akışta yapmak, hareketli bir hedefi yakalamaya çalışmak gibi hissettirebiliyor.  
@@ -242,8 +238,3 @@ class Program
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

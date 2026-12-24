@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifrelenmiş Word Belgesini Doğrula
 
 ## Şifrelenmiş Word Belgesini Aspose.Words for .NET Kullanarak Doğrulayın
@@ -82,14 +76,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](http
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose.Words for .NET dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crear markdown desde Word – Guía completa de C#
 url: /es/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear markdown desde Word – Tutorial completo de C#
 
 ¿Alguna vez necesitaste **crear markdown desde Word** pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se encuentran con este obstáculo cuando intentan mover contenido de un archivo .docx a un generador de sitios estáticos o a un repositorio de documentación. ¿La buena noticia? Con Aspose.Words puedes **convertir docx a markdown**, extraer cada imagen del archivo original y controlar exactamente dónde se ubican esos recursos, todo con una simple callback.
@@ -225,8 +221,3 @@ Próximos pasos que podrías considerar:
 ¿Tienes más preguntas o un archivo Word complicado que se niega a convertir? Deja un comentario abajo y solucionemos el problema juntos. ¡Feliz codificación y disfruta de la simplicidad de convertir Word a markdown!
 
 ![Diagram showing Word to Markdown conversion process](image.png "Create markdown from word diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

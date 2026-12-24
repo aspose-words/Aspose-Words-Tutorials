@@ -53,10 +53,6 @@ title: Markdown converteren naar DOCX met Aspose.Words – Complete C#‑gids
 url: /nl/net/basic-conversions/convert-markdown-to-docx-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown naar DOCX converteren met Aspose.Words – Complete C# Gids
 
 Heb je je ooit afgevraagd hoe je **markdown naar docx kunt converteren** zonder te worstelen met converters van derden of te knoeien met commandoregel‑tools? Je bent niet de enige. In veel projecten moeten we lichte markdown‑notities omzetten naar verzorgde Word‑documenten — denk aan contracten, rapporten of zelfs e‑books.  
@@ -236,8 +232,3 @@ Probeer het, pas de opties aan, en laat de bibliotheek het zware werk doen. Veel
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert docx to markdown – Stap‑voor‑stap C# gids](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

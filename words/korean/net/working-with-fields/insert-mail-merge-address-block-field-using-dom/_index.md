@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM을 사용하여 메일 병합 주소 블록 필드 삽입
 
 ## 소개
@@ -131,14 +125,3 @@ Aspose 커뮤니티와 기술팀으로부터 지원을 받을 수 있습니다. 
 
 ### Aspose.Words를 사용하여 Word 문서의 다른 측면을 자동화할 수 있나요?
 물론입니다! Aspose.Words for .NET은 문서 생성, 편집, 변환 등을 자동화하는 다양한 기능을 제공합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 내용은.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

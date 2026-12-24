@@ -22,10 +22,6 @@ title: DOCX에서 LaTeX 내보내는 방법 – Word를 TXT로 변환 가이드
 url: /ko/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to export latex from DOCX – Convert Word to TXT Guide
 
 Word 파일에서 **LaTeX를 내보내는 방법**을 고민해 본 적 있나요? 멋진 수식들을 잃지 않고 말이죠. 많은 과학 프로젝트에서 원본 문서는 *.docx* 형식이고, 이후 워크플로는 일반 텍스트 파일 안에 LaTeX 조각을 기대합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **docx를 txt로 변환**하고, 모든 Word 수식을 깔끔한 LaTeX로 유지하며, 바로 사용할 수 있는 *.txt* 파일을 만들 수 있다는 것입니다.
@@ -164,8 +160,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 - **Explore Other Formats:** Aspose.Words는 `HtmlSaveOptions`, `MarkdownSaveOptions` 등도 지원하니 웹 콘텐츠 제공이 필요할 때 활용해 보세요.
 
 자유롭게 실험하고, `TxtSaveOptions`를 조정해 보며 결과를 공유해주세요. 변환 중에 이상이 발생하거나 개선 아이디어가 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되시고, Word와 LaTeX 사이의 매끄러운 다리를 경험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

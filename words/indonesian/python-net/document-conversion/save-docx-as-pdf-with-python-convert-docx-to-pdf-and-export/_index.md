@@ -32,10 +32,6 @@ title: simpan docx sebagai pdf dengan Python – konversi docx ke pdf dan ekspor
 url: /id/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai pdf – Panduan Lengkap Python
 
 Pernah bertanya‑tanya **bagaimana cara menyimpan docx sebagai pdf** tanpa kehilangan bentuk mengambang yang rumit? Mungkin Anda mencoba menyalin‑tempel cepat dan berakhir dengan PDF yang berantakan, atau pemeriksa aksesibilitas mulai berteriak. Anda bukan satu‑satunya yang mengalami hal itu.  
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Buat PDF Aksesibel dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

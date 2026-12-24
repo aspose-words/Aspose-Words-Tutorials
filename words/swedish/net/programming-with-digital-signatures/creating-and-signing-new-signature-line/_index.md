@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och signera en ny signaturrad
 
 ## Introduktion
@@ -123,14 +117,3 @@ Du måste skaffa ett digitalt certifikat från en betrodd certifikatutfärdare e
 
 ### Hur verifierar jag den digitala signaturen i dokumentet?
 Du kan öppna det signerade dokumentet i Word och gå till signaturinformationen för att verifiera signaturens äkthet och integritet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

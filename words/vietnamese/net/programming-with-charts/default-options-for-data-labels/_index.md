@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn mặc định cho nhãn dữ liệu trong biểu đồ
 
 ## Giới thiệu
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Bước 1: Tạo một tài liệu mới
-
 
 Cuộc hành trình bắt đầu bằng việc tạo một tài liệu mới và khởi tạo một `DocumentBuilder`. Các `DocumentBuilder` Lớp này cung cấp một tập hợp các phương thức để thao tác nội dung tài liệu một cách dễ dàng.
 
@@ -150,16 +143,3 @@ Có, Aspose.Words tương thích với .NET Core. Bạn có thể tìm thêm th�
 
 ### Làm thế nào tôi có thể mua giấy phép cho Aspose.Words?
 Bạn có thể mua giấy phép từ [Cửa hàng Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

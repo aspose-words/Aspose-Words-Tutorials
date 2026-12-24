@@ -66,10 +66,6 @@ title: Hogyan fordítsuk le a docx-et franciára C#-ban – lépésről lépésr
 url: /hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx fájl francia nyelvre fordítása C#-ban – lépésről‑lépésre útmutató
 
 Ha programozott módon **translate docx to french**-t szeretnél végrehajtani, ez a bemutató pontosan megmutatja, hogyan kell. Egy teljes, futtatható példát láthatsz, amely betölti a Word fájlt, lefordítja a **teljes dokumentumot**, majd **elmenti a lefordított dokumentumot** a lemezen.
@@ -241,8 +237,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan fordítsuk le a DOCX-et franciára és automatizáljuk a dokumentumfordítást](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Üres Word dokumentum létrehozása és lefordítása franciára](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Hogyan fordítsuk le a docx-et franciára AI-val C#-ban](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

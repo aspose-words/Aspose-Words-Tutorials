@@ -51,10 +51,6 @@ title: Javaで警告コールバックを登録 – 欠落フォントを追跡
 url: /ja/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで警告コールバックを登録 – 欠落フォントを追跡
 
 Word 文書を Aspose.Words for Java で読み込む際に **欠落フォントを追跡** したいと思ったことはありませんか？ 静かなフォント置換を見て「レイアウトがどうなったんだ？」と感じたことがあるかもしれません。良いニュースは、推測する必要がなくなったことです。 **警告コールバックを登録** することで、文書が読み込まれた瞬間にすべてのフォント置換イベントを捕捉でき、さらに **文書の読み込みをカスタマイズ** してパイプラインに合わせることができます。
@@ -248,8 +244,3 @@ Happy coding, and may your documents always render exactly as you intended!
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

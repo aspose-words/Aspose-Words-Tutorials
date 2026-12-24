@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Imagesaveoptions
 
 Hướng dẫn Aspose.Words cho .NET về Xử lý Words với ImageSaveOptions sẽ giúp bạn nắm vững các tính năng thao tác hình ảnh nâng cao trong tài liệu Word của mình. Các hướng dẫn từng bước này sẽ hướng dẫn bạn sử dụng các tùy chọn lưu hình ảnh, bao gồm nén, chọn định dạng hình ảnh, thiết lập chất lượng hình ảnh, v.v. Bạn sẽ học cách tùy chỉnh xử lý hình ảnh khi tạo hoặc chuyển đổi tài liệu, giúp bạn kiểm soát chính xác giao diện và kích thước hình ảnh trong tệp Word của mình.
@@ -31,13 +25,3 @@ Các hướng dẫn cũng đề cập đến các khái niệm cơ bản về th
 | [Tạo lưới PNG từ tài liệu Word – Hướng dẫn từng bước](./create-png-grid-from-word-document-step-by-step-guide/) | Hướng dẫn chi tiết cách chuyển đổi tài liệu Word thành lưới các hình ảnh PNG bằng Aspose.Words cho .NET. |
 | [Cách Đặt Độ Phân Giải Khi Chuyển Đổi Word Sang PNG – Hướng Dẫn Đầy Đủ](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Hướng dẫn chi tiết cách thiết lập độ phân giải khi chuyển đổi tài liệu Word sang PNG bằng Aspose.Words cho .NET. |
 | [Chuyển đổi docx sang png – Hướng dẫn chi tiết từng bước](./convert-docx-to-png-complete-step-by-step-guide/) | Hướng dẫn chi tiết cách chuyển đổi tài liệu docx sang ảnh PNG bằng Aspose.Words cho .NET, bao gồm các thiết lập và tùy chọn tối ưu. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

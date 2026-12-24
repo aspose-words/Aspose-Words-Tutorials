@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Webextension
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan WebExtensions memandu Anda melalui fitur-fitur lanjutan Pemrosesan Kata dengan Ekstensi Web dalam dokumen Word Anda. Tutorial tersebut merinci cara menggunakan API Aspose.Words untuk membuat, mengedit, dan menghapus ekstensi web, serta berinteraksi dengan kode JavaScript yang tertanam dalam dokumen Word.
@@ -25,14 +19,3 @@ Dengan mengikuti tutorial ini, Anda akan dapat memanfaatkan sepenuhnya kemampuan
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Menggunakan Panel Tugas Ekstensi Web](./using-web-extension-task-panes/) | Pelajari cara menambahkan dan mengonfigurasi Panel Tugas Ekstensi Web dalam dokumen Word menggunakan Aspose.Words untuk .NET dalam tutorial langkah demi langkah terperinci ini. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

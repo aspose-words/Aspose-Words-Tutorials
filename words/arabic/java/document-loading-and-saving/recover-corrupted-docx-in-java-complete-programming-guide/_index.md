@@ -60,10 +60,6 @@ title: استعادة ملفات DOCX التالفة في جافا – دليل 
 url: /ar/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة DOCX تالف في Java – دليل برمجة كامل
 
 هل حاولت يوماً فتح ملف DOCX يرفض التحميل فجأة؟ ربما تنظر إلى ملف *تالف* وتتساءل إن كان هناك أمل. **استعادة ملفات docx التالفة** في Java أسهل مما تتصور—توفر لك Aspose.Words محرك استعادة مدمج يمكنه تنظيف معظم المشكلات تلقائيًا.
@@ -297,8 +293,3 @@ public class RecoveryModeDemo {
 - [استعادة docx تالف – دليل كامل لإصلاح ومعالجة المستندات](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

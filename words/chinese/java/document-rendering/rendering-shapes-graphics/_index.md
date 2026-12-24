@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文档中渲染形状和图形
 
 ## 介绍
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### 我怎样才能按特定顺序排列形状？
 
 您可以使用 Z 轴顺序属性来控制形状的顺序。设置 `ZOrder` 形状的属性，用于确定其在形状堆栈中的位置。值越小，位置越靠后；值越大，位置越靠前。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

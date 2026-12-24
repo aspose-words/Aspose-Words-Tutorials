@@ -74,10 +74,6 @@ title: Hogyan menthetünk Word dokumentumot PDF‑ként, és hozhatunk létre ho
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk Word dokumentumot PDF-ként, és hozhatunk létre hozzáférhető PDF-et Java-ban
 
 Valaha szükséged volt már **hozzáférhető PDF létrehozása** egy Word dokumentumból, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül – a hozzáférhetőség ma elengedhetetlen, és a megfelelő kód könnyű feladatot jelent. Ebben az útmutatóban végigvezetünk a DOCX hozzáférhető PDF-é konvertálásán Java használatával, a PDF/UA‑2 megfelelésre összpontosítva.
@@ -288,10 +284,3 @@ A: Ha a `PdfCompliance.PDF_UA_2` be van állítva, az Aspose.Words létrehoz egy
 - [DOCX mentése PDF‑ként Aspose Words teljes Java útmutatóval](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [DOCX exportálása PDF‑be – Teljes útmutató a hozzáférhető PDF létrehozásához](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [DOCX konvertálása PDF‑be Java‑ban – Lépésről lépésre útmutató](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Lưu docx thành png – hướng dẫn chi tiết từng bước cho cá
 url: /vi/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành png – hướng dẫn Python đầy đủ
 
 Nếu bạn cần **save docx as png**, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng Aspose.Words for Python. Cho dù bạn đang xây dựng tính năng xem trước tài liệu hoặc tạo thumbnail cho hệ thống quản lý nội dung, bạn sẽ thấy cách **convert word to png**, kiểm soát kích thước đầu ra, và **export all pages png** chỉ bằng một lần gọi.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách đặt DPI khi chuyển Word sang PNG – Hướng dẫn C# đầy đủ](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

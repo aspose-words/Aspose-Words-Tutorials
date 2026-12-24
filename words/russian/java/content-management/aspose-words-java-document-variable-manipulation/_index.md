@@ -72,10 +72,6 @@ url: /ru/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать шаблон счета с Aspose.Words для Java
 
 В этом руководстве вы **создадете шаблон счета** и научитесь **управлять переменными документа** с помощью Aspose.Words для Java. Независимо от того, создаёте ли вы систему выставления счетов, генерируете динамические отчёты или автоматизируете создание контрактов, освоение коллекций переменных позволяет быстро и надёжно внедрять персонализированные данные в документы Word.
@@ -250,12 +246,3 @@ int indexCustomer = variables.indexOfKey("CustomerName"); // Should be 2
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Полное руководство по работе с таблицами в документах Word с использованием Aspose.Words для Java](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Автоматизация подписи документов в Java с Aspose.Words: полное руководство](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

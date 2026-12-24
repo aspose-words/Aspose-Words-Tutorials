@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση και αντικαταστάσεις εντός μοτίβων αντικατάστασης
 
 ## Εισαγωγή
@@ -120,15 +114,3 @@ doc.Save("Output.docx");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να λάβετε υποστήριξη από τα φόρουμ της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

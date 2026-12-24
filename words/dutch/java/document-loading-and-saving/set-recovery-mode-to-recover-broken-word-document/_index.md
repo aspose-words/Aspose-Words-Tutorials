@@ -22,10 +22,6 @@ title: herstelmodus instellen om een beschadigd Word‑document te herstellen
 url: /nl/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Hoe een beschadigd Word‑document te herstellen met Aspose.Words
 
 Heb je ooit geprobeerd een Word‑bestand te openen dat plotseling weigert te laden? Misschien sta je voor een beschadigd *.docx* en vraag je je af of je helemaal opnieuw moet beginnen. Het goede nieuws? **set recovery mode** in Aspose.Words biedt je een elegante manier om *load document with recovery* uit te voeren en het grootste deel van de inhoud intact te houden.  
@@ -188,8 +184,3 @@ We hebben alles behandeld wat je nodig hebt om **set recovery mode** in Aspose.W
 Klaar voor de volgende uitdaging? Probeer **set recovery mode** te combineren met de **document cleaning**‑API's van Aspose.Words—verborgen alinea's verwijderen, kapotte hyperlinks repareren, of zelfs het herstelde bestand in één stap naar PDF converteren. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om beschadigde Word‑bestanden frontaal aan te pakken.
 
 Veel plezier met coderen, en moge je documenten gezond blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

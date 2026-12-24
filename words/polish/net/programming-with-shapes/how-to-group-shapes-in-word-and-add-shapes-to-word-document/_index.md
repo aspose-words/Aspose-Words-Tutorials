@@ -63,10 +63,6 @@ title: Jak grupować kształty w Wordzie i dodawać kształty do dokumentu Word
 url: /pl/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak grupować kształty w Wordzie i dodawać kształty do dokumentu Word
 
 Jeśli potrzebujesz **how to group shapes in Word**, ten przewodnik przeprowadzi Cię przez cały proces przy użyciu Aspose.Words for .NET. Nauczysz się również **add shapes to Word document** przy kilku linijkach kodu C#, tak aby wynik był gotowy do każdego scenariusza raportowania lub szablonowania.
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

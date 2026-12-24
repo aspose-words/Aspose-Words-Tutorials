@@ -46,10 +46,6 @@ title: Hogyan állítsunk be visszahívást a DOCX-ből képek exportálásához
 url: /hu/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állíts be visszahívást a képek exportálásához DOCX-ből
 
 Gondolkodtál már azon, **hogyan állíts be visszahívást**, hogy **exportálhass képeket DOCX-ből**, miközben Markdownra konvertálsz? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett konverzió az összes képet egy általános mappába helyezi, vagy még rosszabb, teljesen elveszíti az SVG grafikákat.
@@ -246,9 +242,3 @@ További kérdéseid vannak arról, **hogyan nyerj ki képeket** más Office for
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

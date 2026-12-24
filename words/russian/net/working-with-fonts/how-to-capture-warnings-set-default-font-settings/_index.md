@@ -23,10 +23,6 @@ title: Как захватывать предупреждения — устан
 url: /ru/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как захватывать предупреждения – Установить настройки шрифта по умолчанию
 
 **How to capture warnings** — это распространённая необходимость при работе с Aspose.Words, особенно если ваши документы зависят от конкретных шрифтов, которые могут отсутствовать на целевой машине. Когда‑ли открывали DOCX и задавались вопросом, почему макет выглядит некорректно? Ответ часто скрыт в предупреждении о недостающем шрифте.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|-------------------|------------|
 | **No warnings appear** even though the layout looks wrong | Документ может использовать *embedded* шрифты, которые Aspose.Words рендерит без замены. | Проверьте `Document.HasEmbeddedFonts` и рассмотрите возможность извлечения встроенных шрифтов, если они нужны на другой машине. |
 | **Multiple warnings for the |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

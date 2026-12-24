@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Mail Merge dengan Sumber Data Kustom di Aspose.Words untuk Java
 
 ## Perkenalan
@@ -260,13 +253,3 @@ Siap membuat dokumen canggih? Mulailah dengan mengintegrasikan Aspose.Words ke d
    - Ini adalah implementasi dari `IMailMergeDataSource` memungkinkan Anda menggunakan objek Java kustom untuk gabungan surat di Aspose.Words.
 2. **Bagaimana cara menangani struktur data bersarang dalam gabungan surat?**
    - Gunakan `getChildDataSource` metode di kelas sumber data Anda untuk mengelola hubungan hierarkis secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

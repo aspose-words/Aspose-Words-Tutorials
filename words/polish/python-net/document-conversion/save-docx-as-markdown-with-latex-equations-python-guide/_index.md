@@ -46,10 +46,6 @@ title: Zapisz docx jako markdown z równaniami LaTeX – poradnik Pythona
 url: /pl/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown z równaniami LaTeX – Kompletny samouczek Pythona
 
 Zastanawiałeś się kiedyś, jak **zapisz docx jako markdown** bez utraty tych uciążliwych równań? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy obiekty matematyczne Worda odmawiają czystego przetłumaczenia na formaty zwykłego tekstu.  
@@ -243,8 +239,3 @@ Masz uwagi, historie o przypadkach brzegowych lub inny przepływ pracy? Dodaj ko
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak zapisać Markdown z Word – Kompletny przewodnik Pythona](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

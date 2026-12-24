@@ -57,10 +57,6 @@ title: C#でWordのチャートにデータラベルを追加する方法 – �
 url: /ja/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word のチャートにデータ ラベルを追加する方法 – ステップバイステップ ガイド
 
 Word 文書内にあるチャートに **how to add data labels** が必要な場合、このガイドでは実行すべき正確なコードを示します。チャートのプロパティの編集、データ ラベルの中央配置、チャート内でのパーセンテージ表示、そしてあらゆるシナリオに合わせたデータ ラベルのカスタマイズ方法が分かります。
@@ -241,8 +237,3 @@ chart.Title.Font.Size = 14;
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

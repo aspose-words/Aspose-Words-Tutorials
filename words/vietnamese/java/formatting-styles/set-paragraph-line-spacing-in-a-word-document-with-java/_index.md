@@ -50,10 +50,6 @@ title: Đặt khoảng cách dòng cho đoạn văn trong tài liệu Word bằn
 url: /vi/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt khoảng cách dòng cho đoạn văn trong tài liệu Word bằng Java
 
 Nếu bạn cần **đặt khoảng cách dòng cho đoạn văn** trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java và Aspose.Words. Bạn cũng sẽ học **cách đặt khoảng cách dòng** cho các dấu phân cách chú thích—một yêu cầu phổ biến khi định dạng tài liệu chuyên nghiệp.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách đặt tùy chọn trong Aspose.Words cho Java – hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Cách đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Thay đổi khoảng cách và thụt lề đoạn văn châu Á trong tài liệu Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

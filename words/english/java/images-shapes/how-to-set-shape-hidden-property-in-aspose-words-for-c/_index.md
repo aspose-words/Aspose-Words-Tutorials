@@ -37,10 +37,6 @@ title: How to set shape hidden property in Aspose.Words for C#
 url: /java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set shape hidden property in Aspose.Words for C#
 
 If you need to **set shape hidden property** in a Word document, this tutorial shows you the exact steps using Aspose.Words for .NET. Whether you’re building a template engine, generating reports, or embedding a logo that must stay invisible, you’ll learn how to insert an image and hide the shape so it never appears in the UI or print output.
@@ -193,17 +189,10 @@ You now know how to **set shape hidden property** in Aspose.Words for C#. By ins
 
 Feel free to experiment with different image formats, document layouts, and export targets. Hiding shapes gives you fine‑grained control over what your readers actually see—and what stays behind the scenes. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

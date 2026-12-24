@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı Başlıkları Altbilgileri
 
 ## giriiş
@@ -101,14 +95,3 @@ Evet, Aspose.Words API yöntemlerini kullanarak başlık ve altbilgilerin bağla
 
 ### Aspose.Words for .NET hakkında daha detaylı dokümanları nerede bulabilirim?
 Ziyaret etmek [Aspose.Words .NET Belgeleri için](https://reference.aspose.com/words/net/) kapsamlı kılavuzlar ve API referansları için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

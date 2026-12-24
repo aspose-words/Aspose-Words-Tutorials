@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الانتقال إلى رؤوس الصفحات وتذييلاتها في مستند Word
 
 ## مقدمة
@@ -125,15 +119,3 @@ Aspose.Words for .NET هي مكتبة تتيح للمطورين إنشاء وت�
 
 ### أين يمكنني العثور على المزيد من الأمثلة والبرامج التعليمية؟
 تحقق من [التوثيق](https://reference.aspose.com/words/net/) و ال [منتدى الدعم](https://forum.aspose.com/c/words/8) لمزيد من الأمثلة والدعم المجتمعي.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

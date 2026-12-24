@@ -58,10 +58,6 @@ title: 如何使用 C# 在 Word 文档中创建 ActiveX 控件
 url: /zh/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Word 文档中创建 ActiveX 控件
 
 如果您需要在 Microsoft Word 文件中 **创建 ActiveX 控件**，本指南将准确展示如何操作。您将看到如何 **向 Word 添加按钮**、设置按钮尺寸以及使控件可点击——全部通过一个简短、独立的 C# 程序实现。
@@ -256,8 +252,3 @@ for (int i = 0; i < 3; i++)
 - [在 .NET 中创建带浮动图片的 Word 文档](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [使用 Aspose.Words 在 Word 文档中创建页眉页脚](/words/english/net/header-footer-formatting/create-header-footer/)
 - [从 Word 创建可访问的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

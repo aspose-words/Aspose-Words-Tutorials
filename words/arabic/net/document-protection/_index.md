@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية مستندات Word
 
 تقدم دروس حماية مستندات Aspose.Words لـ .NET دليلاً مفصلاً حول كيفية تأمين مستندات Word بميزات حماية قوية. تُعلّمك هذه الدروس كيفية إضافة كلمات مرور إلى المستندات، وحماية المحتوى بأذونات محددة، وتقييد التحرير والتعديل، وإضافة التوقيعات الرقمية لضمان سلامة المستندات.
@@ -32,14 +26,3 @@
 | [الحصول على نوع الحماية في مستند Word](./get-protection-type/) | تعرّف على كيفية التحقق من نوع حماية مستندات Word باستخدام Aspose.Words لـ .NET. دليل خطوة بخطوة، وأمثلة برمجية، وأسئلة شائعة. |
 | [حماية القراءة فقط في مستند Word](./read-only-protection/) | تعرّف على كيفية حماية مستندات Word بتطبيق حماية القراءة فقط باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة. |
 | [إزالة تقييد القراءة فقط](./remove-read-only-restriction/) أزل بسهولة قيود القراءة فقط من مستندات Word باستخدام Aspose.Words لـ .NET مع دليلنا المفصل خطوة بخطوة. مثالي للمطورين.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

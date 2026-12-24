@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ampliando a funcionalidade do documento com extensões da Web
-
 
 ## Introdução
 
@@ -122,14 +115,3 @@ Aspose.Words suporta vários formatos para salvar documentos, incluindo DOCX, PD
 ### Existe uma maneira de otimizar o desempenho das extensões da web?
 
 Para otimizar o desempenho das extensões da web, minimize solicitações externas, use carregamento assíncrono e realize testes completos em diferentes navegadores e dispositivos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

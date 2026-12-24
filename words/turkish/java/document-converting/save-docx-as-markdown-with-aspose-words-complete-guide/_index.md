@@ -24,10 +24,6 @@ title: Aspose.Words ile docx'i markdown olarak kaydet – Tam Kılavuz
 url: /tr/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet – Tam Programlama Rehberi
 
 Hiç **docx'i markdown olarak kaydet**meniz gerekti ama denklemlerinizi koruyacak kütüphanenin hangisi olduğunu bilmiyor muydunuz? Tek başınıza değilsiniz; birçok geliştirici Word‑tabanlı içeriği statik‑site jeneratörlerine veya dokümantasyon portallarına taşırken bu sorunla karşılaşıyor.  
@@ -206,8 +202,3 @@ Deney yapmaktan çekinmeyin—`LATEX`'i `Unicode` ile değiştirin, base‑64 g�
 Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman senkronize kalsın!  
 
 ![docx'i markdown olarak kaydetme örneği](https://example.com/images/save-docx-as-markdown.png "Bir Word dosyasının markdown'a dönüştürülmesinin illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

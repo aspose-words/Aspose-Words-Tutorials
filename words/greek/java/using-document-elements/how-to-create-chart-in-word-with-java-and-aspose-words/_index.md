@@ -47,10 +47,6 @@ title: Πώς να δημιουργήσετε γράφημα στο Word με Ja
 url: /el/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γράφημα στο Word με Java και Aspose.Words
 
 Αν χρειάζεστε **create chart in Word** από μια εφαρμογή Java, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία. Θα δείτε πώς να προσθέσετε ένα radial chart, προαιρετικά να γεμίσετε τις σειρές του, και τελικά **save document as docx** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words for Java.
@@ -207,8 +203,3 @@ public class RadialChartDemo {
 - [Πώς να δημιουργήσετε column chart χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Δημιουργία κενής Word εγγράφου με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Δημιουργία Word Document Java – Προσθήκη Rectangle Shape με Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

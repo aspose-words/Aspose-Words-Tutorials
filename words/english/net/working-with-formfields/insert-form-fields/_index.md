@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-formfields/insert-form-fields/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Form Fields
 
 ## Introduction
@@ -42,7 +35,6 @@ Now, let’s dive into the step-by-step guide to insert a combo box form field.
 ## Step 1: Create a New Document
 
 First, you need to create a new Word document. This document will serve as the canvas for adding your form fields.
-
 
 ```csharp
 Document doc = new Document();
@@ -108,14 +100,3 @@ Yes, Aspose.Words for .NET supports various types of form fields, including text
 ### How can I try Aspose.Words for .NET before purchasing?
 
 You can download a free trial from [here](https://releases.aspose.com/) and request a temporary license from [here](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

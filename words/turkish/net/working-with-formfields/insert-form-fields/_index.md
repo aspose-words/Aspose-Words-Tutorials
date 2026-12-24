@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Alanlarını Ekle
 
 ## giriiş
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## Adım 1: Yeni Bir Belge Oluşturun
 
 Öncelikle yeni bir Word belgesi oluşturmanız gerekir. Bu belge form alanlarınızı eklemek için tuval görevi görecektir.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Evet, Aspose.Words for .NET, metin giriş alanları, onay kutuları ve daha fazl
 ### Satın almadan önce Aspose.Words for .NET'i nasıl deneyebilirim?
 
 Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Burada](https://releases.aspose.com/) ve geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

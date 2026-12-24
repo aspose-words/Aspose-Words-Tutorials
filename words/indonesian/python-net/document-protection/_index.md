@@ -7,10 +7,6 @@ weight: 14
 url: /id/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perlindungan Dokumen
 
 Perlindungan dokumen sangat penting untuk menjaga informasi sensitif dan memastikan keamanan dokumen. Aspose.Words untuk Python menawarkan tutorial komprehensif tentang perlindungan dokumen, memberdayakan pengembang untuk menerapkan langkah-langkah keamanan yang kuat dan mengontrol akses ke dokumen mereka.
@@ -30,9 +26,3 @@ Dengan menguasai perlindungan dokumen dengan Aspose.Words untuk Python, pengemba
 ## Perlindungan Dokumen dengan Python
 ### [Keamanan Dokumen dengan Python - Panduan Langkah demi Langkah](./document-security-python/)
 Amankan dokumen sensitif Anda dengan Aspose.Words untuk Python! Enkripsikan, lindungi, dan kendalikan akses ke file Word Anda secara terprogram.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

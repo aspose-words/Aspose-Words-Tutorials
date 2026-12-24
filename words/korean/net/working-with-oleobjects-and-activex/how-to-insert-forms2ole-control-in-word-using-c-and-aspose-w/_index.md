@@ -34,10 +34,6 @@ title: C#와 Aspose.Words를 사용하여 Word에 Forms2Ole 컨트롤 삽입하�
 url: /ko/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words를 사용하여 Word에 Forms2Ole 컨트롤 삽입 방법
 
 Word에 **Forms2Ole 컨트롤을 삽입**해야 한다면, 이 튜토리얼에서는 C#를 사용하여 정확히 수행하는 방법을 보여줍니다. 채우기 가능한 템플릿을 만들거나 양식 생성을 자동화하려는 경우, 아래 솔루션을 통해 명령 버튼을 프로그래밍 방식으로 추가할 수 있습니다.
@@ -208,8 +204,3 @@ Happy coding, and enjoy building richer Word documents with C# and Aspose.Words!
 - [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

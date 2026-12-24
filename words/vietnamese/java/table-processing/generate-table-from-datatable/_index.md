@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng từ Datatable
 
 ## Giới thiệu
@@ -215,14 +209,3 @@ Bạn có thể chèn nhiều kiểu dữ liệu khác nhau, bao gồm văn bả
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

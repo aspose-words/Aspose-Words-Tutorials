@@ -56,10 +56,6 @@ title: Hogyan dolgozzunk egyéni alakzatokkal a Wordben C#-ban
 url: /hu/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan dolgozzunk egyéni alakzatokkal a Wordben C#‑ban
 
 Ha .docx fájlban kell egyéni alakzatokkal dolgozni a Wordben, ez az útmutató bemutatja a teljes folyamatot. Megtanulja, hogyan szúrjon be téglalap alakzatot, csoportosítson több alakzatot, és hogyan rejtsen el egy Word alakzatot az Aspose.Words for .NET használatával.
@@ -274,8 +270,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan szúrjon be alakzatot és csoportosítson több alakzatot az Aspose.Words DocumentBuilder segítségével C#‑ban](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Téglalap alakzat létrehozása és több alakzat csoportosítása C#‑ban](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Hogyan csoportosítsunk alakzatokat a Wordben C# és Aspose.Words használatával](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

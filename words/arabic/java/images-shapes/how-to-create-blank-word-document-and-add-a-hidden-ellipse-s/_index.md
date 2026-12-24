@@ -49,10 +49,6 @@ title: كيفية إنشاء مستند Word فارغ وإضافة شكل إهل
 url: /ar/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ وإضافة شكل بيضاوي مخفي في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** يحتوي على رسم غير مرئي، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. في نهاية البرنامج التعليمي ستحصل على ملف .docx يبدو فارغًا لكنه في الواقع يخزن شكلًا بيضاويًا مخفيًا عن التخطيط.
@@ -225,8 +221,3 @@ namespace HiddenShapeDemo
 
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء مستند Word مع مستطيل مظلل – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

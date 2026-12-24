@@ -33,10 +33,6 @@ title: Donut grafiği nasıl oluşturulur ve pasta grafiği nasıl eklenir
 url: /tr/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doughnut grafiği oluşturma ve pie grafiği ekleme
 
 Java'da **doughnut chart** oluşturmanız gerekiyorsa, bu öğretici size adım adım rehberlik eder. Ayrıca aynı builder API'sini kullanarak **pie chart** nasıl ekleyeceğinizi göstereceğiz, böylece görsel stiller arasında sorunsuzca geçiş yapabilirsiniz. Kılavuzun sonunda, her iki grafik türünü de üreten ve yaygın özelleştirmeleri gösteren tam, çalıştırılabilir bir programınız olacak.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile bir Word belgesinde doughnut grafiği nasıl oluşturulur](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Java'da doughnut grafiği düzenledikten sonra Word belgesini kaydet](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Java'da Pie Chart ekleme – Dilimleri Patlatma, Döndürme ve Vurgulama](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

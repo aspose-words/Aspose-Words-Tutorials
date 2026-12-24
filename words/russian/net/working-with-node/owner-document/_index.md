@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Документ владельца
 
 ## Введение
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### Что произойдет, если я добавлю узел в другой документ?  
 Узел может принадлежать только одному документу. Если вы попытаетесь добавить его в другой документ, вам нужно будет создать новый узел в новом документе.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

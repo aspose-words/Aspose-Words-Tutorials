@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hóa từ ngữ dễ dàng
 
 ## Giới thiệu
@@ -185,14 +179,3 @@ Hoàn toàn đúng! Aspose.Words cho phép bạn trích xuất văn bản từ t
 
 ### Aspose.Words có hỗ trợ xử lý tài liệu trên nền tảng đám mây không?
 Có, Aspose.Words có thể tích hợp liền mạch với các nền tảng đám mây, khiến nó trở thành lựa chọn tuyệt vời cho các ứng dụng dựa trên đám mây.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

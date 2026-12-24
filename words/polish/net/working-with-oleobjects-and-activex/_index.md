@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie tekstu za pomocą OleObjects i ActiveX
-
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą obiektów OLE i ActiveX przeprowadzą Cię przez różne funkcje i techniki skutecznego manipulowania obiektami OLE i ActiveX w dokumentach Word. W tych samouczkach nauczysz się, jak wstawiać, wyewidencjonowywać, aktualizować i usuwać obiekty OLE i ActiveX, takie jak wykresy, arkusze kalkulacyjne i kontrolki ActiveX, do dokumentów Word. Dowiesz się również, jak dostosować wygląd i zachowanie tych obiektów, a także jak obsługiwać błędy i wyjątki związane z obiektami OLE i ActiveX.
 
@@ -37,13 +30,3 @@ Te samouczki przedstawiają praktyczne, krok po kroku podejście do przetwarzani
 | [Utwórz dokument Word programowo i dodaj przycisk ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Dowiedz się, jak programowo utworzyć dokument Word i dodać przycisk ActiveX przy użyciu Aspose.Words dla .NET. |
 | [Utwórz pusty dokument, dodaj kontrolkę ActiveX z podsumowaniem AI](./create-blank-document-add-activex-control-with-ai-summary/) | Dowiedz się, jak utworzyć pusty dokument i dodać kontrolkę ActiveX generującą podsumowanie przy użyciu sztucznej inteligencji w Aspose.Words dla .NET. |
 | [Jak utworzyć dokument Word w C# z przyciskiem ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Dowiedz się, jak utworzyć dokument Word w C# z przyciskiem ActiveX. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

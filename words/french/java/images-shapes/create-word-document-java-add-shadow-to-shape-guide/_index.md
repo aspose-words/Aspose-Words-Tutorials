@@ -32,10 +32,6 @@ title: Créer un document Word en Java – Guide d’ajout d’ombre à une form
 url: /fr/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word Java – Guide d’ajout d’ombre à une forme
 
 Vous avez déjà eu besoin d’un code **create word document java** qui génère un fichier DOCX soigné sans ouvrir Microsoft Word ? Vous n’êtes pas seul. Dans de nombreuses applications d’entreprise, nous devons générer des rapports, factures ou certificats à la volée, et le faire directement depuis Java fait gagner du temps et évite les licences.  
@@ -193,14 +189,8 @@ Si vous avez des questions sur la licence, des astuces de performance pour de gr
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java : Guide complet du traitement de documents Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Suivi des modifications dans les documents Word avec Aspose.Words Java : Guide complet des révisions de documents](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

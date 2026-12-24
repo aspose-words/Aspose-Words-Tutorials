@@ -34,10 +34,6 @@ title: كيفية إخفاء كلمة الصورة في مستند Word باست
 url: /ar/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إخفاء كلمة الصورة في مستند Word باستخدام Java
 
 If you need to **hide image word** in a Word document, this guide shows you exactly how to do it with Java. You’ll also learn **how to hide picture** programmatically, see the **hide picture code**, and understand how to **remove image word** or **make shape invisible** when required.
@@ -190,8 +186,3 @@ The following tutorials cover closely related topics that build on the technique
 - [إنشاء مستند Word جديد بصورة مخفية – دليل خطوة بخطوة](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [إنشاء مستند Word باستخدام Java – إدراج وإخفاء الصور باستخدام Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [كيفية إخفاء الشكل في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

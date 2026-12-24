@@ -33,10 +33,6 @@ title: Cách tách miếng trong biểu đồ Word và tùy chỉnh giao diện.
 url: /vi/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách explode slice trong biểu đồ Word và tùy chỉnh giao diện
 
 Nếu bạn cần **how to explode slice** trong một biểu đồ Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang chuẩn bị một bài thuyết trình bán hàng hay một báo cáo tài chính, việc explode một lát biểu đồ tròn hoặc điều chỉnh lỗ của biểu đồ doughnut có thể làm nổi bật dữ liệu quan trọng nhất. Trong các phần tiếp theo, bạn cũng sẽ học cách **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, và **customize pie chart word** tài liệu bằng Aspose.Words for Java.
@@ -219,8 +215,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ẩn trục biểu đồ trong tài liệu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Chèn biểu đồ bong bóng trong tài liệu Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

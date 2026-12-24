@@ -34,10 +34,6 @@ title: Come convertire markdown in docx in C# – guida passo passo
 url: /it/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire markdown in docx in C# – guida completa di programmazione
 
 Se hai bisogno di **convertire markdown in docx** rapidamente, questa guida ti mostra esattamente come farlo in C#. Configurando `LoadOptions` per mantenere la formattazione sottolineata e poi salvando il contenuto caricato, puoi **salvare markdown come .docx** con sole tre righe di codice.
@@ -214,8 +210,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Salva documento come DOCX – Converti Markdown in Word con Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Come convertire docx in markdown usando Aspose.Words per Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Come salvare Word come PDF e convertire DOCX in Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

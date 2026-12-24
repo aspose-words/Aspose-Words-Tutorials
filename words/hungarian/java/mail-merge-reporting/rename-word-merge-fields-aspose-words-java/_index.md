@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan nevezzük át a Word egyesítési mezőit az Aspose.Words for Java segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -221,13 +214,3 @@ Az Aspose.Words for Java segítségével a Word dokumentumokban található egye
 - **Támogatás**: [Segítség kérése](https://forum.aspose.com/c/words/10)
 
 Ennek az oktatóanyagnak a követésével felkészült leszel arra, hogy átnevezd az egyesítési mezőket Word-dokumentumokban az Aspose.Words for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

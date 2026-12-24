@@ -33,10 +33,6 @@ title: Cách ẩn hình trong Word bằng C# – Hướng dẫn từng bước
 url: /vi/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ẩn hình dạng trong Word bằng C# – hướng dẫn lập trình hoàn chỉnh
 
 Nếu bạn cần **cách ẩn hình dạng** trong một tệp Microsoft Word, hướng dẫn này sẽ cho bạn các bước chính xác bằng C#. Bạn sẽ thấy cách tải tài liệu Word, xác định hình dạng đầu tiên, đặt thuộc tính Hidden và lưu tệp đã cập nhật — tất cả trong một ví dụ có thể chạy được.
@@ -203,8 +199,3 @@ Chúc lập trình vui vẻ!
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Group Shape trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

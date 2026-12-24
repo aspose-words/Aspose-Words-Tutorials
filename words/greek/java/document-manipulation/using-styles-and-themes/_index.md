@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση στυλ και θεμάτων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση στυλ και θεμάτων στο Aspose.Words για Java
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 Αυτός ο οδηγός κάλυψε τα βασικά της εργασίας με στυλ και θέματα στο Aspose.Words για Java. Μάθατε πώς να ανακτάτε και να αντιγράφετε στυλ, να διαχειρίζεστε θέματα και να εισάγετε διαχωριστικά στυλ για να δημιουργείτε οπτικά ελκυστικά και καλά μορφοποιημένα έγγραφα. Πειραματιστείτε με αυτές τις τεχνικές για να προσαρμόσετε τα έγγραφά σας σύμφωνα με τις απαιτήσεις σας.
 
-
 ## Συχνές ερωτήσεις
 
 ### Πώς μπορώ να ανακτήσω ιδιότητες θέματος στο Aspose.Words για Java;
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### Πώς μπορώ να χρησιμοποιήσω διαχωριστικά στυλ για να αλλάξω στυλ μέσα στην ίδια παράγραφο;
 
 Μπορείτε να εισαγάγετε διαχωριστικά στυλ χρησιμοποιώντας το `insertStyleSeparator` μέθοδος του `DocumentBuilder` τάξη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何在 Python 中使用 Aspose.Words 将 docx 转换为 txt
 url: /zh/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Python 中将 docx 转换为 txt
 
 如果您需要快速 **convert docx to txt**，本指南将在 Python 中为您展示完整的解决方案。您将学习如何 **load word document python**，配置 UTF‑8 编码，并仅用几行代码 **export word document txt**。
@@ -182,8 +178,3 @@ if __name__ == "__main__":
 
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

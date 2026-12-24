@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de la structure et du contenu des documents Word
-
 
 À l'ère du numérique, la création et la gestion de documents complexes sont essentielles pour de nombreux secteurs. Qu'il s'agisse de générer des rapports, de rédiger des documents juridiques ou de préparer des supports marketing, le besoin d'outils de gestion documentaire performants est primordial. Cet article explique comment gérer la structure et le contenu de documents Word grâce à l'API Python Aspose.Words. Nous vous fournirons un guide étape par étape, accompagné d'extraits de code, pour vous aider à exploiter toute la puissance de cette bibliothèque polyvalente.
 
@@ -205,14 +198,3 @@ Vous pouvez enregistrer votre document Word au format PDF en utilisant le code s
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

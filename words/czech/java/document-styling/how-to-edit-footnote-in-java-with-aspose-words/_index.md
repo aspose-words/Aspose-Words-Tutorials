@@ -68,10 +68,6 @@ title: Jak upravit poznámku pod čarou v Javě pomocí Aspose.Words
 url: /cs/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit poznámku pod čarou v Javě s Aspose.Words
 
 Pokud potřebujete **jak upravit poznámku pod čarou** v dokumentu Word pomocí Javy, tento průvodce ukazuje kompletní postup. Naučíte se přidat vlastní pomlčku, změnit řádek poznámky pod čarou a nastavit zarovnání odstavce, aby oddělovač poznámky pod čarou vypadal profesionálně.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Nastavit pozici poznámky pod čarou a koncové poznámky](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

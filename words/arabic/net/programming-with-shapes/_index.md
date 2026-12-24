@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام الأشكال
 
 تقدم دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام الأشكال دليلاً شاملاً للتعامل مع الأشكال وإدارتها في مستندات Word. تشرح هذه الدروس خطوة بخطوة كيفية إنشاء الأشكال وتعديلها وحذفها، بالإضافة إلى كيفية تخصيصها من حيث اللون والحجم والموضع وخصائص أخرى. تتضمن الدروس أمثلة واضحة على التعليمات البرمجية وشروحات مفصلة لتسهيل الفهم والتطبيق.
@@ -60,11 +54,3 @@
 | [إنشاء مستند Word برمجيًا مع أشكال في C#](./programmatically-create-word-document-with-shapes-in-c/) | تعلم كيفية إنشاء مستند Word وإضافة أشكال برمجيًا باستخدام C#. |
 | [إنشاء مستند Word فارغ وإضافة شكل مستطيل](./create-a-blank-word-document-and-add-a-rectangle-shape/) | تعلم كيفية إنشاء مستند Word فارغ وإضافة شكل مستطيل باستخدام Aspose.Words للـ .NET خطوة بخطوة. |
 | [كيفية تجميع الأشكال في Word باستخدام Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | تعلم كيفية تجميع الأشكال في مستندات Word باستخدام Aspose.Words مع C# خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

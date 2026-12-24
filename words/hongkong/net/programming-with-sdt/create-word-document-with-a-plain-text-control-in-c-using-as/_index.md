@@ -49,10 +49,6 @@ title: 在 C# 中使用 Aspose.Words 建立含純文字控制項的 Word 文件
 url: /zh-hant/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 C# 中建立含純文字控制項的 Word 文件
 
 如果您需要 **建立 Word 文件** 並包含互動欄位，本教學將示範如何使用 Aspose.Words 程式庫 **插入純文字控制項**（結構化文件標記，或稱 SDT）。完成本教學後，您將擁有一個功能完整的 `.docx` 檔案，內含已命名的純文字內容控制項，供使用者輸入。
@@ -266,8 +262,3 @@ Document doc = new Document("Template.docx");
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

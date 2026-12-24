@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un documento de Word con Aspose.Words
 Este ejemplo demuestra cómo usar la biblioteca Aspose.Words para .NET para crear un documento de Word mediante programación. Con la clase DocumentBuilder, puede insertar párrafos con estilos y fuentes personalizadas en su documento. Esta guía le guiará paso a paso para que pueda generar documentos de Word para sus aplicaciones de forma eficaz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 1. Instalar la biblioteca Aspose.Words:
    - Puede instalar Aspose.Words para .NET a través del Administrador de paquetes NuGet en Visual Studio:
@@ -46,13 +34,3 @@ Este ejemplo demuestra cómo usar la biblioteca Aspose.Words para .NET para crea
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

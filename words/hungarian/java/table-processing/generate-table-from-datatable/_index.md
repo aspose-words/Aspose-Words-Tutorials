@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tábla generálása adattáblából
 
 ## Bevezetés
@@ -215,14 +209,3 @@ Különböző adattípusokat adhatsz meg, beleértve a szöveget, számokat és 
 
 ### Hol kaphatok támogatást az Aspose.Words-höz?
 Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Aspose fórum](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Δημιουργία εγγράφου Word με Java – Προσθήκη
 url: /el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς
 
 Κάποτε χρειάστηκε να **create word document java** και να το κάνετε να φαίνεται πιο επαγγελματικό; Ίσως δημιουργείτε έναν γεννήτορα αναφορών και μια απλή σελίδα δεν αρκεί. Τα καλά νέα; Με το Aspose.Words for Java μπορείτε να προσθέσετε ένα σχήμα ορθογωνίου σε ένα έγγραφο, να του δώσετε χρώμα και ακόμη και μια διακριτική σκιά—όλα σε λίγες γραμμές κώδικα.
@@ -204,8 +200,3 @@ public class ShadowEffectDemo {
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να στρώσετε πολλά σχήματα, πειραματιστείτε με `ShadowStyle.ETCHED` για διαφορετική αισθητική ή συνδυάστε το με δημιουργία πινάκων για πλήρη αναφορές. Οι δυνατότητες περιορίζονται μόνο από τη φαντασία σας (και ίσως από το επίπεδο άδειας του Aspose).
 
 Αν αντιμετωπίσατε προβλήματα ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλό προγραμματισμό και καλή διασκέδαση με τα Word έγγραφα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

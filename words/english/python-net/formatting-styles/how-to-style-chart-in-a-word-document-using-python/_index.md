@@ -34,10 +34,6 @@ title: How to style chart in a Word document using Python
 url: /python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to style chart in a Word document using Python
 
 If you need to **how to style chart** in a Word file, this tutorial shows you the exact steps. By the end of the first two sentences you’ll know how to load a Word document with Python, retrieve a chart, and apply a predefined chart style. This solution works with the Aspose.Words for Python library and requires no manual editing of the document.
@@ -205,17 +201,10 @@ Next, explore other chart customizations such as changing series colors, adding 
 
 Feel free to experiment with different `ChartStyle` values and integrate this script into larger pipelines that generate Word reports from databases or APIs. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

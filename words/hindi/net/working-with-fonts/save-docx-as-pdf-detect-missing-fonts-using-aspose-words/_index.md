@@ -33,10 +33,6 @@ title: Aspose.Words का उपयोग करके docx को pdf मे�
 url: /hi/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजें और गायब फ़ॉन्ट्स का पता लगाएँ
 
 क्या आपको कभी **docx को pdf के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि परिणामी PDF चुपचाप उन फ़ॉन्ट्स को बदल दे जो आपके पास नहीं हैं? आप अकेले नहीं हैं। कई एंटरप्राइज़ पाइपलाइनों में एक missing‑font चेतावनी पेशेवर‑दिखावट वाले रिपोर्ट और गड़बड़ दस्तावेज़ के बीच अंतर बनाती है।
@@ -209,8 +205,3 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
 - [PDF को Word फ़ॉर्मेट (Docx) में सहेजें](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

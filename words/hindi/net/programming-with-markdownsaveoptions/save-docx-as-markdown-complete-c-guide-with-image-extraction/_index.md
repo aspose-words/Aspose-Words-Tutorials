@@ -25,10 +25,6 @@ title: docx को markdown में सहेजें – इमेज एक
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें – Complete C# Guide with Image Extraction
 
 क्या आपने कभी सोचा है कि **save docx as markdown** कैसे किया जाए बिना एम्बेडेड चित्रों को खोए? आप अकेले नहीं हैं। कई डेवलपर्स को Word सामग्री को स्थैतिक साइटों, दस्तावेज़ पाइपलाइन, या हेडलेस CMS में ले जाना पड़ता है, और सामान्य कॉपी‑पेस्ट ट्रिक्स काम नहीं करतीं।  
@@ -260,8 +256,3 @@ Aspose.Words अधिकांश फ़ॉर्मेटिंग (हेड�
 ---
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words для Java: управление цифровыми подписями
 
 ## Введение
@@ -212,13 +205,3 @@ if (!expectedSubjectName.equals(signature.getSubjectName())) {
 
 ## Заключение
 К настоящему моменту у вас должно быть четкое понимание того, как управлять цифровыми подписями с помощью Aspose.Words for Java. Эта возможность имеет важное значение для обеспечения безопасности и целостности процессов обработки документов ваших приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

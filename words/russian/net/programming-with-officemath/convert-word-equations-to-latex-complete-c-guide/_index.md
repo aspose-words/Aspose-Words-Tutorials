@@ -45,10 +45,6 @@ title: Преобразование уравнений Word в LaTeX — пол�
 url: /ru/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование уравнений Word в LaTeX – Полное руководство на C#
 
 Когда‑то вам нужно **преобразовать уравнения Word в LaTeX**, но вы не знали, какой вызов API выполнит всю работу? Вы не одиноки. Многие разработчики сталкиваются с проблемой извлечения объектов OfficeMath из файла *.docx* и их преобразования в чистый LaTeX‑разметку.  
@@ -175,8 +171,3 @@ using (MemoryStream ms = new MemoryStream())
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Преобразовать docx в markdown – экспортировать математические уравнения в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

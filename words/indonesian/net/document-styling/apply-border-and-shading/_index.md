@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Batas dan Bayangan pada Paragraf di Aspose.Words
 Aspose.Words untuk .NET memberdayakan pengembang untuk membuat dokumen Word yang diformat secara terprogram. Contoh ini menunjukkan cara menerapkan batas dan bayangan pada paragraf dalam dokumen Word menggunakan Aspose.Words. Anda akan belajar mengatur batas garis ganda dan bayangan silang diagonal dengan warna khusus untuk tampilan yang elegan dan profesional. Cuplikan kode C# yang disediakan menyederhanakan proses implementasi, menjadikannya solusi ideal bagi pengembang yang ingin meningkatkan estetika dokumen secara terprogram.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 1. Unduh Aspose.Words untuk .NET  
@@ -39,16 +27,6 @@ Aspose.Words untuk .NET memberdayakan pengembang untuk membuat dokumen Word yang
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

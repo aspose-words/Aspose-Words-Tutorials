@@ -36,10 +36,6 @@ title: docx'i txt'ye nasıl dönüştürür ve denklemleri LaTeX olarak dışa a
 url: /tr/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt'ye dönüştürme ve denklemleri LaTeX olarak dışa aktarma
 
 Eğer **docx'i txt'ye dönüştürmek** ve her denklemi LaTeX formatında tutmak istiyorsanız, bu kılavuz sizi sürecin tamamından geçirir. **Word'den metin çıkarmayı**, kaydetme seçeneklerini yapılandırmayı ve sonunda **Word'ü txt olarak kaydetmeyi** temiz LaTeX işaretlemesiyle öğreneceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [docx'i txt'ye dönüştürme ve Word'den denklemleri LaTeX olarak dışa aktarma – Tam Kılavuz](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [docx'i txt olarak kaydet – Word Matematiklerini Python ile LaTeX'e Dışa Aktarma](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx'i txt olarak kaydet – Word Denklemlerini Dışa Aktarma Tam Kılavuzu](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

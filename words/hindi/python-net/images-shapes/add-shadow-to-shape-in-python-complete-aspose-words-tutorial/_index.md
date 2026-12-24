@@ -52,10 +52,6 @@ title: Python में Shape में Shadow जोड़ें – पूर�
 url: /hi/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Shape में Shadow जोड़ें – पूर्ण Aspose.Words ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि Aspose.Words for Python के साथ दस्तावेज़ बनाते समय **shape में shadow जोड़ें**? आप अकेले नहीं हैं। चाहे आप रिपोर्ट टेम्पलेट, मार्केटिंग फ्लायर, या तकनीकी डायग्राम बना रहे हों, एक हल्का shadow एक rectangle को उभारा हुआ और अधिक पेशेवर बना सकता है।  
@@ -226,8 +222,3 @@ blur radius, distance, या color को अपने ब्रांड ग�
 
 - [Python में Aspose.Words लाइसेंस सेटअप करें](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Aspose.Words के साथ Word में rectangle shape बनाएं – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

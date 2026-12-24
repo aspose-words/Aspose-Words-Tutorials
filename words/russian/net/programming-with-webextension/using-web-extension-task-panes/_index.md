@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование панелей задач веб-расширения
 
 ## Введение
@@ -173,14 +167,3 @@ foreach (TaskPane taskPaneInfo in doc.WebExtensionTaskPanes)
 
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

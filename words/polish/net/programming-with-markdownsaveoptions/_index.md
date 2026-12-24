@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z opcjami Markdownsaveoptions
-
 
 Words Processing with MarkdownSaveOptions to dogłębny zasób, który przeprowadzi Cię przez Words Processing with MarkdownSaveOptions przy użyciu biblioteki Aspose.Words dla .NET. Samouczki zapewniają wyjaśnienia krok po kroku, kompletny kod źródłowy i praktyczne przykłady zrozumienia i używania MarkdownSaveOptions do eksportowania dokumentów Word do formatu Markdown. Dowiesz się, jak dostosować opcje eksportu, takie jak zarządzanie obrazami, wyrównywanie zawartości tabeli, konwertowanie stylów i wiele więcej. Ten zasób jest niezbędny dla programistów, którzy chcą zintegrować funkcjonalność eksportu Markdown ze swoimi aplikacjami przy użyciu Aspose.Words dla .NET.
 
@@ -26,11 +19,7 @@ Words Processing with MarkdownSaveOptions to dogłębny zasób, który przeprowa
 | [Konwertuj docx do markdown – Przewodnik krok po kroku w C#](./convert-docx-to-markdown-step-by-step-c-guide/) | Dowiedz się, jak krok po kroku konwertować pliki DOCX do formatu Markdown w C# przy użyciu Aspose.Words. |
 Kompletny przewodnik C# pokazujący, jak zapisać dokument Word jako Markdown, konwertować DOCX i wyodrębniać obrazy przy użyciu Aspose.Words.
 
-
-
 Kompletny przewodnik C# tworzenia dostępnych plików PDF i konwersji dokumentów Word do formatu Markdown.
-
-
 
 ### [Zapisz docx jako markdown – Kompletny przewodnik z równaniami LaTeX](./save-docx-as-markdown-complete-guide-with-latex-equations/)
 Kompletny przewodnik konwertujący pliki DOCX na Markdown z obsługą równań LaTeX przy użyciu Aspose.Words.
@@ -229,11 +218,3 @@ Kompletny przewodnik C# pokazujący, jak zapisywać dokumenty Word jako Markdown
 Kompletny przewodnik C# pokazujący, jak zapisać dokument w formacie Markdown przy użyciu Aspose.Words.
 ### [Prześlij obrazy do chmury podczas konwertowania Worda na Markdown](./upload-images-to-cloud-when-converting-word-to-markdown/)
 Dowiedz się, jak automatycznie przesyłać obrazy do chmury podczas konwersji dokumentów Word do formatu Markdown przy użyciu Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

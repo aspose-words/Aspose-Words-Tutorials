@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp văn bản thuần với Aspose.Words cho Java
 
 ## Giới thiệu về việc lưu tài liệu dưới dạng tệp văn bản trong Aspose.Words cho Java
@@ -187,11 +181,3 @@ Có, bạn có thể truyền một `OutputStream` vào `doc.save(outputStream, 
 **Cập nhật lần cuối:** 2025-12-24  
 **Kiểm thử với:** Aspose.Words cho Java 24.12 (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

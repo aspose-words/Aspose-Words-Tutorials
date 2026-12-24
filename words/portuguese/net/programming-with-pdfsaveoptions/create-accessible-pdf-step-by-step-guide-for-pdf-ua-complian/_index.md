@@ -23,10 +23,6 @@ title: Crie PDF acessível – Guia passo a passo para conformidade PDF/UA
 url: /pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF Acessível – Tutorial Completo
 
 Já se perguntou como **criar PDF acessível** diretamente de um documento Word sem lutar com ferramentas de terceiros? Você não está sozinho. Muitos desenvolvedores precisam produzir PDFs que atendam aos padrões PDF/UA (Universal Accessibility), especialmente para contratos governamentais ou portais web inclusivos. Neste guia, vamos percorrer os passos exatos para **gerar PDF acessível**, mostrar **como definir conformidade**, e até cobrir **como criar PDF/UA** usando Aspose.Words para .NET.
@@ -174,8 +170,3 @@ Agora você sabe exatamente **como criar PDF acessível** a partir do Word usand
 Qual o próximo passo? Experimente adicionar metadados personalizados, incorporar uma fonte compatível com PDF/UA, ou processar em lote uma pasta inteira de documentos. Os mesmos princípios se aplicam, e seus usuários agradecerão por entregar conteúdo verdadeiramente inclusivo.
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou compartilhar como você estendeu este fluxo de trabalho em seus projetos. Boa codificação, e mantenha esses PDFs acessíveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

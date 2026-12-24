@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu HTML với bố cục cố định bằng Aspose.Words cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách lưu html** tài liệu với bố cục cố định trong khi giữ nguyên định dạng Word gốc. Cho dù bạn cần **chuyển đổi Word sang HTML**, **xuất Word HTML** để xem trên web, hoặc chỉ đơn giản **lưu tài liệu dưới dạng html** để lưu trữ, các bước dưới đây sẽ hướng dẫn bạn toàn bộ quá trình bằng Aspose.Words cho Java.
@@ -114,11 +108,3 @@ Bạn đã biết **cách lưu html** tài liệu với bố cục cố định 
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

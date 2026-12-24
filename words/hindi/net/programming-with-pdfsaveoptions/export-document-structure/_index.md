@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ संरचना को PDF दस्तावेज़ में निर्यात करें
 
 ## परिचय
@@ -93,14 +87,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 आप मदद ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

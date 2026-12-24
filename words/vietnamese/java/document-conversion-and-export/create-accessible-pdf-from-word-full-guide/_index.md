@@ -62,10 +62,6 @@ title: Cách tạo PDF có khả năng truy cập từ Word bằng Aspose.Words
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF có khả năng truy cập từ Word bằng Aspose.Words
 
 Tạo một PDF có khả năng truy cập từ tài liệu Word là một yêu cầu phổ biến cho các mẫu đơn chính phủ, nội dung e‑learning và báo cáo doanh nghiệp. Trong hướng dẫn này, bạn sẽ học **cách tạo PDF có khả năng truy cập** với Aspose.Words cho Java, bao gồm cách **chuyển đổi word sang pdf**, **lưu docx dưới dạng pdf**, nhúng các phông chữ cần thiết, và đạt được sự tuân thủ đầy đủ PDF/UA.
@@ -248,11 +244,3 @@ public class AccessiblePdfDemo {
 - [Chuyển đổi Word sang PDF với Aspose.Words cho Java Document Conversion API](/words/java/document-converting/)
 - [Lưu Docx dưới dạng Pdf với Hướng dẫn Java đầy đủ của Aspose Words](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Render tài liệu Word sang PDF, XPS, HTML bằng Aspose.Words cho Java API](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

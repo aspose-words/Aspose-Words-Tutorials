@@ -51,10 +51,6 @@ title: 그룹화된 도형이 포함된 빈 워드 문서 만들기 – Java 가
 url: /ko/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그룹화된 도형이 포함된 빈 워드 문서 만들기 – Java 가이드
 
 빈 워드 문서에 이미 깔끔하게 그룹화된 도형이 포함된 **create blank word document** 를 만들고 싶으신가요? 보고서 템플릿을 만들거나 로고와 캡션을 위한 자리 표시자가 필요할 수도 있습니다. 어느 경우든 흔히 겪는 문제는 다음과 같습니다: 빈 파일을 만든 뒤 그룹을 추가하고, 그 안에 사각형을 넣고, 마지막으로 이미지를 삽입해야 합니다—모두 프로그래밍 방식으로.
@@ -199,8 +195,3 @@ public class GroupShapeExample {
 - [Java 워드 문서 만들기 – 그림자 효과가 있는 직사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java로 PDF 문서 만들기 | 문서 처리 API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

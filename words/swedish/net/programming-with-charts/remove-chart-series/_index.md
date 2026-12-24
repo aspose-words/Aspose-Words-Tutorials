@@ -62,23 +62,11 @@ og_description: Steg‑för‑steg‑guide för att ta bort en dataserie från e
 og_image_alt: Guide som visar hur man tar bort en specifik dataserie från ett stapeldiagram i ett Word‑dokument med Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort en Chart Series från ett Word Document med Aspose.Words
 Den här handledningen visar hur man skapar ett Word‑dokument, lägger till ett stapeldiagram med DocumentBuilder och sedan tar bort en specifik dataserie från diagrammet med metoden ChartSeriesCollection.RemoveAt. I slutet har du ett sparat dokument där den oönskade serien har tagits bort, vilket ger dig exakt kontroll över diagrammets innehåll direkt från .NET‑kod.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Koden fungerar för alla diagramtyper som stöder en `Series`‑samling; änd
 
 **Q: Om jag tar bort den enda serien i ett diagram, kommer diagrammet fortfarande att sparas korrekt?**  
 A: Ett diagram med noll serier är fortfarande en giltig `Shape` och kommer att sparas, men det kommer att visas tomt i det resulterande dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

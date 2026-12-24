@@ -25,10 +25,6 @@ title: Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung zum
 url: /de/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF erstellen – Vollständige Anleitung
 
 Haben Sie jemals **ein barrierefreies PDF** aus einem Word-Dokument erstellen müssen, waren sich aber nicht sicher, welche API‑Einstellungen tatsächlich die PDF/UA‑Konformität garantieren? Sie sind nicht allein. In vielen Unternehmen wird ein PDF, das nicht für Barrierefreiheit getaggt ist, vom Rechtsteam abgelehnt, selbst wenn das visuelle Layout perfekt aussieht.
@@ -202,8 +198,3 @@ Haben Sie eine Besonderheit, die Sie teilen möchten? Vielleicht müssen Sie ein
 ![Screenshot eines barrierefreien PDFs, geöffnet in Adobe Acrobat, das das PDF/UA‑Tag in den Dokumenteneigenschaften zeigt](/images/accessible-pdf-properties.png){: .center-image alt="Beispiel für ein barrierefreies PDF in Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

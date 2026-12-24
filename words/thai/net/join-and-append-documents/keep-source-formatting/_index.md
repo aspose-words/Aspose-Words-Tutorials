@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รักษาการจัดรูปแบบต้นฉบับ
 
 ## การแนะนำ
@@ -103,14 +97,3 @@ Aspose.Words มอบ API ที่มีประสิทธิภาพส�
 
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ใด
 เยี่ยมชม [Aspose.Words สำหรับเอกสาร .NET](https://reference.aspose.com/words/net/) สำหรับข้อมูลอ้างอิง API ตัวอย่าง และคำแนะนำโดยละเอียด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

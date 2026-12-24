@@ -22,10 +22,6 @@ title: Ubah Word ke PDF – Buat PDF yang Aksesibel
 url: /id/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PDF – Generate Accessible PDF
 
 Pernah perlu **mengonversi Word ke PDF** dan bertanya‑tanya apakah file yang dihasilkan akan lolos pemeriksaan aksesibilitas? Anda tidak sendirian. Banyak pengembang mengirim PDF yang terlihat bagus tetapi membuat pembaca layar gagal karena tag atau pengaturan kepatuhan yang kurang tepat.  
@@ -187,8 +183,3 @@ Itulah seluruh pipeline **mengekspor word ke pdf** dalam kurang dari 30 baris ko
 Silakan bereksperimen—ganti dokumen sumber, coba tingkat kepatuhan yang berbeda, atau tambahkan halaman sampul. Semakin banyak Anda bermain dengan API, semakin percaya diri Anda dalam **menyimpan sebagai pdf yang dapat diakses** untuk proyek apa pun.
 
 Selamat coding, semoga PDF Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

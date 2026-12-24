@@ -32,10 +32,6 @@ title: 如何使用 Java 在 Word 文档中创建环形图
 url: /zh/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Word 文档中创建 doughnut chart
 
 如果您需要在 Word 文件中 **创建 doughnut chart**，本教程提供了一个完整、可直接运行的解决方案。您将看到如何 **插入饼图**、将其转换为 doughnut、**旋转饼图** 以获得更好的平衡，以及 **格式化饼图** 以匹配品牌风格。完成后，您将拥有一个专业的 Word 文档，可用于报告、仪表盘或自动化的电子邮件附件。
@@ -200,7 +196,6 @@ Document saved successfully.
 
 欢迎尝试不同的颜色、切片爆炸和图例布局，以匹配您组织的视觉语言。祝您绘图愉快！
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术基础上进一步深入。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
@@ -208,8 +203,3 @@ Document saved successfully.
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

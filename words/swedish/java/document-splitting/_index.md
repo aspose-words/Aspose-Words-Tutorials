@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentdelning
-
 
 Dokumentdelning är en viktig aspekt av ordbehandling och dokumenthantering, vilket gör det möjligt för användare att dela upp stora dokument i mindre, hanterbara delar. Aspose.Words för Java erbjuder omfattande handledningar om dokumentdelning, vilket ger utvecklare möjlighet att effektivt dela upp dokument baserat på specifika kriterier.
 
@@ -43,13 +36,3 @@ Lär dig hur du utför dokumentsidseparation med Aspose.Words för Java. Den hä
 Lär dig hur du extraherar dokumentinnehåll sidvis med Aspose.Words för Java. Den här steg-för-steg-guiden med källkod gör dig till expert på nolltid.
 ### [Tekniker för dokumentdelning och extrahering](./document-splitting-extraction-techniques/)
 Lär dig dokumentdelning och extrahering med Aspose.Words för Java. Steg-för-steg-guide med källkod för effektiv hantering. Lås upp kraften i Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

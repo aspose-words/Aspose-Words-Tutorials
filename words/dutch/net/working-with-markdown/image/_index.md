@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding
 
 ## Invoering
@@ -84,14 +78,3 @@ Ja, u kunt afbeeldingen toevoegen vanaf een URL door de URL in de `InsertImage` 
 
 ### Hoe krijg ik een gratis proefversie van Aspose.Words voor .NET?  
 U kunt een gratis proefperiode krijgen van de [Aspose-website](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

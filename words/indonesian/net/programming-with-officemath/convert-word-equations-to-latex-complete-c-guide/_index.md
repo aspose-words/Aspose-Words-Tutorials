@@ -46,10 +46,6 @@ title: Mengonversi Persamaan Word ke LaTeX – Panduan Lengkap C#
 url: /id/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Persamaan Word ke LaTeX – Panduan Lengkap C#
 
 Pernah perlu **mengonversi persamaan Word ke LaTeX** tetapi tidak yakin panggilan API mana yang akan melakukan pekerjaan berat? Anda tidak sendirian. Banyak pengembang menemui kebuntuan saat mencoba mengekstrak objek OfficeMath dari file *.docx* dan mengubahnya menjadi markup LaTeX yang bersih.  
@@ -171,15 +167,8 @@ Dari sini Anda dapat bereksperimen dengan format ekspor lain, mengotomatisasi ko
 
 Ada pertanyaan tentang persamaan rumit, lisensi, atau penyetelan performa? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Mengonversi docx ke txt di Python – panduan lengkap
 url: /id/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to txt in Python – panduan lengkap
 
 Jika Anda perlu **mengonversi docx ke txt** secara programatis, panduan ini akan membawa Anda melalui seluruh proses menggunakan Python dan pustaka Aspose.Words. Baik Anda sedang membangun pipeline pemrosesan dokumen atau hanya perlu mengekstrak teks dari file docx untuk analisis, Anda akan belajar cara menyimpan Word sebagai teks biasa dan bahkan **mengekspor persamaan Word ke LaTeX**.
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Convert docx to txt – Panduan Lengkap untuk Menyimpan Word sebagai Teks Biasa](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Save docx as txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πεδίου φόρμας τύπου πλαίσιο ελέγχου σε έγγραφο Word με το Aspose.Words
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα νέο έγγραφο Word και να χρησιμοποιήσετε το DocumentBuilder του Aspose.Words for .NET για να εισάγετε ένα πεδίο φόρμας τύπου πλαίσιο ελέγχου. Ακολουθώντας τα βήματα, θα δείτε τον ακριβή κώδικα που απαιτείται για να προσθέσετε το διαδραστικό στοιχείο και στη συνέχεια να αποθηκεύσετε το έγγραφο σε αρχείο. Είναι ένας γρήγορος τρόπος να δημιουργήσετε προγραμματιστικά απλά αρχεία Word με ενεργοποιημένες φόρμες.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Φορτώστε πρώτα το έγγραφο (π.χ., `Document doc = new 
 
 **Q: Πώς μπορώ να διαβάσω την κατάσταση του εισαχθέντος πλαισίου ελέγχου μετά την αποθήκευση του εγγράφου;**
 A: Ανακτήστε το πεδίο φόρμας μέσω `doc.Range.FormFields["CheckBox"]` και ελέγξτε την ιδιότητα `Checked` του για να δείτε αν ήταν επιλεγμένο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flächendiagramm in ein Word-Dokument einfügen
 
 ## Einführung
@@ -124,14 +118,3 @@ Ja, Aspose.Words für .NET unterstützt verschiedene Diagrammtypen, darunter Bal
 
 ### Wo kann ich eine temporäre Lizenz für Aspose.Words für .NET erhalten?
 Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách Tóm Tắt Tài Liệu Word – Hướng Dẫn Toàn Diện C#
 url: /vi/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tóm Tắt Tài Liệu Word – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách tóm tắt word** mà không cần sao chép và dán các đoạn văn vào ứng dụng ghi chú chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—đánh giá pháp lý, tóm tắt nghiên cứu, hoặc báo cáo trạng thái nhanh—việc có được một cái nhìn tổng quan ngắn gọn của một tệp `.docx` lớn là một vấn đề hàng ngày.  
@@ -208,8 +204,3 @@ Hãy thử, điều chỉnh nhiệt độ, và xem các tệp Word của bạn t
 --- 
 
 *Bạn muốn khám phá thêm? Xem các hướng dẫn của chúng tôi về “**generate PDF with Aspose.Words**” và “**integrate Azure OpenAI with C#**” để tìm hiểu sâu hơn về tự động hoá tài liệu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grup Pemisah Baris Tipografi Asia Dalam Dokumen Word
 
 ## Perkenalan
@@ -109,15 +103,3 @@ Meskipun Visual Studio direkomendasikan, Anda dapat menggunakan lingkungan penge
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi yang lengkap [Di Sini](https://reference.aspose.com/words/net/), dan untuk pertanyaan apa pun, forum dukungan sangat membantu [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

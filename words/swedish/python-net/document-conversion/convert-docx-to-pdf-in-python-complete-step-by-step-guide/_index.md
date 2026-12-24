@@ -51,10 +51,6 @@ title: Konvertera DOCX till PDF i Python – Komplett steg‑för‑steg guide
 url: /sv/python/document-conversion/convert-docx-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera DOCX till PDF i Python – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **convert docx to pdf** utan att kämpa med tredjepartstjänster? Kanske bygger du en rapporteringsmotor, eller så behöver du bara ett pålitligt sätt att arkivera Word‑filer. Oavsett vill du också **save word document as pdf** i ett enda, rent anrop.  
@@ -203,8 +199,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Konvertera Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/)
 - [Spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

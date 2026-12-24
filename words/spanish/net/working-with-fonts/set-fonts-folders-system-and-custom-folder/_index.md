@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpetas de fuentes del sistema y carpetas personalizadas
 
 ## Introducción
@@ -119,14 +113,3 @@ Aspose.Words admite varios formatos, incluidos DOCX, PDF, HTML y más.
 ### ¿Cómo manejo las notificaciones de sustitución de fuentes?
 
 Puede gestionar las notificaciones de sustitución de fuentes mediante el uso de `FontSettings` de la clase `FontSubstitutionWarning` evento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

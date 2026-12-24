@@ -11,12 +11,6 @@ url: /es/java/document-conversion-and-export/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una marca de agua – Conversión y exportación de documentos
 
 Si buscas **cómo agregar una marca de agua** mientras aprovechas todo el potencial de Aspose.Words for Java para la conversión y exportación de documentos, has llegado al lugar correcto. En este artículo, te ofreceremos una lista detallada de tutoriales para que domines esta poderosa API, así como consejos para convertir DOCX a PDF, generar etiquetas de código de barras y formatear tablas.
@@ -386,12 +380,5 @@ Aprende a convertir archivos Markdown a DOCX usando Aspose.Words para Java en pa
 ### [Cómo guardar markdown como docx usando Java](./how-to-save-markdown-as-docx-using-java/)
 Aprende cómo guardar markdown como docx con Java. Esta guía paso a paso te muestra cómo convertir markdown a Word, exportar markdown a docx y mantener el formato intacto.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Cómo guardar Markdown como DOCX usando Aspose.Words para Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 Aprende a convertir archivos Markdown a DOCX con Aspose.Words para Java en unos simples pasos.

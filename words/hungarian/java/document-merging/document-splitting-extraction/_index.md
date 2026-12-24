@@ -7,12 +7,7 @@ weight: 14
 url: /hu/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumfelosztás és kinyerés
-
 
 ## Bevezetés
 
@@ -117,9 +112,3 @@ Igen, az Aspose.Words for Java képes szöveget kivonni a beolvasott dokumentumo
 ### Hol érhetem el az Aspose.Words for Java dokumentációját?
 
  Az Aspose.Words for Java dokumentációját megtalálja[itt](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

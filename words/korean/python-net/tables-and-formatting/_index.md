@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 및 서식
-
-
 
 ## Aspose.Words 튜토리얼의 표 및 서식 소개
 
@@ -48,13 +40,3 @@ Aspose.Words for Python을 사용하여 문서에 워터마크를 만들고 서�
 Aspose.Words for Python을 사용하여 Word 문서의 데이터 표현을 위해 표를 최적화하는 방법을 알아보세요. 단계별 안내와 소스 코드 예제를 통해 가독성과 시각적 효과를 향상시켜 보세요.
 ### [문서 테이블 스타일 및 서식](./document-table-styles-formatting/)
 Aspose.Words for Python을 사용하여 문서 표의 스타일과 서식을 지정하는 방법을 알아보세요. 단계별 가이드와 코드 예제를 통해 표를 만들고, 사용자 지정하고, 내보내세요. 지금 바로 문서 프레젠테이션을 더욱 멋지게 만들어 보세요! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

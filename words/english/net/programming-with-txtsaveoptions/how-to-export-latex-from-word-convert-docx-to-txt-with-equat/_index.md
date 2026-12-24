@@ -24,10 +24,6 @@ title: How to Export LaTeX from Word – Convert DOCX to TXT with Equations
 url: /net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export LaTeX from Word – Convert DOCX to TXT with Equations
 
 Ever wondered **how to export LaTeX** from a Word document without manually copying each formula? You're not the only one. Most developers hit a wall when they need to pull equations out of a *.docx* and feed them into a LaTeX‑aware pipeline.  
@@ -216,8 +212,3 @@ Ready for the next challenge? Try **save docx as txt** for multilingual document
 ---
 
 ![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

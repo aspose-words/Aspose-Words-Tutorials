@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování 3D DML 3DEfektů v PDF dokumentu
 
 ## Zavedení
@@ -101,14 +95,3 @@ Rozhodně! Aspose.Words nabízí širokou škálu možností pro přizpůsobení
 ### Kde najdu podrobnější dokumentaci?
 
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

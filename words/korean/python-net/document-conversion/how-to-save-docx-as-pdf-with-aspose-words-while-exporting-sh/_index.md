@@ -51,10 +51,6 @@ title: Aspose.Words를 사용하여 도형을 내보내면서 docx를 PDF로 저
 url: /ko/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 도형을 내보내면서 docx를 pdf로 저장하는 방법
 
 **docx를 pdf로 저장**하고 모든 떠 있는 도형을 정확히 제자리에 유지해야 할 때, 이 가이드는 전체 과정을 보여줍니다. 튜토리얼을 마치면 Word 문서를 PDF 파일로 변환하고, 도형을 올바르게 내보내며, 각 설정이 왜 중요한지 이해할 수 있습니다.
@@ -200,8 +196,3 @@ Happy coding, and enjoy the seamless PDF results!
 - [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

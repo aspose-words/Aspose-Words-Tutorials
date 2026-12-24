@@ -48,10 +48,6 @@ title: Criar Forma Retangular em Documento Word Java – Guia Completo Passo a P
 url: /pt/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Forma Retangular em Documento Word Java – Guia Completo Passo a Passo
 
 Já precisou **criar forma retangular** em um documento Word Java, mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao gerar relatórios ou faturas programaticamente. Neste tutorial vamos percorrer exatamente como **criar forma retangular**, aplicar uma sombra refinada e ajustar a distância da sombra para que o resultado pareça profissional.
@@ -255,8 +251,3 @@ Happy coding!
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Chuyển đổi DOCX sang PDF với Aspose.Words – Hướng dẫn lập
 url: /vi/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi DOCX sang PDF với Aspose.Words – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào **convert DOCX to PDF** mà không phải vật lộn với các vấn đề bố cục lộn xộn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố **save Word as PDF** và kết quả không giống gì bản gốc, đặc biệt khi có hình ảnh nổi.  
@@ -203,14 +199,8 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

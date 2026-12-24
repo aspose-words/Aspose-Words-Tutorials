@@ -59,10 +59,6 @@ title: Üres Word-dokumentum létrehozása és árnyék hozzáadása alakzathoz 
 url: /hu/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes útmutató
 
 Valaha szükséged volt már **create blank Word document** létrehozására, majd egy alakzat kiemelésére egy finom árnyékkal? Nem vagy egyedül. Sok jelentésben, szórólapban vagy belső műszerfalon egy kis mélység egy lapos téglalapot vizuális jelzéssé alakíthat, amely felkelti a figyelmet.  
@@ -250,8 +246,3 @@ Van egy saját trükköd, amit kipróbáltál? Írj egy megjegyzést alább – 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

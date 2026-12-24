@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir documento na mala direta
 
 ## Introdução
@@ -160,14 +154,3 @@ Sim, o Aspose.Words suporta vários formatos de arquivo, incluindo DOCX, PDF e m
 
 ### Como lidar com erros durante o processo de inserção de documentos?
 Implemente o tratamento de erros no seu manipulador de retorno de chamada para gerenciar quaisquer exceções que possam ocorrer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: สร้างเอกสาร Word ด้วยโปรแกรม 
 url: /th/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วยโปรแกรม – คู่มือเต็มขั้นตอน
 
 เคยต้อง **สร้างเอกสาร Word ด้วยโปรแกรม** แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่ก็เจออุปสรรคเดียวกันเมื่อลองทำอัตโนมัติไฟล์ Office ครั้งแรก ข่าวดีคือ? ด้วยบรรทัดโค้ด C# เพียงไม่กี่บรรทัดและไลบรารีที่เหมาะสม คุณก็สามารถสร้างไฟล์ .docx ใส่คอนเทนต์คอนโทรล แล้วบันทึกลงโฟลเดอร์ใดก็ได้บนดิสก์
@@ -272,8 +268,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa Docx bằng mật khẩu
 
 ## Giới thiệu
@@ -100,15 +94,3 @@ Nếu bạn quên mật khẩu, sẽ không có cách nào để khôi phục t�
 ### Aspose.Words cho .NET có hỗ trợ mã hóa hàng loạt nhiều tài liệu không?
 
 Có, bạn có thể viết một tập lệnh để lặp qua nhiều tài liệu và áp dụng mã hóa cho từng tài liệu bằng các bước tương tự như trong hướng dẫn này.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

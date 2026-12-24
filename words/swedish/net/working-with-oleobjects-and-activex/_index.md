@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med OleObjects och ActiveX
-
 
 Aspose.Words för .NET-handledningarna om ordbehandling med OLE- och ActiveX-objekt guidar dig genom de olika funktionerna och teknikerna för att effektivt manipulera OLE- och ActiveX-objekt i dina Word-dokument. I dessa handledningar lär du dig hur du infogar, checkar ut, uppdaterar och tar bort OLE- och ActiveX-objekt, till exempel diagram, kalkylblad och ActiveX-kontroller, i dina Word-dokument. Du lär dig också hur du anpassar utseendet och beteendet hos dessa objekt, samt hur du hanterar fel och undantag relaterade till OLE- och ActiveX-objekt.
 
@@ -37,13 +30,3 @@ Dessa handledningar ger dig en praktisk steg-för-steg-metod för ordbehandling 
 | [Hur man skapar Word‑dokument i C# med en ActiveX‑kommandoknapp](./how-to-create-word-document-c-with-an-activex-command-button/) | Lär dig hur du skapar ett Word‑dokument i C# med en ActiveX‑kommandoknapp med Aspose.Words för .NET. |
 | [Hur man infogar Forms2Ole‑kontroll i Word med C# och Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Lär dig hur du infogar en Forms2Ole‑kontroll i ett Word‑dokument med C# och Aspose.Words. |
 | [Hur du infogar en ActiveX‑knapp i ett Word‑dokument (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Lär dig hur du infogar en ActiveX‑knapp i ett Word‑dokument med C# och Aspose.Words för .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

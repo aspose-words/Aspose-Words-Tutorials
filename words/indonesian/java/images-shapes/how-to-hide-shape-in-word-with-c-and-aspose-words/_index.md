@@ -66,10 +66,6 @@ title: Cara menyembunyikan bentuk di Word dengan C# dan Aspose.Words
 url: /id/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyembunyikan bentuk di Word dengan C# dan Aspose.Words
 
 Jika Anda perlu menyembunyikan bentuk di Word sambil mempertahankan bentuk tersebut dalam struktur dokumen, tutorial ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Words untuk .NET Anda dapat menyisipkan bentuk persegi panjang, menyembunyikannya, dan tetap mempertahankan posisinya untuk pemrosesan selanjutnya.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

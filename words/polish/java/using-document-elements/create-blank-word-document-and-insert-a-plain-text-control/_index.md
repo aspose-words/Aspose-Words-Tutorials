@@ -58,10 +58,6 @@ title: Utwórz pusty dokument Word i wstaw kontrolkę tekstu zwykłego
 url: /pl/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word i wstaw kontrolkę tekstu zwykłego
 
 Jeśli potrzebujesz **create blank Word document** programowo, ten przewodnik pokazuje, jak to zrobić w C#. Nauczysz się **insert plain text control**, **set placeholder text**, **add placeholder name**, a w końcu **save document as docx**. Kroki są w pełni samodzielne, więc możesz skopiować kod do dowolnego projektu .NET i uruchomić go od razu.
@@ -238,8 +234,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wstaw pole formularza tekstowego w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

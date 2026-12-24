@@ -7,13 +7,6 @@ weight: 10
 url: /net/apply-license/apply-license-from-stream/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply License From Stream
 
 ## Introduction
@@ -107,15 +100,3 @@ Store it in a secure location within your project directory and ensure it's acce
 
 ###5. Can I apply the license from other sources like a web stream?
 Yes, the same principle applies. Just ensure the stream contains the license file data.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

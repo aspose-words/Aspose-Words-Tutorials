@@ -68,23 +68,11 @@ og_description: Remova a borda da área de plotagem mantendo as linhas dos eixos
 og_image_alt: Guia que mostra um documento Word com um gráfico de colunas onde a borda da área de plotagem está oculta, mas as linhas dos eixos permanecem visíveis usando Aspose.Words para .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar a borda da área de plotagem em um gráfico de colunas com Aspose.Words para .NET
 Neste tutorial você aprenderá como gerar um documento Word, inserir um gráfico de colunas, preenchê‑lo com dados de exemplo e, em seguida, ocultar a borda da área de plotagem do gráfico mantendo as linhas dos eixos visíveis. O código passo a passo demonstra cada operação e termina com a gravação do documento, para que você veja o resultado imediatamente.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Sim, a propriedade `Stroke` é independente de `ChartType`, portanto definir 
 
 **Q: Depois de chamar `columnChart.Series.Clear()`, preciso atualizar o gráfico antes de salvar o documento?**  
 A: Nenhuma atualização adicional é necessária; limpar as séries e adicionar uma nova atualiza o gráfico internamente, e `wordDoc.Save(...)` grava o estado atual no arquivo .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

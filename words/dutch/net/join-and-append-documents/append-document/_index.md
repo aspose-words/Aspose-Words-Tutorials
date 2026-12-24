@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document toevoegen
-
 
 ## Invoering
 
@@ -108,14 +101,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 ### 5. Kan ik documenten van verschillende formaten toevoegen?
 
 Ja, Aspose.Words ondersteunt verschillende formaten en u kunt documenten in verschillende formaten toevoegen, zoals DOCX, DOC, RTF, enz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

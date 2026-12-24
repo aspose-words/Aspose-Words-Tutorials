@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação e formatação de marcas d'água para estética de documentos
-
 
 Marcas d'água são um elemento sutil, porém impactante, em documentos, adicionando uma camada de profissionalismo e estética. Com o Aspose.Words para Python, você pode criar e formatar marcas d'água facilmente para aprimorar o apelo visual dos seus documentos. Este tutorial guiará você pelo processo passo a passo de adição de marcas d'água aos seus documentos usando a API do Aspose.Words para Python.
 
@@ -154,14 +147,3 @@ Embora as marcas d'água não possam ser totalmente protegidas, você pode torn�
 Sim, o Aspose.Words para Python é compatível com ambientes Windows e Linux.
 
 Para mais detalhes e referências de API abrangentes, visite a documentação do Aspose.Words: [Aspose.Words para referências de API do Python](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

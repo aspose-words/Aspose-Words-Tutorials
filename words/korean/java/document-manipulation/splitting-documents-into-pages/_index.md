@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java에서 문서를 페이지로 분할하기
-
 
 Java로 문서 처리를 하는 경우, Aspose.Words for Java는 문서를 여러 페이지로 효율적으로 분할하는 데 도움이 되는 강력한 API입니다. 이 단계별 튜토리얼에서는 제공된 소스 코드를 사용하여 문서를 분할하는 과정을 안내합니다. 이 튜토리얼을 마치면 문서를 쉽게 분할하여 문서 관리 능력을 향상시킬 수 있을 것입니다.
 
@@ -702,14 +695,3 @@ Aspose.Words for Java는 분할 가능한 페이지 수에 특별한 제한을 �
 ### 문서를 분할할 때 머리글과 바닥글을 어떻게 처리할 수 있나요?
 
 Aspose.Words for Java 라이브러리를 사용하여 문서를 분할할 때 머리글과 바닥글을 처리할 수 있습니다. 원본 문서의 머리글과 바닥글 콘텐츠를 분할된 문서로 복사하여 그대로 유지할 수 있습니다. 특정 머리글 및 바닥글 요구 사항에 따라 이 프로세스를 사용자 지정해야 할 수도 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

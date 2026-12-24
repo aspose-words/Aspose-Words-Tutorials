@@ -37,10 +37,6 @@ title: Hoe maak je een Word‑document in C# met een ActiveX‑opdrachtknop
 url: /nl/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word‑document C# te maken met een ActiveX‑opdrachtknop
 
 Als je een **Word‑document C#** moet maken dat een interactieve knop bevat, laat deze gids je precies zien hoe. Aan het einde van de eerste twee zinnen ken je de algemene aanpak, en de volgende stappen lopen elke regel code die je moet schrijven door.
@@ -199,8 +195,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een ActiveX‑knop toe te voegen in een Word‑document met Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Maak Word‑document met ActiveX‑knop – C#‑gids](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

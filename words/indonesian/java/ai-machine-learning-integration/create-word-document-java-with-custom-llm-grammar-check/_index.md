@@ -21,10 +21,6 @@ title: Buat dokumen Word Java dengan Pemeriksaan Tata Bahasa LLM Kustom
 url: /id/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat word document java dengan Pemeriksaan Tata Bahasa LLM Kustom
 
 Pernah bertanya-tanya bagaimana cara **create word document java** proyek yang juga dapat memeriksa diri mereka sendiri? Anda tidak sendirian—banyak pengembang menginginkan satu alur kerja yang menghasilkan file *.docx* yang halus tanpa harus mengelola banyak alat. Dalam tutorial ini kami akan membahas langkah demi langkah, menunjukkan **how to create docx** file dengan Aspose.Words, menghubungkan LLM yang dihosting secara lokal, dan akhirnya **how to check grammar** secara otomatis. Pada akhir Anda akan memiliki program Java yang berdiri sendiri yang menulis, memvalidasi, dan menyimpan dokumen Word—semua sambil **using custom LLM** endpoint yang Anda kontrol.
@@ -194,8 +190,3 @@ Saat **using custom llm** endpoint, beberapa masalah umum dapat terjadi:
 | `Connection refused` error | Server LLM tidak berjalan atau port salah | Mulai Ollama (`ollama serve`) dan verifikasi `http://localhost:11434/api/generate` berfungsi dengan `curl`. |
 | Response JSON tidak memiliki field `completion` | Nama model tidak cocok | Pastikan model yang Anda set (`llama3.1:8b`) terinstal (`ollama list`). |
 | Pemeriksaan tata bahasa mengembalikan teks asli tanpa perubahan | Prompt tidak dikenali oleh LLM | Sesuaikan sistem model |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

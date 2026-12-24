@@ -52,10 +52,6 @@ title: Μετατροπή docx σε png – Πλήρης οδηγός βήμα�
 url: /el/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε png – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Ποτέ χρειάστηκε να **convert docx to png** αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν πρέπει να δημιουργήσουν μικρογραφίες για αναφορές Word ή να ενσωματώσουν εικόνες σελίδα‑με‑σελίδα σε μια διαδικτυακή γκαλερί.  
@@ -213,8 +209,3 @@ YOUR_DIRECTORY/Images/
 - [Πώς να Ορίσετε DPI Κατά τη Μετατροπή Word σε PNG – Πλήρης Οδηγός C#](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

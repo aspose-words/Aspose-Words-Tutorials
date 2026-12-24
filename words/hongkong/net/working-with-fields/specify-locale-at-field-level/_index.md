@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在字段層級指定區域設定
 
 ## 介紹
@@ -108,14 +102,3 @@ Aspose.Words 中的區域設定 ID 是一個代表特定文化或地區的數字
 ### 如何將 Aspose.Words 函式庫更新到最新版本？
 
 您可以從 [下載頁面](https://releases。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

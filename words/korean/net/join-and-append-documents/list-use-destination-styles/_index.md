@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 목록 사용 대상 스타일
 
 ## 소개
@@ -100,15 +94,3 @@ ImportFormatOptions를 사용하면 한 문서에서 다른 문서로 콘텐츠�
 
 ### Aspose.Words에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Words 포럼](https://forum.aspose.com/c/words/8)커뮤니티와 Aspose 개발자에게 질문을 하고 도움을 받을 수 있는 곳입니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

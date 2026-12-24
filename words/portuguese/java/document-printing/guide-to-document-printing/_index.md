@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Um guia para impressão de documentos
-
 
 ## Introdução
 
@@ -181,8 +174,6 @@ A impressão de documentos com Aspose.Words para Java encontra aplicação em v�
 
 ### Integrando impressão de documentos em aplicativos Java
 
-
-
 Os desenvolvedores podem integrar a impressão de documentos em seus aplicativos Java, facilitando para os usuários gerar cópias impressas de documentos importantes.
 
 ### Impressão automatizada de documentos
@@ -214,13 +205,3 @@ O Aspose.Words para Java permite que você especifique as páginas ou intervalos
 ### Aspose.Words para Java suporta impressão duplex?
 
 Sim, o Aspose.Words para Java oferece opções para impressão duplex, permitindo que você imprima em ambos os lados do papel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

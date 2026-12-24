@@ -50,10 +50,6 @@ title: JavaでWordの図形をグループ化する方法 – 完全ガイド
 url: /ja/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordの図形をグループ化する方法 – 完全ガイド
 
 Word の図形をプログラムで **グループ化** したい場合、このチュートリアルで実行可能なソリューションを提供します。**矩形（rectangle）図形の追加**、サイズ調整、図形の寸法設定、そして最終的に矩形と楕円がグループ化された DOCX ファイルを保存する方法を確認できます。
@@ -242,8 +238,3 @@ shape.setWidth(points);
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

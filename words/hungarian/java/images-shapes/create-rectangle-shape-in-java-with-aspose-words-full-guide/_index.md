@@ -54,10 +54,6 @@ title: Téglalap alakzat létrehozása Java-ban az Aspose.Words segítségével 
 url: /hu/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása Java-ban az Aspose.Words segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre téglalap alakzatot** Java-ban anélkül, hogy alacsony szintű rajzoló API-kkal küzdenél? Nem vagy egyedül. Sok fejlesztőnek gyors, megbízható módra van szüksége, hogy egy téglalapot helyezzen el egy Word dokumentumban, finom árnyékot adjon neki, állítsa be az átlátszóságát, majd a végeredményt PDF-ként exportálja.  
@@ -243,8 +239,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hogyan mentheted a dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hogyan hozhatsz létre űrlapmezőket és adhatsz tartalmat a DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

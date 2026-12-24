@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استراتيجيات تقسيم وتنسيق المستندات بكفاءة
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة المستندات وتنسيقها بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. يوفر Aspose.Words for Python واجهة برمجة تطبيقات قوية ومتعددة الاستخدامات تُمكّنك من التعامل مع المستندات وتنسيقها بسهولة. في هذا البرنامج التعليمي، سنشرح لك خطوة بخطوة كيفية تقسيم المستندات وتنسيقها بكفاءة باستخدام Aspose.Words for Python. كما سنزودك بأمثلة على الكود المصدري لكل خطوة، مما يضمن لك فهمًا عمليًا للعملية.
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

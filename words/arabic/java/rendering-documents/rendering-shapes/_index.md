@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الأشكال في Aspose.Words لجافا
-
 
 في عالم معالجة المستندات وتعديلها، يبرز Aspose.Words for Java كأداة فعّالة. فهو يُمكّن المطورين من إنشاء المستندات وتعديلها وتحويلها بسهولة. ومن أهم ميزاته إمكانية عرض الأشكال، وهي ميزة مفيدة للغاية عند التعامل مع المستندات المعقدة. في هذا البرنامج التعليمي، سنشرح لك خطوة بخطوة عملية عرض الأشكال في Aspose.Words for Java.
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 لأي استفسارات أو دعم، قم بزيارة [منتدى Aspose.Words لجافا](https://forum.aspose.com/).
 
 الآن وقد أتقنتَ عرض الأشكال باستخدام Aspose.Words لجافا، أنت جاهزٌ لإطلاق العنان لكامل إمكانات هذه الواجهة البرمجية متعددة الاستخدامات في مشاريع معالجة المستندات الخاصة بك. برمجة ممتعة!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

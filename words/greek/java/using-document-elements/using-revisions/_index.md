@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση αναθεωρήσεων στο Aspose.Words για Java
-
 
 Αν είστε προγραμματιστής Java και θέλετε να εργαστείτε με έγγραφα και χρειάζεται να εφαρμόσετε στοιχεία ελέγχου αναθεώρησης, το Aspose.Words για Java παρέχει ένα ισχυρό σύνολο εργαλείων που θα σας βοηθήσουν να διαχειριστείτε αποτελεσματικά τις αναθεωρήσεις. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε βήμα προς βήμα στη χρήση της αναθεώρησης στο Aspose.Words για Java. 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 Για οποιαδήποτε ερώτηση ή πρόβλημα, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words για Java](https://forum.aspose.com/).
 
 Ξεκινήστε με το Aspose.Words για Java σήμερα και βελτιστοποιήστε τις διαδικασίες διαχείρισης εγγράφων σας.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

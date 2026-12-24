@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar una serie de gráficos individuales en un gráfico
 
 ## Introducción
@@ -130,14 +124,3 @@ Puede obtener ayuda de la comunidad Aspose en su [foro](https://forum.aspose.com
 
 ### ¿Dónde puedo encontrar más documentación?
 Echa un vistazo a la [documentación](https://reference.aspose.com/words/net/) para guías y ejemplos más detallados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

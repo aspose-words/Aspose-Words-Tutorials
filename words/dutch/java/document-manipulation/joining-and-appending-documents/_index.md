@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten samenvoegen en toevoegen in Aspose.Words voor Java
-
 
 ## Inleiding tot het samenvoegen en toevoegen van documenten in Aspose.Words voor Java
 
@@ -149,14 +142,3 @@ Set `importFormatOptions.setIgnoreTextBoxes(false)` om tekstvakken op te nemen t
 ### Wat moet ik doen als ik kopteksten en voetteksten tussen documenten wil koppelen/ontkoppelen?
 
 U kunt kop- en voetteksten koppelen met `linkToPrevious(true)` of ontkoppel ze met `linkToPrevious(false)` indien nodig.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

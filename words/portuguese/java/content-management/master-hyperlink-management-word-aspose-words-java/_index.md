@@ -62,10 +62,6 @@ url: /pt/java/content-management/master-hyperlink-management-word-aspose-words-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar hyperlinks do Word com Aspose.Words Maven em Java
 
 ## Introdução
@@ -258,11 +254,3 @@ class InitializeAsposeWords {
 - [Aspose Words Java Gerenciar Marcadores](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Blocos de construção no Word - Blocos com Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
 - [Criar Documento Word em Branco com Java Guia Completo Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

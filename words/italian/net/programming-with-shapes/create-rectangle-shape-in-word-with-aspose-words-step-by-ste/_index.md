@@ -24,10 +24,6 @@ title: Crea una forma rettangolare in Word con Aspose.Words – Guida passo pass
 url: /it/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una forma rettangolare in Word con Aspose.Words – Guida passo‑passo
 
 Hai mai dovuto **creare una forma rettangolare** in un file Word ma non sapevi da dove cominciare? Non sei l’unico—gli sviluppatori chiedono spesso: “come aggiungo un’ombra a una forma mantenendo il documento modificabile?” In questo tutorial risponderemo a questa domanda e ti mostreremo anche **come aggiungere l’ombra**, **impostare le dimensioni della forma** e **salvare il documento Word** tutto in un unico flusso fluido.
@@ -209,8 +205,3 @@ Ora sai **come creare una forma rettangolare** in un file Word usando Aspose.Wor
 Pronto per la prossima sfida? Prova a sostituire il rettangolo con una forma ad angoli arrotondati, sperimenta diversi colori di ombra, o incorpora la forma dentro una cella di tabella. Ogni variazione rafforza gli stessi concetti fondamentali trattati qui.
 
 Se questa guida ti è stata utile, condividila, lascia un commento con le tue varianti, o esplora gli altri tutorial sulla automazione di Word, come inserire immagini o generare tabelle con Aspose.Words. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

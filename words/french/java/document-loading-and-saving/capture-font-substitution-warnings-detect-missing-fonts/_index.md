@@ -23,10 +23,6 @@ title: Capturer les avertissements de substitution de police – Détecter les p
 url: /fr/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturer les avertissements de substitution de police – Détecter les polices manquantes
 
 Vous avez déjà eu besoin de **capturer les avertissements de substitution de police** lors de l'ouverture d'un fichier Word, pour découvrir qu'une police cruciale est manquante ? Vous n'êtes pas seul. Dans de nombreux flux de travail d'entreprise, une police manquante peut transformer un rapport parfaitement formaté en un désordre illisible, et le seul indice que vous obtenez est un avertissement silencieux que la plupart des développeurs ne voient jamais.
@@ -171,8 +167,3 @@ Vous voulez aller plus loin ? Essayez :
 * **Analyser un dossier complet** de documents à la recherche de polices manquantes et produire un rapport récapitulatif.
 
 C’est tout pour le moment — bon codage, et que vos documents s’affichent toujours avec la bonne police !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

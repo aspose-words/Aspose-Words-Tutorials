@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Kodu
 
 ## giriiş
@@ -124,14 +118,3 @@ Aspose.Words, yer imleri, posta birleştirmeleri ve daha fazlası gibi çeşitli
 ### Aspose.Words hakkında daha fazla bilgiyi nereden alabilirim?
 
 Ayrıntılı belgeler, eğitimler ve destek için şu adresi ziyaret edin: [Aspose.Words Belgeleri](https://reference.aspose.com/words/net/), [İndirme sayfası](https://releases.aspose.com/words/net/), veya [Destek Forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

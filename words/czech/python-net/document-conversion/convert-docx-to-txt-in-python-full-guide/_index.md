@@ -49,10 +49,6 @@ title: Převod docx na txt v Pythonu – kompletní průvodce
 url: /cs/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na txt v Pythonu – kompletní průvodce
 
 Pokud potřebujete **převést docx na txt** programově, tento průvodce vás provede celým procesem pomocí Pythonu a knihovny Aspose.Words. Ať už budujete pipeline pro zpracování dokumentů nebo jen potřebujete extrahovat text z docx souborů pro analýzu, naučíte se, jak uložit Word jako prostý text a dokonce **exportovat rovnice Wordu do LaTeXu**.
@@ -201,8 +197,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Uložení docx jako txt – Export rovnic Wordu do LaTeXu pomocí C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

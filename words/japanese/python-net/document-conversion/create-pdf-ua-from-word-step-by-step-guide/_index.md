@@ -24,10 +24,6 @@ title: WordからPDF UAを作成する – ステップバイステップガ�
 url: /ja/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PDF UA を作成する – ステップバイステップ ガイド
 
 Word ファイルから **PDF UA** を作成したいけど、どの API 呼び出しがアクセシビリティを保証するのか分からないことはありませんか？ あなたは一人ではありません。多くの開発者が DOCX を見つめて「PDF として保存」をクリックし、生成されたファイルが WCAG のチェックに引っかかる理由に戸惑っています。  
@@ -228,8 +224,3 @@ else:
 ### TL;DR
 
 Aspose.Words for Python を使って Word 文書から **PDF UA** を作成する手順を示しました。スクリプトは `input.docx` を読み込み、`PdfSaveOptions` を `PDF_UA_1` に設定し、`output.pdf` を出力します。オプションの検証ステップを加えることで、生成されたファイルが本当にアクセシブルであることを確認できます。これで **convert word to pdf**、**export docx as pdf**、**generate accessible pdf**、そして **save document as pdf** をすべてシンプルなコードベースで実現できます。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

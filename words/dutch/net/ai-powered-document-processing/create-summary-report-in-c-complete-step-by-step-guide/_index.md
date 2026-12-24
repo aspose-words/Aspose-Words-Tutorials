@@ -44,10 +44,6 @@ title: Maak een samenvattend rapport in C# – Complete stap‑voor‑stap gids
 url: /nl/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een samenvattend rapport in C# – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je Word**‑documenten automatisch kunt samenvatten zonder al die alinea’s handmatig te kopiëren en plakken? Je bent niet de enige. Of je nu een snelle briefing nodig hebt voor een lang rapport of een dashboard wilt voeden met beknopte inzichten, de mogelijkheid om **een samenvattend rapport te maken** programmatically kan uren handmatig werk besparen.
@@ -324,8 +320,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

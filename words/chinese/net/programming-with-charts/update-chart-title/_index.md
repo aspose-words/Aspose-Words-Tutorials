@@ -50,23 +50,11 @@ og_description: 学习使用 Aspose.Words for .NET 在 Word 文档中设置自�
 og_image_alt: 指南展示了使用 Aspose.Words for .NET 在 Word 文档中更新图表标题并切换图例的代码。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 中更新图表标题并切换图例可见性
 本教程展示了如何使用 Aspose.Words for .NET 以编程方式修改 Word 文档中的图表。您将学习插入柱形图、使用用户提供的文本替换其标题，以及根据用户偏好控制图例的可见性和覆盖方式。这些步骤使您能够动态定制图表展示，而无需手动编辑。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -106,12 +94,3 @@ A: 是的——`InsertChart` 返回一个应包含图表的 `Shape`，但验证 
 
 **Q: 我能将图例放在右侧以外的其他位置吗？**  
 A: 完全可以；将 `LegendPosition` 枚举中的任意值（例如 `LegendPosition.Top`、`LegendPosition.Bottom`、`LegendPosition.Left`）赋给 `chartLegend.Position`，即可按需重新定位图例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

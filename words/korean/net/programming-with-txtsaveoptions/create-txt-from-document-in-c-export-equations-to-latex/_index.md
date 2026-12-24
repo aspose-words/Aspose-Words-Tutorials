@@ -43,10 +43,6 @@ title: C#에서 문서로부터 txt 만들기 – 방정식을 LaTeX로 내보�
 url: /ko/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서로부터 txt 만들기 – 수식을 LaTeX로 내보내기
 
 시간을 들여 입력한 수식을 잃지 않고 **create txt from document**를 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서는 Word 파일의 plain‑text 버전이 필요하지만, 여전히 수식은 LaTeX로 렌더링되어 하위 도구가 처리할 수 있기를 원합니다.  
@@ -251,7 +247,6 @@ Found 3 equation(s).
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -259,8 +254,3 @@ Found 3 equation(s).
 - [문서를 Txt로 저장 – C#에서 Word 수식을 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [docx를 txt로 저장 – C#로 Word 수식을 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [문서를 TXT로 저장 – DOCX를 Plain Text로 변환하는 완전한 C# 가이드](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

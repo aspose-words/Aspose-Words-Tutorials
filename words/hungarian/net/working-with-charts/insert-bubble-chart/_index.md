@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buborékdiagram beszúrása Wordbe az Aspose.Words használatával
 
 Az Aspose.Words for .NET segítségével könnyedén hozzáadhat buborékdiagramot Word-dokumentumához! Ez az útmutató végigvezeti Önt egy új dokumentum létrehozásán, buborékdiagram beszúrásán, X, Y és méretértékekkel ellátott adatsorok hozzáadásán, valamint a dokumentum mentésén. Az Aspose.Words segítségével a Word-dokumentumok programozott kezelése soha nem volt ilyen egyszerű.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 1. Aspose.Words letöltése .NET-hez  
@@ -46,12 +34,3 @@ Az Aspose.Words for .NET segítségével könnyedén hozzáadhat buborékdiagram
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

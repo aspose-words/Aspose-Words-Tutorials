@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 데이터 레이블 사용자 정의
 
 ## 소개
@@ -141,15 +135,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 
 ### Aspose.Words for .NET에 대한 지원은 어디에서 받을 수 있나요?
 방문할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/words/8) Aspose 커뮤니티와 전문가에게 도움과 지원을 요청하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

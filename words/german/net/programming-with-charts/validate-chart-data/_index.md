@@ -88,23 +88,11 @@ og_description: Schritt‑für‑Schritt‑Anleitung zum Hinzufügen eines Säul
 og_image_alt: Leitfaden, der zeigt, wie man Diagramm‑Reihen und Datenpunkte in einem Word‑Dokument mit Aspose.Words für .NET validiert
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm‑Reihen und Datenpunkte in einem Word‑Dokument mit Aspose.Words für .NET validieren
 In diesem Tutorial lernen Sie, wie Sie ein Word‑Dokument erzeugen, das ein Säulendiagramm enthält, programmatisch die gewünschten Datenreihen hinzufügen und vor dem Speichern überprüfen, dass das Diagramm die erwartete Anzahl von Reihen und Datenpunkten enthält. So stellen Sie sicher, dass Ihre erzeugten Diagramme vollständig und korrekt sind.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -147,12 +135,3 @@ A: Ersetzen Sie die Konstante `requiredPointsPerSeries` durch eine prüfung pro 
 
 **Q: Wenn ich ein Dokument lade, das bereits ein Diagramm mit vorbefüllten Reihen enthält, muss ich diese dann trotzdem löschen?**  
 A: Nur wenn die vorhandenen Reihen dazu führen würden, dass `chartObj.Series.Count` den erwarteten `requiredSeriesCount` überschreitet; andernfalls können Sie sie beibehalten und `requiredSeriesCount` an die tatsächliche Anzahl der zu validierenden Reihen anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

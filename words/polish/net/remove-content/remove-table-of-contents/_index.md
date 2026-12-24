@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń spis treści w dokumencie Word
 
 ## Wstęp
@@ -110,14 +104,3 @@ Chociaż ze względu na łatwość tworzenia oprogramowania zdecydowanie zaleca 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words?
 
 Aby uzyskać bardziej szczegółową dokumentację, odwiedź stronę [Dokumentacja Aspose.Words dla .NET API](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

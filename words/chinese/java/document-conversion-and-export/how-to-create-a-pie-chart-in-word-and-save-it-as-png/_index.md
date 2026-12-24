@@ -47,10 +47,6 @@ title: 如何在 Word 中创建饼图并保存为 PNG
 url: /zh/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中创建饼图并保存为 PNG
 
 如果您需要在 Microsoft Word 文件中 **创建饼图** 对象，本指南将向您展示如何使用 Java 完成此操作。您还将学习如何 **添加数据系列** 到图表以及 **将图表保存为 PNG**，以便在 Word 之外重复使用该可视化。
@@ -165,8 +161,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **将图表保存为 PNG**（`radial.png`）。
 4. 将修改后的 Word 文件持久化为 `output.docx`。
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源均提供完整可运行的代码示例和逐步说明。
@@ -174,8 +168,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [使用 Aspose.Words for .NET 创建 Word 散点图](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [在 Word 中使用 Aspose.Words for .NET 插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

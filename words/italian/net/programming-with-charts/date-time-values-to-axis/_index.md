@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere valori di data e ora all'asse di un grafico
 
 ## Introduzione
@@ -134,14 +128,3 @@ Assolutamente! Puoi aggiungere più serie al tuo grafico chiamando il `Series.Ad
 ### Dove posso trovare una documentazione più dettagliata per Aspose.Words per .NET?
 
 Puoi trovare una documentazione più dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

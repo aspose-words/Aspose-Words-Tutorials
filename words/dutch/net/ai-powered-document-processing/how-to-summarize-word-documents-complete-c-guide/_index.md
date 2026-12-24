@@ -22,10 +22,6 @@ title: Hoe Word-documenten samen te vatten – Complete C#-gids
 url: /nl/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Word-documenten samen te vatten – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je Word**-bestanden kunt samenvatten zonder alinea's te kopiëren en plakken in een notitie‑app? Je bent niet de enige. In veel projecten—juridische beoordelingen, onderzoeks‑samenvattingen of snelle statusrapporten—een beknopt overzicht van een groot `.docx` krijgen is een dagelijks pijnpunt.  
@@ -208,8 +204,3 @@ Probeer het, pas de temperatuur aan, en zie hoe je Word‑bestanden direct verte
 --- 
 
 *Klaar om meer te ontdekken? Bekijk onze tutorials over “**generate PDF with Aspose.Words**” en “**integrate Azure OpenAI with C#**” voor diepere duiken in documentautomatisering.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

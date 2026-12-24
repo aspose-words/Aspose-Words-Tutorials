@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में संरेखित HTML सम्मिलित करें
 यह ट्यूटोरियल दर्शाता है कि Aspose.Words for .NET के DocumentBuilder का उपयोग करके HTML मार्कअप को Word दस्तावेज़ में एम्बेड कैसे किया जाए और उसकी संरेखण को कैसे नियंत्रित किया जाए। आप देखेंगे कि HTML कैसे सम्मिलित किया जाता है, पैराग्राफ संरेखण (बाएँ, केंद्र, या दाएँ) कैसे सेट किया जाता है, और फिर परिणामी दस्तावेज़ को कैसे सहेजा जाता है। यह उदाहरण उन डेवलपर्स के लिए आदर्श है जिन्हें प्रोग्रामेटिक रूप से Word फ़ाइलें बनाते समय वेब‑स्टाइल फ़ॉर्मेटिंग को बनाए रखना होता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: असमर्थित टैग को नजरअंदाज किय�
 
 **Q: क्या दस्तावेज़ को सहेजने से पहले DocumentBuilder को बंद करना आवश्यक है?**  
 A: कोई स्पष्ट बंद करने की आवश्यकता नहीं है; HTML सम्मिलित करने के बाद आप सीधे इच्छित फ़ाइल नाम और फ़ॉर्मेट के साथ doc.Save को कॉल कर सकते हैं, और Builder के संसाधन स्वतः मुक्त हो जाते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

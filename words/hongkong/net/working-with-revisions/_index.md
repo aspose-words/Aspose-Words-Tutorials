@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字處理與修訂
 
 具有修訂功能的文字處理教學將引導您了解 Aspose.Words for .NET 中帶有修訂功能的文字處理功能。這些教學課程向您展示如何在 Word 文件中新增、接受、拒絕和檢視修訂。您還將學習如何瀏覽修訂、檢索有關每個修訂的詳細資訊以及執行合併修訂等進階操作。
@@ -33,14 +27,3 @@
 | [存取修訂版本](./access-revised-version/) |了解如何使用 Aspose.Words for .NET 存取和顯示文件的修訂版本。按照我們的逐步指南實現無縫文件管理。 |
 | [在追蹤文件中移動節點](./move-node-in-tracked-document/) |透過我們詳細的逐步指南了解如何使用 Aspose.Words for .NET 在追蹤的 Word 文件中移動節點。非常適合開發人員。 |
 | [形狀修改](./shape-revision/) |透過本綜合指南了解如何使用 Aspose.Words for .NET 處理 Word 文件中的形狀修訂。掌握追蹤變化、插入形狀等。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

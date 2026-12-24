@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Words v Javě: Komplexní průvodce vlastními možnostmi přiblížení a zobrazení
 
 ## Zavedení
@@ -243,13 +236,3 @@ Uložte si vícestránkový dokument s viditelnými ohraničeními stránek.
 
 ## Závěr
 V této příručce jste se naučili, jak používat Aspose.Words pro Javu k přizpůsobení faktorů přiblížení, nastavení různých typů přiblížení a správě vizuálních prvků, jako jsou tvary pozadí a ohraničení stránky. Tyto funkce vám umožňují programově vylepšit prezentaci vašich dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

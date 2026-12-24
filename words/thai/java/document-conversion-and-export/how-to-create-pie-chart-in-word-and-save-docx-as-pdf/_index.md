@@ -34,10 +34,6 @@ title: วิธีสร้างแผนภูมิวงกลมใน Wor
 url: /th/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิวงกลมใน Word และบันทึก docx เป็น PDF
 
 หากคุณต้องการ **สร้างแผนภูมิวงกลม** ภายในเอกสาร Word แล้ว **บันทึก docx เป็น PDF** บทเรียนนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นตัวอย่างที่ทำงานได้ครบถ้วนซึ่งแปลงไฟล์ .docx เป็น PDF พร้อมฝังแผนภูมิวงกลม ทำให้คุณตอบคำถาม “วิธีเพิ่มแผนภูมิ” ได้โดยไม่ต้องค้นหาชิ้นส่วนกระ散
@@ -193,8 +189,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [วิธีแทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [วิธีบันทึก Word เป็น PDF และสร้าง PDF ที่เข้าถึงได้ใน Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [วิธีสร้างแผนภูมิใน Word ด้วย Java และ Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

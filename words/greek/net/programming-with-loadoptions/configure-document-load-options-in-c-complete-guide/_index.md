@@ -73,10 +73,6 @@ title: Διαμόρφωση επιλογών φόρτωσης εγγράφου �
 url: /el/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση επιλογών φόρτωσης εγγράφου σε C# – Πλήρης Οδηγός
 
 Σας έχει συμβεί ποτέ να χρειάζεται να **διαμορφώσετε επιλογές φόρτωσης εγγράφου** σε C# επειδή η προεπιλεγμένη συμπεριφορά φόρτωσης δεν ήταν επαρκής; Ίσως βλέπετε απροσδόκητες αντικαταστάσεις γραμματοσειρών ή θέλετε να καταγράψετε κάθε προειδοποίηση που εμφανίζεται κατά την εισαγωγή ενός αρχείου. Σε αυτό το σεμινάριο θα περάσουμε βήμα‑βήμα από μια πρακτική, ολοκληρωμένη λύση που όχι μόνο ρυθμίζει αυτές τις επιλογές, αλλά επίσης δείχνει ένα **callback προειδοποίησης** για προειδοποιήσεις αντικατάστασης γραμματοσειρών.
@@ -270,8 +266,3 @@ Document loaded and saved to C:\Your\Path\output.pdf
 - [Κατακτήστε τις Επιλογές Φόρτωσης Markdown του Aspose.Words σε Python για Βελτιωμένη Επεξεργασία Εγγράφων](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Βελτιστοποίηση Φόρτωσης Εγγράφων με Επιλογές HTML, RTF και TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Χρήση Επιλογών και Ρυθμίσεων Εγγράφου στο Aspose.Words για Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

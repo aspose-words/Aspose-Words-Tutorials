@@ -8,12 +8,6 @@ url: /zh/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 提取文本
 
 ## 如何使用 Aspose.Words for Java 提取文本
@@ -268,11 +262,3 @@ A: 能，但建议使用带有 `LoadFormat` 和 `MemoryOptimization` 的 `LoadOp
 **最后更新：** 2026-01-01  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

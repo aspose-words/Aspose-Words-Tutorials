@@ -44,10 +44,6 @@ title: สร้างเอกสาร Word ใหม่ – คู่มื�
 url: /th/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ใหม่ – เพิ่ม Structured Document Tag
 
 เคยสงสัยไหมว่า **สร้างเอกสาร word ใหม่** ที่มีตัวแทนตำแหน่ง (placeholder) พร้อมใช้งานสำหรับผู้ใช้แล้วหรือยัง? คุณไม่ได้เป็นคนเดียว ในแอปธุรกิจหลาย ๆ ตัวคุณต้องการไฟล์ Word ที่มีคอนโทรล—เช่นฟิลด์ฟอร์มที่บอกว่า “Enter text here” จนกว่าผู้ใช้จะพิมพ์อะไรสักอย่าง  
@@ -213,8 +209,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

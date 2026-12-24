@@ -31,10 +31,6 @@ title: Vytvořte obdélníkový tvar v Pythonu – tutoriál Aspose.Words
 url: /cs/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru v Pythonu – tutoriál Aspose.Words
 
 Už jste se někdy zamýšleli **jak vytvořit obdélníkový tvar** ve Word dokumentu během programování v Pythonu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují rychlý vizuální prvek – například barevné políčko s jemným stínem – a pak celý výstup exportují jako PDF.  
@@ -230,8 +226,3 @@ Prošli jsme všemi kroky potřebnými k **vytvoření obdélníkového tvaru** 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

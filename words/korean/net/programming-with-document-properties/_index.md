@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 속성을 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 문서 속성을 활용한 단어 처리 방법을 자세히 설명합니다. 이 튜토리얼에서는 제목, 작성자, 키워드 등의 속성에 액세스하고, 수정하고, 삭제하여 Word 문서를 개인 설정하는 방법을 알아봅니다. 또한, 특정 요구 사항에 맞게 사용자 지정 속성을 추가하는 방법도 알아봅니다.
@@ -33,13 +27,3 @@ Aspose.Words for .NET 튜토리얼에서는 문서 속성을 활용한 단어 �
 | [측정 단위 간 변환](./convert-between-measurement-units/) | Aspose.Words for .NET에서 측정 단위를 변환하는 방법을 알아보세요. 단계별 가이드를 따라 문서 여백, 머리글, 바닥글을 인치와 포인트로 설정하세요. |
 | [제어 문자 사용](./use-control-characters/) | Aspose.Words for .NET을 사용하여 Word 문서 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 텍스트 바꾸기 등을 다루어 워크플로우를 효율적으로 만들어 줍니다. |
 | [Word 문서에서 페이지 수 세기 – 복구 및 계산](./how-to-count-pages-in-a-word-document-recover-count/) | Aspose.Words for .NET을 사용하여 Word 문서의 페이지 수를 계산하고, 누락된 페이지를 복구하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

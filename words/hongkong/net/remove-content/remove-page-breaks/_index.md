@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除Word文檔中的分頁符
 
 ## 介紹
@@ -125,14 +119,3 @@ Aspose.Words 提供免費試用。如需長期使用，您可以從 [Aspose 購�
 
 ### Aspose.Words 支援哪些文件格式？
 Aspose.Words 支援多種文件格式，包括 DOCX、DOC、PDF、HTML 等。您可以在 [Aspose 文檔](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάκληση με αποθήκευση σελίδας
 
 ## Εισαγωγή
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.PageSavingCallback.png", imageSa
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;  
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για αναλυτικούς οδηγούς και παραδείγματα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

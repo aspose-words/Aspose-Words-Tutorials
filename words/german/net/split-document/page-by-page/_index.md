@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument nach Seite aufteilen
 
 ## Einführung
@@ -86,14 +80,3 @@ Aspose.Words behält beim Extrahieren die ursprüngliche Formatierung und Ausric
 
 ### Kann ich diesen Vorgang für mehrere Dokumente automatisieren?
 Ja, Sie können ein Skript erstellen, um den Aufteilungsprozess für mehrere Dokumente in einem Verzeichnis zu automatisieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

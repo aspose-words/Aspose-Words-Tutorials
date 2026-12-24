@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαχωριστικού στυλ παραγράφων σε έγγραφο του Word
-
 
 ## Εισαγωγή
 
@@ -108,14 +101,3 @@ using System;
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words δωρεάν;
 Το Aspose.Words προσφέρει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) και παρέχει επίσης [προσωρινές άδειες](https://purchase.aspose.com/temporary-license/) για αξιολόγηση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

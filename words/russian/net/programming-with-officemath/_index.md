@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Officemath
 
 Учебники Aspose.Words for .NET по обработке слов с помощью OfficeMath проведут вас по использованию функциональности OfficeMath для обработки и форматирования математических уравнений в документах Word. Вы узнаете, как создавать, изменять и удалять математические уравнения, а также как применять определенные стили и форматирование. Эти учебники предоставят вам глубокое понимание обработки математических уравнений в документах Word.
@@ -35,13 +29,3 @@
 | [Сохранить docx как txt – экспортировать уравнения Word в MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | Узнайте, как экспортировать уравнения Word из docx в MathML, сохранив документ как txt, используя Aspose.Words для .NET и C#. |
 
 | [Конвертировать уравнения Word в LaTeX – Полное руководство C#](./convert-word-equations-to-latex-complete-c-guide/) | Полное руководство по конвертации уравнений Word в LaTeX с использованием C# и Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

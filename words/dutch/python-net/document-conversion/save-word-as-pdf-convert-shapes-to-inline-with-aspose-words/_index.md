@@ -58,10 +58,6 @@ title: Word opslaan als PDF – Vormen converteren naar inline met Aspose.Words
 url: /nl/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Convert Shapes to Inline with Aspose.Words
 
 Heb je je ooit afgevraagd hoe je **Word als PDF kunt opslaan** terwijl je die vervelende zwevende vormen precies op de gewenste plaats houdt? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer een DOCX met afbeeldingen, tekstvakken of grafieken eindigt met slecht uitgelijnde inhoud in de resulterende PDF.  
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

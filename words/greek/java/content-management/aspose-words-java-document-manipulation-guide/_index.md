@@ -13,12 +13,6 @@ url: /el/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Χρώματος Φόντου Σελίδας με Aspose.Words για Java
 
 Σε αυτό το tutorial θα ανακαλύψετε **how to set page background color** χρησιμοποιώντας το Aspose.Words για Java και θα εξερευνήσετε σχετικές εργασίες όπως **changing page color word** documents, **merging document sections**, **creating document background images**, και **importing a section from a document**. Στο τέλος, θα έχετε μια σταθερή, έτοιμη για παραγωγή ροή εργασίας για την προσαρμογή της εμφάνισης και της δομής των αρχείων Word προγραμματιστικά.
@@ -276,11 +270,3 @@ A: Φορτώστε το έγγραφο με `new Document("file.doc")`, καλ�
 **Τελευταία ενημέρωση:** 2025-11-26  
 **Δοκιμή με:** Aspose.Words for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

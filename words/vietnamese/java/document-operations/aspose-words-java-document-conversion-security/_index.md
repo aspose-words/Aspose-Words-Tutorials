@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc chuyển đổi và bảo mật tài liệu với Aspose.Words Java
 
 ## Giới thiệu
@@ -206,13 +199,3 @@ A: Đảm bảo bạn đã đặt mật khẩu bằng cách sử dụng `saveOpt
 
 **H: Tôi phải làm sao để khắc phục sự cố tải tài liệu được mã hóa?**
 A: Hãy đảm bảo sử dụng đúng mật khẩu khi tải tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

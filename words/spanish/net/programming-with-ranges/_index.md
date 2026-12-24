@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con rangos
 
 Los tutoriales de Aspose.Words para .NET "Procesamiento de texto con rangos" son un recurso completo para aprender a manipular y trabajar con rangos de texto en documentos de Word. Estos tutoriales le guiarán mediante ejemplos prácticos, mostrando cómo seleccionar, copiar, mover y eliminar rangos de texto, así como cómo aplicarles formato específico.
@@ -26,14 +20,3 @@ Tanto si eres principiante como desarrollador experimentado, estos tutoriales te
 | --- | --- |
 | [Eliminar texto en rangos en un documento de Word](./ranges-delete-text/) Aprenda a eliminar texto de un rango en un documento de Word usando Aspose.Words para .NET con este tutorial paso a paso. Ideal para desarrolladores de C#.
 | [Obtener texto en un documento de Word mediante rangos](./ranges-get-text/) Extraiga texto de documentos de Word fácilmente con Aspose.Words para .NET. Siga nuestra guía detallada para comenzar fácilmente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

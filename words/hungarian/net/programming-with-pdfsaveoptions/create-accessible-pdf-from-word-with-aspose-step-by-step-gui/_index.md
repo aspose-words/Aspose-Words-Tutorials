@@ -24,10 +24,6 @@ title: Akadálymentes PDF létrehozása Wordből az Aspose-szal – Lépésről 
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre hozzáférhető PDF-et Word-ből Aspose segítségével – Teljes útmutató
 
 Valaha szüksége volt **hozzáférhető PDF** létrehozására egy Word dokumentumból, de nem volt biztos benne, melyik könyvtár kezeli a megfelelőségi részleteket? Nem egyedül van. Sok fejlesztő keres egy megbízható módot, hogy *Word‑t PDF‑re* konvertáljon, miközben a fájl használható marad a képernyőolvasók és egyéb segítő technológiák számára.  
@@ -257,8 +253,3 @@ Most bemutattuk, hogyan **hozzunk létre hozzáférhető PDF‑et** egy Word fá
 - Kombinálja ezt a konverziót egy web API‑val, hogy a felhasználók DOCX fájlokat tölthessenek fel, és azonnal kapjanak hozzáférhető PDF‑et.
 
 Van még kérdése? Hagyjon megjegyzést, vagy tekintse meg az Aspose hivatalos dokumentációját a haladó forgatókönyvekhez. Boldog kódolást, és legyenek a PDF‑jei mindig hozzáférhetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

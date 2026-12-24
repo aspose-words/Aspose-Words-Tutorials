@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geração de Índice
 
 ## Introdução
@@ -42,7 +36,6 @@ Siga estas etapas para gerar um TOC dinâmico no seu documento do Word.
 
 O primeiro passo é criar um novo documento e usar o `DocumentBuilder` classe para manipulá-lo.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Etapa 2: Insira o Índice
 
 Agora, vamos inserir o TOC no início do documento.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Etapa 3: adicione títulos para preencher o TOC
 
 Para preencher o TOC, você precisa adicionar parágrafos com estilos de título.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Para demonstrar os níveis do TOC, inclua títulos aninhados.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 O campo TOC deve ser atualizado para exibir os títulos mais recentes.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Etapa 6: Salve o documento
 
 Por fim, salve o documento no formato desejado.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Sim, o TOC aparecerá no PDF se você salvar o documento em `.pdf` formatar.
 
 ### Onde posso encontrar mais documentação?
 Confira o [Documentação do Aspose.Words para Java](https://reference.aspose.com/words/java/) para mais exemplos e detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

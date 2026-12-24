@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج جدول المحتويات في مستند Word
 
 ## مقدمة
@@ -136,14 +130,3 @@ doc.Save(dataDir + "InsertTableOfContentsUsingAsposeWords.docx");
 
 ### أين يمكنني العثور على مزيد من المساعدة والدعم لـ Aspose.Words؟
 لمزيد من المساعدة، قم بزيارة [منتدى Aspose.Words](https://forum.aspose.com/c/words/8) أو تحقق من [الوثائق الرسمية](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

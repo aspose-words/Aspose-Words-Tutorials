@@ -33,10 +33,6 @@ title: 워드 문서를 프로그래밍으로 생성하기 – 콘텐츠 컨트�
 url: /ko/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그램 방식으로 워드 문서 만들기 – 콘텐츠 컨트롤 및 플레이스홀더 추가
 
 프로그램 방식으로 워드 문서를 만들어야 한다면, 이 튜토리얼은 완전하고 바로 실행 가능한 솔루션을 보여줍니다. **add content control to word**를 수행하고 의미 있는 제목을 부여하며, **set placeholder text word**를 설정하여 최종 사용자가 나중에 데이터를 입력할 수 있게 합니다.
@@ -230,8 +226,3 @@ class Program
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

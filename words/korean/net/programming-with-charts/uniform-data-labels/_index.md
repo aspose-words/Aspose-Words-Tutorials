@@ -55,23 +55,11 @@ og_description: Aspose.Words for .NET을 사용하여 모든 차트 레이블에
 og_image_alt: Aspose.Words for .NET을 사용하여 만든 Word 문서에 열 차트를 포함하고, 모든 데이터 레이블이 동일한 글꼴 크기와 색상을 공유하는 예시 가이드입니다.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 열 차트에 균일한 데이터 레이블 설정
 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 Word 문서를 생성하고, 열 차트를 삽입하며, 사용자 지정 데이터 시리즈를 추가하는 방법을 보여줍니다. 이어서 차트의 모든 시리즈가 동일한 레이블을 표시하도록 기본 데이터 레이블 글꼴 크기와 색상을 정의하는 방법을 시연합니다. 하나의 스타일을 적용함으로써 차트 전체에 일관된 시각적 모습을 보장할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: 데이터 레이블이 숨겨지므로 적용한 글꼴 설정이 보이지 �
 
 **Q: 코드에서 나중에 다른 시리즈를 추가하면 다시 시리즈를 순회해야 하나요?**  
 A: 예—각 `ChartSeries`는 자체 `DataLabels` 객체를 가지고 있으므로 초기 루프 이후에 추가된 시리즈도 `HasDataLabels`, `ShowValue` 및 글꼴 속성을 설정해야 합니다. 이를 위해 다시 루프를 돌리거나 스타일링을 헬퍼 메서드로 추출하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

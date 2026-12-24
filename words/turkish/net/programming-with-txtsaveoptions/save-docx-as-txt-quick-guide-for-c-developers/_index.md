@@ -23,10 +23,6 @@ title: docx'i txt olarak kaydet – C# geliştiricileri için hızlı rehber
 url: /tr/net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydet – Tam C# Öğreticisi
 
 Hiç **docx dosyasını txt olarak kaydetmek** gerekti ama denklemlerin bütünlüğünü nasıl koruyacağınızdan emin değildiniz mi? Tek başınıza değilsiniz. Birçok otomasyon hattında **Word'ü txt'ye dönüştürmek** zorundayız ve matematik işaretlemesini korurken, geleneksel kopyala‑yapıştır yöntemi işe yaramaz.  
@@ -174,8 +170,3 @@ Sıradaki adım ne?
 `TxtSaveOptions` ayarlarıyla kodlamayı, satır sonlarını veya özel ayırıcıları ince ayar yaparak denemekten çekinmeyin. Ve bir sorunla karşılaşırsanız, Aspose topluluk forumları yardım almak için sağlam bir yerdir.
 
 Kodlamanız keyifli olsun, metin dışa aktarımlarınız temiz, denklemleriniz ise güzel bir şekilde render edilmiş olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

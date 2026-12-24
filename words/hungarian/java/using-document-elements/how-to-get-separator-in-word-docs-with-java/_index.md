@@ -56,10 +56,6 @@ title: Hogyan lehet elválasztót kapni Word dokumentumokban Java-val
 url: /hu/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan szerezhetünk elválasztót Word dokumentumokban Java-val
 
 Ha szükséged van arra, hogy **how to get separator** egy Word fájlból, ez az útmutató megmutatja a pontos lépéseket Java-ban. Megtanulod, hogyan **load a Word document**, megtaláld az első lábjegyzetet, lekérd az elválasztó karakterét, és **display footnote separator** a konzolban.
@@ -299,8 +295,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java‑val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hogyan távolítsuk el a láblécet Word dokumentumokból az Aspose.Words for Java használatával](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java segítségével](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

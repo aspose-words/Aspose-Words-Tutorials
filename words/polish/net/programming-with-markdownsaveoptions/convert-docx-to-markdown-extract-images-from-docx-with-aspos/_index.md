@@ -25,10 +25,6 @@ title: Konwertuj DOCX na Markdown – wyodrębnij obrazy z DOCX przy użyciu Asp
 url: /pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-extract-images-from-docx-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj DOCX do Markdown – Wyodrębnij obrazy z DOCX w C#
 
 Kiedykolwiek potrzebowałeś **konwertować DOCX do Markdown**, ale miałeś problem z tym, że obrazy znikają w wyniku? Nie jesteś jedyny. W wielu projektach wersja markdown jest idealna do kontroli wersji lub generatorów stron statycznych, jednak obrazy zostają pominięte, zamieniając bogaty dokument w pusty plik tekstowy.  
@@ -308,8 +304,3 @@ W jednym przebiegu kod:
 
 From here you can:
 - Plug
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

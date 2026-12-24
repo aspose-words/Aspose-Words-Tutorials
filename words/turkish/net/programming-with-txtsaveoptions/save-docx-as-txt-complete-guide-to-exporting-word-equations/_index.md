@@ -25,10 +25,6 @@ title: docx'i txt olarak kaydet – Word denklemlerini LaTeX'e aktarmak için ta
 url: /tr/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i txt olarak kaydet – Word denklemlerini LaTeX'e dışa aktar
 
 Hiç **docx'i txt olarak kaydet**meniz gerektiğinde, Word dosyanızdaki süslü matematiği kaybedeceğinizden endişe ettiniz mi? Yalnız değilsiniz. Birçok bilimsel iş akışında bir belgenin düz metin sürümü zorunludur, ancak denklemlerin temiz LaTeX işaretlemesi olarak korunmasını da istersiniz.  
@@ -240,8 +236,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bu iş akışını bir markdown ü
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. İyi kodlamalar ve Word denklemlerini temiz LaTeX'e dönüştürmenin sadeliğinin tadını çıkarın! 
 
 ![DOCX'i TXT olarak kaydetme ve LaTeX denklemleri](placeholder-image.png "docx'i txt örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

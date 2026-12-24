@@ -22,13 +22,6 @@ title: Tạo hình chữ nhật trong Word bằng Aspose.Words – Hướng dẫ
 url: /vi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật trong Word bằng Aspose.Words – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo hình chữ nhật** trong một tệp Word nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, “làm sao để thêm bóng cho một hình và vẫn giữ cho tài liệu có thể chỉnh sửa?” Trong tutorial này chúng tôi sẽ trả lời câu hỏi đó và cũng chỉ cho bạn **cách thêm bóng**, **đặt kích thước hình**, và **lưu tài liệu Word** trong một quy trình liền mạch.
@@ -210,8 +203,3 @@ Bây giờ bạn đã biết cách **tạo hình chữ nhật** trong tệp Word
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay hình chữ nhật bằng hình có góc bo tròn, thử nghiệm các màu bóng khác nhau, hoặc nhúng hình vào trong một ô bảng. Mỗi thay đổi đều củng cố các khái niệm cốt lõi mà chúng ta đã đề cập.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với các biến thể của bạn, hoặc khám phá các tutorial khác của chúng tôi về tự động hoá Word, như chèn hình ảnh hoặc tạo bảng với Aspose.Words. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

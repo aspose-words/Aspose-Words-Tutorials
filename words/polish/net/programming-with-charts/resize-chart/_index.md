@@ -74,23 +74,11 @@ og_description: Utrzymaj proporcje wykresu, automatycznie zmieniając jego rozmi
 og_image_alt: Zrzut ekranu pokazujący wykres kolumnowy automatycznie dopasowany do dokumentu Word w formacie A4 przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proporcjonalne skalowanie wykresu przy zmianie rozmiaru strony w Word przy użyciu Aspose.Words
 Ten samouczek pokazuje, jak wstawić wykres kolumnowy do dokumentu Word, przełączyć rozmiar strony dokumentu na A4 i sprawić, aby wykres automatycznie zmieniał rozmiar, pozostając proporcjonalnym do nowej szerokości strony. Postępując zgodnie z krokami, zobaczysz, jak wykres dostosowuje swoje wymiary bez ręcznego skalowania, zapewniając spójny układ w różnych formatach stron.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Warunek `if (chartContainer.HasChart)` zapobiega przypisaniu `Width` i `Heigh
 
 **Q: Czy mogę zmienić współczynnik skalowania 80 % na inną wartość?**  
 A: Oczywiście — zamień mnożnik `0.8` na dowolną proporcję, którą preferujesz; reszta logiki skalowania nadal zachowa pierwotny współczynnik proporcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

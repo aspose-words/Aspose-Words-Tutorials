@@ -58,10 +58,6 @@ title: Aspose.WordsでDOCXをPDFに保存する – 完全ステップバイス�
 url: /ja/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.WordsでDOCXをPDFとして保存 – 完全ステップバイステップガイド
 
 浮動形状のレイアウトを失わずに **save DOCX as PDF** する方法を考えたことがありますか？ あなただけではありません—開発者は汎用コンバータを呼び出すだけで、画像がずれる問題と常に戦っています。良いニュースは、Aspose.Words が細かい制御を提供し、PDF が元の Word ファイルとまったく同じように見えることです。
@@ -233,8 +229,3 @@ A: `docx2pdf` は Windows にインストールされた Microsoft Word に依�
 - [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換して PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java を使用して HTML をロードし DOCX として保存する方法](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

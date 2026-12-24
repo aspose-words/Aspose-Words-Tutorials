@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη τύπων λέξεων αναθεώρησης
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ for (int i = 0; i < paragraphs.Count; i++)
 ### Μπορώ να χρησιμοποιήσω το Aspose.Words για .NET σε ένα μη εμπορικό έργο;
 
 Ναι, το Aspose.Words για .NET μπορεί να χρησιμοποιηθεί τόσο σε εμπορικά όσο και σε μη εμπορικά έργα, αλλά φροντίστε να ελέγξετε τους όρους αδειοδότησης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

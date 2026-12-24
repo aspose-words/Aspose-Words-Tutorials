@@ -64,23 +64,11 @@ og_description: Verwijder de plot area border terwijl de aslijnen zichtbaar blij
 og_image_alt: Gids die een Word‑document toont met een column chart waarin de plot area border verborgen is, maar de aslijnen zichtbaar blijven, met Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plot Area Border verbergen in een column chart met Aspose.Words
 In deze tutorial leer je hoe je een Word‑document genereert, een column chart invoegt, deze vult met voorbeeldgegevens, en vervolgens de plot area border van de chart verbergt terwijl de aslijnen zichtbaar blijven. De stap‑voor‑stap code demonstreert elke bewerking en eindigt met het opslaan van het document, zodat je het resultaat meteen kunt zien.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Ja, de `Stroke`‑eigenschap staat los van `ChartType`, dus het instellen van
 
 **Q: Moet ik de chart vernieuwen na het aanroepen van `columnChart.Series.Clear()`, voordat ik het document opsla?**  
 A: Er is geen extra vernieuwing nodig; het wissen van de series en het toevoegen van een nieuwe werkt de chart intern bij, en `wordDoc.Save(...)` schrijft de huidige staat naar het .docx‑bestand.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

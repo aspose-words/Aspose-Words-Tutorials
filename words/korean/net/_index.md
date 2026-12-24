@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 시각적 튜토리얼을 위한 Aspose.Words
  
 Aspose.Words for .NET은 개발자가 .NET 애플리케이션에서 문서 조작을 최대한 활용할 수 있도록 설계된 광범위한 시각적 자습서 라이브러리를 제공합니다. Aspose를 처음 사용하든, 사용 기술을 향상시키고 싶든, 이 단계별 자습서는 Word 문서 작성 및 편집부터 다른 형식으로 변환까지 다양한 주제를 다룹니다. 시각적 가이드는 복잡한 프로세스를 간단하고 따라 하기 쉬운 단계로 나누어 이해하기 쉽게 도와줍니다. 각 자습서를 통해 프로젝트에서 문서 관리를 효율적으로 구현하는 데 필요한 지식을 습득하게 될 것입니다.
  
 Aspose.Words for .NET 시각적 튜토리얼은 이미지, 표, 양식 필드 삽입, 다양한 소스의 라이선스 적용 등 다양한 사용 사례를 다룹니다. 이 튜토리얼을 따라 하면 Word 문서 작업을 자동화하고 애플리케이션에 원활하게 통합하는 방법을 빠르게 익힐 수 있습니다. 각 튜토리얼은 실습 중심의 학습을 제공하여 이론 이해뿐만 아니라 실무 경험까지 얻을 수 있도록 설계되었습니다. 명확한 설명과 시각적 데모를 제공하는 이 튜토리얼은 문서 처리 능력을 향상시키고자 하는 개발자에게 매우 유용한 자료입니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 문서 작성기를 사용하여 콘텐츠 추가 ](./add-content-using-document-builder/)
 Document Builder 클래스를 사용하여 프로그래밍 방식으로 Word 문서에 텍스트, 표, 이미지 및 기타 요소를 삽입하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="Aspose.Words를 사용하여 표가 있는 Word 문서 만들기" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="Aspose.Words를 사용하여 여러 페이지로 구성된 Word 문서 만들기" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title=".NET에서 떠다니는 이미지가 있는 Word 문서 만들기" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title=".NET에서 가로줄을 사용하여 Word 문서 만들기" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="Word 문서에 인라인 이미지 삽입" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="Aspose.Words for .NET을 사용하여 Word 문서 만들기" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title=".NET에서 목차가 있는 Word 문서 만들기" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 표 스타일 및 서식 작업](./working-with-table-styles-and-formatting/)
 테두리, 스타일, 셀 패딩을 설정하는 것을 포함하여 Word 문서에서 표를 만들고, 서식을 지정하고, 사용자 지정하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="Word에서 표에 윤곽선 테두리 적용" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="Word 문서에 행 서식 적용" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="Word for .NET에서 표 테두리 수정" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="Aspose.Words를 사용하여 Word에서 스타일이 적용된 테이블 만들기" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="Aspose.Words에서 패딩을 사용하여 Word 테이블 셀 만들기" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title=".NET용 Word 문서에서 스타일이 적용된 테이블 만들기" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="표 테두리 및 음영을 사용하여 Word 문서 만들기" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="Word 문서에서 표 만들기 및 서식 지정" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="Aspose.Words를 사용하여 Word에서 서식이 지정된 표 만들기" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="Word에서 표에 제목 및 설명 추가" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words를 사용한 .NET용 문서 서식 지정](./document-styling/)
 Word 파일의 시각적 매력을 높이기 위해 단락, 목록 및 문서 요소에 다양한 서식 옵션을 적용하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="Aspose.Words에서 문단에 테두리 및 음영 적용" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="Aspose.Words에서 Word 문서 만들기 및 스타일 지정" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="Aspose.Words를 사용하여 Word에서 다단계 목록 만들기" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="문단 형식" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 차트 작업](./working-with-charts/)
 Word 문서에 막대형, 선형, 분산형 차트 등 다양한 유형의 차트를 삽입하고 사용자 지정하는 방법을 알아보세요.
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="차트가 있는 문서 만들기" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="Word에서 선형 차트 만들기" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="Word 문서에 영역 차트 삽입" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="Word에 거품형 차트 삽입" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="Word에 막대형 차트 삽입" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="단어 분산형 차트 만들기" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="Word에 간단한 막대형 차트 삽입" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 글꼴 작업](./font-styling/)
 Word 문서에서 글꼴 스타일, 줄 간격, 강조 표시 및 기타 인쇄 설정과 같은 글꼴 관련 기능을 살펴보세요.
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="Word에서 글꼴 서식 만들기" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="Word 문서에서 글꼴 줄 간격 가져오기" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="Word 문서에 강조 표시 설정" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 폼 필드 작업](./working-with-form-fields/)
 Word 문서 내에서 텍스트 입력, 드롭다운 목록, 확인란 등의 양식 필드를 삽입하고 관리하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="Word 문서에 콤보 상자 양식 필드 삽입" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 머리글 및 바닥글 작업](./header-footer-formatting/)
 이미지, 페이지 번호, 텍스트를 추가하는 것을 포함하여 머리글과 바닥글을 만들고 조작하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="머리글과 바닥글이 있는 Word 문서 만들기" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="Word 문서 머리글에 이미지 삽입" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 섹션 작업](./document-sections/)
 문서를 섹션으로 구성하고 다양한 머리글, 바닥글 및 서식 스타일을 적용하는 방법을 이해합니다.
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="Word 문서에 새 섹션 추가" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="Word 문서에 콘텐츠 추가 및 앞에 추가" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 도형 작업](./working-with-shapes/)
 그룹화된 모양과 미리 정의된 그림을 포함한 다양한 모양을 Word 문서에 삽입하고 조작하는 방법을 알아보세요.
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="Word 문서에서 그룹 모양 만들기" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="Word 문서에 도형 삽입" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Words for .NET에서 워터마크 작업](./working-with-watermark)
 브랜딩이나 보안 목적으로 Word 문서에 텍스트와 이미지 워터마크를 추가하는 방법을 알아보세요.
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="Word 문서에 텍스트 워터마크 추가" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 튜토리얼
 | 제목 | 설명 |
@@ -233,13 +104,3 @@ Word 문서 내에서 텍스트 입력, 드롭다운 목록, 확인란 등의 �
 | [Txtsaveoptions를 사용한 단어 처리](./programming-with-txtsaveoptions/) | Aspose.Words for .NET에서 텍스트 파일 저장 옵션을 사용하여 프로그래밍하는 방법을 알아보세요. C#의 단계별 튜토리얼과 샘플 코드를 통해 인코딩 지정, 텍스트 서식 지정, 줄 바꿈 관리 등을 수행하는 방법을 알아보세요. |  
 | [기본 변환](./basic-conversions/) | Aspose.Words for .NET을 사용하여 기본 변환을 배워보세요. Word 문서를 PDF, HTML, RTF 등 다른 형식으로 쉽게 변환할 수 있습니다. |  
 | [파일 형식을 사용한 단어 처리](./programming-with-fileformat/) | Aspose.Words for .NET에서 파일 형식을 사용하는 방법을 알아보세요. 이 튜토리얼에서는 파일 형식 감지, 형식 간 변환 등 다양한 기능을 안내합니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

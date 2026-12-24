@@ -19,10 +19,6 @@ title: 破損したWord文書を回復するためにリカバリーモードを
 url: /ja/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Aspose.Wordsで壊れたWord文書を復元する方法
 
 Wordファイルを開こうとして、突然読み込めなくなったことはありませんか？壊れた *.docx* を目の前にして、最初からやり直すべきかと悩んでいるかもしれません。朗報です。Aspose.Words の **set recovery mode** を使うと、*load document with recovery* が可能になり、ほとんどのコンテンツをそのまま保持できます。
@@ -165,8 +161,3 @@ public class RecoverWordDocument {
 次の課題に挑みますか？**set recovery mode** と Aspose.Words の **document cleaning** API を組み合わせてみましょう—隠し段落の除去、壊れたハイパーリンクの修正、あるいは復元したファイルを一括で PDF に変換することも可能です。可能性は無限に広がり、壊れた Word ファイルに正面から取り組むための確固たる基盤が手に入りました。
 
 コーディングを楽しんで、文書が健全であり続けますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

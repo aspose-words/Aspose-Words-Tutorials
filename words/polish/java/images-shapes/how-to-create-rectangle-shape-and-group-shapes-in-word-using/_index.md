@@ -59,10 +59,6 @@ title: Jak utworzyć prostokątny kształt i grupować kształty w Wordzie przy 
 url: /pl/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kształt prostokąta i grupować kształty w Wordzie przy użyciu C#
 
 Jeśli potrzebujesz **utworzyć kształt prostokąta** w dokumencie Word, ten samouczek pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak ustawić rozmiar kształtu, pozycję kształtu oraz grupować kształty w Wordzie, aby zachowywały się jako pojedynczy obiekt.
@@ -246,8 +242,3 @@ Kolejne kroki:
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Tworzenie kształtu grupy w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

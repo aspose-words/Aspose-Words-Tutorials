@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtsaveoptions によるワード処理
 
 Aspose.Words for .NET のチュートリアルでは、Word 文書の操作を例に、ライブラリの様々な機能と使用方法を詳しく説明します。チュートリアルの 1 つは、TXT 保存オプションを使用した Words Processing に焦点を当て、Word 文書の書式と構造を維持しながらテキストファイルを生成する方法を紹介します。列区切りの指定や空白の管理など、文書からテキストファイルへの変換をカスタマイズするための様々なオプションの使い方を学習します。
@@ -41,13 +35,3 @@ Aspose.Words for .NET のチュートリアルでは、Word 文書の操作を�
 | [Word から LaTeX をエクスポートする完全ガイド](./how-to-export-latex-from-word-complete-guide-to-export-latex/) Aspose.Words for .NET を使用して、Word 文書を LaTeX 形式にエクスポートする手順とサンプル C# コードを紹介します。 |
 | [docx を txt として保存 – Word の数式を LaTeX にエクスポートする完全ガイド](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) Aspose.Words for .NET を使用して、docx を txt に変換し、Word の数式を LaTeX 形式でエクスポートする方法を詳しく解説します。 |
 | [docx を txt として保存 – Aspose.Words で数式を LaTeX にエクスポート](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) Aspose.Words for .NET を使用して、docx 文書を txt に変換し、数式を LaTeX 形式でエクスポートする方法を学びます。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

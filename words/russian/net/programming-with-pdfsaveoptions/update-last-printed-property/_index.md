@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить последнее напечатанное свойство в документе PDF
 
 ## Введение
@@ -92,14 +86,3 @@ Aspose.Words for .NET предлагает бесплатную пробную �
 
 ### Где я могу найти дополнительную документацию по Aspose.Words для .NET?
 Подробную документацию можно найти на Aspose.Words for .NET [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,11 +23,6 @@ title: Maak laadopties in Java – Detecteer ontbrekende lettertypen & hoe DOCX 
 url: /nl/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Options maken in Java – Ontbrekende lettertypen detecteren & hoe een DOCX te laden
 
 Heb je je ooit afgevraagd hoe je **load options maken** die niet alleen een DOCX lezen, maar je ook laten weten wanneer een lettertype ontbreekt? Je bent niet de enige. Ontbrekende lettertypen kunnen een perfect opgemaakt document veranderen in een rommelig geheel, en ze vroegtijdig opsporen bespaart uren debuggen. In deze tutorial lopen we de exacte stappen door om **ontbrekende lettertypen te detecteren** terwijl we je laten zien **hoe een DOCX**-bestanden laadt met een aangepaste waarschuwing‑callback.
@@ -179,8 +174,3 @@ Voel je vrij om te experimenteren: vervang de `Document`‑constructor door een 
 We hebben je laten zien hoe je **load options maakt** in Java, een callback instelt die **ontbrekende lettertypen detecteert**, en uiteindelijk een **DOCX**‑bestand veilig laadt. Met slechts drie beknopte stappen heb je nu een herbruikbaar patroon dat je in elk Aspose.Words‑project kunt gebruiken.
 
 Heb je vragen over andere bestandsformaten of heb je hulp nodig bij het afstemmen van de callback voor jouw specifieke omgeving? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

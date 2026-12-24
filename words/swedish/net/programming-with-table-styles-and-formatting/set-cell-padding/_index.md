@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in cellfyllning
 
 ## Introduktion
@@ -109,14 +103,3 @@ Det finns ingen specifik gräns, men för mycket utfyllnad kan påverka layouten
 
 ### Kan jag ställa in cellfyllning med hjälp av Microsoft Word?
 Ja, du kan ställa in cellfyllning i Microsoft Word, men med Aspose.Words för .NET kan du automatisera och programmera dokumenthantering.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

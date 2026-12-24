@@ -23,10 +23,6 @@ title: Uložení dokumentu jako PDF v C# – Kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF v C# – Kompletní průvodce
 
 Ever wondered how to **save document as pdf** directly from a Word file without juggling third‑party converters? You’re not alone. Many developers hit a wall when they need an accessible PDF that complies with PDF/UA‑1, especially in regulated industries. The good news? With a few lines of C# and the Aspose.Words library you can **convert word to pdf**, **generate accessible pdf**, and **export docx to pdf** in a single, repeatable workflow.
@@ -210,8 +206,3 @@ Probrali jsme vše, co potřebujete k **save document as pdf** v C# a zároveň 
 Jste připraveni na další krok? Zkuste přidat vodoznaky, ochranu heslem nebo dokonce sloučit několik PDF dohromady – Aspose.Words tyto rozšíření dělá stejně snadno. Pokud narazíte na problémy, podívejte se znovu na tabulku „Časté problémy“ nebo spusťte PDF/UA validátor, abyste udrželi své PDF v souladu.
 
 Šťastné kódování a ať jsou vaše PDF vždy krásná *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

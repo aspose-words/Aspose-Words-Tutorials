@@ -25,10 +25,6 @@ title: Hogyan ágyazz be képeket a Wordből Markdownba konvertáláskor – Tel
 url: /hu/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket Word‑ról Markdown‑ra konvertáláskor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be képeket** egy Markdown fájlba, amelyet egy Word dokumentumból generálsz? Lehet, hogy gyors exportot próbáltál, csak hogy egy csomó lebegő képfájl és törött hivatkozás maradt. Ez egy gyakori fájdalomforrás – különösen, ha egyetlen, hordozható `.md` fájlra van szükséged, amelyet beilleszthetsz egy statikus weboldal generátorba vagy egy GitHub README‑ba.
@@ -260,8 +256,3 @@ Az Aspose `MarkdownSaveOptions` már GFM‑kompatibilis szintaxist generál. Az 
 Természetesen. ugyanaz a `ResourceSavingCallback` működik `HtmlSaveOptions`‑nél is. Csak cseréld ki az opció osztályt, és tartsd meg a Base64 logikát.
 
 ## 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

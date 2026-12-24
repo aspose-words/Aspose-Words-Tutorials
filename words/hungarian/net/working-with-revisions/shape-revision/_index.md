@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzat módosítása
 
 ## Bevezetés
@@ -135,14 +129,3 @@ Igen, az Aspose.Words for .NET metódusokat biztosít a módosítások programoz
 
 ### Használhatom az Aspose.Words for .NET-et más .NET nyelvekkel is a C#-on kívül?
 Abszolút! Az Aspose.Words for .NET bármilyen .NET nyelvvel használható, beleértve a VB.NET-et és az F#-ot is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

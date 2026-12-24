@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorar Cabeçalho Rodapé
 
 ## Introdução
@@ -134,15 +128,3 @@ Sim, você pode anexar vários documentos em um loop repetindo o `AppendDocument
 ### Onde posso encontrar mais exemplos e documentação do Aspose.Words para .NET?
 
 Você pode encontrar documentação e exemplos abrangentes no [Site Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

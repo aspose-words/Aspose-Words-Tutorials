@@ -22,10 +22,6 @@ title: حفظ ملف Word كملف PDF باستخدام Aspose.Words – دلي�
 url: /ar/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ PDF – دليل Java الكامل مع Aspose.Words
 
 هل احتجت يوماً إلى **حفظ Word كـ PDF** لكن النتيجة كانت مشوشة لكل صورة عائمة أو مربع نص؟ لست وحدك. في العديد من المشاريع، خاصةً عند إنشاء التقارير تلقائياً، يكون تخطيط الأشكال هو العامل الحاسم.
@@ -197,8 +193,3 @@ public class PdfFloatingShapeTutorial {
 جرّب ذلك، عدّل إعداد `ExportFloatingShapesAsInlineTag`، ولاحظ كيف يتغيّر الناتج. إذا واجهت حالات خاصة، فإن منتديات مجتمع Aspose ومرجع API هما مكانان ممتازان لطرح أسئلة متابعة.
 
 برمجة سعيدة، واستمتع بتحويل مستندات Word إلى PDFs بلا عيوب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

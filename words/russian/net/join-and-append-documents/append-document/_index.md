@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить документ
-
 
 ## Введение
 
@@ -108,14 +101,3 @@ Aspose.Words for .NET — мощная библиотека, которая по
 ### 5. Могу ли я прикреплять документы разных форматов?
 
 Да, Aspose.Words поддерживает различные форматы, и вы можете добавлять документы разных форматов, таких как DOCX, DOC, RTF и т. д.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

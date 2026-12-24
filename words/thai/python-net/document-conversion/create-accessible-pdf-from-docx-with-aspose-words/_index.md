@@ -55,10 +55,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก DOCX
 url: /th/python/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก DOCX ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word คำแนะนำนี้จะแสดงขั้นตอนอย่างละเอียด โดยทำตามขั้นตอนเหล่านี้คุณจะสามารถ **แปลง docx เป็น pdf** ด้วยการปฏิบัติตามมาตรฐาน PDF/UA ทำให้ผู้ใช้โปรแกรมอ่านหน้าจอสามารถนำทางไฟล์ได้โดยไม่มีปัญหา
@@ -216,8 +212,3 @@ if __name__ == "__main__":
 - [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

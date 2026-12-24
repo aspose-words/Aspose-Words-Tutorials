@@ -23,10 +23,6 @@ title: 使用 Aspose Words 将 Word 保存为 PDF – 完整 C# 指南
 url: /zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Words 将 Word 保存为 PDF – 完整 C# 指南
 
 是否曾想过 **将 Word 保存为 PDF** 而不失去布局精度？也许你尝试过一些免费转换器，却得到图片错位或表格破碎的结果。这种挫败感非常常见，尤其是面对那些喜欢四处跳动的浮动形状时。
@@ -197,8 +193,3 @@ foreach (var file in docxFiles)
 欢迎自行修改代码、添加日志，或集成到 Web API 中。当你拥有坚实的 *convert word document pdf* 基础时，创意的天空才是极限。
 
 祝编码愉快，愿你的 PDF 总是如你所愿完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

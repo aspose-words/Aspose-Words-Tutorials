@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-indeling bijwerken
 
 ## Invoering
@@ -115,7 +109,6 @@ Met deze laatste opslagbewerking worden de door u aangebrachte wijzigingen vastg
 
 Het bijwerken van pagina-indelingen in Word-documenten met Aspose.Words voor .NET is een krachtige manier om ervoor te zorgen dat uw documenten er precies zo uitzien als u wilt. Door deze stappen te volgen, kunt u uw document laden, wijzigingen toepassen, de indeling bijwerken en uw wijzigingen naadloos opslaan. Of u nu lettertypen aanpast, de richting wijzigt of de marges aanpast, dit proces helpt de visuele integriteit van uw documenten te behouden.
 
-
 ## Veelgestelde vragen
 
 ### Waarvoor wordt Aspose.Words voor .NET gebruikt?  
@@ -132,14 +125,3 @@ Aspose biedt een gratis proefversie van de bibliotheek aan, die u kunt verkrijge
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?  
 U kunt ondersteuning krijgen via de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat plovoucí pozici u stolu
 
 ## Zavedení
@@ -118,14 +112,3 @@ Rozhodně! Aspose.Words pro .NET je navržen pro vysoce výkonnou automatizaci d
 
 ### Kde najdu více informací a zdrojů o Aspose.Words pro .NET?
 Podrobnou dokumentaci a zdroje naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

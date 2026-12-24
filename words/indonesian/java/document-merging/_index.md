@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan Dokumen
-
 
 Penggabungan dokumen merupakan aspek penting dari pemrosesan kata dan pemrosesan dokumen yang memungkinkan pengguna untuk menggabungkan beberapa dokumen menjadi satu berkas tunggal yang terpadu. Aspose.Words untuk Java merupakan pustaka yang canggih dan serbaguna yang memfasilitasi penggabungan dokumen yang lancar dalam aplikasi Java. Dalam artikel ini, kita akan membahas dasar-dasar penggabungan dokumen dan mengeksplorasi bagaimana Aspose.Words menyederhanakan proses bagi pengembang Java.
 
@@ -42,13 +35,3 @@ Pelajari cara menggabungkan dan menambahkan dokumen menggunakan Aspose.Words unt
 Pelajari cara membandingkan dokumen untuk mengetahui perbedaannya menggunakan Aspose.Words di Java. Panduan langkah demi langkah kami memastikan manajemen dokumen yang akurat.
 ### [Menggabungkan Dokumen dengan DocumentBuilder](./merging-documents-documentbuilder/)
 Pelajari cara memanipulasi dokumen Word dengan Aspose.Words untuk Java. Buat, edit, gabungkan, dan konversi dokumen secara terprogram dalam Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

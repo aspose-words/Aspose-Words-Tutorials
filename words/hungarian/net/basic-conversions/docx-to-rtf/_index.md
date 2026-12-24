@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx konvertálása RTF-re
 
 ## Bevezetés
@@ -112,15 +106,3 @@ Természetesen! Integrálja ezt a kódot alkalmazásaiba vagy szkriptjeibe, hogy
 
 ### Hol találok további segítséget, ha problémákba ütközöm?
 Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/words/8) közösségi segítségért és támogatásért az Aspose.Words-szel kapcsolatban.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

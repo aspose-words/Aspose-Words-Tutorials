@@ -48,10 +48,6 @@ title: 如何使用 Aspose.Words 儲存 PNG 並為形狀添加陰影
 url: /zh-hant/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 儲存 PNG 並為形狀添加陰影
 
 如果您需要 **how to save PNG** 從 Word 檔案中導出，本指南提供完整且可執行的解決方案。您還將看到如何 **add shadow to shape**、**save document as PDF**，以及 **export Word to PNG**，且全程不離開 Aspose.Words 環境。
@@ -246,8 +242,3 @@ Aspose.Words 會為 `SaveFormat` 支援的所有點陣格式渲染陰影。您�
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

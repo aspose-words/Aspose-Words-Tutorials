@@ -22,10 +22,6 @@ title: Como resumir documentos Word – Guia completo de C#
 url: /pt/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Resumir Documentos Word – Guia Completo em C#
 
 Já se perguntou **como resumir word** sem copiar e colar parágrafos em um aplicativo de notas? Você não está sozinho. Em muitos projetos—revisões jurídicas, resumos de pesquisa ou relatórios rápidos—obter uma visão concisa de um grande `.docx` é um ponto de dor diário.  
@@ -208,8 +204,3 @@ Teste, ajuste a temperatura e veja seus arquivos Word se tornarem instantaneamen
 --- 
 
 *Quer explorar mais? Confira nossos tutoriais sobre “**generate PDF with Aspose.Words**” e “**integrate Azure OpenAI with C#**” para aprofundar a automação de documentos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

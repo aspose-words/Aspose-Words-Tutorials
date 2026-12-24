@@ -68,10 +68,6 @@ url: /zh/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 创建发票模板
 
 在本教程中，您将**创建发票模板**并学习如何使用 Aspose.Words for Java **操作文档变量**。无论是构建计费系统、生成动态报告，还是自动化合同创建，掌握变量集合都能让您快速且可靠地向 Word 文档注入个性化数据。
@@ -246,12 +242,3 @@ A: 能 – 将变量操作与批处理及适当的内存管理相结合，可实
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Master Table Manipulation in Word Documents Using Aspose.Words for Java: A Comprehensive Guide](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Automate Document Signing in Java with Aspose.Words: A Comprehensive Guide](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام نطاقات المستندات في Aspose.Words لـ Java
-
 
 ## مقدمة لاستخدام نطاقات المستندات في Aspose.Words لـ Java
 
@@ -82,14 +75,3 @@ public void rangesGetText() throws Exception
 ### أين يمكنني العثور على مكتبة Aspose.Words لـ Java؟
 
 يمكنك تنزيل مكتبة Aspose.Words for Java من موقع Aspose الإلكتروني [هنا](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

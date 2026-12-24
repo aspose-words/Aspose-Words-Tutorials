@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline-kod
 
 ## Introduktion
@@ -121,14 +115,3 @@ För att tillämpa stilar på befintlig text måste du först markera texten och
 
 ### Kan jag använda Aspose.Words för andra dokumentformat?
 Aspose.Words är utformat specifikt för Word-dokument. För andra format kan du behöva använda andra bibliotek eller konvertera dokumenten till ett kompatibelt format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

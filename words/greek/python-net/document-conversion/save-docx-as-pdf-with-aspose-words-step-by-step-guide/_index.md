@@ -65,10 +65,6 @@ title: Αποθήκευση docx ως pdf με το Aspose.Words – Οδηγό�
 url: /el/python/document-conversion/save-docx-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός
 
 Χρειάζεστε να **αποθηκεύσετε docx ως pdf** χωρίς να ανοίξετε το Microsoft Word; Με το Aspose.Words μπορείτε να **μετατρέψετε Word σε PDF** με μόλις δύο γραμμές κώδικα Python. Είτε δημιουργείτε μια μηχανή αναφορών είτε αυτοματοποιείτε τη δημιουργία τιμολογίων, η δυνατότητα εξαγωγής ενός εγγράφου Word σε PDF είναι καθημερινή απαίτηση για πολλούς προγραμματιστές.
@@ -314,15 +310,9 @@ A: Χρησιμοποιήστε `options.save_mode = aw.saving.PdfSaveMode.PDF_A
 
 ---
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words για Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Εξαγωγή Δομής Εγγράφου Word σε Έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

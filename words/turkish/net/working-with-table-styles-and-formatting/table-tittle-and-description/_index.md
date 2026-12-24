@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak Word'de Tabloya Başlık ve Açıklama Ekleyin
 
 Bu kılavuz, .NET için Aspose.Words kullanarak tablolara başlık ve açıklama ekleyerek Word belgelerinizi nasıl geliştireceğinizi gösterir. Mevcut bir Word belgesindeki tablo özelliklerini nasıl değiştireceğinizi, istenen uyumluluk için kaydetme seçeneklerini nasıl yapılandıracağınızı ve Word 2016 için optimize edilmiş biçimlendirmeyi nasıl sağlayacağınızı öğreneceksiniz. Örnek kod, bir belgeyi yükleme, tablo özelliklerini güncelleme ve dosyayı hassas yapılandırma ayarlarıyla kaydetme konusunda size yol gösterir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:
 
 Aspose.Words for .NET'i kullanmaya başlamak ve bu örneği çalıştırmak için şu basit adımları izleyin:
@@ -39,12 +27,3 @@ Aspose.Words for .NET'i kullanmaya başlamak ve bu örneği çalıştırmak içi
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

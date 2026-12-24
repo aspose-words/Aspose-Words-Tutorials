@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de formulaire de zone de liste déroulante dans un document Word
 
 ## Introduction
@@ -127,14 +121,3 @@ Oui, Aspose.Words prend en charge divers champs de formulaire tels que des zones
 
 ### Où puis-je trouver plus de documentation ?  
 Vous trouverez une documentation détaillée sur le [Page de documentation d'Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

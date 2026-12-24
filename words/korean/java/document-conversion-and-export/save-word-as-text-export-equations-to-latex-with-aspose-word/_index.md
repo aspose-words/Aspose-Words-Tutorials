@@ -22,10 +22,6 @@ title: Word를 텍스트로 저장 – Aspose.Words로 방정식을 LaTeX로 내
 url: /ko/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 텍스트로 저장 – Aspose.Words로 수식을 LaTeX로 내보내기
 
 **Word를 텍스트로 저장**하면서 성가신 수식들을 그대로 유지하고 싶으신가요? 당신만 그런 것이 아닙니다. 많은 과학 워크플로우에서 최종 산출물은 LaTeX 준비가 된 수식을 포함한 일반 텍스트 파일입니다. 다행히 Aspose.Words for Java를 사용하면 옵션만 올바르게 설정하면 라이브러리가 모든 작업을 처리해 줍니다.
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 다음 단계로는 HTML이나 Markdown 같은 다른 형식에 대한 **export word equations latex**를 탐색하거나, 맞춤형 수식 처리를 위해 `OMathXml` 모드를 실험해 볼 수 있습니다. 어느 쪽이든 이제 풍부한 Word 문서를 가볍고 LaTeX‑준비된 텍스트 파일로 변환할 수 있는 신뢰할 만한 기반을 갖추게 되었습니다.
 
 궁금한 점이 있거나 렌더링되지 않는 특이한 수식이 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

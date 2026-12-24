@@ -39,10 +39,6 @@ title: JavaでPDF/UA‑1に準拠したファイルを作成する – 完全ガ
 url: /ja/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDF/UA‑1準拠ファイルを作成 – 完全ガイド
 
 Word文書から **PDF/UA‑1準拠ファイル** を作成したいと思ったことはありますか？ しかし、どの設定を調整すればよいか分からない… あなただけではありません。アクセシビリティは多くの業界で法的・倫理的要件となっており、PDF/UA‑1はPDFがスクリーンリーダーや支援技術、コンプライアンスツールで読めることを保証するISO規格です。
@@ -233,8 +229,3 @@ public class PdfUaDemo {
 - [Word からアクセシブルな PDF を作成 – PDF/UA に変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

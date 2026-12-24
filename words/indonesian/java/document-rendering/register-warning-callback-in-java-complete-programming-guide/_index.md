@@ -30,10 +30,6 @@ title: Mendaftarkan Callback Peringatan di Java – Panduan Pemrograman Lengkap
 url: /id/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftarkan Callback Peringatan di Java – Panduan Pemrograman Lengkap
 
 Pernah perlu **mendaftarkan callback peringatan** di Java tetapi tidak yakin cara menangkap masalah font yang hilang? Anda tidak sendirian. Ketika dokumen bergantung pada tipe huruf khusus, substitusi font secara diam‑diam dapat merusak tata letak, dan satu‑satunya cara andal untuk mendeteksinya adalah dengan mendengarkan peringatan. Dalam panduan ini kami akan membahas solusi praktis yang tidak hanya **mendaftarkan callback peringatan** tetapi juga **mendeteksi font yang hilang** sebelum mereka secara diam‑diam merusak output Anda.
@@ -233,13 +229,7 @@ Siap melangkah lebih jauh? Coba tambahkan folder font, bereksperimen dengan kebi
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang diharapkan!
 
-
 ## Tutorial Terkait
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

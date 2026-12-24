@@ -56,10 +56,6 @@ title: วิธีแปลไฟล์ docx เป็นภาษาฝรั�
 url: /th/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปล docx เป็นภาษาฝรั่งเศสด้วย Aspose.Words AI
 
 หากคุณต้องการ **แปล docx เป็นภาษาฝรั่งเศส** บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธีแปลเอกสาร Word, แปลงภาษาอังกฤษเป็นภาษาฝรั่งเศส, และแปลเอกสารทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด C#  
@@ -204,8 +200,3 @@ Document successfully translated to French.
 - [วิธีแปล DOCX เป็นภาษาฝรั่งเศสและอัตโนมัติการแปลเอกสาร](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [สร้างเอกสาร Word ว่างและแปลเป็นภาษาฝรั่งเศส](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [วิธีแปล docx เป็นภาษาฝรั่งเศสด้วย AI ใน C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

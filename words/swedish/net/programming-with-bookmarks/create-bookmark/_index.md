@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa bokmärke i Word-dokument
 
 ## Introduktion
@@ -142,14 +136,3 @@ Ja, Aspose.Words stöder bokmärken i olika format, inklusive DOCX, HTML och EPU
 ### Hur kan jag se till att bokmärkena visas korrekt i PDF-filen?
 
 Se till att definiera `BookmarksOutlineLevels` ordentligt i `PdfSaveOptions`Detta säkerställer att bokmärkena inkluderas i PDF-filens disposition.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Javaで空白のWord文書を作成 – 完全なAspose.Wordsガイド
 url: /ja/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで空白のWord文書を作成 – 完全なAspose.Wordsガイド
 
 プログラムで **blank Word document の作成方法** を考えたことはありますか？ あなただけではありません。レポートテンプレート用のクリーンなキャンバスが必要な場合や、メールマージエンジンを構築している場合でも、空白の文書から始めることが、Word自動化プロジェクトの最初のステップです。
@@ -249,8 +245,3 @@ public class ShapeVisibilityDemo {
 
 - [JavaでWord文書を作成 – 影付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Word文書処理の包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

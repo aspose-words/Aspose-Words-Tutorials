@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Dengan Regex
 
 ## Perkenalan
@@ -111,14 +105,3 @@ Meskipun Aspose.Words tidak menyediakan fitur pratinjau langsung, Anda selalu da
 
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET di aplikasi web?  
 Ya, Aspose.Words untuk .NET serbaguna dan dapat digunakan dalam berbagai jenis aplikasi, termasuk aplikasi web, desktop, dan berbasis cloud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

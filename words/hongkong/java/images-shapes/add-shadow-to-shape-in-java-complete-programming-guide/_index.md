@@ -60,10 +60,6 @@ title: 在 Java 中為形狀添加陰影 – 完整程式設計指南
 url: /zh-hant/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中為形狀添加陰影 – 完整程式指南
 
 是否曾需要在 Word 文件中 **add shadow to shape**，卻不知從何開始？在本指南中，我們將逐步說明如何載入 Word 文件、調整陰影的模糊度、角度，甚至更換陰影顏色——全部使用簡潔的 Java 程式碼。
@@ -249,14 +245,8 @@ A: 如同前述，將 `deep` 旗標設為 `true`，API 會在文件樹的任何�
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## 相關教學
 
 - [建立 Word 文件 Java – 添加帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並新增內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 為文件添加浮水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

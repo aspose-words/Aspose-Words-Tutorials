@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Bagan Sebar ke dalam Dokumen Word
 
 ## Perkenalan
@@ -94,14 +88,3 @@ Tentu saja, Anda dapat memperbarui data bagan secara dinamis menggunakan panggil
 
 ### Di mana saya bisa mendapatkan bantuan atau dukungan lebih lanjut untuk Aspose.Words?
 Untuk bantuan lebih lanjut, kunjungi [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

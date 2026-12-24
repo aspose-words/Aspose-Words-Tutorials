@@ -22,10 +22,6 @@ title: 在将 DOCX 转换为 Markdown 时确定文件扩展名 – 完整指南
 url: /zh/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在将 DOCX 转换为 Markdown 时确定文件扩展名 – 完整指南
 
 有没有想过在将 DOCX 转换为 Markdown 时，如何 **determine file extension** 每个从 DOCX 中弹出的资源？你并不是唯一有此疑问的人。在许多实际项目中，我们需要 **convert docx to markdown**，提取所有图片，并将图表保持为清晰的 SVG 文件——而不是得到神秘的 “resource_3.bin”。  
@@ -246,8 +242,3 @@ namespace DocxToMarkdownDemo
 对边缘情况有疑问或想分享自己的改动？在下方留言吧，祝编码愉快！  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="文件扩展名确定示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

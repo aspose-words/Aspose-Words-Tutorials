@@ -55,10 +55,6 @@ title: 如何使用 Java 向 Word 文档添加饼图
 url: /zh/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将饼图添加到 Word 文档 – 完整的 Java 指南
 
 如果您需要以编程方式**将饼图添加到 Word 文档**，本教程将向您展示如何使用 Aspose.Words for Java 完成此操作。您将看到完整的工作流程：加载 DOCX、创建饼图、突出显示第一块切片，以及通过设置孔径将图表转换为环形图。
@@ -313,8 +309,3 @@ public class AddPieChart {
 
 - [如何在 Java 中突出饼图切片 – Aspose.Words 图表教程](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [使用 Aspose.Words Java 创建饼图 – 完整分步指南](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

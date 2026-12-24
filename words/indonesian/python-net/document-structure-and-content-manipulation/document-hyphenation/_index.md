@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Pemenggalan Kata dan Aliran Teks dalam Dokumen Word
 
 Pemenggalan kata dan alur teks merupakan aspek penting dalam membuat dokumen Word yang tampak profesional dan terstruktur dengan baik. Baik Anda sedang mempersiapkan laporan, presentasi, atau jenis dokumen lainnya, memastikan bahwa teks mengalir lancar dan pemenggalan kata ditangani dengan tepat dapat meningkatkan keterbacaan dan estetika konten Anda secara signifikan. Dalam artikel ini, kita akan membahas cara mengelola pemenggalan kata dan alur teks secara efektif menggunakan API Aspose.Words for Python. Kita akan membahas semuanya mulai dari memahami pemenggalan kata hingga menerapkannya secara terprogram dalam dokumen Anda.
@@ -135,15 +129,3 @@ Untuk mencegah munculnya janda dan yatim piatu, manfaatkan opsi yang disediakan 
 ### Di mana saya dapat mengakses dokumentasi Aspose.Words untuk Python?
 
 Anda dapat mengakses dokumentasi API di [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Wie man FontSettings einstellt – Umgang mit fehlenden Schriften
 url: /de/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So setzen Sie FontSettings – Umgang mit fehlenden Schriften
 
 Haben Sie sich jemals gefragt, **wie man FontSettings setzt**, wenn man mit Aspose.Words arbeitet und plötzlich auf ein Dokument stößt, das eine Schriftart referenziert, die nicht installiert ist? Das ist ein häufiges Problem, besonders beim Verarbeiten von vom Kunden bereitgestellten Dateien auf einem Server, der nur über einen minimalen Schriftsatz verfügt. Die gute Nachricht? Sie können diese Lücken abfangen und **fehlende Schriften behandeln**, ohne dass Ihre Anwendung abstürzt oder unschöne PDFs erzeugt.
@@ -206,8 +202,3 @@ Haben Sie Fragen zu Sonderfällen, z. B. zur Handhabung von Rechts‑nach‑Li
 ## Was sollten Sie als Nächstes lernen?
 
 - [Wie man Schriften in Aspose.Words erkennt – Warnungen & Einstellungen behandeln](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

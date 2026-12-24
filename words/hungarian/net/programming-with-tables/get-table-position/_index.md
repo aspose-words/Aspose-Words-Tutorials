@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat pozíciójának lekérése
 
 ## Bevezetés
@@ -110,14 +104,3 @@ A beágyazott táblázatok eléréséhez a dokumentum csomópontfáján kell nav
 ### Van elérhető próbaverzió?
 
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) vagy egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kipróbáljam az Aspose.Words for .NET-et.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

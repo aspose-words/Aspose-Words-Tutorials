@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ขอบและแรเงาให้กับย่อหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -131,15 +125,3 @@ doc.Save(dataDir + "DocumentFormatting.ApplyBordersAndShadingToParagraph.doc");
 
 ### ฉันสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติสำหรับย่อหน้าหลายย่อหน้าได้ไหม  
 แน่นอน! คุณสามารถวนซ้ำย่อหน้าของคุณและใช้ขอบและการตั้งค่าเงาแบบเดียวกันได้โดยการเขียนโปรแกรม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 'Docx naar markdown java: converteer DOCX naar Markdown met afbeeldingsex
 url: /nl/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar markdown java: converteer DOCX naar Markdown met afbeeldingsextractie
 
 Heb je ooit een DOCX naar Markdown moeten converteren in Java en wist je niet hoe je de afbeeldingen intact kon houden? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het overzetten van documentatie van Word naar statische sites. Deze **docx to markdown java**‑gids laat zien hoe je een Word‑document omzet naar schone markdown **en** automatisch elke ingesloten afbeelding extraheert met Aspose.Words. Geen externe services, geen command‑line hacks—gewoon pure Java‑code die je in elk Maven‑ of Gradle‑project kunt gebruiken.
@@ -266,11 +262,3 @@ Probeer het, pas de mapnamen aan op jouw static‑site‑opzet, en laat de markd
 - [Afbeeldingen opslaan vanuit Word – Aspose.Words voor Java‑gids](/words/java/document-loading-and-saving/)
 - [Meesterlijke Markdown‑conversie met Aspose.Words: Tabellen & Afbeeldingen‑gids](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Docx naar PDF converteren in Java stap‑voor‑stap gids](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

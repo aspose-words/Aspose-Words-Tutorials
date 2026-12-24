@@ -22,14 +22,6 @@ title: Hoe afbeeldingen in Markdown inbedden vanuit DOCX
 url: /nl/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen in te sluiten in Markdown vanuit DOCX
 
 Heb je je ooit afgevraagd **hoe je afbeeldingen kunt insluiten** terwijl je een Word‑bestand omzet naar een schoon Markdown‑document? Je bent niet de enige—ontwikkelaars lopen constant tegen het probleem aan dat afbeeldingen verloren gaan of wazig worden na de conversie. Het goede nieuws? Met een paar regels C# kun je elke afbeelding scherp houden, wiskunde exporteren als LaTeX, en eindigen met een kant‑klaar `.md`‑bestand.
@@ -230,8 +222,3 @@ Als je verder wilt gaan, overweeg dan:
 Probeer het, pas de opties aan, en laat je Markdown‑documenten er net zo gepolijst uitzien als de originele Word‑bestanden. Vragen of een eigen randgeval? Laat een reactie achter—happy coding!  
 
 ![voorbeeld van hoe afbeeldingen in te sluiten](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

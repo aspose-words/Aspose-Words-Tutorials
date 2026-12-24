@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumenttitel in der Fenstertitelleiste anzeigen
 
 ## Einführung
@@ -94,15 +88,3 @@ Ja, Sie können mit Aspose.Words für .NET verschiedene Dateiformate wie DOCX, R
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Besuchen Sie die [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8) für Hilfe bei allen Problemen oder Fragen, die Sie möglicherweise haben.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

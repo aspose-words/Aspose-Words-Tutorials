@@ -33,10 +33,6 @@ title: Word-Dokument mit Java erstellen – Anleitung zum Hinzufügen von Schatt
 url: /de/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument mit Java erstellen – Anleitung zum Hinzufügen eines Schattens zu einer Form
 
 Ever needed to **create word document java** code that produces a polished DOCX file without opening Microsoft Word? You’re not alone. In many enterprise apps we have to generate reports, invoices, or certificates on the fly, and doing it directly from Java saves time and licenses.  
@@ -197,8 +193,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Java – Rechteck‑Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Änderungen in Word‑Dokumenten mit Aspose.Words Java nachverfolgen: Vollständiger Leitfaden zu Dokumentenrevisionen](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

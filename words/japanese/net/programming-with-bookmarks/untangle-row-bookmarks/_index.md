@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文書の行のブックマークを解読する
 
 ## 導入
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### このアプローチの使用には何か制限がありますか?
 
 このアプローチでは、ブックマークが表のセル内で適切に定義されていることを前提としています。ブックマークがセルの外側または予期しない場所に配置されている場合、解除プロセスが意図したとおりに機能しない可能性があります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

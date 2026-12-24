@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างแหล่งที่มาของฟอนต์ Steam
 
 ## การแนะนำ
@@ -117,15 +111,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFolders.pdf");
 ### คำถามที่ 5: สามารถขอใบอนุญาตชั่วคราวสำหรับ Aspose.Words ได้หรือไม่
 
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

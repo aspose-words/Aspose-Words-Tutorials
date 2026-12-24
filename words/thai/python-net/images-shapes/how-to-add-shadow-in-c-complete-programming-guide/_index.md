@@ -20,10 +20,6 @@ title: วิธีเพิ่มเงาใน C# – คู่มือก�
 url: /th/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเงาใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 การเพิ่มเงาใน C# เป็นความต้องการทั่วไปเมื่อคุณต้องการให้กราฟิกของคุณโดดเด่นออกจากหน้า ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อกำหนดเงาของรูปทรง รวมถึงการตั้งค่าระยะห่างของเงา การปรับเบลอ และการเลือกสีที่เหมาะสม  
@@ -248,8 +244,3 @@ dotnet run
 แต่ละการปรับเปลี่ยนย้ำแนวคิดหลักเดียวกัน ทำให้คุณคุ้นเคยกับการปรับแต่งเงาในทุกสถานการณ์  
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นได้เลย และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

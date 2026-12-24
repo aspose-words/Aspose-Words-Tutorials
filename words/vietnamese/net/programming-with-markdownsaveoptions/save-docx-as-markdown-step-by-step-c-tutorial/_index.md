@@ -22,10 +22,6 @@ title: Lưu docx dưới dạng markdown – Hướng dẫn C# chi tiết từng
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown – Hướng dẫn từng bước C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save docx as markdown** mà không rối bời? Bạn không đơn độc—các nhà phát triển luôn cần một cách đáng tin cậy để **convert word to markdown** cho các trang tĩnh, quy trình tài liệu, hoặc các CMS không đầu. Tin tốt? Với Aspose.Words cho .NET, bạn có thể thực hiện trong ba dòng code gọn gàng, và thậm chí còn kiểm soát việc các đoạn văn trống có được giữ lại trong kết quả hay không.
@@ -176,8 +172,3 @@ Bây giờ bạn đã có nền tảng vững chắc cho **convert docx to markd
 ---
 
 **Chúc lập trình vui!** Nếu bạn gặp khó khăn hoặc có ý tưởng cho các kịch bản nâng cao hơn (như xử lý chú thích hoặc biểu đồ nhúng), hãy thoải mái để lại bình luận bên dưới. Hãy tiếp tục trao đổi và làm cho việc chuyển đổi Markdown trở nên mượt mà hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Java에서 파이 차트 삽입 – 완전 가이드
 url: /ko/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 파이 차트 단어 삽입 – 완전 가이드
 
 DOCX 파일에 **파이 차트 단어 삽입**이 필요하다면, 이 튜토리얼에서는 Aspose.Words for Java를 사용하여 정확히 수행하는 방법을 보여줍니다. 문서 생성부터 차트 조정까지 전체 워크플로우를 확인할 수 있으며, 슬라이스를 폭발시키고, 구멍 크기를 0으로 설정하고, 슬라이스를 강조하는 방법을 다룹니다.
@@ -211,8 +207,3 @@ public class PieChartFormattingDemo {
 - [Aspose.Words for Java를 사용한 열 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 차트 API 사용하기](/words/english/net/programming-with-charts/)
 - [.NET용 Aspose.Words를 사용한 워드에 버블 차트 삽입](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

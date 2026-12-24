@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokaż błędy gramatyczne i ortograficzne
 
 ## Wstęp
@@ -105,15 +99,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 
 ### Gdzie mogę znaleźć dokumentację Aspose.Words dla .NET?
 Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

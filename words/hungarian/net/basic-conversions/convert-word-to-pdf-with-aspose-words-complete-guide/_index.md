@@ -24,10 +24,6 @@ title: Word konvertálása PDF‑be az Aspose.Words segítségével – Teljes �
 url: /hu/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word PDF-re konvertálása Aspose.Words segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod a Word dokumentumot PDF‑re** anélkül, hogy harmadik fél webes eszközeivel kellene bajlódni? Lehet, hogy egy automatizált jelentéskészítő motoron dolgozol, és megbízható módra van szükséged a *save word as pdf* feladatra menet közben. A jó hír, hogy az Aspose.Words a teljes folyamatot gyerekjátékká teszi, s még **PDF/UA‑2** kompatibilis fájlt is előállíthatsz – tökéletes a hozzáférhetőségi követelményekhez.
@@ -240,8 +236,3 @@ class Program
 
 **Várható eredmény:**  
 A `output.pdf` nevű fájl megjelenik a `C:\MyFiles` könyvtárban. Adobe Acrobat‑ban megnyitva a megfelelőségi panelen a „PDF/A‑2b, PDF/UA‑1” feliratot láthatod, ami megerősíti, hogy sikeresen *convert word to pdf*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

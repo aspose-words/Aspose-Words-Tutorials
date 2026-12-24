@@ -23,10 +23,6 @@ title: जावा में लोड विकल्प बनाएं – �
 url: /hi/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Load Options बनाएं – गायब फ़ॉन्ट्स का पता लगाएँ और DOCX कैसे लोड करें
 
 क्या आपने कभी सोचा है कि **load options** कैसे बनाएं जो न केवल DOCX पढ़ते हैं बल्कि आपको यह भी बताते हैं कि कोई फ़ॉन्ट गायब है? आप अकेले नहीं हैं। गायब फ़ॉन्ट्स एक पूरी‑स्टाइल्ड डॉक्यूमेंट को गड़बड़ बना सकते हैं, और उन्हें जल्दी पहचानना डिबगिंग में घंटों बचा सकता है। इस ट्यूटोरियल में हम **गायब फ़ॉन्ट्स का पता लगाने** के सटीक चरणों को दिखाएंगे और साथ ही **DOCX** फ़ाइलों को कस्टम वार्निंग कॉलबैक के साथ कैसे लोड करें, यह भी बताएंगे।
@@ -178,8 +174,3 @@ DOCX loaded – you can now work with it.
 हमने दिखाया कि जावा में **load options** कैसे बनाएं, एक कॉलबैक सेट करें जो **गायब फ़ॉन्ट्स का पता लगाता** है, और अंत में **DOCX** फ़ाइल को सुरक्षित रूप से कैसे लोड करें। केवल तीन संक्षिप्त चरणों के साथ अब आपके पास एक पुन: उपयोग योग्य पैटर्न है जिसे किसी भी Aspose.Words प्रोजेक्ट में डाला जा सकता है।
 
 क्या आपके पास अन्य फ़ाइल फ़ॉर्मेट्स के बारे में प्रश्न हैं या आपके विशेष वातावरण के लिए कॉलबैक को ट्यून करने में मदद चाहिए? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

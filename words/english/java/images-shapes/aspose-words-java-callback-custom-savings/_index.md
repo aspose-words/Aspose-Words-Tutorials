@@ -13,14 +13,6 @@ keywords:
 
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Custom Page and Image Saving with Aspose.Words Callbacks in Java
 
 ## Introduction
@@ -324,13 +316,3 @@ Try implementing the solution today and experience the benefits of customized do
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 By following this guide, you can effectively implement custom document saving features in your Java applications using Aspose.Words callbacks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

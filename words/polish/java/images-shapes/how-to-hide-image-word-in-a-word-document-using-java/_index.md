@@ -36,10 +36,6 @@ title: Jak ukryć słowo‑obraz w dokumencie Word przy użyciu Javy
 url: /pl/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ukryć obraz w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **ukryć obraz** w dokumencie Word, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Javie. Dowiesz się również, **jak ukrywać obraz** programowo, zobaczysz **kod ukrywania obrazu**, i zrozumiesz, jak **usunąć obraz** lub **sprawić, że kształt będzie niewidoczny**, gdy będzie to wymagane.
@@ -192,8 +188,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz nowy dokument Word z ukrytym obrazem – przewodnik krok po kroku](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Utwórz dokument Word w Javie – wstawianie i ukrywanie obrazów z Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feld entfernen
 
 ## Einführung
@@ -96,14 +90,3 @@ Sobald Sie das Dokument entfernt und gespeichert haben, können Sie die Aktion n
 
 ### Funktioniert diese Methode mit allen Word-Dokumentformaten?
 Ja, es funktioniert mit DOCX, DOC und anderen von Aspose.Words unterstützten Word-Formaten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Configure as opções de carregamento de documentos em C# – Guia comple
 url: /pt/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure opções de carregamento de documento em C# – Guia Completo
 
 Já precisou **configurar opções de carregamento de documento** em C# porque o comportamento padrão de carregamento simplesmente não atendia? Talvez você esteja vendo substituições de fontes inesperadas ou queira registrar cada aviso que aparece durante a importação de um arquivo. Neste tutorial, vamos percorrer uma solução prática, de ponta a ponta, que não só define essas opções, mas também demonstra um **callback de aviso** para avisos de substituição de fontes.
@@ -270,8 +266,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Domine as opções de carregamento Markdown do Aspose.Words em Python para processamento avançado de documentos](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Otimizando o carregamento de documentos com opções HTML, RTF e TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Usando opções e configurações de documento no Aspose.Words para Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdzanie sekwencji pól tekstowych w programie Word
 
 ## Wstęp
@@ -160,14 +154,3 @@ Tak, możesz niezależnie stylizować tekst w każdym polu tekstowym, co daje Ci
 
 ### Gdzie mogę znaleźć więcej materiałów na temat pracy z polami tekstowymi w Aspose.Words?
 Aby uzyskać więcej informacji, zapoznaj się z [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) I [forum wsparcia](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

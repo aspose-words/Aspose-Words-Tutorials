@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 了解Word文件中的字體和文字樣式
 
 在文字處理領域，字體和文字樣式在有效傳達訊息方面發揮著至關重要的作用。無論您是在創建正式文件、創意作品還是演示文稿，了解如何操作字體和文字樣式都可以顯著增強內容的視覺吸引力和可讀性。在本文中，我們將深入研究字體世界，探索各種文字樣式選項，並使用 Aspose.Words for Python API 提供實際範例。
@@ -174,15 +168,3 @@ Aspose.Words for Python 提供了多種字體和文字樣式選項。透過結�
 ### 在哪裡可以存取 Aspose.Words for Python 文件和下載？
 
 有關 Aspose.Words for Python 文檔，請訪問 [這裡](https://reference.aspose.com/words/python-net/)。要下載該庫，請訪問 [這裡](https://releases。aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

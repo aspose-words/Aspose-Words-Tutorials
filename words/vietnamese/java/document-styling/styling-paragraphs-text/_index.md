@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng đoạn văn và văn bản trong tài liệu
 
 ## Giới thiệu
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Lề dưới tính bằng điểm
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá các khả năng mạnh mẽ của Aspose.Words for Java để định dạng đoạn văn và văn bản trong tài liệu. Bạn đã học cách tạo, định dạng và cải thiện tài liệu của mình theo chương trình, từ thao tác văn bản cơ bản đến các tính năng nâng cao. Aspose.Words for Java trao quyền cho các nhà phát triển tự động hóa các tác vụ định dạng tài liệu một cách hiệu quả. Tiếp tục thực hành và thử nghiệm các tính năng khác nhau để trở nên thành thạo trong việc định dạng tài liệu với Aspose.Words for Java.
 
 Bây giờ bạn đã hiểu rõ cách định dạng đoạn văn và văn bản trong tài liệu bằng Aspose.Words for Java, bạn đã sẵn sàng tạo các tài liệu được định dạng đẹp mắt theo nhu cầu cụ thể của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

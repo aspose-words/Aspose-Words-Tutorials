@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta index
 
 ## Introduktion
@@ -105,14 +99,3 @@ Aspose.Words kan hantera ett stort antal tabeller, men prestandan kan variera be
 
 ### Kan jag ändra egenskaperna för en specifik cell med hjälp av dess index?
 Ja, när du väl har cellindexet kan du enkelt ändra dess egenskaper som text, formatering med mera.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

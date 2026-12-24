@@ -22,10 +22,6 @@ title: كيفية تحميل ملفات DOCX في C# – دليل كامل
 url: /ar/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملفات DOCX في C# – دليل كامل
 
 هل تساءلت يومًا **how to load docx** عن كيفية تحميل ملفات DOCX في تطبيق .NET دون أن تشعر بالإحباط بسبب الخطوط المفقودة؟ لست وحدك. في العديد من المشاريع الواقعية، يصل مستند Word مع مجموعة من الخطوط المخصصة التي لم يتم تثبيتها على الخادم، مما يؤدي إلى تعطل المستند أو مظهر سيء.  
@@ -237,8 +233,3 @@ using (FileStream stream = File.OpenRead("input.docx"))
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Új Word-dokumentum létrehozása rejtett képpel – lépésről‑lép�
 url: /hu/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Word dokumentum létrehozása rejtett képpel – lépésről‑lépésre útmutató
 
 Ha **új Word dokumentumot** kell létrehoznod, amely tartalmaz egy logót, de nem szeretnéd, hogy a logó befolyásolja az oldal elrendezését, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Megtanulod, hogyan **insert image shape**, megérted, **how to hide shape**, és végül **add hidden picture** a fájlba anélkül, hogy bármilyen vizuális hatása lenne.
@@ -183,8 +179,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

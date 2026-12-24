@@ -38,10 +38,6 @@ title: DOCX'i Fransızcaya nasıl çevirir ve belge çevirisini otomatikleştiri
 url: /tr/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX dosyasını Fransızcaya nasıl çevirir ve belge çevirisini otomatikleştirirsiniz
 
 Eğer **DOCX dosyasını Fransızcaya çevirmek** istiyorsanız, bu kılavuz Aspose.Words kullanarak eksiksiz, uçtan‑uca bir çözüm gösterir. Ayrıca OpenAI ile **özet dosyaya yazma** işlemini nasıl yapacağınızı göreceksiniz; bu sayede hem çeviren hem de özetleyen tek bir betiğe sahip olacaksınız.
@@ -248,17 +244,10 @@ Artık Aspose.Words ve OpenAI kullanarak **translate docx to french**, **replace
 
 Kodla deneyler yapmaktan, kendi dosya yapılarınıza uyarlamaktan ve sonuçları yorumlarda paylaşmaktan çekinmeyin!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
 - [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

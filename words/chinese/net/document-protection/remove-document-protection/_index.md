@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中删除文档保护
-
 
 ## 介绍
 
@@ -124,15 +117,3 @@ Aspose.Words 允许您应用不同类型的保护，例如 ReadOnly、AllowOnlyR
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 
 您可以找到有关 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

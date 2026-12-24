@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置图表中数据标签的默认选项
 
 ## 介绍
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## 步骤 1：创建新文档
-
 
 旅程从创建新文档并初始化 `DocumentBuilder`。 这 `DocumentBuilder` 类提供了一组方法来轻松操作文档内容。
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### 如何购买 Aspose.Words 的许可证？
 您可以从 [Aspose 商店](https://purchase。aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

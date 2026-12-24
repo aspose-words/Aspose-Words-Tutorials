@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 将文档保存为 PDF
 
 在本完整教程中，您将学习 **如何使用强大的 Aspose.Words for Java 库将文档保存为 PDF**。无论您是在构建报表引擎、自动化发票系统，还是仅仅需要将 Word 文件归档为 PDF，本指南都会一步步带您完成——从基础转换到使用高级选项微调 PDF 输出。
@@ -197,11 +191,3 @@ doc.save("output.pdf", saveOptions);
 **最后更新：** 2025-12-24  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

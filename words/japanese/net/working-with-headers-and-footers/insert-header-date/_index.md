@@ -48,23 +48,11 @@ og_description: Aspose.Words を使用して、Word ヘッダーにライブ日�
 og_image_alt: Aspose.Words for .NET を使用して、Word 文書のヘッダーに動的な DATE フィールドを挿入する方法を示すスクリーンショット。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書に動的ヘッダー日付を挿入する
 このチュートリアルでは、Aspose.Words for .NET の Document クラスと DocumentBuilder クラスを使用して、Word 文書のプライマリヘッダーに動的な DATE フィールドを挿入する方法を示します。追加されたフィールドは文書を開くたびに現在の日付に自動的に更新され、ヘッダーが常に最新の日付を表示します。ステップバイステップのコードに従ってフィールドを追加し、更新されたファイルを保存してください。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: `MoveToHeaderFooter` 呼び出し時に `HeaderFooterType.HeaderPrimary` を 
 
 **Q: 後で文書を開いたときに DATE フィールドは自動的に更新されますか？**  
 A: フィールドは `\\@` スイッチのみで挿入されており、これにより Word はフィールドが更新されるたび（例: ファイルを開いたときや Ctrl+Alt+F9 を押したとき）に現在の日付を表示します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Titik Data Bagan Tunggal Dalam Bagan
 
 ## Perkenalan
@@ -149,14 +143,3 @@ Meskipun Aspose.Words tidak mendukung penggunaan gambar secara langsung sebagai 
 ### Mungkinkah menganimasikan titik data pada bagan?
 
 Aspose.Words untuk .NET tidak mendukung animasi untuk titik data bagan. Namun, Anda dapat membuat bagan animasi menggunakan alat lain dan menyematkannya ke dalam dokumen Word Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

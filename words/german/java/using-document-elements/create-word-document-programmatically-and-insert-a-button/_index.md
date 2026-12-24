@@ -37,10 +37,6 @@ title: Word‑Dokument programmgesteuert erstellen und einen Button einfügen
 url: /de/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument programmgesteuert erstellen und eine Schaltfläche einfügen
 
 Wenn Sie **Word-Dokument programmgesteuert erstellen** müssen, bietet Aspose.Words eine fluente API, mit der Sie interaktive Steuerelemente wie einen CommandButton hinzufügen können. Dieses Tutorial erklärt außerdem **wie man DocumentBuilder verwendet**, wie man **Word-Dokument-Schaltfläche speichert** und wie man **die Beschriftung der CommandButton-Schaltfläche festlegt**, sodass die Schaltfläche genau so erscheint, wie Sie es in der .docx-Datei erwarten.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Inline‑Bild in Word-Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

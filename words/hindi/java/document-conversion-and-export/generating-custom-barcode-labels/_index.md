@@ -75,10 +75,6 @@ url: /hi/java/document-conversion-and-export/generating-custom-barcode-labels/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR कोड जावा लेबल्स कैसे बनाएं Aspose.Words के साथ
 
 Barcodes आधुनिक अनुप्रयोगों में आवश्यक हैं—चाहे आप इन्वेंट्री प्रबंधित कर रहे हों, टिकट प्रिंट कर रहे हों, या आईडी कार्ड बना रहे हों। इस ट्यूटोरियल में आप **QR कोड जावा** लेबल्स बनाएँगे और उन्हें सीधे Word दस्तावेज़ में `IBarcodeGenerator` इंटरफ़ेस का उपयोग करके एम्बेड करेंगे। हम पर्यावरण सेटअप से लेकर बारकोड इमेज सम्मिलित करने तक हर कदम को विस्तार से बताएँगे, ताकि आप अपने जावा प्रोजेक्ट्स में तुरंत बारकोड का उपयोग शुरू कर सकें।
@@ -279,11 +275,3 @@ public class GenerateCustomBarcodeLabels {
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Create Blank Word Document In Java With Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

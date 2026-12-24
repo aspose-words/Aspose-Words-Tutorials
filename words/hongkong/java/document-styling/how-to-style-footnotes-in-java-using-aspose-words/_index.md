@@ -45,10 +45,6 @@ title: 如何在 Java 中使用 Aspose.Words 設定腳註樣式
 url: /zh-hant/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.Words 為註腳設定樣式
 
 如果您需要在 Word 文件中使用 Java 為註腳設定樣式，本指南將向您展示如何使用 Aspose.Words **為註腳設定樣式**。您將學習如何變更註腳分隔線、編輯註腳分隔線的格式，並在幾個簡單步驟中儲存修改後的文件。
@@ -239,8 +235,3 @@ public class FootnoteStyler {
 - [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [如何變更表格儲存格邊框 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [如何加入浮水印 – 文件轉換與匯出使用 Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

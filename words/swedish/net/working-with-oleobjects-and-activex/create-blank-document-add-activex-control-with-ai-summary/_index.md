@@ -38,10 +38,6 @@ title: Skapa ett tomt dokument, lägg till en ActiveX‑kontroll med AI‑samman
 url: /sv/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt dokument, lägg till ActiveX‑kontroll med AI‑sammanfattning
 
 Om du behöver **skapa tomt dokument** och bädda in interaktiva element, visar den här guiden hur du **lägger till ActiveX‑kontroll**, kör en **AI‑sammanfattare**, **översätter text till spanska**, och slutligen **sparar Word‑dokument**. Du kommer att se ett komplett, körbart C#‑program som använder Aspose.Words, Aspose.Words.AI och de nödvändiga molnnålarna.
@@ -86,8 +82,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Skapa ett Word‑dokument med tabell med hjälp av Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,23 +75,11 @@ og_description: Научитесь встраивать кликабельную
 og_image_alt: Руководство, показывающее, как добавить комментарий с кликабельной гиперссылкой в документ Word и экспортировать его как аннотацию PDF с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте гиперссылочный комментарий и экспортируйте его как аннотацию PDF с помощью Aspose.Words
 В этом учебнике вы увидите, как создать документ Word, вставить комментарий, содержащий кликабельную гиперссылку на внешний веб‑сайт, настроить отображение этого комментария как аннотации PDF, экспортировать документ в PDF и проверить полученный PDF‑файл. Пошаговый код позволяет добавлять насыщенные, поддерживающие ссылки комментарии и сохранять их при конвертации в PDF, что упрощает обмен интерактивными заметками с читателями.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: Да — каждый `Comment`, который вы добавляете к 
 
 **Q: Как проверить, что гиперссылка внутри комментария действительно работает после генерации PDF?**  
 A: Откройте сгенерированный PDF, найдите аннотацию комментария (обычно отображаемую в виде значка заметки), щёлкните её, чтобы раскрыть текст комментария, а затем нажмите синюю подчёркнутую ссылку; она должна открыть целевой URL в веб‑браузере.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

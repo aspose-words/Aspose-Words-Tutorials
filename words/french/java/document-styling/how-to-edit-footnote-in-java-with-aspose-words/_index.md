@@ -68,10 +68,6 @@ title: Comment modifier une note de bas de page en Java avec Aspose.Words
 url: /fr/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier une note de bas de page en Java avec Aspose.Words
 
 Si vous devez **comment modifier une note de bas de page** dans un document Word en utilisant Java, ce guide présente le flux de travail complet. Vous apprendrez à ajouter un tiret personnalisé, à modifier la ligne de la note de bas de page et à définir l’alignement du paragraphe afin que le séparateur de note de bas de page ait un aspect professionnel.
@@ -214,14 +210,8 @@ Chacune de ces extensions s’appuie sur la même surface d’API que vous avez 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

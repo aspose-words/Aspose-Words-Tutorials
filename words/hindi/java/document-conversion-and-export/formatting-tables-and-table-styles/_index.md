@@ -69,10 +69,6 @@ url: /hi/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का उपयोग करके तालिका कोशिकाओं में बॉर्डर कैसे बदलें
 
 ## परिचय
@@ -282,10 +278,3 @@ doc.save("BuildTableWithStyle.docx");
 - [Aspose.Words Java फ़ॉर्मेटिंग और स्टाइल ट्यूटोरियल - अपने दस्तावेज़ों को बेहतर बनाएं](/words/java/formatting-styles/)
 - [Aspose.Words for Java के साथ उन्नत दस्तावेज़ बॉर्डर: एक व्यापक गाइड](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Aspose.Words for Java का उपयोग करके दस्तावेज़ में वॉटरमार्क जोड़ें](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Ανάκτηση κατεστραμμένου εγγράφου Word με 
 url: /el/python/document-options-and-settings/recover-corrupted-word-document-with-aspose-words-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση κατεστραμμένου εγγράφου Word με Aspose.Words – βήμα‑βήμα οδηγός Python
 
 Αν χρειάζεστε **γρήγορη ανάκτηση κατεστραμμένου εγγράφου Word**, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Python. Ρυθμίζοντας τις σωστές επιλογές φόρτωσης και επιλέγοντας μια κατάλληλη λειτουργία ανάκτησης, μπορείτε να ανοίξετε ένα κατεστραμμένο αρχείο .docx και να συνεχίσετε την επεξεργασία του.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 
 - [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Ανάκτηση Κατεστραμμένου DOCX & Μετατροπή Word σε Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: C# ile bir Word belgesine düz metin içerik denetimi ekleme
 url: /tr/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir Word belgesine düz metin içerik denetimi ekleme
 
 Eğer bir Word dosyasına **düz metin içerik denetimi** eklemeniz gerekiyorsa, bu öğretici Aspose.Words for .NET kullanarak bunu nasıl yapacağınızı adım adım gösterir. Bir belge‑oluşturma hizmeti geliştiriyor ya da form oluşturmayı otomatikleştiriyorsanız, aşağıdaki adımlar son kullanıcıların doldurabileceği yeniden kullanılabilir, düzenlenebilir bir bölge eklemenizi sağlar.
@@ -247,14 +243,8 @@ Varyasyonları deneyin, desenleri daha büyük belge‑oluşturma hatlarınıza 
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

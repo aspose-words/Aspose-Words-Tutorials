@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir tabela diretamente
 
 ## Introdução
@@ -155,14 +149,3 @@ A documentação está disponível [aqui](https://reference.aspose.com/words/net
 
 ### E se eu precisar de suporte ao usar o Aspose.Words para .NET?
 Para obter suporte, você pode visitar o [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

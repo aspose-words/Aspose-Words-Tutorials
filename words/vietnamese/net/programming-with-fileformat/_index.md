@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Fileformat
 
 Hướng dẫn Aspose.Words for .NET về Xử lý văn bản với định dạng tệp cung cấp một nguồn tài nguyên toàn diện cho các nhà phát triển muốn thao tác và làm việc với các định dạng tệp khác nhau trong ứng dụng của họ. Các hướng dẫn bao gồm nhiều khía cạnh khác nhau của Xử lý văn bản với định dạng tệp, bao gồm đọc, viết, chuyển đổi và thao tác tài liệu Word.
@@ -27,14 +21,3 @@ Cho dù bạn cần tạo báo cáo, tạo tài liệu tùy chỉnh, tự độn
 | [Phát hiện định dạng tệp tài liệu](./detect-file-format/) | Tìm hiểu cách phát hiện định dạng tệp tài liệu bằng Aspose.Words cho .NET với hướng dẫn toàn diện, từng bước này. |
 | [Phát hiện chữ ký số trên tài liệu Word](./detect-document-signatures/) | Tìm hiểu cách phát hiện chữ ký số trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. |
 | [Xác minh tài liệu Word được mã hóa](./verify-encrypted-document/) | Tìm hiểu cách xác minh trạng thái mã hóa của tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

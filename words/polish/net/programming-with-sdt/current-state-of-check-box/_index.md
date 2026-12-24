@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualny stan pola wyboru
 
 ## Wstęp
@@ -110,14 +104,3 @@ Oczywiście. Możesz odczytać stan pola wyboru, uzyskując dostęp do `Checked`
 
 ### Jak uzyskać tymczasową licencję na Aspose.Words dla .NET?
 Możesz uzyskać tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/), co pozwala na ocenę pełnej funkcjonalności biblioteki.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: حفظ المستند كملف PDF باستخدام Java – دليل ش�
 url: /ar/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF باستخدام Java – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **save document as PDF** من تطبيق Java لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك؛ يواجه العديد من المطورين هذه المشكلة عند أتمتة التقارير أو الفواتير أو أي سير عمل يعتمد على Word. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **convert Word to PDF** فورًا، وستحصل أيضًا على تحكم في طريقة عرض الأشكال العائمة.
@@ -208,8 +204,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ![مثال على حفظ المستند كملف PDF](https://example.com/images/save-document-as-pdf.png "توضيح لملف Word يتم حفظه كملف PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

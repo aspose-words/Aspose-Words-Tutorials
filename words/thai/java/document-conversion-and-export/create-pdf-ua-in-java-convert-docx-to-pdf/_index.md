@@ -62,10 +62,6 @@ title: แปลง docx เป็น pdf ด้วย Java และสร้�
 url: /th/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น pdf ใน Java และสร้าง PDF/UA
 
 หากคุณต้องการ **convert docx to pdf** และรับประกันว่าไฟล์ที่ได้ตรงตามมาตรฐานการเข้าถึง PDF/UA 1.0 คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะอธิบายตัวอย่าง Java ที่สมบูรณ์พร้อมรันที่ **สร้าง PDF ที่เข้าถึงได้**, **บันทึกเอกสาร Word เป็น PDF**, และแสดงวิธี **export docx to pdf** ด้วยเพียงไม่กี่บรรทัดของโค้ด คุณยังจะได้เรียนรู้ว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไรสำหรับผู้ใช้ที่พึ่งพาเทคโนโลยีช่วยเหลือ
@@ -263,8 +259,3 @@ A: ใช่, Aspose.Words รักษาฟอนต์, ตาราง, ส�
 - [สร้าง PDF ที่เข้าถึงได้ขั้นตอนโดยขั้นตอนเพื่อแปลง Word เป็น](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [ส่งออก Docx เป็น Pdf คู่มือครบถ้วนสำหรับการสร้าง PDF ที่เข้าถึงได้](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

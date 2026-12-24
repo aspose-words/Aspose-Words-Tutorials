@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx'i Txt'ye Dönüştür
 
 ## giriiş
@@ -105,16 +99,3 @@ Evet, Aspose.Words for .NET, DOCX dosyalarını PDF, HTML ve daha fazlası gibi 
 ### Aspose.Words for .NET için daha fazla öğretici ve desteği nerede bulabilirim?
 
 Daha fazla öğreticiyi şu adreste bulabilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/words/net/)ve destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

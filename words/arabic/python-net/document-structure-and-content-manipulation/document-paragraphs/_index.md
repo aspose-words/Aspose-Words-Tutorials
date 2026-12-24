@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الفقرات والنصوص في مستندات Word
-
 
 في عصرنا الرقمي، يلعب تنسيق المستندات دورًا محوريًا في عرض المعلومات بطريقة منظمة وجذابة بصريًا. يوفر Aspose.Words for Python حلاً فعالًا للعمل مع مستندات Word برمجيًا، مما يُمكّن المطورين من أتمتة عملية تنسيق الفقرات والنصوص. في هذه المقالة، سنستكشف كيفية تحقيق تنسيق فعال باستخدام واجهة برمجة تطبيقات Aspose.Words for Python. هيا بنا نستكشف عالم تنسيق المستندات!
 
@@ -200,14 +193,3 @@ pip install aspose-words
 
 ### أين يمكنني الوصول إلى المكتبة والوثائق؟
 يمكنك الوصول إلى مكتبة Aspose.Words لـ Python والوثائق الموجودة على [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

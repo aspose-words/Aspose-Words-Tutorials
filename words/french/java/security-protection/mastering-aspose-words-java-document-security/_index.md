@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la sécurité et l'optimisation des documents avec Aspose.Words Java
 
 ## Introduction
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Applications pratiques
 1. **Partage sécurisé de rapports confidentiels :** Utilisez la protection par mot de passe pour garantir que les rapports commerciaux sensibles ne sont accessibles qu'au personnel autorisé.
 2. **Flux de travail d'édition collaborative :** Conservez les données des bordereaux d'acheminement pour des révisions et des approbations de documents transparentes dans les paramètres d'équipe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

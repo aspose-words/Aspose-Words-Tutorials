@@ -22,16 +22,6 @@ title: c# načíst Word dokument – detekovat a řešit chybějící písma
 url: /cs/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Detekce a řešení chybějících fontů
 
 Už jste někdy potřebovali **c# load word document** a přemýšleli, jestli se každý font vykreslí správně? Nejste v tom sami. Chybějící fonty jsou tichým viníkem, který může dokonalý formátovaný report proměnit v nečitelný chaos.  
@@ -210,8 +200,3 @@ Další kroky, které můžete vyzkoušet:
 - **Integrace s ASP.NET Core:** Vytvořit API endpoint, který přijme Word soubor, spustí detekční rutinu a vrátí JSON report.
 
 Vyzkoušejte tyto nápady a stanete se hlavní osobou pro spolehlivé vykreslování dokumentů ve svém týmu. Šťastné programování a ať vám fonty vždy najdou cestu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

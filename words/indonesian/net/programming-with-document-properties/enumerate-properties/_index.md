@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitung Properti
 
 ## Perkenalan
@@ -121,15 +115,3 @@ Ya, Aspose.Words mendukung beberapa bahasa .NET termasuk VB.NET.
 
 ### Di mana saya dapat menemukan lebih banyak contoh?
 Lihat di sini [Dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/) untuk contoh lebih lanjut dan informasi lebih rinci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

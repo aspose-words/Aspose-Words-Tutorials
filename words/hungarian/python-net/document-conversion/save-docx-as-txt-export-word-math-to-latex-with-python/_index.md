@@ -54,10 +54,6 @@ title: docx mentése txt‑ként – Word matematikai képletek exportálása La
 url: /hu/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word Math exportálása LaTeX‑be Python‑nal
 
 Valaha is elgondolkodtál **hogyan exportálhatod a matematikát** egy Word fájlból anélkül, hogy elveszítenéd a gyönyörű formázást? Lehet, hogy megpróbáltad kézzel másolni a képleteket, és egy Unicode szimbólumokból álló káoszba tűntél. A jó hír, hogy nem kell így tenned. Néhány Python‑sorral és az Aspose.Words‑szal **docx‑t menthetsz txt‑ként**, miközben **automatikusan exportálod a Word egyenleteket LaTeX‑be**.
@@ -275,8 +271,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

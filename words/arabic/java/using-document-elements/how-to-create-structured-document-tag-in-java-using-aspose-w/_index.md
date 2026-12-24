@@ -34,10 +34,6 @@ title: كيفية إنشاء علامة مستند منظم في جافا باس
 url: /ar/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء علامة مستند منسقة في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء علامة مستند منسقة** في ملف Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Java. ستتعلم **إضافة عنصر تحكم محتوى نص عادي**، ومنحه عنوانًا ودودًا، و**حفظ مستند Word في مجلد محدد**—كل ذلك في بضع خطوات مختصرة.
@@ -213,8 +209,3 @@ public class StructuredTagExample {
 - [إنشاء مستند Word جديد – دليل خطوة بخطوة لإضافة علامة منسقة](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [إنشاء مستند Word مع عنصر تحكم محتوى نص عادي](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

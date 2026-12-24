@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokument - Sök och ersätt text
 
 Handledningen för att söka och ersätta text förklarar hur du använder funktionerna för att söka och ersätta text för att göra snabba och effektiva redigeringar i dina Word-dokument. Du lär dig hur du söker efter specifika ord, fraser eller mönster och ersätter dem med nytt innehåll. Med dessa tekniker kan du automatisera textredigeringsuppgifter, spara tid och förbättra effektiviteten i ditt dokumentbehandlingsarbetsflöde.
@@ -38,13 +32,3 @@ Oavsett om du behöver ersätta specifika ord, uppdatera textmallar eller anpass
 | [Ersätt text i tabell](./replace-text-in-table/) | Ersätt enkelt text i Word-tabeller med Aspose.Words för .NET med den här detaljerade steg-för-steg-guiden. |
 | [Hur man ersätter platshållare i docx-filer med Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Lär dig att ersätta platshållare i DOCX-filer med Aspose.Words för .NET. |
 | [Hur man gör en kopplad utskrift av ett dokument med Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Lär dig hur du använder Aspose.Words för .NET för att utföra kopplad utskrift och automatiskt fylla dokument med data. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

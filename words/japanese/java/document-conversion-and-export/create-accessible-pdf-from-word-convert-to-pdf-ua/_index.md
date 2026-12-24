@@ -63,10 +63,6 @@ title: Word からアクセシブルな PDF を作成 – PDF/UA に変換
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からアクセシブルな PDF を作成 – PDF/UA に変換
 
 Microsoft Word ドキュメントから **アクセシブルな PDF** を作成し、PDF/UA 1 標準を満たす必要がある場合、ここが最適です。多くの組織は、PDF がスクリーンリーダーで読み取れることを求める法的またはコンプライアンス要件に直面しており、開発チームは信頼できるコードファーストのソリューションを探すことが多いです。Aspose.Words for Java を使用すれば、Word を PDF に変換し、PDF/UA 準拠を有効にし、手動の事後処理なしでアクセシビリティ監査に合格するドキュメントを生成できます。
@@ -274,10 +270,3 @@ Happy coding, and feel free to leave a comment if you run into any edge cases!
 - [Aspose Word を Java で PDF に変換（Docx から PDF へ）](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose Words を使用した Word の PDF への保存（ステップバイステップ Java ガイド）](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options を使用した Docx から PDF への変換（Java、フルコントロール）](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

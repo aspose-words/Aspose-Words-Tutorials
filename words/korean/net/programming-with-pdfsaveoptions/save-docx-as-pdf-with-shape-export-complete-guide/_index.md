@@ -22,10 +22,6 @@ title: Shape Export를 사용하여 docx를 PDF로 저장하기 – 완전 가�
 url: /ko/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 pdf로 저장 – 풀스택 튜토리얼 (C#)
 
 떠다니는 다이어그램을 정확히 동일하게 유지하면서 **docx를 pdf로 저장**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word의 도형이 사라지거나 변형되는 문제에 부딪히곤 합니다. 좋은 소식은? C# 몇 줄만으로 라이브러리에게 모든 도형을 블록‑레벨 요소로 처리하도록 지정할 수 있으며, 그 결과는 원본과 동일한 PDF 복제본이 됩니다.
@@ -185,8 +181,3 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 - 동일한 `Document` 객체를 사용해 다른 출력 포맷(예: XPS, HTML)도 탐색해 보세요; 변경되는 부분은 `Save` 메서드의 포맷 인자뿐입니다.
 
 추가 질문이 있나요? 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

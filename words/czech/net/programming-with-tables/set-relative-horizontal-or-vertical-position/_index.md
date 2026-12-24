@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení relativní horizontální nebo vertikální polohy
 
 ## Zavedení
@@ -109,14 +103,3 @@ Aspose.Words je primárně navržen pro .NET, ale existují verze pro Javu, Pyth
 
 ### Kde najdu podrobnější dokumentaci?  
 Pro podrobnější informace se podívejte do dokumentace k Aspose.Words. [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/saving-documents-as-odt-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as odt java – Lưu Tài liệu dưới dạng ODT với Aspose.Words
 
 ## Giới thiệu về việc Lưu Tài liệu dưới dạng ODT trong Aspose.Words cho Java
@@ -123,11 +117,3 @@ Bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trườn
 **Cập nhật lần cuối:** 2025-12-22  
 **Kiểm thử với:** Aspose.Words cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

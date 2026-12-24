@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وثيقة المالك
 
 ## مقدمة
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### ماذا يحدث إذا قمت بإضافة عقدة إلى مستند مختلف؟  
 لا يمكن للعقدة أن تنتمي إلا إلى مستند واحد. إذا حاولت إضافتها إلى مستند آخر، فستحتاج إلى إنشاء عقدة جديدة فيه.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

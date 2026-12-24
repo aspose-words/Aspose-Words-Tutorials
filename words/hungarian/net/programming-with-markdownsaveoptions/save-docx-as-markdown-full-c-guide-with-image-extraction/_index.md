@@ -24,10 +24,6 @@ title: docx mentése markdown formátumba – Teljes C# útmutató képek kinyer
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdownként – Teljes C# útmutató
 
 Valaha is szükséged volt **docx mentése markdownként**, de nem tudtad, hogyan tartsd meg a beágyazott képeket? Nem vagy egyedül. Sok fejlesztő akad el, amikor a konverzió eltávolítja a képeket, és a Markdown fájl üresnek tűnik. Ebben az útmutatóban egy gyakorlati megoldáson vezetünk végig, amely nem csak **convert word to markdown**, hanem megmutatja, **hogyan kell kinyerni a képeket**, automatikusan **létrehozni a resources mappát**, és helyesen **hogyan kell konfigurálni a markdown** beállításokat a tiszta kimenethez.
@@ -230,8 +226,3 @@ Most már automatizálhatod a dokumentációs folyamatokat, átkonvertálhatod a
 - Mélyedj el az Aspose további exportformátumaiban (HTML, PDF), és nézd meg, hogyan működik ugyanaz a visszahívási minta.
 
 Van még kérdésed vagy további forgatókönyveket szeretnél? Hagyj egy megjegyzést, vagy nyiss új témát az Aspose fórumain. Boldog konvertálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser un caractère d'espace par niveau pour l'indentation de la liste
 
 ## Introduction
@@ -113,14 +107,3 @@ Oui, vous pouvez modifier les paramètres de formatage et d’indentation de la 
 
 ### Quels autres formats de document prennent en charge les paramètres d’indentation de liste ?
 Outre les fichiers texte, les paramètres d'indentation de liste peuvent être appliqués à d'autres formats tels que DOCX, PDF et HTML lors de l'utilisation d'Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

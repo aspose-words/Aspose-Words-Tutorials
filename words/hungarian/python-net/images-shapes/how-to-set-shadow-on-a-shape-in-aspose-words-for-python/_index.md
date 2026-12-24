@@ -36,10 +36,6 @@ title: Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words for Python
 url: /hu/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words for Python-ban
 
 Ha **hogyan állítsunk be árnyékot** szeretnél egy rajzobjektumnál, ez az útmutató bemutatja a teljes folyamatot. Megmutatjuk, hogyan adhatunk árnyékot egy alakzathoz, hogyan konfigurálhatjuk az árnyék elmosódását, eltolását és színét, és hogyan menthetjük el a frissített dokumentumot anélkül, hogy elhagynánk a kódot.
@@ -210,14 +206,8 @@ Most már egy teljes, futtatható megoldással rendelkezel arra, **how to set sh
 
 *Nyugodtan módosítsd a kódot más alakzattípusok, színek vagy eltolási értékek esetén. Ha problémába ütközöl, a “Common pitfalls” táblázat áttekintése jó kiindulópont.*
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

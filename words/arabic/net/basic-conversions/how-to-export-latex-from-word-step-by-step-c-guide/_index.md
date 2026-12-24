@@ -23,10 +23,6 @@ title: كيفية تصدير LaTeX من Word – دليل C# خطوة بخطوة
 url: /ar/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير LaTeX من Word – دليل C# كامل
 
 هل تساءلت يومًا **كيف تصدر LaTeX من Word** دون نسخ كل معادلة يدويًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى شفرة LaTeX الأساسية للمعادلات المدمجة في ملف `.docx`. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.Words، يمكنك تحويل Word إلى TXT واستخراج LaTeX تلقائيًا.
@@ -215,8 +211,3 @@ foreach (OfficeMath om in mathNodes)
 هل أنت مستعد للتحدي التالي؟ جرّب تحويل مجلد كامل من الأوراق البحثية، أو وسّع الكود لتوليد تقرير LaTeX كامل يضم النص والمعادلات. السماء هي الحد، والآن لديك أداة موثوقة في صندوق أدواتك.
 
 برمجة سعيدة، ولتكن تصديرات LaTeX خالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

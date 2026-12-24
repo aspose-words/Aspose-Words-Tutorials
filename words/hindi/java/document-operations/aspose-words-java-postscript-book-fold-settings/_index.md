@@ -11,12 +11,6 @@ url: /hi/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बुक फोल्ड सेटिंग्स के साथ वर्ड को पोस्टस्क्रिप्ट में कनवर्ट करें
 
 Aspose.Words for Java का उपयोग करके **Word को PostScript में आसानी से कनवर्ट** करने और पेशेवर‑दिखावट वाले बुकलेट बनाने का तरीका जानें। यह चरण‑दर‑चरण गाइड आपको जावा पर्यावरण सेटअप, आवश्यक सेव विकल्पों को कॉन्फ़िगर करने, और उच्च‑गुणवत्ता वाले आउटपुट के लिए बुक‑फोल्ड प्रिंटिंग सेटिंग्स लागू करने में मदद करता है।
@@ -223,11 +217,3 @@ A: यह सेटिंग प्रत्येक सेक्शन पर 
 **अंतिम अपडेट:** 2026-02-06  
 **परीक्षण किया गया:** Aspose.Words 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

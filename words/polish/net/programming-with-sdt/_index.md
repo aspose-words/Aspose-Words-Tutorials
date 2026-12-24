@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą Sdt
 
 Samouczki Aspose.Words for .NET pozwalają dogłębnie poznać funkcje biblioteki i nauczyć się programowania ze strukturą treści w programie Word przy użyciu kontrolek strukturyzowanej treści (SDT). Te samouczki krok po kroku przeprowadzą Cię przez kroki niezbędne do tworzenia, manipulowania i wyodrębniania danych z kontrolek SDT w dokumentach programu Word.
@@ -44,13 +38,3 @@ Przykłady kodu zawarte w samouczkach pomogą Ci zrozumieć koncepcje i ćwiczy�
 | [Utwórz nowy dokument Word i wstaw kontrolkę zawartości w C#](./create-new-word-document-and-insert-content-control-in-c/) | Dowiedz się, jak utworzyć nowy dokument Word i dodać kontrolkę zawartości przy użyciu C# i Aspose.Words. |
 | [Jak utworzyć dokument Word z kontrolkami zawartości w C#](./how-to-create-word-document-with-content-controls-in-c/) | Dowiedz się, jak w C# stworzyć dokument Word z kontrolkami zawartości przy użyciu Aspose.Words. |
 | [Utwórz dokument Word z kontrolką tekstu zwykłego w C# przy użyciu Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Dowiedz się, jak programowo utworzyć dokument Word z kontrolką tekstu zwykłego w C# przy użyciu Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

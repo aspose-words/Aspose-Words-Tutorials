@@ -11,12 +11,6 @@ url: /hu/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan **képalakzat beillesztése** az Aspose.Words for Java-val
 
 Ebben az átfogó útmutatóban megtudja, hogyan **illeszthet be képalakzat objektumokat** a Word dokumentumokba az Aspose.Words for Java segítségével. Akár jelentéseket, marketing anyagokat vagy interaktív űrlapokat készít, az alakzatok lehetővé teszik felhívások, gombok, szövegdobozok, vízjelek és még SmartArt hozzáadását. Lépésről lépésre végigvezetjük, elmagyarázzuk, miért használjon egy adott alakzatot, és kész‑kész kódrészleteket biztosítunk.
@@ -209,11 +203,3 @@ A: Igen, az Aspose.Words for Java támogatja a SmartArt alakzatokat, lehetővé 
 **Last Updated:** 2025-12-14  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

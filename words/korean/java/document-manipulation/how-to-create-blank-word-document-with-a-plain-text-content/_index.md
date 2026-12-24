@@ -36,10 +36,6 @@ title: C#에서 일반 텍스트 콘텐츠 컨트롤이 포함된 빈 Word 문�
 url: /ko/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 일반 텍스트 콘텐츠 컨트롤이 포함된 빈 Word 문서 만들기
 
 If you need to **create blank Word document** programmatically, this guide shows you exactly how. Using Aspose.Words for .NET you can start with an empty file, insert a plain‑text StructuredDocumentTag (SDT), give it a title, and add a helpful placeholder—all in a few lines of C#.
@@ -192,8 +188,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#에서 새 Word 문서를 만들고 콘텐츠 컨트롤 삽입하기](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [프로그래밍으로 Word 문서 만들기 – 콘텐츠 컨트롤 및 플레이스홀더 추가](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose를 사용해 콘텐츠 컨트롤 추가 및 Word 문서 만들기 – 완전 가이드](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

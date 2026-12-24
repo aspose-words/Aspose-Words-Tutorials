@@ -58,10 +58,6 @@ title: บันทึก Word เป็น Markdown – คู่มือฉ�
 url: /th/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – คู่มือฉบับสมบูรณ์กับ Aspose.Words
 
 เคยต้องการ **บันทึก Word เป็น markdown** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธี **แปลง docx เป็น markdown** โดยไม่สูญเสียลักษณะการจัดรูปแบบที่แปลกประหลาดเช่น ย่อหน้าว่าง  
@@ -289,13 +285,7 @@ EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.BlankLine
 
 ![Illustration of a Word document turning into a Markdown file – save word as markdown process](/images/save-word-as-markdown.png "save word as markdown illustration")
 
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

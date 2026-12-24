@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozsah značek strukturovaného dokumentu – spuštění mapování XML
 
 ## Zavedení
@@ -128,14 +122,3 @@ Rozhodně! Složité XML struktury můžete namapovat na SDT pomocí podrobných
 
 ### Jak mohu z dokumentu odstranit část XML?
 Část XML můžete odstranit voláním metody `Remove` metoda na `CustomXmlParts` sbírka, předávání `xmlPartId` části XML, kterou chcete odstranit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

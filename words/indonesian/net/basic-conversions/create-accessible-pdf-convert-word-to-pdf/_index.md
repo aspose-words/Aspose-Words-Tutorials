@@ -24,10 +24,6 @@ title: Buat PDF yang Aksesibel – Konversi Word ke PDF
 url: /id/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Diakses – Konversi Word ke PDF dengan Aspose.Words
 
 Pernah membutuhkan **membuat PDF yang dapat diakses** dari file Word tetapi tidak yakin pengaturan mana yang menjamin kepatuhan? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka menemukan bahwa ekspor PDF biasa seringkali tidak menyertakan metadata aksesibilitas yang dibutuhkan pembaca layar.  
@@ -231,8 +227,3 @@ Jalankan, buka PDF yang dihasilkan, dan Anda akan melihat dokumen yang sepenuhny
 ## Kesimpulan
 
 Kami baru saja **membuat PDF yang dapat diakses** dari sumber Word, mencakup semua mulai dari memuat `.docx` (yaitu **convert docx to pdf**) hingga mengonfigurasi kepatuhan PDF/UA‑2, dan akhirnya **menyimpan dokumen sebagai pdf**. Pola yang sama berlaku untuk proyek .NET mana pun yang perlu **mengonversi word ke pdf**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

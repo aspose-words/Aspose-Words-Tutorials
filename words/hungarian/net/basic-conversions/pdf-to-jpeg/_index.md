@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pdf mentése JPEG formátumban
 
 ## Bevezetés
@@ -100,15 +94,3 @@ Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/) vagy vásá
 
 ### Hol találok további oktatóanyagokat az Aspose.Words-ről?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) rengeteg oktatóanyagért és útmutatóért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

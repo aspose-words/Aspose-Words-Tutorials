@@ -61,10 +61,6 @@ title: Skapa ett tomt Word-dokument och lägg till skugga på en form – Fullst
 url: /sv/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument och lägg till skugga på form – Fullständig Python-guide
 
 Har du någonsin behövt **create blank word document** från grunden och sedan få en form att sticka ut med en subtil skugga? Du är inte ensam. Oavsett om du bygger en mallmotor eller bara prototyper ett rapport, kan det att behärska hur man lägger till skugga på en form ge dina Word-filer den professionella finishen.
@@ -266,8 +262,3 @@ Var och en av dessa bygger på de grundläggande koncepten som täcks här, så 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

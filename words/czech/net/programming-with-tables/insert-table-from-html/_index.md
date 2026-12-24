@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit tabulku z HTML
 
 ## Zavedení
@@ -107,14 +101,3 @@ Aspose.Words pro .NET automaticky zpracovává velké tabulky a zajišťuje jeji
 
 ### Mohu použít Aspose.Words pro .NET ve webové aplikaci?
 Ano, Aspose.Words pro .NET lze použít jak v desktopových, tak i webových aplikacích, což z něj činí všestranný nástroj pro manipulaci s dokumenty.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

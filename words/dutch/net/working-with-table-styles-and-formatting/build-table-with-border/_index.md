@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig tabelranden in Word met Aspose.Words
  
 Aspose.Words voor .NET is een krachtige bibliotheek voor het programmatisch maken, bewerken en manipuleren van Word-documenten. In dit voorbeeld leert u hoe u een bestaand Word-document ophaalt, de randen van de eerste tabel aanpast en aangepaste opmaak toepast met Aspose.Words. Deze handleiding begeleidt u bij het wissen van bestaande randen, het toepassen van groene randen rond en in de tabel en het opslaan van het bijgewerkte document. Met deze functionaliteit kunt u de weergave van tabellen in Word-documenten efficiënt verbeteren.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze stappen:  
 
@@ -42,12 +30,3 @@ Om aan de slag te gaan met Aspose.Words voor .NET, volgt u deze stappen:
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

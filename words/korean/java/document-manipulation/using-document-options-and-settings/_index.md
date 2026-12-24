@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 문서 옵션 및 설정 사용
-
 
 ## Aspose.Words for Java에서 문서 옵션 및 설정 사용 소개
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 편집 언어는 문서 처리에 중요한 역할을 합니다. Aspose.Words for Java를 사용하면 문서의 언어적 요구에 맞게 편집 언어를 설정하고 사용자 정의할 수 있습니다.
 
-
 ## 결론
 
 이 가이드에서는 Aspose.Words for Java에서 사용 가능한 다양한 문서 옵션과 설정을 자세히 살펴보았습니다. 최적화 및 오류 표시부터 스타일 정리 및 보기 옵션까지, 이 강력한 라이브러리는 문서 관리 및 사용자 지정을 위한 광범위한 기능을 제공합니다.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

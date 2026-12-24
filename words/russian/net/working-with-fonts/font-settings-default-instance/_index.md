@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки шрифта Экземпляр по умолчанию
 
 ## Введение
@@ -105,15 +99,3 @@ Aspose.Words позволяет встраивать шрифты в некот�
 ### Могу ли я приобрести временную лицензию?
 
 Да, вы можете получить временную лицензию в [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

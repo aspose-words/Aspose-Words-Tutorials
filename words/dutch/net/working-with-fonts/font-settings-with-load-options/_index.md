@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype-instellingen met laadopties
 
 ## Invoering
@@ -101,14 +95,3 @@ Ja, Aspose.Words voor .NET ondersteunt een breed scala aan Word-documentformaten
 
 ### Kan ik deze lettertype-instellingen op meerdere documenten tegelijk toepassen?
 Absoluut! Je kunt door meerdere documenten bladeren en dezelfde lettertype-instellingen op elk document toepassen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

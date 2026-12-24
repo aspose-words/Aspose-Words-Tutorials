@@ -22,10 +22,6 @@ title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
 url: /tr/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Word'de Dikdörtgen Şekli Oluşturma – Tam Programlama Öğreticisi
 
 Word dosyasında **create rectangle shape** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici programatik belge oluşturma sürecine ilk adım attıklarında bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır C# kodu ile bir dikdörtgen ekleyebilir, **add shadow to shape** ekleyebilir ve **apply shadow effect** uygulayabilirsiniz; Word'ü hiç açmanıza gerek kalmaz. Bu rehberde, yeni bir **create blank document** oluşturulmasından son **save word document**'in diske kaydedilmesine kadar tüm süreci adım adım anlatacağız.
@@ -197,8 +193,3 @@ Microsoft Word'de *shadowed_rectangle.docx* dosyasını açtığınızda, ilk sa
 C# kullanarak bir Word dosyasında **create rectangle shape**, **add shadow to shape** ve **apply shadow effect** gerçekleştirdik. Beş kısa adımı izleyerek artık herhangi bir belge‑otomasyon senaryosu için yeniden kullanılabilir bir deseniniz var ve **save word document**'i güvenilir bir şekilde nasıl yapacağınızı biliyorsunuz. Boyutları, renkleri değiştirmekten veya dikdörtgeni başka bir geometriyle değiştirmekten çekinmeyin—Aspose.Words her şeyi basit hale getirir.
 
 Bu öğreticiyi faydalı bulduysanız, GitHub'da yıldız verin veya yorumlarda kendi varyasyonlarınızı paylaşın. İyi kodlamalar, ve belgeleriniz her zaman bu gölgeli dikdörtgen kadar cilalı görünsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

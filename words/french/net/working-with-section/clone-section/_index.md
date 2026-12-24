@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner une section dans un document Word
-
 
 ## Introduction
 
@@ -169,14 +162,3 @@ Oui, Aspose.Words prend en charge différents formats Word, notamment DOC, DOCX,
 ### Où puis-je trouver plus de ressources sur Aspose.Words ?
 
 Pour plus d'informations, vous pouvez visiter le [Documentation d'Aspose.Words](https://reference.aspose.com/words/net/) ou le [forum d'assistance](https://forum.aspose.com/c/words/8) pour de l'aide et des discussions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

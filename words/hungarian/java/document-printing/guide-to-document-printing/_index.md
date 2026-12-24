@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Útmutató a dokumentumnyomtatáshoz
-
 
 ## Bevezetés
 
@@ -181,8 +174,6 @@ Az Aspose.Words for Java programmal történő dokumentumnyomtatás különféle
 
 ### Dokumentumnyomtatás integrálása Java alkalmazásokba
 
-
-
 A fejlesztők integrálhatják a dokumentumnyomtatást a Java-alkalmazásaikba, megkönnyítve a felhasználók számára a fontos dokumentumok nyomtatott példányainak létrehozását.
 
 ### Automatizált dokumentumnyomtatás
@@ -214,13 +205,3 @@ Az Aspose.Words for Java lehetővé teszi a kinyomtatni kívánt oldalak vagy ol
 ### Az Aspose.Words Java-ban támogatja a kétoldalas nyomtatást?
 
 Igen, az Aspose.Words for Java kétoldalas nyomtatási lehetőségeket kínál, lehetővé téve a papír mindkét oldalára nyomtatást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить разделитель стилей абзаца в документе Word
-
 
 ## Введение
 
@@ -108,14 +101,3 @@ using System;
 
 ### Могу ли я использовать Aspose.Words бесплатно?
 Aspose.Words предлагает [бесплатная пробная версия](https://releases.aspose.com/) а также обеспечивает [временные лицензии](https://purchase.aspose.com/temporary-license/) для оценки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan mentse a DOCX-et TXT formátumba – Teljes útmutató
 url: /hu/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a DOCX-et TXT-ként – Teljes útmutató
 
 Valaha is elgondolkodtál azon, **hogyan mentheted a docx** fájlokat egyszerű szövegként anélkül, hogy elveszítenéd a gondosan beírt matematikai egyenleteket? Nem vagy egyedül. Sok fejlesztőnek Word dokumentumokat kell továbbítania olyan csővezetékekbe, amelyek csak `.txt`-et fogadnak, de mégis szeretnék, ha a matematikai képletek megmaradnának – akár LaTeX, MathML vagy egyszerű szöveg formájában.
@@ -256,8 +252,3 @@ Készen állsz a következő lépésre? Próbáld meg összekapcsolni ezt a ruti
 ![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram, amely bemutatja a docx txt‑ként mentés folyamatát")
 
 *Image alt text:* **Diagram, amely bemutatja, hogyan mentse a docx‑et txt‑ként az Aspose.Words használatával, kiemelve minden lépést a dokumentum betöltésétől a MathML‑ként történő matematikai exportig.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

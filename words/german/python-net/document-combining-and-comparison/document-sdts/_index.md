@@ -7,12 +7,7 @@ weight: 13
 url: /de/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Structured Document Tags (SDTs) für strukturierte Daten
-
 
 ## Einführung in strukturierte Dokument-Tags (SDTs)
 
@@ -160,9 +155,3 @@ Microsoft Word unterstützt derzeit einen vordefinierten Satz von SDT-Typen. Ben
 ### Wie kann ich ein SDT aus einem Dokument entfernen?
 
 Sie können ein SDT aus einem Dokument entfernen, indem Sie das SDT auswählen und die Taste „Entf“ drücken oder die entsprechende Methode in der Aspose.Words-API verwenden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

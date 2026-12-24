@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta alla fine del segnalibro nel documento Word
 
 ## Introduzione
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## Passaggio 5: Inserisci il testo alla fine del segnalibro
 
-
 Una volta raggiunto il segnalibro, puoi inserire testo o qualsiasi altro contenuto. Aggiungiamo una semplice riga di testo:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 Ed ecco fatto! Sei arrivato alla fine di un segnalibro e hai inserito del testo lì.
 
 ## Passaggio 6: salvare il documento
-
 
 Infine, non dimenticare di salvare le modifiche:
 
@@ -155,15 +147,3 @@ Puoi ottenere una licenza temporanea dal [Sito web di Aspose](https://purchase.a
 ### 5. Aspose.Words per .NET è gratuito?
 
 Aspose.Words per .NET è un prodotto commerciale, ma è possibile ottenere una prova gratuita da [Sito web di Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

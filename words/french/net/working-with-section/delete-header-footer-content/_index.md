@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer le contenu de l'en-tête et du pied de page
 
 ## Introduction
@@ -122,15 +116,3 @@ Oui, Aspose.Words prend en charge divers formats Word, notamment DOC, DOCX, RTF,
 ### Puis-je essayer Aspose.Words pour .NET gratuitement ?
 
 Oui, vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

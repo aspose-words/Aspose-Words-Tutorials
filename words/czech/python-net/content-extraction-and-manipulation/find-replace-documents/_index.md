@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé techniky hledání a nahrazování v dokumentech Wordu
-
 
 ## Úvod do pokročilých technik hledání a nahrazování v dokumentech Wordu
 
@@ -127,14 +120,3 @@ Ano, zástupné znaky a regulární výrazy můžete použít k provádění pok
 ### Mohu nahradit text a zároveň sledovat provedené změny?
 
 Ano, změny můžete sledovat pomocí `revision` funkce Aspose.Words. Umožňuje vám sledovat všechny úpravy provedené v dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

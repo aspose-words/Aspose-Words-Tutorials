@@ -59,10 +59,6 @@ title: Skapa cirkeldiagram i Word med Aspose.Words
 url: /sv/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa cirkeldiagram i Word med Aspose.Words
 
 Om du behöver **skapa cirkeldiagram i Word**, visar den här guiden de exakta stegen för att generera ett professionellt diagram direkt från C#. Du får också lära dig hur du **lägger till ledarlinjer till diagrammet**, vilket förbättrar läsbarheten för etiketter, och ser hur du bäddar in diagrammet i ett Word‑dokument.
@@ -258,17 +254,10 @@ Härifrån kan du utforska:
 
 * Att lägga till titlar och
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

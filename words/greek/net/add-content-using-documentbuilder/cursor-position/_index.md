@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Θέση δρομέα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -145,15 +139,3 @@ doc.Save("ManipulatedDocument.docx");
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Words;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για το Aspose.Words για .NET [εδώ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

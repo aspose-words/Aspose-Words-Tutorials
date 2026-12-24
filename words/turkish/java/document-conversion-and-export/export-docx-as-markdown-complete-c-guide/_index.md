@@ -25,10 +25,6 @@ title: DOCX'i Markdown Olarak Dışa Aktar – Tam C# Rehberi
 url: /tr/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown Olarak Dışa Aktarma – Tam C# Rehberi
 
 DOCX'i **markdown olarak dışa aktarmak** istediğinizde hangi API çağrısını kullanacağınızdan emin olmadınız mı? Siz tek başınıza değilsiniz—birçok geliştirici, Word dosyasının temiz, sürüm kontrolüne uygun bir temsilini istediğinde bu sorunla karşılaşıyor.  
@@ -228,8 +224,3 @@ Bundan sonra daha gelişmiş senaryoları keşfedebilirsiniz—örneğin stil ha
 Seviye atlamaya hazır mısınız? Karmaşık tablolar içeren bir DOCX dönüştürmeyi deneyin, ardından farkı görmek için `ExportTableAsHtml` ile deney yapın veya oluşturulan markdown'ı Hugo gibi bir statik site oluşturucuya yönlendirin. Olasılıklar sonsuzdur ve iş akışınız her yinelemede daha akıcı hissedecek.  
 
 İyi kodlamalar, ve markdown'ınız her zaman kodunuz kadar temiz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

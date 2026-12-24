@@ -62,10 +62,6 @@ title: PDF barrierefrei machen mit Aspose.Words – Vollständige Schritt‑für
 url: /de/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit Aspose.Words barrierefrei machen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **PDF barrierefrei macht** ohne Stunden damit zu verbringen, Einstellungen zu optimieren? Sie sind nicht allein. Viele Entwickler benötigen eine zuverlässige Methode, PDFs zu erzeugen, die den PDF/UA‑Standards (Universal Accessibility) entsprechen, insbesondere für Regierungs‑ oder Bildungsportale.  
@@ -256,8 +252,3 @@ Probieren Sie es aus, passen Sie die Optionen an Ihr Projekt an und lassen Sie I
 - [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Fortgeschrittene PDF‑Manipulation mit Aspose.Words für Python: Ein umfassender Leitfaden](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [PDF‑Lesezeichen mit Aspose.Words für Python optimieren](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

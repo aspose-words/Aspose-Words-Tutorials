@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение и сравнение документов в Word
-
 
 ## Введение в Aspose.Words для Python
 
@@ -116,14 +109,3 @@ pip install aspose-words
 ### Где я могу получить доступ к библиотеке и ресурсам?
 
 Посетите библиотеку и узнайте больше на сайте [здесь](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

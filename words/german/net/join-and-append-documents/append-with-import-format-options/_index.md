@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhängen mit Importformatoptionen
 
 ## Einführung
@@ -112,14 +106,3 @@ Bilder werden normalerweise reibungslos verarbeitet, stellen Sie jedoch sicher, 
 
 ###ment vor dem Speichern?
 Sie können das Dokument in einem Stream rendern oder einen Viewer in Ihrer Anwendung verwenden, um eine Vorschau anzuzeigen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

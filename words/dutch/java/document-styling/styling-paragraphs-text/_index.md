@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea's en tekst in documenten opmaken
 
 ## Invoering
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // Ondermarge in punten
 In deze uitgebreide handleiding hebben we de krachtige mogelijkheden van Aspose.Words voor Java voor het stylen van alinea's en tekst in documenten onderzocht. Je hebt geleerd hoe je je documenten programmatisch kunt maken, opmaken en verbeteren, van eenvoudige tekstbewerking tot geavanceerde functies. Aspose.Words voor Java stelt ontwikkelaars in staat om documentopmaaktaken efficiënt te automatiseren. Blijf oefenen en experimenteren met verschillende functies om bedreven te worden in het stylen van documenten met Aspose.Words voor Java.
 
 Nu je een goed begrip hebt van hoe je alinea's en tekst in documenten kunt stylen met Aspose.Words voor Java, ben je klaar om prachtig opgemaakte documenten te maken, afgestemd op jouw specifieke behoeften. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

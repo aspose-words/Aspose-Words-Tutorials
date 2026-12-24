@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF画像をスキップ
 
 ## 導入
@@ -108,15 +102,3 @@ Document doc = new Document(dataDir + "Pdf Document.pdf", loadOptions);
 ### PDF に画像がない場合はどうなりますか?
 
 ドキュメントは通常通り読み込まれ、プロセスには影響ありません。 `SkipPdfImages` この場合、このオプションは効果がありません。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

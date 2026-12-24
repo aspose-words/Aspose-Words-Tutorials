@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga inbäddad bild i Word-dokument
 
 ## Introduktion
@@ -91,14 +85,3 @@ Ja, du kan ange positionen för en inbäddad bild med hjälp av dokumentbyggaren
 
 ### Kan jag bädda in bilder från URL:er i ett Word-dokument med hjälp av Aspose.Words för .NET?
 Ja, du kan ladda ner bilder från URL:er med hjälp av .NET-bibliotek och sedan infoga dem i ett Word-dokument med Aspose.Words för .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

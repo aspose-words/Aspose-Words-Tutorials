@@ -35,10 +35,6 @@ title: 'บันทึกไฟล์ docx เป็น PDF ด้วย Aspose
 url: /th/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf ด้วย Aspose.Words: คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **save docx as pdf** และทำให้ผลลัพธ์สามารถเข้าถึงได้ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าทำอย่างไรด้วย Aspose.Words for Python คุณยังจะได้เห็นวิธี **convert word to pdf** พร้อมกับใช้ *pdf accessibility options* ที่ช่วยปรับปรุงการเข้าถึง PDF สำหรับโปรแกรมอ่านหน้าจอและเทคโนโลยีช่วยเหลืออื่น ๆ
@@ -211,8 +207,3 @@ for docx_file in input_folder.glob("*.docx"):
 - [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Save Word as PDF in C# – คู่มือเต็มเพื่อแปลง DOCX เป็น PDF พร้อมการส่งออก Shape](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Save docx as pdf with Aspose.Words – คู่มือ Java ฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

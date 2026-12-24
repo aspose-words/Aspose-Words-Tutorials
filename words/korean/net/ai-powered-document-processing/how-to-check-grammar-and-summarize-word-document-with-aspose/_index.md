@@ -23,10 +23,6 @@ title: Aspose.Words AI를 사용하여 문법을 확인하고 Word 문서를 요
 url: /ko/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words AI를 사용하여 Word 문서의 문법 검사 및 요약 방법
 
 Ever wondered **how to check grammar** in a Word document without sending your file to a third‑party service? Maybe you also need to pull a quick summary for a report—sounds like a classic developer dilemma, right? In this tutorial we’ll solve both problems in one go: we’ll use Aspose.Words AI to **check grammar**, then we’ll **summarize word document** content, all from a simple C# console app.
@@ -313,8 +309,3 @@ Ready for the next step? Try swapping the local endpoint for a cloud‑based mod
 Happy coding, and don’t forget to share your results in the comments! 🚀
 
 코딩 즐겁게 하시고, 결과를 댓글에 공유하는 것 잊지 마세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

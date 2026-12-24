@@ -35,10 +35,6 @@ title: Bild in Word ausblenden – Schritt‑für‑Schritt Java‑Anleitung mit
 url: /de/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Word ausblenden – Schritt‑für‑Schritt Java‑Anleitung mit Aspose
 
 Wenn Sie **Bild in Word** programmgesteuert ausblenden müssen, zeigt Ihnen diese Anleitung die vollständige Lösung. Sie sehen, wie Sie ein Bild finden, das Hidden‑Flag setzen und die aktualisierte Datei wieder auf die Festplatte schreiben.
@@ -177,8 +173,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Lesezeicheninhalt in Word-Dokument ein- und ausblenden](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Inline-Bild in Word-Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

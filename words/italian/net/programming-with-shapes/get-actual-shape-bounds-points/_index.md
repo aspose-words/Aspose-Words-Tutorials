@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni i punti dei limiti della forma reale
 
 ## Introduzione
@@ -99,14 +93,3 @@ Impostato `shape.AspectRatioLocked = true;` per mantenere le proporzioni origina
 
 ### È possibile ottenere limiti in unità diverse dai punti?
 Sì, puoi convertire i punti in altre unità di misura, come pollici o centimetri, utilizzando i fattori di conversione appropriati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

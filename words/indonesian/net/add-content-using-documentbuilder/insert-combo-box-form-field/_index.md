@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Kolom Formulir Kotak Kombo ke dalam Dokumen Word
 
 ## Perkenalan
@@ -127,14 +121,3 @@ Ya, Aspose.Words mendukung berbagai bidang formulir seperti kotak teks, kotak ce
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?  
 Anda dapat menemukan dokumentasi terperinci di [Halaman dokumentasi Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

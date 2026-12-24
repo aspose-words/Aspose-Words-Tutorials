@@ -36,10 +36,6 @@ title: Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX
 url: /id/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX
 
 Jika Anda perlu **insert command button** ke dalam dokumen, tutorial ini menunjukkan proses lengkapnya. Anda akan melihat cara menambahkan tombol interaktif, mengatur caption-nya, dan menyematkan kontrol ActiveX hanya dengan beberapa baris kode.
@@ -196,8 +192,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

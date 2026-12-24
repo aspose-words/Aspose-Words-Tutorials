@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 주석 제거
 
 ## 소개
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 먼저, 댓글이 포함된 문서를 불러오겠습니다. 이 문서는 접근 권한이 있는 디렉터리에 저장되어 있어야 합니다.
 
-
 ```csharp
 // 문서 디렉토리의 경로입니다.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## 3단계: 문서를 PDF로 저장
 
 마지막으로 수정된 문서를 PDF로 저장합니다. 이 단계를 통해 출력 파일에서 주석이 제거됩니다.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### Aspose.Words 라이선스를 어떻게 구매할 수 있나요?
 라이센스는 다음에서 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belge Koruması
 
 Aspose.Words for .NET Belge Koruma Eğitimleri, Word belgelerinizi sağlam koruma özellikleriyle nasıl güvence altına alacağınıza dair adım adım bir kılavuz sunar. Bu eğitimler, belgelere parolalar uygulamayı, içeriği belirli izinlerle korumayı, düzenleme ve değişikliği kısıtlamayı ve belge bütünlüğünü sağlamak için dijital imzalar eklemeyi öğretir.
@@ -32,14 +26,3 @@ Aspose.Words for .NET belge koruma eğitimleri, Word belgelerinize gelişmiş g�
 | [Word Belgesinde Koruma Türünü Alın](./get-protection-type/) | Aspose.Words for .NET kullanarak Word belgelerinin koruma türünün nasıl kontrol edileceğini öğrenin. Adım adım kılavuz, kod örnekleri ve SSS dahildir. |
 | [Word Belgesinde Salt Okunur Koruması](./read-only-protection/) | Aspose.Words for .NET kullanarak salt okunur korumasını uygulayarak Word belgelerinizi nasıl koruyacağınızı öğrenin. Adım adım kılavuzumuzu izleyin. |
 | [Salt Okunur Kısıtlamasını Kaldır](./remove-read-only-restriction/) Ayrıntılı, adım adım kılavuzumuzla Aspose.Words for .NET'i kullanarak Word belgelerinden salt okunur kısıtlamalarını kolayca kaldırın. Geliştiriciler için mükemmel. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Wie man ein Nur‑Text‑Inhaltssteuerelement in ein Word‑Dokument mit 
 url: /de/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfache Text‑Content‑Control in ein Word‑Dokument mit C# einfügen
 
 Wenn Sie ein **einfaches Text‑Content‑Control** in eine Word‑Datei einfügen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie dies mit Aspose.Words für .NET erledigen. Egal, ob Sie einen Dokument‑Generierungs‑Service aufbauen oder die Formularerstellung automatisieren, die nachfolgenden Schritte ermöglichen Ihnen das Hinzufügen eines wiederverwendbaren, editierbaren Bereichs, den Endbenutzer ausfüllen können.
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Content‑Control in C# mit Aspose.Words erstellt](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Neues Word‑Dokument erstellen und Content‑Control in C# einfügen](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

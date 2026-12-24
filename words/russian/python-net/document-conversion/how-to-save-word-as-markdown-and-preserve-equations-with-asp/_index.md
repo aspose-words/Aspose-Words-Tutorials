@@ -47,10 +47,6 @@ title: Как сохранить Word в markdown и сохранить урав
 url: /ru/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить Word в markdown и сохранить уравнения с Aspose.Words для Python
 
 Если вам нужно **сохранить Word в markdown**, при этом сохранить всю математику без потерь, это руководство покажет, как это сделать. Независимо от того, публикуете ли вы технические блоги, создаёте документацию для статических сайтов или переносите устаревшие отчёты, вы научитесь **конвертировать docx в markdown** и **экспортировать уравнения Word в LaTeX** за несколько минут.
@@ -187,16 +183,9 @@ for filename in os.listdir(input_dir):
 
 Не стесняйтесь экспериментировать с параметрами `MarkdownSaveOptions`, чтобы адаптировать вывод под ваш рабочий процесс — будь то встраивание изображений, настройка уровней заголовков или изменение разрывов строк. Приятного публикации!
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Export Word Documents to Markdown using Aspose.Words API for .NET with MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

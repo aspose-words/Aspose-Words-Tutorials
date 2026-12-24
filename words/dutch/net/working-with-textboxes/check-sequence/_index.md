@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvakvolgordecontrole in Word
 
 ## Invoering
@@ -160,14 +154,3 @@ Ja, u kunt de tekst in elk tekstvak onafhankelijk van elkaar opmaken. Zo hebt u 
 
 ### Waar kan ik meer informatie vinden over het werken met tekstvakken in Aspose.Words?
 Voor meer informatie, kijk op de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) En [ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

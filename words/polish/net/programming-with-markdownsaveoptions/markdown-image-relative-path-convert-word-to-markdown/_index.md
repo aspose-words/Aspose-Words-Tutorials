@@ -25,10 +25,6 @@ title: relatywna ścieżka obrazu w markdown – konwersja Word do Markdown
 url: /pl/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Convert Word to Markdown
 
 Czy kiedykolwiek potrzebowałeś **markdown image relative path** podczas **konwersji Word do markdown**? Nie jesteś sam. Większość programistów napotyka problem, gdy wygenerowany Markdown odwołuje się do obrazów w płaskim folderze, łamiąc strukturę względnych linków, której oczekujesz w statycznej stronie lub repozytorium GitHub.
@@ -200,8 +196,3 @@ Masz teraz w pełni funkcjonalny program w C#, który **konwertuje Word do markd
 Co dalej? Spróbuj wprowadzić wygenerowany markdown do generatora statycznych stron, takiego jak Hugo lub Jekyll, albo poeksperymentuj z callbackiem, aby osadzać obrazy bezpośrednio jako ciągi Base64. Jeśli napotkasz nietypowe przypadki — np. obrazy SVG lub wyjątkowo duże pliki — odwołaj się do tabeli „Common pitfalls”; zazwyczaj mała poprawka rozwiązuje problem.
 
 Miłego kodowania i niech Twój markdown zawsze wskazuje na właściwy folder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

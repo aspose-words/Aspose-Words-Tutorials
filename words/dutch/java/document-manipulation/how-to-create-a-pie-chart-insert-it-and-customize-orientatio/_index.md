@@ -37,10 +37,6 @@ title: Hoe maak je een cirkeldiagram, voeg je het in en pas je de oriëntatie aa
 url: /nl/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een cirkeldiagram, voeg je het in, en pas je de oriëntatie aan in Java
 
 Als je een **cirkeldiagram** in een Word‑document moet maken, laat deze gids je precies zien hoe je dat doet. Je ziet hoe je een **cirkeldiagram invoegt**, een partitie explodeert voor nadruk, en **de diagramoriëntatie wijzigt** met een eenvoudige rotatie.
@@ -191,8 +187,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een cirkeldiagram in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Hoe een cirkeldiagram‑partitie te explodeeren in Java – Aspose.Words diagram‑tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

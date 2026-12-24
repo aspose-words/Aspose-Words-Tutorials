@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het opstellen van een uitgebreide inhoudsopgave voor Word-documenten
-
 
 ## Inleiding tot de inhoudsopgave
 
@@ -104,14 +97,3 @@ Ja, u kunt een inhoudsopgave genereren voor bestaande documenten. Laad het docum
 ### Hoe verwijder ik de inhoudsopgave uit mijn document?
 
 Als u besluit de inhoudsopgave te verwijderen, verwijdert u gewoon de sectie met de inhoudsopgave. Vergeet niet de resterende paginanummers aan te passen om de wijzigingen door te voeren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Создание доступного PDF из Word – Полное р�
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из Word – Полное руководство по программированию
 
 Когда‑то вам нужно **создать доступные PDF**‑файлы прямо из документа Word, но вы не знали, какие настройки включить? Вы не одиноки — многие разработчики сталкиваются с тем, что простой вызов `doc.Save()` не встраивает информацию о доступности, необходимую для соответствия PDF/UA‑2.  
@@ -300,13 +296,7 @@ namespace AccessiblePdfDemo
 
 ![Создание доступного PDF пример](https://example.com/images/create-accessible-pdf.png "Создание доступного PDF пример")
 
-
 ## Что стоит изучить дальше?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

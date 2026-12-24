@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เป้าหมายการเปรียบเทียบในเอกสาร Word
 
 ## การแนะนำ
@@ -128,15 +122,3 @@ docA.Save(dataDir + "ComparedDocument.docx");
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน
 
 คุณสามารถตรวจสอบเอกสารประกอบฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

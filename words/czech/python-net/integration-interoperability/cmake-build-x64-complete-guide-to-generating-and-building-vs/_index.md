@@ -38,10 +38,6 @@ title: cmake build x64 – Kompletní průvodce generováním a sestavováním p
 url: /cs/python/integration-interoperability/cmake-build-x64-complete-guide-to-generating-and-building-vs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cmake build x64 – Kompletní průvodce generováním a sestavováním projektů VS 2022
 
 Už jste se někdy zamysleli **jak používat CMake**, abyste vytvořili 64‑bitové řešení Visual Studio, aniž byste si trhali vlasy? Nejste sami. V tomto tutoriálu projdeme workflow **cmake build x64**, které nastaví adresář se zdrojovým kódem, spustí generátor pro Visual Studio 2022 a nakonec sestaví projekt VS — vše pomocí několika čistých Bash příkazů.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit tabulku](/words/hindi/net/add-content-using-documentbuilder/build-table/)
 - [Vytvořit tabulku se stylem](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
 - [Vytvořit tabulku s okraji](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

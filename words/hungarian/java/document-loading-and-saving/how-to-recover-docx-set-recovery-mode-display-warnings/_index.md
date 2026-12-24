@@ -24,10 +24,6 @@ title: How to Recover DOCX – Set Recovery Mode & Display Warnings
 url: /hu/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk vissza a DOCX-et – Állítsuk be a helyreállítási módot és jelenítsük meg a figyelmeztetéseket
 
 Már nyitottál egy **DOCX** fájlt, és csak összevissza szöveget vagy hiányzó bekezdést láttál? Itt az ideje elgondolkodni, *hogyan állítsuk vissza a docx* fájlokat anélkül, hogy órákat vesztegetnél. A jó hír, hogy az Aspose.Words for Java beépített helyreállítási módot kínál, amely felderíti a problémákat, megőrzi a jó részeket, és még azt is megmondja, mi ment rosszul.
@@ -203,8 +199,3 @@ Most már tudod, **hogyan állítsuk vissza a docx** fájlokat a **load options*
 Mi a következő lépés? Próbáld ki a `RECOVER_WITH_WARNINGS` helyett a `RECOVER_SILENTLY` használatát nagy volumenű feladatoknál, vagy integráld a figyelmeztetési listát a monitorozási rendszeredbe. Érdemes tovább felfedezni az Aspose.Words egyéb funkcióit, mint a **document protection** vagy a **format conversion** – mindegyik ugyanazokat a helyreállítási beállításokat tiszteletben tartja.
 
 Van még kérdésed a dokumentumok helyreállításával, más Office formátumok kezelésével vagy az Aspose.Words beállításainak finomhangolásával kapcsolatban? Írj egy kommentet, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

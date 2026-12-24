@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz
 
 ## Zavedení
@@ -84,14 +78,3 @@ Ano, obrázky můžete přidat z adresy URL tak, že ji zadáte v `InsertImage` 
 
 ### Jak získám bezplatnou zkušební verzi Aspose.Words pro .NET?  
 Bezplatnou zkušební verzi můžete získat od [Webové stránky Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

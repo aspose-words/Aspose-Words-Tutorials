@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình dạng sang Office Math
 
 ## Giới thiệu
@@ -95,15 +89,3 @@ Aspose.Words for .NET được thiết kế để sử dụng với các ngôn n
 
 ### Có bản dùng thử miễn phí Aspose.Words không?  
 Có, bạn có thể tải xuống bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

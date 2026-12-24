@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड के अंदर टेक्स्ट को अनदेखा करें
 
 ## परिचय
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### मैं Aspose.Words के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?
 तकनीकी सहायता के लिए कृपया यहां जाएं [Aspose.Words समर्थन फ़ोरम](https://forum.aspose.com/c/words/8) जहां आप अपने प्रश्न पोस्ट कर सकते हैं और समुदाय के साथ बातचीत कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

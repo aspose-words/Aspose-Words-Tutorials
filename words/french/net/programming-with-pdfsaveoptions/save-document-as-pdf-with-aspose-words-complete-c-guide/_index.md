@@ -25,10 +25,6 @@ title: Enregistrer le document au format PDF avec Aspose.Words – Guide complet
 url: /fr/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format PDF avec Aspose.Words – Guide complet C#
 
 Vous avez déjà eu besoin de **save document as PDF** mais vous n'étiez pas sûr de comment conserver chaque police intacte ? Vous n'êtes pas seul. Dans de nombreux projets d'entreprise, les fichiers Word que nous recevons font référence à des polices qui ne sont tout simplement pas installées sur le serveur, et la conversion les remplace silencieusement.  
@@ -213,8 +209,3 @@ Nous venons de parcourir un workflow **save document as PDF** qui non seulement 
 Pour résumer en une phrase : *Chargez le fichier Word, attachez une collection d’avertissements, enregistrez en PDF, puis parcourez les avertissements pour consigner toute substitution de police.*  
 
 Si vous cherchez à **convert Word to PDF** dans d’autres contextes, envisagez d’explorer les options avancées d’Aspose.Words comme `PdfSaveOptions` pour la compression d’images, la conformité PDF/A ou les signatures numériques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

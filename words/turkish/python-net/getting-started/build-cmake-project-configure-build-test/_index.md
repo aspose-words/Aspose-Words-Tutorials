@@ -31,10 +31,6 @@ title: 'CMake Projesini Derle: Yapılandır, Derle ve Test Et'
 url: /tr/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMake Projesi Oluşturma: Yapılandırma, Derleme ve Test
 
 Saatlerce StackOverflow’da arama yapmadan **CMake projesi oluşturmayı** merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, basit bir `CMakeLists.txt` dosyasından tekrarlanabilir bir derleme hattına geçmeye çalışırken aynı sorunu yaşıyor. 
@@ -162,8 +158,3 @@ Farklı derleme tipleriyle denemeler yapmaktan, daha fazla test eklemekten veya 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Python ve .NET'te Aspose.Words Sürümünü Görüntüleme – Adım Adım Kılavuz](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

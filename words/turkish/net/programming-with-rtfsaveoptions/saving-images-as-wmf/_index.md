@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri Wmf Olarak Kaydetme
 
 ## giriiş
@@ -90,14 +84,3 @@ Kesinlikle! Aspose forumları aracılığıyla kapsamlı destek sunar. Desteğe 
 
 ### Aspose.Words for .NET için herhangi bir özel sistem gereksinimi var mı?
 Aspose.Words for .NET, .NET Framework, .NET Core ve .NET Standard ile uyumludur. Geliştirme ortamınızın bu gereksinimleri karşıladığından emin olun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

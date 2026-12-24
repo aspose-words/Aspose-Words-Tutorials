@@ -68,10 +68,6 @@ title: DOCX als Markdown mit Aspose.Words speichern – Vollständige Schritt‑
 url: /de/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX als Markdown speichern – Komplettes Aspose.Words Tutorial
 
 Haben Sie sich jemals gefragt, wie man **DOCX als Markdown** speichert, ohne die Formeln zu verlieren? Sie sind nicht der Einzige. Viele Entwickler stoßen an Grenzen, wenn sie Dokumentation bereitstellen müssen, die Rich‑Text mit Gleichungen kombiniert, und die üblichen Kopier‑Einfügen‑Tricks reichen nicht aus.  
@@ -258,8 +254,3 @@ Haben Sie Fragen zu einem bestimmten Gleichungstyp oder zu einem anderen Ausgabe
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Word‑Bilder speichern – Word in Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

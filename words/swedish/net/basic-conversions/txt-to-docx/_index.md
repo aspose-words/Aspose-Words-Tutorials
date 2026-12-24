@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera textfil till Word-dokument
 
 ## Introduktion
@@ -74,14 +68,3 @@ Ja, du kan batchbearbeta flera textfiler med hjälp av Aspose.Words API:er för 
 
 ### Var kan jag hitta fler resurser och support för Aspose.Words?
 Besök [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) och [supportforum](https://forum.aspose.com/c/words/8) för mer information och hjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

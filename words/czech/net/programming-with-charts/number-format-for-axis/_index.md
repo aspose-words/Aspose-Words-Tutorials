@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Číselný formát pro osu v grafu
 
 ## Zavedení
@@ -128,15 +122,3 @@ Ano, Aspose.Words pro .NET je kompatibilní s jakýmkoli jazykem .NET, včetně 
 
 ### Kde najdu podrobnější dokumentaci?
 Podrobná dokumentace je k dispozici na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

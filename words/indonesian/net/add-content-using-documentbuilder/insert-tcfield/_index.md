@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan TCField Dalam Dokumen Word
 
 ## Perkenalan
@@ -110,15 +104,3 @@ Anda dapat menemukan lebih banyak contoh dan dokumentasi terperinci di [Halaman 
 ### 5. Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 
 Jika Anda mengalami masalah, Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

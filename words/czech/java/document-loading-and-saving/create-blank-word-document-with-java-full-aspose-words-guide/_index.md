@@ -54,10 +54,6 @@ title: Vytvořte prázdný dokument Word v Javě – Kompletní průvodce Aspose
 url: /cs/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného dokumentu Word pomocí Javy – Kompletní průvodce Aspose.Words
 
 Už jste se někdy zamýšleli **jak programově vytvořit prázdný dokument Word** a zároveň řídit viditelnost tvarů? Nejste v tom sami. Ať už potřebujete čisté plátno pro šablonu zprávy nebo budujete nástroj pro hromadnou korespondenci, začátek s prázdným dokumentem je prvním krokem k jakémukoli projektu automatizace Wordu.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentrevisies volgen en beoordelen
-
 
 Documentrevisie en -tracking zijn cruciale aspecten van collaboratieve werkomgevingen. Aspose.Words voor Python biedt krachtige tools om documentrevisies efficiënt te volgen en te reviewen. In deze uitgebreide handleiding leggen we stap voor stap uit hoe u dit kunt bereiken met Aspose.Words voor Python. Aan het einde van deze tutorial hebt u een gedegen begrip van hoe u revisietracking kunt integreren in uw Python-applicaties.
 
@@ -131,14 +124,3 @@ Ja, de revisiegeschiedenis blijft bewaard wanneer u uw document met Aspose.Words
 ### Hoe kan ik revisies programmatisch accepteren of afwijzen?
 
 U kunt door de revisieverzameling itereren en elke revisie programmatisch accepteren of afwijzen met behulp van de API-functies van Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

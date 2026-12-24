@@ -34,10 +34,6 @@ title: Word-Dokument mit verstecktem Bild in Java mit Aspose.Words erstellen
 url: /de/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument mit verstecktem Bild in Java erstellen mit Aspose.Words
 
 Wenn Sie **programmgesteuert ein Word‑Dokument erstellen** möchten, macht Aspose.Words für Java das ganz einfach. Dieses Tutorial zeigt **wie man ein Bild versteckt**, **wie man ein Bild in Word einfügt** und **wie man ein verstecktes Bild** in ein einziges Dokument einfügt, während das Layout sauber bleibt.
@@ -173,17 +169,10 @@ Diese Erweiterungen ermöglichen den Aufbau anspruchsvoller Dokumentengenerierun
 
 *Sie wissen jetzt, wie Sie ein Word‑Dokument erstellen, ein Bild hinzufügen und dieses Bild mit Aspose.Words für Java verstecken. Experimentieren Sie mit dem Einfügen mehrerer versteckter Bilder, dem Umschalten ihrer Sichtbarkeit oder der Integration der Technik in ein größeres Reporting‑System.*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

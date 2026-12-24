@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Opsi Pembersihan di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Opsi Pembersihan di Aspose.Words untuk Java
 
@@ -183,14 +176,3 @@ Untuk mengaktifkan penghapusan paragraf dengan tanda baca, Anda dapat mengatur `
 ### Dapatkah saya menyesuaikan opsi pembersihan di Aspose.Words untuk Java?
 
 Ya, Anda dapat menyesuaikan opsi pembersihan sesuai dengan kebutuhan spesifik Anda. Anda dapat memilih opsi pembersihan mana yang akan diterapkan dan mengonfigurasinya sesuai dengan persyaratan pembersihan dokumen Anda, untuk memastikan bahwa dokumen akhir Anda memenuhi standar yang Anda inginkan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

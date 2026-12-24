@@ -22,10 +22,6 @@ title: LaTeX 방정식이 포함된 docx를 txt로 변환 – Aspose.Words 가�
 url: /ko/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환 – 완전한 C# 튜토리얼
 
 Ever needed to **convert docx to txt** but worried that the math inside would get lost? You're not the only one. Many developers hit a wall when their Word files contain Office Math objects and they just want a plain‑text version that still preserves the equations.  
@@ -201,8 +197,3 @@ Aspose.Words는 파일을 스트리밍하므로 메모리 사용량이 적당하
 문제가 발생하거나 추가 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

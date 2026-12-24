@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ampliación de la funcionalidad de los documentos con extensiones web
-
 
 ## Introducción
 
@@ -122,14 +115,3 @@ Aspose.Words admite varios formatos para guardar documentos, como DOCX, PDF, HTM
 ### ¿Hay alguna forma de optimizar el rendimiento de las extensiones web?
 
 Para optimizar el rendimiento de las extensiones web, minimice las solicitudes externas, utilice la carga asincrónica y realice pruebas exhaustivas en diferentes navegadores y dispositivos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

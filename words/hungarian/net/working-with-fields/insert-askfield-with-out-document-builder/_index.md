@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASKField beszúrása dokumentumszerkesztő nélkül
 
 ## Bevezetés
@@ -129,14 +123,3 @@ Igen, az ASK mező frissítése biztosítja, hogy minden tulajdonság helyesen l
 
 ### Testreszabhatom a prompt szövegét és az alapértelmezett választ?
 Természetesen! Beállíthatsz egyéni prompt szöveget és alapértelmezett válaszokat, hogy a KÉRDEZÉS mezőt a saját igényeidhez igazítsd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

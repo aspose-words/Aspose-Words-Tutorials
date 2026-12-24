@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument - So entfernen Sie Inhalte
 
 „Inhalte aus einem Dokument entfernen“ führt Sie Schritt für Schritt durch die Verwendung der Aspose.Words-Bibliothek, um bestimmte Inhalte wie Text, Bilder oder Tabellen aus einem Word-Dokument zu entfernen. Sie lernen, wie Sie die Such- und Löschfunktionen von Aspose.Words nutzen, um die Dokumentbearbeitung zu vereinfachen und die Automatisierung Ihrer Aufgaben zu verbessern.
@@ -29,13 +23,3 @@ Ob Sie Word-Dokumente bearbeiten, erstellen, konvertieren oder generieren müsse
 | [Fußzeilen im Word-Dokument entfernen](./remove-footers/) Erfahren Sie in dieser umfassenden Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET Fußzeilen aus Word-Dokumenten entfernen. |
 | [Inhaltsverzeichnis im Word-Dokument entfernen](./remove-table-of-contents/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET das Inhaltsverzeichnis in einem Word-Dokument entfernen. |
 | [Wie man LLM in C# aufruft – Vollständige Anleitung mit lokalem Modell](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Erfahren Sie, wie Sie mit C# ein lokales LLM integrieren und nutzen – Schritt-für-Schritt-Anleitung. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

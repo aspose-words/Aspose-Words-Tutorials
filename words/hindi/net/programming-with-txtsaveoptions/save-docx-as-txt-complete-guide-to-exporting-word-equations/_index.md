@@ -26,10 +26,6 @@ title: docx को txt के रूप में सहेजें – Word �
 url: /hi/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन आप चिंतित थे कि आपके Word फ़ाइल में मौजूद जटिल गणित खो जाएगा? आप अकेले नहीं हैं। कई वैज्ञानिक कार्यप्रवाहों में दस्तावेज़ का plain‑text संस्करण अनिवार्य है, फिर भी आप चाहते हैं कि समीकरण साफ़ LaTeX मार्कअप के रूप में बने रहें।  
@@ -241,8 +237,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;` और `txtSaveOptions.PreserveS
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। Happy coding, और Word समीकरणों को साफ़ LaTeX में बदलने की सरलता का आनंद लें! 
 
 ![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

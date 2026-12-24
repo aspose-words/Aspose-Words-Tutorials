@@ -25,10 +25,6 @@ title: Αποθήκευση Word ως PDF με το Aspose Words – Πλήρ�
 url: /el/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF με Aspose Words – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε Word ως PDF** χωρίς να χάσετε την ακρίβεια της διάταξης; Ίσως έχετε δοκιμάσει μερικούς δωρεάν μετατροπείς και να καταλήξατε με μετατοπισμένες εικόνες ή σπασμένους πίνακες. Αυτή η απογοήτευση είναι πολύ συνηθισμένη, ειδικά όταν αντιμετωπίζετε αιωρούμενα σχήματα που «πηδούν» παντού.  
@@ -199,8 +195,3 @@ foreach (var file in docxFiles)
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να προσθέσετε το δικό σας logging ή να το ενσωματώσετε σε ένα web API. Ο ουρανός είναι το όριο όταν έχετε μια σταθερή βάση για εργασίες *convert word document pdf*.
 
 Καλό κώδικα, και εύχομαι τα PDF σας να αποδίδουν πάντα ακριβώς όπως περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

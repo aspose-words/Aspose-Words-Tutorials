@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Art-tekening bijwerken
 
 ## Invoering
@@ -136,14 +130,3 @@ Een geldige Aspose.Words-licentie is vereist om de functies na de evaluatieperio
 
 ### Waar kan ik meer documentatie over Aspose.Words vinden?
 U kunt de documentatie raadplegen [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

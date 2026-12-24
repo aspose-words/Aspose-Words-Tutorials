@@ -58,10 +58,6 @@ title: Buat dokumen Word kosong dan sisipkan kontrol teks biasa
 url: /id/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan sisipkan kontrol plain‑text
 
 Jika Anda perlu **create blank Word document** secara programatis, panduan ini menunjukkan cara melakukannya dengan C#. Anda akan belajar untuk **insert plain text control**, **set placeholder text**, **add placeholder name**, dan akhirnya **save document as docx**. Langkah‑langkahnya sepenuhnya mandiri, sehingga Anda dapat menyalin kode ke proyek .NET apa pun dan menjalankannya segera.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

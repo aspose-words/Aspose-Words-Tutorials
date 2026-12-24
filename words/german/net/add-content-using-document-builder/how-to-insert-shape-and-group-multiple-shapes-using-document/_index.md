@@ -56,10 +56,6 @@ title: Wie man eine Form einfügt und mehrere Formen mit DocumentBuilder in C# g
 url: /de/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen einfügt und mehrere Formen mit DocumentBuilder in C# gruppiert
 
 Wenn Sie wissen möchten, **wie man Formen einfügt** in ein Word-Dokument mit Aspose.Words, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie lernen außerdem, **mehrere Formen zu gruppieren**, sodass sie sich wie ein einzelnes Objekt verhalten, und **wie man ein Rechteck einfügt** neben anderen Grafiken.
@@ -216,8 +212,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
 - [Wie man Ellipsen‑ und Rechteckformen innerhalb einer Gruppierung in einem Word‑Dokument mit Aspose.Words erstellt und einfügt](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Wie man Formen in einem Word‑Dokument mit Aspose.Words gruppiert](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

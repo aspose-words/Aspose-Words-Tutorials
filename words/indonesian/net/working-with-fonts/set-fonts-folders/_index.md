@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Folder Font
 
 ## Perkenalan
@@ -111,14 +105,3 @@ Aspose.Words mendukung berbagai format file, termasuk DOCX, DOC, PDF, TXT, HTML,
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words?
 
 Anda bisa mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) dari situs web Aspose untuk mencoba fitur lengkap Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

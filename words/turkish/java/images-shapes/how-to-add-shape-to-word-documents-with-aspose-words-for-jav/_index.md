@@ -52,10 +52,6 @@ title: Aspose.Words for Java ile Word belgelerine şekil ekleme
 url: /tr/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile Word belgelerine şekil ekleme
 
 Programlı olarak **Word belgelerine şekil eklemeniz** gerekiyorsa, Aspose.Words for Java bunu oldukça basit hale getirir. Bu rehberde **şekil ekleme**, görünürlüğünü kontrol etme ve **şekli gizleme** konularını öğrenecek ve son dosyanın tam istediğiniz gibi görünmesini sağlayacaksınız.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words kullanarak Java'da programlı olarak Word belgesi oluşturma, şekil ekleme ve gizleme](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Java kullanarak Word belgesinde şekli gizleme](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Aspose.Words ile boş bir .docx Word belgesi oluşturma ve gizli bir dikdörtgen şekil ekleme](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

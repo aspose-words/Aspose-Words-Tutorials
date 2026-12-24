@@ -23,10 +23,6 @@ title: บันทึก docx เป็น txt – ส่งออกสมก�
 url: /th/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX ใน C#
 
 เคยต้องการ **save docx as txt** แต่ยังคงรักษาสมการ Office Math ที่สวยงามไว้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น เอกสารวิชาการ, ระบบอัตโนมัติการสร้างรายงาน, หรือการแสดงตัวอย่างอย่างรวดเร็ว—คุณจะต้องการเวอร์ชันข้อความธรรมดาของไฟล์ Word พร้อมกับรักษาสมการในรูปแบบที่ LaTeX เข้าใจ
@@ -158,8 +154,3 @@ static void ConvertDocxToTxtWithLatex(string srcPath, string dstPath)
 ### สรุปย่อ
 
 เราได้แสดงวิธี **save docx as txt** พร้อมกับ **convert word to latex** สำหรับทุกวัตถุ Office Math, ซึ่งตอบคำถาม **how to export math** และ **export equations to latex** ใน C# อย่างครบถ้วน ตัวอย่างที่ทำงานได้เต็มรูปแบบอยู่ในโค้ดสแนปด้านบน, และด้วยขั้นตอนการตรวจสอบเพิ่มเติมคุณสามารถมั่นใจว่าการแปลงสำเร็จ ปรับแต่งตัวเลือกตามกระบวนการทำงานของคุณได้ตามต้องการ, และขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

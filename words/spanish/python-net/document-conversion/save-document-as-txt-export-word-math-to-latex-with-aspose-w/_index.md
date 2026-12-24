@@ -22,10 +22,6 @@ title: Guardar documento como TXT – Exportar matemáticas de Word a LaTeX con 
 url: /es/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como TXT – Exportar matemáticas de Word a LaTeX con Aspose.Words
 
 ¿Alguna vez necesitaste **guardar documento como txt** pero temías que tus ecuaciones de Office Math se convirtieran en un desastre? No estás solo. Muchos desarrolladores se topan con un obstáculo al intentar *convertir Word a txt* y mantener las ecuaciones legibles. ¿La buena noticia? Con Aspose.Words para Python puedes exportar esas ecuaciones como LaTeX limpio, haciendo que el archivo de texto resultante sea tanto amigable para humanos como listo para procesamiento adicional.
@@ -194,8 +190,3 @@ Desde aquí puedes **convertir word a txt** en masa, integrar el script en pipel
 ![Guardando un documento Word como archivo TXT con exportación de matemáticas LaTeX](https://example.com/images/save-doc-txt-latex.png "Imagen que muestra el archivo output.txt con ecuaciones LaTeX después de la conversión – guardar documento como txt")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

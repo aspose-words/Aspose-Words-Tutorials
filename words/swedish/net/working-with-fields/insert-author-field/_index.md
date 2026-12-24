@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga författarfält
 
 ## Introduktion
@@ -151,14 +145,3 @@ Ja, Aspose.Words stöder olika fälttyper, inklusive datum, tid, sidnummer med m
 ### Var kan jag hitta stöd om jag stöter på problem?
 
 Du kan hitta stöd på Aspose.Words-forumet [här](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

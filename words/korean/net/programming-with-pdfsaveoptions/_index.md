@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pdfsaveoptions를 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼에서는 PDFSaveOptions를 사용한 워드 프로세싱에 대한 다양한 기능과 PDF 저장 옵션을 안내합니다. 이 튜토리얼은 레이아웃 설정, 글꼴, 이미지, 메타데이터 등을 변경하여 Word에서 PDF로 변환하는 방법을 이해하는 데 도움을 줍니다.
@@ -73,11 +67,3 @@ Aspose.Words for .NET 튜토리얼에서는 PDFSaveOptions를 사용한 워드 �
 | [C#으로 문서를 PDF로 저장하는 완전 가이드](./save-document-as-pdf-in-c-complete-guide/) | Aspose.Words for .NET을 사용해 C#에서 Word 문서를 PDF로 변환하는 전체 단계별 가이드. |
 | [접근성을 포함한 Word를 PDF로 저장 – 완전 가이드](./save-word-as-pdf-complete-guide-with-accessibility/) | Aspose.Words와 C#을 사용하여 접근성을 고려한 Word 문서를 PDF로 변환하는 전체 단계별 가이드 |
 | [Word에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가이드](./create-accessible-pdf-from-word-complete-programming-guide/) | Aspose.Words for .NET을 사용하여 Word 문서를 접근 가능한 PDF로 변환하는 전체 단계별 프로그래밍 가이드 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

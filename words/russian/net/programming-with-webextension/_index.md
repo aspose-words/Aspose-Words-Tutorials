@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Webextension
 
 Учебники Aspose.Words for .NET по обработке слов с помощью WebExtensions проведут вас по расширенным функциям обработки слов с помощью веб-расширений в документах Word. В учебниках подробно описывается, как использовать API Aspose.Words для создания, редактирования и удаления веб-расширений, а также как взаимодействовать с кодом JavaScript, встроенным в документы Word.
@@ -25,14 +19,3 @@
 | Название | Описание |
 | --- | --- |
 | [Использование панелей задач веб-расширения](./using-web-extension-task-panes/) | Узнайте, как добавлять и настраивать панели задач веб-расширений в документах Word с помощью Aspose.Words для .NET в этом подробном пошаговом руководстве. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

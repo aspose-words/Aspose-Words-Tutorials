@@ -49,10 +49,6 @@ title: Wykrywanie brakującej substytucji czcionki w Javie – Kompletny przewod
 url: /pl/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wykrywanie brakującej podstawy czcionki w Javie – Kompletny przewodnik Aspose.Words
 
 Zastanawiałeś się kiedyś, jak **wykrywać brakujące podstawianie czcionek** podczas ładowania dokumentu Word w Javie? Nie jesteś jedyny. Brakujące czcionki mogą cicho zepsuć Twoje pliki PDF lub renderowane strony, a ich wczesne wykrycie oszczędza godziny debugowania. W tym samouczku przeprowadzimy praktyczne rozwiązanie, które nie tylko ładuje dokument, ale także informuje dokładnie, kiedy następuje podstawienie czcionki.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Przechwytywanie ostrzeżeń o podstawianiu czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Używanie opcji i ustawień dokumentu w Aspose.Words dla Javy](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

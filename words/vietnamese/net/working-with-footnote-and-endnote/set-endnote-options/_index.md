@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tùy chọn Endnote
 
 ## Giới thiệu
@@ -100,14 +94,3 @@ Bạn có thể tùy chỉnh các tùy chọn chú thích cuối trang như đá
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 Tài liệu chi tiết có sẵn trên [Aspose.Words cho Tài liệu .NET](https://reference.aspose.com/words/net/) trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

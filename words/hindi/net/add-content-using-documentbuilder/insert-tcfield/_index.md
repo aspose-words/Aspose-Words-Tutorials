@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में TCField डालें
 
 ## परिचय
@@ -110,15 +104,3 @@ Aspose.Words मुख्यतः C# जैसी .NET भाषाओं क�
 ### 5. यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 
 यदि आपको कोई समस्या आती है, तो आप सहायता प्राप्त कर सकते हैं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

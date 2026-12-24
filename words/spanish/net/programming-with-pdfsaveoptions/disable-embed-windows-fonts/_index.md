@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reducir el tamaño del PDF deshabilitando las fuentes incrustadas
 
 ## Introducción
@@ -94,15 +88,3 @@ Sí, Aspose.Words para .NET proporciona la funcionalidad necesaria para configur
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Puedes visitar el [Foro de soporte](https://forum.aspose.com/c/words/8) para obtener ayuda con cualquier problema que encuentre.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

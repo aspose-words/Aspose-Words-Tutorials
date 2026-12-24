@@ -22,10 +22,6 @@ title: Come controllare la grammatica con un LLM locale in C#
 url: /it/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come controllare la grammatica con un LLM locale in C#
 
 Ti sei mai chiesto **come controllare la grammatica** in un documento Word senza inviare il tuo testo al cloud? Non sei l'unico. Molti sviluppatori desiderano la privacy di un modello auto‑ospitato mantenendo i suggerimenti basati sull'IA. In questa guida vedremo come registrare un LLM personalizzato, configurare Aspose.Words per usarlo e, infine, **come salvare i file corretti**—tutto in puro C#.
@@ -191,8 +187,3 @@ Queste estensioni ti permettono di costruire una piattaforma “grammar‑as‑a
 ---
 
 *Buon coding! Se incontri difficoltà, lascia un commento qui sotto—sono felice di aiutarti a perfezionare la configurazione.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書内のアジア言語とラテン語のテキスト間のスペース
 
 ## 導入
@@ -111,14 +105,3 @@ Aspose.Words for .NETは以下からダウンロードできます。 [Aspose �
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 
 Asposeコミュニティからサポートを受けることができます。 [フォーラム](https://forum.aspose.com/c/words/8)役に立つコミュニティと、あなたを支援する専任のサポートチームがあります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

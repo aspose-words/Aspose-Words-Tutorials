@@ -25,10 +25,6 @@ title: Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Wor
 url: /vi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi lại Cảnh báo Thay thế Phông chữ – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **ghi lại cảnh báo thay thế phông chữ** khi mở một tài liệu Word thiếu phông chữ chưa? Đó là một rắc rối phổ biến, đặc biệt khi bạn tạo PDF hoặc in trên máy chủ không có mọi kiểu chữ được cài đặt. Tin tốt là gì? Aspose.Words for Java làm cho việc này trở nên dễ dàng—chỉ cần cấu hình một đối tượng `LoadOptions` và gắn một callback cảnh báo. Trong hướng dẫn này, bạn sẽ thấy chính xác cách thực hiện, tại sao nó quan trọng, và những gì sẽ xảy ra khi cảnh báo được kích hoạt.
@@ -218,8 +214,3 @@ Bây giờ bạn đã biết cách **ghi lại cảnh báo thay thế phông ch�
 Bạn có thể tự do điều chỉnh callback, chuyển cảnh báo tới một framework ghi log, hoặc thậm chí ném một ngoại lệ tùy chỉnh nếu một phông chữ quan trọng bị thiếu. Không có giới hạn, và giờ đây bạn đã có nền tảng vững chắc để phát triển.
 
 Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn hiển thị đúng như mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

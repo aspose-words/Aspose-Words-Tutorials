@@ -37,10 +37,6 @@ title: Создать пустой документ Word с фигурой с т
 url: /ru/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ Word с фигурой в тени на Python
 
 Если вам нужно **создать пустой документ Word** и добавить пользовательскую графику, это руководство вам поможет. Мы пройдёмся по тому, как **вставить фигуру в Word**, применить **внешнюю тень к фигуре** и, наконец, **сохранить как PDF с помощью Python**.
@@ -195,8 +191,3 @@ PDF generated at: output/shape_with_shadow.pdf
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы в собственных проектах.
 
 - [Создать PDF из Word – Полное руководство по Python с Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

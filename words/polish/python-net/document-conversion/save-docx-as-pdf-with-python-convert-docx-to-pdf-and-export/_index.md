@@ -31,10 +31,6 @@ title: Zapisz docx jako PDF w Pythonie – konwertuj docx na PDF i eksportuj ksz
 url: /pl/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz docx jako pdf – Kompletny przewodnik Python
 
 Zastanawiałeś się kiedyś **jak zapisać docx jako pdf** bez utraty tych podstępnych pływających kształtów? Być może próbowałeś szybkiego kopiuj‑wklej i skończyło to zniekształconym PDF‑em, albo sprawdzarka dostępności zaczęła wykrzykiwać. Nie jesteś jedyną osobą, która natrafiła na ten problem.  
@@ -187,8 +183,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać dokument jako pdf przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Utwórz dostępny PDF z DOCX – Kompletny przewodnik](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

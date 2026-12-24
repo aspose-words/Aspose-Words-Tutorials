@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 글꼴 사용
-
 
 문서 처리 분야에서 Aspose.Words for Java는 개발자가 Word 문서를 쉽게 만들고 조작할 수 있도록 지원하는 강력한 도구로 각광받고 있습니다. 문서 서식 설정의 핵심 요소 중 하나는 글꼴 작업이며, 이 단계별 튜토리얼에서는 Aspose.Words for Java에서 글꼴을 효과적으로 사용하는 방법을 살펴보겠습니다.
 
@@ -99,14 +92,3 @@ A: 사용할 수 있습니다 `Font.setColor()` 글꼴 색상을 설정하는 �
 
 ### 질문: 문서에서 사용할 수 있는 글꼴 수에 제한이 있나요?
 답변: Aspose.Words for Java는 다양한 글꼴을 지원하며, 일반적으로 문서에서 사용할 수 있는 글꼴 수에 엄격한 제한은 없습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

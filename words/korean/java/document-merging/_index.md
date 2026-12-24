@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 병합
-
 
 문서 병합은 워드 프로세싱 및 문서 처리에서 중요한 부분으로, 사용자가 여러 문서를 하나의 통합된 파일로 통합할 수 있도록 합니다. Aspose.Words for Java는 Java 애플리케이션에서 원활한 문서 병합을 지원하는 강력하고 다재다능한 라이브러리입니다. 이 글에서는 문서 병합의 기본 원리를 자세히 살펴보고 Aspose.Words가 Java 개발자의 프로세스를 어떻게 간소화하는지 살펴보겠습니다.
 
@@ -42,13 +35,3 @@ Aspose.Words for Java를 사용하여 문서를 결합하고 추가하는 방법
 Java에서 Aspose.Words를 사용하여 문서의 차이점을 비교하는 방법을 알아보세요. 단계별 가이드를 통해 정확한 문서 관리를 보장합니다.
 ### [DocumentBuilder를 사용하여 문서 병합](./merging-documents-documentbuilder/)
 Aspose.Words for Java를 사용하여 Word 문서를 조작하는 방법을 알아보세요. Java에서 프로그래밍 방식으로 문서를 생성, 편집, 병합 및 변환할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

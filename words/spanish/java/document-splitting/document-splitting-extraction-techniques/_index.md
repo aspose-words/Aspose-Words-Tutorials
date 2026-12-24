@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas de división y extracción de documentos
-
 
 En el mundo de la manipulación y extracción de documentos, Aspose.Words para Java destaca como una herramienta potente. Esta guía completa te guiará por los pasos esenciales para dividir y extraer documentos con Aspose.Words para Java. Tanto si eres un desarrollador experimentado como si estás empezando con esta biblioteca, esta guía paso a paso con ejemplos de código fuente te ayudará a dominar el arte de la manipulación de documentos.
 
@@ -138,14 +131,3 @@ Sí, Aspose.Words para Java está disponible tanto para uso personal como comerc
 ### ¿Dónde puedo acceder a más tutoriales y recursos de Aspose.Words para Java?
 
 Para obtener tutoriales y recursos adicionales, visita la documentación de Aspose: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

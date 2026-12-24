@@ -54,10 +54,6 @@ title: Python에서 도형에 그림자 추가 – 완전한 Aspose.Words 가이
 url: /ko/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 도형에 그림자 추가 – 전체 Aspose.Words 가이드
 
 Word 문서에 **도형에 그림자 추가**가 필요하다면, 이 튜토리얼에서는 Aspose.Words for Python을 사용해 정확히 어떻게 구현하는지 보여줍니다. 보고서 생성기나 문서 템플릿 서비스 등을 구축하든, 몇 줄의 코드만으로 도형 그림자를 추가하고, 흐림(blur)을 적용하며, 그림자 모양을 미세 조정하는 방법을 배울 수 있습니다.
@@ -270,15 +266,9 @@ if shape.is_group:
 
 다양한 색상, 흐림 수준, 오프셋 값을 실험해 브랜드 가이드라인에 맞게 조정해 보세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

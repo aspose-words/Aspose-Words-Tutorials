@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận thay thế không có hậu tố
 
 ## Giới thiệu
@@ -129,14 +123,3 @@ Vâng, `IWarningCallback` Giao diện cho phép bạn xử lý nhiều loại c�
 ### Tôi có thể mua giấy phép tạm thời được không?
 
 Có, bạn có thể xin giấy phép tạm thời từ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

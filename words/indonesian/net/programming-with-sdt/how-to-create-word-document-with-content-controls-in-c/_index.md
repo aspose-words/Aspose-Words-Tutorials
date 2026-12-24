@@ -34,10 +34,6 @@ title: Cara membuat dokumen Word dengan kontrol konten di C#
 url: /id/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word dengan kontrol konten di C#
 
 Jika Anda perlu **membuat dokumen Word** yang mencakup kontrol konten terstruktur, panduan ini menunjukkan cara menambahkan tag teks biasa, **mengatur teks placeholder**, dan **menyimpan dokumen sebagai docx** menggunakan Aspose.Words untuk .NET. Contoh ini dapat dijalankan sepenuhnya dan menunjukkan pendekatan yang direkomendasikan untuk pembuatan Word secara programatik.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

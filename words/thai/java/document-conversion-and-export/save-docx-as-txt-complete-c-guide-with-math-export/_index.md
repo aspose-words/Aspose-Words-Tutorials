@@ -22,10 +22,6 @@ title: บันทึก docx เป็น txt – คู่มือ C# ฉบ
 url: /th/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete C# Guide with Math Export
 
 เคยต้อง **save docx as txt** แต่ไม่แน่ใจว่าจะทำให้สมการยังคงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อผลลัพธ์แบบ plain‑text ลบสมการออกหรือทำให้ตัวอักษรพิเศษเสียหาย  
@@ -202,8 +198,3 @@ Another line of plain text.
 ลองรันโค้ด, ทดลองกับสามโหมดการส่งออก, แล้วต่อด้วยงานที่เกี่ยวข้องเช่น **save word as text** สำหรับ pipeline การแปลงจำนวนมากหรือการป้อนผลลัพธ์เข้าสู่ดัชนีการค้นหา  
 
 หากเจออุปสรรค—เช่น NuGet package ขาดหายหรืออักขระ Unicode ที่ไม่คาดคิด—แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

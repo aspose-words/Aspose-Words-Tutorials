@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 XML 데이터 사용
-
 
 ## Aspose.Words for Java에서 XML 데이터 사용 소개
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Mustache 구문은 무엇이고, 언제 사용해야 합니까?
 
 Mustache 구문을 사용하면 편지 병합 필드의 서식을 더욱 유연하게 지정할 수 있습니다. `doc.getMailMerge().setUseNonMergeFields(true)` Mustache 구문을 활성화합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

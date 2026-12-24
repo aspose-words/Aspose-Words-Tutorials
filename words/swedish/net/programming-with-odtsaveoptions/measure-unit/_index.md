@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Måttenhet
 
 ## Introduktion
@@ -101,15 +95,3 @@ Du kan få tillgång till omfattande dokumentation för Aspose.Words för .NET p
 
 ### Hur kan jag få support för Aspose.Words för .NET?
 För support kan du besöka Aspose.Words-forumet på [den här länken](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők használatáv
 url: /hu/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők segítségével
 
 Ha szükséged van **parancsgomb beszúrására** egy dokumentumba, ez a bemutató a teljes folyamatot mutatja be. Meg fogod látni, hogyan lehet interaktív gombot hozzáadni, beállítani a feliratát, és beágyazni az ActiveX vezérlőt csak néhány kódsorral.
@@ -198,8 +194,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

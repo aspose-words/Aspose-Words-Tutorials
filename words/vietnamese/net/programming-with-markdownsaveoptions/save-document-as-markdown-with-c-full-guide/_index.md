@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng Markdown bằng C# – Hướng dẫn đ�
 url: /vi/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Tài Liệu dưới Dạng Markdown – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **save document as markdown** nhưng không chắc làm sao để giữ các hình ảnh, tệp CSS và các tài nguyên bên ngoài khác ở đúng vị trí? Bạn không phải là người duy nhất. Trong nhiều dự án, các nhà phát triển xuất nội dung Word hoặc HTML sang Markdown và sau đó gặp phải các liên kết bị hỏng vì tài nguyên không được lưu hoặc URI của chúng không được viết lại.
@@ -241,8 +237,3 @@ Nếu bạn đã sẵn sàng cho bước tiếp theo, hãy thử nghiệm với:
 Chúc lập trình vui vẻ, và mong Markdown của bạn luôn gọn gàng! 
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ugrás a dokumentum elejére és végére Word-dokumentumban
 
 ## Bevezetés
@@ -93,15 +87,3 @@ Igen, az Aspose.Words for .NET támogatja mind a .NET Framework, mind a .NET Cor
 
 ### Hol találok további oktatóanyagokat az Aspose.Words for .NET-ről?  
 Megnézheted a [dokumentáció](https://reference.aspose.com/words/net/) vagy látogassa meg őket [támogatási fórum](https://forum.aspose.com/c/words/8) további segítségért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

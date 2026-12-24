@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzővel ellátott szöveg hozzáfűzése a Word dokumentumban
 
 ## Bevezetés
@@ -130,14 +124,3 @@ Igen, a szöveget bármely pozícióhoz hozzáfűzheti a céldokumentumban a kí
 
 ### Mi van, ha egy könyvjelzőből kell szöveget hozzáfűznöm egy új szakaszhoz?
 Létrehozhat egy új szakaszt a céldokumentumban, és oda fűzheti hozzá a szöveget.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

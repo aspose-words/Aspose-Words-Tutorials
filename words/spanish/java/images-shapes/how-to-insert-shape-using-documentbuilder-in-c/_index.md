@@ -52,10 +52,6 @@ title: Cómo insertar una forma usando DocumentBuilder en C#
 url: /es/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo insertar shape using DocumentBuilder en C#
 
 Si necesita **insert shape using DocumentBuilder** en un archivo .docx, este tutorial le muestra exactamente cómo hacerlo con Aspose.Words for .NET. Ya sea que esté generando contratos, informes o diagramas personalizados, aprenderá a crear un group shape, agregar un rectangle y guardar el resultado, todo en unas pocas líneas concisas de C#.
@@ -255,8 +251,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo insertar forma y agrupar múltiples formas usando Aspose.Words DocumentBuilder en C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Crear Group Shape en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insertar contenido usando DocumentBuilder en Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

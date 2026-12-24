@@ -32,10 +32,6 @@ title: 빈 워드 문서를 만들고 프랑스어로 번역하기
 url: /ko/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 프랑스어로 번역하기
 
 빈 **Word 문서를 만들고** 그 다음 **텍스트를 프랑스어로 번역**해야 한다면, 이 가이드는 Aspose.Words AI를 사용해 C# 몇 줄만으로 두 작업을 모두 수행하는 방법을 보여줍니다. 결과물은 Rich‑Text StructuredDocumentTag와 입력 문자열에 대한 프랑스어 번역이 포함된 Word 파일이 됩니다.
@@ -227,8 +223,3 @@ namespace AsposeDemo
 - [Aspose.Words for .NET으로 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words로 다중 페이지 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Aspose.Words for .NET에서 Word 문서 스타일 지정하기](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

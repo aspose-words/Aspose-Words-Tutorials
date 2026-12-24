@@ -24,10 +24,6 @@ title: Comment récupérer les polices manquantes en Java – Guide Aspose.Words
 url: /fr/java/document-loading-and-saving/how-to-get-missing-fonts-in-java-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir les polices manquantes en Java – Guide Aspose.Words
 
 Vous avez déjà ouvert un document Word en Java uniquement pour voir des remplacements de polices étranges et vous demander **comment obtenir les polices manquantes** ? Vous n'êtes pas le premier à rencontrer cette surprise. Dans de nombreuses applications d'entreprise, les avertissements de polices manquantes peuvent compromettre la fidélité visuelle des rapports, contrats ou supports marketing.
@@ -257,8 +253,3 @@ Nous avons répondu à la question fondamentale **comment obtenir les polices ma
 Prochaines étapes ? Essayez d’intégrer les polices substituées directement dans le document (`doc.getFontInfos().add(...)`) afin que le fichier final soit réellement autonome, ou intégrez le rapport d’avertissement dans un tableau de bord de surveillance. Vous pouvez également explorer des sujets connexes tels que **document processing Java**, **Aspose.Words font substitution warning** et **Java LoadOptions warning callback** pour approfondir votre expertise.
 
 Bon codage, et que vos documents s’affichent toujours avec les polices que vous attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

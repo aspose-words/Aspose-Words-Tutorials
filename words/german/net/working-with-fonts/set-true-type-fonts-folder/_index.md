@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordner für TrueType-Schriftarten festlegen
 
 ## Einführung
@@ -103,14 +97,3 @@ Ja, Aspose.Words ermöglicht Ihnen das Einbetten von Schriftarten in das Dokumen
 
 ### In welchen Formaten kann ich mein Dokument speichern?
 Aspose.Words unterstützt eine Vielzahl von Formaten, darunter PDF, DOCX, HTML und mehr.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

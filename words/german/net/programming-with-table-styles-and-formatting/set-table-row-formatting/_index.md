@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenzeilenformatierung festlegen
 
 ## Einführung
@@ -118,15 +112,3 @@ Ja, Sie können Zellen verbinden, indem Sie `CellFormat.HorizontalMerge` Und `Ce
 
 ### Gibt es eine Möglichkeit, die Tabelle mit vordefinierten Stilen zu gestalten?
 Ja, Aspose.Words für .NET ermöglicht Ihnen die Anwendung vordefinierter Tabellenstile mithilfe der `Table.Style` Eigentum.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

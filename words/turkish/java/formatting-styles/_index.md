@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java için Biçimlendirme ve Stiller Eğitimleri
 
 Java için Aspose.Words'ü kullanarak biçimlendirme ve stil işlemleri için kapsamlı adım adım kılavuzları keşfedin. Bu eğitimler eksiksiz kod örnekleri ve ayrıntılı açıklamalar içerir.
@@ -63,13 +57,3 @@ Java ile Aspose.Words kullanarak Word belgesinde paragraf satır aralığını n
 - [Aspose.Words Forum](https://forum.aspose.com/c/words)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

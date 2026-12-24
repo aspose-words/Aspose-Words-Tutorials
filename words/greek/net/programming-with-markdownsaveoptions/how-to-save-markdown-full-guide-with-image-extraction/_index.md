@@ -22,10 +22,6 @@ title: Πώς να αποθηκεύσετε το Markdown – Πλήρης οδ�
 url: /el/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Markdown – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε markdown** διατηρώντας όλες τις ενσωματωμένες εικόνες ανέπαφες; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η βιβλιοθήκη τους αποθηκεύει τις εικόνες σε τυχαίο φάκελο ή, χειρότερα, τις παραλείπει εντελώς. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Words μπορείτε να εξάγετε ένα έγγραφο σε markdown, να εξάγετε κάθε εικόνα και να ελέγχετε ακριβώς πού τοποθετείται κάθε αρχείο.
@@ -241,8 +237,3 @@ class Program
 --- 
 
 ![παράδειγμα αποθήκευσης markdown](/assets/how-to-save-markdown.png "παράδειγμα αποθήκευσης markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

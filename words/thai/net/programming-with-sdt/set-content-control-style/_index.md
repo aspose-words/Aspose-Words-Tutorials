@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบการควบคุมเนื้อหา
 
 ## การแนะนำ
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithSdt.SetContentControlStyle.docx");
 
 ### Aspose.Words รองรับแพลตฟอร์มอื่นนอกเหนือจาก .NET หรือไม่?  
 ใช่ Aspose.Words พร้อมใช้งานสำหรับ Java, C++ และแพลตฟอร์มอื่นๆ ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

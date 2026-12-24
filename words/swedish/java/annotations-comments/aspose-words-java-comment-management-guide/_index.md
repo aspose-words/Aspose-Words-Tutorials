@@ -12,12 +12,6 @@ url: /sv/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till kommentar Java med Aspose.Words
 
 Att hantera kommentarer programatiskt i ett Word-dokument kan kännas som att navigera i en labyrint, särskilt när du behöver **how to add comment java** på ett rent, repeterbart sätt. I den här handledningen går vi igenom hela processen för att lägga till kommentarer, svara, skriva ut, ta bort, markera som klara och till och med extrahera UTC-tidsstämplar – allt med Aspose.Words för Java. I slutet kommer du också att veta **how to delete comment replies** när du behöver rensa upp ett dokument.
@@ -216,11 +210,3 @@ A: Iterera genom kommentarsamlingen, extrahera egenskaper (författare, text, da
 **Senast uppdaterad:** 2025-11-25  
 **Testad med:** Aspose.Words for Java 25.3  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

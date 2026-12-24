@@ -24,10 +24,6 @@ title: मार्कडाउन छवि सापेक्ष पथ – �
 url: /hi/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Word को Markdown में बदलें
 
 क्या आपको **markdown image relative path** की ज़रूरत कभी पड़ी है जब आप **Word को markdown में बदलते** हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को समस्या आती है जब उत्पन्न किया गया Markdown छवियों को एक फ्लैट फ़ोल्डर में इंगित करता है, जिससे स्थिर साइट या GitHub रेपो में आप जो सापेक्ष लिंक संरचना अपेक्षित करते हैं, वह टूट जाती है।
@@ -199,8 +195,3 @@ And a picture inside a table:
 अगले कदम? उत्पन्न markdown को Hugo या Jekyll जैसे स्थिर साइट जेनरेटर में फीड करें, या कॉलबैक को इस प्रकार प्रयोग करें कि छवियों को सीधे Base64 स्ट्रिंग्स के रूप में एम्बेड किया जाए। यदि आप किनारे के मामलों—जैसे SVG छवियां या अत्यधिक बड़ी फ़ाइलें—से मिलते हैं, तो “Common pitfalls” तालिका को देखें; एक छोटा सा बदलाव आमतौर पर समस्या हल कर देता है।
 
 Happy coding, and may your markdown always point to the right folder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

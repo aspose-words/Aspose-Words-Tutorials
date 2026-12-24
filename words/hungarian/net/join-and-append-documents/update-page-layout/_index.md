@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalelrendezés frissítése
 
 ## Bevezetés
@@ -115,7 +109,6 @@ Ez a végső mentési művelet rögzíti a végrehajtott módosításokat, és a
 
 Az Aspose.Words for .NET segítségével a Word-dokumentumok oldalelrendezéseinek frissítése hatékony módja annak, hogy dokumentumai pontosan úgy nézzenek ki, ahogyan szeretné. A következő lépéseket követve betöltheti a dokumentumot, alkalmazhatja a módosításokat, frissítheti az elrendezést, és zökkenőmentesen mentheti a módosításokat. Akár betűtípusokat módosít, akár tájolást módosít, akár margókat finomít, ez a folyamat segít megőrizni a dokumentumok vizuális integritását.
 
-
 ## GYIK
 
 ### Mire használják az Aspose.Words for .NET-et?  
@@ -132,14 +125,3 @@ Az Aspose ingyenes próbaverziót kínál a könyvtárból, amelyet letölthet [
 
 ### Hol kaphatok támogatást az Aspose.Words for .NET-hez?  
 Támogatást kaphatsz a következőn keresztül: [Aspose támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

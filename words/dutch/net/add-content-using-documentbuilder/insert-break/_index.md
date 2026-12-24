@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onderbreking invoegen in Word-document
 
 ## Invoering
@@ -136,14 +130,3 @@ Ja, Aspose.Words is compatibel met .NET Core en .NET Framework.
 
 ### Kan ik complexe documenttaken automatiseren met Aspose.Words?
 Absoluut! Aspose.Words is ontworpen om complexe taken voor documentautomatisering uit te voeren, waardoor het een krachtig hulpmiddel is voor ontwikkelaars.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

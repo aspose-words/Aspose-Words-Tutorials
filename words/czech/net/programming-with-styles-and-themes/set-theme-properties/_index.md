@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastností motivu v dokumentu Word
 
 ## Zavedení
@@ -98,14 +92,3 @@ Můžete se odvolat na [Dokumentace k Aspose.Words](https://reference.aspose.com
 
 ### Jaké možnosti podpory jsou k dispozici, pokud narazím na problémy?  
 Aspose poskytuje [fórum podpory](https://forum.aspose.com/c/words/8) kde můžete získat pomoc od komunity a týmu Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

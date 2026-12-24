@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herkennen en vervangen van patronen binnen vervanging
 
 ## Invoering
@@ -120,15 +114,3 @@ Substitutiepatronen, zoals `$1` En `$2`, verwijzen naar vastgelegde groepen in d
 
 ### Hoe krijg ik ondersteuning voor Aspose.Words voor .NET?
 U kunt ondersteuning krijgen via de Aspose-communityforums [hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

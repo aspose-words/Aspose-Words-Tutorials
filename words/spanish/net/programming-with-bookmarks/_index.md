@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con marcadores
-
 
 Los tutoriales de Aspose.Words para .NET le guiarán a través de diversas funciones y técnicas de programación para el procesamiento de textos con marcadores en sus documentos de Word. En estos tutoriales, aprenderá a crear, renombrar, eliminar y navegar entre marcadores. También aprenderá a extraer y reemplazar el contenido de los marcadores, así como a agregar marcadores dinámicos y usarlos para generar informes personalizados.
 
@@ -34,14 +27,3 @@ Siguiendo estos tutoriales, podrá manipular eficazmente los marcadores en sus d
 | [Mostrar y ocultar contenido marcado en un documento de Word](./show-hide-bookmarked-content/) | Aprenda a mostrar y ocultar contenido marcado en documentos de Word usando Aspose.Words para .NET con esta guía detallada paso a paso. |
 | [Desenredar en un documento de Word](./untangle/) Domina la gestión de marcadores en documentos de Word con Aspose.Words para .NET con nuestra guía detallada paso a paso. Ideal para desarrolladores .NET.
 | [Eliminar fila por marcador en un documento de Word](./delete-row-by-bookmark/) Aprenda a eliminar una fila por marcador en un documento de Word con Aspose.Words para .NET. Siga nuestra guía paso a paso para una gestión eficiente de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

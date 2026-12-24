@@ -23,10 +23,6 @@ title: Vytvořte PDF dokument s obdélníkovým tvarem – kompletní průvodce 
 url: /cs/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu s obdélníkovým tvarem – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit PDF dokument**, který obsahuje vlastní tvar, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už vytváříte generátor reportů nebo marketingový leták, schopnost programově nakreslit obdélník, nastavit jeho barvu výplně, upravit jeho velikost a dokonce nastavit průhlednost může vaše PDF vypadat mnohem profesionálněji.
@@ -212,8 +208,3 @@ Jste připraveni na další výzvu? Zkuste nahradit obdélník tvarem se zaoblen
 Pokud se vám tento průvodce hodil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegou nebo zanechte komentář s vašimi vlastními variantami. Šťastné programování!
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

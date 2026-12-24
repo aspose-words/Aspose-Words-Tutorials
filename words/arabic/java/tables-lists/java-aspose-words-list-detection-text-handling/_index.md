@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اكتشاف القائمة الرئيسية ومعالجة النصوص في جافا باستخدام Aspose.Words: دليل كامل
 
 ## مقدمة
@@ -218,14 +211,3 @@ try (ByteArrayInputStream stream = new ByteArrayInputStream(INPUT_TEXT.getBytes(
 ## خاتمة
 
 باستخدام Aspose.Words لجافا، يمكنك إدارة البيانات النصية بكفاءة في مستندات النص العادي. من اكتشاف القوائم المفصولة بمسافات بيضاء إلى معالجة اتجاه النص والروابط التشعبية، تتيح لك هذه الأدوات القوية معالجة المستندات بكفاءة. لمزيد من الاستكشاف، راجع [توثيق Aspose.Words](https://reference.aspose.com/words/java/) أو جرب النسخة التجريبية المجانية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

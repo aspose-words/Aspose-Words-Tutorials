@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kombinationsruteformulärfält i Word-dokument
 
 Aspose.Words för .NET gör det enkelt att skapa och manipulera Word-dokument programmatiskt. I det här exemplet lär du dig hur du infogar ett kombinationsruteformulärfält i ett Word-dokument. Kombinationsrutan innehåller fördefinierade objekt som "Ett", "Två" och "Tre", med ett standardval. Den här steg-för-steg-handledningen demonstrerar användningen av `DocumentBuilder` för att enkelt skapa dynamiska, interaktiva Word-dokument. Perfekt för utvecklare som vill förbättra sina .NET-applikationer med anpassningsbara Word-formulär.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att använda exemplet behöver du Aspose.Words för .NET installerat i din utvecklingsmiljö. Följ dessa steg:  
@@ -49,12 +37,3 @@ För att använda exemplet behöver du Aspose.Words för .NET installerat i din 
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

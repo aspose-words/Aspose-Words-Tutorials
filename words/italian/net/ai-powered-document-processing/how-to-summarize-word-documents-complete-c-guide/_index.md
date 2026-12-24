@@ -22,10 +22,6 @@ title: Come riassumere i documenti Word – Guida completa C#
 url: /it/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riassumere documenti Word – Guida completa C#  
 
 Ti sei mai chiesto **come riassumere word** file senza copiare e incollare paragrafi in un'app per note? Non sei l'unico. In molti progetti—revisioni legali, sintesi di ricerche o rapidi report di stato—ottenere una panoramica concisa di un grande `.docx` è un problema quotidiano.  
@@ -208,8 +204,3 @@ Provalo, regola la temperatura, e guarda i tuoi file Word diventare istantaneame
 --- 
 
 *Pronto a esplorare di più? Dai un'occhiata ai nostri tutorial su “**generate PDF with Aspose.Words**” e “**integrate Azure OpenAI with C#**” per approfondimenti sulla automazione dei documenti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

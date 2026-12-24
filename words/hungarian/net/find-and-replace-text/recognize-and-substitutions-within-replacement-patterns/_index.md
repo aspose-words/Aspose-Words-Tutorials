@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felismerés és helyettesítések a helyettesítési mintákon belül
 
 ## Bevezetés
@@ -120,15 +114,3 @@ Helyettesítési minták, mint például `$1` és `$2`, a reguláris kifejezés 
 
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 Támogatást kaphatsz az Aspose közösségi fórumain [itt](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

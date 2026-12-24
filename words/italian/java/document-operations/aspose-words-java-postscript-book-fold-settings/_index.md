@@ -11,12 +11,6 @@ url: /it/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire Word in PostScript con impostazioni di piegatura del libro in Java
 
 Scopri come **convertire Word in PostScript** in modo semplice e creare opuscoli dall'aspetto professionale utilizzando Aspose.Words per Java. Questa guida passo‑passo ti accompagna nella configurazione dell'ambiente Java, nella definizione delle opzioni di salvataggio necessarie e nell'applicazione delle impostazioni di stampa a piegatura del libro per ottenere un output di alta qualità.
@@ -222,11 +216,3 @@ R: L'impostazione viene applicata per sezione; assicurati che ogni sezione abbia
 **Ultimo aggiornamento:** 2026-02-06  
 **Testato con:** Aspose.Words 25.3 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Kurtarma modunu etkinleştir – Bozuk Word belgesini kurtar
 url: /tr/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurtarma Modunu Etkinleştir – Bozuk Word Belgesini Kurtar
 
 Hiç **bozuk bir docx** dosyasını açmaya çalışıp hata iletişim kutusunun size bakışını gördünüz mü? Özellikle dosya haftalarca çalışmayı içeriyorsa bu çok sinir bozucu olur. Neyse ki Aspose.Words, *kurtarma modunu etkinleştirmenize* olanak tanır, böylece içeriği manuel kopyala‑yapıştır yapmadan kurtarmayı deneyebilirsiniz.
@@ -244,8 +240,3 @@ Aspose.Words'ta **kurtarma modunu etkinleştirme**, bozuk bir `docx` yükleme ve
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

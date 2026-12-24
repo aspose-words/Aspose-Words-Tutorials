@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 복제 완료 테이블
 
 ## 소개
@@ -133,14 +127,3 @@ Aspose.Words for .NET을 사용하여 Word 문서의 표를 복제하는 것은 
 
 ### 다른 문서 형식의 표를 복제하는 것이 가능합니까?
 Aspose.Words는 다양한 형식을 지원하므로 Aspose.Words에서 지원하는 경우 DOC, DOCX, RTF와 같은 형식의 표를 복제할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

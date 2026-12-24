@@ -45,10 +45,6 @@ title: Java'da Erişilebilir PDF Oluşturma – Tam Etiketleme Rehberi
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Erişilebilir PDF Oluşturma – Tam Etiketleme Rehberi
 
 Java kodundan doğrudan **erişilebilir PDF** dosyaları oluşturmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, ekran okuyuculara güvenen kullanıcıları desteklemek zorunda ve sade bir PDF ile erişilebilir bir PDF arasındaki fark çok büyük olabilir. Bu öğreticide **PDF'yi erişilebilirlik için nasıl etiketleyeceğinizi**, Aspose PDF for Java ile **etiketli PDF nasıl oluşturulur** konusunu adım adım gösterecek ve **PDF'ye erişilebilirlik etiketleri ekleme** adımlarını ortaya koyacağız, böylece her okuyucu aynı bilgiyi alabilir.
@@ -227,15 +223,8 @@ Bu öğelerden herhangi biri eksikse, yukarıdaki adımları—özellikle `setTa
 
 ## Tam Çalışan Örnek (Kopyala‑Yapıştır Hazır)
 
-
-
 ## İlgili Öğreticiler
 
 - [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

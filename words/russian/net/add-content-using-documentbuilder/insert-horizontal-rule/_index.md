@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить горизонтальную линейку в документ Word
 
 ## Введение
@@ -134,14 +128,3 @@ The [Документация Aspose.Words](https://reference.aspose.com/words/n
 ### Как я могу получить поддержку, если у меня возникнут проблемы?
 
 Вы можете получить поддержку, посетив [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

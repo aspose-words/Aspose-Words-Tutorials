@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档修订终极指南
 
-
 在当今快节奏的世界中，文档管理和协作是各行各业不可或缺的一部分。无论是法律合同、技术报告还是学术论文，高效地跟踪和管理修订的能力都至关重要。Aspose.Words for Java 提供了一个强大的解决方案，用于管理文档修订、接受更改、理解不同的修订类型以及处理文字处理和文档处理。在本指南中，我们将逐步指导您使用 Aspose.Words for Java 有效地处理文档修订。
-
 
 ## 了解文档修订
 
@@ -212,14 +204,3 @@ Aspose.Words 支持将文档导出为多种文件格式，包括 PDF、HTML、TX
 
 ### Aspose.Words 是否适合处理具有大量修订版本的大型文档
    - 当然！Aspose.Words 旨在高效处理大型文档，并有效地管理大量修订，同时不影响性能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

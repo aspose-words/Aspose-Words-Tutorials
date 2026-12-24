@@ -20,10 +20,6 @@ title: 如何儲存 Markdown – 完整指南與圖片提取
 url: /zh-hant/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 Markdown – 完整 C# 指南
 
 有沒有想過 **如何儲存 markdown** 同時保留所有嵌入的圖片？你並不是唯一有此疑問的人。許多開發者在使用函式庫時，會遇到圖片被隨意放入某個資料夾，甚至根本不被輸出。好消息是，只要寫幾行 C# 程式碼搭配 Aspose.Words，就能將文件匯出為 markdown，提取每張圖片，並精確控制每個檔案的儲存位置。
@@ -241,8 +237,3 @@ class Program
 --- 
 
 ![如何儲存 markdown 範例](/assets/how-to-save-markdown.png "如何儲存 markdown 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

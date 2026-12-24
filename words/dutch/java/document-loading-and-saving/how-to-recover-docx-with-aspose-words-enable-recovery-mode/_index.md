@@ -23,10 +23,6 @@ title: Hoe docx te herstellen met Aspose.Words – Herstelmodus inschakelen
 url: /nl/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX-bestanden te herstellen met Aspose.Words – Herstelmodus inschakelen
 
 Heb je je ooit afgevraagd **hoe je docx kunt herstellen** wanneer het bestand weigert te openen? Misschien heb je een door een klant gegenereerd rapport ontvangen dat je viewer laat crashen, of heeft een netwerkstoring een Word‑document half‑geschreven achtergelaten. In die momenten is het laatste wat je wilt handmatig pagina’s opnieuw opbouwen – er is een betere manier.
@@ -205,8 +201,3 @@ We hebben behandeld **hoe je docx‑bestanden kunt herstellen** door de herstelm
 Nu je weet **hoe je herstelmodus inschakelt**, kun je deze logica integreren in elke document‑verwerkingspipeline – of het nu een geautomatiseerde e‑mailbijlage‑scanner, een batch‑migratietool, of een gebruikersgerichte uploadservice is. Volgende stappen kunnen zijn het verkennen van de details van `RecoveryWarning`, of het uitbreiden van de demo om PDF’s en andere Office‑formaten te behandelen.
 
 Heb je meer vragen? Laat een reactie achter, experimenteer met de code, en veel succes met herstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

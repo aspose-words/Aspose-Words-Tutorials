@@ -53,10 +53,6 @@ title: Hur man skapar ett dokument med en rektangelform och skugga i Python
 url: /sv/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett dokument med en rektangelform och skugga i Python
 
 Om du behöver **hur man skapar ett dokument** som innehåller en stylad rektangel, ger den här guiden en komplett lösning. Du kommer att se hur du **lägger till skugga på form**, sätter skuggans färg och styr dess förskjutning och oskärpa – allt med Aspose.Words for Python. I slutet av handledningen kan du generera en `.docx`‑fil som ser polerad ut och är klar för distribution.
@@ -256,8 +252,3 @@ Redo att automatisera fler Word‑dokument? Prova att lägga till tabeller, rubr
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Hur man hanterar dokumentvariabler med Aspose.Words i Python&#58; En komplett guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

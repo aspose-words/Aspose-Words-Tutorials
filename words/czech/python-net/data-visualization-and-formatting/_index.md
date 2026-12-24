@@ -7,12 +7,7 @@ weight: 15
 url: /cs/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizualizace a formátování dat
-
 
 ## Úvod do vizualizace a formátování dat ve výukových programech Aspose.Words
 
@@ -46,9 +41,3 @@ Vylepšete dopad dokumentu pomocí obrázků rich media pomocí Aspose.Words pro
 Naučte se, jak využít Office Math pro pokročilé matematické výrazy pomocí Aspose.Words pro Python. Vytvářejte, formátujte a vkládejte rovnice krok za krokem.
 ### [Vytváření vizuálně působivých tvarů a rozvržení dokumentů](./document-shape-handling-formatting/)
 Vytvářejte vizuálně ohromující rozvržení dokumentů pomocí Aspose.Words pro Python. Naučte se přidávat tvary, přizpůsobovat styly, vkládat obrázky, spravovat tok textu a zvyšovat přitažlivost.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

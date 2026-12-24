@@ -21,10 +21,6 @@ title: Java로 문서를 PDF로 저장하기 – 완전한 단계별 가이드
 url: /ko/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 문서를 PDF로 저장 – 완전 단계별 가이드
 
 Java 애플리케이션에서 **save document as PDF**가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 보고서, 청구서 또는 Word 기반 워크플로를 자동화할 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 **convert Word to PDF**를 즉시 수행할 수 있으며, 떠다니는 도형이 렌더링되는 방식을 제어할 수도 있습니다.
@@ -208,8 +204,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ![PDF로 문서 저장 예시](https://example.com/images/save-document-as-pdf.png "Word 파일이 PDF로 저장되는 일러스트")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hranice osy v grafu
 
 ## Zavedení
@@ -130,14 +124,3 @@ Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/words/ne
 
 ### Jak mohu získat podporu pro Aspose.Words?
 Můžete navštívit [fórum podpory](https://forum.aspose.com/c/words/8) o pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

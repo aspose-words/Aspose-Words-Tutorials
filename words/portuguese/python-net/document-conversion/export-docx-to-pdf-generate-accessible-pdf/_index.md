@@ -34,10 +34,6 @@ title: exportar docx para pdf – gerar PDF acessível
 url: /pt/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # export docx to pdf – generate accessible PDF
 
 Se você precisa **exportar docx para pdf** e manter o documento totalmente acessível, este guia fornece uma solução completa. Você aprenderá como gerar um PDF acessível que cumpre PDF/A‑1a e PDF/UA, garantindo acessibilidade de Word para PDF para usuários de leitores de tela.
@@ -151,8 +147,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

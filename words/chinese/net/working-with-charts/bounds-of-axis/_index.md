@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 创建包含图表的文档
 
 本教程演示如何使用 Aspose.Words for .NET 创建包含图表的 Word 文档。您将学习如何插入柱形图、清除现有系列、添加新数据以及自定义 Y 轴边界。本指南通过逐步说明（包括初始化、数据操作以及将文档保存为 DOCX 文件），简化了在 Aspose.Words for .NET 中使用图表的流程。无论您是开发专业报表还是动态数据可视化，本示例都能帮助您轻松上手。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 1. 下载 Aspose.Words for .NET  
@@ -48,12 +36,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

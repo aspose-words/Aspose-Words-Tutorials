@@ -23,10 +23,6 @@ title: บันทึกเอกสาร Word – ตั้งค่าฟอ
 url: /th/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสาร Word – ตั้งค่าฟอนต์, จัดการฟอนต์ที่หายไป
 
 เคยต้องการ **บันทึกเอกสาร Word** แต่ไฟล์ต้นทางใช้ฟอนต์ที่เซิร์ฟเวอร์ของคุณไม่มีหรือไม่? นี่เป็นปัญหาที่พบบ่อยซึ่งอาจทำให้กระบวนการอัตโนมัติที่ราบรื่นกลายเป็นอาการปวดหัว  
@@ -205,8 +201,3 @@ public class SaveWordWithFontHandling {
 ```
 
 เรียกโปรแกรม, ดูคอนโซลสำหรับ **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

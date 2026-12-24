@@ -24,10 +24,6 @@ title: DOCX konvertálása PDF-re C#-vel – Lépésről lépésre útmutató
 url: /hu/net/basic-conversions/convert-docx-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF-re C#-al – Teljes programozási útmutató
 
 Valaha szükséged volt már **convert docx to pdf**-ra, de nem tudtad, melyik API hívás teszi ezt? Nem vagy egyedül – a fejlesztők állandóan kérdezik: „Hogyan menthetem el a Word dokumentumot PDF‑ként a formázás elvesztése nélkül?”
@@ -196,8 +192,3 @@ Ezek a kiterjesztések mind a lefektetett alapmintára épülnek: load → confi
 Próbáld ki, finomhangold a beállításokat igényeid szerint, és hamarosan egy megbízható PDF konvertáló eszközt fogsz a szerszámtáradban. Van egy saját megoldásod? Írj kommentet – a tudás megosztása erősebbé teszi a közösséget.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

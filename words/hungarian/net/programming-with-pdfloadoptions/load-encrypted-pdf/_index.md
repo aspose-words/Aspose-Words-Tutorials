@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titkosított PDF betöltése
 
 ## Bevezetés
@@ -117,15 +111,3 @@ Sajnos a megfelelő jelszó nélkül a PDF nem dekódolható. Mindig őrizze meg
 
 ### Hogyan szerezhetem meg az Aspose.Words for .NET ingyenes próbaverzióját?
 Ingyenes próbaverziót tölthet le innen [itt](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

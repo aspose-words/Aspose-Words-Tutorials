@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java: إدارة التوقيعات الرقمية
 
 ## مقدمة
@@ -212,13 +205,3 @@ if (!expectedSubjectName.equals(signature.getSubjectName())) {
 
 ## خاتمة
 يجب أن يكون لديك الآن فهمٌ متينٌ لكيفية إدارة التوقيعات الرقمية باستخدام Aspose.Words لجافا. تُعد هذه الإمكانية أساسيةً لضمان أمان وسلامة عمليات معالجة المستندات في تطبيقاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

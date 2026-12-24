@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formato de fila en documentos de Word con Aspose.Words
 
 Aspose.Words para .NET ofrece potentes herramientas para crear y modificar documentos de Word mediante programación. En este ejemplo, mostramos cómo aplicar formato de fila en un documento de Word con Aspose.Words. Aprenderá a establecer la altura de fila, configurar el relleno y aplicar un formato preciso para crear tablas bien estructuradas. Esta guía paso a paso incluye fragmentos de código e instrucciones para ayudarle a implementar rápidamente estas funciones en sus aplicaciones .NET.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para utilizar Aspose.Words para .NET en su proyecto, siga estos pasos:  
 
@@ -53,12 +40,3 @@ Para utilizar Aspose.Words para .NET en su proyecto, siga estos pasos:
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

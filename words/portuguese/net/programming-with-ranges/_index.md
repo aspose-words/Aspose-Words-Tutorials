@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de palavras com intervalos
 
 Os tutoriais "Processamento de Palavras com Intervalos" do Aspose.Words para .NET são um recurso abrangente para aprender a manipular e trabalhar com intervalos de texto em documentos do Word. Esses tutoriais apresentarão exemplos práticos, mostrando como selecionar, copiar, mover e excluir intervalos de texto, bem como aplicar formatação específica a esses intervalos.
@@ -26,14 +20,3 @@ Seja você um desenvolvedor iniciante ou experiente, estes tutoriais ajudarão v
 | --- | --- |
 | [Intervalos Excluem Texto em Documento do Word](./ranges-delete-text/) | Aprenda a excluir texto de um intervalo em um documento do Word usando o Aspose.Words para .NET com este tutorial passo a passo. Perfeito para desenvolvedores C#. |
 | [Intervalos obtêm texto em documento do Word](./ranges-get-text/) | Extraia texto de documentos do Word sem esforço usando o Aspose.Words para .NET. Siga nosso guia detalhado para começar com facilidade. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

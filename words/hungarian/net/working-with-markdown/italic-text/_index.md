@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dőlt szöveg
 
 ## Bevezetés
@@ -97,14 +91,3 @@ Természetesen! Ugyanazt használd! `DocumentBuilder` technikák a táblázatokb
 
 ### Mi van, ha a dőlt szöveget egy adott betűméretben vagy színben szeretném használni?
 Beállíthatsz további tulajdonságokat, mint például `builder.Font.Size = 14;` vagy `builder.Font.Color = Color.Red;` a szöveg megjelenésének további testreszabásához.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

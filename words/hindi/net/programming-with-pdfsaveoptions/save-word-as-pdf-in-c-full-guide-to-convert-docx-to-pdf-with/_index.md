@@ -25,10 +25,6 @@ title: C# में Word को PDF के रूप में सहेजे�
 url: /hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Word को PDF के रूप में सहेजें – पूर्ण गाइड
 
 क्या आपको कभी .NET एप्लिकेशन से **Word को PDF के रूप में सहेजने** की ज़रूरत पड़ी है, लेकिन यह नहीं पता था कि उन तैरते हुए चित्रों को सही जगह पर कैसे रखें? आप अकेले नहीं हैं। कई डेवलपर्स को DOCX को कनवर्ट करते समय समस्या आती है जिसमें छवियां, टेक्स्ट बॉक्स या चार्ट होते हैं—ये तत्व या तो गायब हो जाते हैं या नई पेज पर शिफ्ट हो जाते हैं।
@@ -209,8 +205,3 @@ namespace WordToPdfDemo
 अगला, आप **convert word pdf c#** को अन्य आउटपुट फ़ॉर्मेट (HTML, XPS) के लिए देख सकते हैं या डिजिटल सिग्नेचर जैसी उन्नत PDF सुविधाओं में डुबकी लगा सकते हैं। संभावनाएँ अनंत हैं, और मूल पैटर्न वही रहता है: लोड → कॉन्फ़िगर → सेव।  
 
 क्या आपके पास कोई नया तरीका है जिसे आप साझा करना चाहते हैं? नीचे दिए गए GitHub गिस्ट पर टिप्पणी करें, या एक Pull Request बनाएं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

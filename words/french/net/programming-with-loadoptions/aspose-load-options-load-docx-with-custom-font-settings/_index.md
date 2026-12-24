@@ -26,10 +26,6 @@ title: Options de chargement Aspose – Charger un DOCX avec des paramètres de 
 url: /fr/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Charger un DOCX avec des paramètres de police personnalisés
 
 Vous vous êtes déjà demandé comment charger un fichier DOCX en C# sans être bloqué par des polices manquantes ? Vous n'êtes pas seul. **Aspose Load Options** vous donnent le pouvoir de contrôler exactement comment un document Word est ouvert, vous permettant de définir des **custom font settings** et même de détecter les polices manquantes avant qu'elles ne posent problème.
@@ -266,8 +262,3 @@ Nous avons parcouru une solution complète pour **aspose load options**, vous mo
 À partir d'ici, vous pouvez explorer des sujets connexes tels que la conversion **load word document** en PDF, l'ajout de filigranes, ou le traitement par lots de dizaines de fichiers dans un dossier. Le même schéma—créer `LoadOptions`, attacher des rappels, et appeler `new Document(...)`—fonctionne sur toute l'API Aspose.Words.
 
 Des questions sur un cas limite spécifique, comme la gestion des langues de droite à gauche ou des fichiers DOCX cryptés ? Laissez un commentaire ou consultez la documentation Aspose.Words pour des approfondissements. Bon codage, et que vos documents se rendent toujours exactement comme prévu !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

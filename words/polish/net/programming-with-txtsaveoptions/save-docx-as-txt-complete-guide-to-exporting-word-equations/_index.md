@@ -26,10 +26,6 @@ title: Zapisz docx jako txt – Kompletny przewodnik po eksportowaniu równań W
 url: /pl/net/programming-with-txtsaveoptions/save-docx-as-txt-complete-guide-to-exporting-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Eksportuj równania Word do LaTeX
 
 Czy kiedykolwiek potrzebowałeś **zapisz docx jako txt**, ale obawiałeś się, że stracisz skomplikowaną matematykę znajdującą się w pliku Word? Nie jesteś sam. W wielu przepływach pracy naukowej wersja tekstowa dokumentu jest niezbędna, ale nadal chcesz, aby równania zachowały się jako czysty kod LaTeX.  
@@ -241,8 +237,3 @@ Ready for the next challenge? Try chaining this workflow with a markdown generat
 If you hit any snags, drop a comment below. Happy coding, and enjoy the simplicity of turning Word equations into clean LaTeX! 
 
 ![Ilustracja zapisywania DOCX jako TXT z równaniami LaTeX](placeholder-image.png "przykład zapisu docx jako txt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Map met afbeeldingen instellen
 
 ## Invoering
@@ -121,15 +115,3 @@ De proefversie heeft enkele beperkingen, zoals watermerken in de uitvoerbestande
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.Words vinden?
 
 Gedetailleerde documentatie en voorbeelden vindt u op de [Aspose-website](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

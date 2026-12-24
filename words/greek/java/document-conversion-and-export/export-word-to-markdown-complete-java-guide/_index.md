@@ -45,10 +45,6 @@ title: Εξαγωγή Word σε Markdown – Πλήρης Οδηγός Java
 url: /el/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Word σε Markdown – Πλήρης Οδηγός Java
 
 Έχετε ποτέ αναρωτηθεί πώς να **export Word to markdown** χωρίς να χάσετε τις εντυπωσιακές εξισώσεις σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζεται να μεταφέρουν περιεχόμενο από ένα αρχείο `.docx` σε μια καθαρή, φιλική προς τον έλεγχο εκδόσεων μορφή markdown, ειδικά όταν τα έγγραφά τους βρίσκονται στο GitHub ή σε έναν στατικό γεννήτρια ιστοσελίδων.  
@@ -229,14 +225,8 @@ public class BatchMarkdownExport {
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική?
 
 - [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Ανάκτηση Κατεστραμμένου DOCX & Μετατροπή Word σε Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

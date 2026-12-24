@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar comentários
 
 ## Introdução
@@ -121,14 +115,3 @@ Sim, você pode remover comentários programaticamente iterando pelos comentári
 ### Posso adicionar respostas aos comentários?
 
 O Aspose.Words permite que você trabalhe com comentários encadeados, possibilitando adicionar respostas a comentários existentes para discussões mais detalhadas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Görüntülerini Atla
 
 ## giriiş
@@ -108,15 +102,3 @@ The `SkipPdfImages` seçeneği özellikle PDF belgeleri içindir. Diğer formatl
 ### PDF'de resim yoksa ne olur?
 
 Belge her zamanki gibi yüklenir ve işlem üzerinde hiçbir etkisi olmaz. `SkipPdfImages` Bu durumda seçeneğin hiçbir etkisi yoktur.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

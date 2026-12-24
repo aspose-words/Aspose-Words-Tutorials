@@ -36,10 +36,6 @@ title: Как создать прямоугольную форму в докум
 url: /ru/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать прямоугольную форму в документе Word с помощью Python
 
 Если вам нужно **создать прямоугольную форму** в файле Word, это руководство покажет полное, готовое к запуску решение. Вы увидите, как добавить форму, применить эффект тени, настроить размытие и, наконец, **сохранить Word с формой**, чтобы результат можно было открыть в Microsoft Word или любом совместимом просмотрщике.
@@ -199,8 +195,3 @@ print(f"Document saved to {output_path}")
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

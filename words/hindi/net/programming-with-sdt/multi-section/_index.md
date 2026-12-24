@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मल्टी सेक्शन
 
 ## परिचय
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### मुझे .NET के लिए Aspose.Words के बारे में अधिक सहायता कहां मिल सकती है?
 अतिरिक्त सहायता के लिए आप यहां जा सकते हैं [Aspose.Words समर्थन फ़ोरम](https://forum.aspose.com/c/words/8).
 
-
-
 ### .NET के लिए Aspose.Words का उपयोग करके मल्टी सेक्शन के लिए उदाहरण स्रोत कोड 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 बस! आपने Aspose.Words for .NET का उपयोग करके अपने Word दस्तावेज़ में बहु-अनुभाग संरचित दस्तावेज़ टैग को सफलतापूर्वक पुनर्प्राप्त और संसाधित किया है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

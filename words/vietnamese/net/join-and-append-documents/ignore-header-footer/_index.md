@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ qua Header Footer
 
 ## Giới thiệu
@@ -134,15 +128,3 @@ Có, bạn có thể thêm nhiều tài liệu vào một vòng lặp bằng cá
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Trang web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

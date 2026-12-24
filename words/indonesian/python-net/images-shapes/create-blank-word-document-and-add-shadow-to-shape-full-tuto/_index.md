@@ -59,10 +59,6 @@ title: Buat Dokumen Word Kosong dan Tambahkan Bayangan pada Bentuk – Tutorial 
 url: /id/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Word Kosong dan Tambahkan Bayangan ke Bentuk – Tutorial Lengkap
 
 Pernah membutuhkan untuk **create blank Word document** dan kemudian membuat sebuah bentuk menonjol dengan bayangan halus? Anda bukan satu-satunya. Dalam banyak laporan, selebaran, atau dasbor internal, sedikit kedalaman dapat mengubah persegi panjang datar menjadi isyarat visual yang menarik perhatian.  
@@ -250,8 +246,3 @@ Ada modifikasi yang Anda coba? Tinggalkan komentar di bawah—berbagi tip dunia 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat Bentuk Persegi Panjang di Word dengan Aspose.Words – Panduan Langkah‑ demi‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

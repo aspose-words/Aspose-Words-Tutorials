@@ -63,23 +63,11 @@ og_description: استبدال البيانات الافتراضية للمخط�
 og_image_alt: لقطة شاشة تُظهر مستند Word يحتوي على مخطط عمودي مخصص تم إنشاؤه باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط عمودي مخصص في مستند Word باستخدام Aspose.Words
 يُرشدك هذا البرنامج التعليمي إلى إنشاء مستند Word، وإدراج مخطط عمودي، ومسح بياناته الافتراضية، وتعبئة المخطط بقيم مخصصة من مصفوفة ثنائية الأبعاد—حيث يتم ربط كل صف بسلسلة وكل عمود بفئة. ستتعرف أيضًا على كيفية إضافة عنوان للمخطط قبل حفظ الملف. اتبع الخطوات لإنشاء مخطط مخصص بالكامل مباشرةً في ملف Word الخاص بك.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: قم بضبط خصائص `Width` و `Height` لكائن `Shape` الذي تُ
 
 **Q: هل هناك طريقة سريعة لعرض تسميات البيانات على كل عمود في المخطط؟**  
 A: قم بتعيين `chartObj.Series[i].HasDataLabel = true;` لكل سلسلة بعد إضافتها، أو قم بالتكرار عبر `chartObj.Series` وتفعيل `HasDataLabel` لعرض القيم على المخطط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

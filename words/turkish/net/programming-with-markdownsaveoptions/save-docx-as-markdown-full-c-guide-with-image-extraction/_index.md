@@ -24,10 +24,6 @@ title: docx'i markdown olarak kaydet – Görüntü Çıkarma ile Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydet – Tam C# Öğreticisi
 
 Hiç **docx'i markdown olarak kaydetmek** gerektiğinde gömülü resimleri nasıl koruyacağınızdan emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, dönüşüm sırasında resimler kaybolduğunda ve Markdown dosyası boş görünürken bir engelle karşılaşıyor. Bu rehberde, sadece **word'u markdown'a dönüştürmek** değil, aynı zamanda **resimleri nasıl çıkaracağınızı**, otomatik olarak **resources klasörünü nasıl oluşturacağınızı** ve temiz bir çıktı için **markdown seçeneklerini nasıl yapılandıracağınızı** gösteren pratik bir çözüm üzerinden geçeceğiz.
@@ -235,8 +231,3 @@ Artık belgeleme süreçlerini otomatikleştirebilir, eski Word kılavuzlarını
 - Aspose'un diğer dışa aktarma formatlarına (HTML, PDF) daha derinlemesine bakın ve aynı geri çağrı deseninin nasıl çalıştığını görün.
 
 Daha merak ettiğiniz senaryolar mı var? Aspose forumlarında bir yorum bırakın ya da yeni bir konu açın. İyi dönüşümler!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

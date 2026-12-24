@@ -55,10 +55,6 @@ title: Schaduw toevoegen aan vorm in Python – volledige Aspose.Words-gids
 url: /nl/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduw toevoegen aan vorm in Python – volledige Aspose.Words‑handleiding
 
 Als je **schaduw aan een vorm** in een Word‑document wilt toevoegen, laat deze tutorial je precies zien hoe je dat doet met Aspose.Words voor Python. Of je nu een rapportgenerator of een document‑templating‑service bouwt, je leert hoe je vormschaduw toevoegt, vervaging op een vorm toepast en het uiterlijk van de schaduw fijnstemt in slechts een paar regels code.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

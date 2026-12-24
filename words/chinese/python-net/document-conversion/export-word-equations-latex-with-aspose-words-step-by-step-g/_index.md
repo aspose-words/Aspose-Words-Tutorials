@@ -58,10 +58,6 @@ title: 使用 Aspose.Words 将 Word 方程导出为 LaTeX – 步骤指南
 url: /zh/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 导出 Word 方程式 LaTeX – 步骤指南
 
 如果您需要**export word equations latex**，本教程将准确展示如何操作。您还将学习如何**convert word math latex**并提取 Word 文件中每个方程式的底层 LaTeX 表示。
@@ -211,8 +207,3 @@ for filename in os.listdir(source_dir):
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
 - [将 docx 保存为 txt – 使用 C# 将 Word Math 导出为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

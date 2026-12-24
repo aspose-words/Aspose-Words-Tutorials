@@ -22,10 +22,6 @@ title: 建立資產資料夾並使用 Aspose.Words 將 DOCX 轉換為 Markdown
 url: /zh-hant/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 assets 資料夾並使用 Aspose.Words 轉換 DOCX 為 Markdown
 
 有沒有曾經在將 Word 檔案轉成 Markdown 時需要 **建立 assets 資料夾**？你並不是唯一有此需求的人——開發者常常詢問如何在 *convert docx to markdown* 的同時保持圖片整齊。好消息是 Aspose.Words 提供了一個乾淨且程式化的方式，讓你一次完成兩件事。
@@ -240,8 +236,3 @@ class Program
 試著執行、調整圖片格式，或將此邏輯封裝成可重用的服務──無論你選擇什麼，都已擁有堅實的基礎，支援任何需要 *convert docx to markdown*、*extract images from word* 與 *save word as markdown* 的工作流程。
 
 祝開發順利！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Aspose.Words for Java ile bir belgeyi yüklerken kodlamayı nasıl belirt
 url: /tr/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile bir belgeyi yüklerken kodlamayı nasıl belirtirsiniz
 
 Java’da bir kaynak dosya için **kodlamayı nasıl belirtiriz** gerektiğinde, bu öğretici size tam adımları gösterir. Belge Big5, UTF‑8 veya başka bir karakter kümesi kullansın, `LoadOptions` ile okuma sürecini kontrol edebilirsiniz. Kılavuzun sonunda karakter kodlamasının neden önemli olduğunu, `setEncoding` metodunu nasıl uygulayacağınızı ve belgenin doğru yüklendiğini nasıl doğrulayacağınızı anlayacaksınız.
@@ -263,17 +259,10 @@ Artık Aspose.Words for Java ile bir belgeyi yüklerken **kodlamayı nasıl beli
 
 İyi kodlamalar!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

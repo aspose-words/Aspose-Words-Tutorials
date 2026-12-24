@@ -23,10 +23,6 @@ title: Belgeyi TXT Olarak Kaydet – Word Matematiğini Dışa Aktarma Hızlı R
 url: /tr/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi TXT Olarak Kaydet – Word Matematiği Dışa Aktarmak İçin Hızlı Kılavuz
 
 Hiç **save document as txt** yapmanız gerektiğinde, matematik denklemlerini bozulmadan nasıl koruyacağınızdan emin olmadınız mı? Tek başınıza değilsiniz. Birçok geliştirici, zengin bir Word dosyasını düz metne dönüştürmeye çalıştığında, özellikle bu dosyalar Office Math içerdiğinde bir engelle karşılaşıyor.
@@ -224,8 +220,3 @@ Daha derine gitmeye hazırsanız, `OfficeMathExportMode.TXT` yerine `MATHML` kul
 * **How to save txt** Windows ve Unix için özel satır sonu kurallarıyla.  
 
 Bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin, ya da zor denklemlerle başa çıkma ipuçlarınızı paylaşın. Kodlamada iyi şanslar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

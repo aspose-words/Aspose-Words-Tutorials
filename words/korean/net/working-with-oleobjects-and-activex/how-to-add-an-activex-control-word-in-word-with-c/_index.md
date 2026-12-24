@@ -34,10 +34,6 @@ title: C#를 사용하여 Word에 ActiveX 컨트롤을 추가하는 방법
 url: /ko/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word에 ActiveX 컨트롤 워드를 추가하는 방법
 
 Microsoft Word 파일에 **ActiveX 컨트롤 워드**를 삽입해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. 클릭 가능한 버튼을 삽입하고, 문서를 저장하며, 최신 Aspose.Words for .NET과 함께 작동하는 완전한 실행 예제를 확인할 수 있습니다.
@@ -199,17 +195,10 @@ namespace ActiveXControlWordDemo
 
 *다음 단계*: 다른 유형의 **ActiveX** 컨트롤 삽입 방법을 탐색하고, VBA를 통해 **커맨드 버튼** 이벤트 핸들러를 추가하는 방법을 배우며, **ActiveX 버튼 삽입**에 대한 모범 사례를 읽어 크로스‑플랫폼 호환성을 높이세요.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

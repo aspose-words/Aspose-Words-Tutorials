@@ -28,10 +28,6 @@ title: PythonでDOCXファイルを復元する方法 – Aspose.Wordsを使用�
 url: /ja/python/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでDOCXファイルを復元する方法 – Aspose.Wordsを使用したリカバリーモードでドキュメントをロード
 
 開けない **docx を復元する方法** を考えたことはありませんか？ あなただけではありません。Word 文書が破損しているケースは、特に自動化パイプラインや信頼性の低いネットワーク共有を扱うときに、思った以上に頻繁に発生します。朗報です。Aspose.Words for Python を使えば、リカバリーモードでドキュメントをロードし、壊れた `.docx` を簡単に復元できます。
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 - [破損した DOCX の復元 – Word 文書を開いてロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [破損した DOCX を復元し Word を Markdown に変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [docx を復元する – C# での破損 Word ファイルガイド](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

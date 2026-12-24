@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kloon volledige tabel
 
 ## Invoering
@@ -133,14 +127,3 @@ Ja, na het klonen kunt u de opmaak van de gekloonde tabel wijzigen met behulp va
 
 ### Is het mogelijk om tabellen uit andere documentformaten te klonen?
 Aspose.Words ondersteunt diverse formaten, zodat u tabellen kunt klonen uit formaten zoals DOC, DOCX en RTF, mits deze worden ondersteund door Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

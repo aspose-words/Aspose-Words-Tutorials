@@ -25,10 +25,6 @@ title: Εξαγωγή DOCX ως Markdown – Πλήρης Οδηγός C#
 url: /el/java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή DOCX ως Markdown – Πλήρης Οδηγός C#
 
 Ποτέ χρειάστηκε να **εξάγετε DOCX ως markdown** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε ο μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν θέλουν μια καθαρή, φιλική προς τον έλεγχο εκδόσεων αναπαράσταση ενός αρχείου Word.  
@@ -228,8 +224,3 @@ A: Το Aspose.Words προσφέρει λεπτομερή έλεγχο μέσω
 Έτοιμοι για επόμενη ενίσχυση; Δοκιμάστε τη μετατροπή ενός DOCX με σύνθετους πίνακες, έπειτα πειραματιστείτε με το `ExportTableAsHtml` για να δείτε τη διαφορά, ή διοχετεύστε το παραγόμενο markdown σε στατικό γεννήτρια ιστοσελίδων όπως το Hugo. Οι δυνατότητες είναι ατελείωτες, και η ροή εργασίας σας θα γίνει πιο ομαλή με κάθε επανάληψη.
 
 Καλή προγραμματιστική, και το markdown σας να είναι πάντα τόσο καθαρό όσο και ο κώδικάς σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

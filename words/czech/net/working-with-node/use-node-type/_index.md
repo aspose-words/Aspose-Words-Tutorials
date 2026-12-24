@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít typ uzlu
 
 ## Zavedení
@@ -88,14 +82,3 @@ Uzly v dokumentu můžete iterovat a počítat je na základě jejich `NodeType`
 ### Kde najdu více informací o Aspose.Words pro .NET?
 
 Více informací naleznete v [dokumentace](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

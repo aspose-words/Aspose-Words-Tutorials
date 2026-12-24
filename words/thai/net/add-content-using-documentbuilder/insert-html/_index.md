@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรก HTML ในเอกสาร Word
 
 ## การแนะนำ
@@ -116,14 +110,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHtml.docx");
 
 ### ฉันสามารถหาบทช่วยสอนและตัวอย่างเพิ่มเติมได้ที่ไหน  
 การ [เอกสารประกอบ](https://reference.aspose.com/words/net/) และ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/words/8) เป็นสถานที่ที่ดีในการเริ่มต้นสำหรับคำแนะนำโดยละเอียดเพิ่มเติมและการสนับสนุนจากชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

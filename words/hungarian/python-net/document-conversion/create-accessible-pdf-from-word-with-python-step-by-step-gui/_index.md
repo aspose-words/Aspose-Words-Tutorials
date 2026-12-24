@@ -27,10 +27,6 @@ title: Hozzon létre akadálymentes PDF-et Word-ből Python segítségével – 
 url: /hu/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Word-ből Python segítségével – Lépésről‑lépésre útmutató
 
 Szüksége volt már **akadálymentes pdf** létrehozására egy Word-fájlból, de nem tudta, melyik könyvtár tartja a dokumentumot a megfelelőségre kész állapotban? Nem egyedül van ezzel. Ebben az útmutatóban végigvezetjük a `.docx` **PDF/UA‑1** dokumentummá konvertálását az Aspose.Words for Python segítségével, így **convert word to pdf**, **save docx as pdf**, és **export docx to pdf** anélkül, hogy megsértené az akadálymentességet.
@@ -208,8 +204,3 @@ Egy zöld pipa jelenik meg, amely megerősíti, hogy a fájl sikeresen íródott
 ## Összegzés
 
 Épp most **akadálymentes PDF** fájlokat hoztunk létre Word-dokumentumokból Python segítségével, lefedve mindent a telepítéstől az ellenőrzésig. A szkript tiszta módot mutat a **convert word to pdf**, **save docx as pdf**, és **export docx to pdf** végrehajtására, miközben megfelel a PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

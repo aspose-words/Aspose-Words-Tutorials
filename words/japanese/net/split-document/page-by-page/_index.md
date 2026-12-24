@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書をページごとに分割する
 
 ## 導入
@@ -86,14 +80,3 @@ Aspose.Words は、抽出中に各ページの元の書式と方向を保持し�
 
 ### 複数のドキュメントに対してこのプロセスを自動化できますか?
 はい、ディレクトリ内の複数のドキュメントの分割プロセスを自動化するスクリプトを作成できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

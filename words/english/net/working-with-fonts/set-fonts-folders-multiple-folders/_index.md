@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-fonts/set-fonts-folders-multiple-folders/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Fonts Folders Multiple Folders
 
 ## Introduction
@@ -104,14 +97,3 @@ Absolutely! Retrieve the existing sources with `GetFontsSources`, combine them w
 
 ### How can I check which fonts are being used in my document?
 You can use the `FontSettings.GetFontsSources` method to retrieve and inspect the font sources currently set for your document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

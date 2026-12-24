@@ -34,10 +34,6 @@ title: プログラムでWord文書を作成し、ボタンを挿入する
 url: /ja/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムで Word 文書を作成し、ボタンを挿入する
 
 If you need to **create word document programmatically**, Aspose.Words provides a fluent API that lets you add interactive controls such as a CommandButton. This tutorial also explains **how to use DocumentBuilder**, how to **save word document button**, and how to **set command button caption** so the button appears exactly as you expect inside the .docx file.
@@ -256,8 +252,3 @@ The following tutorials cover closely related topics that build on the technique
 - [新規 Word 文書の作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET を使用した Word 文書の作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words を使用した Word 文書へのインライン画像挿入](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

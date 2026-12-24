@@ -77,23 +77,11 @@ og_description: Attribuez rapidement à chaque étiquette de graphique la même 
 og_image_alt: Guide présentant un document Word contenant un graphique en colonnes où toutes les étiquettes de données partagent la même taille de police et la même couleur, créé avec Aspose.Words pour .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir des étiquettes de données uniformes dans un graphique en colonnes avec Aspose.Words pour .NET
 Ce tutoriel montre comment générer un document Word, insérer un graphique en colonnes et ajouter des séries de données personnalisées avec Aspose.Words pour .NET. Il montre ensuite comment définir la taille et la couleur de police par défaut des étiquettes de données afin que chaque série du graphique affiche des libellés identiques. En appliquant un style unique, vous assurez une apparence visuelle cohérente sur l’ensemble du graphique.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Les étiquettes de données seront masquées, de sorte que les paramètres de
 
 **Q: Dois‑je parcourir à nouveau les séries si j’ajoute une autre série plus tard dans le code ?**  
 A: Oui — chaque `ChartSeries` possède son propre objet `DataLabels`, ainsi toute série ajoutée après la boucle initiale doit également avoir `HasDataLabels`, `ShowValue` et les propriétés de police définies, soit en parcourant à nouveau la boucle, soit en extrayant le style dans une méthode d’assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

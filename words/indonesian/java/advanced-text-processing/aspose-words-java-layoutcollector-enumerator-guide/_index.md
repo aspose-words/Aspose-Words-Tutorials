@@ -13,12 +13,6 @@ url: /id/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memulai Ulang Penomoran Halaman dengan Aspose.Words Java – LayoutCollector & LayoutEnumerator
 
 ## Pendahuluan
@@ -316,11 +310,3 @@ Dengan menguasai **restart penomoran halaman**, `LayoutCollector`, dan `LayoutEn
 **Terakhir Diperbarui:** 2026-01-14  
 **Diuji Dengan:** Aspose.Words for Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

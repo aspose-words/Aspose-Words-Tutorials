@@ -22,10 +22,6 @@ title: Konvertera Word till PDF – Skapa tillgänglig PDF
 url: /sv/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Word till PDF – Generera Tillgänglig PDF
 
 Har du någonsin behövt **convert Word to PDF** och undrat om den resulterande filen skulle klara tillgänglighetskontroller? Du är inte ensam. Många utvecklare levererar PDF-filer som ser bra ut men som får problem med skärmläsare eftersom de saknar rätt taggning eller efterlevnadsinställningar.  
@@ -187,8 +183,3 @@ Det är hela **export word to pdf**‑pipeline på under 30 kodrader.
 Känn dig fri att experimentera—byt ut källdokumentet, prova olika efterlevnadsnivåer eller lägg till en framsida. Ju mer du leker med API‑et, desto säkrare blir du på **save as accessible pdf** för vilket projekt som helst.
 
 Lycka till med kodandet, och må dina PDF‑filer alltid vara läsbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

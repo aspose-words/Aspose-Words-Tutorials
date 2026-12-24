@@ -52,23 +52,11 @@ og_description: โค้ดขั้นตอนต่อขั้นตอน�
 og_image_alt: คู่มือแสดงวิธีเพิ่มเลขหน้าที่อัตโนมัติไปยังส่วนท้ายของเอกสาร Word ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเลขหน้าไปยังส่วนท้ายของเอกสาร Word ด้วย Aspose.Words
 บทเรียนนี้แสดงวิธีใช้ Aspose.Words Document และ DocumentBuilder เพื่อแทรกเลขหน้าที่อัปเดตอัตโนมัติลงในส่วนท้ายหลักของเอกสาร Word การเพิ่มเลขหน้าโดยโปรแกรมจะทำให้การแบ่งหน้าเป็นแบบสม่ำเสมอตลอดไฟล์โดยไม่ต้องแก้ไขด้วยตนเอง โค้ดตัวอย่างพร้อมใช้งานในสภาพแวดล้อม .NET
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: `InsertField` รับโค้ดฟิลด์และผลลัพธ
 
 **Q: ฉันสามารถวางฟิลด์ "Page X of Y" เดียวกันในส่วนหัวแทนส่วนท้ายได้หรือไม่?**  
 A: ได้—ให้แทนที่ `HeaderFooterType.FooterPrimary` ด้วย `HeaderFooterType.HeaderPrimary` (หรือประเภทส่วนหัวอื่น) ก่อนแทรกฟิลด์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

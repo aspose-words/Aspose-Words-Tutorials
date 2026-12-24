@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกช่องข้อมูลฟอร์ม
 
 ## การแนะนำ
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## ขั้นตอนที่ 1: สร้างเอกสารใหม่
 
 ขั้นแรก คุณต้องสร้างเอกสาร Word ใหม่ เอกสารนี้จะทำหน้าที่เป็นพื้นที่สำหรับเพิ่มช่องข้อมูลแบบฟอร์มของคุณ
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### ฉันจะทดลองใช้ Aspose.Words สำหรับ .NET ก่อนซื้อได้อย่างไร
 
 คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases.aspose.com/) และขอใบอนุญาตชั่วคราวจาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

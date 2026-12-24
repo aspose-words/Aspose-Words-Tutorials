@@ -23,14 +23,6 @@ title: Állítsa be a helyreállítási módot a sérült Word-dokumentum helyre
 url: /hu/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Hogyan állíthatunk helyre egy sérült Word dokumentumot az Aspose.Words segítségével
 
 Próbált már megnyitni egy Word fájlt, amely hirtelen megtagadja a betöltést? Lehet, hogy egy sérült *.docx* fájlt néz, és azon gondolkodik, hogy teljesen újra kell‑e kezdenie. A jó hír? Az Aspose.Words **set recovery mode** egy elegáns módot biztosít a *load document with recovery* elvégzésére, és a legtöbb tartalmat érintetlenül hagyja.  
@@ -197,8 +189,3 @@ Futtassa a programot, mutassa rá a sérült fájlra, és figyelje a kimenetet. 
 Készen áll a következő kihívásra? Próbálja meg kombinálni a **set recovery mode**‑t az Aspose.Words **document cleaning** API‑jaival – rejtett bekezdések eltávolítása, törött hiperhivatkozások javítása, vagy akár a helyreállított fájl egy lépésben PDF‑re konvertálása. A lehetőségek végtelenek, és most már szilárd alapja van a sérült Word fájlok közvetlen kezeléséhez.
 
 Boldog kódolást, és legyenek a dokumentumai egészségesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

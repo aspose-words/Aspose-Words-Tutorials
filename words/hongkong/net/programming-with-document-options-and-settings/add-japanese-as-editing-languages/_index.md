@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加入日語作為編輯語言
 
 ## 介紹
@@ -114,15 +108,3 @@ Aspose.Words for .NET 提供了廣泛的功能，包括文件產生、轉換、�
 
 ### 在哪裡可以獲得 Aspose.Words for .NET 的支援？
 您可以從 Aspose 社區獲得支持 [這裡](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

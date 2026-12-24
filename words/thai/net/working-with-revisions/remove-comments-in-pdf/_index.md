@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบความคิดเห็นในไฟล์ PDF
 
 ## การแนะนำ
@@ -45,7 +39,6 @@ using Aspose.Words.Layout;
 
 เริ่มต้นด้วยการโหลดเอกสารที่มีข้อคิดเห็น เอกสารนี้ควรเก็บไว้ในไดเร็กทอรีที่คุณสามารถเข้าถึงได้
 
-
 ```csharp
 // เส้นทางไปยังไดเร็กทอรีเอกสาร
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ doc.LayoutOptions.CommentDisplayMode = CommentDisplayMode.Hide;
 ## ขั้นตอนที่ 3: บันทึกเอกสารเป็น PDF
 
 สุดท้าย เราจะบันทึกเอกสารที่แก้ไขเป็น PDF ขั้นตอนนี้จะช่วยให้แน่ใจว่าความคิดเห็นของเราจะถูกลบออกจากไฟล์เอาต์พุต
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
 
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Words ได้อย่างไร?
 คุณสามารถซื้อใบอนุญาตได้จาก [ที่นี่](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

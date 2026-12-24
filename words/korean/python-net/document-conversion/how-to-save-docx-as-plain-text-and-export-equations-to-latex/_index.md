@@ -54,10 +54,6 @@ title: docx를 일반 텍스트로 저장하고 수식을 LaTeX로 내보내는 
 url: /ko/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 파일을 텍스트로 저장하고 수식을 LaTeX 로 내보내는 방법
 
 DOCX 파일을 **plain‑text** 로 저장하면서 모든 수식을 LaTeX 형식으로 유지하고 싶다면, 이 가이드가 정확히 그 방법을 보여줍니다. 튜토리얼을 마치면 Word 문서를 `.txt` 파일로 변환하고, 모든 Office Math 수식을 LaTeX 로 내보내며, 원본 텍스트 레이아웃을 보존할 수 있습니다.
@@ -223,17 +219,10 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 
 이제 Aspose.Words 를 사용해 **DOCX 파일을 평문 텍스트로 저장**하고 **Word 수식을 LaTeX 로 변환**하며 **수식을 LaTeX 로 내보내는** 전체 파이프라인을 이해했습니다. 전체 스크립트는 DOCX 로드, `TxtSaveOptions` 구성, LaTeX 내보내기 활성화, 최종 `.txt` 파일 쓰기까지의 모든 과정을 보여줍니다. 옵션을 자유롭게 조정해 워크플로에 맞게 출력 형식을 맞추고, 관련 주제를 탐색해 솔루션을 확장해 보세요. 즐거운 코딩 되시길 바랍니다!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

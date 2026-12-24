@@ -7,10 +7,6 @@ weight: 14
 url: /el/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία εγγράφων
 
 Η προστασία των εγγράφων είναι απαραίτητη για τη διαφύλαξη ευαίσθητων πληροφοριών και τη διασφάλιση της ασφάλειας των εγγράφων. Το Aspose.Words for Python προσφέρει ολοκληρωμένα σεμινάρια για την προστασία των εγγράφων, δίνοντας τη δυνατότητα στους προγραμματιστές να εφαρμόζουν ισχυρά μέτρα ασφαλείας και να ελέγχουν την πρόσβαση στα έγγραφά τους.
@@ -30,9 +26,3 @@ url: /el/python-net/document-protection/
 ## Προστασία εγγράφων με Python
 ### [Ασφάλεια εγγράφων με Python - Οδηγός βήμα προς βήμα](./document-security-python/)
 Ασφαλίστε τα ευαίσθητα έγγραφά σας με το Aspose.Words for Python! Κρυπτογράφηση, προστασία και έλεγχος της πρόσβασης στα αρχεία Word σας μέσω προγραμματισμού.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

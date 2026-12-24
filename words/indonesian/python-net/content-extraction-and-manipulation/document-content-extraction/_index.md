@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstraksi Konten yang Efisien dalam Dokumen Word
-
 
 ## Perkenalan
 
@@ -122,14 +115,3 @@ Ya, Anda dapat mengekstrak konten dari header dan footer menggunakan kode yang s
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk Python?
 
 Untuk dokumentasi dan referensi yang lengkap, kunjungi [Di Sini](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

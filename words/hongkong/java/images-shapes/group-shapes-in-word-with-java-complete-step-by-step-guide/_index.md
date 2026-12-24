@@ -51,10 +51,6 @@ title: 使用 Java 在 Word 中群組形狀 – 完整逐步指南
 url: /zh-hant/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Java 群組形狀 – 完整逐步指南
 
 如果您需要使用 Java **在 Word 中群組形狀**，本指南將為您提供完整說明。無論您是在構建報告產生器或動態範本引擎，群組形狀都能讓文件看起來更精緻，並將相關圖形保持在一起。
@@ -267,8 +263,3 @@ groupShape.setTop(200);
 - [在 Aspose.Words for Java 中使用文件形狀](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [建立 Word 文件 Java – 添加帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Aspose.Words for Java 中渲染形狀](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

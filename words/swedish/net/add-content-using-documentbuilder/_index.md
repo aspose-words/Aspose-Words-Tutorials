@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till innehåll med hjälp av DocumentBuilder
-
 
 Lägga till innehåll med DocumentBuilder är en omfattande resurs som guidar dig genom processen att lägga till innehåll i dina Word-dokument med hjälp av DocumentBuilder-klassen från Aspose.Words-biblioteket för .NET. Steg-för-steg-handledningar ger dig steg-för-steg-instruktioner, omfattande kodexempel och steg-för-steg-förklaringar om hur du skapar stycken, infogar text, formaterar text, lägger till bilder, tabeller och mer. Dessutom är denna resurs viktig för utvecklare som vill automatisera generering av Word-dokument med Aspose.Words för .NET och enkelt lägga till anpassat innehåll för att möta sina specifika behov.
 
  ## Handledningar
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Infoga horisontell linjeform i Word-dokument med Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Infoga justerad HTML i Word-dokument med Aspose.Words för .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Titel | Beskrivning |
 | --- | --- |
@@ -52,14 +39,3 @@ Lägga till innehåll med DocumentBuilder är en omfattande resurs som guidar di
 | [Flytta till tabellcell i Word-dokument](./move-to-table-cell/) | Lär dig hur du flyttar till en tabellcell i ett Word-dokument med Aspose.Words för .NET med den här omfattande steg-för-steg-guiden. Perfekt för utvecklare. |
 | [Flytta till bokmärke Slut i Word-dokument](./move-to-bookmark-end/) | Lär dig hur du flyttar till slutet av ett bokmärke i ett Word-dokument med Aspose.Words för .NET. Följ vår detaljerade steg-för-steg-guide för exakt dokumenthantering. |
 | [Flytta till kopplingsfält i Word-dokument](./move-to-merge-field/) Lär dig hur du flyttar till ett kopplingsfält i ett Word-dokument med Aspose.Words för .NET med vår omfattande steg-för-steg-guide. Perfekt för .NET-utvecklare. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

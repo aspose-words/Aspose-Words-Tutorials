@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Văn bản in đậm
 
 ## Giới thiệu
@@ -78,14 +72,3 @@ Aspose.Words cung cấp nhiều tùy chọn định dạng văn bản như cỡ 
 
 ### Tôi có cần giấy phép để sử dụng Aspose.Words không?
 Bạn có thể sử dụng Aspose.Words với bản dùng thử miễn phí hoặc giấy phép tạm thời, nhưng để có đầy đủ chức năng, bạn nên mua giấy phép. Kiểm tra [mua](https://purchase.aspose.com/buy) trang để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

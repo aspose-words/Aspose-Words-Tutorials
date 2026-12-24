@@ -51,10 +51,6 @@ title: 如何在 Word 中对形状进行分组并以编程方式设置其尺寸
 url: /zh/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中对形状进行分组并以编程方式设置其尺寸
 
 如果您需要**在 Word 中对形状进行分组**并控制其精确大小，本指南为您提供完整可运行的解决方案。使用 Aspose.Words for Java，您可以创建矩形、椭圆，将它们添加到 `GroupShape`，然后**设置形状尺寸**（例如宽度和高度）到同一个 DOCX 文件中。
@@ -218,8 +214,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [如何在 Java 中创建空白 Word 文档并对形状进行分组](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [如何使用 Java 在 Word 中对形状进行分组 – 完整指南](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Danh sách sử dụng các kiểu đích
 
 ## Giới thiệu
@@ -100,15 +94,3 @@ ImportFormatOptions cho phép bạn chỉ định cách xử lý định dạng 
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8), nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng và các nhà phát triển Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.
 url: /nl/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als txt – Word‑vergelijkingen exporteren naar LaTeX met Aspose.Words
 
 Heb je ooit moeten **docx opslaan als txt** maar steeds tegen een muur aangelopen wanneer je document Office Math bevat? Je bent niet de enige. De meeste ontwikkelaars gaan ervan uit dat een platte‑tekst export simpelweg alles verwijdert, maar de vergelijkingen verdwijnen, waardoor je een onleesbare rommel overhoudt.  
@@ -168,8 +164,3 @@ We hebben je laten zien hoe je **docx opslaat als txt** terwijl je elke vergelij
 Als je **docx naar txt wilt converteren** voor downstream verwerking, of je simpelweg **wilt weten hoe je vergelijkingen exporteert** voor een wetenschappelijk artikel, is deze methode zowel betrouwbaar als gemakkelijk uit te breiden. Vervolgens kun je **verkennen hoe je wiskunde exporteert** naar andere opmaak‑talen (MathML, ASCIIMath) of de TXT‑output combineren met een static site generator voor documentatiesites.
 
 Veel plezier met coderen, en moge je conversies foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

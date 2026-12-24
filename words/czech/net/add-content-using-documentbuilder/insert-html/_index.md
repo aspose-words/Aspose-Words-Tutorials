@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit HTML do dokumentu Wordu
 
 ## Zavedení
@@ -116,14 +110,3 @@ Můžete začít s [bezplatná zkušební verze](https://releases.aspose.com/) n
 
 ### Kde najdu další návody a příklady?  
 Ten/Ta/To [dokumentace](https://reference.aspose.com/words/net/) a [fóra podpory](https://forum.aspose.com/c/words/8) jsou skvělým místem, kde začít s podrobnějšími průvodci a podporou komunity.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verimli Belge Bölme ve Biçimlendirme Stratejileri
 
 Günümüzün hızlı dijital dünyasında, belgeleri etkili bir şekilde yönetmek ve biçimlendirmek hem işletmeler hem de bireyler için hayati önem taşır. Aspose.Words for Python, belgeleri kolayca düzenlemenize ve biçimlendirmenize olanak tanıyan güçlü ve çok yönlü bir API sunar. Bu eğitimde, Aspose.Words for Python kullanarak belgeleri etkili bir şekilde nasıl böleceğinizi ve biçimlendireceğinizi adım adım anlatacağız. Ayrıca, her adım için kaynak kodu örnekleri sağlayarak süreci pratik bir şekilde anlamanızı sağlayacağız.
@@ -107,14 +101,3 @@ Evet, kullanarak belgeden belirli bir bölümü kaldırabilirsiniz. `sections.re
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

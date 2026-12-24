@@ -57,10 +57,6 @@ title: Cách tạo hình chữ nhật và nhóm các hình trong Word bằng C#
 url: /vi/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình chữ nhật và nhóm các hình trong Word bằng C#
 
 Nếu bạn cần **tạo hình chữ nhật** trong một tài liệu Word, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách đặt kích thước hình, đặt vị trí hình và nhóm các hình trong Word để chúng hoạt động như một đối tượng duy nhất.
@@ -244,8 +240,3 @@ Hãy tự do thử nghiệm với các kích thước, vị trí và loại hìn
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

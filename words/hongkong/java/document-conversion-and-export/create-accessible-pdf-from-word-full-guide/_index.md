@@ -60,10 +60,6 @@ title: 如何使用 Aspose.Words 從 Word 製作可存取的 PDF
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 從 Word 建立可存取的 PDF
 
 從 Word 文件建立可存取的 PDF 是政府表格、線上學習內容與企業報告的常見需求。在本指南中，您將學習 **如何使用 Aspose.Words for Java 建立可存取的 PDF**，涵蓋 **將 word 轉換為 pdf**、**將 docx 儲存為 pdf**、嵌入必要字型，以及達成完整的 PDF/UA 合規。
@@ -231,11 +227,6 @@ A: 開啟影像壓縮 (`setImageCompression`) 並使用 `setJpegQuality` 降低�
 **測試環境：** Aspose.Words for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -263,11 +254,3 @@ public class AccessiblePdfDemo {
 - [Convert Word to PDF with Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Render Word Documents to PDF, XPS, HTML using Aspose.Words for Java API](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

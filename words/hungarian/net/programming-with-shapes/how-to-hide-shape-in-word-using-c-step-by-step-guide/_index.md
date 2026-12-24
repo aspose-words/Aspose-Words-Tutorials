@@ -35,10 +35,6 @@ title: Hogyan rejtsünk el egy alakzatot a Wordben C#-val – lépésről lépé
 url: /hu/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rejtsünk el alakzatot a Wordben C#‑vel – teljes programozási útmutató
 
 Ha **alakzat elrejtése**‑t kell elvégeznie egy Microsoft Word fájlban, ez az útmutató bemutatja a pontos lépéseket C#‑ben. Megmutatja, hogyan töltsön be egy Word dokumentumot, keresse meg az első alakzatot, állítsa be a `Hidden` tulajdonságát, és mentse el a frissített fájlt – mindezt egyetlen, futtatható példával.
@@ -205,8 +201,3 @@ Boldog kódolást!
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

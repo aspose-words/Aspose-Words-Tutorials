@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boşluklarla Numaralandırmayı Algıla
 
 ## giriiş
@@ -116,16 +110,3 @@ Bu özel özellik, Word belge işlemeyi ele almak üzere tasarlanmış Aspose.Wo
 
 ### Aspose.Words for .NET için geçici lisansı nasıl alabilirim?
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfa.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

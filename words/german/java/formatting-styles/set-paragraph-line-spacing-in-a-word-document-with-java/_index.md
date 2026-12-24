@@ -50,10 +50,6 @@ title: Absatzzeilenabstand in einem Word‑Dokument mit Java festlegen
 url: /de/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absatzzeilenabstand in einem Word-Dokument mit Java festlegen
 
 Wenn Sie **Absatzzeilenabstand** in einem Word-Dokument festlegen müssen, zeigt Ihnen dieses Tutorial, wie Sie dies mit Java und Aspose.Words tun können. Sie lernen außerdem **wie man Zeilenabstand** für Fußnotentrennzeichen festlegt – ein häufiges Erfordernis beim Formatieren professioneller Dokumente.
@@ -216,8 +212,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

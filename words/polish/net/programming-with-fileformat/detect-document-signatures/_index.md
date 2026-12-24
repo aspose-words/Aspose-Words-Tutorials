@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykryj podpis cyfrowy w dokumencie Word
 
 ## Wstęp
@@ -112,15 +106,3 @@ Pełną dokumentację można znaleźć pod adresem [Strona dokumentacji Aspose](
 ### Czy mogę uzyskać pomoc techniczną dotyczącą Aspose.Words dla .NET?
 
 Tak, możesz uzyskać wsparcie od [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

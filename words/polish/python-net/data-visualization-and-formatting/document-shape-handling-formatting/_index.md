@@ -7,12 +7,7 @@ weight: 13
 url: /pl/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wizualnie imponujących kształtów i układów dokumentów
-
 
 ## Wstęp
 
@@ -105,9 +100,3 @@ Możesz dodać obrazy do swojego dokumentu za pomocą`append_image` metoda, poda
 
 ### Czy w Aspose.Words dla języka Python są dostępne bardziej zaawansowane funkcje?
 Tak, Aspose.Words for Python oferuje szeroką gamę zaawansowanych funkcji, w tym tabele, wykresy, hiperłącza i inne, które umożliwiają tworzenie dynamicznych i angażujących dokumentów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

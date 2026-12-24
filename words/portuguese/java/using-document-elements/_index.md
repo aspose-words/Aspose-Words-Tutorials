@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando elementos de documento
-
 
 Se você é um desenvolvedor Java e busca aproveitar o poder do Aspose.Words para Java em suas tarefas de processamento de documentos, você veio ao lugar certo. Neste artigo, vamos orientá-lo sobre o uso eficaz de elementos de documentos com tutoriais do Aspose.Words para Java.
 
@@ -50,7 +43,6 @@ Aprenda a inserir um botão de comando em documentos Word com Aspose.Words para 
 ### [Criar documento Word em branco e inserir um controle de texto simples](./create-blank-word-document-and-insert-a-plain-text-control/)
 Aprenda a criar um documento Word vazio e inserir um controle de texto simples usando Aspose.Words para Java.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Criando um documento Word em branco e adicionando um botão ActiveX (Java)](./create-a-blank-word-document-and-add-an-activex-button-java/)
 Aprenda a criar um documento Word vazio e inserir um botão ActiveX usando Aspose.Words para Java.
@@ -144,11 +136,3 @@ Definir texto de placeholder em um controle de conteúdo Word usando C# com Aspo
 
 ### [Como criar botão macro em um documento Word com Aspose.Words para Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Aprenda a criar um botão macro em documentos Word usando Aspose.Words para Java, passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

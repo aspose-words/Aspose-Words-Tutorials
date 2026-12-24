@@ -49,10 +49,6 @@ title: Aspose.WordsでPDFとして保存 – 完全プログラミングガイ�
 url: /ja/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で PDF として保存 – 完全プログラミングガイド
 
 Word 文書から **PDF として保存** したいけど、アクセシビリティや高度な数式が失われるのが心配、ということはありませんか？ あなただけではありません。このチュートリアルでは、実際のシナリオとして、破損の可能性がある *.docx* を読み込み、アクセシブルな PDF に変換し、同じファイルを **数式を LaTeX でエクスポート** しながら Markdown に変換し、さらに最終的な PDF にカスタムシャドウ付きシェイプを散りばめる手順を解説します。
@@ -255,8 +251,3 @@ print("All tasks completed successfully.")
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

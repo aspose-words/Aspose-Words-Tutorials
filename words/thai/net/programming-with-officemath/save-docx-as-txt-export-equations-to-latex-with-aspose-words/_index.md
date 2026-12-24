@@ -22,12 +22,6 @@ title: บันทึก docx เป็น txt – ส่งออกสมก�
 url: /th/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX ด้วย Aspose.Words
 
 เคยต้อง **บันทึก docx เป็น txt** แต่เจออุปสรรคเมื่อเอกสารของคุณมี Office Math หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่คิดว่าการส่งออกเป็นข้อความธรรมดาจะลบทุกอย่างออกไป แต่สมการจะหายไป ทำให้ไฟล์กลายเป็นข้อความที่อ่านไม่ออก  
@@ -170,8 +164,3 @@ Aspose.Words ใช้การแมปจาก Office Math ไปยัง La
 หากคุณต้องการ **แปลง docx เป็น txt** เพื่อการประมวลผลต่อเนื่อง หรือแค่ต้องการ **วิธีส่งออกสมการ** สำหรับงานวิจัยวิทยาศาสตร์ วิธีนี้ทั้งเชื่อถือได้และขยายง่าย ขั้นต่อไปคุณอาจสำรวจ **วิธีส่งออกสมการ** ไปยังภาษามาร์คอัปอื่น (MathML, ASCIIMath) หรือรวมผลลัพธ์ TXT กับ static site generator สำหรับเว็บไซต์เอกสาร  
 
 ขอให้โค้ดของคุณทำงานได้อย่างราบรื่นและการแปลงของคุณปราศจากข้อผิดพลาด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

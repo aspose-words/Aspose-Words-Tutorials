@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przerwij łącze do przodu w dokumencie Word
-
 
 ## Wstęp
 
@@ -137,14 +130,3 @@ Zerwane łącza mogą potencjalnie wpłynąć na układ, zwłaszcza jeśli pola 
 ### Gdzie mogę znaleźć więcej materiałów na temat pracy z Aspose.Words?
 
 Aby uzyskać więcej informacji i zasobów, odwiedź stronę [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) I [forum wsparcia](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

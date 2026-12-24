@@ -20,10 +20,6 @@ title: 將 Word 另存為含圖片的 Markdown – C# 步驟指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as markdown – Full C# Example
 
 有沒有遇過想 **save word as markdown**，卻不知如何保留內嵌圖片？你並不孤單。在許多專案中，快速且粗糙的轉換會遺失圖片，最後只剩下一個空洞的 markdown 檔案。  
@@ -223,8 +219,3 @@ callback 根本不會被觸發，最終的 markdown 檔不會包含任何圖片�
 接下來，你可以探索 **markdown export with images** 的其他格式（HTML、PDF），或將轉換器整合到 ASP.NET Core API，讓它即時提供 markdown。相同的 callback 模式亦可用於抽取字型、樣式表或自訂 XML 部分——只要檢查 `args.ResourceType` 並相應處理即可。
 
 祝開發順利，願你的 markdown 永遠圖文並茂！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

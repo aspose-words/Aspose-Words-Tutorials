@@ -29,10 +29,6 @@ title: 使用 Python 将 docx 保存为 PDF – 将 docx 转换为 PDF 并导出
 url: /zh/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 pdf – 完整 Python 指南
 
 有没有想过 **how to save docx as pdf** 而不丢失那些棘手的浮动形状？也许你尝试了快速复制粘贴，结果得到一个乱码的 PDF，或者可访问性检查器开始报错。你并不是唯一遇到这个问题的人。  
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [从 DOCX 创建可访问 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

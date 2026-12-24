@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες εγγράφου και διαχείριση μεταδεδομένων
-
 
 ## Εισαγωγή στις Ιδιότητες Εγγράφου και τα Μεταδεδομένα
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - Χρησιμοποιήστε προσαρμοσμένες ιδιότητες για επιπλέον περιεχόμενο.
 - Ελέγχετε και ενημερώνετε τακτικά τα μεταδεδομένα.
 - Προστατέψτε τις ευαίσθητες πληροφορίες που περιέχονται στα μεταδεδομένα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

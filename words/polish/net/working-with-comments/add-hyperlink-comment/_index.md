@@ -76,23 +76,11 @@ og_description: Naucz się osadzać klikalny link w komentarzu Word i przekszta�
 og_image_alt: Poradnik pokazujący, jak dodać komentarz z klikalnym hiperłączem do dokumentu Word i wyeksportować go jako adnotację PDF przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarz z hiperłączem i wyeksportuj jako adnotację PDF przy użyciu Aspose.Words
 W tym samouczku zobaczysz, jak utworzyć dokument Word, wstawić komentarz zawierający klikalne hiperłącze do zewnętrznej witryny, skonfigurować ten komentarz tak, aby wyświetlał się jako adnotacja PDF, wyeksportować dokument do PDF oraz zweryfikować powstały plik PDF. Krok po kroku kod pozwala dodać bogate, zawierające linki komentarze i zachować je podczas konwersji do PDF, co ułatwia udostępnianie interaktywnych notatek czytelnikom.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Tak — każdy `Comment`, który dodasz do akapitu, może zawierać własne w
 
 **Q: Jak zweryfikować, że hiperłącze wewnątrz komentarza faktycznie działa po wygenerowaniu PDF?**  
 A: Otwórz wygenerowany PDF, znajdź adnotację komentarza (zwykle wyświetlaną jako ikona notatki), kliknij ją, aby ujawnić tekst komentarza, a następnie kliknij niebieskie podkreślone łącze; powinno ono otworzyć docelowy adres URL w przeglądarce internetowej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

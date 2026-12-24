@@ -22,10 +22,6 @@ title: إنشاء كلمة فارغة مع ظل في جافا – دليل كا�
 url: /ar/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ مع ظل في Java – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء مستند Word فارغ** من الكود وجعله يبدو أكثر أناقة؟ لست وحدك. في العديد من مشاريع التقارير أو توليد القوالب، أول شيء تفعله هو إنشاء مستند Word فارغ، ثم إضافة شكل بظل لإضفاء لمسة احترافية.  
@@ -182,8 +178,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - **استكشف خيارات تنسيق أخرى** مثل نمط الخط، لون التعبئة، أو التعبئات المتدرجة—Aspose.Words يوفر API غني لهذه الأمور.
 
 لا تتردد في تعديل نصف القطر الضبابي، الإزاحات، أو الألوان حتى يصبح الظل مناسباً تماماً للغة تصميم مستندك. برمجة سعيدة، ولتظل ملفات Word التي تُنشئها دائماً أكثر صقلاً!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

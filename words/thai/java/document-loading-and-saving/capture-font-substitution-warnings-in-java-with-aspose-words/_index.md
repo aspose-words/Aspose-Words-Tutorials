@@ -22,10 +22,6 @@ title: บันทึกคำเตือนการแทนที่ฟอ�
 url: /th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกคำเตือนการแทนที่ฟอนต์ – คู่มือเต็ม Java
 
 คุณเคยต้องการ **บันทึกคำเตือนการแทนที่ฟอนต์** ขณะเปิดเอกสาร Word ที่ขาดฟอนต์หรือไม่? นี่เป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อคุณกำลังสร้าง PDF หรือพิมพ์บนเซิร์ฟเวอร์ที่ไม่ได้ติดตั้งฟอนต์ทุกแบบ ข่าวดีคือ Aspose.Words for Java ทำให้เรื่องนี้ง่ายดาย—เพียงกำหนดอ็อบเจ็กต์ `LoadOptions` แล้วเชื่อมต่อ callback สำหรับคำเตือน ในคู่มือนี้คุณจะได้เห็นขั้นตอนการทำอย่างละเอียด เหตุผลที่สำคัญ และสิ่งที่คาดว่าจะเกิดขึ้นเมื่อคำเตือนถูกเรียกใช้
@@ -215,8 +211,3 @@ public class FontSubstitutionInfo {
 คุณสามารถปรับแต่ง callback, ส่งคำเตือนไปยังเฟรมเวิร์กการบันทึก, หรือแม้กระทั่งโยนข้อยกเว้นแบบกำหนดเองหากฟอนต์สำคัญหายไปได้อย่างอิสระ ขอบเขตไม่มีขีดจำกัด และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการพัฒนาต่อไป
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้เอกสารของคุณแสดงผลตามที่คุณคาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

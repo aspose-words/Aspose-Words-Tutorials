@@ -11,12 +11,6 @@ url: /it/java/document-conversion-and-export/using-document-shapes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come **inserire una forma immagine** con Aspose.Words per Java
 
 In questo tutorial completo scoprirai come **inserire una forma immagine** nei documenti Word usando Aspose.Words per Java. Che tu stia creando report, materiale di marketing o moduli interattivi, le forme ti consentono di aggiungere callout, pulsanti, caselle di testo, filigrane e persino SmartArt. Ti guideremo passo passo, spiegheremo perché usare una determinata forma e forniremo snippet di codice pronti all'uso.
@@ -209,11 +203,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 **Last Updated:** 2025-12-14  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

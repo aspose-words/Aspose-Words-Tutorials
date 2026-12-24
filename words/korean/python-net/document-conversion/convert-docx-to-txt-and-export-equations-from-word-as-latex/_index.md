@@ -54,10 +54,6 @@ title: docx를 txt로 변환하고 Word에서 수식을 LaTeX로 내보내기 �
 url: /ko/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 변환 – Word 방정식을 LaTeX로 내보내기
 
 혹시 **docx를 txt로 변환**해야 하는데, 멋진 방정식이 사라질까 걱정한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Office Math가 포함된 Word 파일에서 순수 텍스트를 추출하려다 이 문제에 부딪힙니다. 좋은 소식은? Python 몇 줄과 Aspose.Words만 있으면 **export equations from word**를 깔끔한 LaTeX 형태로 내보낼 수 있고, **save word as txt**하면서도 하나의 기호도 잃지 않을 수 있다는 것입니다.
@@ -223,8 +219,3 @@ for filename in os.listdir(input_dir):
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [문서를 Txt로 저장 – C#에서 Word Math을 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

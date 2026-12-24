@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorera sidhuvudets sidfot
 
 ## Introduktion
@@ -134,15 +128,3 @@ Ja, du kan lägga till flera dokument i en loop genom att upprepa `AppendDocumen
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Words för .NET?
 
 Du hittar omfattande dokumentation och exempel på [Aspose webbplats](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

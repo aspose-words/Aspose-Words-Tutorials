@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte styly dokumentů ve Wordu
 
 ## Zavedení
@@ -124,14 +118,3 @@ Styly můžete filtrovat zaškrtnutím vlastností, jako například `IsBuiltin`
 
 ### Kde najdu další zdroje o Aspose.Words pro .NET?
 Můžete prozkoumat více [zde](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

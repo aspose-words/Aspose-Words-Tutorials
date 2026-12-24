@@ -21,10 +21,6 @@ title: Save DOCX as TXT with Aspose.Words for .NET – Complete C# Guide
 url: /java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Complete C# Tutorial
 
 Ever needed to **save docx as txt** but weren’t sure how to keep your equations intact? You’re not alone. Many developers hit a wall when plain‑text output strips out the math, leaving a jumble of symbols.  
@@ -238,10 +234,3 @@ If you’re curious about the other export modes, try swapping `OfficeMathExport
 - Integrate with a LaTeX renderer (e.g., `MathJax`) to preview equations in a web UI.
 
 Got questions about **export latex equations** or need help tweaking the process for your specific workflow? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

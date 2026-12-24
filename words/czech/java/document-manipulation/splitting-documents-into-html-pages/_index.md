@@ -11,12 +11,6 @@ url: /cs/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu do HTML a rozdělení dokumentů na HTML stránky pomocí Aspose.Words pro Java
 
 ## Úvod do rozdělování dokumentů na HTML stránky v Aspose.Words pro Java
@@ -191,11 +185,3 @@ V tomto komplexním průvodci jsme ukázali, jak **převést Word do HTML** a ro
 **Poslední aktualizace:** 2026-01-06  
 **Testováno s:** Aspose.Words for Java 24.12 (nejnovější)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

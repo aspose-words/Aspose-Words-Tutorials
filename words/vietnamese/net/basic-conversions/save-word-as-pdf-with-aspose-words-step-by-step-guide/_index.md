@@ -22,10 +22,6 @@ title: Lưu Word thành PDF với Aspose.Words – Hướng dẫn từng bước
 url: /vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành PDF với Aspose.Words – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm sao **lưu Word thành PDF** mà không làm mất bố cục của các hình ảnh hoặc biểu đồ nổi không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi một DOCX chứa các hình dạng đột nhiên di chuyển trong PDF kết quả.  
@@ -182,8 +178,3 @@ Hãy thoải mái thử nghiệm: thay `ExportFloatingShapesAsInlineTag` bằng 
 ### Chúc Lập Trình Vui Vẻ!
 
 Nếu bạn gặp bất kỳ vấn đề nào khi cố gắng **save Word as PDF**, hãy để lại bình luận bên dưới. Tôi sẽ sẵn sàng giúp bạn khắc phục. Và nhớ—khi đã thành thạo đoạn mã này, việc chuyển đổi hàng chục DOCX thành các PDF hoàn hảo sẽ trở nên dễ dàng như ăn bánh. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impression de documents avec mise en page
-
 
 ## Introduction
 
@@ -100,14 +93,3 @@ Bien sûr ! Vous pouvez spécifier une imprimante spécifique en utilisant le `s
 ### Comment enregistrer le document imprimé au format PDF ?
 
 Pour enregistrer le document imprimé au format PDF, vous pouvez utiliser Aspose.Words pour Java pour enregistrer le document au format PDF après l'impression.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

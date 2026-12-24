@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Teks di Dalam Kolom
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Mengunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) 
 
 ### Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Words?
 Untuk bantuan teknis, kunjungi [Forum Dukungan Aspose.Words](https://forum.aspose.com/c/words/8) tempat Anda dapat mengajukan pertanyaan dan berinteraksi dengan komunitas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

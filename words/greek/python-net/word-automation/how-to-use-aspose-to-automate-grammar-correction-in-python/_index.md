@@ -35,10 +35,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose για την αυ
 url: /el/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose για την Αυτοματοποίηση Διόρθωσης Γραμματικής σε Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το aspose** για να καθαρίσετε ένα έγγραφο χωρίς να ανοίξετε το Word χειροκίνητα; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς, «Υπάρχει τρόπος να εκτελέσετε έναν έλεγχο γραμματικής προγραμματιστικά και να αφήσετε την AI να διορθώσει τα λάθη;» Τα καλά νέα είναι ότι το Aspose.Words for Python, σε συνδυασμό με ένα μοντέλο OpenAI, μπορεί να κάνει ακριβώς αυτό.  
@@ -235,8 +231,3 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 - [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Jak podsumować dokument Word przy użyciu dostawców AI w C#
 url: /pl/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podsumować dokument Word przy użyciu dostawców AI w C#
 
 Jeśli potrzebujesz szybko **podsumować dokument Word**, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, gotowy do uruchomienia przykład, który pozwala **wybrać dostawcę AI** (OpenAI lub Google) i obsłużyć scenariusz **podsumowania dużego dokumentu** bez opuszczania IDE.
@@ -234,8 +230,3 @@ Miłego kodowania i ciesz się mocą podsumowywania dokumentów napędzanym prze
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz pusty dokument Word przy użyciu Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

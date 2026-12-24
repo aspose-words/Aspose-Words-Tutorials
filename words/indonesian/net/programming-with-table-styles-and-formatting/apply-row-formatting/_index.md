@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Pemformatan Baris
 
 ## Perkenalan
@@ -117,14 +111,3 @@ Tentu saja! Anda dapat menambahkan batas ke baris dengan mengatur `Borders` mili
 
 ### Bagaimana cara menerapkan pemformatan bersyarat ke baris?  
 Anda dapat menggunakan logika kondisional dalam kode Anda untuk menerapkan pemformatan yang berbeda berdasarkan kondisi tertentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

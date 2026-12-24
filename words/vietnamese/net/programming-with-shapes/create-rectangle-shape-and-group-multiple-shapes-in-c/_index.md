@@ -33,10 +33,6 @@ title: Tạo hình chữ nhật và nhóm nhiều hình trong C#
 url: /vi/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật và nhóm nhiều hình trong C#
 
 Nếu bạn cần **tạo hình chữ nhật** trong tài liệu Word, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy cách **thêm nhiều hình**, **thêm các hình vào một nhóm**, và **chèn nhóm hình** bằng cách sử dụng Aspose.Words API cho .NET.
@@ -228,8 +224,3 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **định vị hì
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF mentése DOCX-ből az Aspose.Words segítségével – Lépésről l�
 url: /hu/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a PDF-et DOCX-ből az Aspose.Words használatával – Teljes útmutató
 
 Gondolkodott már azon, **hogyan mentse a PDF-et** egy Word dokumentumból anélkül, hogy elveszítené a lebegő alakzatok elrendezését? Ön sem egyedül van. Sok projektben—számlagenerátorokban, jelentésexportálókban vagy egyszerű dokumentumarchiválókban—a fejlesztőknek megbízható módra van szükségük a DOCX PDF‑re konvertálásához, miközben minden pontosan úgy néz ki, ahogy a Word‑ben.
@@ -192,8 +188,3 @@ Készen áll a következő kihívásra? Próbálja meg exportálni más formátu
 Boldog kódolást, és legyenek a PDF‑jei mindig pontosan úgy, ahogy elképzelte! 
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

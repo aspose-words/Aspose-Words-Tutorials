@@ -52,10 +52,6 @@ title: Crear documento compatible con PDF/UA-2 – Guía completa de Java
 url: /es/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento compatible con PDF/UA-2 – Guía completa de Java
 
 ¿Alguna vez necesitaste **crear un documento compatible con PDF/UA-2** a partir de un archivo Word pero no estabas seguro de qué llamada a la API haría el trabajo pesado? No estás solo. Las normas de accesibilidad como PDF/UA‑2 pueden parecer un laberinto, sobre todo cuando manejas la conversión de documentos en un proyecto Java.
@@ -248,8 +244,3 @@ Todos estos se basan en el patrón central que acabamos de cubrir: cargar → co
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

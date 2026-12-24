@@ -53,10 +53,6 @@ title: Как вставить форму с помощью DocumentBuilder в C
 url: /ru/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить фигуру с помощью DocumentBuilder в C#
 
 Если вам нужно **вставить фигуру с помощью DocumentBuilder** в файл .docx, этот учебник покажет, как это сделать с помощью Aspose.Words for .NET. Независимо от того, генерируете ли вы контракты, отчёты или пользовательские диаграммы, вы научитесь создавать групповую фигуру, добавлять прямоугольник и сохранять результат — всё в нескольких лаконичных строках C#.
@@ -258,8 +254,3 @@ Aspose.Words поддерживает множество значений `Shape
 - [Как вставить фигуру и сгруппировать несколько фигур с помощью Aspose.Words DocumentBuilder в C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Вставка содержимого с помощью DocumentBuilder в Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

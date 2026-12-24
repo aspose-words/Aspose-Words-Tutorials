@@ -36,10 +36,6 @@ title: Hogyan menthetünk markdownot docx formátumba Java-val
 url: /hu/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk markdown-t docx-ként Java-val
 
 Ha **markdown-t docx-ként** kell menteni, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java-val. A markdown Word-be konvertálása gyakori igény jelentések, dokumentációk vagy e‑könyvek készítésekor, és az alábbi lépések lehetővé teszik a markdown docx-be exportálását, miközben megőrzik az aláhúzott formázást és más alapvető stílusokat.
@@ -206,8 +202,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Dokumentum mentése DOCX‑ként – Markdown Word-re konvertálása Java-val](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Hogyan menthetünk Markdown‑t DOCX‑ként Java-val – teljes útmutató](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [DOCX konvertálása Markdown‑ra Aspose.Words for Java‑val – DOCX mentése Markdown‑ként](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

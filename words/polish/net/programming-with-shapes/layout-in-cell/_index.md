@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Układ w komórce
 
 ## Wstęp
@@ -153,14 +147,3 @@ Tak, możesz ustawić różne wysokości dla każdego rzędu, zmieniając `RowFo
 
 ### Jak usunąć znak wodny z dokumentu?
 Możesz usunąć znak wodny, lokalizując go w kolekcji kształtów dokumentu i wywołując `Remove` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

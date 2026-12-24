@@ -27,10 +27,6 @@ title: Convert DOCX to PDF with Aspose.Words – Complete Programming Guide
 url: /net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to PDF with Aspose.Words – Complete Programming Guide
 
 Ever wondered how to **convert DOCX to PDF** without wrestling with messy layout issues? You're not alone. Many developers hit a wall when they try to **save Word as PDF** and the result looks nothing like the original, especially when floating images are involved.  
@@ -200,17 +196,10 @@ All of these build on the same core concepts you just learned, so you’ll find 
 
 If you ran into any snags, drop a comment below. Happy coding, and enjoy converting your Word docs to flawless PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

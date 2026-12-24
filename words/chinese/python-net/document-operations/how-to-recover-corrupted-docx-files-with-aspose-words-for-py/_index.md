@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Words for Python 恢复损坏的 docx 文件
 url: /zh/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Python 恢复损坏的 docx 文件
 
 如果您需要 **恢复损坏的 docx** 文件，Aspose.Words for Python 可以让操作变得简单。本教程演示如何 **启用恢复模式**、加载受损文档，并 **检查页数** 以确认 **恢复 Word 文档** 操作是否成功。
@@ -208,8 +204,3 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to recover docx – Enable Recovery Mode & Read Warnings](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

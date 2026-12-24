@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Words 進行文件合併列印
 url: /zh-hant/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 進行郵件合併文件
 
 如果您需要 **how to mail merge** 資料到 Word 範本，本指南將為您展示完整的端對端解決方案。您將學習如何建立合併文件、批量取代佔位符，以及依標題分割大型 DOCX——全部使用 Aspose.Words LowCode API。
@@ -255,8 +251,3 @@ All operations completed successfully.
 - [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

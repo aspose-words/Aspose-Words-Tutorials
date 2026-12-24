@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الدمج الرأسي
 
 ## مقدمة
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithTables.VerticalMerge.docx");
 
 ### هل يمكنني استخدام Aspose.Words لـ .NET للتعامل مع مستندات Word الموجودة؟
 بالتأكيد! يتيح لك Aspose.Words for .NET إنشاء مستندات Word وتعديلها وإدارتها بسهولة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftartenordner festlegen
 
 ## Einführung
@@ -111,14 +105,3 @@ Aspose.Words unterstützt eine Vielzahl von Dateiformaten, darunter DOCX, DOC, P
 ### Wie kann ich eine temporäre Lizenz für Aspose.Words erhalten?
 
 Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) von der Aspose-Website, um alle Funktionen von Aspose.Words auszuprobieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

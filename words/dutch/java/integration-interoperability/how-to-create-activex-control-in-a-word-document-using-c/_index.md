@@ -61,10 +61,6 @@ title: Hoe maak je een ActiveX‑besturingselement in een Word‑document met C#
 url: /nl/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een ActiveX‑besturingselement in een Word‑document met C#
 
 Als je een **ActiveX control** moet maken binnen een Microsoft Word‑bestand, laat deze gids je precies zien hoe je dat doet. Je ziet hoe je **knop toevoegen aan Word**, de afmetingen van de knop instelt en het besturingselement klikbaar maakt — alles met een kort, zelfstandig C#‑programma.
@@ -252,17 +248,10 @@ Vanaf hier kun je verder gaan met:
 
 Voel je vrij om te experimenteren met verschillende groottes
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

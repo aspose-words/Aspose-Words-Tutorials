@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Variabelen ophalen
 
 ## Invoering
@@ -101,7 +95,6 @@ Laten we nu de variabelen uit ons document halen.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Beschouw deze stap als het doorbladeren van het boek en het noteren van alle belangrijke aantekeningen. We doorlopen het document, extraheren de sleutel-waardeparen en slaan ze op in een string om later weer te geven.
 
 ## Conclusie
@@ -124,15 +117,3 @@ Ja, u kunt Aspose.Words integreren in webapplicaties, desktopapplicaties en meer
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bekijk de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en gedetailleerde handleidingen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

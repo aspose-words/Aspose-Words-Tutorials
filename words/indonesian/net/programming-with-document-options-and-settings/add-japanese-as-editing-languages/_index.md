@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bahasa Jepang Sebagai Bahasa Penyuntingan
 
 ## Perkenalan
@@ -114,15 +108,3 @@ Tentu saja! Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspo
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Words untuk .NET?
 Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

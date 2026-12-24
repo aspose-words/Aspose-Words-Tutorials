@@ -23,10 +23,6 @@ title: Thiết lập callback cảnh báo trong C# – Hướng dẫn toàn di�
 url: /vi/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập callback cảnh báo trong C# – Hướng dẫn toàn diện về Xử lý Phông chữ
 
 Bạn đã bao giờ cần **set warning callback** khi tải một tài liệu Word và tự hỏi làm thế nào để *configure default font* cùng lúc không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như các công cụ tạo báo cáo tự động hoặc các pipeline chuyển đổi tài liệu—các phông chữ thiếu có thể làm hỏng bố cục một cách im lặng, và cách duy nhất để phát hiện những vấn đề này là **monitor font changes** thông qua một warning callback.
@@ -239,8 +235,3 @@ Sẵn sàng cho cấp độ tiếp theo? Hãy thử kết hợp cách này với
 - **Parallel document processing** nơi mỗi luồng có `LoadOptions` riêng để tránh xung đột.
 
 Hãy thoải mái thử nghiệm, điều chỉnh mã cho kiến trúc của bạn, và chia sẻ bất kỳ khám phá nào trong phần bình luận. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何使用 Python 為 Word 中的圖形添加陰影
 url: /zh-hant/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 Python 為形狀添加陰影
 
 如果您需要 **how to add shadow to shape in Word**，本指南將向您展示使用 Aspose.Words for Python 的精確步驟。完成本教學後，您將擁有一個 Word 文件，第一個形狀會顯示帶有自訂偏移與模糊的黑色陰影。  
@@ -149,8 +145,3 @@ doc.save("YOUR_DIRECTORY/output.docx")
 - [在 Python 中使用 Aspose.Words 為形狀添加陰影 – 完整指南](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [如何使用 Aspose.Words 為 Word 形狀套用陰影效果](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [建立 Word 文件 Python – 添加形狀陰影指南](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

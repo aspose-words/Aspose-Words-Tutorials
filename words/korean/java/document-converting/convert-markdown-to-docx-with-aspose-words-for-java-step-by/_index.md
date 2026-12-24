@@ -47,10 +47,6 @@ title: Aspose.Words for Java를 사용하여 마크다운을 DOCX로 변환하�
 url: /ko/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용한 마크다운을 DOCX로 변환 – 단계별 가이드
 
 마크다운을 **DOCX로 변환**해야 하는 경우, 이 튜토리얼에서는 Aspose.Words for Java를 이용한 전체 과정을 안내합니다. 또한 **마크다운을 Word 문서로 가져오기**하면서 제목, 목록, 밑줄 스타일 등 일반적인 서식을 유지하는 방법을 배울 수 있습니다.
@@ -257,8 +253,3 @@ public class MarkdownImportDemo {
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

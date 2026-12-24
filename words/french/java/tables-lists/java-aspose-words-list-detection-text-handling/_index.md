@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Détection de listes principales et gestion de texte en Java avec Aspose.Words : guide complet
 
 ## Introduction
@@ -218,14 +211,3 @@ Pour optimiser les performances :
 ## Conclusion
 
 En exploitant Aspose.Words pour Java, vous pouvez gérer efficacement les données textuelles dans les documents en texte brut. De la détection des listes séparées par des espaces à la gestion de l'orientation du texte et des hyperliens, ces puissants outils permettent une manipulation robuste des documents. Pour en savoir plus, consultez le [Documentation d'Aspose.Words](https://reference.aspose.com/words/java/) ou essayez un essai gratuit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

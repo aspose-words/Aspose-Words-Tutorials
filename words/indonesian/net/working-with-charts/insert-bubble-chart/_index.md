@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Bagan Gelembung di Word Menggunakan Aspose.Words
 
 Tambahkan bagan Bubble ke dokumen Word Anda dengan mudah menggunakan Aspose.Words untuk .NET! Panduan ini memandu Anda membuat dokumen baru, menyisipkan bagan Bubble, menambahkan seri data dengan nilai X, Y, dan ukuran, serta menyimpan dokumen. Dengan Aspose.Words, menangani dokumen Word secara terprogram tidak pernah semudah ini.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 1. Unduh Aspose.Words untuk .NET  
@@ -46,12 +34,3 @@ Tambahkan bagan Bubble ke dokumen Word Anda dengan mudah menggunakan Aspose.Word
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

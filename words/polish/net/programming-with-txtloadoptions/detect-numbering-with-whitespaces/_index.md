@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykryj numerację z odstępami
 
 ## Wstęp
@@ -116,16 +110,3 @@ Ta konkretna funkcja jest dostosowana do środowiska Aspose.Words for .NET i sł
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Words dla .NET?
 Możesz uzyskać tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) strona.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

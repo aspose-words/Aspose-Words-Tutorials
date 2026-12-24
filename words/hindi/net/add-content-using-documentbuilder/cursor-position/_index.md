@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में कर्सर की स्थिति
 
 ## परिचय
@@ -145,15 +139,3 @@ Aspose.Words निःशुल्क परीक्षण प्रदान �
 ### मैं Aspose.Words के लिए दस्तावेज़ कहां पा सकता हूं?
 
 आप .NET के लिए Aspose.Words के लिए व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

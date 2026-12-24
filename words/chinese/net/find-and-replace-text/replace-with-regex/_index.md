@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用正则表达式替换
 
 ## 介绍
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceWithRegex.docx");
 
 ### 我可以在 Web 应用程序中使用 Aspose.Words for .NET 吗？  
 是的，Aspose.Words for .NET 功能多样，可用于各种类型的应用程序，包括 Web、桌面和基于云的应用程序。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

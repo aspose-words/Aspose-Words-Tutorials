@@ -22,10 +22,6 @@ title: DOCX als TXT speichern – Gleichungen nach LaTeX exportieren
 url: /de/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern – Gleichungen nach LaTeX exportieren
 
 Haben Sie jemals **docx als txt speichern** müssen, aber befürchtet, dass die darin enthaltene Mathematik zu Kauderwelsch wird? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn sie versuchen, reinen Text aus Word‑Dateien zu extrahieren, die Office‑Math‑Objekte enthalten. Die gute Nachricht? Mit ein paar Zeilen C# und den richtigen Optionen können Sie **Gleichungen nach LaTeX konvertieren**, während der Rest des Dokuments zu normalem Text wird.
@@ -218,8 +214,3 @@ Wir haben alles behandelt, was Sie benötigen, um **docx als txt zu speichern**,
 Was kommt als Nächstes? Versuchen Sie, die erzeugte `.txt`‑Datei in einen Markdown‑Prozessor zu leiten, der LaTeX versteht, oder füttern Sie die LaTeX‑Snippets in eine wissenschaftliche Publikations‑Pipeline. Sie können auch mit anderen Exportformaten (HTML, PDF) experimentieren, indem Sie ähnliche Options‑Objekte verwenden – Aspose macht das mühelos.
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und genießen Sie die Einfachheit, Word in sauberen, durchsuchbaren Nur‑Text zu verwandeln!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

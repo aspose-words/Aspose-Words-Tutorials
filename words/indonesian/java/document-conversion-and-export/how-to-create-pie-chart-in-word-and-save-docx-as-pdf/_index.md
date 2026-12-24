@@ -36,10 +36,6 @@ title: Cara membuat diagram lingkaran di Word dan menyimpan docx sebagai PDF
 url: /id/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram pai di Word dan menyimpan docx sebagai PDF
 
 Jika Anda perlu **create pie chart** di dalam dokumen Word dan kemudian **save docx as PDF**, tutorial ini menunjukkan secara tepat caranya. Anda akan melihat contoh lengkap yang dapat dijalankan yang mengonversi file .docx menjadi PDF sambil menyisipkan diagram pai, sehingga Anda dapat menjawab “how to add chart” tanpa harus mencari potongan kode yang tersebar.
@@ -195,8 +191,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Cara menyimpan word sebagai pdf dan membuat PDF yang dapat diakses di Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Cara membuat diagram di Word dengan Java dan Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

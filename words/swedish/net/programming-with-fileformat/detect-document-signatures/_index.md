@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera digital signatur i Word-dokument
 
 ## Introduktion
@@ -112,15 +106,3 @@ Du hittar omfattande dokumentation på [Aspose-dokumentationssida](https://refer
 ### Kan jag få support för Aspose.Words för .NET?
 
 Ja, du kan få stöd från [Aspose supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

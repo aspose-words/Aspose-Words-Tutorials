@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie das System und den benutzerdefinierten Ordner für Schriftartenordner fest
 
 ## Einführung
@@ -119,14 +113,3 @@ Aspose.Words unterstützt verschiedene Formate, darunter DOCX, PDF, HTML und meh
 ### Wie gehe ich mit Benachrichtigungen zur Schriftartersetzung um?
 
 Sie können Benachrichtigungen zur Schriftartersetzung verwalten, indem Sie das `FontSettings` Klasse `FontSubstitutionWarning` Ereignis.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

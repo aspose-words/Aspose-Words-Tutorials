@@ -59,10 +59,6 @@ title: Maak een toegankelijke PDF vanuit Word – Complete programmeergids
 url: /nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF vanuit Word – Complete Programmeergids
 
 Heb je ooit **toegankelijke PDF**‑bestanden rechtstreeks vanuit een Word‑document moeten maken, maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze ontdekken dat een eenvoudige `doc.Save()`‑aanroep de toegankelijkheidsinformatie die nodig is voor PDF/UA‑2‑compliance niet automatisch toevoegt.
@@ -300,13 +296,7 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hierond
 
 ![Voorbeeld van toegankelijke PDF maken](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## Wat moet je hierna leren?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

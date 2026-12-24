@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью Pdfsaveoptions
 
 Учебники Aspose.Words for .NET по обработке Words с PdfSaveOptions проведут вас по различным функциям и методам обработки Words с параметрами сохранения PDF. Эти учебники помогут вам понять, как настроить преобразование Word в PDF, изменив параметры макета, шрифты, изображения, метаданные и многое другое.
@@ -74,12 +68,3 @@
 | [Создать PDF/UA совместимый файл из Word – Полное руководство по экспорту](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Узнайте, как создать PDF/UA совместимый файл из Word, следуя полному руководству по экспорту с помощью Aspose.Words для .NET. |
 | [Сохранить документ как PDF в C# – Экспорт встроенных фигур](./save-document-as-pdf-in-c-export-inline-shapes/) | Узнайте, как экспортировать встроенные фигуры при сохранении документа Word в PDF с помощью Aspose.Words для .NET на C#. |
 | [Создание доступного PDF в C# – пошаговое руководство](./create-accessible-pdf-in-c-step-by-step-guide/) | Узнайте, как создать доступный PDF в C# с пошаговыми инструкциями, используя Aspose.Words для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

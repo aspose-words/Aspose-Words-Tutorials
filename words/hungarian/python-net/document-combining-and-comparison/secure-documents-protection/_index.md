@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok védelme fejlett védelmi technikákkal
-
 
 ## Bevezetés
 
@@ -45,7 +38,6 @@ Jelszóval korlátozhatja a dokumentumhoz való hozzáférést:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Dokumentum tartalmának titkosítása
 
@@ -100,14 +92,3 @@ A digitális aláírások biztosítják a dokumentumok hitelességét és integr
 ### Hogyan távolíthatok el véglegesen bizalmas információkat egy dokumentumból?
 
 A szerkesztési funkció segítségével véglegesen eltávolíthatja a bizalmas információkat egy dokumentumból.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 破損したWord文書を開く – Javaでリカバリモードを設定
 url: /ja/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word ドキュメントを開く – Java でリカバリモードを設定する
 
 破損した Word ドキュメントを開こうとして例外でプログラムがクラッシュするのを見たことがありますか？ あなた一人ではありません—壊れた .docx ファイルは本当に頭痛の種です。 良いニュースは、Aspose.Words for Java が細かい制御を提供してくれるので、アプリがクラッシュせずに **open corrupted word document** が可能になり、警告を表示するか、サイレントリカバリにするか、あるいはハードリジェクトにするかを選べます。
@@ -183,8 +179,3 @@ try {
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

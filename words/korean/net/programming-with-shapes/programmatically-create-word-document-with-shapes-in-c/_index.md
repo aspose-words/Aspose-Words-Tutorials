@@ -47,10 +47,6 @@ title: C#를 사용하여 프로그래밍 방식으로 도형이 포함된 Word 
 url: /ko/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 도형이 포함된 Word 문서를 프로그래밍 방식으로 만들기
 
 Word 문서에 사용자 정의 그래픽을 **프로그래밍 방식으로 생성**해야 하는 경우, 이 가이드는 Aspose.Words for .NET을 사용하여 수행하는 방법을 보여줍니다. 사각형 도형을 삽입하고, 추가 도형을 추가하고, 이를 그룹화한 뒤, 최종적으로 도형을 Word에 기록하는 전체 과정을 몇 줄의 C# 코드로 배울 수 있습니다.
@@ -167,14 +163,8 @@ Console.WriteLine($"Document saved to {outputPath}");
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

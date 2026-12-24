@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar e comparar documentos no Word
-
 
 ## Introdução ao Aspose.Words para Python
 
@@ -116,14 +109,3 @@ Sim, você pode mesclar qualquer número de documentos usando o `append_document
 ### Onde posso acessar a biblioteca e os recursos?
 
 Acesse a biblioteca e saiba mais em [aqui](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

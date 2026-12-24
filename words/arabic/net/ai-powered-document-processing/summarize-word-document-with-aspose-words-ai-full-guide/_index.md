@@ -56,10 +56,6 @@ title: تلخيص مستند Word باستخدام Aspose.Words AI – دليل 
 url: /ar/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص مستند Word باستخدام Aspose.Words AI – دليل كامل
 
 هل احتجت يومًا إلى **تلخيص مستند Word** دون الحاجة إلى نسخ ولصق الأسطر بنفسك؟ لست الوحيد. في هذا الدليل سنرشدك إلى طريقة نظيفة وشاملة **لتلخيص مستند Word** باستخدام Aspose.Words AI، وسنوضح لك أيضًا كيفية **تعيين متغيّرات بيئة مفتاح API** حتى يتمكن المحرك من التواصل مع OpenAI أو Google. في النهاية ستتمكن من **استخراج ملخص من التقرير** باستخدام بضع أسطر فقط من C#.
@@ -278,8 +274,3 @@ The Q3 earnings rose 15% YoY, driven primarily by the new SaaS offering. Custome
 
 - [إنشاء وتنسيق مستند Word في Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [إضافة علامة مائية نصية في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

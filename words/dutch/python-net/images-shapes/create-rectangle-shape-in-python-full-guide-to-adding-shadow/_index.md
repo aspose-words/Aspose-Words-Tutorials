@@ -25,10 +25,6 @@ title: Rechthoekvorm maken in Python – Complete gids voor het toevoegen van sc
 url: /nl/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken – Complete tutorial voor Python‑ontwikkelaars
 
 Heb je ooit **een rechthoekvorm** moeten maken in een Word‑document en je afgevraagd hoe je er een gepolijste schaduw aan kunt geven? Misschien bouw je een rapportgenerator en is de visuele afwerking belangrijk—vooral wanneer de uiteindelijke output een PDF is. Het goede nieuws? Met Aspose.Words for Python kun je niet alleen **hoe je een vorm toevoegt** maar ook elke schaduweigenschap aanpassen, van kleur tot afstand, en vervolgens **het document opslaan als pdf** in één vloeiende workflow.
@@ -205,8 +201,3 @@ Voer het script uit, open de resulterende `ShadowedShape.pdf`, en je ziet een sc
 Voel je vrij om te experimenteren—verander de `blur_radius`, speel met `direction`, of vervang `gray` door een merk‑specifieke tint. De API is flexibel genoeg zodat een paar aanpassingen de visuele impact drastisch kunnen veranderen.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter hieronder of ping de Aspose‑communityforums. Veel plezier met coderen, en geniet van die prachtig gearceerde rechthoeken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

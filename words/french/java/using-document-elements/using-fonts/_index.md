@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des polices dans Aspose.Words pour Java
-
 
 Dans le monde du traitement de documents, Aspose.Words pour Java se distingue par sa puissance, permettant aux développeurs de créer et de manipuler facilement des documents Word. L'un des aspects essentiels de la mise en forme des documents est l'utilisation des polices. Dans ce tutoriel pas à pas, nous découvrirons comment les utiliser efficacement dans Aspose.Words pour Java.
 
@@ -99,14 +92,3 @@ R : Vous pouvez utiliser le `Font.setColor()` méthode pour définir la couleur 
 
 ### Q : Existe-t-il des limites quant au nombre de polices que je peux utiliser dans un document ?
 R : Aspose.Words pour Java prend en charge une large gamme de polices et il n’existe généralement aucune limitation stricte quant au nombre de polices que vous pouvez utiliser dans un document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

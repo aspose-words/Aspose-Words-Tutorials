@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervallo di tag del documento strutturato Avvia la mappatura XML
 
 ## Introduzione
@@ -128,14 +122,3 @@ Assolutamente! È possibile mappare strutture XML complesse in SDT utilizzando e
 
 ### Come posso rimuovere una parte XML da un documento?
 È possibile rimuovere una parte XML chiamando il `Remove` metodo sul `CustomXmlParts` raccolta, passando il `xmlPartId` della parte XML che vuoi rimuovere.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

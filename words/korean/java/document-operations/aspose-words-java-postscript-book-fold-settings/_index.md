@@ -11,12 +11,6 @@ url: /ko/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 책 접기 설정으로 Word를 PostScript로 변환하기
 
 Word를 PostScript로 **쉽게 변환**하고 Aspose.Words for Java를 사용해 전문가 수준의 소책자를 만드는 방법을 알아보세요. 이 단계별 가이드는 Java 환경 설정, 필요한 저장 옵션 구성, 고품질 출력을 위한 책 접기 인쇄 설정 적용 방법을 안내합니다.
@@ -224,11 +218,3 @@ A: 설정은 섹션별로 적용됩니다. 각 섹션에 소책자 페이지 매
 **마지막 업데이트:** 2026-02-06  
 **테스트 환경:** Aspose.Words 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

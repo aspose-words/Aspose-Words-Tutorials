@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Header dan Footer dari Bagian Sebelumnya
 
 ## Perkenalan
@@ -115,14 +109,3 @@ Anda dapat menemukan dokumentasi lengkap di [Halaman dokumentasi API Aspose.Word
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Words untuk .NET?
 
 Ya, Anda dapat mengunduh uji coba gratis dari [halaman unduhan](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

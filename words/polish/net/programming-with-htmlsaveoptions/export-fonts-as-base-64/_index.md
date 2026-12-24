@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj czcionki jako Base 64
 
 ## Wstęp
@@ -86,7 +80,6 @@ Upewnij się, że plik „Rendering.docx” znajduje się w określonym katalogu
 
 Aby eksportować czcionki w formacie Base64, musimy skonfigurować `HtmlSaveOptions`.
 
-
 Utwórz instancję `HtmlSaveOptions` i ustaw `ExportFontsAsBase64` nieruchomość do `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Krok 4: Zapisz dokument jako HTML
 
 Na koniec zapiszemy dokument ze skonfigurowanymi opcjami.
-
 
 Użyj `Save` metoda `Document` klasa aby zapisać swój dokument:
 
@@ -126,15 +118,3 @@ Nie ma problemu! Aspose.Words dla .NET osadzi wszystkie czcionki użyte w dokume
 
 ### Czy korzystanie z Aspose.Words dla .NET jest bezpłatne?
 Aspose.Words dla .NET jest komercyjną biblioteką. Możesz jednak pobrać bezpłatną wersję próbną z [Wydania Aspose](https://releases.aspose.com/) strona.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

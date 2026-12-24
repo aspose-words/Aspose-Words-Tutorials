@@ -58,10 +58,6 @@ title: Wstaw prostokątny kształt w Wordzie za pomocą C# – kompletny przewod
 url: /pl/net/programming-with-shapes/insert-rectangle-shape-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw kształt prostokąta w Wordzie przy użyciu C# – kompletny przewodnik
 
 Jeśli potrzebujesz **insert rectangle shape** w dokumencie Word przy użyciu C#, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także **how to hide shape**, aby nie pojawiał się w ostatecznym pliku, co odpowiada na częste zapytanie **hide shape in Word** i demonstruje, jak **create hidden shape** programowo.
@@ -218,8 +214,3 @@ Następnie możesz zbadać **how to hide shape** w zależności od danych wejśc
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

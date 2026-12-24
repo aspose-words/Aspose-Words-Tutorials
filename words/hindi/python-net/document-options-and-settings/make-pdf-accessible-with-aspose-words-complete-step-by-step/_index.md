@@ -61,10 +61,6 @@ title: Aspose.Words के साथ PDF को सुलभ बनाएं –
 url: /hi/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ PDF को सुलभ बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **PDF को सुलभ कैसे बनाएं** बिना घंटों सेटिंग्स को समायोजित किए? आप अकेले नहीं हैं। कई डेवलपर्स को एक भरोसेमंद तरीका चाहिए जिससे वे ऐसे PDF बना सकें जो PDF/UA (यूनिवर्सल एक्सेसिबिलिटी) मानकों को पूरा करते हों, विशेषकर सरकारी या शैक्षणिक पोर्टलों के लिए।  
@@ -257,8 +253,3 @@ if __name__ == "__main__":
 - [सुलभ PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose.Words for Python का उपयोग करके PDF बुकमार्क को अनुकूलित करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word dengan Aturan Horizontal
 Contoh ini menunjukkan penggunaan Aspose.Words untuk .NET guna membuat dokumen Word dan menambahkan garis horizontal menggunakan DocumentBuilder. Ikuti langkah-langkah di bawah ini untuk mempelajari cara memformat dokumen Anda secara efektif.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 1. Instal Aspose.Words: Gunakan NuGet Package Manager di Visual Studio.
    - Buka proyek Anda di Visual Studio.
@@ -35,17 +23,6 @@ Contoh ini menunjukkan penggunaan Aspose.Words untuk .NET guna membuat dokumen W
    using Aspose.Words.Drawing;
    ```
 
-
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crear documento de Word – Cómo agregar una forma rectangular y sombra
 url: /es/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word – Cómo agregar forma rectangular y sombra
 
 ¿Alguna vez necesitaste **create word document** programáticamente y te preguntaste por dónde empezar? No estás solo. Muchos desarrolladores se topan con el mismo obstáculo cuando intentan generar un archivo .docx que contiene gráficos personalizados. En este tutorial recorreremos todo el proceso: cómo agregar una forma, específicamente un **add rectangle shape**, darle una elegante **add shadow to shape**, y finalmente **save document as docx**.  
@@ -232,8 +228,3 @@ Si estás listo para ir más allá, prueba a sustituir el rectángulo por una im
 ¿Tienes preguntas sobre otros tipos de forma o necesitas ayuda para integrar esto en un servicio ASP.NET Core? ¡Deja un comentario abajo y feliz codificación! 
 
 ![crear documento word con forma rectangular y sombra](placeholder-image.png "crear documento word con forma rectangular y sombra
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

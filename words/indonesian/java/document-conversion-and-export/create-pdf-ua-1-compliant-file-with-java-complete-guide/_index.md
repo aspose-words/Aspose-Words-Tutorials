@@ -40,10 +40,6 @@ title: Buat File yang Mematuhi PDF/UA‑1 dengan Java – Panduan Lengkap
 url: /id/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File yang Mematuhi PDF/UA‑1 dengan Java – Panduan Lengkap
 
 Pernahkah Anda perlu **membuat file yang mematuhi PDF/UA‑1** dari dokumen Word tetapi tidak yakin pengaturan mana yang harus diubah? Anda bukan satu-satunya. Aksesibilitas adalah persyaratan hukum dan etika bagi banyak industri, dan PDF/UA‑1 adalah standar ISO yang menjamin PDF Anda dapat dibaca oleh pembaca layar, teknologi bantu, dan alat kepatuhan.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat PDF yang Dapat Diakses dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

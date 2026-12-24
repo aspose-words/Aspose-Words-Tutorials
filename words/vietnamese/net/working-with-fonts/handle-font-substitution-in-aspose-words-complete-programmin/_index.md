@@ -45,10 +45,6 @@ title: Xử lý Thay thế Phông chữ trong Aspose.Words – Hướng dẫn L�
 url: /vi/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý Thay thế Phông chữ trong Aspose.Words – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **xử lý việc thay thế phông chữ** khi một tài liệu Word tham chiếu tới một phông chữ chưa được cài đặt trên máy chủ? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như trình tạo hoá đơn hay dịch vụ báo cáo tự động—các phông chữ thiếu gây ra các fallback im lặng làm hỏng bố cục.
@@ -265,8 +261,3 @@ Bạn có tình huống thay thế phông chữ khó khăn đang gặp phải? H
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

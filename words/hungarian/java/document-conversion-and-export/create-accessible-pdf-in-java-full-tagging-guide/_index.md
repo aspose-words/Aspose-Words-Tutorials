@@ -45,10 +45,6 @@ title: Akadálymentes PDF létrehozása Java-ban – Teljes címkézési útmuta
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre hozzáférhető PDF-et Java-ban – Teljes címkézési útmutató
 
 Gondolkodott már azon, hogyan **hozzon létre hozzáférhető PDF** fájlokat közvetlenül Java kódból? Nem egyedül van. Sok fejlesztőnek kell kiszolgálnia a képernyőolvasókat használó felhasználókat, és a különbség egy egyszerű PDF és egy hozzáférhető PDF között óriási lehet. Ebben az útmutatóban végigvezetjük Önt a **PDF címkézésének a hozzáférhetőség érdekében** folyamatán, megmutatjuk, hogyan **hozzon létre címkézett PDF-et** az Aspose PDF for Java-val, és bemutatjuk a pontos lépéseket a **hozzáférhetőségi címkék PDF-hez adásához**, hogy minden olvasó ugyanazt az információt kapja.
@@ -213,15 +209,8 @@ Ha bármelyik elem hiányzik, ellenőrizze újra a fenti lépéseket – külön
 
 ## Teljes működő példa (másolás-beillesztés kész)
 
-
-
 ## Kapcsolódó útmutatók
 
 - [Hozzon létre hozzáférhető PDF-et Word-ből – PDF/UA konvertálás](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

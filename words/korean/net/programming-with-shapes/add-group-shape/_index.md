@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그룹 모양 추가
 
 ## 소개
@@ -143,14 +137,3 @@ Word 문서에 그룹 도형을 추가하는 것은 복잡한 과정일 필요�
 
 ### 사용자 입력에 따라 모양을 동적으로 그룹화할 수 있나요?
 네, 속성과 메서드를 적절히 조정하여 사용자 입력을 기반으로 모양을 동적으로 만들고 그룹화할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

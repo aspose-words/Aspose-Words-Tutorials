@@ -30,10 +30,6 @@ title: วิธีส่งออกคณิตศาสตร์จาก Wor
 url: /th/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกสมการจาก Word ไปยัง LaTeX – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีการส่งออกสมการ** จากไฟล์ Microsoft Word โดยไม่ต้องพิมพ์สมการทุกอันใหม่ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายโครงการวิทยาศาสตร์หรือการศึกษา ความต้องการแปลงสมการใน Word ให้เป็นโค้ด LaTeX ปรากฏบ่อยกว่าที่คุณคิด ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# และไลบรารีที่เหมาะสม คุณสามารถทำกระบวนการทั้งหมดโดยอัตโนมัติ—ไม่ต้องทำการคัดลอก‑วางแบบยุ่งยาก
@@ -236,8 +232,3 @@ System.IO.File.WriteAllText(
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
 - [บันทึกเอกสารเป็น Txt – ส่งออกสมการ Word ไปยัง LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

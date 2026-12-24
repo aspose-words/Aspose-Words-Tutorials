@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání záložek v Aspose.Words pro Javu
-
 
 ## Úvod do používání záložek v Aspose.Words pro Javu
 
@@ -122,14 +115,3 @@ Záložky se běžně používají ke generování obsahu, extrakci specifickéh
 ### Kde najdu více informací o Aspose.Words pro Javu?
 
 Podrobnou dokumentaci a soubory ke stažení naleznete na [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Comment charger des polices dans .NET – Définir les paramètres de pol
 url: /fr/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger des polices dans .NET – Configurer les paramètres de police et les avertissements
 
 Vous êtes-vous déjà demandé **comment charger des polices** dans un document .NET sans perdre patience ? Vous n'êtes pas le seul. Des glyphes manquants, des secours silencieux et des avertissements cryptiques peuvent transformer un simple générateur de rapports en cauchemar.  
@@ -251,8 +247,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Définir les dossiers de polices système et personnalisé](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

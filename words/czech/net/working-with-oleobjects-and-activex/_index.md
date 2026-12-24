@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí OleObjects a ActiveX
-
 
 Výukové programy Aspose.Words pro .NET o zpracování textu s objekty OLE a ActiveX vás provedou různými funkcemi a technikami pro efektivní manipulaci s objekty OLE a ActiveX v dokumentech Word. V těchto výukových programech se naučíte, jak vkládat, rezervovat, aktualizovat a mazat objekty OLE a ActiveX, jako jsou grafy, tabulky a ovládací prvky ActiveX, do dokumentů Word. Také se dozvíte, jak přizpůsobit vzhled a chování těchto objektů a jak ošetřovat chyby a výjimky související s objekty OLE a ActiveX.
 
@@ -37,13 +30,3 @@ Tyto tutoriály vám poskytnou praktický a podrobný přístup ke zpracování 
 | [Vytvořit dokument Word programově a přidat tlačítko ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Naučte se, jak programově vytvořit dokument Word a vložit do něj tlačítko ActiveX pomocí Aspose.Words pro .NET. |
 | [Vytvořit prázdný dokument, přidat ActiveX ovládací prvek s AI souhrnem](./create-blank-document-add-activex-control-with-ai-summary/) | Naučte se vytvořit prázdný dokument a přidat ActiveX ovládací prvek, který generuje AI souhrn. |
 | [Jak vytvořit dokument Word v C# s tlačítkem příkazu ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Naučte se, jak pomocí Aspose.Words pro .NET v C# vytvořit dokument Word s tlačítkem příkazu ActiveX. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

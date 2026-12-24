@@ -58,10 +58,6 @@ title: Как создать прямоугольную форму и сгруп
 url: /ru/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать прямоугольную форму и сгруппировать формы в Word с помощью C#
 
 Если вам нужно **создать прямоугольную форму** в документе Word, этот учебник покажет вам полное, готовое к запуску решение. Вы увидите, как задать размер формы, задать позицию формы и сгруппировать формы в Word, чтобы они вели себя как один объект.
@@ -245,8 +241,3 @@ class ShapeDemo
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Создать групповую форму в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Memulihkan DOCX – Atur Mode Pemulihan & Tampilkan Peringatan
 url: /id/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan DOCX – Mengatur Mode Pemulihan & Menampilkan Peringatan
 
 Pernah membuka file **DOCX** hanya untuk melihat teks yang berantakan atau paragraf yang hilang? Saat itulah Anda mulai bertanya-tanya *bagaimana cara memulihkan docx* tanpa kehilangan jam‑jam kerja. Kabar baiknya, Aspose.Words for Java menyediakan mode pemulihan bawaan yang dapat mendeteksi masalah, menyimpan bagian yang baik, dan bahkan memberi tahu apa yang salah.
@@ -202,8 +198,3 @@ Kami baru saja membahas **how to recover docx** dengan mengonfigurasi **load opt
 Langkah selanjutnya? Coba ganti `RECOVER_WITH_WARNINGS` dengan `RECOVER_SILENTLY` dalam pekerjaan volume tinggi, atau integrasikan daftar peringatan ke sistem pemantauan Anda. Anda juga dapat menjelajahi fitur Aspose.Words lain seperti **document protection** atau **format conversion**—semua menghormati pengaturan pemulihan yang sama.
 
 Masih ada pertanyaan tentang memulihkan dokumen, menangani format Office lain, atau menyesuaikan pengaturan Aspose.Words? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

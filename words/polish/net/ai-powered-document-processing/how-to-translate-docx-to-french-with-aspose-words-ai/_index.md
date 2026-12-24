@@ -59,10 +59,6 @@ title: Jak przetłumaczyć plik docx na francuski przy użyciu Aspose.Words AI
 url: /pl/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetłumaczyć docx na francuski przy użyciu Aspose.Words AI
 
 Jeśli potrzebujesz **przetłumaczyć docx na francuski**, ten tutorial pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak przetłumaczyć dokument Word, przetłumaczyć z angielskiego na francuski i przetłumaczyć cały dokument w kilku linijkach kodu C#.
@@ -207,8 +203,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak przetłumaczyć DOCX na francuski i zautomatyzować tłumaczenie dokumentów](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Utwórz pusty dokument Word i przetłumacz go na francuski](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Jak przetłumaczyć docx na francuski przy użyciu AI w C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

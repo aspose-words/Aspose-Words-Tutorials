@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi intestazioni e piè di pagina della fonte
 
 ## Introduzione
@@ -107,15 +101,3 @@ Sì, Aspose.Words per .NET consente di rimuovere intestazioni e piè di pagina m
 
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Words per .NET?
 Visita il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/) per riferimenti API ed esempi dettagliati.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

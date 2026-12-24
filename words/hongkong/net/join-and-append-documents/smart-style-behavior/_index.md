@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 智慧風格行為
 
 ## 介紹
@@ -138,15 +132,3 @@ Aspose.Words for .NET 是一款付費產品，但您可以免費試用 [臨時�
 
 ### 如果遇到問題，我可以在哪裡獲得支援？
 如有任何問題，請訪問 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

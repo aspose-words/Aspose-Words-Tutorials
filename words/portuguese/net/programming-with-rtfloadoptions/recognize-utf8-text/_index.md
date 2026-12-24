@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconhecer texto Utf8
 
 ## Introdução
@@ -106,14 +100,3 @@ Sim, o Aspose.Words para .NET é compatível com o .NET Core, o que o torna vers
 ### Onde posso encontrar mais documentação e suporte?
 
 Para mais documentação, visite o [Documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/). Se precisar de suporte, confira o [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,23 +77,11 @@ og_description: Troque os dados padrão de um gráfico pela sua própria matriz 
 og_image_alt: Captura de tela mostrando um documento Word com um gráfico de colunas personalizado criado usando Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Gráfico de Colunas Personalizado em Documento Word Usando Aspose.Words
 Este tutorial orienta você na criação de um documento Word, inserção de um gráfico de colunas, limpeza de seus dados padrão e preenchimento do gráfico com valores personalizados de uma matriz bidimensional—mapeando cada linha para uma série e cada coluna para uma categoria. Você também verá como adicionar um título ao gráfico antes de salvar o arquivo. Siga os passos para produzir um gráfico totalmente personalizado diretamente no seu arquivo Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Ajuste as propriedades `Width` e `Height` do `Shape` retornado por `InsertCha
 
 **Q: Existe uma maneira rápida de exibir rótulos de dados em cada coluna do gráfico?**  
 A: Defina `chartObj.Series[i].HasDataLabel = true;` para cada série após adicioná‑la, ou percorra `chartObj.Series` e habilite `HasDataLabel` para exibir os valores no gráfico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

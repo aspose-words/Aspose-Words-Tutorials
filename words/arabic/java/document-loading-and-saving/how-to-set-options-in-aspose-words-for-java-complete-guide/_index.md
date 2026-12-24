@@ -55,10 +55,6 @@ title: كيفية ضبط الخيارات في Aspose.Words للـ Java – دل
 url: /ar/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الخيارات في Aspose.Words for Java – دليل شامل
 
 إذا كنت بحاجة إلى **كيفية ضبط الخيارات** لتحميل ملف Word قديم في Java، فإن هذا الدليل يوضح الخطوات الدقيقة. ستتعلم كيفية تغيير ترميز المستند، وتكوين ترميز المصدر java، وأخيرًا **حفظ كـ docx** بصيغة ملف حديثة.
@@ -236,8 +232,3 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

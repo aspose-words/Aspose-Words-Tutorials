@@ -24,10 +24,6 @@ title: Como Exportar LaTeX do Word – Guia Completo em C#
 url: /pt/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar LaTeX do Word – Guia Completo em C#
 
 Já se perguntou **como exportar LaTeX** de um arquivo Microsoft Word sem copiar manualmente cada equação? Você não está sozinho. Muitos desenvolvedores precisam mover documentos ricos em matemática para fluxos de trabalho compatíveis com LaTeX — pense em artigos de pesquisa, soluções de dever de casa ou pipelines de relatórios automatizados.  
@@ -203,8 +199,3 @@ A partir daqui você pode:
 * Combinar esta abordagem com um gerador Markdown para produzir sites de documentação completos.
 
 Experimente em seu próprio projeto — talvez uma tese que vive em Word agora possa viver em LaTeX sem precisar digitar novamente cada equação. Se encontrar algum obstáculo, deixe um comentário abaixo; feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

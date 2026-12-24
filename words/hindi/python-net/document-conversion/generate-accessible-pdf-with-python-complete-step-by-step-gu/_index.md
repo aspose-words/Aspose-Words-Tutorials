@@ -66,10 +66,6 @@ title: Python के साथ सुलभ PDF बनाएं – पूर्
 url: /hi/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ Accessible PDF जनरेट करें – पूर्ण चरण-दर-चरण गाइड
 
 क्या आपको कभी Word दस्तावेज़ों से **accessible PDF** फ़ाइलें जनरेट करनी पड़ी हैं लेकिन PDF/UA मानकों को पूरा करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई उद्योगों—सरकार, शिक्षा, वित्त—में वास्तव में एक्सेसिबल PDF बनाना वैकल्पिक नहीं, बल्कि कानूनी आवश्यकता है। सौभाग्य से, Aspose.Words for Python कुछ ही कोड लाइनों के साथ **PDF को एक्सेसिबल बनाने** को आसान बनाता है।
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Aspose.Words for Python का उपयोग करके PDF बुकमार्क्स को ऑप्टिमाइज़ करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python PDF हेरफेर](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 수정 사항 추적 및 관리
-
 
 ## 소개
 
@@ -132,14 +125,3 @@ Aspose.Words for Java는 다음 웹사이트에서 다운로드할 수 있습니
 ## 결론
 
 이 종합 가이드에서는 Aspose.Words for Java를 사용하여 문서 수정 사항을 추적하고 관리하는 방법을 살펴보았습니다. Aspose.Words for Java의 기본 사항부터 수정 사항 추적 및 문서 버전 관리까지, 이제 프로젝트에서 문서 수정 사항을 효과적으로 관리하는 방법을 익힐 수 있습니다. Aspose.Words for Java는 초보자부터 숙련된 개발자까지 모든 개발자의 프로세스를 간소화하는 강력한 도구입니다. 지금 바로 사용하여 문서 관리 작업을 간소화하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

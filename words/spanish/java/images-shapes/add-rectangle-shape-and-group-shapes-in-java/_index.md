@@ -54,10 +54,6 @@ title: Añadir forma de rectángulo y agrupar formas en Java
 url: /es/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar forma rectangular y agrupar formas en Java
 
 Si necesitas **agregar una forma rectangular** a un documento Word con Java, esta guía te muestra los pasos exactos. También aprenderás a **establecer el tamaño de la forma**, **agrupar varias formas** y **añadir una forma al grupo** sin salir del IDE.
@@ -241,8 +237,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Insertar forma rectangular en Java – Agrupar y posicionar formas](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [Cómo crear e insertar formas de elipse y rectángulo dentro de un grupo en un documento Word usando Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Crear forma rectangular en un documento Word usando Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

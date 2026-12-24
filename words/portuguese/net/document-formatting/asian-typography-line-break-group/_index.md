@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quebra de linha de tipografia asiática em documento do Word
 
 ## Introdução
@@ -109,15 +103,3 @@ Embora o Visual Studio seja recomendado, você pode usar qualquer ambiente de de
 
 ### Onde posso encontrar mais recursos no Aspose.Words para .NET?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/), e para qualquer dúvida, o fórum de suporte é muito útil [aqui](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

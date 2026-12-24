@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML 리소스에 대한 CID URL 내보내기
 
 ## 소개
@@ -114,14 +108,3 @@ MHTML 리소스에 대한 Cid URL을 내보내면 MHTML 파일에 포함된 리�
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 지원이 필요하면 Aspose 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/words/8) 커뮤니티와 Aspose 개발자에게 도움을 요청하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

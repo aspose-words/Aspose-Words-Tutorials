@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z Pdfsaveoptions
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów z PdfSaveOptions przeprowadzą Cię przez różne funkcje i techniki przetwarzania słów z opcjami zapisywania PDF. Te samouczki pomogą Ci zrozumieć, jak dostosować konwersję Word do PDF, zmieniając ustawienia układu, czcionki, obrazy, metadane i nie tylko.
@@ -73,13 +67,3 @@ Niezależnie od tego, czy chcesz przekonwertować dokumenty Word do PDF w celu d
 | [Zapisz Word jako PDF – Kompletny przewodnik z dostępnością](./save-word-as-pdf-complete-guide-with-accessibility/) | Dowiedz się, jak konwertować dokumenty Word do PDF z zachowaniem dostępności, krok po kroku, używając Aspose.Words dla .NET. |
 | [Utwórz dostępny PDF z Word – Kompletny przewodnik programistyczny](./create-accessible-pdf-from-word-complete-programming-guide/) | Kompletny przewodnik programistyczny, jak generować dostępne pliki PDF z dokumentów Word przy użyciu Aspose.Words w C#. |
 | [Utwórz plik PDF/UA zgodny ze standardem z Word – Kompletny przewodnik eksportu](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Dowiedz się, jak wyeksportować dokument Word do pliku PDF/UA zgodnego ze standardem, krok po kroku, używając Aspose.Words dla .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

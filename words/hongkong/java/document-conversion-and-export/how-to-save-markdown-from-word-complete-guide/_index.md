@@ -23,10 +23,6 @@ title: 如何從 Word 儲存 Markdown – 完整指南
 url: /zh-hant/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 儲存 Markdown – 完整指南
 
 有沒有想過 **如何直接從 Word 檔案儲存 markdown** 而不失去方程式或圖片？你並不是唯一有此疑問的人。許多開發者在嘗試將豐富的 Word 內容搬移到輕量的 Markdown 工作流程時會卡關。好消息是？只要幾行 Java 程式碼加上 Aspose.Words 函式庫，你就能將 `.docx` 匯出為 `.md`，將每個 Office Math 物件轉換為乾淨的 LaTeX，甚至還能指定嵌入圖片的解析度。
@@ -185,8 +181,3 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 下一步？試著將此程式碼片段整合到 CI/CD 工作中，自動將以 Word 檔案儲存的文件轉換為網站的 Markdown 原始碼。或是嘗試其他匯出格式——HTML、PDF，甚至純文字——只要將 `MarkdownSaveOptions` 替換為相應的類別。Aspose.Words 的彈性讓你能保留唯一的真實來源（Word 檔），同時發佈至多個平台。
 
 對於邊緣案例有疑問，或想分享你如何自訂圖片解析度？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: แทรกคำแผนภูมิวงกลมใน Java – ค
 url: /th/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแผนภูมิวงกลมใน Java – คู่มือเต็ม
 
 หากคุณต้องการ **แทรกแผนภูมิวงกลม** ในไฟล์ DOCX, บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดโดยใช้ Aspose.Words for Java คุณจะได้เห็นกระบวนการทำงานตั้งแต่การสร้างเอกสารจนถึงการปรับแต่งแผนภูมิให้ส่วนหนึ่งระเบิดออก, ตั้งค่าขนาดรูเป็นศูนย์, และเน้นส่วนที่ต้องการ
@@ -218,8 +214,3 @@ public class PieChartFormattingDemo {
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [การใช้ Word Chart API](/words/english/net/programming-with-charts/)
 - [แทรกแผนภูมิบับเบิลใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

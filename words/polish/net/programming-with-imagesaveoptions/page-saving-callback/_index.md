@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wywołanie zwrotne zapisywania strony
 
 ## Wstęp
@@ -113,14 +107,3 @@ W przypadku obszernych dokumentów warto rozważyć przetwarzanie stron w partia
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?  
 Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać kompleksowe przewodniki i przykłady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

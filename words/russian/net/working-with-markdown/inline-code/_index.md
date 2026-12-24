@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встроенный код
 
 ## Введение
@@ -121,14 +115,3 @@ builder.Writeln("Text with InlineCode style with 3 backticks");
 
 ### Могу ли я использовать Aspose.Words для других форматов документов?
 Aspose.Words разработан специально для документов Word. Для других форматов вам может потребоваться использовать другие библиотеки или преобразовать документы в совместимый формат.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak zachytit varování – detekovat chybějící písma v Aspose.Words
 url: /cs/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zachytit varování – Detekce chybějících fontů v Aspose.Words
 
 Už jste se někdy zamysleli **jak zachytit varování**, když se načítá dokument Word a některé fonty nejsou na počítači k dispozici? Nejste v tom sami. V mnoha reálných projektech způsobují chybějící fonty tiché posuny rozvržení a jediný způsob, jak zjistit, co se stalo, je poslouchat stream varování, který Aspose.Words vydává.  
@@ -189,8 +185,3 @@ Nyní víte **jak zachytit varování** v Aspose.Words pro Java, **detekovat chy
 Jste připraveni na další krok? Zkuste rozšířit tento vzor na **detekci chybějících obrázků**, **sledování nepodporovaných funkcí** nebo dokonce **automatické vložení chybějících fontů** do výstupního souboru. Stejný přístup k zachycení varování funguje pro mnoho dalších scénářů zpracování dokumentů, což činí váš kód robustním a připraveným na budoucnost.
 
 Šťastné programování a ať se vaše dokumenty vždy krásně vykreslují!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

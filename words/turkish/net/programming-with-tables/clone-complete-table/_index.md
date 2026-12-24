@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Tamamlanmış Tablo
 
 ## giriiş
@@ -133,14 +127,3 @@ Evet, klonlamadan sonra, Aspose.Words'ün biçimlendirme özelliklerini ve yönt
 
 ### Diğer belge formatlarından tabloları kopyalamak mümkün müdür?
 Aspose.Words çeşitli formatları destekler, bu nedenle Aspose.Words tarafından desteklendiği takdirde DOC, DOCX ve RTF gibi formatlardan tabloları klonlayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

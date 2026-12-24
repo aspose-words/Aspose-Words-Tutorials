@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查DrawingML文本效果
 
 ## 介绍
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 恭喜！您刚刚学习了如何使用 Aspose.Words for .NET 检查 Word 文档中的 DrawingML 文本效果。这项强大的功能允许您以编程方式检测和操作复杂的文本格式，从而更好地控制文档处理任务。
 
-
 ## 常见问题解答
 
 ### 什么是 DrawingML 文本效果？
@@ -107,14 +100,3 @@ DrawingML 文本效果是 Word 文档中的高级文本格式选项，包括阴�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 您可以找到有关 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

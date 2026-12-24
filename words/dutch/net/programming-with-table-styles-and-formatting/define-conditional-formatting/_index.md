@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorwaardelijke opmaak definiëren
 
 ## Invoering
@@ -128,14 +122,3 @@ Hoewel deze tutorial zich richt op tabellen, biedt Aspose.Words voor .NET uitgeb
 
 ### Kan ik voorwaardelijke opmaak voor grote documenten automatiseren?
 Ja, u kunt het proces automatiseren met behulp van lussen en voorwaarden in uw code, waardoor het efficiënt wordt voor grote documenten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

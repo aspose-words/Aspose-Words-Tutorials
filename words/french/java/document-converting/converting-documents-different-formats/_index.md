@@ -11,12 +11,6 @@ url: /fr/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le document au format PDF et convertir les documents en différents formats
 
 ## Introduction à la conversion de documents en différents formats
@@ -128,14 +122,6 @@ R : Les deux utilisent la même méthode `save` ; la distinction n'est que s
 R : Définissez `HtmlSaveOptions` avec `ExportCssClassNames = true` avant d'appeler `save`.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -25,10 +25,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap C#
 url: /id/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Lengkap C#
 
 Pernahkah Anda perlu **save Word as markdown** tetapi tidak yakin perpustakaan mana yang dapat menangani konversi tanpa kehilangan persamaan Anda? Anda bukan satu-satunya. Dalam banyak proyek—generator dokumentasi, pipeline situs statis, atau blog akademik—para pengembang menatap file `.docx` dan berharap file tersebut dapat secara ajaib menjadi markdown bersih.  
@@ -185,8 +181,3 @@ Anda baru saja mempelajari cara **save Word as markdown** menggunakan Aspose.Wor
 Apa selanjutnya? Coba ganti `MarkdownSaveOptions` dengan `HtmlSaveOptions` jika Anda membutuhkan output HTML, atau jelajahi flag `ExportImagesAsBase64` untuk menyematkan gambar langsung ke dalam markdown. Kedua pendekatan berguna ketika Anda menginginkan payload markdown dalam satu file.
 
 Jika Anda menemukan keanehan—mungkin tata letak tabel yang aneh atau fitur Word yang tidak didukung—tinggalkan komentar di bawah. Selamat mengonversi, dan nikmati kesederhanaan **convert word to markdown** dengan Aspose.Words!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

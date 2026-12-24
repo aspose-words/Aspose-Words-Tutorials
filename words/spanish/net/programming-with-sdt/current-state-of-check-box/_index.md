@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estado actual de la casilla de verificación
 
 ## Introducción
@@ -110,14 +104,3 @@ Por supuesto. Puedes leer el estado de una casilla de verificación accediendo a
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Words para .NET?
 Puede obtener una licencia temporal en la [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/), que le permite evaluar la funcionalidad completa de la biblioteca.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

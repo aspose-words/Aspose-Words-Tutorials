@@ -55,10 +55,6 @@ title: Erstelle ein benutzerdefiniertes KI‑Modell – Vollständiger Leitfaden
 url: /de/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle ein benutzerdefiniertes KI‑Modell – Vollständiger Leitfaden zur Grammatikprüfung in C#
 
 Haben Sie sich jemals gefragt, wie man **create custom AI model** erstellt, das Grammatikfehler in Ihren Word‑Dokumenten erkennen kann? Sie sind nicht allein. In vielen Projekten taucht der Bedarf auf, **check grammar with AI** zu nutzen, aber die üblichen Cloud‑Dienste wirken schwerfällig oder kostenintensiv.  
@@ -293,8 +289,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Aspose Load Options – DOCX mit benutzerdefinierten Schriftarteinstellungen laden](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [DOCX‑Datei in Markdown konvertieren](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

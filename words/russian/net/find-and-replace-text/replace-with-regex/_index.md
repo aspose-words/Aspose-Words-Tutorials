@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить регулярным выражением
 
 ## Введение
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceWithRegex.docx");
 
 ### Могу ли я использовать Aspose.Words для .NET в веб-приложениях?  
 Да, Aspose.Words для .NET универсален и может использоваться в различных типах приложений, включая веб-приложения, настольные приложения и облачные приложения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

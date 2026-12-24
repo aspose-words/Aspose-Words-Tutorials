@@ -22,10 +22,6 @@ title: 在 C# 中將 DOCX 轉換為 PDF — 完整程式設計指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 DOCX 轉換為 PDF – 完整程式指南
 
 是否曾在 C# 應用程式中**將 DOCX 轉換為 PDF**，卻不知從何下手？你並非唯一遇到這個問題的人。許多開發者在發現 Word 裡的「另存為 PDF」按鈕無法直接對應到程式碼時，往往卡住。好消息是，只要幾行 Aspose.Words（或任何相似函式庫）的程式碼，就能自動化整個流程、保持浮動圖形內嵌，甚至在不費吹灰之力的情況下達到 PDF/UA‑2 相容性。
@@ -211,8 +207,3 @@ Successfully converted to PDF: YOUR_DIRECTORY\output.pdf
 --- 
 
 ![Convert DOCX to PDF example output](convert-docx-to-pdf-output.png "Convert DOCX to PDF example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

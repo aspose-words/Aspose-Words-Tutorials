@@ -22,10 +22,6 @@ title: Lưu docx thành txt – Xuất các phương trình sang LaTeX với Asp
 url: /vi/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Xuất công thức Word sang LaTeX với Aspose.Words
 
 Bạn đã bao giờ cần **lưu docx thành txt** nhưng gặp khó khăn khi tài liệu chứa Office Math? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển cho rằng việc xuất ra plain‑text sẽ tự động loại bỏ mọi thứ, nhưng các công thức lại biến mất, để lại một mớ hỗn độn không đọc được.  
@@ -168,8 +164,3 @@ Chúng ta đã trình bày cách **lưu docx thành txt** đồng thời giữ l
 Nếu bạn muốn **chuyển docx sang txt** để xử lý tiếp theo, hoặc chỉ cần **cách xuất công thức** cho một bài báo khoa học, phương pháp này vừa đáng tin cậy vừa dễ mở rộng. Tiếp theo, bạn có thể khám phá **cách xuất toán học** sang các ngôn ngữ markup khác (MathML, ASCIIMath) hoặc kết hợp đầu ra TXT với một trình tạo site tĩnh cho các trang tài liệu.
 
 Chúc lập trình vui vẻ, và chúc các chuyển đổi của bạn luôn không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

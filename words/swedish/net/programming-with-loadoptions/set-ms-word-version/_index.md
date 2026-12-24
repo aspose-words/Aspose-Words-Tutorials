@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in Ms Word-version
 
 ## Introduktion
@@ -94,15 +88,3 @@ Ja, Aspose.Words är ett omfattande bibliotek som låter dig manipulera nästan 
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) för fler exempel och detaljerad information.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

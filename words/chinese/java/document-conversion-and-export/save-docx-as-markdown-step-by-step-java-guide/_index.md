@@ -22,10 +22,6 @@ title: 将 docx 保存为 markdown – Java 步骤指南
 url: /zh/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 markdown – 完整 Java 教程
 
 是否曾经需要 **将 docx 保存为 markdown**，却不确定哪个库能够在不使用大量变通办法的情况下完成？你并不孤单。许多开发者在 Word 文档包含 Office Math 公式且希望为静态站点生成器获得干净的 LaTeX 输出时，都会遇到瓶颈。
@@ -215,8 +211,3 @@ $$
 **后续步骤** – 探索相关主题，如 *“将 docx 转换为 markdown 并将图像嵌入为 Base64”*、*“批量转换文件夹中的 Word 文件”*、或 *“在 Spring Boot REST 接口中集成转换”*。这些都基于本教程的核心概念，能进一步扩展你的自动化工具箱。
 
 祝编码愉快，愿你的 Markdown 永远完美渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

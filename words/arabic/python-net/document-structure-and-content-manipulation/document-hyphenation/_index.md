@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الواصلة وتدفق النص في مستندات Word
 
 يُعدّ استخدام علامات الوصل وانسياب النص من الجوانب الأساسية لإنشاء مستندات Word احترافية ومنظمة. سواء كنت تُعدّ تقريرًا أو عرضًا تقديميًا أو أي نوع آخر من المستندات، فإن ضمان انسيابية النص والتعامل مع علامات الوصل بشكل صحيح يُحسّن بشكل كبير من سهولة قراءة محتواك وجمالياته. في هذه المقالة، سنستكشف كيفية إدارة علامات الوصل وانسياب النص بفعالية باستخدام واجهة برمجة تطبيقات Aspose.Words لـ Python. سنغطي كل شيء، من فهم علامات الوصل إلى تطبيقها برمجيًا في مستنداتك.
@@ -135,15 +129,3 @@ hyphenation_options.consecutive_hyphen_limit = 2
 ### أين يمكنني الوصول إلى وثائق Aspose.Words لـ Python؟
 
 يمكنك الوصول إلى وثائق API على [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

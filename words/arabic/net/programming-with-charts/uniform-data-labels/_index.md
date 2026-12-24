@@ -63,23 +63,11 @@ og_description: قم بسرعة بإعطاء كل تسمية في المخطط �
 og_image_alt: دليل يوضح مستند Word يحتوي على مخطط عمودي حيث تتشارك جميع تسميات البيانات نفس حجم الخط واللون، تم إنشاؤه باستخدام Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تسميات بيانات موحدة في مخطط عمودي باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word، وإدراج مخطط عمودي، وإضافة سلاسل بيانات مخصصة باستخدام Aspose.Words for .NET. ثم يوضح كيفية تحديد حجم الخط ولون التسمية الافتراضيين للبيانات بحيث تعرض كل سلسلة في المخطط تسميات متطابقة. من خلال تطبيق نمط واحد، تضمن مظهرًا بصريًا متسقًا عبر كامل المخطط.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: ستُخفى تسميات البيانات، وبالتالي تصبح إعد
 
 **Q: هل أحتاج إلى تكرار الحلقة عبر السلاسل مرة أخرى إذا أضفت سلسلة أخرى لاحقًا في الشيفرة؟**  
 A: نعم — كل `ChartSeries` يمتلك كائن `DataLabels` خاص به، لذا أي سلسلة تُضاف بعد الحلقة الأولية يجب أن تُعيّن لها `HasDataLabels` و`ShowValue` وخصائص الخط، إما عبر تكرار الحلقة مرة أخرى أو باستخراج التنسيق إلى طريقة مساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

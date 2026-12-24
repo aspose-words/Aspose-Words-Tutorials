@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية عرض صفحات المستندات كصور مصغرة باستخدام Aspose.Words لـ Java
 
 ## مقدمة
@@ -215,13 +208,3 @@ A2: يمكنك تحديد مؤشرات الصفحات عند استدعاء `ren
 
 **س4: ما هي بعض المشكلات الشائعة عند تقديم المستندات؟**
 ج٤: تشمل المشكلات الشائعة مسارات مستندات غير صحيحة، أو أذونات غير كافية، أو قيود الذاكرة. تأكد من تهيئة بيئتك بشكل صحيح لتحقيق الأداء الأمثل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

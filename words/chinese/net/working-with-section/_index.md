@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Section 进行文字处理
 
 对于想要掌握Word文档中分段文字处理的开发人员来说，分段文字处理提供了宝贵的资源。这些教程提供了分步说明、示例代码和分步说明，以帮助您理解并有效使用Aspose.Words中与分段相关的功能。
@@ -36,14 +30,3 @@
 | [删除部分内容](./delete-section-content/) 了解如何使用 Aspose.Words for .NET 删除 Word 文档中的章节内容。本分步指南可确保高效的文档管理。|
 | [修改所有部分的 Word 页面设置](./modify-page-setup-in-all-sections/) 在本教程中，学习如何使用 Aspose.Words for .NET 修改 Word 文档所有部分的 Word 页面设置。|
 | [通过索引访问部分](./sections-access-by-index/) 了解如何使用 Aspose.Words for .NET 访问和操作 Word 文档中的部分内容。本分步指南可确保高效的文档管理。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

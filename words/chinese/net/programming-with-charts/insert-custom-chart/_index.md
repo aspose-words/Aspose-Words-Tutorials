@@ -54,23 +54,11 @@ og_description: 在几秒钟内将图表的默认数据替换为您自己的数�
 og_image_alt: 截图显示使用 Aspose.Words for .NET 创建的带有自定义柱形图的 Word 文档
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中插入自定义柱形图
 本教程一步步指导您创建 Word 文档，插入柱形图，清除其默认数据，并使用来自二维数组的自定义值填充图表——将每行映射为一个系列，将每列映射为一个类别。您还将学习在保存文件前添加图表标题。按照这些步骤即可在 Word 文件中直接生成完整的自定义图表。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: 调整 `InsertChart` 返回的 `Shape` 的 `Width` 和 `Height` 属性（例�
 
 **Q: 有没有快速方法在图表的每根柱子上显示数据标签？**  
 A: 在添加每个系列后，将 `chartObj.Series[i].HasDataLabel = true;` 设置为 true，或遍历 `chartObj.Series` 并启用 `HasDataLabel`，即可在图表上显示数值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man laddar en fil från en katalog med Aspose.Words i C#
 url: /sv/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du en fil från katalog med Aspose.Words i C#
 
 Om du behöver **ladda en fil från katalog** i ett Word‑bearbetningsflöde, gör Aspose.Words det enkelt. Denna guide visar hur du använder **standard‑laddningsalternativ**, **ange dokumentkodning**, och **ange laddningsalternativ** för att passa ditt specifika scenario.
@@ -260,8 +256,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

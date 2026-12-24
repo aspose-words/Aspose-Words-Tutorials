@@ -22,10 +22,6 @@ title: C#에서 PDF 옵션 설정 방법 – Word를 PDF로 변환
 url: /ko/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 옵션 설정 방법 – Word를 PDF로 변환
 
 C#에서 **PDF 옵션을 설정하는 방법**을 궁금해 본 적 있나요? Word 문서를 규격에 맞는 접근성 PDF로 만들기 위해서요. 여러분만 그런 것이 아닙니다. 많은 기업 애플리케이션에서 **Word를 PDF로 변환**해야 하며, 결과물은 종종 접근성 감사(PDF/UA‑2)를 통과해야 합니다.  
@@ -269,8 +265,3 @@ A: 네—`Document`가 형식을 자동 감지하므로 동일한 코드가 `.do
 우리는 C#에서 **PDF 옵션을 설정하는 방법**을 통해 **Word를 PDF로 변환**, **docx를 PDF로 내보내기**, 그리고 **word를 pdf로 저장**하면서 파일이 **접근성 PDF를 생성**하도록 하는 방법을 다루었습니다. 핵심 포인트는 `PdfSaveOptions.Compliance` 속성으로, 이 없이는 접근성 준수가 꿈에 불과합니다.  
 
 이제 이 코드를 웹 서비스, 백그라운드 작업, 데스크톱 도구에 통합할 수 있습니다. 더 나아가고 싶나요? OCR 레이어, 디지털 서명 추가, 여러 PDF 병합 등을 시도해 보세요—이 모든 주제는 오늘 다룬 기반 위에 구축됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

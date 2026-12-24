@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 변형된 요소 래스터화
 
 ## 소개
@@ -105,15 +99,3 @@ Aspose.Words의 최신 버전을 사용하고 특정 변환 문제가 있는지 
 
 ### Aspose.Words for .NET의 평가판에는 어떤 제한이 있습니까?  
 체험판에는 평가 워터마크 등 몇 가지 제한 사항이 있습니다. 모든 기능을 사용하려면 체험판을 구매하는 것이 좋습니다. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

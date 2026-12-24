@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंटबिल्डर का उपयोग करके सामग्री जोड़ें
-
 
 डॉक्यूमेंटबिल्डर का उपयोग करके सामग्री जोड़ना एक व्यापक संसाधन है जो आपको .NET के लिए Aspose.Words लाइब्रेरी से डॉक्यूमेंटबिल्डर क्लास का उपयोग करके अपने वर्ड दस्तावेज़ों में सामग्री जोड़ने की प्रक्रिया से गुज़रता है। चरण-दर-चरण ट्यूटोरियल आपको पैराग्राफ़ बनाने, टेक्स्ट डालने, टेक्स्ट फ़ॉर्मेट करने, इमेज, टेबल जोड़ने और बहुत कुछ पर चरण-दर-चरण निर्देश, व्यापक कोड उदाहरण और चरण-दर-चरण स्पष्टीकरण देते हैं। इसके अलावा। यह संसाधन उन डेवलपर्स के लिए ज़रूरी है जो .NET के लिए Aspose.Words का उपयोग करके वर्ड दस्तावेज़ निर्माण को स्वचालित करना चाहते हैं और अपनी विशिष्ट ज़रूरतों को पूरा करने के लिए आसानी से कस्टम सामग्री जोड़ना चाहते हैं।
 
  ## ट्यूटोरियल
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में Horizontal Rule Shape सम्मिलित करें।" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में संरेखित HTML सम्मिलित करें" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | शीर्षक | विवरण |
 | --- | --- |
@@ -52,14 +39,3 @@
 | [वर्ड दस्तावेज़ में टेबल सेल पर जाएँ](./move-to-table-cell/) | इस विस्तृत चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में तालिका सेल में जाने का तरीका जानें। डेवलपर्स के लिए बिल्कुल सही। |
 | [वर्ड दस्तावेज़ में बुकमार्क अंत पर ले जाएँ](./move-to-bookmark-end/) | .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में बुकमार्क अंत में जाने का तरीका जानें। सटीक दस्तावेज़ हेरफेर के लिए हमारे विस्तृत, चरण-दर-चरण मार्गदर्शिका का पालन करें। |
 | [वर्ड दस्तावेज़ में मर्ज फ़ील्ड पर जाएँ](./move-to-merge-field/) हमारे विस्तृत चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में मर्ज फ़ील्ड में जाने का तरीका जानें। .NET डेवलपर्स के लिए बिल्कुल सही। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

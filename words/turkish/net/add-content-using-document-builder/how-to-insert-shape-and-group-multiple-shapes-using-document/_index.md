@@ -56,10 +56,6 @@ title: C#'ta DocumentBuilder kullanarak şekil ekleme ve birden fazla şekli gru
 url: /tr/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentBuilder kullanarak C#'ta şekil ekleme ve birden fazla şekli gruplama
 
 Aspose.Words ile bir Word belgesine **how to insert shape** nasıl yapılacağını öğrenmeniz gerekiyorsa, bu kılavuz size tam adımları gösterir. Ayrıca **group multiple shapes** nasıl yapılacağını, bu şekillerin tek bir nesne gibi davranmasını ve **insert rectangle shape** nasıl yapılacağını diğer grafiklerin yanında öğreneceksiniz.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

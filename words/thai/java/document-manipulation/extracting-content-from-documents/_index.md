@@ -8,12 +8,6 @@ url: /th/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงข้อความโดยใช้ Aspose.Words สำหรับ Java
 
 ## วิธีการดึงข้อความโดยใช้ Aspose.Words สำหรับ Java
@@ -268,11 +262,3 @@ for (Shape shape : (Iterable<Shape>) shapes) {
 **อัปเดตล่าสุด:** 2026-01-01  
 **ทดสอบด้วย:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

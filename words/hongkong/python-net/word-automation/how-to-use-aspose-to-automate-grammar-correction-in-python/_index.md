@@ -28,10 +28,6 @@ title: 如何使用 Aspose 在 Python 中自動化文法校正
 url: /zh-hant/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 自動化文法校正
 
 有沒有想過 **how to use aspose** 在不手動開啟 Word 的情況下清理文件？你並不是唯一有此疑問的人——開發者常常問：「有沒有辦法以程式方式執行文法檢查，並讓 AI 修正錯誤？」好消息是，Aspose.Words for Python 結合 OpenAI 模型，就能做到這一點。  
@@ -228,8 +224,3 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 - [Python 中的 AI 摘要與翻譯&#58; Aspose.Words 與 OpenAI 指南](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [如何在 Python 中使用 Aspose.Words 管理文件變數&#58; 完整指南](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

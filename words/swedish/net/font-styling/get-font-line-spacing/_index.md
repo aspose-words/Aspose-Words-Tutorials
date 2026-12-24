@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta radavstånd för teckensnitt i Word-dokument
 Aspose.Words för .NET förenklar skapandet och hanteringen av Word-dokument. Det här exemplet visar hur man initierar ett Word-dokument, ställer in ett anpassat teckensnitt och hämtar radavståndet för ett specifikt teckensnitt. Oavsett om du automatiserar dokumentgenerering eller analyserar textstilar, ger den här guiden tydliga instruktioner och praktiska kodavsnitt för att effektivt uppnå dina mål. Aspose.Words för .NET är ett kraftfullt bibliotek för utvecklare som arbetar med Word-dokument i C# eller VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att använda det här exemplet, följ dessa steg:  
 1. Ladda ner och installera Aspose.Words för .NET  
@@ -45,12 +33,3 @@ För att använda det här exemplet, följ dessa steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

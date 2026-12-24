@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ส่วนหัวและส่วนท้ายใน Aspose.Words สำหรับ Java
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการใช้งานส่วนหัวและส่วนท้ายใน Aspose.Words สำหรับ Java ส่วนหัวและส่วนท้ายเป็นองค์ประกอบสำคัญในการจัดรูปแบบเอกสาร และ Aspose.Words มอบเครื่องมืออันทรงพลังเพื่อสร้างและปรับแต่งส่วนหัวและส่วนท้ายตามความต้องการของคุณ
 
@@ -235,14 +228,3 @@ Aspose.Words ช่วยให้คุณสามารถทำงานก�
 
 ### 5. ฉันจะเริ่มต้นใช้งาน Aspose.Words สำหรับ Java ได้อย่างไร
 ในการเริ่มต้น ให้ไปที่ [เอกสาร Java ของ Aspose.Words](https://reference.aspose.com/words/java/) เพื่อคำแนะนำที่ครอบคลุมเกี่ยวกับการใช้ API
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

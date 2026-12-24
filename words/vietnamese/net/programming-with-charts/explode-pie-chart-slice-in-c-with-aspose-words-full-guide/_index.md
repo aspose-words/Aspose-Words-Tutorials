@@ -66,10 +66,6 @@ title: Tách miếng biểu đồ tròn trong C# với Aspose.Words – Hướng
 url: /vi/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bẻ Tách Miếng Bánh Pie trong C# với Aspose.Words – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi cách **bẻ tách miếng bánh pie** trong tài liệu Word bằng C# chưa? Bạn không phải là người duy nhất. Dù bạn đang chuẩn bị một bản thuyết trình bán hàng hay trực quan hoá kết quả khảo sát, một miếng bánh bẻ tách có thể thu hút ánh nhìn đúng nơi bạn muốn. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — tải tài liệu, lấy biểu đồ, bẻ tách miếng đầu tiên, điều chỉnh lỗ bánh donut, và thậm chí thay đổi các điểm dữ liệu của biểu đồ.
@@ -254,8 +250,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đ
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Klasörlerini Öncelikli Olarak Ayarla
 
 ## giriiş
@@ -98,14 +92,3 @@ Sistem yazı tipleri her zaman varsayılan olarak dahil edilir, ancak bunların 
 
 ### Özel yazı tipi klasörleri için ağ yollarını kullanmak mümkün müdür?
 Evet, ağ yollarını özel yazı tipi klasörleri olarak belirtebilir, böylece yazı tipi kaynaklarını bir ağ konumunda merkezileştirebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

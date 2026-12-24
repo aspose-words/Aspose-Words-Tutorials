@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη άξονα γραφήματος σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -127,15 +121,3 @@ doc.Save(dataDir + "WorkingWithCharts.HideChartAxis.docx");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

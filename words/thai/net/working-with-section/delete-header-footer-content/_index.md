@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบเนื้อหาส่วนหัวส่วนท้าย
 
 ## การแนะนำ
@@ -122,15 +116,3 @@ foreach (Section section in doc.Sections)
 ### ฉันสามารถทดลองใช้ Aspose.Words สำหรับ .NET ได้ฟรีหรือไม่?
 
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

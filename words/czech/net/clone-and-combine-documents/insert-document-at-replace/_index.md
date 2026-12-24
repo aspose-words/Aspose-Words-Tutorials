@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit dokument na místo nahrazení
 
 ## Zavedení
@@ -177,14 +171,3 @@ Podporu můžete získat návštěvou [Fórum Aspose.Words](https://forum.aspose
 
 ### Mohu zachovat formátování vloženého dokumentu?
 Ano, `NodeImporter` Třída umožňuje určit, jak se formátování zpracovává při importu uzlů z jednoho dokumentu do druhého.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

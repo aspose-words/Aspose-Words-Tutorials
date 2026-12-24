@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la fusion de cellules verticales et horizontales dans les tableaux avec Aspose.Words Java
 
 ## Introduction
@@ -197,13 +190,3 @@ A2 : Aspose.Words gère la mise en forme de manière cohérente sur tous les fo
 
 **Q3 : Existe-t-il des limitations concernant la fusion de cellules avec des images ou du contenu complexe ?**
 A3 : Le texte de base fonctionne de manière transparente, mais assurez-vous que tous les éléments complexes conservent leur format pendant le processus de fusion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile AI Destekli Belge İşleme
 
 ## giriiş
@@ -78,10 +72,3 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [C# ile docx'i yükleyip Fransızcaya çevirme](./how-to-load-docx-and-translate-it-to-french-in-c/) | C# kullanarak docx dosyasını yükleyip Fransızcaya çevirin. |
 | [Aspose.Words ile AI Kullanarak Word Belgesini Özetleme](./how-to-ai-summarize-word-document-using-aspose-words/) | AI modelleriyle Word belgelerini hızlıca özetleyin, verimliliği artırın. |
 | [Aspose.Words AI ile docx'i Fransızcaya çevirme](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Aspose.Words AI kullanarak docx dosyalarını Fransızcaya otomatik çevirin ve süreci hızlandırın. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

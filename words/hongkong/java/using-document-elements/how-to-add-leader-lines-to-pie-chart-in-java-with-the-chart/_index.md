@@ -33,10 +33,6 @@ title: 如何在 Java 使用 Chart API 為餅圖添加領導線
 url: /zh-hant/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Chart API 為圓餅圖加入指示線
 
 如果你需要 **為圓餅圖加入指示線**，本指南將一步步帶你完成整個流程。你將學會如何插入圓餅圖、將切片突出顯示、變更其顏色，最後啟用指示線以標示被突出顯示的區段。
@@ -211,8 +207,3 @@ public class AddLeaderLinesDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية قراءة ملف ماركداون في جافا باستخد�
 url: /ar/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة ملف markdown في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **read markdown file java**، يوضح لك هذا الدليل كيفية **load markdown document** باستخدام Aspose.Words. ستحصل على مثال جاهز للتنفيذ، شرح لكل خيار، ونصائح للمشروعات الواقعية.
@@ -235,8 +231,3 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 - [إتقان خيارات تحميل Markdown مع Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [تحويل markdown إلى docx باستخدام Aspose.Words for Java – دليل خطوة بخطوة](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [إتقان خيارات تحميل Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

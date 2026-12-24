@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DrawingML टेक्स्ट प्रभाव की जाँच करें
 
 ## परिचय
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 बधाई हो! आपने अभी सीखा है कि Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ों में DrawingML टेक्स्ट प्रभावों की जाँच कैसे करें। यह शक्तिशाली सुविधा आपको प्रोग्रामेटिक रूप से परिष्कृत टेक्स्ट फ़ॉर्मेटिंग का पता लगाने और उसमें हेरफेर करने की अनुमति देती है, जिससे आपको अपने दस्तावेज़ प्रसंस्करण कार्यों पर अधिक नियंत्रण मिलता है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### DrawingML टेक्स्ट प्रभाव क्या है?
@@ -107,14 +100,3 @@ DrawingML टेक्स्ट प्रभाव, Word दस्तावे�
 
 ### मैं .NET के लिए Aspose.Words पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज यहाँ पा सकते हैं [.NET के लिए Aspose.Words प्रलेखन पृष्ठ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

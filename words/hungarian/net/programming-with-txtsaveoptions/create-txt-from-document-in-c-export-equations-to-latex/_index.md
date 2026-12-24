@@ -45,10 +45,6 @@ title: TXT fájl létrehozása dokumentumból C#-ban – Egyenletek exportálás
 url: /hu/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # txt létrehozása dokumentumból C#‑ban – Egyenletek exportálása LaTeX
 
 Gondolkodtál már azon, hogyan **create txt from document**-t készíthetsz anélkül, hogy elveszítenéd az órákig írott matematikát? Nem vagy egyedül. Sok jelentéskészítési folyamatban szükség van egy Word fájl egyszerű szöveges változatára, ugyanakkor azt szeretnéd, hogy az egyenletek LaTeX‑ként legyenek megjelenítve, hogy a downstream eszközök feldolgozhassák őket.  
@@ -264,8 +260,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

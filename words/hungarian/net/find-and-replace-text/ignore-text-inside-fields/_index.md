@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezőkön belüli szöveg figyelmen kívül hagyása
 
 ## Bevezetés
@@ -102,14 +96,3 @@ Látogatás [Aspose.Words dokumentáció](https://reference.aspose.com/words/net
 
 ### Hogyan kaphatok technikai támogatást az Aspose.Words-höz?
 Technikai segítségért látogassa meg a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) ahol felteheted kérdéseidet és kapcsolatba léphetsz a közösséggel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

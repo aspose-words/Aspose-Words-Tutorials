@@ -64,10 +64,6 @@ title: 일반 텍스트 콘텐츠 컨트롤이 포함된 워드 문서 만들기
 url: /ko/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 일반 텍스트 콘텐츠 컨트롤이 포함된 Word 문서 만들기
 
 사용자가 편집할 수 있는 영역이 포함된 **Word 문서 만들기**가 필요하다면, 일반 텍스트 콘텐츠 컨트롤이 가장 신뢰할 수 있는 방법입니다. 이 튜토리얼에서는 Structured Document Tag (SDT)를 삽입하고, 플레이스홀더를 설정하며, 결과를 **플레이스홀더가 포함된 docx**로 저장하는 방법을 정확히 보여줍니다. Aspose.Words for Java 23.8과 함께 작동하는 완전하고 실행 가능한 Java 예제를 확인할 수 있습니다.
@@ -227,8 +223,3 @@ public class SdtDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

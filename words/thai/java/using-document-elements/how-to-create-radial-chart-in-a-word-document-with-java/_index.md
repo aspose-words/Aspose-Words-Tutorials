@@ -34,10 +34,6 @@ title: วิธีสร้างแผนภูมิรัศมีในเ�
 url: /th/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิรัศมีในเอกสาร Word ด้วย Java
 
 หากคุณต้องการสร้างแผนภูมิรัศมีในเอกสาร Word คำแนะนำนี้จะแสดงขั้นตอนที่แม่นยำให้คุณได้เห็น นอกจากนี้คุณยังจะได้เรียนรู้วิธีเพิ่มป้ายข้อมูลแผนภูมิและแทรกข้อมูลซีรีส์เพื่อให้แผนภูมิเ�พร้อมสำหรับการนำเสนอ
@@ -183,17 +179,10 @@ public class RadialChartExample {
 
 สำรวจหัวข้อที่เกี่ยวข้องเช่น **วิธีแทรกแผนภูมิ** จากแหล่งข้อมูลภายนอก, **สร้างเอกสาร Word เปล่า** ด้วยเทมเพลตที่กำหนดล่วงหน้า, และ **เพิ่มข้อมูลซีรีส์** อย่างไดนามิกจากฐานข้อมูล ทดลองใช้ประเภทแผนภูมิต่าง ๆ เพื่อค้นหาว่าวิธีการนำเสนอใดสื่อสารข้อมูลของคุณได้ดีที่สุด
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

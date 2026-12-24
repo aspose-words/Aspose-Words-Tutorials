@@ -23,24 +23,6 @@ title: Guardar documento como PDF con Aspose.Words – Guía completa de C#
 url: /es/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como PDF con Aspose.Words – Guía completa en C#
 
 ¿Alguna vez necesitaste **guardar documento como PDF** y no estabas seguro de cómo mantener todas las fuentes intactas? No estás solo. En muchos proyectos empresariales los archivos Word que recibimos hacen referencia a fuentes que simplemente no están instaladas en el servidor, y la conversión las sustituye silenciosamente.
@@ -243,8 +225,3 @@ Acabamos de recorrer un flujo de trabajo **guardar documento como PDF** que no s
 Para resumir en una frase: *Carga el archivo Word, adjunta una colección de advertencias, guarda como PDF y luego recorre las advertencias para registrar cualquier sustitución de fuentes.*  
 
 Si buscas **convertir Word a PDF** en otros contextos, considera explorar las opciones avanzadas de Aspose.Words como `PdfSaveOptions` para compresión de imágenes, cumplimiento PDF/A o firmas digitales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

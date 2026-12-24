@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกเขตข้อมูลฟอร์มกล่องรวมในเอกสาร Word
 
 Aspose.Words สำหรับ .NET ช่วยให้การสร้างและจัดการเอกสาร Word ด้วยโปรแกรมเป็นเรื่องง่าย ในตัวอย่างนี้ คุณจะได้เรียนรู้วิธีการแทรกฟิลด์ฟอร์มกล่องรวมในเอกสาร Word กล่องรวมประกอบด้วยรายการที่กำหนดไว้ล่วงหน้า เช่น "หนึ่ง" "สอง" และ "สาม" พร้อมชุดการเลือกเริ่มต้น บทช่วยสอนทีละขั้นตอนนี้จะสาธิตการใช้ `DocumentBuilder` เพื่อสร้างเอกสาร Word เชิงโต้ตอบแบบไดนามิกได้อย่างง่ายดาย เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงแอปพลิเคชัน .NET ของตนด้วยแบบฟอร์ม Word ที่ปรับแต่งได้  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 ในการใช้ตัวอย่าง คุณต้องติดตั้ง Aspose.Words สำหรับ .NET ในสภาพแวดล้อมการพัฒนาของคุณ ทำตามขั้นตอนเหล่านี้:  
@@ -49,12 +37,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การสร้า�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

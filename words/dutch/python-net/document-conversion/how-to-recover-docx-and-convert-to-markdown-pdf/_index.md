@@ -62,10 +62,6 @@ title: Hoe DOCX te herstellen en om te zetten naar Markdown & PDF
 url: /nl/python/document-conversion/how-to-recover-docx-and-convert-to-markdown-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX te herstellen en om te zetten naar Markdown & PDF
 
 Heb je je ooit afgevraagd **how to recover docx** bestanden die niet willen openen? Misschien heb je een beschadigd rapport op je server staan, en moet je de inhoud eruit halen voordat de deadline verstrijkt. Het goede nieuws is dat je met Aspose.Words for Python niet alleen het kapotte DOCX kunt redden, maar het ook kunt omzetten naar schone Markdown of een gepolijste PDF – allemaal in een paar regels code.
@@ -173,15 +169,8 @@ Sommige viewers behandelen zwevende vormen als aparte lagen, wat kan leiden tot 
 
 Hieronder staat het volledige, kant‑klaar script dat elke besproken stap bevat. Vervang `YOUR_DIRECTORY` door het pad waar je bestanden zich bevinden.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

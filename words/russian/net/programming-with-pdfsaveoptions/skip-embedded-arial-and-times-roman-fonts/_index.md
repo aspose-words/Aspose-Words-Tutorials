@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оптимизируйте размер PDF-файла, пропустив встроенные шрифты Arial и Times Roman
 
 ## Введение
@@ -93,14 +87,3 @@ Aspose.Words for .NET предлагает бесплатную пробную �
 
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 Вы можете найти подробную документацию и учебные пособия [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

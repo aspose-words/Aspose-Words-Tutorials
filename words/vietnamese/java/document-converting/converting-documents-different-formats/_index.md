@@ -9,12 +9,6 @@ url: /vi/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF và Chuyển đổi tài liệu sang các định dạng khác
 
 ## Giới thiệu về việc chuyển đổi tài liệu sang các định dạng khác
@@ -128,14 +122,6 @@ A: Cả hai đều sử dụng cùng một phương thức `save`; sự khác bi
 A: Đặt `HtmlSaveOptions` với `ExportCssClassNames = true` trước khi gọi `save`.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

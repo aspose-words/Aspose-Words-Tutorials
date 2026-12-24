@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比较文档版本以实现有效的修订控制
 
 在当今快节奏的协作文档创作世界中，维护适当的版本控制对于确保准确性和避免错误至关重要。Aspose.Words for Python 是一款强大的工具，它可以帮助您完成此过程，这是一个旨在以编程方式操作和管理 Word 文档的 API。本文将指导您使用 Aspose.Words for Python 比较文档版本，使您能够在项目中实施有效的版本控制。
@@ -95,13 +89,3 @@ Aspose.Words for Python 允许同时比较多个文档版本。
 当然，您可以将 Aspose.Words for Python 集成到您的工作流程中，以实现自动化文档版本比较。
 
 在当今的协作工作环境中，实施有效的版本控制至关重要。Aspose.Words for Python 简化了这一流程，使您能够无缝地比较和管理文档版本。还等什么？立即将这款强大的工具集成到您的项目中，增强您的版本控制工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

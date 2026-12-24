@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改所有部分的 Word 页面设置
 
 ## 介绍
@@ -120,14 +114,3 @@ Aspose.Words 允许您修改各种页面设置属性，例如方向、边距和�
 ### 5. 我可以使用 Aspose.Words for .NET 处理其他文档格式吗？
 
 是的，Aspose.Words 支持多种文档格式，包括 DOCX、DOC、RTF、HTML 和 PDF。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

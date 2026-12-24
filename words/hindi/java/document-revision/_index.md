@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संशोधन
-
 
 दस्तावेज़ संशोधन वर्ड प्रोसेसिंग और दस्तावेज़ प्रसंस्करण का एक महत्वपूर्ण पहलू है, यह सुनिश्चित करता है कि दस्तावेज़ पूरी तरह से समीक्षा और अपडेट से गुज़रें। Aspose.Words for Java दस्तावेज़ संशोधन पर व्यापक ट्यूटोरियल प्रदान करता है, जो डेवलपर्स को संशोधनों को कुशलतापूर्वक प्रबंधित करने और संस्करण नियंत्रण बनाए रखने में सक्षम बनाता है।
 
@@ -45,13 +38,3 @@ Aspose.Words for Java के साथ दस्तावेज़ परिव�
 Java के लिए Aspose.Words का उपयोग करके कुशल दस्तावेज़ संस्करण नियंत्रण सीखें। परिवर्तन प्रबंधित करें, सहजता से सहयोग करें और संशोधनों को आसानी से ट्रैक करें।
 ### [दस्तावेज़ सहयोग और समीक्षा](./document-collaboration-review/)
 Aspose.Words for Java के साथ कुशल दस्तावेज़ सहयोग और समीक्षा अनलॉक करें। परिवर्तनों को ट्रैक करना, दस्तावेज़ साझा करना और वर्कफ़्लो को सुव्यवस्थित करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

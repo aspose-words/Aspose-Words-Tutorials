@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar recursos OpenType
 
 Aprenda a habilitar recursos OpenType em seus documentos do Word com o Aspose.Words para .NET. Este tutorial detalhado explica passo a passo como usar recursos OpenType, como ligaduras, alternativas estilísticas, substituições contextuais e muito mais. Aprenda a habilitar esses recursos para melhorar a tipografia e a aparência dos seus documentos do Word.
@@ -21,14 +15,3 @@ Aprenda a habilitar recursos OpenType em seus documentos do Word com o Aspose.Wo
 | Título | Descrição |
 | --- | --- |
 | [Recursos de tipo aberto](./open-type-features/) | Aprenda como habilitar recursos OpenType em documentos do Word usando o Aspose.Words para .NET com este guia detalhado passo a passo. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

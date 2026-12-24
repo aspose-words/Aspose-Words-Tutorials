@@ -27,10 +27,6 @@ title: Hogyan ellenőrizhetjük a nyelvtant és összefoglalhatjuk a Word-dokume
 url: /hu/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a nyelvtant és összefoglalhatjuk a Word dokumentumot az Aspose.Words AI segítségével
 
 Gondolkodtál már azon, **hogyan ellenőrizheted a nyelvtant** egy Word dokumentumban anélkül, hogy a fájlt egy harmadik fél szolgáltatásához küldenéd? Talán egy gyors összefoglalóra is szükséged van egy jelentéshez – ez egy klasszikus fejlesztői dilemma, igaz? Ebben a tutorialban mindkét problémát egy lépésben megoldjuk: az Aspose.Words AI segítségével **ellenőrizni fogjuk a nyelvtant**, majd **összefoglaljuk a Word dokumentum** tartalmát, mindezt egy egyszerű C# konzolalkalmazásból.
@@ -255,8 +251,3 @@ Most már egy szilárd, vég‑től‑végig példát birtokolsz arra, **hogyan 
 Készen állsz a következő lépésre? Próbáld ki a helyi végpont helyett egy felhő‑alapú modellt, kísérletezz egyedi promptokkal részletesebb összefoglalókért, vagy láncolj egy automatikus javító rutinra a nyelvtani ellenőrzés után. A lehetőségek határtalanok, ha az Aspose.Words‑ot modern AI‑val kombinálod.
 
 Boldog kódolást, és ne felejtsd el megosztani az eredményeidet a kommentekben! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

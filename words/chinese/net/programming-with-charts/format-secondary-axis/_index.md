@@ -57,23 +57,11 @@ og_description: 向 Word 折线图添加次要 X 轴，并使用自定义模式�
 og_image_alt: 指南展示如何使用 Aspose.Words for .NET 向 Word 折线图添加次要 X 轴，并将标签格式化为千单位显示。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 折线图中格式化次要 X 轴并将显示单位设置为千。
 本教程将指导您创建包含折线图的 Word 文档，添加次要 X 轴，并将该轴配置为以千为单位显示数值。您还将学习如何对次要轴标签应用自定义数字格式，从而精确控制数据的呈现方式。按照步骤操作，可提升 Word 报告中多轴图表的可读性。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: 不会——格式代码仅应用于您修改的轴 (`secondaryGroup.AxisX.Nu
 
 **Q: 如果忘记使用 `lineChart.Series.Clear();` 清除演示系列，会发生什么？**  
 A: 图表除了您添加的系列外，还会包含默认的演示系列，这可能导致多余的线条和类别不匹配；清除集合可确保仅显示您预期的数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

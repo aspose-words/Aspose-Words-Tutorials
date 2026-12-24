@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Személyes adatok eltávolítása
 
 ## Bevezetés
@@ -97,14 +91,3 @@ Meglátogathatod az Aspose.Words oldalt [támogatási fórum](https://forum.aspo
 ### Milyen egyéb funkciókat kínál az Aspose.Words?
 
 Az Aspose.Words rengeteg funkcióval rendelkezik. Számos módon hozhat létre, szerkeszthet, konvertálhat és manipulálhat dokumentumokat. A teljes listát itt találja: [dokumentáció](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

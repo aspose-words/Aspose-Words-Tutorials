@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seřazený seznam
 
 ## Zavedení
@@ -103,14 +97,3 @@ Ano, v číslování můžete pokračovat s použitím stejného formátu seznam
 
 ### Jak mohu odstranit formát seznamu?  
 Formát seznamu můžete odstranit voláním `ListFormat.RemoveNumbers()`Tím se položky seznamu vrátí zpět do běžných odstavců.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

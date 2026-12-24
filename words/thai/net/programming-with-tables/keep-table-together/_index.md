@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เก็บโต๊ะไว้ด้วยกัน
 
 ## การแนะนำ
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### ฉันสามารถใช้การจัดรูปแบบอื่นกับตารางในขณะที่ยังคงเก็บข้อมูลไว้ด้วยกันได้หรือไม่  
 แน่นอน! คุณสามารถจัดรูปแบบตารางตามต้องการโดยยังคงรักษาตารางให้คงอยู่บนหน้าเดียวกันได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

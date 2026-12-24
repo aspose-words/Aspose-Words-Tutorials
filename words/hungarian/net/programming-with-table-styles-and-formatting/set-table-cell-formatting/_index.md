@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatcellák formázásának beállítása
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Igen, a szöveg igazítását módosíthatja a `ParagraphFormat` a tulajdona `Do
 
 ### Van mód szegélyek hozzáadására a táblázat celláihoz?
 Igen, a táblázat celláihoz szegélyeket adhatsz hozzá a beállítással. `Borders` a tulajdona `CellFormat` osztály.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

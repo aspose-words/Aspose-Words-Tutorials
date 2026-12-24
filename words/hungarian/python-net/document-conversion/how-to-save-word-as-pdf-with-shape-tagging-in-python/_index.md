@@ -36,10 +36,6 @@ title: Hogyan menthetünk Word dokumentumot PDF‑ként alakzatcímkékkel Pytho
 url: /hu/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot PDF‑ként alakzattaggelésekkel Pythonban
 
 Ha **Word‑t PDF‑ként szeretné menteni**, és minden rajzot pontosan ott szeretne tartani, ahol van, ez az útmutató megbízható módot mutat be az Aspose.Words for Python használatával. Emellett megtanulja, **hogyan exportáljon alakzatokat** és **hogyan címkézze meg az alakzatokat**, hogy a lebegő objektumok a konverzió során inline elemekké váljanak.
@@ -214,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

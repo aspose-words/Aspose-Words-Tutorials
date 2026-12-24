@@ -72,10 +72,6 @@ title: Cách lưu Word thành PDF và tạo PDF có khả năng truy cập trong
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Word thành PDF và tạo PDF có khả năng truy cập trong Java
 
 Bạn đã bao giờ cần **tạo PDF có khả năng truy cập** từ một tài liệu Word nhưng không chắc nên chọn API nào? Bạn không phải là người duy nhất—khả năng truy cập là điều bắt buộc ngày nay, và đoạn mã đúng sẽ làm cho việc này trở nên dễ dàng. Trong hướng dẫn này, chúng ta sẽ đi qua quá trình chuyển đổi DOCX sang PDF có khả năng truy cập bằng Java, tập trung vào việc tuân thủ PDF/UA‑2.
@@ -288,11 +284,3 @@ A: Khi đặt `PdfCompliance.PDF_UA_2`, Aspose.Words tạo cây cấu trúc tuâ
 - [Lưu Docx As Pdf Với Aspose Words Hướng Dẫn Java Toàn Diện](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Xuất Docx Sang Pdf Hướng Dẫn Toàn Diện Tạo Pdf Có Khả Năng Truy Cập](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Chuyển Đổi Docx Sang Pdf Trong Java Hướng Dẫn Từng Bước](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

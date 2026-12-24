@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文档元素
-
 
 如果您是一位 Java 开发人员，希望在文档处理任务中充分利用 Aspose.Words for Java 的强大功能，那么您来对地方了。在本文中，我们将指导您使用 Aspose.Words for Java 教程有效地使用文档元素。
 
@@ -46,7 +39,6 @@
 ### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [在 Aspose.Words for Java 中使用注释](./using-comments/)
 学习如何在 Aspose.Words for Java 中使用注释。本教程将逐步讲解如何在文档中添加和自定义注释。
@@ -143,13 +135,3 @@
 学习如何在 Aspose.Words for Java 中使用 ActiveX 并在 Word 文档中插入饼图。
 
 ### [使用 Aspose.Words for Java 在 Word 文档中创建宏按钮](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

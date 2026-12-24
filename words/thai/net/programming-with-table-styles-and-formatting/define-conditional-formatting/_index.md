@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดรูปแบบตามเงื่อนไข
 
 ## การแนะนำ
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DefineConditionalFormatt
 
 ### ฉันสามารถจัดรูปแบบตามเงื่อนไขแบบอัตโนมัติสำหรับเอกสารขนาดใหญ่ได้หรือไม่
 ใช่ คุณสามารถทำให้กระบวนการเป็นอัตโนมัติได้โดยใช้ลูปและเงื่อนไขในโค้ดของคุณ ทำให้มีประสิทธิภาพสำหรับเอกสารขนาดใหญ่
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

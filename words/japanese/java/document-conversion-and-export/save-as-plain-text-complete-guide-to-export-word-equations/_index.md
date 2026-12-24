@@ -48,10 +48,6 @@ title: プレーンテキストで保存 – Wordの数式をエクスポート�
 url: /ja/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as plain text – Full‑Stack Tutorial for Converting DOCX with Equations
 
 Word ファイルに数式が含まれていて、**プレーンテキストとして保存**したいときに文字化けして困ったことはありませんか？研究論文をアーカイブしたり、検索インデックスに投入したり、契約書の軽量版が必要だったりする場合、OfficeMath オブジェクトを変換後も可読状態に保つことが課題です。
@@ -218,8 +214,3 @@ Happy coding, and may your plain‑text conversions be forever lossless!
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

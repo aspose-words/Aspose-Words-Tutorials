@@ -34,10 +34,6 @@ title: 使用 C# 為 Word 內容控制項設定佔位文字
 url: /zh-hant/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 Word 內容控制項中設定佔位文字
 
 如果您需要以程式方式在 Word 文件中 **設定佔位文字**，本指南會精確說明如何操作。使用 Aspose.Words for .NET，您可以建立自訂標籤、插入純文字控制項，並將佔位文字加入標籤，讓文件已準備好供使用者輸入。
@@ -230,8 +226,3 @@ namespace WordPlaceholderDemo
 - [以程式方式建立 Word 文件 – 新增內容控制項與佔位文字](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [在 Aspose.Words 中設定佔位文字 – 完整 C# 指南](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [建立新 Word 文件並在 C# 中插入內容控制項](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

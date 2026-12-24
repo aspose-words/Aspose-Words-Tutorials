@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من تأثير نص DrawingML
 
 ## مقدمة
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 تهانينا! لقد تعلمتَ للتو كيفية التحقق من تأثيرات نص DrawingML في مستندات Word باستخدام Aspose.Words لـ .NET. تتيح لك هذه الميزة الفعّالة اكتشاف تنسيقات النصوص المعقدة ومعالجتها برمجيًا، مما يمنحك تحكمًا أكبر في مهام معالجة مستنداتك.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو تأثير النص DrawingML؟
@@ -107,14 +100,3 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق مفصلة على [صفحة توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

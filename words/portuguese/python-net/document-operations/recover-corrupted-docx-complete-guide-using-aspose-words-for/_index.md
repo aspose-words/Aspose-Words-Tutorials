@@ -50,10 +50,6 @@ title: Recuperar DOCX Corrompido – Guia Completo Usando Aspose.Words para Pyth
 url: /pt/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar DOCX Corrompido – Guia Completo Usando Aspose.Words para Python
 
 Já tentou abrir um **recuperar docx corrompido** file e recebeu aquele temido aviso “file is damaged”? Você não está sozinho—documentos de office ficam corrompidos com mais frequência do que gostaríamos de admitir, especialmente após desligamentos abruptos ou falhas de rede. A boa notícia? Com Aspose.Words para Python você pode não apenas resgatar o conteúdo, mas também transformá‑lo, por exemplo **export Word to Markdown** ou **convert equations to LaTeX**.
@@ -224,8 +220,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 
 - [como recuperar docx – guia C# para arquivos Word corrompidos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [Converter docx para markdown – Guia C# passo a passo](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

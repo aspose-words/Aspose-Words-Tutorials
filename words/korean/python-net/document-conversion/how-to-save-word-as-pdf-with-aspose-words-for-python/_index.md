@@ -68,10 +68,6 @@ title: Aspose.Words for Python을 사용하여 Word를 PDF로 저장하는 방�
 url: /ko/python/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python으로 Word를 PDF로 저장하는 방법
 
 Word를 **PDF로 빠르게 저장**해야 할 때, Aspose.Words for Python은 신뢰할 수 있는 방법을 제공합니다. 이 튜토리얼에서는 몇 줄의 코드만으로 **docx를 pdf로 변환**하는 방법을 보여주고, 각 단계가 왜 중요한지 설명합니다.
@@ -215,7 +211,6 @@ A: Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes will 
 
 이제 Aspose.Words for Python을 사용해 **save word as pdf**를 수행하는 완전한 프로덕션‑레디 스크립트를 갖추었습니다. 문서를 로드하고, `PdfSaveOptions`를 구성한 뒤 `doc.save`를 호출하면 떠 있는 도형, 사용자 정의 폰트, 대용량 파일 등을 안정적으로 **convert docx to pdf**할 수 있습니다. 위 팁을 적용해 변환을 상황에 맞게 조정하고, 어떤 Python 프로젝트에서도 Word‑to‑PDF 워크플로우를 자동화할 준비를 마치세요.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -223,8 +218,3 @@ A: Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes will 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Save Word as PDF with Aspose.Words – Step‑by‑Step Java Guide](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

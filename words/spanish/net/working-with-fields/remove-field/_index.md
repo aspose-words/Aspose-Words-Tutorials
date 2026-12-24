@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar campo
 
 ## Introducción
@@ -96,14 +90,3 @@ Una vez que elimines y guardes el documento, no podrás deshacer la acción. ¡S
 
 ### ¿Este método funciona con todos los formatos de documentos de Word?
 Sí, funciona con DOCX, DOC y otros formatos de Word compatibles con Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

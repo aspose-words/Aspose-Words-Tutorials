@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş Koruma Teknikleriyle Belgelerin Güvence Altına Alınması
-
 
 ## giriiş
 
@@ -45,7 +38,6 @@ Belgenize erişimi kısıtlamak için bir parola ekleyebilirsiniz:
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Belge İçeriğini Şifreleme
 
@@ -100,14 +92,3 @@ Dijital imzalar, belgenin gerçekliğini ve bütünlüğünü garanti altına al
 ### Hassas bilgileri bir belgeden kalıcı olarak nasıl kaldırabilirim?
 
 Hassas bilgileri bir belgeden kalıcı olarak kaldırmak için redaksiyon özelliğini kullanın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

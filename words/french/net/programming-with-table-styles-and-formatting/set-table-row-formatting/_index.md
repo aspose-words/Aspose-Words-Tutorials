@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le formatage des lignes du tableau
 
 ## Introduction
@@ -118,15 +112,3 @@ Oui, vous pouvez fusionner des cellules en utilisant le `CellFormat.HorizontalMe
 
 ### Existe-t-il un moyen de styliser le tableau avec des styles prédéfinis ?
 Oui, Aspose.Words pour .NET vous permet d'appliquer des styles de tableau prédéfinis à l'aide de `Table.Style` propriété.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

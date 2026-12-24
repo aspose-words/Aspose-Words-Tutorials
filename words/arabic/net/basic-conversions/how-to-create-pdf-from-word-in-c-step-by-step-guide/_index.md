@@ -23,10 +23,6 @@ title: كيفية إنشاء ملف PDF من Word باستخدام C# – دلي
 url: /ar/net/basic-conversions/how-to-create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF من Word باستخدام C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية إنشاء PDF** من ملف Word دون التعامل مع تعقيدات COM interop؟ لست وحدك. في العديد من مشاريع .NET نحتاج إلى **تحويل Word إلى PDF** لأغراض الأرشفة أو الإرسال عبر البريد الإلكتروني أو الامتثال، وإنجاز ذلك بالطريقة الصحيحة يوفر ساعات من تصحيح الأخطاء لاحقًا.  
@@ -217,8 +213,3 @@ namespace WordToPdfDemo
 الآن بعد أن يمكنك **حفظ docx كـ PDF** بثقة، فكر في تجربة ميزات إضافية مثل العلامات المائية، التشفير، أو توافق PDF/A للأرشفة طويلة الأجل. تسمح لك نفس المكتبة **بتصدير Word إلى PDF** بأشكال متعددة، لذا لا حدود للإمكانات.
 
 هل لديك أسئلة أو حالة خاصة صعبة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

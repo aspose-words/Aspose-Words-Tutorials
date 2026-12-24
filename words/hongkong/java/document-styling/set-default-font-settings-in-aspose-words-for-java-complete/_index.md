@@ -38,10 +38,6 @@ title: 在 Aspose.Words for Java 中設定預設字型設定 – 完整指南
 url: /zh-hant/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中設定預設字型設定 – 完整指南
 
 有沒有想過在使用 Aspose.Words for Java 載入 Word 文件時，如何 **設定預設字型設定**？你並不孤單。缺少字形會把精緻的報告變成亂碼，及早捕捉字型替換警告可以節省數小時的除錯時間。  
@@ -225,8 +221,3 @@ public class FontConfig {
 - [設定字型備援設定](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [設定字型備援設定](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [設定字型備援設定](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

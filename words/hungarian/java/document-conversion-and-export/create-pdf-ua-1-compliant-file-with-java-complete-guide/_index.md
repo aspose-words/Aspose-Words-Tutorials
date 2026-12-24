@@ -41,10 +41,6 @@ title: PDF/UA‑1 kompatibilis fájl létrehozása Java-val – Teljes útmutat�
 url: /hu/java/document-conversion-and-export/create-pdf-ua-1-compliant-file-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA‑1 kompatibilis fájl létrehozása Java‑val – Teljes útmutató
 
 Valaha szükséged volt **PDF/UA‑1 kompatibilis fájl** létrehozására egy Word dokumentumból, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül. A hozzáférhetőség jogi és etikai követelmény sok iparág számára, és a PDF/UA‑1 az az ISO szabvány, amely garantálja, hogy a PDF‑jeid olvashatók legyenek képernyőolvasók, segédeszközök és megfelelőségi eszközök által.
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hozzáférhető PDF létrehozása Word‑ből – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hogyan konvertáljunk Word‑ot PDF‑be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

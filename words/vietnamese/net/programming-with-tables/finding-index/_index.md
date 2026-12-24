@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm chỉ mục
 
 ## Giới thiệu
@@ -105,14 +99,3 @@ Aspose.Words có thể xử lý số lượng lớn bảng, nhưng hiệu suất
 
 ### Tôi có thể sửa đổi thuộc tính của một ô cụ thể bằng cách sử dụng chỉ mục của ô đó không?
 Có, sau khi đã có chỉ mục ô, bạn có thể dễ dàng sửa đổi các thuộc tính của ô như văn bản, định dạng, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

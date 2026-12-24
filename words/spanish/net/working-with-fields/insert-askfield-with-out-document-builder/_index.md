@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar ASKField sin el generador de documentos
 
 ## Introducción
@@ -129,14 +123,3 @@ Sí, actualizar el campo ASK garantiza que todas las propiedades se apliquen cor
 
 ### ¿Puedo personalizar el texto del aviso y la respuesta predeterminada?
 ¡Por supuesto! Puedes configurar textos de solicitud personalizados y respuestas predeterminadas para adaptar el campo "Preguntar" a tus necesidades específicas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

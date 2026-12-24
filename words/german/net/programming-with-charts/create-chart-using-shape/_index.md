@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen und Anpassen von Diagrammen mithilfe von Formen
 
 ## Einführung
@@ -111,15 +105,3 @@ Sie können eine Lizenz direkt von der Aspose-Website erwerben [Hier](https://pu
 ### Was ist, wenn ich für ein kurzfristiges Projekt eine temporäre Lizenz benötige?
 
 Aspose bietet temporäre Lizenzen an, die Sie anfordern können [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

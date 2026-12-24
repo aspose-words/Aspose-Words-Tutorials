@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في مستند PDF
 
 ## مقدمة
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.EmbeddedFontsInPdf.pdf", saveOptio
 
 ### هل يمكنني تضمين الخطوط في تنسيقات مستندات أخرى باستخدام Aspose.Words لـ .NET؟
 نعم، يدعم Aspose.Words for .NET تنسيقات المستندات المختلفة، ويمكنك تضمين الخطوط في العديد منها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

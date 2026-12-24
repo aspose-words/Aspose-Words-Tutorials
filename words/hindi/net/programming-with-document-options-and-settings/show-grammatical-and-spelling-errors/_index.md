@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # व्याकरणिक और वर्तनी संबंधी त्रुटियाँ दिखाएँ
 
 ## परिचय
@@ -105,15 +99,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं .NET के लिए Aspose.Words का दस्तावेज़ कहां पा सकता हूं?
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

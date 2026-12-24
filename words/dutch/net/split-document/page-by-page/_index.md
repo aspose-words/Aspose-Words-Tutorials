@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document per pagina splitsen
 
 ## Invoering
@@ -86,14 +80,3 @@ Aspose.Words behoudt de oorspronkelijke opmaak en oriëntatie van elke pagina ti
 
 ### Kan ik dit proces voor meerdere documenten automatiseren?
 Ja, u kunt een script maken om het splitsingsproces voor meerdere documenten in een map te automatiseren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

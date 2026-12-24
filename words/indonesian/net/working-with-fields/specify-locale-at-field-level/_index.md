@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Lokal Di Tingkat Bidang
 
 ## Perkenalan
@@ -108,14 +102,3 @@ Meskipun Anda dapat menggunakan Aspose.Words untuk .NET tanpa lisensi dalam mode
 ### Bagaimana cara memperbarui pustaka Aspose.Words ke versi terbaru?
 
 Anda dapat mengunduh versi terbaru Aspose.Words untuk .NET dari [halaman unduhan](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

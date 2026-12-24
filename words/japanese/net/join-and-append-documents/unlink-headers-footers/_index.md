@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーとフッターのリンクを解除
 
 ## 導入
@@ -109,15 +103,3 @@ Aspose.Words for .NETは、.NETアプリケーションでWord文書を操作す
 
 ### Aspose.Words for .NET の詳細なドキュメントやサポートはどこで入手できますか?  
 包括的なドキュメントは以下でご覧いただけます。 [Aspose.Words for .NET ドキュメント ページ](https://reference.aspose.com/words/net/)、サポートは [Asposeフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

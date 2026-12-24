@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมสำหรับการแปลง SVG ด้วย Aspose.Words สำหรับ Java: การจัดการทรัพยากรและตัวเลือกขั้นสูง
 
 ## การแนะนำ
@@ -212,13 +205,3 @@ public class InitializeAsposeWords {
 
 ## บทสรุป
 คู่มือนี้ให้ภาพรวมที่ครอบคลุมเกี่ยวกับการแปลงเอกสาร Word เป็น SVG โดยใช้ Aspose.Words สำหรับ Java ด้วยการทำความเข้าใจและนำตัวเลือกขั้นสูงเหล่านี้ไปใช้ คุณสามารถมั่นใจได้ว่าจะได้ผลลัพธ์ SVG คุณภาพสูงที่ปรับแต่งตามความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

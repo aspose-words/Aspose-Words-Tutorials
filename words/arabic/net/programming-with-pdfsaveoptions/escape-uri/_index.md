@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الهروب من عنوان URI في مستند PDF
 
 ## مقدمة
@@ -107,15 +101,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Words لـ .NET؟
 
 يمكنك العثور على الوثائق التفصيلية [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

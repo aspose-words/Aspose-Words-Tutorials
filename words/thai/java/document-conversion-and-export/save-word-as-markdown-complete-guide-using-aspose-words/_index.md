@@ -61,10 +61,6 @@ title: บันทึก Word เป็น Markdown – คู่มือฉ�
 url: /th/java/document-conversion-and-export/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น Markdown – คู่มือฉบับสมบูรณ์โดยใช้ Aspose.Words
 
 หากคุณต้องการ **บันทึก Word เป็น Markdown** คู่มือนี้จะแสดงวิธีแก้ไขที่พร้อมใช้งาน คุณจะได้เห็นวิธี **แปลง docx เป็น markdown** การกำหนดค่าการส่งออกตารางเป็น HTML และการสร้างไฟล์ Markdown ที่สะอาดด้วยการเรียก API เพียงครั้งเดียว
@@ -302,8 +298,3 @@ saveOpts.setExportAsHtml(MarkdownExportAsHtml.TABLES_AS_MARKDOWN);
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

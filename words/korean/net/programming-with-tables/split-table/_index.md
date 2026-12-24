@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블 분할
 
 ## 소개
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### 여러 문서에 대해 이 프로세스를 자동화할 수 있나요?
 물론입니다! 여러 문서의 테이블 분할 프로세스를 자동화하는 스크립트나 애플리케이션을 만들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

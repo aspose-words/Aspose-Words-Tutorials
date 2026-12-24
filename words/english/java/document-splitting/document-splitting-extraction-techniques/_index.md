@@ -7,15 +7,7 @@ weight: 14
 url: /java/document-splitting/document-splitting-extraction-techniques/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Splitting and Extraction Techniques
-
 
 In the world of document manipulation and extraction, Aspose.Words for Java stands out as a powerful tool. This comprehensive guide will take you through the essential steps of splitting and extracting documents with Aspose.Words for Java. Whether you're a seasoned developer or just starting with this library, this step-by-step guide with source code examples will help you master the art of document manipulation.
 
@@ -139,14 +131,3 @@ Yes, Aspose.Words for Java is available for both personal and commercial use.
 ### Where can I access more Aspose.Words for Java tutorials and resources?
 
 For additional tutorials and resources, visit the Aspose documentation: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Chèn Hình Chữ Nhật trong Java – Nhóm và Định Vị Các Hình
 url: /vi/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Hình Chữ Nhật trong Java – Nhóm và Định Vị Hình
 
 Bạn đã bao giờ cần **insert rectangle shape** vào một tài liệu Word khi viết mã Java chưa? Bạn không phải là người duy nhất—các nhà phát triển tạo báo cáo, hoá đơn, hoặc mẫu tùy chỉnh luôn gặp vấn đề này. Tin tốt là với một vài dòng mã Aspose.Words for Java, bạn có thể **insert rectangle shape**, **set shape size**, **position shape**, và thậm chí **how to group shapes** để chúng di chuyển như một đơn vị duy nhất.
@@ -185,8 +181,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

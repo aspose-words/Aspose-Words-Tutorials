@@ -60,10 +60,6 @@ title: Crea riepilogo del documento in C# – Guida completa a OpenAI
 url: /it/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un riepilogo del documento in C# – Guida completa a OpenAI
 
 Ti sei mai chiesto come **creare un riepilogo del documento** da un enorme file Word senza organizzare un hackathon notturno? Non sei l'unico. Che tu abbia bisogno di un briefing rapido per un cliente o di un digest automatizzato per una pipeline di reporting, trasformare un `.docx` in un breve frammento di testo è un problema comune.
@@ -304,8 +300,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Salva documento come TXT – Guida completa C# per convertire DOCX in testo semplice](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Salva documento come Txt – Esporta formule Word in LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

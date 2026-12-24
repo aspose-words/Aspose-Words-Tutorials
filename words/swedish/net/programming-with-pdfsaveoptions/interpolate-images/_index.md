@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interpolera bilder i ett PDF-dokument
 
 ## Introduktion
@@ -109,14 +103,3 @@ Du kan [ladda ner en gratis provperiod](https://releases.aspose.com/) av Aspose.
 ### Var kan jag få hjälp om jag stöter på problem?
 
 För hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/words/8) där du kan få hjälp från communityn och Aspose-experter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

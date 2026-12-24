@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lábjegyzetek és végjegyzetek használata az Aspose.Words for Java programban
-
 
 Ebben az oktatóanyagban végigvezetünk a lábjegyzetek és végjegyzetek használatán az Aspose.Words for Java programban. A lábjegyzetek és végjegyzetek a dokumentumformázás alapvető elemei, gyakran használják őket idézetekhez, hivatkozásokhoz és további információkhoz. Az Aspose.Words for Java robusztus funkciókat biztosít a lábjegyzetekkel és végjegyzetekkel való zökkenőmentes munkavégzéshez.
 
@@ -134,14 +127,3 @@ Igen, testreszabhatja a lábjegyzetek és végjegyzetek formázását az Aspose.
 Igen, a lábjegyzetek és a végjegyzetek elengedhetetlenek a dokumentumokban található hivatkozások és kiegészítő információk megadásához.
 
 Fedezd fel az Aspose.Words for Java további funkcióit, és fejleszd dokumentumkészítési képességeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

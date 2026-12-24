@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定註腳和尾註位置
 
 ## 介紹
@@ -102,14 +96,3 @@ Aspose.Words for .NET 專為 .NET 應用程式設計，但您可以將它與任�
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更詳細文件？
 
 提供詳細文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

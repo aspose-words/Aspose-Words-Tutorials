@@ -20,10 +20,6 @@ title: PagesからPDFを作成 – 特定ページを抽出するガイド
 url: /ja/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページからPDFを作成 – 特定ページ抽出ガイド
 
 大きな文書から正しい部分を取得するAPI呼び出しが分からずに、**ページからPDFを作成**したくなったことはありませんか？ あなたは一人ではありません。多くのプロジェクト—たとえば法的バンドル、レポートジェネレータ、または電子書籍分割ツール—では、ソースファイルから**特定のページを抽出**し、全く新しいPDFに変換する必要があります。  
@@ -176,8 +172,3 @@ customExtract.Save("custom-extract.pdf");
 ソースドキュメントをロードし、`PageExtractOptions` を設定し、目的のページを抽出して新しいPDFとして保存することで、**ページからPDFを作成**する方法を示しました。同じパターンは **特定のページを抽出**、**複数ページを抽出**、そしてあらゆる **ページ範囲を抽出** のシナリオでも機能します。コードを取得し、オプションをニーズに合わせて調整すれば、数分で信頼できるページ分割ユーティリティが手に入ります。
 
 コーディングを楽しんでください。問題があれば遠慮なくコメントを残してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words를 사용한 Java에서의 마스터 목록 감지 및 텍스트 처리: 완벽한 가이드
 
 ## 소개
@@ -218,14 +211,3 @@ try (ByteArrayInputStream stream = new ByteArrayInputStream(INPUT_TEXT.getBytes(
 ## 결론
 
 Aspose.Words for Java를 활용하면 일반 텍스트 문서의 텍스트 데이터를 효율적으로 관리할 수 있습니다. 공백으로 구분된 목록을 감지하는 것부터 텍스트 방향 및 하이퍼링크 처리까지, 이 강력한 도구들은 강력한 문서 조작을 가능하게 합니다. 더 자세한 내용은 다음을 참조하세요. [Aspose.Words 문서](https://reference.aspose.com/words/java/) 또는 무료 체험판을 이용해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

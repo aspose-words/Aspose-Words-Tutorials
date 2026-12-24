@@ -68,23 +68,11 @@ og_description: Научитесь задавать пользовательск
 og_image_alt: Руководство, показывающее код, который обновляет заголовок диаграммы и переключает легенду в документе Word с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление заголовка диаграммы и переключение видимости легенды в Word с помощью Aspose.Words
 В этом учебнике показано, как программно изменять диаграмму внутри документа Word с помощью Aspose.Words for .NET. Вы научитесь вставлять столбчатую диаграмму, заменять её заголовок текстом, предоставленным пользователем, и управлять видимостью и наложением легенды в соответствии с предпочтениями пользователя. Эти шаги позволяют динамически настраивать отображение диаграммы без ручного редактирования.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Да — `InsertChart` возвращает объект `Shape`, котор�
 
 **Q: Можно ли разместить легенду в месте, отличном от правой стороны?**  
 A: Конечно; присвойте любое значение из перечисления `LegendPosition` (например, `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) свойству `chartLegend.Position`, чтобы переместить легенду в нужное место.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

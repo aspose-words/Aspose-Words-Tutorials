@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات تقسيم المستندات واستخراجها
-
 
 في عالم معالجة المستندات واستخراجها، تُعد Aspose.Words for Java أداةً فعّالة. سيرشدك هذا الدليل الشامل خلال الخطوات الأساسية لتقسيم المستندات واستخراجها باستخدام Aspose.Words for Java. سواءً كنت مطورًا محترفًا أو مبتدئًا في استخدام هذه المكتبة، سيساعدك هذا الدليل التفصيلي، مع أمثلة على شيفرة المصدر، على إتقان فن معالجة المستندات.
 
@@ -138,14 +131,3 @@ for (Table table : tables) {
 ### أين يمكنني الوصول إلى المزيد من دروس وموارد Aspose.Words for Java؟
 
 للحصول على دروس تعليمية وموارد إضافية، قم بزيارة وثائق Aspose: [https://reference.aspose.com/words/Java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

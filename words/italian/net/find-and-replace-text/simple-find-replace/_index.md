@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trova e sostituisci testo semplice in Word
 
 ## Introduzione
@@ -123,14 +117,3 @@ Assolutamente! Puoi sostituire il testo e applicare la formattazione utilizzando
 
 ### Aspose.Words supporta altre funzionalità di manipolazione del testo?
 Sì, Aspose.Words è una potente libreria che supporta varie funzionalità di manipolazione del testo e di elaborazione dei documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

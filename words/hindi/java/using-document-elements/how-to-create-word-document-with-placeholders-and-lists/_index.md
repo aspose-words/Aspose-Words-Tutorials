@@ -62,10 +62,6 @@ title: प्लेसहोल्डर और सूचियों के स
 url: /hi/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्लेसहोल्डर और सूचियों के साथ वर्ड डॉक्यूमेंट कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **वर्ड डॉक्यूमेंट बनाना** है, तो यह गाइड आपको बिल्कुल बताता है कैसे। हम **प्लेसहोल्डर टेक्स्ट सेट करना**, **सूची आइटम जोड़ना**, और **SDT** (Structured Document Tag) कंट्रोल्स को Aspose.Words for .NET के साथ कैसे उपयोग करें, इस पर चर्चा करेंगे।
@@ -228,8 +224,3 @@ namespace WordSdtDemo
 - [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words for .NET का उपयोग करके Word डॉक्यूमेंट में स्टाइल्ड टेबल बनाएं](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

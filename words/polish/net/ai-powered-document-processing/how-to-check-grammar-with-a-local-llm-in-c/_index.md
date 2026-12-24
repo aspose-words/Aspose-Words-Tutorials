@@ -23,10 +23,6 @@ title: Jak sprawdzić gramatykę przy użyciu lokalnego LLM w C#
 url: /pl/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sprawdzić gramatykę przy użyciu lokalnego LLM w C#
 
 Zastanawiałeś się kiedyś **jak sprawdzić gramatykę** w dokumencie Word bez wysyłania tekstu do chmury? Nie jesteś sam. Wielu programistów chce prywatności modelu hostowanego samodzielnie, jednocześnie uzyskując sugestie napędzane AI. W tym przewodniku przeprowadzimy Cię przez rejestrację własnego LLM, konfigurację Aspose.Words do jego użycia oraz w końcu **jak zapisać poprawione** pliki — wszystko w czystym C#.
@@ -190,8 +186,3 @@ Te rozszerzenia pozwalają zbudować w pełni funkcjonalną platformę „gramat
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej — chętnie pomogę dopasować konfigurację.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

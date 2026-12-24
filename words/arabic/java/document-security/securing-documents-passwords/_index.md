@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأمين المستندات بكلمات مرور
 
-
 استغل قوة Aspose.Words لجافا لتأمين مستنداتك بكلمات مرور. في هذا الدليل الشامل، سنشرح لك كل خطوة، ونزودك بالشفرة المصدرية ورؤى الخبراء. احمِ بياناتك الحساسة بسهولة مع Aspose.Words لجافا.
-
 
 ## مقدمة
 
@@ -94,14 +86,3 @@ doc.save("path/to/your/secured/document.docx");
 يُعد تأمين مستنداتك بكلمات مرور خطوة أساسية في حماية البيانات. يُبسط Aspose.Words for Java هذه العملية، ويجعلها في متناول المطورين. باتباع هذا الدليل المفصل واستخدام الكود المصدري المُرفق، يمكنك تأمين مستنداتك القيّمة بثقة.
 
 حافظ على بياناتك آمنة مع Aspose.Words for Java، وقم بتمكين أمان مستنداتك اليوم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความตัวหนา
 
 ## การแนะนำ
@@ -78,14 +72,3 @@ Aspose.Words มีตัวเลือกการจัดรูปแบบ�
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Words หรือไม่?
 คุณสามารถใช้ Aspose.Words ได้โดยใช้สิทธิ์ทดลองใช้งานฟรีหรือใบอนุญาตชั่วคราว แต่หากต้องการฟังก์ชันการทำงานเต็มรูปแบบ ขอแนะนำให้ซื้อใบอนุญาต ดูข้อมูลเพิ่มเติม [ซื้อ](https://purchase.aspose.com/buy) หน้าเพื่อดูรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

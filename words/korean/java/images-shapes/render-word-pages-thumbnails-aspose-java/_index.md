@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 문서 페이지를 썸네일로 렌더링하는 방법
 
 ## 소개
@@ -215,13 +208,3 @@ A3: 네, 텍스트 앤티앨리어싱과 같은 렌더링 힌트를 설정하고
 
 **질문 4: 문서를 렌더링할 때 흔히 발생하는 문제는 무엇인가요?**
 A4: 일반적인 문제로는 잘못된 문서 경로, 권한 부족, 메모리 제한 등이 있습니다. 최적의 성능을 위해 환경이 올바르게 구성되어 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

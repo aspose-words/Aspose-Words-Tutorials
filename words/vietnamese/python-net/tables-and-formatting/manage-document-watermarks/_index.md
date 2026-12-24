@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và định dạng hình mờ cho tính thẩm mỹ của tài liệu
-
 
 Watermark đóng vai trò là một yếu tố tinh tế nhưng có tác động mạnh mẽ trong tài liệu, thêm một lớp chuyên nghiệp và thẩm mỹ. Với Aspose.Words for Python, bạn có thể dễ dàng tạo và định dạng watermark để tăng cường sức hấp dẫn trực quan cho tài liệu của mình. Hướng dẫn này sẽ hướng dẫn bạn từng bước trong quy trình thêm watermark vào tài liệu của mình bằng cách sử dụng API Aspose.Words for Python.
 
@@ -154,14 +147,3 @@ Mặc dù hình mờ không thể được bảo vệ hoàn toàn, bạn có th�
 Có, Aspose.Words for Python tương thích với cả môi trường Windows và Linux.
 
 Để biết thêm chi tiết và tài liệu tham khảo API toàn diện, hãy truy cập tài liệu Aspose.Words: [Tài liệu tham khảo API Aspose.Words cho Python](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

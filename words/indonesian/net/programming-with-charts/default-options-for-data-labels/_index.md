@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Default Untuk Label Data Dalam Bagan
 
 ## Perkenalan
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Langkah 1: Buat Dokumen Baru
-
 
 Perjalanan dimulai dengan membuat dokumen baru dan menginisialisasi `DocumentBuilder`. Itu `DocumentBuilder` Kelas menyediakan serangkaian metode untuk memanipulasi konten dokumen dengan mudah.
 
@@ -150,16 +143,3 @@ Ya, Aspose.Words kompatibel dengan .NET Core. Anda dapat menemukan informasi leb
 
 ### Bagaimana saya dapat membeli lisensi untuk Aspose.Words?
 Anda dapat membeli lisensi dari [Toko Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

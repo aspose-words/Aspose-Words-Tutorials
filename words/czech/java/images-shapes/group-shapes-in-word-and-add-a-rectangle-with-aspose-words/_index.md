@@ -51,10 +51,6 @@ title: Seskupte tvary ve Wordu a přidejte obdélník pomocí Aspose.Words
 url: /cs/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skupinování tvarů ve Wordu a přidání obdélníku pomocí Aspose.Words
 
 Pokud potřebujete **group shapes in Word** a zároveň programově přidat obdélník, tento průvodce vám poskytne kompletní, připravené k okamžitému spuštění řešení. Ukážeme vám přesně, jak vložit skupinový tvar, přidat obdélníkový tvar, nastavit velikost tvaru a nakonec dokument uložit, abyste mohli výsledek okamžitě zobrazit.
@@ -201,8 +197,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak převést Word do PDF pomocí Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

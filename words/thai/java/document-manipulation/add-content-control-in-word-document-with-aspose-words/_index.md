@@ -35,10 +35,6 @@ title: เพิ่มการควบคุมเนื้อหาในเ�
 url: /th/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม content control ในเอกสาร Word ด้วย Aspose.Words
 
 หากคุณต้องการ **add content control in Word document** อย่างโปรแกรมมิ่ง บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรด้วย Aspose.Words for .NET ไม่ว่าคุณจะสร้างบริการสร้างเอกสาร (document‑generation) หรืออัตโนมัติการสร้างแบบฟอร์ม คุณจะได้เรียนรู้วิธีแทรก Structured Document Tag (SDT) แบบ plain‑text และตั้งชื่อที่มีความหมายให้กับมัน
@@ -225,8 +221,3 @@ Ready to go further? Explore these related topics:
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

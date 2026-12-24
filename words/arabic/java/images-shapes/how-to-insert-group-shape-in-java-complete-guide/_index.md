@@ -61,10 +61,6 @@ title: كيفية إدراج مجموعة أشكال في جافا – دليل 
 url: /ar/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج شكل مجموعة في Java – دليل كامل
 
 هل تساءلت يومًا **كيفية إدراج شكل مجموعة** في مستند Word باستخدام Java؟ لست وحدك. سواء كنت تبني مولد تقارير أو منشئ منشورات ديناميكي، فإن تجميع الأشكال يحافظ على ترتيب التخطيط ويسهل إدارة الكود.
@@ -226,8 +222,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

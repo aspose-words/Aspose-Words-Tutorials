@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar prefixo de nome de classe CSS
 
 ## Introdução
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Por fim, vamos salvar o documento como um arquivo HTML com nossas opções configuradas.
 
-
 Especifique o caminho do arquivo HTML de saída e salve o documento.
 
 ```csharp
@@ -135,14 +128,3 @@ Com certeza! Você pode salvar o documento em um fluxo passando o objeto de flux
 
 ### Como obtenho suporte se tiver problemas?
 Você pode obter suporte do [Fórum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

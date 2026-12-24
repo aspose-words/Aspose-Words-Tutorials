@@ -55,10 +55,6 @@ title: Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban
 url: /hu/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban
 
 Ha **téglalap alakzatot** szeretne hozzáadni egy Word dokumentumhoz Java-val, ez az útmutató lépésről lépésre végigvezet a folyamaton. Megtanulja, hogyan **állítsa be az alakzat méretét**, **csoportosítson több alakzatot**, és hogyan **csatolja az alakzatot a csoporthoz** anélkül, hogy elhagyja az IDE-t.
@@ -237,14 +233,8 @@ Kísérletezzen különböző méretekkel, színekkel és további alakzat típu
 
 ## Mit tanuljon meg legközelebb?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

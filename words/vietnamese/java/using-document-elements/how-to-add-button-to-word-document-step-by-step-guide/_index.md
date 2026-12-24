@@ -45,10 +45,6 @@ title: Cách Thêm Nút Vào Tài Liệu Word – Hướng Dẫn Từng Bước
 url: /vi/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Nút Vào Tài Liệu Word – Hướng Dẫn Đầy Đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách thêm nút vào tài liệu Word** mà không cần mở giao diện người dùng và nhấp chuột không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần nhúng các điều khiển tương tác một cách lập trình—hãy nghĩ đến nút “Submit” trong một mẫu mà sau này người dùng cuối sẽ điền. Tin tốt? Với Aspose.Words for Java, bạn có thể thực hiện trong vài dòng mã.
@@ -232,8 +228,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: حفظ DOCX كـ TXT – تصدير معادلات Word إلى LaTeX
 url: /ar/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ DOCX كـ TXT – تصدير معادلات Word إلى LaTeX
 
 هل احتجت يوماً إلى **save docx as txt** لكنك كنت قلقاً من أن تختفي المعادلات المتقنة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحاولون استخراج النص العادي من ملف Word ولا يزالون بحاجة إلى الرياضيات بصيغة يفهمها الأدوات اللاحقة.  
@@ -216,8 +212,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## عينة كاملة من البداية إلى النهاية (بدون قطع مفقودة)
 
 فيما يلي **الكامل** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

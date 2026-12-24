@@ -39,10 +39,6 @@ title: Как установить свойство Hidden у Shape в Aspose.Wo
 url: /ru/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить свойство скрытия фигуры в Aspose.Words для C#
 
 Если вам нужно **установить свойство скрытия фигуры** в документе Word, этот учебник покажет точные шаги с использованием Aspose.Words для .NET. Независимо от того, создаёте ли вы движок шаблонов, генерируете отчёты или внедряете логотип, который должен оставаться невидимым, вы узнаете, как вставить изображение и скрыть фигуру, чтобы она никогда не появлялась в пользовательском интерфейсе или при печати.
@@ -202,8 +198,3 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

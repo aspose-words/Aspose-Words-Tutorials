@@ -29,10 +29,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมใน Python – บทแนะนำ Aspose.Words
 
 เคยสงสัย **วิธีสร้างรูปสี่เหลี่ยม** ในเอกสาร Word ขณะเขียนโค้ดด้วย Python หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องเพิ่มองค์ประกอบภาพอย่างรวดเร็ว—เช่น กล่องสีที่มีเงาเบา ๆ—แล้วส่งออกเป็น PDF  
@@ -228,8 +224,3 @@ print(f"Document saved to {output_path}")
 บทแนะนำต่อไปนี้เกี่ยวข้องโดยตรงกับเทคนิคที่ใช้ในคู่มือนี้และช่วยขยายความสามารถของคุณ:
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

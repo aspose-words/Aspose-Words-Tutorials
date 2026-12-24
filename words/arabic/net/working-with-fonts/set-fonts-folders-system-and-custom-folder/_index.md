@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نظام مجلدات الخطوط والمجلد المخصص
 
 ## مقدمة
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersSystemAndCustomFolder.pdf");
 ### كيف أتعامل مع إشعارات استبدال الخط؟
 
 يمكنك التعامل مع إشعارات استبدال الخط باستخدام `FontSettings` الصف `FontSubstitutionWarning` حدث.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

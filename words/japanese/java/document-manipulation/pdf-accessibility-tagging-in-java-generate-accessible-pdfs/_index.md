@@ -50,10 +50,6 @@ title: JavaでのPDFアクセシビリティタグ付け – アクセシブル�
 url: /ja/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでのPDFアクセシビリティタグ付け – アクセシブルPDFの生成
 
 Ever needed **pdf accessibility tagging** in Java but weren’t sure where to start? You’re not the only one. Whether you’re building an e‑learning platform or a government portal, delivering PDFs that meet PDF/UA‑1 standards is a must‑have for inclusive design. In this guide we’ll walk through a complete, ready‑to‑run example that shows you how to **generate accessible pdf** files, **export accessible pdf** documents, and **add accessibility tags** using the Aspose.PDF for Java library.
@@ -296,8 +292,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

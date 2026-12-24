@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aligner sur la grille dans un document Word
 
 ## Introduction
@@ -146,14 +140,3 @@ Non, l’activation de l’option Aligner sur la grille n’a pas d’impact sig
 
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?
 Visitez le [documentation](https://reference.aspose.com/words/net/) pour des informations détaillées et des exemples.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

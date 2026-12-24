@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metafájlok konvertálása EMF vagy WMF formátumba
 
 ## Bevezetés
@@ -115,14 +109,3 @@ Abszolút! Több HTML-fájlon keresztül is végigmehetsz, ugyanazt a folyamatot
 
 ### Hol találok további forrásokat és támogatást az Aspose.Words for .NET-hez?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/words/net/) és kapj támogatást az Aspose közösségtől [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

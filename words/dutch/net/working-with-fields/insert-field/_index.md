@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veld invoegen
 
 ## Invoering
@@ -110,14 +104,3 @@ Ja, u kunt het invoegen van velden in bulk automatiseren door uw gegevens te doo
 
 ### Waar kan ik meer gedetailleerde documentatie over Aspose.Words voor .NET vinden?  
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

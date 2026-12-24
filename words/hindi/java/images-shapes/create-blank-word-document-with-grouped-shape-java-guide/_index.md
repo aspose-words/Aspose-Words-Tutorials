@@ -52,10 +52,6 @@ title: समूहित आकार के साथ खाली वर्�
 url: /hi/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # समूहित आकार के साथ खाली वर्ड दस्तावेज़ बनाएं – जावा गाइड
 
 क्या आपने कभी सोचा है कि **create blank word document** कैसे बनाएं जिसमें पहले से ही एक सुन्दर समूहित आकार हो? शायद आप एक रिपोर्ट टेम्पलेट बना रहे हैं, या आपको लोगो और कैप्शन के लिए एक प्लेसहोल्डर चाहिए। किसी भी तरह, समस्या आम है: आप एक खाली फ़ाइल से शुरू करते हैं, फिर आपको एक समूह जोड़ना पड़ता है, उसके अंदर एक आयत डालनी पड़ती है, और अंत में एक छवि एम्बेड करनी पड़ती है—सब प्रोग्रामेटिकली।
@@ -200,8 +196,3 @@ public class GroupShapeExample {
 - [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयत आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

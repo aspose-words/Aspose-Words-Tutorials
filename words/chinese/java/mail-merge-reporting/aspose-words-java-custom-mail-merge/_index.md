@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words for Java 中自定义数据源的邮件合并
 
 ## 介绍
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - 这是 `IMailMergeDataSource` 允许您在 Aspose.Words 中使用自定义 Java 对象进行邮件合并。
 2. **如何处理邮件合并中的嵌套数据结构？**
    - 使用 `getChildDataSource` 方法来有效地管理层次关系。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

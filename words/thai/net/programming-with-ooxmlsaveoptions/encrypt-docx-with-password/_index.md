@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัส Docx ด้วยรหัสผ่าน
 
 ## การแนะนำ
@@ -100,15 +94,3 @@ Aspose.Words สำหรับ .NET จัดการเอกสาร Word �
 ### Aspose.Words สำหรับ .NET รองรับการเข้ารหัสแบบแบตช์ของเอกสารหลายฉบับหรือไม่
 
 ใช่ คุณสามารถเขียนสคริปต์เพื่อวนซ้ำเอกสารหลายฉบับและใช้การเข้ารหัสกับแต่ละฉบับโดยใช้ขั้นตอนเดียวกับที่อธิบายไว้ในบทช่วยสอนนี้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

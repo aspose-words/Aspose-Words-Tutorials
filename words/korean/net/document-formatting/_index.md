@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 서식
-
 
 이 튜토리얼은 텍스트, 단락, 표, 이미지 등의 서식 지정 등 다양한 측면을 다룹니다. Aspose.Words를 사용하여 문서 서식을 지정하는 과정을 단계별로 안내하는 명확한 코드 예제와 단계별 설명을 제공합니다. 초보자든 숙련된 개발자든 이 튜토리얼은 Aspose.Words for .NET을 사용하여 문서 서식을 지정하는 기술을 향상시키는 데 유용한 자료가 될 것입니다.
 
@@ -30,14 +23,3 @@
 | [Word 문서에서 아시아 문자 단락 간격 및 들여쓰기 변경](./change-asian-paragraph-spacing-and-indents/) | Aspose.Words for .NET을 사용하여 Word 문서에서 아시아 문단 간격과 들여쓰기를 변경하는 방법을 이 포괄적인 단계별 가이드를 통해 알아보세요. |
 | [Word 문서에서 격자에 맞춤](./snap-to-grid/) | Aspose.Words for .NET을 사용하여 Word 문서에서 '눈금에 맞춤' 기능을 활성화하는 방법을 알아보세요. 이 자세한 튜토리얼에서는 필수 구성 요소, 단계별 가이드 및 FAQ를 다룹니다. |
 | [Word 문서에서 단락 스타일 구분 기호 가져오기](./get-paragraph-style-separator/) 이 포괄적인 단계별 튜토리얼을 통해 Aspose.Words for .NET을 사용하여 Word 문서에서 문단 스타일 구분 기호를 식별하고 처리하는 방법을 알아보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

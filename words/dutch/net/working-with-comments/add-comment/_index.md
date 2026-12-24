@@ -72,23 +72,11 @@ og_description: Voeg een auteurscommentaar toe aan een specifieke alinea en expo
 og_image_alt: Handleiding die laat zien hoe je een commentaar toevoegt aan een alinea in een Word‑document met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een Comment invoegen op een specifieke alinea in een Word‑document met Aspose.Words voor .NET
 Met Aspose.Words voor .NET kun je programmatisch commentaar toevoegen aan Word‑bestanden. Deze tutorial leidt je door het maken van een nieuw document, het invoegen van drie alinea's, het vinden van de tweede alinea, en het koppelen van een commentaar dat auteur‑ en datum‑informatie bevat. Uiteindelijk wordt het document opgeslagen als een DOCX‑bestand waarbij het commentaar behouden blijft.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: In dit fragment is het commentaar gekoppeld aan de volledige `Paragraph` via 
 
 **Q: Moet ik handmatig commentaarmarkers invoegen, of regelt `AppendChild` dat?**  
 A: `AppendChild` voegt de `Comment`‑node toe aan de kindcollectie van de alinea, en Aspose.Words genereert automatisch de benodigde commentaar‑begin/eind‑markers wanneer het document wordt opgeslagen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

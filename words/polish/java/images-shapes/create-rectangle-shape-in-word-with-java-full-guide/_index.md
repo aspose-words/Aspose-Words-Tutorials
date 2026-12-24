@@ -24,14 +24,6 @@ title: Utwórz prostokątny kształt w Wordzie za pomocą Javy – pełny przewo
 url: /pl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie prostokątnego kształtu w Wordzie przy użyciu Java – Pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć prostokątny kształt** w dokumencie Word, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy próbują rysować grafikę w Wordzie programowo. Dobra wiadomość? Dzięki Aspose.Words for Java możesz w kilka sekund dodać prostokąt na stronę, nadać mu ładny cień i zapisać plik. W tym tutorialu przejdziemy krok po kroku, **jak dodać cień**, **ustawić kolor cienia** oraz **utworzyć dokument Word** od podstaw.  
@@ -217,8 +209,3 @@ Teraz, gdy wiesz **jak dodać cień**, rozważ zgłębienie następujących tema
 * **Jak ustawić kolor cienia** dla fragmentów tekstu – nadaje tytułom subtelny podniesiony efekt.
 * **Tworzenie dokumentu Word** z tabelami i obrazami – połącz kształty z inną zawartością.
 * **Jak tworzyć animacje kształtów** przy użyciu wbudowanych funkcji Worda
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

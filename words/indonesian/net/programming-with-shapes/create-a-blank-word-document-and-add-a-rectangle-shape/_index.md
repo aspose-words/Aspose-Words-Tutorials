@@ -54,10 +54,6 @@ title: Buat dokumen Word kosong dan tambahkan bentuk persegi panjang
 url: /id/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan tambahkan bentuk persegi panjang
 
 Jika Anda membutuhkan pembuatan **dokumen Word kosong** yang juga berisi sebuah bentuk yang tidak ingin muncul di tata letak, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk .NET. Anda akan melihat contoh lengkap yang dapat dijalankan yang membuat dokumen baru, menambahkan bentuk persegi panjang, menyembunyikan bentuk tersebut, dan menyimpan file—tanpa alat tambahan.
@@ -229,9 +225,3 @@ Sebuah shape tersembunyi menambahkan payload XML yang sama dengan shape yang ter
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

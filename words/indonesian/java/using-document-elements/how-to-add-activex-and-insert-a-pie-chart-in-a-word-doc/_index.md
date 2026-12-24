@@ -37,10 +37,6 @@ title: Cara menambahkan ActiveX dan menyisipkan diagram lingkaran di dokumen Wor
 url: /id/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan ActiveX dan menyisipkan diagram pai dalam dokumen Word
 
 Jika Anda perlu **menambahkan ActiveX** kontrol dan menyisipkan diagram dalam dokumen Word, tutorial ini menunjukkan solusi lengkap yang dapat dijalankan. Dengan menggunakan Aspose.Words Anda dapat menempatkan ActiveX CommandButton, membuat diagram pai, meletuskan satu irisan untuk penekanan, dan akhirnya **menyimpan sebagai DOCX** hanya dalam beberapa baris C#.
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

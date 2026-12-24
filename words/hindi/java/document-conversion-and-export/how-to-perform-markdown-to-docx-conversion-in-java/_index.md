@@ -54,10 +54,6 @@ title: जावा में मार्कडाउन को DOCX में 
 url: /hi/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में markdown को docx में परिवर्तित करने का तरीका
 
 यदि आपको जावा में विश्वसनीय **markdown to docx conversion** चाहिए, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे करें। आप यह भी सीखेंगे **markdown को परिवर्तित करना** जबकि **पाठ स्वरूपण को संरक्षित करना**, जिसमें रेखांकित (underlined) पाठ भी शामिल है।
@@ -301,17 +297,10 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 
 आपके पास अब एक ठोस, प्रोडक्शन‑रेडी समाधान है
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서의 문단 및 텍스트 스타일 지정
 
 ## 소개
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // 하단 여백(포인트)
 이 종합 가이드에서는 Aspose.Words for Java의 강력한 기능을 살펴보고 문서의 단락과 텍스트 스타일을 지정하는 방법을 알아봅니다. 기본적인 텍스트 조작부터 고급 기능까지, 프로그래밍 방식으로 문서를 만들고, 서식을 지정하고, 개선하는 방법을 익혔습니다. Aspose.Words for Java는 개발자가 문서 서식 지정 작업을 효율적으로 자동화할 수 있도록 지원합니다. 다양한 기능을 꾸준히 연습하고 실험하여 Aspose.Words for Java를 활용한 문서 스타일 지정에 능숙해지세요.
 
 이제 Aspose.Words for Java를 사용하여 문서의 단락과 텍스트에 스타일을 지정하는 방법을 확실히 이해했으니, 이제 특정 요구 사항에 맞춰 아름답고 서식이 적용된 문서를 만들 준비가 되었습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile Word'ü Markdown'a Dönüştür – Görsel Çıkarma İçeren Tam
 url: /tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a C# ile Dönüştür – Görsel Çıkarma İçeren Tam Kılavuz
 
 Word'ü **Markdown'a dönüştürmeniz** gerektiğinde gömülü resimlerle uğraşmak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok geliştirici, dönüşümün resimleri rastgele bir dağınıklığa bıraktığında ve markdown dosyasında kırık bağlantılar oluştuğunda takılı kalıyor.  
@@ -246,8 +242,3 @@ Deneyin: adlandırma şemasını değiştirin, markdown'ı bir statik site üret
 Daha fazla senaryoyu merak ediyorsanız—örneğin tabloları dönüştürmek, özel stilleri korumak ya da büyük toplu işlemler—bir yorum bırakın ya da **c# convert docx markdown** ve ileri Aspose.Words teknikleriyle ilgili diğer rehberlerimize göz atın.
 
 İyi kodlamalar, ve markdown'ınız her zaman kusursuz render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

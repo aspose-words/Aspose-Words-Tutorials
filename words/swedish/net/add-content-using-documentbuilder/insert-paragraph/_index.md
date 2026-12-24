@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga stycke i Word-dokument
 
 ## Introduktion
@@ -96,15 +90,3 @@ Ja, du kan kryptera och säkra dina dokument programmatiskt med Aspose.Words fö
 
 ### Var kan jag hitta mer hjälp och support för Aspose.Words för .NET?
 Besök [Aspose.Words-forum](https://forum.aspose.com/c/words/8) för stöd och diskussioner i samhället.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

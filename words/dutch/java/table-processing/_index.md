@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelverwerking eenvoudig gemaakt
-
 
 Aspose.Words voor Java biedt een uitgebreide set API's voor tabelverwerking, waarmee ontwikkelaars efficiënt tabellen in Word-documenten kunnen maken, bewerken en opmaken. Met Aspose.Words kunnen ontwikkelaars eenvoudig rijen en kolommen toevoegen of verwijderen, cellen samenvoegen en splitsen, celeigenschappen instellen en tabellen dynamisch vullen met gegevens via samenvoeging.
 
@@ -29,7 +22,6 @@ Hier zijn enkele voordelen van het gebruik van Aspose.Words voor Java voor tabel
 * Gebruiksvriendelijke API's
 * Ondersteuning voor een breed scala aan documentformaten
 * Hoge prestaties en schaalbaarheid
-
 
 ## Zelfstudies voor tabelverwerking
 
@@ -47,13 +39,3 @@ Leer hoe je tabellen en rijen in documenten maakt met Aspose.Words voor Java. Vo
 Beheers de kunst van het opmaken van tabellen in documenten met Aspose.Words voor Java. Ontdek stapsgewijze instructies en broncodevoorbeelden voor nauwkeurige tabelopmaak.
 ### [Inhoudsopgave Generatie](./table-contents-generation/)
 Leer hoe je een dynamische inhoudsopgave maakt met Aspose.Words voor Java. Beheers het genereren van inhoudsopgaven met stapsgewijze instructies en broncodevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Αποθήκευση docx ως pdf με Java – Πλήρης Οδηγό�
 url: /el/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως pdf με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε docx ως pdf** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να αυτοματοποιήσουν τις ροές εργασίας Word‑to‑PDF.
@@ -204,8 +200,3 @@ public class DocxToPdfConverter {
 ![προεπισκόπηση εξόδου αποθήκευσης docx ως pdf](https://example.com/images/save-docx-as-pdf.png "αποθήκευση docx ως pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

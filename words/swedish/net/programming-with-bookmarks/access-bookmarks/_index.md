@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till bokmärken i Word-dokument
 
 ## Introduktion
@@ -139,15 +133,3 @@ Ja, du kan ta bort ett bokmärke genom att ringa `Remove` metod på bokmärkesob
 
 ### Är Aspose.Words för .NET kompatibelt med .NET Core?
 Ja, Aspose.Words för .NET är kompatibelt med .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

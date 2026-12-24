@@ -63,10 +63,6 @@ title: Jak wstawić grupowy kształt w Javie – kompletny przewodnik
 url: /pl/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wstawić grupowy kształt w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wstawić grupowy kształt** w dokumencie Word przy użyciu Javy? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz generator raportów, czy dynamiczny kreator ulotek, grupowanie kształtów utrzymuje układ w porządku i kod w łatwej do zarządzania formie.
@@ -228,8 +224,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Utwórz prostokątny kształt w Wordzie z Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

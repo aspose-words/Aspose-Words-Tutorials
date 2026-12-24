@@ -57,23 +57,11 @@ og_description: 一步一步的程式碼示範，建立固定欄寬、文字垂�
 og_image_alt: 螢幕截圖顯示使用 Aspose.Words for .NET 建立的 Word 文件，其中的表格具備固定欄寬、儲存格內旋轉文字以及已定義的列高。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中建立旋轉文字表格
 本教學說明如何產生 Word 文件並加入一個欄寬固定、列高精確且儲存格文字垂直旋轉的表格。您將學會設定垂直對齊、套用文字方向、為每個儲存格填入內容，最後儲存文件——全部使用 Aspose.Words for .NET。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -111,12 +99,3 @@ A: 可以——在每次呼叫 `builder.EndRow();` 之前，設定 `builder.RowF
 
 **Q: 在使用 `TextOrientation.Upward` 或 `Downward` 後，如何將文字方向恢復為預設？**  
 A: 在寫入下一個儲存格前，將 `builder.CellFormat.Orientation = TextOrientation.Horizontal;` 指定回水平，即可重設文字方向。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

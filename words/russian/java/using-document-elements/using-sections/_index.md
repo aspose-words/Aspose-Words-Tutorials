@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование разделов в Aspose.Words для Java
 
-
 Если вы хотите управлять разделами в своих приложениях Java с помощью Aspose.Words, вы попали по адресу. В этом подробном руководстве мы проведем вас через процесс шаг за шагом, используя предоставленный исходный код.
-
 
 ## Введение
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 Вы можете приобрести лицензию на Aspose.Words для Java [здесь](https://purchase.aspose.com/buy).
 
 Начните работу с Aspose.Words для Java уже сегодня и расширьте свои возможности обработки документов!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

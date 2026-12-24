@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Docx sang Markdown
 
 ## Giới thiệu
@@ -74,15 +68,3 @@ Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.co
 
 ### Tôi có thể nhận được sự hỗ trợ từ cộng đồng cho Aspose.Words dành cho .NET ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ của cộng đồng và tương tác với những người dùng khác [đây](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

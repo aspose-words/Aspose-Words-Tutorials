@@ -55,10 +55,6 @@ title: Jak uložit docx jako prostý text a exportovat rovnice do LaTeXu – kro
 url: /cs/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit docx jako prostý text a exportovat rovnice do LaTeXu
 
 Pokud potřebujete **how to save docx** soubory uložit jako prostý text a zároveň zachovat každou rovnici ve formátu LaTeX, tento průvodce vám přesně ukáže, jak na to. Na konci tutoriálu budete schopni převést dokument Word na soubor `.txt`, exportovat všechny rovnice Office Math do LaTeXu a zachovat původní rozvržení textu.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést a uložit docx jako txt pomocí Aspose.Words pro Java API – Export rovnic Word do LaTeXu](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [uložit docx jako txt – Export rovnic Word do LaTeXu s C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Jak uložit docx jako txt s rovnicemi LaTeX pomocí Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doc in Docx konvertieren
 
 ## Einführung
@@ -82,15 +76,3 @@ Sie können eine Lizenz kaufen [Hier](https://purchase.aspose.com/buy).
 
 ### Wo erhalte ich Support für Aspose.Words?
 Für Unterstützung besuchen Sie die Aspose.Words [Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

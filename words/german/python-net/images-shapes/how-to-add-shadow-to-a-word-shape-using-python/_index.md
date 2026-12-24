@@ -57,10 +57,6 @@ title: Wie man einem Word‑Shape mit Python einen Schatten hinzufügt
 url: /de/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einem Word‑Formobjekt mit Python einen Schatten hinzufügt
 
 Wenn Sie **wie man einem Formobjekt einen Schatten hinzufügt** in einem Word‑Dokument benötigen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie lernen, wie man den Schatten‑Effekt anwendet, einen Schatten‑Effekt erstellt und das Word‑Dokument speichert, ohne Ihre IDE zu verlassen.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Word‑Dokument in Java erstellen – Rechteck‑Form mit Schatten‑Effekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wie man Markdown aus Word speichert – Vollständiger Python‑Leitfaden](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

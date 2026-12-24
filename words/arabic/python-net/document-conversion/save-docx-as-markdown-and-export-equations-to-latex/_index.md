@@ -66,10 +66,6 @@ title: حفظ ملف docx كـ markdown وتصدير المعادلات إل
 url: /ar/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown وتصدير المعادلات إلى LaTeX
 
 إذا كنت بحاجة إلى **save docx as markdown** مع الحفاظ على معادلات Office Math المعقدة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. من خلال تكوين وضع التصدير المناسب يمكنك **convert word equations to latex** وإنتاج ملف Markdown نظيف يعمل مع أي مولد مواقع ثابتة أو خط أنابيب توثيق.
@@ -239,9 +235,3 @@ if __name__ == "__main__":
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

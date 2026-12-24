@@ -24,10 +24,6 @@ title: DOCX को TXT के रूप में सहेजें – Word �
 url: /hi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को TXT के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपको कभी **save docx as txt** करने की ज़रूरत पड़ी है लेकिन डर था कि आपके जटिल समीकरण गायब हो जाएंगे? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे Word फ़ाइल से plain‑text निकालने की कोशिश करते हैं और फिर भी गणित को ऐसे फ़ॉर्मेट में चाहिए होता है जिसे डाउनस्ट्रीम टूल्स समझ सकें।  
@@ -212,8 +208,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 ## पूर्ण End‑to‑End नमूना (कोई हिस्सा नहीं छूटा)
 
 नीचे है **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

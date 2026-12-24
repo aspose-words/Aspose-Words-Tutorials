@@ -72,10 +72,6 @@ title: Πώς να κρύψετε σχήμα στο Word χρησιμοποιώ�
 url: /el/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κρύψετε σχήμα στο Word χρησιμοποιώντας Aspose.Words
 
 Αν χρειάζεστε **να κρύψετε σχήμα στο Word** κατά τη δημιουργία εγγράφων προγραμματιστικά, το Aspose.Words το κάνει εύκολο. Σε αυτόν τον οδηγό θα δείτε ακριβώς πώς να δημιουργήσετε ένα έγγραφο Word aspose, να εισάγετε σχήμα ορθογωνίου word, και στη συνέχεια να κρύψετε αυτό το σχήμα ώστε να μην εμφανίζεται στη διάταξη. Παρέχεται το πλήρες, εκτελέσιμο παράδειγμα ώστε να το αντιγράψετε‑επικολλήσετε στο IDE σας και να δείτε το αποτέλεσμα αμέσως.
@@ -289,8 +285,3 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

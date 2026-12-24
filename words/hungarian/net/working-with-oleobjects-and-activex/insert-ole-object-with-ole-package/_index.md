@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole objektum beszúrása Wordbe Ole csomaggal
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Igen, az Aspose.Words támogatja mind a .NET Framework, mind a .NET Core verzió
 
 ### Szerkeszthetem a beágyazott OLE objektumot a Word dokumentumon belül?
 Nem, az OLE objektumot nem szerkesztheted közvetlenül a Wordben. Meg kell nyitnod a natív alkalmazásában.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

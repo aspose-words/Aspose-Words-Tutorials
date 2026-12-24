@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi File Teks Ke Dokumen Word
 
 ## Perkenalan
@@ -74,14 +68,3 @@ Ya, Anda dapat memproses beberapa file teks secara batch menggunakan API Aspose.
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Words?
 Kunjungi [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) Dan [forum dukungan](https://forum.aspose.com/c/words/8) untuk informasi dan bantuan lebih lanjut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

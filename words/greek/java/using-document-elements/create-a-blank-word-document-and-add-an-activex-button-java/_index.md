@@ -35,10 +35,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word και πρ�
 url: /el/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα κενό έγγραφο Word και προσθέστε ένα κουμπί ActiveX (Java)
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με Java και Aspose.Words. Θα μάθετε επίσης πώς να **προσθέσετε ένα κουμπί ActiveX**, **ορίσετε τη λεζάντα του κουμπιού** και **ορίσετε τις διαστάσεις του κουμπιού** ώστε ο έλεγχος να εμφανίζεται ακριβώς όπως το περιμένετε.
@@ -196,8 +192,3 @@ public class ActiveXButtonDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: إنشاء مستند Word جديد – دليل خطوة بخطوة لإ
 url: /ar/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word جديد – إضافة علامة مستند منسقة
 
 هل تساءلت يومًا كيف **create new word document** الذي يحتوي بالفعل على عنصر نائب جاهز للاستخدام لإدخال المستخدم؟ لست وحدك. في العديد من تطبيقات الأعمال تحتاج إلى ملف Word يحتوي على عنصر تحكم — فكر في حقل نموذج يقول “Enter text here” حتى يكتب المستخدم شيئًا.  
@@ -213,8 +209,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

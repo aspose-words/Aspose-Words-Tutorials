@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل نموذج المربع المنسدل في مستند Word
 
 يُسهّل Aspose.Words لـ .NET إنشاء مستندات Word ومعالجتها برمجيًا. في هذا المثال، ستتعلم كيفية إدراج حقل نموذج مربع منسدل في مستند Word. يتضمن المربع المنسدلة عناصر مُعرّفة مسبقًا مثل "واحد" و"اثنان" و"ثلاثة"، مع مجموعة اختيارات افتراضية. يوضح هذا البرنامج التعليمي خطوة بخطوة استخدام `DocumentBuilder` لإنشاء مستندات Word ديناميكية وتفاعلية بسهولة. مثالي للمطورين الذين يسعون إلى تحسين تطبيقات .NET الخاصة بهم باستخدام نماذج Word قابلة للتخصيص.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لاستخدام هذا المثال، يجب تثبيت Aspose.Words for .NET في بيئة التطوير لديك. اتبع الخطوات التالية:  
@@ -49,12 +37,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

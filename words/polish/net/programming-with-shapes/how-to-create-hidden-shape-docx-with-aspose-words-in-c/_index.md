@@ -37,10 +37,6 @@ title: Jak utworzyć ukryty kształt w pliku docx przy użyciu Aspose.Words w C#
 url: /pl/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć ukryty kształt docx przy użyciu Aspose.Words w C#
 
 Jeśli potrzebujesz **create hidden shape docx** plików programowo, ten tutorial pokazuje dokładne kroki przy użyciu Aspose.Words for .NET. Zobaczysz, jak **set shape fill color**, aby kształt był widoczny podczas edycji, a następnie **hide shape in Word document**, aby końcowy użytkownik nigdy go nie zobaczy, chyba że wyświetlane są ukryte obiekty.
@@ -166,8 +162,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz prostokątny kształt w Wordzie przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

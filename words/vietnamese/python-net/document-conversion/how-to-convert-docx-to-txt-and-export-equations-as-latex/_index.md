@@ -36,10 +36,6 @@ title: Cách chuyển đổi docx sang txt và xuất các phương trình dư�
 url: /vi/python/document-conversion/how-to-convert-docx-to-txt-and-export-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang txt và xuất các phương trình dưới dạng LaTeX
 
 Nếu bạn cần **chuyển đổi docx sang txt** và giữ mọi phương trình ở định dạng LaTeX, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình. Bạn sẽ học cách **trích xuất văn bản từ Word**, cấu hình các tùy chọn lưu, và cuối cùng **lưu Word dưới dạng txt** với mã LaTeX sạch sẽ.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [chuyển đổi docx sang txt và xuất các phương trình từ Word dưới dạng LaTeX – Hướng dẫn đầy đủ](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [lưu docx dưới dạng txt – Xuất Word Math sang LaTeX bằng Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [lưu docx dưới dạng txt – Hướng dẫn đầy đủ để xuất các phương trình Word](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

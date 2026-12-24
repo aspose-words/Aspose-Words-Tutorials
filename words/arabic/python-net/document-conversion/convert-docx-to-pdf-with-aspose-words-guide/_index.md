@@ -56,10 +56,6 @@ title: تحويل DOCX إلى PDF باستخدام Aspose.Words – دليل
 url: /ar/python/document-conversion/convert-docx-to-pdf-with-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل DOCX إلى PDF باستخدام Aspose.Words – دليل
 
 هل احتجت يومًا إلى **convert docx to pdf** لكن لم تكن متأكدًا من كيفية الحفاظ على الأشكال العائمة بشكل صحيح؟ لست وحدك—فالعديد من المطورين يواجهون مشكلة عندما يفقد إصدار PDF مخططًا أو يتحول مربع النص إلى خط عشوائي.  
@@ -219,8 +215,3 @@ for docx_file in source_folder.glob("*.docx"):
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

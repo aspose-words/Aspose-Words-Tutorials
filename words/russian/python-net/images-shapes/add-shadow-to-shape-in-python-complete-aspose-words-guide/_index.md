@@ -55,10 +55,6 @@ title: Добавить тень к фигуре в Python — полный г
 url: /ru/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить тень к фигуре в Python – полное руководство Aspose.Words
 
 Если вам нужно **add shadow to shape** в документе Word, этот учебник покажет, как сделать это с помощью Aspose.Words for Python. Независимо от того, создаёте ли вы генератор отчётов или сервис шаблонизации документов, вы научитесь добавлять тень к фигуре, применять размытие к фигуре и тонко настраивать внешний вид тени всего в нескольких строках кода.
@@ -277,8 +273,3 @@ if shape.is_group:
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

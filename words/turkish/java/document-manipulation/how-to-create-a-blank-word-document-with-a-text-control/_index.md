@@ -36,10 +36,6 @@ title: Metin denetimiyle boş bir Word belgesi nasıl oluşturulur
 url: /tr/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi ve metin denetimi nasıl oluşturulur
 
 Programlı olarak **boş bir Word belgesi oluşturmanız** gerektiğinde, bu kılavuz tam olarak nasıl yapılacağını gösterir. Düz metin denetimi eklemeyi, yer tutucu metni ayarlamayı ve sonunda **docx dosyasını** diske **kaydetmeyi** öğreneceksiniz.
@@ -195,17 +191,10 @@ Artık **boş bir Word belgesi oluşturma**, **düz metin denetimi ekleme**, **y
 
 Farklı yer tutucu değerleri ve denetim tipleriyle denemeler yapmaktan çekinmeyin—belge oluşturma, raporlamayı, sözleşmeleri ve tekrarlanan Word çıktısını otomatikleştirmenin güçlü bir yoludur. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gereken Konular
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words ile Tablo Kullanarak Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/build-table/)
 - [Aspose.Words ile Başlık ve Altbilgi Kullanarak Word Belgesi Oluştur](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

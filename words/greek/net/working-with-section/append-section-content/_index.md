@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ενότητας Περιεχόμενο λέξης
 
 ## Εισαγωγή
@@ -133,13 +127,3 @@ doc.Save("output.docx");
 ## 5. Μπορώ να χειριστώ άλλους τύπους εγγράφων με το Aspose.Words για .NET;
 
 Ναι, το Aspose.Words για .NET υποστηρίζει διάφορες μορφές εγγράφων, όπως DOCX, DOC, RTF, HTML, PDF και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

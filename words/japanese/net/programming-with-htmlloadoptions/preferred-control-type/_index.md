@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書で優先されるコントロールタイプ
 
 ## 導入
@@ -119,15 +113,3 @@ Aspose.Words for .NETは、複雑な要素を含むHTMLを包括的にサポー�
 
 ### Aspose.Words for .NET の無料試用版はありますか?
 はい、無料トライアルは以下からダウンロードできます。 [Aspose ウェブサイト](https://releases。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

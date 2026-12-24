@@ -49,10 +49,6 @@ title: إنشاء مستند Word جديد وإدراج عنصر تحكم الم
 url: /ar/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word جديد وإدراج عنصر تحكم المحتوى في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word جديد** برمجيًا، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Words for .NET. ستتعلم **إدراج عنصر تحكم المحتوى**، وتعيين **نص العنصر النائب**، وأخيرًا **حفظ مستند Word C#** كود يمكنك نسخه إلى مشروعك.
@@ -229,8 +225,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إدراج حقل نموذج إدخال نص في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

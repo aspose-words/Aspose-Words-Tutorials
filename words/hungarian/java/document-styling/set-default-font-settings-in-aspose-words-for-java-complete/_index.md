@@ -43,10 +43,6 @@ title: Alapértelmezett betűtípus beállítása az Aspose.Words for Java-ban �
 url: /hu/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett betűtípus-beállítások megadása az Aspose.Words for Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **állítsd be az alapértelmezett betűtípus-beállításokat** egy Word-dokumentum betöltésekor az Aspose.Words for Java‑val? Nem vagy egyedül. A hiányzó glifek egy kifinomult jelentést összezavart káoszzá változtathatnak, és a betűtípus‑helyettesítési figyelmeztetések korai elkapása órákat takarít meg a hibakeresésben.  
@@ -230,8 +226,3 @@ Van kérdésed vagy egy bonyolult betűtípus‑helyettesítési helyzet? Hagyj 
 - [Betűtípus tartalékbeállítások megadása](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Betűtípus tartalékbeállítások megadása](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Betűtípus tartalékbeállítások megadása](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

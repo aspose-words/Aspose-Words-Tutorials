@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 接收警告通知
 
 ## 介紹
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithFonts.ReceiveWarningNotification.pdf");
 ### Q5：是否可以取得 Aspose.Words 的臨時授權？
 
 是的，你可以從 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

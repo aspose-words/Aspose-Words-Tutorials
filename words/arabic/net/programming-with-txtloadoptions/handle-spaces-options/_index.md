@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات التعامل مع المسافات
 
 ## مقدمة
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.HandleSpacesOptions.docx");
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟  
 يمكنك زيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/) لمزيد من المعلومات والموارد التفصيلية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

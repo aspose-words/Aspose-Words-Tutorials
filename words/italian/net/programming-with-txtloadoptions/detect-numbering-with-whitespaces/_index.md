@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva la numerazione con spazi vuoti
 
 ## Introduzione
@@ -116,16 +110,3 @@ Questa funzionalità specifica è pensata su misura per Aspose.Words per .NET, p
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words per .NET?
 È possibile ottenere una licenza temporanea dal [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) pagina.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

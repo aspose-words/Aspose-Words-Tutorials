@@ -31,10 +31,6 @@ title: Đăng ký Callback Cảnh báo trong Java – Hướng dẫn Lập trìn
 url: /vi/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đăng ký Callback Cảnh báo trong Java – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **đăng ký callback cảnh báo** trong Java nhưng không chắc cách bắt các vấn đề phông chữ bị thiếu? Bạn không cô đơn. Khi tài liệu phụ thuộc vào các phông chữ tùy chỉnh, việc thay thế phông chữ âm thầm có thể làm hỏng bố cục, và cách duy nhất đáng tin cậy để phát hiện chúng là lắng nghe các cảnh báo. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế không chỉ **đăng ký callback cảnh báo** mà còn **phát hiện phông chữ thiếu** trước khi chúng âm thầm phá vỡ đầu ra của bạn.
@@ -238,8 +234,3 @@ Chúc lập trình vui vẻ, và mong các PDF của bạn luôn hiển thị đ
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

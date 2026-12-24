@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección de solo lectura en documentos de Word
 
 ## Introducción
@@ -132,14 +126,3 @@ Sí, Aspose.Words para .NET admite varios tipos de protección, entre los que se
 
 ### ¿Hay una prueba gratuita disponible para Aspose.Words para .NET?
 Sí, puedes descargar una versión de prueba gratuita desde [Página de lanzamiento de Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

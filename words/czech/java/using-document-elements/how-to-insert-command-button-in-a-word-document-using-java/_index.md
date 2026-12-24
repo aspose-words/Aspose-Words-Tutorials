@@ -50,10 +50,6 @@ title: Jak vložit tlačítko příkazu do dokumentu Word pomocí Javy
 url: /cs/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit command button do dokumentu Word pomocí Java
 
 Pokud potřebujete **vložit command button** do souboru Word, tento tutoriál vám ukáže kompletní řešení s Aspose.Words for Java. Uvidíte, jak přidat form control, nakonfigurovat jeho popisek a nastavit název tlačítka, aniž byste opustili své IDE.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Vložit Combo Box formulářové pole do dokumentu Word](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Vložit Check Box formulářové pole do dokumentu Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

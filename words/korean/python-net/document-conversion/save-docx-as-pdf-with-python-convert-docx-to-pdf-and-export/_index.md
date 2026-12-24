@@ -30,10 +30,6 @@ title: Python으로 docx를 PDF로 저장 – docx를 PDF로 변환하고 도형
 url: /ko/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 pdf로 저장 – 완전한 Python 가이드
 
 복잡한 떠다니는 도형을 잃지 않고 **docx를 pdf로 저장하는 방법**이 궁금하셨나요? 빠르게 복사‑붙여넣기를 시도했지만 엉망진창 PDF가 나오거나 접근성 검사기가 소리를 지른 적이 있나요? 당신만 그런 것이 아닙니다.  
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 - [Aspose.Words for Java를 사용해 문서를 pdf로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [DOCX에서 접근성 PDF 만들기 – 완전 가이드](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

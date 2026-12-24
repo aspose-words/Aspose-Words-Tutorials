@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση δεδομένων σελιδοδεικτών σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### Υπάρχουν περιορισμοί στο περιεχόμενο των σελιδοδεικτών;
 
 Ενώ μπορείτε να εισαγάγετε κείμενο, ακόμη και μορφοποιημένο HTML, μέσα σε σελιδοδείκτες, ενδέχεται να υπάρχουν περιορισμοί σχετικά με σύνθετα αντικείμενα, όπως εικόνες ή πίνακες. Ανατρέξτε στην τεκμηρίωση για συγκεκριμένες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

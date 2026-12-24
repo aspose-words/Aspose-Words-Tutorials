@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية المستندات في Aspose.Words لـ Java
-
 
 ## مقدمة لحماية المستندات
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 ال `getProtectionType` تعيد الطريقة عددًا صحيحًا يمثل نوع الحماية المطبق على المستند.
 
-
 ## خاتمة
 
 في هذه المقالة، استكشفنا كيفية حماية مستندات Word باستخدام Aspose.Words لجافا. تعلمنا كيفية تعيين كلمة مرور لتقييد الوصول، وإزالة الحماية، والتحقق من نوع الحماية. أمان المستندات أمر بالغ الأهمية، ومع Aspose.Words لجافا، يمكنك ضمان سرية معلوماتك.
@@ -79,14 +71,3 @@ int protectionType = doc.getProtectionType();
 ### هل من الممكن حماية المستندات بتنسيقات أخرى مثل PDF أو HTML؟
 
 يتعامل Aspose.Words for Java في المقام الأول مع مستندات Word، ولكن يمكنك تحويل مستنداتك إلى تنسيقات أخرى مثل PDF أو HTML ثم تطبيق الحماية إذا لزم الأمر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

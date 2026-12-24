@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Properti Dokumen Kustom
 
 ## Perkenalan
@@ -141,15 +135,3 @@ Ya, Anda dapat dengan mudah mengedit atau menghapus properti kustom menggunakan 
 
 ### Bisakah properti khusus digunakan untuk memfilter dokumen?
 Tentu saja! Properti kustom sangat bagus untuk mengkategorikan dan memfilter dokumen berdasarkan metadata tertentu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

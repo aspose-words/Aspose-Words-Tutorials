@@ -22,10 +22,6 @@ title: docx を txt に変換 – Word の数式を LaTeX としてエクスポ�
 url: /ja/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に変換 – Word の数式を LaTeX としてエクスポート
 
 Ever needed to **convert docx to txt** but worried that your fancy equations would turn into a garbled mess? You're not the only one. Many developers hit a wall when Word's built‑in “Save As Plain Text” strips out Office Math, leaving you with nothing but placeholders.  
@@ -212,8 +208,3 @@ A: もちろんです。コアロジックを `foreach (var file in Directory.Ge
 **export equations from Word** ができるようになったので、次のステップを検討してください。生成された `.txt` を静的サイトジェネレータに渡したり、Pandoc で PDF を作成したり、あるいは Jupyter ノートブックにインポートして科学的レポートに利用したりできます。可能性は無限で、ここに示したコードは堅実な基盤となります。  
 
 **convert word equations latex** に関する質問や別のファイル形式でのサポートが必要ですか？コメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

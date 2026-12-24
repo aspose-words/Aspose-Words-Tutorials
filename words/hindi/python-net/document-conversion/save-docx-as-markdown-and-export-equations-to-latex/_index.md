@@ -69,10 +69,6 @@ title: docx को markdown के रूप में सहेजें और
 url: /hi/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown के रूप में सहेजें और समीकरणों को LaTeX में निर्यात करें
 
 यदि आपको जटिल Office Math समीकरणों को संरक्षित रखते हुए **docx को markdown के रूप में सहेजना** है, तो यह गाइड आपको बिल्कुल बताता है कैसे। सही एक्सपोर्ट मोड को कॉन्फ़िगर करके आप **word समीकरणों को latex में बदल** सकते हैं और एक साफ़ Markdown फ़ाइल बना सकते हैं जो किसी भी static‑site जनरेटर या डॉक्यूमेंटेशन पाइपलाइन के साथ काम करती है।
@@ -241,14 +237,6 @@ if __name__ == "__main__":
 
 Happy coding, and enjoy the seamless bridge from Word to Markdown with full LaTeX support!
 
-
 ## What Should You Learn Next?
 
-
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

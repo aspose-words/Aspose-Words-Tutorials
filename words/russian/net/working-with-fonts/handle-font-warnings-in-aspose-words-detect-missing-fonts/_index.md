@@ -21,10 +21,6 @@ title: Обработка предупреждений о шрифтах в Aspo
 url: /ru/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка предупреждений о шрифтах в Aspose.Words – Обнаружение отсутствующих шрифтов
 
 Когда‑либо вам приходилось **обрабатывать предупреждения о шрифтах** при загрузке документа Word и задаваться вопросом, почему некоторый текст выглядит странно? Вы не одиноки. Отсутствующие шрифты вызывают предупреждения о подстановке, которые могут незаметно испортить визуальное оформление, и если вы не **обнаружите отсутствующие шрифты**, вы никогда не узнаете, что пошло не так.
@@ -213,8 +209,3 @@ class Program
 ---
 
 *Счастливого кодинга! Если вы столкнётесь с какими‑либо странностями при попытке **обнаружить отсутствующие шрифты**, оставьте комментарий ниже. Я с радостью помогу разобраться.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Explodir Fatia de Gráfico de Pizza em C# com Aspose.Words – Guia Compl
 url: /pt/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explodir Fatia de Gráfico de Pizza em C# com Aspose.Words – Guia Completo
 
 Já se perguntou como **explodir a fatia de um gráfico de pizza** em um documento Word usando C#? Você não está sozinho. Seja preparando uma apresentação de vendas ou visualizando resultados de pesquisa, uma fatia explodida pode chamar a atenção exatamente onde você deseja. Neste tutorial vamos percorrer todo o processo — carregar um documento, obter o gráfico, explodir a primeira fatia, ajustar o buraco do donut e até mudar os pontos de dados do gráfico.
@@ -254,8 +250,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserir um Gráfico de Colunas Simples no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Inserir Gráfico de Área em Documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

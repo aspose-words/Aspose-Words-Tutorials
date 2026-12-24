@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z rewizji w Aspose.Words dla Java
-
 
 Jeśli jesteś programistą Java, który chce pracować z dokumentami i musi wdrożyć kontrolę wersji, Aspose.Words for Java zapewnia potężny zestaw narzędzi, które pomogą Ci skutecznie zarządzać wersjami. W tym samouczku przeprowadzimy Cię przez korzystanie z wersji w Aspose.Words for Java krok po kroku. 
 
@@ -150,15 +143,3 @@ Tak, musisz nabyć licencję, aby używać Aspose.Words for Java w swoich projek
 W przypadku pytań lub problemów możesz odwiedzić stronę [Aspose.Words dla forum wsparcia Java](https://forum.aspose.com/).
 
 Zacznij korzystać z Aspose.Words for Java już dziś i usprawnij procesy zarządzania dokumentami.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

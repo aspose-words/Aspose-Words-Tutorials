@@ -24,10 +24,6 @@ title: DOCX als TXT speichern – Word‑Mathematik nach LaTeX in C# exportieren
 url: /de/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx als txt speichern – Word‑Mathematik nach LaTeX exportieren in C#
 
 Haben Sie jemals **docx als txt speichern** müssen und gleichzeitig die schicken Office‑Math‑Formeln erhalten wollen? Sie sind nicht allein. In vielen Projekten — wissenschaftliche Arbeiten, automatisierte Berichtspipelines oder Schnell‑Vorschauen — benötigt man eine Nur‑Text‑Version einer Word‑Datei, wobei die Mathematik in einem von LaTeX verstandenen Format erhalten bleibt.
@@ -161,8 +157,3 @@ All diese Szenarien nutzen dieselbe Kernidee: die passenden `SaveOptions` konfig
 ### TL;DR
 
 Wir haben gezeigt, wie man **docx als txt speichert** und gleichzeitig **Word nach LaTeX konvertiert** für jedes Office‑Math‑Objekt, wodurch effektiv **wie man Mathematik exportiert** und **Gleichungen nach LaTeX exportiert** in C# beantwortet wird. Das vollständige, ausführbare Beispiel finden Sie in den Code‑Snippets oben, und mit dem optionalen Verifizierungsschritt können Sie sicher sein, dass die Konvertierung gelungen ist. Passen Sie die Optionen gern an Ihren speziellen Workflow an, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

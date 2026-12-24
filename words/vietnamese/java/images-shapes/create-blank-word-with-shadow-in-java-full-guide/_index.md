@@ -22,10 +22,6 @@ title: Tạo từ trống có bóng trong Java – Hướng dẫn đầy đủ
 url: /vi/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống có bóng trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo tài liệu Word trống** từ mã và muốn chúng trông hơi sang trọng hơn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án báo cáo hoặc tạo mẫu, việc đầu tiên bạn làm là khởi tạo một tài liệu Word rỗng, sau đó thêm một hình dạng có bóng để tạo cảm giác hoàn thiện.  
@@ -182,8 +178,3 @@ Chúng ta bắt đầu bằng **tạo tài liệu Word trống** bằng `new Doc
 - **Khám phá các tùy chọn định dạng khác** như kiểu đường viền, màu nền, hoặc gradient—Aspose.Words cung cấp API phong phú cho tất cả những điều này.
 
 Hãy tự do điều chỉnh bán kính mờ, độ dịch chuyển hoặc màu sắc cho đến khi bóng cảm thấy hoàn hảo với ngôn ngữ thiết kế của tài liệu. Chúc bạn lập trình vui vẻ, và hy vọng các tệp Word bạn tạo ra luôn trông tinh tế hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hogyan töltsük be a Markdown-et Java-ban – Teljes útmutató
 url: /hu/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be Markdown-t Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk be markdown** egy Java alkalmazásba anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Akár statikus site generátort építesz, akár egy dokumentációs portált, vagy csak gyorsan szeretnéd a Markdown-t PDF‑re konvertálni, a folyamat elsajátítása igazi termelékenységnövelő.
@@ -289,8 +285,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Markdown betöltési beállítások mestersége Aspose.Words for Java használatával](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

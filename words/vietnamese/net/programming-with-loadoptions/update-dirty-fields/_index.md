@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật các trường bẩn trong tài liệu Word
-
 
 ## Giới thiệu
 
@@ -101,15 +94,3 @@ Có, Aspose.Words là một thư viện mạnh mẽ giúp đơn giản hóa quá
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để biết hướng dẫn chi tiết và ví dụ.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,12 +20,6 @@ title: 将 docx 保存为 txt – 使用 Aspose.Words 将公式导出为 LaTeX
 url: /zh/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 txt – 使用 Aspose.Words 将 Word 方程导出为 LaTeX
 
 是否曾经想要 **将 docx 保存为 txt**，但文档中包含 Office Math 时总是碰壁？你并不孤单。大多数开发者认为纯文本导出只会把所有内容直接去掉，结果方程消失，留下不可读的乱码。
@@ -168,8 +162,3 @@ Aspose.Words 按照 Microsoft 定义的 Office Math 到 LaTeX 的映射进行转
 如果你需要 **将 docx 转换为 txt** 以进行后续处理，或仅仅想 **导出方程** 用于科学论文，这种方法既可靠又易于扩展。接下来，你可以探索 **将数学导出为其他标记语言**（MathML、ASCIIMath）或将 TXT 输出与静态站点生成器结合，用于文档站点。
 
 祝编码愉快，转换顺利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

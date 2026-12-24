@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinationsfeld-Formularfeld in Word-Dokument einfügen
 
 Aspose.Words für .NET vereinfacht die programmgesteuerte Erstellung und Bearbeitung von Word-Dokumenten. In diesem Beispiel erfahren Sie, wie Sie ein Kombinationsfeld in ein Word-Dokument einfügen. Das Kombinationsfeld enthält vordefinierte Elemente wie „Eins“, „Zwei“ und „Drei“ mit einer Standardauswahl. Dieses Schritt-für-Schritt-Tutorial demonstriert die Verwendung von `DocumentBuilder` Erstellen Sie mühelos dynamische, interaktive Word-Dokumente. Ideal für Entwickler, die ihre .NET-Anwendungen mit anpassbaren Word-Formularen erweitern möchten.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-form-fields/insert-form-fields" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 Um das Beispiel verwenden zu können, muss Aspose.Words für .NET in Ihrer Entwicklungsumgebung installiert sein. Führen Sie die folgenden Schritte aus:  
@@ -49,12 +37,3 @@ Um das Beispiel verwenden zu können, muss Aspose.Words für .NET in Ihrer Entwi
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

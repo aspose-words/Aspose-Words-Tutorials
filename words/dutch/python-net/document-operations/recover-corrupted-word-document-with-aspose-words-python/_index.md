@@ -48,10 +48,6 @@ title: Herstel beschadigd Word‑document met Aspose.Words Python
 url: /nl/python/document-operations/recover-corrupted-word-document-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschadigd Word-document herstellen – Complete Python-gids
 
 Heb je je ooit afgevraagd hoe je een beschadigd Word‑document kunt herstellen wanneer je klant je een kapotte DOCX stuurt? Je bent niet de enige. In veel real‑world projecten kan een beschadigd bestand een pipeline tot stilstand brengen, maar het goede nieuws is dat Aspose.Words for Python de oplossing verrassend eenvoudig maakt.
@@ -217,8 +213,3 @@ Als je ergens tegenaan loopt—bijvoorbeeld een vreemd XML‑fragment dat niet w
 - [Corrupt DOCX herstellen – Openen & laden van Word-document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Hoe opmerkingen en antwoorden te implementeren in Word-documenten met Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

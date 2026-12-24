@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeniden Başlatma Listesi Numarası
 
 ## giriiş
@@ -129,17 +123,3 @@ Gerçekten de! Her liste düzeyinin yazı tipi, hizalama ve numaralandırma stil
 ### Yeniden başlamak yerine önceki bir listeden numaralandırmaya devam etmek istersem ne olur?
 
 Numaralandırmaya devam etmek istiyorsanız, listenin bir kopyasını oluşturmanıza gerek yok. Sadece orijinal listeye öğeler eklemeye devam edin.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

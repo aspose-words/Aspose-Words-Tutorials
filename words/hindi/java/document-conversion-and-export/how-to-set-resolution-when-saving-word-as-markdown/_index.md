@@ -25,10 +25,6 @@ title: वर्ड को मार्कडाउन के रूप मे�
 url: /hi/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown के रूप में सहेजते समय रिज़ॉल्यूशन कैसे सेट करें
 
 क्या आपने कभी **how to set resolution** के बारे में सोचा है उन छवियों के लिए जो Word दस्तावेज़ से उत्पन्न Markdown फ़ाइल में दिखाई देती हैं? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या होती है जब डिफ़ॉल्ट रास्टराइज़्ड गणितीय छवियां धुंधली दिखती हैं, विशेष रूप से हाई‑DPI स्क्रीन पर।  
@@ -179,8 +175,3 @@ Aspose.Words DPI को `setImageResolution` के माध्यम से �
 यदि आपको यह गाइड उपयोगी लगा, तो इसे GitHub पर स्टार दें, टीम के साथ साझा करें, या नीचे अपनी टिप्स के साथ टिप्पणी छोड़ें। कोडिंग का आनंद लें!  
 
 ![रिज़ॉल्यूशन सेट करने का उदाहरण](resolution.png "Word को Markdown के रूप में सहेजते समय रिज़ॉल्यूशन कैसे सेट करें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorm converteren naar Office Math
 
 ## Invoering
@@ -95,15 +89,3 @@ Aspose.Words voor .NET is ontworpen voor gebruik met .NET-talen, voornamelijk C#
 
 ### Is er een gratis proefversie beschikbaar voor Aspose.Words?  
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

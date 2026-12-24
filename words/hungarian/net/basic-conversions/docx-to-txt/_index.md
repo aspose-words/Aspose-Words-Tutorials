@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx konvertálása Txt-be
 
 ## Bevezetés
@@ -105,16 +99,3 @@ Igen, az Aspose.Words for .NET támogatja a DOCX fájlok konvertálását külö
 ### Hol találok további oktatóanyagokat és támogatást az Aspose.Words for .NET-hez?
 
 További oktatóanyagokat találsz a [Aspose dokumentáció](https://reference.aspose.com/words/net/), és támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Skapa Word-dokument med Python – Guide för att lägga till skugga på 
 url: /sv/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument Python – Lägg till skugga på formguide
 
 Har du någonsin undrat hur man **create Word document python** kod som inte bara infogar en form utan också ger den en elegant skugga? Du är inte ensam. I många rapporter, fakturor eller marknadsföringsflygblad kan en subtil skugga få en rektangel att kännas som om den lyfter från sidan, vilket ger djup utan extra grafik.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 
 - [Skapa rektangel‑form i Word med Aspose.Words – steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Skapa grupp‑form i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

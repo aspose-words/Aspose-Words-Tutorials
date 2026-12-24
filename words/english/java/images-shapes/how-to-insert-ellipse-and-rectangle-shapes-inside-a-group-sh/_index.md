@@ -35,10 +35,6 @@ title: How to create and insert ellipse and rectangle shapes inside a group shap
 url: /java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create and insert ellipse and rectangle shapes inside a group shape with Aspose.Words
 
 If you need to know **how to insert ellipse** in a Word document programmatically, this guide shows the complete process. You will also see **how to add rectangle** shape, learn to **move cursor to shape**, and discover **how to create group shape** that holds multiple drawing objects.
@@ -170,12 +166,5 @@ Ready to explore more? Try combining this technique with **how to create group s
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create blank Word document and add a hidden ellipse shape in C#]({{< relref "java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/_index.md" >}})
-- [How to create group shape docx and add interactive controls in C#]({{< relref "java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to create blank Word document and add a hidden ellipse shape in C#](../how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [How to create group shape docx and add interactive controls in C#](../how-to-create-group-shape-docx-and-add-interactive-controls/)

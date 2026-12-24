@@ -31,10 +31,6 @@ title: Crea forma rettangolare in Python – tutorial Aspose.Words
 url: /it/python/images-shapes/create-rectangle-shape-in-python-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea forma rettangolare in Python – tutorial Aspose.Words
 
 Ti sei mai chiesto **come creare una forma rettangolare** in un documento Word mentre programmi in Python? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un elemento visivo rapido—come una casella colorata con un'ombra sottile—e poi esportano il tutto in PDF.  
@@ -227,12 +223,6 @@ Abbiamo percorso tutti i passaggi necessari per **creare forma rettangolare** in
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

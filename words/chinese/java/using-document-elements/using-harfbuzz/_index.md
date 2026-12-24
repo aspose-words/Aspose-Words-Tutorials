@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 HarfBuzz
-
 
 Aspose.Words for Java 是一款功能强大的 API，允许开发人员在 Java 应用程序中处理 Word 文档。它提供了各种操作和生成 Word 文档的功能，包括文本整形。在本分步教程中，我们将探索如何在 Aspose.Words for Java 中使用 HarfBuzz 进行文本整形。
 
@@ -99,14 +92,3 @@ HarfBuzz 可与支持文本整形的 Aspose 产品一起使用，提供跨不同
 您可以在以下位置找到 Aspose.Words for Java 的详细文档和资源 [Aspose.Words API文档](https://reference。aspose.com/words/java/).
 
 现在您已经全面了解了如何在 Aspose.Words for Java 中使用 HarfBuzz，您可以开始将高级文本整形功能集成到您的 Java 应用程序中。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

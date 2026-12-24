@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encabezados y pies de página de enlaces
 
 ## Introducción
@@ -101,14 +95,3 @@ Sí, puede desvincular encabezados y pies de página utilizando los métodos de 
 
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Words para .NET?
 Visita [Documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/) para guías completas y referencias API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

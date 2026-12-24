@@ -23,10 +23,6 @@ title: docx को txt के रूप में कैसे सहेजे�
 url: /hi/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में कैसे सहेजें – एक पूर्ण C# walkthrough
 
 क्या आपने कभी सोचा है **docx को कैसे सहेजें** फ़ाइलों को plain‑text के रूप में कैसे सहेजें जबकि एम्बेडेड समीकरणों को LaTeX रूप में रखें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें Word दस्तावेज़ को `.txt` फ़ाइल में बदलने का तेज़, प्रोग्रामेटिक तरीका चाहिए **और** आगे की प्रोसेसिंग के लिए गणितीय मार्कअप को संरक्षित रखना पड़ता है।  
@@ -132,8 +128,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 इसे रखें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

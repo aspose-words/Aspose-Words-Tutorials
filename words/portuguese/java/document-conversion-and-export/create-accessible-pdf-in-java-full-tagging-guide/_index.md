@@ -43,10 +43,6 @@ title: Criar PDF acessível em Java – Guia completo de marcação
 url: /pt/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF Acessível em Java – Guia Completo de Marcação
 
 Já se perguntou como **criar PDFs acessíveis** diretamente a partir de código Java? Você não está sozinho. Muitos desenvolvedores precisam atender usuários que dependem de leitores de tela, e a diferença entre um PDF simples e um acessível pode ser enorme. Neste tutorial vamos percorrer **como marcar PDF para acessibilidade**, mostrar **como criar PDF marcado** com Aspose PDF for Java, e revelar os passos exatos para **adicionar tags de acessibilidade ao PDF** para que todo leitor receba as mesmas informações.
@@ -225,15 +221,8 @@ Se algum desses itens estiver ausente, verifique novamente as etapas acima — e
 
 ## Exemplo Completo Funcional (Pronto para Copiar‑Colar)
 
-
-
 ## Tutoriais Relacionados
 
 - [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Criar PDF Acessível a partir de DOCX – Guia Completo](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Como salvar documento como PDF com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

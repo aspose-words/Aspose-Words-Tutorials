@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 語言單字連字符
 
 ## 介紹
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### 如何在單一文件中處理多種語言？
 您可以如範例所示註冊多個連字符字典，Aspose.Words 將相應地處理它們。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

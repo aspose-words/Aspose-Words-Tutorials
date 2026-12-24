@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью фигур
 
 Учебники Aspose.Words for .NET по обработке Words с фигурами предлагают всеобъемлющее руководство по манипулированию и управлению фигурами в документах Word. Эти учебники объясняют шаг за шагом, как создавать, изменять и удалять фигуры, а также как настраивать их с точки зрения цвета, размера, положения и других атрибутов. Учебники включают понятные примеры кода и пошаговые объяснения для простоты понимания и реализации.
@@ -58,13 +52,3 @@
 | [Вставить прямоугольную форму в Word с C# – полное руководство](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Узнайте, как вставить прямоугольную форму в документ Word с помощью C# в этом полном пошаговом руководстве. |
 | [Создать пустой документ Word с фигурой прямоугольника](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Узнайте, как создать пустой документ Word и добавить в него прямоугольную фигуру с помощью Aspose.Words для .NET. |
 | [Программно создать документ Word с фигурами в C#](./programmatically-create-word-document-with-shapes-in-c/) | Узнайте, как программно создать документ Word с фигурами, используя C# и Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

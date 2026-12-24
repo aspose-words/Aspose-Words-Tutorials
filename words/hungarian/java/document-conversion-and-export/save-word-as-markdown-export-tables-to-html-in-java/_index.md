@@ -35,10 +35,6 @@ title: Word mentése Markdownként – Táblázatok exportálása HTML-be Java-b
 url: /hu/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése Markdown formátumba – Táblázatok exportálása HTML-be Java-ban
 
 Gondolkodtál már azon, hogyan **save Word as Markdown**‑et lehet elérni úgy, hogy a makacs táblázatok érintetlenek maradjanak? Nem vagy egyedül. Sok fejlesztő akad el, amikor **convert Word to Markdown**‑re van szüksége, és azon töpreng, **how to export tables**‑t hogyan lehet megtenni formázásvesztés nélkül. Ebben a tutorialban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan exportálhatók a Word‑táblázatok HTML fragmentumokként egy Markdown fájlba.
@@ -236,8 +232,3 @@ Futtasd, nyisd meg a `TableExport.md`‑t, és láthatod, hogy a táblázatok HT
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

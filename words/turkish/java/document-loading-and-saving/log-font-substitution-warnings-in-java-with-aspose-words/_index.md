@@ -48,10 +48,6 @@ title: Java'da Aspose.Words ile Yazı Tipi Değiştirme Uyarılarını Günlüğ
 url: /tr/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Yazı Tipi Değiştirme Uyarılarını Günlüğe Kaydet – Tam Kılavuz
 
 Sunucu üzerinde bulunmayan bir yazı tipini bir Word belgesi çektiğinde **yazı tipi değiştirme uyarılarını** günlüğe kaydetmeyi hiç merak ettiniz mi? Sessizce değiştirilen eksik yazı tipleri konusunda yalnız değilsiniz. İyi haber? Aspose.Words for Java, bir belge yüklendiği anda bu değişiklikleri yakalamanız için temiz bir yol sunuyor.
@@ -279,8 +275,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

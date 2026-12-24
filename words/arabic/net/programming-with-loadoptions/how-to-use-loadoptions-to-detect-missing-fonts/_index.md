@@ -57,10 +57,6 @@ title: كيفية استخدام LoadOptions لاكتشاف الخطوط الم�
 url: /ar/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام LoadOptions لاكتشاف الخطوط المفقودة
 
 هل تساءلت يومًا **كيف تستخدم LoadOptions** عند تحميل مستند Word باستخدام Aspose.Words؟ في هذا الدرس سنوضح لك بالضبط **كيفية استخدام LoadOptions** **لاكتشاف الخطوط المفقودة** ومعالجتها بأناقة. سواء كنت تبني خدمة تحويل مستندات أو محرك تقارير، فإن الخطوط المفقودة يمكن أن تتسبب في مفاجآت في التخطيط، لذا يجب اكتشافها مبكرًا.
@@ -263,14 +259,8 @@ Document loaded successfully.
 
 - **الخطأ:**
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

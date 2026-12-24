@@ -21,10 +21,6 @@ title: Samouczek ostrzeżenia zwrotnego – ładowanie dokumentu Word w Javie
 url: /pl/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial wywołania ostrzeżenia – Ładowanie dokumentu Word w Javie
 
 Czy kiedykolwiek próbowałeś załadować plik **.docx** w Javie i zobaczyłeś niejasne ostrzeżenie o brakujących czcionkach? Nie jesteś sam. W tym **warning callback tutorial** przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który nie tylko ładuje dokument Word, ale także przechwytuje ostrzeżenia o podstawianiu czcionek, abyś mógł reagować na nie programowo.
@@ -242,8 +238,3 @@ Wypróbuj te pomysły, a szybko zobaczysz, jak potężny może być dobrze umies
 ### Masz pytania?
 
 Śmiało zostaw komentarz poniżej lub napisz do mnie na GitHubie. Szczęśliwego kodowania i niech Twoje dokumenty zawsze renderują się z oczekiwanymi czcionkami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

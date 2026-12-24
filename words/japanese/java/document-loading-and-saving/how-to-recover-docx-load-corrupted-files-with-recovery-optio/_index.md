@@ -20,10 +20,6 @@ title: DOCXの復元方法 – 復旧オプションで破損したファイル�
 url: /ja/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX の復元方法 – 復旧オプションで破損ファイルを読み込む
 
 **DOCX を復元する方法** が分からないことはありませんか？同僚から送られてきた Word 文書がダブルクリックするとクラッシュしたり、バッチジョブで一晩で多数のレポートが破損したりすることがあります。そんなときは、*復旧付きで DOCX を読み込む* ための信頼できる方法が必要です。
@@ -245,8 +241,3 @@ Aspose.Words for Java を使った **DOCX の復元方法** を学び、**復旧
 取り上げていない難しいシナリオがありますか？コメントで教えてください。一緒に解決策を考えましょう。コーディングを楽しんで、ドキュメントが永遠に破損しないことを願っています！
 
 ![DOCX 復元のビジュアル概要](/images/recover-docx-flow.png "DOCX 復元ワークフロー図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में हेडर और फ़ुटर में हेरफेर करना
 
 Word दस्तावेज़ों में हेडर और फ़ुटर आपके कंटेंट को संदर्भ, ब्रांडिंग और अतिरिक्त जानकारी प्रदान करने में महत्वपूर्ण भूमिका निभाते हैं। Aspose.Words for Python API का उपयोग करके इन तत्वों में हेरफेर करने से आपके दस्तावेज़ों की उपस्थिति और कार्यक्षमता में उल्लेखनीय वृद्धि हो सकती है। इस चरण-दर-चरण मार्गदर्शिका में, हम Aspose.Words for Python का उपयोग करके हेडर और फ़ुटर के साथ काम करने का तरीका जानेंगे।
-
 
 ## पायथन के लिए Aspose.Words के साथ आरंभ करना
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### मैं Python के लिए Aspose.Words के बारे में और अधिक कहां से सीख सकता हूं?
 
 अधिक विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, यहां जाएं [पायथन API संदर्भ के लिए Aspose.Words](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

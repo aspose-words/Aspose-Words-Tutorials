@@ -61,10 +61,6 @@ title: كيفية إضافة تسميات البيانات إلى مخطط Word 
 url: /ar/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تسميات البيانات إلى مخطط Word في C# – دليل خطوة‑بخطوة
 
 إذا كنت بحاجة إلى **كيفية إضافة تسميات البيانات** إلى مخطط موجود داخل مستند Word، يوضح لك هذا الدليل الشيفرة الدقيقة التي يجب تشغيلها. سترى كيفية تعديل خصائص المخطط، تمركز تسميات بيانات المخطط، إظهار النسب المئوية في المخطط، وتخصيص تسميات بيانات المخطط لأي سيناريو.
@@ -245,8 +241,3 @@ chart.Title.Font.Size = 14;
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

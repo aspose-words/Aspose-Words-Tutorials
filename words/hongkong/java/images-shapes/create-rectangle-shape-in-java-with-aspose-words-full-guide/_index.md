@@ -49,10 +49,6 @@ title: 使用 Aspose.Words 在 Java 中建立矩形形狀 – 完整指南
 url: /zh-hant/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Words 建立矩形形狀 – 完整指南
 
 有沒有想過如何在 Java 中 **建立矩形形狀**，卻不必與低階繪圖 API 纏鬥？你並不孤單。許多開發者需要一個快速、可靠的方式，將矩形插入 Word 文件、加上細緻的陰影、調整透明度，然後將結果輸出為 PDF。  
@@ -238,8 +234,3 @@ public class RectangleShadowDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

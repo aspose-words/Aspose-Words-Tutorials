@@ -23,10 +23,6 @@ title: C#'de Aspose.Words kullanarak gölgeli dikdörtgen şekli oluştur
 url: /tr/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Words kullanarak gölgeli dikdörtgen şekli oluşturma
 
 Bir Word belgesinde **create rectangle shape** oluşturmanız gerektiğinde ama ona ince bir gölge eklemenin nasıl yapılacağından emin olmadığınız oldu mu? Yalnız değilsiniz—birçok geliştirici belge otomasyonu ile ilk kez uğraşırken bu soruna takılıyor. Bu rehberde Aspose.Words kullanarak **add shadow to shape** nasıl yapılacağını adım adım göstereceğiz ve yol boyunca “**how to add shadow**”, “**how to create rectangle**” ve “**how to set shadow**” sorularını da yanıtlayacağız.
@@ -177,8 +173,3 @@ Farklı renkler, açılar ya da hatta degrade doldurmalarla denemeler yapmaktan 
 ---
 
 Kodlamanın tadını çıkarın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspose.Words forumlarına göz atın – topluluk hızlıca yardımcı olur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

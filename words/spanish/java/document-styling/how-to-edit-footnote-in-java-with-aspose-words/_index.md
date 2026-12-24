@@ -68,10 +68,6 @@ title: Cómo editar una nota al pie en Java con Aspose.Words
 url: /es/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar notas al pie en Java con Aspose.Words
 
 Si necesitas **cómo editar notas al pie** en un documento Word usando Java, esta guía muestra el flujo de trabajo completo. Aprenderás a agregar un guion personalizado, cambiar la línea de la nota al pie y establecer la alineación del párrafo para que el separador de notas al pie tenga un aspecto profesional.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Establecer posición de nota al pie y nota final](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cómo establecer LoadOptions en Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

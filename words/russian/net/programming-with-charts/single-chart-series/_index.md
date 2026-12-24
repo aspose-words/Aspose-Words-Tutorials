@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте отдельные серии диаграмм в диаграмме
 
 ## Введение
@@ -130,14 +124,3 @@ Aspose.Words для .NET — это мощная библиотека, позв�
 
 ### Где я могу найти дополнительную документацию?
 Проверьте [документация](https://reference.aspose.com/words/net/) для более подробных руководств и примеров.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

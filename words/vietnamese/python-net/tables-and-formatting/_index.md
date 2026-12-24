@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng và Định dạng
-
-
 
 ## Giới thiệu về Bảng và Định dạng trong Hướng dẫn Aspose.Words
 
@@ -48,13 +40,3 @@ Tìm hiểu cách tạo và định dạng hình mờ trong tài liệu bằng A
 Tìm hiểu cách tối ưu hóa bảng để trình bày dữ liệu trong tài liệu Word bằng Aspose.Words cho Python. Tăng khả năng đọc và hấp dẫn trực quan với hướng dẫn từng bước và ví dụ về mã nguồn.
 ### [Kiểu bảng tài liệu và định dạng](./document-table-styles-formatting/)
 Tìm hiểu cách định dạng và tạo kiểu cho bảng tài liệu bằng Aspose.Words for Python. Tạo, tùy chỉnh và xuất bảng với hướng dẫn từng bước và ví dụ về mã. Cải thiện bài thuyết trình tài liệu của bạn ngay hôm nay! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

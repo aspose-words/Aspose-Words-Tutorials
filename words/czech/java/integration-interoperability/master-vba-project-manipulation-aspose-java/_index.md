@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s projekty VBA pomocí Aspose.Words pro Javu
 
 ## Zavedení
@@ -224,13 +217,3 @@ Naučili jste se, jak využít rozhraní Aspose.Words Java API k vytváření, k
 
 5. **Kde najdu další zdroje o Aspose.Words pro Javu?**
    - Navštivte [Dokumentace Aspose](https://docs.aspose.com/words/java/) a prozkoumejte komunitní fóra, kde najdete další podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

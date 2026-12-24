@@ -53,10 +53,6 @@ title: Создать документ Word с круговой диаграмм
 url: /ru/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа с круговой диаграммой с помощью Aspose.Words
 
 Если вам нужно **создать Word‑документ с круговой диаграммой** программно, этот учебник покажет, как это сделать. Мы пройдём через вставку диаграммы, **кастомизацию цветов круговой диаграммы** и **изменение цвета сектора** с использованием Aspose.Words для .NET.
@@ -236,8 +232,3 @@ namespace PieChartWordDemo
 - [Вставка столбчатой диаграммы в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Вставка областной диаграммы в документ Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Создание точечной диаграммы Word с использованием Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

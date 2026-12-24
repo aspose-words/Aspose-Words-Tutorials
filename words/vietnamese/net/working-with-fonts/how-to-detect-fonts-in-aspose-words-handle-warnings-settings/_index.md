@@ -21,10 +21,6 @@ title: Cách phát hiện phông chữ trong Aspose.Words – Xử lý cảnh b�
 url: /vi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện phông chữ trong Aspose.Words – Xử lý cảnh báo & Cài đặt
 
 Bạn đã bao giờ tự hỏi **cách phát hiện phông chữ** trong tài liệu Word trước khi đưa vào sản xuất chưa? Bạn không phải là người duy nhất. Các phông chữ thiếu có thể gây ra những rắc rối về bố cục, và nếu không có cảnh báo phù hợp, bạn có thể phát hành một file PDF hoặc DOCX bị hỏng mà không hề biết.  
@@ -184,8 +180,3 @@ Với những phần này, bạn có thể tự tin xử lý tài liệu Word, �
 - Tự động hoá kiểm tra cảnh báo trong pipeline CI/CD để chặn các bản phát hành có vấn đề về phông chữ—hoàn hảo cho các đội nhóm **xử lý cảnh báo** như một phần của cổng chất lượng.
 
 Có thêm câu hỏi về **cài đặt phông chữ Aspose** hoặc cần hỗ trợ tích hợp vào dịch vụ lớn hơn? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

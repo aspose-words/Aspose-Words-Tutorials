@@ -22,10 +22,6 @@ title: 在 C# 中將 DOCX 另存為 PDF – 完整 Aspose.Words 指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 DOCX 另存為 PDF – 完整 Aspose.Words 指南  
 
 Ever wondered how to **save docx as pdf** without losing layout quirks? Maybe you’ve tried a few libraries, got tangled with floating images, and thought “there’s got to be an easier way.” The good news is that Aspose.Words makes the whole process a piece of cake. In this tutorial we’ll walk through converting a Word document to PDF, tweak **Aspose PDF save options**, and even export floating shapes as inline tags.  
@@ -277,8 +273,3 @@ Ready for the next step? Try exporting to other formats (e.g., XPS, HTML) with s
 Happy coding, and feel free to drop a comment if you hit a snag—there’s always a workaround!  
 
 祝開發順利，若遇到問題，歡迎留下評論——總有解決之道！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

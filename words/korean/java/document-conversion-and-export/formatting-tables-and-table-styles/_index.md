@@ -67,10 +67,6 @@ url: /ko/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 표 셀의 테두리 변경 방법
 
 ## 소개
@@ -280,11 +276,3 @@ A: 공식 [Aspose.Words API 문서](https://reference.aspose.com/words/java/)에
 - [Aspose.Words Java 포맷팅 및 스타일 튜토리얼 - 문서 향상](/words/java/formatting-styles/)
 - [Aspose.Words for Java 고급 문서 테두리: 포괄적인 가이드](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Aspose.Words for Java를 사용하여 문서에 워터마크 추가](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

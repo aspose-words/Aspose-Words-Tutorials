@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 証明書ホルダーを使用してPDFにデジタル署名を追加する
 
 ## 導入
@@ -103,14 +97,3 @@ Aspose.Words for .NETは商用製品ですが、以下のサイトから無料�
 
 ### Aspose.Words for .NET を使用して他の種類のドキュメントに署名できますか?
 はい、Aspose.Words for .NET は PDF だけでなく、さまざまな種類のドキュメントに署名するために使用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

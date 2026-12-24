@@ -36,10 +36,6 @@ title: Jak vytvořit prstencový graf ve Word dokumentu pomocí Javy
 url: /cs/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit donutový graf ve Word dokumentu pomocí Javy
 
 Pokud potřebujete **vytvořit donutový graf** uvnitř souboru Word, tento tutoriál vám ukáže kompletní, připravené řešení. Uvidíte, jak **vložit koláčový graf**, převést jej na donut, **otočit koláčový graf** pro lepší vyvážení a **naformátovat koláčový graf** tak, aby odpovídal vaší značce. Na konci budete mít profesionální Word dokument, který lze použít v reportech, dashboardech nebo automatizovaných e‑mailových přílohách.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vložení sloupcového grafu do Word dokumentu](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Vložení bodového grafu do Word dokumentu](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

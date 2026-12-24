@@ -22,10 +22,6 @@ title: Jak obnovit DOCX – Nastavit režim obnovy a zobrazit varování
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit DOCX – Nastavit režim obnovy a zobrazit varování
 
 Už jste někdy otevřeli **DOCX** soubor a místo toho viděli nečitelný text nebo chybějící odstavec? To je okamžik, kdy začnete přemýšlet, *jak obnovit docx* soubory, aniž byste ztratili hodiny práce. Dobrou zprávou je, že Aspose.Words pro Java vám poskytuje vestavěný režim obnovy, který dokáže odhalit problémy, zachovat dobré části a dokonce vám řekne, co se pokazilo.
@@ -201,8 +197,3 @@ Právě jsme probrali **jak obnovit docx** soubory nastavením **load options**,
 Další kroky? Vyzkoušejte výměnu `RECOVER_WITH_WARNINGS` za `RECOVER_SILENTLY` v úloze s vysokým objemem, nebo integrujte seznam varování do vašeho monitorovacího systému. Můžete také prozkoumat další funkce Aspose.Words, jako je **ochrana dokumentu** nebo **konverze formátu** – všechny respektují stejná nastavení obnovy.
 
 Máte další otázky ohledně obnovy dokumentů, práce s jinými formáty Office nebo ladění nastavení Aspose.Words? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

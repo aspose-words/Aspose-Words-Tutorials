@@ -7,12 +7,6 @@
 "weight": 1450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení dokumentu Word
 
 Split Document je komplexní zdroj, který vysvětluje, jak rozdělit dokument na samostatné části pomocí knihovny Aspose.Words pro .NET. Návody poskytují podrobná podrobná vysvětlení, kompletní příklady zdrojového kódu a praktické tipy pro rozdělení dokumentu podle různých podmínek, jako je počet stránek, sekcí, odstavců atd. Tento zdroj je nezbytný pro vývojáře, kteří chtějí automatizovat proces rozdělení velkých dokumentů a zjednodušit správu jednotlivých částí. S Aspose.Words pro .NET můžete snadno extrahovat, ukládat a manipulovat s různými částmi dokumentu, což výrazně zvyšuje efektivitu a flexibilitu vašeho pracovního postupu zpracování dokumentů.
@@ -27,13 +21,3 @@ Split Document je komplexní zdroj, který vysvětluje, jak rozdělit dokument n
 | [Sloučit dokumenty](./merge-documents/) | Podrobný návod k vysvětlení zdrojového kódu C# funkce Merge Documents v Aspose.Words pro .NET |
 | [Rozdělit dokument Wordu podle rozsahu stránek](./by-page-range/) | Naučte se, jak rozdělit dokument Wordu podle rozsahu stránek pomocí Aspose.Words pro .NET s naším podrobným návodem krok za krokem. Ideální pro vývojáře. |
 | [Vytvořit PDF ze stránek – Průvodce extrahováním konkrétních stránek](./create-pdf-from-pages-extract-specific-pages-guide/) | Naučte se, jak pomocí Aspose.Words pro .NET vytvořit PDF soubor extrahováním vybraných stránek z dokumentu. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

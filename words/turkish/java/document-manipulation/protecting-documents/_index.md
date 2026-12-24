@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belgeleri Koruma
-
 
 ## Belge Korumasına Giriş
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 The `getProtectionType` yöntemi, belgeye uygulanan koruma türünü temsil eden bir tamsayı döndürür.
 
-
 ## Çözüm
 
 Bu makalede, Aspose.Words for Java kullanarak Word belgelerinin nasıl korunacağını inceledik. Erişimi kısıtlamak, korumayı kaldırmak ve koruma türünü kontrol etmek için bir parola belirlemeyi öğrendik. Belge güvenliği esastır ve Aspose.Words for Java ile bilgilerinizin gizliliğini sağlayabilirsiniz.
@@ -79,14 +71,3 @@ Evet, belgenin belirli bölümlerini, belge içindeki belirli aralıklara veya d
 ### PDF veya HTML gibi diğer formatlardaki belgeleri korumak mümkün müdür?
 
 Aspose.Words for Java öncelikli olarak Word belgeleriyle ilgilenir, ancak belgelerinizi PDF veya HTML gibi diğer formatlara dönüştürebilir ve gerekirse koruma uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@ weight: 24
 url: /java/using-document-elements/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Document Elements
-
 
 If you're a Java developer looking to harness the power of Aspose.Words for Java in your document processing tasks, you've come to the right place. In this article, we'll guide you through using document elements effectively using Aspose.Words for Java tutorials.
 
@@ -56,7 +48,6 @@ Learn how to create a blank Word document and insert a plain‑text control usin
 ### [How to create radial chart in a Word document with Java](./how-to-create-radial-chart-in-a-word-document-with-java/)
 Learn how to create a radial chart in a Word document using Aspose.Words for Java.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [How to create ActiveX command button in Java](./how-to-create-activex-command-button-in-java/)
 Learn how to add an ActiveX command button in Aspose.Words for Java documents with step-by-step guidance.
@@ -144,13 +135,3 @@ Learn how to insert a pie chart into a Word document using Aspose.Words for Java
 Learn how to position buttons in Word documents using Aspose.Words for Java with step-by-step code examples.
 ### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Learn how to create Structured Document Tags (SDT) in Word documents using Aspose.Words for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

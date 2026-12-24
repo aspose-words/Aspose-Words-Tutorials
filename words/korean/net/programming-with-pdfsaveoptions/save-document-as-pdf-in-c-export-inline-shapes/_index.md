@@ -42,10 +42,6 @@ title: C#에서 문서를 PDF로 저장 – 인라인 도형 내보내기
 url: /ko/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 문서를 PDF로 저장 – 인라인 도형 내보내기
 
 플로팅 이미지가 포함된 Word 파일을 **PDF로 저장**하면서 레이아웃이 깨지는 경우가 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 그림이나 텍스트 상자가 텍스트 위에 떠 있는 Word 파일을 `doc.Save("output.pdf")`만 호출하면 해당 요소가 사라지거나 위치가 어긋나는 문제에 직면합니다.  
@@ -247,8 +243,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

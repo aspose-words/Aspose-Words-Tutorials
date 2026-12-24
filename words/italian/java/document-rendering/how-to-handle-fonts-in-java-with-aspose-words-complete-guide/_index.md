@@ -23,10 +23,6 @@ title: Come gestire i font in Java con Aspose.Words – Guida completa
 url: /it/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come gestire i font in Java – Guida completa
 
 Ti sei mai chiesto **come gestire i font** quando un documento Word fa riferimento a un carattere tipografico che non è installato sul tuo server? È uno scenario che mette in difficoltà molti sviluppatori, soprattutto quando automatizzi la generazione o la conversione di documenti con Aspose.Words. La buona notizia? Puoi intercettare ogni evento di sostituzione del font e reagire di conseguenza—senza dover indovinare.
@@ -228,8 +224,3 @@ Seguendo questi passaggi ottieni piena visibilità sui font mancanti, puoi far r
 Pronto per la prossima sfida? Prova a modificare il callback per registrare *tutti* gli avvisi, sperimenta con `FontSettings` per regole di sostituzione personalizzate, o integra questa logica in un microservizio Spring‑Boot che elabora documenti al volo.
 
 Buona programmazione, e che i tuoi documenti vengano sempre visualizzati con il carattere giusto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

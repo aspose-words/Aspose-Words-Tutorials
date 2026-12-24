@@ -46,10 +46,6 @@ title: Pulihkan DOCX Rusak dengan Python – Panduan Langkah demi Langkah Lengka
 url: /id/python/document-operations/recover-corrupted-docx-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan DOCX Rusak di Python – Panduan Langkah‑ demi‑ Langkah Lengkap
 
 Pernah mencoba **recover corrupted docx** file di Python dan menemui kebuntuan? Hal ini terjadi lebih sering daripada yang Anda kira—terutama ketika klien mengirimkan laporan yang rusak atau pekerjaan otomatis menghasilkan dokumen setengah selesai. Kabar baiknya? Dengan Aspose.Words Anda dapat **fix corrupted docx** secara langsung dan menjaga alur kerja tetap berjalan.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

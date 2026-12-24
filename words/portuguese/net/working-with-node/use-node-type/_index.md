@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar tipo de nó
 
 ## Introdução
@@ -88,14 +82,3 @@ Você pode iterar pelos nós em um documento e contá-los com base em suas `Node
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 
 Você pode encontrar mais informações em [documentação](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

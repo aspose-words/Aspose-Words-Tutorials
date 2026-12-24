@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าแบบอักษรพร้อมตัวเลือกโหลด
 
 ## การแนะนำ
@@ -101,14 +95,3 @@ Aspose.Words จะแทนที่แบบอักษรที่หาย�
 
 ### ฉันสามารถใช้การตั้งค่าแบบอักษรเหล่านี้กับเอกสารหลายฉบับพร้อมกันได้หรือไม่
 แน่นอน! คุณสามารถวนซ้ำเอกสารหลายฉบับและใช้การตั้งค่าแบบอักษรเดียวกันกับแต่ละฉบับได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

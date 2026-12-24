@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách tài liệu
-
 
 Phân chia tài liệu là một khía cạnh quan trọng của xử lý văn bản và xử lý tài liệu, cho phép người dùng chia các tài liệu lớn thành các phần nhỏ hơn, dễ quản lý hơn. Aspose.Words for Java cung cấp hướng dẫn toàn diện về phân chia tài liệu, giúp các nhà phát triển phân chia tài liệu hiệu quả dựa trên các tiêu chí cụ thể.
 
@@ -43,13 +36,3 @@ Tìm hiểu cách thực hiện Tách trang tài liệu bằng Aspose.Words cho 
 Tìm hiểu cách trích xuất nội dung tài liệu theo trang bằng Aspose.Words for Java. Hướng dẫn từng bước này với mã nguồn sẽ giúp bạn trở thành chuyên gia trong thời gian ngắn.
 ### [Kỹ thuật tách và trích xuất tài liệu](./document-splitting-extraction-techniques/)
 Tìm hiểu cách tách và trích xuất tài liệu bằng Aspose.Words cho Java. Hướng dẫn từng bước với mã nguồn để thao tác hiệu quả. Mở khóa sức mạnh của Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

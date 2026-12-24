@@ -59,10 +59,6 @@ title: Converti docx in markdown – Guida completa con equazioni LaTeX
 url: /it/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti docx in markdown – Tutorial completo passo‑per‑passo
 
 Ti sei mai chiesto come **convertire docx in markdown** senza perdere quelle fastidiose equazioni? Non sei l'unico. In molti progetti—blog tecnici, appunti accademici o generatori di siti statici—avere un file Markdown pulito che renda ancora la matematica LaTeX è un grande vantaggio.  
@@ -240,8 +236,3 @@ Hai domande su casi particolari, licenze o prestazioni su documenti enormi? Lasc
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Salva immagini Word – Converti Word in Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

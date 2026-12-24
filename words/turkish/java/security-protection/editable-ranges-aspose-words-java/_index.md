@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java ile Salt Okunur Belgelerde Düzenlenebilir Aralıklar Nasıl Oluşturulur
 
 Salt okunur belgelerde düzenlenebilir aralıklar oluşturmak, hassas bilgileri korurken belirli kullanıcıların veya grupların değişiklik yapmasına izin veren güçlü bir özelliktir. Bu eğitim, Aspose.Words for Java kullanarak bu düzenlenebilir aralıkları uygulama ve yönetme konusunda size rehberlik edecek ve oluşturma, iç içe yerleştirme, düzenleme haklarının kısıtlanması ve istisnaların işlenmesi konularını kapsayacaktır.
@@ -189,13 +182,3 @@ Bu kılavuzu takip ederek, Aspose.Words for Java kullanarak salt okunur belgeler
 - Destek: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Belirli kullanıcılar veya gruplar için düzenleme sürecini kolaylaştırmak amacıyla bugün belgelerinizde düzenlenebilir aralıkları uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

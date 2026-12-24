@@ -70,23 +70,11 @@ og_description: Aspose.Words for .NET ile bir Word belgesinde özel bir grafik b
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesinde grafik başlığını güncelleyen ve efsaneyi değiştiren kodu gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word'de Grafik Başlığını Güncelleyin ve Efsane Görünürlüğünü Değiştirin
 Bu öğreticide, Aspose.Words for .NET ile bir Word belgesi içindeki grafiği programlı olarak nasıl değiştireceğiniz gösterilmektedir. Bir sütun grafiği eklemeyi, başlığını kullanıcı tarafından sağlanan metinle değiştirmeyi ve efsanenin görünürlüğünü ve bindirmesini kullanıcı tercihlerine göre kontrol etmeyi öğreneceksiniz. Bu adımlar, grafik sunumunu manuel düzenleme yapmadan dinamik olarak özelleştirmenizi sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Evet—`InsertChart` bir `Shape` döndürür ve bu şekil bir grafik içermel
 
 **Q: Efsaneyi sağ tarafın dışında bir yere yerleştirebilir miyim?**  
 A: Kesinlikle; `chartLegend.Position` değerine `LegendPosition` enum'undan (örneğin `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) istediğiniz herhangi bir değeri atayarak efsaneyi ihtiyacınıza göre yeniden konumlandırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak vytvořit graf ve Wordu pomocí Javy a Aspose.Words
 url: /cs/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit graf ve Wordu pomocí Javy a Aspose.Words
 
 Pokud potřebujete **create chart in Word** z Java aplikace, tento průvodce vás provede celým procesem. Uvidíte, jak přidat radiální graf, volitelně naplnit jeho řady a nakonec **save document as docx** pomocí knihovny Aspose.Words for Java.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vytvoření prázdného Word dokumentu s Aspose.Words – krok za krokem](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

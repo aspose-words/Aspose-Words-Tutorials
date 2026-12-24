@@ -77,23 +77,11 @@ og_description: Asigne rápidamente a cada etiqueta del gráfico el mismo tamañ
 og_image_alt: Guía que muestra un documento Word con un gráfico de columnas donde todas las etiquetas de datos comparten el mismo tamaño de fuente y color, creado con Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer etiquetas de datos uniformes en un gráfico de columnas usando Aspose.Words
 Este tutorial muestra cómo generar un documento Word, insertar un gráfico de columnas y agregar series de datos personalizadas con Aspose.Words for .NET. Luego demuestra cómo definir el tamaño y color de fuente predeterminados de las etiquetas de datos para que cada serie del gráfico muestre etiquetas idénticas. Al aplicar un único estilo, garantiza una apariencia visual coherente en todo el gráfico.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Las etiquetas de datos se ocultarán, por lo que la configuración de fuente 
 
 **Q: ¿Necesito recorrer nuevamente las series si agrego otra serie más adelante en el código?**  
 A: Sí: cada `ChartSeries` tiene su propio objeto `DataLabels`, por lo que cualquier serie añadida después del bucle inicial también debe tener `HasDataLabels`, `ShowValue` y las propiedades de fuente configuradas, ya sea recorriendo nuevamente o extrayendo el estilo a un método auxiliar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

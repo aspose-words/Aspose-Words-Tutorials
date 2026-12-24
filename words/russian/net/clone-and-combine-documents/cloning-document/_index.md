@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать документ Word
 
 ## Введение
@@ -124,14 +118,3 @@ using Aspose.Words;
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 
 Проверьте [документация](https://reference.aspose.com/words/net/) и [Форумы сообщества Aspose](https://forum.aspose.com/c/words/8) для получения дополнительных ресурсов и поддержки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

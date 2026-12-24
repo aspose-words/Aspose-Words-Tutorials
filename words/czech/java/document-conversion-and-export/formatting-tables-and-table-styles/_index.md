@@ -69,10 +69,6 @@ url: /cs/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit okraje v buňkách tabulky pomocí Aspose.Words pro Java
 
 ## Úvod
@@ -271,8 +267,6 @@ A: Oficiální [Aspose.Words API documentation](https://reference.aspose.com/wor
 
 Nyní máte kompletní sadu nástrojů pro **jak změnit okraje** v buňkách tabulky, aplikovat *styl první sloupce* a **automaticky přizpůsobit obsah tabulky** pomocí Aspose.Words pro Java. Ovládnutím těchto technik můžete vytvářet dokumenty, které jsou jak bohaté na data, tak vizuálně vylepšené — ideální pro zprávy, faktury a jakýkoli podnikový výstup.
 
-
-
 ---
 
 **Last Updated:** 2026-10-17  
@@ -284,10 +278,3 @@ Nyní máte kompletní sadu nástrojů pro **jak změnit okraje** v buňkách ta
 - [Aspose.Words Java Formátování a styly - Vylepšete své dokumenty](/words/java/formatting-styles/)
 - [Pokročilé okraje dokumentu s Aspose.Words pro Java: Kompletní průvodce](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Přidání vodoznaku do dokumentu pomocí Aspose.Words pro Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

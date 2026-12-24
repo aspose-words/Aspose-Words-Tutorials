@@ -49,10 +49,6 @@ title: 'Uložit dokument jako obrázek: převést DOCX na PNG v Pythonu'
 url: /cs/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako obrázku: převod DOCX na PNG v Pythonu
 
 Pokud potřebujete **uložit dokument jako obrázek** a vytvořit jediný náhled pro více‑stránkový soubor Word, tento průvodce vám ukáže, jak to provést pomocí Aspose.Words pro Python. Také se naučíte, jak **převést DOCX na PNG** v jedné jednoduché operaci.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe series opmaken in een Word‑lijndiagram met C#
 url: /nl/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe series opmaken in een Word‑lijndiagram met C#
 
 Als je **hoe series op te maken** in een Word‑lijndiagram nodig hebt, biedt deze gids een complete, kant‑klaar‑te‑run oplossing. Je ziet hoe je **een Word‑document maakt**, **een lijndiagram invoegt** en **een aangepast getalformaat toepast** op de Y‑waarden — alles met Aspose.Words voor .NET.
@@ -180,8 +176,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

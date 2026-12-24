@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine Word-Tabellenzelle mit Auffüllung in Aspose.Words
 
 Aspose.Words für .NET macht die Arbeit mit Word-Dokumenten zum Kinderspiel! Dieses Tutorial zeigt, wie Sie eine Word-Tabelle mit einer formatierten Zelle und benutzerdefinierter Innenfüllung erstellen. Mithilfe der leistungsstarken `DocumentBuilder` Mit der Klasse können Sie mühelos die Auffüllung von Tabellenzellen definieren und professionell formatierte Inhalte hinzufügen. Ob Sie die Berichterstellung automatisieren, komplexe Tabellen erstellen oder Word-Vorlagen erstellen – Aspose.Words für .NET sorgt dafür, dass Ihre Aufgaben effizient und unkompliziert ablaufen.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 Um das Beispiel auszuführen und Aspose.Words für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
 
@@ -46,12 +34,3 @@ Um das Beispiel auszuführen und Aspose.Words für .NET zu verwenden, führen Si
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

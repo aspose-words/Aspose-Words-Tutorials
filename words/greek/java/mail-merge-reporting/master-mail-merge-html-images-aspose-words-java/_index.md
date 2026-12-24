@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη συγχώνευση αλληλογραφίας με HTML και εικόνες χρησιμοποιώντας το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* Παροχή by
 - **Υποστήριξη**: [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/words/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε άρτια εξοπλισμένοι για να χρησιμοποιήσετε το Aspose.Words για Java στα έργα συγχώνευσης αλληλογραφίας σας, επιτρέποντάς σας να δημιουργείτε πλούσια και δυναμικά έγγραφα με ευκολία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

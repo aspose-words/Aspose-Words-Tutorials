@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フローティングテーブルの位置
 
 ## 導入
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### Aspose.Words は、ドキュメントの異なるセクションにあるフローティング テーブルをサポートしていますか?
 
 はい、ドキュメント内の特定のセクションとそのテーブルにアクセスすることで、フローティング テーブルをさまざまなセクションに配置できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

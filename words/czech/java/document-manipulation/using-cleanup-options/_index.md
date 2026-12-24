@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití možností čištění v Aspose.Words pro Javu
-
 
 ## Úvod do používání možností čištění v Aspose.Words pro Javu
 
@@ -183,14 +176,3 @@ Chcete-li povolit odstranění odstavců s interpunkčními znaménky, můžete 
 ### Mohu si přizpůsobit možnosti čištění v Aspose.Words pro Javu?
 
 Ano, možnosti čištění si můžete přizpůsobit podle svých specifických potřeb. Můžete si vybrat, které možnosti čištění chcete použít, a nakonfigurovat je podle požadavků na čištění dokumentu, čímž zajistíte, že váš výsledný dokument splňuje požadované standardy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フィールドアップデート文化
 
 ## 導入
@@ -164,14 +158,3 @@ Word文書のフィールド更新カルチャの設定は複雑に思えるか�
 ### 問題が発生した場合、詳細情報やサポートはどこで入手できますか?
 
 詳細なドキュメントとサポートについては、 [Aspose ドキュメント](https://reference.aspose.com/words/net/) そして [Aspose サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

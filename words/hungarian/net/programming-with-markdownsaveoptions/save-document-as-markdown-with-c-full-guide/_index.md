@@ -24,10 +24,6 @@ title: Dokumentum mentése Markdown formátumban C#‑val – Teljes útmutató
 url: /hu/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a dokumentumot Markdown formátumban – Teljes programozási útmutató
 
 Valaha is szüksége volt **save document as markdown** funkcióra, de nem tudta, hogyan tartsa meg a képeket, CSS‑fájlokat és egyéb külső erőforrásokat a megfelelő helyen? Ön nem egyedül van ezzel. Sok projektben a fejlesztők a Word vagy HTML tartalmat exportálják Markdown‑ba, majd törött hivatkozásokba ütköznek, mert az erőforrások nem lettek elmentve, vagy az URI‑k nem lettek átírva.
@@ -244,8 +240,3 @@ Ha készen áll a következő lépésre, próbálja ki a következőket:
 Boldog kódolást, és legyen mindig rendezett a Markdown‑ja!
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

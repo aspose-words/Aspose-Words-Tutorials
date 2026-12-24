@@ -53,10 +53,6 @@ title: Kép beillesztése a Wordbe – Aspose.Words lépésről lépésre útmut
 url: /hu/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása Word-be – Aspose.Words lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan szúrjunk be képet Word-be**, miközben a fájl rendezett marad? Lehet, hogy egy logót szeretnél elhelyezni, amely csak akkor látható, ha valaki kifejezetten felfedi. Ebben a bemutatóban pontosan ezt mutatjuk be – hogyan szúrj be egy képet egy Word-dokumentumba, majd hogyan rejtsd el az alakzatot, hogy ne zavarja a megjelenést.  
@@ -207,8 +203,6 @@ Egyszerűen állítsd `picture.setHidden(false)`‑ra, majd mentsd újra. Ha fut
 
 Az alábbiakban a komplett, önálló Java osztályt találod, amelyet bármely IDE‑be beilleszthetsz. Tartalmazza az összes importot, hibakezelést és a verifikációs lépést.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy mesteri szinten saját projektjeidben is alkalmazhasd az API további funkcióit és alternatív megvalósítási módokat.
@@ -216,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

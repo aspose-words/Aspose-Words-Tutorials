@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 字體格式
 
 ## 介紹
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.FontFormatting.docx");
 
 ### Aspose.Words for .NET 除了支援 DOCX 之外還支援其他文件格式嗎？
 是的，它支援多種格式，包括 PDF、HTML、EPUB 等。 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

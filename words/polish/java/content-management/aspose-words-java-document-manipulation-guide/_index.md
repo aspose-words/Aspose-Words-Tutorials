@@ -13,12 +13,6 @@ url: /pl/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor tła strony przy użyciu Aspose.Words for Java
 
 W tym samouczku odkryjesz **jak ustawić kolor tła strony** przy użyciu Aspose.Words for Java i poznasz powiązane zadania, takie jak **zmiana koloru strony w dokumentach Word**, **scalanie sekcji dokumentu**, **tworzenie obrazów tła dokumentu** oraz **importowanie sekcji z dokumentu**. Po zakończeniu będziesz mieć solidny, gotowy do produkcji przepływ pracy umożliwiający programowe dostosowywanie wyglądu i struktury plików Word.
@@ -277,11 +271,3 @@ A: Załaduj dokument przy użyciu `new Document("file.doc")`, wywołaj `setPageC
 **Ostatnia aktualizacja:** 2025-11-26  
 **Testowano z:** Aspose.Words for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

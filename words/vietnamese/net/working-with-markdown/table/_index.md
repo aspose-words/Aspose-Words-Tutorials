@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bàn
 
 ## Giới thiệu
@@ -100,13 +94,3 @@ Có, bạn có thể áp dụng các kiểu khác nhau cho từng ô bằng các
 
 ### Làm thế nào để xóa đường viền khỏi bảng?
 Bạn có thể xóa đường viền bằng cách thiết lập kiểu đường viền thành `LineStyle.None` cho từng loại đường viền.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

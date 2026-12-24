@@ -52,10 +52,6 @@ title: Utwórz szablon korespondencji seryjnej i konwertuj DOCX na PDF w C#
 url: /pl/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz szablon korespondencji seryjnej i konwertuj DOCX do PDF w C#
 
 Zastanawiałeś się kiedyś, jak **create mail merge template** bez spędzania godzin na kombinowanie z makrami Worda? Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez tworzenie wielokrotnego użytku szablonu korespondencji seryjnej, konwertowanie pliku DOCX do PDF oraz przetwarzanie całego folderu dokumentów w jednym kroku — wszystko przy użyciu biblioteki LowCode w C#.
@@ -225,13 +221,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Łącząc wszystko razem, oto minimalny `Program.cs`, który demonstruje cały przepływ od tworzenia szablonu po generowanie PDF w trybie wsadowym:
 
-
-
 ## Powiązane samouczki
 
 - [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

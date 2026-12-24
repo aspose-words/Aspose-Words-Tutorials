@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でドキュメントをページに分割する
-
 
 Javaでドキュメント処理に取り組んでいる場合、Aspose.Words for Javaは、ドキュメントを効率的に複数のページに分割できる強力なAPIです。このステップバイステップのチュートリアルでは、提供されているソースコードを使用して、ドキュメントを分割するプロセスを順を追って説明します。このチュートリアルを完了すると、ドキュメントを簡単に分割できるようになり、ドキュメント管理能力が向上します。
 
@@ -702,14 +695,3 @@ Aspose.Words for Java では、分割できるページ数に特に制限はあ�
 ### ドキュメントを分割するときにヘッダーとフッターをどのように処理すればよいですか?
 
 Aspose.Words for Javaライブラリを使用すると、ドキュメントを分割する際にヘッダーとフッターを処理できます。元のドキュメントから分割後のドキュメントにヘッダーとフッターの内容をコピーすることで、正しく保持されます。この処理は、特定のヘッダーとフッターの要件に応じてカスタマイズする必要があるかもしれません。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

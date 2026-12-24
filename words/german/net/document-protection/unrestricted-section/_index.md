@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uneingeschränkter Abschnitt im Word-Dokument
 
 ## Einführung
@@ -150,14 +144,3 @@ Ja, Sie können ein Dokument schützen, ohne ein Passwort anzugeben.
 
 ### Wie kann ich überprüfen, ob ein Abschnitt geschützt ist?
 Sie können die `ProtectedForForms` Eigenschaft eines Abschnitts, um festzustellen, ob er geschützt ist.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

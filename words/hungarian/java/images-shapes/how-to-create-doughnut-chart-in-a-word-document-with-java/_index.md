@@ -36,10 +36,6 @@ title: Hogyan készítsünk fánkdiagramot egy Word-dokumentumban Java-val
 url: /hu/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk doughnut chart-ot Word dokumentumban Java-val
 
 Ha **create doughnut chart**-ra van szükséged egy Word fájlban, ez a tutorial egy teljes, azonnal futtatható megoldást mutat be. Meg fogod látni, hogyan **insert pie chart**, hogyan alakítható fánkká, hogyan **rotate pie chart** a jobb egyensúlyért, és hogyan **format pie chart** a márkádhoz igazítva. A végére egy professzionális Word dokumentumod lesz, amely jelentésekben, irányítópultokban vagy automatizált e‑mail mellékletekben használható.
@@ -211,8 +207,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Szórásdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

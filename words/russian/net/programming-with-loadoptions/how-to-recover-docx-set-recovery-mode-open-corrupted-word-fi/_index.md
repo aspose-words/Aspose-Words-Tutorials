@@ -25,10 +25,6 @@ title: как восстановить docx – включить режим во
 url: /ru/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как восстановить docx – Полное руководство для .NET разработчиков
 
 Когда‑то задавались вопросом **как восстановить docx**‑файлы, которые отказываются открываться? Возможно, вы получили отчёт клиента, открыли его, и *бум* – Word выдаёт ошибку «файл повреждён». Это раздражает, особенно когда в документе часы работы.
@@ -183,8 +179,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * Погрузитесь в `DocumentVisitor` Aspose.Words, чтобы программно очистить оставшиеся артефакты после восстановления.
 
 Есть вопросы или сложный файл, который всё ещё не открывается? Оставьте комментарий ниже, и мы разберёмся вместе. Приятного кодинга, и пусть ваши документы всегда остаются восстанавливаемыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

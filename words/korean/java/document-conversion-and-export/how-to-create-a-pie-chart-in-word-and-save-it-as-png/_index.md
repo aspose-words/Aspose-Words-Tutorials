@@ -49,10 +49,6 @@ title: Word에서 파이 차트를 만들고 PNG로 저장하는 방법
 url: /ko/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 파이 차트를 만들고 PNG로 저장하는 방법
 
 Microsoft Word 파일 안에 **파이 차트** 객체를 만들어야 할 경우, 이 가이드는 Java를 사용해 정확히 어떻게 하는지 보여줍니다. 또한 **데이터 시리즈를 추가**하고 **차트를 PNG로 저장**하는 방법도 배울 수 있어, 시각화를 Word 외부에서도 재사용할 수 있습니다.
@@ -167,8 +163,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **차트를 PNG**(`radial.png`)로 저장합니다.
 4. 수정된 Word 파일을 `output.docx`로 저장합니다.
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -176,8 +170,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

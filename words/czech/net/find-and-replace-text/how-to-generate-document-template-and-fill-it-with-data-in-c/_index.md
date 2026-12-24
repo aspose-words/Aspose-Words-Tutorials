@@ -34,10 +34,6 @@ title: Jak vygenerovat šablonu dokumentu a naplnit ji daty v C#
 url: /cs/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat šablonu dokumentu a naplnit ji daty v C#
 
 Pokud potřebujete **generovat šablonu dokumentu** soubory, které lze znovu použít pro faktury, smlouvy nebo zprávy, tento průvodce vám ukáže přesně jak. Naučíte se **naplnit šablonu Word** zástupnými symboly, nahradit je skutečnými hodnotami a nakonec **vyplnit šablonu docx** soubory programově.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Word Document – Najít a nahradit text](/words/english/net/find-and-replace-text/)
 - [Generovat Word dokument](/words/english/java/word-processing/generate-word-document/)
 - [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

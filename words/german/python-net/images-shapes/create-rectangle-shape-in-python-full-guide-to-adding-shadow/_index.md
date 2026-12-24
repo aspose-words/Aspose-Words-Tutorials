@@ -25,10 +25,6 @@ title: Rechteckform in Python erstellen – Vollständige Anleitung zum Hinzufü
 url: /de/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckige Form erstellen – Komplettes Tutorial für Python‑Entwickler
 
 Haben Sie schon einmal **eine rechteckige Form** in einem Word‑Dokument erstellen müssen und sich gefragt, wie Sie ihr einen eleganten Schatten geben? Vielleicht bauen Sie einen Berichtsgenerator und das visuelle Finish ist wichtig – besonders wenn das Endergebnis ein PDF ist. Die gute Nachricht: Mit Aspose.Words für Python können Sie nicht nur **Formen hinzufügen**, sondern auch jede Schatten‑Eigenschaft anpassen, von der Farbe bis zum Abstand, und dann **das Dokument als PDF speichern** – alles in einem reibungslosen Ablauf.
@@ -205,8 +201,3 @@ Führen Sie das Skript aus, öffnen Sie die resultierende `ShadowedShape.pdf` un
 Experimentieren Sie gern – ändern Sie den `blur_radius`, spielen Sie mit `direction` oder tauschen Sie `gray` gegen eine markenspezifische Farbe aus. Die API ist so flexibel, dass ein paar Anpassungen die visuelle Wirkung dramatisch verändern können.
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie einen Kommentar unten oder besuchen Sie die Aspose‑Community‑Foren. Viel Spaß beim Coden und genießen Sie die schön beschatteten Rechtecke!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

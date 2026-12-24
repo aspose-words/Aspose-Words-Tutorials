@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предпочтительные настройки ширины
 
 ## Введение
@@ -137,14 +131,3 @@ doc.Save(dataDir + "WorkingWithTables.PreferredWidthSettings.docx");
 
 ### Что произойдет, если общая ширина таблицы меньше суммы ширины всех ячеек?
 Таблица автоматически отрегулирует ширину ячеек в соответствии с доступным пространством, что может привести к уменьшению размера некоторых ячеек.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

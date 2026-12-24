@@ -22,10 +22,6 @@ title: Aspose.Words를 사용하여 C#에서 그림자 효과가 있는 사각�
 url: /ko/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Words를 사용하여 그림자 있는 사각형 도형 만들기
 
 워드 문서에 **사각형 도형 만들기**가 필요했지만 미묘한 드롭‑섀도우를 적용하는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 문서 자동화를 처음 접할 때 이 문제에 부딪힙니다. 이 가이드에서는 Aspose.Words를 사용하여 **도형에 그림자 추가하기** 방법을 단계별로 설명하고, “**그림자 추가 방법**”, “**사각형 만들기**”, “**그림자 설정 방법**”에 대한 질문에도 답변합니다.
@@ -174,8 +170,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 다양한 색상, 각도, 심지어 그라디언트 채우기를 실험해 보세요. API가 충분히 유연해 Word를 직접 열지 않고도 전문가 수준의 문서를 만들 수 있습니다.
 
 코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 Aspose.Words 포럼을 확인하세요—커뮤니티가 빠르게 도와줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

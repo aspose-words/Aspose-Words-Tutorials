@@ -19,10 +19,6 @@ title: تحويل DOCX إلى Markdown في C# – دليل كامل
 url: /ar/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل DOCX إلى Markdown باستخدام Aspose.Words
 
 هل احتجت يومًا إلى **تحويل DOCX إلى markdown** لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور المضمنة؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون نقل محتوى Word إلى مولد مواقع ثابت أو مستودع توثيق.  
@@ -268,8 +264,3 @@ Another paragraph with **bold** text.
 
 **هل `ResourceSavingCallback` آمن للاستخدام في بيئات متعددة الخيوط؟**  
 Aspose.Words يستدعي رد النداء بشكل متسلسل لكل مورد، لذا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

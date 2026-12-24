@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使って Word 散布図を作成する
 
 Aspose.Words for .NET は、Word 文書の作成と操作をプログラムで簡単に行えるようにします。この例では、Word 文書に散布図を挿入する方法を示します。文書を初期化し、 `DocumentBuilder` コンテンツ作成やグラフデータのプログラムによる挿入といった機能により、プロ仕様の散布図を効率的にドキュメントに追加できます。直感的なAPIを備えたAspose.Wordsは、.NET開発者のドキュメント作成を効率化し、時間と労力を節約します。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 この例を実行するには、次の手順に従います。  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET は、Word 文書の作成と操作をプログラムで�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

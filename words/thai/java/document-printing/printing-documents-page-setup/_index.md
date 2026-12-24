@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์เอกสารด้วยการตั้งค่าหน้ากระดาษ
-
 
 ## การแนะนำ
 
@@ -100,14 +93,3 @@ job.print();
 ### ฉันจะบันทึกเอกสารที่พิมพ์เป็น PDF ได้อย่างไร?
 
 หากต้องการบันทึกเอกสารที่พิมพ์เป็น PDF คุณสามารถใช้ Aspose.Words สำหรับ Java เพื่อบันทึกเอกสารเป็นไฟล์ PDF หลังจากพิมพ์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Uložit Word jako Markdown – Exportovat tabulky do HTML s Aspose.Words
 url: /cs/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako Markdown – Exportujte tabulky do HTML pomocí Aspose.Words
 
 Už jste se někdy zamýšleli, jak **uložit Word jako markdown** a zároveň zachovat tabulky přesně tak, jak vypadají v původním `.docx`? Nejste v tom sami. V mnoha reportovacích pipelinech je formát markdown ideální pro verzování, ale vestavěné konvertory buď odstraňují tabulky, nebo je převádějí na prostý text.  
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Export Markdown from Word – Complete C# Guide](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

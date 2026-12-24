@@ -49,10 +49,6 @@ title: Ladda markdown‑understrykning i Java – komplett programmeringsguide
 url: /sv/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda markdown‑understrykning i Java – komplett programmeringsguide
 
 Om du behöver **ladda markdown‑understrykning** när du konverterar en Markdown‑fil till ett `Document`‑objekt, visar den här guiden exakt hur du gör det. Du får också lära dig hur du **laddar markdown i dokument** utan att förlora någon understrykningsstil, så att den ursprungliga Markdown‑formateringen bevaras helt.
@@ -208,8 +204,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [Behärska Markdown Load Options med Aspose.Words för Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Behärska Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

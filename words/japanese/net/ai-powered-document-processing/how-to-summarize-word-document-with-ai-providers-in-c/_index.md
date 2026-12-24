@@ -55,10 +55,6 @@ title: C#でAIプロバイダーを使用してWord文書を要約する方法
 url: /ja/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で AI プロバイダーを使用して Word ドキュメントを要約する方法
 
 Word ドキュメントを迅速に **summarize Word document** したい場合、このガイドが具体的な手順を示します。**choose AI provider**（OpenAI または Google）を選択でき、IDE を離れることなく **summarize large document** シナリオに対応できる、完全に実行可能なサンプルが確認できます。
@@ -232,8 +228,3 @@ Happy coding, and enjoy the power of AI‑driven document summarization!
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Aspose.Words で空白の Word ドキュメントを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

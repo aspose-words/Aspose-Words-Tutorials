@@ -23,10 +23,6 @@ title: Αποθήκευση εγγράφου ως PDF με Java – Πλήρης
 url: /el/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως PDF με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε έγγραφο ως PDF** από μια εφαρμογή Java αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αναφορές, τιμολόγια ή οποιαδήποτε ροή εργασίας βασισμένη σε Word. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να **μετατρέψετε Word σε PDF** άμεσα, και θα έχετε επίσης έλεγχο του πώς αποδίδονται τα αιωρούμενα σχήματα.
@@ -196,8 +192,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

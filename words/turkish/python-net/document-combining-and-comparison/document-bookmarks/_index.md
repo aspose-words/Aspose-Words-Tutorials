@@ -7,12 +7,7 @@ weight: 11
 url: /tr/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Yer İşaretlerinin Gücünden Yararlanma
-
 
 ## giriiş
 
@@ -158,9 +153,3 @@ Kesinlikle! Yer imlerinden metin ve diğer içerikleri çıkarabilirsiniz; bu ö
 ### Aspose.Words for Python API dokümantasyonuna nereden ulaşabilirim?
 
  Aspose.Words for Python API'sinin belgelerini şu adreste bulabilirsiniz:[Burada](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

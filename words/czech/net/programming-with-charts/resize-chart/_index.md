@@ -69,23 +69,11 @@ og_description: Udržte graf úměrný automatickým změněním jeho velikosti 
 og_image_alt: Snímek obrazovky ukazující sloupcový graf automaticky přizpůsobený tak, aby se vešel do dokumentu Word formátu A4 pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proporcionální změna velikosti grafu při změně velikosti stránky ve Wordu pomocí Aspose.Words pro .NET
 Tento tutoriál ukazuje, jak vložit sloupcový graf do dokumentu Word, přepnout velikost stránky dokumentu na A4 a nechat graf automaticky změnit velikost tak, aby zůstal úměrný nové šířce stránky. Po provedení kroků uvidíte, jak se graf přizpůsobí svým rozměrům bez ručního škálování, což zajišťuje konzistentní rozvržení napříč různými formáty stránek.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: Podmínka `if (chartContainer.HasChart)` zabraňuje kódu přiřazovat `Width
 
 **Q: Mohu změnit faktor škálování 80 % na jinou hodnotu?**  
 A: Určitě — nahraďte násobitel `0.8` libovolnou poměrovou hodnotou, kterou preferujete; zbytek logiky změny velikosti i nadále zachová původní poměr stran.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

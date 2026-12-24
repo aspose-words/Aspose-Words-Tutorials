@@ -73,10 +73,6 @@ title: Aspose.Words के साथ मार्कडाउन निर्य
 url: /hi/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Markdown निर्यात करना और भ्रष्ट DOCX को पुनर्प्राप्त करना
 
 यदि आपको किसी संभावित क्षतिग्रस्त Word फ़ाइल से **how to export markdown** निकालना है, तो यह गाइड आपको सटीक चरण दिखाता है। यह **how to recover document** समस्याओं, **export docx to txt**, और **save word as pdf** को Aspose.Words for Python API का उपयोग करके कवर करता है।
@@ -285,8 +281,3 @@ A: बिल्कुल। MathJax उन `$$ … $$` ब्लॉक्स क
 - [DOCX को पुनर्प्राप्त करने, Markdown और PDF/UA में निर्यात करने के लिए – पूर्ण Java गाइड](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [Aspose.Words for Python का उपयोग करके DOCX से markdown निर्यात कैसे करें](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

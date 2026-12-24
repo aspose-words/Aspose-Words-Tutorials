@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में हेडर और फूटर का उपयोग करना
-
 
 इस व्यापक गाइड में, हम आपको Aspose.Words for Java में हेडर और फ़ुटर के साथ काम करने की प्रक्रिया से परिचित कराएँगे। हेडर और फ़ुटर दस्तावेज़ फ़ॉर्मेटिंग में आवश्यक तत्व हैं, और Aspose.Words आपकी ज़रूरतों के अनुसार उन्हें बनाने और अनुकूलित करने के लिए शक्तिशाली उपकरण प्रदान करता है।
 
@@ -235,14 +228,3 @@ copyHeadersFootersFromPreviousSection विधि का स्रोत को
 
 ### 5. मैं Aspose.Words for Java के साथ कैसे शुरुआत करूं?
 आरंभ करने के लिए, यहां जाएं [Aspose.Words जावा दस्तावेज़ीकरण](https://reference.aspose.com/words/java/) एपीआई के उपयोग पर व्यापक मार्गदर्शन के लिए कृपया देखें.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

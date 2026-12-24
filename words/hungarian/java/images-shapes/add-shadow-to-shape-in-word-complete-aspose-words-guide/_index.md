@@ -21,10 +21,6 @@ title: Árnyék hozzáadása alakzathoz a Wordben – Teljes Aspose.Words útmut
 url: /hu/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyék hozzáadása alakzathoz Word-ben – Teljes Aspose.Words útmutató
 
 Valaha szükséged volt **árnyék hozzáadására alakzathoz** egy Word dokumentumban, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran kérdezik, *hogyan változtassuk meg az árnyék színét Word-ben*, amikor extra vizuális hatást szeretnének.
@@ -241,8 +237,3 @@ Készen állsz a következő kihívásra? Próbálj ki különböző színeket e
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattagokkal, csillagozd meg az Aspose.Words repót, vagy hagyj egy megjegyzést a saját kísérleteiddel. Boldog kódolást!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

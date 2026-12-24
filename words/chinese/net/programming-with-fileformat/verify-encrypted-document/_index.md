@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证加密的Word文档
 
 ## 使用 Aspose.Words for .NET 验证加密的 Word 文档
@@ -82,14 +76,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许您在 .NET 应用程�
 
 ### 在哪里可以找到更多示例和文档？
 您可以在 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

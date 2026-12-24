@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δομή Εγγράφων και Χειρισμός Περιεχομένου
-
 
 ## Εισαγωγή στη Δομή Εγγράφων και τον Χειρισμό Περιεχομένου στο Aspose.Words - Εκπαιδευτικά Βίντεο
 
@@ -70,13 +63,3 @@
 Βελτιώστε τα γραφικά των εγγράφων χρησιμοποιώντας το Aspose.Words Python! Μάθετε βήμα προς βήμα πώς να δημιουργείτε και να προσαρμόζετε πλαίσια κειμένου σε έγγραφα Word. Αναβαθμίστε τη διάταξη, τη μορφοποίηση και το στυλ περιεχομένου για ελκυστικά έγγραφα.
 ### [Ξεκλείδωμα προηγμένου αυτοματισμού με μακροεντολές VBA σε έγγραφα του Word](./document-vba-macros/)
 Ξεκλειδώστε προηγμένο αυτοματισμό σε έγγραφα Word χρησιμοποιώντας το Aspose.Words Python API και μακροεντολές VBA. Μάθετε βήμα προς βήμα με τον πηγαίο κώδικα και τις συχνές ερωτήσεις. Βελτιώστε την παραγωγικότητα τώρα. Πρόσβαση στο [Σύνδεσμος].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

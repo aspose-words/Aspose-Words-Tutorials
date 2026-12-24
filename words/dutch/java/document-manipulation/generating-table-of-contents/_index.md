@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave genereren in Aspose.Words voor Java
-
 
 ## Inleiding tot het genereren van een inhoudsopgave in Aspose.Words voor Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 U hebt nu een aangepaste inhoudsopgave in uw document met aangepaste tabstops voor de uitlijning van de paginanummers.
 
-
 ## Conclusie
 
 In deze tutorial hebben we onderzocht hoe je een inhoudsopgave (TOC) kunt genereren met Aspose.Words voor Java, een krachtige bibliotheek voor het werken met Word-documenten. Een goed gestructureerde inhoudsopgave is essentieel voor het organiseren en navigeren in lange documenten, en Aspose.Words biedt de tools om moeiteloos inhoudsopgaven te maken en aan te passen.
@@ -108,14 +100,3 @@ Als u meer niveaus in uw inhoudsopgave wilt opnemen, kunt u het veld Inhoudsopga
 ### Kan ik de tabstopposities voor specifieke inhoudsopgave-items wijzigen?
 
 Ja, zoals in het bovenstaande codevoorbeeld wordt getoond, kunt u de tabstopposities voor specifieke inhoudsopgave-items wijzigen door door de alinea's te itereren en de tabstops dienovereenkomstig aan te passen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

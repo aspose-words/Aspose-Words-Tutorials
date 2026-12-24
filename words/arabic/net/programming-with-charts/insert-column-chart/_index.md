@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط عمودي في مستند Word
 
 ## مقدمة
@@ -94,16 +88,3 @@ doc.Save(dataDir + "InsertColumnChart.docx");
 
 ### أين يمكنني الحصول على مزيد من الدعم أو المساعدة لـ Aspose.Words لـ .NET؟
 لمزيد من المساعدة، قم بزيارة [منتدى Aspose.Words لـ .NET](https://forum.aspose.com/c/words/8) أو اتصل بدعم Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

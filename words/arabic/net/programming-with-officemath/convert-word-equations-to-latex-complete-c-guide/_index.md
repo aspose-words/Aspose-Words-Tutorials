@@ -45,10 +45,6 @@ title: تحويل معادلات Word إلى LaTeX – دليل C# الكامل
 url: /ar/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل معادلات Word إلى LaTeX – دليل C# كامل
 
 هل احتجت يومًا إلى **تحويل معادلات Word إلى LaTeX** لكنك لم تكن متأكدًا من أي استدعاء API يقوم بالعمل الشاق؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون استخراج كائنات OfficeMath من ملف *.docx* وتحويلها إلى تنسيق LaTeX نظيف.  
@@ -175,8 +171,3 @@ using (MemoryStream ms = new MemoryStream())
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
 - [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

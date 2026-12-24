@@ -47,10 +47,6 @@ title: सेट वार्निंग कॉलबैक अस्पोज�
 url: /hi/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – वर्ड दस्तावेज़ लोडिंग के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते हैं कि **set warning callback aspose** कैसे सेट करें ताकि आप फिर कभी फ़ॉन्ट‑सबस्टीट्यूशन अलर्ट न चूकें? आप अकेले नहीं हैं। जब कोई DOCX ऐसे फ़ॉन्ट का संदर्भ देता है जो स्थापित नहीं है, Aspose.Words चुपचाप उसे बदल देता है, और उचित कॉलबैक के बिना आप शायद नहीं जान पाएँगे कि कुछ बदला है।
@@ -284,8 +280,3 @@ else
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

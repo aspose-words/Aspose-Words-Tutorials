@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusos táblázatok létrehozása Wordben az Aspose.Words segítségével
 
 Ez a példa bemutatja, hogyan hozhat létre egy stílusos táblázatot tartalmazó Word-dokumentumot az Aspose.Words for .NET használatával. Végigvezeti Önt egy új dokumentum létrehozásának folyamatán egy `DocumentBuilder` a dokumentum szerkezetének kezelésére, valamint a táblázatok fejlécekkel és adatsorokkal való formázására az olvashatóság javítása érdekében. Az így létrejövő dokumentum megfelelő formázási és formázási technikákat mutat be, amelyek alkalmazhatók a táblázatokra, így a tartalom áttekinthetőbb és megjeleníthetőbb.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Aspose.Words letöltése: Látogassa meg a [Aspose.Words .NET-hez](https://www.nuget.org/packages/Aspose.Words/) oldalt a NuGeten, és töltse le a legújabb verziót.
 
@@ -39,16 +27,6 @@ Ez a példa bemutatja, hogyan hozhat létre egy stílusos táblázatot tartalmaz
    using Aspose.Words.Tables;
    ```
 
-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

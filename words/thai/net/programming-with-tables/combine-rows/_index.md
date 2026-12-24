@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมแถว
 
 ## การแนะนำ
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### ฉันจะได้รับความช่วยเหลือหากประสบปัญหาได้ที่ไหน?
 
 การ [ฟอรั่มสนับสนุน Aspose.Words](https://forum.aspose.com/c/words/8) เป็นสถานที่ที่ยอดเยี่ยมในการขอความช่วยเหลือและค้นหาวิธีแก้ไขปัญหาทั่วไป
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,12 +24,6 @@ title: Java'da Yükleme Seçenekleri Oluşturma – Eksik Yazı Tiplerini Tespit
 url: /tr/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Load Options Oluşturma – Eksik Yazı Tiplerini Algıla ve DOCX Nasıl Yüklenir
 
 Hiç **load options** oluşturup sadece bir DOCX dosyasını okumakla kalmayıp aynı zamanda eksik bir yazı tipini size bildiren bir yapı düşündünüz mü? Tek başınıza değilsiniz. Eksik yazı tipleri, kusursuz biçimlendirilmiş bir belgeyi karışık bir hâle getirebilir ve bunları erken tespit etmek saatler süren hata ayıklamayı önler. Bu öğreticide **eksik yazı tiplerini algılamanın** tam adımlarını gösterecek ve **DOCX dosyalarını** özel bir uyarı geri çağrısı ile nasıl yükleyeceğinizi anlatacağız.
@@ -181,8 +175,3 @@ Deney yapmaktan çekinmeyin: `Document` yapıcısını bir akışla (`new Docume
 Java’da **load options** nasıl oluşturulur, **eksik yazı tiplerini algılayan** bir callback nasıl ayarlanır ve sonunda **DOCX dosyası** güvenli bir şekilde nasıl yüklenir gösterdik. Sadece üç kısa adımla, herhangi bir Aspose.Words projesine ekleyebileceğiniz yeniden kullanılabilir bir desen elde ettiniz.
 
 Diğer dosya formatları hakkında sorularınız mı var ya da callback’i ortamınıza göre özelleştirmenize yardımcı olmamı ister misiniz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

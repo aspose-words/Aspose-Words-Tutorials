@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ Aucun
 
 ## Introduction
@@ -100,14 +94,3 @@ Aspose.Words pour .NET propose un essai gratuit, mais pour bénéficier de toute
 
 ### Où puis-je trouver plus de documentation et d'assistance pour Aspose.Words pour .NET ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/) et obtenez le soutien de la communauté Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man exporterar LaTeX från DOCX – Komplett Java‑guide
 url: /sv/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar LaTeX från DOCX – Komplett Java‑guide
 
 Har du någonsin undrat **how to export latex** från ett Word‑dokument utan att förlora de vackra ekvationerna? Du är inte ensam—utvecklare stöter ständigt på detta problem när de behöver LaTeX för artiklar, presentationer eller vetenskapliga bloggar. Den goda nyheten? Med Aspose.Words för Java kan du omvandla en DOCX till en ren‑text‑fil där varje Office Math‑objekt renderas som LaTeX‑kod. I den här handledningen kommer vi också att visa dig **convert docx to txt**, förklara **how to save txt**, och gå igenom **how to export equations** så att du får ett färdigt LaTeX‑utdrag att klistra in.
@@ -169,8 +165,3 @@ Du vet nu **how to export latex** från ett Word‑dokument, **convert docx to t
 Nästa steg är att utöka arbetsflödet: bädda in den genererade LaTeX‑koden i en större `.tex`‑mall, efterbearbeta filen för att ersätta `$`‑avgränsare med `\begin{equation}`‑block, eller integrera konverteringen i en CI‑pipeline för automatiserad rapportgenerering. Om du är nyfiken på andra exportformat (som Markdown eller HTML) erbjuder Aspose.Words liknande alternativ—byt bara sparaformatet och justera exportläget.
 
 Lycka till med kodandet, och må dina ekvationer alltid renderas perfekt i LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: PFX 인증서로 docx 파일에 서명하는 방법 – 단계별 가이�
 url: /ko/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PFX 인증서로 docx 파일 서명하는 방법 – 단계별 가이드
 
 프로그램matically **how to sign docx** 파일이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. **sign document pfx** 파일 서명, XAdES‑EPES 구성, 검증 가능한 DOCX 출력 생성 방법을 배울 수 있습니다—모두 순수 Java로.
@@ -250,8 +246,3 @@ Microsoft Word에서 `signed.docx` 또는 `signed_epes.docx`를 열고 → **Fil
 - [Word 문서 서명](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [문서 서명](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [문서 서명](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

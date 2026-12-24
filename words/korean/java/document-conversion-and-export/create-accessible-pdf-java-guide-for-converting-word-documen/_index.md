@@ -23,10 +23,6 @@ title: 접근성 있는 PDF 만들기 – 워드 문서 변환을 위한 Java �
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근 가능한 PDF 만들기 – Word 문서 변환 Java 가이드
 
 Word 파일에서 **접근 가능한 PDF**를 만들어야 하는데 PDF/UA 준수를 어떻게 보장해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 정부 계약이나 포괄적 디자인 표준에서 접근성이 요구될 때 “Word를 PDF로 변환” 문제에 직면합니다.
@@ -206,8 +202,3 @@ A: 가능합니다. `PdfSaveOptions.setEmbedStandardWindowsFonts(true)`를 사�
 ---
 
 이제 Java로 Word 문서에서 **접근 가능한 PDF** 파일을 만들 수 있는 신뢰할 수 있는, 프로덕션 수준의 방법을 갖추었습니다. 구현 중에 문제가 생기거나 확장 아이디어가 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

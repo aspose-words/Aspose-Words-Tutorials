@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диапазоны удаления текста в документе Word
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words for .NET — библиотека классов для обраб�
 ### Могу ли я удалить текст из нескольких разделов одновременно?
 
 Да, вы можете пройтись по нескольким разделам и использовать `Range.Delete` метод удаления текста из каждого раздела.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

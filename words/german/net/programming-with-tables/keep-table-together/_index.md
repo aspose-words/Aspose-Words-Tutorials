@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisch zusammenhalten
 
 ## Einführung
@@ -101,14 +95,3 @@ Sie können mit einer kostenlosen Testversion beginnen von [Hier](https://releas
 
 ### Kann ich der Tabelle eine andere Formatierung zuweisen und sie trotzdem zusammenhalten?  
 Absolut! Sie können Ihre Tabelle nach Bedarf formatieren und gleichzeitig sicherstellen, dass sie auf einer Seite zusammenhält.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

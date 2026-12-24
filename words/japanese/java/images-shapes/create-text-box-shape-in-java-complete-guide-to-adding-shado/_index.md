@@ -61,10 +61,6 @@ title: Javaでテキストボックス形状を作成 – 影の追加に関す�
 url: /ja/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでテキストボックス形状を作成 – 影を追加する完全ガイド
 
 Javaで**テキストボックス形状を作成**し、洗練されたドロップシャドウを付ける方法を考えたことはありませんか？ あなただけではありません。レポートを生成したり、マーケティングフライヤーを作成したり、単に文書のスタイリングで遊んだりする場合でも、影付きテキストボックスは出力をはるかにプロフェッショナルに見せることができます。
@@ -278,8 +274,3 @@ API は同一です。唯一の違いはシェイプの種類です。テキス�
 ## What Should You Learn Next?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

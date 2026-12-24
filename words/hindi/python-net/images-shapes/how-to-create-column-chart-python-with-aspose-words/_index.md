@@ -46,10 +46,6 @@ title: Aspose.Words के साथ पाइथन में कॉलम च�
 url: /hi/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.Words के साथ कॉलम चार्ट कैसे बनाएं
 
 यदि आपको Python में कॉलम चार्ट बनाना है, तो यह गाइड आपको आवश्यक सटीक कोड और तर्क प्रदान करता है। Aspose.Words चार्ट API का उपयोग करके, आप सटीक आयाम निर्धारित कर सकते हैं, एक बिल्ट‑इन स्टाइल लागू कर सकते हैं, और परिणाम को Python से बाहर निकले बिना एक्सपोर्ट कर सकते हैं।
@@ -184,8 +180,3 @@ print(f"Chart saved to {output_path}")
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

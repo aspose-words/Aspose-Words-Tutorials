@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSSクラス名プレフィックスを追加する
 
 ## 導入
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 最後に、設定したオプションを使用してドキュメントを HTML ファイルとして保存します。
 
-
 出力 HTML ファイルのパスを指定してドキュメントを保存します。
 
 ```csharp
@@ -135,14 +128,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.AddCssClassNamePrefix.html", save
 
 ### 問題が発生した場合、どうすればサポートを受けられますか?
 サポートを受けるには [Asposeフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

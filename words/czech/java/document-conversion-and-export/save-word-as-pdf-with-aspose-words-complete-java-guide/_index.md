@@ -60,10 +60,6 @@ title: Uložte Word jako PDF pomocí Aspose.Words – Kompletní průvodce pro J
 url: /cs/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **uložit Word jako PDF** z Java aplikace, ale nebyli jste si jisti, kterou knihovnu použít? Nejste v tom sami. Mnoho vývojářů bojuje s konverzí souborů DOCX při zachování rozvržení, zejména když jsou ve hře plovoucí tvary.  
@@ -245,7 +241,6 @@ public class PdfFloatingShapeTagDemo {
 
 Spusťte
 
-
 ## Co se naučíte dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
@@ -253,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Maak een Word‑document programmatisch, groepeer vormen in Java
 url: /nl/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document programmatisch, groepeer vormen in Java
 
 Als je **een Word-document programmatisch wilt maken**, leidt deze gids je door een volledige oplossing. Je zult zien hoe je **vormen in Word groepeert**, een rechthoek invoegt, de grootte instelt en andere vormen toevoegt — allemaal met Java en de Aspose.Words for Java bibliotheek.
@@ -181,7 +177,6 @@ Het uitvoeren van de `main`‑methode produceert een bestand met de naam **Group
 
 **Pro tip:** Na het maken van de groep kun je wijzigen
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -189,8 +184,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Word-document Java – Voeg rechthoekvorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Maak rechthoekvorm in Word met Java – volledige gids](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

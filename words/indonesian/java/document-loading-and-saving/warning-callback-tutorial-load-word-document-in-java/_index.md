@@ -21,10 +21,6 @@ title: tutorial callback peringatan – Memuat Dokumen Word di Java
 url: /id/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial callback peringatan – Memuat Dokumen Word di Java
 
 Pernah mencoba memuat file **.docx** di Java hanya untuk melihat peringatan misterius tentang font yang hilang? Anda tidak sendirian. Dalam **tutorial callback peringatan** ini, kami akan membimbing Anda melalui contoh lengkap yang siap dijalankan yang tidak hanya memuat dokumen Word tetapi juga menangkap peringatan substitusi font sehingga Anda dapat menanggapinya secara programatik.
@@ -242,8 +238,3 @@ Cobalah ide‑ide tersebut, dan Anda akan segera melihat betapa kuatnya callback
 ### Ada Pertanyaan?
 
 Silakan tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat coding, semoga dokumen Anda selalu ter-render dengan font yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

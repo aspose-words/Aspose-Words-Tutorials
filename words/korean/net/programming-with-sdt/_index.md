@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sdt를 사용한 단어 처리
 
 Aspose.Words for .NET 자습서를 통해 라이브러리의 기능을 심층적으로 살펴보고 구조화된 콘텐츠 컨트롤(SDT)을 사용하여 Word에서 구조화된 콘텐츠를 프로그래밍하는 방법을 익힐 수 있습니다. 이 단계별 자습서는 Word 문서에서 SDT 컨트롤을 생성, 조작 및 추출하는 데 필요한 단계를 안내합니다.
@@ -44,13 +38,3 @@ Aspose.Words for .NET 자습서를 통해 라이브러리의 기능을 심층적
 | [C#로 새 Word 문서를 만들고 콘텐츠 컨트롤 삽입](./create-new-word-document-and-insert-content-control-in-c/) | Aspose.Words for .NET을 사용하여 C#에서 새 Word 문서를 만들고 콘텐츠 컨트롤을 삽입하는 방법을 단계별로 안내합니다. |
 | [C#에서 콘텐츠 컨트롤로 Word 문서 만들기](./how-to-create-word-document-with-content-controls-in-c/) | Aspose.Words for .NET을 사용하여 C#에서 콘텐츠 컨트롤이 포함된 Word 문서를 만드는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용하여 C#에서 일반 텍스트 컨트롤이 포함된 워드 문서 만들기](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Aspose.Words를 사용해 C#에서 일반 텍스트 컨트롤이 포함된 워드 문서를 만드는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

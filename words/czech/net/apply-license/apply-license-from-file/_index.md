@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít licenci ze souboru
 
 ## Zavedení
@@ -106,14 +100,3 @@ Dočasné povolení můžete získat od [Webové stránky Aspose](https://purcha
 
 ### Je licenční soubor specifický pro daný počítač?  
 Ne, licenční soubor není vázán na konkrétní počítač. Můžete jej použít na jakémkoli počítači, pokud je v souladu s podmínkami licenční smlouvy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

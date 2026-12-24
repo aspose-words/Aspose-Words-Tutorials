@@ -30,10 +30,6 @@ title: Asposeを使用してWordからPDFをエクスポートする方法 – �
 url: /ja/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して Word から PDF をエクスポートする方法 – 完全ステップバイステップガイド
 
 Word ファイルからレイアウトやフローティング画像を失わずに **PDF をエクスポートする方法** を考えたことはありませんか？ あなただけではありません。自動レポート作成、請求書生成、e‑ラーニングコンテンツなど、さまざまなプロジェクトで .docx から信頼できる PDF を取得することは日常的な課題です。  
@@ -194,15 +190,9 @@ Aspose.Words を使って Word ドキュメントから **PDF をエクスポー
 
 ![how to export pdf using Aspose.Words – inline figure tags for shapes](/images/how-to-export-pdf-aspose.png)
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げるものです。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装を検討したりする際に役立ちます。
 
 - [Aspose.Words で Word を PDF として保存 – 完全 C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word ドキュメントのヘッダー・フッター・ブックマークを PDF にエクスポート](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

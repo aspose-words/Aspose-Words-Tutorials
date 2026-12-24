@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje obsługi przestrzeni
 
 ## Wstęp
@@ -120,14 +114,3 @@ Aspose.Words koncentruje się głównie na spacjach wiodących i końcowych. Do 
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words dla .NET?  
 Możesz odwiedzić [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) aby uzyskać bardziej szczegółowe informacje i zasoby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

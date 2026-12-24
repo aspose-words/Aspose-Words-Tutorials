@@ -71,10 +71,6 @@ title: إنشاء ملف متوافق مع PDF/UA باستخدام Java – دل
 url: /ar/java/document-conversion-and-export/create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف متوافق مع PDF/UA باستخدام Java – دليل كامل لـ Aspose.Words
 
 هل احتجت يومًا إلى **إنشاء ملف متوافق مع pdf/ua** لكنك لم تكن متأكدًا أي مكتبة ستوفر لك السرعة ودعم إمكانية الوصول الكامل؟ لست وحدك. يواجه العديد من مطوري Java عقبة عندما يكتشفون أن تصدير PDF العادي غالبًا ما يتخطى العلامات المطلوبة لإمكانية الوصول وفقًا لـ PDF/UA 1.0.  
@@ -315,8 +311,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: التقاط تحذيرات استبدال الخط – اكتشاف ال
 url: /ar/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التقاط تحذيرات استبدال الخط – اكتشاف الخطوط المفقودة
 
 هل احتجت يوماً إلى **التقاط تحذيرات استبدال الخط** عند فتح ملف Word، لتكتشف أن خطًا أساسيًا مفقود؟ لست وحدك. في العديد من سير عمل المؤسسات، يمكن أن يتحول تقرير منسق بشكل مثالي إلى فوضى مشوشة بسبب خط مفقود، والوحيدة التي تحصل عليها هي تحذير صامت لا يراه معظم المطورين.
@@ -177,8 +173,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **مسح مجلد كامل** من المستندات للبحث عن خطوط مفقودة وإنتاج تقرير ملخص.
 
 هذا كل شيء الآن—برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخط المناسب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

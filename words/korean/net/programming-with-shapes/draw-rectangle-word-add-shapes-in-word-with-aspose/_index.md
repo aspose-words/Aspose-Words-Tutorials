@@ -34,10 +34,6 @@ title: 사각형 그리기 – Aspose로 Word에 도형 추가
 url: /ko/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Word에서 도형 추가 완전 가이드
 
 UI를 매번 열지 않고도 **draw rectangle word** 문서를 만들 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 실시간으로 Word 파일을 생성해야 하는데, 가장 쉬운 방법은 라이브러리가 무거운 작업을 대신하도록 하는 것입니다. 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 **how to add shapes**—특히 사각형과 선—를 정확히 구현하는 방법을 보여드리며, *draw rectangle word* 라는 구문에 초점을 맞춰 혼동되지 않도록 하겠습니다.
@@ -208,8 +204,3 @@ Happy coding! 문제가 발생하거나 멋진 활용 사례가 있다면 아래
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Dipnot ve Son Not Kullanımı
-
 
 Bu eğitimde, Aspose.Words for Java'da dipnot ve son notları kullanma sürecinde size yol göstereceğiz. Dipnotlar ve son notlar, genellikle alıntılar, referanslar ve ek bilgiler için kullanılan belge biçimlendirmesinde temel öğelerdir. Aspose.Words for Java, dipnot ve son notlarla sorunsuz bir şekilde çalışmak için sağlam işlevsellik sağlar.
 
@@ -134,14 +127,3 @@ Evet, Aspose.Words for Java'yı kullanarak dipnotların ve sonnotların biçimle
 Evet, dipnotlar ve sonnotlar belgelerde kaynak ve ek bilgi sağlamak için önemlidir.
 
 Aspose.Words for Java'nın daha fazla özelliğini keşfetmekten ve belge oluşturma yeteneklerinizi geliştirmekten çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

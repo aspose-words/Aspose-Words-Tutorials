@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z opcjami Odtsaveoptions
 
 Samouczki Aspose.Words for .NET są cennym źródłem wiedzy na temat tego, jak manipulować i w pełni wykorzystywać funkcje oprogramowania w projektach programistycznych. Samouczek „Words Processing with OdtSaveOptions” przeprowadzi Cię krok po kroku przez używanie klasy OdtSaveOptions do zapisywania i konwertowania dokumentów Word do formatu ODT (Open Document Text). Dowiesz się, jak określić różne opcje tworzenia kopii zapasowych, takie jak kompresja obrazu, zarządzanie czcionkami, opcje formatowania tekstu i inne.
@@ -25,14 +19,3 @@ Niezależnie od tego, czy musisz konwertować dokumenty, manipulować treścią,
 | Tytuł | Opis |
 | --- | --- |
 | [Jednostka miary](./measure-unit/) | Dowiedz się, jak skonfigurować funkcję jednostki miary w Aspose.Words dla platformy .NET, aby zachować formatowanie dokumentu podczas konwersji ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

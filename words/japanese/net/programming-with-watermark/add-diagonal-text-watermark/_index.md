@@ -46,23 +46,11 @@ og_description: 数分で自分のフォントを使用した斜めテキスト�
 og_image_alt: Aspose.Words for .NET を使用して、カスタムフォントの斜めテキスト透かしを Word ドキュメントに追加する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して、Word ドキュメントにカスタムフォントの斜めテキスト透かしを作成する
 このチュートリアルでは、新しい Word ドキュメントを作成し、選択したフォント設定で斜めテキスト透かしを構成し、Document.Watermark.SetText API を介して適用し、結果を .docx ファイルとして保存する手順を案内します。最後には、ブランドや所有権を示すプロフェッショナルな透かしが付いたドキュメントが手に入り、ステップバイステップのコードは任意の .NET プロジェクトにコピーできる状態です。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -102,12 +90,3 @@ A: Word は透かし用にデフォルトフォントにフォールバックす
 
 **Q: 新規作成ではなく、既存の `.docx` ファイルに透かしを追加することは可能ですか？**  
 A: `Document document = new Document("Existing.docx");` で既存ファイルをロードし、`TextWatermarkOptions` を構成して、示されたように `document.Watermark.SetText` を呼び出します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

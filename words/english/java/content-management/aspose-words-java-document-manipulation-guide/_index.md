@@ -11,12 +11,6 @@ keywords:
 - Import nodes between documents using Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Page Background Color with Aspose.Words for Java
 
 In this tutorial you’ll discover **how to set page background color** using Aspose.Words for Java and explore related tasks such as **changing page color word** documents, **merging document sections**, **creating document background images**, and **importing a section from a document**. By the end, you’ll have a solid, production‑ready workflow for customizing the look and structure of Word files programmatically.
@@ -269,11 +263,3 @@ A: Load the document with `new Document("file.doc")`, call `setPageColor`, and s
 **Last Updated:** 2025-11-26  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

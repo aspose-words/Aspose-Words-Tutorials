@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen opslaan vanuit Word – Document laden en opslaan
 
 Aspose.Words for Java maakt het eenvoudig om **save images from Word** documenten op te slaan, terwijl het ook krachtige laad‑ en opslagmogelijkheden biedt. In deze gids ontdek je hoe je afbeeldingen kunt extraheren, verschillende documenttypen kunt laden en je werk kunt opslaan in formaten zoals PDF, HTML en meer — allemaal met duidelijke, stapsgewijze uitleg.
@@ -214,11 +208,3 @@ Leer hoe je een markdown-document laadt in Java met aangepaste importopties.
 **Laatst bijgewerkt:** 2025-12-19  
 **Getest met:** Aspose.Words for Java 24.12 (latest)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

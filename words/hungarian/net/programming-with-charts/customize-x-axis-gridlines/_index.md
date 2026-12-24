@@ -65,23 +65,11 @@ og_description: Kapcsolja be és szín‑testreszabja egy Word diagram elsődleg
 og_image_alt: Útmutató, amely egy Word dokumentumot mutat be egy oszlopdiagrammal, ahol az elsődleges X‑tengely fő rácsvonalai egy egyéni színnel vannak kiemelve az Aspose.Words for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # X tengely rácsvonalak testreszabása oszlopdiagramon az Aspose.Words for .NET használatával
 Ebben az útmutatóban megtanulja, hogyan hozhat létre egy Word dokumentumot, szúrhat be egy oszlopdiagramot, cserélheti le az alapértelmezett adatokat, majd engedélyezheti a fő rácsvonalakat az elsődleges X tengelyen. Emellett megmutatjuk, hogyan változtathatja meg a rácsvonalak vonalszínét, hogy illeszkedjen a tervezéséhez. Kövesse a lépésről‑lépésre kódot, hogy pontosan szabályozhassa az X‑tengely rácsvonalak láthatóságát és formázását.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Használja a `horizontalAxis.Format.Stroke.Weight` tulajdonságot, és adjon 
 
 **Q: Megváltoztathatom az X‑tengely fő rácsvonalainak vonalmintáját?**  
 A: Igen, állítsa be a `horizontalAxis.Format.Stroke.DashStyle` értékét egy `DashStyle` enum értékre, például `DashStyle.Dash` vagy `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

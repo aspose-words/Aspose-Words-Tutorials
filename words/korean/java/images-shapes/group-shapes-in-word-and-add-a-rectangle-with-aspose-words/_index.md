@@ -50,10 +50,6 @@ title: Word에서 도형 그룹화 및 Aspose.Words로 사각형 추가
 url: /ko/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 도형을 그룹화하고 Aspose.Words로 사각형 추가
 
 프로그래밍 방식으로 사각형을 추가하면서 **Word에서 도형을 그룹화**해야 하는 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 그룹 도형을 삽입하고, 사각형 도형을 추가하고, 도형 크기를 설정한 다음, 문서를 저장하여 즉시 결과를 확인하는 방법을 정확히 보여줍니다.
@@ -200,8 +196,3 @@ public class GroupShapesExample {
 - [Word 문서 만들기 Java – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드 생성 및 내용 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

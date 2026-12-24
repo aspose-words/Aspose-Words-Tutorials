@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hledání indexu
 
 ## Zavedení
@@ -105,14 +99,3 @@ Aspose.Words dokáže zpracovat velký počet tabulek, ale výkon se může liš
 
 ### Mohu upravit vlastnosti konkrétní buňky pomocí jejího indexu?
 Ano, jakmile máte index buňky, můžete snadno upravit jeho vlastnosti, jako je text, formátování a další.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

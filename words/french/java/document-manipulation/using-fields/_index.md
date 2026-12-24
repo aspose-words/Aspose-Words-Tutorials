@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des champs dans Aspose.Words pour Java
 
- 
 ## Introduction à l'utilisation des champs dans Aspose.Words pour Java
 
 Dans ce guide étape par étape, nous allons découvrir comment utiliser les champs dans Aspose.Words pour Java. Les champs sont de puissants espaces réservés permettant d'insérer dynamiquement des données dans vos documents. Nous aborderons différents scénarios, notamment la fusion de champs de base, les champs conditionnels, l'utilisation d'images et le formatage alterné des lignes. Nous fournirons des extraits de code Java et des explications pour chaque scénario.
@@ -128,14 +121,3 @@ Si vous avez besoin d'aide, avez des questions ou rencontrez des problèmes lors
 ### Aspose.Words pour Java est-il compatible avec différents IDE Java ?
 
 Oui, Aspose.Words pour Java est compatible avec divers environnements de développement intégrés (IDE) Java tels qu'Eclipse, IntelliJ IDEA et NetBeans. Vous pouvez l'intégrer à votre IDE préféré pour simplifier le traitement de vos documents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

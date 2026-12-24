@@ -22,10 +22,6 @@ title: DOCX를 TXT로 저장하는 방법 – 완전 가이드
 url: /ko/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 TXT로 저장하는 방법 – 완전 가이드
 
 수작업으로 입력한 수식이 사라지지 않으면서 **how to save docx** 파일을 일반 텍스트로 저장하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.txt`만 허용하는 하위 파이프라인에 Word 문서를 전달해야 하지만, 수식은 살아 있기를 원합니다—예를 들어 LaTeX, MathML 또는 단순 텍스트 형태로.  
@@ -255,8 +251,3 @@ class Program
 ![DOCX를 TXT로 저장하는 방법 다이어그램](https://example.com/placeholder.png "DOCX를 TXT로 저장하는 흐름을 보여주는 다이어그램")
 
 *Image alt text:* **Aspose.Words를 사용해 DOCX를 TXT로 저장하는 과정을 보여주는 다이어그램으로, 문서 로드부터 수식을 MathML로 내보내는 각 단계를 강조합니다.**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

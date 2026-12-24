@@ -52,10 +52,6 @@ title: Word में आकृतियों को समूहित कर�
 url: /hi/java/images-shapes/group-shapes-in-word-and-add-a-rectangle-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में शैप्स को ग्रुप करें और Aspose.Words के साथ एक आयत जोड़ें
 
 यदि आपको **Word में शैप्स को ग्रुप** करना है जबकि प्रोग्रामेटिकली एक आयत जोड़नी है, तो यह गाइड एक पूर्ण, तैयार‑चलाने‑योग्य समाधान प्रदान करता है। आप देखेंगे कि ग्रुप शैप कैसे डालें, आयत शैप जोड़ें, शैप का आकार सेट करें, और अंत में दस्तावेज़ को सहेजें ताकि आप तुरंत परिणाम देख सकें।
@@ -202,8 +198,3 @@ public class GroupShapesExample {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

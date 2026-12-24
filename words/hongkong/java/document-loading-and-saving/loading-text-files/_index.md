@@ -8,12 +8,6 @@ url: /zh-hant/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定方向並載入文字檔案（使用 Aspose.Words for Java）
 
 ## 使用 Aspose.Words for Java 載入文字檔案的簡介
@@ -229,11 +223,3 @@ public void documentTextDirection() throws Exception {
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

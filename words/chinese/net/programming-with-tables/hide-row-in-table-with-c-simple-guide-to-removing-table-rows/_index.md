@@ -20,10 +20,6 @@ title: 使用 C# 隐藏表格行 – 删除表格行的简易指南
 url: /zh/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隐藏表格行 – 完整 C# 教程
 
 是否曾经在以编程方式生成 Word 文档时需要 **隐藏表格行**？你并不是唯一的——开发者经常询问 *如何隐藏行* 而不破坏布局。好消息是？只需几行 C# 代码和强大的 Aspose.Words 库，你就可以隐藏一行，有效地将其从最终输出中移除，并保持代码整洁。
@@ -193,8 +189,3 @@ class HideRowInTableDemo
 准备好迎接下一个挑战了吗？尝试将此技术与条件逻辑结合——根据用户输入隐藏行，或生成动态报告，使某些部分自动消失。你还可以探索在标题、页脚甚至整个节中 **隐藏 Word 行**。
 
 对 *hide row c#* 有疑问或需要帮助将其集成到更大的工作流中？在下方留言或查看我们关于 **使用 Aspose.Words 操作 Word 表格** 的相关教程。编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

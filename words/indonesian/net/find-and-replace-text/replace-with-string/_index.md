@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Dengan String
-
 
 ## Perkenalan
 
@@ -111,14 +104,3 @@ Jika kata tersebut tidak ditemukan, operasi penggantian tidak akan mengubah apa 
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Words untuk .NET?
 Anda bisa mendapatkan dukungan dari [Komunitas Aspose](https://forum.aspose.com/c/words/8) atau membeli dukungan premium jika diperlukan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

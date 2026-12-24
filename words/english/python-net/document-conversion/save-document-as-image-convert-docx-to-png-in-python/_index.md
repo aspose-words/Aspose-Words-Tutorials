@@ -49,10 +49,6 @@ title: 'Save document as image: convert DOCX to PNG in Python'
 url: /python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save document as image: convert DOCX to PNG in Python
 
 If you need to **save document as image** and generate a single preview for a multi‑page Word file, this guide shows you how to do it with Aspose.Words for Python. You’ll also learn how to **convert DOCX to PNG** in one straightforward operation.
@@ -202,17 +198,10 @@ Next, you might explore:
 
 Experiment with different `layout` and `resolution` values to find the balance that best fits your application’s performance and quality requirements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

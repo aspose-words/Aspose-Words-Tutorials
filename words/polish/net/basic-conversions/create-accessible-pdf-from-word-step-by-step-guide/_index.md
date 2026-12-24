@@ -23,10 +23,6 @@ title: Utwórz dostępny PDF z Worda – przewodnik krok po kroku
 url: /pl/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF z Worda – przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć dostępny PDF** z dokumentu Word, ale nie wiedziałeś, które ustawienia zmienić? Nie jesteś sam. W wielu środowiskach korporacyjnych dostępność nie jest dodatkiem — to konieczność, szczególnie gdy musisz spełnić standardy PDF/UA‑2.  
@@ -202,8 +198,3 @@ Jeśli chcesz **save word as pdf** w innych scenariuszach — np. generowanie po
 Gotowy na kolejne wyzwanie? Spróbuj **export docx to pdf** jednocześnie dodając znaki wodne, lub eksperymentuj z **convert word to pdf** w API webowym, które zwraca PDF jako tablicę bajtów. Nie ma ograniczeń, a teraz masz solidną podstawę do budowania dostępnych przepływów dokumentów.
 
 *Szczęśliwego kodowania i niech Twoje PDF-y zawsze będą czytelne!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

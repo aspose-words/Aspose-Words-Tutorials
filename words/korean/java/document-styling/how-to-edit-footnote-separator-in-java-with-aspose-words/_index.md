@@ -50,10 +50,6 @@ title: Java와 Aspose.Words를 사용하여 각주 구분자를 편집하는 방
 url: /ko/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Words로 각주 구분자 편집하기
 
 Word 문서에서 **각주 구분자**를 **편집**해야 할 경우, 이 가이드는 Java에서 정확히 어떻게 수행하는지 보여줍니다. **각주 구분자**를 대시, 별표 또는 **사용자 정의 구분 단어**로 바꾸고 싶다면, 아래 단계가 모든 과정을 포괄합니다.
@@ -254,7 +250,6 @@ public class EditFootnoteSeparator {
 
 문서 브랜드에 맞게 다른 문자나 단어를 실험해 보세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 비슷한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
@@ -262,8 +257,3 @@ public class EditFootnoteSeparator {
 - [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

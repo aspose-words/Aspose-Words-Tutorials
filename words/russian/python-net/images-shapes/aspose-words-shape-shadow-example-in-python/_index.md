@@ -61,10 +61,6 @@ title: Пример тени фигуры Aspose.Words в Python
 url: /ru/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример тени для фигуры Aspose.Words на Python
 
 Пример тени для фигуры Aspose.Words демонстрирует, как добавить эффект тени к фигуре в документе Word с помощью Python. В этом руководстве вы получите полностью готовый к запуску скрипт, который загружает документ, настраивает тень и сохраняет результат.
@@ -234,8 +230,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

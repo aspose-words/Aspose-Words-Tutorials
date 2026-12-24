@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширить форматирование ячеек и строк из стиля
 
 ## Введение
@@ -118,14 +112,3 @@ Aspose.Words для .NET — это мощный API, позволяющий р�
 
 ### Работает ли этот метод со всеми версиями Aspose.Words для .NET?
 Да, `ExpandTableStylesToDirectFormatting` Метод доступен в последних версиях Aspose.Words для .NET. Всегда проверяйте [документация](https://reference.aspose.com/words/net/) для получения последних обновлений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

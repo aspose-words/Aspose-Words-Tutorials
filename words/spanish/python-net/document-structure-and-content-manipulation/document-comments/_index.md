@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo utilizar las funciones de comentarios en documentos de Word
-
 
 Los comentarios son cruciales en la colaboración y la revisión de documentos, ya que permiten que varias personas compartan sus ideas y sugerencias en un documento de Word. Aspose.Words para Python proporciona una potente API que permite a los desarrolladores trabajar fácilmente con comentarios en documentos de Word. En este artículo, exploraremos cómo utilizar las funciones de comentarios en documentos de Word con Aspose.Words para Python.
 
@@ -155,13 +148,3 @@ Sí, puedes controlar la visibilidad de los comentarios mediante el `comment.vis
 ### ¿Aspose.Words para Python admite agregar comentarios a rangos específicos de texto?
 
 Por supuesto, puedes agregar comentarios a rangos específicos de texto dentro de un documento usando Aspose.Words para la API enriquecida de Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

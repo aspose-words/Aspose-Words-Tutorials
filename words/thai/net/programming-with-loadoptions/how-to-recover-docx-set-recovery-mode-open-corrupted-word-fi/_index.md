@@ -22,10 +22,6 @@ title: วิธีกู้คืนไฟล์ docx – ตั้งค่า
 url: /th/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ docx – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET
 
 เคยสงสัย **วิธีกู้คืนไฟล์ docx** ที่เปิดไม่ได้หรือไม่? บางครั้งคุณอาจได้รับรายงานจากลูกค้า เปิดไฟล์แล้ว *บูม* – Word แสดงข้อผิดพลาด “ไฟล์เสียหาย” นั่นทำให้หงุดหงิดมาก โดยเฉพาะเมื่อเอกสารนั้นมีงานหลายชั่วโมงอยู่ในนั้น  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * ศึกษา `DocumentVisitor` ของ Aspose.Words เพื่อทำความสะอาดศิลปากรที่เหลือหลังการกู้คืน.
 
 มีคำถามหรือไฟล์ที่ยังเปิดไม่ได้? แสดงความคิดเห็นด้านล่าง, เราจะช่วยกันแก้ไข. Happy coding, และขอให้เอกสารของคุณกู้คืนได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

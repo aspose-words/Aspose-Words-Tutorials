@@ -42,10 +42,6 @@ title: 在 Aspose.Words 中处理字体替换 – 完整编程指南
 url: /zh/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words 中处理字体替换 – 完整编程指南
 
 是否曾经想过在 Word 文档引用了服务器上未安装的字体时，**如何处理字体替换**？你并不孤单。在许多实际应用中——比如发票生成器或自动化报表服务——缺失的字体会导致静默回退，破坏布局。
@@ -257,14 +253,8 @@ public class DocumentController : ControllerBase
 
 遇到棘手的字体替换场景吗？在下方留言，让我们一起排查。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案，每篇都提供完整可运行的代码示例和逐步解释。
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

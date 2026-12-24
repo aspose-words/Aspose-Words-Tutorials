@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten verdelen met Content Builder voor precisie
-
 
 Aspose.Words voor Python biedt een robuuste API voor het werken met Word-documenten, waarmee u verschillende taken efficiënt kunt uitvoeren. Een essentiële functie is het opdelen van documenten met Content Builder, wat zorgt voor precisie en organisatie in uw documenten. In deze tutorial laten we zien hoe u Aspose.Words voor Python kunt gebruiken om documenten op te delen met behulp van de Content Builder-module.
 
@@ -110,15 +103,3 @@ Absoluut! Aspose.Words voor Python wordt veel gebruikt voor het genereren van ve
 
 ### Waar kan ik de documentatie en downloads vinden?
 Bezoek de [Aspose.Words voor Python-documentatie](https://reference.aspose.com/words/python-net/) en download de bibliotheek van [Aspose.Words Python-releases](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cómo capturar advertencias en Aspose.Words – Guía completa de C#
 url: /es/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo capturar advertencias en Aspose.Words – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo capturar advertencias** que aparecen al cargar un documento Word con Aspose.Words? Tal vez estés viendo cambios extraños de fuentes y necesites saber exactamente por qué. En resumen, puedes engancharte al sistema de advertencias de la biblioteca, **obtener mensajes de advertencia** e incluso **manejar fuentes faltantes** antes de que arruinen tu diseño.  
@@ -250,8 +246,3 @@ A continuación, podrías explorar:
 - Extender el callback para reemplazar automáticamente fuentes faltantes con tipografías específicas de la marca.
 
 ¡Siéntete libre de experimentar – cambia la fuente de fallback, agrega más documentos al lote o integra el colector de advertencias en una canalización CI que marque regresiones relacionadas con fuentes! Feliz codificación, y que tus documentos siempre se rendericen exactamente como esperas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítások összehasonlítása Word-dokumentumban
 
 ## Bevezetés
@@ -138,14 +132,3 @@ Igen, de először fel kell oldania a dokumentumokat a megfelelő jelszóval.
 
 ### Hol találok további példákat és dokumentációt?  
 További példákat és részletes dokumentációt talál a következő címen: [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

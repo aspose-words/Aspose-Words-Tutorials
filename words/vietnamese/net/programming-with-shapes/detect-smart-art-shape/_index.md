@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện hình dạng nghệ thuật thông minh
-
 
 ## Giới thiệu
 
@@ -111,14 +104,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 ### 5. Tôi có thể thao tác các hình dạng SmartArt theo chương trình không?
 
 Có, Aspose.Words cho phép bạn thao tác các hình dạng SmartArt theo chương trình. Kiểm tra [tài liệu](https://reference.aspose.com/words/net/) để biết hướng dẫn chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

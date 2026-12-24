@@ -82,23 +82,11 @@ og_description: Remplacez les données par défaut d'un graphique par votre prop
 og_image_alt: Capture d'écran montrant un document Word avec un graphique en colonnes personnalisé créé avec Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un graphique en colonnes personnalisé dans un document Word avec Aspose.Words
 Ce tutoriel vous guide dans la création d'un document Word, l'insertion d'un graphique en colonnes, la suppression de ses données par défaut et le remplissage du graphique avec des valeurs personnalisées provenant d'un tableau à deux dimensions — en associant chaque ligne à une série et chaque colonne à une catégorie. Vous verrez également comment ajouter un titre au graphique avant d'enregistrer le fichier. Suivez les étapes pour obtenir un graphique entièrement personnalisé directement dans votre fichier Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -138,12 +126,3 @@ A: Ajustez les propriétés `Width` et `Height` de l'objet `Shape` renvoyé par 
 
 **Q: Existe-t-il un moyen rapide d'afficher les étiquettes de données sur chaque colonne du graphique ?**  
 A: Définissez `chartObj.Series[i].HasDataLabel = true;` pour chaque série après l'avoir ajoutée, ou parcourez `chartObj.Series` et activez `HasDataLabel` afin d'afficher les valeurs sur le graphique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

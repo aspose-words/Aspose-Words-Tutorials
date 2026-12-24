@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차이점을 위한 문서 비교
 
 ## 소개
@@ -39,9 +33,7 @@ import java.util.Date;
 
 이러한 패키지가 프로젝트 종속성에 올바르게 추가되었는지 확인하세요.
 
-
 이 섹션에서는 과정을 간단한 단계로 나누어 살펴보겠습니다.
-
 
 ## 1단계: 문서 설정
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 이렇게 하면 기본 콘텐츠가 포함된 두 개의 문서가 메모리에 생성됩니다. 또한 다음을 사용하여 기존 Word 문서를 로드할 수도 있습니다. `new Document("path/to/document.docx")`.
 
-
 ## 2단계: 기존 개정 사항 확인
 
 Word 문서의 수정 내용은 추적된 변경 내용을 나타냅니다. 비교하기 전에 두 문서 모두 기존 수정 내용이 없는지 확인하세요.
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 수정 사항이 있는 경우 계속 진행하기 전에 해당 수정 사항을 수락하거나 거부할 수 있습니다.
 
-
 ## 3단계: 문서 비교
 
 사용하세요 `compare` 차이점을 찾는 방법입니다. 이 방법은 대상 문서(`doc2`) 소스 문서와 함께 (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 여기:
 - AuthorName은 변경을 수행하는 사람의 이름입니다.
 - 날짜는 비교 타임스탬프입니다.
-
 
 ## 4단계: 프로세스 수정
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 이 루프는 변경 유형과 영향을 받는 텍스트 등 각 개정 내용에 대한 자세한 정보를 제공합니다.
 
-
 ## 5단계: 모든 수정 사항 수락
 
 원본 문서가 필요한 경우 (`doc1`) 대상 문서와 일치하도록 (`doc2`), 모든 개정 사항을 수락합니다.
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 이 업데이트 `doc1` 모든 변경 사항을 반영하려면 `doc2`.
-
 
 ## 6단계: 업데이트된 문서 저장
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## 7단계: 문서 동일성 확인
 
 문서가 동일한지 확인하려면 텍스트를 비교하세요.
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 텍스트가 일치하면 축하합니다. 문서를 성공적으로 비교하고 동기화했습니다!
-
 
 ## 결론
 
@@ -163,14 +148,3 @@ Aspose.Words for Java 덕분에 문서 비교가 더 이상 번거롭지 않습�
 
 ### 이 기능은 다른 프로그래밍 언어에서도 사용할 수 있나요?  
 네, Aspose.Words는 .NET과 Python을 포함한 여러 언어를 지원합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

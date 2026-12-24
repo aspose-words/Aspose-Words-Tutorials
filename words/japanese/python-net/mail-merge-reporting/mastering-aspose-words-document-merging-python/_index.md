@@ -5,9 +5,7 @@
 "url": "/ja/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Pythonでドキュメントを結合するためのAspose.Wordsのマスター：ソース番号を保持してブックマークに挿入
 
 ## 導入
@@ -183,7 +181,3 @@ Aspose.Words を使用する際に最適なパフォーマンスを確保する�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料試用ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

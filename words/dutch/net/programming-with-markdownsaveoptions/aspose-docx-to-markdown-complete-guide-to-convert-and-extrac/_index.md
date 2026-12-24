@@ -49,10 +49,6 @@ title: Aspose docx naar markdown – Complete gids voor het converteren en extra
 url: /nl/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Complete gids voor conversie en het extraheren van afbeeldingen
 
 Heb je je ooit afgevraagd hoe je **aspose docx to markdown** kunt uitvoeren zonder enige ingesloten afbeeldingen te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer ze Word‑rapporten moeten omzetten naar lichte markdown‑bestanden, vooral wanneer die rapporten grafieken of screenshots bevatten. In deze tutorial lopen we een praktische, end‑to‑end oplossing door die **extract images from docx**, het markdown‑bestand opslaat en uitlegt waarom elke instelling belangrijk is.
@@ -270,9 +266,3 @@ Als je ergens vastloopt, laat dan gerust een reactie achter of open een issue op
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

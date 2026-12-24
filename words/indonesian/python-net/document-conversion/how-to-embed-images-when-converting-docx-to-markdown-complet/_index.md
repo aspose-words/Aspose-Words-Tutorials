@@ -26,10 +26,6 @@ title: Cara Menyisipkan Gambar Saat Mengonversi DOCX ke Markdown – Panduan Len
 url: /id/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan gambar saat mengonversi DOCX ke Markdown – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyematkan gambar** dalam file Markdown yang berasal dari dokumen Word? Anda bukan satu-satunya. Banyak pengembang menemui kendala saat mencoba mengonversi DOCX ke Markdown dan berakhir dengan tautan gambar yang rusak. Kabar baik? Dengan beberapa baris Python dan Aspose.Words Anda dapat mempertahankan setiap gambar, bahkan sebagai data‑URI Base64.
@@ -253,8 +249,3 @@ Ingin melangkah lebih jauh? Coba langkah berikut:
 Silakan bereksperimen—mungkin Anda akan mengganti penyematan Base64 dengan URL CDN untuk file besar, atau menambahkan OCR untuk gambar yang dipindai. Tidak ada batasan, dan kini Anda memiliki fondasi yang kuat.
 
 If you hit any sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

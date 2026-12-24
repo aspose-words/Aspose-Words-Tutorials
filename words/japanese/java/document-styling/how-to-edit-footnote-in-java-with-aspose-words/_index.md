@@ -63,10 +63,6 @@ title: Aspose.Words を使用した Java で脚注を編集する方法
 url: /ja/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Wordsを使用した脚注の編集方法
 
 JavaでWord文書の**脚注を編集する方法**が必要な場合、このガイドでは完全なワークフローを示します。カスタムダッシュの追加、脚注ラインの変更、段落の配置設定を学び、脚注セパレーターをプロフェッショナルに見せることができます。
@@ -214,8 +210,3 @@ public class FootnoteSeparatorDemo {
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

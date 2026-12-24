@@ -35,10 +35,6 @@ title: Hur man sammanfattar Word‑dokument med OpenAI i C#
 url: /sv/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sammanfattar Word‑dokument med OpenAI i C#
 
 Om du behöver **sammanfatta Word‑dokument** snabbt och exakt, visar den här guiden hur du gör det med OpenAI i C#. Vi går igenom hur du laddar ett stort dokument, **genererar sammanfattning med OpenAI** med en inbyggd summarizer, och **sparar sammanfattningsfilen** till disk så att processen kan automatiseras fullt ut.
@@ -236,15 +232,8 @@ class Program
 
 När du kör programmet (t.ex. `dotnet run`) bör du se något liknande:
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande tutorialerna behandlar närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta, fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

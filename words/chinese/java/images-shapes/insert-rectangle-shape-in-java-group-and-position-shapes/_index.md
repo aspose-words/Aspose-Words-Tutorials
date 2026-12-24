@@ -33,10 +33,6 @@ title: 在 Java 中插入矩形形状 – 组合和定位形状
 url: /zh/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入矩形形状 – 组合与定位形状
 
 是否曾在编写 Java 代码时需要 **insert rectangle shape** 到 Word 文档中？你并不是唯一遇到这种情况的人——开发报告、发票或自定义模板的开发者经常会碰到这个难题。好消息是，只需几行 Aspose.Words for Java，就可以 **insert rectangle shape**、**set shape size**、**position shape**，甚至 **how to group shapes**，让它们作为一个整体移动。
@@ -180,8 +176,3 @@ public class GroupedRectanglesDemo {
 
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Word 文档中使用 Aspose.Words for .NET 创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

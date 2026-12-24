@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj makra Vba dokumentu Word
 
 ## Wstęp
@@ -138,14 +132,3 @@ Jeśli zapiszesz dokument Word z makrami VBA bez ich włączenia, makra nie zost
 
 ### Gdzie mogę kupić Aspose.Words dla .NET?  
 Aspose.Words dla .NET można zakupić w sklepie [strona zakupu](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

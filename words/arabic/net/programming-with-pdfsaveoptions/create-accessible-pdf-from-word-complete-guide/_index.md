@@ -22,10 +22,6 @@ title: إنشاء ملف PDF ميسّر من Word – دليل كامل
 url: /ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول من Word – دليل شامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للوصول** من مستند Word لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكتشفون أن تصدير PDF عادي يترك مستخدمي قارئات الشاشة في الظلام.  
@@ -198,8 +194,3 @@ namespace AccessiblePdfDemo
 تذكر، PDF القابل للوصول ليس مجرد ميزة إضافية—إنه مطلب لبرمجيات شاملة. جرّبه، عدّل الخيارات لتناسب مشروعك، ودع مستخدميك يستمتعون بمحتوى يعمل للجميع.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

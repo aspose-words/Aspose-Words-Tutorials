@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चाइल्ड नोड्स की गणना करें
 
 ## परिचय
@@ -111,15 +105,3 @@ foreach (Node child in children)
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 दौरा करना [.NET API के लिए Aspose.Words दस्तावेज़](https://reference.aspose.com/words/net/) अधिक उदाहरण और विस्तृत दस्तावेज़ीकरण के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

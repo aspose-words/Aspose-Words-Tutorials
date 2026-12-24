@@ -19,10 +19,6 @@ title: Zpracování varování o písmu v Aspose.Words – Detekce chybějícíc
 url: /cs/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování varování o písmu v Aspose.Words – Detekce chybějících písem
 
 Už jste někdy potřebovali **zpracovat varování o písmu** při načítání dokumentu Word a přemýšleli, proč některý text vypadá podivně? Nejste v tom sami. Chybějící písma spouštějí varování o substituci, která mohou tiše narušit vizuální rozvržení, a pokud **nedetekujete chybějící písma**, nikdy se nedozvíte, co se pokazilo.
@@ -211,8 +207,3 @@ Každé z těchto rozšíření staví na základní myšlence **zpracování va
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké podivnosti při pokusu **detekovat chybějící písma**, zanechte komentář níže. Rád vám pomohu s řešením.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

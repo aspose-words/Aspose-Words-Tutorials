@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Özellikleri ve Meta Veri Yönetimi
-
 
 ## Belge Özellikleri ve Meta Verilere Giriş
 
@@ -148,14 +141,3 @@ Meta verilerdeki hassas bilgileri korumak için, belirli özellikleri kullanarak
 - Ek bağlam için özel özellikleri kullanın.
 - Meta verileri düzenli olarak inceleyin ve güncelleyin.
 - Meta verilerde bulunan hassas bilgileri koruyun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /pl/java/document-operations/doc-to-pdf-sharepoint-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie Word do PDF w SharePoint przy użyciu Aspose.Words dla Javy
 
 ## Wprowadzenie
@@ -219,11 +213,3 @@ A: Użyj `PdfSaveOptions.setCustomProperties()`, aby dodać pary klucz‑wartoś
 **Ostatnia aktualizacja:** 2026-02-14  
 **Testowano z:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

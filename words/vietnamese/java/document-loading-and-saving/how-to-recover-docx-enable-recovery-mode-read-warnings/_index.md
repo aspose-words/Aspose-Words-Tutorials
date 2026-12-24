@@ -22,10 +22,6 @@ title: Cách khôi phục docx – Bật chế độ khôi phục và Đọc c�
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục file docx – Hướng dẫn Java đầy đủ
 
 Cách khôi phục file docx là một rào cản phổ biến khi bạn tự động hoá quy trình làm việc Office. Trong hướng dẫn này, chúng ta sẽ đi qua **cách bật chế độ khôi phục**, bắt mọi cảnh báo mà API ném ra, và cuối cùng đưa một file docx bị hỏng trở lại trạng thái hoạt động.
@@ -200,8 +196,3 @@ Các bước tiếp theo bạn có thể khám phá:
 Hãy thử với một file `.docx` cố ý làm hỏng và xem các cảnh báo xuất hiện như thế nào. Bạn càng thực hành, bạn sẽ càng hiểu rõ giới hạn của việc khôi phục tự động và khi nào cần quay lại các phương pháp thủ công.
 
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn nguyên vẹn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

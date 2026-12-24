@@ -58,10 +58,6 @@ title: Сводка Word‑документа с помощью Aspose.Words AI 
 url: /ru/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводка Word документа с помощью Aspose.Words AI – Полное руководство
 
 Когда‑нибудь нужно **свести содержимое Word‑документа** без копирования и вставки строк вручную? Вы не одиноки. В этом руководстве мы пошагово покажем чистый, сквозной способ **свести Word‑документ** с использованием Aspose.Words AI, а также продемонстрируем, как **установить переменные окружения API‑ключа**, чтобы движок мог обращаться к OpenAI или Google. К концу вы сможете **извлечь сводку из отчёта** всего в несколько строк кода C#.
@@ -297,8 +293,3 @@ The Q3 earnings rose 15% YoY, driven primarily by the new SaaS offering. Custome
 
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

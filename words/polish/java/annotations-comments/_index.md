@@ -51,10 +51,6 @@ url: /pl/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć komentarze w Wordzie i zarządzać adnotacjami w Javie
 
 W nowoczesnych aplikacjach opartych na dokumentach, **usuwanie komentarzy w Wordzie** jest częstym wymogiem dla programistów Javy. Niezależnie od tego, czy tworzysz narzędzie do współpracy przy przeglądzie, automatyczny silnik opinii, czy po prostu potrzebujesz uporządkować plik Worda programowo, opanowanie obsługi komentarzy i adnotacji oszczędza czas i zmniejsza liczbę błędów. Ten samouczek przeprowadzi Cię przez kluczowe techniki — dodawanie adnotacji, wstawianie komentarza, usuwanie adnotacji, usuwanie komentarzy w Wordzie oraz oznaczanie komentarza jako zakończonego — przy użyciu potężnej biblioteki Aspose.Words for Java.
@@ -188,8 +184,6 @@ Dowiedz się, jak zarządzać komentarzami i odpowiedziami w dokumentach Word pr
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
-
-
 ## Najczęściej zadawane pytania
 
 **P: Czy mogę programowo zaktualizować autora istniejącego komentarza?**  
@@ -218,11 +212,3 @@ O: Przetwarzaj komentarze w partiach, unikaj wielokrotnego ładowania całego do
 - [How to Add Comment Java with Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

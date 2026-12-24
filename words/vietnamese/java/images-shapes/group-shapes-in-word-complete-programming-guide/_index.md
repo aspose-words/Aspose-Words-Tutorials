@@ -50,10 +50,6 @@ title: Nhóm các hình dạng trong Word – hướng dẫn lập trình toàn 
 url: /vi/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm các hình dạng trong Word – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **group shapes in Word**, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình với Java và Aspose.Words. Bạn sẽ học cách **build blank Word document**, **create rectangle shape**, **set shape dimensions**, và cuối cùng **group multiple shapes** để chúng hoạt động như một đối tượng duy nhất.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sử dụng Document Shapes trong Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Tạo tài liệu Word Java – Thêm Rectangle Shape với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

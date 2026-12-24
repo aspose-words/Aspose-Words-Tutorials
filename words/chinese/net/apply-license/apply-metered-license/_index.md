@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 应用计量许可证
 
 ## 介绍
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### 如何验证计量许可证是否正确应用？
 您可以通过在 Word 文档上执行任何操作（例如打印页数）并确保其执行时没有许可错误来验证计量许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

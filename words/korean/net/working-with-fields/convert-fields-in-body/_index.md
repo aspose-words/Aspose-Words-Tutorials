@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 본문의 필드 변환
 
 ## 소개
@@ -92,14 +86,3 @@ Aspose.Words는 DATE, PAGE, MERGEFIELD 등 다양한 필드 유형을 지원하�
 
 ### Aspose.Words for .NET의 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

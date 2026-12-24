@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un lien hypertexte dans un document Word
 
 ## Introduction
@@ -131,14 +125,3 @@ Le `InsertHyperlink` La méthode ne valide pas les URL, il est donc important de
 ### Est-il possible de supprimer un lien hypertexte après son insertion ?
 
 Oui, vous pouvez supprimer un lien hypertexte en accédant au `FieldHyperlink` et en appelant le `Remove` méthode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

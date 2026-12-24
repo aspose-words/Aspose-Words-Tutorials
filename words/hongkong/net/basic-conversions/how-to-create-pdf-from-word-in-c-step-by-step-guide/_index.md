@@ -23,10 +23,6 @@ title: 如何在 C# 中從 Word 建立 PDF – 步驟說明
 url: /zh-hant/net/basic-conversions/how-to-create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從 Word 建立 PDF – 步驟指南
 
 有沒有想過在不與複雜的 COM interop 纏鬥的情況下，**如何從 Word 檔案建立 PDF**？你並不是唯一有此疑問的人。在許多 .NET 專案中，我們需要 **convert Word to PDF** 以便存檔、發郵件或符合法規，而以正確的方式執行可以省下大量除錯時間。  
@@ -217,8 +213,3 @@ namespace WordToPdfDemo
 現在你已能可靠地 **將 docx 儲存為 PDF**，不妨嘗試額外功能，如浮水印、加密或 PDF/A 相容性，以供長期保存。同一套函式庫讓你以多種形式 **export Word to PDF**，可說是無所限制。
 
 有任何問題或特殊情況嗎？在下方留下評論，我們會回覆。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

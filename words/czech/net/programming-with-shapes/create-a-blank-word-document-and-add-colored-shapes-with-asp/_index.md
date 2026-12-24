@@ -35,10 +35,6 @@ title: Vytvořte prázdný dokument Word a přidejte barevné tvary pomocí Aspo
 url: /cs/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prázdný dokument Word a přidejte barevné tvary pomocí Aspose.Words
 
 Pokud potřebujete **vytvořit prázdný dokument Word** programově, tento návod vám ukáže, jak na to s Aspose.Words. Naučíte se **nastavit velikost tvaru**, **nastavit pozici tvaru**, **nastavit barvu tvaru** a nakonec **uložit soubor docx** aniž byste opustili své IDE.
@@ -250,8 +246,3 @@ Neváhejte experimentovat s různými barvami, velikostmi a logikou rozvržení,
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

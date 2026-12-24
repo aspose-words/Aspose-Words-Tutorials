@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำข้อความในเอกสาร Word โดยใช้ Aspose.Words
 การเพิ่มลายน้ำข้อความลงในเอกสาร Word เป็นกระบวนการง่ายๆ โดยใช้ Aspose.Words สำหรับ .NET บทช่วยสอนนี้จะแสดงวิธีการใช้ลายน้ำข้อความที่กำหนดเองได้กับเอกสารของคุณ ด้วยคุณลักษณะต่างๆ เช่น ตระกูลแบบอักษร ขนาด สี เค้าโครง และการควบคุมความโปร่งใส คุณสามารถปรับแต่งลายน้ำให้ตรงกับความต้องการของคุณได้ ไม่ว่าจะเป็นการสร้างแบรนด์ การรักษาความลับ หรือความสวยงาม Aspose.Words จะทำให้การปรับปรุงเอกสารของคุณโดยใช้ลายน้ำระดับมืออาชีพเป็นเรื่องง่าย  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET:  
    รับเวอร์ชันล่าสุดได้จาก [หน้าดาวน์โหลด Aspose](https://releases-aspose.com/words/net/).  
@@ -45,12 +33,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

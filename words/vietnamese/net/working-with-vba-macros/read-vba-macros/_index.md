@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Macro VBA từ Tài liệu Word
 
 ## Giới thiệu
@@ -145,14 +139,3 @@ Aspose.Words for .NET tương thích với nhiều phiên bản Word khác nhau,
 
 ### Tôi có thể mua Aspose.Words cho .NET ở đâu?  
 Bạn có thể mua Aspose.Words cho .NET từ [trang mua hàng chính thức](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

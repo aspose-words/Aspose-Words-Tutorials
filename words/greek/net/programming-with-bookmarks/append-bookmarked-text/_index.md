@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κειμένου σελιδοδεικτών σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### Τι γίνεται αν χρειαστεί να προσθέσω κείμενο από έναν σελιδοδείκτη σε μια νέα ενότητα;
 Μπορείτε να δημιουργήσετε μια νέα ενότητα στο έγγραφο προορισμού και να προσαρτήσετε το κείμενο εκεί.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

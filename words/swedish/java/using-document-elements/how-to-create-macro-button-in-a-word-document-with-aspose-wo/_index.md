@@ -58,10 +58,6 @@ title: Hur man skapar en makroknapp i ett Word‑dokument med Aspose.Words för 
 url: /sv/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du makroknapp i ett Word‑dokument med Aspose.Words för Java
 
 Om du behöver **skapa makroknapp** i en Word‑fil, visar den här guiden exakt vilka steg som krävs. Du lär dig hur du **infogar kommandoknapp**, **sätter knapptext** och **länkar makro till knappen** så att dokumentet blir helt interaktivt.
@@ -249,8 +245,3 @@ De följande handledningarna behandlar närliggande ämnen som bygger vidare på
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

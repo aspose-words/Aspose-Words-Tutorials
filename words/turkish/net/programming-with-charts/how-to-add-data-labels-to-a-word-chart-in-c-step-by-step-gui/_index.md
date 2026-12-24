@@ -61,10 +61,6 @@ title: C#'ta Word grafiğine veri etiketleri ekleme – adım adım rehber
 url: /tr/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta bir Word grafiğine veri etiketleri ekleme – adım adım rehber
 
 Eğer bir Word belgesi içinde yer alan bir grafiğe **how to add data labels** eklemeniz gerekiyorsa, bu rehber çalıştırmanız gereken tam kodu gösterir. Grafik özelliklerini nasıl düzenleyeceğinizi, grafik veri etiketlerini ortalamayı, grafikte yüzde göstermeyi ve herhangi bir senaryo için grafik veri etiketlerini özelleştirmeyi göreceksiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Grafik Veri Etiketini Özelleştir](/words/english/net/programming-with-charts/chart-data-label/)
 - [Bir Grafikte Veri Etiketleri İçin Varsayılan Seçenekleri Ayarla](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Bir Grafikte Tek Bir Veri Noktasını Özelleştir](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak seskupit tvary ve Wordu pomocí Aspose.Words v C#
 url: /cs/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary ve Wordu pomocí Aspose.Words C#
 
 Pokud potřebujete **seskupit tvary ve Wordu** pro zprávu, leták nebo automatizovaný dokument, tento průvodce vám poskytne připravené řešení připravené k okamžitému spuštění. Pomocí Aspose.Words C# API můžete vytvořit libovolnou kombinaci obdélníků, elips nebo vlastních kreslení a poté je sloučit do jediné skupinové podoby, která se chová jako jednotka.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

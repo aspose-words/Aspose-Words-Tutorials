@@ -55,10 +55,6 @@ title: Πώς να εργαστείτε με προσαρμοσμένα σχήμ
 url: /el/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εργαστείτε με προσαρμοσμένα σχήματα Word σε C#
 
 Αν χρειάζεται να εργαστείτε με προσαρμοσμένα σχήματα Word σε ένα αρχείο .docx, αυτός ο οδηγός σας δείχνει τη διαδικασία από την αρχή μέχρι το τέλος. Θα μάθετε πώς να εισάγετε σχήμα ορθογωνίου, να ομαδοποιήσετε πολλαπλά σχήματα και να κρύψετε σχήμα Word χρησιμοποιώντας το Aspose.Words for .NET.
@@ -275,8 +271,3 @@ namespace CustomShapesWordDemo
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

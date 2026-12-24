@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 미터링 라이센스 적용
 
 ## 소개
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### 미터링된 라이센스가 올바르게 적용되었는지 어떻게 확인할 수 있나요?
 Word 문서에서 작업(예: 페이지 수 인쇄)을 수행하고 라이선스 오류 없이 실행되는지 확인하여 측정된 라이선스를 확인할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesa
 
 ## Introdução
@@ -100,13 +94,3 @@ Sim, você pode aplicar estilos diferentes a células individuais acessando-as p
 
 ### Como faço para remover bordas da tabela?
 Você pode remover bordas definindo o estilo de borda como `LineStyle.None` para cada tipo de borda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

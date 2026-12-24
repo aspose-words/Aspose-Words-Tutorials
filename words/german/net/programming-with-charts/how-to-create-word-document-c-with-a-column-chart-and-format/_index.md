@@ -56,10 +56,6 @@ title: Wie man ein Word‑Dokument in C# mit einem Säulendiagramm und formatier
 url: /de/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word‑Dokument C# mit einem Säulendiagramm und formatierten Beschriftungen erstellt
 
 Wenn Sie **Word‑Dokument C# erstellen** müssen, das ein Diagramm enthält, zeigt Ihnen dieser Leitfaden genau, wie Sie es tun. Sie lernen, wie Sie ein **Säulendiagramm** einfügen, dessen Datenbeschriftung positionieren und die Werte der Beschriftung anzeigen – alles mit Aspose.Words für .NET.
@@ -210,8 +206,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
 - [Einfaches Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Flächendiagramm in Word‑Dokument einfügen | Aspose.Words für .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

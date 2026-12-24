@@ -62,23 +62,11 @@ og_description: Pár percen belül adjon hozzá egy kész oszlopdiagramot egy Wo
 og_image_alt: Képernyőkép, amely egy Aspose.Words for .NET használatával beillesztett minta oszlopdiagramot tartalmazó Word dokumentumot mutat.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minta oszlopdiagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával
 Ez az útmutató végigvezet a új Word dokumentum létrehozásán és egy alapértelmezett oszlopdiagram beszúrásán a DocumentBuilder.InsertChart segítségével. Megmutatja, hogyan szerezhető meg a beágyazott Chart objektum a további manipulációhoz. Végül a leírás bemutatja, hogyan menthető a dokumentum .docx fájlként.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Egyszerűen cserélje le a `ChartType.Column` értéket egy másik enum ért�
 
 **Q: Kell-e további metódust meghívni a diagram beágyazásához a dokumentum mentése előtt?**  
 A: Nem – a `docBuilder.InsertChart` automatikusan beágyazza a diagramot egy `Shape`-be; a `wordDoc.Save` hívás a diagramot a dokumentummal együtt menti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

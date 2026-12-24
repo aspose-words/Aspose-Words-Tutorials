@@ -34,10 +34,6 @@ title: วิธีสร้างแท็กเอกสารโครงส�
 url: /th/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง structured document tag ใน Java ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้าง structured document tag** ในไฟล์ Word คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย Java คุณจะได้เรียนรู้วิธี **เพิ่ม plain‑text content control**, ตั้งชื่อที่เป็นมิตร, และ **บันทึกเอกสาร Word ไปยังโฟลเดอร์ที่กำหนด**—ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -213,8 +209,3 @@ public class StructuredTagExample {
 - [สร้างเอกสาร Word ใหม่ – คู่มือขั้นตอนการเพิ่ม Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [สร้างเอกสาร Word ด้วย plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [เพิ่ม content control ในเอกสาร Word ด้วย Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

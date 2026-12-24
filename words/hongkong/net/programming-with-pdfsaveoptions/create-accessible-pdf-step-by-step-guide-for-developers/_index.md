@@ -20,10 +20,6 @@ title: 製作可存取的 PDF – 開發者逐步指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可存取 PDF – 完整 C# 教學
 
 有沒有想過要 **建立可存取的 PDF** 檔案，卻不想花上數小時研讀規範？你並不孤單。許多開發者需要 **讓 PDF 可存取** 供螢幕閱讀器使用，但相關 API 常常像迷宮一樣讓人摸不著頭緒。
@@ -219,8 +215,3 @@ namespace AccessiblePdfDemo
 試著動手做、挑戰幾個 PDF，看看多快就能通過 PDF/UA 檢查。若遇到問題，`PdfValidator` 的錯誤訊息通常相當清楚——依照指示修正即可回到正軌。
 
 **想提升文件流程的等級嗎？** 歡迎留言分享你的使用情境，或貼出你正在處理的難題 PDF 片段。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

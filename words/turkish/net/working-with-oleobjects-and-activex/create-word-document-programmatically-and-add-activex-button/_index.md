@@ -51,10 +51,6 @@ title: Word belgesini programlı olarak oluştur ve ActiveX düğmesi ekle
 url: /tr/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesi programlı olarak oluşturma ve ActiveX düğmesi ekleme
 
 Eğer **programlı olarak word belgesi oluşturmanız** gerekiyorsa, bu kılavuz Aspose.Words for .NET ile tüm süreci adım adım anlatır. Ayrıca **activex kontrol word** öğelerini nasıl **activex komut düğmesi** nesneleri ekleyeceğinizi tek bir, bağımsız örnekle öğreneceksiniz.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

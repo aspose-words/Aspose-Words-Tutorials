@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízszintes vonal alakzat beszúrása Word-dokumentumba az Aspose.Words for .NET használatával
 Ebben a bemutatóban megtanulja, hogyan szúrhat be programozott módon egy vízszintes vonal alakzatot egy Word-dokumentumba az Aspose.Words for .NET segítségével. A Document és a DocumentBuilder osztályok használatával létrehozunk egy új dokumentumot, hozzáadunk egy szövegbekezdést, majd a kívánt helyre elhelyezünk egy vízszintes vonal alakzatot. A vízszintes vonal vizuális elválasztót biztosít, amely hasznos lehet szakaszszélekhez vagy vizuális hangsúlyozáshoz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Természetesen; a vonal alakzatként van mentve a .docx fájlban, így a Word
 
 **Q: Mi történik, ha a `dataDir` mappa nem létezik, mielőtt meghívná a `doc.Save(...)`-t?**  
 A: A `doc.Save` `DirectoryNotFoundException`-t dob; győződjön meg arról, hogy a célkönyvtár létezik, vagy hozza létre programból a mentés előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Aspose.Words를 사용한 손상된 Word 문서 복구 – 완전 가이�
 url: /ko/python/document-operations/recover-corrupted-word-document-with-aspose-words-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 Word 문서 복구 – 전체 Aspose.Words 튜토리얼
 
 손상된 Word 문서를 **복구**하려고 시도했지만 벽에 부딪힌 적 있나요? 당신만 그런 것이 아닙니다. 전원 장애로 파일이 뒤섞이거나 잘못된 다운로드로 깨진 .docx 파일을 얻게 되면, 모든 것을 잃지 않고 열 수 있는 신뢰할 만한 방법이 필요합니다. 좋은 소식은? Aspose.Words는 **자동 문서 복구** 기능을 제공하여 손상된 파일을 안전하게 로드할 수 있게 해 주며, 이 튜토리얼에서는 Python에서 **손상된 docx 파일을 여는 방법**을 정확히 보여줍니다.
@@ -253,8 +249,3 @@ A: 물론입니다. Aspose.Words for Python via .NET는 .NET Core 위에서 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

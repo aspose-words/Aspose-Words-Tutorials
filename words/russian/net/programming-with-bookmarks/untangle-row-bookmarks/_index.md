@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распутать закладки строк в документе Word
 
 ## Введение
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### Есть ли какие-либо ограничения для использования этого подхода?
 
 Этот подход предполагает, что закладки четко определены внутри ячеек таблицы. Если закладки размещены за пределами ячеек или в неожиданных местах, процесс распутывания может работать не так, как предполагалось.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

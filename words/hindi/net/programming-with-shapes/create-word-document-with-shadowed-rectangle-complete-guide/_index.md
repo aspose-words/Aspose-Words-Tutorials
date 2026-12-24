@@ -22,10 +22,6 @@ title: शैडो वाले आयत के साथ वर्ड दस�
 url: /hi/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैडो वाले आयत के साथ वर्ड डॉक्यूमेंट बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **Word Document बनाएं** बनाने की ज़रूरत पड़ी है जो साधारण टेक्स्ट पेज से अधिक परिष्कृत दिखे? शायद आप एक रिपोर्ट टेम्पलेट या फ़्लायर बना रहे हैं और एक साधारण आयत जिसमें हल्की छाया हो, काम कर जाएगी। इस ट्यूटोरियल में हम ठीक वही करेंगे—कैसे एक आयत आकार डालें, छाया चालू करें, और उसके रंग, ब्लर, और ऑफ़सेट को कस्टमाइज़ करें—सभी C# और Aspose.Words के साथ।
@@ -162,8 +158,3 @@ A: इन्सर्शन के बाद `rectangle.FillColor = Color.Transp
 - हमने फ़ाइल को सेव किया, वितरण के लिए तैयार।
 
 अब आपके पास किसी भी Word ऑटोमेशन प्रोजेक्ट में विज़ुअल फ्लेयर जोड़ने की ठोस नींव है। और विचार हैं? कमेंट छोड़ें, और बातचीत जारी रखें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

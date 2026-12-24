@@ -52,10 +52,6 @@ title: Jak převést docx na markdown pomocí Aspose.Words pro Javu
 url: /cs/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést docx na markdown pomocí Aspose.Words for Java
 
 Pokud potřebujete **convert docx to markdown** rychle, tento průvodce ukazuje kompletní proces s Aspose.Words for Java. Uvidíte, jak **export word document as markdown**, **save the document as markdown file** a **convert word tables to html** – vše během několika řádků kódu.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést docx na markdown – Exportovat matematické rovnice do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert DOCX to Markdown with Math Export – Full Java Guide](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Convert Word to Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

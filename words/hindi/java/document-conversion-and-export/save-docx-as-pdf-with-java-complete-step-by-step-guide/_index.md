@@ -22,10 +22,6 @@ title: Java के साथ docx को PDF में सहेजें – �
 url: /hi/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ docx को pdf में सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **save docx as pdf** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल इस्तेमाल करें? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को यह समस्या तब आती है जब वे पहली बार Word‑to‑PDF वर्कफ़्लो को ऑटोमेट करने की कोशिश करते हैं।  
@@ -205,8 +201,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 ![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

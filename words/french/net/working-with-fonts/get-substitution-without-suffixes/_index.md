@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir une substitution sans suffixes
 
 ## Introduction
@@ -129,14 +123,3 @@ Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose.Words](https://for
 ### Est-il possible d'acheter une licence temporaire ?
 
 Oui, vous pouvez obtenir un permis temporaire auprès du [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

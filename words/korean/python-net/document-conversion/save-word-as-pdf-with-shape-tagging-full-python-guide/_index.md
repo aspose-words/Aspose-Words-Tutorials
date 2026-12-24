@@ -47,10 +47,6 @@ title: 워드를 PDF로 저장하고 도형 태깅하기 – 파이썬 전체 �
 url: /ko/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장하면서 Shape 태깅 – 전체 Python 가이드
 
 Word를 PDF로 **save Word as PDF**하면서 떠다니는 도형들을 접근 가능하게 유지하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 규제가 엄격한 많은 환경에서는 일반 PDF만으로는 충분하지 않습니다—스크린 리더가 텍스트 위에 떠 있는 도형들을 올바르게 인식하려면 적절한 태그가 필요합니다.
@@ -234,8 +230,3 @@ A: 인라인 태깅은 원본 레이아웃을 그대로 유지합니다. 다만 
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

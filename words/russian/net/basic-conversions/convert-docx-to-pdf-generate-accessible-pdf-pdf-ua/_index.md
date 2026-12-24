@@ -23,10 +23,6 @@ title: Преобразовать DOCX в PDF – создать доступ�
 url: /ru/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование DOCX в PDF – Генерация доступного PDF (PDF/UA)
 
 Когда‑то вам нужно было **преобразовать DOCX в PDF**, но также требовалось соответствовать стандартам доступности? Вы не одиноки. Многие разработчики сталкиваются с тем, что обычный PDF недостаточен для пользователей, использующих программы чтения с экрана.  
@@ -216,8 +212,3 @@ namespace DocxToPdfDemo
 - Добавление цифровых подписей с помощью `PdfSignatureOptions`.  
 - Объединение нескольких DOCX в один документ PDF/UA.  
 - Автоматизацию шага проверки с использованием `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

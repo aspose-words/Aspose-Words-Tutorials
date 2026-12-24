@@ -43,10 +43,6 @@ title: LaTeX 方程式付きで docx を Markdown に保存する – Python ガ
 url: /ja/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に保存し、LaTeX 方程式を含める – 完全な Python チュートリアル
 
 面倒な数式を失わずに **docx を markdown に保存** する方法を考えたことはありませんか？ あなただけではありません。多くの開発者が、Word の数式オブジェクトがプレーンテキスト形式にきれいに変換できない壁にぶつかっています。  
@@ -240,8 +236,3 @@ Got feedback, edge‑case stories, or a different workflow? Drop a comment below
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

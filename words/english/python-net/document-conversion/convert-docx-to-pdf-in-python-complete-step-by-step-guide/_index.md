@@ -51,10 +51,6 @@ title: Convert DOCX to PDF in Python – Complete Step‑by‑Step Guide
 url: /python/document-conversion/convert-docx-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to PDF in Python – Complete Step‑by‑Step Guide
 
 Ever wondered how to **convert docx to pdf** without wrestling with third‑party services? Maybe you’re building a reporting engine, or you just need a reliable way to archive Word files. Either way, you’ll also want to **save word document as pdf** in a single, clean call.  
@@ -197,16 +193,9 @@ What’s next? Try adding a custom header/footer, embedding images, or even encr
 
 If you found this guide helpful, give it a thumbs‑up, share it with teammates, or drop a comment with your own tips. Happy coding, and enjoy the simplicity of turning Word files into sleek PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

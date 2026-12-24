@@ -23,10 +23,6 @@ title: Jak exportovat LaTeX z DOCX – Průvodce převodem Wordu na TXT
 url: /cs/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z DOCX – Průvodce převodem Word na TXT
 
 Už jste se někdy zamýšleli **jak exportovat LaTeX** z Word souboru, aniž byste přišli o ty složité rovnice? Nejste v tom sami. V mnoha vědeckých projektech je zdrojový dokument ve formátu *.docx*, zatímco následný workflow očekává úryvky LaTeXu vložené do prostého textového souboru. Dobrá zpráva? Několika řádky C# můžete **převést docx na txt**, zachovat každou Word rovnici jako čistý LaTeX a získat připravený *.txt* soubor.
@@ -165,8 +161,3 @@ Pouze několika řádky jste se naučili **jak exportovat LaTeX** z Word dokumen
 - **Prozkoumejte další formáty:** Aspose.Words také podporuje `HtmlSaveOptions`, `MarkdownSaveOptions` a další — ideální, pokud potřebujete obsah nasadit na web.
 
 Klidně experimentujte, upravujte `TxtSaveOptions` a sdílejte své poznatky. Pokud narazíte na podivnosti nebo máte nápady na vylepšení, zanechte komentář níže. Šťastné kódování a užijte si plynulý most mezi Wordem a LaTeXem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

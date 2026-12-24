@@ -45,10 +45,6 @@ title: Δημιουργία εγγράφου Word με Python – Οδηγός �
 url: /el/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Word με Python – Οδηγός Προσθήκης Σκιάς σε Σχήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Word document python** κώδικας που όχι μόνο εισάγει ένα σχήμα αλλά του δίνει και μια κομψή σκιά; Δεν είστε μόνοι. Σε πολλές αναφορές, τιμολόγια ή διαφημιστικά φυλλάδια, μια διακριτική σκιά μπορεί να κάνει ένα ορθογώνιο να φαίνεται ότι ανεβαίνει από τη σελίδα, προσθέτοντας βάθος χωρίς επιπλέον γραφικά.
@@ -203,15 +199,9 @@ A: Ελάχιστος για τυπικά έγγραφα. Αν δημιουργ�
 
 Καλή προγραμματιστική και να έχουν πάντα τα έγγραφά σας αυτό το επιπλέον βάθος!
 
-
 ## Τι Πρέπει να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

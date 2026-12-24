@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bouw een tabel met randen
 
 ## Invoering
@@ -117,14 +111,3 @@ Ja, u kunt elke kleur voor de randen gebruiken door de `Color` eigenschap. Aange
 
 ### Is het nodig om bestaande grenzen op te heffen voordat er nieuwe grenzen worden vastgesteld?
 Hoewel het niet verplicht is, zorgt het wissen van bestaande randen voordat u nieuwe randen instelt ervoor dat uw nieuwe randinstellingen worden toegepast zonder dat eerdere stijlen worden gehinderd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

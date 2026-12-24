@@ -19,10 +19,6 @@ title: 如何在 Word 文件中計算頁數 – 恢復與計算
 url: /zh-hant/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中計算頁數 – 恢復與統計
 
 有沒有想過 **如何計算頁數** 在一個無法開啟的 Word 檔案？也許檔案已損毀，或是你只需要頁數總計而不想啟動 Microsoft Word。你並不孤單——開發人員在建構報表引擎或遷移工具時常會碰到這個問題。  
@@ -230,8 +226,3 @@ class Program
   完全可以。使用 `new Document(Stream, LoadOptions)` 的重載即可。
 
 ## 總結
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

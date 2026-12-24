@@ -37,10 +37,6 @@ title: Créer un document Word vierge avec des formes groupées en Java
 url: /fr/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec des formes groupées en Java
 
 Si vous devez **create blank Word document** qui contient plusieurs formes disposées comme une seule unité, ce tutoriel vous montre exactement comment. Vous verrez un exemple complet et exécutable qui démontre **how to group shape** des objets, ajuste leurs dimensions, et **add shapes to Word** en utilisant Aspose.Words for Java.
@@ -197,8 +193,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une forme groupée dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

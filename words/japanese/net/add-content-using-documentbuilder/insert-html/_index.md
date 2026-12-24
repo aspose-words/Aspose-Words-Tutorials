@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書にHTMLを挿入する
 
 ## 導入
@@ -116,14 +110,3 @@ Word文書にHTMLを挿入するのは、かつてないほど簡単になりま
 
 ### さらに詳しいチュートリアルや例はどこで見つかりますか?  
 その [ドキュメント](https://reference.aspose.com/words/net/) そして [サポートフォーラム](https://forum.aspose.com/c/words/8) より詳細なガイドやコミュニティ サポートを探すには、ここから始めるのが最適です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

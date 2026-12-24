@@ -37,10 +37,6 @@ title: जावा में खाली वर्ड दस्तावेज
 url: /hi/java/images-shapes/how-to-create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ब्लैंक वर्ड डॉक्यूमेंट बनाना और शैप्स को ग्रुप करना
 
 यदि आपको प्रोग्रामेटिकली **ब्लैंक वर्ड डॉक्यूमेंट बनाना** है, तो यह गाइड Aspose.Words for Java के साथ इसे कैसे करना है, बिल्कुल दिखाता है। आप यह भी सीखेंगे कि **वर्ड में शैप्स को ग्रुप कैसे करें**, प्रत्येक शैप का आकार सेट करें, फ़िल कलर लागू करें, और **ग्रुप में चाइल्ड जोड़ें** ताकि ऑब्जेक्ट्स एक इकाई की तरह व्यवहार करें।
@@ -161,8 +157,3 @@ public class GroupShapesDemo {
 - [जावा के साथ वर्ड में आयताकार शैप बनाना – पूर्ण गाइड](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [जावा में वर्ड डॉक्यूमेंट बनाना – शैडो इफ़ेक्ट के साथ आयताकार शैप जोड़ना](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for .NET का उपयोग करके वर्ड डॉक्यूमेंट में ग्रुप शैप बनाना](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

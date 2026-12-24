@@ -20,10 +20,6 @@ title: วิธีสรุปเอกสาร Word – คู่มือ C#
 url: /th/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสรุปเอกสาร Word – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีสรุป word** อย่างไรโดยไม่ต้องคัดลอกและวางย่อหน้าลงในแอปบันทึก? คุณไม่ใช่คนเดียว ในหลายโครงการ—การตรวจสอบทางกฎหมาย, สรุปการวิจัย, หรือรายงานสถานะอย่างรวดเร็ว—การได้ภาพรวมที่กระชับของไฟล์ `.docx` ขนาดใหญ่เป็นปัญหาประจำวัน  
@@ -206,8 +202,3 @@ class Program
 --- 
 
 *พร้อมสำรวจต่อ? ดูบทเรียนของเราที่ “**generate PDF with Aspose.Words**” และ “**integrate Azure OpenAI with C#**” เพื่อเจาะลึกการทำอัตโนมัติของเอกสาร.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

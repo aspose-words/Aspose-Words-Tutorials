@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knoten im verfolgten Dokument verschieben
 
 ## Einführung
@@ -137,14 +131,3 @@ Verwenden Sie die `StopTrackRevisions` Methode auf der `Document` Objekt, um die
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

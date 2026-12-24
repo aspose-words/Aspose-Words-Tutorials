@@ -7,14 +7,7 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversões básicas
-
 
 Conversões Básicas orienta você nas conversões básicas de documentos usando a biblioteca Aspose.Words para .NET. Os tutoriais oferecem explicações passo a passo, código‑fonte detalhado e exemplos práticos para converter documentos do Word para diferentes formatos, como PDF, HTML, EPUB, imagens e muito mais. Você também aprenderá a especificar opções de conversão, gerenciar fontes, imagens e layouts. Este recurso é essencial para desenvolvedores que desejam automatizar conversões de documentos usando o Aspose.Words para .NET, proporcionando total flexibilidade e controle sobre o processo de conversão.
 
@@ -75,12 +68,3 @@ Conversões Básicas orienta você nas conversões básicas de documentos usando
 
 | [Criar PDF a partir do Word em C# – Guia Passo a Passo](./create-pdf-from-word-in-c-step-by-step-guide/) | Aprenda a criar PDF a partir de documentos Word usando C# e Aspose.Words com este guia passo a passo. |
 | [Salvar docx como txt e exportar equações do Word para LaTeX](./save-docx-as-txt-and-export-word-equations-to-latex/) | Aprenda a salvar documentos DOCX como arquivos TXT e exportar equações do Word para LaTeX usando Aspose.Words para .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

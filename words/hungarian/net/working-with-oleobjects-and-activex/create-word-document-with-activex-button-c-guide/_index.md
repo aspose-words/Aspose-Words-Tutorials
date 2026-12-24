@@ -67,10 +67,6 @@ title: Word-dokumentum létrehozása ActiveX gombbal – C# útmutató
 url: /hu/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása ActiveX gombbal – Teljes C# útmutató
 
 Valaha is elgondolkodtál azon, hogyan **Word dokumentumot hozhatsz létre**, amely egy működő ActiveX gombot tartalmaz? Lehet, hogy egy jelentést automatizálsz, és szükséged van egy kattintható „Jóváhagyás” vezérlőre közvetlenül a fájlban. Ebben az útmutatóban lépésről lépésre bemutatjuk ezt – az Aspose.Words for .NET használatával ActiveX parancsgombot adunk hozzá, beállítjuk a méretét, és beillesztjük a kívánt helyre.
@@ -259,8 +255,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Csoport alakzat létrehozása Word dokumentumban Aspose.Words for .NET segítségével](/words/english/net/working-with-shapes/add-group-shape/)
 - [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

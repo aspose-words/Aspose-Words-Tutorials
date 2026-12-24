@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中不受限制的部分
 
 ## 介紹
@@ -150,14 +144,3 @@ Aspose.Words 支援多種保護類型，包括 `ReadOnly`， `Comments`， 和 `
 
 ### 我如何檢查某個部分是否受到保護？
 您可以檢查 `ProtectedForForms` 屬性來決定某個部分是否受到保護。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير Docx باستخدام كلمة المرور
 
 ## مقدمة
@@ -100,15 +94,3 @@ doc.Save(dataDir + "WorkingWithOoxmlSaveOptions.EncryptDocxWithPassword.docx", s
 ### هل يدعم Aspose.Words for .NET تشفير الدفعات للمستندات المتعددة؟
 
 نعم، يمكنك كتابة برنامج نصي لتكرار التنقل عبر مستندات متعددة وتطبيق التشفير على كل منها باستخدام نفس الخطوات الموضحة في هذا البرنامج التعليمي.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

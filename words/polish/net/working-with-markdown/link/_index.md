@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połączyć
 
 ## Wstęp
@@ -89,14 +83,3 @@ Tak, możesz tworzyć hiperłącza e-mailowe za pomocą `mailto:` protokół w a
 
 ### Co zrobić, jeśli potrzebuję linku do dokumentu przechowywanego w usłudze w chmurze?
 Można utworzyć link do dowolnego adresu URL, w tym do dokumentów przechowywanych w usługach w chmurze, pod warunkiem, że dany adres URL jest dostępny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

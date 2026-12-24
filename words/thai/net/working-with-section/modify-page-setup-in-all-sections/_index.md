@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนการตั้งค่าหน้า Word ในทุกส่วน
 
 ## การแนะนำ
@@ -120,14 +114,3 @@ Aspose.Words ช่วยให้คุณสามารถปรับเป�
 ### 5. ฉันสามารถจัดการรูปแบบเอกสารอื่นๆ ด้วย Aspose.Words สำหรับ .NET ได้หรือไม่
 
 ใช่ Aspose.Words รองรับรูปแบบเอกสารหลายรูปแบบ รวมถึง DOCX, DOC, RTF, HTML และ PDF
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

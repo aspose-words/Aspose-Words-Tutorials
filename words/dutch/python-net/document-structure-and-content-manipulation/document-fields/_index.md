@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omgaan met velden en gegevens in Word-documenten
-
 
 Velden en gegevensmanipulatie in Word-documenten kunnen de automatisering en weergave van gegevens aanzienlijk verbeteren. In deze handleiding onderzoeken we hoe u met velden en gegevens kunt werken met behulp van de Aspose.Words voor Python API. Van het invoegen van dynamische content tot het extraheren van gegevens, we behandelen essentiële stappen en geven codevoorbeelden.
 
@@ -135,14 +128,3 @@ Ja, velden kunnen in elkaar worden genest om complexe dynamische inhoud te creë
 ## Toegang tot meer bronnen
 
 Voor meer gedetailleerde informatie en codevoorbeelden, bezoek de [Aspose.Words voor Python API-referentie](https://reference.aspose.com/words/python-net/)Om de nieuwste versie van de bibliotheek te downloaden, gaat u naar de [Aspose.Words voor Python downloadpagina](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

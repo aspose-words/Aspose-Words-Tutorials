@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trang tài liệu
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Nó hỗ trợ nhiều ngôn ngữ khác nhau bao gồm các ngôn ngữ châu �
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

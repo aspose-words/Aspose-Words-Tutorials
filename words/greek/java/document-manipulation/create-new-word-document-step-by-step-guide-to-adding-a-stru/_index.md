@@ -47,10 +47,6 @@ title: Δημιουργία Νέου Εγγράφου Word – Οδηγός Βή
 url: /el/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Εγγράφου Word – Προσθήκη Ετικέτας Δομημένου Εγγράφου
 
 Αναρωτηθήκατε ποτέ πώς να **create new word document** που ήδη περιέχει ένα έτοιμο προς χρήση placeholder για την εισαγωγή από τον χρήστη; Δεν είστε ο μόνος. Σε πολλές επιχειρηματικές εφαρμογές χρειάζεστε ένα αρχείο Word με έναν έλεγχο — σκεφτείτε ένα πεδίο φόρμας που λέει “Enter text here” μέχρι ο χρήστης να πληκτρολογήσει κάτι.  
@@ -216,8 +212,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία Εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

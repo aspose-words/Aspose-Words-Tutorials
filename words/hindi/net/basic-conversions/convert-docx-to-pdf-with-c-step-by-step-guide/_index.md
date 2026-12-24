@@ -23,10 +23,6 @@ title: C# के साथ docx को PDF में बदलें – चर�
 url: /hi/net/basic-conversions/convert-docx-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ docx को pdf में बदलें – पूर्ण प्रोग्रामिंग मार्गदर्शन
 
 क्या आपको कभी **convert docx to pdf** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल काम करेगा? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, “मैं Word दस्तावेज़ को PDF के रूप में बिना लेआउट खोए कैसे सहेजूँ?”  
@@ -187,8 +183,3 @@ namespace DocxToPdfDemo
 इसे चलाएँ, अपनी जरूरतों के अनुसार विकल्पों को समायोजित करें, और जल्द ही आपके टूलबॉक्स में एक विश्वसनीय PDF रूपांतरण यूटिलिटी होगी। कोई नया तरीका आज़माया? टिप्पणी छोड़ें—ज्ञान साझा करने से समुदाय मजबूत बनता है।
 
 कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

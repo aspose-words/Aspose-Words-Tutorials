@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ให้หายยุ่งที่คั่นหน้าแถวในเอกสาร Word
 
 ## การแนะนำ
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### มีข้อจำกัดในการใช้แนวทางนี้หรือไม่?
 
 วิธีการนี้จะถือว่าบุ๊กมาร์กมีการกำหนดไว้อย่างดีภายในเซลล์ตาราง หากวางที่คั่นหน้าไว้นอกเซลล์หรือในตำแหน่งที่ไม่คาดคิด กระบวนการแยกส่วนที่พันกันอาจไม่ทำงานตามที่ตั้งใจไว้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

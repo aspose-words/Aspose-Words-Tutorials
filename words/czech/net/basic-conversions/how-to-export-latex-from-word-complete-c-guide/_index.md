@@ -24,10 +24,6 @@ title: Jak exportovat LaTeX z Wordu – Kompletní průvodce C#
 url: /cs/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX z Wordu – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli **jak exportovat LaTeX** z Microsoft Word souboru, aniž byste museli ručně kopírovat každou rovnici? Nejste v tom sami. Mnoho vývojářů potřebuje přesunout dokumenty s velkým množstvím matematiky do workflow přátelských k LaTeXu – například výzkumné články, řešení domácích úkolů nebo automatizované generování reportů.  
@@ -205,8 +201,3 @@ Odtud můžete:
 * Kombinovat tento přístup s generátorem Markdown pro vytvoření plnohodnotných dokumentačních stránek.
 
 Vyzkoušejte to ve svém projektu – třeba diplomová práce, která je nyní ve Wordu, může žít v LaTeXu bez nutnosti přepisovat každou rovnici. Pokud narazíte na problémy, zanechte komentář níže; šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

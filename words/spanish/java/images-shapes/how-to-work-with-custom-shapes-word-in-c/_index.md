@@ -54,10 +54,6 @@ title: Cómo trabajar con formas personalizadas en Word con C#
 url: /es/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo trabajar con formas personalizadas en Word con C#
 
 Si necesitas trabajar con formas personalizadas en Word en un archivo .docx, esta guía te muestra el proceso completo. Aprenderás cómo insertar una forma rectangular, agrupar varias formas y ocultar una forma de Word usando Aspose.Words para .NET.
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo insertar una forma y agrupar varias formas usando Aspose.Words DocumentBuilder en C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Crear forma rectangular y agrupar varias formas en C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Cómo agrupar formas en Word usando C# y Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

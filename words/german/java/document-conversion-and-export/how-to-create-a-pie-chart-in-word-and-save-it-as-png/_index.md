@@ -51,10 +51,6 @@ title: Wie man ein Kreisdiagramm in Word erstellt und als PNG speichert
 url: /de/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Kreisdiagramm in Word erstellt und als PNG speichert
 
 Wenn Sie **Kreisdiagramme** in einer Microsoft Word‑Datei erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das mit Java erledigen. Sie lernen außerdem, wie Sie **Datenreihen** zum Diagramm **hinzufügen** und **das Diagramm als PNG speichern**, sodass die Visualisierung außerhalb von Word wiederverwendet werden kann.
@@ -169,8 +165,6 @@ Kopieren Sie die folgende Klasse in Ihr Projekt, passen Sie die Dateipfade an un
 3. **Das Diagramm als PNG speichern** (`radial.png`).
 4. Die modifizierte Word‑Datei als `output.docx` speichern.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -178,8 +172,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word‑Streudiagramm mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

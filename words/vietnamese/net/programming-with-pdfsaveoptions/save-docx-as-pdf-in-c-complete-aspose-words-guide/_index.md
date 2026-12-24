@@ -23,10 +23,6 @@ title: Lưu DOCX thành PDF trong C# – Hướng dẫn đầy đủ Aspose.Word
 url: /vi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX thành PDF trong C# – Hướng dẫn đầy đủ Aspose.Words  
 
 Bạn đã bao giờ tự hỏi làm sao **save docx as pdf** mà không làm mất các chi tiết bố cục? Có thể bạn đã thử một vài thư viện, gặp rắc rối với hình ảnh nổi, và nghĩ “phải có cách dễ hơn”. Tin tốt là Aspose.Words biến toàn bộ quá trình thành việc đơn giản. Trong hướng dẫn này, chúng ta sẽ chuyển đổi tài liệu Word sang PDF, tinh chỉnh **aspose pdf save options**, và thậm chí xuất các hình dạng nổi dưới dạng thẻ inline.  
@@ -226,8 +222,3 @@ Chúng ta vừa bao quát mọi thứ cần thiết để **save docx as pdf** b
 Sẵn sàng cho bước tiếp theo? Hãy thử xuất sang các định dạng khác (ví dụ, XPS, HTML) với các tùy chọn tương tự, hoặc khám phá khả năng **PDF conversion** của Aspose để hợp nhất nhiều DOCX thành một PDF duy nhất. Các khả năng là vô hạn, và nền tảng bạn đã xây dựng ở đây sẽ hỗ trợ tốt cho mọi dự án xử lý tài liệu.  
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp khó khăn—luôn luôn có cách giải quyết!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

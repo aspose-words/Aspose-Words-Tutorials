@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gạch ngang
 
 ## Giới thiệu
@@ -85,14 +79,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và c
 
 ### Tôi có thể áp dụng các tùy chọn định dạng văn bản khác bằng Aspose.Words cho .NET không?
 Chắc chắn rồi! Aspose.Words for .NET hỗ trợ nhiều tùy chọn định dạng văn bản bao gồm in đậm, in nghiêng, gạch chân và nhiều tùy chọn khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

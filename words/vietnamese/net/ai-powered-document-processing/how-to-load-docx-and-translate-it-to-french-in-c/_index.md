@@ -34,10 +34,6 @@ title: Cách tải file docx và dịch sang tiếng Pháp trong C#
 url: /vi/net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải docx và dịch sang tiếng Pháp trong C#
 
 Nếu bạn cần **how to load docx** các tệp và dịch chúng sang ngôn ngữ khác, hướng dẫn này trình bày quy trình hoàn chỉnh. Bạn sẽ thấy một ví dụ thực tế *translate word document* chạy bằng một chương trình C# duy nhất, để bạn có thể tự động hoá nội dung đa ngôn ngữ mà không rời IDE.
@@ -268,8 +264,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách dịch docx sang tiếng Pháp bằng AI trong C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Cách tải DOCX trong C# – Hướng dẫn đầy đủ](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Cách viết lại tài liệu trong C# – Tải, Trích xuất và Chỉnh sửa DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

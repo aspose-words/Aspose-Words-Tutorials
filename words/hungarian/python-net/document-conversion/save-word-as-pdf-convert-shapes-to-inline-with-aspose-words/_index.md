@@ -61,10 +61,6 @@ title: Word mentése PDF‑ként – Alakzatok beágyazottá alakítása az Aspo
 url: /hu/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word mentése PDF‑ként – Alakzatok beágyazása inline módba az Aspose.Words segítségével
 
 Gondolkodtál már azon, hogyan **mentheted a Word dokumentumot PDF‑ként**, miközben a makacs lebegő alakzatok pontosan ott maradnak, ahol szeretnéd? Nem vagy egyedül – sok fejlesztő akad el, amikor egy DOCX képekkel, szövegdobozokkal vagy diagramokkal a kimeneti PDF‑ben rosszul igazított tartalommal jelenik meg.  
@@ -223,8 +219,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: नया वर्ड दस्तावेज़ बनाएं – �
 url: /hi/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया Word दस्तावेज़ बनाएं – Structured Document Tag जोड़ना
 
 क्या आपने कभी सोचा है कि **create new word document** कैसे बनाएं जिसमें पहले से ही उपयोग के लिए तैयार प्लेसहोल्डर हो? आप अकेले नहीं हैं। कई व्यावसायिक ऐप्स में आपको एक Word फ़ाइल चाहिए जिसमें एक कंट्रोल हो—जैसे एक फ़ॉर्म फ़ील्ड जो “Enter text here” कहता है जब तक उपयोगकर्ता कुछ नहीं टाइप करता।  
@@ -211,8 +207,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

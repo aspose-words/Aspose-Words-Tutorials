@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संस्करणों की तुलना करना
 
 ## परिचय
@@ -27,7 +21,6 @@
 2. Aspose.Words for Java: डाउनलोड करें [नवीनतम संस्करण यहाँ](https://releases.aspose.com/words/java/).  
 3. एकीकृत विकास वातावरण (IDE): अपनी पसंद का कोई भी Java IDE उपयोग करें, जैसे IntelliJ IDEA या Eclipse.
 4. Aspose लाइसेंस: आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पूर्ण सुविधाओं के लिए, या निःशुल्क परीक्षण के साथ अन्वेषण करें।
-
 
 ## पैकेज आयात करें
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. अपने IDE में अपना प्रोजेक्ट खोलें, और सुनिश्चित करें कि Aspose.Words लाइब्रेरी को क्लासपाथ में सही ढंग से जोड़ा गया है।
 
-
 ## चरण 2: वर्ड दस्तावेज़ लोड करें
 
 दो वर्ड दस्तावेजों की तुलना करने के लिए, आपको उन्हें अपने एप्लिकेशन में लोड करना होगा `Document` कक्षा।
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`यह वेरिएबल आपके वर्ड दस्तावेज़ों वाले फ़ोल्डर का पथ रखता है।
 - `DocumentA.doc` और `DocumentB.doc`: इन्हें अपनी वास्तविक फ़ाइलों के नामों से बदलें।
-
 
 ## चरण 3: दस्तावेज़ों की तुलना करें
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: दस्तावेजों के बीच संशोधनों (अंतर) की संख्या की गणना करता है।
 - गिनती के आधार पर, कंसोल प्रिंट करेगा कि दस्तावेज़ समान हैं या नहीं।
 
-
 ## चरण 5: तुलना किए गए दस्तावेज़ को सहेजें (वैकल्पिक)
 
 यदि आप तुलना किये गये दस्तावेज़ को संशोधनों के साथ सहेजना चाहें तो आप ऐसा आसानी से कर सकते हैं।
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - The `save` विधि परिवर्तनों को एक नई फ़ाइल में लिखती है, तथा संशोधनों को सुरक्षित रखती है।
-
 
 ## निष्कर्ष
 
@@ -129,14 +118,3 @@ The `compare` विधि दो वर्ड दस्तावेज़ों
 
 ### तुलना के दौरान स्वरूपण अंतर क्या होता है?  
 Aspose.Words आपकी सेटिंग्स के आधार पर स्वरूपण परिवर्तनों का पता लगा सकता है और उन्हें संशोधन के रूप में चिह्नित कर सकता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

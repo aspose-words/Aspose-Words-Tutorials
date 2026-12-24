@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संरचना और सामग्री हेरफेर
-
 
 ## Aspose.Words ट्यूटोरियल में दस्तावेज़ संरचना और सामग्री हेरफेर का परिचय
 
@@ -70,13 +63,3 @@ Python के लिए Aspose.Words के साथ दस्तावेज�
 Aspose.Words Python का उपयोग करके दस्तावेज़ विज़ुअल को बेहतर बनाएँ! Word दस्तावेज़ों में टेक्स्टबॉक्स बनाने और उन्हें कस्टमाइज़ करने का चरण-दर-चरण तरीका जानें। आकर्षक दस्तावेज़ों के लिए सामग्री लेआउट, फ़ॉर्मेटिंग और स्टाइलिंग को बेहतर बनाएँ।
 ### [Word दस्तावेज़ों में VBA मैक्रोज़ के साथ उन्नत स्वचालन को अनलॉक करना](./document-vba-macros/)
 Aspose.Words Python API और VBA मैक्रोज़ का उपयोग करके Word दस्तावेज़ों में उन्नत स्वचालन अनलॉक करें। स्रोत कोड और FAQ के साथ चरण दर चरण सीखें। उत्पादकता को अभी बढ़ाएँ। [लिंक] पर पहुँचें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

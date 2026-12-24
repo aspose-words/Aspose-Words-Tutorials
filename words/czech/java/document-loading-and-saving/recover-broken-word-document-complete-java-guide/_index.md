@@ -22,10 +22,6 @@ title: Obnovení poškozeného dokumentu Word – Kompletní Java průvodce
 url: /cs/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovení poškozeného dokumentu Word – Kompletní průvodce pro Javu
 
 Už jste někdy zírali na **obnovit poškozený dokument Word** a přemýšleli, jestli budete muset vše přepsat? Nejste v tom sami. Poškozené soubory *.docx* se objeví, když je přerušeno zápisové operace, dojde k výpadku pevného disku nebo se poškrábe příloha e‑mailu. Dobrá zpráva? Nemusíte soubor zahodit. V tomto tutoriálu vás provede praktickým způsobem, jak **otevřít poškozený docx** soubory a **obnovit poškozený Word** dokumenty pomocí Aspose.Words pro Javu.
@@ -180,8 +176,3 @@ Máte další otázky ohledně obnovy dokumentů, nebo chcete vidět demo s dáv
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

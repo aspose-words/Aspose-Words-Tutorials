@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將輪廓邊框套用至 Word 中的表格
 
 Aspose.Words for .NET 是一個功能強大的 Word 文件處理庫。此範例示範如何透過套用外框、使表格居中以及在表格儲存格中新增淺綠色背景來格式化表格。無論您處理複雜的 Word 文件還是需要精確控制格式，Aspose.Words 都能簡化此流程。使用此程式庫提供的強大且可自訂的功能以程式設計方式增強您的 Word 文件。
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 
 ### 先決條件  
@@ -48,12 +35,3 @@ Aspose.Words for .NET 是一個功能強大的 Word 文件處理庫。此範例�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

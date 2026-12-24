@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg tekstwatermerk toe met specifieke opties
 
 ## Invoering
@@ -118,14 +112,3 @@ De `WatermarkLayout` De eigenschap bepaalt de oriëntatie, maar nauwkeurige posi
 ### Wat als ik een semi-transparant watermerk nodig heb?
 
 Stel de `IsSemitrasparent` eigendom van `true` om uw watermerk semi-transparant te maken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /pt/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um arquivo de texto simples com Aspose.Words para Java
 
 ## Introdução ao Salvamento de Documentos como Arquivos de Texto no Aspose.Words para Java
@@ -187,11 +181,3 @@ Sim, você pode passar um `OutputStream` para `doc.save(outputStream, saveOption
 **Última atualização:** 2025-12-24  
 **Testado com:** Aspose.Words para Java 24.12 (mais recente)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

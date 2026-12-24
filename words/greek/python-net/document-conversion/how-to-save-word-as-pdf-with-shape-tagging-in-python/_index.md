@@ -36,10 +36,6 @@ title: Πώς να αποθηκεύσετε το Word ως PDF με ετικετ
 url: /el/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Word ως PDF με ετικετοποίηση σχήματος σε Python
 
 Αν χρειάζεστε να **αποθηκεύσετε το Word ως PDF** και να διατηρήσετε κάθε σχέδιο ακριβώς εκεί που ανήκει, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε με το Aspose.Words for Python. Θα μάθετε επίσης **πώς να εξάγετε σχήματα** και **πώς να ετικετοποιήσετε σχήματα** ώστε τα αιωρούμενα αντικείμενα να γίνουν ενσωματωμένα στοιχεία κατά τη μετατροπή.
@@ -214,8 +210,3 @@ if __name__ == "__main__":
 - [Αποθήκευση Word ως PDF – Μετατροπή Σχημάτων σε Inline με Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [Πώς να αποθηκεύσετε το Word ως PDF με Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [Πώς να μετατρέψετε DOCX σε PDF σε Python χρησιμοποιώντας Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

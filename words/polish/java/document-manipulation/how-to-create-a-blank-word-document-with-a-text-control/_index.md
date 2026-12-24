@@ -36,10 +36,6 @@ title: Jak utworzyć pusty dokument Word z kontrolką tekstową
 url: /pl/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument Word z kontrolą tekstową
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak dodać kontrolę tekstu zwykłego, ustawić tekst zastępczy oraz w końcu **zapisz plik docx** na dysku.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

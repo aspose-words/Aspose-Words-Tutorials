@@ -55,10 +55,6 @@ title: วิธีบันทึก Word เป็น PDF และทำใ�
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น PDF และทำให้เข้าถึงได้ด้วย Aspose
 
 หากคุณต้องการ **save word as pdf** พร้อมรับประกันว่าไฟล์ที่ได้จะทำงานร่วมกับโปรแกรมอ่านหน้าจอ คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะทำการแปลง DOCX เป็น PDF, แท็กรูปทรงลอยสำหรับการเข้าถึง, และสร้าง PDF ที่สอดคล้องกับ WCAG 2.1 AA คุณยังจะเห็นว่าทำไมแฟล็ก `setExportFloatingShapesAsInlineTag(true)` จึงเป็นการตั้งค่าที่สำคัญสำหรับผลลัพธ์ที่เข้าถึงได้
@@ -215,9 +211,3 @@ public class PdfShapeTagging {
 - [แปลง Word เป็น PDF ด้วย Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [แปลง DOCX เป็น PDF ใน Java ด้วย Aspose.Words – Using Document Converting](/words/java/document-converting/using-document-converting/)
 - [เพิ่มลายน้ำให้กับเอกสาร DOCX ด้วย Aspose.Words for Java – Convert and Export](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

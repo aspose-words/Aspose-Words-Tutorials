@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando nós em Aspose.Words para Java
 
 Neste tutorial abrangente, vamos nos aprofundar no mundo do trabalho com nós no Aspose.Words para Java. Nós são elementos fundamentais da estrutura de um documento, e entender como manipulá-los é crucial para tarefas de processamento de documentos. Exploraremos vários aspectos, incluindo a obtenção de nós pais, a enumeração de nós filhos e a criação e adição de nós de parágrafo.
@@ -129,15 +123,3 @@ Você pode obter uma licença temporária para Aspose.Words para Java [aqui](htt
 Para suporte e discussões, visite o [Fórum Aspose.Words para Java](https://forum.aspose.com/).
 
 Comece a usar o Aspose.Words para Java agora mesmo e libere todo o potencial do processamento de documentos!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

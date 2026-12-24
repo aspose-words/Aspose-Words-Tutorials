@@ -45,10 +45,6 @@ title: Shapeタグ付けでWordをPDFとして保存 – 完全Pythonガイド
 url: /ja/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 形状タグ付け付きで Word を PDF として保存 – 完全な Python ガイド
 
 Word を **PDF に保存** しながら、浮動する形状をアクセシブルに保つ方法を考えたことはありませんか？ あなただけではありません。コンプライアンスが厳しい環境では、単なる PDF だけでは不十分です。スクリーンリーダーは適切なタグ付けが必要で、特にテキスト上に浮かんでいる形状は重要です。
@@ -232,8 +228,3 @@ A: インラインタグ付けはレイアウトをそのまま保持します�
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

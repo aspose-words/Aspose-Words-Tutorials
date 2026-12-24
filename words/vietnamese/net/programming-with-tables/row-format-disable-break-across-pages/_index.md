@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hàng vô hiệu hóa ngắt trang
 
 ## Giới thiệu
@@ -93,14 +87,3 @@ Bạn có thể kiểm tra xem một hàng có cho phép ngắt trang hay không
 
 ### Có cách nào để áp dụng cài đặt này cho tất cả các bảng trong tài liệu không?  
 Có, bạn có thể lặp qua tất cả các bảng trong tài liệu và áp dụng cài đặt này cho từng bảng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C#'ta markdown'ı docx'e nasıl dönüştürürsünüz – adım adım re
 url: /tr/net/programming-with-loadoptions/how-to-convert-markdown-to-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta markdown'ı docx'e dönüştürme – tam programlama rehberi
 
 Eğer **markdown'ı docx'e** hızlı bir şekilde dönüştürmeniz gerekiyorsa, bu rehber C#'ta bunu tam olarak nasıl yapacağınızı gösterir. `LoadOptions`'ı alt çizgi biçimlendirmesini koruyacak şekilde yapılandırıp ardından yüklenen içeriği kaydederek, sadece üç satır kodla **markdown'ı .docx olarak kaydedebilirsiniz**.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Belgeyi DOCX Olarak Kaydet – Markdown'ı Java ile Word'e Dönüştür](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose.Words for Java kullanarak docx'i markdown'a nasıl dönüştürürsünüz](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

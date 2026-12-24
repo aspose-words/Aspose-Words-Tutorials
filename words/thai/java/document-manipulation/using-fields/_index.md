@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ฟิลด์ใน Aspose.Words สำหรับ Java
 
- 
 ## บทนำเกี่ยวกับการใช้ฟิลด์ใน Aspose.Words สำหรับ Java
 
 ในคู่มือทีละขั้นตอนนี้ เราจะมาอธิบายวิธีการใช้ฟิลด์ใน Aspose.Words สำหรับ Java ฟิลด์คือตัวแทนที่มีประสิทธิภาพที่สามารถแทรกข้อมูลลงในเอกสารของคุณแบบไดนามิกได้ เราจะครอบคลุมสถานการณ์ต่างๆ รวมถึงการผสานฟิลด์พื้นฐาน ฟิลด์แบบมีเงื่อนไข การทำงานกับรูปภาพ และการจัดรูปแบบแถวแบบสลับกัน เราจะให้ตัวอย่างโค้ด Java และคำอธิบายสำหรับแต่ละสถานการณ์
@@ -128,14 +121,3 @@ Aspose.Words สำหรับ Java มีคุณสมบัติอัน�
 ### Aspose.Words สำหรับ Java เข้ากันได้กับ Java IDE ต่างๆ หรือไม่
 
 ใช่ Aspose.Words สำหรับ Java เข้ากันได้กับ Java Integrated Development Environments (IDEs) ต่างๆ เช่น Eclipse, IntelliJ IDEA และ NetBeans คุณสามารถรวมเข้ากับ IDE ที่คุณต้องการเพื่อปรับปรุงงานประมวลผลเอกสารของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

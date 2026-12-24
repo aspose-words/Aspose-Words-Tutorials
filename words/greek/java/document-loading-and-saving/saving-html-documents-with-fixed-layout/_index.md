@@ -11,12 +11,6 @@ url: /el/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML με Σταθερή Διάταξη χρησιμοποιώντας το Aspose.Words για Java
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να αποθηκεύσετε html** έγγραφα με σταθερή διάταξη διατηρώντας τη αρχική μορφοποίηση του Word. Είτε χρειάζεστε **μετατροπή Word σε HTML**, **εξαγωγή Word HTML** για προβολή στο web, είτε απλώς **αποθήκευση εγγράφου ως html** για αρχειοθέτηση, τα παρακάτω βήματα σας καθοδηγούν στη διαδικασία χρησιμοποιώντας το Aspose.Words για Java.
@@ -115,11 +109,3 @@ A: Χρησιμοποιήστε `HtmlSaveOptions` (αντί για `HtmlFixedSav
 **Τελευταία Ενημέρωση:** 2025-12-27  
 **Δοκιμάστηκε Με:** Aspose.Words για Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

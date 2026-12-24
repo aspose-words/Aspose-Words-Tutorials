@@ -33,10 +33,6 @@ title: สร้างเอกสาร Word อย่างอัตโนม�
 url: /th/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วยโปรแกรมและเพิ่มรูปทรงใน Java
 
 หากคุณต้องการ **สร้างเอกสาร Word ด้วยโปรแกรม** บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด เพิ่มรูปทรง แล้วซ่อนวัตถุใน Word ไม่ว่าคุณจะกำลังสร้างเครื่องมือสร้างรายงานหรือระบบสัญญาอัตโนมัติ คุณจะได้โซลูชันที่พร้อมทำงานภายในไม่กี่นาที
@@ -207,8 +203,3 @@ Document created successfully.
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

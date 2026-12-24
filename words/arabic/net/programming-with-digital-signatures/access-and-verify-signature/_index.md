@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول والتحقق من التوقيع في مستند Word
 
 ## مقدمة
@@ -98,7 +92,6 @@ foreach (DigitalSignature signature in doc.DigitalSignatures)
 
 بعد إعداد كل شيء، حان الوقت لتشغيل الكود الخاص بك ورؤية النتائج.
 
-
 1. اضغط على F5 أو انقر فوق زر البدء في Visual Studio لتشغيل البرنامج الخاص بك.
 2. إذا تم توقيع مستندك رقميًا، فستشاهد تفاصيل التوقيع مطبوعة في وحدة التحكم.
 
@@ -157,14 +150,3 @@ catch (Exception ex)
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Words لـ .NET؟
 
 يمكنك العثور على وثائق مفصلة لـ Aspose.Words لـ .NET [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

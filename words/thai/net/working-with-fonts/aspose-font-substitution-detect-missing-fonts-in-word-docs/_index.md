@@ -21,10 +21,6 @@ title: 'การแทนที่ฟอนต์ของ Aspose: ตรวจ
 url: /th/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – ตรวจจับฟอนต์ที่หายไปในเอกสาร Word
 
 เคยสงสัยไหมว่าทำไมเอกสาร Word ถึงดูผิดพลาดบนเครื่องอื่น? บ่อยครั้งสาเหตุคือฟอนต์ที่หายไป, และ **Aspose font substitution** คือเครื่องมือที่ช่วยให้คุณตรวจพบช่องโหว่เหล่านั้นก่อนที่มันจะกลายเป็นความหายนะด้านภาพ. ในบทแนะนำนี้เราจะอธิบายวิธี **detect missing fonts** ทันทีที่คุณ **load a Word document**, แล้ว **retrieve missing font** รายละเอียดเพื่อให้คุณแก้ไขหรือเปลี่ยนแทนได้.
@@ -253,8 +249,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: वर्ड को मार्कडाउन में बदलें
 url: /hi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को Markdown में बदलें और DOCX से चित्र निकालें (C#)
 
 क्या आपको कभी **Word को Markdown में बदलने** की ज़रूरत पड़ी है लेकिन उन चित्रों के कारण अटक गए हैं जो जादू से गायब हो जाते हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे स्थैतिक साइट जेनरेटर, दस्तावेज़ीकरण पाइपलाइन, या हेडलेस CMS—में आपको markdown टेक्स्ट **और** मूल चित्रों की आवश्यकता होती है, जो एक *assets* फ़ोल्डर में व्यवस्थित होते हैं।  
@@ -215,8 +211,3 @@ Callback **किसी भी** रिसोर्स प्रकार को
 - **Use meaningful filenames** – अगर आपको मानव‑पठनीय चित्र नाम चाहिए, तो `args.ResourceFileName` से मूल `AltText` (यदि मौजूद हो) निकालें और उसे शामिल करें।  
 - **Version control** – अपने रेपो में केवल markdown रखें; assets फ़ोल्डर को CI पाइपलाइन के भाग के रूप में जेनरेट किया जा सकता है, जिससे रेपो हल्का रहता है।  
 - **Performance** – बड़े दस्तावेज़ों के लिए, आउटपुट को स्ट्रीम करने पर विचार करें `markdownOptions.SaveFormat = SaveFormat.Markdown;` सेट करके और पहले `MemoryStream` में लिखें।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

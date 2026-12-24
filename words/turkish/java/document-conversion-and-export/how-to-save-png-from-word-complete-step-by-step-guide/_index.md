@@ -60,10 +60,6 @@ title: Word'den PNG Nasıl Kaydedilir – Tam Adım Adım Rehber
 url: /tr/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ten PNG Kaydetme – Tam Adım‑Adım Kılavuz
 
 Word belgesinden doğrudan üçüncü taraf dönüştürücülerle uğraşmadan **PNG nasıl kaydedilir** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—otomatik rapor oluşturma veya sözleşmelerin toplu işlenmesi gibi—`.docx` dosyalarını net PNG görüntülerine dönüştürmek için güvenilir bir yola ihtiyacınız olur. İyi haber? Birkaç Java satırı ve Aspose.Words ile **Word'ü PNG'ye dönüştürebilir**, tam olarak istediğiniz sayfaları seçebilir ve çıktıyı **yatay şerit düzeni** olarak bile düzenleyebilirsiniz.
@@ -225,8 +221,3 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya Aspos
 - [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Word'ü PNG'ye Dönüştürürken DPI Nasıl Ayarlanır – Tam C# Kılavuzu](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

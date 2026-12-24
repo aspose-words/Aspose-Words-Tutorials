@@ -7,12 +7,7 @@ weight: 20
 url: /ar/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فهم عقد المستندات والتنقل بينها
-
 
 تعد معالجة المستندات جانبًا أساسيًا للعديد من التطبيقات، ويوفر Aspose.Words for Python واجهة برمجة تطبيقات قوية للتعامل مع مستندات Word برمجيًا. سيرشدك هذا البرنامج التعليمي خلال عملية فهم عقد المستندات والتنقل بينها باستخدام Aspose.Words for Python. بحلول نهاية هذا الدليل، ستتمكن من الاستفادة من إمكانيات واجهة برمجة التطبيقات هذه لتحسين مهام التعامل مع المستندات.
 
@@ -217,9 +212,3 @@ pip install aspose-words
 ### أين يمكنني الوصول إلى المزيد من الموارد والوثائق؟
 
  للحصول على توثيقات وأمثلة شاملة، قم بزيارة[مراجع API لـ Aspose.Words لـ Python](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

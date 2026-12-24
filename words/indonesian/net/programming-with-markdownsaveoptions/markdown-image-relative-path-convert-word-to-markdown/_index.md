@@ -24,10 +24,6 @@ title: Jalur Relatif Gambar Markdown – Konversi Word ke Markdown
 url: /id/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jalur relatif gambar markdown – Mengonversi Word ke Markdown
 
 Pernah membutuhkan **jalur relatif gambar markdown** saat Anda **mengonversi Word ke markdown**? Anda tidak sendirian. Kebanyakan pengembang mengalami masalah ketika Markdown yang dihasilkan menunjuk ke gambar di folder datar, memutuskan struktur tautan relatif yang Anda harapkan di situs statis atau repositori GitHub.
@@ -199,8 +195,3 @@ Anda kini memiliki program C# yang berfungsi penuh untuk **mengonversi Word ke m
 Langkah selanjutnya? Coba masukkan markdown yang dihasilkan ke generator situs statis seperti Hugo atau Jekyll, atau bereksperimen dengan callback untuk menyematkan gambar langsung sebagai string Base64. Jika Anda menemukan kasus tepi—misalnya gambar SVG atau file sangat besar—kembali ke tabel “Kesalahan umum”; penyesuaian kecil biasanya menyelesaikannya.
 
 Selamat coding, semoga markdown Anda selalu menunjuk ke folder yang tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

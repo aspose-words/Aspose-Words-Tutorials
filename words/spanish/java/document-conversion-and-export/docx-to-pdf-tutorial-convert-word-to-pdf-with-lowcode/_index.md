@@ -25,10 +25,6 @@ title: tutorial de docx a pdf – Convierte Word a PDF con LowCode
 url: /es/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-to-pdf-with-lowcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de docx a pdf – Convertir Word a PDF con LowCode
 
 ¿Buscas un **docx to pdf tutorial** que realmente funcione? Esta guía te muestra cómo **convertir Word a PDF** usando la sencilla API de JavaScript de LowCode. Ya sea que estés construyendo un procesador por lotes o una herramienta de exportación puntual, los pasos a continuación te llevarán de un archivo `.docx` a un PDF pulido en segundos.
@@ -160,8 +156,3 @@ Tienes ahora un **docx to pdf tutorial** completo que te guía a través de la d
 - Experimenta con disparadores basados en eventos—observa una carpeta y convierte automáticamente cualquier nuevo DOCX que aparezca.
 
 ¿Tienes preguntas sobre casos extremos, como manejar macros o archivos DOCX encriptados? Deja un comentario abajo, y con gusto profundizaré. ¡Feliz codificación, y disfruta convirtiendo documentos Word en PDFs elegantes con solo unas pocas líneas de JavaScript!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

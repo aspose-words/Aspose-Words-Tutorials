@@ -63,10 +63,6 @@ title: वर्ड में शैप्स को ग्रुप कैस�
 url: /hi/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में आकृतियों को समूहित कैसे करें और Word दस्तावेज़ में आकृतियों को जोड़ें
 
 यदि आपको **how to group shapes in Word** की आवश्यकता है, तो यह गाइड Aspose.Words for .NET का उपयोग करके पूरी प्रक्रिया को आपके सामने लाता है। आप कुछ ही C# कोड लाइनों के साथ **add shapes to Word document** सीखेंगे, जिससे परिणाम किसी भी रिपोर्टिंग या टेम्प्लेटिंग परिदृश्य के लिए तैयार हो जाता है।
@@ -251,8 +247,3 @@ namespace WordShapeGrouping
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकृति बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में आकृतियों को डालें](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

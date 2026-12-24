@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнить на равное в документе Word
 
 ## Введение
@@ -99,15 +93,3 @@ Aspose.Words для .NET включит отслеживаемые измене�
 
 ### Поддерживает ли Aspose.Words for .NET сравнение на языках, отличных от английского?
 Да, Aspose.Words для .NET поддерживает сравнение документов на нескольких языках.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Leeres Word‑Dokument mit gruppierten Rechtecken erstellen – C#‑Leit
 url: /de/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle ein leeres Word-Dokument mit gruppierten Rechtecken – C#‑Leitfaden
 
 Ever needed to **create blank word document** that already contains a set of shapes, but weren't sure how to get them grouped nicely? You're not the only one. In many reporting or template‑generation scenarios you want a clean canvas with a couple of rectangles acting as placeholders, and you’d like them to move together as a single unit.
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

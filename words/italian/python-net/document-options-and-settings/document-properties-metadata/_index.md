@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà del documento e gestione dei metadati
-
 
 ## Introduzione alle proprietà e ai metadati dei documenti
 
@@ -148,14 +141,3 @@ Per proteggere le informazioni sensibili nei metadati, è possibile rimuovere pr
 - Utilizzare proprietà personalizzate per ulteriore contesto.
 - Rivedere e aggiornare regolarmente i metadati.
 - Proteggere le informazioni sensibili contenute nei metadati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Xuất Word sang Markdown – Hướng dẫn đầy đủ với việc tr
 url: /vi/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Word sang Markdown – Hướng Dẫn Đầy Đủ với Trích Xuất Hình Ảnh trong Python
 
 Bạn đã bao giờ tự hỏi làm thế nào để **export Word to markdown** mà không mất các hình ảnh được nhúng trong tài liệu? Bạn không phải là người duy nhất—các nhà phát triển luôn tìm kiếm cách chuyển đổi từ `.docx` sang markdown sạch sẽ mà vẫn giữ nguyên mọi hình ảnh.  
@@ -289,14 +285,8 @@ Có phản hồi hoặc gặp vấn đề? Hãy để lại bình luận bên d�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

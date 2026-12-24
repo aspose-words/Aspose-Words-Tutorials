@@ -59,23 +59,11 @@ og_description: دليل خطوة بخطوة لتغيير قيم سلاسل ال
 og_image_alt: دليل يوضح مستند Word يحتوي على مخطط عمودي قبل وبعد تحديث بيانات سلاسله باستخدام Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث بيانات سلاسل المخطط في مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية إنشاء مستند Word يحتوي على مخطط عمودي، ثم إعادة فتح الملف، واسترجاع سلاسل المخطط الموجودة، وتعديل نقاط البيانات الخاصة بها، وحفظ المستند بحيث يعرض المخطط القيم الجديدة. اتبع الشيفرة خطوة بخطوة لترى مدى سهولة تعديل بيانات المخطط برمجيًا باستخدام Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: محاولة الوصول إلى سلسلة غير موجودة تُثير ا
 
 **Q: هل يجب علي إعادة حفظ الـ `document` الأصلي بعد تعديل المخطط، أم أن حفظ الـ `openedDoc` كافٍ؟**  
 A: حفظ الـ `openedDoc` كافٍ لأنه هو نسخة المستند التي تحتوي على المخطط المعدل؛ الـ `document` الأصلي استُخدم فقط لإنشاء الملف الأولي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

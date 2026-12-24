@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-list/restart-list-number/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Restart List Number
 
 ## Introduction
@@ -130,17 +123,3 @@ Indeed! Each list level can have its own formatting settings, such as font, alig
 ### What if I want to continue numbering from a previous list instead of restarting?
 
 If you want to continue numbering, you don't need to create a copy of the list. Simply continue adding items to the original list.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

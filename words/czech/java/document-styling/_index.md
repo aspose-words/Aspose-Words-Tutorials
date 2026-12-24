@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl dokumentu
-
 
 Aspose.Words pro Javu poskytuje výkonné nástroje pro styling dokumentů, které vývojářům umožňují snadno vylepšit vzhled a rozvržení jejich dokumentů. V těchto komplexních tutoriálech se ponoříme do umění stylingu dokumentů pomocí Aspose.Words pro Javu a zaměříme se na různé možnosti formátování pro vytváření vizuálně přitažlivých a profesionálních dokumentů. Od úpravy stylů písma, barev a velikostí až po přizpůsobení mezer a zarovnání odstavců, tyto tutoriály pokrývají celé spektrum možností stylingu dokumentů. Ať už jste začátečník nebo zkušený vývojář, tyto podrobné návody vám pomohou zvládnout styling dokumentů a posunout vaše dovednosti v oblasti zpracování dokumentů na další úroveň.
 
@@ -33,9 +26,7 @@ těchto tutoriálech se zaměříme nejen na vytváření vizuálně přitažliv
 ## Návody na stylování dokumentů
 ### [How to explode slice in a Word chart and customize its appearance](./how-to-explode-slice-in-a-word-chart-and-customize-its-appea/)
 
-
 ### [How to edit footnote separator in Java with Aspose.Words](./how-to-edit-footnote-separator-in-java-with-aspose-words/)
-
 
 ### [Stylování dokumentů Wordu](./word-document-styling/)
 Naučte se, jak stylovat a zpracovávat dokumenty pomocí Aspose.Words pro Javu! Vytvářejte vizuálně ohromující výstupy s příklady zdrojového kódu. 
@@ -61,13 +52,3 @@ Naučte se, jak pomocí Aspose.Words pro Javu stylovat poznámky pod čarou v do
 Naučte se, jak změnit rozestupy poznámek pod čarou v dokumentech DOCX pomocí Aspose.Words pro Javu. Kompletní průvodce s ukázkami kódu.
 ### [Jak upravit poznámku pod čarou v Javě pomocí Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Naučte se, jak programově upravit poznámky pod čarou v dokumentech pomocí Aspose.Words pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

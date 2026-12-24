@@ -7,12 +7,7 @@ weight: 13
 url: /hu/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizuálisan lenyűgöző dokumentumformák és elrendezések készítése
-
 
 ## Bevezetés
 
@@ -105,9 +100,3 @@ Teljesen! Az Aspose.Words for Python lehetőséget biztosít az alakzatok szín�
 
 ### Vannak fejlettebb funkciók az Aspose.Words for Pythonban?
 Igen, az Aspose.Words for Python fejlett funkciók széles skáláját kínálja, beleértve a táblázatokat, diagramokat, hiperhivatkozásokat és még sok mást, dinamikus és vonzó dokumentumok létrehozásához.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

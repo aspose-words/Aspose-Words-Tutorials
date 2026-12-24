@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení písma s možnostmi načtení
 
 ## Zavedení
@@ -101,14 +95,3 @@ Ano, Aspose.Words pro .NET podporuje širokou škálu formátů dokumentů Word,
 
 ### Mohu tato nastavení písma použít na více dokumentů najednou?
 Rozhodně! Můžete procházet více dokumentů a na každý z nich použít stejné nastavení písma.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

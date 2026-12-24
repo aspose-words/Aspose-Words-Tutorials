@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterize các phần tử đã chuyển đổi
 
 ## Giới thiệu
@@ -105,15 +99,3 @@ Hiện tại, `RasterizeTransformedElements` tùy chọn áp dụng cho tất c�
 
 ### Có bất kỳ hạn chế nào đối với phiên bản dùng thử của Aspose.Words dành cho .NET không?  
 Phiên bản dùng thử có một số hạn chế, chẳng hạn như hình mờ đánh giá. Để có trải nghiệm đầy đủ chức năng, hãy cân nhắc mua [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

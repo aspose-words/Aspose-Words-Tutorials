@@ -21,10 +21,6 @@ title: Export DOCX as Markdown with Aspose.Words for .NET – Complete C# Guide
 url: /java/document-conversion-and-export/export-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export DOCX as Markdown – Complete C# Guide
 
 Ever needed to **export DOCX as markdown** but weren’t sure which API call to use? You're not the only one—many developers hit this wall when they want a clean, version‑control‑friendly representation of a Word file.  
@@ -224,10 +220,3 @@ From here you can explore more advanced scenarios—like customizing style maps,
 Ready to level up? Try converting a DOCX with complex tables, then experiment with `ExportTableAsHtml` to see the difference, or pipe the generated markdown into a static site generator like Hugo. The possibilities are endless, and your workflow will feel smoother with each iteration.
 
 Happy coding, and may your markdown always be as clean as your code!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

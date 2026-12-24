@@ -24,10 +24,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX-ből – Teljes Java útmutató
 url: /hu/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et DOCX-ből – Teljes Java útmutató
 
 Gondoltad már valaha, **hogyan exportáljunk latex-et** egy Word dokumentumból anélkül, hogy elveszítenénk a gyönyörű egyenleteket? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába, amikor LaTeX-re van szükségük cikkekhez, diákhoz vagy tudományos blogokhoz. A jó hír? Az Aspose.Words for Java segítségével egy DOCX-et egyszerű szövegfájlra konvertálhatsz, ahol minden Office Math objektum LaTeX kódként kerül renderelésre. Ebben az útmutatóban megmutatjuk, hogyan **docx konvertálása txt-be**, elmagyarázzuk, **hogyan mentsünk txt-et**, és bemutatjuk, **hogyan exportáljunk egyenleteket**, így kapsz egy azonnal beilleszthető LaTeX kódrészletet.
@@ -171,8 +167,3 @@ Most már tudod, **hogyan exportáljunk latex-et** egy Word dokumentumból, **do
 Ezután gondolkodhatsz a munkafolyamat kibővítésén: a generált LaTeX beágyazása egy nagyobb `.tex` sablonba, a `$` határolók cseréje `\begin{equation}` blokkokra, vagy a konvertálás integrálása egy CI pipeline-ba az automatikus jelentéskészítéshez. Ha más exportformátumok (például Markdown vagy HTML) érdekelnek, az Aspose.Words hasonló lehetőségeket kínál – csak cseréld ki a mentési formátumot és állítsd be a megfelelő export módot.
 
 Boldog kódolást, és legyenek egyenleteid mindig tökéletesen renderelve LaTeX-ben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

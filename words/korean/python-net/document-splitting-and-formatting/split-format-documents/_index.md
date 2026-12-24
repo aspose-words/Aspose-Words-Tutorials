@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 효율적인 문서 분할 및 서식 지정 전략
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효율적인 문서 관리 및 서식 지정은 기업과 개인 모두에게 매우 중요합니다. Aspose.Words for Python은 문서를 손쉽게 조작하고 서식을 지정할 수 있는 강력하고 다재다능한 API를 제공합니다. 이 튜토리얼에서는 Aspose.Words for Python을 사용하여 문서를 효율적으로 분할하고 서식을 지정하는 방법을 단계별로 안내합니다. 또한 각 단계에 대한 소스 코드 예제를 제공하여 프로세스를 실질적으로 이해할 수 있도록 도와드립니다.
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

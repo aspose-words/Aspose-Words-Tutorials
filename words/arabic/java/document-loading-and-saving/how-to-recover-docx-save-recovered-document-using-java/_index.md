@@ -21,10 +21,6 @@ title: كيفية استعادة ملف docx – حفظ المستند المس�
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة docx – دليل Java لحفظ المستندات المستعادة
 
 هل تساءلت يومًا **how to recover docx** عن ملفات ترفض الفتح؟ ربما تلقيت تقريرًا من عميل يتعطل في Word، أو تركت مهمة دفعة ليلية مستندًا نصف مكتوب على القرص. في تجربتي، ألم ملف .docx الفاسد حقيقي جدًا، لكن الخبر السار هو أنك لست مضطرًا للتخلص منه. باستخدام Aspose.Words for Java يمكنك **load word document java**‑style، تمكين وضع استعادة صارم، ثم **save recovered document** إلى ملف نظيف.
@@ -200,8 +196,3 @@ Document loaded with RecoveryMode = STRICT
 الخطوات التالية؟ حاول تغليف هذه المنطق في خدمة قابلة لإعادة الاستخدام، أضف تسجيلًا إلى نظام مراقبة مركزي، أو جرب تحويل الملف المستعاد إلى PDF للأرشفة. قد ترغب أيضًا في استكشاف سيناريوهات **recover corrupted docx** التي تتضمن وحدات ماكرو أو كائنات مدمجة—Aspose يتعامل مع الكثير منها مباشرة.
 
 هل لديك أسئلة حول حالات حافة محددة أو تريد رؤية كيفية معالجة مجموعة من الملفات دفعةً؟ اترك تعليقًا أدناه، وتمنياتنا بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování dokumentů s využitím umělé inteligence s Aspose.Words
 
 ## Zavedení
@@ -68,10 +62,3 @@ Nakonec nezapomeňte se podívat na naše [Práce s možnostmi shrnutí](./worki
 | [Jak načíst docx a přeložit jej do francouzštiny v C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Naučte se načíst soubor DOCX a pomocí Aspose.Words a AI jej přeložit do francouzštiny v C#. |
 | [Jak AI shrnout Word dokument pomocí Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Kompletní návod, jak pomocí AI v Aspose.Words automaticky shrnout Word dokument v C#. |
 | [Jak přeložit docx do francouzštiny pomocí Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Kompletní průvodce, jak v C# přeložit soubory DOCX do francouzštiny pomocí Aspose.Words AI. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

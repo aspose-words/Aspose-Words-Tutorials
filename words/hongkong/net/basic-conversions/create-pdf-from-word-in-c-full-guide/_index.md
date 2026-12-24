@@ -20,10 +20,6 @@ title: 使用 C# 從 Word 產生 PDF – 完整指南
 url: /zh-hant/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 Word 建立 PDF – 完整指南
 
 曾經需要 **從 Word 建立 PDF**，卻不確定要呼叫哪個 API 嗎？你並不是唯一的開發者——大家都在問如何把 `.docx` 轉成版面完整的 PDF，尤其是當文件中有浮動圖形時。  
@@ -178,8 +174,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **結論**：只要三行程式碼——載入、設定、儲存——就能在 C# 中穩定 **create PDF from Word**。無論是建構報表引擎、文件管理系統，或是簡易桌面工具，這個模式都提供了可靠的生產環境基礎。快試試看，依需求微調選項，讓 PDF 轉換變得輕而易舉。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

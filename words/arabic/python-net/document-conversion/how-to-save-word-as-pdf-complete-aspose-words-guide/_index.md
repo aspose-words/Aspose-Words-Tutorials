@@ -59,10 +59,6 @@ title: كيفية حفظ ملف Word كملف PDF – دليل Aspose.Words ال
 url: /ar/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Word كـ PDF – دليل Aspose.Words الكامل
 
 هل تساءلت يومًا **كيف تحفظ Word كـ PDF** دون الحاجة إلى أدوات طرف ثالث فوضوية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى طريقة موثوقة ومبرمجة لتحويل ملف `.docx` إلى PDF مصقول، خاصةً عندما يحتوي المستند الأصلي على أشكال عائمة أو تخطيطات معقدة.
@@ -273,8 +269,3 @@ for filename in os.listdir(source_folder):
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# الكامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# الكامل](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

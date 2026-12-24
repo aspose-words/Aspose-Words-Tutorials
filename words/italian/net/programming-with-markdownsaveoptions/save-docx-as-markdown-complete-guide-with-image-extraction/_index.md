@@ -47,10 +47,6 @@ title: Salva docx come markdown – Guida completa con estrazione delle immagini
 url: /it/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva docx come markdown – Guida completa con estrazione delle immagini
 
 Ti sei mai chiesto come **salvare docx come markdown** senza perdere le immagini nascoste nel tuo file Word? Non sei l'unico. Molti sviluppatori si trovano di fronte a un ostacolo quando provano a trasformare un documento rich‑text in markdown pulito e finiscono con link alle immagini rotti.  
@@ -291,13 +287,7 @@ Da qui puoi:
 - Personalizzare il callback per rinominare i file usando titoli significativi (ad esempio, basati sul testo alternativo).  
 - Aggiungere post‑processing per convertire il markdown in HTML con un generatore statico
 
-
 ## Cosa dovresti imparare dopo?
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś do komórki tabeli w dokumencie Word
 
 ## Wstęp
@@ -103,16 +97,3 @@ Tak, `DocumentBuilder` umożliwia wstawianie obrazów, tabel i innych elementów
 
 ### Jak zapisać zmodyfikowany dokument?
 Użyj `Save` metoda `Document` class aby zapisać zmiany. Na przykład: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

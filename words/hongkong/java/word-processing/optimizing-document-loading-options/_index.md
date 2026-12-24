@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 HTML、RTF 和 TXT 選項優化文件加載
-
 
 在數位文件的世界中，速度和效率至關重要。使用者希望文件能夠快速加載，無論他們是在瀏覽網頁、下載報告還是訪問文字內容。作為開發人員，您可以使用 Aspose.Words for Java（一個強大的文件操作 API）顯著提高文件載入效能。在本文中，我們將探討如何使用 Aspose.Words for Java 最佳化 HTML、RTF 和 TXT 選項的文件載入。
 
@@ -137,14 +130,3 @@ Aspose.Words for Java 支援多種文件格式，包括 DOCX、PDF、ODT 等。�
 #### 如何優化超大文檔的載入？
 
 優化非常大的文檔的載入可能需要非同步載入和增量渲染等高級技術。查閱 Aspose.Words for Java 文件並考慮聯絡其支援人員以取得指導。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

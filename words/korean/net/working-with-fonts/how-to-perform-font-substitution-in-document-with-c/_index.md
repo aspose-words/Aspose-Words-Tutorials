@@ -35,10 +35,6 @@ title: C#를 사용하여 문서에서 글꼴 대체 수행 방법
 url: /ko/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서에서 폰트 대체 – 완전 C# 튜토리얼
 
 레거시 중국어 파일을 올바르게 렌더링하기 위해 **font substitution in document**가 필요하다면, 이 가이드는 정확히 어떻게 해야 하는지 보여줍니다. 적절한 텍스트 인코딩을 설정하고 구식 폰트를 최신 폰트로 교체함으로써 최종 DOCX가 의도대로 표시되도록 보장합니다.
@@ -232,8 +228,3 @@ Happy coding!
 
 - [폰트 대체 경고 로그 기록 – 완전 Aspose.Words 가이드](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Word 문서에서 인코딩으로 로드](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan töltsünk be DOCX-et C#-ban – Teljes útmutató
 url: /hu/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be DOCX-et C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk be docx** fájlokat egy .NET alkalmazásban anélkül, hogy a hiányzó betűtípusok miatt a hajadba kapjanál? Nem vagy egyedül. Sok valós projektben egy Word-dokumentum néhány egyedi betűtípussal érkezik, amelyek nincsenek telepítve a szerveren, és ez az egész összeomlik vagy borzalmasan néz ki.  
@@ -239,8 +235,3 @@ Nyugodtan kísérletezz, oszd meg eredményeidet, vagy tegyél fel kérdéseket 
 ---
 
 ![Diagram showing how to load docx with custom font settings](/images/how-to-load-docx.png "how to load docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Δημιουργία εγγράφου Word σε Java με προσαρμ�
 url: /el/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου word java με προσαρμοσμένο έλεγχο γραμματικής LLM
 
 Έχετε αναρωτηθεί ποτέ πώς να **create word document java** έργα που επίσης διορθώνουν αυτόματα το κείμενό τους; Δεν είστε μόνοι—πολλοί προγραμματιστές θέλουν μια ενιαία διαδικασία που παράγει ένα τελειοποιημένο αρχείο *.docx* χωρίς να χρειάζεται να διαχειρίζονται πολλά εργαλεία. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό, δείχνοντάς σας **how to create docx** αρχεία με το Aspose.Words, να συνδέσετε ένα τοπικά φιλοξενούμενο LLM, και τελικά **how to check grammar** αυτόματα. Στο τέλος θα έχετε ένα αυτόνομο πρόγραμμα Java που γράφει, επικυρώνει και αποθηκεύει ένα έγγραφο Word—όλα ενώ **using custom LLM** endpoints ελέγχετε.
@@ -197,8 +193,3 @@ builder.endTable();
 | `Connection refused` σφάλμα | Ο διακομιστής LLM δεν εκτελείται ή λάθος θύρα | Ξεκινήστε το Ollama (`ollama serve`) και επαληθεύστε ότι το `http://localhost:11434/api/generate` λειτουργεί με `curl`. |
 | Απάντηση JSON χωρίς πεδίο `completion` | Ασυμφωνία ονόματος μοντέλου | Βεβαιωθείτε ότι το μοντέλο που έχετε ορίσει (`llama3.1:8b`) είναι εγκατεστημένο (`ollama list`). |
 | Ο έλεγχος γραμματικής επιστρέφει το αρχικό κείμενο αμετάβλητο | Το prompt δεν αναγνωρίζεται από το LLM | Ρυθμίστε το σύστημα του μοντέλου |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

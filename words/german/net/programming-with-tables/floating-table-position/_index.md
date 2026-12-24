@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schwebende Tischposition
 
 ## Einführung
@@ -120,14 +114,3 @@ Ja, Aspose.Words unterstützt die relative Positionierung sowohl für horizontal
 ### Unterstützt Aspose.Words schwebende Tabellen in verschiedenen Abschnitten eines Dokuments?
 
 Ja, Sie können schwebende Tabellen in verschiedenen Abschnitten positionieren, indem Sie in Ihrem Dokument auf den jeweiligen Abschnitt und seine Tabellen zugreifen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

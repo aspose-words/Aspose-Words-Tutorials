@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange standardalternativ för dataetiketter i ett diagram
 
 ## Introduktion
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Steg 1: Skapa ett nytt dokument
-
 
 Resan börjar med att skapa ett nytt dokument och initiera en `DocumentBuilder`Den `DocumentBuilder` klassen tillhandahåller en uppsättning metoder för att enkelt manipulera dokumentinnehållet.
 
@@ -150,16 +143,3 @@ Ja, Aspose.Words är kompatibelt med .NET Core. Du hittar mer information i [dok
 
 ### Hur kan jag köpa en licens för Aspose.Words?
 Du kan köpa en licens från [Aspose-butik](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

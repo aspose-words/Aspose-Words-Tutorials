@@ -36,10 +36,6 @@ title: Java kullanarak bir Word belgesindeki dipnot biçimini nasıl değiştiri
 url: /tr/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile bir Word belgesindeki dipnot biçimini nasıl değiştirilir
 
 Bir Word belgesinde **dipnot biçimini değiştirmek** istiyorsanız, bu öğretici Aspose.Words for Java kullanarak tam adımları size gösterir. İster bir yayın akışı oluşturuyor olun ister programlı olarak **dipnot görünümünü nasıl düzenleyeceğinizi** öğrenmek isteyin, aşağıdaki çözüm dosyanın yüklenmesinden güncellenmiş sürümün kaydedilmesine kadar her şeyi kapsar.
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

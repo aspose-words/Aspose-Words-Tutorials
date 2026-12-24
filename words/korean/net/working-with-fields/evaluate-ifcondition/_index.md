@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IF 조건 평가
 
 ## 소개
@@ -108,14 +102,3 @@ IF 필드는 문서에 조건 논리를 삽입할 수 있는 Word 필드입니�
 
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 자세한 내용은 다음을 방문하세요. [Aspose.Words 문서](https://reference.aspose.com/words/net/)또는 Aspose가 제공하는 추가 리소스와 지원 옵션을 살펴보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

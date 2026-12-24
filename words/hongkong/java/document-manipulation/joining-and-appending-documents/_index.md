@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中合併和附加文檔
-
 
 ## Aspose.Words for Java 文件合併與追加簡介
 
@@ -149,14 +142,3 @@ Aspose.Words for Java 提供了靈活且強大的工具來連接和附加文檔�
 ### 如果我想連結/取消連結文件之間的頁首和頁尾怎麼辦？
 
 您可以使用 `linkToPrevious(true)` 或取消連結 `linkToPrevious(false)` 根據需要。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Tạo tài liệu Word có hình dạng bằng lập trình C#
 url: /vi/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình với các hình dạng trong C#
 
 Nếu bạn cần **tạo tài liệu Word bằng chương trình** có chứa đồ họa tùy chỉnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words cho .NET. Bạn sẽ học cách chèn một hình chữ nhật, thêm các hình dạng khác, nhóm chúng lại, và cuối cùng ghi các hình dạng vào Word—tất cả trong vài dòng C#.
@@ -172,8 +168,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo tài liệu Word – Chèn hình chữ nhật & bóng trong C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Tạo tài liệu word bằng chương trình và nhóm các hình dạng trong C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Tạo tài liệu Word bằng chương trình với một group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

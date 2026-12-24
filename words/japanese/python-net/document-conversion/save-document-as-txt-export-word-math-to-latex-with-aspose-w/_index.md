@@ -21,10 +21,6 @@ title: ドキュメントをTXTとして保存 – Aspose.WordsでWordの数式�
 url: /ja/python/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントを TXT として保存 – Aspose.Words で Word の数式を LaTeX にエクスポート
 
 **ドキュメントを txt として保存**したいけど、Office Math の数式が文字化けしてしまうのが心配、ということはありませんか？同じ悩みを抱える開発者は多いです。Word を txt に変換しながら数式を可読な形で保持したいときに壁にぶつかります。朗報です！Aspose.Words for Python を使えば、数式をきれいな LaTeX としてエクスポートでき、生成されたテキストファイルは人間にも読みやすく、さらに後続の処理にもすぐに利用できます。
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 ![Word 文書を TXT ファイルに保存し、LaTeX 数式をエクスポートする様子](https://example.com/images/save-doc-txt-latex.png "変換後の output.txt に LaTeX 数式が含まれている画像 – ドキュメントを txt として保存")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Dokumentum mentése PDF‑ként C#‑ban – Teljes útmutató
 url: /hu/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF‑ként C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **save document as pdf** közvetlenül egy Word‑fájlból anélkül, hogy harmadik fél konverterekkel kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy hozzáférhető PDF‑re van szüksége, amely megfelel a PDF/UA‑1 szabványnak, különösen szabályozott iparágakban. A jó hír? Néhány C#‑sor és az Aspose.Words könyvtár segítségével **convert word to pdf**, **generate accessible pdf**, és **export docx to pdf** egyetlen, újrahasználható munkafolyamatban.
@@ -229,8 +225,3 @@ Mindent áttekintettünk, ami ahhoz szükséges, hogy **save document as pdf** C
 Készen állsz a következő lépésre? Próbálj meg vízjelet, jelszóvédelmet vagy akár több PDF egyesítését hozzáadni – az Aspose.Words ugyanezen könnyedén támogatja. Ha elakadsz, nézd át a “Gyakori buktatók” táblázatot, vagy futtasd a PDF/UA validátort, hogy PDF‑eid mindig megfeleljenek a szabványoknak.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig gyönyörűek *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

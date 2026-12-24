@@ -53,10 +53,6 @@ title: Aspose.Words ile docx'i markdown'a nasıl dönüştürürsünüz
 url: /tr/java/document-conversion-and-export/how-to-convert-docx-to-markdown-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile docx'i markdown'a dönüştürme
 
 Eğer **docx'i markdown'a dönüştürmeniz** gerekiyorsa, bu öğretici Aspose.Words for Java kullanarak bunu yapmanın güvenilir bir yolunu gösterir. Bir Word belgesini nasıl yükleyeceğinizi, tabloların HTML olarak dışa aktarılması için Markdown kaydetme seçeneklerini nasıl yapılandıracağınızı ve sonucu bir .md dosyasına nasıl yazacağınızı göreceksiniz. Sonunda, karmaşık tablo düzenlerini koruyan kullanıma hazır bir Markdown dosyanız olacak.
@@ -231,17 +227,10 @@ Tüm bu kullanım durumları aynı temel adımlara dayanır: **belgeyi yükle**,
 
 Artık **docx'i markdown'a dönüştürmeyi** ve **Word tablolarını html olarak dışa aktarmayı** Aspose.Words for Java ile nasıl yapacağınızı biliyorsunuz. Üç adımlı süreç—yükle, yapılandır, kaydet—gerçek dünya dönüşüm ihtiyaçlarının büyük çoğunluğunu kapsar; ek ayarlar ise görseller, başlıklar ve belge yapısı için çıktıyı ince ayar yapmanıza olanak tanır. Tam örneği deneyin, toplu işleme ile oynayın ve kodu dokümantasyon akışınıza entegre ederek sorunsuz Word‑to‑Markdown dönüşümleri sağlayın.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
 - [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
 - [Convert Word to Markdown – Complete Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

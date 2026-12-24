@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Rentang
 
 Tutorial "Pengolahan Kata dengan Rentang" Aspose.Words untuk .NET merupakan sumber daya yang lengkap untuk mempelajari cara memanipulasi dan bekerja dengan rentang teks dalam dokumen Word. Tutorial ini akan memandu Anda melalui contoh-contoh praktis, yang menunjukkan cara memilih, menyalin, memindahkan, dan menghapus rentang teks, serta cara menerapkan pemformatan tertentu pada rentang tersebut.
@@ -26,14 +20,3 @@ Baik Anda seorang pemula atau pengembang berpengalaman, tutorial ini akan memban
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Rentang Menghapus Teks Dalam Dokumen Word](./ranges-delete-text/) | Pelajari cara menghapus teks dari suatu rentang dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah ini. Sempurna untuk pengembang C#. Bahasa Indonesia:
 | [Rentang Mendapatkan Teks Dalam Dokumen Word](./ranges-get-text/) | Ekstrak teks dari dokumen Word dengan mudah menggunakan Aspose.Words untuk .NET. Ikuti panduan terperinci kami untuk memulai dengan mudah. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

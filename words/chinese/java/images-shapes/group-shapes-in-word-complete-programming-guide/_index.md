@@ -46,10 +46,6 @@ title: Word 中的形状分组 – 完整编程指南
 url: /zh/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中对形状进行分组 – 完整编程指南
 
 如果您需要 **在 Word 中对形状进行分组**，本教程将使用 Java 和 Aspose.Words 带您完整演示整个过程。您将学习如何 **创建空白 Word 文档**、**创建矩形形状**、**设置形状尺寸**，以及最终 **将多个形状分组** 使其表现为单个对象。
@@ -219,7 +215,6 @@ public class GroupShapesDemo {
 
 欢迎尝试、调整尺寸或嵌入更多内容。当您熟练掌握分组后，Word 自动化脚本将变得更加灵活且易于维护。祝编码愉快！
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -227,8 +222,3 @@ public class GroupShapesDemo {
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

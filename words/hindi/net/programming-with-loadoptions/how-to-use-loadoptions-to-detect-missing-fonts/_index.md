@@ -58,10 +58,6 @@ title: LoadOptions का उपयोग करके गायब फ़ॉन
 url: /hi/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LoadOptions का उपयोग करके लापता फ़ॉन्ट्स का पता कैसे लगाएँ
 
 क्या आपने कभी सोचा है कि Aspose.Words के साथ Word दस्तावेज़ लोड करते समय **LoadOptions का उपयोग कैसे करें**? इस ट्यूटोरियल में हम आपको बिल्कुल **LoadOptions का उपयोग कैसे करें** यह दिखाएंगे कि **लापता फ़ॉन्ट्स का पता कैसे लगाएँ** और उन्हें सहजता से संभालें। चाहे आप दस्तावेज़ रूपांतरण सेवा बना रहे हों या रिपोर्टिंग इंजन, लापता फ़ॉन्ट्स लेआउट में आश्चर्य पैदा कर सकते हैं, इसलिए उन्हें जल्दी पकड़ना आवश्यक है।
@@ -267,8 +263,3 @@ Document loaded successfully.
 निम्नलिखित ट्यूटोरियल्स निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
 - [Aspose.Words में फ़ॉन्ट्स का पता कैसे लगाएँ – चेतावनियों और सेटिंग्स को संभालें](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

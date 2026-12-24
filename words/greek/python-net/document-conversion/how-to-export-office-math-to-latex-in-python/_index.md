@@ -36,10 +36,6 @@ title: Πώς να εξάγετε μαθηματικά του Office σε LaTeX 
 url: /el/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε office math σε LaTeX με Python
 
 Αν χρειάζεστε να εξάγετε office math σε LaTeX, αυτός ο οδηγός σας δείχνει πώς να εξάγετε εξισώσεις από το Word χρησιμοποιώντας το Aspose.Words for Python. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που μετατρέπει ένα αρχείο `.docx` που περιέχει αντικείμενα Office Math σε κείμενο LaTeX.
@@ -192,8 +188,3 @@ if __name__ == "__main__":
 - [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων Math σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων σε LaTeX με Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Πώς να εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

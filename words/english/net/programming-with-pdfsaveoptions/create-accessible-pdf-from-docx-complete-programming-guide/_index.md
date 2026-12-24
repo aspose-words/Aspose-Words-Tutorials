@@ -45,10 +45,6 @@ title: Create Accessible PDF from DOCX – Complete Programming Guide
 url: /net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF from DOCX – Complete Programming Guide
 
 Ever needed to **create accessible PDF** from a Word file but weren’t sure which settings to tweak? You’re not the only one—many developers hit a wall when accessibility becomes a requirement. The good news? With a few lines of code you can convert a DOCX to a fully‑compliant PDF/UA‑2 document, and you’ll also learn how to **save Word as PDF** and **make PDF accessible** without third‑party hassles.
@@ -266,17 +262,10 @@ You’ve just learned how to **create accessible PDF** from a DOCX file, **conve
 
 Give it a try in your own project, tweak the options to suit your needs, and let the accessibility improvements speak for themselves. Happy
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

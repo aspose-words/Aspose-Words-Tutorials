@@ -22,10 +22,6 @@ title: كيفية استعادة ملفات DOCX – دليل جافا خطوة 
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات DOCX – دليل Java كامل
 
 هل تساءلت يومًا **كيفية استعادة ملفات docx** التي ترفض الفتح؟ ربما أرسل لك زميلك مستند Word يبدو سليمًا في مستكشف الملفات لكنه يتسبب في تعطل Word فورًا. إنه سيناريو محبط، خاصةً عندما يكون المحتوى حساسًا للوقت. الخبر السار؟ باستخدام Aspose.Words for Java يمكنك **تعيين وضع الاستعادة**، **إصلاح ملف Word تالف**، و**حفظ المستند المستعاد** دون عناء.
@@ -184,8 +180,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".docx"))) {
 *برمجة سعيدة، ولتظل جميع ملفات DOCX بصحة جيدة!* 
 
 ![كيفية استعادة docx](/images/how-to-recover-docx.png "توضيح كيفية استعادة docx باستخدام Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

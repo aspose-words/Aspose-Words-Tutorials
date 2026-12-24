@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort skrivskyddad begränsning
 
 ## Introduktion
@@ -122,14 +116,3 @@ Ja, du kan loopa igenom flera dokument och tillämpa samma metod på vart och et
 ### Vad händer om dokumentet är lösenordsskyddat och jag inte vet lösenordet?
 
 Tyvärr behöver du veta lösenordet för att ta bort eventuella begränsningar. Utan lösenordet kan du inte ändra skyddsinställningarna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

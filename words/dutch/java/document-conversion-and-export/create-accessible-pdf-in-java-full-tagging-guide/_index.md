@@ -43,10 +43,6 @@ title: Maak een toegankelijke PDF in Java – Volledige gids voor taggen
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Toegankelijke PDF in Java – Volledige Tagginggids
 
 Heb je je ooit afgevraagd hoe je **toegankelijke PDF**‑bestanden rechtstreeks vanuit Java‑code kunt **maken**? Je bent niet de enige. Veel ontwikkelaars moeten gebruikers bedienen die afhankelijk zijn van schermlezers, en het verschil tussen een gewone PDF en een toegankelijke kan enorm zijn. In deze tutorial lopen we **uit hoe je PDF tagt voor toegankelijkheid**, laten we je **zien hoe je een getagde PDF maakt** met Aspose PDF for Java, en onthullen we de exacte stappen om **toegankelijkheidstags aan PDF toe te voegen** zodat elke lezer dezelfde informatie krijgt.
@@ -225,15 +221,8 @@ Als een van deze items ontbreekt, controleer dan de bovenstaande stappen nogmaal
 
 ## Volledig werkend voorbeeld (Kopieer‑en‑Plak klaar)
 
-
-
 ## Gerelateerde tutorials
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

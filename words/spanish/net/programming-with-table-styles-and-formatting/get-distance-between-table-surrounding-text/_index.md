@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la distancia entre la tabla y el texto circundante
 
 ## Introducción
@@ -104,14 +98,3 @@ Puede instalar Aspose.Words para .NET mediante el Administrador de paquetes NuGe
 
 ### ¿Existen limitaciones en los tipos de documentos admitidos por Aspose.Words?
 Aspose.Words admite una amplia gama de formatos de documentos, como DOCX, DOC, PDF, HTML y más. Consulta la [documentación](https://reference.aspose.com/words/net/) para obtener una lista completa de formatos compatibles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

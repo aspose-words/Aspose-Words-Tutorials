@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx'i Şifreyle Şifrele
 
 ## giriiş
@@ -100,15 +94,3 @@ Aspose.Words for .NET öncelikli olarak Word belgelerini işler. Diğer dosya t�
 ### Aspose.Words for .NET birden fazla belgenin toplu şifrelenmesini destekliyor mu?
 
 Evet, bu eğitimde özetlenen adımları kullanarak birden fazla belge arasında geçiş yapan ve her birine şifreleme uygulayan bir komut dosyası yazabilirsiniz.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

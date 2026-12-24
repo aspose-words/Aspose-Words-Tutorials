@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento de Word: Buscar y reemplazar texto
 
 El tutorial "Buscar y reemplazar texto" explica cómo usar las funciones "Buscar y reemplazar texto" para realizar ediciones rápidas y eficientes en sus documentos de Word. Aprenderá a buscar palabras, frases o patrones específicos y a reemplazarlos con contenido nuevo. Con estas técnicas, puede automatizar las tareas de edición de texto, ahorrar tiempo y mejorar la eficiencia de su flujo de trabajo de procesamiento de documentos.
@@ -39,13 +33,3 @@ Ya sea que necesite reemplazar palabras específicas, actualizar plantillas de t
 | [Cómo generar una plantilla de documento y completarla con datos en C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Aprenda a crear una plantilla de documento y rellenarla con datos usando Aspose.Words para .NET en C#. |
 
 | [Cómo reemplazar marcadores de posición en archivos docx con Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) Aprenda a sustituir marcadores de posición en archivos DOCX usando Aspose.Words para .NET. Guía paso a paso. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

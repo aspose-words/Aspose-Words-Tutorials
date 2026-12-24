@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الفقرات والنصوص في المستندات
 
 ## مقدمة
@@ -417,14 +411,3 @@ pageSetup.setBottomMargin(72); // الهامش السفلي بالنقاط
 في هذا الدليل الشامل، استكشفنا الإمكانات القوية لبرنامج Aspose.Words لجافا لتصميم الفقرات والنصوص في المستندات. لقد تعلمت كيفية إنشاء مستنداتك وتنسيقها وتحسينها برمجيًا، بدءًا من معالجة النصوص الأساسية ووصولًا إلى الميزات المتقدمة. يُمكّن Aspose.Words لجافا المطورين من أتمتة مهام تنسيق المستندات بكفاءة. استمر في التدريب والتجربة باستخدام ميزات مختلفة لإتقان تصميم المستندات باستخدام Aspose.Words لجافا.
 
 الآن وقد أصبحتَ مُلِمًّا بكيفية تنسيق الفقرات والنصوص في المستندات باستخدام Aspose.Words لجافا، فأنتَ جاهزٌ لإنشاء مستندات بتنسيقٍ جميلٍ مُصمَّمةٍ خصيصًا لاحتياجاتك. برمجةٌ ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: जावा में पाई चार्ट डालें – स�
 url: /hi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में पाई चार्ट डालें – स्लाइस को एक्सप्लोड करें, घुमाएँ और हाइलाइट करें
 
 क्या आपको कभी Java रिपोर्ट में **पाई चार्ट डालना** पड़ा है लेकिन यह नहीं पता था कि एक स्लाइस को कैसे बाहर निकाला जाए? आप अकेले नहीं हैं। चाहे आप डैशबोर्ड बना रहे हों, इनवॉइस जेनरेट कर रहे हों, या सिर्फ सर्वे परिणामों को विज़ुअलाइज़ कर रहे हों, एक अच्छी तरह से स्टाइल किया गया पाई चार्ट कच्चे आंकड़ों को तुरंत समझ में आने वाले अंतर्दृष्टि में बदल सकता है।
@@ -223,8 +219,3 @@ public class PieChartDemo {
 - [Java के लिए Aspose.Words का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Scatter चार्ट डालें](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Area चार्ट डालें](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta il nodo nel documento tracciato
 
 ## Introduzione
@@ -137,14 +131,3 @@ Utilizzare il `StopTrackRevisions` metodo sul `Document` oggetto per interromper
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

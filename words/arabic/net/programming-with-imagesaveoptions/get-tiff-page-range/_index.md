@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نطاق صفحة Tiff
 
 ## مقدمة
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithImageSaveOptions.GetTiffPageRange.tiff", saveOpti
 ### ما هي تنسيقات الصور الأخرى التي يدعمها Aspose.Words لـ .NET؟
 
 يدعم Aspose.Words for .NET مجموعة واسعة من تنسيقات الصور، بما في ذلك PNG وJPEG وBMP وGIF. يمكنك تحديد التنسيق المطلوب في `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

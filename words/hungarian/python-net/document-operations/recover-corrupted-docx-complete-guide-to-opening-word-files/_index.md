@@ -54,10 +54,6 @@ title: Sérült DOCX helyreállítása – Teljes útmutató a Word fájlok megn
 url: /hu/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült DOCX helyreállítása – Teljes útmutató a Word fájlok megnyitásához az Aspose-szal
 
 Próbált már **recover corrupted DOCX** fájlokat, csak hogy hibaüzenetekkel szembesüljön? Ön sem az első. Akár a fájl hálózati átvitel közben, akár hirtelen áramkimaradás miatt sérült, a legtöbb tartalmát még mindig ki lehet nyerni – ha ismeri a megfelelő trükköt. Ebben az útmutatóban pontosan megmutatjuk, hogyan **set recovery mode**, **open Word with recovery**, és akár **get page count aspose** is elvégezhető, miután a dokumentum betöltődött.
@@ -229,8 +225,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

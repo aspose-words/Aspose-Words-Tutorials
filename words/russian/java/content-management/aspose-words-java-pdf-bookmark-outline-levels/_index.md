@@ -66,10 +66,6 @@ url: /ru/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать закладки в PDF с помощью Aspose.Words for Java
 
 ## Введение
@@ -260,11 +256,3 @@ A: Да, вы можете использовать Aspose.PDF for Java для �
 - [Добавить закладки в Word с Aspose.Words for Java – вставка, обновление, удаление](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Сохранить Word как PDF с Aspose Words пошаговое руководство для Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Конвертировать Word в PDF с Aspose.Words for Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

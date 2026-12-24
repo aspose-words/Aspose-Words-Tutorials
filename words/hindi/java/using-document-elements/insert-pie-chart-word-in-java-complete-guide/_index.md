@@ -67,10 +67,6 @@ title: Java में पाई चार्ट शब्द डालें –
 url: /hi/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में पाई चार्ट शब्द सम्मिलित करें – पूर्ण गाइड
 
 यदि आपको DOCX फ़ाइल में **insert pie chart word** सम्मिलित करने की आवश्यकता है, तो यह ट्यूटोरियल आपको Aspose.Words for Java के साथ इसे कैसे किया जाए, बिल्कुल दिखाता है। आप दस्तावेज़ बनाने से लेकर चार्ट को कस्टमाइज़ करने तक का पूरा वर्कफ़्लो देखेंगे, जिसमें स्लाइस को एक्सप्लोड किया जाता है, होल साइज को शून्य सेट किया जाता है, और स्लाइस को हाइलाइट किया जाता है।
@@ -219,8 +215,3 @@ public class PieChartFormattingDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

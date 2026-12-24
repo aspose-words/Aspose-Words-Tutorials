@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 宛先スタイルを使用する
 
 ## 導入
@@ -97,14 +91,3 @@ Aspose.Words では、さまざまな形式のドキュメントを追加でき�
 
 ### Aspose.Words for .NET の無料試用版を入手するにはどうすればいいですか?
 無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

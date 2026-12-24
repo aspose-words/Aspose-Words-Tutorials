@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng tùy chọn dọn dẹp trong Aspose.Words cho Java
-
 
 ## Giới thiệu về cách sử dụng tùy chọn Cleanup trong Aspose.Words cho Java
 
@@ -183,14 +176,3 @@ Các `REMOVE_EMPTY_FIELDS` tùy chọn xóa các trường hợp nhất không c
 ### Tôi có thể tùy chỉnh các tùy chọn dọn dẹp trong Aspose.Words cho Java không?
 
 Có, bạn có thể tùy chỉnh các tùy chọn dọn dẹp theo nhu cầu cụ thể của mình. Bạn có thể chọn tùy chọn dọn dẹp nào để áp dụng và cấu hình chúng theo yêu cầu dọn dẹp tài liệu của mình, đảm bảo rằng tài liệu cuối cùng của bạn đáp ứng các tiêu chuẩn mong muốn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

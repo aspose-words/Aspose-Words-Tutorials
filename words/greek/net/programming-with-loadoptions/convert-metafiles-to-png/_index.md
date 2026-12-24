@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή μετααρχείων σε png
 
 ## Εισαγωγή
@@ -103,15 +97,3 @@ Document doc = new Document(dataDir + "WMF with image.docx", loadOptions);
 
 ### Μπορώ να χρησιμοποιήσω αυτήν τη μέθοδο για άλλες μορφές γραφικών όπως JPEG ή GIF;
 Αυτή η συγκεκριμένη μέθοδος αφορά μετααρχεία, αλλά το Aspose.Words για .NET υποστηρίζει διάφορες μορφές εικόνας. Ανατρέξτε στο [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερες πληροφορίες.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

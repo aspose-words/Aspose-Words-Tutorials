@@ -32,10 +32,6 @@ title: जावा में कंटेंट कंट्रोल कैस
 url: /hi/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में कंटेंट कंट्रोल कैसे डालें, प्लेसहोल्डर टेक्स्ट शब्द सेट करें
 
 यदि आपको Word फ़ाइल में **how to insert content control** डालने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप सीखेंगे कि कैसे एक संपादन योग्य StructuredDocumentTag जोड़ें, उसे एक सार्थक शीर्षक दें, और **set placeholder text word** सेट करें जो टैग खाली होने पर दिखाई देता है।
@@ -184,8 +180,6 @@ Word में *content control* को `StructuredDocumentTag` (SDT) द्व�
 
 ## Recap of the complete solution
 
-
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -193,8 +187,3 @@ Word में *content control* को `StructuredDocumentTag` (SDT) द्व�
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

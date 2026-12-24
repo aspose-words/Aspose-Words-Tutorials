@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός στυλ ελέγχου περιεχομένου
 
 ## Εισαγωγή
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithSdt.SetContentControlStyle.docx");
 
 ### Υποστηρίζει το Aspose.Words άλλες πλατφόρμες εκτός από το .NET;  
 Ναι, το Aspose.Words είναι διαθέσιμο για Java, C++ και άλλες πλατφόρμες. Ελέγξτε τις [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

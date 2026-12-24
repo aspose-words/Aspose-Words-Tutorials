@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 북마크 사용
-
 
 ## Java용 Aspose.Words에서 북마크 사용 소개
 
@@ -122,14 +115,3 @@ Aspose.Words for Java에서 북마크를 사용하면 문서 처리 작업을 �
 ### Aspose.Words for Java에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 자세한 설명서와 다운로드는 다음을 방문하세요. [Java 문서용 Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

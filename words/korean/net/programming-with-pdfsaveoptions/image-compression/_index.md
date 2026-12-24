@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서의 이미지 압축
 
 ## 소개
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 이미지를 압축하여 PDF 문서 크기를 줄이는 것은 문서 성능과 저장 공간을 최적화하는 데 중요한 단계입니다. Aspose.Words for .NET을 사용하면 이미지 압축을 효과적으로 제어할 수 있는 강력한 도구를 활용할 수 있습니다. 이 튜토리얼에 설명된 단계를 따르면 PDF 문서의 품질을 높이고 압축률을 낮출 수 있습니다. 기본 압축부터 고급 압축까지, Aspose.Words는 사용자의 요구에 맞는 유연성을 제공합니다.
 
-
 ## 자주 묻는 질문
 
 ### PDF에서 이미지 압축이란 무엇인가요?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

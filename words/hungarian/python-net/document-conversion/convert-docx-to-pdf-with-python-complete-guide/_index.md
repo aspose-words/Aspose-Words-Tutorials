@@ -62,10 +62,6 @@ title: DOCX konvertálása PDF-re Python segítségével – Teljes útmutató
 url: /hu/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx PDF-re konvertálása Python‑nal – Teljes útmutató
 
 Szükséged volt már arra, hogy **convert docx to pdf**‑t valós időben végezz, de nem tudtad, melyik könyvtár vállalja a nehéz munkát? Néhány sor kóddal egy Word fájlt egy kifinomult PDF‑vé alakíthatsz, amely készen áll a terjesztésre vagy archiválásra.  
@@ -279,8 +275,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [Word fájl konvertálása PDF‑re](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

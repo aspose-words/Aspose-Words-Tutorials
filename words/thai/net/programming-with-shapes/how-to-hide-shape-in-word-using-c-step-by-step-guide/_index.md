@@ -33,10 +33,6 @@ title: วิธีซ่อนรูปร่างใน Word ด้วย C# 
 url: /th/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อนรูปร่างใน Word ด้วย C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีซ่อนรูปร่าง** ภายในไฟล์ Microsoft Word, คู่มือนี้จะแสดงขั้นตอนที่แน่นอนใน C#. คุณจะได้เห็นวิธีโหลดเอกสาร Word, ค้นหารูปร่างแรก, ตั้งค่า Property Hidden, และบันทึกไฟล์ที่อัปเดต—ทั้งหมดด้วยตัวอย่างที่สามารถรันได้หนึ่งเดียว.
@@ -203,8 +199,3 @@ Document saved with the shape hidden.
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

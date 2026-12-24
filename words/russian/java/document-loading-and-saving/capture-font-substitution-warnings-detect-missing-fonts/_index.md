@@ -22,10 +22,6 @@ title: Захват предупреждений о замене шрифтов�
 url: /ru/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Захват предупреждений о замене шрифтов – Обнаружение отсутствующих шрифтов
 
 Когда‑то вам нужно было **захватить предупреждения о замене шрифтов** при открытии файла Word, только чтобы понять, что важный шрифт отсутствует? Вы не одиноки. Во многих корпоративных процессах отсутствие шрифта может превратить идеально отформатированный отчёт в неразборчивый беспорядок, и единственная подсказка — тихое предупреждение, которое большинство разработчиков никогда не видят.
@@ -180,8 +176,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **Сканирование целой папки** документов на предмет отсутствующих шрифтов и создание сводного отчёта.
 
 На этом всё — приятного кодинга, и пусть ваши документы всегда отображаются нужным шрифтом!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

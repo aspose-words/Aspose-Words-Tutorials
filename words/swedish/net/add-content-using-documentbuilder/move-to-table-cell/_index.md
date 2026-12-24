@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta till tabellcell i Word-dokument
 
 ## Introduktion
@@ -103,16 +97,3 @@ Ja, `DocumentBuilder` låter dig infoga bilder, tabeller och andra element på d
 
 ### Hur sparar jag det ändrade dokumentet?
 Använd `Save` metod för `Document` klass för att spara dina ändringar. Till exempel: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: DOCXで脚注の間隔を変更する – 完全ガイド
 url: /ja/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX の脚注間隔を変更する – 完全ガイド
 
 Word 文書で **脚注間隔を変更** したいと思ったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。論文を仕上げるときでも契約書を微調整するときでも、脚注の区切り線を適切に設定するだけで大きな違いが生まれます。  
@@ -217,8 +213,3 @@ Java を使って DOCX ファイルの **脚注間隔を変更** する方法を
 - [Word 文書のアジア文字段落間隔とインデントを変更する](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [アジア文字段落間隔とインデントを変更する](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [アジア文字段落間隔とインデントを変更する](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

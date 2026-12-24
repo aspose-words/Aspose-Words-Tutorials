@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat zkrácené rohy
 
 ## Zavedení
@@ -106,14 +100,3 @@ Vzhled a chování tvarů můžete přizpůsobit pomocí dalších vlastností a
 
 ### Je Aspose.Words kompatibilní s jinými formáty?
 Ano, Aspose.Words podporuje více formátů dokumentů včetně DOCX, PDF, HTML a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 如何在 C# 中將 docx 轉譯成法文 – 步驟指引
 url: /zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 docx 翻譯成法文 – step‑by‑step guide
 
 如果你需要以程式方式 **translate docx to french**，本教學會完整示範如何操作。你將看到一個完整、可執行的範例，載入 Word 檔案、翻譯 **entire document**，然後 **saves the translated document** 到磁碟。
@@ -238,8 +234,3 @@ GroupDocs.Translation 會出於安全考量移除巨集。若需保留巨集，�
 - [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [建立空白 Word 文件並翻譯成法文](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [如何在 C# 中使用 AI 翻譯 docx 成法文](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

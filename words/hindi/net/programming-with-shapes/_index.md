@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकृतियों के साथ शब्द प्रसंस्करण
 
 आकृतियों के साथ वर्ड प्रोसेसिंग पर Aspose.Words for .NET ट्यूटोरियल Word दस्तावेज़ों में आकृतियों को हेरफेर करने और प्रबंधित करने के लिए एक व्यापक मार्गदर्शिका प्रदान करते हैं। ये ट्यूटोरियल चरण दर चरण बताते हैं कि आकृतियों को कैसे बनाया जाए, संशोधित किया जाए और हटाया जाए, साथ ही उन्हें रंग, आकार, स्थिति और अन्य विशेषताओं के संदर्भ में कैसे अनुकूलित किया जाए। ट्यूटोरियल में आसान समझ और कार्यान्वयन के लिए स्पष्ट कोड उदाहरण और चरण-दर-चरण स्पष्टीकरण शामिल हैं।
@@ -62,13 +56,3 @@
 | [C# में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं और समूह आकृतियों को जोड़ें](./create-word-document-programmatically-and-group-shapes-in-c/) | C# में प्रोग्रामेटिकली Word दस्तावेज़ बनाकर समूह आकृतियों को जोड़ना सीखें। |
 | [एक खाली Word दस्तावेज़ बनाएं और आयत आकार जोड़ें](./create-a-blank-word-document-and-add-a-rectangle-shape/) | एक खाली Word दस्तावेज़ बनाकर उसमें आयत आकार जोड़ना सीखें। |
 | [C# में आकृतियों के साथ प्रोग्रामेटिकली वर्ड दस्तावेज़ बनाएं](./programmatically-create-word-document-with-shapes-in-c/) | C# कोड का उपयोग करके आकृतियों के साथ वर्ड दस्तावेज़ प्रोग्रामेटिकली बनाना सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

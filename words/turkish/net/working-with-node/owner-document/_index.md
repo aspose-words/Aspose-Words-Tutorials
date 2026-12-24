@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahip Belgesi
 
 ## giriiş
@@ -122,14 +116,3 @@ Evet, düğüm bir belgeye ait olduğu sürece, henüz belgeye eklenmemiş olsa 
 
 ### Farklı bir belgeye düğüm eklersem ne olur?  
 Bir düğüm yalnızca bir belgeye ait olabilir. Başka bir belgeye eklemeye çalışırsanız, yeni belgede yeni bir düğüm oluşturmanız gerekir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

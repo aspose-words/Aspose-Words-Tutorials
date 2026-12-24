@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить столбцы сносок
 
 ## Введение
@@ -89,14 +83,3 @@ Aspose.Words для .NET — мощная библиотека, позволяю
 
 ### Могу ли я предварительно просмотреть изменения перед сохранением документа?  
 Да, вы можете использовать параметры рендеринга Aspose.Words для предварительного просмотра документа. Однако это требует дополнительных шагов и настройки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose.Words के साथ दस्तावेज़ को मे�
 url: /hi/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ दस्तावेज़ को मेल मर्ज कैसे करें
 
 यदि आपको Word टेम्पलेट में डेटा को **how to mail merge** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण अंत‑से‑अंत समाधान दिखाता है। आप सीखेंगे कि मर्ज किए गए दस्तावेज़ फ़ाइलें कैसे बनाएं, बड़े प्लेसहोल्डर को कैसे बदलें, और बड़े DOCX को हेडिंग के आधार पर कैसे विभाजित करें—सभी Aspose.Words LowCode API के साथ।
@@ -257,8 +253,3 @@ All operations completed successfully.
 - [Aspose.Words के साथ docx फ़ाइलों में प्लेसहोल्डर कैसे बदलें](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [C# में Mail Merge और DOCX को PDF में कन्वर्ट कैसे करें – पूर्ण Aspose गाइड](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

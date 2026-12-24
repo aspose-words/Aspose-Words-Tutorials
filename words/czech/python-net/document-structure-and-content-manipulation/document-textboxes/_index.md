@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšení vizuálního obsahu pomocí textových polí v dokumentech Word
-
 
 Textová pole jsou výkonnou funkcí v dokumentech Wordu, která vám umožňuje vytvářet vizuálně přitažlivé a uspořádané rozvržení obsahu. S Aspose.Words pro Python můžete posunout generování dokumentů na další úroveň bezproblémovou integrací textových polí do vašich dokumentů. V tomto podrobném návodu prozkoumáme, jak vylepšit vizuální obsah pomocí textových polí pomocí rozhraní Aspose.Words Python API.
 
@@ -131,13 +124,3 @@ Rozhodně! Do textového pole můžete vložit hypertextové odkazy, které posk
 Ano, textové pole můžete zkopírovat z jednoho dokumentu a vložit ho do jiného pomocí `builder.insert_node` metoda.
 
 S Aspose.Words pro Python máte nástroje k vytváření vizuálně přitažlivých a dobře strukturovaných dokumentů, které bezproblémově zahrnují textová pole. Experimentujte s různými styly, rozvrženími a obsahem, abyste zvýšili účinek vašich dokumentů Word. Přeji vám příjemné navrhování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

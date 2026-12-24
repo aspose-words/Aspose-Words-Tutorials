@@ -23,10 +23,6 @@ title: Vytvořte obdélníkový tvar se stínem v C# pomocí Aspose.Words
 url: /cs/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru s vrženým stínem v C# pomocí Aspose.Words
 
 Už jste někdy potřebovali **create rectangle shape** v dokumentu Word, ale nebyli jste si jisti, jak mu přidat jemný vržený stín? Nejste sami – mnoho vývojářů narazí na tento problém, když poprvé experimentují s automatizací dokumentů. V tomto průvodci vám ukážeme, jak **add shadow to shape** pomocí Aspose.Words, a také odpovíme na otázky „**how to add shadow**“, „**how to create rectangle**“ a „**how to set shadow**“.
@@ -173,8 +169,3 @@ Nyní, když ovládáte základy, zvažte prozkoumání:
 Klidně experimentujte s různými barvami, úhly nebo dokonce gradientními výplněmi. API je dostatečně flexibilní, aby vám umožnilo vytvářet profesionálně vypadající dokumenty, aniž byste museli ručně otevírat Word.
 
 Šťastné kódování! Pokud narazíte na nějaké potíže, zanechte komentář níže nebo navštivte fóra Aspose.Words – komunita je rychlá s pomocí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

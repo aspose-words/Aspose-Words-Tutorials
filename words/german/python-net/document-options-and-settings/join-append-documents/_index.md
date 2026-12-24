@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Techniken zum Zusammenfügen und Anhängen von Dokumenten
-
 
 ## Einführung
 
@@ -125,14 +118,3 @@ Auf jeden Fall können Sie die Zusammenführungslogik in Funktionen oder Klassen
 ### Wo finde ich weitere Informationen zu Aspose.Words für Python?
 
 Ausführlichere Informationen, Dokumentationen und Beispiele finden Sie im [Aspose.Words für Python-API-Referenzen](https://reference.aspose.com/words/python-net/) Seite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

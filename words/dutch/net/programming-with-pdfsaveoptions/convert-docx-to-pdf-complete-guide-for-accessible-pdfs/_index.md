@@ -22,10 +22,6 @@ title: Docx naar PDF converteren – Complete gids voor toegankelijke PDF‑best
 url: /nl/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer docx naar pdf – Complete gids voor toegankelijke PDF's
 
 Heb je ooit moeten **docx naar pdf converteren** maar wist je niet welke API je een echt toegankelijke output zou geven? Je bent niet de enige. In veel enterprise‑projecten moet de PDF de PDF/UA‑validatie doorstaan, anders faalt deze bij toegankelijkheidsaudits.  
@@ -185,8 +181,3 @@ Je hebt nu een solide, productie‑klare methode om **docx naar pdf te converter
 Klaar voor de volgende stap? Probeer **docx naar pdf te exporteren** terwijl je watermerken toevoegt, of verken de Aspose.Words‑API voor het samenvoegen van meerdere Word‑bestanden tot één toegankelijke PDF. De mogelijkheden zijn eindeloos, en met de hier gelegde basis kun je elke PDF‑generatie‑uitdaging aan.
 
 Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi Kiểm soát Nội dung
 
 ## Giới thiệu
@@ -148,7 +142,6 @@ Sử dụng `GetChildNodes` phương pháp có tham số thích hợp để truy
 
 Đảm bảo SDT không bị ẩn hoặc được bảo vệ. Kiểm tra cài đặt tài liệu và đảm bảo mã của bạn đang nhắm mục tiêu đúng loại SDT.
 
-
 ### Mã nguồn ví dụ để Sửa đổi Kiểm soát Nội dung bằng Aspose.Words cho .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Vậy là xong! Bạn đã sửa đổi thành công các loại điều khiển nội dung khác nhau trong tài liệu Word của mình bằng Aspose.Words cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

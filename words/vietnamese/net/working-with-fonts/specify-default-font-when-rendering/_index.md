@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định phông chữ mặc định khi hiển thị
 
 ## Giới thiệu
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Bằng cách làm theo các bước này, bạn có thể đảm bảo rằng các tài liệu Word của mình hiển thị với phông chữ mặc định đã chỉ định, duy trì tính nhất quán trên các nền tảng khác nhau. Điều này có thể đặc biệt hữu ích đối với các tài liệu được chia sẻ rộng rãi hoặc được xem trên các hệ thống có nhiều phông chữ khác nhau.
 
-
 ## Câu hỏi thường gặp
 
 ### Tại sao phải chỉ định phông chữ mặc định trong Aspose.Words?
@@ -101,14 +94,3 @@ Có, Aspose.Words for .NET hỗ trợ nhiều định dạng tài liệu Word, b
 
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và các nhà phát triển trên [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

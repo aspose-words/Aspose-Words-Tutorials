@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les options de plan dans un document PDF
 
 ## Introduction
@@ -109,14 +103,3 @@ Oui, vous pouvez supprimer les contours à l'aide d'un logiciel d'édition PDF, 
 ### Quelles autres options d’enregistrement PDF puis-je configurer avec Aspose.Words ?
 
 Aspose.Words propose diverses options telles que la définition du niveau de conformité PDF, l'intégration de polices et le réglage de la qualité de l'image.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

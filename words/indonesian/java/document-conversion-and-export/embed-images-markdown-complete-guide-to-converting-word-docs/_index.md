@@ -62,10 +62,6 @@ title: Cara menyisipkan gambar markdown – panduan lengkap mengonversi dokumen 
 url: /id/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan gambar markdown – panduan lengkap mengonversi dokumen Word
 
 Pernah bertanya-tanya bagaimana cara **menyematkan gambar markdown** ketika Anda perlu mengubah file Word menjadi dokumen Markdown yang bersih? Anda tidak sendirian. Banyak pengembang menemui masalah ketika gambar mereka menghilang atau menjadi tautan rusak setelah operasi konversi sederhana dari docx ke markdown. Kabar baiknya? Dengan beberapa baris C# dan Aspose.Words Anda dapat menyematkan setiap gambar langsung ke dalam file Markdown sebagai string Base64—tanpa memerlukan aset eksternal. Dalam panduan ini Anda akan belajar **cara menyematkan gambar** sehingga Markdown Anda tetap mandiri dan dapat dipindahkan.
@@ -272,11 +268,3 @@ J: Ya, lisensi komersial menghapus batas evaluasi; percobaan gratis tersedia unt
 - [Panduan Lengkap Java Mengonversi Docx ke Markdown dengan Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Sematkan Gambar Sebagai Base64 Saat Mengonversi Docx ke Markdown di J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Cara Menyimpan Halaman sebagai JPEG dan Mengekstrak Gambar dari Dokumen dengan Aspose.Words untuk Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

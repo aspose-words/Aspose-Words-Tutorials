@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में क्षेत्र चार्ट सम्मिलित करें 
 
 Aspose.Words for .NET, Word दस्तावेज़ों में गतिशील और आकर्षक चार्ट जोड़ना आसान बनाता है। यह ट्यूटोरियल दर्शाता है कि प्रोग्रामेटिक रूप से Word दस्तावेज़ में एरिया चार्ट कैसे डालें। प्रदान की गई चरण-दर-चरण मार्गदर्शिका में दस्तावेज़ को आरंभ करना, एरिया चार्ट डालना, कस्टम डेटा बिंदुओं के साथ डेटा श्रृंखला जोड़ना और अंतिम दस्तावेज़ को सहेजना शामिल है। चार्टिंग क्षमताओं के साथ अपने दस्तावेज़ स्वचालन वर्कफ़्लो को बढ़ाने की चाह रखने वाले डेवलपर्स के लिए बिल्कुल सही।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 इस उदाहरण का अनुसरण करने के लिए, सुनिश्चित करें कि आपके पास Aspose.Words for .NET इंस्टॉल है। आरंभ करने का तरीका यहां बताया गया है:  
@@ -50,12 +38,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों में गत�
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

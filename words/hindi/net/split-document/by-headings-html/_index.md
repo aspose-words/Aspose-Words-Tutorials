@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ को शीर्षकों के आधार पर विभाजित करें HTML
 
 ## परिचय
@@ -104,14 +98,3 @@ Aspose.Words निःशुल्क परीक्षण प्रदान �
 
 ### मुझे सहायता कैसे मिलेगी?
 सहायता के लिए, Aspose.Words पर जाएँ [मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή στο παράθυρο
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.AutoFitTableToWindow.docx");
 
 ### Πώς μπορώ να αποκτήσω μια δοκιμαστική έκδοση του Aspose.Words;  
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

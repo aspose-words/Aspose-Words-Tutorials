@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいページに参加する
 
 ## 導入
@@ -103,14 +97,3 @@ Aspose.Words は、マクロとフォーム フィールドを含むドキュメ
 
 ### Aspose.Words を使用して、ドキュメント追加タスクをバッチ プロセスで自動化できますか?
 Aspose.Words for .NET を使用すると、ドキュメント追加タスクをバッチ プロセスで自動化し、ドキュメント管理の生産性を向上させることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

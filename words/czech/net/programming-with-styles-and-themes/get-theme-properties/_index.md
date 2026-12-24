@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vlastností motivu dokumentu ve Wordu
 
 ## Zavedení
@@ -121,14 +115,3 @@ Chcete-li použít nové téma, musíte nastavit vlastnosti tématu na `Document
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 
 Pro podporu můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/words/8) kde můžete klást otázky a hledat řešení běžných problémů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

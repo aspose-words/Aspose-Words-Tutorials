@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính tài liệu và quản lý siêu dữ liệu
-
 
 ## Giới thiệu về Thuộc tính Tài liệu và Siêu dữ liệu
 
@@ -148,14 +141,3 @@ Có, bạn có thể tự động cập nhật siêu dữ liệu bằng Aspose.W
 - Sử dụng các thuộc tính tùy chỉnh để có thêm ngữ cảnh.
 - Thường xuyên xem xét và cập nhật siêu dữ liệu.
 - Bảo vệ thông tin nhạy cảm có trong siêu dữ liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메일 병합 시 문서 삽입
 
 ## 소개
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### 문서 삽입 과정에서 오류가 발생하면 어떻게 처리합니까?
 콜백 핸들러에서 오류 처리를 구현하여 발생할 수 있는 예외를 관리합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

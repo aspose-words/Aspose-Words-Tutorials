@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit dokument pomocí nástroje Builder
 
 ## Zavedení
@@ -130,14 +124,3 @@ Rozhodně! Popsanou metodu lze začlenit do větších aplikací pro automatizac
 
 ### Kde mohu najít další zdroje a podporu?  
 Pro více informací se můžete podívat na [dokumentace](https://reference.aspose.com/words/net/)nebo navštivte [fórum podpory](https://forum.aspose.com/c/words/8) o pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

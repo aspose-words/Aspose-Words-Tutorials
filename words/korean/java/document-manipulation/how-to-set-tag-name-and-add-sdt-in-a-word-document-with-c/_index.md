@@ -34,10 +34,6 @@ title: C#를 사용하여 Word 문서에서 태그 이름을 설정하고 SDT를
 url: /ko/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word 문서에서 태그 이름 설정 및 SDT 추가 방법
 
 Word 파일을 작업하면서 StructuredDocumentTag(SDT)의 **태그 이름을 설정**해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. **콘텐츠 컨트롤을 생성**하고, 태그에 텍스트를 쓰며, **Word 문서를 처음부터 끝까지 수정**하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -221,8 +217,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Document Builder를 사용한 콘텐츠 추가 (Aspose.Words for .NET)](/words/english/net/add-content-using-document-builder/)
 - [Word 문서 - 콘텐츠 제거 방법](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

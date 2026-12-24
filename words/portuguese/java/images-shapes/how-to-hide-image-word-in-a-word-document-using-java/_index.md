@@ -36,10 +36,6 @@ title: Como ocultar a imagem em um documento Word usando Java
 url: /pt/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ocultar imagem word em um documento Word usando Java
 
 Se você precisa **hide image word** em um documento Word, este guia mostra exatamente como fazer isso com Java. Você também aprenderá **how to hide picture** programaticamente, verá o **hide picture code** e entenderá como **remove image word** ou **make shape invisible** quando necessário.
@@ -190,8 +186,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Criar novo documento Word com uma imagem oculta – guia passo a passo](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Criar documento Word Java – Inserir e ocultar imagens com Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Como ocultar forma em um documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

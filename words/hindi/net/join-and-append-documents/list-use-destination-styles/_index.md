@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गंतव्य शैलियों का उपयोग सूची
 
 ## परिचय
@@ -100,15 +94,3 @@ ImportFormatOptions आपको यह निर्दिष्ट करने
 
 ### मुझे Aspose.Words के लिए समर्थन कहां मिल सकता है?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8), जहां आप प्रश्न पूछ सकते हैं और समुदाय और Aspose डेवलपर्स से सहायता प्राप्त कर सकते हैं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

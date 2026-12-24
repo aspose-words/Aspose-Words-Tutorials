@@ -33,10 +33,6 @@ title: إنشاء مستند Word بصورة مخفية في Java باستخدا
 url: /ar/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word بصورة مخفية في Java باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** برمجيًا، فإن Aspose.Words for Java يجعل ذلك سهلًا. يوضح هذا الدرس **كيفية إخفاء الصورة**، **إضافة صورة إلى Word**، و**إدراج صورة مخفية** في مستند واحد مع الحفاظ على تنسيق الصفحة نظيفًا.
@@ -179,8 +175,3 @@ public class HiddenShapeDemo {
 - [إدراج صورة داخلية في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [إدراج صورة عائمة في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

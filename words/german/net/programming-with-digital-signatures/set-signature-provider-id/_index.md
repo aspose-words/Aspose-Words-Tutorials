@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signaturanbieter-ID im Word-Dokument festlegen
 
 ## Einführung
@@ -124,15 +118,3 @@ Ja, Sie können mehrere Dokumente durchlaufen und auf jedes denselben Signaturvo
 ### Was passiert, wenn mein Dokument keine Signaturzeile enthält?
 
 Sie müssen zuerst eine Signaturzeile einfügen. Aspose.Words bietet Methoden zum programmgesteuerten Hinzufügen von Signaturzeilen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

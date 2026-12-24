@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java를 사용하여 테이블의 수직 및 수평 셀 병합 마스터하기
 
 ## 소개
@@ -197,13 +190,3 @@ A2: Aspose.Words는 여러 형식에서 일관된 서식을 처리합니다. 변
 
 **질문 3: 이미지나 복잡한 콘텐츠가 있는 셀을 병합하는 데 제한이 있나요?**
 A3: 기본 텍스트는 원활하게 작동하지만, 복잡한 요소는 병합 과정에서 형식이 유지되어야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: สร้างเอกสารเปล่าพร้อมปุ่�
 url: /th/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารเปล่าพร้อมปุ่มคำสั่งแบบโต้ตอบใน Word ด้วย Java
 
 หากคุณต้องการ **สร้างเอกสารเปล่า** ที่มีปุ่มคลิกได้ คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Words for Java คุณจะได้เรียนรู้การสร้างแบบฟอร์มโต้ตอบ, เพิ่มปุ่ม ActiveX, และสุดท้ายบันทึกไฟล์ Word—ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -225,8 +221,3 @@ Document created: CommandButton.docx
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [สร้างโครงการ Vba ในเอกสาร Word](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

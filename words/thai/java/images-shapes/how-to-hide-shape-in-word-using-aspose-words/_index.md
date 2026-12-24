@@ -70,10 +70,6 @@ title: วิธีซ่อนรูปร่างใน Word ด้วย Asp
 url: /th/java/images-shapes/how-to-hide-shape-in-word-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อนรูปร่างใน Word ด้วย Aspose.Words
 
 หากคุณต้องการ **ซ่อนรูปร่างใน Word** ขณะสร้างเอกสารโดยอัตโนมัติ Aspose.Words ทำให้เรื่องนี้ง่ายดาย ในคู่มือนี้คุณจะได้เห็นวิธีสร้าง Word document aspose, แทรกรูปสี่เหลี่ยมใน Word, แล้วซ่อนรูปร่างนั้นเพื่อไม่ให้ปรากฏในเลย์เอาต์ ตัวอย่างที่สมบูรณ์และสามารถรันได้จะถูกจัดเตรียมไว้ให้คุณคัดลอก‑วางลงใน IDE ของคุณและดูผลลัพธ์ทันที
@@ -287,8 +283,3 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 - [สร้างเอกสาร Word อย่างโปรแกรมเมติก, เพิ่มและซ่อนรูปร่างใน Java ด้วย Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [วิธีซ่อนรูปร่างในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [สร้างเอกสาร .docx ว่างและเพิ่มรูปสี่เหลี่ยมที่ซ่อนด้วย Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

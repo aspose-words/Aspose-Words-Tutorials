@@ -37,10 +37,6 @@ title: Vložení koláčového grafu v Javě – rozdělení, otáčení a zvýr
 url: /cs/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení koláčového grafu v Javě – Rozbalení, otočení a zvýraznění výsečů
 
 Už jste někdy potřebovali **vložit koláčový graf** do Java reportu, ale nebyli jste si jisti, jak jednu výseč vyčlenit? Nejste v tom sami. Ať už vytváříte dashboard, generujete fakturu nebo jen vizualizujete výsledky průzkumu, dobře stylizovaný koláčový graf může proměnit surová čísla v okamžitě pochopitelný přehled.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vložit rozptylový graf](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Vložit plošný graf](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

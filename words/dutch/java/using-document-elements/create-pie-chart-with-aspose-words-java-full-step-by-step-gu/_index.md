@@ -50,10 +50,6 @@ title: Maak een cirkeldiagram met Aspose.Words Java – Volledige stapsgewijze h
 url: /nl/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een taartdiagram met Aspose.Words Java – Volledige stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **een taartdiagram** programmatically in Java kunt maken zonder te worstelen met low‑level teken‑API’s? Je bent niet de enige. Veel ontwikkelaars hebben snel een visual nodig voor rapporten, dashboards of geautomatiseerde documenten, en ze grijpen naar Aspose.Words omdat het het zware werk uit handen neemt.  
@@ -192,17 +188,10 @@ Ben je benieuwd naar andere diagramtypen — kolom, balk, lijn — vervang dan s
 
 *Veel plezier met diagrammen!* Laat gerust een reactie achter als iets niet werkte zoals verwacht, of deel hoe jij de legendarpositie hebt aangepast. Jouw feedback helpt ons allemaal betere geautomatiseerde documenten te bouwen.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

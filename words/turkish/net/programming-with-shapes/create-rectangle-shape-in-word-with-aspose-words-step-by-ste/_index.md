@@ -22,10 +22,6 @@ title: Aspose.Words ile Word'de Dikdörtgen Şekli Oluşturma – Adım Adım K�
 url: /tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Aspose.Words ile dikdörtgen şekli oluşturma – Adım Adım Kılavuz
 
 Word dosyasında **dikdörtgen şekli oluşturma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sık sık “bir şekle gölge nasıl eklerim ve belge hâlâ düzenlenebilir kalır?” diye sorar. Bu öğreticide bu soruya yanıt verecek ve ayrıca **gölge ekleme**, **şekil boyutunu ayarlama** ve **Word belgesini kaydetme** konularını tek bir akıcı adımda göstereceğiz.
@@ -187,8 +183,3 @@ Artık Aspose.Words kullanarak bir Word dosyasında **dikdörtgen şekli oluştu
 Bir sonraki meydan okumaya hazır mısınız? Dikdörtgeni yuvarlatılmış köşeli bir şekille değiştirin, farklı gölge renkleriyle deney yapın veya şekli bir tablo hücresine yerleştirin. Her ayar, burada ele aldığımız temel kavramları pekiştirir.
 
 Bu kılavuzu faydalı bulduysanız, paylaşın, kendi varyasyonlarınızı yorum olarak bırakın veya Aspose.Words ile resim ekleme ya da tablo oluşturma gibi Word otomasyonu üzerine diğer öğreticilerimizi keşfedin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

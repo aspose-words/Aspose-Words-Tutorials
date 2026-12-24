@@ -37,10 +37,6 @@ title: Word-Dokument programmgesteuert erstellen – Inhaltssteuerelement und Pl
 url: /de/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument programmgesteuert erstellen – Inhaltssteuerelement und Platzhalter hinzufügen
 
 Wenn Sie **Word-Dokument programmgesteuert erstellen** möchten, zeigt Ihnen dieses Tutorial eine komplette, sofort ausführbare Lösung. Sie sehen, wie Sie **Inhaltssteuerelement zu Word hinzufügen**, ihm einen aussagekräftigen Titel geben und **Platzhaltertext für Word festlegen**, damit Endbenutzer später Daten eintragen können.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word-Dokument mit Kopf‑ und Fußzeile erstellen mit Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Word-Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

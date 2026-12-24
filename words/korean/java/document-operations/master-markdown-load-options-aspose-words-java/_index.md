@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Words에서 마크다운 로드 옵션 마스터하기
 
 Aspose.Words for Java를 활용하여 마크다운 문서를 효과적으로 관리하는 방법을 알아보세요. 이 가이드에서는 프로젝트에서 빈 줄을 유지하고 밑줄 서식을 인식하는 방법을 보여줍니다.
@@ -187,13 +180,3 @@ A5: 코드에서 라이선스 파일이 올바르게 참조되었는지 확인�
 - **지원하다**: [Aspose 포럼에서 도움을 받으세요](https://forum.aspose.com/c/words/10)
 
 이러한 통찰력과 리소스를 활용하면 마크다운을 Word로 변환하는 프로젝트에서 Aspose.Words for Java를 활용할 준비가 완료되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

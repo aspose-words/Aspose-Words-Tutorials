@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekas verbergen in een Word-document
 
 ## Invoering
@@ -127,15 +121,3 @@ Gedetailleerde documentatie vindt u op Aspose.Words voor .NET [hier](https://ref
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

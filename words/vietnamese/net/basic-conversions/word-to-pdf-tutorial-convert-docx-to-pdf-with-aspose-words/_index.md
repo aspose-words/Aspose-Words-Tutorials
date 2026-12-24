@@ -22,10 +22,6 @@ title: 'Hướng dẫn Word sang PDF: Chuyển đổi DOCX sang PDF bằng Aspos
 url: /vi/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Word sang PDF – Chuyển DOCX sang PDF trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để biến một **hướng dẫn Word sang PDF** thành một đoạn mã hoạt động? Có thể bạn có một loạt các tệp *.docx* và cần chúng ở dạng PDF, hoặc bạn đang theo đuổi yêu cầu khó nắm bắt để giữ các hình dạng nổi trong dòng văn bản. Nói ngắn gọn, bạn muốn một cách đáng tin cậy để **chuyển docx sang pdf** mà không phải rối bời.
@@ -225,8 +221,3 @@ Bạn vừa hoàn thành một **hướng dẫn Word sang PDF** cho thấy cách
 Từ đây bạn có thể thử nghiệm—có thể thêm watermark, mã hoá PDF, hoặc tích hợp chuyển đổi vào một API web. Các khả năng là vô hạn, và vì mã nguồn hoàn toàn tự chứa, bạn có thể đưa nó vào bất kỳ dự án .NET nào ngay lập tức.
 
 Có thêm câu hỏi? Hãy để lại bình luận bên dưới hoặc khám phá các chủ đề liên quan như **cách chuyển docx** trong một hàm cloud, hoặc **lưu word dưới dạng pdf** với các thư viện khác như Open XML SDK. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

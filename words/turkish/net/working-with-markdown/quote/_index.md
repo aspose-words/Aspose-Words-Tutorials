@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alıntı
 
 ## giriiş
@@ -105,14 +99,3 @@ Destek için Aspose.Words forumunu ziyaret edebilirsiniz [Burada](https://forum.
 ### Aspose.Words for .NET'i nereden indirebilirim?
 
 Aspose.Words for .NET'i şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

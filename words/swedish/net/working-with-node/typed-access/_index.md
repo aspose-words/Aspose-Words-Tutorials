@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Typad åtkomst
 
 ## Introduktion
@@ -118,14 +112,3 @@ Absolut! Typed Access är utformat för att hantera dokument av alla storlekar e
 
 ### Var kan jag hitta mer detaljerad dokumentation?
 Du kan få tillgång till den detaljerade dokumentationen [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

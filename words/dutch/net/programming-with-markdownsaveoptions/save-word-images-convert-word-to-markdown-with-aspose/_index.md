@@ -24,10 +24,6 @@ title: Opslaan van Word‑afbeeldingen – Converteer Word naar Markdown met Asp
 url: /nl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-afbeeldingen opslaan – Word naar Markdown converteren met Aspose
 
 Heb je ooit **Word-afbeeldingen opslaan** moeten wanneer je een `.docx` naar Markdown omzet? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de conversie afbeeldingen in één enkele blob plaatst of, erger nog, ze volledig verliest.
@@ -263,8 +259,3 @@ Vanaf hier kun je:
 Probeer het in een echt project, pas de naamgevingslogica aan naar jouw conventies, en laat de automatisering het zware werk doen. Veel programmeerplezier!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Gombméret beállítása Word-ben Java-val – Teljes Aspose.Words útmut
 url: /hu/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a gomb méretét Word-ben Java-val – Teljes Aspose.Words útmutató
 
 Gondolkodott már azon, hogyan **állíthatja be a gomb méretét** egy Word-fájlban anélkül, hogy megnyitná a felhasználói felületet? Ön nem egyedül van ezzel. Amikor egy űrlappal kitöltött dokumentumot kell gyorsan előállítani – például egy beléptető csomagot egy „Küldés” gombbal – a programozott megoldás órákat takarít meg a kézi munkában.
@@ -235,8 +231,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

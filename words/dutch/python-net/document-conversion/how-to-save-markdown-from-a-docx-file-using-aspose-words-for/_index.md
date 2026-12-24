@@ -38,10 +38,6 @@ title: Hoe Markdown uit een DOCX‑bestand op te slaan met Aspose.Words voor Pyt
 url: /nl/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown op te slaan vanuit een DOCX‑bestand met Aspose.Words voor Python
 
 Als je **hoe je markdown opslaat** vanuit een Word‑document, laat deze tutorial de exacte stappen zien met Aspose.Words voor Python. Of je nu een static‑site generator bouwt, documentatie voorbereidt, of inhoud extraheert voor een kennisbank, je kunt docx naar markdown converteren, vergelijkingen behouden en de output met een paar regels code regelen.
@@ -191,17 +187,10 @@ Je weet nu **hoe je markdown opslaat** vanuit een Word‑document met Aspose.Wor
 
 Experimenteer gerust met verschillende DOCX‑bronnen, pas de exportinstellingen aan en deel je bevindingen met de community. Veel programmeerplezier!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

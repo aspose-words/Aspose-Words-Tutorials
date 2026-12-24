@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snap Ke Grid Dalam Dokumen Word
 
 ## Perkenalan
@@ -146,14 +140,3 @@ Tidak, mengaktifkan Snap to Grid tidak berdampak signifikan pada kinerja dokumen
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 Kunjungi [dokumentasi](https://reference.aspose.com/words/net/) untuk informasi dan contoh terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

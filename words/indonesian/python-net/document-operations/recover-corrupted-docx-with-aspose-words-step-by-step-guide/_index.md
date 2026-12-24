@@ -36,10 +36,6 @@ title: Pulihkan file docx yang rusak dengan Aspose.Words – panduan langkah dem
 url: /id/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan docx yang rusak dengan Aspose.Words – panduan langkah‑by‑step
 
 Jika Anda perlu **memulihkan docx yang rusak**, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk .NET. Baik dokumen rusak selama transfer, disimpan dari editor yang tidak stabil, atau terpotong karena crash, Anda dapat membuka file dengan aman dan membiarkan perpustakaan mencoba perbaikan otomatis.
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [memulihkan docx yang rusak dengan Aspose.Words – atur mode pemulihan dan opsi pemuatan](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

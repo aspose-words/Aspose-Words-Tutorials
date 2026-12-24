@@ -10,12 +10,6 @@ url: /zh/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Java 重新开始页码 – LayoutCollector 与 LayoutEnumerator
 
 ## 介绍
@@ -313,11 +307,3 @@ doc.updatePageLayout();
 **最后更新：** 2026-01-14  
 **测试环境：** Aspose.Words for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

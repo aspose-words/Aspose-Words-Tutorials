@@ -59,10 +59,6 @@ title: Hogyan állítsunk helyre docx fájlokat Pythonban – lépésről lépé
 url: /hu/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a docx fájlokat Pythonban – lépésről‑lépésre útmutató
 
 Ha **how to recover docx** fájlokra van szükséged, amelyek átvitel vagy szerkesztés közben megsérültek, ez az útmutató pontosan megmutatja, hogyan teheted ezt Pythonban. A helyreállítási mód engedélyezésével és a megfelelő LoadOptions beállításával megnyithatsz egy sérült dokumentumot anélkül, hogy az alkalmazásod összeomlana.
@@ -256,8 +252,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

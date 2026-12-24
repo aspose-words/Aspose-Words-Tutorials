@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web拡張機能のタスクペインの使用
 
 ## 導入
@@ -173,14 +167,3 @@ Web 拡張機能プロパティは、Web 拡張機能に追加してその動作
 
 ### Aspose.Words for .NET の詳細情報はどこで入手できますか?
 詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

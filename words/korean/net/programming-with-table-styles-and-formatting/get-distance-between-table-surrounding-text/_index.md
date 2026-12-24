@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트를 둘러싼 테이블 사이의 거리 가져오기
 
 ## 소개
@@ -104,14 +98,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.Words for .NET을 �
 
 ### Aspose.Words에서 지원하는 문서 유형에는 제한이 있나요?
 Aspose.Words는 DOCX, DOC, PDF, HTML 등 다양한 문서 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 지원되는 형식의 전체 목록을 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

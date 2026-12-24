@@ -7,12 +7,6 @@
 "weight": 1530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Webextension
 
 Aspose.Words för .NET-handledningarna om ordbehandling med WebExtensions guidar dig genom de avancerade funktionerna i ordbehandling med webbtillägg i dina Word-dokument. Handledningarna beskriver hur du använder Aspose.Words API:er för att skapa, redigera och ta bort webbtillägg, samt interagera med JavaScript-kod som är inbäddad i Word-dokument.
@@ -25,14 +19,3 @@ Genom att följa dessa handledningar kommer du att kunna utnyttja webbtilläggen
 | Titel | Beskrivning |
 | --- | --- |
 | [Använda aktivitetsfönster för webbtillägg](./using-web-extension-task-panes/) | Lär dig hur du lägger till och konfigurerar aktivitetsrutor för webbtillägg i Word-dokument med Aspose.Words för .NET i den här detaljerade steg-för-steg-handledningen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

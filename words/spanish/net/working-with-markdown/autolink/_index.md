@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enlace automático
 
 ## Introducción
@@ -102,14 +96,3 @@ Sí, puedes darle estilo a los hipervínculos de manera diferente configurando e
 
 ### ¿Cómo puedo actualizar o cambiar un hipervínculo existente?
 Puede actualizar un hipervínculo existente accediendo a él a través de los nodos del documento y modificando sus propiedades.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางแยก
 
 ## การแนะนำ
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### ฉันสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติสำหรับเอกสารหลายฉบับได้ไหม
 แน่นอน! คุณสามารถสร้างสคริปต์หรือแอปพลิเคชันเพื่อทำให้กระบวนการแยกตารางสำหรับเอกสารหลายฉบับเป็นแบบอัตโนมัติได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

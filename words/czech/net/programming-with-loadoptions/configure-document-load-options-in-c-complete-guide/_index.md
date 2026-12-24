@@ -72,10 +72,6 @@ title: Nastavení možností načítání dokumentu v C# – Kompletní průvodc
 url: /cs/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace možností načítání dokumentu v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **konfigurovat možnosti načítání dokumentu** v C#, protože výchozí chování načítání prostě nevyhovovalo? Možná vidíte neočekávané náhrady fontů nebo chcete zaznamenávat každé varování, které se objeví během importu souboru. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které nejen nastaví tyto možnosti, ale také ukáže **callback pro varování** při náhradě fontů.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimalizace načítání dokumentů s možnostmi HTML, RTF a TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Použití možností dokumentu a nastavení v Aspose.Words pro Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

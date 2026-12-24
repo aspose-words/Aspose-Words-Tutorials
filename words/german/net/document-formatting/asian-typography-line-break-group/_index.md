@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenumbruchgruppe für asiatische Typografie im Word-Dokument
 
 ## Einführung
@@ -109,15 +103,3 @@ Obwohl Visual Studio empfohlen wird, können Sie jede Entwicklungsumgebung verwe
 
 ### Wo finde ich weitere Ressourcen zu Aspose.Words für .NET?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/), und bei Fragen ist das Support-Forum sehr hilfreich [Hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,23 +49,11 @@ og_description: 使用 Aspose.Words for .NET 打开并自定义颜色的 Word �
 og_image_alt: 指南展示了使用 Aspose.Words for .NET 的 Word 文档，其中柱形图的主 X 轴主要网格线以自定义颜色突出显示。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 定制柱形图中的 X 轴网格线
 在本教程中，您将学习如何创建 Word 文档、插入柱形图、替换其默认数据，然后在主 X 轴上启用主要网格线。您还将了解如何将网格线的颜色更改为匹配您的设计。按照一步一步的代码示例，精准控制 X 轴网格线的可见性和样式。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: 使用 `horizontalAxis.Format.Stroke.Weight` 并赋予一个 double 值（例
 
 **Q: 我可以更改 X 轴主要网格线的虚线样式吗？**  
 A: 可以，将 `horizontalAxis.Format.Stroke.DashStyle` 设置为 `DashStyle` 枚举值，例如 `DashStyle.Dash` 或 `DashStyle.Dot`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

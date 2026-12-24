@@ -25,10 +25,6 @@ title: Bozuk DOCX Dosyasını Kurtarın – Kurtarma Modunu Etkinleştirme ve Sa
 url: /tr/python/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk DOCX Dosyalarını Kurtarma – Kurtarma Modunu Etkinleştirme ve Sayfa Sayısını Öğrenme
 
 Hiç **bozuk docx** dosyalarını **kurtarmak** gerekti ve bunun programatik bir yolu olup olmadığını merak ettin mi? Yalnız değilsin. Birçok gerçek‑dünya projesinde bir Word belgesi kötü bir kaydetme, ağ hatası veya beklenmedik bir kapanış nedeniyle okunamaz hâle gelebilir. İyi haber? Aspose.Words for Python via .NET, genellikle **bozuk Word dosyasını** manuel müdahale olmadan **düzelt**ebilen yerleşik bir kurtarma motoru sunar.
@@ -218,8 +214,3 @@ Zorunlu değil. `RECOVER` agresif olabilir ve gerçekten ihtiyacınız olan içe
 Sonraki adımda, **bozuk word dosyasını düzelt** tekniklerini keşfedebilirsiniz; örneğin metin akışlarını çıkarmak, eksik bölümleri yeniden oluşturmak veya kurtarılan belgeyi arşivleme amacıyla PDF'ye dönüştürmek. Başka bir faydalı yön, tüm bir klasör için süreci otomatikleştirmektir—`recover_docx` fonksiyonunu OS‑seviyesi tarama ile birleştirerek kendini iyileştiren bir belge deposu oluşturun.
 
 Deney yapmaktan, `RecoveryMode` ayarını ince ayarlamaktan ve deneyimlerinizi yorumlarda paylaşmaktan çekinmeyin. İyi kodlamalar, ve Word dosyalarınız sağlıklı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

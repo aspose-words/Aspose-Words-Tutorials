@@ -50,10 +50,6 @@ title: Aspose.Words'ta Gölge Nasıl Ayarlanır – Python Örneği
 url: /tr/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words – Python Örneği ile Gölge Ayarlama
 
 Ever wondered **gölge nasıl ayarlanır** on a Word shape without opening the document manually? You're not the only one—many developers hit this snag when automating reports or creating branding‑consistent templates. The good news? With Aspose.Words for Python you can tweak a shape’s shadow, opacity, blur, and distance in just a few lines of code.
@@ -263,8 +259,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

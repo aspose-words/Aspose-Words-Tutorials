@@ -25,10 +25,6 @@ title: Simpan docx sebagai txt – Panduan Lengkap C# untuk Mengekspor Matematik
 url: /id/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Panduan Lengkap C# untuk Mengekspor Word Math sebagai LaTeX
 
 Pernahkah Anda perlu **save docx as txt** tetapi juga mempertahankan persamaan yang mengganggu itu? Anda bukan satu-satunya. Dalam banyak proyek—baik Anda sedang membangun arsip yang dapat dicari, memberi data ke pipeline machine‑learning, atau hanya membutuhkan dump plain‑text cepat—kehilangan simbol matematika sangat menyebalkan.  
@@ -182,8 +178,3 @@ Anda kini memiliki metode yang tahan banting untuk **save docx as txt**, **conve
 Jangan ragu bereksperimen: coba mengekspor ke Markdown (`.md`) dengan mengubah ekstensi file dan menyesuaikan `TxtSaveOptions`, atau gabungkan pendekatan ini dengan pembuatan PDF untuk alur kerja output ganda. Kemungkinannya tak terbatas, dan Aspose.Words menangani pekerjaan berat sehingga Anda dapat fokus pada logika aplikasi Anda.
 
 Ada pertanyaan tentang penanganan tabel, gambar, atau penomoran persamaan khusus? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

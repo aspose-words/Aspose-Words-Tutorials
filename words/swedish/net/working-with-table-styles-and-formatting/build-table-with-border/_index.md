@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra tabellkanter i Word med Aspose.Words
  
 Aspose.Words för .NET är ett kraftfullt bibliotek för att skapa, redigera och manipulera Word-dokument programmatiskt. I det här exemplet lär du dig hur du hämtar ett befintligt Word-dokument, ändrar kantlinjerna för den första tabellen och tillämpar anpassad formatering med Aspose.Words. Den här guiden guidar dig genom hur du rensar befintliga kantlinjer, tillämpar gröna kantlinjer runt och inuti tabellen och sparar det uppdaterade dokumentet. Med den här funktionen kan du effektivt förbättra presentationen av tabeller i Word-dokument.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att komma igång med Aspose.Words för .NET, följ dessa steg:  
 
@@ -42,12 +30,3 @@ För att komma igång med Aspose.Words för .NET, följ dessa steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

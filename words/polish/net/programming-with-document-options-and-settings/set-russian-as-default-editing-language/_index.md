@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rosyjski jako domyślny język edycji
 
 ## Wstęp
@@ -122,15 +116,3 @@ Tak, możesz ustawić dowolny język obsługiwany przez Aspose.Words, przypisuj�
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Words dla .NET?
 
 Możesz uzyskać wsparcie od [Wsparcie Aspose](https://forum.aspose.com/c/words/8) forum, na którym możesz zadawać pytania i otrzymywać pomoc od społeczności oraz programistów Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

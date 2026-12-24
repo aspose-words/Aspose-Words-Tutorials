@@ -47,10 +47,6 @@ title: C#'ta şekillerle Word belgesini programlı olarak oluşturma
 url: /tr/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile şekiller içeren Word belgesi programlı olarak oluşturma
 
 Eğer **programlı olarak Word belgesi** oluşturmanız ve içinde özel grafikler bulunması gerekiyorsa, bu kılavuz Aspose.Words for .NET ile bunu nasıl yapacağınızı gösterir. Bir dikdörtgen şekli eklemeyi, ek şekiller eklemeyi, bunları gruplamayı ve sonunda şekilleri Word'e yazmayı birkaç satır C# koduyla öğreneceksiniz.
@@ -165,17 +161,10 @@ Console.WriteLine($"Document saved to {outputPath}");
 | **Farklı DPI veya sayfa boyutu** | Şekilleri eklemeden önce `builder.PageSetup.PaperSize` değerini açıkça ayarlayarak beklenmedik ölçeklendirmeleri önleyin. |
 | **Şekilleri tam olarak konumlandırma ihtiyacı** | Eklemeyi taşımak için `builder.MoveTo` kullanın, ardından `groupShape.Left` ve `groupShape.Top` özelliklerini (değerler puan cinsindendir) ayarlayın. |
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

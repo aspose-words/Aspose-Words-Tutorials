@@ -36,10 +36,6 @@ title: Резюмировать текст с помощью ИИ в C# – П
 url: /ru/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводка текста с помощью ИИ в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **сводить текст с помощью ИИ** не покидая свою IDE? Возможно, у вас есть стопка отчётов в *.docx* и нужен быстрый исполнительный бриф. Хорошая новость: всё это можно сделать в C# — загрузить документ Word, вызвать ИИ‑сводитель и вывести аккуратный обзор в пять предложений.
@@ -297,8 +293,3 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

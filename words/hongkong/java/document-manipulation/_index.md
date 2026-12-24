@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔操作
-
-
 
 您是否想掌握 Java 中文件操作的藝術？別再猶豫了！在本文中，我們將引導您了解 Aspose.Words for Java 教學課程的世界，為您提供出色文件處理所需的知識和技能。
 
@@ -170,13 +162,3 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 
 ### [使用 ActiveX 控制項在文件中插入命令按鈕](./insert-command-button-into-a-document-using-activex-controls/)
 使用 ActiveX 在文件中插入命令按鈕。學習如何新增互動按鈕、設定按鈕文字，以及在幾個步驟內加入 ActiveX 控制項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Wie man ein docx mit DocumentBuilder speichert und Text nach einem Steuer
 url: /de/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man docx mit DocumentBuilder speichert und Text nach einem Steuerelement hinzufügt
 
 Wenn Sie **docx mit DocumentBuilder speichern** müssen, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen, wie man **plain text control einfügt**, dessen Titel und Platzhalter festlegt und dann **Text nach dem Steuerelement hinzufügt**, sodass das fertige Dokument natürlich gelesen wird.
@@ -272,8 +268,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [docx als PDF mit Java speichern – Vollständige Schritt‑für‑Schritt‑Anleitung](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [docx als Markdown in Java speichern – Vollständige Schritt‑für‑Schritt‑Anleitung](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

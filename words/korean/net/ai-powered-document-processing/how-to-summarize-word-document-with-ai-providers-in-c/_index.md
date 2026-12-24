@@ -57,10 +57,6 @@ title: C#에서 AI 제공자를 사용해 Word 문서를 요약하는 방법
 url: /ko/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 AI 제공자를 사용해 Word 문서 요약하기
 
 Word 문서를 **빠르게 요약**해야 할 때, 이 가이드는 정확히 어떻게 하는지 보여줍니다. **AI 제공자**(OpenAI 또는 Google)를 **선택**하고 IDE를 떠나지 않고 **대용량 문서 요약** 시나리오를 처리하는 완전한 실행 예제를 확인할 수 있습니다.
@@ -229,15 +225,8 @@ Google의 Gemini 모델은 다국어 콘텐츠와 간결한 표현에 강점이 
 
 즐거운 코딩 되시고, AI 기반 문서 요약의 힘을 만끽하세요!
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Aspose.Words로 빈 Word 문서 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

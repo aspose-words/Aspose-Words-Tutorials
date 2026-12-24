@@ -52,10 +52,6 @@ title: docx'i markdown'a dönüştürürken çözünürlüğü nasıl ayarlarsı
 url: /tr/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx'i markdown'a dönüştürürken çözünürlüğü nasıl ayarlarsınız
 
 Hiç **docx'i markdown'a dönüştürmek** gerekti, ancak denklemleri, görüntüleri ve biçimlendirmeyi sorunsuz bir şekilde işleyebilecek bir kütüphaneden emin olamadın mı? Yalnız değilsin. Birçok projede—statik site jeneratörleri, dokümantasyon boru hatları veya sadece içeriği sürüm kontrolüne uygun bir formata taşımak—Word dosyasını temiz bir Markdown'a dönüştürmek sık bir gereksinimdir.
@@ -249,11 +245,3 @@ C: Office Math için LaTeX dışa aktarma, 22.9 sürümünden beri desteklenmekt
 - [Aspose Words for Java Kullanarak Docx'i Markdown'a Dönüştürme](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Docx'i Markdown'a Dönüştürme ve Matematik Denklemlerini LaTeX Olarak Dışa Aktarma](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Görüntü Çıkarma ile Java Rehberi Kullanarak Docx'i Markdown'a Dönüştürme](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्तियाँ संयोजित करें
 
 ## परिचय
@@ -121,14 +115,3 @@ doc.Save(dataDir + "WorkingWithTables.CombineRows.docx");
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 
 The [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8) सहायता प्राप्त करने और सामान्य समस्याओं का समाधान खोजने के लिए यह एक बेहतरीन स्थान है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

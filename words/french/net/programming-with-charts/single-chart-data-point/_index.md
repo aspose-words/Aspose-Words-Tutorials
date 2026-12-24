@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser un seul point de données dans un graphique
 
 ## Introduction
@@ -149,14 +143,3 @@ Bien qu'Aspose.Words ne prenne pas en charge l'utilisation directe d'images comm
 ### Est-il possible d'animer des points de données dans le graphique ?
 
 Aspose.Words pour .NET ne prend pas en charge l'animation des points de données des graphiques. Cependant, vous pouvez créer des graphiques animés avec d'autres outils et les intégrer à vos documents Word.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

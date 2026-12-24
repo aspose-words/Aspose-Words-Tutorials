@@ -74,10 +74,6 @@ title: Docx dosyalarını markdown'a, alt klasördeki görsellerle birlikte nas�
 url: /tr/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alt klasördeki görsellerle docx'i markdown'a dönüştürme
 
 Eğer **convert docx to markdown** yaparken gömülü tüm resimleri düzenli bir şekilde tutmak istiyorsanız, doğru yerdesiniz. Birçok geliştirici raporlar, kılavuzlar veya blog taslaklarını programlı olarak oluşturur ve çıktı dizininde dağılmış bir görüntü dosyası karmaşasıyla karşılaşır. Bu öğretici, Aspose.Words for .NET kullanarak belgeyi markdown'a dışa aktaran, her resmi ayrı bir *md‑resources* klasöründe saklayan ve yayınlamaya hazır son markdown dosyasını kaydeden temiz, geri çağırma‑tabanlı bir yaklaşımı gösterir.
@@ -309,8 +305,3 @@ Daha fazla sorunuz mu var ya da ele almadığımız bir köşe durumu mı keşfe
 - [Belgeden Markdown Oluşturma ve Görselleri Kaydetme](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Aspose.Words ile Markdown Dönüşümünde Ustalık: Tablolar ve Görseller Rehberi](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Docx'i PDF'ye Dönüştürme ve Satır İçi Şekil Dışa Aktarma Adım Adım Kılavuzu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

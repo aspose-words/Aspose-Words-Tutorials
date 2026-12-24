@@ -24,10 +24,6 @@ title: Criar PDF acessível a partir do Word com Aspose – Guia passo a passo
 url: /pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF Acessível a partir do Word com Aspose – Guia Completo
 
 Já precisou **criar PDF acessível** a partir de um documento Word, mas não sabia qual biblioteca lidaria com os detalhes de conformidade? Você não está sozinho. Muitos desenvolvedores correm para encontrar uma forma confiável de *converter Word para PDF* mantendo o arquivo utilizável por leitores de tela e outras tecnologias assistivas.  
@@ -257,8 +253,3 @@ Acabamos de mostrar como **criar PDF acessível** a partir de um arquivo Word us
 - Combine essa conversão com uma API web para que usuários façam upload de arquivos DOCX e recebam instantaneamente um PDF acessível.
 
 Tem mais dúvidas? Deixe um comentário ou consulte a documentação oficial da Aspose para cenários avançados. Boa codificação, e que todos os seus PDFs sejam acessíveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

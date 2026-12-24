@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ với phần
 
 Words Processing with section cung cấp một nguồn tài nguyên giá trị cho các nhà phát triển muốn thành thạo Words Processing with section trong các tài liệu Word. Các hướng dẫn này cung cấp hướng dẫn từng bước, mã mẫu và giải thích từng bước để giúp bạn hiểu và sử dụng hiệu quả các tính năng liên quan đến section trong Aspose.Words.
@@ -36,14 +30,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ có thể quản lý
 | [Xóa Nội dung Phần](./delete-section-content/) | Tìm hiểu cách xóa nội dung phần trong tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn từng bước này đảm bảo quản lý tài liệu hiệu quả. |
 | [Sửa đổi thiết lập trang Word trong tất cả các phần](./modify-page-setup-in-all-sections/) Trong hướng dẫn này, hãy tìm hiểu cách sửa đổi thiết lập trang Word trong tất cả các phần của tài liệu Word bằng Aspose.Words cho .NET. |
 | [Các phần Truy cập theo chỉ mục](./sections-access-by-index/) | Tìm hiểu cách truy cập và thao tác các phần trong tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn từng bước này đảm bảo quản lý tài liệu hiệu quả. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

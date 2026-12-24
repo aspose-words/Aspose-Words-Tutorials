@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypemappen met prioriteit instellen
 
 ## Invoering
@@ -98,14 +92,3 @@ De systeemlettertypen worden standaard meegeleverd, maar u kunt hun prioriteit t
 
 ### Is het mogelijk om netwerkpaden te gebruiken voor aangepaste lettertypemappen?
 Ja, u kunt netwerkpaden opgeven als aangepaste lettertypemappen, zodat u lettertypebronnen op een netwerklocatie kunt centraliseren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

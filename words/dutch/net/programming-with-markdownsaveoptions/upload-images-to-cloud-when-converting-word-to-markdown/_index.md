@@ -24,10 +24,6 @@ title: Afbeeldingen uploaden naar de cloud bij het converteren van Word naar Mar
 url: /nl/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uploaden naar de cloud bij het converteren van Word naar Markdown
 
 Heb je ooit **afbeeldingen naar de cloud moeten uploaden** terwijl je een Word‑bestand naar markdown omzet? Je bent niet de enige—ontwikkelaars moeten constant documentconversie en asset‑beheer combineren, en beide in één vloeiende workflow uitvoeren kan voelen als het najagen van een bewegend doelwit.  
@@ -242,8 +238,3 @@ Het uitvoeren van het programma met `sample.docx` dat twee afbeeldingen bevat, l
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

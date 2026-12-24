@@ -26,10 +26,6 @@ title: DOCX'ten Markdown'a dönüştürürken resimleri nasıl gömülür – Ta
 url: /tr/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'yi Markdown'e Dönüştürürken Resimleri Nasıl Gömme – Tam Kılavuz
 
 Bir Word belgesinden türetilen bir Markdown dosyasında **resimleri nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici DOCX'i Markdown'e dönüştürmeye çalıştığında kırık resim bağlantılarıyla karşılaşıyor. İyi haber? Birkaç Python satırı ve Aspose.Words ile her resmi, hatta Base64 data‑URI olarak bile, bozulmadan tutabilirsiniz.
@@ -251,7 +247,3 @@ Daha ileri gitmek mi istiyorsunuz? Şu adımları deneyin:
 Deney yapmaktan çekinmeyin—belki büyük dosyalar için Base64 gömmeyi bir CDN URL'siyle değiştirirsiniz, ya da taranmış resimler için OCR ekleyebilirsiniz. Ufkunuz sınırsız ve artık sağlam bir temele sahipsiniz.
 
 If you hit any sn
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

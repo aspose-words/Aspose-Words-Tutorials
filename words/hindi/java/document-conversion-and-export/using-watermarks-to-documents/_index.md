@@ -9,12 +9,6 @@ url: /hi/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java का उपयोग करके वॉटरमार्क के साथ दस्तावेज़ बनाएं
 
 इस ट्यूटोरियल में आप Aspose.Words for Java API का उपयोग करके **वॉटरमार्क के साथ दस्तावेज़ बनाएँगे**। वॉटरमार्क—चाहे टेक्स्ट हों या इमेज—आपको फ़ाइल को गोपनीय, ड्राफ्ट, या स्वीकृत के रूप में लेबल करने में मदद करते हैं, और इन्हें प्रोग्रामेटिक रूप से किसी भी Word दस्तावेज़ पर लागू किया जा सकता है। हम लाइब्रेरी सेटअप, टेक्स्ट और इमेज दोनों वॉटरमार्क जोड़ना, उनकी उपस्थिति को कस्टमाइज़ करना, और जब आवश्यकता न रहे तो उन्हें हटाने की प्रक्रिया को समझेंगे।
@@ -149,14 +143,6 @@ doc.save("DocumentWithoutWatermark.docx");
 
 **प्रश्न: क्या मैं दस्तावेज़ के विशिष्ट सेक्शन में वॉटरमार्क जोड़ सकता हूँ?**  
 **उत्तर:** हाँ। `doc.getSections()` को इटररेट करें और केवल इच्छित सेक्शन में वॉटरमार्क जोड़ें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

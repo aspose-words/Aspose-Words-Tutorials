@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekli Office Matematiğine Dönüştür
 
 ## giriiş
@@ -95,15 +89,3 @@ Aspose.Words for .NET, öncelikle C# olmak üzere .NET dilleriyle kullanılmak �
 
 ### Aspose.Words için ücretsiz deneme sürümü mevcut mu?  
 Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

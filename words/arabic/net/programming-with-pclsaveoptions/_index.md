@@ -7,12 +7,6 @@
 "weight": 1670
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Pclsaveoptions
 
 تشرح لك دروس Aspose.Words لـ .NET الميزات والتقنيات الأساسية لمعالجة النصوص باستخدام Aspose.Words في بيئة .NET. يركز أحد هذه الدروس على معالجة النصوص باستخدام PclSaveOptions. يوضح لك هذا الدرس كيفية استخدام PclSaveOptions لتحويل مستندات Word إلى لغة أوامر الطابعة (PCL) مع الحفاظ على تنسيق المستند وعناصره. ستتعلم كيفية تكوين خيارات الحفظ، وتحديد تنسيق الإخراج، وإدارة الإعدادات المتقدمة للحصول على أفضل النتائج.
@@ -23,14 +17,3 @@
 | العنوان | الوصف |
 | --- | --- |
 | [تحويل العناصر إلى صور نقطية](./rasterize-transformed-elements/) | تعلّم كيفية تحويل العناصر المُحوّلة إلى صورة نقطية عند تحويل مستندات Word إلى تنسيق PCL باستخدام Aspose.Words لـ .NET. دليل خطوة بخطوة مُرفق. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

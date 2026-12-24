@@ -24,10 +24,6 @@ title: C#'ta DOCX'ten PDF Oluşturma – Şekil Dışa Aktarmalı Tam Kılavuz
 url: /tr/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta DOCX'den PDF Oluşturma – Şekil Dışa Aktarmalı Tam Kılavuz
 
 Hiç .NET projesinde **DOCX'den PDF oluşturma** ihtiyacı duydunuz ama nereden başlayacağınızı bilmiyor muydunuz? Güçlü Aspose.Words kütüphanesini kullanarak sadece birkaç satırda bunu yapabilirsiniz. Bu öğreticide bir Word belgesini PDF'ye dönüştürmeyi, yüzen şekilleri işlemeyi ve çıktının kaynakla tamamen aynı görünmesini adım adım göstereceğiz.
@@ -248,8 +244,3 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 - **Bu mantığı bir ASP.NET Core API'ye entegre etme**; böylece kullanıcılar DOCX dosyalarını yükleyip anında PDF alabilir.
 
 Bunları deneyin, üretime hazır sağlam bir belge‑işleme hattına sahip olacaksınız. İyi kodlamalar, ve takıldığınız bir nokta olursa yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

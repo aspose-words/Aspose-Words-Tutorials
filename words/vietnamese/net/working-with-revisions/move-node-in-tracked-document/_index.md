@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển nút trong tài liệu được theo dõi
 
 ## Giới thiệu
@@ -137,14 +131,3 @@ Sử dụng `StopTrackRevisions` phương pháp trên `Document` phản đối v
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

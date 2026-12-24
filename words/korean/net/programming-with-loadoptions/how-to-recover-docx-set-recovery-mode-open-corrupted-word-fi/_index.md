@@ -22,10 +22,6 @@ title: docx 복구 방법 – 복구 모드 설정 및 손상된 Word 파일 열
 url: /ko/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 복구 방법 – .NET 개발자를 위한 완전 가이드
 
 열리지 않는 **how to recover docx** 파일이 궁금했던 적 있나요? 클라이언트의 보고서를 받아 열었는데, *boom* – Word가 “파일이 손상되었습니다” 오류를 표시할 수도 있습니다. 특히 문서에 수시간의 작업이 들어있다면 답답합니다.  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * 복구 후 남은 아티팩트를 프로그래밍 방식으로 정리하려면 Aspose.Words의 `DocumentVisitor`를 활용합니다.
 
 궁금한 점이나 여전히 열리지 않는 복잡한 파일이 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 드리겠습니다. 즐거운 코딩 되시고, 문서가 언제나 복구 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

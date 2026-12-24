@@ -21,10 +21,6 @@ title: docx 복구 방법 – Java를 사용하여 복구된 문서 저장
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 복구 방법 – 복구된 문서를 저장하기 위한 Java 가이드
 
 파일이 열리지 않을 때 **docx 복구 방법**을 고민해 본 적 있나요? 클라이언트 보고서가 Word에서 충돌하거나, 야간 배치 작업이 디스크에 반쯤 작성된 문서를 남겼을 수도 있습니다. 제 경험상 손상된 .docx 파일의 고통은 매우 실감 나지만, 다행히도 파일을 버릴 필요는 없습니다. Aspose.Words for Java를 사용하면 **워드 문서 로드 Java** 방식으로 파일을 로드하고, 엄격한 복구 모드를 활성화한 뒤 **복구된 문서 저장**을 통해 깨끗한 파일을 만들 수 있습니다.
@@ -202,8 +198,3 @@ Document loaded with RecoveryMode = STRICT
 다음 단계는 이 로직을 재사용 가능한 서비스로 래핑하고, 중앙 모니터링 시스템에 로깅을 추가하거나 복구된 파일을 PDF로 변환해 보관하는 것입니다. 매크로나 임베디드 객체가 포함된 **손상된 docx 복구** 시나리오도 탐색해 보세요—Aspose가 대부분을 자동으로 처리합니다.
 
 특정 엣지 케이스에 대한 질문이 있거나 폴더 전체를 배치 처리하고 싶다면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

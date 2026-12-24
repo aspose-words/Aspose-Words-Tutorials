@@ -20,10 +20,6 @@ title: บันทึกคำเตือนการแทนที่ฟอ�
 url: /th/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกคำเตือนการแทนที่ฟอนต์ – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 การบันทึกคำเตือนการแทนที่ฟอนต์เป็นสิ่งสำคัญเมื่อคุณต้องการรับประกันว่าเอกสาร Word จะดูเหมือนเดิมอย่างแน่นอนหลังจากที่โหลดโดย Aspose.Words หากคุณเคยสงสัยวิธี **detect missing fonts** หรืออยากรู้ **how to capture missing fonts** คุณมาถูกที่แล้ว  
@@ -189,8 +185,3 @@ foreach ($font in $fonts) {
 - สำรวจ API `FontSettings` ของ Aspose.Words เพื่อกำหนดฟอนต์สำรองแบบกำหนดเอง.
 
 มีคำถามหรือสถานการณ์ที่ซับซ้อน? แสดงความคิดเห็นได้เลย เราจะช่วยกันแก้ไข ปรึกษาและพัฒนาไปด้วยกัน Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

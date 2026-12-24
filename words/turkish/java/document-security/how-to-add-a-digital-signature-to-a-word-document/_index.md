@@ -58,10 +58,6 @@ title: Word belgesine dijital imza nasıl eklenir
 url: /tr/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesine dijital imza ekleme
 
 Bir sözleşme, rapor veya herhangi bir resmi belge için dijital imza kelimesine ihtiyacınız varsa, bu kılavuz sizi sürecin tamamı boyunca yönlendirecek. Bir Word dosyasını sertifika ile nasıl imzalayacağınızı, XAdES‑EPES seçeneklerini nasıl yapılandıracağınızı ve imzalı belgeyi Java projenizden çıkmadan nasıl kaydedeceğinizi öğreneceksiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Word Belgesinde Dijital İmza Algıla](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose.Words for Java ile Dijital İmzayı Doğrula](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Dijital İmza Yönetimi](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

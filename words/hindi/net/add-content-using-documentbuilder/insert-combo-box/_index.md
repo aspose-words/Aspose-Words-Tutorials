@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET के साथ एक Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें।
 यह ट्यूटोरियल दिखाता है कि Aspose.Words for .NET के DocumentBuilder का उपयोग करके नया Word दस्तावेज़ कैसे बनाया जाए और पूर्वनिर्धारित आइटमों से भरपूर कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड कैसे डाला जाए। चरण‑दर‑चरण कोड का पालन करके आप देखेंगे कि कॉम्बो बॉक्स विकल्पों को कैसे कॉन्फ़िगर किया जाता है और फिर इंटरैक्टिव फ़ॉर्म में उपयोग के लिए दस्तावेज़ को कैसे सहेजा जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: हाँ—`InsertComboBox` को कॉल करने से पहल�
 
 **Q: इस कोड द्वारा कौन सा फ़ाइल फ़ॉर्मेट बनाया जाता है और क्या इसे Word के पुराने संस्करणों में खोला जा सकता है?**
 A: कोड एक `.docx` फ़ाइल सहेजता है, जिसे Word 2007 और उसके बाद के संस्करण, साथ ही कोई भी एप्लिकेशन जो OpenXML फ़ॉर्मेट को सपोर्ट करता है, खोल सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

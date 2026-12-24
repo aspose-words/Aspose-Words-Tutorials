@@ -19,10 +19,6 @@ title: 為載入 Word 文件建立警告回呼 – 完整指南
 url: /zh-hant/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立警告回呼 – 載入 Word 文件並偵測缺少的字型
 
 有沒有曾經在載入 Word 文件時需要 **建立警告回呼**，卻發現某些字型莫名消失？你並非唯一遇到這情況的人。在許多企業應用程式中，缺少字型會導致版面災難，若沒有適當的回呼，你甚至可能根本不會注意到這個問題。  
@@ -240,8 +236,3 @@ namespace FontWarningDemo
 對於特定的邊緣案例有疑問——例如處理 OpenType 功能或加密的 DOCX 檔案？歡迎在下方留言，祝編程愉快！  
 
 ![建立警告回呼示意圖](https://example.com/images/create-warning-callback.png "建立警告回呼示意圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

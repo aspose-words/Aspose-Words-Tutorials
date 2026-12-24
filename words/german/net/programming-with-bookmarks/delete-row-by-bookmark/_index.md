@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeile nach Lesezeichen im Word-Dokument löschen
 
 ## Einführung
@@ -98,14 +92,3 @@ Ja, Aspose.Words für .NET bietet verschiedene Methoden zum Navigieren und Bearb
 
 ### Funktioniert diese Methode für alle Arten von Word-Dokumenten?
 Diese Methode funktioniert für Dokumente, die mit Aspose.Words für .NET kompatibel sind. Stellen Sie sicher, dass Ihr Dokumentformat unterstützt wird.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

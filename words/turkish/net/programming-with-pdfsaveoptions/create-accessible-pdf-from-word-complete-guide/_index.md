@@ -24,10 +24,6 @@ title: Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz
 
 Bir Word belgesinden **erişilebilir PDF** oluşturmanız gerektiğinde, hangi ayarları değiştirmeniz gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz. Birçok geliştirici, düz bir PDF dışa aktarımının genellikle ekran okuyucu kullanıcılarını karanlıkta bıraktığını keşfettiğinde bir duvara çarpar.  
@@ -196,8 +192,3 @@ Tüm bir belge klasörü için toplu dönüşümleri otomatikleştirmek.
 Unutmayın, erişilebilir bir PDF sadece hoş bir özellik değil—kapsayıcı yazılım için bir gerekliliktir. Bir kez deneyin, seçenekleri projenize göre ayarlayın ve kullanıcılarınızın herkes için çalışan içeriğin tadını çıkarmasını sağlayın.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 修復損壞的 Word 文件 – 完整 Java 指南
 url: /zh-hant/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修復損壞的 Word 文件 – 完整 Java 指南
 
 你有沒有曾經盯著 **recover broken word document**，並懷疑是否需要重新打字？你並不是唯一的。當寫入操作被中斷、硬碟出現問題，甚至電子郵件附件損壞時，*.docx* 檔案會變得損毀。好消息是？你不必把檔案丟棄。在本教學中，我們將示範使用 Aspose.Words for Java **open corrupted docx** 檔案以及 **recover damaged word** 文件的實用方法。
@@ -178,8 +174,3 @@ Microsoft Word 也內建恢復模式，但無法腳本化。使用 Aspose.Words 
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

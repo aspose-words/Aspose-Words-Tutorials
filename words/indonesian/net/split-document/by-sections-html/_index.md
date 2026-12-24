@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Dokumen Word Berdasarkan Bagian HTML
 
 ## Perkenalan
@@ -107,14 +101,3 @@ Anda dapat menemukan dokumentasi lengkap di [Halaman dokumentasi Aspose.Words un
 ### Format apa lagi yang dapat saya ubah dari dokumen Word?
 
 Aspose.Words untuk .NET mendukung berbagai format, termasuk PDF, DOCX, TXT, dan masih banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

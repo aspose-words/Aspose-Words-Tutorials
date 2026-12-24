@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Dosyasını PDF'ye Dönüştür
 
 ## giriiş
@@ -112,14 +106,3 @@ Evet, Aspose.Words for .NET hem .NET Framework hem de .NET Core ile uyumludur.
 
 ### Aspose.Words for .NET için geçici lisans başvurusunda bulunabilir miyim?
 Evet, geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

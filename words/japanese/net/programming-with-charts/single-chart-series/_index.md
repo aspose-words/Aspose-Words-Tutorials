@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャート内の単一のチャートシリーズをカスタマイズする
 
 ## 導入
@@ -130,14 +124,3 @@ Asposeコミュニティからサポートを受けることができます。 [
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/words/net/) より詳細なガイドと例については、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

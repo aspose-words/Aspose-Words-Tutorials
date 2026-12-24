@@ -57,10 +57,6 @@ title: Konvertera docx till txt med C# – Komplett programmeringsguide
 url: /sv/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till txt med C# – Komplett programmeringsguide
 
 Har du någonsin behövt **convert docx to txt** men varit osäker på hur du behåller ekvationerna intakta? Du är inte ensam—de flesta utvecklare stöter på problem när dokumentet innehåller OfficeMath‑objekt som blir förvrängda tecken i ren‑text‑filen.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara docx som txt – Exportera Word‑matematik till LaTeX med C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

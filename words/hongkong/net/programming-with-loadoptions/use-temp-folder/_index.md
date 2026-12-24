@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中使用臨時資料夾
 
 ## 介紹
@@ -86,14 +80,3 @@ Document doc = new Document(dataDir + "Document.docx", loadOptions);
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 您可以參考 [文件](https://reference.aspose.com/words/net/) 了解更多詳細資訊和範例。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

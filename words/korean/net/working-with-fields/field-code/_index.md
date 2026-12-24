@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드 코드
 
 ## 소개
@@ -124,14 +118,3 @@ Aspose.Words는 북마크, 메일 병합 등 다양한 필드 유형을 지원�
 ### Aspose.Words에 대한 자세한 정보는 어디에서 얻을 수 있나요?
 
 자세한 설명서, 튜토리얼 및 지원은 다음을 방문하세요. [Aspose.Words 문서](https://reference.aspose.com/words/net/), [다운로드 페이지](https://releases.aspose.com/words/net/), 또는 [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

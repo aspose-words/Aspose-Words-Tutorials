@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить позицию за столом
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words для .NET — это мощная библиотека обраб
 ### Доступна ли пробная версия?
 
 Да, вы можете получить [бесплатная пробная версия](https://releases.aspose.com/) или [временная лицензия](https://purchase.aspose.com/temporary-license/) попробовать Aspose.Words для .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

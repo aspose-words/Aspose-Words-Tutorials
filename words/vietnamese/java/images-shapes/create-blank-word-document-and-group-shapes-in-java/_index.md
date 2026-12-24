@@ -36,10 +36,6 @@ title: Tạo tài liệu Word trống và nhóm các hình dạng trong Java
 url: /vi/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống và nhóm các hình dạng trong Java
 
 Nếu bạn cần **tạo tài liệu Word trống** một cách lập trình, Aspose.Words for Java giúp việc này trở nên đơn giản. Hướng dẫn này sẽ chỉ cho bạn cách **tạo tài liệu Word trống**, chèn **nhóm các hình dạng trong Word**, áp dụng **hình chữ nhật màu**, và cuối cùng **lưu tài liệu dưới dạng docx**. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng và chèn vào bất kỳ dự án Java nào.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Sử dụng hình dạng tài liệu trong Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – C#로 Word 수식을 LaTeX로 내보내기
 url: /ko/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – C#로 Word 수학을 LaTeX로 내보내기
 
 수식이 사라지거나 읽을 수 없는 문자 덩어리로 변할까 걱정하면서 **docx를 txt로 저장**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **Word를 txt로 변환**하려 할 때, 특히 LaTeX 형식의 수식이 필수인 과학·교육용 앱에서 이 문제에 부딪히곤 합니다.
@@ -213,8 +209,3 @@ Word Interop은 Office Math을 완전히 제거하거나 깨진 문자로 바꿔
 ---
 
 ![docx를 txt로 저장해 생성된 txt 파일의 스크린샷, LaTeX 수식이 표시된 모습](/images/save-docx-as-txt-latex.png "docx를 txt로 저장한 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

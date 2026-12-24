@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga fält Inkludera text utan dokumentbyggare
 
 ## Introduktion
@@ -119,14 +113,3 @@ Ja, Aspose.Words för .NET stöder .NET Framework, .NET Core och .NET 5/6.
 
 ### Hur kan jag få en gratis provversion av Aspose.Words för .NET?  
 Du kan få en gratis provperiod från [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

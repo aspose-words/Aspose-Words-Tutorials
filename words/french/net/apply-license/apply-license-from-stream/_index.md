@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer la licence à partir du flux
 
 ## Introduction
@@ -106,15 +100,3 @@ Stockez-le dans un emplacement sécurisé dans le répertoire de votre projet et
 
 ###5. Puis-je appliquer la licence à partir d’autres sources comme un flux Web ?
 Oui, le même principe s'applique. Assurez-vous simplement que le flux contient les données du fichier de licence.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

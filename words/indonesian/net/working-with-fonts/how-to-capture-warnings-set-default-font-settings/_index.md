@@ -23,10 +23,6 @@ title: Cara Menangkap Peringatan – Atur Pengaturan Font Default
 url: /id/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menangkap Peringatan – Mengatur Pengaturan Font Default
 
 **How to capture warnings** adalah kebutuhan umum ketika Anda bekerja dengan Aspose.Words, terutama jika dokumen Anda bergantung pada font tertentu yang mungkin tidak ada di mesin target. Pernah membuka sebuah DOCX dan bertanya-tanya mengapa tata letaknya terlihat aneh? Jawabannya sering tersembunyi dalam peringatan tentang font yang hilang.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **No warnings appear** even though the layout looks wrong | Dokumen mungkin menggunakan font *embedded*, yang dirender oleh Aspose.Words tanpa substitusi. | Periksa `Document.HasEmbeddedFonts` dan pertimbangkan mengekstrak font embedded jika Anda membutuhkannya di mesin lain. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

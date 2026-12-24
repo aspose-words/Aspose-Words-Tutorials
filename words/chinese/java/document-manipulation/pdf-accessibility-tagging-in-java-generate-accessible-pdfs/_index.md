@@ -52,10 +52,6 @@ title: Java 中的 PDF 可访问性标记 – 生成可访问的 PDF
 url: /zh/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf accessibility tagging in Java – 生成可访问的 PDF
 
 是否曾在 Java 中需要 **pdf accessibility tagging** 却不知从何入手？你并不孤单。无论是构建在线学习平台还是政府门户，交付符合 PDF/UA‑1 标准的 PDF 都是包容性设计的必备。本指南将通过一个完整、可直接运行的示例，向你展示如何使用 Aspose.PDF for Java 库 **生成可访问的 pdf** 文件、**导出可访问的 pdf** 文档，以及 **添加可访问性标签**。
@@ -268,8 +264,3 @@ public class AccessiblePdfDemo {
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

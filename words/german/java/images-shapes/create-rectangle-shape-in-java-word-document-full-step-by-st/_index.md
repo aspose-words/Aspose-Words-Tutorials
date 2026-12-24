@@ -49,10 +49,6 @@ title: Rechteckform in Java‑Word‑Dokument erstellen – Vollständige Schrit
 url: /de/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckige Form in Java Word-Dokument erstellen – Vollständige Schritt‑für‑Schritt-Anleitung
 
 Haben Sie jemals **create rectangle shape** in einem Java‑Word‑Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Berichte oder Rechnungen programmgesteuert erzeugen. In diesem Tutorial zeigen wir Ihnen genau, wie Sie **create rectangle shape** erstellen, einen eleganten Schatten hinzufügen und den Abstand des Schattens feinjustieren, damit das Ergebnis professionell wirkt.
@@ -236,8 +232,3 @@ Viel Spaß beim Coden!
 - [Word-Dokument Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Formularfelder erstellen und Inhalte mit DocumentBuilder in Aspose.Words for Java hinzufügen](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [PDF aus Word mit Barcode-Generierung erstellen – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

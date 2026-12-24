@@ -62,10 +62,6 @@ title: Tạo tài liệu Word bằng lập trình – Hướng dẫn chi tiết 
 url: /vi/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **tạo tài liệu Word bằng chương trình** nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—hầu hết các nhà phát triển đều gặp cùng một rào cản khi lần đầu tiên cố gắng tự động hoá các tệp Office. Tin tốt là gì? Chỉ với vài dòng C# và thư viện phù hợp, bạn có thể tạo một file .docx, chèn một content control, và ghi nó vào bất kỳ thư mục nào trên đĩa.
@@ -273,8 +269,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

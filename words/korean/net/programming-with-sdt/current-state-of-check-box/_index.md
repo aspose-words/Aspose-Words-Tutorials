@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 체크박스의 현재 상태
 
 ## 소개
@@ -110,14 +104,3 @@ Aspose.Words for .NET을 사용하면 문단, 표, 이미지, 머리글, 바닥�
 
 ### Aspose.Words for .NET에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/)이를 통해 라이브러리의 전체 기능을 평가할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

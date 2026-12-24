@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng bảng có đường viền
 
 ## Giới thiệu
@@ -117,14 +111,3 @@ Có, bạn có thể sử dụng bất kỳ màu nào cho đường viền bằn
 
 ### Có cần phải xóa bỏ ranh giới hiện tại trước khi thiết lập ranh giới mới không?
 Mặc dù không bắt buộc, nhưng việc xóa đường viền hiện có trước khi thiết lập đường viền mới sẽ đảm bảo rằng thiết lập đường viền mới của bạn được áp dụng mà không bị ảnh hưởng bởi các kiểu trước đó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

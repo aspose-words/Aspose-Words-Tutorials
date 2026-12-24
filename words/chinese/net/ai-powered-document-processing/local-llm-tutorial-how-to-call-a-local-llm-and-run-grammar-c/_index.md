@@ -51,10 +51,6 @@ title: 本地 LLM 教程 – 如何调用本地 LLM 并进行语法检查
 url: /zh/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 本地 LLM 教程 – 调用本地 LLM 并进行语法检查
 
 有没有想过在不把文件发送到云端的情况下 **对 Word 文件进行语法检查**？在本 **本地 llm 教程** 中，我们将连接一个自托管的大语言模型，加载 `.docx` 文件，让 AI 整理文稿。无需 API 密钥，也不产生外部流量——全部在你的机器上完成繁重工作。
@@ -252,7 +248,6 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 
 *祝编码愉快！如果遇到问题，欢迎在下方留言，我们一起排查。*
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本教程中展示的技术。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
@@ -260,8 +255,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ Word दस्तावेज़ में तालिका बनाएँ और फ़ॉर्मेट करें
 
 Aspose.Words for .NET Word दस्तावेज़ में हेरफेर को सरल बनाता है, जिससे टेबल बनाना और फ़ॉर्मेट करना जैसे कार्य सरल हो जाते हैं। शक्तिशाली का उपयोग करना `DocumentBuilder` क्लास के साथ, डेवलपर्स आसानी से टेबल बना सकते हैं, सेल फ़ॉर्मेटिंग को एडजस्ट कर सकते हैं और प्रोग्रामेटिक रूप से कंटेंट डाल सकते हैं। यह ट्यूटोरियल चरण-दर-चरण दिखाता है कि टेबल कैसे बनाएँ, पैडिंग और चौड़ाई जैसे सेल गुण सेट करें और सेल में टेक्स्ट कैसे जोड़ें। चाहे आप रिपोर्ट को ऑटोमेट कर रहे हों या दस्तावेज़ बना रहे हों, यह गाइड आपको Word टेबल फ़ॉर्मेटिंग के लिए Aspose.Words की पूरी क्षमता को अनलॉक करने में मदद करता है। आज ही अपने Word ऑटोमेशन प्रोजेक्ट में गोता लगाएँ और उन्हें बेहतर बनाएँ!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 अपने प्रोजेक्ट में Aspose.Words for .NET को स्थापित और उपयोग करने के लिए इन चरणों का पालन करें:  
 
@@ -57,12 +45,3 @@ Aspose.Words for .NET Word दस्तावेज़ में हेरफे
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

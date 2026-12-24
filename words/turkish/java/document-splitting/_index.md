@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Bölme
-
 
 Belge bölme, kelime işleme ve belge işlemenin önemli bir yönüdür ve kullanıcıların büyük belgeleri daha küçük, yönetilebilir parçalara ayırmasını sağlar. Java için Aspose.Words, belge bölme konusunda kapsamlı eğitimler sunarak geliştiricilerin belgeleri belirli ölçütlere göre verimli bir şekilde bölmelerini sağlar.
 
@@ -43,13 +36,3 @@ Java için Aspose.Words kullanarak Belge Sayfa Ayrımı'nın nasıl gerçekleşt
 Java için Aspose.Words kullanarak sayfalara göre belge içeriğini nasıl çıkaracağınızı öğrenin. Kaynak kodlu bu adım adım kılavuz sizi kısa sürede uzman yapacaktır.
 ### [Belge Bölme ve Çıkarma Teknikleri](./document-splitting-extraction-techniques/)
 Java için Aspose.Words kullanarak belge bölme ve çıkarmayı öğrenin. Verimli manipülasyon için kaynak kodlu adım adım kılavuz. Aspose'un gücünü açığa çıkarın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

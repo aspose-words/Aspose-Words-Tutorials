@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesa Dividida
 
 ## Introdução
@@ -128,14 +122,3 @@ Sim, o Aspose.Words para .NET também suporta operações em tabelas aninhadas.
 
 ### Posso automatizar esse processo para vários documentos?
 Com certeza! Você pode criar um script ou aplicativo para automatizar o processo de divisão de tabelas para vários documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

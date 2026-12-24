@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý bảng dễ dàng
-
 
 Aspose.Words for Java cung cấp một bộ API toàn diện để xử lý bảng, cho phép các nhà phát triển tạo, thao tác và định dạng bảng hiệu quả trong tài liệu Word. Với Aspose.Words, các nhà phát triển có thể dễ dàng thêm hoặc xóa hàng và cột, hợp nhất và tách ô, đặt thuộc tính ô và điền dữ liệu động vào bảng bằng cách sử dụng mail merge.
 
@@ -29,7 +22,6 @@ Sau đây là một số lợi ích khi sử dụng Aspose.Words for Java để 
 * API dễ sử dụng
 * Hỗ trợ nhiều định dạng tài liệu khác nhau
 * Hiệu suất cao và khả năng mở rộng
-
 
 ## Hướng dẫn xử lý bảng
 
@@ -47,13 +39,3 @@ Tìm hiểu cách tạo bảng và hàng trong tài liệu bằng Aspose.Words f
 Nắm vững nghệ thuật định dạng bảng trong tài liệu bằng Aspose.Words for Java. Khám phá hướng dẫn từng bước và ví dụ mã nguồn để định dạng bảng chính xác.
 ### [Mục lục Thế hệ](./table-contents-generation/)
 Tìm hiểu cách tạo Mục lục động bằng Aspose.Words cho Java. Làm chủ việc tạo Mục lục với hướng dẫn từng bước và ví dụ về mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

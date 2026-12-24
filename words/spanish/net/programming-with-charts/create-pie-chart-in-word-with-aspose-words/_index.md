@@ -61,10 +61,6 @@ title: Crear gráfico circular en Word con Aspose.Words
 url: /es/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear gráfico circular en Word con Aspose.Words
 
 Si necesitas **crear un gráfico circular en Word**, esta guía te muestra los pasos exactos para generar un gráfico de aspecto profesional directamente desde C#. También aprenderás cómo **agregar líneas guía al gráfico**, lo que mejora la legibilidad de las etiquetas, y verás cómo incrustar el gráfico dentro de un documento Word.
@@ -260,17 +256,10 @@ Desde aquí podrías explorar:
 
 * Agregar títulos y
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

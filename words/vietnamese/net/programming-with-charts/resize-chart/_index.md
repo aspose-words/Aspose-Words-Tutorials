@@ -77,23 +77,11 @@ og_description: Giữ biểu đồ của bạn tỷ lệ bằng cách tự độ
 og_image_alt: Ảnh chụp màn hình cho thấy biểu đồ cột được tự động thay đổi kích thước để vừa với tài liệu Word kích thước A4 bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kích thước biểu đồ một cách tỷ lệ khi thay đổi kích thước trang trong Word bằng Aspose.Words
 Hướng dẫn này cho thấy cách chèn một biểu đồ cột vào tài liệu Word, chuyển kích thước trang của tài liệu sang A4 và để biểu đồ tự động thay đổi kích thước sao cho nó vẫn duy trì tỷ lệ với chiều rộng trang mới. Khi thực hiện các bước, bạn sẽ thấy biểu đồ điều chỉnh kích thước mà không cần thao tác thủ công, đảm bảo bố cục nhất quán trên các định dạng trang khác nhau.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -136,12 +124,3 @@ A: Lệnh bảo vệ `if (chartContainer.HasChart)` ngăn mã gán `Width` và `
 
 **Q: Tôi có thể thay đổi hệ số tỷ lệ 80 % thành giá trị khác không?**  
 A: Chắc chắn—thay thế hệ số nhân `0.8` bằng bất kỳ tỷ lệ nào bạn muốn; phần còn lại của logic thay đổi kích thước vẫn sẽ giữ nguyên tỷ lệ khung hình gốc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment créer un PDF à partir de Word en C# – Guide complet
 url: /fr/net/programming-with-pdfsaveoptions/how-to-create-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF à partir de Word en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment créer un PDF** à partir d’un fichier Word sans vous battre avec des bibliothèques d’interop désordonnées ? Vous n’êtes pas le seul. Dans de nombreux projets—pensons aux rapports automatisés, à la génération de factures ou aux politiques d’archivage—transformer un `.docx` en un PDF propre et interrogeable est une tâche quotidienne. La bonne nouvelle ? Avec Aspose.Words, vous pouvez **convertir Word en PDF** en quelques lignes de code seulement, et même rendre le résultat **accessible** pour les lecteurs d’écran.
@@ -228,8 +224,3 @@ En résumé : installez le package NuGet, chargez votre `.docx`, définissez `
 Et après ? Essayez d’ajouter un en‑tête/pied de page personnalisé, d’intégrer le logo de votre entreprise, ou de fusionner plusieurs PDF avec Aspose.PDF. Vous pouvez également explorer la conversion d’autres formats (comme HTML) en PDF en utilisant la même bibliothèque.  
 
 Si vous avez des questions—peut‑être sur la gestion de gros documents, ou l’ajustement de la compression—laissez un commentaire ci‑dessous. Bon codage, et profitez de la simplicité de transformer Word en PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

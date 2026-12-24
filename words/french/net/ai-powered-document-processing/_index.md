@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de documents optimisé par l'IA avec Aspose.Words
 
 ## Introduction
@@ -75,10 +69,3 @@ Enfin, n'oubliez pas de consulter notre [Travailler avec les options de résumé
 | [Comment traduire du texte avec l'API Google Translate en C# – guide étape par étape](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Apprenez à traduire du texte en C# en utilisant l'API Google Translate, étape par étape. |
 | [Comment résumer un document Word avec l'IA en utilisant Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Apprenez à résumer automatiquement des documents Word avec l'IA d'Aspose.Words en C#. |
 | [Comment traduire un docx en français avec Aspose.Words IA](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Apprenez à traduire automatiquement des fichiers DOCX en français avec l'IA d'Aspose.Words en C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

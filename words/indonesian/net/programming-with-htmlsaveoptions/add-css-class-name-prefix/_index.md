@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Awalan Nama Kelas CSS
 
 ## Perkenalan
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Terakhir, mari simpan dokumen sebagai berkas HTML dengan opsi yang telah kita konfigurasikan.
 
-
 Tentukan jalur berkas HTML keluaran dan simpan dokumen.
 
 ```csharp
@@ -135,14 +128,3 @@ Tentu saja! Anda dapat menyimpan dokumen ke aliran dengan meneruskan objek alira
 
 ### Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?
 Anda bisa mendapatkan dukungan dari [Forum Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

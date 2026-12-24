@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία κειμένου με Imagesaveoptions
 
 Τα σεμινάρια Aspose.Words για .NET σχετικά με την Επεξεργασία Κειμένου με το ImageSaveOptions θα σας βοηθήσουν να κατακτήσετε προηγμένες λειτουργίες χειρισμού εικόνας στα έγγραφά σας στο Word. Αυτά τα βήμα προς βήμα σεμινάρια θα σας καθοδηγήσουν στη χρήση των επιλογών αποθήκευσης εικόνας, όπως η συμπίεση, η επιλογή μορφής εικόνας, η ρύθμιση της ποιότητας εικόνας και πολλά άλλα. Θα μάθετε πώς να προσαρμόζετε την επεξεργασία εικόνας κατά τη δημιουργία ή τη μετατροπή εγγράφων, δίνοντάς σας ακριβή έλεγχο της εμφάνισης και του μεγέθους των εικόνων στα αρχεία σας στο Word.
@@ -31,13 +25,3 @@
 | [Δημιουργία πλέγματος PNG από έγγραφο Word – Οδηγός βήμα‑βήμα](./create-png-grid-from-word-document-step-by-step-guide/) | Μάθετε πώς να δημιουργήσετε ένα πλέγμα εικόνων PNG από έγγραφο Word, χρησιμοποιώντας Aspose.Words για .NET, σε έναν πλήρη οδηγό βήμα‑βήμα. |
 | [πώς να ορίσετε ανάλυση κατά τη μετατροπή Word σε PNG – Πλήρης οδηγός](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Μάθετε πώς να ορίσετε την ανάλυση DPI κατά τη μετατροπή εγγράφων Word σε PNG χρησιμοποιώντας Aspose.Words για .NET. |
 | [Μετατροπή docx σε png – Πλήρης Οδηγός Βήμα‑βήμα](./convert-docx-to-png-complete-step-by-step-guide/) | Μάθετε πώς να μετατρέψετε έγγραφα docx σε εικόνες PNG χρησιμοποιώντας το Aspose.Words για .NET με αυτόν τον πλήρη οδηγό βήμα‑βήμα. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Zapisz docx jako pdf z eksportem kształtów – Kompletny przewodnik
 url: /pl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako pdf – Pełny tutorial (C#)
 
 Kiedykolwiek potrzebowałeś **zapisz docx jako pdf** i zachować te unoszące się diagramy dokładnie tak, jak w oryginale? Nie jesteś sam. Wielu programistów napotyka problem, gdy kształty w Wordzie znikają lub zostają zniekształcone po konwersji. Dobra wiadomość? Kilka linijek C# pozwala poinstruować bibliotekę, aby traktowała każdy kształt jako element blokowy, a wynik to wierna kopia PDF.
@@ -187,8 +183,3 @@ Omówiliśmy **jak zapisać docx jako pdf** zachowując każdy unoszący się ks
 - Poznaj inne formaty wyjściowe (np. XPS, HTML) używając tego samego obiektu `Document`; jedyną zmianą jest argument formatu w metodzie `Save`.
 
 Masz więcej pytań? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

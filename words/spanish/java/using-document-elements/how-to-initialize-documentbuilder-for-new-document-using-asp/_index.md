@@ -35,10 +35,6 @@ title: Cómo inicializar DocumentBuilder para un nuevo documento usando Aspose.W
 url: /es/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo inicializar DocumentBuilder para un nuevo documento usando Aspose.Words
 
 Si necesitas **inicializar DocumentBuilder para un nuevo documento** en un proyecto Java, este tutorial te muestra los pasos exactos. Verás cómo crear un archivo Word en blanco, adjuntar un botón de comando ActiveX y guardar el resultado, todo con una única muestra de código autocontenida.
@@ -198,17 +194,10 @@ Desde aquí puedes explorar controles de formulario adicionales (`Forms2OleContr
 
 *¿Listo para crear automatizaciones Word más complejas? Consulta nuestras guías sobre **insertar tabla con DocumentBuilder**, **aplicar estilos programáticamente** y **exportar a PDF con Aspose.Words**.*
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

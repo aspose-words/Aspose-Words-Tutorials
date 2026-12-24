@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir en cellules fusionnées horizontalement
 
 ## Introduction
@@ -89,14 +83,3 @@ Oui, Aspose.Words pour .NET vous permet d'appliquer une licence à partir d'un f
 
 ### Quelles autres fonctionnalités Aspose.Words pour .NET offre-t-il ?  
 Aspose.Words pour .NET offre un large éventail de fonctionnalités, notamment la génération, la manipulation, la conversion et le rendu de documents. Découvrez [documentation](https://reference.aspose.com/words/net/) pour plus de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum fejléc és lábléc formázása
 
 Szeretnéd fejleszteni dokumentumformázási ismereteidet Java nyelven? Ebben az átfogó útmutatóban végigvezetünk a dokumentumfejlécek és -láblécek formázásának folyamatán az Aspose.Words for Java használatával. Akár tapasztalt fejlesztő vagy, akár csak most kezded a fejlesztői utad, lépésről lépésre bemutatott utasításaink és forráskódpéldáink segítenek elsajátítani a dokumentumfeldolgozás ezen kulcsfontosságú aspektusát.
-
 
 ## Bevezetés
 
@@ -132,13 +125,3 @@ Ebben a kiterjedt útmutatóban az Aspose.Words for Java használatával megisme
 Ne felejtsd el gyakorolni ezeket a készségeket, és kísérletezz különböző stílusokkal, hogy megtaláld a dokumentumaidhoz leginkább illőt. Az Aspose.Words for Java lehetővé teszi, hogy teljes mértékben kézbe vedd a dokumentumformázás feletti irányítást, végtelen lehetőségeket nyitva meg lenyűgöző tartalom létrehozására.
 
 Tehát vágjon bele, és kezdjen el olyan dokumentumokat készíteni, amelyek maradandó benyomást keltenek. Az újonnan megszerzett szakértelme a dokumentumok fejlécének és láblécének formázásában kétségtelenül a tökéletes dokumentum felé vezető úton fog elindulni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

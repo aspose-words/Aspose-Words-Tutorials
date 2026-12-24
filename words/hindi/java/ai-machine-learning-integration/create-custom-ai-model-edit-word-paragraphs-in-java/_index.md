@@ -24,10 +24,6 @@ title: कस्टम एआई मॉडल बनाएं – जावा �
 url: /hi/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम AI मॉडल बनाएं – जावा में Word पैराग्राफ संपादित करें
 
 क्या आपको कभी **create custom AI model** की आवश्यकता पड़ी है जो Word फ़ाइल के भीतर किसी पैराग्राफ को निखार सके? शायद आपके पास कई अनुबंध हैं जो थोड़ा बहुत अनौपचारिक लगते हैं, और आप एक ही कोड लाइन से टेक्स्ट को अधिक औपचारिक बनाना चाहते हैं। अच्छी खबर यह है कि आप बिल्कुल वही कर सकते हैं—कोई बाहरी सेवा नहीं, कोई भारी SDK नहीं, सिर्फ Aspose.Words for Java और एक OpenAI‑compatible एंडपॉइंट।
@@ -222,8 +218,3 @@ public class LlmDemo {
 ## Conclusion
 
 हमने दिखाया कि कैसे Aspose.Words के साथ **create custom AI model** बनाकर उसे OpenAI‑compatible एंडपॉइंट से जोड़ा जाए, और फिर **edit paragraph with AI** करके **टेक्स्ट को अधिक औपचारिक** बनाया जाए। इन छह चरणों—एंडपॉइंट परिभाषित करना, दस्तावेज़ लोड करना, मॉडल इनिशियलाइज़ करना, पैराग्राफ प्राप्त करना, उसे बदलना, और फ़ाइल सहेजना—को फॉलो करके आप अपना समाधान तुरंत लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

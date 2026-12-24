@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعاون في المستندات ومراجعتها
-
 
 ## مقدمة إلى Aspose.Words للغة Java
 
@@ -91,14 +84,3 @@ doc.acceptAllRevisions();
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.Words for Java؟
 
 يمكنك العثور على وثائق شاملة لـ Aspose.Words for Java على [هنا](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

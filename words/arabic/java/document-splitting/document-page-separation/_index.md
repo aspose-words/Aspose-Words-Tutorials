@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فصل صفحات المستند
 
 ## مقدمة
 
 هل تساءلت يومًا عن كيفية تقسيم مستند Word كبير إلى صفحات منفصلة بسهولة؟ تخيل أن لديك تقريرًا أو مخطوطة ضخمة، وتحتاج إلى كل صفحة كملف منفصل. يبدو الأمر متعبًا، أليس كذلك؟ حسنًا، لم يعد الأمر كذلك! مع Aspose.Words لجافا، يمكنك أتمتة هذه المهمة في بضع خطوات فقط. سترشدك هذه المقالة خلال العملية بأكملها خطوة بخطوة. لذا، تفضل بفنجان من القهوة، ولنبدأ!
-
 
 ## المتطلبات الأساسية  
 
@@ -29,7 +22,6 @@
 3. المستند المراد تقسيمه: قم بتقسيم مستند Word الخاص بك (على سبيل المثال، `Big document.docx`) جاهزة للمعالجة.  
 4. ترخيص Aspose (اختياري): لفتح جميع الميزات، قد تحتاج إلى ترخيص. احصل على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) إذا لزم الأمر.  
 
-
 ## استيراد الحزم  
 
 أولاً، عليك استيراد الحزم اللازمة إلى مشروع جافا. إليك الكود النموذجي:  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## الخطوة 1: تحميل المستند  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - يستبدل `"Your/Document/Directory/"` مع المسار إلى دليل المستند الخاص بك.  
 - `"Big document.docx"` هو الملف الذي ستقسمه إلى صفحات فردية.  
 
-
 ## الخطوة 2: الحصول على إجمالي عدد الصفحات  
 
 بعد تحميل المستند، عليك تحديد عدد صفحاته. يتم ذلك باستخدام `getPageCount` طريقة.  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` يقوم بجلب العدد الإجمالي للصفحات في مستند Word الخاص بك.  
 - يتم تخزين النتيجة في `pageCount` متغير لمزيد من المعالجة.  
-
 
 ## الخطوة 3: تكرار كل صفحة  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - ال `save` تكتب الطريقة الصفحة المستخرجة إلى ملف جديد.  
    - `MessageFormat.format` يُسمي كل ملف ديناميكيًا باسم `SplitDocument.PageByPage_1.docx`، `SplitDocument.PageByPage_2.docx`، وما إلى ذلك.  
 
-
 ## خاتمة  
 
 لم يكن فصل الصفحات من مستند Word كبير أسهل من أي وقت مضى. مع Aspose.Words لجافا، يمكنك إنجاز هذه المهمة في دقائق. سواء كنت تدير تقارير أو عقودًا أو كتبًا إلكترونية، فهذا الحل هو أداتك المفضلة. فلماذا الانتظار؟ ابدأ بتقسيم هذه المستندات باحترافية!  
-
 
 ## الأسئلة الشائعة  
 
@@ -111,14 +98,3 @@ for (int page = 0; page < pageCount; page++) {
 
 ### هل يمكنني تقسيم أنواع الملفات الأخرى مثل PDF؟  
 لا، هذا البرنامج التعليمي مُركّز على مستندات Word. لتقسيم ملفات PDF، استخدم Aspose.PDF.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

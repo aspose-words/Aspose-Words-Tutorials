@@ -59,10 +59,6 @@ title: DOCXをMarkdownにエクスポート – 完全なJavaガイド
 url: /ja/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown にエクスポート – 完全な Java ガイド
 
 埋め込まれた画像を失うことなく **DOCX を markdown にエクスポート** したいと思ったことはありませんか？ あなただけではありません。静的サイトジェネレータを構築している場合でも、レポートの読みやすいプレーンテキスト版が必要な場合でも、Word 文書を markdown に変換すれば、手作業のコピーペーストを大幅に削減できます。
@@ -230,8 +226,3 @@ Happy coding, and may your markdown always stay clean and image‑rich!
 ## What Should You Learn Next?
 
 - [DOCX を変換する際の Markdown への画像埋め込み方法](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

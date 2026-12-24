@@ -60,10 +60,6 @@ title: 在 Java 中将 docx 转换为 pdf 并创建 PDF/UA
 url: /zh/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 docx 转换为 pdf 并创建 PDF/UA
 
 如果您需要 **convert docx to pdf** 并确保生成的文件符合 PDF/UA 1.0 可访问性标准，您来对地方了。在本教程中，我们将演示一个完整的、可直接运行的 Java 示例，**generates an accessible PDF**、**saves a Word document as PDF**，并展示如何仅用几行代码 **export docx to pdf**。您还将了解每个设置为何对依赖辅助技术的用户至关重要。
@@ -274,8 +270,3 @@ A: 会，Aspose.Words 在添加所需的可访问性标签的同时，保留字�
 - [创建可访问 PDF 的分步指南，将 Word 转换为](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 - [导出 Docx 为 Pdf 的完整指南，创建可访问 PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [使用 Aspose Java 从 Word 生成可访问 PDF](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

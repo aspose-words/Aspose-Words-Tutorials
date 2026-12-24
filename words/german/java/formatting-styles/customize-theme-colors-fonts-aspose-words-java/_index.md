@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassen von Designfarben und Schriftarten in Aspose.Words Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -182,14 +175,3 @@ Durch die Anpassung von Designfarben und Schriftarten in Aspose.Words Java könn
 - **Kostenlose Testversion:** Testen Sie die Funktionen vor dem Kauf [Hier](https://releases.aspose.com/words/java/)
 - **Antrag auf eine temporäre Lizenz:** Testen Sie Funktionen ohne Einschränkungen [Hier](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** Holen Sie sich Hilfe und tauschen Sie Erkenntnisse mit anderen Benutzern aus unter [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

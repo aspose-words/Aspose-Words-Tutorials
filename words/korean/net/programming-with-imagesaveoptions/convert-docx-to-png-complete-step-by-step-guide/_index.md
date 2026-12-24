@@ -50,10 +50,6 @@ title: docx를 png로 변환 – 완전 단계별 가이드
 url: /ko/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 png로 변환 – 완전 단계별 가이드
 
 docx를 png로 변환해야 할 때, 어떤 API 호출을 사용해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Word 보고서의 썸네일을 생성하거나 웹 갤러리에 페이지별 이미지를 삽입해야 할 때 이 문제에 부딪힙니다.  
@@ -227,8 +223,3 @@ YOUR_DIRECTORY/Images/
 - [Word를 PNG로 변환할 때 DPI 설정 방법 – 완전 C# 가이드](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Java에서 DOCX를 PNG로 변환하는 방법 – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

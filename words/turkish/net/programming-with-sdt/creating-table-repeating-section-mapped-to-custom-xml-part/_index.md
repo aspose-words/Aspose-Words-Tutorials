@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Xml Parçasına Eşlenen Tekrarlayan Bölüm Tablosu Oluşturma
 
 ## giriiş
@@ -128,14 +122,3 @@ Evet, özel XML parçanızı herhangi bir veri türüyle yapılandırabilir ve b
 
 ### Tekrarlanan bölüme nasıl daha fazla satır eklerim?
 Tekrarlanan bölüm, eşlenen XML yolundaki her öğe için satır yapısını otomatik olarak çoğaltır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

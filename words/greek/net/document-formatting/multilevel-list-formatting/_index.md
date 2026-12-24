@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση λίστας πολλαπλών επιπέδων σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### Μπορώ να δημιουργήσω λίστες πολλαπλών επιπέδων σε άλλες μορφές εγγράφων όπως PDF;
 Ναι, το Aspose.Words υποστηρίζει την αποθήκευση εγγράφων σε διάφορες μορφές, συμπεριλαμβανομένου του PDF, διατηρώντας τη μορφοποίηση.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

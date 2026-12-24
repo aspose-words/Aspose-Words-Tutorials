@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtsaveoptions ile Kelime İşleme
 
 Aspose.Words for .NET eğitimleri, Word belgelerini düzenleme bağlamında kütüphanenin çeşitli özellikleri ve kullanımları konusunda size yol gösterir. Eğitimlerden biri, Word belgelerinden içerik biçimlendirmesini ve yapısını korurken metin dosyalarını nasıl oluşturacağınızı göstererek TXT kaydetme seçenekleriyle Word İşleme'ye odaklanır. Sütun sınırlayıcısını belirtme ve boşlukları yönetme gibi belgelerin metin dosyalarına dönüştürülmesini özelleştirmek için kullanılabilen çeşitli seçenekleri nasıl kullanacağınızı öğreneceksiniz.
@@ -41,14 +35,3 @@ Bu eğitimler sayesinde, Aspose.Words for .NET'in işlevselliklerinden tam olara
 | [Word'den LaTeX'e Aktarma – LaTeX Aktarımı İçin Tam Kılavuz](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Aspose.Words for .NET kullanarak Word belgelerinden LaTeX formatına nasıl dönüştüreceğinizi adım adım gösteren kapsamlı rehber. |
 | [docx'i txt olarak kaydet – Word denklemlerini LaTeX'e dışa aktarma tam rehberi](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Bu kılavuz, Aspose.Words for .NET kullanarak docx dosyalarını txt'ye dönüştürürken Word denklemlerini LaTeX formatına nasıl dışa aktaracağınızı gösterir. |
 | [docx'i txt olarak kaydet – Aspose.Words ile Matematiği LaTeX'e Dışa Aktar](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Aspose.Words kullanarak docx dosyasını txt formatına kaydederken matematik denklemlerini LaTeX koduna dönüştürmeyi öğrenin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

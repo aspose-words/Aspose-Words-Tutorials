@@ -76,10 +76,6 @@ title: docx को markdown में परिवर्तित करने �
 url: /hi/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown में छवियों के साथ उपफ़ोल्डर में कैसे बदलें
 
 यदि आपको **convert docx to markdown** करने की आवश्यकता है जबकि प्रत्येक एम्बेडेड चित्र को व्यवस्थित रूप से रखना है, तो आप सही जगह पर आए हैं। कई डेवलपर्स प्रोग्रामेटिक रूप से रिपोर्ट, मैनुअल या ब्लॉग ड्राफ्ट बनाते हैं और आउटपुट डायरेक्टरी में बिखरे हुए इमेज फ़ाइलों के अराजक मिश्रण का सामना करते हैं। यह ट्यूटोरियल Aspose.Words for .NET का उपयोग करके एक साफ़, कॉलबैक‑ड्रिवेन दृष्टिकोण दिखाता है जो दस्तावेज़ को markdown में एक्सपोर्ट करता है, प्रत्येक छवि को एक समर्पित *md‑resources* फ़ोल्डर में संग्रहीत करता है, और अंतिम markdown फ़ाइल को प्रकाशित करने के लिए तैयार सहेजता है।
@@ -321,8 +317,3 @@ A: Aspose.Words .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 
 - [डॉक्यूमेंट एक्सपोर्ट से Markdown बनाएं और छवियों को सहेजें](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Aspose.Words के साथ Markdown रूपांतरण में महारत: तालिकाएँ और छवियों का गाइड](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [इनलाइन शेप एक्सपोर्ट के साथ Docx को PDF में बदलें चरण-दर-चरण गाइड](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Sérült Word-dokumentum megnyitása – Helyreállítási mód beállít
 url: /hu/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sérült Word-dokumentum megnyitása – Helyreállítási mód beállítása Java-ban
 
 Próbált már megnyitni egy sérült Word-dokumentumot, és látta, ahogy a program egy kivételnél elakad? Nem egyedül van – ezek a törött .docx fájlok igazi fejfájást okozhatnak. A jó hír, hogy az Aspose.Words for Java finom‑grained vezérlést biztosít, így **open corrupted word document** anélkül, hogy az alkalmazás összeomlana, és még eldöntheti, hogy figyelmeztetéseket, csendes helyreállítást vagy szigorú elutasítást szeretne.
@@ -185,8 +181,3 @@ Mi a következő? Próbálja meg a helyreállítási módot `RECOVER_WITHOUT_WAR
 - [Aspose.Words Java: Átfogó útmutató a Word-dokumentumok feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [Hogyan hasonlítsunk össze két Word-fájlt az Aspose.Words for Java segítségével](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

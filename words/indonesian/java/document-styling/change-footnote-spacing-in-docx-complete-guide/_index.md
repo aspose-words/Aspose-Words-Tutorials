@@ -37,10 +37,6 @@ title: Ubah jarak catatan kaki di DOCX – Panduan Lengkap
 url: /id/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Jarak Catatan Kaki di DOCX – Panduan Lengkap
 
 Pernah perlu **mengubah jarak catatan kaki** dalam dokumen Word tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang memoles tesis atau menyempurnakan kontrak, menyesuaikan pemisah catatan kaki dengan tepat dapat membuat perbedaan besar.  
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ubah Jarak dan Inden Paragraf Asia di Dokumen Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ubah Jarak dan Inden Paragraf Asia](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Ubah Jarak dan Inden Paragraf Asia](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Wie man einen KI-Dokumentenzusammenfasser in C# verwendet
 url: /de/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen ai‑Dokumentenzusammenfasser in C# verwendet
 
 Wenn Sie einen **ai document summarizer** für .docx‑Dateien benötigen, zeigt Ihnen diese Anleitung, wie Sie mit C# eine Zusammenfassung aus Word erstellen. Sie sehen ein vollständiges, ausführbares Beispiel, das entweder mit OpenAI oder Google funktioniert und Ihnen in wenigen Minuten eine **ai powered summarization**‑Lösung bietet.
@@ -323,8 +319,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Ein Word-Dokument in Aspose.Words für .NET erstellen und formatieren](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

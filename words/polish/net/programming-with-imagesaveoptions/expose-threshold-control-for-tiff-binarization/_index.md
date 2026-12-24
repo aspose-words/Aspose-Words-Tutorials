@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udostępnij kontrolę progu dla binaryzacji Tiff
 
 ## Wstęp
@@ -107,15 +101,3 @@ Aspose.Words for .NET jest biblioteką komercyjną, ale można uzyskać bezpłat
 
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Pełną dokumentację Aspose.Words dla .NET można znaleźć na stronie [Strona internetowa Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

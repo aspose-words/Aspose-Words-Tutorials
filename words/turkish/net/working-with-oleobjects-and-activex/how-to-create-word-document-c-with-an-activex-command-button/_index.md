@@ -37,10 +37,6 @@ title: ActiveX komut düğmesiyle C# kullanarak Word belgesi nasıl oluşturulur
 url: /tr/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX komut düğmesi ile Word belgesi C# oluşturma
 
 Etkileşimli bir düğme içeren **Word belgesi C# oluşturmanız** gerekiyorsa, bu kılavuz size tam olarak nasıl yapılacağını gösterir. İlk iki cümlenin sonunda genel yaklaşımı öğrenecek ve sonraki adımlar, yazmanız gereken her kod satırını adım adım anlatacak.
@@ -197,8 +193,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 
 - [Aspose.Words ile Word belgesine ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [ActiveX Düğmeli Word Belgesi Oluşturma – C# Kılavuzu](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

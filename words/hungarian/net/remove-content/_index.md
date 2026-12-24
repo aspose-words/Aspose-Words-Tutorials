@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum - Tartalom eltávolítása
 
 Tartalom eltávolítása dokumentumból című útmutató lépésről lépésre bemutatja, hogyan használhatja az Aspose.Words könyvtárat adott tartalom, például szöveg, képek vagy táblázatok eltávolítására egy Word-dokumentumból. Megtanulja, hogyan használhatja az Aspose.Words keresési és törlési funkcióit a dokumentumkezelési folyamat egyszerűsítésére és a feladatok automatizálásának javítására.
@@ -29,13 +23,3 @@ Akár Word dokumentumokat kell manipulálnia, létrehoznia, konvertálnia vagy g
 | [Láblécek eltávolítása Word dokumentumban](./remove-footers/) Tanulja meg, hogyan távolíthat el lábléceket Word-dokumentumokból az Aspose.Words for .NET segítségével ebből az átfogó, lépésről lépésre szóló útmutatóból. |
 | [Tartalomjegyzék eltávolítása Word dokumentumból](./remove-table-of-contents/) | Ismerje meg, hogyan távolíthatja el a tartalomjegyzéket egy Word-dokumentumból az Aspose.Words for .NET használatával. |
 | [Hogyan hívjunk LLM-et C#-ban – Teljes útmutató helyi modellel](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Ismerje meg, hogyan használhatja a helyi LLM modelleket C#-ban, lépésről lépésre útmutatóval. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

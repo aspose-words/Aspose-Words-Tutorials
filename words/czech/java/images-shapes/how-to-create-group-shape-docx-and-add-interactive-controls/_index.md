@@ -34,10 +34,6 @@ title: Jak vytvořit skupinový tvar v docx a přidat interaktivní ovládací
 url: /cs/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit skupinový tvar docx a přidat interaktivní ovládací prvky v C#
 
 Pokud potřebujete programově **create group shape docx** soubory, tento průvodce vám přesně ukáže, jak na to. Také uvidíte, jak **insert ActiveX command button** ovládací prvky a **load Markdown into a Word document** bez ztráty podtržení. Na konci tutoriálu budete mít plně funkční `.docx`, který kombinuje vektorovou grafiku, interaktivní UI prvky a obsah založený na markdownu.
@@ -298,8 +294,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vytvořit markdown z Wordu – kompletní C# průvodce](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

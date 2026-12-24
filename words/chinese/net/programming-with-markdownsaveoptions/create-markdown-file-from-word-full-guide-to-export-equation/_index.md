@@ -21,10 +21,6 @@ title: 从 Word 创建 Markdown 文件 – 完整的导出公式指南
 url: /zh/net/programming-with-markdownsaveoptions/create-markdown-file-from-word-full-guide-to-export-equation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 markdown 文件 – 完整指南
 
 是否曾需要 **创建 markdown 文件**，但不确定如何保持公式完整？你并非唯一遇到此问题的人。许多开发者在尝试 **转换 word markdown** 并保留数学内容时会卡住，尤其是目标平台要求 LaTeX 或 MathML 时。  
@@ -211,8 +207,3 @@ dotnet run mathml     # Produces MathML markdown
 ![Create markdown file example](/images/create-markdown-file.png "生成的 markdown 文件截图，显示 LaTeX 公式")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Word dokumentum létrehozása Java – Alakzat hozzáadása árnyékhatá
 url: /hu/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása Java‑ban – Alakzat hozzáadása árnyékhatással
 
 Ever needed to **create word document java** code that draws a rectangle and gives it a subtle shadow? You're not the only one. Whether you're generating reports, invoices, or a simple flyer, being able to **add shape to word document** programmatically saves hours of manual tweaking.  
@@ -232,7 +228,6 @@ The approach is deliberately straightforward so you can adapt it to more complex
 
 Got a twist you tried? Maybe you layered a picture behind the rectangle or added a table inside the shape. Drop a comment below; I love hearing how developers push these examples further. Happy coding
 
-
 ## Mit érdemes még megtanulni?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -240,8 +235,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hogyan hozzunk létre PDF dokumentumokat Aspose.Words for Java‑val | Dokumentumfeldolgozó API](/words/english/java/)
 - [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

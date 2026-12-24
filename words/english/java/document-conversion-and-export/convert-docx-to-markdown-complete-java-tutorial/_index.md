@@ -84,10 +84,6 @@ title: Convert DOCX to Markdown – Complete Java Tutorial
 url: /java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to Markdown – Complete Java Tutorial
 
 Ever wondered how to **convert DOCX to Markdown** without losing the pictures that live inside your Word files? You're not the only one. In many projects—documentation generators, static‑site pipelines, or simply backing up reports—developers need a reliable way to turn a `.docx` into clean Markdown while keeping every embedded image intact.
@@ -249,17 +245,10 @@ Feel free to tweak the DPI, folder layout, or even switch to Base64 embedding—
 - Explore **Styling Markdown output** (tables, code blocks) by adjusting other `MarkdownSaveOptions` properties.  
 - Combine this converter with a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Barrierefreies PDF aus Word erstellen – Komplettanleitung
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle barrierefreies PDF aus Word – Komplettanleitung
 
 Haben Sie jemals **ein barrierefreies PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie anpassen müssen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie feststellen, dass ein einfacher PDF‑Export Bildschirmleser‑Benutzer im Dunkeln lässt.  
@@ -198,8 +194,3 @@ Wenn Sie bereit sind, weiterzugehen, probieren Sie Folgendes aus:
 Denken Sie daran, ein barrierefreies PDF ist nicht nur ein nettes Extra – es ist eine Anforderung für inklusive Software. Probieren Sie es aus, passen Sie die Optionen an Ihr Projekt an und ermöglichen Sie Ihren Benutzern Inhalte, die für alle funktionieren.
 
 Viel Spaß beim Coden, und möge Ihr PDF stets lesbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

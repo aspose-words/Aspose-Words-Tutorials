@@ -31,10 +31,6 @@ title: Pythonを使ってWordの数式をLaTeXにエクスポートする
 url: /ja/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して Word の数式を LaTeX にエクスポートする
 
 Word の数式を **LaTeX にエクスポート** する必要がある場合、この Python チュートリアルでは、3 つの簡単な手順でその方法を示します。また、**Word を txt として保存** し、**Word の数式を LaTeX に変換** する方法も、開発環境を離れることなく学べます。
@@ -177,8 +173,3 @@ if __name__ == "__main__":
 - [save docx as txt – Python で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [docx を txt に変換し、Word の数式を LaTeX にエクスポート](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [ドキュメントを TXT として保存 – Aspose.Words で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

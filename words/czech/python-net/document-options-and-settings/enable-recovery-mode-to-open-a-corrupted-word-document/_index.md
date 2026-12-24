@@ -35,10 +35,6 @@ title: Povolit režim obnovení pro otevření poškozeného dokumentu Word
 url: /cs/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit režim obnovy pro otevření poškozeného dokumentu Word
 
 Pokud potřebujete **povolit režim obnovy** při otevírání poškozeného dokumentu Word, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro Python. Ať už byl soubor poškozen během přenosu nebo upraven nekompatibilním programem, povolení režimu obnovy umožní knihovně pokusit se dokument opravit místo vyhození výjimky.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [jak obnovit docx – nastavit režim obnovy a otevřít poškozené soubory Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy a možnosti načtení](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

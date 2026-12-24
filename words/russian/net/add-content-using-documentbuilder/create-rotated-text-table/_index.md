@@ -80,23 +80,11 @@ og_description: Пошаговый код для создания таблицы
 og_image_alt: Скриншот, показывающий документ Word с таблицей, у которой фиксированные ширины столбцов, вращённый текст в ячейках и заданные высоты строк, созданный с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте таблицу с вращённым текстом в документе Word с помощью Aspose.Words
 В этом руководстве показано, как создать документ Word и добавить таблицу, у которой столбцы имеют фиксированные ширины, строки — точные высоты, а текст в ячейках вращён вертикально. Вы научитесь задавать вертикальное выравнивание, применять ориентацию текста, заполнять каждую ячейку содержимым и в конце сохранять документ — всё с помощью Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Да — задайте `builder.RowFormat.Height` и `builder.RowFormat.Heig
 
 **Q: Как вернуть ориентацию текста к значению по умолчанию после использования `TextOrientation.Upward` или `Downward`?**  
 A: Сбросьте ориентацию, присвоив `builder.CellFormat.Orientation = TextOrientation.Horizontal;` перед записью в следующую ячейку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

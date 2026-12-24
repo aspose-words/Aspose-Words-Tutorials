@@ -22,10 +22,6 @@ title: Journal des avertissements de substitution de police – Guide complet d'
 url: /fr/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Journaliser les avertissements de substitution de police – Guide complet d'Aspose.Words
 
 Journaliser les avertissements de substitution de police est essentiel lorsque vous devez garantir qu'un document Word apparaît exactement de la même façon après son chargement par Aspose.Words. Si vous vous êtes déjà demandé comment **détecter les polices manquantes** ou si vous voulez savoir **comment capturer les polices manquantes**, vous êtes au bon endroit.  
@@ -191,8 +187,3 @@ Prenez le code, adaptez le logger à votre stack, et vous ne serez plus jamais s
 - Explorer l'API `FontSettings` d'Aspose.Words pour fournir des polices de secours personnalisées.
 
 Des questions ou un scénario difficile ? Laissez un commentaire, et résolvons-le ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

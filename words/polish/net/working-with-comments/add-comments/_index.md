@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarze
 
 ## Wstęp
@@ -121,14 +115,3 @@ Tak, możesz usuwać komentarze programowo, przeglądając komentarze w dokumenc
 ### Czy mogę dodawać odpowiedzi do komentarzy?
 
 Aspose.Words umożliwia pracę z komentarzami wątkowymi, dzięki czemu możesz dodawać odpowiedzi do istniejących komentarzy, aby prowadzić bardziej szczegółowe dyskusje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

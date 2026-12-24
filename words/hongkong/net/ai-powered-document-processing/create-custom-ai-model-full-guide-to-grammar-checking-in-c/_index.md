@@ -51,10 +51,6 @@ title: 建立自訂 AI 模型 – C# 文法檢查完整指南
 url: /zh-hant/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂 AI 模型 – C# 文法檢查完整指南
 
 有沒有想過如何 **create custom AI model**，在你的 Word 文件中偵測文法錯誤？你並不孤單。在許多專案中，會出現 **check grammar with AI** 的需求，但一般的雲端服務往往過於龐大或成本高昂。  
@@ -279,8 +275,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose 載入選項 – 使用自訂字型設定載入 DOCX](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [將 Docx 檔案轉換為 Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

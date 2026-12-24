@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání oboustranných značek v dokumentu Word
 
 ## Zavedení
@@ -98,14 +92,3 @@ V uvedeném příkladu je dokument uložen jako textový soubor. Aspose.Words v�
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Více informací o Aspose.Words pro .NET naleznete na [Dokumentace Aspose](https://reference.aspose.com/words/net/) a přístup k [Fórum podpory](https://forum.aspose.com/c/words/8) pro další pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

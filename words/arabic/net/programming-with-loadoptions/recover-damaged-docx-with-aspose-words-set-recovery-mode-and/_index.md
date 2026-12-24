@@ -23,10 +23,6 @@ title: استعادة ملف docx التالف باستخدام Aspose.Words �
 url: /ar/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملف docx التالف – الدليل الكامل لوضع الاسترداد في Aspose.Words
 
 هل صادفت يومًا ملف **recover damaged docx** يرفض الفتح؟ لست وحدك—تظهر مستندات Word الفاسدة أكثر مما نرغب، خاصةً بعد إغلاق مفاجئ أو أعطال في الشبكة. الخبر السار؟ باستخدام Aspose.Words يمكنك **recover damaged docx** في بضع أسطر من كود C#، وستعود إلى التحرير في لمح البصر.
@@ -193,8 +189,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 برمجة سعيدة، ولتظل مستنداتك جاهزة دائمًا!  
 
 ![استعادة ملف docx التالف باستخدام Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "مثال على استعادة ملف docx التالف")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

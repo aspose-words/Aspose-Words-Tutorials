@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir une marque d'emphase dans un document Word à l'aide d'Aspose.Words
 
 Utiliser un signe d'emphase dans les documents Word est un excellent moyen de mettre en valeur un texte spécifique et de le faire ressortir dans votre contenu. Avec Aspose.Words pour .NET, vous pouvez facilement appliquer des signes d'emphase, comme un cercle plein, en quelques lignes de code. Cet exemple illustre son utilisation. `DocumentBuilder` Cours pour manipuler des documents Word, mettre en forme du texte avec des marques d'emphase et enregistrer le résultat au format DOCX. Suivez ce guide pour simplifier vos tâches de mise en forme de documents avec une précision professionnelle.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/set-font-emphasis-mark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 Pour exécuter l'exemple de code fourni et utiliser Aspose.Words pour .NET, suivez ces étapes :  
 
@@ -51,12 +39,3 @@ Pour exécuter l'exemple de code fourni et utiliser Aspose.Words pour .NET, suiv
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

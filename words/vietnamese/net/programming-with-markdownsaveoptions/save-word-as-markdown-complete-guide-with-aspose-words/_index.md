@@ -60,10 +60,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ với A
 url: /vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ với Aspose.Words
 
 Bạn đã bao giờ cần **save Word as markdown** nhưng không chắc gọi API nào sẽ thực hiện được? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách **convert docx to markdown** mà không mất các chi tiết định dạng như các đoạn trống.  
@@ -295,8 +291,3 @@ Sẵn sàng đưa điều này vào dự án của bạn? Lấy mã, điều ch�
 
 - [Chuyển Word sang Markdown trong C# – Hướng dẫn đầy đủ với Trích xuất Hình ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Chuyển docx sang markdown – Xuất Phương trình Toán sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matematikai egyenletek
 
 ## Bevezetés
@@ -107,14 +101,3 @@ Természetesen! Az Aspose.Words for .NET támogatja a Word dokumentumok különf
 
 ### Hol találok részletesebb dokumentációt az Aspose.Words for .NET-hez?
 Átfogó dokumentációt találhat a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) oldal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

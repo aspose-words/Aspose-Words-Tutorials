@@ -36,10 +36,6 @@ title: كيفية حفظ مستند Word المترجم في C# باستخدام
 url: /ar/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مستند Word المترجم في C# باستخدام Google AI
 
 إذا كنت بحاجة إلى **حفظ مستند Word المترجم** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستقوم بتحميل ملف .docx موجود، وإرسال نص الفقرة إلى خدمة الترجمة بالذكاء الاصطناعي من Google، واستبدال المحتوى الأصلي، وأخيرًا **حفظ مستند Word المترجم** على القرص.
@@ -259,8 +255,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [كيفية حفظ مستند Word مع SDT باستخدام Aspose.Words في C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [إدراج تاريخ رأس ديناميكي في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [إضافة علامة مائية نصية في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

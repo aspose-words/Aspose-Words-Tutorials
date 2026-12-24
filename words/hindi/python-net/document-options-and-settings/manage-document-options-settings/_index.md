@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दक्षता के लिए दस्तावेज़ विकल्पों और सेटिंग्स को बेहतर बनाना
-
 
 ## पायथन के लिए Aspose.Words का परिचय:
 
@@ -150,14 +143,3 @@ doc.save("output.pdf", aw.SaveFormat.PDF)
 ### मैं Python के लिए Aspose.Words के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप दस्तावेज़ का संदर्भ यहां ले सकते हैं [यहाँ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

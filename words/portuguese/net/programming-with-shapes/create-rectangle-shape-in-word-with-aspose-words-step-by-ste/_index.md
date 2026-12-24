@@ -22,11 +22,6 @@ title: Criar forma retangular no Word com Aspose.Words – Guia passo a passo
 url: /pt/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar forma retangular no Word com Aspose.Words – Guia passo a passo
 
 Já precisou **criar forma retangular** em um arquivo Word mas não sabia por onde começar? Você não está sozinho—desenvolvedores frequentemente perguntam: “como adiciono uma sombra a uma forma e ainda mantenho o documento editável?” Neste tutorial vamos responder isso e também mostrar como **adicionar sombra**, **definir o tamanho da forma** e **salvar o documento Word** tudo em um fluxo contínuo.
@@ -206,8 +201,3 @@ Agora você sabe como **criar forma retangular** em um arquivo Word usando Aspos
 Pronto para o próximo desafio? Experimente substituir o retângulo por uma forma com cantos arredondados, experimente diferentes cores de sombra, ou incorpore a forma dentro de uma célula de tabela. Cada ajuste reforça os mesmos conceitos fundamentais que abordamos aqui.
 
 Se você achou este guia útil, compartilhe, deixe um comentário com suas próprias variações, ou explore nossos outros tutoriais sobre automação Word, como inserir imagens ou gerar tabelas com Aspose.Words. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

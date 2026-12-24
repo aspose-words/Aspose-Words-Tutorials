@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンク
 
 ## 導入
@@ -89,14 +83,3 @@ Aspose.Words for .NET を使えば、Word 文書にハイパーリンクを挿�
 
 ### クラウド サービスに保存されているドキュメントにリンクする必要がある場合はどうすればよいですか?
 URL がアクセス可能であれば、クラウド サービスに保存されているドキュメントを指す URL も含め、任意の URL にリンクできます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

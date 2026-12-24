@@ -54,10 +54,6 @@ title: Save Word as Markdown with Aspose.Words for Python – step‑by‑step g
 url: /python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as Markdown with Aspose.Words for Python – complete guide
 
 If you need to **save Word as Markdown**, this tutorial shows you a ready‑to‑run solution. You’ll see how to convert a DOCX file to a markdown (`.md`) file, export Word to markdown, and handle empty paragraphs the way most documentation tools expect. By the end of the guide you can run a single Python script that produces clean markdown from any Word document.
@@ -258,16 +254,9 @@ Next, explore related topics such as **convert docx to HTML**, **export Word to 
 
 Happy coding, and feel free to experiment with the options to match your exact publishing workflow!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

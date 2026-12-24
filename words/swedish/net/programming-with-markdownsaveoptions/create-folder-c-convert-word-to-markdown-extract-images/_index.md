@@ -23,10 +23,6 @@ title: Skapa mapp C# – Konvertera Word till Markdown och extrahera bilder
 url: /sv/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa mapp C# – Konvertera Word till Markdown & Extrahera bilder
 
 Har du någonsin behövt **create folder C#** samtidigt som du konverterar ett Word‑dokument till markdown och drar ut varje bild? Du är inte ensam som kliar dig i huvudet över detta. I många automationspipelines hamnar du med att jonglera filsystemuppgifter, formatkonvertering och binär datahantering — allt i ett.  
@@ -264,8 +260,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | Fråga | Svar |
 |----------|--------|
 | **Vad händer om mål‑mappen redan har filer?** | `Directory.CreateDirectory` skriver inte över. Om du behöver en ren körning, ta bort
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

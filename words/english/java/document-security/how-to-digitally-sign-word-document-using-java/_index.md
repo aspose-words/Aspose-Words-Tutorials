@@ -34,10 +34,6 @@ title: How to digitally sign Word document using Java
 url: /java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to digitally sign Word document using Java
 
 If you need to **digitally sign Word document** in a Java application, this guide shows you the exact steps. You’ll see how to add a **digital signature for Word file** and securely **add digital signature to docx** using GroupDocs.Signature (or a similar library).  
@@ -263,17 +259,10 @@ You now know how to **digitally sign Word document** using Java, from loading th
 
 Feel free to experiment with different certificate types, signature policies, or even switching to `SignatureType.CMS` if you need a detached CMS signature instead of XML‑DSig. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

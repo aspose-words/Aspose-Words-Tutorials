@@ -22,10 +22,6 @@ title: إنشاء مستند Word فارغ باستخدام Aspose.Words – د�
 url: /ar/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ – دليل C# الكامل
 
 هل تساءلت يومًا كيف **create blank word document** برمجيًا دون فتح Microsoft Word؟ أنت لست وحدك. في العديد من مشاريع الأتمتة نحتاج إلى ملف .docx جديد، نضع شكلًا عليه، نضيف لهذا الشكل ظلًا جميلًا، ثم **save word with shape** للاستخدام لاحقًا.  
@@ -211,8 +207,3 @@ rectangleShape.FillColor = Color.LightBlue;
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، وبرمجة سعيدة!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

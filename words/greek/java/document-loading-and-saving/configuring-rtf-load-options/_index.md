@@ -11,12 +11,6 @@ url: /el/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Επιλογών Φόρτωσης RTF στο Aspose.Words για Java
 
 ## Εισαγωγή στη Διαμόρφωση Επιλογών Φόρτωσης RTF στο Aspose.Words για Java
@@ -117,11 +111,3 @@ doc.save("Your Directory Path" + "WorkingWithRtfLoadOptions.RecognizeUtf8Text.rt
 **Τελευταία Ενημέρωση:** 2025-12-20  
 **Δοκιμή Με:** Aspose.Words for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ar/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java
 
 في هذا البرنامج التعليمي ستقوم **بإنشاء مخطط عمودي** داخل مستندات Word مباشرةً باستخدام Aspose.Words for Java. سنستعرض إنشاء أنواع مختلفة من المخططات، إضافة سلاسل متعددة، تنسيق تسميات بيانات المخطط، تغيير نوع المحور، وحتى إخفاء محور المخطط عندما تحتاج إلى مظهر أنظف. في النهاية ستحصل على نهج جاهز للإنتاج لتضمين مخططات غنية في مستنداتك.
@@ -178,11 +172,3 @@ doc.save("Your Directory Path" + "WorkingWithCharts.NumberFormatForAxis.docx");
 **آخر تحديث:** 2025-12-13  
 **تم الاختبار مع:** Aspose.Words for Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

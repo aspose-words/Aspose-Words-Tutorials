@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatear párrafos con Aspose.Words
 Esta guía ofrece un ejemplo de cómo dar formato a párrafos en un documento de Word con Aspose.Words para .NET. Aprenderá a configurar diversas opciones de formato de párrafo, como la alineación, la sangría y el espacio entre párrafos. El ejemplo ilustra el uso de las clases Document y DocumentBuilder, lo que permite crear documentos bien estructurados mediante programación.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 1. Descargue Aspose.Words para .NET: Visite el sitio [Sitio web de Aspose](https://www.aspose.com/downloads/words/net) para descargar la última versión de Aspose.Words para .NET.
 
@@ -41,13 +29,6 @@ Esta guía ofrece un ejemplo de cómo dar formato a párrafos en un documento de
 5. Solicitar licencia (opcional):  
    Para utilizar la versión completa, [solicitar una licencia](https://purchase.aspose.com/temporary-license/) o utilizar un [prueba gratuita](https://releases.aspose.com/words/net/).  
 
-
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

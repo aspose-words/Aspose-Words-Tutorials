@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # هيكل الوثيقة والتلاعب بالمحتوى
-
 
 ## مقدمة إلى بنية المستندات ومعالجة المحتوى في دروس Aspose.Words
 
@@ -70,13 +63,3 @@
 حسّن مظهر المستندات باستخدام Aspose.Words Python! تعلّم خطوة بخطوة كيفية إنشاء وتخصيص مربعات النص في مستندات Word. حسّن تصميم وتنسيق وتنسيق المحتوى لمستندات جذابة.
 ### [فتح الأتمتة المتقدمة باستخدام وحدات الماكرو VBA في مستندات Word](./document-vba-macros/)
 أطلق العنان لأتمتة متقدمة في مستندات Word باستخدام واجهة برمجة تطبيقات Aspose.Words Python ووحدات ماكرو VBA. تعلّم خطوة بخطوة باستخدام الكود المصدري والأسئلة الشائعة. حسّن إنتاجيتك الآن. للوصول، تفضل بزيارة [الرابط].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

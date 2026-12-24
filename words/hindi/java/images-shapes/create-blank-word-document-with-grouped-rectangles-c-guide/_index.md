@@ -54,10 +54,6 @@ title: समूहित आयतों के साथ खाली वर�
 url: /hi/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खाली Word दस्तावेज़ बनाएं जिसमें समूहित आयतें हों – C# गाइड
 
 क्या आपको कभी **खाली Word दस्तावेज़ बनाना** पड़ा है जिसमें पहले से ही कुछ आकृतियाँ हों, लेकिन आप नहीं जानते थे कि उन्हें कैसे सुगमता से समूहित किया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग या टेम्पलेट‑जनरेशन परिदृश्यों में आप एक साफ़ कैनवास चाहते हैं जिसमें कुछ आयतें प्लेसहोल्डर के रूप में हों, और आप चाहते हैं कि वे एक इकाई के रूप में साथ‑साथ चलें।
@@ -255,8 +251,3 @@ Aspose.Words फ़ाइल फ़ॉर्मेट को एब्स्ट�
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

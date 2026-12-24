@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thư mục phông chữ
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Aspose.Words hỗ trợ nhiều định dạng tệp, bao gồm DOCX, DOC, PDF, 
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Words?
 
 Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) từ trang web Aspose để dùng thử đầy đủ tính năng của Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

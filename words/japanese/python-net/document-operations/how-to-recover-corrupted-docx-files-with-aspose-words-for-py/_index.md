@@ -33,10 +33,6 @@ title: Aspose.Words for Python を使用して破損した docx ファイルを�
 url: /ja/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python を使用した破損した docx ファイルの復元方法
 
 破損した **docx** ファイルを **復元** する必要がある場合、Aspose.Words for Python を使用すれば簡単です。このチュートリアルでは、**リカバリモードを有効化**し、損傷したドキュメントを読み込み、**ページ数を確認**して **Word ドキュメントの復元** 操作が成功したことを確認する方法を示します。
@@ -201,7 +197,6 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 
 *破損した DOCX ファイルの復元、リカバリモードの有効化、ページ数での成功確認方法を学びました。これらのパターンを活用して、文書処理サービスをレジリエントかつユーザーフレンドリーに保ちましょう。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -209,8 +204,3 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 - [破損した DOCX の復元 – リカバリモード有効化とページ取得の完全ガイド](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [docx の復元方法 – リカバリモード設定と破損した Word ファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [docx の復元方法 – リカバリモード有効化と警告の読み取り](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

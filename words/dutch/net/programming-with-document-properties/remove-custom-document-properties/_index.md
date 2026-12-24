@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste documenteigenschappen verwijderen
 
 ## Invoering
@@ -116,14 +110,3 @@ Bekijk de [documentatie](https://reference.aspose.com/words/net/) voor meer tuto
 
 ### 5. Hoe kan ik een licentie voor Aspose.Words voor .NET aanschaffen?
 Je kan [een licentie kopen](https://purchase.aspose.com/buy) rechtstreeks van de Aspose-website.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

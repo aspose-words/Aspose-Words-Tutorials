@@ -23,12 +23,6 @@ title: Cách khôi phục docx – Hướng dẫn đầy đủ để đọc các
 url: /vi/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khôi phục docx – Hướng dẫn đầy đủ để Đọc các tệp Word bị hỏng
 
 Bạn đã bao giờ tự hỏi **how to recover docx** các tệp mà không mở được chưa? Điều này xảy ra với ai cũng có thể—có thể do mất điện giữa chừng khi lưu hoặc một lỗi mạng bất ngờ khiến tài liệu Word của bạn bị hỏng. Tin tốt là bạn không cần phải xóa bỏ tệp; bạn có thể đọc chương trình tệp Word bị hỏng và trích xuất những phần còn có thể cứu được.
@@ -184,8 +178,3 @@ Bạn đã có câu trả lời toàn diện, từ đầu đến cuối cho **ho
 Tiếp theo bạn có thể thử thay `RecoveryMode.RECOVER_WITH_WARNINGS` bằng `RECOVER_SILENTLY` trong một công việc batch có lưu lượng cao, hoặc thử trích xuất chỉ văn bản thuần bằng `doc.getText()`. Bạn cũng có thể khám phá việc chuyển đổi tài liệu đã khôi phục sang PDF hoặc HTML—cả hai đều chỉ một dòng lệnh với Aspose.Words.
 
 Có thêm câu hỏi về việc khôi phục tài liệu Word, hoặc muốn biết cách xử lý tệp được mã hóa? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

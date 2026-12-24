@@ -77,23 +77,11 @@ og_description: Lär dig att bädda in en klickbar länk i en Word‑kommentar o
 og_image_alt: Guide som visar hur man lägger till en kommentar med en klickbar hyperlänk i ett Word‑dokument och exporterar den som en PDF‑annotation med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Hyperlink‑kommentar och exportera som PDF‑annotation med Aspose.Words för .NET
 I den här handledningen får du se hur man skapar ett Word‑dokument, infogar en kommentar som innehåller en klickbar hyperlänk till en extern webbplats, konfigurerar kommentaren så att den visas som en PDF‑annotation, exporterar dokumentet till PDF och verifierar den resulterande PDF‑filen. Den steg‑för‑steg‑koden låter dig lägga till rika, länkintegrerade kommentarer och bevara dem vid konvertering till PDF, vilket gör det enkelt att dela interaktiva anteckningar med läsarna.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Ja—varje `Comment` du lägger till i ett stycke kan innehålla sitt eget `I
 
 **Q: Hur verifierar jag att hyperlänken i kommentaren faktiskt fungerar efter att PDF‑filen har genererats?**  
 A: Öppna den genererade PDF‑filen, lokalisera kommentaranotation (vanligtvis visas den som en notikon), klicka på den för att visa kommentartexten och klicka sedan på den blå understrukna länken; den bör öppna mål‑URL:en i en webbläsare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

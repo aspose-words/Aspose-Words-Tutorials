@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med intervall
 
 Handledningarna i Aspose.Words för .NET "Ordbehandling med områden" är en omfattande resurs för att lära dig hur man manipulerar och arbetar med textintervall i Word-dokument. Dessa handledningar guidar dig genom praktiska exempel och visar hur du markerar, kopierar, flyttar och tar bort textintervall, samt hur du tillämpar specifik formatering på dessa områden.
@@ -26,14 +20,3 @@ Oavsett om du är nybörjare eller en erfaren utvecklare, kommer dessa handledni
 | --- | --- |
 | [Områden Ta bort text i Word-dokument](./ranges-delete-text/) | Lär dig hur du tar bort text från ett område i ett Word-dokument med Aspose.Words för .NET med den här steg-för-steg-handledningen. Perfekt för C#-utvecklare. |
 | [Hämta text i Word-dokument i intervall](./ranges-get-text/) | Extrahera text från Word-dokument utan ansträngning med Aspose.Words för .NET. Följ vår detaljerade guide för att enkelt komma igång. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

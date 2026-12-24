@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojit se k nové stránce
 
 ## Zavedení
@@ -103,14 +97,3 @@ Aspose.Words podporuje přidávání maker a polí formulářů do dokumentů a 
 
 ### Mohu automatizovat úlohy přidávání dokumentů v dávkovém procesu pomocí Aspose.Words?
 Aspose.Words pro .NET umožňuje automatizovat úlohy přidávání dokumentů v dávkových procesech, což zvyšuje produktivitu při správě dokumentů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

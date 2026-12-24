@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och formatera ett Word-dokument i Aspose.Words
 Aspose.Words för .NET ger utvecklare möjlighet att enkelt skapa, modifiera och formatera Word-dokument programmatiskt. Det här exemplet visar ett enkelt men kraftfullt sätt att skapa ett Word-dokument, tillämpa ett styckeformat för "Titel" och spara det i .docx-format. Oavsett om du bygger en dokumentautomationslösning eller bara utforskar Aspose.Words-funktioner är den här guiden en perfekt utgångspunkt. Följ stegen nedan för att komma igång med dokumentformatering i .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 1. Ladda ner Aspose.Words för .NET:  
    Hämta den senaste versionen från [Aspose.Words för .NET nedladdningssida](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words för .NET ger utvecklare möjlighet att enkelt skapa, modifiera och
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Tworzenie dostępnego PDF w Javie – Kompletny przewodnik po tagowaniu
 url: /pl/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dostępnych plików PDF w Javie – Kompletny przewodnik po tagowaniu
 
 Zastanawiałeś się kiedyś, jak **tworzyć dostępne pliki PDF** bezpośrednio w kodzie Java? Nie jesteś sam. Wielu programistów musi obsługiwać użytkowników korzystających z czytników ekranu, a różnica między zwykłym PDF a dostępny może być ogromna. W tym samouczku przeprowadzimy Cię przez **to, jak tagować PDF pod kątem dostępności**, pokażemy **jak tworzyć PDF z tagami** przy użyciu Aspose PDF for Java oraz ujawnimy dokładne kroki **dodawania tagów dostępności do PDF**, aby każdy czytnik otrzymał te same informacje.
@@ -219,15 +215,8 @@ Jeśli którykolwiek z tych elementów brakuje, sprawdź ponownie powyższe krok
 
 ## Pełny działający przykład (gotowy do kopiowania i wklejenia)
 
-
-
 ## Powiązane samouczki
 
 - [Utwórz dostępny PDF z Word – konwersja do PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Utwórz dostępny PDF z DOCX – kompletny przewodnik](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

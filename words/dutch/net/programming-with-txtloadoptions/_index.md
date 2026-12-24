@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met tekstlaadopties
 
 De tutorials van Aspose.Words voor .NET leiden je door verschillende functies en aspecten van tekstverwerking met Aspose.Words, een krachtige bibliotheek voor het verwerken van Word-documenten. De tutorial "Tekstverwerking met TxtLoadOptions" laat je zien hoe je tekstbestanden in Aspose.Words laadt en bewerkt. Je leert hoe je laadopties opgeeft, tekst uit een tekstbestand extraheert en invoegt in een Word-document, en andere tekstverwerkingsbewerkingen uitvoert.
@@ -27,14 +21,3 @@ Met Aspose.Words kunt u effectief taken voor de verwerking van Word-documenten a
 | [Nummering detecteren met spaties](./detect-numbering-with-whitespaces/) | Ontdek hoe u Aspose.Words voor .NET kunt gebruiken om nummering met spaties in plattetekstdocumenten te detecteren en ervoor te zorgen dat uw lijsten correct worden herkend. |
 | [Opties voor het verwerken van spaties](./handle-spaces-options/) | Leer hoe u met Aspose.Words voor .NET omgaat met voorloop- en volgspaties in tekstdocumenten. Deze tutorial biedt een handleiding voor het opschonen van tekstopmaak. |
 | [Documenttekstrichting](./document-text-direction/) | Leer hoe u de tekstrichting in een document in Word instelt met Aspose.Words voor .NET met deze stapsgewijze handleiding. Perfect voor talen die van rechts naar links worden geschreven. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

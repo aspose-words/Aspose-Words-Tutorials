@@ -37,10 +37,6 @@ title: Cách tạo tài liệu Word trống với điều khiển nội dung vă
 url: /vi/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống với một plain text content control trong C#
 
 Nếu bạn cần **tạo tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Words cho .NET, bạn có thể bắt đầu với một tệp rỗng, chèn một plain‑text StructuredDocumentTag (SDT), đặt tiêu đề cho nó và thêm một placeholder hữu ích — tất cả trong vài dòng C#.
@@ -191,8 +187,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word mới và chèn content control trong C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Tạo tài liệu Word bằng lập trình – thêm content control và placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Cách Thêm Content Control và Tạo Tài liệu Word với Aspose – Hoàn chỉnh](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

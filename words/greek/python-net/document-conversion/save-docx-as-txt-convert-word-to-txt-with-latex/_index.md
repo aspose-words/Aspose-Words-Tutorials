@@ -30,10 +30,6 @@ title: Αποθήκευση docx ως txt – μετατροπή Word σε TXT �
 url: /el/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως txt – Μετατροπή Word σε TXT με LaTeX
 
 Έχετε ποτέ χρειαστεί να **save docx as txt** αλλά να ανησυχείτε ότι οι εξισώσεις σας θα χαθούν στη μετάφραση; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν προσπαθούν να **convert word to txt** και να διατηρήσουν τα μαθηματικά ανέπαφα.  
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 
 - [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Πώς να Εξάγετε LaTeX από Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

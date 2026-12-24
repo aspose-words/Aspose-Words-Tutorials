@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une table des matières dans un document Word
 
 ## Introduction
@@ -136,14 +130,3 @@ Oui, Aspose.Words assure la compatibilité avec différentes versions des format
 
 ### Où puis-je trouver plus d'aide et de support pour Aspose.Words ?
 Pour plus d'assistance, visitez le [Forum Aspose.Words](https://forum.aspose.com/c/words/8) ou consultez le [documentation officielle](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

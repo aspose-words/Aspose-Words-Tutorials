@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 克隆Word文檔
 
 ## 介紹
@@ -124,14 +118,3 @@ using Aspose.Words;
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學？
 
 查看 [文件](https://reference.aspose.com/words/net/) 和 [Aspose 社群論壇](https://forum.aspose.com/c/words/8) 獲得更多資源和支持。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

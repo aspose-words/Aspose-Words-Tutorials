@@ -7,12 +7,6 @@ url: /vi/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Tích Hợp AI & Machine Learning cho Aspose.Words Java
 
 Việc tích hợp **AI** vào quy trình tài liệu của bạn không còn là một khái niệm tương lai—đó là cách thực tiễn để tăng năng suất và tạo ra các giải pháp *xử lý tài liệu thông minh*. Trong hướng dẫn này, bạn sẽ học **cách tích hợp AI** với Aspose.Words cho Java, cho phép các tính năng như trích xuất dữ liệu dựa trên AI, tạo nội dung, và thậm chí dịch tài liệu bằng các mô hình machine‑learning hiện đại.
@@ -109,11 +103,3 @@ A: Đối với hầu hết các trường hợp, các mô hình đã được �
 **Last Updated:** 2025-11-25  
 **Tested With:** Aspose.Words for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

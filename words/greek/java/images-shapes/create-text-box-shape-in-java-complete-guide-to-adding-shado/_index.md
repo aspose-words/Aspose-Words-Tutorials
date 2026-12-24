@@ -65,10 +65,6 @@ title: Δημιουργία σχήματος πλαισίου κειμένου �
 url: /el/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σχήματος Πλαισίου Κειμένου σε Java – Πλήρης Οδηγός για Προσθήκη Σκιών
 
 Έχετε αναρωτηθεί ποτέ πώς να **create text box shape** σε Java και να του δώσετε μια κομψή σκιά πτώσης; Δεν είστε μόνοι. Είτε δημιουργείτε αναφορές, είτε ετοιμάζετε διαφημιστικά φυλλάδια, είτε απλώς πειραματίζεστε με το στυλ εγγράφων, ένα πλαίσιο κειμένου με σκιά μπορεί να κάνει το αποτέλεσμα σας να φαίνεται πολύ πιο επαγγελματικό.
@@ -270,8 +266,3 @@ public class ShadowEffectDemo {
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

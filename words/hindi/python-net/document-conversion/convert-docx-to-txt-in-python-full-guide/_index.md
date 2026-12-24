@@ -50,10 +50,6 @@ title: Python में docx को txt में परिवर्तित �
 url: /hi/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में docx को txt में बदलें – पूर्ण गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से **convert docx to txt** करना है, तो यह गाइड आपको Python और Aspose.Words लाइब्रेरी का उपयोग करके पूरी प्रक्रिया से परिचित कराएगा। चाहे आप एक दस्तावेज़‑प्रसंस्करण पाइपलाइन बना रहे हों या केवल विश्लेषण के लिए docx फ़ाइलों से टेक्स्ट निकालना चाहते हों, आप सीखेंगे कि Word को साधारण टेक्स्ट के रूप में कैसे सहेजें और यहाँ तक कि **export word equations to LaTeX** भी करें।
@@ -204,8 +200,3 @@ A: Aspose.Words `SaveFormat.MARKDOWN` को सपोर्ट करता ह
 
 - [Convert docx to txt – Word को साधारण टेक्स्ट के रूप में सहेजने का पूर्ण गाइड](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Save docx as txt – C# के साथ Word Math को LaTeX में निर्यात](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words Java 掌握表格中的垂直和水平单元格合并
 
 ## 介绍
@@ -197,13 +190,3 @@ A2：Aspose.Words 会统一处理不同格式的格式。请确保在转换之�
 
 **Q3：合并带有图像或复杂内容的单元格是否有限制？**
 A3：基本文本可以无缝运行，但要确保任何复杂元素在合并过程中保持其格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

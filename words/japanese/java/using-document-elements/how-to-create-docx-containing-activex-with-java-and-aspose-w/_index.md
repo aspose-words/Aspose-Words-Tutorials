@@ -52,10 +52,6 @@ title: Java と Aspose.Words を使用して ActiveX を含む docx を作成す
 url: /ja/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Words を使用して ActiveX を含む docx を作成する方法
 
 ActiveX を含む docx を作成する必要がある場合、このガイドでは完全なソリューションを示します。Aspose.Words for Java を使用して Word ファイルに **insert ActiveX command button** を挿入する方法を学び、結果を Microsoft Word で開くことができる .docx として保存します。
@@ -247,8 +243,3 @@ public class ActiveXDocxCreator {
 - [Aspose.Words for Java で OLE オブジェクトと ActiveX コントロールを使用する](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Aspose.Words for Java で DocumentBuilder を使用してフォーム フィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

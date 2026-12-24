@@ -37,10 +37,6 @@ title: Hogyan adjon hozzá ActiveX-et, és szúrjon be egy kördiagramot egy Wor
 url: /hu/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá ActiveX-et és szúrjon be egy kördiagramot egy Word dokumentumba
 
 Ha **hogyan adjon hozzá ActiveX** vezérlőket és ágyazzon be egy diagramot egy Word dokumentumba, ez a bemutató egy teljes, futtatható megoldást mutat. Az Aspose.Words segítségével elhelyezhet egy ActiveX **CommandButton**-t, létrehozhat egy kördiagramot, kiemelhet egy szeletet, és végül **DOCX-ként menthet** csak néhány C# sorral.
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
 - [Egyszerű oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Buborékdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

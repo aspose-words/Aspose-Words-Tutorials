@@ -36,10 +36,6 @@ title: Python का उपयोग करके एक्सेसिबिल
 url: /hi/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके एक्सेसिबिलिटी के साथ docx को pdf में कैसे बदलें
 
 यदि आपको **docx को pdf में बदलना** है और परिणामी फ़ाइल को एक्सेसिबल रखना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप सीखेंगे कि **word दस्तावेज़ को pdf के रूप में निर्यात** कैसे किया जाए PDF/UA‑1 अनुपालन के साथ Aspose.Words for Python का उपयोग करके।
@@ -176,8 +172,3 @@ Happy coding!
 - [save docx as pdf with Python – convert docx to pdf and export shapes](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [Convert docx to pdf – Complete Guide for Accessible PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Convert DOCX to PDF – Generate Accessible PDF (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

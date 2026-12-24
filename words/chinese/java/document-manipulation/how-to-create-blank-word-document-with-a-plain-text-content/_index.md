@@ -34,10 +34,6 @@ title: 如何在 C# 中创建带有纯文本内容控件的空白 Word 文档
 url: /zh/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建带有纯文本内容控件的空白 Word 文档
 
 如果你需要**以编程方式创建空白 Word 文档**，本指南将手把手教你实现。使用 Aspose.Words for .NET，你可以从一个空文件开始，插入一个纯文本 StructuredDocumentTag（SDT），为其设置标题，并添加一个有用的占位符——全部只需几行 C# 代码。
@@ -183,7 +179,6 @@ myDoc.Save("OrderForm.docx");
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
@@ -191,8 +186,3 @@ myDoc.Save("OrderForm.docx");
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

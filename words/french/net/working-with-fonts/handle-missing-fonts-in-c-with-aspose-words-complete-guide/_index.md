@@ -25,10 +25,6 @@ title: Gérer les polices manquantes en C# avec Aspose.Words – Guide complet
 url: /fr/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les polices manquantes en C# avec Aspose.Words – Guide complet
 
 Vous avez déjà eu besoin de **gérer les polices manquantes** lors du chargement d’un document Word en C# et vous vous êtes demandé pourquoi le rendu était étrange ? Vous n’êtes pas le seul. Lorsqu’un fichier source fait référence à une police qui n’est pas installée sur la machine, Aspose.Words la remplace silencieusement par une autre, ce qui peut casser votre mise en page ou votre identité visuelle.  
@@ -211,8 +207,3 @@ Vous savez maintenant **comment gérer les polices manquantes** en C# avec Aspos
 À partir d’ici, vous pourriez explorer **l’incorporation des polices manquantes** (`FontSettings.SubstitutionSettings`) ou **le téléchargement automatique depuis un serveur de polices d’entreprise**—deux extensions naturelles du modèle que nous venons de créer.
 
 Vous avez d’autres questions sur **l’avertissement de police Aspose.Words**, **C# LoadOptions**, ou **le chargement de documents avec des polices manquantes** ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

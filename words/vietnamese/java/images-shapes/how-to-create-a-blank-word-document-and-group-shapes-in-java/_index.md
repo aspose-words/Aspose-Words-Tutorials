@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word trống và nhóm các hình dạng trong Ja
 url: /vi/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java
 
 Nếu bạn cần **tạo một tài liệu Word trống** và sau đó sắp xếp nhiều đối tượng vẽ, hướng dẫn này sẽ cho bạn biết chính xác cách thực hiện. Sử dụng Aspose.Words for Java, bạn có thể chèn một group shape, thêm một rectangle shape, vẽ một đường line, và kiểm soát kích thước cũng như vị trí của mỗi hình dạng — tất cả trong một chương trình có thể chạy được.
@@ -200,8 +196,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo rectangle shape trong Word bằng Java – Hướng dẫn đầy đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Tạo tài liệu Word Java – Thêm rectangle shape với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

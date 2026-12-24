@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentummódosítások nyomon követése és felülvizsgálata
-
 
 dokumentumok felülvizsgálata és nyomon követése kulcsfontosságú szempontok az együttműködésen alapuló munkakörnyezetekben. Az Aspose.Words for Python hatékony eszközöket biztosít a dokumentumok felülvizsgálatának hatékony nyomon követéséhez és felülvizsgálatához. Ebben az átfogó útmutatóban lépésről lépésre megvizsgáljuk, hogyan érhető el ez az Aspose.Words for Python használatával. A bemutató végére szilárd ismeretekkel fog rendelkezni arról, hogyan integrálhatja a felülvizsgálatkövetési funkciókat a Python alkalmazásaiba.
 
@@ -131,14 +124,3 @@ Igen, a módosítási előzmények megőrződnek, amikor az Aspose.Words segíts
 ### Hogyan tudom programozottan elfogadni vagy elutasítani a módosításokat?
 
 Az Aspose.Words API-függvényeivel programozottan elfogadhatja vagy elutasíthatja az egyes verziókat a verziógyűjteményben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Включить режим восстановления — восста
 url: /ru/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включить режим восстановления – восстановление повреждённого документа Word
 
 Когда‑то пытались открыть **повреждённый docx** и получали диалог ошибки? Это раздражает, особенно если файл содержит недели работы. К счастью, Aspose.Words предоставляет возможность *включить режим восстановления*, чтобы попытаться спасти содержимое без ручного копирования‑вставки.
@@ -239,15 +235,8 @@ Recovered document saved to: C:\Temp\recovered.docx
 
 Мы только что показали, как **включить режим восстановления** в Aspose.Words, загрузить повреждённый `docx` и **восстановить данные повреждённого документа Word** в новый файл. Та же схема позволяет *восстанавливать повреждённый docx‑файл* в пакетных заданиях, автоматических вложениях электронной почты или
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj separator stylu akapitu w dokumencie Word
-
 
 ## Wstęp
 
@@ -108,14 +101,3 @@ Możesz uzyskać wsparcie od [Forum Aspose.Words](https://forum.aspose.com/c/wor
 
 ### Czy mogę używać Aspose.Words za darmo?
 Aspose.Words oferuje [bezpłatny okres próbny](https://releases.aspose.com/) i również zapewnia [licencje tymczasowe](https://purchase.aspose.com/temporary-license/) do oceny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التوقيعات الرقمية في المستندات
 
 ## مقدمة
@@ -157,14 +151,3 @@ DigitalSignatureUtil.sign(getArtifactsDir() + "SignDocuments.SignatureLineProvid
 
 ### أين يمكنني معرفة المزيد عن Aspose.Words؟
 يمكنك استكشاف [توثيق Aspose.Words](https://reference.aspose.com/words/java/) لمزيد من التفاصيل والميزات المتقدمة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

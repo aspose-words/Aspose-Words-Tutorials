@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perlindungan Kata Sandi Dalam Dokumen Word
 
 ## Perkenalan
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Terakhir, mari simpan dokumen yang dilindungi ke direktori yang ditentukan.
 
-
 Gunakan `Save` metode untuk menyimpan dokumen Anda. Berikan jalur tempat Anda ingin menyimpan dokumen beserta nama berkasnya.
 
 ```csharp
@@ -119,15 +112,3 @@ Tentu saja! Anda dapat memuat dokumen yang sudah ada menggunakan `Document` kela
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Words?
 
 Anda dapat menemukan dokumentasi lebih lanjut di [Halaman dokumentasi Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

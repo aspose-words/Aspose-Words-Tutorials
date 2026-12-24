@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e firma di una nuova riga di firma
 
 ## Introduzione
@@ -123,14 +117,3 @@ Dovrai ottenere un certificato digitale da un'autorità di certificazione attend
 
 ### Come posso verificare la firma digitale nel documento?
 È possibile aprire il documento firmato in Word e andare ai dettagli della firma per verificarne l'autenticità e l'integrità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

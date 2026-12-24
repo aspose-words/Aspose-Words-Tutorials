@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में तालिका बनाएँ
 
 ## परिचय
@@ -143,14 +137,3 @@ Aspose.Words प्रदान करता है एक [मुफ्त प�
 
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 यदि आपको सहायता की आवश्यकता है, तो देखें [Aspose.Words फ़ोरम](https://forum.aspose.com/c/words/8) जहां आप प्रश्न पूछ सकते हैं और समुदाय और एस्पोज डेवलपर्स से सहायता प्राप्त कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

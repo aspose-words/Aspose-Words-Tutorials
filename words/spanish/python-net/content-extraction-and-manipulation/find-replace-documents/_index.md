@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas avanzadas de búsqueda y reemplazo en documentos de Word
-
 
 ## Introducción a las técnicas avanzadas de búsqueda y reemplazo en documentos de Word
 
@@ -127,14 +120,3 @@ Sí, puede utilizar comodines y expresiones regulares para realizar operaciones 
 ### ¿Puedo reemplazar texto y mantener un registro de los cambios realizados?
 
 Sí, puedes realizar un seguimiento de los cambios mediante el `revision` Función de Aspose.Words. Permite realizar un seguimiento de todas las modificaciones realizadas en el documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /nl/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbeveiliging met Python - Een stapsgewijze handleiding
-
 
 ## Invoering
 
@@ -208,9 +203,3 @@ Ja, Aspose.Words voor Python stelt u in staat om specifieke secties van een Word
 ### Zijn er best practices voor het implementeren van documentbeveiliging met Aspose.Words voor Python?
 
 Ja, wanneer u documentbeveiliging implementeert met Aspose.Words voor Python, moet u overwegen om sterke wachtwoorden te gebruiken, geschikte encryptiealgoritmen te kiezen, de toegang te beperken tot geautoriseerde gebruikers en de Aspose.Words-bibliotheek regelmatig bij te werken met de nieuwste beveiligingspatches.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

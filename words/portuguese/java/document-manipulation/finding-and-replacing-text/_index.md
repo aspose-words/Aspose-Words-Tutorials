@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Localizando e substituindo texto no Aspose.Words para Java
-
 
 ## Introdução à localização e substituição de texto no Aspose.Words para Java
 
@@ -364,14 +357,3 @@ Sim, você pode substituir o texto dentro dos cabeçalhos e rodapés do seu docu
 ### Para que serve a opção UseLegacyOrder?
 
 O `UseLegacyOrder` opção em `FindReplaceOptions` permite que você use a ordem legada ao executar operações de localizar e substituir. Isso pode ser útil em certos cenários em que o comportamento da ordem legada é desejado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

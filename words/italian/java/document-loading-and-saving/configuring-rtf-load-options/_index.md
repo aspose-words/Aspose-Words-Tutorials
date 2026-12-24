@@ -10,12 +10,6 @@ url: /it/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione delle opzioni di caricamento RTF in Aspose.Words per Java
 
 ## Introduzione alla configurazione delle opzioni di caricamento RTF in Aspose.Words per Java
@@ -135,11 +129,3 @@ Ora sai **come salvare RTF** documenti usando Aspose.Words per Java, come **abil
 **Ultimo aggiornamento:** 2026-02-22  
 **Testato con:** Aspose.Words 24.11 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

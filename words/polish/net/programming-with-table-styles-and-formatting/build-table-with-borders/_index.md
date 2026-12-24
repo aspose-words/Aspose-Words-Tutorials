@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zbuduj tabelę z obramowaniem
 
 ## Wstęp
@@ -117,14 +111,3 @@ Tak, możesz użyć dowolnego koloru obramowania, określając `Color` Własnoś
 
 ### Czy konieczne jest oczyszczenie istniejących granic przed ustaleniem nowych?
 Choć nie jest to obowiązkowe, wyczyszczenie istniejących obramowań przed ustawieniem nowych gwarantuje, że nowe ustawienia obramowań zostaną zastosowane bez żadnych zakłóceń ze strony poprzednich stylów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /sv/java/document-conversion-and-export/using-barcode-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Användning av streckkodsgenerering i Aspose.Words för Java
 
 ## Introduktion till användning av streckkodsgenerering i Aspose.Words för Java
@@ -114,11 +110,3 @@ För omfattande dokumentation och fler kodexempel, besök [Aspose.Words for Java
 **Senast uppdaterad:** 2025-12-11  
 **Testad med:** Aspose.Words för Java 24.12 (latest)  
 **Författare:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

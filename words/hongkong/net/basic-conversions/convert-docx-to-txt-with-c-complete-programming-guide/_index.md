@@ -53,10 +53,6 @@ title: 使用 C# 將 docx 轉換為 txt – 完整程式設計指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將 docx 轉換為 txt – 完整程式指南
 
 曾經需要 **convert docx to txt** 卻不確定如何保留公式嗎？你並不孤單——大多數開發者在文件包含 OfficeMath 物件時會卡住，這些物件會在純文字檔中變成亂碼。
@@ -241,8 +237,3 @@ Another line of text follows the math.
 - [將 docx 儲存為 txt – 使用 C# 匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [將文件儲存為 Txt – 在 C# 中匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [將文件儲存為 TXT – 完整 C# 教程：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

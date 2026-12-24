@@ -55,10 +55,6 @@ title: Aspose.Words for Java を使用して Word 文書にマクロボタンを
 url: /ja/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用して Word 文書にマクロボタンを作成する方法
 
 Word ファイルに **マクロボタンを作成** する必要がある場合、このガイドでは必要な手順を正確に説明します。**コマンドボタンの挿入**、**ボタンテキストの設定**、**マクロのボタンへのリンク** の方法を学び、文書を完全にインタラクティブにします。
@@ -246,8 +242,3 @@ public class MacroButtonDemo {
 - [Java を使用して Word 文書にコマンドボタンを挿入する方法](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Java で Word 文書のボタン位置を設定する方法](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [ActiveX ボタンを Word に挿入 – ボタンキャプションを設定する方法](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

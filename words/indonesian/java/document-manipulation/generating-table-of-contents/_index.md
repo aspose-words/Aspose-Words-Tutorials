@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Daftar Isi di Aspose.Words untuk Java
-
 
 ## Pengantar Pembuatan Daftar Isi di Aspose.Words untuk Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Sekarang Anda memiliki Daftar Isi yang disesuaikan dalam dokumen Anda dengan penghentian tab yang disesuaikan untuk perataan nomor halaman.
 
-
 ## Kesimpulan
 
 Dalam tutorial ini, kami telah mempelajari cara membuat Daftar Isi (TOC) menggunakan Aspose.Words untuk Java, pustaka yang hebat untuk bekerja dengan dokumen Word. TOC yang terstruktur dengan baik sangat penting untuk mengatur dan menavigasi dokumen yang panjang, dan Aspose.Words menyediakan alat untuk membuat dan menyesuaikan TOC dengan mudah.
@@ -108,14 +100,3 @@ Untuk menyertakan lebih banyak level dalam TOC Anda, Anda dapat mengubah kolom T
 ### Dapatkah saya mengubah posisi penghentian tab untuk entri TOC tertentu?
 
 Ya, seperti ditunjukkan dalam contoh kode di atas, Anda dapat mengubah posisi tab stop untuk entri TOC tertentu dengan mengulangi paragraf dan memodifikasi tab stop sebagaimana mestinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

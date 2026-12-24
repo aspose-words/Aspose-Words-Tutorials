@@ -25,11 +25,6 @@ title: Word konvertálása Markdownra – Képek kinyerése C#‑ban
 url: /hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-in-c/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása Markdown formátumba – Képek kinyerése C#-ban
 
 Valaha is elgondolkodtál azon, hogyan **convert Word to Markdown** miközben minden képet kiemelsz egy `.docx` fájlból? Nem vagy egyedül. Sok fejlesztő akad el, amikor tiszta markdown változatra van szüksége egy szerződésről, blogbejegyzésről vagy technikai specifikációról, amely eredetileg Wordben készült. A jó hír? Az Aspose.Words for .NET segítségével néhány kódsorral megteheted, és egy markdown fájlt *plusz* egy mappát kapsz, amely a eredeti képeket tartalmazza.
@@ -213,8 +208,3 @@ Ha készen állsz a továbblépésre, gondolj a következőkre:
 Nyugodtan kísérletezz – cseréld le a callback logikát, finomhangold a mentési beállításokat, vagy integráld egy nagyobb dokumentum‑pipeline‑ba. A lehetőségek végtelenek, és most már egy szilárd alapod van bármely **generate markdown from word** projekthez.
 
 Boldog kódolást, és legyen a markdownod mindig tiszta, a képeid pedig mindig megtalálhatók!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

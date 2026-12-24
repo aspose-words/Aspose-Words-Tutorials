@@ -20,10 +20,6 @@ title: WordからMarkdownをエクスポートする方法 – 完全なC#ガイ
 url: /ja/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Aspose.Words を使用して markdown をエクスポートする方法
 
 Word 文書から **markdown をエクスポート** するときに、貴重な画像を失わない方法を考えたことはありませんか？ あなただけではありません—開発者は常に *「Word を markdown に変換して、画像を安全な場所にホストしたままにできるか？」* と質問します。短い答えは **はい**、長い答えは重い作業を代行してくれるすっきりした C# スニペットです。
@@ -193,8 +189,3 @@ WordToMarkdownConverter.Convert(
 次のステップに進む準備はできましたか？ プレースホルダーの `UploadToCloud` を実際の Azure Blob 呼び出しに置き換える、または大量バッチ向けに非同期アップロードを試すなど、パターンは変わりません。ストレージの詳細だけを差し替えれば完了です。
 
 何か問題があれば下のコメント欄に書き込んでください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

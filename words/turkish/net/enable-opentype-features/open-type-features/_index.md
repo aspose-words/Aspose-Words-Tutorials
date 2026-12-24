@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açık Tip Özellikleri
 
 ## giriiş
@@ -118,14 +112,3 @@ Aspose.Words, .NET Framework, .NET Core ve .NET Standard dahil olmak üzere çe�
 
 ### Satın almadan önce Aspose.Words'ü nasıl deneyebilirim?
 Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/) ve geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

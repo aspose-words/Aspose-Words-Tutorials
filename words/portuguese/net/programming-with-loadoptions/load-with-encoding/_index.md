@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar com codificação em documento do Word
 
 ## Introdução
@@ -96,15 +90,3 @@ Com certeza! O Aspose.Words suporta o carregamento de documentos de fluxos. Voc�
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode visitar o [Fórum de Suporte Aspose.Words](https://forum.aspose.com/c/words/8) para obter ajuda da comunidade e da equipe de suporte da Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

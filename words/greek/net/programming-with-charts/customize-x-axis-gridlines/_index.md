@@ -67,23 +67,11 @@ og_description: Ενεργοποιήστε και προσαρμόστε το χ
 og_image_alt: Οδηγός που δείχνει ένα έγγραφο Word με γράφημα στήλης, όπου οι κύριες γραμμές πλέγματος του κύριου άξονα X επισημαίνονται με προσαρμοσμένο χρώμα χρησιμοποιώντας το Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε τις γραμμές πλέγματος του άξονα X σε γράφημα στήλης χρησιμοποιώντας το Aspose.Words
 Σε αυτό το σεμινάριο θα μάθετε πώς να δημιουργήσετε ένα έγγραφο Word, να εισάγετε ένα γράφημα στήλης, να αντικαταστήσετε τα προεπιλεγμένα δεδομένα του και, στη συνέχεια, να ενεργοποιήσετε τις κύριες γραμμές πλέγματος στον κύριο άξονα X. Θα δείτε επίσης πώς να αλλάξετε το χρώμα των γραμμών πλέγματος ώστε να ταιριάζει με το σχέδιό σας. Ακολουθήστε τον κώδικα βήμα‑βήμα για να έχετε ακριβή έλεγχο της ορατότητας και της μορφοποίησης των γραμμών πλέγματος του άξονα X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Χρησιμοποιήστε το `horizontalAxis.Format.Stroke.Weight` κα�
 
 **Q: Μπορώ να αλλάξω το μοτίβο παύλας των κύριων γραμμών πλέγματος του άξονα X;**  
 A: Ναι, ορίστε το `horizontalAxis.Format.Stroke.DashStyle` σε μια τιμή του enum `DashStyle`, όπως `DashStyle.Dash` ή `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

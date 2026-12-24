@@ -43,10 +43,6 @@ title: 将 Word 方程式转换为 LaTeX – 完整 C# 指南
 url: /zh/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 方程式转换为 LaTeX – 完整 C# 指南
 
 是否曾经需要 **将 Word 方程式转换为 LaTeX**，却不确定该调用哪个 API 才能完成繁重的工作？你并不孤单。许多开发者在尝试从 *.docx* 文件中提取 OfficeMath 对象并将其转换为干净的 LaTeX 标记时会碰壁。
@@ -173,8 +169,3 @@ using (MemoryStream ms = new MemoryStream())
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步探索 API 功能并尝试替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

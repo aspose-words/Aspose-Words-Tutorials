@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng HarfBuzz trong Aspose.Words cho Java
-
 
 Aspose.Words for Java là một API mạnh mẽ cho phép các nhà phát triển làm việc với các tài liệu Word trong các ứng dụng Java. Nó cung cấp nhiều tính năng khác nhau để thao tác và tạo các tài liệu Word, bao gồm cả định hình văn bản. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng HarfBuzz để định hình văn bản trong Aspose.Words for Java.
 
@@ -99,14 +92,3 @@ Có, HarfBuzz tương thích với các ứng dụng Java và có thể dễ dà
 Bạn có thể tìm thấy tài liệu và tài nguyên chi tiết cho Aspose.Words cho Java tại [Tài liệu API Aspose.Words](https://reference.aspose.com/words/java/).
 
 Bây giờ bạn đã hiểu toàn diện về cách sử dụng HarfBuzz trong Aspose.Words cho Java, bạn có thể bắt đầu kết hợp các tính năng định hình văn bản nâng cao vào ứng dụng Java của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

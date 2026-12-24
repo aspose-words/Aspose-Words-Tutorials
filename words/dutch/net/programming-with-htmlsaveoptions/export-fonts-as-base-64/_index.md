@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen exporteren als Base 64
 
 ## Invoering
@@ -86,7 +80,6 @@ Zorg ervoor dat "Rendering.docx" zich in de opgegeven map bevindt.
 
 Om lettertypen als Base64 te exporteren, moeten we de volgende instellingen configureren: `HtmlSaveOptions`.
 
-
 Maak een exemplaar van `HtmlSaveOptions` en stel de `ExportFontsAsBase64` eigendom van `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Stap 4: Sla het document op als HTML
 
 Ten slotte slaan we het document op met de geconfigureerde opties.
-
 
 Gebruik de `Save` methode van de `Document` klasse om uw document op te slaan:
 
@@ -126,15 +118,3 @@ Geen probleem! Aspose.Words voor .NET zal alle in uw document gebruikte letterty
 
 ### Is Aspose.Words voor .NET gratis te gebruiken?
 Aspose.Words voor .NET is een commerciële bibliotheek. U kunt echter een gratis proefversie downloaden van de [Aspose-releases](https://releases.aspose.com/) pagina.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

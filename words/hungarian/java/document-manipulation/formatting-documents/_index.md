@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok formázása az Aspose.Words Java-ban
-
 
 ## Bevezetés a dokumentumok formázásába az Aspose.Words for Java programban
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Következtetés
 
 Ebben a cikkben az Aspose.Words for Java dokumentumformázás különböző aspektusait vizsgáltuk meg. Ezekkel a meglátásokkal felvértezve gyönyörűen formázott dokumentumokat hozhat létre Java alkalmazásaihoz. Ne felejtse el megnézni a következőt: [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/) részletesebb útmutatásért.
@@ -190,14 +182,3 @@ Igen, az Aspose.Words for Java kiváló támogatást nyújt többszintű listák
 ### Hogyan optimalizálhatom az ázsiai szöveg bekezdésközét?
 
 Az ázsiai szövegek bekezdésközét finomhangolhatod az Aspose.Words for Java megfelelő beállításainak módosításával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

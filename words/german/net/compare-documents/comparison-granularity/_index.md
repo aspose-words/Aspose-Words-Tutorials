@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergleichsgranularität im Word-Dokument
 
 Hier ist eine Schritt-für-Schritt-Anleitung zur Erklärung des folgenden C#-Quellcodes, der die Funktion „Granularität in Word-Dokumenten vergleichen“ von Aspose.Words für .NET verwendet.
@@ -115,14 +109,3 @@ A: Aspose.Words für .NET bietet drei Ebenen der Vergleichsgranularität:
 #### F: Wie kann ich die Vergleichsergebnisse mit Granularität auf Zeichenebene interpretieren?
 
 A: Bei der Granularität auf Zeichenebene wird jedes Zeichen in den verglichenen Dokumenten auf Unterschiede analysiert. Die Vergleichsergebnisse zeigen Änderungen auf Zeichenebene, einschließlich Hinzufügungen, Löschungen und Änderungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

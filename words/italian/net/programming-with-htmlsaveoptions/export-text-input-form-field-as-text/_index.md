@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta il campo del modulo di immissione testo come testo
 
 ## Introduzione
@@ -137,15 +131,3 @@ Assolutamente! Aspose.Words offre diverse opzioni per personalizzare l'output HT
 ### Aspose.Words è compatibile con .NET Core?
 
 Sì, Aspose.Words è compatibile con .NET Core, .NET Framework e altre piattaforme .NET.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

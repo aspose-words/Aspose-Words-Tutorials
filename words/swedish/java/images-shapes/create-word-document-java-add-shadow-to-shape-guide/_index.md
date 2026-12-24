@@ -31,10 +31,6 @@ title: Skapa Word-dokument Java – Lägg till skugga på formguide
 url: /sv/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument Java – Guide för att lägga till skugga på form
 
 Har du någonsin behövt **create word document java**‑kod som producerar en polerad DOCX‑fil utan att öppna Microsoft Word? Du är inte ensam. I många företagsapplikationer måste vi generera rapporter, fakturor eller certifikat i farten, och att göra det direkt från Java sparar tid och licenser.  
@@ -195,8 +191,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word-dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Omfattande guide till Word-dokumenthantering](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Spåra ändringar i Word-dokument med Aspose.Words Java: En komplett guide till dokumentrevisioner](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

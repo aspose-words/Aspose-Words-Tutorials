@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 서명 공급자 ID 설정
 
 ## 소개
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### 문서에 서명란이 없으면 어떻게 해야 하나요?
 
 먼저 서명란을 삽입해야 합니다. Aspose.Words는 프로그래밍 방식으로 서명란을 추가하는 메서드를 제공합니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

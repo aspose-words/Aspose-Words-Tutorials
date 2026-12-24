@@ -56,10 +56,6 @@ title: วิธีตั้งค่าตัวเลือกใน Aspose.Wo
 url: /th/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าตัวเลือกใน Aspose.Words for Java – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีตั้งค่าตัวเลือก** สำหรับการโหลดไฟล์ Word รุ่นเก่าใน Java, บทแนะนำนี้จะแสดงขั้นตอนที่ชัดเจน คุณจะได้เรียนรู้วิธีเปลี่ยนการเข้ารหัสเอกสาร, กำหนดค่า source encoding java, และสุดท้าย **บันทึกเป็น docx** ด้วยรูปแบบไฟล์สมัยใหม่.
@@ -235,8 +231,3 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 - [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

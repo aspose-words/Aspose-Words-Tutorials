@@ -61,23 +61,11 @@ og_description: Προσθέστε ένα έτοιμο ραβδόγραμμα σ
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει ένα έγγραφο Word με ένα δείγμα ραβδογράμματος που έχει εισαχθεί χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή δείγματος ραβδογράμματος σε έγγραφο Word χρησιμοποιώντας το Aspose.Words
 Αυτό το εκπαιδευτικό υλικό σας καθοδηγεί στη δημιουργία ενός νέου εγγράφου Word και στην εισαγωγή ενός προεπιλεγμένου ραβδογράμματος με το DocumentBuilder.InsertChart. Θα δείτε επίσης πώς να ανακτήσετε το ενσωματωμένο αντικείμενο Chart για περαιτέρω επεξεργασία. Τέλος, ο οδηγός δείχνει πώς να αποθηκεύσετε το έγγραφο ως αρχείο .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Απλώς αντικαταστήστε το `ChartType.Column` με άλλη
 
 **Q: Πρέπει να καλέσω κάποια επιπλέον μέθοδο για να ενσωματώσω το διάγραμμα πριν αποθηκεύσω το έγγραφο;**  
 A: Όχι—το `docBuilder.InsertChart` ενσωματώνει αυτόματα το διάγραμμα σε ένα `Shape`; η κλήση του `wordDoc.Save` γράφει το διάγραμμα μαζί με το έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

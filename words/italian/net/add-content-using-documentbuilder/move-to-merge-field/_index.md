@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta nel campo unione nel documento Word
 
 ## Introduzione
@@ -127,14 +121,3 @@ Sì, Aspose.Words per .NET è compatibile con .NET Core. Puoi trovare maggiori d
 
 ### Dove posso trovare altri esempi e supporto per Aspose.Words per .NET?
 Per ulteriori esempi e supporto, visita il [Forum Aspose.Words per .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

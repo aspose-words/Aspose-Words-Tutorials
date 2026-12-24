@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Campi modulo Ottieni la raccolta dei campi modulo
 
 ## Introduzione
@@ -105,14 +99,3 @@ La documentazione per Aspose.Words per .NET può essere trovata [Qui](https://re
 
 ### Come posso ottenere supporto per Aspose.Words per .NET?
 Puoi ottenere supporto per Aspose.Words per .NET tramite il loro forum di supporto [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Συνοψίστε έγγραφο Word με το OpenAI API χρησιμ�
 url: /el/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περίληψη εγγράφου Word με το OpenAI API χρησιμοποιώντας C#
 
 Αν χρειάζεστε **περίληψη περιεχομένου εγγράφου Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Φορτώνοντας ένα αρχείο Word με C# και καλώντας την υπηρεσία OpenAI, μπορείτε να δημιουργήσετε σύντομες περιλήψεις σε δευτερόλεπτα. Η λύση λειτουργεί με το επίσημο OpenAI API και το δημοφιλές GroupDocs Viewer SDK, ώστε να έχετε αξιόπιστα αποτελέσματα χωρίς να χρειάζεται να χτίσετε ένα προσαρμοσμένο μοντέλο γλώσσας.
@@ -264,8 +260,3 @@ class Program
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

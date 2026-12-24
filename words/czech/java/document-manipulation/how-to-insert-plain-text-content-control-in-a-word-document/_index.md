@@ -60,10 +60,6 @@ title: Jak vložit ovládací prvek prostého textu do dokumentu Word pomocí C#
 url: /cs/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení ovládacího prvku prostého textu do dokumentu Word pomocí C#
 
 Pokud potřebujete **vložit ovládací prvek prostého textu** do souboru Word, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro .NET. Ať už vytváříte službu pro generování dokumentů nebo automatizujete tvorbu formulářů, níže uvedené kroky vám umožní přidat znovupoužitelnou, editovatelnou oblast, kterou mohou koncoví uživatelé vyplnit.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit ovládací prvek v C# pomocí Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

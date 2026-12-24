@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir espaçamento de células
 
 ## Introdução
@@ -138,14 +132,3 @@ Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

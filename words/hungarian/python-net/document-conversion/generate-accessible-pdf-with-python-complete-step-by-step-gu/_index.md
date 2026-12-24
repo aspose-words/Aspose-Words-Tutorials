@@ -68,10 +68,6 @@ title: Akadálymentes PDF generálása Python‑nal – Teljes lépésről‑lé
 url: /hu/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon Létre Hozzáférhető PDF-et Python‑nal – Teljes Lépésről‑Lépésre Útmutató
 
 Valaha is szüksége volt **hozzáférhető PDF** fájlok generálására Word dokumentumokból, de nem tudta, hogyan felelhet meg a PDF/UA szabványoknak? Nem egyedül van ezzel. Sok iparágban – kormány, oktatás, pénzügy – a valóban hozzáférhető PDF-ek létrehozása nem opcionális, hanem jogi követelmény. Szerencsére az Aspose.Words for Python egyszerűvé teszi a **PDF hozzáférhetővé tételét** néhány kódsorral.
@@ -277,8 +273,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Haladó PDF manipuláció Aspose.Words for Python‑nal: átfogó útmutató](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python PDF manipuláció](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

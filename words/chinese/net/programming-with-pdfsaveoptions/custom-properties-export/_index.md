@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 PDF 文档中的自定义属性
 
 ## 介绍
@@ -95,15 +89,3 @@ Aspose.Words for .NET 支持导出为各种格式，包括 DOCX、HTML、EPUB �
 
 ### 如果遇到问题，我可以在哪里获得支持？
 如需支持，您可以访问 [Aspose.Words 支持论坛](https://forum.aspose.com/c/words/8) 寻求帮助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

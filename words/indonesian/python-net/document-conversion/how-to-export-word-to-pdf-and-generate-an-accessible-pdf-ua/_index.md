@@ -50,10 +50,6 @@ title: Cara mengekspor Word ke PDF dan menghasilkan PDF/UA yang dapat diakses
 url: /id/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Word ke PDF dan menghasilkan PDF/UA yang dapat diakses
 
 Jika Anda perlu mengekspor Word ke PDF sambil menjaga file tetap dapat diakses, panduan ini menunjukkan cara melakukannya dengan Aspose.Words. Anda akan belajar memuat dokumen Word, mengonversi docx ke PDF, dan menghasilkan PDF/UA yang dapat diakses hanya dalam beberapa baris kode.
@@ -235,8 +231,3 @@ Anda kini tahu cara **mengekspor Word ke PDF** dan menghasilkan file yang mematu
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Ekspor Struktur Dokumen Word ke Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Créer un PDF accessible en Java – Guide complet du balisage
 url: /fr/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF accessible en Java – Guide complet du balisage
 
 Vous vous êtes déjà demandé comment **créer des PDF accessibles** directement à partir du code Java ? Vous n'êtes pas seul. De nombreux développeurs doivent servir des utilisateurs qui utilisent des lecteurs d'écran, et la différence entre un PDF ordinaire et un PDF accessible peut être énorme. Dans ce tutoriel, nous allons parcourir **comment baliser un PDF pour l'accessibilité**, vous montrer **comment créer un PDF balisé** avec Aspose PDF for Java, et révéler les étapes exactes pour **ajouter des balises d'accessibilité à un PDF** afin que chaque lecteur puisse obtenir les mêmes informations.
@@ -220,15 +216,8 @@ Si l'un de ces éléments est manquant, revérifiez les étapes ci‑dessus — 
 
 ## Exemple complet fonctionnel (prêt à copier‑coller)
 
-
-
 ## Tutoriels associés
 
 - [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

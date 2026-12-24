@@ -31,10 +31,6 @@ title: DOCX konvertálása PDF‑be az Aspose.Words segítségével – Teljes p
 url: /hu/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF-re az Aspose.Words segítségével – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **convert DOCX to PDF**-t végezhetsz el anélkül, hogy rendezetlen elrendezési problémákkal küzdenél? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja **save Word as PDF**-t, és az eredmény egyáltalán nem hasonlít az eredetire, különösen ha lebegő képek vannak.  
@@ -211,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

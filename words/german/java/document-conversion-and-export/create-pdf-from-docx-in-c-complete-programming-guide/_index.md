@@ -48,10 +48,6 @@ title: PDF aus DOCX in C# erstellen – Vollständiger Programmierleitfaden
 url: /de/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus DOCX in C# erstellen – Vollständiger Programmierleitfaden
 
 ## Schnelle Antworten
@@ -160,8 +156,6 @@ A: Für den produktiven Einsatz ist eine kommerzielle Lizenz erforderlich; eine 
 **Getestet mit:** Aspose.Words 24.11 for .NET  
 **Autor:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -252,11 +246,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [DOCX zu PDF in Java mit Aspose.Words – Dokumentkonvertierung verwenden](/words/java/document-converting/using-document-converting/)
 - [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [PDF aus Word mit Barcode‑Generierung erstellen – Aspose.Words für Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

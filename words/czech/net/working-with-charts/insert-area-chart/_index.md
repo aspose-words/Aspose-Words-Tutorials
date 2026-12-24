@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení plošného grafu do dokumentu Word 
 
 Aspose.Words pro .NET usnadňuje přidávání dynamických a vizuálně atraktivních grafů do dokumentů Wordu. Tento tutoriál ukazuje, jak programově vložit plošný graf do dokumentu Wordu. Poskytnutý podrobný návod zahrnuje inicializaci dokumentu, vložení plošného grafu, přidání datových řad s vlastními datovými body a uložení finálního dokumentu. Ideální pro vývojáře, kteří chtějí vylepšit své pracovní postupy automatizace dokumentů pomocí funkcí pro tvorbu grafů.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 Chcete-li postupovat podle tohoto příkladu, ujistěte se, že máte nainstalovaný Aspose.Words pro .NET. Zde je návod, jak začít:  
@@ -50,12 +38,3 @@ Chcete-li postupovat podle tohoto příkladu, ujistěte se, že máte nainstalov
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

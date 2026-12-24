@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Markdownsaveoptions
-
 
 Words Processing with MarkdownSaveOptions adalah sumber daya mendalam yang memandu Anda melalui Words Processing with MarkdownSaveOptions menggunakan pustaka Aspose.Words untuk .NET. Tutorial ini memberi Anda penjelasan langkah demi langkah, kode sumber lengkap, dan contoh praktis untuk memahami dan menggunakan MarkdownSaveOptions guna mengekspor dokumen Word ke format Markdown. Anda akan mempelajari cara menyesuaikan opsi ekspor, seperti mengelola gambar, menyelaraskan konten tabel, mengonversi gaya, dan banyak lagi. Sumber daya ini penting bagi pengembang yang ingin mengintegrasikan fungsionalitas ekspor Markdown ke dalam aplikasi mereka menggunakan Aspose.Words untuk .NET.
 
@@ -172,13 +165,3 @@ Pelajari cara mengunggah gambar ke CDN saat mengonversi DOCX ke Markdown dengan 
 ### [Aspose docx ke markdown – Panduan Lengkap untuk Mengonversi dan Mengekstrak Gambar](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)
 Pelajari cara mengonversi file DOCX menjadi Markdown dan mengekstrak gambar secara otomatis menggunakan Aspose.Words untuk .NET.
 Pelajari cara mengonversi file DOCX ke Markdown dengan mengekspor bayangan bentuk dan memulihkan dokumen menggunakan Aspose.Words untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تحديد امتداد الملف أثناء تحويل DOCX إلى Mark
 url: /ar/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد امتداد الملف أثناء تحويل DOCX إلى Markdown – دليل كامل
 
 هل تساءلت يومًا كيف **determine file extension** لكل مورد يخرج من ملف DOCX عندما تقوم بتحويله إلى Markdown؟ لست وحدك. في العديد من المشاريع الواقعية نحتاج إلى **convert docx to markdown**، استخراج كل صورة، والحفاظ على المخططات كملفات SVG واضحة—كل ذلك دون الحصول على ملف غامض باسم “resource_3.bin”.  
@@ -246,8 +242,3 @@ namespace DocxToMarkdownDemo
 هل لديك أسئلة حول الحالات الحدية أو ترغب في مشاركة تعديلاتك؟ اترك تعليقًا أدناه، وبرمجة سعيدة!  
 
 ![مخطط تحديد امتداد الملف](determine_file_extension.png){: .align-center alt="مثال على تحديد امتداد الملف"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

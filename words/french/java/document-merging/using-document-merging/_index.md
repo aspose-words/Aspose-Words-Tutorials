@@ -10,12 +10,6 @@ url: /fr/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner plusieurs fichiers DOCX avec Aspose.Words pour Java
 
 Fusionner plusieurs fichiers DOCX est une exigence fréquente lorsque vous devez assembler des rapports, des contrats ou des lettres générées en lot en un seul document soigné. Dans ce tutoriel, vous apprendrez **comment fusionner plusieurs fichiers DOCX** rapidement et de manière fiable avec Aspose.Words pour Java, tout en conservant la mise en forme et en gérant les défis courants tels que les conflits de styles et l’insertion de sauts de page.
@@ -218,11 +212,3 @@ Aspose.Words pour Java donne aux développeurs Java la capacité de **fusionner 
 **Last Updated:** 2026-02-11  
 **Tested With:** Aspose.Words 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

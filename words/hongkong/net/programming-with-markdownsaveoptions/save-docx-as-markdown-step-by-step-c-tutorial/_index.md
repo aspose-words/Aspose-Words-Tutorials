@@ -21,10 +21,6 @@ title: 將 docx 另存為 markdown – 一步一步 C# 教程
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown – 步驟教學 C# 教程
 
 你有沒有想過要如何 **save docx as markdown** 而不抓狂？你並不孤單——開發人員經常需要一個可靠的方式來 **convert word to markdown**，以供靜態網站、文件流水線或無頭 CMS 使用。好消息是？使用 Aspose.Words for .NET 只需三行簡潔程式碼，而且還能控制空段落是否保留在輸出中。
@@ -177,8 +173,3 @@ mdOptions.EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.Keep;
 ---
 
 **祝程式開發愉快！** 若你遇到問題或有更進階情境的想法（例如處理註腳或嵌入圖表），歡迎在下方留言。讓我們持續交流，讓 Markdown 轉換更加順暢。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

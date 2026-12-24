@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina tutte le sezioni
 
 ## Introduzione
@@ -81,14 +75,3 @@ Sì, puoi ottenere supporto dalla community Aspose [Qui](https://forum.aspose.co
 
 ### Cosa succede se ho bisogno di una licenza temporanea?
 Puoi ottenere una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,23 +57,11 @@ og_description: 列グラフを追加し、系列とポイントを確認し、A
 og_image_alt: Aspose.Words for .NET を使用して Word 文書内のチャート系列とデータポイントを検証する方法を示すガイドです。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書内のチャート系列とデータポイントを検証する
 このチュートリアルでは、列グラフを含む Word 文書の生成方法、プログラムで目的のデータ系列を追加する方法、保存前にグラフが期待される系列数とデータポイント数を保持しているかを検証する方法を学びます。これにより、生成したチャートが完全かつ正確であることが保証されます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: 定数 `requiredPointsPerSeries` を系列ごとのチェックに置き換�
 
 **Q: 既に系列が事前に設定されたチャートを含む文書を読み込んだ場合、系列をクリアする必要がありますか？**  
 A: `chartObj.Series.Count` が期待される `requiredSeriesCount` を超える場合にのみ必要です。それ以外の場合は系列を保持し、検証対象の実際の系列数に合わせて `requiredSeriesCount` を調整すれば構いません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 레이아웃
 
 ## 소개
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### 문서에서 워터마크를 제거하려면 어떻게 해야 하나요?
 문서의 모양 컬렉션에서 워터마크를 찾아 호출하면 워터마크를 제거할 수 있습니다. `Remove` 방법.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

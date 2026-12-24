@@ -24,10 +24,6 @@ title: Erişilebilir PDF Oluşturma – Geliştiriciler İçin Adım Adım Rehbe
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişilebilir PDF Oluşturma – Tam C# Öğreticisi
 
 Saatlerce spesifikasyonları incelemeden **erişilebilir PDF** dosyaları nasıl **oluşturulur** diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, ekran okuyucu kullanıcıları için **PDF'yi erişilebilir hâle getirmek** zorunda, ancak API'ler genellikle bir labirent gibi hissettiriyor.  
@@ -209,8 +205,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 Deneyin, birkaç PDF'yi kırın ve ne kadar hızlı PDF/UA kontrollerini geçirebileceğinizi görün. Bir sorunla karşılaşırsanız, `PdfValidator`'ün hata mesajları genellikle çok açıktır—yönergeleri izleyin, yolunuza devam edeceksiniz.
 
 **Belge akışınızı bir üst seviyeye taşımaya hazır mısınız?** Kullanım senaryonuzu yorum olarak bırakın veya erişilebilir hâle getirmeye çalıştığınız zor bir PDF'nin kod parçacığını paylaşın. Kodlamanız keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

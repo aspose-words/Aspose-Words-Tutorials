@@ -7,12 +7,7 @@ weight: 13
 url: /ar/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أشكال وتخطيطات مستندات مثيرة للإعجاب بصريًا
-
 
 ## مقدمة
 
@@ -105,9 +100,3 @@ image.text_wrapping.side = aw.drawing.TextWrappingSide.BOTH
 
 ### هل هناك ميزات أكثر تقدما متوفرة في Aspose.Words لـ Python؟
 نعم، يوفر Aspose.Words for Python مجموعة واسعة من الميزات المتقدمة، بما في ذلك الجداول والرسوم البيانية والارتباطات التشعبية والمزيد، لإنشاء مستندات ديناميكية وجذابة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

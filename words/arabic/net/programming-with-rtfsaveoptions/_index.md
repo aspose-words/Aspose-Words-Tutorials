@@ -7,12 +7,6 @@
 "weight": 1690
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Rtfsaveoptions
 
 صُممت دروس Aspose.Words for .NET لإرشادك خلال استخدام مكتبة Aspose.Words for .NET، التي تُمكّنك من التعامل مع مستندات Word وإدارتها بسهولة وفعالية. يُعلّمك درس "معالجة النصوص باستخدام RTFSaveOptions" كيفية حفظ مستندات Word بتنسيق RTF باستخدام خيارات وإعدادات مُختلفة. ستتعلم كيفية تخصيص التحويل، وإدارة الصور والخطوط، وغير ذلك الكثير. اتبع التعليمات خطوة بخطوة واحصل على نتائج احترافية.
@@ -25,14 +19,3 @@
 | العنوان | الوصف |
 | --- | --- |
 | [حفظ الصور بتنسيق WMF](./saving-images-as-wmf/) تعلّم كيفية حفظ الصور بتنسيق WMF في مستندات Word باستخدام Aspose.Words لـ .NET من خلال دليلنا المفصل خطوة بخطوة. حسّن توافق مستنداتك وجودة صورك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

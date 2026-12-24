@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words for Java 掌握 HTML 和圖片的郵件合併
 
 ## 介紹
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* 從串流中提
 - **支援**： [Aspose 論壇支持](https://forum.aspose.com/c/words/10)
 
 透過遵循本指南，您將能夠在郵件合併專案中充分利用 Aspose.Words for Java，從而輕鬆建立豐富且動態的文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

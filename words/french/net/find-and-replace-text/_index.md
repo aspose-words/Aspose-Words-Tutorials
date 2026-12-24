@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Word - Rechercher et remplacer du texte
 
 Le tutoriel « Rechercher et remplacer du texte » explique comment utiliser les fonctionnalités de recherche et de remplacement de texte pour apporter des modifications rapides et efficaces à vos documents Word. Vous apprendrez à rechercher des mots, des expressions ou des modèles spécifiques et à les remplacer par du nouveau contenu. Grâce à ces techniques, vous pouvez automatiser les tâches d'édition de texte, gagner du temps et améliorer l'efficacité de votre processus de traitement de documents.
@@ -38,13 +32,3 @@ Que vous ayez besoin de remplacer des mots spécifiques, de mettre à jour des m
 | [Comment générer un modèle de document et le remplir avec des données en C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Apprenez à créer un modèle de document Word et à le remplir avec des données en C# à l'aide d'Aspose.Words. |
 | [Comment remplacer les espaces réservés dans les fichiers docx avec Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Apprenez à remplacer les espaces réservés dans les fichiers DOCX à l'aide d'Aspose.Words pour .NET. |
 | [Comment réaliser une fusion de courrier d'un document avec Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Apprenez à fusionner des données dans un document Word à l'aide d'Aspose.Words pour .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

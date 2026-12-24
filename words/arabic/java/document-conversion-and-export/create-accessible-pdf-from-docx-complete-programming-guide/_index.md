@@ -51,10 +51,6 @@ title: إنشاء ملف PDF قابل للوصول من DOCX – دليل برم
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF يمكن الوصول إليه من DOCX – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **إنشاء PDF يمكن الوصول إليه** من مستندات Microsoft Word، فقد وصلت إلى المكان الصحيح. سواء كنت تبني بوابة ذات متطلبات امتثال عالية أو ترغب ببساطة في أن يتمكن كل قارئ—بما في ذلك مستخدمي قارئات الشاشة—من الوصول إلى محتواك، فإن هذا الدرس يشرح لك كيفية تحويل DOCX إلى PDF يلتزم بمعايير الوسوم PDF/UA‑1.
@@ -221,11 +217,6 @@ class Program
 **Tested with:** Aspose.Words 23.12 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ## الأسئلة المتكررة
 
 **س: هل يمكنني استخدام هذا النهج في تطبيق ويب؟**  
@@ -281,11 +272,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [تحويل Docx إلى Pdf في Java دليل خطوة بخطوة كامل](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [حفظ المستند كـ Pdf باستخدام Java دليل خطوة بخطوة كامل](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [إنشاء Pdf من Word دليل خطوة بخطوة لمطوري Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: فتح مستند Word تالف – تعيين وضع الاسترداد 
 url: /ar/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح مستند Word تالف – تعيين وضع الاسترداد في Java
 
 هل حاولت يومًا فتح مستند Word تالف وشاهدت البرنامج يتعطل بسبب استثناء؟ لست وحدك—تلك الملفات .docx المكسورة يمكن أن تكون صداعًا حقيقيًا. الخبر السار هو أن Aspose.Words for Java يمنحك تحكمًا دقيقًا حتى تتمكن من **open corrupted word document** دون تعطل التطبيق، وحتى تقرر ما إذا كنت تريد تحذيرات، أو استرداد صامت، أو رفض صارم.
@@ -183,8 +179,3 @@ try {
 - [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [كيفية مقارنة ملفي Word باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

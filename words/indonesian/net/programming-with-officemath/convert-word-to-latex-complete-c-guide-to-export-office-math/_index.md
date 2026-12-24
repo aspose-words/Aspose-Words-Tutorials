@@ -25,10 +25,6 @@ title: Konversi Word ke LaTeX – Panduan Lengkap C# untuk Mengekspor Office Mat
 url: /id/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Word ke LaTeX – Panduan Lengkap C#
 
 Pernah perlu **mengonversi Word ke LaTeX** tetapi terhambat pada bagian “Office Math”? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba mempertahankan persamaan saat berpindah dari file .docx ke sumber LaTeX. Kabar baiknya? Dengan beberapa baris C# dan Aspose.Words Anda dapat mengotomatiskan seluruh proses—tanpa menyalin‑tempel manual.
@@ -205,8 +201,3 @@ Sekarang Anda tahu **cara mengonversi Word ke LaTeX** menggunakan Aspose.Words, 
 Siap melangkah ke tahap berikutnya? Cobalah memasukkan `.txt` yang dihasilkan ke dalam template LaTeX, otomatisasi kompilasi PDF dengan `pdflatex`, atau jelajahi format Aspose lain seperti `SaveFormat.Pdf` untuk ekspor PDF satu‑klik. Langit adalah batasnya ketika Anda menggabungkan perpustakaan yang kuat dengan strategi konversi yang jelas.
 
 Selamat coding, semoga persamaan Anda selalu terrender dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

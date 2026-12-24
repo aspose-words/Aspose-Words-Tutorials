@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word Belgelerine Şekiller Ekleme
 Bu kılavuz, Word belgelerine metin kutuları gibi şekiller eklemek ve bunları düzenlemek için Aspose.Words for .NET'in nasıl kullanılacağını gösterir. Şekilleri mutlak veya göreceli olarak nasıl konumlandıracağınızı, dönüş açılarını nasıl ayarlayacağınızı ve belgeyi ISO 29500:2008 Transitional DOCX biçiminde nasıl kaydedeceğinizi öğreneceksiniz. `OoxmlSaveOptions`Bu örnek, Word belgelerinde şekillerle çalışmayı basitleştirerek geliştiricilerin görsel olarak çekici içerikleri kolaylıkla oluşturmasını sağlar.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 1. .NET için Aspose.Words'ü indirin:  
    Aspose.Words for .NET'in en son sürümünü şu adresten edinin: [indirme sayfası](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Bu kılavuz, Word belgelerine metin kutuları gibi şekiller eklemek ve bunları
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

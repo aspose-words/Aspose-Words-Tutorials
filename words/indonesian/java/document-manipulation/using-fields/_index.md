@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Fields di Aspose.Words untuk Java
 
- 
 ## Pengantar Penggunaan Fields di Aspose.Words untuk Java
 
 Dalam panduan langkah demi langkah ini, kami akan menjelajahi cara menggunakan kolom di Aspose.Words untuk Java. Kolom merupakan tempat penampung yang ampuh yang dapat menyisipkan data secara dinamis ke dalam dokumen Anda. Kami akan membahas berbagai skenario, termasuk penggabungan kolom dasar, kolom bersyarat, bekerja dengan gambar, dan pemformatan baris bergantian. Kami akan menyediakan cuplikan kode Java dan penjelasan untuk setiap skenario.
@@ -128,14 +121,3 @@ Jika Anda memerlukan bantuan, memiliki pertanyaan, atau mengalami masalah saat m
 ### Apakah Aspose.Words untuk Java kompatibel dengan IDE Java yang berbeda?
 
 Ya, Aspose.Words untuk Java kompatibel dengan berbagai Lingkungan Pengembangan Terpadu (IDE) Java seperti Eclipse, IntelliJ IDEA, dan NetBeans. Anda dapat mengintegrasikannya ke dalam IDE pilihan Anda untuk menyederhanakan tugas pemrosesan dokumen Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

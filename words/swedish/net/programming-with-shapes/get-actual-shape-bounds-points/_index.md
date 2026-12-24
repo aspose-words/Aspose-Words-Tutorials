@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta faktiska formgränspunkter
 
 ## Introduktion
@@ -99,14 +93,3 @@ Uppsättning `shape.AspectRatioLocked = true;` för att bibehålla de ursprungli
 
 ### Är det möjligt att få gränser i andra enheter än poäng?
 Ja, du kan konvertera punkter till andra enheter som tum eller centimeter med hjälp av lämpliga konverteringsfaktorer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

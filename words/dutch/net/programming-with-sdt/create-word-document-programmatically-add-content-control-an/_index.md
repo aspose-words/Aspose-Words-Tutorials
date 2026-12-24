@@ -36,10 +36,6 @@ title: Maak een Word-document programmatisch – voeg een inhoudsbesturingseleme
 url: /nl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑document programmatically maken – content control en placeholder toevoegen
 
 Als je **een Word‑document programmatically wilt maken**, laat deze tutorial je een complete, kant‑klaar werkende oplossing zien. Je ziet hoe je **content control aan Word toevoegt**, het een betekenisvolle titel geeft, en **placeholder‑tekst voor Word instelt** zodat eindgebruikers later gegevens kunnen invullen.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

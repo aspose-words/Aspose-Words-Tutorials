@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从文件应用许可证
 
 ## 介绍
@@ -106,14 +100,3 @@ else
 
 ### 许可证文件是否特定于机器？  
 不，许可证文件不绑定到特定机器。只要符合许可协议的条款，您可以在任何机器上使用它。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

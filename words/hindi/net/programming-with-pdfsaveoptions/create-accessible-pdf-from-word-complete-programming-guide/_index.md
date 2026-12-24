@@ -58,10 +58,6 @@ title: वर्ड से सुलभ PDF बनाएं – पूर्ण 
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Accessible PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **accessible PDF** फ़ाइलें सीधे Word दस्तावेज़ से बनानी पड़ी हैं लेकिन सही सेटिंग्स नहीं पता चल पाई? आप अकेले नहीं हैं—कई डेवलपर्स को यह पता चलने पर रुकावट आती है कि साधारण `doc.Save()` कॉल स्वचालित रूप से PDF/UA‑2 अनुपालन के लिए आवश्यक accessibility जानकारी एम्बेड नहीं करता।  
@@ -293,13 +289,7 @@ namespace AccessiblePdfDemo
 
 ![एक्सेसिबल PDF उदाहरण बनाएं](https://example.com/images/create-accessible-pdf.png "एक्सेसिबल PDF उदाहरण बनाएं")
 
-
 ## आगे आप क्या सीखें?
 
 - [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [एक्सेसिबल PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

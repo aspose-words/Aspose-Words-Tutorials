@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera mellan måttenheter
 
 ## Introduktion
@@ -108,14 +102,3 @@ Ja, du kan anpassa marginaler och andra inställningar för olika avsnitt med hj
 
 ### Vilka andra funktioner erbjuder Aspose.Words?
 Aspose.Words stöder ett brett utbud av funktioner, inklusive dokumentkonvertering, dokumentkoppling och omfattande formateringsalternativ. Kontrollera [dokumentation](https://reference.aspose.com/words/net/) för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

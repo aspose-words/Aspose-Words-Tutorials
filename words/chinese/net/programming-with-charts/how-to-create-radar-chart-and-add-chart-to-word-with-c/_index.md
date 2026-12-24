@@ -32,10 +32,6 @@ title: 如何使用 C# 创建雷达图并将图表添加到 Word
 url: /zh/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 创建雷达图并将图表添加到 Word 中
 
 如果您需要在 Word 文件中 **create radar chart**，本指南将带您完成整个过程。您将学习如何 **generate blank word document**，插入雷达图，**set chart size word**，以及启用轴刻度——全部只需几行 C# 代码。
@@ -201,8 +197,3 @@ namespace RadarChartDemo
 - [在 Word 文档中插入散点图](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
 - [在 Word 文档中隐藏图表轴](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

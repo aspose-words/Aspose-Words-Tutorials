@@ -32,10 +32,6 @@ title: Configurer les LoadOptions pour les avertissements – Guide complet Java
 url: /fr/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurer LoadOptions pour les avertissements – Guide complet Java
 
 Vous avez déjà eu besoin de **configurer LoadOptions pour les avertissements** lors de l'ouverture d'un document Word avec Aspose.Words for Java ? Vous n'êtes pas seul. De nombreux développeurs rencontrent un problème lorsqu'une police manquante est remplacée silencieusement, laissant le PDF final avec une apparence non conforme à la marque. La bonne nouvelle ? En branchant un **callback d'avertissement Java** dans votre `LoadOptions`, vous pouvez capturer chaque alerte de substitution de police dès qu'elle se produit.
@@ -253,7 +249,6 @@ Essayez-le, ajustez la table de substitution pour correspondre aux polices de vo
 
 ![Diagramme montrant le flux de configuration de LoadOptions pour les avertissements, le chargement d'un document, la capture des événements de substitution de police et l'enregistrement du résultat](configure-loadoptions-for-warnings-diagram.png "Flux de configuration de LoadOptions pour les avertissements")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -261,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Comment définir LoadOptions dans Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.Words for Python을 사용하여 PDF에 사각형 그리기
 url: /ko/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python을 사용하여 PDF에 사각형 그리기
 
 Python으로 작업하면서 **draw rectangle in PDF**가 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. **add shadow to shape**를 정확히 수행하고, 그림자를 구성하며, 마지막으로 **save document as PDF**를 통해 배포 또는 보관용으로 저장하는 방법을 확인할 수 있습니다.
@@ -204,8 +200,3 @@ print(f"PDF successfully created at: {output_path}")
 - [Aspose.Words for Python을 사용한 PDF 책갈피 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Python Aspose Words에서 이미지 건너뛰기로 PDF 로드 최적화](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF 조작](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

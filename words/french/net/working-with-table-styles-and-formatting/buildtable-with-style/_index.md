@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des tableaux stylés dans Word avec Aspose.Words
 
 Cet exemple montre comment créer un document Word incluant un tableau stylisé avec Aspose.Words pour .NET. Il vous guide tout au long du processus de configuration d'un nouveau document, à l'aide d'un `DocumentBuilder` Gérer la structure du document et formater un tableau avec des en-têtes et des lignes de données pour une meilleure lisibilité. Le document obtenu présente des techniques de style et de formatage appropriées, applicables aux tableaux, pour un contenu plus clair et plus présentable.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Téléchargez Aspose.Words : Visitez le [Aspose.Words pour .NET](https://www.nuget.org/packages/Aspose.Words/) page sur NuGet et téléchargez la dernière version.
 
@@ -39,16 +27,6 @@ Cet exemple montre comment créer un document Word incluant un tableau stylisé 
    using Aspose.Words.Tables;
    ```
 
-
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

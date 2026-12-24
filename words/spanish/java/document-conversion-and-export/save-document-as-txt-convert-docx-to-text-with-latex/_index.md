@@ -23,10 +23,6 @@ title: Guardar documento como TXT – Convertir DOCX a texto con LaTeX
 url: /es/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como TXT – Convertir DOCX a texto con LaTeX
 
 ¿Alguna vez necesitaste **guardar documento como txt** pero no estabas seguro de cómo mantener las matemáticas intactas? No estás solo. En muchos proyectos—piensa en pipelines de ciencia de datos o generadores de sitios estáticos—querrás una versión de texto plano de un archivo Word, y también querrás que las ecuaciones sobrevivan a la conversión.  
@@ -224,8 +220,3 @@ Ejecuta el programa, abre `output.txt`, y verás tu contenido original más ecua
 ## Conclusión
 
 Acabamos de demostrar cómo **guardar documento como txt**, **convertir docx a txt**, y **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

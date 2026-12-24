@@ -61,10 +61,6 @@ title: Hogyan hozhatunk létre ActiveX-vezérlőt egy Word-dokumentumban C#-val
 url: /hu/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre ActiveX vezérlőt egy Word dokumentumban C#‑val
 
 Ha **ActiveX vezérlőt** kell létrehoznod egy Microsoft Word fájlban, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **adjunk gombot a Wordhöz**, állítsuk be a gomb méretét, és hogyan tegyük a vezérlőt kattinthatóvá – mindezt egy rövid, önálló C# programmal.
@@ -252,7 +248,6 @@ Innen tovább:
 
 Nyugodtan kísérletezz különböző méretekkel
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -260,8 +255,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

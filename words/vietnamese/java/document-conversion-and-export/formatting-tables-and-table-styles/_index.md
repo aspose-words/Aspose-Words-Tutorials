@@ -69,10 +69,6 @@ url: /vi/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi viền trong các ô bảng bằng Aspose.Words cho Java
 
 ## Giới thiệu
@@ -282,10 +278,3 @@ Bạn đã có một bộ công cụ hoàn chỉnh để **thay đổi viền** 
 - [Hướng dẫn Định dạng & Kiểu cho Aspose.Words Java - Nâng cao tài liệu của bạn](/words/java/formatting-styles/)
 - [Hướng dẫn Chi tiết về Viền Tài liệu với Aspose.Words cho Java: Một Cẩm nang Toàn diện](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Thêm watermark vào tài liệu bằng Aspose.Words cho Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

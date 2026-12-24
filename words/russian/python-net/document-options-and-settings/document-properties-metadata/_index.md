@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление свойствами документа и метаданными
-
 
 ## Введение в свойства документа и метаданные
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - Используйте пользовательские свойства для дополнительного контекста.
 - Регулярно просматривайте и обновляйте метаданные.
 - Защитите конфиденциальную информацию, содержащуюся в метаданных.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

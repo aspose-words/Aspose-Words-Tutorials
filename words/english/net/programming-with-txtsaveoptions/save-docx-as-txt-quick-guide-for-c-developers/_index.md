@@ -22,10 +22,6 @@ title: Save docx as txt – Quick Guide for C# Developers
 url: /net/programming-with-txtsaveoptions/save-docx-as-txt-quick-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt – Complete C# Tutorial
 
 Ever needed to **save docx as txt** but weren’t sure how to keep your equations intact? You’re not alone. In many automation pipelines we have to **convert Word to txt** while preserving the math markup, and the usual copy‑paste trick just won’t cut it.  
@@ -175,8 +171,3 @@ What’s next?
 Feel free to experiment with the `TxtSaveOptions` settings to fine‑tune encoding, line breaks, or even custom delimiters. And if you run into a hiccup, the Aspose community forums are a solid place to ask for help.
 
 Happy coding, and may your text exports be clean and your equations beautifully rendered!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

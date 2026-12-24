@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Başlık ve Alt Bilgileri Düzenleme
 
 Word belgelerindeki başlıklar ve altbilgiler, içeriğinize bağlam, markalama ve ek bilgi sağlamada önemli bir rol oynar. Bu öğeleri Aspose.Words for Python API'sini kullanarak düzenlemek, belgelerinizin görünümünü ve işlevselliğini önemli ölçüde iyileştirebilir. Bu adım adım kılavuzda, Aspose.Words for Python kullanarak başlıklar ve altbilgilerle nasıl çalışılacağını inceleyeceğiz.
-
 
 ## Python için Aspose.Words'e Başlarken
 
@@ -137,15 +130,3 @@ Evet, üstbilgi ve altbilgilerin içeriğini temizleyerek bunları etkili bir ş
 ### Python için Aspose.Words hakkında daha fazla bilgiyi nereden edinebilirim?
 
 Daha ayrıntılı belgeler ve örnekler için şurayı ziyaret edin: [Aspose.Words for Python API Referansı](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

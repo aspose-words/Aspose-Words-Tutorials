@@ -54,10 +54,6 @@ title: Hoe markdown naar docx-conversie in Java uit te voeren
 url: /nl/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe markdown naar docx omzetten in Java
 
 Als je een betrouwbare **markdown‑naar‑docx conversie** in Java nodig hebt, laat deze gids je precies zien hoe je dat doet. Je leert ook **hoe je markdown** kunt converteren terwijl je **tekstopmaak behoudt**, inclusief onderstreepte tekst.
@@ -301,7 +297,6 @@ Wanneer je `result.docx` opent, verschijnt elke onderstreepte tekst uit `sample.
 
 Je hebt nu een solide, productie‑klare
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -309,8 +304,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hoe afbeeldingen in te sluiten in Markdown bij conversie van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

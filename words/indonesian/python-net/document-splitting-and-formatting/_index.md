@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemisahan dan Pemformatan Dokumen
-
 
 ## Pengantar Pemecahan dan Pemformatan Dokumen dengan Tutorial Aspose.Words
 
@@ -50,13 +43,3 @@ Pelajari cara menggabungkan dan mengkloning dokumen secara efisien menggunakan A
 Pelajari cara membandingkan versi dokumen secara efektif menggunakan Aspose.Words untuk Python. Panduan langkah demi langkah dengan kode sumber untuk kontrol revisi. Tingkatkan kolaborasi dan cegah kesalahan.
 ### [Menguasai Teknik Pemformatan Dokumen untuk Dampak Visual](./document-formatting-techniques/)
 Pelajari cara menguasai pemformatan dokumen menggunakan Aspose.Words untuk Python. Buat dokumen yang menarik secara visual dengan gaya font, tabel, gambar, dan banyak lagi. Panduan langkah demi langkah dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

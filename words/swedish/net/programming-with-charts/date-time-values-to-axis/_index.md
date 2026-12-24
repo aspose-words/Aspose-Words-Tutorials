@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till datum- och tidsvärden på axeln i ett diagram
 
 ## Introduktion
@@ -134,14 +128,3 @@ Du kan uppdatera diagramdata dynamiskt genom att manipulera serie- och axelegens
 ### Var kan jag hitta mer detaljerad dokumentation för Aspose.Words för .NET?
 
 Du kan hitta mer detaljerad dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 如何使用 Aspose.Words 将 Word 文档导出为 LaTeX
 url: /zh/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 将 Word 文档导出为 LaTeX
 
 在需要将数学内容复用于科研论文时，如何从 Word 文档导出 LaTeX 是一个常见需求。如果你需要在保留 Office Math 对象的前提下将 DOCX 转换为 LaTeX，本教程将使用 Aspose.Words for Python 为你演示完整步骤。
@@ -217,8 +213,3 @@ for i, eq in enumerate(eqs, 1):
 - [将 DOCX 保存为 TXT – 将 Word 公式导出为 LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [将 docx 转换为 txt – 将 Word 公式导出为 LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [如何将 Word 中的公式转换为 LaTeX – 保存为 TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

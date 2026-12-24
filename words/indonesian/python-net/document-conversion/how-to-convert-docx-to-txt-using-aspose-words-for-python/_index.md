@@ -58,10 +58,6 @@ title: Cara mengonversi docx ke txt menggunakan Aspose.Words untuk Python
 url: /id/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi docx ke txt menggunakan Aspose.Words untuk Python
 
 Jika Anda perlu **cara mengonversi docx ke txt**, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara memuat file Word, mengonfigurasi opsi teks biasa, dan mengekspor semua persamaan yang disematkan sebagai markup LaTeX. Pendekatan yang sama juga memungkinkan Anda **mengonversi dokumen Word ke teks biasa** dalam satu panggilan, sehingga dapat diintegrasikan ke dalam pekerjaan batch atau layanan web.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara mengonversi docx ke txt di Python dengan Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [mengonversi docx ke txt dan mengekspor persamaan dari Word sebagai LaTeX – Panduan Lengkap](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Mengonversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Biasa](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

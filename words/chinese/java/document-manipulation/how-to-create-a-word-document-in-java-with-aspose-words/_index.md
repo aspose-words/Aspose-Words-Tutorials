@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Words 在 Java 中创建 Word 文档
 url: /zh/java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Java 中创建 Word 文档
 
 如果您需要 **在 Java 中创建 Word 文档**，本教程将展示从头到尾的完整过程。您将学习如何插入纯文本内容控件、添加占位符、编写前后文本，最后 **将文档保存到文件**。
@@ -238,7 +234,6 @@ public class InsertSDTDemo {
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步应用这些技巧。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
@@ -246,8 +241,3 @@ public class InsertSDTDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Optimize Document to Text Conversion with Aspose.Words Java: Mastering Efficiency and Performance](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

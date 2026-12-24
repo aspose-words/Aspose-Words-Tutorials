@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membandingkan Versi Dokumen
 
 ## Perkenalan
@@ -27,7 +21,6 @@ Sebelum kita masuk ke kode, mari pastikan Anda sudah memiliki semua yang dibutuh
 2. Aspose.Words untuk Java: Unduh [versi terbaru di sini](https://releases.aspose.com/words/java/).  
 3. Lingkungan Pengembangan Terpadu (IDE): Gunakan IDE Java apa pun yang Anda sukai, seperti IntelliJ IDEA atau Eclipse.
 4. Lisensi Aspose: Anda bisa mendapatkannya [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk fitur lengkap, atau jelajahi dengan uji coba gratis.
-
 
 ## Paket Impor
 
@@ -56,7 +49,6 @@ Pertama-tama, Anda perlu menyiapkan proyek Java Anda dengan Aspose.Words. Ikuti 
 
 2. Buka proyek Anda di IDE Anda, dan pastikan pustaka Aspose.Words ditambahkan dengan benar ke classpath.
 
-
 ## Langkah 2: Muat Dokumen Word
 
 Untuk membandingkan dua dokumen Word, Anda harus memuatnya ke aplikasi Anda menggunakan `Document` kelas.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Variabel ini menyimpan jalur ke folder yang berisi dokumen Word Anda.
 - `DocumentA.doc` Dan `DocumentB.doc`: Ganti ini dengan nama file Anda sebenarnya.
-
 
 ## Langkah 3: Bandingkan Dokumen
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Menghitung jumlah revisi (perbedaan) antara dokumen.
 - Tergantung pada jumlahnya, konsol akan mencetak apakah dokumennya identik atau tidak.
 
-
 ## Langkah 5: Simpan Dokumen yang Dibandingkan (Opsional)
 
 Jika Anda ingin menyimpan dokumen yang dibandingkan dengan revisinya, Anda dapat melakukannya dengan mudah.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - Itu `save` metode menuliskan perubahan ke dalam berkas baru, mempertahankan revisi.
-
 
 ## Kesimpulan
 
@@ -129,14 +118,3 @@ Tidak, tetapi Anda dapat menjelajahinya dengan [uji coba gratis](https://release
 
 ### Apa yang terjadi pada perbedaan format selama perbandingan?  
 Aspose.Words dapat mendeteksi dan menandai perubahan pemformatan sebagai revisi, tergantung pada pengaturan Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

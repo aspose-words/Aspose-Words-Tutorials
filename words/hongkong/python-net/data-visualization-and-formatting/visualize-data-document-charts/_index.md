@@ -7,12 +7,7 @@ weight: 10
 url: /zh-hant/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用動態文檔圖表可視化數據
-
 
 ## 介紹
 
@@ -125,9 +120,3 @@ doc.save("dynamic_chart_document.pdf", aw.SaveFormat.PDF)
 
 ### 在哪裡可以存取 Aspose.Words 資源？
 存取 Aspose.Words 資源和文件：[這裡](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

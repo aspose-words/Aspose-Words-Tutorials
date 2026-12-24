@@ -48,10 +48,6 @@ title: Log waarschuwingen voor lettertypevervanging in Java met Aspose.Words
 url: /nl/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Log Font Substitutie Waarschuwingen in Java – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **log font substitutie waarschuwingen** kunt **loggen** wanneer een Word‑document een lettertype ophaalt dat je niet op de server hebt? Je bent niet de enige die zich afvraagt waarom lettertypen stilletjes worden vervangen. Het goede nieuws? Aspose.Words for Java biedt een nette manier om die substituties te vangen op het moment dat een document wordt geladen.
@@ -279,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Vytvořte přístupný PDF v C# – krok za krokem
 url: /cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF v C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** soubory z aplikace v C#, ale nebyli jste si jisti, kde začít? Z mé zkušenosti je největší překážkou zajistit, aby PDF splňovalo standard PDF/UA a zároveň vypadalo přesně jako originální dokument.  
@@ -260,8 +256,3 @@ Právě jsme **vytvořili přístupné PDF** soubory v C# od nuly, naučili se, 
 * Vytvářejte obsah pomocí vysoké úrovně objektů Aspose (nadpisy, tabulky), aby knihovna automaticky zpracovala značkování.
 
 Dále můžete zkoumat přidávání obrázků s alternativním textem, vkládání fontů kompatibilních s PDF/UA nebo automatizaci hromadného zpracování stovek zpráv. Všechny tyto scénáře následují stejný vzor, který jsme popsali – stačí podle potřeby upravit možnosti uložení nebo strom značek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

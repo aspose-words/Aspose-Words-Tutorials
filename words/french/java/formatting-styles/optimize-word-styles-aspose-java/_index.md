@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser les styles de mots avec Aspose.Words Java : suppression des styles inutilisés et en double
 
 ## Introduction
@@ -176,13 +169,3 @@ En suivant ce tutoriel, vous avez appris à utiliser Aspose.Words pour Java pour
 - **Essai gratuit**: [Obtenez une licence gratuite](https://releases.aspose.com/words/java/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Menyimpan DOCX sebagai Teks – Panduan Lengkap Mengonversi DOCX ke 
 url: /id/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan DOCX – Panduan Lengkap Mengonversi DOCX ke TXT dan Mengekspor Matematika
 
 Pernah bertanya-tanya **how to save docx** sebagai file teks bersih yang dapat dicari tanpa kehilangan persamaan yang disematkan? Mungkin Anda perlu memasukkan kontennya ke dalam indeks pencarian, pipeline pembelajaran mesin, atau hanya ingin cara cepat mengambil teks polos dari dokumen Word. Menurut pengalaman saya, jalur termudah adalah menggunakan perpustakaan khusus yang tahu cara menangani objek Office Math dan memberi Anda opsi mengekspornya sebagai LaTeX.  
@@ -226,8 +222,3 @@ Jika Anda masih penasaran dengan topik terkait, coba jelajahi **convert word to 
 3. Lihat enumerasi `SaveFormat` milik Aspose.Words jika Anda pernah perlu **convert docx to txt** dalam encoding lain (UTF‑8, UTF‑16).
 
 Ada pertanyaan atau file DOCX rumit yang tidak dapat Anda pecahkan? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

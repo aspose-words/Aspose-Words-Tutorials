@@ -21,10 +21,6 @@ title: docx を txt に保存 – Word の数式を LaTeX にエクスポート�
 url: /ja/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を txt に保存 – Word の数式を LaTeX にエクスポートする完全 C# ガイド
 
 **docx を txt に保存** したいけど、数式をそのまま残したいこと、ありませんか？同じ悩みを抱える人は多いです。検索可能なアーカイブを作ったり、機械学習パイプラインにデータを流したり、単にテキストダンプが欲しいだけだったり、数式が失われるのは本当に面倒です。  
@@ -180,8 +176,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 さらに実験してみましょう：拡張子を `.md` に変えて `TxtSaveOptions` を調整すれば Markdown へのエクスポートが可能ですし、PDF 生成と組み合わせてデュアル出力ワークフローを構築することもできます。可能性は無限大、Aspose.Words が重い処理を担ってくれるので、アプリケーションロジックに集中できます。
 
 テーブルや画像、カスタムの数式番号付けに関する質問があれば、下のコメント欄でお気軽にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

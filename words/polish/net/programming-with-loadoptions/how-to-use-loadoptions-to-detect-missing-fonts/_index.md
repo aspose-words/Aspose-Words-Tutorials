@@ -58,10 +58,6 @@ title: Jak używać LoadOptions do wykrywania brakujących czcionek
 url: /pl/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać LoadOptions do wykrywania brakujących czcionek
 
 Zastanawiałeś się kiedyś **jak używać LoadOptions** przy ładowaniu dokumentu Word przy pomocy Aspose.Words? W tym tutorialu pokażemy dokładnie **jak używać LoadOptions**, aby **wykrywać brakujące czcionki** i obsługiwać je w sposób elegancki. Niezależnie od tego, czy tworzysz usługę konwersji dokumentów, czy silnik raportowania, brakujące czcionki mogą powodować niespodziewane zmiany układu, więc ich wczesne wykrycie jest niezbędne.
@@ -267,8 +263,3 @@ Document loaded successfully.
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak wykrywać czcionki w Aspose.Words – obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

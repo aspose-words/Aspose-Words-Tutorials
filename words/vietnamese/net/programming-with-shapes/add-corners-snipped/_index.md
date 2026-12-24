@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm góc cắt
 
 ## Giới thiệu
@@ -106,14 +100,3 @@ Bạn có thể sử dụng các thuộc tính và phương thức bổ sung do 
 
 ### Aspose.Words có tương thích với các định dạng khác không?
 Có, Aspose.Words hỗ trợ nhiều định dạng tài liệu bao gồm DOCX, PDF, HTML, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

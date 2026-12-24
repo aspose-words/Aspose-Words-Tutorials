@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить формат файла документа
 
 ## Введение
@@ -180,15 +174,3 @@ Aspose.Words может распознавать широкий спектр ф�
 
 ### Где я могу найти документацию по Aspose.Words?
 Документацию по Aspose.Words можно найти здесь [здесь](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: how to capture warnings – configure load options for missing fonts
 url: /net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to capture warnings – configure load options for missing fonts
 
 Ever wondered **how to capture warnings** that pop up when a document tries to use a font you don’t have installed? It’s a scenario that trips up many developers working with Word‑processing libraries, especially when you need to **detect missing fonts** before they break your PDF export pipeline.  
@@ -227,8 +223,3 @@ Take the next step by integrating this logic into your PDF conversion pipeline, 
 - **Automate testing** – write unit tests that load documents with known missing fonts and assert that the warning list contains the expected messages.  
 
 If you run into any snags or have ideas for improvement, feel free to drop a comment. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

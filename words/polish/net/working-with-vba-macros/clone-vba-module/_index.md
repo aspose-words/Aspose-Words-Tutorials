@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonowanie modułu Vba z dokumentu Word
-
 
 ## Wstęp
 
@@ -135,14 +128,3 @@ Język VBA w dokumentach programu Word jest powszechnie używany do automatyzowa
 
 ### Gdzie mogę kupić Aspose.Words dla .NET?  
 Aspose.Words dla .NET można zakupić w sklepie [Aspose.Zakup](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

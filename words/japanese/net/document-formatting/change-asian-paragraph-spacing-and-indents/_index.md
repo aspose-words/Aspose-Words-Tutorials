@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のアジア言語の段落間隔とインデントを変更する
 
 ## 導入
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### 問題が発生した場合や質問がある場合はどうすればよいですか?
 何か問題が発生した場合やご質問がある場合は、 [Aspose.Words サポートフォーラム](https://forum.aspose.com/c/words/8) 助けを求めるには最適な場所です。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

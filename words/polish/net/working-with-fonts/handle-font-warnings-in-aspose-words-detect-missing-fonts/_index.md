@@ -21,10 +21,6 @@ title: Obsługa ostrzeżeń o czcionkach w Aspose.Words – wykrywanie brakując
 url: /pl/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa ostrzeżeń czcionek w Aspose.Words – Wykrywanie brakujących czcionek
 
 Czy kiedykolwiek musiałeś **obsługiwać ostrzeżenia czcionek** podczas ładowania dokumentu Word i zastanawiałeś się, dlaczego niektóry tekst wygląda dziwnie? Nie jesteś sam. Brakujące czcionki wywołują ostrzeżenia o podstawieniu, które mogą po cichu zepsuć układ wizualny, a jeśli nie **wykryjesz brakujących czcionek**, nigdy nie dowiesz się, co poszło nie tak.
@@ -213,8 +209,3 @@ Każde z tych rozszerzeń opiera się na podstawowej idei **obsługi ostrzeżeń
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz jakiekolwiek problemy podczas próby **wykrywania brakujących czcionek**, zostaw komentarz poniżej. Chętnie pomogę rozwiązać problem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

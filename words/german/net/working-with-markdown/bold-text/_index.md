@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fettgedruckter Text
 
 ## Einführung
@@ -78,14 +72,3 @@ Aspose.Words bietet eine große Auswahl an Textformatierungsoptionen wie Schrift
 
 ### Benötige ich eine Lizenz, um Aspose.Words zu verwenden?
 Sie können Aspose.Words mit einer kostenlosen Testversion oder einer temporären Lizenz nutzen. Für den vollen Funktionsumfang wird jedoch eine kostenpflichtige Lizenz empfohlen. Schauen Sie sich die [kaufen](https://purchase.aspose.com/buy) Weitere Einzelheiten finden Sie auf der Seite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

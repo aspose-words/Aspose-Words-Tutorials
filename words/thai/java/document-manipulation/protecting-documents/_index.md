@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปกป้องเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการป้องกันเอกสาร
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 การ `getProtectionType` วิธีการส่งคืนค่าจำนวนเต็มที่แสดงถึงประเภทการป้องกันที่ใช้กับเอกสาร
 
-
 ## บทสรุป
 
 ในบทความนี้ เราได้ศึกษาวิธีการป้องกันเอกสาร Word โดยใช้ Aspose.Words สำหรับ Java เราได้เรียนรู้วิธีการตั้งรหัสผ่านเพื่อจำกัดการเข้าถึง ลบการป้องกัน และตรวจสอบประเภทการป้องกัน ความปลอดภัยของเอกสารเป็นสิ่งสำคัญ และด้วย Aspose.Words สำหรับ Java คุณสามารถรับประกันความลับของข้อมูลของคุณได้
@@ -79,14 +71,3 @@ int protectionType = doc.getProtectionType();
 ### สามารถป้องกันเอกสารในรูปแบบอื่นเช่น PDF หรือ HTML ได้หรือไม่
 
 Aspose.Words สำหรับ Java จัดการเอกสาร Word เป็นหลัก แต่คุณสามารถแปลงเอกสารของคุณเป็นรูปแบบอื่นเช่น PDF หรือ HTML จากนั้นใช้การป้องกันหากจำเป็น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

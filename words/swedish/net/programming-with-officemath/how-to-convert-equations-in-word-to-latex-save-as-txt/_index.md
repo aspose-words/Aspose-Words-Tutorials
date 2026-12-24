@@ -25,10 +25,6 @@ title: Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT
 url: /sv/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT
 
 Att konvertera ekvationer från ett Word‑dokument till LaTeX‑markup är ett vanligt behov för utvecklare som hanterar vetenskapliga artiklar, e‑learning‑innehåll eller någon arbetsflöde som kopplar Microsoft Office och LaTeX. Har du någonsin kämpat med att kopiera ett komplext Office Math‑block och slutat med förvrängda symboler? Du är inte ensam.  
@@ -202,8 +198,3 @@ Du har nu ett robust, end‑to‑end‑recept för **hur man konverterar ekvatio
 Härifrån kanske du vill utforska **hur man exporterar matematik** till andra format (HTML, Markdown) eller automatisera **spara docx som txt** för stora korpusar av vetenskapliga artiklar. Samma mönster—ladda, konfigurera, spara—gäller överallt, så känn dig fri att experimentera.
 
 Har du fler scenarier du är nyfiken på? Lämna en kommentar eller ping mig på GitHub. Lycka till med konverteringen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s modelem umělé inteligence
 
 ## Zavedení
@@ -140,14 +134,3 @@ Aspose nabízí bezplatnou zkušební verzi, která vám umožní otestovat jeho
 
 ### Kde najdu další zdroje pro Aspose.Words?
 Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/words/net/) pro komplexní průvodce a informace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

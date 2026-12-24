@@ -48,10 +48,6 @@ title: วิธีสร้างเอกสาร Word อย่างโป�
 url: /th/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ด้วยโปรแกรมโดยใช้ Aspose.Words
 
 หากคุณต้องการ **สร้างเอกสาร Word ด้วยโปรแกรม**, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เห็นวิธีเริ่มจากไฟล์ Word ว่าง, แทรก content control (หรือที่เรียกว่า Structured Document Tag) และสุดท้าย **บันทึกเอกสารเป็น docx** ด้วยไลบรารี Aspose.Words
@@ -249,8 +245,3 @@ A: หลังจากบันทึกและเปิดเอกสา�
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

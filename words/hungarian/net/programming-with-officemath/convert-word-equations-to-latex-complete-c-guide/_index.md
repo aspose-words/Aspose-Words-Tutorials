@@ -46,10 +46,6 @@ title: Word egyenletek konvertálása LaTeX‑be – Teljes C# útmutató
 url: /hu/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word egyenletek konvertálása LaTeX‑be – Teljes C# útmutató
 
 Valaha szükséged volt **Word egyenletek LaTeX‑be konvertálására**, de nem tudtad, melyik API‑hívás végzi a nehéz munkát? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor OfficeMath objektumokat próbál kiolvasni egy *.docx* fájlból, és tiszta LaTeX kóddá alakítani őket.
@@ -176,8 +172,3 @@ Van kérdésed nehéz egyenletekkel, licenceléssel vagy teljesítményoptimaliz
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd.
 
 - [DOCX konvertálása Markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: '문서 경고 반복: Java에서 누락된 글꼴 감지'
 url: /ko/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 경고 반복 – Java에서 누락된 글꼴 감지
 
 Word 파일을 열 때 **문서 경고를 반복**하면서 어떤 글꼴이 누락되었는지 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 누락된 글꼴은 보고서의 레이아웃을 깨뜨릴 수 있으며, 이를 찾는 방법이 없으면 원본과 전혀 다른 문서를 배포하게 될 수도 있습니다.  
@@ -148,8 +144,3 @@ Substituted with: Liberation Sans
 다음 단계로는 **load word document**에 사용자 지정 글꼴 소스(예: 기업 글꼴 폴더 추가)를 적용하거나, 누락된 글꼴을 파일에 직접 임베드해 머신 간 레이아웃을 유지하는 방법을 탐색해 보세요. 두 주제 모두 여기서 다룬 내용에 자연스럽게 이어집니다.
 
 행복한 코딩 되세요, 그리고 PDF가 언제나 의도한 대로 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

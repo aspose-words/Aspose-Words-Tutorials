@@ -46,10 +46,6 @@ title: แปลง DOCX เป็น Markdown – คู่มือครบ�
 url: /th/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น Markdown – คู่มือฉบับสมบูรณ์พร้อมการส่งออกคณิตศาสตร์
 
 เคยต้องการ **convert DOCX to Markdown** แต่ติดขัดกับการจัดการสมการที่น่ารำคาญไหม? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการสร้างเอกสาร ไฟล์ Word เป็นแหล่งข้อมูลหลัก แต่ผลลัพธ์สุดท้ายอยู่ในรูปแบบ Markdown ซึ่งมักมีคณิตศาสตร์สไตล์ LaTeX บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **how to export math** อย่างไรขณะ **save Word as Markdown** เพื่อให้คุณได้ไฟล์ที่สะอาดและพกพาได้โดยไม่ต้องคัดลอก‑วางด้วยตนเอง
@@ -253,8 +249,3 @@ public class DocxToMarkdown {
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

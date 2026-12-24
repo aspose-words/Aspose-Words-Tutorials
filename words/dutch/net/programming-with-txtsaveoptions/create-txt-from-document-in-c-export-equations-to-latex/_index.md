@@ -44,10 +44,6 @@ title: Maak txt van document in C# – Exporteer vergelijkingen naar LaTeX
 url: /nl/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak txt van document in C# – Exporteer vergelijkingen naar LaTeX
 
 Heb je je ooit afgevraagd hoe je **txt van document kunt maken** zonder de wiskunde die je uren hebt getypt te verliezen? Je bent niet de enige. In veel rapportage‑pipelines heb je een platte‑tekstversie van een Word‑bestand nodig, maar wil je toch dat de vergelijkingen worden gerenderd als LaTeX zodat downstream‑tools ze kunnen verwerken.  
@@ -258,17 +254,10 @@ Wat de volgende stap ook is, je hebt nu een solide, citeerbare basis. Heb je mee
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

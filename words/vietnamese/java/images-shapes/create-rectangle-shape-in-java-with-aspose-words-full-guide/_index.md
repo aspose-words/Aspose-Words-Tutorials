@@ -51,10 +51,6 @@ title: Tạo hình chữ nhật trong Java với Aspose.Words – Hướng dẫn
 url: /vi/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật trong Java với Aspose.Words – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create rectangle shape** trong Java mà không phải vật lộn với các API vẽ mức thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách nhanh chóng, đáng tin cậy để chèn một hình chữ nhật vào tài liệu Word, thêm một bóng mờ nhẹ, điều chỉnh độ trong suốt, và sau đó xuất kết quả dưới dạng PDF.  
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

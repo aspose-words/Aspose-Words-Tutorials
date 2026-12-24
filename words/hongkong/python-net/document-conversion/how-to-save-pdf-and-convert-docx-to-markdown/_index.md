@@ -33,10 +33,6 @@ title: 如何儲存 PDF 並將 DOCX 轉換為 Markdown
 url: /zh-hant/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 PDF 並將 DOCX 轉換為 Markdown
 
 如果你需要 **how to save PDF** 從 Word 文件，同時將相同檔案轉換為 Markdown，本指南將提供完整的端對端解決方案。你將學習如何復原損壞的 DOCX、將內嵌的 Office Math 匯出為 LaTeX，並將浮動圖形標記為內嵌元素──只需幾行 Python 程式碼。
@@ -183,8 +179,3 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

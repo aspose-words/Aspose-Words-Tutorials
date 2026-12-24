@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка ссылки на контент
 
 ## Введение
@@ -104,15 +98,3 @@ Aspose.Words for .NET — это коммерческий продукт, но �
 
 ### Где я могу получить поддержку по Aspose.Words для .NET?
 Вы можете получить поддержку Aspose.Words for .NET на [Форум поддержки Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

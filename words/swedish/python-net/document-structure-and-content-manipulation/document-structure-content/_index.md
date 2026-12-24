@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera struktur och innehåll i Word-dokument
-
 
 dagens digitala tidsålder är det viktigt att skapa och hantera komplexa dokument inom olika branscher. Oavsett om det handlar om att generera rapporter, utforma juridiska dokument eller förbereda marknadsföringsmaterial är behovet av effektiva dokumenthanteringsverktyg av största vikt. Den här artikeln går in på hur du kan hantera strukturen och innehållet i Word-dokument med hjälp av Aspose.Words Python API. Vi ger dig en steg-för-steg-guide, komplett med kodavsnitt, som hjälper dig att utnyttja kraften i detta mångsidiga bibliotek.
 
@@ -205,14 +198,3 @@ Du kan spara ditt Word-dokument i PDF-format med följande kod:
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

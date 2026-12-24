@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit skrýt záložky v dokumentu aplikace Word
 
 ## Úvod
@@ -158,9 +154,3 @@ Pokud záložka neexistuje, metoda vyvolá chybu. Před pokusem o její zobrazen
 
 ### Jak mohu získat podporu, pokud narazím na problémy?
  Můžete získat podporu od komunity Aspose[tady](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

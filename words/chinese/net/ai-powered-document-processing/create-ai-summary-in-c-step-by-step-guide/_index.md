@@ -33,10 +33,6 @@ title: 使用 C# 创建 AI 摘要——一步一步指南
 url: /zh/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建 AI 摘要 – 步骤指南
 
 如果您需要对大型 Word 文件 **创建 AI 摘要**，本教程将向您展示如何使用 C# 和 GroupDocs AI SDK 完成此操作。您将学习如何 **summarize Word document** 内容、**set OpenAI API key**，以及 **automate document summarization** 以实现可重复的工作流。
@@ -251,8 +247,3 @@ class Program
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [在 .NET 中创建带目录的 Word 文档](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

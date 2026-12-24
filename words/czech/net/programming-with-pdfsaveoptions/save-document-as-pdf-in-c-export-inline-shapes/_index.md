@@ -43,10 +43,6 @@ title: Uložit dokument jako PDF v C# – Exportovat vložené tvary
 url: /cs/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu jako PDF v C# – Exportování vložených tvarů
 
 Už jste se někdy zamýšleli, jak **uložit dokument jako PDF** přímo z C# a přitom neztratit rozvržení plovoucích obrázků? Nejste v tom sami. Mnoho vývojářů narazí na problém, když Word soubor obsahuje obrázky nebo textová pole, která „plavou“ nad textem – tyto prvky často zmizí nebo se posunou, pokud jen zavoláte `doc.Save("output.pdf")`.  
@@ -242,16 +238,9 @@ Vyzkoušejte to: zkuste převést složitou zprávu s několika plovoucími obr�
 
 Neváhejte zanechat komentář, pokud narazíte na problémy nebo objevíte chytrý zkrat. Šťastné kódování!
 
-
 ## Co se naučíte dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

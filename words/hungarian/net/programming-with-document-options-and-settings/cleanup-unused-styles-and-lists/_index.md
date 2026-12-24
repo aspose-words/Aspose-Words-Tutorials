@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt stílusok és listák törlése
 
 ## Bevezetés
@@ -108,15 +102,3 @@ Igen, az Aspose.Words for .NET teljes funkcionalitásához licenc szükséges. S
 
 ### Hol találok további információt és támogatást?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/words/net/) és kapj támogatást a [Aspose fórum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フッターのテキストを置換
 
 ## 導入
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### ドキュメント内の複数のフッターを処理するにはどうすればよいですか?
 ドキュメントに異なるフッターを持つ複数のセクションがある場合は、各セクションを反復処理し、各フッターに対してテキスト置換を個別に適用します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

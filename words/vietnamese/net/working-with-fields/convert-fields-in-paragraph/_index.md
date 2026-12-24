@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi các trường trong đoạn văn
 
 ## Giới thiệu
@@ -99,14 +93,3 @@ Phương pháp này sẽ không tạo ra thay đổi nào vì không có trườ
 
 ### Tôi có thể hoàn nguyên những thay đổi sau khi hủy liên kết các trường không?
 Không, sau khi các trường được hủy liên kết và chuyển đổi thành văn bản thuần túy, bạn không thể khôi phục chúng trở lại thành trường được nữa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

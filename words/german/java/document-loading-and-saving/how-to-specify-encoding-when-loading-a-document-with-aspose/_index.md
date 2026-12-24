@@ -55,10 +55,6 @@ title: Wie man die Zeichenkodierung beim Laden eines Dokuments mit Aspose.Words 
 url: /de/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Kodierung beim Laden eines Dokuments mit Aspose.Words für Java angibt
 
 Wenn Sie **wie man die Kodierung angibt** für eine Quelldatei in Java benötigen, zeigt Ihnen dieses Tutorial die genauen Schritte. Unabhängig davon, ob das Dokument Big5, UTF‑8 oder ein anderer Zeichensatz verwendet, können Sie den Lesevorgang mit `LoadOptions` steuern. Am Ende des Leitfadens verstehen Sie, warum Zeichencodierung wichtig ist, wie Sie die `setEncoding`‑Methode anwenden und wie Sie überprüfen, dass das Dokument korrekt geladen wird.
@@ -271,8 +267,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man RTF-Text mit UTF-8-Kodierung in Java mit Aspose.Words konvertiert](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Wie man Optionen in Aspose.Words für Java festlegt – vollständige Anleitung](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Beschädigtes DOCX-Word-Dokument mit Aspose.Words LoadOptions wiederherstellen – Java‑Leitfaden](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Les plages obtiennent du texte dans un document Word
 
 ## Introduction
@@ -115,14 +109,3 @@ Vous pouvez trouver la documentation complète [ici](https://reference.aspose.co
 ### Comment obtenir de l'assistance pour Aspose.Words pour .NET ?
 
 Pour obtenir de l'aide, vous pouvez visiter le forum Aspose.Words [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

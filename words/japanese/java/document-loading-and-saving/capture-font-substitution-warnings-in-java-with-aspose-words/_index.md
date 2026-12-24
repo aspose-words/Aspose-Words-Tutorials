@@ -21,10 +21,6 @@ title: Java と Aspose.Words でフォント置換警告を取得する – 完�
 url: /ja/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント置換警告の取得 – 完全な Java チュートリアル
 
 Word 文書を開く際にフォントが欠損していると **フォント置換警告を取得** したことがありますか？PDF を生成したり、すべての書体がインストールされていないサーバーで印刷したりする場合、よくある頭痛の種です。朗報です！Aspose.Words for Java を使えば簡単に実現できます—`LoadOptions` オブジェクトを設定し、警告コールバックを組み込むだけです。このガイドでは、具体的な手順、重要性、警告が発生したときに期待できることを詳しく解説します。
@@ -214,8 +210,3 @@ public class FontSubstitutionInfo {
 コールバックを自由に調整し、警告をロギングフレームワークへ送る、あるいは重要なフォントが欠損している場合はカスタム例外をスローするなど、可能性は無限です。これでしっかりとした基盤ができましたので、ぜひ活用してください。
 
 Happy coding, and may your documents always render just the way you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

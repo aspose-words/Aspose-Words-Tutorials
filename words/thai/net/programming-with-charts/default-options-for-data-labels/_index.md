@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าตัวเลือกเริ่มต้นสำหรับป้ายข้อมูลในแผนภูมิ
 
 ## การแนะนำ
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## ขั้นตอนที่ 1: สร้างเอกสารใหม่
-
 
 การเดินทางเริ่มต้นด้วยการสร้างเอกสารใหม่และเริ่มต้นใช้งาน `DocumentBuilder`. การ `DocumentBuilder` คลาสนี้มีชุดวิธีการสำหรับจัดการเนื้อหาเอกสารได้อย่างง่ายดาย
 
@@ -150,16 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefaultOptionsForDataLabels.docx");
 
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Words ได้อย่างไร?
 คุณสามารถซื้อใบอนุญาตได้จาก [ร้านอาสโพเซ่](https://purchase-aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

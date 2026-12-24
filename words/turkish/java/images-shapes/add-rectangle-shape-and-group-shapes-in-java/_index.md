@@ -53,10 +53,6 @@ title: Java'da dikdörtgen şekli ekle ve şekilleri grupla
 url: /tr/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da dikdörtgen şekli ekleme ve şekilleri gruplama
 
 Bir Word belgesine **dikdörtgen şekli eklemek** istiyorsanız, bu kılavuz tam adımları size gösterir. Ayrıca **şekil boyutunu ayarlamayı**, **birden fazla şekli gruplamayı** ve **şekli gruba eklemeyi** IDE’den çıkmadan öğrenebileceksiniz.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

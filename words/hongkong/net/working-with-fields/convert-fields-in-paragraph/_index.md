@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換段落中的字段
 
 ## 介紹
@@ -99,14 +93,3 @@ Aspose.Words for .NET 是一個功能強大的函式庫，可以透過程式處�
 
 ### 取消連結欄位後我可以恢復變更嗎？
 不可以，一旦字段取消連結並轉換為純文本，就無法將其恢復回字段。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

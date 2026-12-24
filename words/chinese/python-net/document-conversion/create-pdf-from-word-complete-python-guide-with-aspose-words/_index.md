@@ -22,10 +22,6 @@ title: 从 Word 创建 PDF – 使用 Aspose.Words 的完整 Python 指南
 url: /zh/python/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 PDF – 使用 Aspose.Words 的完整 Python 指南
 
 是否曾经需要**从 Word 创建 PDF**，但不确定哪个库能提供最干净的结果？根据我的经验，Aspose.Words for Python（通过 .NET）是实现**将 docx 转换为 pdf**而无需与布局错误斗争的最可靠方式。
@@ -174,8 +170,3 @@ PDF saved successfully to YOUR_DIRECTORY/output.pdf
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言或查阅官方 Aspose.Words for Python 文档以获取更深入的内容。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

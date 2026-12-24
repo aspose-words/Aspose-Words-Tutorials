@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PDF como JPEG
 
 ## Introducción
@@ -100,15 +94,3 @@ Puedes obtener una prueba gratuita [aquí](https://releases.aspose.com/) o compr
 
 ### ¿Dónde puedo encontrar más tutoriales sobre Aspose.Words?
 Echa un vistazo a la [documentación](https://reference.aspose.com/words/net/) para una gran cantidad de tutoriales y guías.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

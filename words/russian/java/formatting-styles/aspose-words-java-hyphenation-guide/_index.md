@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение переносов с помощью Aspose.Words для Java
 
 ## Введение
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 Для оптимизации производительности при использовании функций переноса Aspose.Words:
 - **Файлы кэшированного словаря**: Сохраняйте файлы словарей в памяти, если они часто используются.
 - **Управление потоком**: Эффективно управляйте потоками, чтобы избежать ненужного использования ресурсов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

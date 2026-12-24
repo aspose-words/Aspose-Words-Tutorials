@@ -22,10 +22,6 @@ title: Chuyển đổi Word sang PDF – Tạo PDF có khả năng truy cập
 url: /vi/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF – Tạo PDF có thể truy cập
 
 Bạn đã bao giờ cần **convert Word to PDF** và tự hỏi liệu tệp kết quả có vượt qua các kiểm tra khả năng truy cập không? Bạn không phải là người duy nhất. Nhiều nhà phát triển phát hành PDF trông ổn nhưng gây rối cho trình đọc màn hình vì thiếu các thẻ hoặc cài đặt tuân thủ phù hợp.  
@@ -187,8 +183,3 @@ Chúng ta đã đề cập cách **convert Word to PDF** đồng thời đảm b
 Bạn có thể thoải mái thử nghiệm—đổi tài liệu nguồn, thử các mức tuân thủ khác nhau, hoặc thêm một trang bìa. Bạn càng chơi nhiều với API, bạn càng tự tin khi **save as accessible pdf** cho bất kỳ dự án nào.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể đọc được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

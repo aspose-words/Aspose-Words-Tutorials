@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Docx do RTF
 
 ## Zavedení
@@ -112,15 +106,3 @@ Rozhodně! Integrujte tento kód do svých aplikací nebo skriptů a automatizuj
 
 ### Kde mohu najít další pomoc, pokud narazím na problémy?
 Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/words/8) za pomoc a podporu komunity související s Aspose.Words.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

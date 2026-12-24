@@ -51,10 +51,6 @@ title: إنشاء مستند Word مع عنصر تحكم نص عادي في C# �
 url: /ar/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع عنصر تحكم نص عادي في C# باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **create word document** يحتوي على حقول تفاعلية، يوضح لك هذا الدليل كيفية **insert plain text control** (علامة مستند مُنظمة، أو SDT) باستخدام مكتبة Aspose.Words. في نهاية البرنامج التعليمي ستحصل على ملف `.docx` كامل الوظائف يحتوي على عنصر تحكم نص عادي بعنوان جاهز لإدخال المستخدم.
@@ -266,8 +262,3 @@ Document doc = new Document("Template.docx");
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

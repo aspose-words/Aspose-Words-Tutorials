@@ -50,10 +50,6 @@ title: Vytvořte nový dokument Word a vložte ovládací prvek obsahu v C#
 url: /cs/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte nový dokument Word a vložte ovládací prvek obsahu v C#
 
 Pokud potřebujete **programově vytvořit nový dokument Word**, tento průvodce vám ukáže, jak to provést pomocí Aspose.Words pro .NET. Naučíte se **vložit ovládací prvek obsahu**, přiřadit **zástupný text** a nakonec **uložit dokument Word C#** kód, který můžete zkopírovat do svého projektu.
@@ -230,8 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

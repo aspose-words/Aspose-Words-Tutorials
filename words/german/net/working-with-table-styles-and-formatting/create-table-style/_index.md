@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Aspose.Words eine formatierte Tabelle in einem Word-Dokument
 
 In diesem Tutorial führen wir Sie durch die Erstellung eines Word-Dokuments mit einer benutzerdefinierten Tabelle mit Aspose.Words für .NET. Sie lernen, wie Sie ein neues Dokument initialisieren, Tabellenzeilen und -spalten einfügen und einen benutzerdefinierten Tabellenstil mit spezifischen Rahmeneinstellungen und Abständen anwenden. Am Ende können Sie ein vollständig formatiertes Word-Dokument mit einer Ihren Anforderungen entsprechenden Tabelle speichern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:
 Um mit Aspose.Words für .NET zu beginnen, führen Sie die folgenden Schritte aus:
 
@@ -43,12 +31,3 @@ Um mit Aspose.Words für .NET zu beginnen, führen Sie die folgenden Schritte au
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

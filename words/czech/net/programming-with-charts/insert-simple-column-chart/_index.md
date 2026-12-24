@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení jednoduchého sloupcového grafu do dokumentu Word
 
 ## Zavedení
@@ -103,14 +97,3 @@ Ano, Aspose.Words pro .NET umožňuje dynamicky naplňovat grafy daty z externí
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words pro .NET?
 Navštivte [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) pro podrobné reference a příklady API. Pro podporu můžete také navštívit [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

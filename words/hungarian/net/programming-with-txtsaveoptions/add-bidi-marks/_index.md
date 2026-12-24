@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kétirányú jelek hozzáadása Word-dokumentumban
 
 ## Bevezetés
@@ -98,14 +92,3 @@ A bemutatott példában a dokumentum szövegfájlként kerül mentésre. Az Aspo
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 Az Aspose.Words for .NET-ről bővebben a következő helyen olvashat: [Aspose dokumentáció](https://reference.aspose.com/words/net/) és hozzáférhet a [Támogatási fórum](https://forum.aspose.com/c/words/8) további segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

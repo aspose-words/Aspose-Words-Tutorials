@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ansök om uppmätt licens
 
 ## Introduktion
@@ -116,13 +110,3 @@ Om nycklarna är felaktiga kommer licensen inte att tillämpas och din applikati
 
 ### Hur verifierar jag att den uppmätta licensen tillämpas korrekt?
 Du kan verifiera den uppmätta licensen genom att utföra valfri åtgärd i ett Word-dokument (som att skriva ut sidantalet) och säkerställa att den körs utan licensfel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

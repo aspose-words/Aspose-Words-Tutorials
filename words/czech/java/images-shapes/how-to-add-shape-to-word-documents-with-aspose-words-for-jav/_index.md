@@ -52,10 +52,6 @@ title: Jak přidat tvar do dokumentů Word pomocí Aspose.Words pro Javu
 url: /cs/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat tvar do dokumentů Word pomocí Aspose.Words pro Java
 
 Pokud potřebujete **přidat tvar do Word** dokumentů programově, Aspose.Words pro Java to usnadňuje. V tomto průvodci se naučíte **jak vložit tvar**, ovládat jeho viditelnost a **jak tvar skrýt**, aby výsledný soubor vypadal přesně tak, jak očekáváte.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit dokument Word programově, přidat a skrýt tvar v Javě pomocí Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Jak skrýt tvar v dokumentu Word pomocí Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Vytvořit prázdný .docx dokument Word a přidat skrytý obdélníkový tvar s Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

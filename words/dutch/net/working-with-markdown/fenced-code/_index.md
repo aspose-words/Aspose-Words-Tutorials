@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omheinde code
 
 ## Invoering
@@ -117,14 +111,3 @@ U kunt ondersteuning krijgen van de Aspose-community en ontwikkelaars [hier](htt
 
 ### Welke andere functies biedt Aspose.Words?
 Aspose.Words biedt een breed scala aan functies, waaronder documentconversie, op sjablonen gebaseerde documentgeneratie, rapportage en nog veel meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

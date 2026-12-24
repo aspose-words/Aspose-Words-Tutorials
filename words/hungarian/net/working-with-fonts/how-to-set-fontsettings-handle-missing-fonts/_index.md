@@ -29,10 +29,6 @@ title: Hogyan állítsuk be a FontSettings-et – Hiányzó betűtípusok kezel�
 url: /hu/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a FontSettings – Hiányzó betűkészletek kezelése
 
 Valaha is elgondolkodtál már azon, **hogyan állítsuk be a FontSettings-et** az Aspose.Words használata közben, és hirtelen egy olyan dokumentummal találkozol, amely egy olyan betűtípust hivatkozik, amely nincs telepítve? Ez gyakori akadály, különösen, amikor ügyfél által biztosított fájlokat dolgozol fel egy olyan szerveren, amely csak minimális betűkészletet tartalmaz. A jó hír? Le tudod fogni ezeket a hiányosságokat, és **kezelheted a hiányzó betűkészleteket** anélkül, hogy az alkalmazásod összeomlana vagy csúnya PDF-eket generálna.
@@ -206,8 +202,3 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban, például jobbról balra
 ## Mit érdemes még megtanulni?
 
 - [Hogyan észleljük a betűkészleteket az Aspose.Words-ban – Figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

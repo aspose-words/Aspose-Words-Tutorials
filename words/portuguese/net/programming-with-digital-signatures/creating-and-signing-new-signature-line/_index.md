@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando e assinando uma nova linha de assinatura
 
 ## Introdução
@@ -123,14 +117,3 @@ Você precisará obter um certificado digital de uma autoridade de certificaçã
 
 ### Como posso verificar a assinatura digital no documento?
 Você pode abrir o documento assinado no Word e acessar os detalhes da assinatura para verificar a autenticidade e a integridade da assinatura.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

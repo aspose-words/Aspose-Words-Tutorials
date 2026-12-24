@@ -22,10 +22,6 @@ title: Aspose Yazı Tipi Değiştirme – C#'ta Yazı Tipi Ayarlarını Nasıl Y
 url: /tr/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Font Ayarlarını Yapılandırma İçin Tam Kılavuz
 
 Hiç bir belgenin aniden özel yazı tipinizi genel bir şeyle değiştirdiğine rastladınız mı? Bu, **aspose font substitution** işini yapıyor—eksik yazı tiplerini bulabildiği en yakın eşleşmeyle değiştiriyor. Bu kullanışlı, ancak hangi yazı tipinin *tam olarak* değiştirildiğini bilmeniz gerekiyorsa, kütüphanenin uyarı sistemine erişmeli ve font ayarlarını kendiniz yapılandırmalısınız.
@@ -228,8 +224,3 @@ Kodlamaktan keyif alın, ve belgeleriniz her zaman doğru yazı tipiyle görünt
 ---  
 
 ![Aspose.Words'un bir belgeyi yüklediğini, FontSettings'i çağırdığını, bir uyarı geri çağrısını tetiklediğini ve değişim bilgilerini çıktıladığını gösteren diyagram](image-placeholder.png "aspose font substitution iş akışı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

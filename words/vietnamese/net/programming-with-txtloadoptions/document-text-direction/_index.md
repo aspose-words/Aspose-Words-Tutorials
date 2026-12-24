@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng văn bản tài liệu
 
 ## Giới thiệu
@@ -114,14 +108,3 @@ Có, bạn có thể thiết lập hướng văn bản cho các đoạn văn c�
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 
 Để biết thêm chi tiết, hãy xem [Aspose.Words cho Tài liệu .NET](https://reference.aspose.com/words/net/). Bạn cũng có thể khám phá các nguồn tài nguyên bổ sung như [Liên kết tải xuống](https://releases.aspose.com/words/net/), [Mua](https://purchase.aspose.com/buy), [Dùng thử miễn phí](https://releases.aspose.com/), [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/), Và [Ủng hộ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

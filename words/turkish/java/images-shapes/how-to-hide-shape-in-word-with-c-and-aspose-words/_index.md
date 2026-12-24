@@ -66,10 +66,6 @@ title: C# ve Aspose.Words ile Word’de şekli gizleme
 url: /tr/java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Şekli Gizleme C# ve Aspose.Words ile
 
 Word'de bir şekli belge yapısında tutarken gizlemeniz gerekiyorsa, bu eğitim tam olarak nasıl yapılacağını gösterir. Aspose.Words for .NET kullanarak bir dikdörtgen şekli ekleyebilir, gizleyebilir ve konumunu daha sonraki işlemler için koruyabilirsiniz.
@@ -262,8 +258,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen teknikler üzerine inşa edilen
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

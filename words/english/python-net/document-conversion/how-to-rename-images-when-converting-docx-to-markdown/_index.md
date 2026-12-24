@@ -57,10 +57,6 @@ title: How to Rename Images When Converting DOCX to Markdown
 url: /python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Rename Images When Converting DOCX to Markdown
 
 Ever wondered **how to rename images** automatically when you convert a DOCX file to Markdown? You're not the only one. In many documentation pipelines the default image names (like `image1.png`) become a nightmare to track, especially when the same markdown is version‑controlled across teams.  
@@ -256,15 +252,8 @@ doc.save(output_md, md_options)
 print(f"✅ Markdown
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

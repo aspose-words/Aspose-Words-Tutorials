@@ -25,10 +25,6 @@ title: Vang waarschuwingen voor lettertypevervanging in Java met Aspose.Words �
 url: /nl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypevervangingswaarschuwingen vastleggen – Volledige Java‑tutorial
 
 Heb je ooit **lettertypevervangingswaarschuwingen** moeten **vastleggen** bij het openen van een Word‑document met ontbrekende lettertypen? Het is een veelvoorkomend probleem, vooral wanneer je PDF's genereert of afdrukt op een server die niet elk lettertype geïnstalleerd heeft. Het goede nieuws? Aspose.Words for Java maakt het moeiteloos—configureer gewoon een `LoadOptions`‑object en koppel een waarschuwings‑callback. In deze gids zie je precies hoe je dat doet, waarom het belangrijk is en wat je kunt verwachten wanneer de waarschuwing wordt geactiveerd.
@@ -218,8 +214,3 @@ Je weet nu hoe je **lettertypevervangingswaarschuwingen** kunt **vastleggen** me
 Voel je vrij om de callback aan te passen, waarschuwingen naar een logging‑framework te sturen, of zelfs een aangepaste uitzondering te gooien als een kritisch lettertype ontbreekt. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om op voort te bouwen.
 
 Veel plezier met coderen, en moge je documenten altijd net zo renderen als je verwacht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

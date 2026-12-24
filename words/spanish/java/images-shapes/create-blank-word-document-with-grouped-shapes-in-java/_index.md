@@ -37,10 +37,6 @@ title: Crear documento Word en blanco con formas agrupadas en Java
 url: /es/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word en blanco con formas agrupadas en Java
 
 Si necesitas **crear un documento Word en blanco** que contenga varias formas organizadas como una sola unidad, este tutorial te muestra exactamente cómo hacerlo. Verás un ejemplo completo y ejecutable que demuestra **cómo agrupar objetos shape**, ajustar sus dimensiones y **añadir formas a Word** usando Aspose.Words para Java.
@@ -192,17 +188,10 @@ A partir de aquí puedes explorar características más avanzadas, como agrupar 
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

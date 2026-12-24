@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обеспечение безопасности документов с помощью современных методов защиты
-
 
 ## Введение
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Шифрование содержимого документа
 
@@ -100,14 +92,3 @@ Aspose.Words предлагает такие варианты шифровани
 ### Как можно навсегда удалить конфиденциальную информацию из документа?
 
 Используйте функцию редактирования, чтобы навсегда удалить конфиденциальную информацию из документа.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

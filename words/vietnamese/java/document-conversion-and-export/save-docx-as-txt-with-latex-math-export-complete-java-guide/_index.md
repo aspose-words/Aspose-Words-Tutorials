@@ -57,10 +57,6 @@ title: Lưu docx thành txt với xuất LaTeX Math – Hướng dẫn Java đ�
 url: /vi/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt với xuất LaTeX Math – Hướng dẫn Java đầy đủ
 
 Bạn có bao giờ tự hỏi **cách lưu docx thành txt** trong khi vẫn giữ nguyên các phương trình phiền phức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một tệp Word chứa các đối tượng Office Math và việc xuất plain‑text chỉ ra ra những ký tự vô nghĩa.  
@@ -232,8 +228,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Chuyển docx sang markdown – Xuất phương trình Math sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Lưu tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để chuyển DOCX sang Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

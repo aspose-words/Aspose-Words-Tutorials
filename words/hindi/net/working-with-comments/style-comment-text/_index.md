@@ -82,23 +82,11 @@ og_description: देखें कि Aspose.Words for .NET के साथ �
 og_image_alt: Aspose.Words for .NET का उपयोग करके निर्मित स्टाइल किए गए कमेंट टेक्स्ट वाले Word डॉक्यूमेंट की स्क्रीनशॉट
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word डॉक्यूमेंट्स में Comment टेक्स्ट पर कस्टम स्टाइल लागू करें
 यह ट्यूटोरियल दर्शाता है कि Aspose.Words for .NET का उपयोग करके प्रोग्रामेटिकली Word फ़ाइल में कमेंट कैसे जोड़ें और फिर प्रत्येक कमेंट पैराग्राफ पर एक कस्टम पैराग्राफ स्टाइल कैसे लागू करें। कमेंट टेक्स्ट को स्टाइल करके आप सुनिश्चित कर सकते हैं कि सभी टिप्पणी आपके कॉर्पोरेट ब्रांडिंग का पालन करें बिना मैन्युअल फ़ॉर्मेटिंग के। उदाहरण में कमेंट बनाना, स्टाइल परिभाषित करना, और उस स्टाइल को प्रत्येक कमेंट ब्लॉक को असाइन करना शामिल है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -141,12 +129,3 @@ A: यह डॉक्यूमेंट ट्री में प्रत्�
 
 **Q: यदि मैं एक ही डॉक्यूमेंट पर कोड कई बार चलाता हूँ, तो क्या डुप्लिकेट "BrandComment" स्टाइल बनेंगे?**  
 A: नहीं, `document.Styles.Add` केवल तब स्टाइल बनाता है जब उस नाम का स्टाइल पहले से मौजूद नहीं होता; बाद के रन मौजूदा "BrandComment" स्टाइल को पुनः उपयोग करेंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

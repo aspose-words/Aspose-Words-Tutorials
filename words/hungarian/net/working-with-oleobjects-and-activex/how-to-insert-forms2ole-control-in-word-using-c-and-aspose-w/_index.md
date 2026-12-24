@@ -35,10 +35,6 @@ title: Hogyan illesszünk Forms2Ole vezérlőt a Wordbe C# és az Aspose.Words h
 url: /hu/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be Forms2Ole vezérlőt a Word-be C# és Aspose.Words használatával
 
 Ha **Forms2Ole vezérlőt kell beszúrni a Word-be**, ez a tutorial pontosan megmutatja, hogyan teheted meg C#-al. Akár kitölthető sablont építesz, akár űrlapok létrehozását automatizálod, az alábbi megoldás lehetővé teszi, hogy programozottan hozzáadj egy parancsgombot.
@@ -207,8 +203,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan szúrjunk be OLE parancsgombot egy Word dokumentumba C# használatával](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [Hogyan adjunk hozzá ActiveX vezérlőt a Wordhöz Aspose.Words segítségével – lépésről‑lépésre útmutató](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Parancsgomb hozzáadása Word dokumentumhoz Aspose.Words segítségével – Teljes útmutató](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد نوع العرض المفضل
 
 ## مقدمة
@@ -127,14 +121,3 @@ Console.WriteLine("Preferred Width Value: " + value);
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Words لـ .NET؟
 
 نعم، Aspose.Words for .NET منتج مرخص. يمكنك الحصول على نسخة تجريبية مجانية. [هنا](https://releases.aspose.com/) أو رخصة مؤقتة [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

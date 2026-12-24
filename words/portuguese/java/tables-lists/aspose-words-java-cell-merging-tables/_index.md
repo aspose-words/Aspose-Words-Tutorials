@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a mesclagem vertical e horizontal de células em tabelas com Aspose.Words Java
 
 ## Introdução
@@ -197,13 +190,3 @@ R2: O Aspose.Words trata a formatação de forma consistente em todos os formato
 
 **P3: Há limitações na mesclagem de células com imagens ou conteúdo complexo?**
 A3: O texto básico funciona perfeitamente, mas certifique-se de que todos os elementos complexos mantenham seu formato durante o processo de mesclagem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de bloco de endereço de mala direta usando DOM
 
 ## Introdução
@@ -131,14 +125,3 @@ Você pode obter suporte da comunidade e da equipe técnica do Aspose [aqui](htt
 
 ### Posso automatizar outros aspectos de documentos do Word com o Aspose.Words?
 Com certeza! O Aspose.Words para .NET oferece uma ampla gama de recursos para automatizar a geração, edição, conversão de documentos e muito mais. Confira o [documentação](https://reference.aspose.com/words/net/) para mais detalhes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

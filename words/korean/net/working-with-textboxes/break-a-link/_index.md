@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 정방향 링크 끊기
-
 
 ## 소개
 
@@ -137,14 +130,3 @@ Aspose.Words가 무엇을 할 수 있는지 자세히 알아보고 싶다면 [�
 ### Aspose.Words 사용에 대한 추가 자료는 어디에서 찾을 수 있나요?
 
 더 많은 정보와 리소스를 보려면 다음을 방문하세요. [Aspose.Words 문서](https://reference.aspose.com/words/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

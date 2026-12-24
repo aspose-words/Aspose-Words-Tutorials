@@ -54,10 +54,6 @@ title: Schaduw toevoegen aan vorm in Word met Python – Complete gids
 url: /nl/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduw toevoegen aan vorm in Word met Python – Complete gids
 
 Heb je ooit **add shadow to shape** moeten toevoegen in een Word‑document, maar wist je niet waar te beginnen? In deze tutorial laten we je een praktische manier zien om **apply shadow effect Word** bestanden te gebruiken met de Aspose.Words for Python bibliotheek.  
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Maak rechthoekige vorm in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Maak Word‑document Java – Voeg rechthoekige vorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Μετατροπή docx σε pdf σε C# – Πλήρης Οδηγός Β
 url: /el/net/basic-conversions/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή docx σε pdf σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert docx to pdf** χωρίς να ανοίξετε το Word χειροκίνητα; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν γεννήτορα τιμολογίων, έναν εξαγωγέα αναφορών, είτε χρειάζεστε έναν μαζικό μετατροπέα για ένα αρχείο εγγράφων, η δυνατότητα να **save Word document as pdf** από κώδικα μπορεί να σας εξοικονομήσει ώρες κλικ.
@@ -274,8 +270,3 @@ public IActionResult Convert(IFormFile file)
 ## Τι Θα Μάθετε Στη Σειρά;
 
 - [Μετατροπή Αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

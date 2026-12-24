@@ -54,10 +54,6 @@ title: Jak korzystać z podsumowywacza dokumentów AI w C#
 url: /pl/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać podsumowywacza dokumentów AI w C#
 
 Jeśli potrzebujesz **podsumowywacza dokumentów AI** dla plików .docx, ten przewodnik pokaże Ci, jak stworzyć podsumowanie z Worda przy użyciu C#. Zobaczysz kompletny, gotowy do uruchomienia przykład, który działa zarówno z OpenAI, jak i Google, zapewniając **rozwiązanie podsumowywania napędzane AI** w kilka minut.
@@ -323,8 +319,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Utwórz i stylizuj dokument Word w Aspose.Words dla .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

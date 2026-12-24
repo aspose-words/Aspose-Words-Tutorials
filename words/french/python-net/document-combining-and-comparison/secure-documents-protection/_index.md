@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécuriser les documents avec des techniques de protection avancées
-
 
 ## Introduction
 
@@ -45,7 +38,6 @@ Vous pouvez ajouter un mot de passe à votre document pour restreindre l'accès�
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## Cryptage du contenu des documents
 
@@ -100,14 +92,3 @@ Les signatures numériques garantissent l’authenticité et l’intégrité des
 ### Comment puis-je supprimer définitivement des informations sensibles d’un document ?
 
 Utilisez la fonction de rédaction pour supprimer définitivement les informations sensibles d’un document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

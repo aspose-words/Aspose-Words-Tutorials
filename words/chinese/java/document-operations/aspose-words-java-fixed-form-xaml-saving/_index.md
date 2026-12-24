@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Words Java 用于保存固定格式的 XAML 文档
 
 ## 介绍
@@ -228,13 +221,3 @@ try {
 
 **3. 我可以在没有许可证的情况下使用 Aspose.Words for Java 吗？**
 是的，但你会面临文件上水印等限制。考虑申请 [临时执照](https://purchase.aspose.com/temporary-license/) 如有必要。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

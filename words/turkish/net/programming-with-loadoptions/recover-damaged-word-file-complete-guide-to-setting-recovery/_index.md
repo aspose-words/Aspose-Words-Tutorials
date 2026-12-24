@@ -44,10 +44,6 @@ title: Hasar Görmüş Word Dosyasını Kurtar – Kurtarma Modunu Ayarlama Tam 
 url: /tr/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Dosyasını Kurtarma – Kurtarma Modunu Ayarlama Tam Kılavuzu
 
 Hiç bozuk olduğu için yüklenemeyen bir **Word** dosyası açtınız mı? Yalnız değilsiniz. **Bozuk word dosyasını kurtarma** senaryoları sürekli karşımıza çıkıyor—ister bir çökme, ister hatalı bir ağ senkronizasyonu, ister yaramaz bir makro olsun. İyi haber? Doğru kurtarma modu ile genellikle belgeyi manuel onarım yapmadan yeniden hayata döndürebilirsiniz.
@@ -260,14 +256,8 @@ C: `RecoveryMode.Fast` kullanın ve ardından `NodeType.Shape` tipindeki düğü
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [docx nasıl kurtarılır – kurtarma modunu ayarla ve bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

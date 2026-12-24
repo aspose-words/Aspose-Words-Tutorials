@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec OleObjects et ActiveX
-
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec les objets OLE et ActiveX vous présentent les différentes fonctionnalités et techniques permettant de manipuler efficacement les objets OLE et ActiveX dans vos documents Word. Dans ces tutoriels, vous apprendrez à insérer, extraire, mettre à jour et supprimer des objets OLE et ActiveX, tels que des graphiques, des feuilles de calcul et des contrôles ActiveX, dans vos documents Word. Vous apprendrez également à personnaliser l'apparence et le comportement de ces objets, ainsi qu'à gérer les erreurs et les exceptions liées aux objets OLE et ActiveX.
 
@@ -37,13 +30,3 @@ Ces tutoriels vous proposent une approche pratique et étape par étape du trait
 | [Créer un document vierge, ajouter un contrôle ActiveX avec résumé IA](./create-blank-document-add-activex-control-with-ai-summary/) | Apprenez à créer un document vierge et y ajouter un contrôle ActiveX générant un résumé à l'aide de l'IA avec Aspose.Words pour .NET. |
 | [Comment créer un document Word C# avec un bouton de commande ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Apprenez à créer un document Word avec un bouton de commande ActiveX en C# grâce à Aspose.Words pour .NET. |
 | [Comment insérer le contrôle Forms2Ole dans Word avec C# et Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Apprenez à insérer le contrôle Forms2Ole dans un document Word en C# avec Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

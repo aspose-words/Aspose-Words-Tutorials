@@ -23,10 +23,6 @@ title: DOCX से LaTeX निर्यात कैसे करें – Wor
 url: /hi/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से LaTeX निर्यात कैसे करें – Word को TXT में बदलने की गाइड
 
 क्या आपने कभी सोचा है **कि Word फ़ाइल से LaTeX कैसे निर्यात करें** बिना किसी फैंसी समीकरण को खोए? आप अकेले नहीं हैं। कई वैज्ञानिक प्रोजेक्ट्स में स्रोत दस्तावेज़ *.docx* में रहता है जबकि डाउनस्ट्रीम वर्कफ़्लो को प्लेन‑टेक्स्ट फ़ाइल के अंदर LaTeX स्निपेट्स चाहिए होते हैं। अच्छी खबर? कुछ ही C# लाइनों के साथ आप **docx को txt में बदल सकते** हैं, हर Word समीकरण को साफ़ LaTeX के रूप में रख सकते हैं, और तैयार‑to‑use *.txt* फ़ाइल प्राप्त कर सकते हैं।
@@ -165,8 +161,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 - **अन्य फ़ॉर्मेट्स एक्सप्लोर करें:** Aspose.Words `HtmlSaveOptions`, `MarkdownSaveOptions`, आदि भी सपोर्ट करता है—वेब पर कंटेंट सर्व करने के लिए परफेक्ट हैं।
 
 बिना झिझक प्रयोग करें, `TxtSaveOptions` को ट्यून करें, और अपने अनुभव साझा करें। यदि आपको कोई अजीब बात मिलती है या सुधार के आइडिया हैं, तो नीचे कमेंट करें। खुश कोडिंग, और Word और LaTeX के बीच इस सहज पुल का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier les paramètres régionaux au niveau du champ
 
 ## Introduction
@@ -108,14 +102,3 @@ Bien que vous puissiez utiliser Aspose.Words pour .NET sans licence en mode d'é
 ### Comment mettre à jour la bibliothèque Aspose.Words vers la dernière version ?
 
 Vous pouvez télécharger la dernière version d'Aspose.Words pour .NET à partir du [page de téléchargement](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disabilita interruzione tra pagine nel formato riga
 
 ## Introduzione
@@ -93,14 +87,3 @@ Sì, puoi accedere e modificare le tabelle nidificate allo stesso modo. Assicura
 
 ### Esiste un modo per applicare questa impostazione a tutte le tabelle in un documento?  
 Sì, puoi scorrere tutte le tabelle del documento e applicare questa impostazione a ciascuna di esse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

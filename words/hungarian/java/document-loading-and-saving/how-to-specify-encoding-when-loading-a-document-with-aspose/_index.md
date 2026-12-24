@@ -57,10 +57,6 @@ title: Hogyan adhatunk meg kódolást egy dokumentum betöltésekor az Aspose.Wo
 url: /hu/java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhat meg kódolást egy dokumentum betöltésekor az Aspose.Words for Java használatával
 
 Ha Java-ban **hogyan adhat meg kódolást** egy forrásfájlhoz, ez a tutorial pontos lépéseket mutat. Akár a dokumentum Big5, UTF‑8 vagy más karakterkészletet használ, a `LoadOptions` segítségével szabályozhatja a beolvasási folyamatot. A útmutató végére megérti, miért fontos a karakterkódolás, hogyan kell alkalmazni a `setEncoding` metódust, és hogyan ellenőrizheti, hogy a dokumentum helyesen töltődik be.
@@ -273,8 +269,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk RTF szöveget UTF‑8 kódolással Java-ban az Aspose.Words használatával](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Hogyan állítsunk be opciókat az Aspose.Words for Java‑ban – teljes útmutató](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Hibás DOCX Word dokumentum helyreállítása Aspose.Words LoadOptions használatával – Java útmutató](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

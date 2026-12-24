@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie obiektów OLE i kontrolek ActiveX w dokumentach programu Word
 
-
 W dzisiejszej erze cyfrowej tworzenie bogatych i interaktywnych dokumentów jest kluczowe dla skutecznej komunikacji. Aspose.Words for Python zapewnia potężny zestaw narzędzi, który umożliwia osadzanie obiektów OLE (Object Linking and Embedding) i kontrolek ActiveX bezpośrednio w dokumentach Word. Ta funkcja otwiera świat możliwości, umożliwiając tworzenie dokumentów ze zintegrowanymi arkuszami kalkulacyjnymi, wykresami, multimediami i nie tylko. W tym samouczku przeprowadzimy Cię przez proces osadzania obiektów OLE i kontrolek ActiveX przy użyciu Aspose.Words for Python.
-
 
 ## Pierwsze kroki z Aspose.Words dla Pythona
 
@@ -78,14 +70,3 @@ Jeśli kontrolka ActiveX nie działa, może to być spowodowane ustawieniami zab
 ## Wniosek
 
 Włączanie obiektów OLE i kontrolek ActiveX za pomocą Aspose.Words dla Pythona otwiera świat możliwości tworzenia dynamicznych i interaktywnych dokumentów Word. Niezależnie od tego, czy chcesz osadzać arkusze kalkulacyjne, multimedia czy interaktywne formularze, ta funkcja umożliwia skuteczną komunikację Twoich pomysłów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

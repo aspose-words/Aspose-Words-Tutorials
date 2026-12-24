@@ -34,10 +34,6 @@ title: رسم مستطيل في وورد – إضافة أشكال في وورد
 url: /ar/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – الدليل الكامل لإضافة الأشكال في Word
 
 هل تساءلت يومًا كيف **draw rectangle word** المستندات دون فتح الواجهة كل مرة؟ أنت لست وحدك. يحتاج العديد من المطورين إلى إنشاء ملفات Word في الوقت الفعلي، وأسهل طريقة هي السماح لمكتبة بالقيام بالعمل الشاق. في هذا الدرس سنوضح لك بالضبط **كيفية إضافة الأشكال** — تحديدًا مستطيل وخط — باستخدام Aspose.Words for .NET، وسنركز على العبارة *draw rectangle word* حتى لا تضيع.
@@ -208,8 +204,3 @@ doc.Save("C:/Temp/GroupShape.docx");
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

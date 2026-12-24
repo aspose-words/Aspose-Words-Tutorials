@@ -36,10 +36,6 @@ title: Word'de pasta grafiği nasıl oluşturulur ve docx PDF olarak nasıl kayd
 url: /tr/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'te pasta grafiği oluşturma ve docx'i PDF olarak kaydetme
 
 If you need to **create pie chart** inside a Word document and then **save docx as PDF**, this tutorial shows you exactly how. You’ll see a complete, runnable example that converts a .docx file to a PDF while embedding a pie chart, so you can answer “how to add chart” without hunting for scattered snippets.
@@ -217,8 +213,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

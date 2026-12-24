@@ -21,10 +21,6 @@ title: Αποθήκευση εγγράφου ως TXT – Εξαγωγή μαθ�
 url: /el/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως TXT – Εξαγωγή μαθηματικών Word σε LaTeX με C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε το έγγραφο ως txt** διατηρώντας τις πολύπλοκες εξισώσεις σας ανέπαφες; Δεν είστε ο μόνος. Η ενσωματωμένη λειτουργία του Word «Αποθήκευση ως απλό κείμενο» αφαιρεί τα Office Math, αφήνοντάς σας με ακατανόητο ακαταλαβίστικο κείμενο. Τι θα λέγατε αν μπορούσατε να διατηρήσετε αυτές τις εξισώσεις, αλλά σε καθαρό LaTeX;
@@ -219,8 +215,3 @@ A: Από προεπιλογή, το `TxtSaveOptions` γράφει σε UTF‑8,
 Τώρα ξέρετε πώς να **αποθηκεύσετε το έγγραφο ως txt** διατηρώντας κάθε εξίσωση ως καθαρό κώδικα LaTeX. Αυτή η προσέγγιση σας επιτρέπει να **μετατρέψετε το Word σε LaTeX** χωρίς εργαλεία τρίτων, και κλιμακώνεται από ένα μόνο αρχείο έως ολόκληρους φακέλους. Στη συνέχεια, μπορείτε να εξερευνήσετε το **convert word equations to LaTeX** για επεξεργασία σε παρτίδες, ή να εμβαθύνετε στο **export word math latex** για pipelines HTML ή Markdown.
 
 Νιώστε ελεύθεροι να πειραματιστείτε—αλλάξτε το `OfficeMathExportMode` σε MathML, ρυθμίστε τη διαχείριση αλλαγών γραμμής, ή ενσωματώστε αυτό το snippet σε μια μεγαλύτερη ροή δημιουργίας εγγράφων. Καλή προγραμματιστική δουλειά, και οι εξισώσεις σας να αποδίδονται πάντα τέλεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadání výchozího písma při vykreslování
 
 ## Zavedení
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Dodržením těchto kroků zajistíte, že se vaše dokumenty Wordu budou vykreslovat s určeným výchozím písmem a zachová se tak konzistence napříč různými platformami. To může být obzvláště užitečné pro dokumenty sdílené široce nebo zobrazované na systémech s různou dostupností písem.
 
-
 ## Často kladené otázky
 
 ### Proč v Aspose.Words zadávat výchozí písmo?
@@ -101,14 +94,3 @@ Ano, Aspose.Words pro .NET podporuje širokou škálu formátů dokumentů Word,
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Podporu od komunity Aspose a vývojářů můžete získat na [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

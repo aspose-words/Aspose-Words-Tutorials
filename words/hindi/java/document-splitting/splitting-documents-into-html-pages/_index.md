@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों को HTML पृष्ठों में विभाजित करना
-
 
 इस व्यापक गाइड में, हम जावा के लिए Aspose.Words का उपयोग करके HTML पृष्ठों में दस्तावेज़ों को विभाजित करने का तरीका जानेंगे। Aspose.Words एक शक्तिशाली जावा API है जो डेवलपर्स को प्रोग्रामेटिक रूप से Word दस्तावेज़ों के साथ काम करने की अनुमति देता है। हम आपको प्रक्रिया के बारे में चरण दर चरण बताएंगे, साथ ही साथ सोर्स कोड के उदाहरण भी देंगे।
 
@@ -24,7 +17,6 @@
 
 - आपके सिस्टम पर जावा डेवलपमेंट किट (JDK) स्थापित है।
 - Aspose.Words for Java लाइब्रेरी। आप इसे यहाँ से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/words/java/).
-
 
 ## परिचय
 
@@ -97,15 +89,4 @@ Java के लिए Aspose.Words स्थापित करने के ल
 
 आप Aspose.Words for Java प्रलेखन पृष्ठ पर विस्तृत प्रलेखन और कोड उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/words/java/).
 
-
 अब जब आपको Aspose.Words for Java का उपयोग करके Word दस्तावेज़ों को HTML पृष्ठों में विभाजित करने के बारे में ठोस समझ हो गई है, तो आप अपनी परियोजनाओं में इस सुविधा को लागू करना शुरू कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

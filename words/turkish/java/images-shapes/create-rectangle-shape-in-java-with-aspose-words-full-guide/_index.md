@@ -51,10 +51,6 @@ title: Aspose.Words ile Java’da Dikdörtgen Şekli Oluşturma – Tam Rehber
 url: /tr/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Words ile Dikdörtgen Şekli Oluşturma – Tam Kılavuz
 
 Java'da düşük seviyeli çizim API'leriyle uğraşmadan **dikdörtgen şekli oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir Word belgesine hızlı ve güvenilir bir şekilde dikdörtgen eklemek, ona hafif bir gölge vermek, şeffaflığını ayarlamak ve ardından sonucu PDF olarak sunmak istiyor.  
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

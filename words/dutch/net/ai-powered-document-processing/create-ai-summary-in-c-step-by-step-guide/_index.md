@@ -37,10 +37,6 @@ title: AI‑samenvatting maken in C# – stapsgewijze handleiding
 url: /nl/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak AI‑samenvatting in C# – stapsgewijze handleiding
 
 Als je een **AI‑samenvatting** van een groot Word‑bestand moet maken, laat deze tutorial je precies zien hoe je dat doet met C# en de GroupDocs AI SDK. Je leert hoe je **Word‑document**‑inhoud **samenvat**, **OpenAI API‑sleutel instelt**, en **document‑samenvatting automatiseert** voor herhaalbare workflows.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word‑document maken met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Word‑document maken met inhoudsopgave in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

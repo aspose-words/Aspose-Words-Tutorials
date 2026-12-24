@@ -60,10 +60,6 @@ title: 如何使用 Aspose.Words 將 docx 另存為 txt LaTeX 數學
 url: /zh-hant/python/document-conversion/how-to-save-docx-as-txt-latex-math-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 將 docx 儲存為 txt LaTeX 數學
 
 如果您需要 **將 docx 儲存為 txt** 同時保持公式可讀，本文將一步步教您完成。透過為 Python 設定 Aspose.Words，您也可以解答 *如何將數學匯出* 為 LaTeX，這對於後續處理或出版非常理想。
@@ -177,8 +173,3 @@ A = \pi r^2
 以下教學涵蓋與本指南緊密相關的主題，進一步擴展您在本篇示範中學到的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Вставка круговой диаграммы в Word с помощ�
 url: /ru/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка круговой диаграммы в Word с помощью Aspose.Words – Полное руководство
 
 Когда‑нибудь вам нужно было **вставить круговую диаграмму** в отчет Word, но вы не знали, с чего начать? Вы не одиноки. Во многих бизнес‑приложениях визуальная сила круговой диаграммы делает данные мгновенно понятными, а Aspose.Words делает это возможным всего лишь несколькими строками кода.
@@ -230,8 +226,3 @@ namespace PieChartDemo
 - [Вставка столбчатой диаграммы в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Вставка областной диаграммы в документ Word | Aspose.Words для .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Создание точечной диаграммы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

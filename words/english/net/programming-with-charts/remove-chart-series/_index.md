@@ -58,23 +58,11 @@ og_description: Step‑by‑step guide to strip a data series from a Word chart 
 og_image_alt: Guide showing how to delete a specific data series from a column chart in a Word document using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove a Chart Series from a Word Document Using Aspose.Words
 This tutorial shows how to create a Word document, add a column chart with DocumentBuilder, and then delete a specific data series from that chart using the ChartSeriesCollection.RemoveAt method. By the end, you’ll have a saved document with the unwanted series removed, giving you precise control over chart content directly from .NET code.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: The code works for any chart type that supports a `Series` collection; just c
 
 **Q: If I remove the only series in a chart, will the chart still be saved correctly?**  
 A: A chart with zero series is still a valid `Shape` and will be saved, but it will appear empty in the resulting document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

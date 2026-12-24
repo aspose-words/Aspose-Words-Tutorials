@@ -43,10 +43,6 @@ title: 如何为从 DOCX 导出图像设置回调
 url: /zh/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为从 DOCX 导出图像设置回调
 
 是否曾想过 **如何设置回调**，以便在将 DOCX 转换为 Markdown 时 **导出图像**？你并不是唯一遇到这个问题的人。许多开发者在默认转换将所有图像导入一个通用文件夹，甚至更糟的是，完全丢失 SVG 图形时，都会卡住。
@@ -258,9 +254,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## 接下来该学习什么？
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

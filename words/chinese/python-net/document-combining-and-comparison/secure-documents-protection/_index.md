@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用高级保护技术保护文档
-
 
 ## 介绍
 
@@ -45,7 +38,6 @@ doc = aw.Document("document.docx")
 ```python
 protection = doc.protect(aw.ProtectionType.READ_ONLY, "your_password")
 ```
-
 
 ## 加密文档内容
 
@@ -100,14 +92,3 @@ Aspose.Words 提供 AES_256 等加密选项来保护文档内容。
 ### 如何从文档中永久删除敏感信息？
 
 利用编辑功能永久删除文档中的敏感信息。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

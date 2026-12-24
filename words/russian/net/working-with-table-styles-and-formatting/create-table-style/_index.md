@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание стилизованной таблицы в документе Word с помощью Aspose.Words
 
 В этом уроке мы проведем вас через процесс создания документа Word с настроенной таблицей с помощью Aspose.Words для .NET. Вы узнаете, как инициализировать новый документ, вставлять строки и столбцы таблицы и применять пользовательский стиль таблицы с определенными настройками границ и отступов. К концу вы сможете сохранить полностью отформатированный документ Word со стилизованной таблицей, которая соответствует вашим потребностям.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:
 Чтобы начать работу с Aspose.Words для .NET, выполните следующие действия:
 
@@ -43,12 +31,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

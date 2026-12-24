@@ -57,10 +57,6 @@ title: Πώς να εισάγετε κουμπί ActiveX σε έγγραφο Wor
 url: /el/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε κουμπί ActiveX σε έγγραφο Word (C#)
 
 Αν χρειάζεστε να μάθετε **πώς να εισάγετε ActiveX** ελέγχους σε ένα αρχείο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα με το Aspose.Words for .NET. Θα **προσθέσετε κουμπί εντολής**, **ορίσετε την λεζάντα του κουμπιού**, και **δημιουργήσετε διαδραστικό κουμπί** που λειτουργεί όταν ανοίγεται το έγγραφο.
@@ -246,8 +242,3 @@ namespace WordActiveXDemo
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

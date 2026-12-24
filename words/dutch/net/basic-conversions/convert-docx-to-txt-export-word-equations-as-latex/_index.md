@@ -24,10 +24,6 @@ title: Converteer docx naar txt – Exporteer Word‑vergelijkingen als LaTeX
 url: /nl/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx naar txt converteren – Word‑vergelijkingen exporteren als LaTeX
 
 Heb je ooit **docx naar txt moeten converteren** maar maak je je zorgen dat je mooie vergelijkingen in een rommelige puinhoop veranderen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer Word's ingebouwde “Opslaan als platte tekst” Office Math verwijdert, waardoor je alleen placeholders overhoudt.  
@@ -214,8 +210,3 @@ Je hebt zojuist geleerd **hoe je docx naar txt kunt converteren** terwijl je elk
 Nu je **vergelijkingen uit Word kunt exporteren**, overweeg de volgende stappen: voer het resulterende `.txt`‑bestand in een static‑site‑generator, stuur het via Pandoc om PDF's te maken, of importeer het zelfs in een Jupyter‑notebook voor wetenschappelijke rapportage. De mogelijkheden zijn eindeloos, en de code die je hier hebt is een solide basis.
 
 Heb je meer vragen over **convert word equations latex** of heb je hulp nodig met een ander bestandsformaat? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

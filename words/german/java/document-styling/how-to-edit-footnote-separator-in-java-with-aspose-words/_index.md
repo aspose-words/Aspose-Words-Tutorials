@@ -52,10 +52,6 @@ title: Wie man den Fußnotentrennzeichen in Java mit Aspose.Words bearbeitet
 url: /de/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Fußnotentrennzeichen in Java mit Aspose.Words bearbeitet
 
 Wenn Sie das **Fußnotentrennzeichen** in einem Word‑Dokument **bearbeiten** müssen, zeigt Ihnen diese Anleitung genau, wie Sie das in Java tun. Egal, ob Sie das **Fußnotentrennzeichen** in einen Bindestrich, einen Stern oder ein **benutzerdefiniertes Trennwort** ändern möchten – die nachfolgenden Schritte decken alles ab, was Sie benötigen.
@@ -258,14 +254,8 @@ Experimentieren Sie gern mit anderen Zeichen oder Wörtern, um sie an das Brandi
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Utwórz własny model AI – edytuj akapity Word w Javie
 url: /pl/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz niestandardowy model AI – Edytuj akapity Word w Javie
 
 Czy kiedykolwiek potrzebowałeś **create custom AI model**, który może dopracować akapit w pliku Word? Może masz zestaw umów, które brzmią nieco zbyt potocznie i chciałbyś uczynić tekst bardziej formalnym jedną linią kodu. Dobre wieści są takie, że możesz to zrobić dokładnie w ten sposób — bez zewnętrznych usług, bez ciężkich SDK, tylko Aspose.Words for Java i punkt końcowy kompatybilny z OpenAI.
@@ -204,8 +200,3 @@ Ponieważ zamieniamy tylko `Run` wewnątrz tego samego obiektu `Paragraph`, istn
 ## Podsumowanie
 
 Pokazaliśmy, jak **create custom AI model** z Aspose.Words, połączyć go z punktem końcowym kompatybilnym z OpenAI i następnie **edit paragraph with AI**, aby **make text more formal**. Postępując zgodnie z sześcioma krokami — zdefiniuj punkt końcowy, wczytaj dokument, zainicjuj model,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

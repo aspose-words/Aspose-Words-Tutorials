@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดคุณสมบัติของแกน XY ในแผนภูมิ
 
 ## การแนะนำ
@@ -135,15 +129,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefineXYAxisProperties.docx");
 
 ### ฉันสามารถหาบทช่วยสอนและเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาบทช่วยสอนและเอกสารรายละเอียดเพิ่มเติมได้ที่ [หน้าเอกสาร Aspose.Words สำหรับ .NET](https://reference-aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

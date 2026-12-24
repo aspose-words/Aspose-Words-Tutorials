@@ -58,23 +58,11 @@ og_description: ดูวิธีการใช้ลายน้ำสีแ�
 og_image_alt: คู่มือที่แสดงวิธีเพิ่มลายน้ำข้อความสีแดงแนวทแยงในเอกสาร Word ด้วย Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำข้อความสีแดงแนวทแยงในเอกสาร Word ด้วย Aspose.Words
 บทแนะนำนี้แสดงวิธีการฝังลายน้ำข้อความสีแดงแนวทแยงโดยอัตโนมัติลงในแต่ละเอกสาร Word ที่สร้างระหว่างการสร้างรายงานแบบชุด โดยใช้คลาส Document และ DocumentBuilder ของ Aspose.Words for .NET ลายน้ำจะถูกนำไปใช้โดยโปรแกรมเมติกขณะไฟล์ถูกสร้าง เพื่อให้ทุกเอกสารมีแบรนด์หรือประกาศความลับเดียวกันโดยไม่ต้องทำด้วยมือ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -114,12 +102,3 @@ A: ส่วนย่อยนี้สร้างอินสแตนซ์ *
 
 **Q: ฉันจะใช้สี RGB ที่กำหนดเองสำหรับลายน้ำแทน **Color.Red** ที่กำหนดไว้ล่วงหน้าได้อย่างไร?**  
 A: กำหนดสีที่กำหนดเองด้วย **Color.FromArgb(red, green, blue)** ให้กับ property **Color** ของ **TextWatermarkOptions** เช่น `Color = Color.FromArgb(128, 0, 128)` สำหรับสีม่วง.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

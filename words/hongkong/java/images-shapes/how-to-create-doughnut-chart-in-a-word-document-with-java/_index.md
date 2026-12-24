@@ -32,10 +32,6 @@ title: 如何使用 Java 在 Word 文件中建立環形圖表
 url: /zh-hant/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中使用 Java 建立 doughnut chart
 
 如果您需要在 Word 檔案中 **create doughnut chart**，本教學將提供完整、可直接執行的解決方案。您將會看到如何 **insert pie chart**、將其轉換為 doughnut、**rotate pie chart** 以取得更佳的平衡，以及 **format pie chart** 以符合您的品牌形象。完成後，您將擁有一份可用於報告、儀表板或自動化電子郵件附件的專業 Word 文件。
@@ -207,8 +203,3 @@ Document saved successfully.
 - [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
 - [在 Word 文件中插入柱狀圖](/words/english/net/programming-with-charts/insert-column-chart/)
 - [在 Word 文件中插入散點圖](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

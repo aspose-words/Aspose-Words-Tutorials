@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behåll äldre kontrolltecken
 
 ## Introduktion
@@ -108,15 +102,3 @@ Ja, du behöver ett giltigt körkort. Du kan få ett tillfälligt körkort för 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

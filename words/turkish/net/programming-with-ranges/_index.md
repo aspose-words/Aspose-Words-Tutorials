@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aralıklarla Kelime İşleme
 
 Aspose.Words for .NET "Aralıklarla Kelime İşleme" eğitimleri, Word belgelerindeki metin aralıklarını nasıl işleyeceğinizi ve bunlarla nasıl çalışacağınızı öğrenmek için kapsamlı bir kaynaktır. Bu eğitimler, size pratik örneklerle yol gösterecek, metin aralıklarını nasıl seçeceğinizi, kopyalayacağınızı, taşıyacağınızı ve sileceğinizi ve ayrıca bu aralıklara belirli biçimlendirmelerin nasıl uygulanacağını gösterecektir.
@@ -26,14 +20,3 @@ Bu eğitimlerde, Aspose.Words for .NET tarafından sunulan çeşitli özellikler
 | --- | --- |
 | [Aralıklar Word Belgesindeki Metni Sil](./ranges-delete-text/) | Bu adım adım eğitimle Aspose.Words for .NET kullanarak Word belgesindeki bir aralıktan metni nasıl sileceğinizi öğrenin. C# geliştiricileri için mükemmel. |
 | [Aralıklar Word Belgesinde Metin Al](./ranges-get-text/) | Aspose.Words for .NET kullanarak Word belgelerinden metni zahmetsizce çıkarın. Kolayca başlamak için ayrıntılı kılavuzumuzu izleyin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

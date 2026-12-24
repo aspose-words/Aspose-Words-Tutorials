@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web拡張機能によるドキュメント機能の拡張
-
 
 ## 導入
 
@@ -122,14 +115,3 @@ Aspose.Wordsは、DOCX、PDF、HTMLなど、様々な形式でドキュメント
 ### Web拡張機能のパフォーマンスを最適化する方法はありますか?
 
 Web 拡張機能のパフォーマンスを最適化するには、外部リクエストを最小限に抑え、非同期読み込みを使用し、さまざまなブラウザやデバイスで徹底的なテストを実行します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

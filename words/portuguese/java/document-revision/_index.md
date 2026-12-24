@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisão de Documentos
-
 
 A revisão de documentos é um aspecto crucial do processamento de texto e de documentos, garantindo que os documentos passem por revisões e atualizações completas. O Aspose.Words para Java oferece tutoriais abrangentes sobre revisão de documentos, capacitando desenvolvedores a gerenciar revisões com eficiência e manter o controle de versões.
 
@@ -45,13 +38,3 @@ Aprenda a gerenciar alterações em documentos sem esforço com o Aspose.Words p
 Aprenda a controlar eficientemente a versão de documentos usando o Aspose.Words para Java. Gerencie alterações, colabore com facilidade e acompanhe revisões sem esforço.
 ### [Colaboração e revisão de documentos](./document-collaboration-review/)
 Desbloqueie a colaboração e revisão eficientes de documentos com o Aspose.Words para Java. Aprenda a rastrear alterações, compartilhar documentos e otimizar o fluxo de trabalho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

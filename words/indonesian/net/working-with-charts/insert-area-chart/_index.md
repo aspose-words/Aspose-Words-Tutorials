@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bagan Area dalam Dokumen Word 
 
 Aspose.Words untuk .NET memudahkan penambahan bagan yang dinamis dan menarik secara visual ke dokumen Word. Tutorial ini menunjukkan cara menyisipkan bagan area ke dalam dokumen Word secara terprogram. Panduan langkah demi langkah yang disediakan meliputi inisialisasi dokumen, penyisipan bagan area, penambahan seri data dengan titik data kustom, dan penyimpanan dokumen akhir. Sempurna bagi pengembang yang ingin meningkatkan alur kerja otomatisasi dokumen mereka dengan kemampuan pembuatan bagan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 Untuk mengikuti contoh ini, pastikan Anda telah menginstal Aspose.Words for .NET. Berikut cara memulainya:  
@@ -50,12 +38,3 @@ Untuk mengikuti contoh ini, pastikan Anda telah menginstal Aspose.Words for .NET
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

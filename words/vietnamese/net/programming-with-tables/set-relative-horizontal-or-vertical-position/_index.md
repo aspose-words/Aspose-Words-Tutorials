@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt vị trí ngang hoặc dọc tương đối
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Aspose.Words được thiết kế chủ yếu cho .NET, nhưng cũng có phiên
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?  
 Để biết thêm thông tin chi tiết, hãy xem tài liệu Aspose.Words [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

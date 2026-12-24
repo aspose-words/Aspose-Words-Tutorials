@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับให้พอดีกับหน้าต่างโดยอัตโนมัติ
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ Aspose.Words รองรับเอกสาร Word เป็นหลัก 
 
 ### ฉันจะได้รับ Aspose.Words เวอร์ชันทดลองใช้งานได้อย่างไร  
 คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

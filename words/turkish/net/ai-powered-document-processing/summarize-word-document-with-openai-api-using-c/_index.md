@@ -51,10 +51,6 @@ title: C# kullanarak OpenAI API ile Word belgesini özetle
 url: /tr/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile OpenAI API kullanarak Word belgesini özetleme
 
 Programatik olarak **summarize word document** içeriğini özetlemeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Bir Word dosyasını C# ile yükleyip OpenAI hizmetini çağırarak saniyeler içinde özlü özetler oluşturabilirsiniz. Çözüm, resmi OpenAI API'si ve popüler GroupDocs Viewer SDK'sı ile çalışır, böylece özel bir dil modeli oluşturmanıza gerek kalmadan güvenilir sonuçlar elde edersiniz.
@@ -263,8 +259,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 
 - [C# ile AI sağlayıcıları kullanarak Word belgesini nasıl özetlersiniz](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [C# ile Word belgesini özetleme – AI kullanarak adım adım rehber](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

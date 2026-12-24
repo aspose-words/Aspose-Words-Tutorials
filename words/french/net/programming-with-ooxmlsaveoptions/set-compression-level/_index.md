@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le niveau de compression
 
 ## Introduction
@@ -132,15 +126,3 @@ Oui, Aspose.Words pour .NET prend en charge la compression pour divers formats d
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 
 Vous pouvez obtenir du soutien de la communauté Aspose en visitant leur [Forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

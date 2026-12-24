@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga formulärfält
 
 ## Introduktion
@@ -41,7 +35,6 @@ Nu ska vi dyka ner i steg-för-steg-guiden för att infoga ett formulärfält i 
 ## Steg 1: Skapa ett nytt dokument
 
 Först måste du skapa ett nytt Word-dokument. Det här dokumentet kommer att fungera som arbetsyta för att lägga till dina formulärfält.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Ja, Aspose.Words för .NET stöder olika typer av formulärfält, inklusive text
 ### Hur kan jag prova Aspose.Words för .NET innan jag köper?
 
 Du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/) och ansöka om ett tillfälligt körkort från [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

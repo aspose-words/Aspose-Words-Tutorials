@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εγγράφου σε κενό
 
 ## Εισαγωγή
@@ -143,14 +137,3 @@ using Aspose.Words;
 ### Πώς μπορώ να αντιμετωπίσω προβλήματα εάν το συνημμένο έγγραφο δεν φαίνεται σωστό;
 
 Ελέγξτε αν το έγγραφο προορισμού είναι εντελώς άδειο πριν από την προσθήκη. Οποιοδήποτε περισσευούμενο περιεχόμενο μπορεί να προκαλέσει προβλήματα μορφοποίησης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

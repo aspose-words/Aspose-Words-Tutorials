@@ -63,10 +63,6 @@ title: 在 Java 中创建自定义尺寸、数据标签和旋转的饼图
 url: /zh/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建自定义尺寸、数据标签和旋转的饼图
 
 如果您需要 **创建饼图**（create pie chart）在 Java 中，本指南将带您完成整个过程。您将学习如何 **设置图表尺寸**（set chart size）、启用 **显示百分比的饼图**（show percentages pie chart）、添加 **饼图数据标签**（data labels pie chart），以及 **旋转饼图切片**（rotate pie chart slice），使第一块切片从 45 度角开始。
@@ -244,8 +240,3 @@ chart.setFirstSliceAngle(45);
 - [how to insert pie chart in Word – add data label percent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

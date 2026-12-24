@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση εγγράφου με το PrintDialog
-
-
 
 ## Εισαγωγή
 
@@ -113,14 +105,3 @@ pageSetup.setPaperSize(PaperSize.A4);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα για το Aspose.Words για Java στον ιστότοπο: [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

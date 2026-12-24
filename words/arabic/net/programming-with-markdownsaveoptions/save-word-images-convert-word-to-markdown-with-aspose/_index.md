@@ -22,10 +22,6 @@ title: حفظ صور Word – تحويل Word إلى Markdown باستخدام A
 url: /ar/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صور Word – تحويل Word إلى Markdown باستخدام Aspose
 
 هل احتجت يوماً إلى **save word images** عندما تقوم بتحويل ملف `.docx` إلى Markdown؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تُسقط عملية التحويل الصور في ملف واحد أو، والأسوأ، تُفقدها تماماً.  
@@ -261,8 +257,3 @@ class Program
 جرّبه في مشروع حقيقي، عدّل منطق التسمية ليناسب معاييرك، ودع الأتمتة تتولى الجزء الصعب. برمجة سعيدة!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

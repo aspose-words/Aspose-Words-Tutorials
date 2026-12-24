@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผนวกและเพิ่มเนื้อหาในเอกสาร Word
 
 Aspose.Words สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการสร้าง จัดการ และแปลงเอกสาร Word ในแอปพลิเคชัน .NET ตัวอย่างนี้แสดงวิธีการผนวกและเพิ่มเนื้อหาจากส่วนหนึ่งไปยังอีกส่วนหนึ่งในเอกสาร Word โดยใช้ API ที่เรียบง่ายและใช้งานง่าย คุณสามารถจัดการส่วนต่างๆ รวมเนื้อหา และดำเนินการแก้ไขเอกสารขั้นสูงได้อย่างราบรื่น ไม่ว่าคุณจะกำลังสร้างเวิร์กโฟลว์อัตโนมัติหรือตัวแก้ไขเอกสารแบบกำหนดเอง Aspose.Words จะทำให้กระบวนการพัฒนาของคุณง่ายขึ้น  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 ในการใช้ Aspose.Words สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -51,16 +39,6 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
      ```  
    - สำหรับการประเมินหรือการทดสอบ คุณสามารถร้องขอได้ [ใบอนุญาตชั่วคราวฟรี](https://purchase-aspose.com/temporary-license/).  
 
-
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

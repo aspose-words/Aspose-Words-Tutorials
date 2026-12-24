@@ -87,23 +87,11 @@ og_description: Agregue un eje X secundario a un gráfico de líneas de Word y f
 og_image_alt: Guía que muestra cómo agregar un eje X secundario a un gráfico de líneas de Word y formatear sus etiquetas para mostrar unidades en miles usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatear el eje X secundario y establecer unidades de visualización en miles en gráficos de líneas de Word usando Aspose.Words para .NET
 Este tutorial le guía paso a paso para crear un documento de Word que contiene un gráfico de líneas, agregar un eje X secundario y configurar ese eje para mostrar valores en miles. También aprenderá cómo aplicar un formato numérico personalizado a las etiquetas del eje secundario, lo que le brinda un control preciso sobre cómo se presentan los datos. Siga los pasos para mejorar la legibilidad de los gráficos de varios ejes en sus informes de Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -143,12 +131,3 @@ A: No: el código de formato se aplica solo al eje que modifica (`secondaryGroup
 
 **Q: ¿Qué ocurre si olvido limpiar la serie de demostración con `lineChart.Series.Clear();`?**  
 A: El gráfico contendrá la serie de demostración predeterminada además de las que agregue, lo que puede generar líneas extra y categorías desajustadas; limpiar la colección garantiza que solo aparezcan los datos que desea.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

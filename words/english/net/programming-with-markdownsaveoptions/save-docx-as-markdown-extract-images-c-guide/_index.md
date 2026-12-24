@@ -22,10 +22,6 @@ title: Convert docx to markdown and extract images with Aspose.Words – Complet
 url: /net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown & extract images with Aspose.Words – Complete C# guide
 
 Ever needed to **save docx as markdown** but also keep every picture, diagram, or SVG that lives inside the Word file? You’re not the only one hitting that wall. In many projects—static‑site generators, documentation pipelines, or simple note‑taking tools—we have to **convert word to markdown** while preserving assets, otherwise the resulting file looks like a ghost town.
@@ -234,12 +230,7 @@ public class CustomResourceCallback : IResourceSavingCallback
 
 | Question | Answer |
 |----------|--------|
-| *Do I need a license for Aspose.Words?* | The library works in evaluation mode without a license, but for production use you need a commercial license. See the licensing information at [Apply License]({{< relref "net/apply-license/_index.md" >}}). |
+| *Do I need a license for Aspose.Words?* | The library works in evaluation mode without a license, but for production use you need a commercial license. See the licensing information at [Apply License](../../apply-license/). |
 | *Can I use this with .NET Framework 4.8?* | Yes, Aspose.Words supports .NET Framework 4.0 and later. |
 | *What image formats are supported?* | PNG, JPEG, GIF, BMP, TIFF, and SVG are all handled automatically. |
 | *Is the callback thread‑safe?* | The callback runs on the same thread that performs the save operation, so no additional synchronization is required. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

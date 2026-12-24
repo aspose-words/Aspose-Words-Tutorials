@@ -54,10 +54,6 @@ title: Создание прямоугольной формы в Python – По
 url: /ru/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной фигуры в Python – Полное руководство по Aspose.Words
 
 Когда‑нибудь задумывались, как **create rectangle shape** в документе Word с помощью Python? Возможно, вам нужен яркий выноска‑бокс, визуальный маркер для схемы или просто стильный прямоугольник для отчёта. Как бы то ни было, вы попали в нужное место. В этом руководстве мы пройдем весь процесс — от вставки прямоугольника, до добавления лёгкой тени, настройки угла тени и, наконец, **save document as PDF**, чтобы поделиться им с кем угодно.
@@ -256,15 +252,8 @@ Aspose.Words рендерит тень как векторный эффект, �
 
 ![Прямоугольник с тенью – пример создания rectangle shape в Python](/images/rectangle-shadow.png)
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

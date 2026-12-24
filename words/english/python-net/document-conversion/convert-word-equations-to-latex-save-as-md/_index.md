@@ -59,10 +59,6 @@ title: Convert Word equations to LaTeX – Save as .md
 url: /python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word equations to LaTeX – Save as .md
 
 Ever wondered how to **convert Word equations to LaTeX** without manually copying each formula? You're not the only one. In many technical docs, the equations live inside a *.docx* file, but the final output needs to be a Markdown file with LaTeX snippets. The good news? With a few lines of Python and Aspose.Words you can **save Word document as .md** while letting the library do the heavy lifting for you.
@@ -296,16 +292,9 @@ What’s next? Try adding a table of contents, experiment with custom CSS for yo
 
 Got a twist you’d like to share? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

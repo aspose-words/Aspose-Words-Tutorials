@@ -37,10 +37,6 @@ title: Jak zapisać przetłumaczony dokument Word w C# przy użyciu Google AI
 url: /pl/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać przetłumaczony dokument Word w C# przy użyciu Google AI
 
 Jeśli potrzebujesz **zapisać przetłumaczony dokument Word** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Załadujesz istniejący .docx, wyślesz tekst jego akapitu do usługi tłumaczenia AI Google, zastąpisz oryginalną treść i ostatecznie **zapiszesz przetłumaczony dokument Word** na dysku.
@@ -280,8 +276,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać dokument Word z SDT używając Aspose.Words w C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Wstaw dynamiczną datę w nagłówku dokumentu Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Dodaj znak wodny tekstowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – 방정식을 LaTeX로 내보내기
 url: /ko/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – 수식을 LaTeX로 내보내기
 
 Ever needed to **save docx as txt** but worried that the math inside would turn into gibberish? You're not alone. Many developers hit that wall when they try to extract plain text from Word files that contain Office Math objects. The good news? With a few lines of C# and the right options, you can **convert equations to LaTeX** while the rest of the document becomes ordinary text.
@@ -200,8 +196,3 @@ class Program
 다음은? 생성된 `.txt`를 LaTeX를 이해하는 Markdown 프로세서에 파이프하거나, LaTeX 조각을 과학 출판 파이프라인에 전달해 보세요. 비슷한 옵션 객체를 사용해 다른 내보내기 형식(HTML, PDF)도 실험해 볼 수 있습니다—Aspose가 이를 손쉽게 해줍니다.
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, Word를 깔끔하고 검색 가능한 평문으로 변환하는 간단함을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

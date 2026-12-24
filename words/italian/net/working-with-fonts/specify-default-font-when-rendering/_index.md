@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare il font predefinito durante il rendering
 
 ## Introduzione
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Seguendo questi passaggi, puoi assicurarti che i tuoi documenti Word vengano visualizzati con un font predefinito specificato, mantenendo la coerenza su diverse piattaforme. Questo può essere particolarmente utile per i documenti ampiamente condivisi o visualizzati su sistemi con disponibilità di font variabili.
 
-
 ## Domande frequenti
 
 ### Perché specificare un font predefinito in Aspose.Words?
@@ -101,14 +94,3 @@ Sì, Aspose.Words per .NET supporta un'ampia gamma di formati di documenti Word,
 
 ### Dove posso ottenere supporto se riscontro problemi?
 Puoi ottenere supporto dalla comunità Aspose e dagli sviluppatori su [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

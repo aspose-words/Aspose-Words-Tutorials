@@ -22,11 +22,6 @@ title: Simpan docx sebagai txt – Ekspor Persamaan ke LaTeX dengan Aspose.Words
 url: /id/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Ekspor Persamaan Word ke LaTeX dengan Aspose.Words
 
 Pernah perlu **save docx as txt** tetapi selalu menemui kendala ketika dokumen Anda berisi Office Math? Anda tidak sendirian. Kebanyakan pengembang menganggap ekspor teks biasa akan sekadar menghapus semuanya, namun persamaannya menghilang, meninggalkan kekacauan yang tidak dapat dibaca.  
@@ -169,8 +164,3 @@ Kami telah menunjukkan cara **save docx as txt** sambil mempertahankan setiap pe
 Jika Anda ingin **convert docx to txt** untuk pemrosesan lanjutan, atau Anda hanya perlu **how to export equations** untuk makalah ilmiah, metode ini andal dan mudah diperluas. Selanjutnya, Anda dapat menjelajahi **how to export math** ke bahasa markup lain (MathML, ASCIIMath) atau menggabungkan output TXT dengan generator situs statis untuk situs dokumentasi.
 
 Selamat coding, semoga konversi Anda bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

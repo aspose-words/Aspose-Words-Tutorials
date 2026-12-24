@@ -20,10 +20,6 @@ title: 如何捕获 Aspose.Words 警告 – 完整 C# 指南
 url: /zh/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕获 Aspose.Words 警告 – 完整 C# 指南
 
 有没有想过 **如何捕获** 在使用 Aspose.Words 加载 Word 文档时弹出的警告？也许你看到奇怪的字体变化，想确切了解原因。简而言之，你可以接入库的警告系统，**获取警告信息**，甚至在它们破坏布局之前 **处理缺失的字体**。  
@@ -247,8 +243,3 @@ A: 实现一个继承自 `IWarningCallback` 的自定义类，并在 `Warning` �
 - 扩展回调，自动将缺失字体替换为品牌专用字体。
 
 尽情实验吧——更换回退字体、批量添加文档，或将警告收集器集成到 CI 流程中，以标记字体相关的回归。祝编码愉快，愿你的文档始终如你所期望的那样渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

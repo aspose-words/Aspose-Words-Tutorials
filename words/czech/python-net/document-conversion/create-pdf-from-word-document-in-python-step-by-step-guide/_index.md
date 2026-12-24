@@ -54,10 +54,6 @@ title: Vytvořte PDF z dokumentu Word v Pythonu – krok za krokem průvodce
 url: /cs/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z dokumentu Word v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **vytvořit PDF z dokumentu Word** bez ztráty dokonalého rozvržení, na kterém jste strávili hodiny? Nejste v tom sami. Ať už automatizujete generování reportů nebo potřebujete jen rychlou jednorázovou konverzi, proces může působit trochu tajemně—obzvláště když chcete, aby PDF vypadalo přesně jako originál *.docx*.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést soubor Word na PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
 - [Vytvořit přístupné PDF z Wordu – Kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

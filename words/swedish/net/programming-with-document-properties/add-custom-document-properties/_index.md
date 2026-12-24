@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassade dokumentegenskaper
 
 ## Introduktion
@@ -141,15 +135,3 @@ Ja, du kan enkelt redigera eller ta bort anpassade egenskaper med liknande metod
 
 ### Kan anpassade egenskaper användas för att filtrera dokument?
 Absolut! Anpassade egenskaper är utmärkta för att kategorisera och filtrera dokument baserat på specifika metadata.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

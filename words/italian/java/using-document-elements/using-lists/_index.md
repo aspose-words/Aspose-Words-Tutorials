@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo degli elenchi in Aspose.Words per Java
-
 
 In questo tutorial completo, esploreremo come utilizzare efficacemente gli elenchi in Aspose.Words per Java, una potente API per lavorare con i documenti di Microsoft Word a livello di programmazione. Gli elenchi sono essenziali per strutturare e organizzare i contenuti dei documenti. Tratteremo due aspetti chiave dell'utilizzo degli elenchi: il riavvio degli elenchi a ogni sezione e la specifica dei livelli. Cominciamo!
 
@@ -242,15 +235,3 @@ Assolutamente! Aspose.Words per Java supporta la formattazione avanzata dei docu
 
 ### Dove posso ottenere una licenza temporanea per Aspose.Words per Java?
 Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hozzon létre akadálymentes PDF-et DOCX-ből – Teljes lépésről‑l�
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et DOCX‑ből – Teljes lépésről‑lépésre útmutató
 
 Szüksége volt már **akadálymentes PDF** létrehozására egy Word‑dokumentumból, de nem tudta, mely beállítások teszik a fájlt olvashatóvá a képernyőolvasók számára? Nem egyedül van ezzel. Sok megfelelőségi projektben a *.docx* PDF‑re konvertálása önmagában nem elég – meg kell mondania a PDF‑motornak, hogyan címkézze a tartalmat, mely megfelelőségi szintet célozza, és még azt is, hogyan kezelje a vizuális elemeket, például a vízszintes elválasztókat.
@@ -212,14 +208,8 @@ Készen állsz a dokumentumfolyamatod szintjének emelésére? Próbálj meg egy
 
 Van kérdésed, vagy szeretnél megosztani egy saját hozzáférhetőségi sikertörténetet? Írj egy megjegyzést alább, és jó kódolást!
 
-
 ## Kapcsolódó bemutatók
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

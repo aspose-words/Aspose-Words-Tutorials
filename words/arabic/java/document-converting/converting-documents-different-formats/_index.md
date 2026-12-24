@@ -9,12 +9,6 @@ url: /ar/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF وتحويل المستندات إلى صيغ مختلفة
 
 ## مقدمة حول تحويل المستندات إلى صيغ مختلفة
@@ -115,14 +109,6 @@ doc.save("output.pdf");
 ج: اضبط `HtmlSaveOptions` مع `ExportCssClassNames = true` قبل استدعاء `save`.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

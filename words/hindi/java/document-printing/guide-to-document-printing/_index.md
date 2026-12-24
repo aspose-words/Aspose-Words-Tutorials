@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ मुद्रण के लिए एक गाइड
-
 
 ## परिचय
 
@@ -181,8 +174,6 @@ Java के लिए Aspose.Words के साथ दस्तावेज़ 
 
 ### जावा अनुप्रयोगों में दस्तावेज़ मुद्रण को एकीकृत करना
 
-
-
 डेवलपर्स अपने जावा अनुप्रयोगों में दस्तावेज़ मुद्रण को एकीकृत कर सकते हैं, जिससे उपयोगकर्ताओं के लिए महत्वपूर्ण दस्तावेजों की मुद्रित प्रतियां तैयार करना आसान हो जाता है।
 
 ### स्वचालित दस्तावेज़ मुद्रण
@@ -214,13 +205,3 @@ Java के लिए Aspose.Words आपको उन पृष्ठों य
 ### क्या Aspose.Words for Java डुप्लेक्स प्रिंटिंग का समर्थन करता है?
 
 हां, Aspose.Words for Java डुप्लेक्स प्रिंटिंग के लिए विकल्प प्रदान करता है, जिससे आप कागज के दोनों तरफ प्रिंट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

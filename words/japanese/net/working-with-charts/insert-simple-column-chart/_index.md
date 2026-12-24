@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word にシンプルな縦棒グラフを挿入する
 
 Aspose.Words for .NET を使えば、リッチコンテンツを含むプロフェッショナルなWord文書を簡単に作成できます。このチュートリアルでは、Word文書にシンプルな縦棒グラフをプログラムで挿入する方法を学びます。文書の初期化からグラフ系列のカスタマイズ、ファイルの保存まで、すべての手順を網羅しています。レポートの作成やデータの視覚化など、Aspose.Words for .NET を使ったグラフ挿入をマスターするために必要な情報をすべて網羅しています。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 この例を使用するには、Aspose.Words for .NET がインストールされていることを確認してください。以下の手順に従ってください。  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET を使えば、リッチコンテンツを含むプロフ�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

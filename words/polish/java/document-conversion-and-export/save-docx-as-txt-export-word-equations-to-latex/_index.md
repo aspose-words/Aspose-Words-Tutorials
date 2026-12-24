@@ -24,10 +24,6 @@ title: Zapisz docx jako txt – Eksportuj równania Worda do LaTeX
 url: /pl/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako txt – Eksportuj równania Word do LaTeX
 
 Zastanawiałeś się kiedyś, jak **zapisz docx jako txt** bez utraty matematyki, którą tak starannie wpisałeś w Wordzie? Nie jesteś sam. Wielu programistów potrzebuje wyeksportować plik Word do czystego tekstu, zachowując równania czytelne, a zwykłe kopiowanie‑wklejanie po prostu psuje symbole.  
@@ -211,8 +207,3 @@ Chcesz więcej?
 Jeśli napotkasz problem, zostaw komentarz poniżej lub zajrzyj do oficjalnej dokumentacji Aspose — jest naprawdę obszerna i zawiera dziesiątki scenariuszy z życia wziętych.
 
 Miłego kodowania i ciesz się prostotą przekształcania bogatych plików Word w lekkie, gotowe do LaTeX‑a teksty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

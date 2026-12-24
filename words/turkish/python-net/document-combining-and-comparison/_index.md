@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Birleştirme ve Karşılaştırma
 
 ## Aspose.Words ile Belge Birleştirme ve Karşılaştırmaya Giriş
@@ -48,13 +42,3 @@ Aspose.Words for Python ile okuyucu dostu bir içerik tablosu oluşturun. Belgen
 Aspose.Words for Python kullanarak belgelerinizi gelişmiş korumayla güvence altına alın. Parola eklemeyi, içerik şifrelemeyi, dijital imzaları uygulamayı ve daha fazlasını öğrenin.
 ### [Dijital İmzaları ve Kimlik Doğruluğunu Yönetme](./manage-digital-signatures/)
 Aspose.Words for Python kullanarak dijital imzaları nasıl yöneteceğinizi ve belge gerçekliğini nasıl sağlayacağınızı öğrenin. Kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

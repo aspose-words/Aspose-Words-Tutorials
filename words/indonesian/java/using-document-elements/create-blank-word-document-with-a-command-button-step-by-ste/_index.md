@@ -48,10 +48,6 @@ title: Buat dokumen Word kosong dengan tombol perintah – panduan langkah demi 
 url: /id/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dengan tombol perintah – panduan langkah demi langkah
 
 Jika Anda perlu **membuat dokumen Word kosong** yang berisi tombol interaktif, tutorial ini menunjukkan cara melakukannya dengan Aspose.Words untuk .NET. Anda akan belajar **menyisipkan tombol perintah**, menyesuaikan tampilannya, dan membuatnya dapat diklik—semua dalam beberapa baris C#.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

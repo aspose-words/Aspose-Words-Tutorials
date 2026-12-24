@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java Kullanarak Word Belgelerinde Ana Tablo Düzenleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -206,14 +199,3 @@ Becerilerinizi daha da ileri götürmek için Aspose.Words'ün daha fazla özell
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

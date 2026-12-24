@@ -20,10 +20,6 @@ title: Aspose 字型替換教學 – 處理缺失字型
 url: /zh-hant/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 字型替換教學 – 處理缺少的字型
 
 是否曾因為載入的 DOCX 突然顯示錯誤而需要 **aspose font substitution tutorial**？你並不孤單——缺少的字型是隱蔽的錯誤來源，會把原本排版完好的報告變成亂碼。好消息是 Aspose.Words 提供了乾淨的方式在字型缺失導致版面崩潰前 **handle missing fonts**。
@@ -161,8 +157,3 @@ A: 預設實作未同步。若平行載入文件，請確保回呼實作能處�
 - 擴充回呼以收集批次文件的統計資訊。
 
 試著執行、調整備援字型，讓文件即使在原始字型消失時仍保持美觀。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

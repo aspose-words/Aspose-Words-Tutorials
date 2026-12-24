@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイルからセルと行の書式設定を展開
 
 ## 導入
@@ -118,14 +112,3 @@ Aspose.Words for .NET は、開発者が Word 文書をプログラムで作成�
 
 ### この方法は Aspose.Words for .NET のすべてのバージョンで機能しますか?
 はい、 `ExpandTableStylesToDirectFormatting` このメソッドはAspose.Words for .NETの最新バージョンで利用可能です。 [ドキュメント](https://reference.aspose.com/words/net/) 最新情報については。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

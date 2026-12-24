@@ -21,10 +21,6 @@ title: دليل استدعاء التحذير في Aspose – اكتشاف وت�
 url: /ar/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose warning callback tutorial – اكتشاف وتتبع الخطوط المفقودة
 
 هل تساءلت يوماً كيف **تكتشف الخطوط المفقودة** عند تحويل أو تعديل ملفات Word باستخدام Aspose.Words؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن أن يتسبب خط واحد مفقود في حدوث تشوهات في التخطيط، وتحتاج إلى طريقة موثوقة **لتتبع الخطوط المفقودة** قبل أن تسبب لك مشاكل لاحقاً.  
@@ -201,8 +197,3 @@ public class BulkFontReporter {
 - دمج تقرير CSV في خط أنابيب CI/CD لإيقاف البناء عندما تظهر خطوط غير موثقة.
 
 جرّبه، عدّل الاستدعاءات لتتناسب مع إطار التسجيل الذي تستخدمه، وشاهد سير عمل المستندات يصبح أكثر صلابة. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

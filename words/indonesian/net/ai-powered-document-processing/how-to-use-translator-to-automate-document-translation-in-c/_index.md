@@ -36,10 +36,6 @@ title: Cara menggunakan penerjemah untuk mengotomatiskan terjemahan dokumen di C
 url: /id/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan translator untuk mengotomatiskan terjemahan dokumen di C#
 
 Jika Anda perlu **how to use translator** untuk konversi bahasa yang cepat dan dapat diandalkan, panduan ini menunjukkan hal itu secara tepat. Anda akan melihat cara menerjemahkan file DOCX ke bahasa Spanyol menggunakan model generatif Google, mengubah alur kerja salin‑tempel manual menjadi pipeline terjemahan dokumen yang sepenuhnya otomatis.
@@ -196,8 +192,3 @@ Silakan bereksperimen dengan bahasa lain, menambahkan penanganan error, atau men
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Dokumen Word - Cara Menghapus Konten](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

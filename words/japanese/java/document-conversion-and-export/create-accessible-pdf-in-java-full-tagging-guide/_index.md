@@ -41,10 +41,6 @@ title: JavaでアクセシブルPDFを作成する – 完全タグ付けガイ�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでアクセシブルなPDFを作成 – 完全タグ付けガイド
 
 Javaコードから直接 **アクセシブルなPDF** を作成する方法を考えたことがありますか？ あなたは一人ではありません。多くの開発者がスクリーンリーダーに依存するユーザーに対応する必要があり、普通のPDFとアクセシブルなPDFの違いは大きいです。このチュートリアルでは **PDFをアクセシビリティ向けにタグ付けする方法** を解説し、Aspose PDF for Java を使って **タグ付きPDFを作成する方法** を示し、**PDFにアクセシビリティタグを追加する** 正確な手順を明らかにします。
@@ -209,15 +205,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 完全動作例（コピー＆ペースト可能）
 
-
-
 ## 関連チュートリアル
 
 - [WordからアクセシブルなPDFを作成 – PDF/UAに変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [DOCXからアクセシブルなPDFを作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for JavaでドキュメントをPDFとして保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

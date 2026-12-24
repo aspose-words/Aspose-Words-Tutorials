@@ -51,10 +51,6 @@ title: Tạo tài liệu Word với điều khiển văn bản thuần trong C# 
 url: /vi/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word với điều khiển văn bản thuần trong C# bằng Aspose.Words
 
 Nếu bạn cần **tạo tài liệu Word** chứa các trường tương tác, hướng dẫn này sẽ chỉ cho bạn cách **chèn điều khiển văn bản thuần** (Structured Document Tag, hay SDT) bằng thư viện Aspose.Words. Khi kết thúc tutorial, bạn sẽ có một tệp `.docx` hoạt động đầy đủ với một điều khiển nội dung văn bản thuần có tiêu đề, sẵn sàng cho người dùng nhập dữ liệu.
@@ -266,8 +262,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

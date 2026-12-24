@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 제한 없는 섹션
 
 ## 소개
@@ -150,14 +144,3 @@ Aspose.Words는 다음을 포함한 여러 보호 유형을 지원합니다. `Re
 
 ### 섹션이 보호되는지 어떻게 확인할 수 있나요?
 확인할 수 있습니다 `ProtectedForForms` 섹션의 속성이 보호되는지 여부를 확인합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

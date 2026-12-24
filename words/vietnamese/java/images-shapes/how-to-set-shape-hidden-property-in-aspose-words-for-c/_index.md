@@ -39,10 +39,6 @@ title: Cách thiết lập thuộc tính ẩn cho shape trong Aspose.Words cho C
 url: /vi/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập thuộc tính ẩn cho shape trong Aspose.Words cho C#
 
 Nếu bạn cần **set shape hidden property** trong một tài liệu Word, hướng dẫn này sẽ cho bạn các bước chính xác bằng cách sử dụng Aspose.Words cho .NET. Dù bạn đang xây dựng một engine mẫu, tạo báo cáo, hay nhúng logo phải luôn ẩn, bạn sẽ học cách chèn hình ảnh và ẩn shape sao cho nó không bao giờ xuất hiện trong giao diện người dùng hay đầu ra in.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo shape hình chữ nhật trong Word với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Chèn hình ảnh Inline trong tài liệu Word sử dụng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

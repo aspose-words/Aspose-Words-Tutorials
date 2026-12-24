@@ -21,10 +21,6 @@ title: Java로 docx를 PDF로 저장하기 – 완전 단계별 가이드
 url: /ko/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 docx를 pdf로 저장 – 완전 단계별 가이드
 
 Ever needed to **save docx as pdf** but weren’t sure which API call to use? You’re not alone—most developers hit that roadblock when they first try to automate Word‑to‑PDF workflows.
@@ -214,8 +210,3 @@ Next steps? Try swapping `PdfSaveOptions` for `ImageSaveOptions` to generate PNG
 ![docx를 pdf로 저장한 출력 미리보기](https://example.com/images/save-docx-as-pdf.png "docx를 pdf로 저장")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

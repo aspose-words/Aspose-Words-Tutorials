@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить закладку текста в документ Word
 
 ## Введение
@@ -130,14 +124,3 @@ dstDoc.Save("appended_document.docx");
 
 ### Что делать, если мне нужно добавить текст из закладки в новый раздел?
 Вы можете создать новый раздел в целевом документе и добавить туда текст.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

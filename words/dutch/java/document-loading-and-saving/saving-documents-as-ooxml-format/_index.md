@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten opslaan als OOXML-indeling in Aspose.Words voor Java
-
 
 ## Inleiding tot het opslaan van documenten als OOXML-indeling in Aspose.Words voor Java
 
@@ -185,14 +178,3 @@ Ja, u kunt aangepaste eigenschappen voor een document instellen voordat u het in
 ### Wat is het standaardcompressieniveau bij het opslaan van een document in OOXML-formaat?
 
 Het standaardcompressieniveau bij het opslaan van een document in OOXML-formaat met Aspose.Words voor Java is `NORMAL`U kunt het compressieniveau wijzigen naar `SUPER_FAST` of `MAXIMUM` indien nodig.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

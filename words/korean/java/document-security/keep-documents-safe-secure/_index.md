@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 안전하게 보호하는 방법
-
 
 정보가 핵심인 디지털 시대에 문서를 안전하게 보호하는 것은 매우 중요합니다. 개인 파일, 비즈니스 문서, 기밀 데이터 등 어떤 파일이든 무단 접근 및 잠재적 위협으로부터 보호하는 것은 매우 중요합니다. 이 종합 가이드에서는 강력한 워드 프로세싱 및 문서 조작 라이브러리인 Aspose.Words for Java를 사용하여 문서를 보호하는 방법을 안내합니다.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. 보안 문서를 다른 형식으로 변환
 
 Aspose.Words for Java를 사용하면 보안 문서를 PDF나 HTML 등 다양한 형식으로 변환할 수도 있습니다.
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### 워터마크의 모양을 사용자 정의할 수 있나요?
 네, 텍스트, 글꼴, 색상, 크기, 회전 등 워터마크의 모양을 원하는 대로 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

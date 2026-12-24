@@ -35,10 +35,6 @@ title: Wie man ein Radialdiagramm in einem Word-Dokument mit Java erstellt
 url: /de/java/using-document-elements/how-to-create-radial-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Radialdiagramm in einem Word‑Dokument mit Java erstellt
 
 Wenn Sie ein Radialdiagramm in einem Word‑Dokument erstellen müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie erfahren außerdem, wie Sie Diagrammdatenbeschriftungen hinzufügen und Serien‑Daten einfügen, sodass das Diagramm fertig für die Präsentation ist.
@@ -184,17 +180,10 @@ Sie wissen jetzt, wie man ein Radialdiagramm in einem Word‑Dokument mit Java e
 
 Entdecken Sie verwandte Themen wie **wie man ein Diagramm aus externen Datenquellen einfügt**, **wie man leere Word‑Dokumente mit vordefinierten Vorlagen erstellt** und **wie man Serien‑Daten dynamisch aus Datenbanken hinzufügt**. Experimentieren Sie mit verschiedenen Diagrammtypen, um herauszufinden, welche Visualisierung Ihre Daten am besten kommuniziert.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word‑Dokument Java – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Standardoptionen für Datenbeschriftungen in einem Diagramm festlegen](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

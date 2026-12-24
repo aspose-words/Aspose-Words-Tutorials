@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation des en-têtes et des pieds de page dans les documents Word
 
 Les en-têtes et pieds de page des documents Word jouent un rôle crucial : ils apportent du contexte, une image de marque et des informations complémentaires à votre contenu. La manipulation de ces éléments à l'aide de l'API Aspose.Words pour Python peut améliorer considérablement l'apparence et les fonctionnalités de vos documents. Dans ce guide étape par étape, nous allons découvrir comment utiliser les en-têtes et pieds de page avec Aspose.Words pour Python.
-
 
 ## Premiers pas avec Aspose.Words pour Python
 
@@ -137,15 +130,3 @@ Oui, vous pouvez effacer le contenu des en-têtes et des pieds de page pour les 
 ### Où puis-je en savoir plus sur Aspose.Words pour Python ?
 
 Pour une documentation plus détaillée et des exemples, visitez le [Référence de l'API Aspose.Words pour Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

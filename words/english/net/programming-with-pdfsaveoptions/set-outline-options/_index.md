@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-pdfsaveoptions/set-outline-options/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Outline Options in a PDF Document
 
 ## Introduction
@@ -110,14 +103,3 @@ Yes, you can remove outlines using PDF editing software, but this isn’t direct
 ### What other PDF save options can I configure with Aspose.Words?
 
 Aspose.Words provides various options such as setting the PDF compliance level, embedding fonts, and adjusting image quality.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: DOCX 변환 시 markdown에 이미지를 삽입하는 방법
 url: /ko/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx 변환 시 마크다운에 이미지를 삽입하는 방법
 
 워드 문서에서 변환된 마크다운 파일에 **이미지를 삽입하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 변환 과정에서 그림이 사라지거나 최종 레이아웃을 깨뜨리는 방식으로 저장되는 문제에 직면합니다.  
@@ -278,10 +274,3 @@ A: 예. Aspose.Words for Java는 플랫폼에 구애받지 않으며 호환 가�
 - [Java로 Word 이미지 저장 및 Docx를 Markdown으로 변환](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Docx를 Markdown으로 변환하면서 CDN에 이미지 업로드 전체](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Docx를 Markdown으로 변환하는 완전한 Java 가이드](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

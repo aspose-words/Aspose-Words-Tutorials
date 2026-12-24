@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de opciones de limpieza en Aspose.Words para Java
-
 
 ## Introducción al uso de opciones de limpieza en Aspose.Words para Java
 
@@ -183,14 +176,3 @@ Para habilitar la eliminación de párrafos con signos de puntuación, puede con
 ### ¿Puedo personalizar las opciones de limpieza en Aspose.Words para Java?
 
 Sí, puede personalizar las opciones de limpieza según sus necesidades. Puede elegir qué opciones aplicar y configurarlas según sus requisitos de limpieza de documentos, garantizando así que el documento final cumpla con los estándares deseados.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

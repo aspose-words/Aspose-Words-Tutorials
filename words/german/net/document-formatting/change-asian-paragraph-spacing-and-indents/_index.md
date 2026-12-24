@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie den asiatischen Absatzabstand und die Einzüge im Word-Dokument
 
 ## Einführung
@@ -115,15 +109,3 @@ Absolut! Sie können eine Sammlung von Dokumenten durchlaufen und diese Einstell
 
 ### Was ist, wenn ich auf Probleme stoße oder Fragen habe?
 Sollten Sie auf Probleme stoßen oder weitere Fragen haben, wenden Sie sich bitte an die [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8) ist ein großartiger Ort, um Hilfe zu suchen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

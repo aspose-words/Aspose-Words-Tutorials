@@ -32,10 +32,6 @@ title: 도넛 차트를 만들고 파이 차트를 삽입하는 방법
 url: /ko/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 도넛 차트 만들기 및 파이 차트 삽입 방법
 
 Java에서 **도넛 차트 만들기**가 필요하다면, 이 튜토리얼이 정확한 단계를 안내합니다. 또한 동일한 빌더 API를 사용해 **파이 차트 삽입** 방법을 보여주어 시각 스타일을 손쉽게 전환할 수 있습니다. 가이드를 끝까지 따라하면 두 차트 유형을 모두 생성하고 일반적인 커스터마이징을 시연하는 완전한 실행 가능한 프로그램을 얻을 수 있습니다.
@@ -191,8 +187,3 @@ public class DoughnutAndPieDemo {
 - [Java로 Word 문서에 도넛 차트 만들기](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Java에서 도넛 차트를 편집한 후 Word 문서 저장하기](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Java에서 파이 차트 삽입 – 슬라이스 분리, 회전 및 강조](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

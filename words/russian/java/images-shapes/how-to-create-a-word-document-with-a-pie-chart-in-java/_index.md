@@ -53,10 +53,6 @@ title: Как создать документ Word с круговой диаг�
 url: /ru/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ Word с круговой диаграммой на Java
 
 Если вам нужно **создать документ Word**, визуализирующий данные, это руководство покажет, как сделать это с помощью Aspose.Words for Java. Вы узнаете, как вставить круговую диаграмму, «взрыв» сектора, повернуть диаграмму и, наконец, **сгенерировать файл Word**, который можно открыть в Microsoft Word.
@@ -223,8 +219,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

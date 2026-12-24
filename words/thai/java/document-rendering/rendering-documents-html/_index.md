@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์เอกสารเป็น HTML
-
 
 ## บทนำสู่การเรนเดอร์เอกสารเป็น HTML
 
@@ -103,14 +96,3 @@ public class DocumentRenderer {
 ### ฉันสามารถแสดงเอกสารเป็นรูปแบบอื่นนอกเหนือจาก HTML ได้หรือไม่
 
 ใช่ Aspose.Words สำหรับ Java รองรับรูปแบบเอาต์พุตต่างๆ รวมถึง PDF, DOCX และอื่นๆ คุณสามารถเลือกรูปแบบที่เหมาะกับความต้องการของคุณได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

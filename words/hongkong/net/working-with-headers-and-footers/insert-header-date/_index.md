@@ -46,23 +46,11 @@ og_description: 一步一步的指南，教您使用 Aspose.Words 在 Word 頁�
 og_image_alt: 螢幕截圖示範如何使用 Aspose.Words for .NET 在 Word 文件的頁首插入動態 DATE 欄位。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入動態頁首日期。
 本教學示範如何在 Aspose.Words for .NET 中使用 Document 與 DocumentBuilder 類別，將動態 DATE 欄位插入 Word 文件的主要頁首。此欄位會在每次開啟文件時自動更新為當前日期，確保頁首始終顯示最新日期。請依照步驟程式碼加入欄位並儲存更新後的檔案。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: 在呼叫 `MoveToHeaderFooter` 時，將 `HeaderFooterType.HeaderPrimary` 換
 
 **Q: DATE 欄位在之後開啟文件時會自動更新嗎？**  
 A: 此欄位僅使用 `\@` 切換插入，會指示 Word 在每次重新整理欄位時（例如開啟檔案或按下 Ctrl+Alt+F9）顯示當前日期。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

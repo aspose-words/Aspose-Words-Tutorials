@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حقل نموذج صندوق مركب إلى مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية استخدام DocumentBuilder الخاص بـ Aspose.Words for .NET لإنشاء مستند Word جديد وإدراج حقل نموذج صندوق مركب مملوء بعناصر محددة مسبقًا. باتباع الشيفرة خطوة بخطوة، سترى كيفية تكوين خيارات صندوق المركب ثم حفظ المستند لاستخدامه في النماذج التفاعلية.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: نعم—قم بتحريك مؤشر `DocumentBuilder` إلى الموضع ا�
 
 **Q: ما هو تنسيق الملف الذي يتم إنشاؤه بهذه الشيفرة وهل يمكن فتحه في إصدارات Word القديمة؟**
 A: يقوم الكود بحفظ ملف `.docx`، والذي يمكن فتحه بواسطة Word 2007 وما بعده، وكذلك أي تطبيق يدعم تنسيق OpenXML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

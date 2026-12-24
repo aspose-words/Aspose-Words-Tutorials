@@ -35,10 +35,6 @@ title: Desenhar retângulo no Word – Adicionar formas no Word com Aspose
 url: /pt/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Guia Completo para Adicionar Formas no Word
 
 Já se perguntou como **draw rectangle word** documentos sem abrir a interface toda vez? Você não está sozinho. Muitos desenvolvedores precisam gerar arquivos Word dinamicamente, e a maneira mais fácil é deixar uma biblioteca fazer o trabalho pesado. Neste tutorial vamos mostrar exatamente **como adicionar formas** — especificamente um retângulo e uma linha — usando Aspose.Words para .NET, e vamos manter o foco na frase *draw rectangle word* para que você nunca se perca.
@@ -203,16 +199,9 @@ Cada um desses tópicos se baseia naturalmente na fundação que apresentamos aq
 
 Feliz codificação! Se encontrar algum detalhe estranho ou tiver um caso de uso interessante para compartilhar, deixe um comentário abaixo. Seu feedback ajuda a todos a dominar a arte de **draw rectangle word** e muito mais.
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

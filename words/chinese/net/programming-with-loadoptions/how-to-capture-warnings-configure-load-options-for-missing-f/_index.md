@@ -20,10 +20,6 @@ title: 如何捕获警告 – 为缺失字体配置加载选项
 url: /zh/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕获警告 – 为缺失字体配置加载选项
 
 是否曾经想过 **如何捕获警告**，当文档尝试使用您未安装的字体时会弹出？这种情况会让许多使用文字处理库的开发者感到困惑，尤其是当您需要在它们破坏 PDF 导出流水线之前 **检测缺失的字体** 时。
@@ -224,8 +220,3 @@ Document loaded – all fonts accounted for (or safely substituted).
 - **自动化测试** – 编写单元测试，加载已知缺失字体的文档，并断言警告列表包含预期信息。  
 
 如果您在使用过程中遇到任何问题或有改进想法，欢迎留言交流。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

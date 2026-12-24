@@ -22,10 +22,6 @@ title: 'Word to PDF 튜토리얼: Aspose.Words를 사용하여 DOCX를 PDF로 �
 url: /ko/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word to PDF 튜토리얼 – C#에서 DOCX를 PDF로 변환하기
 
 워드 문서를 PDF로 변환하는 **Word to PDF 튜토리얼**을 실제 코드로 구현하고 싶으신가요? *.docx* 파일이 여러 개 쌓여 있고 이를 PDF로 바꿔야 하거나, 떠다니는 도형을 인라인으로 유지해야 하는 요구사항을 맞추고 싶을 때가 있죠. 요컨대, **docx를 pdf로 변환**하는 신뢰할 수 있는 방법을 찾고 계신 겁니다.
@@ -225,8 +221,3 @@ namespace WordToPdfDemo
 이제 여기서 확장해 보세요—워터마크 추가, PDF 암호화, 웹 API와의 통합 등 다양한 시나리오에 적용할 수 있습니다. 코드가 완전히 독립적이므로 지금 바로 어떤 .NET 프로젝트에도 넣어 사용할 수 있습니다.
 
 추가 질문이 있나요? 아래에 댓글을 남기거나 **cloud function에서 docx를 변환**하거나 **Open XML SDK와 같은 다른 라이브러리로 word를 pdf로 저장**하는 관련 주제를 탐색해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

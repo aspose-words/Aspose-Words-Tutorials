@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου φόρμας συνδυαστικού πλαισίου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -127,14 +121,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertComboBoxFormField.docx"
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;  
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

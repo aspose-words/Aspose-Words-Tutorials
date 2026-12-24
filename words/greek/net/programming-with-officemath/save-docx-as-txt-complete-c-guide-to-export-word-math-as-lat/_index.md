@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως txt – Πλήρης οδηγός C# γι�
 url: /el/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Πλήρης Οδηγός C# για Εξαγωγή Μαθηματικών Word ως LaTeX
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως txt** αλλά και να διατηρήσετε τις ενοχλητικές εξισώσεις ανέπαφες; Δεν είστε ο μόνος. Σε πολλά έργα—είτε δημιουργείτε ένα αναζητήσιμο αρχείο, τροφοδοτείτε μια αλυσίδα μηχανικής μάθησης, ή απλώς χρειάζεστε μια γρήγορη εξαγωγή απλού κειμένου—η απώλεια των μαθηματικών συμβόλων είναι πραγματικό πρόβλημα.  
@@ -183,8 +179,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 Μη διστάσετε να πειραματιστείτε: δοκιμάστε την εξαγωγή σε Markdown (`.md`) αλλάζοντας την επέκταση του αρχείου και ρυθμίζοντας το `TxtSaveOptions`, ή συνδυάστε αυτήν την προσέγγιση με δημιουργία PDF για μια ροή εργασίας διπλής εξόδου. Οι δυνατότητες είναι απεριόριστες, και το Aspose.Words αναλαμβάνει το βαριά δουλειά ώστε εσείς να εστιάσετε στη λογική της εφαρμογής σας.
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση πινάκων, εικόνων ή προσαρμοσμένης αρίθμησης εξισώσεων; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

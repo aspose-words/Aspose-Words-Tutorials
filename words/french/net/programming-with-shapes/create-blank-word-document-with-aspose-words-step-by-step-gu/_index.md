@@ -24,10 +24,6 @@ title: Créer un document Word vierge avec Aspose.Words – Guide étape par ét
 url: /fr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge – Tutoriel complet C#
 
 Vous êtes-vous déjà demandé comment **créer un document Word vierge** de façon programmatique sans ouvrir Microsoft Word ? Vous n'êtes pas seul. Dans de nombreux projets d’automatisation, nous avons besoin d’un fichier .docx vierge, d’y déposer une forme, de donner à cette forme une belle ombre, puis de **sauvegarder le Word avec la forme** pour une utilisation ultérieure.  
@@ -213,8 +209,3 @@ Nous venons de démontrer comment **créer un document Word vierge**, **ajouter 
 Vous avez d’autres questions ? Laissez un commentaire, et bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkkopteksten Voetteksten
 
 ## Invoering
@@ -101,14 +95,3 @@ Ja, u kunt kopteksten en voetteksten loskoppelen met behulp van Aspose.Words API
 
 ### Waar kan ik meer gedetailleerde documentatie over Aspose.Words voor .NET vinden?
 Bezoek [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/) voor uitgebreide handleidingen en API-referenties.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

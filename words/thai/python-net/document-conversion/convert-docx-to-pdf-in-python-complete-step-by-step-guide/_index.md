@@ -51,10 +51,6 @@ title: แปลง DOCX เป็น PDF ด้วย Python – คู่ม�
 url: /th/python/document-conversion/convert-docx-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DOCX เป็น PDF ด้วย Python – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า จะ **convert docx to pdf** อย่างไรโดยไม่ต้องต่อสู้กับบริการของบุคคลที่สาม? บางทีคุณอาจกำลังสร้างเครื่องมือรายงาน, หรือแค่ต้องการวิธีที่เชื่อถือได้ในการเก็บไฟล์ Word ไว้เป็นเอกสาร. ไม่ว่าจะอย่างไรก็ตาม, คุณก็อยาก **save word document as pdf** ด้วยการเรียกเดียวที่เรียบง่าย.  
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 
 - [แปลง Word เป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-converting/)
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

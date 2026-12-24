@@ -44,10 +44,6 @@ title: Créer un rapport récapitulatif en C# – Guide complet étape par étap
 url: /fr/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rapport de synthèse en C# – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment résumer automatiquement des documents Word** sans copier‑coller les paragraphes à la main ? Vous n’êtes pas seul. Que vous ayez besoin d’un briefing rapide pour un rapport volumineux ou que vous souhaitiez alimenter un tableau de bord avec des informations concises, la capacité de **créer un rapport de synthèse** de façon programmatique peut vous faire gagner des heures de travail manuel.
@@ -324,8 +320,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

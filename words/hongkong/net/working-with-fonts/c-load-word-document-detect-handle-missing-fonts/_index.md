@@ -20,10 +20,6 @@ title: c# 載入 Word 文件 – 偵測與處理缺失字型
 url: /zh-hant/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – 偵測與處理缺失字型
 
 是否曾經需要 **c# load word document**，卻擔心每種字型是否都能正確呈現？你並非唯一有此疑慮的人。缺失的字型是潛在的元兇，會把原本排版完美的報告變成亂碼混亂的局面。
@@ -201,8 +197,3 @@ class Program
 - **與 ASP.NET Core 整合：** 提供接受 Word 檔的 API 端點，執行偵測流程，並回傳 JSON 報告。
 
 試試看上述想法，你將成為團隊中可靠文件渲染的首選人物。祝編程愉快，願你的字型永遠都能被找到！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

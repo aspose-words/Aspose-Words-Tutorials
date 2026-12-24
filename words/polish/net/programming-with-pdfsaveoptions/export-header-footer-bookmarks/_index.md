@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj nagłówek, stopkę i zakładki dokumentu Word do dokumentu PDF
 
 ## Wstęp
@@ -97,14 +91,3 @@ Jeśli Twój dokument nie ma zakładek, plik PDF zostanie wygenerowany bez żadn
 ### Czy mogę użyć tej metody do innych typów dokumentów, np. DOCX lub RTF?
 
 Tak, Aspose.Words dla platformy .NET obsługuje różne typy dokumentów, w tym DOCX, RTF i inne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

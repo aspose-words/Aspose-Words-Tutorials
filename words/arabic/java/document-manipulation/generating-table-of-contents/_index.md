@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول المحتويات في Aspose.Words لـ Java
-
 
 ## مقدمة لإنشاء جدول المحتويات في Aspose.Words لـ Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 أصبح لديك الآن جدول محتويات مخصص في مستندك مع علامات تبويب معدلة لمحاذاة أرقام الصفحات.
 
-
 ## خاتمة
 
 في هذا البرنامج التعليمي، استكشفنا كيفية إنشاء جدول محتويات (TOC) باستخدام Aspose.Words لجافا، وهي مكتبة فعّالة للعمل مع مستندات Word. يُعدّ وجود جدول محتويات مُنظّم جيدًا أمرًا أساسيًا لتنظيم المستندات الطويلة والتنقل بينها، ويوفر Aspose.Words الأدوات اللازمة لإنشاء جداول المحتويات وتخصيصها بسهولة.
@@ -108,14 +100,3 @@ doc.save("output.docx");
 ### هل يمكنني تغيير مواضع علامة التبويب لإدخالات جدول المحتويات المحددة؟
 
 نعم، كما هو موضح في مثال الكود أعلاه، يمكنك تغيير مواضع علامات التبويب لإدخالات جدول المحتويات المحددة عن طريق التكرار عبر الفقرات وتعديل علامات التبويب وفقًا لذلك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

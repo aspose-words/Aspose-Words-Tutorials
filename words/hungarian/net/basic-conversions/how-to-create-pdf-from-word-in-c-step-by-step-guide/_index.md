@@ -25,10 +25,6 @@ title: Hogyan hozhatunk létre PDF-et Word-ből C#-ban – Lépésről lépésre
 url: /hu/net/basic-conversions/how-to-create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et Word‑ből C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF-et** egy Word fájlból anélkül, hogy bonyolult COM interop‑tal küzdenél? Nem vagy egyedül. Sok .NET projektben **Word‑t PDF‑re kell konvertálni** archiválás, e‑mail küldés vagy megfelelőségi okok miatt, és ha helyesen csinálod, órákat takaríthatsz meg a hibakeresésben.  
@@ -231,8 +227,3 @@ Megmutattuk, **hogyan hozzunk létre PDF‑et** egy Word dokumentumból az Aspos
 Most, hogy megbízhatóan **docx‑et PDF‑ként mentheted**, kísérletezz további funkciókkal, például vízjelekkel, titkosítással vagy PDF/A megfelelőséggel a hosszú távú archiváláshoz. Ugyanaz a könyvtár lehetővé teszi, hogy **Word‑ot PDF‑re exportálj** sokféle módon, így a lehetőségek szinte végtelenek.
 
 Van kérdésed vagy egy nehéz edge case‑ed? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

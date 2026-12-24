@@ -65,10 +65,6 @@ title: Buat PDF yang dapat diakses dari Word – Konversi ke PDF/UA
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat diakses dari Word – Konversi ke PDF/UA
 
 Jika Anda perlu **membuat PDF yang dapat diakses** dari dokumen Microsoft Word dan harus memenuhi standar PDF/UA 1, Anda berada di tempat yang tepat. Banyak organisasi menghadapi persyaratan hukum atau kepatuhan yang menuntut PDF dapat dibaca oleh pembaca layar, dan tim pengembangan sering kali harus mencari solusi kode‑pertama yang dapat diandalkan. Dengan Aspose.Words for Java Anda dapat mengonversi Word ke PDF, mengaktifkan kepatuhan PDF/UA, dan menghasilkan dokumen yang lolos audit aksesibilitas tanpa pemrosesan manual.
@@ -298,11 +294,3 @@ Selamat coding, dan silakan tinggalkan komentar jika Anda menemukan kasus khusus
 - [Aspose Word ke Pdf Mengonversi Docx ke Pdf di Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Simpan Word Sebagai Pdf Dengan Aspose Words Panduan Langkah demi Langkah Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Opsi Simpan Pdf Mengonversi Docx ke Pdf di Java Dengan Kontrol Penuh](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

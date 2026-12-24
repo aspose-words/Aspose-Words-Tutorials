@@ -22,10 +22,6 @@ title: Convertir Word en PDF – Générer un PDF accessible
 url: /fr/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Word en PDF – Générer un PDF accessible
 
 Vous avez déjà eu besoin de **convertir Word en PDF** et vous vous êtes demandé si le fichier résultant passerait les contrôles d’accessibilité ? Vous n’êtes pas seul. De nombreux développeurs livrent des PDF qui ont l’air corrects mais qui bloquent les lecteurs d’écran parce qu’ils manquent d’étiquetage ou de paramètres de conformité.  
@@ -187,8 +183,3 @@ Voilà tout le pipeline **exporter word en pdf** en moins de 30 lignes de code.
 N’hésitez pas à expérimenter — remplacez le document source, essayez différents niveaux de conformité, ou ajoutez une page de garde. Plus vous jouerez avec l’API, plus vous serez à l’aise pour **enregistrer en pdf accessible** dans n’importe quel projet.
 
 Bon codage, et que vos PDF soient toujours lisibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

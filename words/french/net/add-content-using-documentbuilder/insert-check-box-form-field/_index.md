@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de formulaire de case à cocher dans un document Word
 
 ## Introduction
@@ -119,15 +113,3 @@ Absolument ! Aspose.Words pour .NET fournit divers paramètres pour personnalis
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words pour .NET ?
 
 Vous pouvez trouver des tutoriels et une documentation complets sur le [Page de documentation d'Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

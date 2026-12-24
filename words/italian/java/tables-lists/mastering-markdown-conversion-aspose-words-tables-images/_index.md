@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida alla conversione di Markdown con Aspose.Words: Tabelle e immagini
 ## Introduzione
 Hai difficoltà a convertire documenti Word complessi in file Markdown puliti e ben strutturati? Che si tratti di allineare il contenuto di una tabella o di rinominare le immagini durante la conversione, gli strumenti giusti possono fare la differenza. Questa guida ti aiuterà a utilizzare **Aspose.Words per Java** Per conversioni Markdown fluide. Imparerai:
@@ -182,13 +175,3 @@ Per garantire prestazioni ottimali:
 - **Sfrutta il multithreading**: Se applicabile, utilizzare l'elaborazione simultanea per i documenti di grandi dimensioni.
 ## Conclusione
 Padroneggiando queste funzionalità di Aspose.Words per Java, è possibile convertire i documenti Word in Markdown con precisione e facilità. Che si tratti di allineare tabelle, rinominare immagini o esportare la formattazione, questa guida fornisce le competenze necessarie per una conversione efficiente dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

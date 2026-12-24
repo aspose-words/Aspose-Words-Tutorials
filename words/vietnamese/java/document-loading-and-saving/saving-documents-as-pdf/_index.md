@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java
 
 ## Câu trả lời nhanh
@@ -195,11 +189,3 @@ Bạn có thể cập nhật thuộc tính "Last Printed" trong PDF bằng cách
 **Last Updated:** 2025-12-24  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

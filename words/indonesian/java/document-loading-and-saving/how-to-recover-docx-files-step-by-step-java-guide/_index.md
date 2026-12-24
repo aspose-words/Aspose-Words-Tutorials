@@ -24,10 +24,6 @@ title: Cara Memulihkan File DOCX – Panduan Java Langkah demi Langkah
 url: /id/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan File DOCX – Panduan Lengkap Java
 
 Pernah bertanya-tanya **cara memulihkan docx** yang menolak untuk dibuka? Mungkin rekan Anda mengirim dokumen Word yang terlihat baik di penjelajah file tetapi langsung membuat Word crash. Ini situasi yang menjengkelkan, terutama ketika isinya sangat penting waktunya. Kabar baik? Dengan Aspose.Words for Java Anda dapat **mengatur mode pemulihan**, **memperbaiki file Word yang rusak**, dan **menyimpan dokumen yang telah dipulihkan** tanpa kesulitan.
@@ -186,8 +182,3 @@ Siap menerapkannya ke produksi? Dapatkan JAR Aspose.Words terbaru, ganti path pl
 *Selamat coding, semoga semua file DOCX Anda tetap sehat!* 
 
 ![cara memulihkan docx](/images/how-to-recover-docx.png "Ilustrasi cara memulihkan docx menggunakan Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

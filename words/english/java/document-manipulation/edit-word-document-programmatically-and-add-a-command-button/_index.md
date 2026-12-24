@@ -55,10 +55,6 @@ title: Edit Word document programmatically and add a command button
 url: /java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Word document programmatically and add a command button
 
 If you need to **edit Word document programmatically**, the fastest way is to use the Aspose.Words API. This tutorial shows you exactly **how to add button** controls, configure their caption, and **set command button name** so the document can act as a simple form. By the end you’ll have a fully editable *.docx* that contains a functional command button ready for downstream processing.
@@ -250,15 +246,8 @@ Next, you might explore:
 
 Feel free to experiment with button size, position, and event handling to fit your specific scenario. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

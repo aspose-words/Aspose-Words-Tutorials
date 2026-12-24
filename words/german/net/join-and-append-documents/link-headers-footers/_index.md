@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link-Kopfzeilen-Fußzeilen
 
 ## Einführung
@@ -101,14 +95,3 @@ Ja, Sie können die Verknüpfung von Kopf- und Fußzeilen mithilfe der API-Metho
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Words für .NET?
 Besuchen [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/) für umfassende Anleitungen und API-Referenzen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

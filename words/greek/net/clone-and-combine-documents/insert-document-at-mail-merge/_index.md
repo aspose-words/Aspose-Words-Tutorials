@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εγγράφου κατά τη συγχώνευση αλληλογραφίας
 
 ## Εισαγωγή
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### Πώς μπορώ να χειριστώ σφάλματα κατά τη διαδικασία εισαγωγής εγγράφου;
 Εφαρμόστε χειρισμό σφαλμάτων στον χειριστή επανάκλησης για να διαχειριστείτε τυχόν εξαιρέσεις που ενδέχεται να προκύψουν.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

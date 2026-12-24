@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Pertahankan Format Sumber
 
 ## Perkenalan
@@ -94,14 +88,3 @@ Aspose.Words menyediakan API yang efisien untuk manipulasi dokumen, dioptimalkan
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Anda dapat menjelajahi lebih banyak contoh dan dokumentasi terperinci di [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

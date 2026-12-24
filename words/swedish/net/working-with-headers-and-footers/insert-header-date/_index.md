@@ -64,23 +64,11 @@ og_description: Steg‑för‑steg‑guide för att bädda in ett levande datumf
 og_image_alt: Skärmbild som visar hur man infogar ett dynamiskt DATE-fält i ett Word-dokuments sidhuvud med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga dynamiskt datum i sidhuvud i Word-dokument med Aspose.Words för .NET
 Den här handledningen visar hur man använder klasserna Document och DocumentBuilder i Aspose.Words för .NET för att infoga ett dynamiskt DATE-fält i det primära sidhuvudet i ett Word-dokument. Det tillagda fältet uppdateras automatiskt till aktuellt datum varje gång dokumentet öppnas, vilket säkerställer att ditt sidhuvud alltid visar det senaste datumet. Följ den steg‑för‑steg‑kod som läggs till fältet och spara den uppdaterade filen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -119,12 +107,3 @@ A: Byt ut `HeaderFooterType.HeaderPrimary` mot `HeaderFooterType.HeaderFirst` n�
 
 **Q: Uppdateras DATE-fältet automatiskt när dokumentet öppnas senare?**  
 A: Fältet infogas endast med `\\@`‑switchen, vilket instruerar Word att visa aktuellt datum varje gång fältet uppdateras (t.ex. vid öppning av filen eller när du trycker på Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

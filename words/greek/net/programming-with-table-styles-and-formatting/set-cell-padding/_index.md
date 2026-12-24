@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός συμπλήρωσης κελιών
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### Μπορώ να ορίσω συμπλήρωση κελιών χρησιμοποιώντας το Microsoft Word;
 Ναι, μπορείτε να ορίσετε συμπλήρωση κελιών στο Microsoft Word, αλλά η χρήση του Aspose.Words για .NET επιτρέπει τον αυτοματοποιημένο και προγραμματιζόμενο χειρισμό εγγράφων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un paragraphe dans un document Word
 
 ## Introduction
@@ -96,15 +90,3 @@ Oui, vous pouvez crypter et sécuriser vos documents par programmation à l’ai
 
 ### Où puis-je trouver plus d’aide et de support pour Aspose.Words pour .NET ?
 Visitez le [Forum Aspose.Words](https://forum.aspose.com/c/words/8) pour le soutien et les discussions de la communauté.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Txtsaveoptions
 
 Hướng dẫn Aspose.Words for .NET hướng dẫn bạn qua các tính năng và cách sử dụng khác nhau của thư viện trong bối cảnh thao tác các tài liệu Word. Một trong những hướng dẫn tập trung vào Xử lý Word với các tùy chọn lưu TXT, chỉ cho bạn cách tạo tệp văn bản từ các tài liệu Word trong khi vẫn duy trì định dạng và cấu trúc nội dung. Bạn sẽ học cách sử dụng các tùy chọn khác nhau có sẵn để tùy chỉnh việc chuyển đổi tài liệu thành tệp văn bản, chẳng hạn như chỉ định dấu phân cách cột và quản lý khoảng trắng.
@@ -42,13 +36,3 @@ Nhờ các hướng dẫn này, bạn sẽ có thể khai thác đầy đủ cá
 | [Cách xuất LaTeX từ Word – Hướng dẫn đầy đủ để xuất LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Hướng dẫn chi tiết cách xuất tài liệu Word sang định dạng LaTeX bằng Aspose.Words cho .NET. |
 | [Lưu docx thành txt – Hướng dẫn đầy đủ xuất công thức Word sang LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Tìm hiểu cách lưu tài liệu docx dưới dạng txt và xuất công thức Word sang LaTeX bằng Aspose.Words cho .NET. |
 | [Lưu docx thành txt – Xuất công thức toán sang LaTeX với Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Hướng dẫn lưu tài liệu docx dưới dạng txt và xuất các công thức toán sang định dạng LaTeX bằng Aspose.Words cho .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

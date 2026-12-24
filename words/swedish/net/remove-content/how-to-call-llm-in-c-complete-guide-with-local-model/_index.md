@@ -22,10 +22,6 @@ title: Hur man anropar LLM i C# – Komplett guide med lokal modell
 url: /sv/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anropar LLM i C# – Komplett guide med lokal modell
 
 Har du någonsin funderat **how to call LLM** från en .NET‑applikation utan att skicka data till molnet? Du är inte ensam. Många utvecklare vill behålla sina prompts och dokument på plats, särskilt när de hanterar känslig text. I den här handledningen går vi igenom ett verkligt scenario: att använda en självhostad LLM‑endpoint för att skriva om ett Word‑dokument, ta bort allt innehåll, redigera filen och slutligen **how to save docx** tillbaka till disk.  
@@ -178,8 +174,3 @@ Var och en av dessa utökningar bygger på det kärnmönster vi täckte, så du 
 I den här guiden gick vi igenom **how to call llm** från C# med en självhostad endpoint, demonstrerade **use local llm**, visade det korrekta sättet att **remove all content** från en Word‑fil, förklarade **how to edit word** programatiskt, och avslutade med ett tydligt exempel på **how to save docx**. Det kompletta, körbara exemplet är redo att läggas in i vilket .NET‑projekt som helst, och förklaringarna ger dig “varför” bakom varje steg—så att du kan finjustera, utöka eller felsöka med förtroende.
 
 Prova det, experimentera med olika prompts, och låt den lokala LLM:n göra det tunga arbetet för dina dokument‑automatiseringspipelines. Om du stöter på problem bör felsökningsavsnittet visa dig rätt riktning. Lycka till med kodandet, och njut av kraften i on‑prem LLM‑lösningar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

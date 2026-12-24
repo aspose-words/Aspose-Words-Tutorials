@@ -22,10 +22,6 @@ title: Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từ
 url: /vi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi cách **create blank word document** một cách lập trình mà không mở Microsoft Word chưa? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, chúng ta cần một tệp .docx mới, chèn một hình dạng vào, cho hình dạng đó một bóng đẹp, và sau đó **save word with shape** để sử dụng sau.  
@@ -211,8 +207,3 @@ Từ đây bạn có thể thử nghiệm—thử các loại hình dạng khác
 Có thêm câu hỏi? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

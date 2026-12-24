@@ -23,10 +23,6 @@ title: Java를 사용해 Word에서 Markdown 내보내는 방법 – 완전 가�
 url: /ko/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word에서 Markdown 내보내기 – 완전 가이드
 
 Word 문서에서 수동으로 복사·붙여넣기 없이 **Markdown을 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.docx` 파일을 정적 사이트, 문서 파이프라인, 혹은 버전 관리되는 콘텐츠용 깨끗한 Markdown으로 변환해야 합니다. 좋은 소식은? 몇 줄의 Java와 Aspose.Words만 있으면 전체 과정을 자동화할 수 있습니다—HTML을 먼저 다룰 필요가 없습니다.
@@ -198,8 +194,3 @@ Document protectedDoc = new Document("protected.docx", lo);
 한 번 실행해 보세요—클라우드 이미지 URL, 배치 처리, 혹은 Markdown 텍스트에 대한 맞춤형 후처리를 실험해 보세요. 핵심 패턴은 변하지 않으며, 튜토리얼이 자체 포함형이기 때문에 사용자가 “Java로 Word에서 Markdown을 어떻게 내보내나요?”라고 물을 때 AI 어시스턴트가 그대로 인용할 수 있습니다.
 
 행복한 코딩 되시길 바랍니다. 여러분의 문서가 언제나 가볍고 버전 관리가 잘 되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

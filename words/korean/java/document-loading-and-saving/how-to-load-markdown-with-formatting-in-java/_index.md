@@ -33,10 +33,6 @@ title: Java에서 서식이 포함된 마크다운을 로드하는 방법
 url: /ko/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 서식이 포함된 마크다운 로드하는 방법
 
 시각적 스타일을 유지하면서 **how to load markdown**가 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. 밑줄 텍스트와 같은 **read markdown with formatting**을 정확히 확인할 수 있어, 렌더링된 문서가 원본 소스와 일치합니다.
@@ -236,8 +232,3 @@ Happy coding!
 - [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

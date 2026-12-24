@@ -38,10 +38,6 @@ title: Wie man ein übersetztes Word‑Dokument in C# mit Google‑KI speichert
 url: /de/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein übersetztes Word‑Dokument in C# mit Google AI speichert
 
 Wenn Sie ein **übersetztes Word‑Dokument** programmgesteuert speichern müssen, zeigt Ihnen diese Anleitung genau, wie es geht. Sie laden ein vorhandenes .docx, senden den Absatztext an den KI‑Übersetzungsdienst von Google, ersetzen den Originalinhalt und **speichern schließlich das übersetzte Word‑Dokument** auf dem Datenträger.
@@ -274,17 +270,10 @@ Mögliche nächste Schritte:
 
 Viel Spaß beim Coden und beim Erstellen mehrsprachiger Word‑Verarbeitungslösungen!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

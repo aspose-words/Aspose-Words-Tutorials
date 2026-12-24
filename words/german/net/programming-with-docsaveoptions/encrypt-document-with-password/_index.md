@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument mit Passwort verschlüsseln
 
 ## Einführung
@@ -112,14 +106,3 @@ Ja, durch das Speichern des Dokuments ohne Angabe eines Passworts können Sie de
 
 ### Wie sicher ist die von Aspose.Words für .NET bereitgestellte Verschlüsselung?
 Aspose.Words für .NET verwendet starke Verschlüsselungsstandards und stellt sicher, dass Ihre Dokumente gut geschützt sind.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

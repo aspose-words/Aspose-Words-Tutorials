@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten splitsen
-
 
 Het splitsen van documenten is een cruciaal aspect van tekstverwerking en documentverwerking. Het stelt gebruikers in staat om grote documenten op te splitsen in kleinere, beheersbare delen. Aspose.Words voor Java biedt uitgebreide tutorials over het splitsen van documenten, waarmee ontwikkelaars documenten efficiënt kunnen indelen op basis van specifieke criteria.
 
@@ -43,13 +36,3 @@ Leer hoe u paginascheiding in een document uitvoert met Aspose.Words voor Java. 
 Leer hoe je documentinhoud per pagina kunt extraheren met Aspose.Words voor Java. Deze stapsgewijze handleiding met broncode maakt van jou in een mum van tijd een expert.
 ### [Technieken voor het splitsen en extraheren van documenten](./document-splitting-extraction-techniques/)
 Leer documenten splitsen en extraheren met Aspose.Words voor Java. Stapsgewijze handleiding met broncode voor efficiënte bewerking. Ontgrendel de kracht van Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

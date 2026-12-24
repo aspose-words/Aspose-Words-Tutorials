@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato della regola orizzontale nel documento Word
 
 ## Introduzione
@@ -105,15 +99,3 @@ Sì, Aspose.Words è ampiamente utilizzato negli ambienti aziendali per le sue s
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?
 Per supporto e coinvolgimento della comunità, visita il [Forum di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

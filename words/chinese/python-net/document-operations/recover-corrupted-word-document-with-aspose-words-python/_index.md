@@ -46,10 +46,6 @@ title: 使用 Aspose.Words Python 恢复损坏的 Word 文档
 url: /zh/python/document-operations/recover-corrupted-word-document-with-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 Word 文档 – 完整 Python 指南
 
 有没有想过当客户发送给你一个损坏的 DOCX 时，如何恢复损坏的 Word 文档？你并不孤单。在许多实际项目中，损坏的文件会导致流水线停滞，但好消息是 Aspose.Words for Python 让修复工作出奇地轻松。
@@ -215,8 +211,3 @@ if __name__ == "__main__":
 - [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [恢复损坏的 DOCX 并将 Word 转换为 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [如何使用 Aspose.Words for Python 在 Word 文档中实现评论和回复](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

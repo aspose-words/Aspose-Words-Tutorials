@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 建立 PDF/UA 文件 – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF UA 文件 – 完整 Java 教學
 
 需要 **建立 PDF UA 文件** 從 Word 檔案，同時處理損壞內容嗎？在本教學中，我們將帶領您完成載入具復原模式的 DOCX、將方程式匯出為 LaTeX、從 Word 儲存 Markdown，以及取得缺少的字型——全部使用 Aspose.Words for Java。  
@@ -241,8 +237,3 @@ A: With `setExportFloatingShapesAsInlineTag(true)`, Aspose.Words wraps each floa
 ## 總結  
 
 我們剛剛示範了如何 **從 Word 原始檔建立 PDF UA 文件**，同時 **以復原模式載入 docx**、**將方程式匯出為 LaTeX**、**從 Word 儲存 markdown**，以及 **取得缺少的字型**。此程式碼完整且自足，可在任何 Java 17+ 環境執行，並產生適用於無障礙稽核與開發者的資產
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

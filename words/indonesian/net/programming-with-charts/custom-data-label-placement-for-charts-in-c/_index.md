@@ -37,10 +37,6 @@ title: Penempatan Label Data Kustom untuk Grafik di C#
 url: /id/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penempatan Data‑Label Kustom untuk Diagram di C#
 
 **Penempatan Data‑Label Kustom untuk Diagram** memungkinkan Anda mengontrol secara tepat di mana setiap label muncul pada diagram di dalam dokumen Word. Dalam tutorial ini Anda akan belajar cara menengahkan semua label data pada setiap irisan menggunakan C# dan API diagram Aspose.Words.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng tính năng bình luận trong tài liệu Word
-
 
 Bình luận đóng vai trò quan trọng trong việc cộng tác và xem xét tài liệu, cho phép nhiều cá nhân chia sẻ suy nghĩ và đề xuất của họ trong một tài liệu Word. Aspose.Words for Python cung cấp một API mạnh mẽ cho phép các nhà phát triển dễ dàng làm việc với các bình luận trong tài liệu Word. Trong bài viết này, chúng ta sẽ khám phá cách sử dụng các tính năng bình luận trong tài liệu Word bằng Aspose.Words for Python.
 
@@ -155,13 +148,3 @@ Có, bạn có thể kiểm soát khả năng hiển thị của bình luận b�
 ### Aspose.Words for Python có hỗ trợ thêm chú thích vào các phạm vi văn bản cụ thể không?
 
 Hoàn toàn có thể thêm chú thích vào các vùng văn bản cụ thể trong tài liệu bằng cách sử dụng API phong phú của Aspose.Words for Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

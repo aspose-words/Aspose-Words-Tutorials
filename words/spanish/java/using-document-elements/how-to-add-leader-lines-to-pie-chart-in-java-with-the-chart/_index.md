@@ -37,10 +37,6 @@ title: Cómo agregar líneas guía a un gráfico de pastel en Java con la API de
 url: /es/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar líneas guía a un gráfico circular en Java con la API de Chart
 
 Si necesitas **agregar líneas guía a un gráfico circular** en Java, esta guía te lleva paso a paso por todo el proceso. Verás cómo insertar un gráfico circular, explotar una porción para resaltarla, cambiar su color y, finalmente, habilitar líneas guía que etiqueten la porción explotada.
@@ -213,8 +209,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Agregar valores de fecha y hora al eje de un gráfico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

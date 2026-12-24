@@ -57,10 +57,6 @@ title: Formen in Word mit C# gruppieren – vollständiger Programmierleitfaden
 url: /de/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formen in Word mit C# gruppieren – vollständiger Programmierleitfaden
 
 Wenn Sie **Formen in Word** programmgesteuert **gruppieren** möchten, zeigt Ihnen dieser Leitfaden exakt, wie es geht. Nach den ersten beiden Sätzen kennen Sie den erforderlichen Code, die Begründung jedes Schrittes und wie Sie **Formen zur Gruppe hinzufügen** können – ohne Überraschungen.
@@ -244,16 +240,9 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **wie man Formen** mit
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

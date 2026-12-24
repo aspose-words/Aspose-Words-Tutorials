@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用腳註和尾註
-
 
 在本教程中，我們將引導您完成在 Aspose.Words for Java 中使用腳註和尾註的過程。腳註和尾註是文件格式中的重要元素，通常用於引用、參考和附加資訊。 Aspose.Words for Java 提供了強大的功能，可以無縫地處理腳註和尾註。
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 是的，腳註和尾註對於在文件中提供參考和附加資訊至關重要。
 
 請隨意探索 Aspose.Words for Java 的更多功能並增強您的文件建立能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

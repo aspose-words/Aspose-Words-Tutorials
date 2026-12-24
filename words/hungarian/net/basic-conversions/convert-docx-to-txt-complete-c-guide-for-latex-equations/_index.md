@@ -51,10 +51,6 @@ title: DOCX konvertálása TXT-re – Teljes C# útmutató LaTeX egyenletekhez
 url: /hu/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása TXT-re – Teljes C# útmutató LaTeX egyenletekhez
 
 Szükséged volt már **DOCX‑t TXT‑re konvertálni**, de aggódtál, hogy elvesznek a csinos egyenletek? Nem vagy egyedül. Sok üzleti jelentésben vagy tudományos dolgozatban az egyenletek a dokumentum szíve, és a sima szöveges kimenet gyakran szükséges a további feldolgozáshoz.  
@@ -214,15 +210,9 @@ Ha érdekelnek más exportformátumok – például HTML beágyazott MathML‑le
 
 Van kérdésed, vagy szeretnéd megosztani a saját trükkjeidet? Írj egy megjegyzést alább, és jó kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

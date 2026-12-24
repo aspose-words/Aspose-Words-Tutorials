@@ -44,10 +44,6 @@ title: Utwórz raport podsumowujący w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz raport podsumowujący w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak podsumować dokumenty Word** automatycznie, bez ręcznego kopiowania akapitów? Nie jesteś jedyny. Niezależnie od tego, czy potrzebujesz szybkiego streszczenia obszernego raportu, czy chcesz zasilić pulpit nawigacyjny zwięzłymi wnioskami, możliwość **tworzenia raportu podsumowującego** programowo może zaoszczędzić godziny ręcznej pracy.
@@ -310,8 +306,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz markdown z Word – Kompletny przewodnik C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

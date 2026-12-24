@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Font Folder Beberapa Folder
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Tidak ada batasan ketat untuk jumlah folder font. Namun, perhatikan kinerjanya, 
 
 ### Bagaimana cara memeriksa font mana yang digunakan dalam dokumen saya?
 Anda dapat menggunakan `FontSettings.GetFontsSources` metode untuk mengambil dan memeriksa sumber font yang saat ini ditetapkan untuk dokumen Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

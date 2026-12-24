@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les styles de document dans Word
 
 ## Introduction
@@ -124,14 +118,3 @@ Vous pouvez filtrer les styles en vérifiant des propriétés telles que `IsBuil
 
 ### Où puis-je trouver plus de ressources sur Aspose.Words pour .NET ?
 Vous pouvez explorer davantage [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

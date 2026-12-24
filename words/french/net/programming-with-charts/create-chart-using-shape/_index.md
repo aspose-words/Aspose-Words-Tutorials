@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer et personnaliser un graphique à l'aide de Shape
 
 ## Introduction
@@ -111,15 +105,3 @@ Vous pouvez acheter une licence directement sur le site Web d'Aspose [ici](https
 ### Que faire si j’ai besoin d’une licence temporaire pour un projet à court terme ?
 
 Aspose propose des licences temporaires, que vous pouvez demander [ici](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

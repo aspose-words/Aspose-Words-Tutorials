@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj odstęp między wierszami czcionki w dokumencie Word
 Aspose.Words for .NET upraszcza tworzenie i manipulację dokumentami Word. Ten przykład pokazuje, jak zainicjować dokument Word, ustawić niestandardową czcionkę i pobrać odstępy między wierszami określonej czcionki. Niezależnie od tego, czy automatyzujesz generowanie dokumentów, czy analizujesz style tekstu, ten przewodnik zawiera jasne instrukcje i praktyczne fragmenty kodu, aby skutecznie osiągnąć swoje cele. Aspose.Words for .NET to potężna biblioteka dla programistów pracujących z dokumentami Word w C# lub VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby skorzystać z tego przykładu, wykonaj następujące kroki:  
 1. Pobierz i zainstaluj Aspose.Words dla .NET  
@@ -45,12 +33,3 @@ Aby skorzystać z tego przykładu, wykonaj następujące kroki:
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

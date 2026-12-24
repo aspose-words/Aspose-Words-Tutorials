@@ -22,10 +22,6 @@ title: Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape E
 url: /net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF in C# – Complete Guide
 
 Ever needed to **save Word as PDF** from a .NET app but weren’t sure how to keep those floating pictures in the right place? You’re not alone. Many developers hit a snag when converting a DOCX that contains images, text boxes, or charts—those elements either disappear or shift to a new page.  
@@ -206,8 +202,3 @@ Take this snippet, adapt the options to your needs, and you’ll be able to **sa
 Next, you might explore **convert word pdf c#** for other output formats (HTML, XPS) or dive into advanced PDF features like digital signatures. The possibilities are endless, and the core pattern stays the same: load → configure → save.
 
 Got a twist you’d like to share? Drop a comment, or fire up a Pull Request on the GitHub gist linked below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مجلد الصور
 
 ## مقدمة
@@ -121,15 +115,3 @@ using (MemoryStream stream = new MemoryStream())
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق لـ Aspose.Words؟
 
 يمكنك العثور على وثائق وأمثلة مفصلة على [موقع Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

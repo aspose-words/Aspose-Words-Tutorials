@@ -53,10 +53,6 @@ title: 如何在 Python 中恢复 docx 文件——一步步指南
 url: /zh/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中恢复 docx 文件 – 步骤指南
 
 如果您需要 **how to recover docx** 在传输或编辑过程中受损的文件，本指南将向您展示如何在 Python 中完成此操作。通过启用恢复模式并配置适当的 LoadOptions，您可以打开损坏的文档而不会导致应用程序崩溃。
@@ -250,8 +246,3 @@ Repaired document saved to: YOUR_DIRECTORY/repaired.docx
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

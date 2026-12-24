@@ -49,10 +49,6 @@ title: Установка обратного вызова предупрежде
 url: /ru/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Полное руководство по загрузке Word‑документов
 
 Ever wondered how to **set warning callback aspose** so you never miss a font‑substitution alert again? You're not alone. When a DOCX references a font that isn’t installed, Aspose.Words silently swaps it, and without a proper callback you might never know something changed.
@@ -385,8 +381,3 @@ Give it a try with your own DOCX files, tweak the `FontSettings`, and watch the 
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

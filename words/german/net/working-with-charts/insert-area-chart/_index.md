@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flächendiagramm in Word-Dokument einfügen 
 
 Aspose.Words für .NET erleichtert das Hinzufügen dynamischer und optisch ansprechender Diagramme zu Word-Dokumenten. Dieses Tutorial zeigt, wie Sie programmgesteuert ein Flächendiagramm in ein Word-Dokument einfügen. Die Schritt-für-Schritt-Anleitung umfasst das Initialisieren des Dokuments, das Einfügen eines Flächendiagramms, das Hinzufügen von Datenreihen mit benutzerdefinierten Datenpunkten und das Speichern des fertigen Dokuments. Ideal für Entwickler, die ihre Dokumentenautomatisierungs-Workflows um Diagrammfunktionen erweitern möchten.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 Um diesem Beispiel zu folgen, stellen Sie sicher, dass Sie Aspose.Words für .NET installiert haben. So starten Sie:  
@@ -50,12 +38,3 @@ Um diesem Beispiel zu folgen, stellen Sie sicher, dass Sie Aspose.Words für .NE
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

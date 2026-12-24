@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met tabellen
 
 De tutorials van Aspose.Words voor .NET over tekstverwerking met tabellen leiden u door de verschillende functies en technieken voor het bewerken van tabellen in uw Word-documenten. U leert hoe u tabellen kunt maken, wijzigen en opmaken, en hoe u cellen, rijen en kolommen dynamisch kunt toevoegen. Deze tutorials bieden u gedetailleerde stapsgewijze instructies, duidelijke codevoorbeelden en uitleg om u te helpen de tabelbewerking in Aspose.Words voor .NET onder de knie te krijgen.
@@ -48,13 +42,3 @@ Door deze tutorials te volgen, kunt u de tabelmanipulatiefuncties van Aspose.Wor
 | [Zwevende tafelpositie](./floating-table-position/) | Leer hoe u de zwevende positie van tabellen in Word-documenten kunt bepalen met Aspose.Words voor .NET met onze gedetailleerde, stapsgewijze handleiding. |
 | [Relatieve horizontale of verticale positie instellen](./set-relative-horizontal-or-vertical-position/) Leer hoe u relatieve horizontale en verticale posities voor tabellen in Word-documenten instelt met Aspose.Words voor .NET met behulp van deze stapsgewijze handleiding. |
 | [Rij verbergen in tabel met C# – Eenvoudige gids voor het verwijderen van tabelrijen](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Leer hoe u rijen in een tabel kunt verbergen met Aspose.Words voor .NET en C# in deze eenvoudige stap‑voor‑stap gids. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

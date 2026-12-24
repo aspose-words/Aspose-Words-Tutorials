@@ -54,10 +54,6 @@ title: Aspose.WordsでDOCXをPDFに変換する – ガイド
 url: /ja/python/document-conversion/convert-docx-to-pdf-with-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を PDF に変換する Aspose.Words – ガイド
 
 Ever needed to **convert docx to pdf** but weren’t sure how to keep floating shapes looking right? You’re not alone—many developers hit a snag when the PDF version either loses a diagram or turns a textbox into a stray line.  
@@ -217,8 +213,3 @@ for docx_file in source_folder.glob("*.docx"):
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

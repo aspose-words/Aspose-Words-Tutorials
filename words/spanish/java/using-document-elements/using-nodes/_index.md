@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de nodos en Aspose.Words para Java
 
 En este completo tutorial, profundizaremos en el trabajo con nodos en Aspose.Words para Java. Los nodos son elementos fundamentales de la estructura de un documento, y comprender cómo manipularlos es crucial para el procesamiento de documentos. Exploraremos diversos aspectos, como la obtención de nodos principales, la enumeración de nodos secundarios y la creación y adición de nodos de párrafo.
@@ -129,15 +123,3 @@ Puede obtener una licencia temporal para Aspose.Words para Java [aquí](https://
 Para obtener ayuda y participar en debates, visite el sitio [Foro de Aspose.Words para Java](https://forum.aspose.com/).
 
 ¡Empiece ahora a utilizar Aspose.Words para Java y desbloquee todo el potencial del procesamiento de documentos!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

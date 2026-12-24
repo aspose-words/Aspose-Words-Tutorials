@@ -10,12 +10,6 @@ url: /tr/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java'da RTF Yükleme Seçeneklerini Yapılandırma
 
 ## Aspose.Words for Java'da RTF Yükleme Seçeneklerini Yapılandırmaya Giriş
@@ -133,11 +127,3 @@ Artık Aspose.Words for Java ile **RTF dosyalarını nasıl kaydedeceğinizi**, 
 **Son Güncelleme:** 2026-02-22  
 **Test Edilen Sürüm:** Aspose.Words 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter arquivo Docx para Markdown
 
 ## Introdução
@@ -74,15 +68,3 @@ Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/tem
 
 ### Onde posso obter suporte da comunidade para o Aspose.Words para .NET?
 Você pode encontrar suporte da comunidade e interagir com outros usuários [aqui](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

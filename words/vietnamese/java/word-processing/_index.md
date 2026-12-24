@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản
-
 
 Aspose.Words for Java là một thư viện mạnh mẽ và đa năng cho phép các nhà phát triển Java tạo, chỉnh sửa, thao tác và quản lý các tài liệu Microsoft Word theo chương trình. Với Aspose.Words, các nhà phát triển có thể dễ dàng thực hiện nhiều tác vụ xử lý văn bản, chẳng hạn như tạo báo cáo, tự động tạo tài liệu và trích xuất dữ liệu từ các tệp.
 
@@ -51,13 +44,3 @@ Làm chủ các thiết lập lưu tài liệu nâng cao với Aspose.Words cho 
 Hướng dẫn toàn diện tạo tài liệu Word bằng Java, từ khởi tạo đến lưu, kèm ví dụ mã nguồn chi tiết.
 ### [Tạo biểu đồ dạng tròn và chèn biểu đồ vào Word bằng Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 Hướng dẫn tạo biểu đồ dạng tròn bằng Aspose.Words for Java và chèn nó vào tài liệu Word một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

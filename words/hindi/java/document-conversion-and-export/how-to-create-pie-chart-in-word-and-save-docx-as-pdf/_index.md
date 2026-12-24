@@ -36,10 +36,6 @@ title: Word में पाई चार्ट कैसे बनाएं औ
 url: /hi/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में पाई चार्ट कैसे बनाएं और docx को PDF के रूप में सहेजें
 
 यदि आपको **create pie chart** Word दस्तावेज़ के भीतर बनाना है और फिर **save docx as PDF** करना है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो .docx फ़ाइल को PDF में बदलता है जबकि पाई चार्ट को एम्बेड करता है, ताकि आप “how to add chart” का उत्तर बिखरे हुए स्निपेट्स की खोज किए बिना दे सकें।
@@ -193,8 +189,3 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 - [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे डालें](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Java में Word को PDF के रूप में सहेजें और एक्सेसिबल PDF बनाएं](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Java और Aspose.Words के साथ Word में चार्ट कैसे बनाएं](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

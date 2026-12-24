@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε κρυφό σχήμα docx με τ
 url: /el/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κρυφό σχήμα docx με Aspose.Words σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε κρυφά σχήματα docx** προγραμματιστικά, αυτό το tutorial δείχνει τα ακριβή βήματα χρησιμοποιώντας το Aspose.Words για .NET. Θα δείτε πώς να **ορίσετε το χρώμα γεμίσματος του σχήματος** ώστε το σχήμα να είναι ορατό κατά την επεξεργασία, και στη συνέχεια **να κρύψετε το σχήμα στο έγγραφο Word** ώστε ο τελικός χρήστης να μην το δει, εκτός εάν ενεργοποιηθούν τα κρυφά αντικείμενα.
@@ -168,8 +164,3 @@ class Program
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

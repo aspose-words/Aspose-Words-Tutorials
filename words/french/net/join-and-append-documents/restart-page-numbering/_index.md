@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redémarrer la numérotation des pages
 
 ## Introduction
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Cet extrait de code importe le `Aspose.Words` L'espace de noms, qui donne accès aux classes principales de manipulation de documents. De plus, nous importons `Aspose.Words.Settings` espace de noms, offrant des options de personnalisation du comportement du document.
-
 
 Passons maintenant aux étapes pratiques nécessaires à la réinitialisation de la numérotation des pages dans vos documents :
 
@@ -118,14 +111,3 @@ Absolument ! Aspose.Words offre un contrôle complet sur les formats de numéro
 ### Où puis-je trouver des ressources ou de l’aide supplémentaires ?
 
 Aspose fournit un portail de documentation complet [Lien de documentation](https://reference.aspose.com/words/net/) qui approfondit les fonctionnalités de numérotation des pages et d'autres fonctionnalités d'Aspose.Words. De plus, leur forum actif [Lien de support](https://forum.aspose.com/c/words/8) est une excellente plateforme pour se connecter avec la communauté des développeurs et rechercher de l'aide pour des défis spécifiques.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Come salvare un documento con un rettangolo ombreggiato – Guida complet
 url: /it/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un documento con un rettangolo ombreggiato – Guida completa in Python
 
 Ti sei mai chiesto **come salvare un documento** che contiene un rettangolo elegantemente ombreggiato? Forse stai creando un generatore di report e ti serve quel tocco visivo in più—​non sei solo. In questo tutorial vedremo **come aggiungere un’ombra** a una forma, **come creare un rettangolo**, **come applicare l’ombra** e infine **come impostare l’opacità** prima di **salvare effettivamente il documento**.
@@ -206,13 +202,7 @@ Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

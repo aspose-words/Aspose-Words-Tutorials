@@ -52,10 +52,6 @@ title: Οδηγός Aspose.Words ActiveX – εισαγωγή CommandButton με
 url: /el/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX tutorial – εισαγωγή ενός CommandButton με Java
 
 Αν χρειάζεται να ενσωματώσετε έναν έλεγχο ActiveX σε ένα αρχείο Word, αυτό το **Aspose.Words ActiveX tutorial** σας καθοδηγεί βήμα‑βήμα σε όλη τη διαδικασία. Θα δείτε πώς να δημιουργήσετε ένα κενό έγγραφο, να εισάγετε ένα CommandButton, να ορίσετε τις ιδιότητές του και να αποθηκεύσετε το αποτέλεσμα — όλα με απλό κώδικα Java.
@@ -230,8 +226,3 @@ public class ActiveXDemo {
 - [Χρήση OLE Objects και ActiveX Controls στο Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Μετατροπή Word σε RTF με το Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

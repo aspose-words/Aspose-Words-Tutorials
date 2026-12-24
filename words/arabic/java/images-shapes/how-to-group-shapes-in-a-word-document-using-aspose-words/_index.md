@@ -58,10 +58,6 @@ title: كيفية تجميع الأشكال في مستند Word باستخدا�
 url: /ar/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في مستند Word باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **كيفية تجميع الأشكال** في ملف Word، فإن هذا الدرس يوضح الحل الكامل بلغة Java. ستتعرف على كيفية **تحديد حجم الشكل**، **إدراج صورة في المستند**، **إضافة صورة إلى مجموعة**، و**إنشاء شكل مستطيل**—كل ذلك مع شروحات واضحة وعينة كود قابلة للتنفيذ.
@@ -237,8 +233,3 @@ public class GroupShapesDemo {
 - [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [استخدام أشكال المستند في Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

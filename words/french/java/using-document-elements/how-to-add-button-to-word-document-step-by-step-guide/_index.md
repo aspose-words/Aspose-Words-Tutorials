@@ -45,10 +45,6 @@ title: Comment ajouter un bouton à un document Word – Guide étape par étape
 url: /fr/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un bouton à un document Word – Tutoriel complet Aspose.Words
 
 Vous vous êtes déjà demandé **comment ajouter un bouton à un document Word** sans ouvrir l'interface utilisateur et cliquer partout ? Vous n'êtes pas le seul. De nombreux développeurs doivent intégrer de façon programmatique des contrôles interactifs — pensez à un bouton « Submit » dans un modèle qui sera ensuite rempli par un utilisateur final. Bonne nouvelle ? Avec Aspose.Words for Java, vous pouvez le faire en quelques lignes.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

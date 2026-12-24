@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ドキュメント内の URI をエスケープする
 
 ## 導入
@@ -107,15 +101,3 @@ URI エスケープにより、URL 内の特殊文字が正しく解釈され、
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?
 
 詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

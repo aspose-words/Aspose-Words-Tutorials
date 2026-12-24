@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση βρώμικων πεδίων σε έγγραφο του Word
-
 
 ## Εισαγωγή
 
@@ -101,15 +94,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.UpdateDirtyFields.docx");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Words;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για λεπτομερείς οδηγούς και παραδείγματα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie kształtów w Aspose.Words dla Java
-
 
 W świecie przetwarzania i manipulacji dokumentami Aspose.Words for Java wyróżnia się jako potężne narzędzie. Umożliwia programistom łatwe tworzenie, modyfikowanie i konwertowanie dokumentów. Jedną z jego kluczowych funkcji jest możliwość renderowania kształtów, co może być niezwykle przydatne w przypadku złożonych dokumentów. W tym samouczku przeprowadzimy Cię przez proces renderowania kształtów w Aspose.Words for Java, krok po kroku.
 
@@ -108,15 +101,3 @@ Oczywiście! Możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Word
 W przypadku pytań lub chęci uzyskania pomocy odwiedź stronę [Aspose.Words dla forum Java](https://forum.aspose.com/).
 
 Teraz, gdy opanowałeś renderowanie kształtów za pomocą Aspose.Words for Java, jesteś gotowy, aby uwolnić pełen potencjał tego wszechstronnego API w swoich projektach przetwarzania dokumentów. Miłego kodowania!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

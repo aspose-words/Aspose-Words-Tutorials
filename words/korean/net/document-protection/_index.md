@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 보호
 
 Aspose.Words for .NET 문서 보호 튜토리얼은 강력한 보호 기능을 사용하여 Word 문서를 보호하는 방법을 단계별로 안내합니다. 이 튜토리얼에서는 문서에 암호를 적용하고, 특정 권한으로 콘텐츠를 보호하고, 편집 및 수정을 제한하고, 디지털 서명을 추가하여 문서 무결성을 보장하는 방법을 설명합니다.
@@ -32,14 +26,3 @@ Aspose.Words for .NET 문서 보호 튜토리얼은 실용적인 예제와 단�
 | [Word 문서에서 보호 유형 가져오기](./get-protection-type/) | Aspose.Words for .NET을 사용하여 Word 문서의 보호 유형을 확인하는 방법을 알아보세요. 단계별 가이드, 코드 예제, FAQ가 포함되어 있습니다. |
 | [Word 문서의 읽기 전용 보호](./read-only-protection/) | Aspose.Words for .NET을 사용하여 Word 문서에 읽기 전용 보호를 적용하는 방법을 알아보세요. 단계별 가이드를 따라 해 보세요. |
 | [읽기 전용 제한 제거](./remove-read-only-restriction/) Aspose.Words for .NET을 사용하여 Word 문서의 읽기 전용 제한을 쉽게 제거할 수 있는 자세한 단계별 가이드를 제공합니다. 개발자에게 안성맞춤입니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

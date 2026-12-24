@@ -23,10 +23,6 @@ title: บันทึกเอกสารเป็น TXT – ส่งออ�
 url: /th/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็น TXT – ส่งออกสมการ Word เป็น LaTeX
 
 เคยต้องการ **save document as txt** แต่กังวลว่าสมการ Word ที่สวยงามของคุณจะหายไปหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามดึงข้อความธรรมดาจากไฟล์ .docx ที่มีวัตถุ Office Math ข่าวดีคือ? ด้วย Aspose.Words คุณสามารถ **save document as txt** *และ* รักษาสมการทุกอันในรูปแบบ LaTeX ที่สะอาด
@@ -193,8 +189,3 @@ A: Yes. Iterate through `doc.GetChildNodes(NodeType.OfficeMath, true)` and write
 ---
 
 *Happy coding, and may your equations always render beautifully!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

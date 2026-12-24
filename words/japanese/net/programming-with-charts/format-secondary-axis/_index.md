@@ -57,23 +57,11 @@ og_description: Word の折れ線グラフにセカンダリ X 軸を追加し�
 og_image_alt: Aspose.Words for .NET を使用して、Word の折れ線グラフにセカンダリ X 軸を追加し、ラベルを千単位で表示するようにフォーマットする方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word の折れ線グラフでセカンダリ X 軸をフォーマットし、表示単位を千単位に設定する
 このチュートリアルでは、折れ線グラフを含む Word 文書の作成、セカンダリ X 軸の追加、およびその軸を千単位で表示するように設定する手順を説明します。また、セカンダリ軸ラベルにカスタム数値書式を適用してデータの表示を細かく制御する方法も学べます。手順に従って、Word レポートのマルチ軸チャートの可読性を向上させましょう。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: いいえ – 書式コードは変更した軸（`secondaryGroup.AxisX.Numbe
 
 **Q: `lineChart.Series.Clear();` でデモシリーズのクリアを忘れるとどうなりますか？**  
 A: チャートには追加したシリーズに加えてデフォルトのデモシリーズも含まれ、余分な線やカテゴリの不一致が発生します。コレクションをクリアすれば、意図したデータだけが表示されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

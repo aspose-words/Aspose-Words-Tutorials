@@ -54,10 +54,6 @@ title: 使用 Aspose.Words 將 DOCX 轉換為 PDF – 指南
 url: /zh-hant/python/document-conversion/convert-docx-to-pdf-with-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將 DOCX 轉換為 PDF – 指南
 
 曾經需要 **convert docx to pdf**，卻不確定如何保持浮動形狀的外觀正確嗎？你並不孤單——許多開發者在 PDF 版本中會遇到圖表遺失或文字方塊變成零散線條的問題。  
@@ -217,8 +213,3 @@ for docx_file in source_folder.glob("*.docx"):
 - [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

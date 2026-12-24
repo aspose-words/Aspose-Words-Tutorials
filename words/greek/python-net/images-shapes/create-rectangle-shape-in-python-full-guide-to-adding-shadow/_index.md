@@ -26,10 +26,6 @@ title: Δημιουργία σχήματος ορθογωνίου σε Python �
 url: /el/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου – Πλήρης Εκπαιδευτικό Υλικό για Προγραμματιστές Python
 
 Έχετε ποτέ χρειαστεί να **create rectangle shape** σε ένα έγγραφο Word και να αναρωτηθείτε πώς να του προσθέσετε μια επαγγελματική σκιά; Ίσως δημιουργείτε έναν γεννήτορα αναφορών και η οπτική ποιότητα έχει σημασία—ιδιαίτερα όταν το τελικό αποτέλεσμα είναι PDF. Τα καλά νέα; Με το Aspose.Words for Python μπορείτε όχι μόνο να **how to add shape**, αλλά και να ρυθμίσετε κάθε ιδιότητα της σκιάς, από το χρώμα μέχρι την απόσταση, και στη συνέχεια να **save document as pdf** σε μια ομαλή ροή.
@@ -204,8 +200,3 @@ print(f"PDF saved to {output_path}")
 Μη διστάσετε να πειραματιστείτε—αλλάξτε το `blur_radius`, παίξτε με το `direction`, ή αντικαταστήστε το `gray` με ένα χρώμα ειδικό για το brand σας. Το API είναι αρκετά ευέλικτο ώστε με λίγες προσαρμογές να αλλάξει δραστικά η οπτική εντύπωση.
 
 Έχετε ερωτήσεις ή μια δύσκολη περίπτωση; Αφήστε ένα σχόλιο παρακάτω ή στείλτε μήνυμα στα φόρουμ της κοινότητας Aspose. Καλή προγραμματιστική δουλειά, και απολαύστε αυτά τα όμορφα σκιώδη ορθογώνια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書に面グラフを挿入する
 
 ## 導入
@@ -124,14 +118,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertAreaChart.docx");
 
 ### Aspose.Words for .NET の一時ライセンスはどこで入手できますか?
 臨時免許証は以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une ligne par signet dans un document Word
 
 ## Introduction
@@ -98,14 +92,3 @@ Oui, Aspose.Words pour .NET fournit différentes méthodes pour parcourir et man
 
 ### Cette méthode fonctionne-t-elle pour tous les types de documents Word ?
 Cette méthode fonctionne pour les documents compatibles avec Aspose.Words pour .NET. Assurez-vous que le format de votre document est pris en charge.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

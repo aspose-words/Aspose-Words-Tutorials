@@ -66,10 +66,6 @@ url: /pl/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć zakładki w PDF przy użyciu Aspose.Words dla Javy
 
 ## Wprowadzenie
@@ -259,10 +255,3 @@ A: Tak, możesz użyć Aspose.PDF for Java, aby edytować, dodawać lub usuwać 
 - [Dodaj zakładki w Wordzie przy użyciu Aspose.Words for Java – Wstawianie, aktualizacja, usuwanie](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Zapisz Word jako PDF z Aspose Words – Przewodnik krok po kroku w Javie](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Konwertuj Word do PDF przy użyciu Aspose.Words for Java](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

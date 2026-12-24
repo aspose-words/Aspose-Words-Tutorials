@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Hentian Halaman di Dokumen Word
 
 ## Perkenalan
@@ -125,14 +119,3 @@ Anda bisa mendapatkan dukungan dari komunitas dan forum Aspose di [Dukungan Aspo
 
 ### Format file apa yang didukung Aspose.Words?
 Aspose.Words mendukung banyak format file, termasuk DOCX, DOC, PDF, HTML, dan banyak lagi. Anda dapat menemukan daftar lengkapnya di [Dokumentasi Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuliervelden invoegen
 
 ## Invoering
@@ -41,7 +35,6 @@ Laten we nu eens stap voor stap doornemen hoe u een veld in een keuzelijst met i
 ## Stap 1: Een nieuw document maken
 
 Maak eerst een nieuw Word-document aan. Dit document dient als basis voor het toevoegen van uw formuliervelden.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Ja, Aspose.Words voor .NET ondersteunt verschillende typen formuliervelden, waar
 ### Hoe kan ik Aspose.Words voor .NET uitproberen voordat ik het koop?
 
 U kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/) en vraag een tijdelijke vergunning aan bij [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

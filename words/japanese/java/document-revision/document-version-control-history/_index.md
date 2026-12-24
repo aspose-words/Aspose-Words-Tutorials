@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのバージョン管理と履歴
-
 
 ## 導入
 
@@ -103,14 +96,3 @@ Aspose.Words for Java を Web サイトからダウンロードし、ドキュ�
 ### さらに詳しいリソースやドキュメントはどこで入手できますか?
 
 Aspose.Words for Javaの包括的なドキュメントと追加リソースは、以下からアクセスできます。 [ここ](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

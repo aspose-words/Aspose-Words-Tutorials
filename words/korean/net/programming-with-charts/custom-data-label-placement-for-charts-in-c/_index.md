@@ -35,10 +35,6 @@ title: C# 차트에서 사용자 정의 데이터 레이블 배치
 url: /ko/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 차트용 사용자 정의 데이터 레이블 배치
 
 **Custom Data‑Label Placement for Charts**(을) 사용하면 Word 문서 내 차트에서 각 레이블이 정확히 어디에 표시되는지 제어할 수 있습니다. 이 튜토리얼에서는 C#와 Aspose.Words 차트 API를 사용해 각 슬라이스의 모든 데이터 레이블을 중앙에 배치하는 방법을 배웁니다.
@@ -216,8 +212,3 @@ class Program
 - [차트 데이터 레이블 사용자 정의](/words/english/net/programming-with-charts/chart-data-label/)
 - [차트 데이터 레이블 숫자 서식 지정](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [차트 데이터 레이블](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

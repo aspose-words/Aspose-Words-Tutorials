@@ -38,10 +38,6 @@ title: Aspose.Words for C#'de şekil gizli özelliği nasıl ayarlanır
 url: /tr/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for C#'da şekil gizli özelliğini nasıl ayarlarsınız
 
 Bir Word belgesinde **set shape hidden property**'yi ayarlamanız gerekiyorsa, bu öğretici Aspose.Words for .NET kullanarak tam adımları gösterir. Şablon motoru oluşturuyor, raporlar üretiyor ya da görünmez kalması gereken bir logo ekliyor olsanız da, bir görüntüyü nasıl ekleyeceğinizi ve şekli gizleyerek UI'da ya da baskı çıktısında hiç görünmemesini nasıl sağlayacağınızı öğreneceksiniz. Bu rehberde ayrıca **insert image into document** konusunu da ele alıyor, bir şeklin gizlenmesinin baskı için neden önemli olduğunu açıklıyor ve tam, çalıştırılabilir kodu adım adım gösteriyoruz. Harici referanslara gerek yok—sadece kopyalayıp yapıştırın ve çalıştırın.
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET kullanarak Word belgesinde Grup Şekli oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words kullanarak Word belgesine Satır İçi Görüntü ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

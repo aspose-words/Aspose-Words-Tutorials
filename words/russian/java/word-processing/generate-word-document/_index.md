@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ Word
 
 ## Введение
@@ -206,13 +200,3 @@ Aspose.Words для Java — это библиотека Java, которая п
 ### 5. Как часто обновляется Aspose.Words для Java?
 
 Aspose регулярно выпускает обновления и улучшения своих библиотек, обеспечивая оптимальную производительность и решая любые возникающие проблемы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修正を承認
 
 ## 導入
@@ -155,14 +149,3 @@ doc.Save(dataDir + "WorkingWithRevisions.AcceptRevisions.docx");
 ### Aspose.Words for .NET はどこからダウンロードできますか?
 
 Aspose.Words for .NETは以下からダウンロードできます。 [ダウンロードリンク](https://releases。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

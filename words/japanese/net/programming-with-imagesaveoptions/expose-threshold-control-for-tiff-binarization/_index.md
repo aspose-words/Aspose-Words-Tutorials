@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF二値化のしきい値コントロールを公開
 
 ## 導入
@@ -107,15 +101,3 @@ Aspose.Words for .NET は商用ライブラリですが、無料試用版また�
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 Aspose.Words for .NETの包括的なドキュメントは、 [Aspose ウェブサイト](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

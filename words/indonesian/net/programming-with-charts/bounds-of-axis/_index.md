@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batas Sumbu Dalam Bagan
 
 ## Perkenalan
@@ -130,14 +124,3 @@ Dokumentasi terperinci tersedia [Di Sini](https://reference.aspose.com/words/net
 
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Words?
 Anda dapat mengunjungi [forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

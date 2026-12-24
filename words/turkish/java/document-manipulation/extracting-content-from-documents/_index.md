@@ -9,12 +9,6 @@ url: /tr/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java Kullanarak Metin Nasıl Çıkarılır
 
 ## Aspose.Words for Java Kullanarak Metin Nasıl Çıkarılır
@@ -267,11 +261,3 @@ Tebrikler! Artık Java'da **Aspose.Words kullanarak metin nasıl çıkarılır**
 **Son Güncelleme:** 2026-01-01  
 **Test Edilen Versiyon:** Aspose.Words for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

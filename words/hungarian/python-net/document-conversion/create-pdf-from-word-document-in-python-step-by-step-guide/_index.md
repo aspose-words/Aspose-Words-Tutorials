@@ -55,10 +55,6 @@ title: PDF létrehozása Word dokumentumból Pythonban – Lépésről‑lépés
 url: /hu/python/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Word dokumentumból Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre PDF-et Word dokumentumból** anélkül, hogy elveszítenéd azt a tökéletes elrendezést, amit órákig csiszoltál? Nem vagy egyedül. Akár jelentésgenerálást automatizálsz, akár csak egy gyors egyedi konverzióra van szükséged, a folyamat kissé titokzatosnak tűnhet – különösen, ha azt szeretnéd, hogy a PDF pontosan úgy nézzen ki, mint az eredeti *.docx*.
@@ -234,8 +230,3 @@ Nyugodtan kísérletezz – cseréld le a `PdfCompliance.PDF_A_1B`‑t egy könn
 - [Word fájl konvertálása PDF‑be](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Hogyan konvertáljunk Word‑t PDF‑be Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
 - [Hozz létre akadálymentes PDF‑et Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

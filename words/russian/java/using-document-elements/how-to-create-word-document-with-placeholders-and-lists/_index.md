@@ -62,10 +62,6 @@ title: Как создать документ Word с заполнителями
 url: /ru/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ Word с заполнителями и списками
 
 Если вам нужно **создать документ Word** программно, это руководство покажет, как именно. Мы пройдём через **установку текста заполнителя**, **добавление элементов списка** и **как использовать SDT** (Structured Document Tag) контролы с Aspose.Words для .NET.
@@ -230,8 +226,3 @@ namespace WordSdtDemo
 - [Создать документ Word с помощью Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Создать документ Word с заголовком и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Создать стилизованную таблицу в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

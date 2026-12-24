@@ -35,10 +35,6 @@ title: Word में पाई चार्ट कैसे डालें –
 url: /hi/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में पाई चार्ट कैसे डालें – डेटा लेबल प्रतिशत जोड़ें
 
 क्या आपने कभी सोचा है कि UI से जूझे बिना Word दस्तावेज़ में **how to insert pie chart** कैसे डालें? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको *add pie chart to Word* करने की आवश्यकता होती है और, उससे भी महत्वपूर्ण, **show percent on pie chart** ताकि पाठक तुरंत डेटा वितरण को समझ सकें।
@@ -207,8 +203,3 @@ public class PieChartExample {
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
 - [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट डालें](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

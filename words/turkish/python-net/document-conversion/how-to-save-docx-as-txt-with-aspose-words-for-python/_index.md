@@ -36,10 +36,6 @@ title: Aspose.Words for Python ile docx dosyasını txt olarak nasıl kaydedilir
 url: /tr/python/document-conversion/how-to-save-docx-as-txt-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python ile docx dosyasını txt olarak kaydetme
 
 Eğer **docx dosyasını txt olarak kaydetmeniz** gerekiyorsa, bu rehber Aspose.Words for Python ile nasıl yapacağınızı gösterir. Word'ü denklemleri koruyarak düz metne dönüştürmek, bu adımları izlediğinizde oldukça basittir.
@@ -173,8 +169,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [docx'i txt olarak kaydet – Aspose.Words ile denklemleri LaTeX'e dışa aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [docx'i txt'ye dönüştür – Word denklemlerini LaTeX olarak dışa aktar](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

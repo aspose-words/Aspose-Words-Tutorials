@@ -32,10 +32,6 @@ title: Aspose.Wordsでグループシェイプ内に楕円形と長方形シェ�
 url: /ja/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words でグループ シェイプ内に楕円形と矩形を挿入する方法
 
 Word 文書に **楕円形をプログラムで挿入する方法** を知りたい方のために、本ガイドではその全工程を示します。また、**矩形シェイプの追加方法**、**シェイプへカーソルを移動する方法**、そして複数の描画オブジェクトを保持する **グループ シェイプの作成方法** も学べます。
@@ -169,8 +165,3 @@ class GroupShapeDemo
 
 - [C# で空白の Word 文書を作成し、隠し楕円シェイプを追加する方法](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [C# でグループ シェイプ docx を作成し、インタラクティブ コントロールを追加する方法](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でWordからPDFを作成する – 完全ガイド
 url: /ja/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word から PDF を作成する – 完全ガイド
 
 Word から **PDF を作成** したいけれど、どの API 呼び出しが必要か分からないことはありませんか？ あなただけではありません—開発者は、特に浮動形状が含まれる場合に、レイアウトを失わずに `.docx` をきれいな PDF に変換する方法を常に尋ねています。
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **Bottom line**: たった 3 行のコード（ロード、設定、保存）で、C# で **Word から PDF を作成** できるようになります。レポートエンジン、文書管理システム、シンプルなデスクトップユーティリティのいずれを構築していても、このパターンは堅牢で本番環境向けの基盤を提供します。ぜひ試してみて、ニーズに合わせてオプションを調整し、PDF 変換を簡単に実現してください。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

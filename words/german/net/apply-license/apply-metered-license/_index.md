@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gemessene Lizenz anwenden
 
 ## Einführung
@@ -116,13 +110,3 @@ Wenn die Schlüssel falsch sind, wird die Lizenz nicht angewendet und Ihre Anwen
 
 ### Wie überprüfe ich, ob die gemessene Lizenz korrekt angewendet wird?
 Sie können die gemessene Lizenz überprüfen, indem Sie einen beliebigen Vorgang an einem Word-Dokument durchführen (z. B. die Seitenanzahl drucken) und sicherstellen, dass dieser ohne Lizenzierungsfehler ausgeführt wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

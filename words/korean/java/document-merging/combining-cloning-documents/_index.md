@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 결합 및 복제
-
 
 ## 소개
 
@@ -157,14 +150,3 @@ Aspose.Words for Java는 Java 애플리케이션에서 문서를 결합하고 �
 ### Aspose.Words for Java에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Words for Java에 대한 포괄적인 문서와 추가 리소스는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

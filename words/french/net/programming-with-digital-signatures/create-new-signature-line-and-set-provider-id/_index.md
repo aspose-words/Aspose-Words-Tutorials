@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une nouvelle ligne de signature et définir l'ID du fournisseur
 
 ## Introduction
@@ -151,14 +145,3 @@ Oui, Aspose.Words pour .NET prend en charge .NET Core, ce qui le rend polyvalent
 
 ### Dans quelle mesure les signatures numériques sont-elles sécurisées ?
 Les signatures numériques créées avec Aspose.Words sont hautement sécurisées, à condition d'utiliser un certificat valide et fiable.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

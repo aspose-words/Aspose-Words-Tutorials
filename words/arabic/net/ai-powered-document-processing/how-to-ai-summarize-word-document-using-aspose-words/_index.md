@@ -44,10 +44,6 @@ title: كيفية تلخيص مستند Word باستخدام الذكاء ال�
 url: /ar/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص مستند Word باستخدام Aspose.Words بالذكاء الاصطناعي
 
 إذا كنت بحاجة إلى **ai summarize word document** بسرعة، فإن هذا الدليل يشرح لك حلًا كاملًا بلغة C#. سواء كنت تبني أداة استخراج قاعدة معرفة أو ميزة معاينة محتوى، ستتعلم كيفية **summarize docx file** تلقائيًا بأقل قدر من الشيفرة.
@@ -234,8 +230,3 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 - [تلخيص مستند Word باستخدام Aspose.Words AI – الدليل الكامل](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [كيفية تلخيص مستند Word باستخدام OpenAI في C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
 - [كيفية تلخيص مستند Word باستخدام مزودي الذكاء الاصطناعي في C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

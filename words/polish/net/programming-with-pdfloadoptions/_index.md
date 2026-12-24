@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z Pdfloadoptions
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą PDFLoadOptions są cennym źródłem dla programistów przetwarzających słowa za pomocą plików PDF w swoich aplikacjach. Te samouczki zapewniają szczegółowy przegląd korzystania z klasy PDFLoadOptions w celu dostosowania ładowania plików PDF.
@@ -26,14 +20,3 @@ Dzięki tym samouczkom będziesz w stanie zoptymalizować proces ładowania plik
 | --- | --- |
 | [Załaduj zaszyfrowany plik PDF](./load-encrypted-pdf/) Dowiedz się, jak ładować zaszyfrowane pliki PDF za pomocą Aspose.Words dla .NET dzięki naszemu samouczkowi krok po kroku. Opanuj szyfrowanie i odszyfrowywanie plików PDF w mgnieniu oka. |
 | [Załaduj zakres stron PDF](./load-page-range-of-pdf/) | Dowiedz się, jak ładować określone zakresy stron z pliku PDF za pomocą Aspose.Words dla .NET w tym kompleksowym samouczku krok po kroku. Idealne dla programistów .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

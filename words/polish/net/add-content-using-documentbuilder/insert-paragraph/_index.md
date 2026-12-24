@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw akapit do dokumentu Word
 
 ## Wstęp
@@ -96,15 +90,3 @@ Tak, możesz szyfrować i zabezpieczać dokumenty programowo, korzystając z Asp
 
 ### Gdzie mogę znaleźć więcej pomocy i wsparcia dla Aspose.Words dla .NET?
 Odwiedź [Forum Aspose.Words](https://forum.aspose.com/c/words/8) w celu uzyskania wsparcia społeczności i dyskusji.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

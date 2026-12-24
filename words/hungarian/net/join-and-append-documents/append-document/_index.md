@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum hozzáfűzése
-
 
 ## Bevezetés
 
@@ -108,14 +101,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 ### 5. Hozzáfűzhetek különböző formátumú dokumentumokat?
 
 Igen, az Aspose.Words számos formátumot támogat, és különböző formátumú dokumentumokat fűzhet hozzá, például DOCX, DOC, RTF stb.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

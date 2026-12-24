@@ -24,10 +24,6 @@ title: Jak ustawić cień na kształcie w Aspose.Words – Kompletny przewodnik
 url: /pl/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić cień na kształcie w Aspose.Words – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak ustawić cień** na kształcie, nie przeszukując niekończących się dokumentacji API? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują subtelnego cienia padającego dla diagramu, logo lub adnotacji w dokumencie Word. Dobra wiadomość? To bułka z masłem z Aspose.Words for Java i możesz to zrobić w zaledwie kilku linijkach.
@@ -221,8 +217,3 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć te ustawienia cienia z **gradie
 Jeśli ten przewodnik okazał się pomocny, zostaw komentarz, podziel się własnymi wariacjami lub odkryj nasze inne samouczki o **shape formatting**, **text effects** i **document conversion**. Szczęśliwego kodowania! 
 
 ![how to set shadow on a shape example](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

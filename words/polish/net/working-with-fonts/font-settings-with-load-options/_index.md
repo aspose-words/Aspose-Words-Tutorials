@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia czcionki z opcjami ładowania
 
 ## Wstęp
@@ -101,14 +95,3 @@ Tak, Aspose.Words dla .NET obsługuje szeroką gamę formatów dokumentów Word,
 
 ### Czy mogę zastosować te same ustawienia czcionek do wielu dokumentów jednocześnie?
 Oczywiście! Możesz przeglądać wiele dokumentów i stosować te same ustawienia czcionek do każdego z nich.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

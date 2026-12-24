@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfogó tartalomjegyzék készítése Word dokumentumokhoz
-
 
 ## Bevezetés a tartalomjegyzékbe
 
@@ -104,14 +97,3 @@ Igen, létrehozhatsz tartalomjegyzéket meglévő dokumentumokhoz. Egyszerűen t
 ### Hogyan tudom eltávolítani a tartalomjegyzéket a dokumentumomból?
 
 Ha úgy dönt, hogy eltávolítja a tartalomjegyzéket, egyszerűen törölje a tartalomjegyzéket tartalmazó részt. Ne felejtse el frissíteni a fennmaradó oldalszámokat a változtatásoknak megfelelően.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: How to load file from directory using Aspose.Words in C#
 url: /java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load file from directory using Aspose.Words in C#
 
 If you need to **load file from directory** into a Word processing workflow, Aspose.Words makes it straightforward. This guide shows how to use the **default load options**, **set document encoding**, and **set load options** to suit your specific scenario.
@@ -252,17 +248,10 @@ Running the program demonstrates how to **load file from directory**, **set docu
 | `IncorrectPasswordException` even though the file isn’t password‑protected | The loader mis‑detected a binary file as encrypted | Explicitly set `LoadFormat` to the correct type (e.g., `LoadFormat.Docx`). |
 | Out
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

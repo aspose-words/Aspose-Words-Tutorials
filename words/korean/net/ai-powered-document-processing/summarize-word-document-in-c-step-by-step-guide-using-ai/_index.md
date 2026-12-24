@@ -56,10 +56,6 @@ title: C#로 워드 문서 요약 – AI를 활용한 단계별 가이드
 url: /ko/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word 문서 요약 – AI를 활용한 단계별 가이드
 
 프로그램matically Word 문서 내용을 **summarize word document** 해야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. **load docx file** 하는 방법, **ai feature summarize** 를 호출하는 방법, 그리고 표시하거나 저장할 수 있는 **quick word summary** 를 만드는 방법을 배웁니다.
@@ -288,8 +284,3 @@ dotnet run
 - [Word 문서에서 인코딩으로 로드](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Word 문서에서 암호화된 파일 로드](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Word 문서에서 임시 폴더 사용](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

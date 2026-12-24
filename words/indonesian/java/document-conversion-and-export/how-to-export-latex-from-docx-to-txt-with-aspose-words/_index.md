@@ -49,10 +49,6 @@ title: Cara Mengekspor LaTeX dari DOCX ke TXT dengan Aspose.Words
 url: /id/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari DOCX ke TXT dengan Aspise.Words
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari dokumen Word tanpa kehilangan persamaan yang indah itu? Anda bukan satu-satunya—para pengembang terus-menerus menanyakan *bagaimana cara mengekspor LaTeX* ketika mereka membutuhkan versi teks polos yang bersih dan dapat dicari dari sebuah laporan.  
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat file teks biasa dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Mengonversi docx ke markdown – Mengekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

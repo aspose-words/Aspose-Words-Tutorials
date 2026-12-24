@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mező eltávolítása
 
 ## Bevezetés
@@ -96,14 +90,3 @@ dokumentum eltávolítása és mentése után a művelet nem vonható vissza. Mi
 
 ### Ez a módszer minden Word dokumentumformátummal működik?
 Igen, működik a DOCX, DOC és az Aspose.Words által támogatott egyéb Word formátumokkal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية دمج مستند باستخدام Aspose.Words
 url: /ar/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج مستند باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **how to mail merge** البيانات في قالب Word، يوضح لك هذا الدليل حلاً كاملاً من البداية إلى النهاية. ستتعلم كيفية إنشاء ملفات مستندات مدمجة، واستبدال المتغيرات الجماعية، وتقسيم ملف DOCX كبير حسب العناوين—كل ذلك باستخدام Aspose.Words LowCode API.
@@ -257,8 +253,3 @@ All operations completed successfully.
 - [كيفية استبدال المتغيرات في ملفات docx باستخدام Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [كيفية دمج البريد وتحويل DOCX إلى PDF في C# – دليل Aspose الكامل](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words للـ Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Hogyan adjunk árnyékot egy Word alakzathoz Python használatával
 url: /hu/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk árnyékot egy Word alakzathoz Python használatával
 
 Ha **hogyan adjunk árnyékot** egy alakzathoz egy Word dokumentumban, ez az útmutató megmutatja a pontos lépéseket. Megtanulja, hogyan alkalmazzon árnyékhatást, hogyan hozzon létre árnyékhatást, és hogyan mentse a Word dokumentumot anélkül, hogy elhagyná a fejlesztői környezetet.
@@ -222,8 +218,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hogyan mentse a Markdown-et Wordből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

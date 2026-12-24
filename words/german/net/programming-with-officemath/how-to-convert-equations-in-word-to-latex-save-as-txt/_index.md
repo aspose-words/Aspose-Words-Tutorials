@@ -25,10 +25,6 @@ title: Wie man Gleichungen in Word in LaTeX konvertiert – als TXT speichern
 url: /de/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Gleichungen in Word in LaTeX konvertiert – als TXT speichern
 
 Gleichungen aus einem Word‑Dokument in LaTeX‑Markup zu konvertieren ist ein häufiges Bedürfnis für Entwickler, die wissenschaftliche Arbeiten, E‑Learning‑Inhalte oder irgendeinen Workflow bearbeiten, der Microsoft Office und LaTeX verbindet. Haben Sie schon einmal versucht, einen komplexen Office‑Math‑Block zu kopieren und dabei nur verzerrte Symbole erhalten? Sie sind nicht allein.  
@@ -202,8 +198,3 @@ Sie haben nun ein solides End‑zu‑Ende‑Rezept, um **Gleichungen** aus einem
 Ab hier könnten Sie erkunden, **wie man Mathematik** in andere Formate (HTML, Markdown) exportiert oder **docx als txt speichert** für große Sammlungen wissenschaftlicher Arbeiten automatisieren. Das gleiche Muster – laden, konfigurieren, speichern – gilt überall, also experimentieren Sie gern.
 
 Haben Sie weitere Szenarien, die Sie interessieren? Hinterlassen Sie einen Kommentar oder schreiben Sie mir auf GitHub. Viel Spaß beim Konvertieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

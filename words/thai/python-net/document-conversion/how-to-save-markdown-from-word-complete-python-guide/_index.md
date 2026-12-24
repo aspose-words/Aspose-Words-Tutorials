@@ -25,10 +25,6 @@ title: วิธีบันทึก Markdown จาก Word – คู่ม�
 url: /th/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก markdown** จากเอกสาร Word โดยไม่ต้องบิดผมไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้อง **แปลง Word เป็น markdown** สำหรับ static site generators, pipelines เอกสาร, หรือเพียงแค่ทำให้ไฟล์เบาลง  
@@ -264,8 +260,3 @@ $$E = mc^2$$
 
 | ข้อผิดพลาด | สาเหตุ | วิธีแก้ |
 |------------|--------|--------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

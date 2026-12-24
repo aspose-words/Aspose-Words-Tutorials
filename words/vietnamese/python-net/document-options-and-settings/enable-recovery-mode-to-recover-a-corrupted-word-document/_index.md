@@ -49,10 +49,6 @@ title: Bật chế độ khôi phục để phục hồi tài liệu Word bị h
 url: /vi/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật chế độ khôi phục để phục hồi tài liệu Word bị hỏng
 
 Nếu bạn cần **bật chế độ khôi phục** khi tải một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác với Aspose.Words for Python. Bằng cách bật chế độ khôi phục, bạn có thể **phục hồi tài liệu Word bị hỏng** mà nếu không sẽ gây ra ngoại lệ.
@@ -208,17 +204,10 @@ Từ đây, bạn có thể khám phá các chủ đề tiếp theo như **tríc
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ để bật chế độ khôi phục & lấy trang](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [khôi phục docx hỏng với Aspose.Words – đặt chế độ khôi phục và tùy chọn tải](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci grafico a dispersione nel documento Word
 
 ## Introduzione
@@ -94,14 +88,3 @@ Certamente, puoi aggiornare dinamicamente i dati del grafico utilizzando le chia
 
 ### Dove posso ottenere ulteriore assistenza o supporto per Aspose.Words?
 Per ulteriore assistenza, visitare il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

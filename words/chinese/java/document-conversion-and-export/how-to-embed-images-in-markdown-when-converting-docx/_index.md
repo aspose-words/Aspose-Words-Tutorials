@@ -52,10 +52,6 @@ title: 将 DOCX 转换为 markdown 时如何嵌入图像
 url: /zh/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 docx 转换为 markdown 时嵌入图像
 
 是否曾经想过 **如何在 Markdown 文件中嵌入图像**，而该文件来源于 Word 文档？你并不孤单。大多数开发者在转换时会遇到图片丢失或以破坏最终布局的方式存储的难题。  
@@ -289,11 +285,3 @@ A: 可以。Aspose.Words for Java 与平台无关，只要有兼容的 JDK 即�
 - [Save Word Images Convert Docx To Markdown With Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Upload Images To CDN While Converting Docx To Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Convert Docx To Markdown Complete Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

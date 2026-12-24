@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью OleObjects и ActiveX
-
 
 Учебники Aspose.Words for .NET по обработке слов с объектами OLE и ActiveX проведут вас по различным функциям и методам эффективного управления объектами OLE и ActiveX в документах Word. В этих руководствах вы узнаете, как вставлять, извлекать, обновлять и удалять объекты OLE и ActiveX, такие как диаграммы, электронные таблицы и элементы управления ActiveX, в документах Word. Вы также узнаете, как настраивать внешний вид и поведение этих объектов, а также как обрабатывать ошибки и исключения, связанные с объектами OLE и ActiveX.
 
@@ -37,13 +30,3 @@
 | [Как добавить кнопку ActiveX в документ Word с помощью Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Узнайте, как добавить кнопку ActiveX в документ Word, используя Aspose.Words для .NET. |
 | [Как вставить кнопку ActiveX в документ Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Узнайте, как вставить кнопку ActiveX в документ Word с помощью C# и Aspose.Words. |
 | [Как создать документ Word на C# с кнопкой ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Узнайте, как программно создать документ Word с кнопкой ActiveX, используя C# и Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

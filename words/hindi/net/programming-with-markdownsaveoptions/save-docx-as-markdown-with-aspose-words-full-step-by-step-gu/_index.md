@@ -67,10 +67,6 @@ title: Aspose.Words के साथ DOCX को Markdown में सहेज
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को Markdown के रूप में सहेजें – पूर्ण Aspose.Words ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **save DOCX as markdown** को गणित खोए बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को दस्तावेज़ीकरण भेजते समय समस्या आती है जिसमें रिच टेक्स्ट और समीकरण दोनों होते हैं, और सामान्य कॉपी‑पेस्ट ट्रिक्स काम नहीं करतीं।  
@@ -257,8 +253,3 @@ namespace DocxToMarkdown
 निम्नलिखित ट्यूटोरियल उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
 - [Word छवियों को सहेजें – Aspose के साथ Word को Markdown में बदलें](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

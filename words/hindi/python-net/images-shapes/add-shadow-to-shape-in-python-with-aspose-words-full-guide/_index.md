@@ -45,10 +45,6 @@ title: Aspose.Words के साथ Python में Shape में Shadow ज
 url: /hi/python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.Words के साथ Shape में Shadow जोड़ें – पूर्ण गाइड
 
 Aspose.Words for Python का उपयोग करके Word दस्तावेज़ में shape में shadow जोड़ना आपकी सोच से आसान है। यदि आप कभी **shadow distance सेट करने** या **shape shadow जोड़ने** के बारे में सोचते रहे हैं, तो यह गाइड आपके लिए है।
@@ -234,8 +230,3 @@ print(f"PDF with shape shadow saved at: {output_path}")
 
 - [Aspose.Words के साथ Word में rectangle shape बनाएं – चरण-दर-चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में Group Shape बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utf8 szöveg felismerése
 
 ## Bevezetés
@@ -106,14 +100,3 @@ Igen, az Aspose.Words for .NET kompatibilis a .NET Core-ral, így sokoldalúan h
 ### Hol találok további dokumentációt és támogatást?
 
 További dokumentációért látogassa meg a [Aspose.Words .NET dokumentációhoz](https://reference.aspose.com/words/net/)Ha segítségre van szüksége, tekintse meg a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

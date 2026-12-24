@@ -23,10 +23,6 @@ title: Cách xuất Markdown từ Word – Hướng dẫn đầy đủ
 url: /vi/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Markdown Từ Word – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất markdown** từ một tài liệu Word mà không mất bất kỳ hình ảnh nhúng nào chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một file Markdown sạch sẽ và một thư mục hình ảnh gọn gàng cho các trình tạo site tĩnh, trang tài liệu, hoặc các file README trên GitHub.  
@@ -236,8 +232,3 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn sạch sẽ,
 ---  
 
 ![Sơ đồ minh họa cách xuất markdown từ Word – quy trình từ DOCX sang Markdown với hình ảnh trong thư mục con](https://example.com/placeholder.png "sơ đồ cách xuất markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in teckensnittsmappar
 
 ## Introduktion
@@ -111,14 +105,3 @@ Aspose.Words stöder ett brett utbud av filformat, inklusive DOCX, DOC, PDF, TXT
 ### Hur kan jag få en tillfällig licens för Aspose.Words?
 
 Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) från Asposes webbplats för att testa alla funktioner i Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Word in Markdown konvertieren & Bilder aus DOCX extrahieren (C#)
 url: /de/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word zu Markdown konvertieren & Bilder aus DOCX extrahieren (C#)
 
 Haben Sie jemals **Word zu Markdown konvertieren** müssen, aber sind bei den Bildern, die wie von Zauberhand verschwinden, hängen geblieben? Sie sind nicht allein. In vielen realen Projekten – denken Sie an statische Site‑Generatoren, Dokumentations‑Pipelines oder Headless‑CMS – benötigen Sie den Markdown‑Text **und** die Originalbilder, ordentlich in einem *assets*‑Ordner abgelegt.
@@ -207,9 +203,3 @@ Ja. Der obige Code zielt auf .NET 6 ab, Sie können jedoch durch Anpassen der 
 - **Verwenden Sie aussagekräftige Dateinamen** – wenn Sie menschenlesbare Bildnamen benötigen, extrahieren Sie das ursprüngliche `AltText` (falls vorhanden) aus `args.ResourceFileName` und integrieren Sie es.  
 - **Versionskontrolle** – speichern Sie nur das Markdown in Ihrem Repository; der assets‑Ordner kann als Teil der CI‑Pipeline generiert werden, wodurch das Repository leicht bleibt.  
 - **Performance** – bei riesigen Dokumenten sollten Sie das Streaming der Ausgabe in Betracht ziehen, indem Sie `markdownOptions.SaveFormat = SaveFormat.Markdown;` setzen und zunächst in einen `MemoryStream` schreiben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

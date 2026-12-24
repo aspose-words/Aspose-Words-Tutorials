@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รหัสเยื้อง
 
 ## การแนะนำ
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### ฉันจะเปิดเอกสารที่บันทึกหลังจากสร้างมันได้อย่างไร?  
 คุณสามารถเปิดเอกสารโดยใช้โปรแกรมประมวลผลคำ เช่น Microsoft Word หรือซอฟต์แวร์ที่เข้ากันได้เพื่อดูเนื้อหาที่มีลักษณะเฉพาะ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

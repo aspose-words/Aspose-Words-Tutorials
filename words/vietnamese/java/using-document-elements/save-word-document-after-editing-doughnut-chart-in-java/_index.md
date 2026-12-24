@@ -38,10 +38,6 @@ title: Lưu tài liệu Word sau khi chỉnh sửa biểu đồ donut trong Java
 url: /vi/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu Word sau khi chỉnh sửa biểu đồ bánh donut trong Java
 
 Nếu bạn cần **lưu tài liệu Word** chứa một biểu đồ bánh donut được tùy chỉnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chỉ trong vài dòng Java, bạn có thể thay đổi lỗ bánh donut, xoay biểu đồ bánh donut, và sau đó ghi kết quả trở lại đĩa.
@@ -185,8 +181,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Lưu Word có mật khẩu bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกเอกสารที่แทนที่
 
 ## การแนะนำ
@@ -177,14 +171,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถรักษาการจัดรูปแบบของเอกสารที่แทรกเข้าไปได้หรือไม่
 ใช่ครับ `NodeImporter` คลาสช่วยให้คุณระบุวิธีการจัดการการจัดรูปแบบเมื่อนำเข้าโหนดจากเอกสารหนึ่งไปยังอีกเอกสารหนึ่ง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

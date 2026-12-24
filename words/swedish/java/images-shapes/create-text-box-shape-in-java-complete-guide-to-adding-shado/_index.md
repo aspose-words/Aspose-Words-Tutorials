@@ -64,10 +64,6 @@ title: Skapa textruteform i Java – Komplett guide för att lägga till skuggor
 url: /sv/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Text Box Shape i Java – Komplett guide för att lägga till skuggor
 
 Har du någonsin undrat hur man **create text box shape** i Java och ger den en elegant fallskugga? Du är inte ensam. Oavsett om du genererar rapporter, skapar marknadsföringsflygblad eller bara leker med dokumentstil, kan en textbox med skugga få ditt resultat att se mycket mer professionellt ut.
@@ -277,8 +273,3 @@ Vi har just gått igenom ett komplett, end‑to‑end‑exempel som visar dig hu
 ## Vad bör du lära dig härnäst?
 
 - [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

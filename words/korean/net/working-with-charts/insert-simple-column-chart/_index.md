@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word에 간단한 막대형 차트 삽입
 
 Aspose.Words for .NET을 사용하면 풍부한 콘텐츠가 포함된 전문적인 Word 문서를 손쉽게 만들 수 있습니다. 이 튜토리얼에서는 간단한 세로 막대형 차트를 Word 문서에 프로그래밍 방식으로 삽입하는 방법을 배웁니다. 문서 초기화부터 차트 시리즈 사용자 지정 및 파일 저장까지 모든 단계를 다룹니다. 보고서를 생성하든 데이터를 시각화하든, 이 가이드는 Aspose.Words for .NET을 사용하여 차트 삽입을 완벽하게 수행하는 데 필요한 모든 정보를 제공합니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-simple-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 이 예제를 사용하려면 Aspose.Words for .NET이 설치되어 있는지 확인하세요. 다음 단계를 따르세요.  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET을 사용하면 풍부한 콘텐츠가 포함된 전문적
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

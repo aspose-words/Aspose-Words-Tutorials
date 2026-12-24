@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التخطيط في الخلية
 
 ## مقدمة
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### كيف يمكنني إزالة العلامة المائية من المستند؟
 يمكنك إزالة العلامة المائية من خلال تحديد موقعها في مجموعة أشكال المستند واستدعاء `Remove` طريقة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

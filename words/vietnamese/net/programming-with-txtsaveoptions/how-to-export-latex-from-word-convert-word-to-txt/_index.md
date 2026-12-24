@@ -22,10 +22,6 @@ title: Cách xuất LaTeX từ Word – Chuyển Word sang TXT
 url: /vi/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ Word – Chuyển Word sang TXT
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX từ Word** mà không phải rối bời không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lấy các công thức ra khỏi các tệp `.docx` và đưa chúng vào các pipeline LaTeX, và cách dễ nhất là **chuyển Word sang TXT** đồng thời chỉ cho thư viện xuất ra LaTeX cho các đối tượng OfficeMath.
@@ -207,8 +203,3 @@ Chúng ta đã đi qua **cách xuất LaTeX từ Word** từng bước, cho bạ
 Sẵn sàng cho thử thách tiếp theo? Hãy kết hợp tiện ích này với một trình tạo PDF, hoặc xử lý hàng loạt toàn bộ thư mục các bài báo học thuật. Bạn cũng có thể thử các giá trị `OfficeMathExportMode` khác (`MathML`, `Image`) để xem định dạng nào phù hợp nhất với pipeline của mình.
 
 Nếu bạn thấy tutorial này hữu ích, hãy star trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận dưới đây với những mẹo của bạn. Chúc lập trình vui vẻ, và chúc các công thức luôn biên dịch thành công ngay lần đầu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

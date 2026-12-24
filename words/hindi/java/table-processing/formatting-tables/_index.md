@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों में तालिकाओं का प्रारूपण
 
 ## परिचय
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", गलत);
 
 ### मैं Java के लिए Aspose.Words पर अधिक संसाधन कहां पा सकता हूं?  
 जाँचें [प्रलेखन](https://reference.aspose.com/words/java/) या [सहयता मंच](https://forum.aspose.com/c/words/8/) विस्तृत मार्गदर्शन के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

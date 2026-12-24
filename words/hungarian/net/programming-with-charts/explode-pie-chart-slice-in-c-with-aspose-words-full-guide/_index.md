@@ -67,10 +67,6 @@ title: Kördiagram szeletének kifújása C#-ban az Aspose.Words segítségével
 url: /hu/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tört szelet kiemelése kördiagramon C#-ban az Aspose.Words segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **explodálhatod a kördiagram szeletét** egy Word dokumentumban C#-t használva? Nem vagy egyedül. Akár egy értékesítési prezentációt készítesz, akár felmérési eredményeket ábrázolsz, egy kiemelt szelet pontosan oda vonja a figyelmet, ahová szeretnéd. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a dokumentum betöltésétől, a diagram lekérésén, az első szelet kiemelésén, a fánklyuk finomhangolásán, egészen a diagram adatpontjainak módosításáig.
@@ -243,8 +239,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
 - [Egyszerű oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

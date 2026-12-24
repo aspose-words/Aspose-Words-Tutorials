@@ -35,10 +35,6 @@ title: Python을 사용하여 접근성을 고려한 docx를 PDF로 변환하는
 url: /ko/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 접근성을 갖춘 docx를 pdf로 변환하는 방법
 
 docx를 **pdf로 변환**하고 결과 파일의 접근성을 유지해야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. Aspose.Words for Python을 사용하여 PDF/UA‑1 준수를 만족하는 **워드 문서를 pdf로 내보내는** 방법을 배울 수 있습니다.
@@ -168,17 +164,10 @@ Adobe Acrobat Reader에서 `ua_compliant.pdf`를 열고 **파일 → 속성 → 
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
 - [Python으로 docx를 pdf로 저장 – docx를 pdf로 변환하고 도형을 내보내기](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [docx를 pdf로 변환 – 접근 가능한 PDF에 대한 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [DOCX를 PDF로 변환 – 접근 가능한 PDF(PDF/UA) 생성](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

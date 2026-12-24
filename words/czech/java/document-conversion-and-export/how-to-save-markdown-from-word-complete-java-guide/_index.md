@@ -23,10 +23,6 @@ title: Jak uložit Markdown z Wordu – kompletní průvodce v Javě
 url: /cs/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Markdown z Wordu – Kompletní průvodce v Javě
 
 Už jste se někdy zamysleli nad **tím, jak uložit markdown** z dokumentu Word, aniž byste ztratili vložené obrázky? Nejste v tom sami. V mnoha projektech—dokumentačních stránkách, statických blozích nebo automatizovaných pipelinech—potřebujeme převést `.docx` na čistý Markdown a zároveň zachovat vizuální aktiva.
@@ -170,8 +166,3 @@ Nyní máte kompletní, připravené řešení ke kopírování a vložení, kte
 Jste připraveni na další krok? Zkuste převést dávku souborů ve smyčce nebo integrovat tento kód do CI pipeline, která automaticky generuje dokumentaci. Pokud vás zajímají i jiné formáty—HTML, PDF nebo prostý text—Aspose.Words je podporuje podobným vzorem, takže můžete rozšířit tento workflow bez nutnosti učit se novému API.
 
 Šťastné kódování a ať se vám Markdown vždy krásně vykresluje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

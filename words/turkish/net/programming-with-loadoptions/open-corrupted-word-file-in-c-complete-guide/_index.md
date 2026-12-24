@@ -48,10 +48,6 @@ title: C#'ta Bozuk Word Dosyasını Açma – Tam Kılavuz
 url: /tr/net/programming-with-loadoptions/open-corrupted-word-file-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk Word Dosyasını C# ile Açma – Tam Kılavuz
 
 Hiç **bozuk word dosyasını** bir .NET projesinde açmanız gerekti ve dosyanın onarılamaz olup olmadığını merak ettiniz mi? Tek başınıza değilsiniz—belge bozulması düşündüğünüzden daha sık ortaya çıkıyor, özellikle dosyalar dengesiz ağlar üzerinden taşındığında veya eski Office sürümleriyle düzenlendiğinde.  
@@ -252,15 +248,8 @@ namespace OpenCorruptedWordFileDemo
 
 **Beklenen çıktı (dosya açılabildiğinde):**
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konuları kapsar ve ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [docx dosyasını kurtarma – set recovery mode & bozuk Word dosyalarını açma](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

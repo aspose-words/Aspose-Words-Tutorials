@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaškrtněte zarovnání víceřádkových popisků v grafu
 
 ## Zavedení
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Krok 1: Nastavení adresáře dokumentů
 
 Nejdříve musíme zadat cestu k adresáři s vašimi dokumenty. Zde bude váš dokument Word uložen.
-
 
 Definujme cestu k adresáři s dokumenty. Nahraďme `"YOUR DOCUMENT DIRECTORY"` se skutečnou cestou, kam chcete dokument uložit.
 
@@ -133,14 +126,3 @@ Podporu můžete získat od [Fórum komunity Aspose](https://forum.aspose.com/c/
 ### Jaké jsou systémové požadavky pro Aspose.Words pro .NET?
 
 Aspose.Words pro .NET vyžaduje prostředí .NET. Specifické systémové požadavky naleznete v [dokumentace](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

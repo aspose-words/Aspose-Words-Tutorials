@@ -45,10 +45,6 @@ title: Převod rovnic z Wordu do LaTeXu – Kompletní C# průvodce
 url: /cs/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod rovnic ve Wordu do LaTeXu – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **převést rovnice ve Wordu do LaTeXu**, ale nebyli jste si jisti, které volání API udělá těžkou práci? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží získat objekty OfficeMath z *.docx* souboru a převést je na čistý LaTeX kód.  
@@ -175,8 +171,3 @@ Máte otázky ohledně složitých rovnic, licencování nebo ladění výkonu? 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Převod docx na markdown – Export matematických rovnic do LaTeXu pomocí Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

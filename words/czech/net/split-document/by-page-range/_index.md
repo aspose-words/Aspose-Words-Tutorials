@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit dokument Wordu podle rozsahu stránek
 
 ## Zavedení
@@ -98,15 +92,3 @@ Ano, ale pro každou stránku nebo rozsah budete muset provést více operací e
 ### Podporuje Aspose.Words pro .NET i jiné formáty než DOCX?
 
 Rozhodně! Aspose.Words pro .NET podporuje širokou škálu formátů včetně DOC, PDF, HTML a dalších.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書に散布図を挿入する
 
 ## 導入
@@ -94,14 +88,3 @@ Aspose.Words はさまざまなバージョンの Microsoft Word をサポート
 
 ### Aspose.Words に関するさらなる支援やサポートはどこで受けられますか?
 さらに詳しいサポートについては、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Πώς να φορτώσετε markdown με μορφοποίηση σε 
 url: /el/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε markdown με μορφοποίηση σε Java
 
 Εάν χρειάζεστε **πώς να φορτώσετε markdown** διατηρώντας τα οπτικά του στυλ, αυτό το tutorial σας παρέχει μια έτοιμη λύση εκτέλεσης. Θα δείτε ακριβώς πώς να **διαβάσετε markdown με μορφοποίηση** όπως υπογραμμισμένο κείμενο, ώστε το παραγόμενο έγγραφο να ταιριάζει με την αρχική πηγή.
@@ -238,8 +234,3 @@ Rendered HTML snippet:
 - [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

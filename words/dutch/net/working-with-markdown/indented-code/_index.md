@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesprongen code
 
 ## Invoering
@@ -104,14 +98,3 @@ Ja, u kunt de stijl aanpassen met verschillende opmaakopties, zoals letterkleur,
 
 ### Hoe open ik het opgeslagen document nadat ik het heb aangemaakt?  
 U kunt het document openen met een tekstverwerker zoals Microsoft Word of compatibele software om de opgemaakte inhoud te bekijken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Pemberhentian Tab Daftar Isi di Dokumen Word
 
 ## Perkenalan
@@ -129,14 +123,3 @@ Ya, Anda dapat menentukan perataan dan gaya pemimpin yang berbeda saat menambahk
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Words untuk .NET?
 Ya, Anda memerlukan lisensi yang valid untuk menggunakan Aspose.Words untuk .NET setelah masa uji coba. Anda bisa mendapatkannya [lisensi sementara](https://purchase.aspose.com/tempatauary-license/) or [beli satu](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

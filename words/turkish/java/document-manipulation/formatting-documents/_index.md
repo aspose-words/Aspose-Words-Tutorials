@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Belgeleri Biçimlendirme
-
 
 ## Java için Aspose.Words'de Belgeleri Biçimlendirmeye Giriş
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Çözüm
 
 Bu makalede, Aspose.Words for Java'da belgeleri biçimlendirmenin çeşitli yönlerini inceledik. Bu içgörülerle donanmış olarak, Java uygulamalarınız için güzel biçimlendirilmiş belgeler oluşturabilirsiniz. [Java için Aspose.Words belgeleri](https://reference.aspose.com/words/java/) Daha detaylı rehberlik için.
@@ -190,14 +182,3 @@ Evet, Aspose.Words for Java, belgelerinizde çok düzeyli listeler oluşturma ve
 ### Asya metinlerinde paragraf aralığını nasıl optimize edebilirim?
 
 Java için Aspose.Words'deki ilgili ayarları düzenleyerek Asya metinleri için paragraf aralığını ince ayarlayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

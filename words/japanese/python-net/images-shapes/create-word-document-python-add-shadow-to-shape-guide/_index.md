@@ -43,10 +43,6 @@ title: PythonでWord文書を作成 – シェイプに影を追加するガイ�
 url: /ja/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントを Python で作成 – シェイプに影を追加するガイド
 
 形状を挿入するだけでなく、洗練された影を付ける **create Word document python** コードを作りたいと思ったことはありませんか？ あなただけではありません。多くのレポート、請求書、マーケティングチラシでは、さりげない影が矩形をページから浮き上がらせるように感じさせ、余分なグラフィックなしで奥行きを加えることができます。
@@ -207,8 +203,3 @@ Happy coding, and may your documents always have that extra depth!
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

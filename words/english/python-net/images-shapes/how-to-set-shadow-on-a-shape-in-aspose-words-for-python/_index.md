@@ -35,10 +35,6 @@ title: How to set shadow on a shape in Aspose.Words for Python
 url: /python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set shadow on a shape in Aspose.Words for Python
 
 If you need to **how to set shadow** for a drawing object, this guide shows the complete process. You’ll see how to add shadow to shape, configure the shadow’s blur, offset, and color, and save the updated document without leaving the code.
@@ -209,15 +205,8 @@ You now have a complete, runnable solution for **how to set shadow** on a shape 
 
 *Feel free to adapt the code for other shape types, colors, or offset values. If you encounter any issues, reviewing the “Common pitfalls” table is a good first step.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

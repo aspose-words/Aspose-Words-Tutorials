@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doc'u Docx'e Dönüştür
 
 ## giriiş
@@ -82,15 +76,3 @@ Lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
 
 ### Aspose.Words için desteği nereden alabilirim?
 Destek için Aspose.Words'ü ziyaret edin [forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: hogyan használjuk az aspose – DOCX konvertálása Markdownra LaTeX egy
 url: /hu/net/programming-with-markdownsaveoptions/how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk az aspose – DOCX konvertálása Markdownra LaTeX egyenletekkel
 
 Gondoltad már valaha, **hogyan használjuk az aspose‑t**, hogy egy Word fájlt tiszta Markdown‑ra alakítsunk? Lehet, hogy egy egyenletekkel teli .docx‑re bámulsz, és az egyetlen exportálási lehetőség egy vakító PNG. Ez gyakori akadály, különösen, ha a kimenetet verziókezelni vagy statikus weboldalkészítőbe betáplálni kell.
@@ -227,8 +223,3 @@ Ha érdekelnek más konverziók, nézd meg a **hogyan konvertáljunk docx‑et**
 Boldog kódolást, és legyen a Markdownod mindig gyönyörűen megjelenítve!  
 
 ![how to use aspose to convert docx to markdown](/images/aspose-markdown-conversion.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

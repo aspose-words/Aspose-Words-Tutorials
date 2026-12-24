@@ -23,10 +23,6 @@ title: Uyarıları Yakalama – Varsayılan Yazı Tipi Ayarlarını Belirleme
 url: /tr/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uyarıları Yakalama – Varsayılan Yazı Tipi Ayarlarını Belirleme
 
 **How to capture warnings** Aspose.Words ile çalışırken yaygın bir ihtiyaçtır, özellikle belgeleriniz belirli yazı tiplerine dayanıyorsa ve bu yazı tipleri hedef makinede bulunmayabilir. Hiç bir DOCX açıp düzenin neden bozuk göründüğünü merak ettiniz mi? Cevap genellikle eksik bir yazı tipiyle ilgili bir uyarının içinde gizlidir.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **Uyarı çıkmaz** ancak düzen yanlış görünüyor | Belge *gömülü* yazı tipleri kullanıyor olabilir; Aspose.Words bunları ikame etmeden render eder. | `Document.HasEmbeddedFonts` kontrol edin ve gerekirse gömülü yazı tiplerini başka bir makinede kullanmak için çıkarın. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

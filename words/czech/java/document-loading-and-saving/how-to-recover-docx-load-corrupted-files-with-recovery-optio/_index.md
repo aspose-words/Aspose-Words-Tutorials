@@ -22,10 +22,6 @@ title: Jak obnovit DOCX – Načíst poškozené soubory s možnostmi obnovy
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit DOCX – Načíst poškozené soubory s možnostmi obnovy
 
 Už jste se někdy zamysleli nad tím, **jak obnovit docx** soubory, které se odmítají otevřít? Možná vám kolega poslal Word dokument, který se pokaždé při dvojitém kliknutí zhroutí, nebo možná dávková úloha během noci poškozila sadu reportů. V takových chvílích potřebujete spolehlivý způsob, jak *načíst docx s obnovou*, abyste mohli zachránit obsah a projekt posunout dál.
@@ -229,8 +225,3 @@ Dále můžete zkoumat **obnovení poškozených docx** v multithreaded prostře
 Máte složitý scénář, který nebyl pokryt? Zanechte komentář níže a společně se na to podíváme. Šťastné kódování a ať vaše dokumenty zůstávají navždy nepoškozené! 
 
 ![Jak obnovit docx – vizuální přehled toku obnovy](/images/recover-docx-flow.png "diagram pracovního postupu jak obnovit docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

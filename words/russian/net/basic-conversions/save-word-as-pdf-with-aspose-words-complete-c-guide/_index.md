@@ -22,10 +22,6 @@ title: Сохранить Word в PDF с помощью Aspose.Words – Пол
 url: /ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Word как PDF с Aspose.Words – Полное руководство на C#
 
 Когда‑нибудь вам нужно было **save Word as PDF**, но вы не были уверены, какая библиотека обеспечит нужную соответствие доступности? Вы не одиноки. Независимо от того, создаёте ли вы портал управления документами или автоматический движок отчётности, преобразование файла DOCX в PDF, соответствующий стандарту PDF/UA‑1, является частой задачей.
@@ -234,8 +230,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 Счастливого кодинга, и пусть ваши PDF всегда будут доступными! 🚀
 
 ![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

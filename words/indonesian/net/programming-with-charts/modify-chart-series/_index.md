@@ -70,23 +70,11 @@ og_description: Panduan langkah demi langkah untuk mengubah nilai seri diagram d
 og_image_alt: Panduan yang menampilkan dokumen Word dengan diagram kolom sebelum dan sesudah memperbarui data serinya menggunakan Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Data Seri Diagram dalam Dokumen Word Menggunakan Aspose.Words
 Tutorial ini menunjukkan cara membuat dokumen Word yang berisi diagram kolom, kemudian membuka kembali file, mengambil seri diagram yang ada, mengubah titik data mereka, dan menyimpan dokumen sehingga diagram menampilkan nilai baru. Ikuti kode langkah demi langkah untuk melihat betapa mudahnya menyesuaikan data diagram secara programatis dengan Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: Mencoba mengakses seri yang tidak ada akan melempar `ArgumentOutOfRangeExcept
 
 **Q: Apakah saya perlu menyimpan kembali `document` asli setelah memodifikasi diagram, atau menyimpan `openedDoc` saja sudah cukup?**  
 A: Menyimpan `openedDoc` sudah cukup karena itu adalah instance dokumen yang berisi diagram yang telah dimodifikasi; `document` asli hanya digunakan untuk membuat file awal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hur man skapar ett Word‑dokument med innehållskontroller i C#
 url: /sv/net/programming-with-sdt/how-to-create-word-document-with-content-controls-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Word-dokument med innehållskontroller i C#
 
 Om du behöver **create word document** som innehåller strukturerade innehållskontroller, visar den här guiden hur du lägger till en ren‑text‑tagg, **set placeholder text**, och **save document as docx** med Aspose.Words för .NET. Exemplet är fullt körbart och demonstrerar den rekommenderade metoden för programmatisk Word‑generering.
@@ -240,8 +236,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

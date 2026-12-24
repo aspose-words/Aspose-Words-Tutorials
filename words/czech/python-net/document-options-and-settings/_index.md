@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti a nastavení dokumentu
-
 
 ## Úvod do možností a nastavení dokumentu v Aspose.Words – tutoriály
 
@@ -74,13 +67,3 @@ Naučte se, jak opravit poškozené soubory DOCX pomocí Aspose.Words v Pythonu 
 
 ### [Jak obnovit poškozené soubory docx v Pythonu pomocí Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Naučte se, jak v Pythonu pomocí Aspose.Words obnovit poškozené soubory docx. Tento průvodce také ukazuje, jak obnovit poškozený soubor Word a načíst dokument Word s možnostmi obnovy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

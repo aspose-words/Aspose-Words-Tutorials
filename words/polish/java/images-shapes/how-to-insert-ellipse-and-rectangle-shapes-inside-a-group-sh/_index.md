@@ -37,10 +37,6 @@ title: Jak wstawić kształty elipsy i prostokąta wewnątrz grupy kształtów p
 url: /pl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić elipsę i prostokąt wewnątrz kształtu grupy przy użyciu Aspose.Words
 
 Jeśli potrzebujesz wiedzieć **jak wstawić elipsę** w dokumencie Word programowo, ten przewodnik pokazuje kompletny proces. Zobaczysz także **jak dodać prostokąt** jako kształt, nauczysz się **przenieść kursor do kształtu**, oraz odkryjesz **jak utworzyć kształt grupy**, który zawiera wiele obiektów rysunkowych.
@@ -172,8 +168,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak utworzyć pusty dokument Word i dodać ukryty kształt elipsy w C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Jak utworzyć docx z kształtem grupy i dodać interaktywne kontrolki w C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

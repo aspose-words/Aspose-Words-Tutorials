@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti forma in Office Math
 
 ## Introduzione
@@ -95,15 +89,3 @@ Aspose.Words per .NET è progettato per l'utilizzo con i linguaggi .NET, princip
 
 ### È disponibile una prova gratuita per Aspose.Words?  
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

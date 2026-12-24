@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort sidbrytningar i Word-dokument
 
 ## Introduktion
@@ -125,14 +119,3 @@ Du kan få stöd från Aspose-communityn och forumen på [Aspose-stöd](https://
 
 ### Vilka filformat stöder Aspose.Words?
 Aspose.Words stöder många filformat, inklusive DOCX, DOC, PDF, HTML och fler. Du hittar hela listan i [Aspose-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

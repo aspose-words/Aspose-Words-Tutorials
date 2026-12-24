@@ -23,10 +23,6 @@ title: Üres szó létrehozása árnyékkal Java-ban – Teljes útmutató
 url: /hu/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása árnyékkal Java‑ban – Teljes útmutató
 
 Valaha is szükséged volt **üres Word** fájlok létrehozására kódból, és egy kicsit elegánsabbá tenni őket? Nem vagy egyedül. Sok jelentéskészítő vagy sablon‑generáló projektben az első lépés egy üres Word dokumentum előállítása, majd egy árnyékos alakzat hozzáadása, hogy a végső megjelenés kifinomult legyen.
@@ -183,8 +179,3 @@ Először **üres Word**-t hoztunk létre a `new Document()` segítségével, ma
 - **Fedezd fel a többi formázási lehetőséget**, mint a vonalstílus, kitöltőszín vagy gradient kitöltések – az Aspose.Words gazdag API‑t kínál mindezekhez.
 
 Nyugodtan módosítsd a blur‑sugár, az offset vagy a színek értékét, amíg az árnyék tökéletesen illeszkedik a dokumentumod tervezési nyelvéhez. Boldog kódolást, és legyenek a generált Word fájljaid mindig egy kicsit kifinomultabbak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

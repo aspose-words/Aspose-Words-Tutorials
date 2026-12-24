@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera form till kontorsmatematik
 
 ## Introduktion
@@ -95,15 +89,3 @@ Aspose.Words för .NET är utformat för användning med .NET-språk, främst C#
 
 ### Finns det en gratis provversion av Aspose.Words?  
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

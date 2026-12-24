@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinação e comparação de documentos
 
 ## Introdução à combinação e comparação de documentos com Aspose.Words
@@ -48,13 +42,3 @@ Crie um sumário de fácil leitura com o Aspose.Words para Python. Aprenda a ger
 Proteja seus documentos com proteção avançada usando o Aspose.Words para Python. Aprenda a adicionar senhas, criptografar conteúdo, aplicar assinaturas digitais e muito mais.
 ### [Gerenciando Assinaturas Digitais e Autenticidade](./manage-digital-signatures/)
 Aprenda a gerenciar assinaturas digitais e garantir a autenticidade de documentos usando o Aspose.Words para Python. Guia passo a passo com código-fonte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

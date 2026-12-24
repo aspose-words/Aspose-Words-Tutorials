@@ -24,10 +24,6 @@ title: Aspose.Words के साथ docx को PDF में सहेजे�
 url: /hi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ docx को pdf के रूप में सेव करें – पूरी C# गाइड
 
 क्या आपको कभी **docx को pdf में सेव** करना पड़ा और फ़्लोटिंग शैप्स या फ़ॉन्ट्स की कमी की वजह से रुकावटें आईं? आप अकेले नहीं हैं। कई ऑफिस‑ऑटोमेशन प्रोजेक्ट्स में, वर्ड डॉक्यूमेंट को PDF में बदलना रोज़मर्रा का काम है, और इसे सही तरीके से करना कंप्लायंस, ब्रांडिंग और यूज़र एक्सपीरियंस के लिए महत्वपूर्ण है।
@@ -270,8 +266,3 @@ namespace DocxToPdfDemo
 ---
 
 ![Save docx as pdf example](/images/save-docx-as-pdf.png "Illustration of a DOCX converted to PDF using Aspose.Words")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

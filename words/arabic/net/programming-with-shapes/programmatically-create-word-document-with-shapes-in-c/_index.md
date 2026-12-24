@@ -47,10 +47,6 @@ title: إنشاء مستند Word مع أشكال برمجيًا باستخدا�
 url: /ar/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا مع الأشكال باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء مستند Word برمجيًا** يحتوي على رسومات مخصصة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Words for .NET. ستتعلم كيفية إدراج شكل مستطيل، إضافة أشكال إضافية، تجميعها، وأخيرًا كتابة الأشكال إلى Word—كل ذلك في بضع أسطر من C#.
@@ -165,7 +161,6 @@ Console.WriteLine($"Document saved to {outputPath}");
 | **دقة DPI أو حجم الصفحة مختلف** | اضبط `builder.PageSetup.PaperSize` صراحةً قبل إدراج الأشكال لتجنب التحجيم غير المتوقع. |
 | **الحاجة إلى تموضع الأشكال بدقة** | استخدم `builder.MoveTo` لتحريك نقطة الإدراج، ثم عيّن خصائص `groupShape.Left` و `groupShape.Top` (القيم بوحدات النقاط). |
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -173,8 +168,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

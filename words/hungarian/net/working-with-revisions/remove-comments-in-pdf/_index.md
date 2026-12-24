@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások eltávolítása PDF fájlból
 
 ## Bevezetés
@@ -45,7 +39,6 @@ Ezek a névterek hozzáférést biztosítanak a szükséges dokumentumkezelési 
 
 Kezdjük a megjegyzéseket tartalmazó dokumentum betöltésével. Ennek a dokumentumnak egy olyan könyvtárban kell lennie, amelyhez hozzáférésed van.
 
-
 ```csharp
 // A dokumentumok könyvtárának elérési útja.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Ez a kódsor arra utasítja az Aspose.Words-t, hogy rejtse el a megjegyzéseket 
 ## 3. lépés: Mentse el a dokumentumot PDF formátumban
 
 Végül PDF formátumban mentjük a módosított dokumentumot. Ez a lépés biztosítja, hogy a megjegyzéseink eltávolításra kerüljenek a kimeneti fájlból.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Meglátogathatod a [támogatási fórum](https://forum.aspose.com/c/words/8) seg
 
 ### Hogyan vásárolhatok licencet az Aspose.Words-höz?
 Licenc vásárlása lehetséges innen: [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasz klónozása Word dokumentumban
-
 
 ## Bevezetés
 
@@ -169,14 +162,3 @@ Igen, az Aspose.Words számos Word formátumot támogat, beleértve a DOC, DOCX,
 ### Hol találok további forrásokat az Aspose.Words-ön?
 
 További információkért látogasson el a következő oldalra: [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) vagy a [támogatási fórum](https://forum.aspose.com/c/words/8) segítségért és beszélgetésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

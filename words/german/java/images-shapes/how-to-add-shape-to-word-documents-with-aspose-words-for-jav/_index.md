@@ -52,10 +52,6 @@ title: Wie man Formen zu Word-Dokumenten mit Aspose.Words für Java hinzufügt
 url: /de/java/images-shapes/how-to-add-shape-to-word-documents-with-aspose-words-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie Word‑Dokumenten mit Aspose.Words für Java Formen hinzu
 
 Wenn Sie **Formen zu Word**‑Dokumenten programmgesteuert **hinzufügen** möchten, macht Aspose.Words für Java das ganz einfach. In diesem Leitfaden lernen Sie **wie man eine Form einfügt**, ihre Sichtbarkeit steuert und **wie man eine Form ausblendet**, sodass die endgültige Datei genau so aussieht, wie Sie es erwarten.
@@ -220,17 +216,10 @@ Ab hier können Sie verwandte Themen erkunden, etwa **wie man Formen mit benutze
 
 Viel Spaß beim Coden und genießen Sie die Flexibilität, die die programmgesteuerte Word‑Manipulation Ihren Java‑Anwendungen bietet!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Ein leeres .docx‑Word‑Dokument erstellen und ein verstecktes Rechteck mit Aspose.Words hinzufügen](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

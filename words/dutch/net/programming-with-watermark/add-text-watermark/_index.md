@@ -73,23 +73,11 @@ og_description: Bekijk hoe je een rode diagonale watermark automatisch toepast o
 og_image_alt: Gids die laat zien hoe je een rode diagonale tekstwatermark toevoegt aan Word‑documenten met Aspose.Words voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rode diagonale tekstwatermark toevoegen aan Word‑documenten met Aspose.Words voor .NET
 Deze tutorial demonstreert hoe je automatisch een rode diagonale tekstwatermark in elk Word‑document dat tijdens een batch‑rapportgeneratie wordt aangemaakt, kunt insluiten. Met behulp van de Document‑ en DocumentBuilder‑klassen van Aspose.Words voor .NET wordt de watermark programmatisch toegepast terwijl de bestanden worden gegenereerd, zodat elk document dezelfde branding of vertrouwelijkheidsmelding bevat zonder handmatige inspanning.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -129,12 +117,3 @@ A: De code maakt een nieuw **Document**‑object aan, maar je kunt elk bestaand 
 
 **Q: Hoe kan ik een aangepaste RGB‑kleur voor de watermark gebruiken in plaats van de vooraf gedefinieerde **Color.Red**?**  
 A: Wijs een aangepaste kleur toe met **Color.FromArgb(red, green, blue)** aan de **Color**‑eigenschap van **TextWatermarkOptions**, bijv. `Color = Color.FromArgb(128, 0, 128)` voor paars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

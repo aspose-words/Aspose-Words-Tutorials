@@ -49,23 +49,11 @@ og_description: Aspose.Words를 사용해 Word에서 차트 시리즈에 빠르�
 og_image_alt: Aspose.Words for .NET을 사용해 만든 라벨이 지정된 데이터 시리즈가 포함된 히스토그램 차트가 있는 Word 문서를 보여주는 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word의 히스토그램 차트에 명명된 데이터 시리즈를 추가합니다.
 이 튜토리얼은 Aspose.Words for .NET을 사용해 Word 문서를 만들고, 히스토그램 차트를 삽입하며, 이름과 값을 받는 ChartSeriesCollection.Add 오버로드를 이용해 라벨이 지정된 데이터 시리즈를 추가하는 방법을 보여줍니다. 시리즈에 이름을 지정하면 차트 내 각 데이터 세트를 명확히 식별할 수 있어 시각적 출력이 더 읽기 쉽고 해석하기 쉬워집니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -105,12 +93,3 @@ A: 이 오버로드는 `double[]`를 기대합니다; `int[]`나 다른 숫자 �
 
 **Q: 제가 제공한 시리즈 이름이 차트에 자동으로 표시되나요?**  
 A: 첫 번째 인수로 전달된 문자열(예: \"Demo Series\")은 시리즈 제목으로 사용되며 기본적으로 차트 범례에 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

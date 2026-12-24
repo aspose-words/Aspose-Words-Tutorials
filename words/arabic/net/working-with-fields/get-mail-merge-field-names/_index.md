@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أسماء حقول دمج البريد
 
 ## مقدمة
@@ -118,14 +112,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Words؟
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت من خلال [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Tạo tài liệu Word trống và thêm hình chữ nhật
 url: /vi/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu Word trống và thêm một hình chữ nhật
 
 Nếu bạn cần **tạo một tài liệu Word trống**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Words cho .NET. Bạn cũng sẽ học **cách chèn hình**—cụ thể là một hình chữ nhật—và **ẩn hình trong Word** để nó không ảnh hưởng đến bố cục.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

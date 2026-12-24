@@ -37,10 +37,6 @@ title: Hur man lägger till ledlinjer i ett cirkeldiagram i Java med Chart API
 url: /sv/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till ledlinjer i pajdiagram i Java med Chart API
 
 Om du behöver **lägga till ledlinjer i pajdiagram** i Java, så guidar den här guiden dig genom hela processen. Du kommer att se hur du infogar ett pajdiagram, exploderar en skiva för att framhäva den, ändrar dess färg och slutligen aktiverar ledlinjer som märker den exploderade delen.
@@ -211,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Lägg till datum‑ och tidsvärden till diagramaxel](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

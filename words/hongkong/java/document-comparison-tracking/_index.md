@@ -65,10 +65,6 @@ url: /zh-hant/java/document-comparison-tracking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 比較兩個 Word 檔案
 
 在現代 Java 應用程式中，**比較兩個 Word 檔案** 並保留每一次編輯的完整稽核追蹤。無論您是構建文件管理系統、協同編輯平台，或是自動化報告管線，Aspose.Words for Java 都提供可靠的伺服器端方式，讓您在不需要 Microsoft Word 的情況下執行比較、合併與修訂追蹤。本指南將帶您了解核心概念、實務案例，以及實作變更追蹤與文件比較的最佳模式。
@@ -164,11 +160,3 @@ A: 目前穩定版 (24.11) 完全支援 Java 8‑21，並為大型文件比較
 - [在 Aspose.Words for Java 中實作變更追蹤](/words/java/document-comparison-tracking/)
 - [使用 Aspose.Words for Java 合併多個 Word 檔案](/words/java/document-manipulation/cloning-and-combining-documents/)
 - [使用 Aspose.Words for Java 文件轉換 API 將 Word 轉為 PDF](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bryt framåtlänk i Word-dokument
-
 
 ## Introduktion
 
@@ -137,14 +130,3 @@ Brutna länkar kan potentiellt påverka layouten, särskilt om textrutorna utfor
 ### Var kan jag hitta fler resurser om att arbeta med Aspose.Words?
 
 För mer information och resurser kan du besöka [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) och [supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

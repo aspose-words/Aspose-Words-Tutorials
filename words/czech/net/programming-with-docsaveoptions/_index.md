@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu pomocí DocSaveOptions
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí DocSaveOptions poskytují komplexní průvodce zpracováním textu s možnostmi ukládání dokumentů v Aspose.Words. Tyto výukové programy vás provedou různými funkcemi, včetně ukládání dokumentů ve formátech PDF, XPS, HTML a dalších. Dozvíte se také, jak spravovat možnosti komprese, zabezpečení dokumentů, metadata, vložená písma a další.
@@ -27,13 +21,3 @@ Díky těmto návodům se naučíte osvědčené postupy pro ukládání dokumen
 | [Zašifrovat dokument heslem](./encrypt-document-with-password/) | V tomto podrobném návodu se naučte, jak zašifrovat dokument heslem pomocí Aspose.Words pro .NET. Zabezpečte své citlivé informace bez námahy. |
 | [Nekomprimovat malé metasoubory](./do-not-compress-small-metafiles/) | Naučte se, jak používat Aspose.Words pro .NET k zajištění toho, aby malé metasoubory v dokumentech Word nebyly komprimovány, a tím byla zachována jejich kvalita a integrita. Součástí je podrobný návod. |
 | [Neukládat obrázkovou odrážku](./do-not-save-picture-bullet/) Naučte se, jak pracovat s obrázkovými odrážkami v Aspose.Words pro .NET s naším podrobným návodem. Zjednodušte si správu dokumentů a bez námahy vytvářejte profesionální dokumenty Word. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

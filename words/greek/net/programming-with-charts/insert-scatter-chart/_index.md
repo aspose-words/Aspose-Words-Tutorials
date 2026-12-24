@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραφήματος διασποράς σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -94,14 +88,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertScatterChart.docx");
 
 ### Πού μπορώ να λάβω περαιτέρω βοήθεια ή υποστήριξη για το Aspose.Words;
 Για περαιτέρω βοήθεια, επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

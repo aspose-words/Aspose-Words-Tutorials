@@ -48,10 +48,6 @@ title: Crear documento de Word en blanco con un botón de comando – guía paso
 url: /es/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word en blanco con un botón de comando – guía paso a paso
 
 Si necesitas **crear documento Word en blanco** que contenga un botón interactivo, este tutorial te muestra exactamente cómo hacerlo con Aspose.Words para .NET. Aprenderás a **insertar botón de comando**, ajustar su apariencia y hacerlo clicable, todo en unas pocas líneas de C#.
@@ -232,8 +228,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

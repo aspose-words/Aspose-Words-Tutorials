@@ -23,10 +23,6 @@ title: Word in PDF konvertieren – Barrierefreies PDF erstellen
 url: /de/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word in PDF konvertieren – Barrierefreies PDF erzeugen
 
 Haben Sie schon einmal **convert Word to PDF** durchführen müssen und sich gefragt, ob die resultierende Datei die Barrierefreiheits‑Checks besteht? Sie sind nicht allein. Viele Entwickler liefern PDFs, die zwar gut aussehen, aber Screen‑Readern Probleme bereiten, weil die richtigen Tags oder Compliance‑Einstellungen fehlen.  
@@ -188,8 +184,3 @@ Damit ist die gesamte **export word to pdf**‑Pipeline in weniger als 30 Zeilen
 Experimentieren Sie gern – tauschen Sie das Quell‑Dokument aus, probieren Sie verschiedene Compliance‑Level oder fügen Sie ein Deckblatt hinzu. Je mehr Sie mit der API spielen, desto sicherer werden Sie beim **save as accessible pdf** für jedes Projekt.
 
 Viel Spaß beim Coden und mögen Ihre PDFs stets lesbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

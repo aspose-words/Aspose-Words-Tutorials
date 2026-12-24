@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق رخصة القياس
 
 ## مقدمة
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### كيف يمكنني التأكد من تطبيق رخصة القياس بشكل صحيح؟
 يمكنك التحقق من الترخيص المقنن عن طريق تنفيذ أي عملية على مستند Word (مثل طباعة عدد الصفحات) والتأكد من تنفيذها دون أخطاء الترخيص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

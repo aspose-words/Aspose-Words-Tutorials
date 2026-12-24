@@ -63,10 +63,6 @@ title: Jak utworzyć pusty dokument Word i dodać wykres radarowy w C#
 url: /pl/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument Word i dodać wykres radarowy w C#
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** i osadzić wykres radarowy (radialny), ten tutorial dostarcza gotowe rozwiązanie do uruchomienia. Zobaczysz, jak używać Aspose.Words .NET do generowania pliku, wstawiania wykresu i zapisywania wyniku — w kilku zwięzłych krokach.
@@ -270,8 +266,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Utwórz wykres punktowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

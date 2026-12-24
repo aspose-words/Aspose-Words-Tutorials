@@ -33,10 +33,6 @@ title: 如何使用 C# 在 Word 折线图中格式化系列
 url: /zh/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 折线图中格式化系列（使用 C#）
 
 如果您需要 **在 Word 折线图中格式化系列**，本指南为您提供完整、可直接运行的解决方案。您将看到如何 **创建 Word 文档**、**插入折线图**，以及 **对 Y 轴数值应用自定义数字格式**——全部使用 Aspose.Words for .NET。
@@ -170,7 +166,6 @@ class Program
 
 欢迎将此模式用于生成仪表盘、财务报告或任何需要程序化绘图的文档。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源均包含完整的可运行代码示例和逐步说明。
@@ -178,8 +173,3 @@ class Program
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

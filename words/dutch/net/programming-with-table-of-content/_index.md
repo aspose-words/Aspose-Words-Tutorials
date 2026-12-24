@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met inhoudsopgave
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met inhoudsopgave leiden u door de stappen voor het bewerken en aanpassen van inhoudsopgaven in uw Word-documenten. U leert hoe u inhoudsopgaven kunt maken, bijwerken en aanpassen om de inhoud van uw documenten effectief te organiseren.
@@ -26,14 +20,3 @@ Of je nu een beginner of een ervaren ontwikkelaar bent, deze tutorials helpen je
 | --- | --- |
 | [Inhoudsopgavestijl wijzigen in Word-document](./change-style-of-toc-level/) | Leer hoe u de inhoudsopgavestijl in Word-documenten kunt wijzigen met Aspose.Words voor .NET met deze stapsgewijze handleiding. Pas uw inhoudsopgave moeiteloos aan. |
 | [Wijzig Toc-tabstops in Word-document](./change-toc-tab-stops/) | Leer hoe u tabstops in de inhoudsopgave van Word-documenten kunt wijzigen met Aspose.Words voor .NET. Deze stapsgewijze handleiding helpt u bij het maken van een professioneel ogende inhoudsopgave. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

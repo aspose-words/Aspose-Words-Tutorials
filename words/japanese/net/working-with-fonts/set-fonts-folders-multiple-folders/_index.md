@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントフォルダを複数のフォルダに設定する
 
 ## 導入
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersMultipleFolders.pdf");
 
 ### 文書で使用されているフォントを確認するにはどうすればよいですか?
 使用することができます `FontSettings.GetFontsSources` ドキュメントに現在設定されているフォント ソースを取得して検査するメソッド。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Wie man in Word eine ActiveX-Schaltfläche einfügt – Schaltflächenbes
 url: /de/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine ActiveX-Schaltfläche in Word einfügt – Beschriftung der Schaltfläche festlegen
 
 Haben Sie sich jemals gefragt, **wie man ActiveX**‑Steuerelemente in eine Word‑Datei einfügt, ohne die Benutzeroberfläche zu öffnen? Sie sind nicht allein. In vielen Unternehmensanwendungen benötigen Sie eine anklickbare Schaltfläche, die ein Makro ausführt, und das programmgesteuerte Einfügen spart Stunden. Dieser Leitfaden zeigt Ihnen genau, **wie man eine ActiveX** CommandButton‑Schaltfläche mit Aspose.Words für Java einfügt und – ja – **wie man die Schaltflächenbeschriftung festlegt**, damit der Benutzer weiß, worauf er klicken soll.
@@ -221,14 +217,8 @@ Sie wissen jetzt **wie man ActiveX** CommandButton‑Steuerelemente programmge
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

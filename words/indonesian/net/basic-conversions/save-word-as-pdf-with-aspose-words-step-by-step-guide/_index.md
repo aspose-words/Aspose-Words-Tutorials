@@ -23,10 +23,6 @@ title: Simpan Word sebagai PDF dengan Aspose.Words – Panduan Langkah demi Lang
 url: /id/net/basic-conversions/save-word-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF dengan Aspose.Words – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menyimpan Word sebagai PDF** tanpa kehilangan tata letak gambar atau diagram yang mengambang? Anda bukan satu‑satunya. Banyak pengembang mengalami masalah ketika sebuah DOCX berisi bentuk‑bentuk yang tiba‑tiba melompat di PDF yang dihasilkan.  
@@ -183,8 +179,3 @@ Silakan bereksperimen: ganti `ExportFloatingShapesAsInlineTag` dengan `ExportEmb
 ### Selamat Coding!
 
 Jika Anda menemukan hal aneh saat mencoba **save Word as PDF**, tinggalkan komentar di bawah. Saya dengan senang hati akan membantu memecahkan masalah. Dan ingat—setelah Anda menguasai potongan kode ini, mengonversi puluhan file DOCX menjadi PDF yang bersih menjadi sangat mudah. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Bidang Gabungan Menggunakan DOM
 
 ## Perkenalan
@@ -129,14 +123,3 @@ Aspose.Words mendukung beberapa versi .NET, termasuk .NET Framework, .NET Core, 
 
 ###  Di mana saya dapat menemukan dokumentasi API untuk Aspose.Words?
 Dokumentasi API tersedia [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

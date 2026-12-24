@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole-object invoegen als pictogram met behulp van Stream
 
 ## Invoering
@@ -105,14 +99,3 @@ De methode genereert een uitzondering. Zorg ervoor dat de paden naar uw bestande
 
 ### Is het mogelijk om het ingebedde object te koppelen in plaats van in te sluiten?
 Ja, met Aspose.Words kunt u gekoppelde OLE-objecten invoegen die naar het bestand verwijzen zonder de inhoud ervan in te sluiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

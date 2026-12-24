@@ -44,10 +44,6 @@ title: Αποθήκευση του Word ως PDF – Πλήρης Οδηγός �
 url: /el/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF – Πλήρης Οδηγός με Προσβασιμότητα  
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε το Word ως PDF** αλλά και να βεβαιωθείτε ότι το παραγόμενο αρχείο είναι χρησιμοποιήσιμο από προγράμματα ανάγνωσης οθόνης; Δεν είστε μόνοι. Σε πολλά εταιρικά και δημόσια έργα πρέπει να **μετατρέψουμε docx σε PDF** και να διασφαλίσουμε ότι το αποτέλεσμα πληροί τις απαιτήσεις PDF/UA (PDF για Καθολική Προσβασιμότητα).  
@@ -178,8 +174,3 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 ## Σχετικά Μαθήματα
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

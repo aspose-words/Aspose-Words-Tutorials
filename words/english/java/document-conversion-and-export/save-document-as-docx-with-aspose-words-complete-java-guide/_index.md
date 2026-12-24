@@ -52,10 +52,6 @@ title: Save Document as DOCX with Aspose.Words – Complete Java Guide
 url: /java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as DOCX with Aspose.Words – Complete Java Guide
 
 Ever wondered how to **save document as docx** while sprinkling a little visual flair on your shapes? You're not alone. Many developers hit a wall when they need a quick way to generate a Word file with a rectangle that has a custom fill color and a subtle shadow. In this tutorial we’ll walk through exactly that—how to insert a rectangle shape, set its fill color, tweak its transparency, and finally **save document as docx** with a single line of code.
@@ -255,17 +251,10 @@ Feel free to experiment—swap colors, change shadow opacity, or stack multiple 
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

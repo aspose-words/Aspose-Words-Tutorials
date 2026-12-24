@@ -5,13 +5,6 @@ weight: 1
 url: "/java/getting-started/"
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getting Started Tutorials for Aspose.Words Java
 
 Explore comprehensive step-by-step guides for getting started operations using Aspose.Words for Java. These tutorials include complete code examples and detailed explanations.
@@ -46,13 +39,3 @@ Learn to create a pie chart with custom size, data labels, and rotation using As
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

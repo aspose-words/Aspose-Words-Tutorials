@@ -55,10 +55,6 @@ title: Создайте пользовательскую AI‑модель — �
 url: /ru/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательской AI‑модели – Полное руководство по проверке грамматики в C#
 
 Когда‑нибудь задумывались, как **создать пользовательскую AI‑модель**, способную находить грамматические ошибки в ваших документах Word? Вы не одиноки. Во многих проектах возникает необходимость **проверять грамматику с помощью AI**, но обычные облачные сервисы кажутся тяжёлыми или слишком дорогими.  
@@ -299,8 +295,3 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 - [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

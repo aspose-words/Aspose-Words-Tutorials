@@ -67,23 +67,11 @@ og_description: Code étape par étape pour ajouter des numéros de page dynamiq
 og_image_alt: Guide montrant comment ajouter des numéros de page automatiques au pied de page d'un document Word avec Aspose.Words pour .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des numéros de page au pied de page d'un document Word avec Aspose.Words pour .NET
 Ce tutoriel montre comment utiliser Aspose.Words Document et DocumentBuilder pour insérer des numéros de page qui se mettent à jour automatiquement dans le pied de page principal d'un document Word. En ajoutant les numéros de page par programme, vous garantissez une pagination cohérente dans tout le fichier sans modification manuelle. Le code d'exemple est prêt à être exécuté dans un environnement .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: `InsertField` prend le code du champ et un résultat de champ optionnel ; p
 
 **Q: Puis‑je placer les mêmes champs "Page X de Y" dans l'en-tête au lieu du pied de page ?**  
 A: Oui — remplacez `HeaderFooterType.FooterPrimary` par `HeaderFooterType.HeaderPrimary` (ou un autre type d'en-tête) avant d'insérer les champs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

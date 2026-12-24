@@ -75,10 +75,6 @@ url: /vi/java/document-conversion-and-export/generating-custom-barcode-labels/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo nhãn QR code Java bằng Aspose.Words
 
 Mã vạch là yếu tố quan trọng trong các ứng dụng hiện đại—bất kể bạn đang quản lý tồn kho, in vé, hay tạo thẻ ID. Trong hướng dẫn này, bạn sẽ **tạo nhãn QR code Java** và nhúng chúng trực tiếp vào tài liệu Word bằng giao diện `IBarcodeGenerator`. Chúng tôi sẽ hướng dẫn từng bước, từ việc thiết lập môi trường đến chèn hình ảnh mã vạch, để bạn có thể ngay lập tức sử dụng mã vạch trong các dự án Java của mình.
@@ -279,11 +275,3 @@ Bằng cách làm theo các bước trên, bạn đã biết cách **tạo hình
 - [Tạo PDF từ Word với tạo mã vạch – Aspose.Words cho Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Lưu Word dưới dạng Pdf với Aspose Words – Hướng dẫn từng bước cho Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Tạo tài liệu Word trống trong Java với Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

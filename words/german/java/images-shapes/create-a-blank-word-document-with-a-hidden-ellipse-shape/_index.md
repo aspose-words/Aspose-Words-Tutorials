@@ -63,10 +63,6 @@ title: Erstelle ein leeres Word‑Dokument mit einer versteckten Ellipsenform
 url: /de/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein leeres Word‑Dokument mit einer versteckten Ellipsenform
 
 Wenn Sie ein **leeres Word‑Dokument** erstellen müssen, das eine Form enthält, die nicht im Layout erscheinen soll, zeigt Ihnen dieser Leitfaden genau, wie Sie das tun. Durch die Verwendung von Aspose.Words für .NET können Sie programmgesteuert eine Ellipse einfügen und dann die Form ausblenden, sodass das Dokument visuell leer bleibt, während die Formdaten erhalten bleiben.
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

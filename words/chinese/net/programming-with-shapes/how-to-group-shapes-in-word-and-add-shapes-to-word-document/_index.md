@@ -60,10 +60,6 @@ title: 如何在 Word 中对形状进行分组并向 Word 文档添加形状
 url: /zh/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中对形状进行分组并向 Word 文档添加形状
 
 如果您需要 **how to group shapes in Word**，本指南将通过 Aspose.Words for .NET 带您完成整个过程。您还将学习如何使用几行 C# 代码 **add shapes to Word document**，以便在任何报表或模板场景中直接使用生成的结果。
@@ -244,15 +240,9 @@ namespace WordShapeGrouping
 
 这些扩展可帮助您以编程方式构建复杂的 Word 模板，同时保持代码的简洁和可维护性。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涉及与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

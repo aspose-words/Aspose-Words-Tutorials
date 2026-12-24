@@ -61,10 +61,6 @@ title: Kreisdiagramm in Word mit Java erstellen – Schritt‑für‑Schritt‑A
 url: /de/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Kreisdiagramms in Word mit Java – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **ein Kreisdiagramm in Word** programmgesteuert erstellen müssen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Java und Aspose.Words tun. Sie lernen den kompletten Workflow, vom Einfügen des Diagramms über das Hinzufügen von Datenpunkten bis zum Drehen des ersten Segments.
@@ -200,8 +196,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

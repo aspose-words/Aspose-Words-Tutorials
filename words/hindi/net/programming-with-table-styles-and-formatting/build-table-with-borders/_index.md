@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बॉर्डर के साथ टेबल बनाएं
 
 ## परिचय
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### क्या नई सीमाएं निर्धारित करने से पहले मौजूदा सीमाओं को साफ़ करना आवश्यक है?
 यद्यपि यह अनिवार्य नहीं है, लेकिन नई बॉर्डर सेटिंग करने से पहले मौजूदा बॉर्डर साफ़ करना सुनिश्चित करता है कि आपकी नई बॉर्डर सेटिंग पिछली शैलियों के किसी भी हस्तक्षेप के बिना लागू हो।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

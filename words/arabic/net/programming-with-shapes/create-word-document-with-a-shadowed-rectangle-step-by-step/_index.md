@@ -22,10 +22,6 @@ title: إنشاء مستند Word مع مستطيل مظلَّل – دليل خ
 url: /ar/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word مع مستطيل مظلَّل – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **create word document** يحتوي على مستطيل مظلل بشكل جميل، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك — فالكثير من المطورين يواجهون نفس المشكلة عندما يستخدمون Aspose.Words للمرة الأولى.  
@@ -214,8 +210,3 @@ class Program
 ---
 
 *هل أنت جاهز لنشر هذا في الإنتاج؟ احصل على الشيفرة، عدّل المعلمات، وشاهد ملفات Word الخاصة بك تكتسب لمسة احترافية في ثوانٍ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

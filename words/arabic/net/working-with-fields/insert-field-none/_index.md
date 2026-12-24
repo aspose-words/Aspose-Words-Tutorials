@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الحقل لا شيء
 
 ## مقدمة
@@ -100,14 +94,3 @@ Aspose.Words for .NET هي مكتبة تسمح للمطورين بإنشاء م�
 
 ### أين يمكنني العثور على مزيد من الوثائق والدعم لـ Aspose.Words لـ .NET؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/words/net/) واحصل على الدعم من مجتمع Aspose [هنا](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何從 DOCX 匯出 LaTeX – 轉換為 TXT
 url: /zh-hant/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 DOCX 匯出 LaTeX – 轉換為 TXT
 
 有沒有想過 **如何從 Word *.docx* 檔案匯出 LaTeX** 而不必手動開啟文件？你並不孤單。在許多專案中，我們需要 **convert docx to txt**，提取原始文字，並將那些惱人的 OfficeMath 方程式保留為純淨的 LaTeX 或 MathML。  
@@ -188,8 +184,3 @@ class Program
 準備好迎接下一個挑戰了嗎？試著將 `OfficeMathExportMode.MathML` 換成產生 MathML，或將此方法與批次處理器結合，遍歷整個 Word 檔案資料夾。你甚至可以將產生的 `.txt` 輸入靜態網站產生器，建立可搜尋的知識庫。
 
 如果你覺得本指南有幫助，請在 GitHub 上給予星標，與同事分享，或在下方留言分享你的技巧。祝編程愉快，願你的 LaTeX 匯出永遠完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

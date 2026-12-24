@@ -24,10 +24,6 @@ title: 'opzioni di salvataggio PDF: Converti DOCX in PDF con tag delle forme'
 url: /it/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Converti DOCX in PDF ed Esporta le Forme come Tag Inline
 
 Ti sei mai chiesto come le **pdf save options** possano aiutarti a **convertire docx in pdf** mantenendo le forme fluttuanti ordinate? Non sei l'unico. Molti sviluppatori incontrano difficoltà quando i loro documenti Word contengono immagini, caselle di testo o oggetti di disegno che si spostano dopo la conversione.  
@@ -186,8 +182,3 @@ Provala, modifica le opzioni per adattarle al tuo progetto e lascia che la libre
 ---
 
 ![Diagram illustrating pdf save options in action](image.png "pdf save options diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

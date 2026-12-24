@@ -5,170 +5,41 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/pf/main-container >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET可视化教程
  
 Aspose.Words for .NET 提供了一个丰富的可视化教程库，旨在帮助开发人员在 .NET 应用程序中充分利用文档操作。无论您是 Aspose 新手还是希望提升技能，这些循序渐进的教程涵盖了从创建和编辑 Word 文档到将其转换为其他格式等各种主题。可视化指南将复杂的流程分解为简单易懂的步骤，让您更轻松地理解。通过每个教程，您将获得在项目中高效实施文档管理所需的知识。
  
 Aspose.Words for .NET 可视化教程涵盖了广泛的用例，例如插入图像、表格、表单字段以及应用来自不同来源的许可证。通过学习这些教程，您将快速学习如何自动化 Word 文档任务并将其无缝集成到您的应用程序中。每个教程都旨在提供实践学习，确保您不仅理解理论，还能获得实践经验。凭借清晰的指导和可视化演示，这些教程对于希望提升文档处理能力的开发人员来说是宝贵的资源。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Words for .NET 中的 Document Builder 添加内容 ](./add-content-using-document-builder/)
 了解如何使用 Document Builder 类以编程方式将文本、表格、图像和其他元素插入 Word 文档。
 
-
-{{< tutorial-card link="./add-content-using-document-builder/build-table/" title="使用 Aspose.Words 创建带有表格的 Word 文档" imgSrc="./add-content-using-document-builder/build-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-break/" title="使用 Aspose.Words 创建多页 Word 文档" imgSrc="./add-content-using-document-builder/insert-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-floating-image/" title="在.NET中创建带有浮动图像的Word文档" imgSrc="./add-content-using-document-builder/insert-floating-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-horizontal-rule/" title="在 .NET 中创建带有水平线的 Word 文档" imgSrc="./add-content-using-document-builder/insert-horizontal-rule/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-inline-image/" title="在 Word 文档中插入内嵌图像" imgSrc="./add-content-using-document-builder/insert-inline-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-paragraph/" title="使用 Aspose.Words for .NET 创建 Word 文档" imgSrc="./add-content-using-document-builder/insert-paragraph/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-content-using-document-builder/insert-table-contents/" title="在 .NET 中创建带有目录的 Word 文档" imgSrc="./add-content-using-document-builder/insert-table-contents/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用表格样式和格式](./working-with-table-styles-and-formatting/)
 了解如何在 Word 文档中创建、格式化和自定义表格，包括设置边框、样式和单元格填充。
 
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-outline-border/" title="在 Word 中将外框应用于表格" imgSrc="./working-with-table-styles-and-formatting/apply-outline-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/apply-row-formatting/" title="在 Word 文档中应用行格式" imgSrc="./working-with-table-styles-and-formatting/apply-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/build-table-with-border/" title="在 Word for .NET 中修改表格边框" imgSrc="./working-with-table-styles-and-formatting/build-table-with-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/buildtable-with-style/" title="使用 Aspose.Words 在 Word 中创建样式表" imgSrc="./working-with-table-styles-and-formatting/buildtable-with-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/cell-padding/" title="在 Aspose.Words 中创建带填充的 Word 表格单元格" imgSrc="./working-with-table-styles-and-formatting/cell-padding/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/create-table-style/" title="在 .NET 的 Word 文档中创建样式表" imgSrc="./working-with-table-styles-and-formatting/create-table-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/format-table-and-cell/" title="创建带有表格边框和底纹的 Word 文档" imgSrc="./working-with-table-styles-and-formatting/format-table-and-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-cell-formatting/" title="在 Word 文档中创建并格式化表格" imgSrc="./working-with-table-styles-and-formatting/set-table-cell-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/set-table-row-formatting/" title="使用 Aspose.Words 在 Word 中创建格式化表格" imgSrc="./working-with-table-styles-and-formatting/set-table-row-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-table-styles-and-formatting/table-tittle-and-description/" title="在 Word 中为表格添加标题和说明" imgSrc="./working-with-table-styles-and-formatting/table-tittle-and-description/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Words for .NET 进行文档格式化](./document-styling/)
 了解如何将各种格式选项应用于段落、列表和文档元素，以增强 Word 文件的视觉吸引力。
 
-
-{{< tutorial-card link="./document-styling/apply-border-and-shading/" title="在 Aspose.Words 中将边框和底纹应用于段落" imgSrc="./document-styling/apply-border-and-shading/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/apply-paragraph-style/" title="在 Aspose.Words 中创建并设置 Word 文档的样式" imgSrc="./document-styling/apply-paragraph-style/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/multilevel-list-formatting/" title="使用 Aspose.Words 在 Word 中创建多级列表" imgSrc="./document-styling/multilevel-list-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-styling/paragraph-formatting/" title="段落格式" imgSrc="./document-styling/paragraph-formatting/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用图表](./working-with-charts/)
 学习在 Word 文档中插入和自定义不同类型的图表，例如条形图、折线图和散点图。
 
-{{< tutorial-card link="./working-with-charts/bounds-of-axis/" title="创建包含图表的文档" imgSrc="./working-with-charts/bounds-of-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/create-chart-using-shape/" title="在 Word 中创建折线图" imgSrc="./working-with-charts/create-chart-using-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-area-chart/" title="在 Word 文档中插入面积图" imgSrc="./working-with-charts/insert-area-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-bubble-chart/" title="在 Word 中插入气泡图" imgSrc="./working-with-charts/insert-bubble-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-column-chart/" title="在 Word 中插入柱形图" imgSrc="./working-with-charts/insert-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-scatter-chart/" title="创建词散点图" imgSrc="./working-with-charts/insert-scatter-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-charts/insert-simple-column-chart/" title="在 Word 中插入简单柱形图" imgSrc="./working-with-charts/insert-simple-column-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用字体](./font-styling/)
 探索 Word 文档中与字体相关的功能，例如字体样式、行距、强调符号和其他排版设置。
 
-
-{{< tutorial-card link="./font-styling/font-formatting/" title="在 Word 中创建字体格式" imgSrc="./font-styling/font-formatting/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/get-font-line-spacing/" title="获取Word文档中的字体行距" imgSrc="./font-styling/get-font-line-spacing/images/thumb.png" >}}
-
-{{< tutorial-card link="./font-styling/set-font-emphasis-mark/" title="在 Word 文档中设置强调标记" imgSrc="./font-styling/set-font-emphasis-mark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用表单字段](./working-with-form-fields/)
 了解如何在 Word 文档中插入和管理表单字段，如文本输入、下拉列表和复选框。
 
-
-{{< tutorial-card link="./working-with-form-fields/insert-form-fields/" title="在 Word 文档中插入组合框表单域" imgSrc="./working-with-form-fields/insert-form-fields/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用页眉和页脚](./header-footer-formatting/)
 了解如何创建和操作页眉和页脚，包括添加图像、页码和文本。
 
-
-{{< tutorial-card link="./header-footer-formatting/create-header-footer/" title="创建带有页眉和页脚的 Word 文档" imgSrc="./header-footer-formatting/create-header-footer/images/thumb.png" >}}
-
-{{< tutorial-card link="./header-footer-formatting/insert-image/" title="将图像插入 Word 文档页眉" imgSrc="./header-footer-formatting/insert-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Words for .NET 中的部分](./document-sections/)
 了解如何将文档构建为多个部分，允许使用不同的页眉、页脚和格式样式。
 
-
-{{< tutorial-card link="./document-sections/add-section/" title="向 Word 文档添加新部分" imgSrc="./document-sections/add-section/images/thumb.png" >}}
-
-{{< tutorial-card link="./document-sections/append-section-content/" title="在 Word 文档中附加和添加内容" imgSrc="./document-sections/append-section-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用形状](./working-with-shapes/)
 了解如何在 Word 文档中插入和操作各种形状，包括分组形状和预定义图形。
 
-
-{{< tutorial-card link="./working-with-shapes/add-group-shape/" title="在 Word 文档中创建组形状" imgSrc="./working-with-shapes/add-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./working-with-shapes/insert-shape/" title="在 Word 文档中插入形状" imgSrc="./working-with-shapes/insert-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [在 Aspose.Words for .NET 中使用水印](./working-with-watermark)
 学习如何在 Word 文档中添加文本和图像水印以用于品牌推广或安全目的。
-
-{{< tutorial-card link="./working-with-watermark/add-text-watermark/" title="在Word文档中添加文本水印" imgSrc="./working-with-watermark/add-text-watermark/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 教程
 标题 | 描述 |
@@ -233,13 +104,3 @@ Aspose.Words for .NET 可视化教程涵盖了广泛的用例，例如插入图�
 | [使用 Txtsaveoptions 进行文字处理](./programming-with-txtsaveoptions/) 学习如何使用 Aspose.Words for .NET 中的文本文件保存选项进行编程。通过分步教程和 C# 示例代码，学习如何指定编码、设置文本格式、管理换行符等。|  
 | [基本转换](./basic-conversions/) 学习使用 Aspose.Words for .NET 进行基本转换。轻松将 Word 文档转换为 PDF、HTML、RTF 等其他格式。|  
 | [使用 Fileformat 进行文字处理](./programming-with-fileformat/) 学习如何在 Aspose.Words for .NET 中处理文件格式。本教程将引导您了解各种功能，例如检测文件格式、格式转换等。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

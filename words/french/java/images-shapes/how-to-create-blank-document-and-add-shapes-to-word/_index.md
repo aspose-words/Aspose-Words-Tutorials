@@ -37,10 +37,6 @@ title: Comment créer un document vierge et ajouter des formes dans Word
 url: /fr/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document vierge et ajouter des formes à Word
 
 Si vous devez **créer un document vierge** puis l'enrichir avec des graphiques, ce guide vous montre exactement comment procéder. Nous allons parcourir la création d'un fichier Word à partir de zéro et **ajouter des formes à Word**, y compris **comment insérer une forme de triangle**, en utilisant Aspose.Words for Java.
@@ -186,8 +182,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Créer une forme de rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Districare i segnalibri di riga nel documento di Word
 
 ## Introduzione
@@ -142,9 +138,3 @@ Attualmente, il codice si concentra sul districare i segnalibri che si estendono
 ### Ci sono limitazioni all’utilizzo di questo approccio?
 
 Questo approccio presuppone che i segnalibri siano ben definiti all'interno delle celle della tabella. Se i segnalibri vengono posizionati all'esterno delle celle o in posizioni impreviste, il processo di districazione potrebbe non funzionare come previsto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Java'da bir pasta grafiği oluşturma, ekleme ve yönünü özelleştirme
 url: /tr/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da pasta grafiği oluşturma, ekleme ve yönünü özelleştirme
 
 Bir Word belgesinde **pasta grafiği oluşturmanız** gerektiğinde, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Pasta grafiği ekleme**, vurgulamak için bir dilimi patlatma ve basit bir döndürme ile **grafik yönünü değiştirme** işlemlerini göreceksiniz.
@@ -185,16 +181,9 @@ Sonraki adımda, **grafik yönünü değiştirme** üzerine 3‑D efektler uygul
 
 Verileri, dilim indeksini veya döndürme açısını kendi raporlama ihtiyaçlarınıza göre değiştirmekten çekinmeyin ve sonuçlarınızı toplulukla paylaşın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
 - [Java kullanarak bir Word belgesine pasta grafiği ekleme](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Java’da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

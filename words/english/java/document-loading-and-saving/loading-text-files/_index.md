@@ -8,12 +8,6 @@ url: /java/document-loading-and-saving/loading-text-files/
 date: 2025-12-27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Direction and Load Text Files with Aspose.Words for Java
 
 ## Introduction to Loading Text Files with Aspose.Words for Java
@@ -223,11 +217,3 @@ You now have a complete toolkit to **load txt files**, **detect lists**, **trim 
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

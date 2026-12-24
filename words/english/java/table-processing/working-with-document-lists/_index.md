@@ -7,15 +7,7 @@ weight: 11
 url: /java/table-processing/working-with-document-lists/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working With Document Lists
-
 
 Are you ready to dive into the world of document manipulation in Java with Aspose.Words? In this comprehensive guide, we will explore the intricacies of working with document lists using Aspose.Words for Java. We'll provide you with step-by-step instructions and source code examples to help you harness the full power of this versatile Java API. Let's get started!
 
@@ -104,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 In this comprehensive guide, we've explored the world of working with document lists using Aspose.Words for Java. You've learned how to create, modify, and extract information from document lists, all with the power and flexibility of Aspose.Words for Java. Start implementing these techniques in your Java projects today and streamline your document automation tasks.
 
-
 ## FAQ's
 
 ### How do I add bullet points to a document list?
@@ -121,14 +112,3 @@ To convert a document list to PDF, simply load the document using Aspose.Words f
 
 ### Does Aspose.Words for Java support working with tables in documents?
 Yes, Aspose.Words for Java provides extensive support for working with tables, allowing you to create, modify, and extract tabular data effortlessly.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

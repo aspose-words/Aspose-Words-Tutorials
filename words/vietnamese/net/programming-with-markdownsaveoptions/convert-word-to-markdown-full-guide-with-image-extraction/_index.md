@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với 
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **convert Word to Markdown** nhưng không chắc làm sao để giữ nguyên các hình ảnh nhúng không? Bạn không cô đơn. Nhiều nhà phát triển gặp phải rào cản khi văn bản được chuyển đổi nhưng hình ảnh biến mất. Tin tốt là gì? Với vài dòng C# và thư viện mạnh mẽ Aspose.Words, bạn có thể **convert Word to Markdown** *và* **extract images from docx** trong một thao tác liền mạch.
@@ -268,8 +264,3 @@ Chúng ta vừa hoàn thành một **giải pháp toàn diện, đầu‑tới�
 Sẵn sàng cho bước tiếp theo? Hãy cân nhắc tự động hoá chuyển đổi hàng loạt, tích hợp logic này vào một API ASP.NET, hoặc mở rộng callback để tạo thumbnail cho mỗi hình ảnh được trích xuất. Khi đã nắm vững chuyển đổi cốt lõi, mọi khả năng đều mở rộng.
 
 ![convert word to markdown example](convert-word-to-markdown.png "convert word to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

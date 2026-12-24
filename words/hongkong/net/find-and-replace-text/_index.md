@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件 - 尋找並取代文本
 
 尋找和取代文字教學說明如何使用尋找和取代文字功能在 Word 文件中進行快速有效的編輯。您將學習如何搜尋特定的單字、短語或模式並用新內容取代它們。透過這些技術，您可以自動執行文字編輯任務，節省時間並提高文件處理工作流程的效率。
@@ -38,13 +32,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，它為 .NET 應用程�
 | [如何在 C# 中產生文件範本並填入資料](./how-to-generate-document-template-and-fill-it-with-data-in-c/) |了解如何使用 Aspose.Words for .NET 在 C# 中建立文件範本，並將資料填入以自動生成文件。 |
 | [使用 Aspose.Words 替換 docx 檔案中的佔位符](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) |了解如何使用 Aspose.Words 在 docx 檔案中替換佔位符。 |
 | [如何使用 Aspose.Words 進行郵件合併](./how-to-mail-merge-a-document-with-aspose-words/) |了解如何使用 Aspose.Words for .NET 在 C# 中執行郵件合併，將資料填入文件範本。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

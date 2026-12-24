@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat obsah v dokumentu Word
 
 ## Zavedení
@@ -110,14 +104,3 @@ I když se Visual Studio důrazně doporučuje pro snadný vývoj, můžete pou�
 ### Kde najdu více informací o Aspose.Words?
 
 Pro podrobnější dokumentaci navštivte [Dokumentace k Aspose.Words pro .NET API](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

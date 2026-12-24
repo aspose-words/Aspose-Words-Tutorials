@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एन्क्रिप्टेड वर्ड दस्तावेज़ लोड करें
 
 ## परिचय
@@ -78,15 +72,3 @@ doc.Save(dataDir + "WorkingWithLoadOptions.LoadAndSaveEncryptedOdt.odt", new Odt
 
 ### क्या एन्क्रिप्ट किए जा सकने वाले दस्तावेज़ के आकार की कोई सीमा है?
 नहीं, Aspose.Words आपके सिस्टम की मेमोरी की सीमाओं के अधीन, किसी भी आकार के दस्तावेज़ों को संभाल सकता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

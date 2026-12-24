@@ -56,10 +56,6 @@ title: Jak přidat stín k tvaru ve Wordu pomocí Pythonu
 url: /cs/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat stín do tvaru ve Wordu pomocí Pythonu
 
 Pokud potřebujete **jak přidat stín** k tvaru uvnitř dokumentu Word, tento průvodce vám ukáže přesné kroky. Naučíte se, jak použít efekt stínu, vytvořit efekt stínu a uložit dokument Word, aniž byste opustili své IDE.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

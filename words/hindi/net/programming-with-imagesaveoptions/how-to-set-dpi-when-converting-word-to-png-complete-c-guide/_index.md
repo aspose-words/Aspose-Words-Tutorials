@@ -24,10 +24,6 @@ title: Word को PNG में बदलते समय DPI कैसे स�
 url: /hi/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PNG में बदलते समय DPI कैसे सेट करें – पूर्ण C# गाइड
 
 क्या आपने कभी **DPI सेट करने** के बारे में सोचा है जब आप Word दस्तावेज़ को PNG में बदल रहे हों? शायद आपको प्रस्तुति के लिए साफ‑सुथरे स्क्रीनशॉट चाहिए, या आप ऐसे प्रिंटेबल एसेट बना रहे हैं जिन्हें 300 dpi पर तेज़ दिखना चाहिए। चाहे जो भी कारण हो, आप सही जगह पर हैं। इस ट्यूटोरियल में हम Aspose.Words का उपयोग करके मल्टी‑पेज `.docx` को हाई‑रेज़ोल्यूशन PNG इमेजेज़ में बदलने की प्रक्रिया दिखाएंगे, और यह भी बताएंगे कि इमेज़ रेज़ोल्यूशन कैसे सेट करें ताकि आउटपुट धुंधला न हो।
@@ -225,8 +221,3 @@ A: ऊपर दिया गया लॉजिक `foreach (var file in Direct
 Happy coding, and may your PNGs always be razor‑sharp! 
 
 ![Word को PNG में बदलते समय DPI सेट करने का उदाहरण आउटपुट](/images/how-to-set-dpi-word-to-png.png "how to set dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

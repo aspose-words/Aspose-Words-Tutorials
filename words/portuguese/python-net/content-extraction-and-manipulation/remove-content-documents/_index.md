@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Removendo e refinando conteúdo em documentos do Word
-
 
 ## Introdução à remoção e ao refinamento de conteúdo em documentos do Word
 
@@ -150,14 +143,3 @@ Use o `save` método no objeto de documento, especificando o caminho do arquivo 
 ### Onde posso acessar a documentação do Aspose.Words para Python?
 
 Você pode encontrar documentação detalhada e referências de API em [Aspose.Words para documentação em Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

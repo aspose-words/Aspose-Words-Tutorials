@@ -54,10 +54,6 @@ title: PDF hozzáférhetőségi címkézés Java-ban – Hozzon létre hozzáfé
 url: /hu/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf accessibility tagging in Java – Generate Accessible PDFs
 
 Szükséged volt már **pdf accessibility tagging**-re Java-ban, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár e‑learning platformot, akár kormányzati portált építesz, a PDF/UA‑1 szabványoknak megfelelő PDF-ek biztosítása elengedhetetlen az inkluzív tervezéshez. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **generate accessible pdf** fájlokat, **export accessible pdf** dokumentumokat hozhatsz létre, és hogyan **add accessibility tags**-t alkalmazhatsz az Aspose.PDF for Java könyvtárral.
@@ -268,8 +264,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hozzáférhető PDF létrehozása Word-ből – Konvertálás PDF/UA formátumba](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Hozzáférhető PDF létrehozása DOCX-ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Hogyan mentsünk dokumentumot pdf-ként az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

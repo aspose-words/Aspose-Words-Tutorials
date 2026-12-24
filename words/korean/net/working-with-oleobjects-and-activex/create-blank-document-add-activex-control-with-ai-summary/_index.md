@@ -35,10 +35,6 @@ title: 빈 문서 만들기, AI 요약이 포함된 ActiveX 컨트롤 추가
 url: /ko/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 문서를 만들고 AI 요약이 포함된 ActiveX 컨트롤 추가
 
 **빈 문서를 만들고** 인터랙티브 요소를 삽입해야 할 경우, 이 가이드는 **ActiveX 컨트롤을 추가**하고, **AI 요약기**를 실행하며, **텍스트를 스페인어로 번역**하고, 마지막으로 **Word 문서를 저장**하는 방법을 보여줍니다. Aspose.Words, Aspose.Words.AI 및 필요한 클라우드 키를 활용하는 완전한 실행 가능한 C# 프로그램을 확인할 수 있습니다.
@@ -77,16 +73,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## 다음에 배울 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고, 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

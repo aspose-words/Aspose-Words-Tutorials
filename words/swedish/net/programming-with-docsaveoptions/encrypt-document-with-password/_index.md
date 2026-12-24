@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera dokument med lösenord
 
 ## Introduktion
@@ -112,14 +106,3 @@ Ja, genom att spara dokumentet utan att ange ett lösenord kan du ta bort det be
 
 ### Hur säker är krypteringen som tillhandahålls av Aspose.Words för .NET?
 Aspose.Words för .NET använder starka krypteringsstandarder, vilket säkerställer att dina dokument är väl skyddade.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

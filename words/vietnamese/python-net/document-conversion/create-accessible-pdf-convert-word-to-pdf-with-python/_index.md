@@ -50,10 +50,6 @@ title: Tạo PDF có thể truy cập – Chuyển Word sang PDF bằng Python
 url: /vi/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được – Chuyển Word sang PDF bằng Python
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF truy cập được** ngay từ tài liệu Word mà không phải vật lộn với các cài đặt khó hiểu? Bạn không phải là người duy nhất. Dù bạn cần đáp ứng tiêu chuẩn PDF/UA‑2 cho một hợp đồng chính phủ hay chỉ muốn mọi người dùng có thể đọc báo cáo của bạn một cách suôn sẻ, quy trình này có thể bất ngờ đơn giản.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo PDF truy cập được từ Word – Chuyển sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Tạo PDF truy cập được – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

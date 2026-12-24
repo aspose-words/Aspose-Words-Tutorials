@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поля формы
 
 ## Введение
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## Шаг 1: Создайте новый документ
 
 Сначала вам нужно создать новый документ Word. Этот документ будет служить холстом для добавления полей формы.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ doc.Save("OutputDocument.docx");
 ### Как я могу попробовать Aspose.Words для .NET перед покупкой?
 
 Вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/) и запросить временную лицензию у [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

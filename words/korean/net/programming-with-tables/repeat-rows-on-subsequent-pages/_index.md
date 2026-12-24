@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다음 페이지에서 행 반복
 
 ## 소개
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### Aspose.Words for .NET에는 어떤 다른 표 서식 옵션이 있나요?
 Aspose.Words for .NET은 셀 병합, 테두리 설정, 표 정렬 등 다양한 표 서식 옵션을 제공합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 내용은.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

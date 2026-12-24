@@ -22,10 +22,6 @@ title: 將 docx 另存為 txt – 快速 C# 指南（含 LaTeX 數學匯出）
 url: /zh-hant/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 txt – 完整 C# 教學（含 LaTeX 數學匯出）
 
 有沒有想過如何 **save docx as txt** 而不失去花了好幾個小時輸入的數學公式？你並不孤單。許多開發者需要 Word 檔案的純文字匯出 *以及* 內部方程式的乾淨 LaTeX 表示。在本指南中，我們將逐步說明一個簡潔、可投入生產環境的解決方案，兩者兼顧。
@@ -170,8 +166,3 @@ A：使用 `MarkdownSaveOptions`（在較新版本的 Aspose 中提供），並�
 接下來的步驟？可以將此轉換與靜態網站產生器串接，自動產出 LaTeX 準備好的文件，或將 TXT 輸出送入自訂解析器，只提取方程式以建構數學導向的資料庫。你也可以探索 **convert word file txt** 於多語言語料庫的應用，或在複雜的研究論文上試驗 `convert word math latex` 旗標。
 
 如果遇到問題，歡迎留下評論，或分享你的調整方式。祝編程愉快，願你的文字檔永遠乾淨，LaTeX 完美無瑕！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

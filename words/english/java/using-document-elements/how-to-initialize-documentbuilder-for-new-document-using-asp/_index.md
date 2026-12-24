@@ -35,10 +35,6 @@ title: How to initialize DocumentBuilder for new document using Aspose.Words
 url: /java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to initialize DocumentBuilder for new document using Aspose.Words
 
 If you need to **initialize DocumentBuilder for new document** in a Java project, this tutorial shows you the exact steps. You’ll see how to create a blank Word file, attach an ActiveX command button, and save the result—all with a single, self‑contained code sample.
@@ -198,17 +194,10 @@ From here you can explore additional form controls (`Forms2OleControlType.CHECKB
 
 *Ready to build more complex Word automation? Check out our guides on **insert table with DocumentBuilder**, **apply styles programmatically**, and **export to PDF with Aspose.Words**.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

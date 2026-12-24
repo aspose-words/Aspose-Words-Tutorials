@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다중 섹션
 
 ## 소개
@@ -109,8 +103,6 @@ Microsoft Word에서 개발 도구 탭에서 콘텐츠 컨트롤을 삽입하여
 ### Aspose.Words for .NET에 대한 추가 도움말은 어디에서 얻을 수 있나요?
 추가 지원을 받으려면 다음을 방문하세요. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
 
-
-
 ### .NET용 Aspose.Words를 사용한 다중 섹션의 예제 소스 코드 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 이제 끝났습니다! Aspose.Words for .NET을 사용하여 Word 문서에서 여러 섹션으로 구성된 구조화된 문서 태그를 성공적으로 검색하고 처리했습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

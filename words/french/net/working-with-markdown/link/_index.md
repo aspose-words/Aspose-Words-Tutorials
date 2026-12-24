@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lien
 
 ## Introduction
@@ -89,14 +83,3 @@ Oui, vous pouvez créer des hyperliens de courrier électronique en utilisant le
 
 ### Que faire si j’ai besoin de créer un lien vers un document stocké dans un service cloud ?
 Vous pouvez créer un lien vers n’importe quelle URL, y compris celles pointant vers des documents stockés dans des services cloud, à condition que l’URL soit accessible.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

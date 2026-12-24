@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparação de metas em documento do Word
 
 ## Introdução
@@ -128,15 +122,3 @@ Com certeza! O Aspose.Words oferece uma variedade de opções para adaptar a com
 ### Onde posso encontrar documentação mais detalhada?
 
 Você pode verificar a documentação completa [aqui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

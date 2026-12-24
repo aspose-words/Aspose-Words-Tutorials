@@ -69,10 +69,6 @@ title: Créer un diagramme circulaire avec taille personnalisée, étiquettes de
 url: /fr/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un diagramme circulaire avec taille personnalisée, étiquettes de données et rotation en Java
 
 Si vous devez **create pie chart** en Java, ce guide vous accompagne tout au long du processus. Vous apprendrez comment **set chart size**, activer **show percentages pie chart**, ajouter **data labels pie chart**, et **rotate pie chart slice** afin que la première tranche commence à un angle de 45 degrés.
@@ -248,8 +244,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [comment insérer un diagramme circulaire dans Word – ajouter le pourcentage d’étiquette de données](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Comment éclater une tranche de diagramme circulaire en Java – tutoriel de graphique Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Insérer un diagramme circulaire en Java – éclater, pivoter et mettre en évidence les tranches](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

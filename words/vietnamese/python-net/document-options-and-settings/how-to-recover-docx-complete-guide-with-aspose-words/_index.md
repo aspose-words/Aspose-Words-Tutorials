@@ -50,10 +50,6 @@ title: Cách khôi phục DOCX – Hướng dẫn toàn diện với Aspose.Word
 url: /vi/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục DOCX – Hướng Dẫn Đầy Đủ với Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách khôi phục docx** khi các tệp không mở được sau một đợt mất điện đột ngột hoặc một trình chỉnh sửa bên thứ ba có lỗi? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một DOCX bị hỏng có thể làm toàn bộ quy trình dừng lại, nhưng Aspose.Words cung cấp cho bạn một lưới an toàn mà bạn có thể điều khiển bằng chương trình.
@@ -235,8 +231,3 @@ Chúc lập trình vui vẻ, và chúc các tệp DOCX của bạn luôn khỏe 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [cách khôi phục docx – đặt chế độ khôi phục & mở tệp Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

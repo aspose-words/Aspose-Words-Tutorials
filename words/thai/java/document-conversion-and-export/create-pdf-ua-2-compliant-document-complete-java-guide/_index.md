@@ -52,10 +52,6 @@ title: สร้างเอกสารที่สอดคล้องกั�
 url: /th/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารที่สอดคล้องกับ PDF/UA-2 – คู่มือ Java ฉบับเต็ม
 
 เคยต้องการ **สร้างเอกสารที่สอดคล้องกับ PDF/UA-2** จากไฟล์ Word แต่ไม่แน่ใจว่า API ใดจะทำหน้าที่หลัก? คุณไม่ได้เป็นคนเดียว มาตรฐานการเข้าถึงเช่น PDF/UA‑2 อาจรู้สึกเหมือนเขาวงกต โดยเฉพาะเมื่อคุณต้องจัดการการแปลงเอกสารในโครงการ Java
@@ -248,8 +244,3 @@ All of these build on the core pattern we just covered: load → configure → s
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

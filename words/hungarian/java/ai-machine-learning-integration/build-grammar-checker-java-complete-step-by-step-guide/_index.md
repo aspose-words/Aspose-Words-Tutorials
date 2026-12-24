@@ -32,10 +32,6 @@ title: Java nyelvtan-ellenőrző létrehozása – Teljes lépésről‑lépésr
 url: /hu/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java nyelvtan‑ellenőrző felépítése – Teljes lépésről‑lépésre útmutató
 
 Ever wondered how to **build grammar checker java** that runs locally without sending your text to a third‑party API? You're not the only one. In many enterprises the data can’t leave the premises, so a self‑hosted language model is the only viable route. This tutorial shows you exactly how to load a Word document, plug in a custom LLM provider, and run an AI‑powered grammar check—all in pure Java.
@@ -326,8 +322,3 @@ You should see the console output similar to the sample shown earlier.
 - [Hogyan állítsuk be az irányt és töltsünk be szövegfájlokat az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Hogyan töltsünk be RTF dokumentumokat UTF-8 kódolással Java-ban az Aspose.Words használatával](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Átfogó útmutató a Word dokumentumok feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

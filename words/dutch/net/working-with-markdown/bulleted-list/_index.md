@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsommingstekenlijst
 
 ## Invoering
@@ -105,14 +99,3 @@ Experimenteer gerust met verschillende lijststijlen en -formaten om aan uw behoe
 
 ### Hoe kan ik een opsommingslijst met meerdere kolommen maken?
    U kunt tabelopmaak gebruiken om lijsten met meerdere kolommen te maken, waarbij elke cel een aparte lijst met opsommingstekens bevat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

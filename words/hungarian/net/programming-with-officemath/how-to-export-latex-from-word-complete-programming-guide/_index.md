@@ -31,10 +31,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből – Teljes programozási útmuta
 url: /hu/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Word-ből – Teljes programozási útmutató
 
 Valaha is elgondolkodtál **hogyan exportáljunk LaTeX-et** egy Microsoft Word fájlból anélkül, hogy kézzel másolnád ki minden egyes egyenletet? Nem vagy egyedül. Sok tudományos vagy akadémiai folyamatban szükség van az egyenletekre LaTeX formátumban, a teljes dokumentumot egyszerű szövegként tárolni, és esetleg az eredményt egy `.txt` fájlba helyezni későbbi feldolgozáshoz.  
@@ -220,8 +216,3 @@ Van kérdésed a szél‑esetekkel kapcsolatban, például beágyazott egyenlete
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
 - [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

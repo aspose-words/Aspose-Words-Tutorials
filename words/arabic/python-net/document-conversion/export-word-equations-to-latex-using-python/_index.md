@@ -32,10 +32,6 @@ title: تصدير معادلات Word إلى LaTeX باستخدام بايثون
 url: /ar/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير معادلات Word إلى LaTeX باستخدام Python
 
 إذا كنت بحاجة إلى **تصدير معادلات Word إلى LaTeX**، فإن هذا الدرس في Python يوضح لك كيفية القيام بذلك في ثلاث خطوات بسيطة. ستتعلم أيضًا كيفية **حفظ Word كملف txt** و**تحويل رياضيات Word إلى LaTeX** دون مغادرة بيئة التطوير الخاصة بك.
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

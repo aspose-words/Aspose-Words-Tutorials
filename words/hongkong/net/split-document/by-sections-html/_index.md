@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按部分 HTML 拆分 Word 文件
 
 ## 介紹
@@ -107,14 +101,3 @@ Aspose.Words for .NET 是一款商業產品，但您可以從 [Aspose 發佈頁�
 ### 我可以將 Word 文件轉換為哪些其他格式？
 
 Aspose.Words for .NET 支援各種格式，包括 PDF、DOCX、TXT 等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

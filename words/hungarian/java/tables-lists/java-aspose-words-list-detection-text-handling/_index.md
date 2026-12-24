@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master List Detection & Text Management Java nyelven az Aspose.Words segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -218,14 +211,3 @@ A teljesítmény optimalizálása érdekében:
 ## Következtetés
 
 Az Aspose.Words for Java használatával hatékonyan kezelheti a szöveges adatokat a sima szöveges dokumentumokban. A szóközökkel elválasztott listák észlelésétől a szövegirány és a hiperhivatkozások kezeléséig ezek a hatékony eszközök robusztus dokumentumkezelést tesznek lehetővé. További információkért lásd a következőt: [Aspose.Words dokumentáció](https://reference.aspose.com/words/java/) vagy próbáljon ki egy ingyenes próbaverziót.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

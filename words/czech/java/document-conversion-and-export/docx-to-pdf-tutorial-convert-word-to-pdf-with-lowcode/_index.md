@@ -23,10 +23,6 @@ title: 'Návod: převod docx na pdf – Převod Wordu do PDF pomocí LowCode'
 url: /cs/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-to-pdf-with-lowcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx to pdf tutoriál – Převod Wordu do PDF pomocí LowCode
 
 Hledáte **docx to pdf tutoriál**, který skutečně funguje? Tento průvodce vám ukáže, jak **převést Word do PDF** pomocí jednoduchého JavaScript API LowCode. Ať už vytváříte dávkový procesor nebo jednorázový exportní nástroj, níže uvedené kroky vás z `.docx` souboru přenesou do upraveného PDF během několika sekund.
@@ -158,8 +154,3 @@ Nyní máte kompletní **docx to pdf tutorial**, který vás provede definován�
 - Experimentujte s událostmi řízenými spouštěči – sledujte složku a automaticky převádějte každý nový DOCX, který se tam objeví.
 
 Máte otázky ohledně okrajových případů, jako je zpracování maker nebo šifrovaných DOCX souborů? Zanechte komentář níže a rád se ponořím hlouběji. Šťastné kódování a užijte si převod Word dokumentů na elegantní PDF pomocí jen několika řádků JavaScriptu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

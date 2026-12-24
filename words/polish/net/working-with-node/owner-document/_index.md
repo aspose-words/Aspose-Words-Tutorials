@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument właściciela
 
 ## Wstęp
@@ -122,14 +116,3 @@ Tak, dopóki węzeł należy do dokumentu, możesz modyfikować jego właściwo�
 
 ### Co się stanie, jeśli dodam węzeł do innego dokumentu?  
 Węzeł może należeć tylko do jednego dokumentu. Jeśli spróbujesz dodać go do innego dokumentu, będziesz musiał utworzyć nowy węzeł w nowym dokumencie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

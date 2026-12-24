@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書内のテキストを範囲削除する
 
 ## 導入
@@ -110,14 +104,3 @@ Aspose.Words for .NET は、Word 文書を処理するためのクラスライ�
 ### 複数のセクションからテキストを一度に削除できますか?
 
 はい、複数のセクションをループして、 `Range.Delete` 各セクションからテキストを削除する方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

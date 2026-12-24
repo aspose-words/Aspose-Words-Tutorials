@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il separatore di stile di paragrafo nel documento Word
-
 
 ## Introduzione
 
@@ -108,14 +101,3 @@ Puoi ottenere supporto da [Forum di Aspose.Words](https://forum.aspose.com/c/wor
 
 ### Posso usare Aspose.Words gratuitamente?
 Aspose.Words offre un [prova gratuita](https://releases.aspose.com/) e fornisce anche [licenze temporanee](https://purchase.aspose.com/temporary-license/) per la valutazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

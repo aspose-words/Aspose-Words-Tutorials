@@ -23,10 +23,6 @@ title: Buat PNG dari Word – Panduan Lengkap Langkah demi Langkah
 url: /id/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari Word – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **create png from word** tetapi tidak yakin API mana yang harus dipakai? Anda tidak sendirian. Baik Anda sedang membangun generator thumbnail untuk portal manajemen dokumen atau membutuhkan snapshot cepat dari sebuah kontrak untuk email, mengubah DOCX menjadi gambar PNG adalah tugas yang umum, terkadang menyakitkan.  
@@ -234,8 +230,3 @@ Anda kini memiliki solusi menyeluruh untuk **create png from word** menggunakan 
 Bereksperimenlah dengan DPI, layout, dan streaming untuk menyesuaikan kebutuhan spesifik Anda—baik Anda membangun layanan web yang mengembalikan thumbnail secara real‑time atau konverter batch desktop untuk keperluan arsip.  
 
 Ada pertanyaan tentang menangani dokumen besar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose 경고 콜백 설정 – 워드 문서 로딩 완전 가이드
 url: /ko/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Word 문서 로딩을 위한 완전 가이드
 
 한번이라도 **set warning callback aspose** 를 설정해서 폰트 대체 경고를 놓치지 않을 수 있는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. DOCX 파일이 설치되지 않은 폰트를 참조하면 Aspose.Words 가 조용히 대체하고, 적절한 콜백이 없으면 무슨 변화가 있었는지 알 수 없습니다.
@@ -283,8 +279,3 @@ else
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

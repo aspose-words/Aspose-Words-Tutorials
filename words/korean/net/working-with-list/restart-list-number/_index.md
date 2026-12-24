@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 재시작 목록 번호
 
 ## 소개
@@ -129,17 +123,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 목록 번호를 다시 
 ### 다시 시작하는 대신 이전 목록에서 번호 매기기를 계속하려면 어떻게 해야 하나요?
 
 계속해서 번호를 매기려면 목록 사본을 만들 필요가 없습니다. 원본 목록에 항목을 계속 추가하기만 하면 됩니다.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

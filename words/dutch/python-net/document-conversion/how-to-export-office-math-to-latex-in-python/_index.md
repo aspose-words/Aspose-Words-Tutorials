@@ -35,10 +35,6 @@ title: Hoe Office-wiskunde te exporteren naar LaTeX in Python
 url: /nl/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Office-wiskunde te exporteren naar LaTeX in Python
 
 Als je Office-wiskunde moet exporteren naar LaTeX, laat deze gids zien hoe je vergelijkingen uit Word kunt exporteren met Aspose.Words for Python. Je ziet een volledig, uitvoerbaar voorbeeld dat een `.docx`‑bestand met Office Math‑objecten converteert naar platte‑tekst LaTeX‑code.
@@ -149,8 +145,6 @@ Het aanpakken van deze randgevallen zorgt ervoor dat **hoe office-wiskunde te ex
 
 Hieronder staat het volledige, zelfstandige Python‑script dat je kunt kopiëren, plakken en uitvoeren. Het bevat foutafhandeling en commentaar voor duidelijkheid.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -158,8 +152,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Hoe LaTeX exporteren vanuit Word – DOCX converteren naar Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

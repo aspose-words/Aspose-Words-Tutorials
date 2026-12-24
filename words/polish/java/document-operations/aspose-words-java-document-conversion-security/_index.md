@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konwersji dokumentów i zabezpieczeń dzięki Aspose.Words Java
 
 ## Wstęp
@@ -206,13 +199,3 @@ A: Upewnij się, że ustawiłeś hasło za pomocą `saveOptions.setPassword()`. 
 
 **P: Jak rozwiązywać problemy z ładowaniem zaszyfrowanych dokumentów?**
 A: Upewnij się, że podczas ładowania dokumentu używasz prawidłowego hasła.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

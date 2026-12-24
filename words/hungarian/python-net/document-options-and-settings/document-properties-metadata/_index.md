@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtulajdonságok és metaadat-kezelés
-
 
 ## Bevezetés a dokumentumtulajdonságokba és a metaadatokba
 
@@ -148,14 +141,3 @@ A metaadatokban található bizalmas információk védelme érdekében eltávol
 - Használjon egyéni tulajdonságokat további kontextushoz.
 - Rendszeresen ellenőrizze és frissítse a metaadatokat.
 - Védje a metaadatokban található bizalmas információkat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

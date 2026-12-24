@@ -49,10 +49,6 @@ title: Aspose.Words로 PNG 저장 및 도형에 그림자 추가하는 방법
 url: /ko/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 PNG 저장 및 도형에 그림자 추가 방법
 
 Word 파일에서 **PNG 저장 방법**이 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. 또한 **도형에 그림자 추가**, **문서를 PDF로 저장**, **Word를 PNG로 내보내기**를 Aspose.Words 환경을 떠나지 않고 수행하는 방법을 확인할 수 있습니다.
@@ -247,8 +243,3 @@ Aspose.Words는 `SaveFormat`이 지원하는 모든 래스터 형식에 대해 �
 
 - [Java에서 DOCX를 PNG로 변환하는 방법 – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Python에서 Aspose.Words를 사용해 Word 문서를 PostScript로 저장하기: 종합 가이드](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position der schwebenden Tabelle abrufen
 
 ## Einführung
@@ -118,14 +112,3 @@ Absolut! Aspose.Words für .NET ist für die leistungsstarke Dokumentenautomatis
 
 ### Wo finde ich weitere Informationen und Ressourcen zu Aspose.Words für .NET?
 Ausführliche Dokumentation und Ressourcen finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

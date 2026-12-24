@@ -39,10 +39,6 @@ title: Wie man in Word eine ActiveX‑Befehlsschaltfläche mit C# erstellt
 url: /de/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen ActiveX‑Befehlsschaltfläche in Word mit C# erstellt
 
 Wenn Sie **eine ActiveX‑Befehlsschaltfläche** in einer Word‑Datei erstellen müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Mit Aspose.Words für .NET können Sie die Schaltfläche vollständig aus C#‑Code hinzufügen, positionieren und konfigurieren.
@@ -207,8 +203,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Ein Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

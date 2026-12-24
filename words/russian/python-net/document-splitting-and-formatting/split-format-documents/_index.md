@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективные стратегии разделения и форматирования документов
 
 В современном быстро меняющемся цифровом мире эффективное управление и форматирование документов имеет решающее значение как для предприятий, так и для отдельных лиц. Aspose.Words для Python предоставляет мощный и универсальный API, который позволяет вам легко манипулировать и форматировать документы. В этом руководстве мы шаг за шагом расскажем вам, как эффективно разделять и форматировать документы с помощью Aspose.Words для Python. Мы также предоставим вам примеры исходного кода для каждого шага, гарантируя, что у вас будет практическое понимание процесса.
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

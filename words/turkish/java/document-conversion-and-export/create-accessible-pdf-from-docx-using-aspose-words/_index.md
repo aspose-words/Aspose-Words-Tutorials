@@ -57,10 +57,6 @@ title: Word belgesini PDF olarak kaydetme ve Aspose ile erişilebilir hâle geti
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF olarak kaydetme ve Aspose ile erişilebilir hale getirme
 
 Ekran okuyucularla çalıştığından emin olarak **save word as pdf** yapmanız gerekiyorsa, doğru yerdesiniz. Bu öğreticide bir DOCX'i PDF'e dönüştürecek, erişilebilirlik için yüzen şekilleri etiketleyecek ve WCAG 2.1 AA'ya uygun bir PDF oluşturacağız. Ayrıca `setExportFloatingShapesAsInlineTag(true)` bayrağının erişilebilir bir sonuç için ana ayar olduğunu göreceksiniz.
@@ -218,8 +214,3 @@ Artık **save word as pdf** yaparken PDF'in tamamen erişilebilir olmasını nas
 - [Aspose.Words for Java Document Conversion API ile Word'ü PDF'e dönüştür](/words/java/document-converting/)
 - [Aspose.Words ile Java'da DOCX'i PDF'e dönüştür – Document Converting kullanarak](/words/java/document-converting/using-document-converting/)
 - [Aspose.Words for Java ile DOCX Belgelerine Filigran Ekle – Dönüştür ve Dışa Aktar](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

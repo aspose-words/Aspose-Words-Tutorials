@@ -10,12 +10,6 @@ url: /ar/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين LoadOptions في Aspose.Words للـ Java
 
 في هذا البرنامج التعليمي سنستعرض **كيفية تعيين LoadOptions** لمجموعة متنوعة من السيناريوهات الواقعية عند العمل مع Aspose.Words للـ Java. تمنحك LoadOptions تحكمًا دقيقًا في طريقة فتح المستند — سواء كنت بحاجة إلى تحديث الحقول المتسخة، العمل مع ملفات مشفرة، تحويل الأشكال إلى Office Math، أو إخبار المكتبة بمكان تخزين البيانات المؤقتة. بنهاية هذا الدليل ستكون قادرًا على تخصيص سلوك التحميل ليتوافق تمامًا مع متطلبات تطبيقك.
@@ -249,11 +243,3 @@ public void loadChm() throws Exception {
 **آخر تحديث:** 2025-12-27  
 **تم الاختبار مع:** Aspose.Words للـ Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

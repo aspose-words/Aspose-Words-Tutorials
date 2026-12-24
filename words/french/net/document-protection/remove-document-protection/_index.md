@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la protection du document dans un document Word
-
 
 ## Introduction
 
@@ -124,15 +117,3 @@ Aspose.Words vous permet d'appliquer différents types de protection, tels que R
 ### Où puis-je trouver plus de documentation sur Aspose.Words pour .NET ?
 
 Vous trouverez une documentation détaillée sur le [Page de documentation d'Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in fotnots- och slutnotsposition
 
 ## Introduktion
@@ -102,14 +96,3 @@ Ja, du kan få en gratis provperiod [här](https://releases.aspose.com/).
 ### Var kan jag hitta mer detaljerad dokumentation för Aspose.Words för .NET?
 
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

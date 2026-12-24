@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -116,14 +110,3 @@ Kezdheted egy [ingyenes próba](https://releases.aspose.com/) vagy szerezzen be 
 
 ### Hol találok további oktatóanyagokat és példákat?  
 A [dokumentáció](https://reference.aspose.com/words/net/) és [támogatási fórumok](https://forum.aspose.com/c/words/8) nagyszerű kiindulópontok részletesebb útmutatókért és közösségi támogatásért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

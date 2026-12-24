@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar texto marcado en un documento de Word
 
 ## Introducción
@@ -130,14 +124,3 @@ No hay un límite específico, pero el rendimiento puede variar con documentos e
 
 ### ¿Puedo copiar texto entre diferentes formatos de documentos de Word?
 Sí, Aspose.Words admite varios formatos de Word y el método funciona en todos estos formatos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

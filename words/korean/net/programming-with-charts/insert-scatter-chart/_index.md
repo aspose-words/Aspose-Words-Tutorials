@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 분산형 차트 삽입
 
 ## 소개
@@ -94,14 +88,3 @@ Aspose.Words는 다양한 버전의 Microsoft Word를 지원하여 플랫폼 간
 
 ### Aspose.Words에 대한 추가 도움이나 지원은 어디에서 받을 수 있나요?
 추가 지원이 필요하면 다음을 방문하세요. [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

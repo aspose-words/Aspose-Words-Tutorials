@@ -7,13 +7,6 @@ weight: 1000
 url: /net/working-with-node/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Words Processing with Node
 
 Nodes in Aspose.Words for .NET represent the various elements of a Word document, such as paragraphs, tables, images, and more. By manipulating these nodes, developers can programmatically modify the content and formatting of a Word document. Nodes provide a hierarchical structure to the document, allowing easy navigation and manipulation of specific elements.
@@ -29,14 +22,3 @@ To work with nodes in Aspose.Words for .NET, developers can utilize the Document
 | [Enumerate Child Nodes](./enumerate-child-nodes/) | Learn how to enumerate child nodes in a Word document using Aspose.Words for .NET with this step-by-step tutorial. |
 | [Typed Access](./typed-access/) | Learn how to use Typed Access in Aspose.Words for .NET to easily manipulate document elements like tables and rows. This step-by-step guide simplifies your workflow. |
 | [Create And Add Paragraph Node](./create-and-add-paragraph-node/) | Learn how to create and add a paragraph node in a document using Aspose.Words for .NET with this detailed, step-by-step tutorial. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

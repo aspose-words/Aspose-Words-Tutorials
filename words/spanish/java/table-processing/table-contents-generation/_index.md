@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generación de índices
 
 ## Introducción
@@ -42,7 +36,6 @@ Siga estos pasos para generar una tabla de contenidos dinámica en su documento 
 
 El primer paso es crear un nuevo documento y utilizar el `DocumentBuilder` clase para manipularlo.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Paso 2: Insertar la tabla de contenido
 
 Ahora, insertemos la tabla de contenidos al principio del documento.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Paso 3: Agregar encabezados para completar la tabla de contenidos
 
 Para completar la tabla de contenidos, es necesario agregar párrafos con estilos de título.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Para demostrar los niveles de TOC, incluya encabezados anidados.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 El campo TOC debe actualizarse para mostrar los encabezados más recientes.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Paso 6: Guardar el documento
 
 Por último, guarde el documento en el formato deseado.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Sí, la tabla de contenidos aparecerá en el PDF si guarda el documento en `.pdf
 
 ### ¿Dónde puedo encontrar más documentación?
 Echa un vistazo a la [Documentación de Aspose.Words para Java](https://reference.aspose.com/words/java/) para más ejemplos y detalles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

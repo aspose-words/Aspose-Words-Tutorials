@@ -24,10 +24,6 @@ title: Créer un PDF à partir de Word en C# – Guide complet
 url: /fr/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de Word en C# – Guide complet
 
 Vous avez déjà eu besoin de **créer un PDF à partir de Word** mais vous n'étiez pas sûr de quel appel d'API fait le travail ? Vous n'êtes pas le seul—les développeurs demandent constamment comment transformer un `.docx` en un PDF propre sans perdre la mise en page, surtout lorsque des formes flottantes sont impliquées.  
@@ -186,8 +182,3 @@ Chacune de ces options s'appuie sur les mêmes concepts de base que nous avons a
 **En résumé** : Avec seulement trois lignes de code—charger, configurer, enregistrer—vous pouvez de manière fiable **créer un PDF à partir de Word** en C#. Que vous construisiez un moteur de reporting, un système de gestion de documents, ou un simple utilitaire de bureau, ce modèle vous offre une base solide, prête pour la production. Essayez-le, ajustez les options selon vos besoins, et laissez la conversion PDF devenir un jeu d'enfant.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panggilan Balik Penyimpanan Halaman
 
 ## Perkenalan
@@ -113,14 +107,3 @@ Untuk dokumen besar, pertimbangkan untuk memproses halaman secara bertahap untuk
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?  
 Lihat di sini [dokumentasi](https://reference.aspose.com/words/net/) untuk panduan dan contoh yang lengkap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

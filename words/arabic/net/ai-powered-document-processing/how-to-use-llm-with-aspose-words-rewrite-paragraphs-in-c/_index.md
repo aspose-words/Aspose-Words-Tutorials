@@ -25,10 +25,6 @@ title: كيفية استخدام LLM مع Aspose.Words – إعادة كتابة
 url: /ar/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام LLM مع Aspose.Words – إعادة كتابة الفقرات في C#
 
 هل تساءلت يوماً **كيف تستخدم LLM** لتحسين مستند Word دون فتحه يدوياً؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى *استبدال نص الفقرة* برمجياً لكن لا يملكون سير عمل نظيف يعتمد على الذكاء الاصطناعي.  
@@ -269,8 +265,3 @@ Document saved as output.docx
 استعرضنا كامل تدفق **كيفية استخدام LLM** مع Aspose.Words: تحميل المستند، **الاتصال بـ LLM محلي**، استخراج الفقرة، **إعادة كتابة النص باستخدام AI**، **استبدال نص الفقرة**، وأخيراً حفظ النتيجة. الشفرة مستقلة، تعمل فورًا، وتظهر طريقة عملية لدمج الذكاء الاصطناعي مع أتمتة المستندات التقليدية.
 
 جرّبها، عدّل المطالبات، ودع
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

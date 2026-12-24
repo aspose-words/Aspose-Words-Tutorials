@@ -45,10 +45,6 @@ title: 從 DOCX 建立可存取 PDF – 完整程式設計指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DOCX 建立可存取的 PDF – 完整程式指南
 
 是否曾需要從 Word 檔案 **建立可存取的 PDF**，卻不確定要調整哪些設定？你並非唯一遇到此問題的人——許多開發者在面對可存取性需求時會卡關。好消息是，只要幾行程式碼，就能將 DOCX 轉換為完全符合 PDF/UA‑2 標準的文件，同時也會學會如何 **將 Word 儲存為 PDF** 以及 **讓 PDF 可存取**，且不需依賴第三方工具。
@@ -273,8 +269,3 @@ A: Word UI 也能產生可存取的 PDF，但通常需要手動勾選「建立�
 - [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

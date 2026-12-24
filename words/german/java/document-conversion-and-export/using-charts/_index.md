@@ -10,12 +10,6 @@ url: /de/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt
 
 In diesem Tutorial erstellen Sie **Säulendiagramm**‑Visualisierungen direkt in Word‑Dokumenten mithilfe von Aspose.Words für Java. Wir führen Sie durch das Erstellen verschiedener Diagrammtypen, das Hinzufügen mehrerer Serien, das Formatieren von Diagrammdatenbeschriftungen, das Ändern des Achsentypus und sogar das Ausblenden einer Diagrammachse, wenn Sie ein saubereres Aussehen benötigen. Am Ende haben Sie einen soliden, produktions‑bereiten Ansatz, um reichhaltige Diagramme in Ihre Dokumente einzubetten.
@@ -179,11 +173,3 @@ Wir haben alles behandelt, was Sie benötigen, um **Säulendiagramm**‑Visualis
 **Zuletzt aktualisiert:** 2025-12-13  
 **Getestet mit:** Aspose.Words für Java 24.12 (neueste)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,9 +5,7 @@
 "url": "/hi/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # पायथन के लिए Aspose.Words के साथ Excel फ़ाइलों को अनुकूलित करें: संपीड़न और अनुकूलन तकनीकें
 
 Aspose.Words for Python का उपयोग करके अपने Excel दस्तावेज़ों को कुशलतापूर्वक संपीड़ित, व्यवस्थित और बेहतर बनाने के लिए शक्तिशाली तकनीकों की खोज करें। यह ट्यूटोरियल आपको फ़ाइल आकार को कम करके, कई अनुभागों को अलग-अलग वर्कशीट के रूप में सहेजकर और दिनांक-समय प्रारूपों का स्वतः पता लगाने को सक्षम करके XLSX फ़ाइलों को अनुकूलित करने के बारे में मार्गदर्शन करेगा।
@@ -176,7 +174,3 @@ Aspose.Words के साथ कार्य करते समय प्र�
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क आज़माएं](https://releases.aspose.com/words/python/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

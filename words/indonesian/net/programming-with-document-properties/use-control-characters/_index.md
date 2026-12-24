@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Karakter Kontrol
 
 ## Perkenalan
@@ -125,15 +119,3 @@ Pengetahuan dasar tentang C# sangat membantu, tetapi pustaka ini dirancang agar 
 
 ### Di mana saya dapat menemukan informasi lebih lanjut atau mendapatkan dukungan?
 Lihat di sini [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) atau kunjungi [forum dukungan](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat rozsah stránek TIFF
 
 ## Zavedení
@@ -114,14 +108,3 @@ Ano, můžete použít Aspose.Words k přidání anotací nebo vodoznaků do dok
 ### Jaké další formáty obrázků podporuje Aspose.Words pro .NET?
 
 Aspose.Words pro .NET podporuje širokou škálu obrazových formátů, včetně PNG, JPEG, BMP a GIF. Požadovaný formát můžete zadat v `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

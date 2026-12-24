@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποιημένος πίνακας
 
 ## Εισαγωγή
@@ -183,14 +177,3 @@ doc.Save(dataDir + "WorkingWithTables.FormattedTable.docx");
 
 ### Μπορώ να δημιουργήσω άλλους τύπους εγγράφων με το Aspose.Words για .NET;
 Ναι, το Aspose.Words για .NET υποστηρίζει διάφορες μορφές εγγράφων, όπως PDF, HTML και TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

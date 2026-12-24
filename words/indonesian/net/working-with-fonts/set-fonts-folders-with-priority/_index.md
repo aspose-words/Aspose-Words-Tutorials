@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Folder Font Dengan Prioritas
 
 ## Perkenalan
@@ -98,14 +92,3 @@ Font sistem selalu disertakan secara default, tetapi Anda dapat mengatur priorit
 
 ### Apakah mungkin menggunakan jalur jaringan untuk folder font khusus?
 Ya, Anda dapat menentukan jalur jaringan sebagai folder font kustom, yang memungkinkan Anda memusatkan sumber daya font pada lokasi jaringan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

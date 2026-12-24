@@ -53,10 +53,6 @@ title: docx를 markdown으로 저장하기 – LaTeX 수식이 포함된 완전 
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – LaTeX 수식이 포함된 완전 가이드
 
 수학 수식을 잃지 않고 **docx를 markdown으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OfficeMath 수식을 그대로 유지하면서 깔끔한 Markdown 파일이 필요할 때 난관에 부딪힙니다. 이 튜토리얼에서는 **docx를 markdown으로 변환**하고, 수식을 LaTeX로 유지하며, 모든 .NET 프로젝트에서 동작하는 간단한 솔루션을 단계별로 살펴보겠습니다.
@@ -192,8 +188,3 @@ foreach (var file in files)
 
 - [docx를 markdown으로 변환 – Aspose.Words로 수식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

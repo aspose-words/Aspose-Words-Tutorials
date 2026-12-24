@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felder im Dokument konvertieren
 
 ## Einführung
@@ -98,14 +92,3 @@ Absolut! Aspose.Words für .NET bietet zahlreiche Funktionen zur Automatisierung
 
 ### Wo finde ich weitere Tutorials und Beispiele für Aspose.Words für .NET?
 Weitere Tutorials und Beispiele finden Sie im [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

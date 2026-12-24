@@ -53,10 +53,6 @@ title: Mengonversi Word ke PDF yang Aksesibel dengan Aspose.Words – Panduan Le
 url: /id/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Word ke PDF yang Aksesibel – Tutorial Lengkap Aspose.Words
 
 Butuh **mengonversi Word ke PDF yang aksesibel**? Anda tidak sendirian. Banyak pengembang berjuang mengubah `.docx` menjadi PDF yang memenuhi standar aksesibilitas PDF/UA‑2 yang ketat, terutama ketika hasilnya harus lolos audit otomatis. Dalam panduan ini, kami akan membahas solusi bersih end‑to‑end yang melakukan hal itu—menggunakan Aspose.Words untuk .NET, sebuah pustaka teruji yang menangani pekerjaan berat untuk Anda.
@@ -239,15 +235,8 @@ Tip ini menjaga **pipeline aksesibilitas dokumen** Anda tetap kuat, bahkan ketik
 
 Kadang‑kadang Anda perlu menandai paragraf tertentu sebagai *catatan* untuk teknologi bantu. Berikut cara cepat menyuntikkan tag kustom sebelum menyimpan:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

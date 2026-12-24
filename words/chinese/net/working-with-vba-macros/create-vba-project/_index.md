@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中创建 Vba 项目
-
 
 ## 介绍
 
@@ -146,14 +139,3 @@ VBA 模块可以有多种类型，例如过程模块（用于函数和子程序�
 
 ### 我可以在哪里购买 Aspose.Words for .NET？  
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

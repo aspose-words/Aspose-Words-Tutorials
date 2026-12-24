@@ -34,10 +34,6 @@ title: Πώς να υπογράψετε ψηφιακά ένα έγγραφο Wor
 url: /el/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπογράψετε ψηφιακά ένα έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε **ψηφιακή υπογραφή εγγράφου Word** σε μια εφαρμογή Java, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να προσθέσετε μια **ψηφιακή υπογραφή για αρχείο Word** και με ασφάλεια **να προσθέσετε ψηφιακή υπογραφή σε docx** χρησιμοποιώντας το GroupDocs.Signature (ή μια παρόμοια βιβλιοθήκη).  
@@ -270,8 +266,3 @@ public class WordSigner {
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

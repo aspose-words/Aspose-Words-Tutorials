@@ -22,10 +22,6 @@ title: วิธีบันทึก docx เป็น txt – แปลง doc
 url: /th/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ docx เป็น txt – คู่มือ C# อย่างครบถ้วน
 
 เคยสงสัย **วิธีบันทึกไฟล์ docx** ให้เป็นข้อความธรรมดาโดยยังคงสมการที่ฝังอยู่ในรูปแบบ LaTeX ไว้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อต้องการวิธีที่รวดเร็วและโปรแกรมเมติกเพื่อแปลงเอกสาร Word เป็นไฟล์ `.txt` **และ**รักษาเครื่องหมายคณิตศาสตร์ไว้สำหรับการประมวลผลต่อไป  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

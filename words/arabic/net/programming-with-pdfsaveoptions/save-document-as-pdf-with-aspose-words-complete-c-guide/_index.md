@@ -22,10 +22,6 @@ title: حفظ المستند كملف PDF باستخدام Aspose.Words – دل
 url: /ar/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF باستخدام Aspose.Words – دليل C# الكامل
 
 هل احتجت يومًا إلى **حفظ المستند كملف PDF** لكنك لم تكن متأكدًا من كيفية الحفاظ على كل الخطوط؟ لست وحدك. في العديد من مشاريع المؤسسات، ملفات Word التي نستلمها تشير إلى خطوط غير مثبتة على الخادم، وتقوم عملية التحويل باستبدالها بصمت.
@@ -210,8 +206,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 لتلخيص ذلك في جملة واحدة: *حمّل ملف Word، أرفق مجموعة تحذيرات، احفظ كملف PDF، ثم مرّ على التحذيرات لتسجيل أي استبدالات للخطوط.*  
 
 إذا كنت تبحث عن **تحويل Word إلى PDF** في سياقات أخرى، فكر في استكشاف الخيارات المتقدمة في Aspose.Words مثل `PdfSaveOptions` لضغط الصور، امتثال PDF/A، أو التوقيعات الرقمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

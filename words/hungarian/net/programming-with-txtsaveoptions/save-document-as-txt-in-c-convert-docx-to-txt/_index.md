@@ -24,14 +24,6 @@ title: Dokumentum mentése TXT-ként C#-ban – DOCX konvertálása TXT-be
 url: /hu/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-docx-to-txt/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT-ként C#-ban – DOCX konvertálása TXT-be
 
 Valaha is szükséged volt **save document as txt** műveletre, de a forrásod egy Word fájl? Nem vagy egyedül. Sok automatizálási folyamatban DOCX jelentéseket kapunk, miközben a downstream rendszerek csak a sima szöveget értik. A jó hír? Néhány C# sorral **convert docx to txt** végezhetsz, megőrizheted a Unicode karaktereket, és még az Office Math-ot is olvasható szimbólumokként exportálhatod – mindezt anélkül, hogy elhagynád az IDE-t.
@@ -205,8 +197,3 @@ Ezek mind a **save document as txt** alapgondolatára épülnek, miközben bőv�
 **In a nutshell:** Most már tudod, hogyan *save document as txt* C#-ban, hogyan *convert docx to txt*, a helyes módot a *set encoding*-re, és a leggyorsabb módszert a *export math*-ra plain textként. Helyezd be a kódot a projektedbe, finomítsd a beállításokat a környezetedhez, és profi módon fogsz plain‑text exportokkal dolgozni.
 
 Van kérdésed vagy egy makacs DOCX, ami nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

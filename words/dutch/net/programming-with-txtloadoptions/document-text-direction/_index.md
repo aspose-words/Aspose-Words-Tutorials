@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenttekstrichting
 
 ## Invoering
@@ -114,14 +108,3 @@ Voor documenten met gemengde tekstrichtingen moet u de opmaak mogelijk per aline
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?
 
 Voor meer details, bekijk de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/)U kunt ook aanvullende bronnen bekijken, zoals [Downloadlink](https://releases.aspose.com/words/net/), [Kopen](https://purchase.aspose.com/buy), [Gratis proefperiode](https://releases.aspose.com/), [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/), En [Steun](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

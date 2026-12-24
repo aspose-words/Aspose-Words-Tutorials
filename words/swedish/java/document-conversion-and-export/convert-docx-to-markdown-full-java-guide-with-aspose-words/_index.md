@@ -52,10 +52,6 @@ title: Hur man ställer in upplösning när man konverterar docx till markdown
 url: /sv/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in upplösning vid konvertering av docx till markdown
 
 Har du någonsin behövt **konvertera docx till markdown** men varit osäker på vilket bibliotek som kan hantera ekvationer, bilder och formatering utan huvudvärk? Du är inte ensam. I många projekt—statiska webbplatsgeneratorer, dokumentations‑pipelines eller helt enkelt att flytta innehåll till ett versionskontroll‑vänligt format—är det en vanlig krav att omvandla en Word‑fil till ren Markdown.
@@ -251,11 +247,3 @@ A: LaTeX‑export för Office Math har stöd sedan version 22.9; den senaste 24.
 - [How To Convert Docx To Markdown Using Aspose Words For Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Convert Docx To Markdown Export Math Equations To Latex With](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Convert Docx To Markdown Java Guide With Image Extraction](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

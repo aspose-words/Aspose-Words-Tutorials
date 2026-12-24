@@ -22,10 +22,6 @@ title: Skapa ett tomt ord med skugga i Java – Fullständig guide
 url: /sv/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word‑dokument med skugga i Java – Fullständig guide
 
 Har du någonsin behövt **create blank word**‑filer från kod och få dem att se lite snyggare ut? Du är inte ensam. I många rapporterings‑ eller mallgenereringsprojekt är det första du gör att skapa ett tomt Word‑dokument, och sedan lägga till en form med en skugga för att ge det en polerad känsla.  
@@ -178,8 +174,3 @@ Vi började med att **create blank word** med `new Document()`, sedan infogade e
 - **Utforska andra formateringsalternativ** som linjestil, fyllningsfärg eller gradientfyllningar — Aspose.Words erbjuder ett rikt API för alla dessa.
 
 Känn dig fri att justera blur‑radien, offset eller färger tills skuggan känns helt rätt för ditt dokuments designspråk. Lycka till med kodandet, och må dina genererade Word‑filer alltid se lite mer polerade ut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Очистка неиспользуемых стилей и списков
 
 ## Введение
@@ -108,15 +102,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти дополнительную информацию и поддержку?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/words/net/) и получите поддержку от [Форум Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

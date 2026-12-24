@@ -57,10 +57,6 @@ title: 使用 Aspose.Words 在 Word 中创建饼图
 url: /zh/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中创建饼图
 
 如果您需要 **create pie chart in Word**，本指南将向您展示从 C# 直接生成专业外观图表的确切步骤。您还将学习如何 **add leader lines to chart**，以提升标签可读性，并了解如何将图表嵌入 Word 文档中。
@@ -261,8 +257,3 @@ lic.SetLicense("Aspose.Words.lic");
 - [如何使用 Aspose.Words 在 Word 文档中创建饼图](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [使用 Aspose.Words 创建饼图 Word 文档](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [如何使用 Java 向 Word 文档添加饼图](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

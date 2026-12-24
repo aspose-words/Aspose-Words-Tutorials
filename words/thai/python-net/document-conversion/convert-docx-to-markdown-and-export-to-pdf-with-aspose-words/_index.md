@@ -33,10 +33,6 @@ title: แปลง docx เป็น markdown และส่งออกเป
 url: /th/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown และส่งออกเป็น PDF ด้วย Aspose.Words
 
 หากคุณต้องการ **convert docx to markdown** Aspose.Words สำหรับ Python ทำให้กระบวนการทั้งหมดเป็นบรรทัดเดียว คู่มือฉบับนี้จะแสดงวิธีโหลดไฟล์ DOCX, กู้คืนไฟล์หากเสียหาย, ส่งออกสมการ Office Math ทั้งหมดเป็น LaTeX, และสุดท้ายสร้าง PDF พร้อมการจัดการรูปร่างที่เหมาะสม
@@ -207,8 +203,3 @@ if shape is not None:
 
 - [แปลง DOCX เป็น Markdown – คู่มือฉบับสมบูรณ์โดยใช้ Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [แปลง docx เป็น markdown และดึงรูปภาพด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

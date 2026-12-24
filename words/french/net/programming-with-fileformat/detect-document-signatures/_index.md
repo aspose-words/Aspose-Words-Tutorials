@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter la signature numérique sur un document Word
 
 ## Introduction
@@ -112,15 +106,3 @@ Vous trouverez une documentation complète sur le site [Page de documentation d'
 ### Puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 
 Oui, vous pouvez obtenir de l'aide auprès du [Forum d'assistance Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fontes, pastas, sistema e pasta personalizada
 
 ## Introdução
@@ -119,14 +113,3 @@ Aspose.Words suporta vários formatos, incluindo DOCX, PDF, HTML e muito mais.
 ### Como lidar com notificações de substituição de fonte?
 
 Você pode manipular notificações de substituição de fonte usando o `FontSettings` classe `FontSubstitutionWarning` evento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

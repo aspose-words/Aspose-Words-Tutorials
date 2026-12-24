@@ -61,10 +61,6 @@ title: Word egyenletek LaTeX-be exportálása az Aspose.Words segítségével �
 url: /hu/python/document-conversion/export-word-equations-latex-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word egyenletek LaTeX exportálása Aspose.Words segítségével – lépésről‑lépésre útmutató
 
 Ha **export word equations latex**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Emellett megtanulod, hogyan **convert word math latex**, és hogyan nyerheted ki minden egyenlet alapul szolgáló LaTeX ábrázolását egy Word fájlban.
@@ -214,8 +210,3 @@ Nyugodtan kísérletezz a beállításokkal, és integráld a szkriptet a dokume
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [DOCX mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑val](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

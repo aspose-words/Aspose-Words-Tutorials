@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 CHM 파일 로드
 
 ## 소개
@@ -130,15 +124,3 @@ doc.Save(outputPath);
 ### Aspose.Words for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 방문할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/words/net/) 더 자세한 정보와 예를 보려면 클릭하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

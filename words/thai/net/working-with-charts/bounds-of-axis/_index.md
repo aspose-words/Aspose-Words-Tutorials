@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารด้วยแผนภูมิโดยใช้ Aspose.Words
 
 บทช่วยสอนนี้สาธิตวิธีการสร้างเอกสาร Word ที่มีแผนภูมิโดยใช้ Aspose.Words สำหรับ .NET คุณจะได้เรียนรู้การแทรกแผนภูมิคอลัมน์ การล้างชุดข้อมูลที่มีอยู่ การเพิ่มข้อมูลใหม่ และการกำหนดขอบเขตแกน Y ด้วยคำแนะนำทีละขั้นตอน รวมถึงการเริ่มต้น การจัดการข้อมูล และการบันทึกเอกสารเป็นไฟล์ DOCX คู่มือนี้จะทำให้การทำงานกับแผนภูมิใน Aspose.Words สำหรับ .NET ง่ายขึ้น ไม่ว่าคุณจะกำลังพัฒนารายงานระดับมืออาชีพหรือการแสดงภาพข้อมูลแบบไดนามิก ตัวอย่างนี้จะช่วยให้คุณเริ่มต้นได้อย่างง่ายดาย
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 1. ดาวน์โหลด Aspose.Words สำหรับ .NET  
@@ -48,12 +36,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

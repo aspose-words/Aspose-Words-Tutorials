@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava maker VBA v dokumentu Word
 
 ## Zavedení
@@ -138,14 +132,3 @@ Pokud uložíte dokument Wordu s makry VBA bez jejich povolení, makra se nespus
 
 ### Kde si mohu koupit Aspose.Words pro .NET?  
 Aspose.Words pro .NET si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

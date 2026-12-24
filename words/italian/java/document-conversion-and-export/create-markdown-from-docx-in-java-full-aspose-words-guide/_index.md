@@ -51,10 +51,6 @@ title: Crea markdown da docx in Java – guida completa di Aspose.Words
 url: /it/java/document-conversion-and-export/create-markdown-from-docx-in-java-full-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea markdown da docx in Java – guida completa Aspose.Words
 
 Se hai bisogno di **creare markdown da docx** rapidamente, questo tutorial ti mostra esattamente come. Vedrai un esempio completo e eseguibile che converte un documento Word in Markdown preservando le tabelle come elementi HTML `<table>`. Alla fine, comprenderai come **convertire docx in markdown**, controllare l'esportazione delle tabelle e integrare la soluzione in qualsiasi progetto Java.
@@ -222,8 +218,3 @@ Sentiti libero di sperimentare con funzionalità aggiuntive di Aspose.Words—co
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

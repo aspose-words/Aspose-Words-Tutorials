@@ -24,10 +24,6 @@ title: Word को PNG में बदलते समय रिज़ॉल्
 url: /hi/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PNG में बदलते समय रिज़ॉल्यूशन कैसे सेट करें – पूर्ण गाइड
 
 क्या आपने कभी PNG निर्यात के लिए **रिज़ॉल्यूशन कैसे सेट करें** के बारे में सोचा है और धुंधली छवि मिल गई? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम Aspose.Words for .NET का उपयोग करके **convert word to png** को क्रिस्टल‑क्लियर क्वालिटी के साथ करने के सटीक चरणों को दिखाएंगे।  
@@ -252,8 +248,3 @@ dotnet run
 इस गाइड में हमने PNG निर्यात के लिए **how to set resolution** का उत्तर दिया, एक पूर्ण **convert word to png** वर्कफ़्लो दिखाया, और **Grid** लेआउट का उपयोग करके **export word as image** दिखाया। चाहे आप दस्तावेज़ प्रीव्यू सर्विस बना रहे हों, ऑटोमेटेड रिपोर्टिंग पाइपलाइन, या सिर्फ Word फ़ाइल की त्वरित स्क्रीनशॉट चाहिए, ऊपर के चरण DPI, लेआउट और फॉर्मेट पर पूर्ण नियंत्रण देते हैं।  
 
 अगली चुनौती के लिए तैयार हैं? बड़े बैच जॉब्स के लिए समानांतर थ्रेड्स में **convert docx to image** आज़माएँ, या विभिन्न `PageLayout` विकल्पों जैसे `SinglePage` और `Flow` के साथ प्रयोग करें। आप इसे ASP.NET Core API में भी इंटीग्रेट कर सकते हैं ताकि उपयोगकर्ता DOCX अपलोड करके तुरंत
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

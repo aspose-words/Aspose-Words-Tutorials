@@ -23,10 +23,6 @@ title: นำเอฟเฟกต์เงาไปใช้กับรูป�
 url: /th/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเอฟเฟกต์เงาให้กับรูปร่างใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **apply shadow effect to a shape in C#** คุณมาถูกที่แล้ว เคยสงสัยไหมว่า *add shadow to shape* อย่างไรโดยไม่ต้องค้นหาเอกสารที่ไม่มีที่สิ้นสุด? บทแนะนำนี้ให้โซลูชันพร้อมใช้งาน อธิบายว่าทำไมแต่ละบรรทัดจึงสำคัญ และแสดงวิธีปรับความโปร่งแสงและสีเพื่อให้เงาแสดงผลตามที่คุณต้องการ
@@ -239,8 +235,3 @@ class ShadowDemo
 ## สรุป
 
 คุณเพิ่งเรียนรู้วิธี **apply shadow effect** ให้กับรูปร่างใน C# ด้วย Aspose.Words และตอนนี้คุณรู้วิธี **add shadow to shape**, **change shadow transparency**, และ **how to change shadow color** ตัวอย่างเต็มแสดงกระบวนการทำงานที่เป็นประโยชน์ พร้อมอธิบายเหตุผลเบื้องหลังแต่ละ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

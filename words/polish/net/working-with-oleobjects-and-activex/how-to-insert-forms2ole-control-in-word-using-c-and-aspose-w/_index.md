@@ -35,10 +35,6 @@ title: Jak wstawić kontrolkę Forms2Ole w Wordzie przy użyciu C# i Aspose.Word
 url: /pl/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić kontrolkę Forms2Ole w Wordzie przy użyciu C# i Aspose.Words
 
 Jeśli potrzebujesz **wstawić kontrolkę Forms2Ole w Wordzie**, ten tutorial pokazuje dokładnie, jak to zrobić w C#. Niezależnie od tego, czy tworzysz szablon do wypełniania, czy automatyzujesz tworzenie formularzy, poniższe rozwiązanie pozwala programowo dodać przycisk polecenia.
@@ -207,8 +203,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wstawić przycisk polecenia OLE w dokumencie Word przy użyciu C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [jak dodać kontrolkę ActiveX w Wordzie przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Dodaj przycisk polecenia do dokumentu Word przy użyciu Aspose.Words – kompletny przewodnik](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

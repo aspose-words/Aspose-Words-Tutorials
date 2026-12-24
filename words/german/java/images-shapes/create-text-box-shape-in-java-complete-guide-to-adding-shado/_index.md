@@ -66,10 +66,6 @@ title: Textfeldform in Java erstellen – Vollständiger Leitfaden zum Hinzufüg
 url: /de/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textfeldform in Java erstellen – Vollständige Anleitung zum Hinzufügen von Schatten
 
 Haben Sie sich jemals gefragt, wie man **create text box shape** in Java erstellt und ihm einen eleganten Drop‑Shadow verleiht? Sie sind nicht allein. Egal, ob Sie Berichte erstellen, Marketing‑Flyer gestalten oder einfach nur mit der Dokumentgestaltung experimentieren, ein schattiertes Textfeld kann Ihre Ausgabe deutlich professioneller wirken lassen.
@@ -277,8 +273,3 @@ Wir haben gerade ein vollständiges, End‑zu‑Ende‑Beispiel durchgegangen, d
 ## Was sollten Sie als Nächstes lernen?
 
 - [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

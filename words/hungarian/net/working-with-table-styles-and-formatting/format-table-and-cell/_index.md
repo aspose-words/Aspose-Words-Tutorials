@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentum létrehozása egyéni táblázatszegélyekkel és árnyékolással
 
 Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET egy Word-dokumentum létrehozása, amely egy táblázatot tartalmaz testreszabott szegéllyel és árnyékolási stílusokkal a celláihoz. Megtanulod, hogyan inicializálj egy dokumentumot, hogyan állítsd be a táblázat szegélyeit, hogyan alkalmazz háttérszíneket az egyes cellákra, és hogyan mentsd el a dokumentumot DOCX formátumban.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Aspose.Words letöltése .NET-hez: Látogassa meg a [Aspose weboldal](https://www.aspose.com) és töltse le az Aspose.Words for .NET legújabb verzióját.
 2. Hivatkozás hozzáadása: A .NET projektedben adj hozzá egy hivatkozást az Aspose.Words DLL fájlhoz.
@@ -43,12 +31,3 @@ Ez a példa bemutatja, hogyan használható az Aspose.Words for .NET egy Word-do
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

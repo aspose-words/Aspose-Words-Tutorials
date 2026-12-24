@@ -58,10 +58,6 @@ title: 如何在 Word 中保存 PNG – 完整的逐步指南
 url: /zh/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 保存 PNG – 完整分步指南
 
 是否曾想过 **如何直接从 Word 文档保存 PNG**，而不必使用第三方转换工具？你并不是唯一有此需求的人。在许多项目中——比如自动化报告生成或批量处理合同——你需要一种可靠的方法将 `.docx` 文件转换为清晰的 PNG 图像。好消息是，只需几行 Java 代码和 Aspose.Words，你就可以 **将 Word 转换为 PNG**，精准选择想要的页面，甚至以 **水平条带布局** 输出。
@@ -223,8 +219,3 @@ PNG 本身支持 alpha 通道，Word 中的透明形状在输出时会保持透�
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

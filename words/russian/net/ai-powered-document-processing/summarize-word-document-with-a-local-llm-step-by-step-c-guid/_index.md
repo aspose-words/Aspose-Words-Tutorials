@@ -26,10 +26,6 @@ title: Резюмировать документ Word с помощью лока
 url: /ru/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводка Word‑документа с помощью локального LLM – Полный учебник на C#
 
 Когда‑нибудь вам нужно было **summarize word document** автоматически, но ваша организация отказывается отправлять данные в облако? Вы не одиноки. Во многих регулируемых средах единственный безопасный способ — **run LLM locally** и позволить ему выполнять тяжёлую работу на‑premises. Этот учебник покажет вам, как именно **connect to local llm**, загрузить файл Word в Aspose.Words и **generate document summary** за несколько строк C#.
@@ -223,8 +219,3 @@ doc.Save("output_with_summary.docx");
 Следующие шаги? Попробуйте заменить вызов `Summarize` на `ExtractKeyPhrases` или `TranslateDocument` — оба доступны в `DocumentAI`. Можно также поэкспериментировать с разными LLM (например, `phi‑3`, `gemma‑2b`) для сравнения качества и задержки. Схема остаётся той же: загрузить, подключить, вызвать и потребить.
 
 Счастливого кодинга, делитесь опытом или задавайте дополнительные вопросы в комментариях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

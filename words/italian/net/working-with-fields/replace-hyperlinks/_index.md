@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci collegamenti ipertestuali
 
 ## Introduzione
@@ -101,13 +95,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.asp
 
 ### Quali opzioni di supporto sono disponibili per Aspose.Words per .NET?
 Puoi ottenere supporto dalla comunità o inviare domande su [Forum di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

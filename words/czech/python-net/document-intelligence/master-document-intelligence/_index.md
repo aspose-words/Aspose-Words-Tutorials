@@ -7,12 +7,7 @@ weight: 10
 url: /cs/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládněte inteligenci dokumentů
-
 
 ## Pochopení Intelligence dokumentů
 
@@ -308,10 +303,3 @@ Uživatelé mohou využívat Python NLP knihovny, jako je spaCy, v kombinaci s A
 
 ### Mohou být algoritmy strojového učení použity s Aspose.Words pro klasifikaci dokumentů?
 Ano, uživatelé mohou používat algoritmy strojového učení, jako jsou ty, které poskytuje scikit-learn, ve spojení s Aspose.Words k klasifikaci dokumentů na základě jejich obsahu, což pomáhá organizovat a kategorizovat velká úložiště dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

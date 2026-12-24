@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage de documents dans Aspose.Words pour Java
-
 
 ## Introduction au formatage de documents dans Aspose.Words pour Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Conclusion
 
 Dans cet article, nous avons exploré divers aspects de la mise en forme de documents dans Aspose.Words pour Java. Grâce à ces informations, vous pourrez créer des documents parfaitement mis en forme pour vos applications Java. N'oubliez pas de consulter le [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/) pour des conseils plus approfondis.
@@ -190,14 +182,3 @@ Oui, Aspose.Words pour Java fournit un excellent support pour la création et le
 ### Comment puis-je optimiser l’espacement des paragraphes pour un texte asiatique ?
 
 Vous pouvez affiner l'espacement des paragraphes pour le texte asiatique en ajustant les paramètres appropriés dans Aspose.Words pour Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

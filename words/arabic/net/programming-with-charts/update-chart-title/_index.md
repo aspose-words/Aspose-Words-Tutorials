@@ -64,23 +64,11 @@ og_description: تعلّم كيفية تعيين عنوان مخطط مخصص و
 og_image_alt: دليل يُظهر الشيفرة التي تُحدّث عنوان المخطط وتبدّل وسيلة الإيضاح في مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث عنوان المخطط وتبديل إظهار وسيلة الإيضاح في Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية تعديل مخطط داخل مستند Word برمجيًا باستخدام Aspose.Words for .NET. ستتعلم كيفية إدراج مخطط عمودي، استبدال عنوانه بالنص المزوّد من قبل المستخدم، والتحكم في إظهار وسيلة الإيضاح وتراكبها بناءً على تفضيلات المستخدم. تسمح لك هذه الخطوات بتخصيص عرض المخطط ديناميكيًا دون تحرير يدوي.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: نعم—`InsertChart` تُعيد كائن `Shape` يجب أن يحتوي ع�
 
 **Q: هل يمكنني وضع وسيلة الإيضاح في مكان غير الجانب الأيمن؟**  
 A: بالطبع؛ عيّن أي قيمة من تعداد `LegendPosition` (مثل `LegendPosition.Top` أو `LegendPosition.Bottom` أو `LegendPosition.Left`) إلى `chartLegend.Position` لإعادة تموضع وسيلة الإيضاح حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

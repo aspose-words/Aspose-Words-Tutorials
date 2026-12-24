@@ -51,10 +51,6 @@ title: 使用 Java 在 Word 中对形状进行分组——完整的逐步指南
 url: /zh/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Java 对形状进行分组 – 完整分步指南
 
 如果你需要 **在 Word 中使用 Java 对形状进行分组**，本指南为你提供完整方案。无论是构建报表生成器还是动态模板引擎，形状分组都能让文档更精致，并将相关图形聚合在一起。
@@ -268,8 +264,3 @@ groupShape.setTop(200);
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

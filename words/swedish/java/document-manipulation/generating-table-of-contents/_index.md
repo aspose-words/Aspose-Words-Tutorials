@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera innehållsförteckning i Aspose.Words för Java
-
 
 ## Introduktion till att generera innehållsförteckningar i Aspose.Words för Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Nu har du en anpassad innehållsförteckning i ditt dokument med justerade tabbstopp för sidnummerjustering.
 
-
 ## Slutsats
 
 I den här handledningen har vi utforskat hur man genererar en innehållsförteckning (TOC) med hjälp av Aspose.Words för Java, ett kraftfullt bibliotek för att arbeta med Word-dokument. En välstrukturerad innehållsförteckning är avgörande för att organisera och navigera i långa dokument, och Aspose.Words tillhandahåller verktygen för att enkelt skapa och anpassa innehållsförteckningar.
@@ -108,14 +100,3 @@ För att inkludera fler nivåer i din innehållsförteckning kan du ändra inneh
 ### Kan jag ändra tabbstoppspositionerna för specifika innehållsförteckningsposter?
 
 Ja, som visas i kodexemplet ovan kan du ändra tabbstoppspositionerna för specifika innehållsförteckningsposter genom att iterera igenom styckena och modifiera tabbstoppen därefter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

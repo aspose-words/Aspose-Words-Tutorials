@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε έναν μορφοποιημένο πίνακα στο Word με το Aspose.Words
 
 Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα έγγραφο του Word που περιέχει έναν μορφοποιημένο πίνακα χρησιμοποιώντας το Aspose.Words για .NET. Θα μάθετε να αρχικοποιείτε ένα νέο έγγραφο, να ρυθμίζετε έναν πίνακα με συγκεκριμένη μορφοποίηση γραμμών και συμπλήρωση και να αποθηκεύετε το έγγραφο σε μια καθορισμένη διαδρομή. Αυτός ο οδηγός είναι ιδανικός για προγραμματιστές που θέλουν να βελτιώσουν τις δυνατότητες δημιουργίας εγγράφων τους με το Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Εγκατάσταση του Aspose.Words για .NET: Χρησιμοποιήστε το NuGet Package Manager για να εγκαταστήσετε το Aspose.Words. Μπορείτε να εκτελέσετε την ακόλουθη εντολή στην Κονσόλα Διαχείρισης Πακέτων:
    ```
@@ -39,12 +27,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

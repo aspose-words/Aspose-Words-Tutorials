@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 - 콘텐츠 제거 방법
 
 문서에서 콘텐츠 제거에서는 Aspose.Words 라이브러리를 사용하여 Word 문서에서 텍스트, 이미지, 표 등의 특정 콘텐츠를 제거하는 방법을 단계별로 안내합니다. Aspose.Words의 검색 및 삭제 기능을 사용하여 문서 조작 프로세스를 간소화하고 작업 자동화를 개선하는 방법을 알아봅니다.
@@ -29,13 +23,3 @@ Word 문서를 조작, 생성, 변환 또는 생성해야 하는 경우, Aspose.
 | [Word 문서에서 바닥글 제거](./remove-footers/) 이 포괄적인 단계별 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서에서 바닥글을 제거하는 방법을 알아보세요. |
 | [Word 문서에서 목차 제거](./remove-table-of-contents/) | Aspose.Words for .NET을 사용하여 Word 문서에서 목차를 제거하는 방법을 알아보세요. |
 | [C#에서 LLM 호출 방법 – 로컬 모델 완전 가이드](./how-to-call-llm-in-c-complete-guide-with-local-model/) | C#에서 로컬 LLM을 호출하고 활용하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

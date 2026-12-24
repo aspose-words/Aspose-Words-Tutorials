@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RTF betöltési beállítások konfigurálása az Aspose.Words for Java-ban
 
 ## Bevezetés az RTF betöltési beállítások konfigurálásába az Aspose.Words for Java-ban
@@ -133,11 +127,3 @@ Most már tudja, **hogyan mentse el az RTF** dokumentumokat az Aspose.Words for 
 **Utolsó frissítés:** 2026-02-22  
 **Tesztelt verzió:** Aspose.Words 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

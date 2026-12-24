@@ -57,10 +57,6 @@ title: Jak utworzyć wykres kołowy w dokumencie Word przy użyciu Aspose.Words
 url: /pl/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy w dokumencie Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **utworzyć wykres kołowy** programowo, Aspose.Words czyni to prostym. W tym samouczku zobaczysz, jak **wstawić wykres do Worda**, skonfigurować serie, **dodać etykiety danych do wykresu kołowego** oraz w końcu **wyświetlić procenty na wykresie kołowym**, aby wizualizacja przekazywała dokładne wartości. Po zakończeniu będziesz mieć kompletny, gotowy do uruchomienia przykład, który możesz wkleić do dowolnego projektu .NET.
@@ -289,8 +285,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

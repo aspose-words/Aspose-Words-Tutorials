@@ -59,10 +59,6 @@ title: 隠し楕円形を含む空白のWord文書を作成する
 url: /ja/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隠し楕円形がある空白のWord文書を作成する
 
 空白の Word 文書に、レイアウトに表示したくない形状を含める必要がある場合、このガイドではその手順を正確に示します。Aspose.Words for .NET を使用すれば、プログラムから楕円形を挿入し、形状を非表示にして文書は視覚的に空のままにしつつ、形状データは保持できます。
@@ -232,8 +228,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

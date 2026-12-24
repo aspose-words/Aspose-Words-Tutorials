@@ -31,10 +31,6 @@ title: Uložení PDF dokumentu s náhradou fontů v C# – Kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PDF dokumentu s náhradou písma v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **uložit dokument PDF** z Word souboru, ale písma vypadají špatně v konečném PDF? Nejste v tom sami – nesoulad písma je častá bolest hlavy, zejména když cílový počítač nemá nainstalovány původní typy písma.  
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložení Wordu jako PDF s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Vložení podmnožiny písem do PDF dokumentu](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Vložení písem do PDF dokumentu](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Tabel dan Tata Letak dalam Dokumen
-
 
 ## Perkenalan
 
@@ -129,14 +122,3 @@ Untuk dokumentasi mendalam dan sumber daya tambahan, kunjungi dokumentasi Aspose
 ## Kesimpulan
 
 Dalam panduan lengkap ini, kami telah menjelajahi seluk-beluk pengelolaan tabel dan tata letak dalam dokumen menggunakan Aspose.Words untuk Java. Dari pembuatan tabel dasar hingga manipulasi tata letak tingkat lanjut, kini Anda memiliki pengetahuan dan contoh kode sumber untuk meningkatkan kemampuan pemrosesan dokumen Anda. Ingatlah bahwa tata letak dokumen yang efektif sangat penting untuk membuat dokumen yang tampak profesional, dan Aspose.Words menyediakan alat untuk mencapainya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

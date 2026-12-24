@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำเตือนการโทรกลับในเอกสาร Word
 
 ## การแนะนำ
@@ -112,14 +106,3 @@ private class DocumentLoadingWarningCallback : IWarningCallback
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 คุณสามารถอ้างอิงได้จาก [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

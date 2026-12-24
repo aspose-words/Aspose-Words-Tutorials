@@ -53,10 +53,6 @@ title: Come modificare il separatore delle note a piè di pagina in Java con Asp
 url: /it/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare il separatore delle note a piè di pagina in Java con Aspose.Words
 
 Se hai bisogno di **modificare il separatore delle note a piè di pagina** in un documento Word, questa guida ti mostra esattamente come farlo in Java. Che tu voglia **cambiare il separatore delle note a piè di pagina** in un trattino, una stella o qualsiasi **parola separatore personalizzata**, i passaggi seguenti coprono tutto ciò di cui hai bisogno.
@@ -262,8 +258,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Inserisci separatore di stile del documento in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Ottieni separatore di stile del paragrafo in documento Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Cách sử dụng IWarningCallback – Phát hiện phông chữ thiếu 
 url: /vi/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng IWarningCallback – Phát Hiện Phông Chữ Thiếu trong Aspose.Words
 
 Việc sử dụng **IWarningCallback** là rất quan trọng khi bạn làm việc với Aspose.Words và cần **phát hiện phông chữ thiếu** trong tệp DOCX. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, có thể sao chép‑dán, cho bạn thấy cách sử dụng IWarningCallback để bắt các cảnh báo thay thế phông chữ, lý do tại sao nó quan trọng, và những việc cần làm sau khi bạn đã thu thập chúng.
@@ -203,8 +199,3 @@ Hãy thử trong dự án của bạn—không còn văn bản rối rắm bí �
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Phát Hiện Phông Chữ trong Aspose.Words – Xử Lý Cảnh Báo & Cài Đặt](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

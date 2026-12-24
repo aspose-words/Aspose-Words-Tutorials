@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med summeringsalternativ
 
 ## Introduktion
@@ -124,14 +118,3 @@ Absolut! Du kan ladda ner en gratis provversion från [här](https://releases.as
 
 ### Vad ska jag göra om jag stöter på problem?
 Om du stöter på några problem eller har frågor, besök [supportforum](https://forum.aspose.com/c/words/8/) för vägledning.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

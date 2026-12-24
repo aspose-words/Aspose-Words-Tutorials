@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Плавающая позиция стола
 
 ## Введение
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTables.FloatingTablePosition.docx");
 ### Поддерживает ли Aspose.Words плавающие таблицы в разных разделах документа?
 
 Да, вы можете размещать плавающие таблицы в разных разделах, открыв нужный раздел и его таблицы в документе.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

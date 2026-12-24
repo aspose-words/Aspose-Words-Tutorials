@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các tùy chọn tải Markdown trong Aspose.Words cho Java
 
 Tìm hiểu cách khai thác sức mạnh của Aspose.Words for Java để quản lý hiệu quả các tài liệu markdown. Hướng dẫn này sẽ chỉ cho bạn cách giữ nguyên các dòng trống và nhận dạng định dạng gạch chân trong các dự án của bạn.
@@ -187,13 +180,3 @@ A5: Đảm bảo tệp giấy phép của bạn được tham chiếu chính xá
 - **Ủng hộ**: [Diễn đàn Aspose để được trợ giúp](https://forum.aspose.com/c/words/10)
 
 Với những hiểu biết sâu sắc và tài nguyên này, bạn đã sẵn sàng để khai thác Aspose.Words for Java trong các dự án markdown-to-Word của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

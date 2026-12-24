@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de table simplifié
-
 
 Aspose.Words pour Java fournit un ensemble complet d'API pour le traitement de tableaux, permettant aux développeurs de créer, manipuler et mettre en forme efficacement des tableaux dans des documents Word. Avec Aspose.Words, les développeurs peuvent facilement ajouter ou supprimer des lignes et des colonnes, fusionner et fractionner des cellules, définir les propriétés des cellules et remplir dynamiquement les tableaux avec des données grâce au publipostage.
 
@@ -29,7 +22,6 @@ Voici quelques-uns des avantages de l’utilisation d’Aspose.Words pour Java p
 * API faciles à utiliser
 * Prise en charge d'une large gamme de formats de documents
 * Hautes performances et évolutivité
-
 
 ## Tutoriels sur le traitement des tables
 
@@ -47,13 +39,3 @@ Apprenez à créer des tableaux et des lignes dans vos documents avec Aspose.Wor
 Maîtrisez l'art de la mise en forme de tableaux dans vos documents grâce à Aspose.Words pour Java. Découvrez des instructions étape par étape et des exemples de code source pour une mise en forme précise de vos tableaux.
 ### [Génération de la table des matières](./table-contents-generation/)
 Apprenez à créer une table des matières dynamique avec Aspose.Words pour Java. Maîtrisez la génération de tables des matières grâce à des instructions étape par étape et des exemples de code source.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

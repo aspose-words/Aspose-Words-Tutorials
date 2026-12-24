@@ -35,10 +35,6 @@ title: Cách khởi tạo DocumentBuilder cho tài liệu mới bằng Aspose.Wo
 url: /vi/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khởi tạo DocumentBuilder cho tài liệu mới bằng Aspose.Words
 
 Nếu bạn cần **khởi tạo DocumentBuilder cho tài liệu mới** trong một dự án Java, hướng dẫn này sẽ cho bạn thấy các bước chính xác. Bạn sẽ thấy cách tạo một tệp Word trống, gắn một nút lệnh ActiveX, và lưu kết quả — tất cả trong một mẫu mã tự chứa duy nhất.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Thêm watermark vào tài liệu bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

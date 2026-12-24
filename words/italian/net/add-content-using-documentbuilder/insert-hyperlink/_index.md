@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci collegamento ipertestuale nel documento Word
 
 ## Introduzione
@@ -131,14 +125,3 @@ IL `InsertHyperlink` Il metodo non convalida gli URL, quindi è importante assic
 ### È possibile rimuovere un collegamento ipertestuale dopo averlo inserito?
 
 Sì, puoi rimuovere un collegamento ipertestuale accedendo a `FieldHyperlink` e chiamando il `Remove` metodo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

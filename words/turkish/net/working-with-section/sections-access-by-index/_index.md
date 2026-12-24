@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bölümlere Dizinle Erişim
-
 
 ## giriiş
 
@@ -148,15 +141,3 @@ Evet, Aspose.Words DOC, DOCX, RTF ve daha fazlası dahil olmak üzere çeşitli 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 
 Ayrıntılı API belgelerini bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

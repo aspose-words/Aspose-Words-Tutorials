@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj nową sekcję do dokumentu Word
 
 Aspose.Words dla .NET ułatwia pracę z dokumentami Worda, zapewniając potężne API do obsługi złożonych struktur dokumentów. Ten samouczek przeprowadzi Cię przez programowe dodawanie nowej sekcji do dokumentu Worda. Korzystanie z `Document` I `DocumentBuilder` klasy, nauczysz się inicjować dokument, dodawać tekst i dołączać nową sekcję. Idealne dla programistów, którzy chcą automatyzować generowanie i manipulację dokumentami Word z precyzją.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/add-section" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji Aspose.Words dla .NET  
 
 1. Pobierz Aspose.Words dla .NET:  
@@ -48,12 +36,3 @@ Aspose.Words dla .NET ułatwia pracę z dokumentami Worda, zapewniając potężn
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

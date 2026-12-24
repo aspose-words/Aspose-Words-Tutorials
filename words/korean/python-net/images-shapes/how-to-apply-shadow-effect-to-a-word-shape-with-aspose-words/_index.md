@@ -36,10 +36,6 @@ title: Aspose.Words를 사용하여 Word 도형에 그림자 효과 적용하는
 url: /ko/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 도형에 그림자 효과 적용하는 방법
 
 Word 문서의 도형에 **그림자 효과를 적용**해야 할 경우, 이 튜토리얼에서 정확한 방법을 보여드립니다. Aspose.Words for Python을 사용하면 **도형에 그림자 추가**, **그림자 색상 설정**, 그리고 **편집된 문서 저장**을 Word를 직접 열지 않고도 수행할 수 있습니다.
@@ -189,8 +185,3 @@ Happy coding!
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

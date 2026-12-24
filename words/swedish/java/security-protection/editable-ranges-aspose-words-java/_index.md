@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar redigerbara områden i skrivskyddade dokument med Aspose.Words för Java
 
 Att skapa redigerbara områden i skrivskyddade dokument är en kraftfull funktion som låter dig skydda känslig information samtidigt som specifika användare eller grupper tillåts göra ändringar. Den här handledningen guidar dig genom implementering och hantering av dessa redigerbara områden med Aspose.Words för Java, och täcker skapande, kapsling, begränsning av redigeringsrättigheter och hantering av undantag.
@@ -189,13 +182,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar redi
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/words/10)
 
 Börja implementera redigerbara intervall i dina dokument idag för att effektivisera redigeringsprocessen för specifika användare eller grupper!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuliervelden werken met eigenschappen
 
 ## Invoering
@@ -130,14 +124,3 @@ Voor ondersteuning kunt u terecht op het Aspose.Words forum [hier](https://forum
 
 ### Waar kan ik de documentatie voor Aspose.Words voor .NET vinden?
 De volledige documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

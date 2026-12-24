@@ -9,12 +9,6 @@ url: /th/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการลบส่วนท้าย (footer) จากเอกสาร Word ด้วย Aspose.Words for Java
 
 ## แนะนำ Aspose.Words for Java
@@ -141,11 +135,3 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 **อัปเดตล่าสุด:** 2026-01-06  
 **ทดสอบกับ:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

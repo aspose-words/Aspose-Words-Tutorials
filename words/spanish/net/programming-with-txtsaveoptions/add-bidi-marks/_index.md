@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar marcas bidireccionales en un documento de Word
 
 ## Introducción
@@ -98,14 +92,3 @@ En el ejemplo, el documento se guarda como archivo de texto. Sin embargo, Aspose
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 Puede explorar más sobre Aspose.Words para .NET a través de [Documentación de Aspose](https://reference.aspose.com/words/net/) y acceder a la [Foro de soporte](https://forum.aspose.com/c/words/8) para obtener ayuda adicional.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

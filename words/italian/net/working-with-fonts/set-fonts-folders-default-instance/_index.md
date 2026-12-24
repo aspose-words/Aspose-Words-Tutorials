@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta istanza predefinita delle cartelle dei caratteri
 
 ## Introduzione
@@ -100,14 +94,3 @@ Impostando il `FontSettings` correttamente e assicurandosi che i font siano disp
 
 ### Cosa succede se un font non viene trovato nella cartella specificata?
 Aspose.Words utilizzerà un font di fallback se il font specificato non viene trovato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

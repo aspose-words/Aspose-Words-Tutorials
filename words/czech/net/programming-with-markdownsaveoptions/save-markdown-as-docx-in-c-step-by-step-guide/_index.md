@@ -51,10 +51,6 @@ title: Uložte markdown jako docx v C# – průvodce krok za krokem
 url: /cs/net/programming-with-markdownsaveoptions/save-markdown-as-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení markdownu jako docx v C# – krok za krokem průvodce
 
 Pokud potřebujete **uložit markdown jako docx** v .NET aplikaci, tento průvodce vám ukáže přesný kód a potřebnou konfiguraci. Ukážeme vám, jak **převést markdown na docx** (Word) pomocí GroupDocs.Viewer, jak zacházet s podtržením a vytvořit čistý soubor DOCX připravený k dalšímu zpracování.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [uložit docx jako markdown – Kompletní C# průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Převod souboru Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

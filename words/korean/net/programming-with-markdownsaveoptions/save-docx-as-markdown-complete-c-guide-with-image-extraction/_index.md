@@ -23,10 +23,6 @@ title: docx를 markdown으로 저장 – 이미지 추출이 포함된 완전 C#
 url: /ko/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – 이미지 추출 포함 완전 C# 가이드
 
 워드 문서에 포함된 그림을 잃지 않고 **docx를 markdown으로 저장**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 Word 콘텐츠를 정적 사이트, 문서 파이프라인, 혹은 헤드리스 CMS에 가져와야 하는데, 기존의 복사‑붙여넣기 방식은 전혀 통하지 않습니다.  
@@ -258,8 +254,3 @@ Aspose.Words는 대부분의 서식(헤딩, 굵게, 리스트, 표)을 보존합
 ---
 
 ![docx를 markdown으로 저장 프로세스를 보여주는 워크플로 다이어그램](https://example.com/placeholder.png "docx를 markdown으로 저장 워크플로")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

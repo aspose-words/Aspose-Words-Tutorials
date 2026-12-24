@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett punktdiagram för ord med Aspose.Words
 
 Aspose.Words för .NET förenklar skapandet och manipuleringen av Word-dokument programmatiskt. Det här exemplet visar hur man infogar ett punktdiagram i ett Word-dokument. Genom att initiera ett dokument med hjälp av `DocumentBuilder` För innehållsskapande och programmatisk infogning av diagramdata kan du effektivt lägga till professionella punktdiagram i dina dokument. Med sitt intuitiva API effektiviserar Aspose.Words dokumentautomation för .NET-utvecklare, vilket sparar tid och ansträngning.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att köra det här exemplet, följ dessa steg:  
 
@@ -49,12 +37,3 @@ För att köra det här exemplet, följ dessa steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

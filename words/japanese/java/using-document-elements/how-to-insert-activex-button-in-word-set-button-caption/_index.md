@@ -31,10 +31,6 @@ title: WordにActiveXボタンを挿入する方法 – ボタンのキャプシ
 url: /ja/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word に ActiveX ボタンを挿入する方法 – ボタンのキャプションを設定する
 
 UI を開かずに **ActiveX** コントロールを Word ファイルに挿入する方法を考えたことはありますか？ あなただけではありません。多くのエンタープライズ アプリでは、マクロを実行するクリック可能なボタンが必要で、プログラムで行うことで何時間も節約できます。このガイドでは、Aspose.Words for Java を使用して **ActiveX** CommandButton を挿入する方法、そしてユーザーが何をクリックすべきか分かるように **ボタンのキャプションを設定する** 方法を詳しく解説します。
@@ -221,8 +217,3 @@ public class ActiveXButtonDemo {
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan Nonaktifkan Substitusi Font
 
 ## Perkenalan
@@ -122,14 +116,3 @@ Ya, Aspose.Words menyediakan metode untuk mencatat dan melacak penggantian font,
 ### Bisakah saya menggunakan metode ini untuk format dokumen lain selain DOCX?
 
 Tentu saja! Aspose.Words mendukung berbagai format, dan Anda dapat menerapkan pengaturan font ini ke format apa pun yang didukung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

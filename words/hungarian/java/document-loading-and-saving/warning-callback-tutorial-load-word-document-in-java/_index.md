@@ -22,10 +22,6 @@ title: Figyelmeztetés visszahívás oktatóanyag – Word dokumentum betöltés
 url: /hu/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – Word dokumentum betöltése Java-ban
 
 Próbált már **.docx** fájlt betölteni Java-ban, csak hogy egy titokzatos figyelmeztetést lásson a hiányzó betűtípusokról? Nem egyedül van. Ebben a **warning callback tutorial**‑ban végigvezetünk egy teljes, azonnal futtatható példán, amely nem csak betölti a Word dokumentumot, hanem rögzíti a betűtípus‑helyettesítési figyelmeztetéseket is, hogy programozottan reagálhasson rájuk.
@@ -225,8 +221,3 @@ Próbálja ki ezeket az ötleteket, és hamarosan látni fogja, milyen erőtelje
 ### Van kérdése?
 
 Nyugodtan hagyjon megjegyzést alább, vagy írjon nekem a GitHub‑on. Boldog kódolást, és legyenek a dokumentumai mindig a várt betűtípusokkal megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

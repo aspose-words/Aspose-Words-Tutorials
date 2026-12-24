@@ -35,10 +35,6 @@ title: πώς να κρύψετε σχήμα στο Word χρησιμοποιώ�
 url: /el/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κρύψετε σχήμα στο Word χρησιμοποιώντας C# – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε **how to hide shape** μέσα σε ένα αρχείο Microsoft Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα σε C#. Θα δείτε πώς να φορτώσετε ένα έγγραφο Word, να εντοπίσετε το πρώτο σχήμα, να ορίσετε την ιδιότητα Hidden και να αποθηκεύσετε το ενημερωμένο αρχείο—όλα με ένα μόνο, εκτελέσιμο παράδειγμα.
@@ -205,8 +201,3 @@ Document saved with the shape hidden.
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

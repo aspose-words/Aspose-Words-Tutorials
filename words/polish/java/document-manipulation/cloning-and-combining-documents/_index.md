@@ -10,12 +10,6 @@ url: /pl/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połącz wiele plików Word przy użyciu Aspose.Words dla Javy
 
 ## Wprowadzenie do klonowania i łączenia dokumentów w Aspose.Words dla Javy
@@ -144,11 +138,3 @@ A: Przetwarzaj każdy dokument w osobnej instancji `Document`, używaj `Document
 **Ostatnia aktualizacja:** 2026-01-01  
 **Testowano z:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

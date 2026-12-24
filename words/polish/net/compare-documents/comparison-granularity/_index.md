@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównanie granularności w dokumencie Word
 
 Poniżej znajduje się przewodnik krok po kroku objaśniający poniższy kod źródłowy w języku C#, który wykorzystuje funkcję porównywania szczegółowości w dokumencie Word programu Aspose.Words dla platformy .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words dla platformy .NET zapewnia trzy poziomy szczegółowości poró
 #### P: Jak mogę interpretować wyniki porównania z uwzględnieniem szczegółowości na poziomie znaków?
 
 A: Przy granularności na poziomie znaku każdy znak w porównywanych dokumentach jest analizowany pod kątem różnic. Wyniki porównania pokażą zmiany na poziomie pojedynczego znaku, w tym dodatki, usunięcia i modyfikacje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

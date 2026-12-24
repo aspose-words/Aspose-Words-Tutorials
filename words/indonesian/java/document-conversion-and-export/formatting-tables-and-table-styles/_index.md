@@ -69,10 +69,6 @@ url: /id/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah batas pada sel tabel menggunakan Aspose.Words untuk Java
 
 ## Pendahuluan
@@ -283,11 +279,3 @@ Anda kini memiliki kotak alat lengkap untuk **mengubah batas** pada sel tabel, m
 - [Tutorial Pemformatan & Gaya Java Aspose.Words - Tingkatkan Dokumen Anda](/words/java/formatting-styles/)
 - [Batas Dokumen Lanjutan dengan Aspose.Words untuk Java: Panduan Komprehensif](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Menambahkan watermark ke dokumen menggunakan Aspose.Words untuk Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

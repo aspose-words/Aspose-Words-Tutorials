@@ -36,10 +36,6 @@ title: Configureer MarkdownSaveOptions voor LaTeX in Python – Aspose.Words‑g
 url: /nl/python/document-options-and-settings/configure-markdownsaveoptions-for-latex-in-python-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MarkdownSaveOptions voor LaTeX in Python – Aspose.Words gids
 
 Als je **MarkdownSaveOptions voor LaTeX moet configureren** bij het converteren van een Word‑document, biedt deze tutorial een complete, kant‑klaar oplossing. Je leert hoe je Word‑vergelijkingen naar LaTeX exporteert, de inhoud opslaat als zowel Markdown‑ als platte‑tekstbestanden, en de meest voorkomende randgevallen afhandelt.
@@ -218,8 +214,3 @@ Als je veel documenten in één batch converteert, hergebruik dan dezelfde `Mark
 Je weet nu hoe je **MarkdownSaveOptions voor LaTeX moet configureren** en **Word‑vergelijkingen naar LaTeX kunt exporteren** met Aspose.Words for Python. De tutorial besprak het laden van een document, het instellen van de LaTeX‑exportmodus voor zowel Markdown‑ als platte‑tekstoutput, en het omgaan met typische valkuilen. Pas deze patronen toe om je documentatie‑pipeline te automatiseren, LaTeX‑klare inhoud te genereren, of te integreren met elk systeem dat Markdown‑ of TXT‑bestanden consumeert.
 
 Veel plezier met coderen, en voel je vrij om te experimenteren met extra opslaan‑opties — zoals beeldverwerking of aangepaste kop‑stijlen — om de output precies af te stemmen op de behoeften van je project.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

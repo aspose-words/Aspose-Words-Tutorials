@@ -38,10 +38,6 @@ title: Spara Word-dokument efter att ha redigerat donutdiagram i Java
 url: /sv/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word-dokument efter redigering av doughnut-diagram i Java
 
 Om du behöver **spara Word-dokument** som innehåller ett anpassat doughnut-diagram, visar den här guiden exakt hur du gör. På bara några rader Java kan du ändra doughnut‑hålet, rotera doughnut‑diagrammet och sedan skriva resultatet tillbaka till disk.
@@ -183,8 +179,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar stapeldiagram med Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hur man sparar dokument som PDF med Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Spara Word med lösenord med Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Schatteneffekt auf eine Form in C# anwenden – Schritt‑für‑Schritt�
 url: /de/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schatteneffekt auf eine Form in C# anwenden – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **einen Schatteneffekt auf eine Form in C# anwenden** müssen, sind Sie hier genau richtig. Haben Sie sich schon einmal gefragt, wie man *einen Schatten zu Form‑Objekten* hinzufügt, ohne endlose Dokumentationen zu durchforsten? Dieses Tutorial liefert Ihnen eine sofort einsatzbereite Lösung, erklärt, warum jede Zeile wichtig ist, und zeigt Ihnen, wie Sie Transparenz und Farbe anpassen, sodass der Schatten exakt so aussieht, wie Sie es sich vorstellen.
@@ -243,8 +239,3 @@ Wenn Sie das gespeicherte Dokument öffnen, sollte die erste Form einen **roten,
 ## Fazit
 
 Sie haben gerade gelernt, wie man **einen Schatteneffekt auf eine Form in C#** mit Aspose.Words anwendet, und Sie wissen jetzt, wie man **einen Schatten zu einer Form hinzufügt**, **die Schatten‑Transparenz ändert** und **die Schattenfarbe ändert**. Das vollständige Beispiel demonstriert einen praxisnahen Workflow und erklärt die Gründe hinter jedem Schritt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

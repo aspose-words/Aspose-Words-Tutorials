@@ -53,10 +53,6 @@ title: वर्ड से PDF/UA अनुरूप फ़ाइल बना�
 url: /hi/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA अनुरूप फ़ाइल बनाएं – पूर्ण निर्यात ट्यूटोरियल
 
 क्या आपको कभी **PDF/UA अनुरूप फ़ाइल** बनाने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी सेटिंग्स बदलनी हैं? आप अकेले नहीं हैं। कई डेवलपर्स को Word दस्तावेज़ को *सुलभ* PDF में बदलते समय समस्या आती है, विशेषकर जब PDF/UA (यूनिवर्सल एक्सेसेबिलिटी) का अनुपालन आवश्यक हो।  
@@ -269,15 +265,9 @@ dotnet run
 
 ![Word दस्तावेज़ से PDF/UA अनुरूप फ़ाइल तक के प्रवाह को दर्शाने वाला आरेख](/images/create-pdf-ua-compliant-file-diagram.png "create pdf/ua compliant file flow diagram")
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
 - [Word से सुलभ PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [C# में सुलभ PDF बनाएं – PDF एक्सेसेबिलिटी ट्यूटोरियल](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

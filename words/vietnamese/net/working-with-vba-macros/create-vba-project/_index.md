@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo dự án Vba trong tài liệu Word
-
 
 ## Giới thiệu
 
@@ -146,14 +139,3 @@ Các mô-đun VBA có thể có nhiều loại khác nhau, chẳng hạn như M�
 
 ### Tôi có thể mua Aspose.Words cho .NET ở đâu?  
 Bạn có thể mua Aspose.Words cho .NET từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

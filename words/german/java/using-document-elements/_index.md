@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Dokumentelementen
-
 
 Wenn Sie Java-Entwickler sind und die Leistungsfähigkeit von Aspose.Words für Java für Ihre Dokumentverarbeitung nutzen möchten, sind Sie hier genau richtig. In diesem Artikel zeigen wir Ihnen die effektive Nutzung von Dokumentelementen mithilfe von Aspose.Words für Java-Tutorials.
 
@@ -146,13 +139,3 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java eine Makro‑Schaltfläche in e
 
 ### [Wie man ein strukturiertes Dokument-Tag in Java mit Aspose.Words erstellt](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Erfahren Sie, wie Sie in Aspose.Words für Java strukturierte Dokument-Tags erstellen und verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

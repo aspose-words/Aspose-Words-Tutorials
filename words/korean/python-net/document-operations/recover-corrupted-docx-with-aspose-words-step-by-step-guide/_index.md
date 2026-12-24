@@ -34,10 +34,6 @@ title: Aspose.Words로 손상된 docx 복구 – 단계별 가이드
 url: /ko/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 docx 복구 – Aspose.Words 단계별 가이드
 
 손상된 **docx** 파일을 복구해야 하는 경우, 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 전송 중에 문서가 손상되었거나, 불안정한 편집기에서 저장되었거나, 충돌로 인해 파일이 잘려 나갔을 때도 파일을 안전하게 열고 라이브러리가 자동 복구를 시도하도록 할 수 있습니다.
@@ -267,8 +263,3 @@ Missing images  : False
 
 - [docx 복구 방법 – 복구 모드 설정 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Aspose.Words로 손상된 docx 복구 – 복구 모드와 로드 옵션 설정](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

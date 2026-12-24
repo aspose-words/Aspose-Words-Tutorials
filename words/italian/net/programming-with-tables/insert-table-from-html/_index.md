@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci tabella da HTML
 
 ## Introduzione
@@ -107,14 +101,3 @@ Aspose.Words per .NET gestisce automaticamente le tabelle di grandi dimensioni, 
 
 ### Posso utilizzare Aspose.Words per .NET in un'applicazione web?
 Sì, Aspose.Words per .NET può essere utilizzato sia nelle applicazioni desktop che web, il che lo rende uno strumento versatile per la manipolazione dei documenti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

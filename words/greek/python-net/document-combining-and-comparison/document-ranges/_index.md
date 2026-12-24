@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλοήγηση σε εύρη εγγράφων για ακριβή επεξεργασία
-
 
 ## Εισαγωγή
 
@@ -159,14 +152,3 @@ pip install aspose-words
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση του Aspose.Words για Python;
 
 Για λεπτομερή τεκμηρίωση και αναφορές, επισκεφθείτε την ιστοσελίδα [εδώ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

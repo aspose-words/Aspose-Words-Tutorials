@@ -65,10 +65,6 @@ title: Word opslaan als Markdown – Complete gids voor het converteren van DOCX
 url: /nl/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als Markdown – Complete gids voor het converteren van DOCX naar Markdown
 
 Heb je je ooit afgevraagd hoe je **Word als markdown kunt opslaan** zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars moeten een .docx‑bestand nemen—misschien een technische specificatie of een marketing‑brief—en dit omzetten naar schone markdown voor statische sites, documentatie‑pijplijnen of versie‑gecontroleerde blogs. Het goede nieuws? Met een paar regels Java en Aspose.Words kun je **docx naar markdown converteren**, de beeldkwaliteit regelen en je vergelijkingen er scherp uit laten zien.
@@ -279,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Word naar Markdown converteren in C# – Volledige gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [docx opslaan als markdown – Volledige C#‑gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

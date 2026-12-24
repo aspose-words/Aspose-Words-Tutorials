@@ -57,10 +57,6 @@ title: Tạo PDF có khả năng truy cập từ Word bằng Aspose.Words cho Py
 url: /vi/python/document-conversion/create-accessible-pdf-from-word-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có khả năng truy cập từ Word bằng Aspose.Words cho Python
 
 Nếu bạn cần **tạo PDF có khả năng truy cập** từ tài liệu Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc, bạn sẽ biết cách *làm cho PDF có khả năng truy cập* và tạo ra một tệp tuân thủ PDF/UA chỉ trong vài dòng mã Python.
@@ -252,8 +248,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
 - [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
 - [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

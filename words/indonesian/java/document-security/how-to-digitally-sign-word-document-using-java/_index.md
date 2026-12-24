@@ -35,10 +35,6 @@ title: Cara menandatangani dokumen Word secara digital menggunakan Java
 url: /id/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menandatangani dokumen Word secara digital menggunakan Java
 
 Jika Anda perlu **menandatangani dokumen Word secara digital** dalam aplikasi Java, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara menambahkan **digital signature for Word file** dan secara aman **add digital signature to docx** menggunakan GroupDocs.Signature (atau perpustakaan serupa).  
@@ -271,8 +267,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

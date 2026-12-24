@@ -55,10 +55,6 @@ title: Pythonでdocxファイルを復元する方法 – ステップバイス�
 url: /ja/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでdocxファイルを復元する方法 – ステップバイステップガイド
 
 If you need to **docxの復元方法** files that were damaged during transfer or editing, this guide shows you exactly how to do it in Python. By enabling recovery mode and configuring the appropriate LoadOptions, you can open a corrupted document without crashing your application.
@@ -252,8 +248,3 @@ The following tutorials cover closely related topics that build on the technique
 - [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [破損した DOCX の復元と Word を Markdown に変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Aspose.Words で破損した docx を復元 – リカバリーモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

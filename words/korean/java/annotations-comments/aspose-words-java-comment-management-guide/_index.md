@@ -11,12 +11,6 @@ url: /ko/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 Java 주석 추가 방법
 
 Word 문서에서 주석을 프로그래밍으로 관리하는 것은 미로를 헤매는 것처럼 느껴질 수 있습니다. 특히 **how to add comment java**를 깔끔하고 반복 가능한 방식으로 구현해야 할 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Words for Java를 사용하여 주석 추가, 답글 달기, 출력, 삭제, 완료 표시 및 UTC 타임스탬프 추출까지 전체 과정을 단계별로 살펴봅니다. 마지막 섹션에서는 문서를 정리해야 할 때 **how to delete comment replies** 방법도 알려드립니다.
@@ -211,11 +205,3 @@ A: 주석 컬렉션을 순회하면서 속성(작성자, 텍스트, 날짜)을 �
 **마지막 업데이트:** 2025-11-25  
 **테스트 환경:** Aspose.Words for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

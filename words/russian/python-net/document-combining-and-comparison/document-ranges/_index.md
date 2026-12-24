@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Навигация по диапазонам документов для точного редактирования
-
 
 ## Введение
 
@@ -159,14 +152,3 @@ pip install aspose-words
 ### Где я могу получить доступ к документации Aspose.Words для Python?
 
 Подробную документацию и ссылки см. на сайте [здесь](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

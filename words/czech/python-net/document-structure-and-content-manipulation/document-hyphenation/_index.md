@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa dělení slov a toku textu v dokumentech Word
 
 Dělník a tok textu jsou klíčovými aspekty při vytváření profesionálně vypadajících a dobře strukturovaných dokumentů Wordu. Ať už připravujete zprávu, prezentaci nebo jakýkoli jiný typ dokumentu, zajištění plynulého toku textu a správného zpracování dělení slov může výrazně zlepšit čitelnost a estetiku vašeho obsahu. V tomto článku se podíváme na to, jak efektivně spravovat dělení slov a tok textu pomocí rozhraní Aspose.Words pro Python API. Probereme vše od pochopení dělení slov až po jeho programovou implementaci ve vašich dokumentech.
@@ -135,15 +129,3 @@ Abyste předešli vzniku vdov a sirotků, využijte možnosti, které nabízí A
 ### Kde mohu získat přístup k dokumentaci k Aspose.Words pro Python?
 
 Dokumentaci k API naleznete na adrese [https://reference.aspose.com/words/python-net/](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vytvořte vlastní AI model – upravujte odstavce ve Wordu v Javě
 url: /cs/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vlastní AI model – úprava odstavců ve Wordu v Javě
 
 Už jste někdy potřebovali **create custom AI model**, který dokáže vylepšit odstavec v souboru Word? Možná máte šarži smluv, které znějí příliš neformálně, a chtěli byste text učinit formálnějším jedním řádkem kódu. Dobrou zprávou je, že to můžete udělat přesně takto – žádné externí služby, žádná těžká SDK, jen Aspose.Words pro Java a OpenAI‑compatible endpoint.
@@ -222,8 +218,3 @@ Protože nahrazujeme jen `Run` uvnitř stejného objektu `Paragraph`, existujíc
 ## Conclusion
 
 Ukázali jsme vám, jak **create custom AI model** s Aspose.Words, připojit jej k OpenAI‑compatible endpointu a následně **edit paragraph with AI** tak, aby **make text more formal**. Dodržením šesti kroků – definice endpointu, načtení dokumentu, inicializace modelu, získání a úprava odstavce, nahrazení obsahu a uložení souboru – získáte funkční řešení připravené k nasazení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

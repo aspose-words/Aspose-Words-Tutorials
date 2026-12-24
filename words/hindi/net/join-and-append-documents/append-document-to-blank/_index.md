@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को रिक्त स्थान में जोड़ें
 
 ## परिचय
@@ -143,14 +137,3 @@ The `ImportFormatMode.KeepSourceFormatting` यह सुनिश्चित �
 ### यदि संलग्न दस्तावेज़ सही नहीं दिखता है तो मैं इसका निवारण कैसे कर सकता हूँ?
 
 जोड़ने से पहले जाँच लें कि गंतव्य दस्तावेज़ पूरी तरह से खाली है या नहीं। कोई भी बची हुई सामग्री फ़ॉर्मेटिंग संबंधी समस्याएँ पैदा कर सकती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

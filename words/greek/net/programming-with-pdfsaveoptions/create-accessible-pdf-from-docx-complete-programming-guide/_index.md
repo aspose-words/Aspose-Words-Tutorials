@@ -47,10 +47,6 @@ title: Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρ�
 url: /el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Προγραμματισμού
 
 Ποτέ χρειάστηκε να **δημιουργήσετε προσβάσιμο PDF** από ένα αρχείο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις πρέπει να αλλάξετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν η προσβασιμότητα γίνεται απαίτηση. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να μετατρέψετε ένα DOCX σε ένα πλήρως συμμορφωμένο PDF/UA‑2 έγγραφο, και θα μάθετε επίσης πώς να **αποθηκεύσετε το Word ως PDF** και **να κάνετε το PDF προσβάσιμο** χωρίς τρίτους.
@@ -275,8 +271,3 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

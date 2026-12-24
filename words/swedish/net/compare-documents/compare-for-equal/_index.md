@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför för lika i Word-dokument
 
 ## Introduktion
@@ -99,15 +93,3 @@ Du kan spara dokumentet med hjälp av `Save` metod, och revisionerna kommer att 
 
 ### Stöder Aspose.Words för .NET jämförelse på andra språk än engelska?
 Ja, Aspose.Words för .NET stöder dokumentjämförelse på flera språk.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

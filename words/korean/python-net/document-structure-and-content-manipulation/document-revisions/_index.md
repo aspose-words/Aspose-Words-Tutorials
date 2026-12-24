@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 수정 사항 추적 및 검토
-
 
 문서 수정 및 추적은 협업 환경에서 매우 중요한 부분입니다. Aspose.Words for Python은 문서 수정 사항을 효율적으로 추적하고 검토할 수 있는 강력한 도구를 제공합니다. 이 포괄적인 가이드에서는 Aspose.Words for Python을 사용하여 이를 달성하는 방법을 단계별로 살펴보겠습니다. 이 튜토리얼을 마치면 Python 애플리케이션에 수정 사항 추적 기능을 통합하는 방법을 확실히 이해하게 될 것입니다.
 
@@ -131,14 +124,3 @@ Python용 Aspose.Words를 다음에서 다운로드할 수 있습니다. [여기
 ### 프로그래밍 방식으로 수정 사항을 수락하거나 거부하려면 어떻게 해야 합니까?
 
 Aspose.Words의 API 함수를 사용하면 수정 사항 컬렉션을 반복하고 각 수정 사항을 프로그래밍 방식으로 수락하거나 거부할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

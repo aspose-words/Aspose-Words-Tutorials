@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить HTML в документ Word
 
 ## Введение
@@ -116,14 +110,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHtml.docx");
 
 ### Где я могу найти больше руководств и примеров?  
 The [документация](https://reference.aspose.com/words/net/) и [форумы поддержки](https://forum.aspose.com/c/words/8) являются отличным местом для начала поиска более подробных руководств и поддержки сообщества.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

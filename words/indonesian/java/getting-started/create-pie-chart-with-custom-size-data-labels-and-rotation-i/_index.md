@@ -67,10 +67,6 @@ title: Buat diagram lingkaran dengan ukuran khusus, label data, dan rotasi di Ja
 url: /id/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat diagram lingkaran dengan ukuran khusus, label data, dan rotasi di Java
 
 Jika Anda perlu **create pie chart** di Java, panduan ini akan membawa Anda melalui seluruh proses. Anda akan belajar cara **set chart size**, mengaktifkan **show percentages pie chart**, menambahkan **data labels pie chart**, dan **rotate pie chart slice** sehingga irisan pertama dimulai pada sudut 45‑derajat.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [cara menyisipkan diagram lingkaran di Word – tambahkan label data persen](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Cara meledakkan irisan diagram lingkaran di Java – tutorial chart Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Sisipkan Diagram Lingkaran di Java – Meledakkan, Memutar & Menyorot Irisan](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

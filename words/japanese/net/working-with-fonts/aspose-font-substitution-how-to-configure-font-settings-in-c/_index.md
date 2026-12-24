@@ -20,10 +20,6 @@ title: Aspose フォント置換 – C# でフォント設定を構成する方�
 url: /ja/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose フォント置換 – フォント設定の構成 完全ガイド
 
 ドキュメントで、カスタムフォントが突然汎用フォントに置き換わったことはありませんか？それが **aspose font substitution** の働きで、欠落したフォントを最も近いものに置き換えます。便利ですが、*正確に*どのフォントが置き換えられたかを知りたい場合は、ライブラリの警告システムにアクセスし、フォント設定を自分で構成する必要があります。
@@ -240,8 +236,3 @@ Happy coding, and may your documents always render with the right typeface!
 ---  
 
 ![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

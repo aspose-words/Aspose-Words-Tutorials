@@ -23,10 +23,6 @@ title: save word as markdown – Complete Guide with PDF/A‑UA Export
 url: /python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save word as markdown – Complete Guide with PDF/A‑UA Export
 
 Ever needed to **save Word as markdown** but weren’t sure how to keep LaTeX equations and high‑resolution images intact? In this tutorial we’ll show you how to **save Word as markdown** with Aspose.Words for Python, and also cover how to **convert docx to markdown**, **set markdown image resolution**, and **convert Word to PDF/A‑UA**.
@@ -204,8 +200,3 @@ If any of these checks fail, double‑check the `LoadOptions` recovery flag and 
 You now know how to **save Word as markdown** while preserving equations, high‑resolution images, and empty paragraphs, and you also learned to **convert word to pdf** in the PDF/A‑UA format. The same script demonstrates how to **load docx with recovery**, **set markdown image resolution**, and handle edge cases you might encounter in real‑world projects.
 
 Ready for the next step? Try chaining this script into a CI pipeline so every commit of a `.docx` automatically yields fresh markdown and PDF assets. Or experiment with `HtmlSaveOptions` to generate a web‑ready version alongside the markdown. The possibilities are endless—just tweak the options and watch
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

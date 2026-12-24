@@ -55,10 +55,6 @@ title: การสรุปเอกสารด้วย AI ใน C# – ค�
 url: /th/net/ai-powered-document-processing/ai-document-summarization-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสรุปเอกสารด้วย AI ใน C# – คู่มือเต็ม
 
 หากคุณต้องการ **ai document summarization** สำหรับไฟล์ Word, บทแนะนำนี้จะแสดงวิธีทำใน C# ตั้งแต่ต้นจนจบ คุณจะได้เรียนรู้วิธี **load a docx file**, ตั้งค่าตัวเลือกการสรุป, และเรียกใช้ OpenAI หรือ Google เพื่อ **summarize text openai**‑style หรือ **summarize docx google**‑style.
@@ -252,8 +248,3 @@ namespace DocumentSummarizerDemo
 - [ดึงข้อความจากช่วงในเอกสาร Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบถ้วนสำหรับแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

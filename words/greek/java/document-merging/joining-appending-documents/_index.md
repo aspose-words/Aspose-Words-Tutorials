@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεση και Προσάρτηση Εγγράφων
-
 
 ## Εισαγωγή
 
@@ -104,14 +97,3 @@ doc1.save("joined_document.docx");
 ### Χρειάζεται να πληρώσω για άδεια χρήσης του Aspose.Words για Java;
 
 Ναι, το Aspose.Words για Java απαιτεί έγκυρη άδεια χρήσης για εμπορική χρήση. Μπορείτε να αποκτήσετε μια άδεια από τον ιστότοπο της Aspose. [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

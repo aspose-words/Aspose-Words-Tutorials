@@ -55,10 +55,6 @@ title: 如何使用 Python 從 Word 文件建立可存取的 PDF
 url: /zh-hant/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 從 Word 文件建立可存取的 PDF
 
 如果你需要從 Microsoft Word **建立可存取的 PDF** 檔案，本指南會向你展示完整步驟。你將學習如何 **convert docx to pdf**、**save word as pdf**，以及透過一次函式呼叫 **add accessibility to pdf**。
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 - [從 DOCX 建立可存取 PDF – 完整 Aspose 指南](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [建立可存取 PDF – PDF/UA 相容性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

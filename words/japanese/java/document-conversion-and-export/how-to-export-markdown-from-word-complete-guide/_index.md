@@ -21,10 +21,6 @@ title: WordからMarkdownをエクスポートする方法 – 完全ガイド
 url: /ja/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から Markdown をエクスポートする方法 – 完全ガイド
 
 Word 文書から埋め込み画像を失うことなく **markdown をエクスポートする方法** を疑問に思ったことはありませんか？ あなただけではありません。静的サイトジェネレータ、ドキュメンテーションサイト、または GitHub README ファイル用に、クリーンな Markdown ファイルと整理された画像フォルダーが必要なとき、多くの開発者が壁にぶつかります。
@@ -226,8 +222,3 @@ public class Main {
 ---  
 
 ![Word から Markdown をエクスポートする流れ – DOCX から Markdown へ、画像をサブフォルダーに配置するプロセスを示す図](https://example.com/placeholder.png "markdown エクスポート図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

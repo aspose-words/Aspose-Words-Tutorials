@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки шрифта с параметрами загрузки
 
 ## Введение
@@ -101,14 +95,3 @@ Aspose.Words заменит отсутствующий шрифт похожим
 
 ### Могу ли я применить эти настройки шрифтов к нескольким документам одновременно?
 Конечно! Вы можете пройтись по нескольким документам и применить к каждому из них одни и те же настройки шрифта.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

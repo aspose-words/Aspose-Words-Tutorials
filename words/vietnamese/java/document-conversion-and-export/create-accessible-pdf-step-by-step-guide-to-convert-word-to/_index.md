@@ -23,10 +23,6 @@ title: Tạo PDF Truy cập được – Hướng dẫn từng bước chuyển 
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **create accessible PDF** từ một tài liệu Word nhưng không chắc các cài đặt API nào thực sự đảm bảo tuân thủ PDF/UA? Bạn không phải là người duy nhất. Ở nhiều doanh nghiệp, bộ phận pháp lý sẽ từ chối một PDF không được gắn thẻ để truy cập, ngay cả khi bố cục hình ảnh trông hoàn hảo.  
@@ -202,8 +198,3 @@ Có một cách tiếp cận nào bạn muốn chia sẻ? Có thể bạn cần 
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="create accessible pdf example in Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

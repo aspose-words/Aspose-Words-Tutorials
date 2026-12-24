@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpeta de fuentes True Type
 
 ## Introducción
@@ -103,14 +97,3 @@ Sí, Aspose.Words le permite incrustar fuentes en el documento para garantizar l
 
 ### ¿En qué formatos puedo guardar mi documento?
 Aspose.Words admite una variedad de formatos, incluidos PDF, DOCX, HTML y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

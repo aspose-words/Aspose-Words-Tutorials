@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument som OOXML-format i Aspose.Words för Java
-
 
 ## Introduktion till att spara dokument som OOXML-format i Aspose.Words för Java
 
@@ -185,14 +178,3 @@ Ja, du kan ange anpassade egenskaper för ett dokument innan du sparar det i OOX
 ### Vilken är standardkomprimeringsnivån när man sparar ett dokument i OOXML-format?
 
 Standardkomprimeringsnivån när man sparar ett dokument i OOXML-format med Aspose.Words för Java är `NORMAL`Du kan ändra komprimeringsnivån till `SUPER_FAST` eller `MAXIMUM` efter behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

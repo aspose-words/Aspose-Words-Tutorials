@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusión horizontal
 
 ## Introducción
@@ -124,14 +118,3 @@ Puede explorar la documentación detallada [aquí](https://reference.aspose.com/
 
 ### ¿Dónde puedo obtener soporte para Aspose.Words para .NET?
 Para cualquier consulta o problema, puede visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

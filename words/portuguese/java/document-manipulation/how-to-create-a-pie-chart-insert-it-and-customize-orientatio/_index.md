@@ -36,10 +36,6 @@ title: Como criar um gráfico de pizza, inseri‑lo e personalizar a orientaçã
 url: /pt/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um gráfico de pizza, inseri‑lo e personalizar a orientação em Java
 
 Se você precisa **criar um gráfico de pizza** dentro de um documento Word, este guia mostra exatamente como fazer isso. Você verá como **inserir gráfico de pizza**, explodir uma fatia para destaque e **alterar a orientação do gráfico** com uma simples rotação.
@@ -192,8 +188,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Como inserir um gráfico de pizza em um documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Como explodir fatia de pizza em Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: วิธีใช้ Aspose เพื่อทำการแก้ไ�
 url: /th/python/word-automation/how-to-use-aspose-to-automate-grammar-correction-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose เพื่อทำการแก้ไขไวยากรณ์อัตโนมัติใน Python
 
 เคยสงสัย **how to use aspose** ว่าจะทำความสะอาดเอกสารโดยไม่ต้องเปิด Word ด้วยตนเองหรือไม่? คุณไม่ใช่คนเดียว—นักพัฒนามักถามว่า “มีวิธีรันการตรวจสอบไวยากรณ์โดยโปรแกรมและให้ AI แก้ไขข้อผิดพลาดได้หรือไม่?” ข่าวดีคือ Aspose.Words for Python ที่จับคู่กับโมเดล OpenAI สามารถทำได้เช่นนั้น.  
@@ -230,8 +226,3 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 - [สรุป AI & การแปลใน Python: คู่มือ Aspose.Words และ OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
 - [วิธีจัดการตัวแปรเอกสารด้วย Aspose.Words ใน Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

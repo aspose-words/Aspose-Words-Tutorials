@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление и добавление содержимого в документы Word
 
 Aspose.Words для .NET — это мощная библиотека для создания, обработки и преобразования документов Word в приложениях .NET. Этот пример демонстрирует, как добавлять и вставлять содержимое из одного раздела в другой в документе Word. Используя простые и интуитивно понятные API, вы можете легко управлять разделами, объединять содержимое и выполнять сложные задачи по редактированию документов. Независимо от того, создаете ли вы автоматизированные рабочие процессы или пользовательские редакторы документов, Aspose.Words упрощает процесс разработки.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 Чтобы использовать Aspose.Words для .NET, выполните следующие действия:  
@@ -51,16 +39,6 @@ Aspose.Words для .NET — это мощная библиотека для с�
      ```  
    - Для оценки или тестирования вы можете запросить [бесплатная временная лицензия](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

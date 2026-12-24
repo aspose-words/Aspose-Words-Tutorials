@@ -30,10 +30,6 @@ title: Buat PDF yang dapat diakses – Panduan Lengkap dengan Aspose.Words
 url: /id/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # buat pdf yang dapat diakses – Panduan Lengkap dengan Aspose.Words
 
 Pernah membutuhkan untuk **membuat pdf yang dapat diakses** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika PDF mereka harus lulus audit aksesibilitas. Untungnya, dengan Aspose.Words untuk Python Anda dapat **menjadikan pdf dapat diakses** hanya dalam beberapa baris kode, dan Anda juga akan belajar **cara mengatur kepatuhan pdf/ua** dengan benar.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Buat PDF yang Dapat Diakses dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

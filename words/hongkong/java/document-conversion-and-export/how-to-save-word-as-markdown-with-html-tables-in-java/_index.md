@@ -36,10 +36,6 @@ title: 如何在 Java 中將 Word 另存為帶有 HTML 表格的 Markdown
 url: /zh-hant/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 Word 另存為 Markdown（含 HTML 表格）
 
 如果您需要 **將 Word 另存為 Markdown** 並保留複雜的表格，本教學將一步一步示範如何完成。使用 Aspose.Words for Java，您可以 **將 docx 轉換為 markdown** 並 **匯出 word 表格為 html**，讓表格在產生的 markdown 檔案中正確呈現。
@@ -191,8 +187,3 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉換為 Markdown 並另存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [將 Word 轉換為 HTML 並將文件切割成多個 HTML 頁面（Aspose.Words for Java）](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [如何載入 HTML 並另存為 DOCX（使用 Aspose.Words for Java）](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

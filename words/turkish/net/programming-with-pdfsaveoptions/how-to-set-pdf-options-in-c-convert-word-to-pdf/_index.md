@@ -23,10 +23,6 @@ title: C#'ta PDF Seçeneklerini Nasıl Ayarlarsınız – Word'ü PDF'ye Dönü�
 url: /tr/net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF Seçeneklerini Nasıl Ayarlarsınız – Word’ü PDF’e Dönüştürme
 
 Bir Word belgesinin uyumlu, erişilebilir bir PDF olmasını sağlamak için **C#’ta PDF** seçeneklerini nasıl ayarlayacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal uygulamada **Word’ü PDF’e dönüştürmek** gerekir ve sonuç genellikle erişilebilirlik denetimlerinden (PDF/UA‑2) geçmelidir.  
@@ -272,8 +268,3 @@ C: Evet—`Document` formatı otomatik algılar, aynı kod `.doc` dosyaları iç
 **C#’ta PDF** seçeneklerini **Word’ü PDF’e dönüştürmek**, **docx’i PDF’e dışa aktarmak** ve **save word as pdf** işlemi sırasında **erişilebilir PDF oluşturma** sağlamak için ele aldık. Anahtar nokta `PdfSaveOptions.Compliance` özelliğidir; bu olmadan erişilebilirlik uyumu sadece bir hayal olur.  
 
 Artık bu kod parçacığını web servislerine, arka plan işlerine veya masaüstü araçlarına entegre edebilirsiniz. Daha ileri gitmek ister misiniz? OCR katmanları, dijital imzalar eklemek veya birden çok PDF’i birleştirmek gibi konular, bugün inşa ettiğimiz temelin üzerine kurulabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

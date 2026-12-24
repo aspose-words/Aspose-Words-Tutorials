@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج ASKField بدون منشئ المستندات
 
 ## مقدمة
@@ -129,14 +123,3 @@ doc.Save(dataDir + "InsertionChampASKSansDocumentBuilder.docx");
 
 ### هل يمكنني تخصيص نص المطالبة والاستجابة الافتراضية؟
 بالتأكيد! يمكنك تخصيص نص المطالبة والاستجابات الافتراضية لتخصيص حقل "اسأل" بما يتناسب مع احتياجاتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

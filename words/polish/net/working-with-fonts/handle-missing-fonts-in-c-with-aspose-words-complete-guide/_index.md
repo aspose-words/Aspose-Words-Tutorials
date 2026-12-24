@@ -25,10 +25,6 @@ title: Obsługa brakujących czcionek w C# z Aspose.Words – Kompletny przewodn
 url: /pl/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa brakujących czcionek w C# przy użyciu Aspose.Words – Kompletny przewodnik
 
 Czy kiedykolwiek musiałeś **obsługiwać brakujące czcionki** podczas ładowania dokumentu Word w C# i zastanawiałeś się, dlaczego wynik wygląda dziwnie? Nie jesteś jedyny. Gdy plik źródłowy odwołuje się do czcionki, która nie jest zainstalowana na komputerze, Aspose.Words cicho podmienia inną, co może zepsuć układ lub identyfikację wizualną.  
@@ -225,8 +221,3 @@ Teraz wiesz **jak obsługiwać brakujące czcionki** w C# przy użyciu Aspose.Wo
 Od tego momentu możesz zbadać **osadzanie brakujących czcionek** (`FontSettings.SubstitutionSettings`) lub **automatyczne pobieranie ich z firmowego serwera czcionek** — oba są naturalnymi rozszerzeniami wzorca, który właśnie zbudowaliśmy.
 
 Masz więcej pytań dotyczących **ostrzeżeń czcionek Aspose.Words**, **C# LoadOptions** lub **ładowania dokumentów z brakującymi czcionkami**? Zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

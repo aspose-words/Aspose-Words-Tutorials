@@ -53,10 +53,6 @@ title: Nhóm các hình dạng trong Word bằng Java – Hướng dẫn chi ti�
 url: /vi/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm các hình dạng trong Word bằng Java – Hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **nhóm các hình dạng trong Word** bằng Java, hướng dẫn này sẽ giúp bạn. Cho dù bạn đang xây dựng một công cụ tạo báo cáo hay một engine mẫu động, việc nhóm các hình dạng giúp tài liệu của bạn trông chuyên nghiệp và giữ các đồ họa liên quan cùng nhau.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

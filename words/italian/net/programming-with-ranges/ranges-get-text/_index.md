@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervalli Ottieni testo nel documento Word
 
 ## Introduzione
@@ -115,14 +109,3 @@ Puoi trovare la documentazione completa [Qui](https://reference.aspose.com/words
 ### Come posso ottenere supporto per Aspose.Words per .NET?
 
 Per supporto, puoi visitare il forum di Aspose.Words [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

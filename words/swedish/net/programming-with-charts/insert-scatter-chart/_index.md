@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga punktdiagram i Word-dokument
 
 ## Introduktion
@@ -94,14 +88,3 @@ Absolut, du kan uppdatera diagramdata dynamiskt med hjälp av Aspose.Words API-a
 
 ### Var kan jag få ytterligare hjälp eller support för Aspose.Words?
 För ytterligare hjälp, besök [Aspose.Words supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

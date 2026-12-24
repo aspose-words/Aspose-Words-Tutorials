@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozplątywanie w dokumencie Word
 
 ## Wstęp
@@ -118,14 +112,3 @@ Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8) a
 ### Czy potrzebuję licencji, aby używać Aspose.Words dla .NET?
 
 Tak, Aspose.Words dla .NET wymaga licencji dla pełnej funkcjonalności. Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy) lub poproś o [licencja tymczasowa](https://purchase.aspose.com/temporary-license) w celach ewaluacyjnych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

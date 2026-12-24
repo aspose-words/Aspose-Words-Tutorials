@@ -24,10 +24,6 @@ title: Word'den Erişilebilir PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Erişilebilir PDF Oluşturma – Adım Adım Kılavuz
 
 Word belgesinden **erişilebilir PDF** oluşturmanız gerektiğinde ancak hangi ayarları değiştirmeniz gerektiğinden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok kurumsal ortamda erişilebilirlik bir lüks değil—bir zorunluluktur, özellikle PDF/UA‑2 standartlarını karşılamanız gerektiğinde.  
@@ -205,8 +201,3 @@ Diğer senaryolarda **save word as pdf** yapmak istiyorsanız—örneğin sunucu
 Bir sonraki meydan okumaya hazır mısınız? **export docx to pdf** yaparken aynı zamanda filigran eklemeyi deneyin veya **convert word to pdf** işlemini PDF'yi bayt dizisi olarak döndüren bir web API'sinde deneyin. Gökyüzü sınırdır ve artık erişilebilir belge iş akışları oluşturmak için sağlam bir temele sahipsiniz.
 
 *Kodlamaktan keyif alın, ve PDF'leriniz her zaman okunabilir olsun!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Java kullanarak bir Word belgesine pasta grafiği ekleme
 url: /tr/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesine pasta grafiği ekleme – tam Java rehberi
 
 Programlı olarak **Word belgesine pasta grafiği eklemeniz** gerekiyorsa, bu öğretici Aspose.Words for Java ile bunu nasıl yapacağınızı adım adım gösterir. Tam iş akışını göreceksiniz: bir DOCX dosyasını yükleme, bir pasta grafiği oluşturma, ilk dilimi patlatma ve bir delik boyutu ayarlayarak grafiği halka (doughnut) grafiğine dönüştürme.
@@ -318,8 +314,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

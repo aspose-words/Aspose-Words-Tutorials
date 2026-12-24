@@ -63,23 +63,11 @@ og_description: Пошаговое руководство по встраива�
 og_image_alt: Скриншот, показывающий, как вставить динамическое поле DATE в заголовок Word‑документа с использованием Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка динамической даты в заголовок Word‑документа с помощью Aspose.Words
 Этот учебник демонстрирует, как использовать классы Document и DocumentBuilder в Aspose.Words for .NET для вставки динамического поля DATE в основной заголовок Word‑документа. Добавленное поле автоматически обновляется до текущей даты каждый раз при открытии документа, гарантируя, что ваш заголовок всегда отображает актуальную дату. Следуйте пошаговому коду, чтобы добавить поле и сохранить обновлённый файл.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/insert-header-date" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Замените `HeaderFooterType.HeaderPrimary` на `HeaderFooterType.Head
 
 **Q: Обновляется ли поле DATE автоматически, когда документ открывается позже?**  
 A: Поле вставляется только с переключателем `\\@`, который указывает Word отображать текущую дату каждый раз при обновлении поля (например, при открытии файла или при нажатии Ctrl+Alt+F9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

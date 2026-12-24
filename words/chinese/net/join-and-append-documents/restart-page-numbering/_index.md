@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重新开始页码
 
 ## 介绍
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 此代码片段导入 `Aspose.Words` 命名空间，用于访问核心文档操作类。此外，我们导入 `Aspose.Words.Settings` 命名空间，提供自定义文档行为的选项。
-
 
 现在，让我们深入了解在文档中重新开始页码的实际步骤：
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### 我可以在哪里找到更多资源或帮助？
 
 Aspose 提供了全面的文档门户 [文档链接](https://reference.aspose.com/words/net/) 深入探讨页码功能和其他 Aspose.Words 功能。此外，他们活跃的论坛 [支持链接](https://forum.aspose.com/c/words/8) 是一个与开发者社区联系并寻求特定挑战帮助的绝佳平台。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ด้วย Aspose.Words
 ตัวอย่างนี้สาธิตวิธีการใช้ไลบรารี Aspose.Words สำหรับ .NET เพื่อสร้างเอกสาร Word ด้วยโปรแกรม การใช้คลาส DocumentBuilder ช่วยให้คุณสามารถแทรกย่อหน้าที่มีรูปแบบพร้อมการตั้งค่าแบบอักษรที่กำหนดเองลงในเอกสารของคุณได้ คู่มือนี้จะแนะนำคุณในแต่ละขั้นตอน เพื่อให้แน่ใจว่าคุณสามารถสร้างเอกสาร Word สำหรับแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 1. ติดตั้งไลบรารี Aspose.Words:
    - คุณสามารถติดตั้ง Aspose.Words สำหรับ .NET ผ่านตัวจัดการแพ็กเกจ NuGet ใน Visual Studio ได้:
@@ -46,13 +34,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

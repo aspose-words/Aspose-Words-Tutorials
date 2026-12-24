@@ -24,10 +24,6 @@ title: Cara Memulihkan File DOCX dengan Aspose.Words – Panduan Langkah demi La
 url: /id/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memulihkan File DOCX dengan Aspose.Words – Panduan Lengkap
 
 Pernah membuka dokumen Word hanya untuk disambut dengan pesan error yang cryptic? Jika Anda perlu **memulihkan DOCX** yang menolak untuk dimuat, mempelajari **cara memulihkan DOCX** dengan Aspose.Words adalah jalur tercepat. Dalam tutorial ini kami akan membahas contoh praktis yang **memulihkan dokumen Word** sambil memberi Anda kontrol penuh atas mode pemulihan.
@@ -245,8 +241,3 @@ Anda kini tahu **cara memulihkan DOCX** dengan Aspose.Words, cara **menetapkan m
 Langkah selanjutnya? Coba ganti format output ke PDF, HTML, atau bahkan teks biasa untuk melihat bagaimana pemulihan berperilaku pada konversi. Anda juga dapat menjelajahi kelas `DocumentBuilder` untuk secara programatis memperbaiki masalah umum (mis., menambahkan header yang hilang) sebelum menyimpan.
 
 Jangan ragu untuk bereksperimen, berbagi temuan Anda, atau mengajukan pertanyaan lanjutan di komentar. Selamat coding, semoga dokumen Anda tetap sehat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

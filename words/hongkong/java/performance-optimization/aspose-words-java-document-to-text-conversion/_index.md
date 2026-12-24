@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Words Java 優化文件到文字的轉換：掌握效率和效能
 
 ## 介紹
@@ -163,13 +156,3 @@ system.out.println(extractedText);  // 輸出處理後的文字
 - [購買選項](https://purchase.aspose.com/buy)
 - [免費試用](https://releases.aspose.com/words/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

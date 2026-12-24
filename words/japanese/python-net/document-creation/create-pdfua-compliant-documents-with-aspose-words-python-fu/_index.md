@@ -62,10 +62,6 @@ title: Aspose.Words PythonでPDF/UA準拠の文書を作成する – 完全ガ�
 url: /ja/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Python で PDF/UA 準拠ドキュメントを作成する – 完全ガイド
 
 アクセシビリティタグの調整に何時間も費やさずに **PDF/UA 準拠** ファイルを作成できたらと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、法的または政府への提出用に PDF/UA‑1 準拠のドキュメントが必要になると壁にぶつかりますが、一般的な PDF ライブラリは十分なサポートがないか、手動でタグ付けする手間がかかります。
@@ -256,8 +252,3 @@ A: PDF/UA‑1 準拠で保存すると、元の Word ファイルで代替テキ
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

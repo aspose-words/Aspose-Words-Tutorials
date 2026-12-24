@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Batasan Hanya Baca
 
 ## Perkenalan
@@ -122,14 +116,3 @@ Ya, Anda dapat mengulang beberapa dokumen dan menerapkan metode yang sama pada s
 ### Bagaimana jika dokumen dilindungi kata sandi dan saya tidak tahu kata sandinya?
 
 Sayangnya, Anda perlu mengetahui kata sandi untuk menghapus batasan apa pun. Tanpa kata sandi, Anda tidak akan dapat mengubah pengaturan perlindungan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

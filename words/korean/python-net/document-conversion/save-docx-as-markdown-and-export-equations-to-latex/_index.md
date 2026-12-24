@@ -66,10 +66,6 @@ title: docx를 마크다운으로 저장하고 방정식을 LaTeX로 내보내�
 url: /ko/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장하고 수식을 LaTeX로 내보내기
 
 복잡한 Office Math 수식을 보존하면서 **docx를 markdown으로 저장**해야 한다면, 이 가이드가 정확한 방법을 보여줍니다. 올바른 내보내기 모드를 설정하면 **워드 수식을 LaTeX로 변환**할 수 있으며, 모든 정적 사이트 생성기나 문서 파이프라인에서 작동하는 깔끔한 Markdown 파일을 만들 수 있습니다.
@@ -241,9 +237,3 @@ if __name__ == "__main__":
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작업 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 如何在 Python 中使用 Aspose.Words 恢复 docx
 url: /zh/python/document-operations/how-to-recover-docx-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 Python 中恢复 docx
 
 如果您需要 **恢复 docx** 文件（在 Microsoft Word 中无法打开），本指南提供了一种可靠的解决方案。通过配置 Aspose.Words for Python，您可以 **打开损坏的 word 文档** 实例并提取可读部分，而无需手动干预。
@@ -246,7 +242,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 欢迎尝试不同的加载选项，例如 `LoadFormat` 或自定义的 `LoadOptions` 标志，并在评论区分享您的发现。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源均提供完整可运行的代码示例和逐步说明。
@@ -254,8 +249,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /zh-hant/java/document-conversion-and-export/generating-custom-barcode-labe
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 建立 QR code Java 標籤
 
 條碼在現代應用程式中至關重要——無論是管理庫存、列印票券，或是製作身分證。於本教學中，您將**建立 QR code Java** 標籤，並使用 `IBarcodeGenerator` 介面直接嵌入 Word 文件。我們會一步步說明，從環境設定到插入條碼影像，讓您立即在 Java 專案中使用條碼。
@@ -276,10 +272,3 @@ A: 前往 [support forum](https://forum.aspose.com/c/words/8/) 取得 Aspose 社
 - [從 Word 建立 PDF 並產生條碼 – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [使用 Aspose Words 步驟式 Java 指南將 Word 儲存為 PDF](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [在 Java 中使用 Aspose Words 建立空白 Word 文件](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바닥글의 텍스트 바꾸기
 
 ## 소개
@@ -114,14 +108,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInFooter.docx");
 
 ### 문서에서 여러 개의 바닥글을 처리하려면 어떻게 해야 하나요?
 문서에 서로 다른 바닥글이 있는 여러 섹션이 있는 경우 각 섹션을 반복하고 각 바닥글에 개별적으로 텍스트 바꾸기를 적용합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

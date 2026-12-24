@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med anpassade tabellkanter och skuggning
 
 Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa ett Word-dokument som innehåller en tabell med anpassade kantlinjer och skuggningsstilar för cellerna. Du lär dig att initiera ett dokument, ange tabellkantlinjer, tillämpa bakgrundsfärger på enskilda celler och spara dokumentet i DOCX-format.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Ladda ner Aspose.Words för .NET: Besök [Aspose webbplats](https://www.aspose.com) och ladda ner den senaste versionen av Aspose.Words för .NET.
 2. Lägg till referens: Lägg till en referens till Aspose.Words DLL-filen i ditt .NET-projekt.
@@ -43,12 +31,3 @@ Det här exemplet visar hur man använder Aspose.Words för .NET för att skapa 
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

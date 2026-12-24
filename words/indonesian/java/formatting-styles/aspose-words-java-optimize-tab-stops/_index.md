@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tab Stop dalam Dokumen Word Menggunakan Aspose.Words untuk Java
 
 ## Perkenalan
@@ -203,13 +196,3 @@ Kunjungi dokumentasi resmi di [Referensi Java Aspose.Words](https://reference.as
 - **Pembelian**: [Beli Aspose.Words](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Permintaan Lisensi Sementara](https://releases.aspose.com/words/java/)
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

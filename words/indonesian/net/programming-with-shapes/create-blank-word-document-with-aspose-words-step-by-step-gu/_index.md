@@ -24,10 +24,6 @@ title: Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah demi Lan
 url: /id/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong – Tutorial C# Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create blank word document** secara programatis tanpa membuka Microsoft Word? Anda tidak sendirian. Dalam banyak proyek otomasi kami membutuhkan file .docx baru, menambahkan sebuah shape di dalamnya, memberi shape tersebut bayangan yang bagus, dan kemudian **save word with shape** untuk penggunaan selanjutnya.  
@@ -213,8 +209,3 @@ Dari sini Anda dapat bereksperimen—coba tipe shape lain, bermain dengan warna,
 Ada pertanyaan lain? Tinggalkan komentar, dan selamat coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

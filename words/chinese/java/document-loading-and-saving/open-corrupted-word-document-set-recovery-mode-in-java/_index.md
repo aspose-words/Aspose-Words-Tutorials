@@ -50,10 +50,6 @@ title: 打开损坏的 Word 文档 – 在 Java 中设置恢复模式
 url: /zh/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开损坏的 Word 文档 – 在 Java 中设置恢复模式
 
 是否曾尝试打开损坏的 Word 文档，却看到程序因异常而卡死？你并不孤单——这些破损的 .docx 文件真的让人头疼。好消息是 Aspose.Words for Java 提供了细粒度的控制，让你可以 **打开损坏的 word 文档** 而不会导致应用崩溃，甚至可以决定是显示警告、静默恢复，还是直接拒绝。
@@ -182,8 +178,3 @@ try {
 - [Aspose.Words Java：Word 文档处理完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
 - [使用 Aspose.Words for Java 比较两个 Word 文件](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

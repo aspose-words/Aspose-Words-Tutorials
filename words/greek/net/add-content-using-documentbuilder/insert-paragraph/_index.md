@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή παραγράφου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -96,15 +90,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertParagraph.docx");
 
 ### Πού μπορώ να βρω περισσότερη βοήθεια και υποστήριξη για το Aspose.Words για .NET;
 Επισκεφθείτε το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8) για υποστήριξη και συζήτηση από την κοινότητα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

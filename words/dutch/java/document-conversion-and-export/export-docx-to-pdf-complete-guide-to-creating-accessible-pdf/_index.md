@@ -24,10 +24,6 @@ title: Export DOCX to PDF – Complete Guide to Creating Accessible PDFs
 url: /nl/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export DOCX naar PDF – Complete gids voor het maken van toegankelijke PDF's
 
 Heb je ooit DOCX naar PDF moeten exporteren en je afgevraagd of het resultaat voldoet aan de toegankelijkheidscontroles? Je bent niet de enige. In veel bedrijven moet de PDF PDF/UA 2.0‑conform zijn, anders faalt het document bij de juridische beoordeling. Deze tutorial laat je **exact zien hoe je een Word‑bestand naar een toegankelijke PDF converteert** met Aspose.Words voor .NET, en waarom elke instelling belangrijk is.
@@ -235,8 +231,3 @@ Nu kun je dit fragment integreren in elke C#‑service, een map met Word‑besta
 - Automatiseren van PDF‑validatie met het **PAC 3**‑command‑line‑tool
 
 Probeer het, pas de opties aan op jouw omgeving, en je zult al snel PDF's leveren die zowel juridische audits als gebruikersverwachtingen doorstaan. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

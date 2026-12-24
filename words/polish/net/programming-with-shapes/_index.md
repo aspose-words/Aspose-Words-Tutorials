@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą kształtów
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą kształtów oferują kompleksowy przewodnik po manipulowaniu kształtami i zarządzaniu nimi w dokumentach Word. Te samouczki wyjaśniają krok po kroku, jak tworzyć, modyfikować i usuwać kształty, a także jak dostosowywać je pod względem koloru, rozmiaru, położenia i innych atrybutów. Samouczki zawierają przejrzyste przykłady kodu i wyjaśnienia krok po kroku dla łatwego zrozumienia i wdrożenia.
@@ -58,11 +52,3 @@ Korzystając z Aspose.Words dla .NET i postępując zgodnie z tymi samouczkami, 
 | [Utwórz dokument Word programowo i grupuj kształty w C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Dowiedz się, jak programowo tworzyć dokument Word i grupować kształty przy użyciu Aspose.Words w C#. |
 | [Wstaw prostokątny kształt w Wordzie przy użyciu C# – kompletny przewodnik](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Dowiedz się, jak w C# wstawić prostokątny kształt w dokumencie Word, korzystając z Aspose.Words – kompletny przewodnik krok po kroku. |
 | [Programowo utwórz dokument Word z kształtami w C#](./programmatically-create-word-document-with-shapes-in-c/) | Dowiedz się, jak programowo tworzyć dokumenty Word z kształtami przy użyciu Aspose.Words i C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

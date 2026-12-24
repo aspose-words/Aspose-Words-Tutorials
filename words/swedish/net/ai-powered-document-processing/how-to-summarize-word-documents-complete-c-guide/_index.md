@@ -22,10 +22,6 @@ title: Hur man sammanfattar Word-dokument – Komplett C#-guide
 url: /sv/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sammanfattar Word-dokument – Komplett C#-guide
 
 Har du någonsin undrat **how to summarize word**-filer utan att kopiera och klistra in stycken i en anteckningsapp? Du är inte ensam. I många projekt—juridiska granskningar, forskningssammanfattningar eller snabba statusrapporter—är det en daglig smärta att få en koncis översikt av en stor `.docx`.  
@@ -204,8 +200,3 @@ Prova det, justera temperaturen, och se hur dina Word‑filer blir omedelbart l�
 --- 
 
 *Redo att utforska mer? Kolla in våra tutorials om “**generate PDF with Aspose.Words**” och “**integrate Azure OpenAI with C#**” för djupare insikter i dokumentautomatisering.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

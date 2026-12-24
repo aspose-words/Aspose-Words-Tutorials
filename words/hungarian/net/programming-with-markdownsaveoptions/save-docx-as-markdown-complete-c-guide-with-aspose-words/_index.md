@@ -26,10 +26,6 @@ title: docx mentése markdownként – Teljes C# útmutató az Aspose.Words-hez
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése markdown formátumba – Teljes C# útmutató az Aspose.Words használatával
 
 Valaha szükséged volt már **docx mentésére markdown formátumba**, de nem tudtad, melyik könyvtár tudja ezt megtenni anélkül, hogy rengeteg kézi beavatkozásra lenne szükség? Nem vagy egyedül. Sok projektben Word‑jelentést kell átalakítanunk egy könnyűsúlyú Markdown fájlba, megőrizve a képeket, és továbbra is megtartva az eredeti elrendezést. A jó hír? Az Aspose.Words segítségével **word konvertálható markdownra**, kinyerheted a dokumentumból minden képet, és **docx exportálható markdownként** egyetlen, rendezett műveletben.
@@ -249,8 +245,3 @@ A program futtatása létrehozza az `output.md`‑t és egy `assets` mappát, am
 Most már van egy kipróbált minta a **docx mentésére markdown formátumba** az Aspose.Words segítségével, egy callback‑kel, amely **képeket nyer ki a word‑ből**, és tiszta `assets` könyvtárba helyezi őket. Akár dokumentációgenerátort, statikus‑oldal pipeline‑t építesz, vagy csak könnyűsúlyú Markdown‑ban szeretnél archiválni jelentéseket, ez a megközelítés jól skálázható.
 
 Ne feledd, hogy **word konvertálható markdownra** egész mappák esetén is, testre szabhatod a callback‑et a fájlok átnevezéséhez, vagy akár kicserélheted
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

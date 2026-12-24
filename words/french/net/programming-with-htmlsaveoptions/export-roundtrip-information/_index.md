@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informations sur l'aller-retour à l'exportation
 
 ## Introduction
@@ -91,14 +85,3 @@ Vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum.aspo
 
 ### Est-il possible de conserver la mise en forme lors de la conversion de documents Word en HTML ?
 Oui, en utilisant la propriété ExportRoundtripInformation dans HtmlSaveOptions, vous pouvez conserver toute la mise en forme pendant la conversion.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

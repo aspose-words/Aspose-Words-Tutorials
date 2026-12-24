@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bind SDT till anpassad XML-del
 
 ## Introduktion
@@ -119,14 +113,3 @@ Ja, du kan binda SDT:er till XML-attribut genom att ange lämpligt XPath-uttryck
 
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 Du hittar omfattande dokumentation om Aspose.Words för .NET på [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Πώς να προσθέσετε κουμπί ActiveX σε ένα έγγ�
 url: /el/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε κουμπί ActiveX σε ένα έγγραφο Word με Aspose.Words
 
 Αν χρειάζεστε **πώς να προσθέσετε ActiveX** ελέγχους σε ένα παραγόμενο αρχείο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να **εισάγετε κουμπί ActiveX** προγραμματιστικά, ξεκινώντας από ένα **δημιουργία κενού εγγράφου Word** και τελειώνοντας με ένα αποθηκευμένο αρχείο που μπορεί να ανοιχθεί στο Microsoft Word.
@@ -219,8 +215,3 @@ cmdBtn.Top = 200;    // points from the top margin
 - [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία εγγράφου Word με πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

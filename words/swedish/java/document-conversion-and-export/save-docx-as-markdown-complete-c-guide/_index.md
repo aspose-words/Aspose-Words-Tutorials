@@ -23,10 +23,6 @@ title: Spara docx som markdown – Komplett C#-guide
 url: /sv/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som markdown – Komplett C#-guide
 
 Har du någonsin behövt **save docx as markdown** men varit osäker på vilket bibliotek som kan hantera jobbet utan att förlora dina avancerade ekvationer? Du är inte ensam. Många utvecklare stöter på detta problem när de flyttar dokumentation från Word till en statisk‑sidgenerator, bara för att upptäcka att matematiska formler försvinner eller blir obegripliga.  
@@ -235,8 +231,3 @@ Lycka till med konverteringen, och känn dig fri att lämna en kommentar om du s
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

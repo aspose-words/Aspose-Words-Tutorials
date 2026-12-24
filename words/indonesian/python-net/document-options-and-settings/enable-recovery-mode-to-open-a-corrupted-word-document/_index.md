@@ -35,10 +35,6 @@ title: Aktifkan mode pemulihan untuk membuka dokumen Word yang rusak
 url: /id/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan mode pemulihan untuk membuka dokumen Word yang rusak
 
 Jika Anda perlu **mengaktifkan mode pemulihan** saat membuka dokumen Word yang rusak, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk Python. Baik file rusak selama transfer maupun diedit oleh program yang tidak kompatibel, mengaktifkan mode pemulihan memungkinkan perpustakaan mencoba memperbaiki dokumen alih-alih melemparkan pengecualian.
@@ -189,16 +185,9 @@ Selanjutnya, pertimbangkan untuk menjelajahi topik terkait seperti **mengonversi
 
 Selamat coding, semoga dokumen Anda tetap sehat!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

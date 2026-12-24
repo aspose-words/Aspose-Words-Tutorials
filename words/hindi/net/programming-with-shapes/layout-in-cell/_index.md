@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल में लेआउट
 
 ## परिचय
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### मैं दस्तावेज़ से वॉटरमार्क कैसे हटाऊं?
 आप दस्तावेज़ के आकार संग्रह में इसे ढूंढकर और कॉल करके वॉटरमार्क को हटा सकते हैं `Remove` तरीका।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

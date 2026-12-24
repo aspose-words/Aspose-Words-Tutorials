@@ -33,10 +33,6 @@ title: PythonでOffice数式をLaTeXにエクスポートする方法
 url: /ja/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOffice MathをLaTeXにエクスポートする方法
 
 If you need to export office math to LaTeX, this guide shows you how to export equations from Word using Aspose.Words for Python. You will see a full, runnable example that converts a `.docx` file containing Office Math objects into plain‑text LaTeX code.
@@ -186,8 +182,6 @@ Below is the full, self‑contained Python script that you can copy, paste, and 
 
 以下は、コピーして貼り付けて実行できる、完全な単体 Python スクリプトです。エラーハンドリングとコメントが含まれており、分かりやすくなっています。
 
-
-
 ## 次に学ぶべきことは？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -197,8 +191,3 @@ The following tutorials cover closely related topics that build on the technique
 - [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [docx を txt として保存 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Word から LaTeX をエクスポートする方法 – DOCX を Markdown に変換](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Art-Form erkennen
-
 
 ## Einführung
 
@@ -111,14 +104,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 ### 5. Kann ich SmartArt-Formen programmgesteuert bearbeiten?
 
 Ja, Aspose.Words ermöglicht Ihnen die programmgesteuerte Bearbeitung von SmartArt-Formen. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/words/net/) für detaillierte Anweisungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

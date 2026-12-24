@@ -23,10 +23,6 @@ title: Použití stínového efektu na tvar v C# – krok za krokem
 url: /cs/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplikace stínového efektu na tvar v C# – krok za krokem průvodce
 
 Pokud potřebujete **aplikovat stínový efekt na tvar v C#**, jste na správném místě. Už jste se někdy ptali, jak *přidat stín k objektům tvaru* bez procházení nekonečných dokumentací? Tento tutoriál vám poskytne připravené řešení, vysvětlí, proč je každý řádek důležitý, a ukáže, jak upravit průhlednost a barvu, aby stín vypadal přesně tak, jak si představujete.
@@ -241,8 +237,3 @@ Když otevřete uložený dokument, první tvar by měl zobrazovat **červený, 
 ## Závěr
 
 Právě jste se naučili, jak **aplikovat stínový efekt** na tvar v C# pomocí Aspose.Words, a nyní víte, jak **přidat stín k tvaru**, **změnit průhlednost stínu** a **jak změnit barvu stínu**. Kompletní příklad demonstruje praktický workflow a vysvětluje důvody za každým krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Üres Word-dokumentum létrehozása csoportosított alakzatokkal Java-ban
 url: /hu/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása csoportosított alakzatokkal Java-ban
 
 Ha **üres Word dokumentumot** szeretnél **létrehozni**, amely több alakzatot tartalmaz egy egységként, ez a bemutató pontosan megmutatja, hogyan. Látni fogsz egy teljes, futtatható példát, amely bemutatja, **hogyan csoportosítsuk** az alakzat‑objektumokat, módosítsuk a méreteiket, és **alakzatokat adjunk hozzá a Wordhöz** az Aspose.Words for Java segítségével.
@@ -192,17 +188,10 @@ Innen tovább felfedezheted a fejlettebb funkciókat, például diagramok csopor
 
 ---
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is kipróbálhass a saját projektjeidben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

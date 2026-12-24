@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s obsahem
 
 Výukové programy Aspose.Words pro .NET o zpracování textu s obsahem vás provedou kroky pro manipulaci s obsahy v dokumentech Word a jejich úpravu. Naučíte se, jak vytvářet, aktualizovat a upravovat obsahy pro efektivní uspořádání obsahu vašich dokumentů.
@@ -26,14 +20,3 @@ Ať už jste začátečník nebo zkušený vývojář, tyto tutoriály vám pomo
 | --- | --- |
 | [Změna stylu obsahu v dokumentu Word](./change-style-of-toc-level/) | Naučte se, jak změnit styl obsahu v dokumentech Wordu pomocí Aspose.Words pro .NET s tímto podrobným návodem. Přizpůsobte si obsah bez námahy. |
 | [Změna zarážek tabulace v obsahu v dokumentu Word](./change-toc-tab-stops/) | Naučte se, jak změnit zarážky tabulátoru obsahu v dokumentech Word pomocí Aspose.Words pro .NET. Tento podrobný návod vám pomůže vytvořit profesionálně vypadající obsah. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

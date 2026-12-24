@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat pole
 
 ## Zavedení
@@ -96,14 +90,3 @@ Jakmile dokument odstraníte a uložíte, nelze akci vrátit zpět. Vždy si uch
 
 ### Funguje tato metoda se všemi formáty dokumentů Wordu?
 Ano, funguje s DOCX, DOC a dalšími formáty Wordu, které Aspose.Words podporuje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

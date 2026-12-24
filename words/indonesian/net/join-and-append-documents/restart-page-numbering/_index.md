@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mulai Ulang Penomoran Halaman
 
 ## Perkenalan
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Potongan kode ini mengimpor `Aspose.Words` namespace, yang menyediakan akses ke kelas manipulasi dokumen inti. Selain itu, kami mengimpor `Aspose.Words.Settings` namespace, menawarkan opsi untuk menyesuaikan perilaku dokumen.
-
 
 Sekarang, mari selami langkah-langkah praktis yang terlibat dalam memulai kembali penomoran halaman dalam dokumen Anda:
 
@@ -118,14 +111,3 @@ Tentu saja! Aspose.Words menawarkan kontrol yang luas atas format penomoran hala
 ### Di mana saya dapat menemukan sumber daya atau bantuan lebih lanjut?
 
 Aspose menyediakan portal dokumentasi yang komprehensif [Tautan dokumentasi](https://reference.aspose.com/words/net/) yang membahas lebih dalam fungsi penomoran halaman dan fitur Aspose.Words lainnya. Selain itu, forum aktif mereka [Tautan dukungan](https://forum.aspose.com/c/words/8) adalah platform hebat untuk terhubung dengan komunitas pengembang dan mencari bantuan terkait tantangan tertentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

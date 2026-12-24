@@ -60,10 +60,6 @@ title: 建立一個帶有隱藏橢圓形的空白 Word 文檔
 url: /zh-hant/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立一個帶有隱藏橢圓形狀的空白 Word 文件
 
 如果您需要 **建立一個空白的 Word 文件**，且其中包含一個您不想在版面上顯示的圖形，本指南將完整說明如何操作。透過使用 Aspose.Words for .NET，您可以以程式方式插入橢圓，然後隱藏該圖形，使文件在視覺上保持空白，同時仍保留圖形資料。
@@ -233,8 +229,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [在 Word 中使用 Aspose.Words 建立矩形形狀 – 步驟說明指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

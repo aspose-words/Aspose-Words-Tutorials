@@ -61,23 +61,11 @@ og_description: Nhanh chóng gắn nhãn cho một chuỗi biểu đồ trong Wo
 og_image_alt: Ảnh chụp màn hình hiển thị tài liệu Word có biểu đồ histogram bao gồm một chuỗi dữ liệu có nhãn được tạo bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm một Chuỗi Dữ liệu Có Nhãn vào Biểu đồ Histogram trong Word bằng Aspose.Words
 Hướng dẫn này trình bày cách tạo tài liệu Word với Aspose.Words for .NET, chèn một biểu đồ histogram, và thêm một chuỗi dữ liệu có nhãn bằng cách sử dụng phương thức overload ChartSeriesCollection.Add chấp nhận tên và giá trị. Bằng cách đặt tên cho chuỗi, bạn có thể xác định rõ ràng mỗi bộ dữ liệu trong biểu đồ, giúp kết quả hình ảnh dễ đọc và hiểu hơn.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Phương thức overload yêu cầu một `double[]`; nếu bạn có `int[]`
 
 **Q: Tên chuỗi tôi cung cấp có tự động xuất hiện trong biểu đồ không?**  
 A: Chuỗi được truyền làm đối số đầu tiên (ví dụ, "Demo Series") được sử dụng làm tiêu đề chuỗi và mặc định sẽ được hiển thị trong chú giải biểu đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

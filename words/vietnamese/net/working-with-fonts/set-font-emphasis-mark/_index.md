@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt dấu nhấn mạnh phông chữ
 
 ## Giới thiệu
@@ -112,14 +106,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và n
 ### Tôi có thể sử dụng Aspose.Words cho .NET với các nền tảng .NET khác không?
 
 Có, Aspose.Words cho .NET tương thích với nhiều nền tảng .NET khác nhau, bao gồm .NET Core và .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

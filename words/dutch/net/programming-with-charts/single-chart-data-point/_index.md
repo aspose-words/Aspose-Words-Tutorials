@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas een enkel grafiekgegevenspunt in een grafiek aan
 
 ## Invoering
@@ -149,14 +143,3 @@ Hoewel Aspose.Words geen ondersteuning biedt aan het rechtstreeks gebruiken van 
 ### Is het mogelijk om datapunten in de grafiek te animeren?
 
 Aspose.Words voor .NET ondersteunt geen animatie van diagramgegevenspunten. U kunt echter wel geanimeerde diagrammen maken met andere tools en deze in uw Word-documenten insluiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 인코딩을 사용하여 로드
 
 ## 소개
@@ -96,15 +90,3 @@ Aspose.Words는 다운로드할 수 있는 무료 평가판을 제공합니다. 
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8) 커뮤니티와 Aspose 지원팀에 도움을 요청하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Comment créer un document Word vierge avec des formes groupées
 url: /fr/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word vierge avec des formes groupées
 
 Si vous avez besoin de **créer un document Word vierge** contenant des graphiques personnalisés, ce guide vous montre exactement comment faire. Vous apprendrez à **insérer une forme rectangulaire**, **regrouper plusieurs formes**, et **ajouter des formes au groupe** en utilisant Aspose.Words for .NET.
@@ -214,8 +210,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Insérer des formes dans des documents Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

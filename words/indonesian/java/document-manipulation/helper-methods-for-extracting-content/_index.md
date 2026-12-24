@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metode Pembantu untuk Mengekstrak Konten di Aspose.Words untuk Java
-
 
 ## Pengenalan Metode Pembantu untuk Mengekstrak Konten di Aspose.Words untuk Java
 
@@ -171,14 +164,3 @@ Ya, Anda dapat menyesuaikan format konten yang diekstrak dengan memodifikasi nod
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.Words untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.Words untuk Java di situs web Aspose. Kunjungi [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) untuk dokumentasi dan sumber daya terperinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

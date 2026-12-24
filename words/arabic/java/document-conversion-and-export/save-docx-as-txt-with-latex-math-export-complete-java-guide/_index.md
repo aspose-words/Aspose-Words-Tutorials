@@ -55,10 +55,6 @@ title: حفظ ملف docx كملف txt مع تصدير رياضيات 
 url: /ar/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كملف txt مع تصدير رياضيات LaTeX – دليل Java كامل
 
 هل تساءلت يومًا **كيف تحفظ docx كملف txt** مع الحفاظ على تلك المعادلات المزعجة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يحتوي ملف Word على كائنات Office Math ويخرج تصدير النص العادي مجرد هراء.  
@@ -232,8 +228,3 @@ Aspose.Words يبث الإخراج، لذا يبقى استهلاك الذاكر
 
 - [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

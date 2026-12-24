@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumbélyegkép-generálás
-
 
 ## Bevezetés a dokumentumbélyegképek generálásába
 
@@ -91,14 +84,3 @@ Igen, az Aspose.Words for Java kereskedelmi célú felhasználásához érvénye
 ### Hol találok további dokumentációt az Aspose.Words for Java-hoz?
 
 Átfogó dokumentációt és API-hivatkozásokat találsz az Aspose.Words for Java dokumentációs oldalán. [itt](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

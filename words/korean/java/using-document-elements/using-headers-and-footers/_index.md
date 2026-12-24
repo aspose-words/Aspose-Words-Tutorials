@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Words에서 헤더와 푸터 사용하기
-
 
 이 포괄적인 가이드에서는 Aspose.Words for Java에서 머리글과 바닥글을 사용하는 방법을 안내합니다. 머리글과 바닥글은 문서 서식 지정에 필수적인 요소이며, Aspose.Words는 필요에 따라 머리글과 바닥글을 만들고 사용자 지정할 수 있는 강력한 도구를 제공합니다.
 
@@ -235,14 +228,3 @@ copyHeadersFootersFromPreviousSection 메서드의 소스 코드
 
 ### 5. Aspose.Words for Java를 시작하려면 어떻게 해야 하나요?
 시작하려면 다음을 방문하세요. [Aspose.Words Java 문서](https://reference.aspose.com/words/java/) API 사용에 대한 포괄적인 지침을 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

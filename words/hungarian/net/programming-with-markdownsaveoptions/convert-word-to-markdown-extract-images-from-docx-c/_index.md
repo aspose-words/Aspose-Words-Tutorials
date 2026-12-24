@@ -25,10 +25,6 @@ title: Word konvertálása Markdown formátumba és képek kinyerése DOCX‑bő
 url: /hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása Markdown formátumba és képek kinyerése DOCX‑ből (C#)
 
 Valaha szükséged volt **Word konvertálására Markdown‑ba**, de elakadtál a varázslatosan eltűnő képeknél? Nem vagy egyedül. Sok valós projektben—gondolj csak a statikus weboldalkészítőkre, dokumentációs csővezetékekre vagy fej nélküli CMS‑ekre—szükséged van a markdown szövegre **és** az eredeti képekre, amelyek rendezett *assets* mappában vannak elhelyezve.
@@ -217,8 +213,3 @@ Igen. A fenti kód .NET 6‑ra céloz, de a projektfájl módosításával le 
 - **Használj értelmes fájlneveket** – ha emberi olvasásra alkalmas képfájlnevekre van szükséged, nyerd ki az eredeti `AltText`‑et (ha van) az `args.ResourceFileName`‑ből, és építsd be.  
 - **Verziókezelés** – tárold csak a markdown fájlt a repódban; az assets mappát a CI pipeline részeként generálhatod, így a tároló könnyű marad.  
 - **Teljesítmény** – nagy dokumentumok esetén fontold meg a kimenet streamelését a `markdownOptions.SaveFormat = SaveFormat.Markdown;` beállítással, és először egy `MemoryStream`‑be írva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

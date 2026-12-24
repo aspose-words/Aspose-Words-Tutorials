@@ -36,10 +36,6 @@ title: สร้างเอกสาร Word ว่างพร้อมรู�
 url: /th/python/word-automation/create-blank-word-document-with-shadowed-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างพร้อมรูปร่างที่มีเงาใน Python
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** และเพิ่มกราฟิกที่กำหนดเอง คู่มือนี้จะช่วยคุณครบถ้วน เราจะอธิบายขั้นตอนการ **แทรกรูปร่างใน Word**, ใส่ **รูปร่างที่มีเงานอก**, และสุดท้าย **บันทึกเป็น PDF ด้วย Python**  
@@ -194,8 +190,3 @@ Happy coding!
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

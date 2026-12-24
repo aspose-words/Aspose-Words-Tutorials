@@ -24,10 +24,6 @@ title: Καθορισμός επέκτασης αρχείου κατά τη με
 url: /el/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός επέκτασης αρχείου κατά τη μετατροπή DOCX σε Markdown – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **determine file extension** για κάθε πόρο που προκύπτει από ένα DOCX όταν το μετατρέπετε σε Markdown; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα πρέπει να **convert docx to markdown**, να εξάγουμε κάθε εικόνα και να διατηρήσουμε τα διαγράμματα ως καθαρά αρχεία SVG—χωρίς να καταλήξουμε με ένα μυστηριώδες “resource_3.bin”.
@@ -248,8 +244,3 @@ namespace DocxToMarkdownDemo
 Έχετε ερωτήσεις σχετικά με ακραίες περιπτώσεις ή θέλετε να μοιραστείτε τις δικές σας προσαρμογές; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!  
 
 ![determine file extension diagram](determine_file_extension.png){: .align-center alt="παράδειγμα καθορισμού επέκτασης αρχείου"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

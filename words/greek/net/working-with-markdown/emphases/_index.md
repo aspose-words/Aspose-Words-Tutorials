@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έμφαση
 
 ## Εισαγωγή
@@ -132,14 +126,3 @@ builder.Document.Save(dataDir + "WorkingWithMarkdown.Emphases.md");
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για την αξιολόγηση όλων των δυνατοτήτων της βιβλιοθήκης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

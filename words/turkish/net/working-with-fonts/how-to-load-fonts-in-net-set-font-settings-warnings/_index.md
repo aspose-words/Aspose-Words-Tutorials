@@ -48,10 +48,6 @@ title: .NET'te Yazı Tipi Nasıl Yüklenir – Yazı Tipi Ayarlarını ve Uyarı
 url: /tr/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Yazı Tipi Yükleme – Yazı Tipi Ayarlarını ve Uyarıları Ayarlama
 
 Bir .NET belgesinde **yazı tiplerini nasıl yükleyeceğinizi** hiç merak ettiniz mi? Saçlarınızı çekmek zorunda kalmadan! Eksik glifler, sessiz yedeklemeler ve gizemli uyarılar, basit bir rapor oluşturucusunu kabusa dönüştürebilir.  
@@ -245,13 +241,7 @@ Eksik `Papyrus.ttf` dosyasını `C:\MyCustomFonts` içine koyup programı tekrar
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları daha derinlemesine ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Javaで空白のWord文書を作成し、図形をグループ化する
 url: /ja/java/images-shapes/create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空のWord文書を作成し、Javaでシェイプをグループ化する
 
 プログラムで **空のWord文書** を作成したい場合、Aspose.Words for Java を使用すれば簡単です。このチュートリアルでは、**空のWord文書** の作成方法、**Wordでシェイプをグループ化** する方法、**カラー長方形シェイプ** の適用、そして最終的に **docx として文書を保存** する手順を詳しく解説します。最後まで読むと、任意の Java プロジェクトにすぐ貼り付けられる再利用可能なコードスニペットが手に入ります。
@@ -236,8 +232,3 @@ public class GroupShapeDemo {
 - [JavaでWord文書を作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Javaで文書をPDFとして保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Javaでドキュメントシェイプを使用する](/words/english/java/document-conversion-and-export/using-document-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

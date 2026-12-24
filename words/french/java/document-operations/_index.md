@@ -5,12 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les opérations de document pour Aspose.Words Java
 
 Explorez des guides détaillés et détaillés pour les opérations sur documents avec Aspose.Words pour Java. Ces tutoriels incluent des exemples de code complets et des explications détaillées.
@@ -79,13 +73,3 @@ Apprenez à parcourir les avertissements d’un document et à identifier les po
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

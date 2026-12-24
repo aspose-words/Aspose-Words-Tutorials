@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentmachtigingen beheren
-
 
 ## Invoering
 
@@ -102,13 +95,3 @@ Het beheren van documentrechten is cruciaal voor het behoud van de vertrouwelijk
 Nu u een goed begrip heeft van het beheren van documentrechten met Aspose.Words voor Java, is het tijd om deze kennis in de praktijk te brengen. Verbeter uw documentbeheerprocessen en beveilig uw gegevens eenvoudig.
 
 Vergeet niet dat documentbeveiliging een continu proces is. Blijf daarom waakzaam en maak gebruik van de krachtige functies van Aspose.Words voor Java om uw waardevolle documenten te beschermen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

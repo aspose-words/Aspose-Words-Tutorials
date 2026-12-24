@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera sidlayout
 
 ## Introduktion
@@ -115,7 +109,6 @@ Den här sista sparåtgärden sparar de ändringar du gjort och tillämpar den u
 
 Att uppdatera sidlayouter i Word-dokument med Aspose.Words för .NET är ett kraftfullt sätt att säkerställa att dina dokument ser ut exakt som du vill. Genom att följa dessa steg kan du läsa in ditt dokument, tillämpa ändringar, uppdatera layouten och spara dina ändringar sömlöst. Oavsett om du justerar teckensnitt, ändrar orienteringar eller justerar marginaler, hjälper den här processen till att bibehålla dokumentens visuella integritet.
 
-
 ## Vanliga frågor
 
 ### Vad används Aspose.Words för .NET till?  
@@ -132,14 +125,3 @@ Aspose erbjuder en gratis testversion av biblioteket, som du kan hämta [här](h
 
 ### Var kan jag få support för Aspose.Words för .NET?  
 Du kan få stöd genom [Aspose supportforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

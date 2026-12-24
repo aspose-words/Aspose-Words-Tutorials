@@ -51,10 +51,6 @@ title: Πώς να φορτώσετε γραμματοσειρές στο .NET �
 url: /el/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε γραμματοσειρές σε .NET – Ορισμός ρυθμίσεων γραμματοσειράς & προειδοποιήσεων
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε γραμματοσειρές** σε ένα έγγραφο .NET χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Η έλλειψη γλυφών, οι σιωπηλές εναλλακτικές και οι ακατανόητες προειδοποιήσεις μπορούν να μετατρέψουν έναν απλό δημιουργό αναφορών σε εφιάλτη.  
@@ -252,8 +248,3 @@ Loaded font sources:
 
 - [Ορισμός Φακέλων Γραμματοσειρών Συστήματος Και Προσαρμοσμένου Φακέλου](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Πώς να Εντοπίσετε Γραμματοσειρές στο Aspose.Words – Διαχείριση Προειδοποιήσεων & Ρυθμίσεων](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

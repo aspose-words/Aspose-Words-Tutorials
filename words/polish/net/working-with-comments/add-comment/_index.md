@@ -70,23 +70,11 @@ og_description: Dodaj komentarz autora do konkretnego akapitu i wyeksportuj plik
 og_image_alt: Poradnik pokazujący, jak dodać komentarz do akapitu w dokumencie Word przy użyciu Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw komentarz do określonego akapitu w dokumencie Word przy użyciu Aspose.Words
 Dzięki Aspose.Words for .NET możesz programowo dodawać komentarze do plików Word. Ten tutorial prowadzi przez tworzenie nowego dokumentu, wstawianie trzech akapitów, odnajdywanie drugiego akapitu oraz dołączanie komentarza zawierającego informacje o autorze i dacie. Na koniec dokument jest zapisywany jako plik DOCX zachowujący komentarz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: W tym fragmencie komentarz jest powiązany z całym `Paragraph` za pomocą `A
 
 **Q: Czy muszę ręcznie wstawiać znaczniki komentarza, czy `AppendChild` robi to automatycznie?**  
 A: `AppendChild` dodaje węzeł `Comment` do kolekcji dzieci akapitu, a Aspose.Words automatycznie generuje wymagane znaczniki początku/końca komentarza podczas zapisywania dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

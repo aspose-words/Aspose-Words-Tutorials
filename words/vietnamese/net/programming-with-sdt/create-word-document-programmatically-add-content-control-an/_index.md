@@ -35,10 +35,6 @@ title: Tạo tài liệu Word bằng lập trình – thêm điều khiển nộ
 url: /vi/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng chương trình – thêm điều khiển nội dung và chỗ giữ chỗ
 
 Nếu bạn cần **create word document programmatically**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **add content control to word**, đặt tiêu đề có ý nghĩa, và **set placeholder text word** để người dùng cuối có thể nhập dữ liệu sau này.
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام القسم
 
 تُقدم معالجة الكلمات بالأقسام موردًا قيّمًا للمطورين الراغبين في إتقانها في مستندات Word. توفر هذه الدروس التعليمية تعليمات برمجية مفصلة، ونماذج برمجية، وشروحًا خطوة بخطوة لمساعدتك على فهم ميزات الأقسام واستخدامها بفعالية في Aspose.Words.
@@ -36,14 +30,3 @@
 | [حذف محتوى القسم](./delete-section-content/) | تعرّف على كيفية حذف محتوى الأقسام في مستندات Word باستخدام Aspose.Words لـ .NET. يضمن هذا الدليل خطوة بخطوة إدارة مستندات فعّالة. |
 | [تعديل إعدادات صفحة Word في جميع الأقسام](./modify-page-setup-in-all-sections/) |في هذا البرنامج التعليمي، تعلم كيفية تعديل إعداد صفحة الكلمات في جميع أقسام مستند Word باستخدام Aspose.Words لـ .NET. |
 | [الأقسام الوصول حسب الفهرس](./sections-access-by-index/) تعرّف على كيفية الوصول إلى الأقسام في مستندات Word ومعالجتها باستخدام Aspose.Words لـ .NET. يضمن هذا الدليل خطوة بخطوة إدارة مستندات فعّالة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

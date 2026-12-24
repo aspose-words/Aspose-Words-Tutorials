@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 행 서식 설정
 
 ## 소개
@@ -118,15 +112,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableR
 
 ### 미리 정의된 스타일로 테이블 스타일을 지정하는 방법이 있나요?
 예, Aspose.Words for .NET을 사용하면 다음을 사용하여 미리 정의된 표 스타일을 적용할 수 있습니다. `Table.Style` 재산.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

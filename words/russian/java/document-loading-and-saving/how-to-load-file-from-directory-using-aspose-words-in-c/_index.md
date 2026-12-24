@@ -35,10 +35,6 @@ title: Как загрузить файл из каталога с помощь�
 url: /ru/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить файл из каталога с помощью Aspose.Words на C#
 
 Если вам нужно **загрузить файл из каталога** в рабочий процесс обработки Word, Aspose.Words делает это простым. В этом руководстве показано, как использовать **default load options**, **set document encoding** и **set load options**, чтобы подобрать их под ваш конкретный сценарий.
@@ -252,8 +248,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Как загрузить RTF‑документы с настройкой RTF Load Options в Aspose.Words для Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Освоить Markdown Load Options с Aspose.Words для Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

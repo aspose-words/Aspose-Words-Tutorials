@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj diagramaxeln i ett Word-dokument
 
 ## Introduktion
@@ -127,15 +121,3 @@ Du hittar detaljerad dokumentation om Aspose.Words för .NET [här](https://refe
 
 ### Hur kan jag få support för Aspose.Words för .NET?
 Du kan få stöd från Aspose-communityn [här](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

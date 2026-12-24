@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Karakter Tab Per Level Untuk Indentasi Daftar
 
 ## Perkenalan
@@ -133,14 +127,3 @@ Sayangnya, ukuran tab di `TxtSaveOptions` sudah diperbaiki. Untuk menyesuaikan u
 
 ### Dapatkah saya menggunakan pengaturan ini saat mengekspor ke format lain seperti PDF atau DOCX?
 Pengaturan karakter tab tertentu berlaku untuk berkas teks. Untuk format seperti PDF atau DOCX, Anda perlu menyesuaikan opsi pemformatan dalam format tersebut.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Font Default Saat Rendering
 
 ## Perkenalan
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Dengan mengikuti langkah-langkah ini, Anda dapat memastikan bahwa dokumen Word Anda ditampilkan dengan fon default yang ditentukan, sehingga tetap konsisten di berbagai platform. Hal ini dapat sangat berguna untuk dokumen yang dibagikan secara luas atau dilihat pada sistem dengan ketersediaan fon yang bervariasi.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Mengapa menentukan font default di Aspose.Words?
@@ -101,14 +94,3 @@ Ya, Aspose.Words untuk .NET mendukung berbagai format dokumen Word, termasuk DOC
 
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Anda bisa mendapatkan dukungan dari komunitas dan pengembang Aspose di [Forum Dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

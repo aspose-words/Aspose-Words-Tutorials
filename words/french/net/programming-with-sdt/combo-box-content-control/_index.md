@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôle du contenu de la zone de liste déroulante
 
 ## Introduction
@@ -122,14 +116,3 @@ Outre les zones de liste déroulante, vous pouvez créer des contrôles de saisi
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 Pour une documentation détaillée, visitez le [Aspose.Words pour la documentation .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IF स्थिति का मूल्यांकन करें
 
 ## परिचय
@@ -108,14 +102,3 @@ The `EvaluateCondition` विधि IF फ़ील्ड में निर�
 
 ### मैं Aspose.Words for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 अधिक जानकारी के लिए आप यहां जा सकते हैं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/), या Aspose द्वारा प्रदान किए गए अतिरिक्त संसाधनों और समर्थन विकल्पों का पता लगाएं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

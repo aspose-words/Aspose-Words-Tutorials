@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 中的文字方塊序列檢查
 
 ## 介紹
@@ -160,14 +154,3 @@ doc.Save("TextBoxSequenceCheck.docx");
 
 ### 在哪裡可以找到有關在 Aspose.Words 中使用文字方塊的更多資源？
 欲了解更多信息，請查看 [Aspose.Words 文檔](https://reference.aspose.com/words/net/) 和 [支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

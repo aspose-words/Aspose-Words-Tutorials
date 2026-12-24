@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione della licenza ad Aspose.Words per Java
-
 
 In questo tutorial, ti guideremo attraverso il processo di applicazione delle licenze ad Aspose.Words per Java. La gestione delle licenze è essenziale per sfruttare appieno il potenziale di Aspose.Words e garantire che la tua applicazione possa utilizzarlo senza limitazioni. Ti forniremo il codice sorgente necessario e ti guideremo su come impostare le licenze in modo efficace.
 
@@ -111,7 +104,6 @@ Applica licenza a consumo
 
 In questo tutorial abbiamo illustrato i passaggi essenziali per applicare le licenze ad Aspose.Words per Java. Le licenze sono fondamentali per sfruttare appieno il potenziale di questa potente libreria. Ora puoi creare, modificare e manipolare documenti Word nelle tue applicazioni Java senza problemi.
 
-
 ## Domande frequenti
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words per Java?
@@ -130,15 +122,3 @@ Aspose.Words per Java viene aggiornato regolarmente per garantire la compatibili
 Sì, puoi trovare progetti di esempio ed esempi di codice nella documentazione di Aspose.Words per Java.
 
 Ora che hai una conoscenza approfondita dell'applicazione delle licenze ad Aspose.Words per Java, puoi iniziare a sfruttare le sue potenti funzionalità per l'elaborazione dei documenti nelle tue applicazioni Java.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

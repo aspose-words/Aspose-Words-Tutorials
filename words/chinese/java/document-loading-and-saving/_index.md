@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 中保存图像 – 文档加载与保存
 
 Aspose.Words for Java 让 **从 Word 文档中保存图像** 变得简单，同时提供强大的加载和保存功能。在本指南中，您将了解如何提取图像、加载各种文档类型，并将工作保存为 PDF、HTML 等格式——全部配有清晰的分步说明。
@@ -190,11 +184,3 @@ Aspose.Words for Java 让 **从 Word 文档中保存图像** 变得简单，同�
 **最后更新：** 2025-12-19  
 **测试环境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

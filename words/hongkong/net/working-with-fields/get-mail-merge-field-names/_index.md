@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得郵件合併欄位名稱
 
 ## 介紹
@@ -118,14 +112,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，可讓開發人員在 
 
 ### 如何取得 Aspose.Words 的臨時授權？
 您可以透過以下方式申請臨時駕照 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wywołanie zwrotne dzielenia wyrazów
-
 
 ## Wstęp
 
@@ -155,14 +148,3 @@ Możesz pobrać słowniki dzielenia wyrazów z różnych źródeł online lub, j
 
 ### Co się stanie, jeśli brakuje słownika dzielenia wyrazów?
 Jeśli brakuje słownika, `RequestDictionary` Metoda zgłasza wyjątek, który można obsłużyć, informując o nim użytkownika lub zapewniając rozwiązanie awaryjne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

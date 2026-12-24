@@ -56,10 +56,6 @@ title: كيفية تجميع الأشكال في Word باستخدام Aspose.Wo
 url: /ar/net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في Word باستخدام Aspose.Words C#
 
 إذا كنت بحاجة إلى **كيفية تجميع الأشكال في Word** لتقرير أو منشور أو مستند مؤتمت، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. باستخدام Aspose.Words C# API يمكنك إنشاء أي تركيبة من المستطيلات أو القطوع أو الرسومات المخصصة ثم تجميعها في شكل مجموعة واحد يتصرف كوحدة.
@@ -272,8 +268,3 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [تجميع الأشكال في Word باستخدام Aspose.Words – دليل C# كامل](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

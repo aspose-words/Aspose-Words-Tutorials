@@ -10,12 +10,6 @@ url: /ar/java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ### [تكامل الذكاء الاصطناعي وتعلم الآلة](./ai-machine-learning-integration/)
 
 ### [البدء](./getting-started/)
@@ -97,14 +91,6 @@ weight: 11
 تمكن Aspose.Words for Java المطورين من إنشاء حلول إدارة مستندات متقدمة بأقل جهد. تقدم هذه الدروس المعرفة والأمثلة العملية التي تحتاجها لتنفيذ أتمتة مستندات على مستوى المؤسسات في تطبيقاتك.
 
 ابدأ في استكشاف مجموعتنا الشاملة من الدروس اليوم وحوّل نهجك في معالجة المستندات باستخدام Aspose.Words for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

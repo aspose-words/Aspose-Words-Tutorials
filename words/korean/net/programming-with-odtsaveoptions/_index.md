@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odtsaveoptions를 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼은 개발 프로젝트에서 소프트웨어 기능을 조작하고 최대한 활용하는 방법을 배우는 데 유용한 자료입니다. "OdtSaveOptions를 사용한 워드 프로세싱" 튜토리얼에서는 OdtSaveOptions 클래스를 사용하여 Word 문서를 ODT(Open Document Text) 형식으로 저장하고 변환하는 방법을 단계별로 설명합니다. 이미지 압축, 글꼴 관리, 텍스트 서식 옵션 등 다양한 백업 옵션을 지정하는 방법도 배웁니다.
@@ -25,14 +19,3 @@ Aspose.Words for .NET 튜토리얼은 개발 프로젝트에서 소프트웨어 
 | 제목 | 설명 |
 | --- | --- |
 | [측정 단위](./measure-unit/) | ODT 변환 중에 문서 서식을 유지하기 위해 Aspose.Words for .NET에서 측정 단위 기능을 구성하는 방법을 알아보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

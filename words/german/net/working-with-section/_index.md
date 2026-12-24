@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Abschnitt
 
 Die Textverarbeitung mit Abschnitten bietet eine wertvolle Ressource für Entwickler, die die Textverarbeitung mit Abschnitten in Word-Dokumenten beherrschen möchten. Diese Tutorials bieten Schritt-für-Schritt-Anleitungen, Beispielcode und schrittweise Erklärungen, die Ihnen helfen, abschnittsbezogene Funktionen in Aspose.Words zu verstehen und effektiv zu nutzen.
@@ -36,14 +30,3 @@ Mit diesen Tutorials können Sie Abschnitte in Ihren Word-Dokumenten mit Aspose.
 | [Abschnittsinhalt löschen](./delete-section-content/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Abschnittsinhalte in Word-Dokumenten löschen. Diese Schritt-für-Schritt-Anleitung sorgt für effizientes Dokumentenmanagement. |
 | [Word-Seiteneinrichtung in allen Abschnitten ändern](./modify-page-setup-in-all-sections/) In diesem Lernprogramm erfahren Sie, wie Sie mit Aspose.Words für .NET das Word-Seiten-Setup in allen Abschnitten eines Word-Dokuments ändern. |
 | [Abschnittszugriff nach Index](./sections-access-by-index/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET auf Abschnitte in Word-Dokumenten zugreifen und diese bearbeiten. Diese Schritt-für-Schritt-Anleitung sorgt für effizientes Dokumentenmanagement. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

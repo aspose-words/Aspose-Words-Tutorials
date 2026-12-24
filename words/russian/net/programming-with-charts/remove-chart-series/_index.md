@@ -56,23 +56,11 @@ og_description: Пошаговое руководство по удалению 
 og_image_alt: Руководство, показывающее, как удалить определённую серию данных из столбчатой диаграммы в Word документе с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление серии диаграммы из Word Document с помощью Aspose.Words
 В этом учебнике показано, как создать Word документ, добавить столбчатую диаграмму с помощью DocumentBuilder и затем удалить определённую серию данных из этой диаграммы, используя метод ChartSeriesCollection.RemoveAt. В результате у вас будет сохранённый документ без нежелательной серии, что даёт точный контроль над содержимым диаграммы непосредственно из кода .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/remove-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -112,12 +100,3 @@ A: Код работает для любого типа диаграммы, по
 
 **Q: Если я удалю единственную серию в диаграмме, будет ли диаграмма всё равно корректно сохранена?**  
 A: Диаграмма без серий всё ещё является корректным `Shape` и будет сохранена, но в получившемся документе она будет выглядеть пустой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

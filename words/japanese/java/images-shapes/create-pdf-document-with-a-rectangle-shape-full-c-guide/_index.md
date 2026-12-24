@@ -20,10 +20,6 @@ title: 矩形シェイプでPDFドキュメントを作成する – 完全C#ガ
 url: /ja/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 矩形シェイプで PDF ドキュメントを作成 – 完全 C# ガイド
 
 カスタムスタイルのシェイプを含む **PDF ドキュメントを作成** したいけど、どこから始めればいいか分からないことはありませんか？レポートジェネレータやマーケティングフライヤーを作るとき、プログラムで矩形を描画し、塗りつぶし色を設定し、サイズを調整し、透明度までコントロールできれば、PDF の見栄えが格段にプロフェッショナルになります。
@@ -223,8 +219,3 @@ A: 手順 2‑4 をシェイプごとに繰り返し、必要に応じて別の�
 ---
 
 ![矩形シェイプで PDF ドキュメントを作成した例](/images/rectangle-shadow.png "作成された PDF（黄色の矩形とグレーの外側影）")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

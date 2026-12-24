@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 項目符號列表
 
 ## 介紹
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // 返回主列表層級
 
 ### 如何建立多列項目符號清單？
    您可以使用表格格式來建立多列列表，其中每個儲存格包含單獨的項目符號列表。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

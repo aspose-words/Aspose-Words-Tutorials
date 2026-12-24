@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη θέσης αιωρούμενου πίνακα
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ if (table.TextWrapping == TextWrapping.Around)
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και πόρους για το Aspose.Words για .NET;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και πόρους στο [Aspose.Words για τη σελίδα τεκμηρίωσης .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

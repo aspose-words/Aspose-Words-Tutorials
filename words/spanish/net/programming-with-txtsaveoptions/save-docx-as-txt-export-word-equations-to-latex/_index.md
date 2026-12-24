@@ -24,10 +24,6 @@ title: Guardar DOCX como TXT – Exportar ecuaciones de Word a LaTeX
 url: /es/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar DOCX como TXT – Exportar ecuaciones de Word a LaTeX
 
 ¿Alguna vez necesitaste **save docx as txt** pero temías que tus elegantes ecuaciones desaparecieran? No estás solo. Muchos desarrolladores se encuentran con este problema cuando intentan extraer texto plano de un archivo Word y aún necesitan la matemática en un formato que las herramientas posteriores comprendan.  
@@ -218,8 +214,3 @@ Ahora dispones de una colección de fragmentos `.tex` listos para incluir en un 
 ## Muestra completa de extremo a extremo (Sin piezas faltantes)
 
 A continuación está el **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

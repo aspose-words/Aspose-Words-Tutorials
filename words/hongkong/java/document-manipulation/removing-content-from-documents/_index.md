@@ -8,12 +8,6 @@ url: /zh-hant/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 移除 Word 文件的頁腳
 
 ## 介紹 Aspose.Words for Java
@@ -140,11 +134,3 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

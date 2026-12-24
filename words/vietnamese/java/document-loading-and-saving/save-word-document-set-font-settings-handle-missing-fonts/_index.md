@@ -23,10 +23,6 @@ title: Lưu tài liệu Word – Đặt cài đặt phông chữ, Xử lý phôn
 url: /vi/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Tài liệu Word – Đặt Cài đặt Phông chữ, Xử lý Phông chữ Thiếu
 
 Bạn đã bao giờ cần **save Word document** nhưng tệp nguồn sử dụng các phông chữ mà máy chủ của bạn không có chưa? Đó là một vấn đề phổ biến có thể biến một quy trình tự động mượt mà thành một cơn đau đầu.  
@@ -207,8 +203,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

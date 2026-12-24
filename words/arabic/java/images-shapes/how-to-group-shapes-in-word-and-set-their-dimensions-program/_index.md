@@ -53,10 +53,6 @@ title: كيفية تجميع الأشكال في Word وتحديد أبعاده�
 url: /ar/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تجميع الأشكال في Word وتعيين أبعادها برمجياً
 
 إذا كنت بحاجة إلى **كيفية تجميع الأشكال في Word** والتحكم في حجمها الدقيق، يوضح لك هذا الدليل حلاً كاملاً وقابلاً للتنفيذ. باستخدام Aspose.Words for Java يمكنك إنشاء مستطيل، وإهليلج، وإضافتهما إلى `GroupShape`، ثم **كيفية تعيين أبعاد الشكل** مثل العرض والارتفاع في ملف DOCX واحد.
@@ -220,8 +216,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Konversi Word ke Markdown – Ekstrak Gambar di C#
 url: /id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Word ke Markdown – Ekstrak Gambar dalam C#
 
 Pernah bertanya‑tanya bagaimana cara **convert Word to Markdown** sambil mengambil setiap gambar dari file `.docx`? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan versi markdown yang bersih dari kontrak, posting blog, atau spesifikasi teknis yang awalnya ditulis di Word. Kabar baiknya? Dengan Aspose.Words untuk .NET Anda dapat melakukannya dalam beberapa baris kode, dan Anda akan mendapatkan file markdown *plus* sebuah folder berisi gambar‑gambar asli.
@@ -204,8 +200,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 Jangan ragu bereksperimen—ganti logika callback, sesuaikan opsi penyimpanan, atau integrasikan ini ke dalam pipeline dokumen yang lebih besar. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat untuk proyek **generate markdown from word** apa pun.
 
 Selamat coding, semoga markdown Anda selalu bersih dan gambar selalu ditemukan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Python के साथ docx को PDF में बदलें – प
 url: /hi/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ docx को pdf में बदलें – पूर्ण गाइड
 
 क्या आपको कभी तुरंत **convert docx to pdf** करने की ज़रूरत पड़ी है, लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी यह काम करेगी? सिर्फ कुछ लाइनों में आप एक Word फ़ाइल को एक परिष्कृत PDF में बदल सकते हैं, जो वितरण या संग्रहण के लिए तैयार है।  
@@ -279,8 +275,3 @@ A: `PdfSaveOptions` को `PngSaveOptions` या `HtmlSaveOptions` से ब�
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

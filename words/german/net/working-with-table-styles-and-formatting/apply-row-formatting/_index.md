@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie Zeilenformatierungen in Word-Dokumenten mit Aspose.Words an
 
 Aspose.Words für .NET bietet leistungsstarke Tools zum programmgesteuerten Erstellen und Bearbeiten von Word-Dokumenten. In diesem Beispiel zeigen wir, wie Sie mit Aspose.Words Zeilenformatierungen in einem Word-Dokument anwenden. Sie lernen, Zeilenhöhen festzulegen, den Abstand zu konfigurieren und präzise Formatierungen anzuwenden, um gut strukturierte Tabellen zu erstellen. Diese Schritt-für-Schritt-Anleitung enthält Codeausschnitte und Anweisungen, die Ihnen helfen, diese Funktionen schnell in Ihre .NET-Anwendungen zu implementieren.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 Um Aspose.Words für .NET in Ihrem Projekt zu verwenden, führen Sie die folgenden Schritte aus:  
 
@@ -53,12 +40,3 @@ Um Aspose.Words für .NET in Ihrem Projekt zu verwenden, führen Sie die folgend
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

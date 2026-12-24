@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πολιτισμός Ενημέρωσης Πεδίου
 
 ## Εισαγωγή
@@ -164,14 +158,3 @@ doc.Save(dataDir + "UpdateCultureChamps.pdf");
 ### Πού μπορώ να βρω περισσότερες πληροφορίες ή να λάβω βοήθεια σε περίπτωση που αντιμετωπίσω προβλήματα;
 
 Για λεπτομερή τεκμηρίωση και υποστήριξη, επισκεφθείτε τη διεύθυνση [Τεκμηρίωση Aspose](https://reference.aspose.com/words/net/) και το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

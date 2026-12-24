@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Escreva todas as regras CSS em um único arquivo
 
 ## Introdução
@@ -98,15 +92,3 @@ O Aspose.Words para .NET suporta vários formatos, incluindo PDF, TXT e formatos
 
 ### Onde posso encontrar mais recursos no Aspose.Words para .NET?
 Confira o [documentação](https://reference.aspose.com/words/net/) para guias abrangentes e referências de API.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế văn bản trong bảng
 
 ## Giới thiệu
@@ -111,14 +105,3 @@ Aspose.Words for .NET cho phép bạn thay thế văn bản bằng nhiều đố
 
 ### Nếu văn bản cần thay thế chứa các ký tự đặc biệt thì sao?
 Các ký tự đặc biệt cần được thoát hoặc xử lý chính xác bằng các phương pháp phù hợp do Aspose.Words cung cấp cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

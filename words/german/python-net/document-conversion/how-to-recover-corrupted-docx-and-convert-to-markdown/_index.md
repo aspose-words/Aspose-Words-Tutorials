@@ -36,10 +36,6 @@ title: Wie man beschädigte docx-Dateien wiederherstellt und in Markdown konvert
 url: /de/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man beschädigte docx wiederherstellt und in Markdown konvertiert
 
 Wenn Sie **beschädigte docx**‑Dateien **wiederherstellen** müssen, zeigt Ihnen diese Anleitung einen zuverlässigen Weg dafür mit Aspose.Words für Python. Zusätzlich lernen Sie, wie Sie **docx in Markdown konvertieren**, ein PDF mit Inline‑Formen erzeugen und das Erscheinungsbild der ersten Form feinabstimmen.
@@ -180,8 +176,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man beschädigte docx‑Dateien mit Aspose.Words für Python wiederherstellt](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [Wie man DOCX in PDF in Python mit Aspose.Words konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Wie man Word als PDF speichert und DOCX in Markdown konvertiert](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

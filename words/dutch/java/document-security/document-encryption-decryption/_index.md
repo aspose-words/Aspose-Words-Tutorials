@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentversleuteling en -ontsleuteling
 
 Zeker! Hier is een stapsgewijze handleiding voor het versleutelen en ontsleutelen van documenten met Aspose.Words voor Java.
@@ -110,13 +104,3 @@ Het is belangrijk om te onthouden dat documentversleuteling een waardevolle beve
 Door de stappen in deze tutorial te volgen, kunt u de beveiliging van uw Java-toepassingen verbeteren en gevoelige informatie in uw documenten effectief beschermen.
 
 Aspose.Words voor Java vereenvoudigt het proces van documentbewerking en -beveiliging, waardoor ontwikkelaars robuuste toepassingen kunnen creëren die voldoen aan hun behoeften op het gebied van documentverwerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Cách tạo PDF có thể truy cập được từ tài liệu Word bằn
 url: /vi/python/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF có khả năng truy cập từ tài liệu Word bằng Python
 
 Nếu bạn cần **tạo PDF có khả năng truy cập** từ Microsoft Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách **chuyển đổi docx sang pdf**, **lưu word dưới dạng pdf**, và **thêm khả năng truy cập vào pdf** chỉ với một lời gọi thư viện.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn Aspose đầy đủ](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
 - [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Tạo PDF có khả năng truy cập – Hướng dẫn từng bước cho Tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

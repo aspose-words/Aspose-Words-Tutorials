@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить тип защиты в документе Word
 
 ## Введение
@@ -93,14 +87,3 @@ Aspose.Words может обнаруживать различные типы з�
 
 ### Совместим ли Aspose.Words с .NET Core?
 Да, Aspose.Words совместим как с .NET Framework, так и с .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

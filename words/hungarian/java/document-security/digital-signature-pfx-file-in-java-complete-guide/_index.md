@@ -35,10 +35,6 @@ title: Digitális aláírás PFX fájl Java-ban – Teljes útmutató
 url: /hu/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás PFX fájl Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan használj **digital signature pfx file**‑t egy dokumentum aláírásához Java‑ban? Nem vagy egyedül – sok fejlesztő ugyanarra a problémára bukkan, amikor jogilag kötelező érvényű aláírást kell alkalmazni külső szolgáltató nélkül. A jó hír? Egészen egyszerű, ha megvannak a megfelelő lépések és egy kis kódrészlet.
@@ -263,8 +259,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

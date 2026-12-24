@@ -35,10 +35,6 @@ title: Wie man in einem Word‑Dokument mit Python einer Form Schatten hinzufüg
 url: /de/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man in einem Word‑Dokument mit Python einen Schatten zu einer Form hinzufügt
 
 Wenn Sie **einen Schatten zu einer Form** in einem Word‑Dokument hinzufügen möchten, zeigt Ihnen diese Anleitung eine komplette, ausführbare Lösung. Sie sehen, wie Sie eine Word‑Datei erstellen, eine Rechteck‑Form einfügen und einen zu 30 % transparenten Schatten anwenden – alles mit der Aspose.Words for Python‑Bibliothek.
@@ -198,8 +194,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to create rectangle shape in a Word document using Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

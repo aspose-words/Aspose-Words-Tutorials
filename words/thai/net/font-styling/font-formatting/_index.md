@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปแบบฟอนต์ใน Word โดยใช้ Aspose.Words
 
 คู่มือนี้ให้ตัวอย่างง่ายๆ ของการสร้างและจัดรูปแบบเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET คุณจะได้เรียนรู้วิธีปรับแต่งคุณสมบัติของแบบอักษร เช่น ขนาด สไตล์ และสี จากนั้นจึงเขียนข้อความลงในเอกสาร คำแนะนำทีละขั้นตอนทำให้ทั้งผู้เริ่มต้นและนักพัฒนาที่มีประสบการณ์สามารถผสาน Aspose.Words เข้ากับแอปพลิเคชันได้อย่างง่ายดาย
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง 
 1. ข้อกำหนดเบื้องต้น: ตรวจสอบให้แน่ใจว่าคุณได้ติดตั้ง .NET ไว้ในเครื่องของคุณแล้ว
 2. ติดตั้ง Aspose.Words: 
@@ -37,13 +25,3 @@
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

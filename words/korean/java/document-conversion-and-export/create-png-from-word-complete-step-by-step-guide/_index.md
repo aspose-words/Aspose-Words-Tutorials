@@ -21,10 +21,6 @@ title: 워드에서 PNG 만들기 – 완전한 단계별 가이드
 url: /ko/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PNG 만들기 – 완전 단계별 가이드
 
 문서 관리 포털용 썸네일 생성기나 계약서의 빠른 스냅샷을 이메일에 첨부해야 할 때 **Word에서 PNG 만들기**가 필요했지만 어떤 API를 사용해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. DOCX 파일을 PNG 이미지로 변환하는 일은 흔하지만 때때로 번거로운 작업입니다.  
@@ -232,8 +228,3 @@ namespace WordToPngDemo
 DPI, 레이아웃, 스트리밍 옵션을 실험해 보면서 웹 서비스에서 실시간 썸네일을 반환하거나 데스크톱 배치 변환기로 아카이브 작업을 자동화하는 등 다양한 상황에 맞게 적용해 보세요.  
 
 궁금한 점이 있으면 언제든 질문해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

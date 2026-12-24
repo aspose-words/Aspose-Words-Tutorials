@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reiniciar numeração de páginas
 
 ## Introdução
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 Este trecho de código importa o `Aspose.Words` namespace, que fornece acesso às principais classes de manipulação de documentos. Além disso, importamos o `Aspose.Words.Settings` namespace, oferecendo opções para personalizar o comportamento do documento.
-
 
 Agora, vamos mergulhar nas etapas práticas envolvidas na reinicialização da numeração de páginas em seus documentos:
 
@@ -118,14 +111,3 @@ Com certeza! O Aspose.Words oferece amplo controle sobre os formatos de numeraç
 ### Onde posso encontrar mais recursos ou assistência?
 
 Aspose fornece um portal de documentação abrangente [Link da documentação](https://reference.aspose.com/words/net/) que se aprofunda nas funcionalidades de numeração de páginas e outros recursos do Aspose.Words. Além disso, seu fórum ativo [Link de suporte](https://forum.aspose.com/c/words/8) é uma ótima plataforma para se conectar com a comunidade de desenvolvedores e buscar assistência com desafios específicos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

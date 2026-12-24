@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμμόρφωση με Ooxml ISO 29500_2008_Strict
 
 ## Εισαγωγή
@@ -110,15 +104,3 @@ doc.Save(dataDir + "WorkingWithOoxmlSaveOptions.OoxmlComplianceIso29500_2008_Str
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Words για .NET;
 Μπορείτε να βρείτε περισσότερους πόρους και τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

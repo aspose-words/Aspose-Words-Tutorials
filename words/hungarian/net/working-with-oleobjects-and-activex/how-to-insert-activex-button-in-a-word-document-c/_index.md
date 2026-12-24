@@ -57,10 +57,6 @@ title: Hogyan szúrjunk be ActiveX gombot egy Word dokumentumba (C#)
 url: /hu/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be ActiveX gombot egy Word dokumentumba (C#)
 
 Ha tudni szeretnéd, **hogyan szúrj be ActiveX** vezérlőket egy Word fájlba, ez az útmutató bemutatja a pontos lépéseket az Aspose.Words for .NET használatával. **Parancsgombot fogsz hozzáadni**, **beállítani a gomb feliratát**, és **interaktív gombot generálni**, amely a dokumentum megnyitásakor működik.
@@ -242,8 +238,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

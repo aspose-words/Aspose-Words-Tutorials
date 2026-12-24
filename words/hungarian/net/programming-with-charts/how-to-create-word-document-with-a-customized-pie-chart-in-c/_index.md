@@ -37,10 +37,6 @@ title: Hogyan hozzunk létre Word-dokumentumot egy testreszabott kördiagrammal 
 url: /hu/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Word dokumentumot egy testreszabott kördiagrammal C#-ban
 
 Ha programozott módon kell **word dokumentumot létrehozni**, ez a bemutató megmutatja, hogyan **kördiagramot szúrj be** és testreszabhatod az adatcímkéket az Aspose.Words for .NET használatával. Emellett megtanulod, hogyan **generálj word fájlt**, amely teljesen formázott diagramot tartalmaz, a projekt beállításától a végső dokumentum mentéséig.
@@ -170,8 +166,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona ett Word-dokument
 
 ## Introduktion
@@ -124,14 +118,3 @@ Självklart! När du har klonat ett dokument kan du manipulera det precis som vi
 ### Var kan jag hitta fler handledningar om Aspose.Words för .NET?
 
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) och den [Aspose communityforum](https://forum.aspose.com/c/words/8) för mer resurser och stöd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

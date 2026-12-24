@@ -50,10 +50,6 @@ title: docx'i markdown'a dönüştür ve docx'ten görselleri kaydet
 url: /tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-save-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown'a dönüştür ve docx'ten resimleri kaydet
 
 Word dosyanıza gömülü resimleri kaybetmeden **docx'i markdown'a dönüştürmek** istediğiniz oldu mu? Tek başınıza değilsiniz—geliştiriciler genellikle bir raporun temiz Markdown sürümüne ihtiyaç duyar, ancak her diyagram, logo veya ekran görüntüsünü olduğu gibi tutmak ister.
@@ -216,8 +212,3 @@ Klasör yapısını özelleştirmek, resim sıkıştırması eklemek veya `Markd
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Word Resimlerini Kaydet – Aspose ile Word'u Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

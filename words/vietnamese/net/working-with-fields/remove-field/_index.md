@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trường
 
 ## Giới thiệu
@@ -96,14 +90,3 @@ Sau khi bạn xóa và lưu tài liệu, bạn không thể hoàn tác hành đ�
 
 ### Phương pháp này có áp dụng được với mọi định dạng tài liệu Word không?
 Có, nó hoạt động với DOCX, DOC và các định dạng Word khác được Aspose.Words hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

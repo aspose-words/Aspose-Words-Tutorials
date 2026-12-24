@@ -24,10 +24,6 @@ title: Criar documento PDF UA com Aspose.Words – Guia completo em Java
 url: /pt/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF UA – Tutorial Completo em Java
 
 Precisa **criar um documento PDF UA** a partir de um arquivo Word enquanto lida com conteúdo corrompido? Neste tutorial, vamos guiá‑lo através do carregamento de um DOCX com recuperação, exportação de equações para LaTeX, salvamento de Markdown a partir do Word e recuperação de fontes ausentes — tudo com Aspose.Words para Java.  
@@ -247,8 +243,3 @@ R: Com `setExportFloatingShapesAsInlineTag(true)`, o Aspose.Words envolve cada f
 ## Conclusão  
 
 Acabamos de mostrar como **criar um documento PDF UA** a partir de uma fonte Word, ao mesmo tempo em que **carregamos o docx com recuperação**, **exportamos equações para LaTeX**, **salvamos markdown do Word** e **recuperamos fontes ausentes**. O código é totalmente autocontido, roda em qualquer ambiente Java 17+ e produz ativos prontos tanto para auditorias de acessibilidade quanto para desenvolvedores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

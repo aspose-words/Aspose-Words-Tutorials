@@ -24,10 +24,6 @@ title: Учебник по обратному вызову предупрежд�
 url: /ru/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose warning callback tutorial – Detect and Track Missing Fonts
 
 Когда‑нибудь задумывались, как **обнаружить отсутствующие шрифты** при конвертации или редактировании Word‑файлов с помощью Aspose.Words? Вы не одиноки. Во многих реальных проектах случайный шрифт может вызвать сбои в макете, и вам нужен надёжный способ **отслеживать отсутствующие шрифты**, пока они не принесли проблем.  
@@ -204,8 +200,3 @@ public class BulkFontReporter {
 - Интеграцию CSV‑отчёта в CI/CD‑конвейер для провала сборки при появлении незадокументированных шрифтов.
 
 Попробуйте, настройте колбэки под ваш логгер и наблюдайте, как ваш документооборот становится гораздо надёжнее. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

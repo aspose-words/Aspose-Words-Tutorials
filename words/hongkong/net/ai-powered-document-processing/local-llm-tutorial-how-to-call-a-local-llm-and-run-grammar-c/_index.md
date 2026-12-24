@@ -51,10 +51,6 @@ title: 本地 LLM 教學 – 如何調用本地 LLM 並執行文法檢查
 url: /zh-hant/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 本地 LLM 教學 – 呼叫本地 LLM 並執行文法檢查
 
 有沒有想過如何在不將任何資料傳到雲端的情況下 **執行文法檢查** Word 檔案？在本 **本地 llm 教學** 中，我們會連接自我託管的大型語言模型，載入 `.docx` 檔案，讓 AI 整理文字。無需 API 金鑰，無外部流量——全由你的機器自行處理。
@@ -254,8 +250,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [在 Word 文件中使用編碼載入](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [載入加密的 Word 文件](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [修復損壞的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

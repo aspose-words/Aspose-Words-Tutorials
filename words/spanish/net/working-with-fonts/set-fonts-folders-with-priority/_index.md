@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpetas de fuentes con prioridad
 
 ## Introducción
@@ -98,14 +92,3 @@ Las fuentes del sistema siempre se incluyen de forma predeterminada, pero puedes
 
 ### ¿Es posible utilizar rutas de red para carpetas de fuentes personalizadas?
 Sí, puede especificar rutas de red como carpetas de fuentes personalizadas, lo que le permite centralizar los recursos de fuentes en una ubicación de red.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

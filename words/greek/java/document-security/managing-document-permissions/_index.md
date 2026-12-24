@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση δικαιωμάτων εγγράφων
-
 
 ## Εισαγωγή
 
@@ -102,13 +95,3 @@ doc.save("unprotected_document.docx");
 Τώρα που έχετε μια στέρεη κατανόηση της διαχείρισης δικαιωμάτων εγγράφων χρησιμοποιώντας το Aspose.Words για Java, ήρθε η ώρα να εφαρμόσετε αυτές τις γνώσεις στην πράξη. Βελτιώστε τις διαδικασίες διαχείρισης εγγράφων σας και προστατέψτε τα δεδομένα σας με ευκολία.
 
 Να θυμάστε ότι η ασφάλεια των εγγράφων είναι μια συνεχής διαδικασία, γι' αυτό να είστε σε εγρήγορση και να αξιοποιείτε τις ισχυρές δυνατότητες που προσφέρει το Aspose.Words για Java για να προστατεύσετε τα πολύτιμα έγγραφά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

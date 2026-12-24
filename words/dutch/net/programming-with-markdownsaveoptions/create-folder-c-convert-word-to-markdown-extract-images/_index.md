@@ -24,10 +24,6 @@ title: Map maken C# – Converteer Word naar Markdown & Extraheer afbeeldingen
 url: /nl/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak map C# – Converteer Word naar Markdown & Extraheer Afbeeldingen
 
 Altijd al **een map maken met C#** moeten doen terwijl je een Word‑document naar markdown omzet en elke afbeelding eruit haalt? Je bent niet de enige die zich hieraan afvraagt. In veel automatiserings‑pipelines moet je tegelijk bestands‑systeem taken, formaatconversie en binaire data‑verwerking afhandelen – allemaal in één stap.  
@@ -265,8 +261,3 @@ Open de markdown in elke viewer (VS Code, GitHub, of een static‑site generat
 | Vraag | Antwoord |
 |----------|--------|
 | **Wat als de doelmap al bestanden bevat?** | `Directory.CreateDirectory` overschrijft niet. Als je een schone run nodig hebt, verwijder dan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

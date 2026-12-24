@@ -52,10 +52,6 @@ title: Skapa tillgänglig PDF från DOCX – Komplett steg‑för‑steg‑guide
 url: /sv/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Tillgänglig PDF från DOCX – Komplett Steg‑för‑Steg Guide
 
 Har du någonsin behövt **skapa tillgänglig PDF** från ett Word‑dokument men varit osäker på vilka inställningar som faktiskt gör filen läsbar för skärmläsare? Du är inte ensam. I många efterlevnads‑drivna projekt räcker det inte att bara konvertera en *.docx* till PDF—du måste tala om för PDF‑motorn hur innehållet ska taggas, vilken efterlevnadsnivå som ska riktas mot, och till och med hur visuella element som horisontella linjer ska behandlas.
@@ -216,8 +212,3 @@ Har du frågor eller vill dela din egen framgångshistoria kring tillgänglighet
 - [Skapa Tillgänglig PDF – Steg‑för‑Steg Guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Hur man Skapar PDF‑dokument med Aspose.Words för Java \| Document Processing API](/words/english/java/)
 - [Hur man Exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

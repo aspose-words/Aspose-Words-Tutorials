@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng bảng trong tài liệu
 
 ## Giới thiệu
@@ -154,14 +148,3 @@ Có, bạn có thể sử dụng `DocumentBuilder` để chèn hình ảnh vào 
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Java ở đâu?  
 Kiểm tra [tài liệu](https://reference.aspose.com/words/java/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8/) để có hướng dẫn chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

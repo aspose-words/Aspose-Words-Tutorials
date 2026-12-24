@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การผสานจดหมายด้วย HTML และรูปภาพโดยใช้ Aspose.Words สำหรับ Java
 
 ## การแนะนำ
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* จัดเต
 - **สนับสนุน**- [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
 
 หากทำตามคู่มือนี้ คุณจะสามารถใช้ Aspose.Words สำหรับ Java ในโครงการผสานจดหมายของคุณได้เป็นอย่างดี ช่วยให้คุณสร้างเอกสารที่มีเนื้อหาสมบูรณ์และไดนามิกได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

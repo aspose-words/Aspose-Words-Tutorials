@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिछले अनुभाग से हेडर फ़ुटर कॉपी करें
 
 ## परिचय
@@ -115,14 +109,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 ### क्या .NET के लिए Aspose.Words का निःशुल्क परीक्षण उपलब्ध है?
 
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं। [डाउनलोड पृष्ठ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

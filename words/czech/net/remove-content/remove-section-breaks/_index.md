@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění zalomení sekcí v dokumentu Word
 
 ## Zavedení
@@ -115,14 +109,3 @@ Rozhodně! Můžete si vytvořit skript pro iterování přes více dokumentů a
 Obecně ne. Vždy však po úpravách dokument zkontrolujte, abyste se ujistili, že formátování zůstalo zachováno.
 
 ### Ukázkový zdrojový kód pro odstranění zalomení sekcí pomocí Aspose.Words pro .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

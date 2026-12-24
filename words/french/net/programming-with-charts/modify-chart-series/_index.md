@@ -74,23 +74,11 @@ og_description: Guide étape par étape pour modifier les valeurs des séries d�
 og_image_alt: Guide montrant un document Word avec un graphique en colonnes avant et après la mise à jour de ses données de séries à l’aide d’Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les données des séries de graphique dans un document Word avec Aspose.Words
 Ce tutoriel montre comment créer un document Word contenant un graphique en colonnes, puis rouvrir le fichier, récupérer les séries de graphique existantes, modifier leurs points de données et enregistrer le document afin que le graphique affiche les nouvelles valeurs. Suivez le code étape par étape pour voir à quel point il est simple d’ajuster programmétiquement les données du graphique avec Aspose.Words for .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: Tenter d’accéder à une série inexistante génère une `ArgumentOutOfRang
 
 **Q: Dois‑je réenregistrer le `document` original après avoir modifié le graphique, ou l’enregistrement de `openedDoc` suffit‑il ?**  
 A: Enregistrer `openedDoc` suffit car c’est l’instance du document qui contient le graphique modifié ; le `document` original n’a servi qu’à créer le fichier initial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как создать документ Word с настраиваемой
 url: /ru/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ Word с настраиваемой круговой диаграммой в C#
 
 Если вам нужно **создать документ Word** программно, этот учебник покажет, как **вставить круговую диаграмму** и настроить её подписи данных с помощью Aspose.Words for .NET. Вы также узнаете, как **сгенерировать файл Word**, содержащий полностью стилизованную диаграмму, от настройки проекта до сохранения окончательного документа.
@@ -172,8 +168,3 @@ class Program
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

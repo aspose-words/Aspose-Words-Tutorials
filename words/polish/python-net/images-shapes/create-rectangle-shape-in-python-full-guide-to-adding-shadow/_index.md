@@ -25,10 +25,6 @@ title: Tworzenie kształtu prostokąta w Pythonie – Kompletny przewodnik po do
 url: /pl/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt prostokąta – Kompletny samouczek dla programistów Pythona
 
 Kiedykolwiek potrzebowałeś **create rectangle shape** w dokumencie Word i zastanawiałeś się, jak dodać mu elegancki cień? Być może tworzysz generator raportów i liczy się wizualna jakość — szczególnie gdy ostateczny wynik to PDF. Dobra wiadomość? Dzięki Aspose.Words for Python możesz nie tylko **how to add shape**, ale także dostroić każdą właściwość cienia, od koloru po odległość, a następnie **save document as pdf** w jednym płynnym procesie.
@@ -205,8 +201,3 @@ Uruchom skrypt, otwórz wygenerowany plik `ShadowedShape.pdf` i zobaczysz wyraź
 Śmiało eksperymentuj — zmieniaj `blur_radius`, baw się `direction` lub zamień `gray` na odcień charakterystyczny dla Twojej marki. API jest na tyle elastyczne, że kilka drobnych zmian może znacząco wpłynąć na efekt wizualny.
 
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej lub napisz na forach społeczności Aspose. Szczęśliwego kodowania i ciesz się pięknie cieniowanymi prostokątami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

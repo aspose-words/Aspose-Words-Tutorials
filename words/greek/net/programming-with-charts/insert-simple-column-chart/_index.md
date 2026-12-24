@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή απλού γραφήματος στηλών σε ένα έγγραφο του Word
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ doc.Save(dataDir + "InsertSimpleColumnChart.docx");
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Words για .NET;
 Επισκεφθείτε το [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/) για λεπτομερείς αναφορές και παραδείγματα API. Για υποστήριξη, μπορείτε επίσης να επισκεφθείτε το [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

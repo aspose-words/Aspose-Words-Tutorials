@@ -54,10 +54,6 @@ title: Aspose.Words के साथ शैप्स को निर्या�
 url: /hi/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके docx को pdf के रूप में कैसे सहेजें और शैप्स को सही तरीके से एक्सपोर्ट करें
 
 यदि आपको **docx को pdf के रूप में सहेजना** है और हर फ़्लोटिंग शैप को ठीक उसी जगह पर रखना है जहाँ वह होना चाहिए, तो यह गाइड पूरी प्रक्रिया दिखाता है। ट्यूटोरियल के अंत तक आप Word दस्तावेज़ को PDF फ़ाइल में बदल सकेंगे, शैप्स को सही तरीके से एक्सपोर्ट कर सकेंगे, और समझ पाएंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है।
@@ -203,8 +199,3 @@ Happy coding, and enjoy the seamless PDF results!
 - [Aspose.Words के साथ Python में docx को pdf के रूप में कैसे सहेजें](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [C# में Word को PDF के रूप में सहेजें – Shape Export के साथ DOCX को PDF में बदलने की पूरी गाइड](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजें और मिसिंग फ़ॉन्ट्स का पता लगाएँ](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

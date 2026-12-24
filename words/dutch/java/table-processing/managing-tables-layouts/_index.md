@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen en lay-outs in documenten beheren
-
 
 ## Invoering
 
@@ -129,14 +122,3 @@ Voor uitgebreide documentatie en aanvullende bronnen, bezoek de Aspose.Words voo
 ## Conclusie
 
 In deze uitgebreide handleiding hebben we de ins en outs van het beheren van tabellen en lay-outs in documenten met Aspose.Words voor Java besproken. Van eenvoudige tabelcreatie tot geavanceerde lay-outmanipulatie: u beschikt nu over de kennis en broncodevoorbeelden om uw documentverwerkingsmogelijkheden te verbeteren. Vergeet niet dat een effectieve documentlay-out essentieel is voor het creëren van professioneel ogende documenten, en Aspose.Words biedt u de tools om precies dat te bereiken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

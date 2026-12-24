@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы разделения и извлечения документов
-
 
 В мире обработки и извлечения документов Aspose.Words for Java выделяется как мощный инструмент. Это всеобъемлющее руководство проведет вас через основные этапы разделения и извлечения документов с помощью Aspose.Words for Java. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете работу с этой библиотекой, это пошаговое руководство с примерами исходного кода поможет вам освоить искусство обработки документов.
 
@@ -138,14 +131,3 @@ Aspose.Words for Java предоставляет надежные возможн
 ### Где я могу получить доступ к дополнительным учебным пособиям и ресурсам Aspose.Words для Java?
 
 Дополнительные руководства и ресурсы можно найти в документации Aspose: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

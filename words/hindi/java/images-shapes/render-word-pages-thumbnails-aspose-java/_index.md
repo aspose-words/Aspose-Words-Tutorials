@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words का उपयोग करके दस्तावेज़ पृष्ठों को थंबनेल के रूप में कैसे प्रस्तुत करें
 
 ## परिचय
@@ -215,13 +208,3 @@ A3: हाँ, टेक्स्ट एंटी-अलियासिंग �
 
 **प्रश्न 4: दस्तावेज़ प्रस्तुत करते समय कुछ सामान्य समस्याएं क्या हैं?**
 A4: आम समस्याओं में गलत दस्तावेज़ पथ, अपर्याप्त अनुमतियाँ या मेमोरी सीमाएँ शामिल हैं। सुनिश्चित करें कि आपका वातावरण इष्टतम प्रदर्शन के लिए सही ढंग से कॉन्फ़िगर किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

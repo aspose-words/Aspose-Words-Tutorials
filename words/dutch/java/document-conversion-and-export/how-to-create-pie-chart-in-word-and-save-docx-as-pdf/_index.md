@@ -36,10 +36,6 @@ title: Hoe maak je een cirkeldiagram in Word en sla je een docx op als PDF
 url: /nl/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een pie chart in Word en sla je docx op als PDF
 
 Als je een **create pie chart** wilt maken binnen een Word‑document en vervolgens **save docx as PDF**, laat deze tutorial je precies zien hoe. Je ziet een volledig, uitvoerbaar voorbeeld dat een .docx‑bestand converteert naar een PDF terwijl een pie chart wordt ingebed, zodat je kunt antwoorden op “how to add chart” zonder te zoeken naar verspreide fragmenten.
@@ -195,8 +191,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een pie chart in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Hoe Word op te slaan als PDF en een toegankelijke PDF te maken in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Hoe een diagram in Word te maken met Java en Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

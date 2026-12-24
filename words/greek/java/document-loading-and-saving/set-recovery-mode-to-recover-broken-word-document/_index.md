@@ -25,10 +25,6 @@ title: Ορίστε τη λειτουργία ανάκτησης για την �
 url: /el/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Πώς να ανακτήσετε ένα κατεστραμμένο αρχείο Word με Aspose.Words
 
 Ποτέ προσπαθήσατε να ανοίξετε ένα αρχείο Word που ξαφνικά αρνείται να φορτωθεί; Μπορεί να κοιτάζετε ένα κατεστραμμένο *.docx* και να αναρωτιέστε αν πρέπει να ξεκινήσετε από την αρχή. Τα καλά νέα; **set recovery mode** στο Aspose.Words σας παρέχει έναν ευγενικό τρόπο να *load document with recovery* και να διατηρήσετε το μεγαλύτερο μέρος του περιεχομένου ανέπαφο.  
@@ -195,8 +191,3 @@ public class RecoverWordDocument {
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να συνδυάσετε **set recovery mode** με τα APIs **document cleaning** του Aspose.Words—αφαιρώντας κρυφές παραγράφους, διορθώνοντας σπασμένους συνδέσμους, ή ακόμη και μετατρέποντας το ανακτηθέν αρχείο σε PDF με ένα βήμα. Οι δυνατότητες είναι ατελείωτες, και τώρα έχετε μια σταθερή βάση για να αντιμετωπίσετε άμεσα τα κατεστραμμένα αρχεία Word.
 
 Καλό κώδικα, και εύχομαι τα έγγραφά σας να παραμείνουν υγιή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

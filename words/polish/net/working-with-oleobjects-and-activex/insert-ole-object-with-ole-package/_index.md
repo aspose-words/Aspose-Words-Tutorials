@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw obiekt Ole do programu Word za pomocą pakietu Ole
 
 ## Wstęp
@@ -110,14 +104,3 @@ Tak, Aspose.Words obsługuje zarówno .NET Framework, jak i .NET Core.
 
 ### Czy mogę edytować osadzony obiekt OLE w dokumencie Word?
 Nie, nie możesz edytować obiektu OLE bezpośrednio w programie Word. Musisz go otworzyć w jego natywnej aplikacji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

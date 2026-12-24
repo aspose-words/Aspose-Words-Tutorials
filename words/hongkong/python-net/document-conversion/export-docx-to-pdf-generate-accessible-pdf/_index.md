@@ -32,10 +32,6 @@ title: 將 docx 匯出為 pdf – 產生無障礙 PDF
 url: /zh-hant/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 docx 為 pdf – 產生可存取的 PDF
 
 如果您需要 **export docx to pdf** 並保持文件完整可存取，本指南提供完整解決方案。您將學習如何產生符合 PDF/A‑1a 與 PDF/UA 的可存取 PDF，確保 word to pdf 可存取性，讓螢幕閱讀器使用者也能順利閱讀。
@@ -147,8 +143,3 @@ print(f"Accessible PDF saved to {output_path}")
 
 - [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [在 C# 中建立可存取 PDF – PDF 可存取性教學](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

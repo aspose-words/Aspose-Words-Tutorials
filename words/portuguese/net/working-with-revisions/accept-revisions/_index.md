@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aceitar revisões
 
 ## Introdução
@@ -155,14 +149,3 @@ Sim, você pode rejeitar revisões específicas navegando até elas e usando o `
 ### Onde posso baixar o Aspose.Words para .NET?
 
 Você pode baixar Aspose.Words para .NET em [link para download](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام خيارات حفظ ملفات PDF
 
 تُرشدك دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام خيارات حفظ ملفات Pdf، إلى الميزات والتقنيات المختلفة لمعالجة النصوص باستخدام خيارات حفظ ملفات PDF. تساعدك هذه الدروس على فهم كيفية تخصيص تحويل Word إلى PDF من خلال تغيير إعدادات التخطيط والخطوط والصور والبيانات الوصفية وغيرها.
@@ -74,11 +68,3 @@
 | [إنشاء ملف PDF/UA متوافق من Word – دليل تصدير كامل](./create-pdf-ua-compliant-file-from-word-full-export-guide/) |دليل شامل خطوة بخطوة لتصدير ملفات PDF/UA متوافقة من مستندات Word باستخدام Aspose.Words لـ .NET. |
 | [إنشاء ملف PDF قابل للوصول في C# – دليل خطوة بخطوة](./create-accessible-pdf-in-c-step-by-step-guide/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول وفق معايير WCAG باستخدام Aspose.Words لـ .NET في C# خطوة بخطوة. |
 | [حفظ المستند كملف PDF في C# – تصدير الأشكال المضمنة](./save-document-as-pdf-in-c-export-inline-shapes/) |تعلم كيفية تصدير الأشكال المضمنة عند حفظ مستند Word كملف PDF باستخدام Aspose.Words for .NET في C# خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

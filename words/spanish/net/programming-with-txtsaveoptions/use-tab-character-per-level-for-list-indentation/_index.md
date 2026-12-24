@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar carácter de tabulación por nivel para sangría de lista
 
 ## Introducción
@@ -133,14 +127,3 @@ Desafortunadamente, el tamaño de la pestaña en `TxtSaveOptions` Se ha corregid
 
 ### ¿Puedo usar estas configuraciones al exportar a otros formatos como PDF o DOCX?
 La configuración específica de tabulaciones se aplica a archivos de texto. Para formatos como PDF o DOCX, deberá ajustar las opciones de formato dentro de esos formatos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

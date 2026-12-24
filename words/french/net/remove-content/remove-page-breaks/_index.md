@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les sauts de page dans un document Word
 
 ## Introduction
@@ -125,14 +119,3 @@ Vous pouvez obtenir de l'aide auprès de la communauté et des forums Aspose à 
 
 ### Quels formats de fichiers Aspose.Words prend-il en charge ?
 Aspose.Words prend en charge de nombreux formats de fichiers, notamment DOCX, DOC, PDF, HTML, etc. Vous trouverez la liste complète dans la section [Documentation Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

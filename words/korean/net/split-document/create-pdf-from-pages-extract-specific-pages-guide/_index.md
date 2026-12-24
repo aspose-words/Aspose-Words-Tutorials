@@ -22,10 +22,6 @@ title: Pages에서 PDF 만들기 – 특정 페이지 추출 가이드
 url: /ko/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지에서 PDF 만들기 – 특정 페이지 추출 가이드
 
 대용량 문서에서 **페이지에서 PDF 만들기**가 필요하지만 어떤 API 호출이 올바른 슬라이스를 추출하는지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 프로젝트—예를 들어 법률 번들, 보고서 생성기, 전자책 분할기—에서 우리는 **특정 페이지 추출**을 수행하고 이를 새로운 PDF로 만들어야 합니다.  
@@ -178,8 +174,3 @@ customExtract.Save("custom-extract.pdf");
 소스 문서를 로드하고 `PageExtractOptions`를 설정한 뒤 원하는 슬라이스를 추출하고 새 PDF로 저장하는 과정을 통해 **페이지에서 PDF 만들기**를 구현했습니다. 동일한 패턴으로 **특정 페이지 추출**, **여러 페이지 추출**, **페이지 범위 추출** 시나리오를 모두 처리할 수 있습니다. 코드를 가져가 옵션만 필요에 맞게 바꾸면 몇 분 안에 신뢰할 수 있는 페이지 분할 유틸리티가 완성됩니다.
 
 즐거운 코딩 되세요! 문제가 발생하면 언제든 댓글로 알려 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

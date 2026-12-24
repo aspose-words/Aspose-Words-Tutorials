@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést pole v odstavci
 
 ## Zavedení
@@ -99,14 +93,3 @@ Metoda jednoduše neprovede žádné změny, protože neexistují žádná pole 
 
 ### Mohu po odpojení polí vrátit změny zpět?
 Ne, jakmile jsou pole odpojena a převedena na prostý text, nelze je vrátit zpět do stavu polí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

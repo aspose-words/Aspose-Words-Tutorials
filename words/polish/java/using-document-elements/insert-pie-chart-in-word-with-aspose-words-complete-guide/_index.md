@@ -49,10 +49,6 @@ title: Wstaw wykres kołowy w Wordzie za pomocą Aspose.Words – Kompletny prze
 url: /pl/java/using-document-elements/insert-pie-chart-in-word-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres kołowy w Wordzie przy użyciu Aspose.Words – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **wstawić wykres kołowy** do raportu w Wordzie, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu aplikacjach biznesowych wizualny efekt wykresu kołowego sprawia, że dane są od razu przyswajalne, a Aspose.Words umożliwia to przy użyciu zaledwie kilku linii kodu.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

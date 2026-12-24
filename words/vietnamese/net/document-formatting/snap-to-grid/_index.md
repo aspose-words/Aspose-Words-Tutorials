@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn vào lưới trong tài liệu Word
 
 ## Giới thiệu
@@ -146,14 +140,3 @@ Không, việc bật Snap to Grid không ảnh hưởng đáng kể đến hiệ
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Ghé thăm [tài liệu](https://reference.aspose.com/words/net/) để biết thông tin chi tiết và ví dụ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

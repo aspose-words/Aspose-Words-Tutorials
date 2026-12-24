@@ -35,10 +35,6 @@ title: วิธีส่งออก markdown จากเอกสาร Word 
 url: /th/python/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก markdown จากเอกสาร Word ด้วย Aspose.Words
 
 หากคุณต้องการ **how to export markdown** จากไฟล์ Word, บทแนะนำนี้จะให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เห็นวิธีแปลงเอกสาร DOCX เป็น Markdown, รักษาวรรคว่างไว้ครบถ้วน, และบันทึกผลลัพธ์เป็นไฟล์ *.md* — ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด Python.
@@ -197,8 +193,3 @@ print(f"Markdown exported successfully → {OUTPUT_PATH}")
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
 - [วิธีฝังรูปภาพใน Markdown เมื่อแปลง DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Vytvořte přístupný PDF z Wordu – Převod na PDF/UA
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit přístupný PDF z Wordu – Převod na PDF/UA
 
 Pokud potřebujete **vytvořit přístupný PDF** soubory z dokumentů Microsoft Word a musíte splňovat standard PDF/UA 1, jste na správném místě. Mnoho organizací čelí právním nebo souladovým požadavkům, které vyžadují, aby PDF byly čitelné čtečkami obrazovky, a vývojový tým často hledá spolehlivé řešení založené na kódu. S Aspose.Words pro Java můžete převést Word na PDF, povolit soulad s PDF/UA a vytvořit dokument, který projde audity přístupnosti bez ručního post‑zpracování.
@@ -276,10 +272,3 @@ Další kroky, které můžete zkoumat, zahrnují přidání **document tags** v
 - [Aspose Word na PDF – převod Docx na PDF v Javě](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Uložení Wordu jako PDF pomocí Aspose Words krok za krokem – průvodce pro Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Možnosti uložení PDF – převod Docx na PDF v Javě s plnou kontrolou](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

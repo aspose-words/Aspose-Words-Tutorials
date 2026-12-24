@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren von Tabellen in Dokumenten
 
 ## Einführung
@@ -154,14 +148,3 @@ Ja, Sie können die `DocumentBuilder` um Bilder in Tabellenzellen einzufügen.
 
 ### Wo finde ich weitere Ressourcen zu Aspose.Words für Java?  
 Überprüfen Sie die [Dokumentation](https://reference.aspose.com/words/java/) oder die [Support-Forum](https://forum.aspose.com/c/words/8/) für ausführliche Anleitungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obegränsat avsnitt i Word-dokument
 
 ## Introduktion
@@ -150,14 +144,3 @@ Ja, du kan skydda ett dokument utan att ange ett lösenord.
 
 ### Hur kan jag kontrollera om en sektion är skyddad?
 Du kan kontrollera `ProtectedForForms` egenskapen för en sektion för att avgöra om den är skyddad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

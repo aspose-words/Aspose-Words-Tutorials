@@ -52,10 +52,6 @@ title: 'दस्तावेज़ को छवि के रूप में 
 url: /hi/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को छवि के रूप में सहेजें: Python में DOCX को PNG में बदलें
 
 यदि आपको **दस्तावेज़ को छवि के रूप में सहेजना** है और बहु‑पृष्ठ Word फ़ाइल के लिए एकल प्रीव्यू बनाना है, तो यह गाइड Aspose.Words for Python के साथ यह कैसे करना है दिखाता है। आप सीखेंगे कि **DOCX को PNG में बदलें** एक ही सरल ऑपरेशन में।
@@ -212,8 +208,3 @@ print(f"Document successfully saved as image: {output_path}")
 - [Python में Aspose.Words API का उपयोग करके RTF इमेज हैंडलिंग को ऑप्टिमाइज़ करें: WMF के रूप में सहेजें और संगतता सुनिश्चित करें](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Python में Aspose.Words का उपयोग करके DOCX को Fixed‑Form XAML में बदलें: एक व्यापक गाइड](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

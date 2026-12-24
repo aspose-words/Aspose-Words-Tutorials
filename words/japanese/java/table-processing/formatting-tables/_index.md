@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書内の表の書式設定
 
 ## 導入
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", 偽);
 
 ### Aspose.Words for Java に関するその他のリソースはどこで入手できますか?  
 チェックしてください [ドキュメント](https://reference.aspose.com/words/java/) または [サポートフォーラム](https://forum.aspose.com/c/words/8/) 詳細なガイドについては。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

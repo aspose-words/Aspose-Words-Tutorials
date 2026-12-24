@@ -45,10 +45,6 @@ title: Lägg till skugga på form i Python med Aspose.Words – Fullständig gui
 url: /sv/python/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till skugga på form i Python med Aspose.Words – Fullständig guide
 
 Att lägga till skugga på en form i ett Word‑dokument med Aspose.Words för Python är enklare än du tror. Om du någonsin har undrat **hur man ställer in skuggavstånd** eller **hur man lägger till formskugga** för ett polerat utseende, så har den här guiden svaret.
@@ -234,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

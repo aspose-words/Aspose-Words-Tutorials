@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 특정 옵션으로 텍스트 워터마크 추가
 
 ## 소개
@@ -118,14 +112,3 @@ Aspose.Words는 한 번에 하나의 워터마크만 추가할 수 있습니다.
 ### 반투명 워터마크가 필요한 경우는 어떻게 되나요?
 
 설정하다 `IsSemitrasparent` 재산에 `true` 워터마크를 반투명하게 만드세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

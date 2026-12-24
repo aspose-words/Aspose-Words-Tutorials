@@ -23,10 +23,6 @@ title: Simpan Dokumen sebagai TXT – Ekspor Persamaan Word ke LaTeX
 url: /id/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen sebagai TXT – Ekspor Persamaan Word ke LaTeX
 
 Pernah perlu **save document as txt** tetapi khawatir persamaan Word Anda yang indah akan hilang? Anda bukan satu‑satunya. Banyak pengembang mengalami hal ini ketika mencoba mengekstrak plain‑text dari .docx yang berisi objek Office Math. Kabar baiknya? Dengan Aspose.Words Anda dapat **save document as txt** *dan* mempertahankan setiap persamaan dalam sintaks LaTeX yang bersih.
@@ -191,8 +187,3 @@ Dari sini Anda dapat:
 Cobalah, bereksperimen dengan mode ekspor, dan biarkan file LaTeX plain‑text melakukan pekerjaan berat untuk makalah riset atau proyek dokumentasi Anda berikutnya.
 
 *Selamat coding, semoga persamaan Anda selalu ditampilkan dengan indah!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

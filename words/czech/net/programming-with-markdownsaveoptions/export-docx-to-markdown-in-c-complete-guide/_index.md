@@ -23,10 +23,6 @@ title: Export docx do markdownu v C# – kompletní průvodce
 url: /cs/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx do markdown v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **export docx do markdown**, ale nebyli jste si jisti, která knihovna to zvládne bez ztráty formátování? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží *převést Word do markdown*, protože vestavěné nástroje buď odstraní důležité mezery, nebo zkazí tabulky.
@@ -226,8 +222,3 @@ Máte otázky ohledně **exportu Word dokumentu do markdown** nebo potřebujete 
 ---
 
 ![ilustrace exportu docx do markdown](https://example.com/placeholder.png "příklad exportu docx do markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Java 워드 문서에서 사각형 도형 만들기 – 전체 단계별 
 url: /ko/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word 문서에서 사각형 도형 만들기 – 전체 단계별 가이드
 
 Java Word 문서에서 **사각형 도형 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 보고서나 청구서를 프로그래밍으로 생성할 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 **사각형 도형 만들기** 방법, 세련된 그림자 적용, 그리고 그림자 거리를 미세 조정하여 결과를 전문적으로 보이게 하는 과정을 단계별로 안내합니다.
@@ -254,8 +250,3 @@ Aspose.Words는 도형당 하나의 그림자만 지원합니다. 여러 그림�
 - [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 내용 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word에서 바코드 생성으로 PDF 만들기 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีจับคำเตือน – ตรวจจับฟ�
 url: /th/java/document-rendering/how-to-capture-warnings-detect-missing-fonts-in-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับคำเตือน – ตรวจจับฟอนต์ที่หายไปใน Aspose.Words
 
 เคยสงสัย **วิธีจับคำเตือน** เมื่อเอกสาร Word โหลดและฟอนต์บางตัวไม่มีในเครื่องหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ฟอนต์ที่หายไปทำให้การจัดวางเปลี่ยนแปลงโดยไม่มีการแจ้งเตือน และวิธีเดียวที่จะรู้ว่าเกิดอะไรขึ้นคือการฟังสตรีมคำเตือนที่ Aspose.Words ส่งออก  
@@ -203,8 +199,3 @@ Requested: Comic Sans MS → Substituted: Arial
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองขยายรูปแบบนี้เพื่อ **ตรวจจับรูปภาพที่หายไป**, **ติดตามฟีเจอร์ที่ไม่รองรับ**, หรือแม้กระทั่ง **ฝังฟอนต์ที่หายไปอัตโนมัติ** ลงในไฟล์ผลลัพธ์ วิธีการจับคำเตือนเดียวกันนี้ทำงานกับหลายสถานการณ์การประมวลผลเอกสาร ทำให้โค้ดของคุณทนทานและพร้อมสำหรับอนาคต  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้เอกสารของคุณแสดงผลอย่างสวยงามเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

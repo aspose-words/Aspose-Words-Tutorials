@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta formattazione celle tabella
 
 ## Introduzione
@@ -132,14 +126,3 @@ Sì, puoi modificare l'allineamento del testo utilizzando `ParagraphFormat` prop
 
 ### C'è un modo per aggiungere bordi alle celle della tabella?
 Sì, puoi aggiungere bordi alle celle della tabella impostando `Borders` proprietà del `CellFormat` classe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

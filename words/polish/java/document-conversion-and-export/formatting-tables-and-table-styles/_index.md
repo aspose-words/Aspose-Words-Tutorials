@@ -69,10 +69,6 @@ url: /pl/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić obramowania w komórkach tabeli przy użyciu Aspose.Words for Java
 
 ## Wprowadzenie
@@ -282,10 +278,3 @@ Masz teraz kompletny zestaw narzędzi do **zmiany obramowań** w komórkach tabe
 - [Samouczki formatowania i stylów Aspose.Words Java – Ulepsz swoje dokumenty](/words/java/formatting-styles/)
 - [Zaawansowane obramowania dokumentów w Aspose.Words for Java: Kompletny przewodnik](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Dodaj znak wodny do dokumentu przy użyciu Aspose.Words for Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

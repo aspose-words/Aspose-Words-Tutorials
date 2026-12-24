@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghubungkan Kotak Teks di Word dengan Aspose.Words
 
 ## Perkenalan
@@ -144,14 +138,3 @@ Ya, Anda dapat menghapus tautan kotak teks dengan menyetel `Next` milik `TextBox
 
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Words untuk .NET?
 Anda dapat menemukan lebih banyak tutorial dan sumber daya di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

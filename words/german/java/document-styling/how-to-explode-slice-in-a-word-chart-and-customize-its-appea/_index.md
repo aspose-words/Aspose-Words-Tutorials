@@ -35,10 +35,6 @@ title: Wie man ein Segment in einem Word‑Diagramm hervorhebt und dessen Ausseh
 url: /de/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Segment in einem Word-Diagramm explodiert und sein Aussehen anpasst
 
 Wenn Sie **how to explode slice** in einem Word-Diagramm benötigen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Egal, ob Sie eine Vertriebspräsentation oder einen Finanzbericht vorbereiten, das Explodieren eines Kuchendiagramm‑Segments oder das Anpassen eines Donut‑Lochs kann die wichtigsten Daten hervorheben. In den folgenden Abschnitten lernen Sie außerdem, wie Sie **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size** und **customize pie chart word** Dokumente mit Aspose.Words für Java anpassen.
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Blasendiagramm in ein Word-Dokument einfügen](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

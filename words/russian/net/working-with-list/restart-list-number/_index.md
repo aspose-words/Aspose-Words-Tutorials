@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Номер списка перезапуска
 
 ## Введение
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### Что делать, если я хочу продолжить нумерацию из предыдущего списка, а не начинать заново?
 
 Если вы хотите продолжить нумерацию, вам не нужно создавать копию списка. Просто продолжайте добавлять элементы в исходный список.
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

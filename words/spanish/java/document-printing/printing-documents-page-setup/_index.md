@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión de documentos con configuración de página
-
 
 ## Introducción
 
@@ -100,14 +93,3 @@ Sí, Aspose.Words para Java admite una amplia gama de formatos de documentos, in
 ### ¿Cómo guardo el documento impreso como PDF?
 
 Para guardar el documento impreso como PDF, puede utilizar Aspose.Words para Java para guardar el documento como un archivo PDF después de imprimirlo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

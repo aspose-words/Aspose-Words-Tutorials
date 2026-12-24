@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中亞洲文本和拉丁文本之間的空格
 
 ## 介紹
@@ -111,14 +105,3 @@ Aspose.Words for .NET 是一個強大的程式庫，可讓開發人員以程式�
 ### 如果遇到問題，我可以在哪裡獲得支援？
 
 您可以從 Aspose 社區獲得支持 [論壇](https://forum.aspose.com/c/words/8)。他們有一個樂於助人的社區和專門的支援團隊來為您提供幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

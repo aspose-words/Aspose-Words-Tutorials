@@ -59,10 +59,6 @@ title: วิธีบันทึก PNG จาก Word – คู่มือ�
 url: /th/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PNG จาก Word – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีบันทึก PNG** โดยตรงจากไฟล์ Word โดยไม่ต้องใช้ตัวแปลงของบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการสร้างรายงานอัตโนมัติหรือการประมวลผลชุดของสัญญ—คุณต้องการวิธีที่เชื่อถือได้ในการแปลงไฟล์ `.docx` ให้เป็นภาพ PNG ที่คมชัด ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Java และ Aspose.Words คุณสามารถ **แปลง Word เป็น PNG** เลือกหน้าที่ต้องการได้อย่างแม่นยำ และแม้กระทั่งจัดเรียงผลลัพธ์ในรูปแบบ **horizontal strip layout** ได้อีกด้วย
@@ -224,8 +220,3 @@ PNG รองรับช่อง alpha อยู่แล้ว ดังน�
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

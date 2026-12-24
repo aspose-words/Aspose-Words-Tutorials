@@ -24,10 +24,6 @@ title: Skapa varningscallback för inläsning av Word-dokument – Komplett guid
 url: /sv/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa varningsåteruppringning – Ladda Word‑dokument & upptäck saknade teckensnitt
 
 Har du någonsin behövt **skapa en varningsåteruppringning** när du laddar ett Word‑dokument och undrat varför vissa teckensnitt bara försvinner? Du är inte ensam. I många företagsapplikationer orsakar saknade teckensnitt layoutkatastrofer, och utan en korrekt återuppringning kanske du aldrig ens märker problemet.  
@@ -263,8 +259,3 @@ Har du frågor om ett särskilt kantfall – som att hantera OpenType‑funktion
 ---
 
 ![Skapa varningsåteruppringning diagram](https://example.com/images/create-warning-callback.png "Skapa varningsåteruppringning diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

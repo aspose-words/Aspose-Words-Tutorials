@@ -52,10 +52,6 @@ title: كيفية إدراج مخطط دائري في مستند Word باستخ
 url: /ar/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج مخطط دائري في مستند Word باستخدام Java
 
 إذا كنت بحاجة إلى **how to insert pie chart** في ملف Word، فإن هذا الدليل سيقودك عبر العملية بالكامل. سترى كيف **create pie chart in Word**، وعرض النسب المئوية على كل شريحة، وإضافة خطوط ربط للحصول على مظهر مصقول.
@@ -257,8 +253,3 @@ public class PieChartExample {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إخفاء محور المخطط في مستند Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [إنشاء مخطط خطي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

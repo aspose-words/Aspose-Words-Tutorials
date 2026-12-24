@@ -37,10 +37,6 @@ title: C#'ta AI özeti oluşturma – adım adım rehber
 url: /tr/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile AI özeti oluşturma – adım adım rehber
 
 Büyük bir Word dosyasının **AI özeti** oluşturmanız gerekiyorsa, bu öğretici size C# ve GroupDocs AI SDK ile bunu nasıl yapacağınızı tam olarak gösterir. **Word belgesi** içeriğini **özetleme**, **OpenAI API anahtarını ayarlama** ve **belge özetlemesini** tekrarlanabilir iş akışları için otomatikleştirme konularını öğreneceksiniz.
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

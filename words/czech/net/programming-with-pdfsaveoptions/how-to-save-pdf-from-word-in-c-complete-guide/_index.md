@@ -22,10 +22,6 @@ title: Jak uložit PDF z Wordu v C# – Kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF z Wordu v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak uložit PDF** přímo z dokumentu Word, aniž byste nejprve otevírali Microsoft Word? Nejste sami – vývojáři se na to neustále ptají, když potřebují automatizovat generování reportů, tvorbu faktur nebo jakýkoli úkol hromadného zpracování. V tomto tutoriálu projdeme praktické řešení, které vám nejen ukáže **jak uložit PDF**, ale také pokryje **convert word to pdf**, **save docx as pdf**, **create accessible pdf** a **add tags to pdf** pomocí knihovny Aspose.Words.
@@ -187,8 +183,3 @@ Nyní máte solidní, end‑to‑end odpověď na **jak uložit pdf** z dokument
 Jste připraveni na další krok? Zkuste integrovat tento úryvek do ASP.NET Core API, aby uživatelé mohli nahrávat soubory DOCX a okamžitě získávat označené PDF. Nebo prozkoumejte další funkce Aspose.Words – jako vodoznaky, digitální podpisy nebo OCR – a dále obohatíte svůj dokumentový pipeline.
 
 Šťastné kódování a ať jsou vaše PDF vždy jak krásné, *tak* přístupné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

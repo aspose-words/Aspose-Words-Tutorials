@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webextensies gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van webextensies in Aspose.Words voor Java
 
@@ -112,14 +105,3 @@ Hoewel Aspose.Words voor Java robuuste ondersteuning biedt voor webextensies, is
 ### Waar kan ik meer informatie en bronnen vinden over het gebruik van webextensies in Aspose.Words voor Java?
 
 Voor gedetailleerde documentatie en bronnen over het gebruik van webextensies in Aspose.Words voor Java kunt u de Aspose-documentatie raadplegen op [hier](https://reference.aspose.com/words/java/)Het biedt diepgaande informatie, voorbeelden en richtlijnen voor het werken met webextensies om de functionaliteit van uw document te verbeteren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

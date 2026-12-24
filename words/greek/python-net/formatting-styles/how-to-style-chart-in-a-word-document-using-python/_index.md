@@ -34,10 +34,6 @@ title: Πώς να μορφοποιήσετε ένα γράφημα σε έγγ�
 url: /el/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μορφοποιήσετε γράφημα σε έγγραφο Word χρησιμοποιώντας Python
 
 Αν χρειάζεστε **πώς να μορφοποιήσετε γράφημα** σε αρχείο Word, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Μέχρι το τέλος των πρώτων δύο προτάσεων θα ξέρετε πώς να φορτώσετε ένα έγγραφο Word με Python, να ανακτήσετε ένα γράφημα και να εφαρμόσετε ένα προ‑ορισμένο στυλ γραφήματος. Η λύση αυτή λειτουργεί με τη βιβλιοθήκη Aspose.Words for Python και δεν απαιτεί χειροκίνητη επεξεργασία του εγγράφου.
@@ -211,8 +207,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Εισαγωγή Στήλης Γραφήματος σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Εισαγωγή Απλού Στήλης Γραφήματος σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Εισαγωγή Γραφήματος Περιοχής σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

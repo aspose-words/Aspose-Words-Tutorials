@@ -24,10 +24,6 @@ title: معالجة الخطوط المفقودة في C# باستخدام Aspos
 url: /ar/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع الخطوط المفقودة في C# باستخدام Aspose.Words – دليل شامل
 
 هل احتجت يومًا إلى **معالجة الخطوط المفقودة** عند تحميل مستند Word في C# وتساءلت لماذا يبدو الناتج غريبًا؟ لست وحدك. عندما يشير ملف المصدر إلى خط غير مثبت على الجهاز، يقوم Aspose.Words باستبداله بصمت بآخر، مما قد يخل بتنسيقك أو علامتك التجارية.  
@@ -224,8 +220,3 @@ static void Main()
 من هنا يمكنك استكشاف **تضمين الخطوط المفقودة** (`FontSettings.SubstitutionSettings`) أو **تحميلها تلقائيًا من خادم خطوط الشركة**—كلاهما توسعات طبيعية للنمط الذي بنيناه.
 
 هل لديك أسئلة إضافية حول **تحذير خطوط Aspose.Words**، **LoadOptions في C#**، أو **تحميل المستندات مع خطوط مفقودة**؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omitir imágenes en PDF
 
 ## Introducción
@@ -108,15 +102,3 @@ Puede abrir el documento de salida en un procesador de textos para confirmar vis
 ### ¿Qué pasa si el PDF no tiene imágenes?
 
 El documento se carga normalmente, sin afectar el proceso. `SkipPdfImages` La opción simplemente no tiene efecto en este caso.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

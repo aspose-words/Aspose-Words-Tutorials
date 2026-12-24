@@ -27,10 +27,6 @@ title: Hogyan lehet felismerni a betűtípusokat Java Word dokumentumokban – T
 url: /hu/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan észleljük a betűtípusokat Java Word dokumentumokban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan lehet észlelni a betűtípusokat** egy Word fájlban, miközben Java kódot írsz? Nem vagy egyedül – a hiányzó betűtípusok egy tökéletesen formázott jelentést is összefolyó káossá változtathatnak, és a legtöbb fejlesztő csak akkor fedezi fel a problémát, amikor a dokumentum már a nyilvánosság előtt van.
@@ -211,8 +207,3 @@ Most már tudod, **how to detect fonts** a Java Word dokumentumokban, hogyan **c
 Ezután próbáld meg kibővíteni a segédfüggvényt, hogy automatikusan beágyazzon tartalék betűtípusokat, vagy jelentést generáljon a QA csapatod számára. Érdemes továbbá megvizsgálni az Aspose.Words **font substitution tables**‑ját a finomabb vezérlés érdekében.
 
 Boldog kódolást, és legyenek a dokumentumaid pontosan úgy megjelenítve, ahogy eltervezted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

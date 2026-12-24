@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकृति को कार्यालय गणित में बदलें
 
 ## परिचय
@@ -95,15 +89,3 @@ Aspose.Words for .NET को .NET भाषाओं, मुख्य रूप 
 
 ### क्या Aspose.Words के लिए कोई निःशुल्क परीक्षण उपलब्ध है?  
 हां, आप एक निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de fila Deshabilitar salto entre páginas
 
 ## Introducción
@@ -93,14 +87,3 @@ Puede comprobar si una fila permite dividirla entre páginas accediendo a la `Al
 
 ### ¿Hay alguna manera de aplicar esta configuración a todas las tablas de un documento?  
 Sí, puede recorrer todas las tablas del documento y aplicar esta configuración a cada una.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

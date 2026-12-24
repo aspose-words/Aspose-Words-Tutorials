@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Trường Biểu Mẫu Hộp Kết Hợp Vào Tài Liệu Word
 
 ## Giới thiệu
@@ -127,14 +121,3 @@ Có, Aspose.Words hỗ trợ nhiều trường biểu mẫu như hộp văn bả
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?  
 Bạn có thể tìm thấy tài liệu chi tiết về [Trang tài liệu Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

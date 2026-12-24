@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขีดฆ่า
 
 ## การแนะนำ
@@ -85,14 +79,3 @@ Aspose.Words for .NET เป็นไลบรารีการประมว�
 
 ### ฉันสามารถใช้ตัวเลือกการจัดรูปแบบข้อความอื่นโดยใช้ Aspose.Words สำหรับ .NET ได้หรือไม่
 แน่นอน! Aspose.Words สำหรับ .NET รองรับตัวเลือกการจัดรูปแบบข้อความมากมาย รวมถึงตัวหนา ตัวเอียง ขีดเส้นใต้ และอื่นๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

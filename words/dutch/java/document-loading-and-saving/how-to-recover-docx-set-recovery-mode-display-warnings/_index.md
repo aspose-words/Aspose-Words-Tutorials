@@ -23,10 +23,6 @@ title: Hoe DOCX te herstellen – Herstelmodus instellen & waarschuwingen weerge
 url: /nl/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX te herstellen – Herstelmodus instellen & waarschuwingen weergeven
 
 Heb je ooit een **DOCX**‑bestand geopend en alleen maar onleesbare tekst of een ontbrekende alinea gezien? Dat is het moment waarop je je afvraagt *hoe docx te herstellen* zonder uren werk te verliezen. Het goede nieuws is dat Aspose.Words for Java je een ingebouwde herstelmodus biedt die problemen opspoort, de goede delen behoudt en je zelfs vertelt wat er mis ging.
@@ -202,8 +198,3 @@ We hebben zojuist behandeld **hoe docx te herstellen** door **load options** te 
 Volgende stappen? Probeer `RECOVER_WITH_WARNINGS` te vervangen door `RECOVER_SILENTLY` in een high‑volume job, of integreer de waarschuwinglijst in je monitoring‑systeem. Je kunt ook andere Aspose.Words‑functies verkennen zoals **document protection** of **format conversion** — die respecteren allemaal dezelfde herstelinstellingen.
 
 Heb je meer vragen over het herstellen van documenten, het verwerken van andere Office‑formaten, of het tweaken van Aspose.Words‑instellingen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

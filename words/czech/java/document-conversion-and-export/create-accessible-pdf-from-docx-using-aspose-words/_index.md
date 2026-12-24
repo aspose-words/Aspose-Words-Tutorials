@@ -56,10 +56,6 @@ title: Jak uložit Word jako PDF a učinit jej přístupným pomocí Aspose
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF a učinit jej přístupným pomocí Aspose
 
 Pokud potřebujete **save word as pdf** a zároveň zajistit, aby výsledný soubor fungoval se čtečkami obrazovky, jste na správném místě. V tomto tutoriálu převedeme DOCX na PDF, označíme plovoucí tvary pro přístupnost a vytvoříme PDF, které splňuje WCAG 2.1 AA. Také uvidíte, proč je příznak `setExportFloatingShapesAsInlineTag(true)` klíčovým nastavením pro přístupný výsledek.
@@ -218,8 +214,3 @@ Nyní víte, jak **save word as pdf** a zároveň zajistit, aby PDF byl plně p�
 - [Převést Word na PDF pomocí Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
 - [Převést DOCX na PDF v Javě s Aspose.Words – Použití Document Converting](/words/java/document-converting/using-document-converting/)
 - [Přidat vodoznak do dokumentů DOCX pomocí Aspose.Words for Java – Převod a export](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

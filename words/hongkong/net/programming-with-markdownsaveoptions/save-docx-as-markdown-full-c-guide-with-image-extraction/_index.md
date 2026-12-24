@@ -22,10 +22,6 @@ title: 將 docx 另存為 markdown – 完整 C# 指南（含圖片提取）
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown – 完整 C# 教學
 
 是否曾經需要 **save docx as markdown**，卻不確定如何保留內嵌圖片？你並不孤單。許多開發者在轉換時圖片會遺失，導致 Markdown 檔案空空如也。在本指南中，我們將逐步說明一個實用解決方案，不僅能 **convert word to markdown**，還會示範 **how to extract images**，自動 **create resources folder**，以及正確 **how to configure markdown** 選項，以產生乾淨的輸出。
@@ -233,8 +229,3 @@ Aspose 將 SVG 視為獨立的資源類型。在回呼中可檢查 `args.Resourc
 - 深入探索 Aspose 其他匯出格式（HTML、PDF），了解相同回呼模式的應用。
 
 還有其他想了解的情境嗎？歡迎留言或在 Aspose 論壇開新議題。祝轉換順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

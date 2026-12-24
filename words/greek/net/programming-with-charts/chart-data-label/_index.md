@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή ετικέτας δεδομένων γραφήματος
 
 ## Εισαγωγή
@@ -141,15 +135,3 @@ doc.Save(dataDir + "WorkingWithCharts.ChartDataLabel.docx");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8) για βοήθεια και υποστήριξη από την κοινότητα και τους ειδικούς του Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

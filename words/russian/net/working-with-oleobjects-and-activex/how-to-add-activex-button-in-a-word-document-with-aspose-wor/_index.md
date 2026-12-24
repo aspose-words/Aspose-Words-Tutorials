@@ -58,10 +58,6 @@ title: Как добавить кнопку ActiveX в документ Word с 
 url: /ru/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить кнопку ActiveX в документ Word с помощью Aspose.Words
 
 Если вам нужно **добавить ActiveX**‑элементы управления в генерируемый файл Word, это руководство покажет точные шаги. Вы узнаете, как **программно вставить кнопку ActiveX**, начиная с **создания пустого документа Word** и заканчивая сохранением файла, который можно открыть в Microsoft Word.
@@ -220,8 +216,3 @@ cmdBtn.Top = 200;    // points from the top margin
 - [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Создать групповую форму в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Создать документ Word с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

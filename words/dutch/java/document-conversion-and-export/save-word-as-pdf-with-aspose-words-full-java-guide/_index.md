@@ -22,10 +22,6 @@ title: Word opslaan als PDF met Aspose.Words – Volledige Java-gids
 url: /nl/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # word opslaan als pdf – Complete Java‑tutorial met Aspose.Words
 
 Heb je ooit **word opslaan als pdf** moeten doen, maar kwam het resultaat met vervormde zwevende afbeeldingen of tekstvakken? Je bent niet de enige. In veel projecten, vooral bij het automatisch genereren van rapporten, is de lay‑out van vormen de doorslaggevende factor.  
@@ -197,8 +193,3 @@ Vanaf hier kun je **aspose convert word pdf** geavanceerde scenario’s verkenne
 Probeer het, pas de `ExportFloatingShapesAsInlineTag`‑instelling aan en zie hoe de output verandert. Als je tegen randgevallen aanloopt, zijn de Aspose‑community‑forums en de API‑referentie uitstekende plekken om vervolgvragen te stellen.
 
 Happy coding, en veel plezier met het omzetten van Word‑documenten naar foutloze PDF‑bestanden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

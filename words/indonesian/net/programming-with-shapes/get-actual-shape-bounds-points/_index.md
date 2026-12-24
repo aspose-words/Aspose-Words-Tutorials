@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Titik Batas Bentuk Aktual
 
 ## Perkenalan
@@ -99,14 +93,3 @@ Mengatur `shape.AspectRatioLocked = true;` untuk mempertahankan proporsi asli sa
 
 ### Mungkinkah untuk mendapatkan batasan dalam satuan selain poin?
 Ya, Anda dapat mengonversi poin ke satuan lain, seperti inci atau sentimeter, menggunakan faktor konversi yang tepat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

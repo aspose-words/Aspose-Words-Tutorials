@@ -36,10 +36,6 @@ title: Jak nastavit název značky a přidat SDT do dokumentu Word pomocí C#
 url: /cs/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit název značky a přidat SDT ve Word dokumentu pomocí C#
 
 Pokud potřebujete **nastavit název značky** pro StructuredDocumentTag (SDT) při práci se soubory Word, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který **vytvoří ovládací prvek obsahu**, zapíše text do značky a **modifikuje Word dokument** od začátku do konce.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
 - [Word dokument – Jak odstranit obsah](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

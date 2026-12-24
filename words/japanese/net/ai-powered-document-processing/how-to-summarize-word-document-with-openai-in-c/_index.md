@@ -32,10 +32,6 @@ title: C#でOpenAIを使ってWord文書を要約する方法
 url: /ja/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI を使用して C# で Word ドキュメントを要約する方法
 
 Word ドキュメントを迅速かつ正確に **要約** する必要がある場合、このガイドでは C# で OpenAI を使用して実行する方法を示します。大きなドキュメントの読み込み、組み込みのサマライザーを使用した **generate summary OpenAI**、そしてディスクへの **write summary file** の手順を順に解説し、プロセスを完全に自動化できるようにします。
@@ -233,15 +229,8 @@ class Program
 
 プログラムを実行すると（例: `dotnet run`）、以下のような出力が表示されます。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [C# で Word ドキュメントを要約する – AI を使用したステップバイステップガイド](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

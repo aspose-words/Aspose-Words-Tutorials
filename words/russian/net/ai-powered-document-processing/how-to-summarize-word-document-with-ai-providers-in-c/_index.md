@@ -58,10 +58,6 @@ title: Как создать резюме документа Word с помощ�
 url: /ru/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как суммировать документ Word с помощью AI‑провайдеров в C#
 
 Если вам нужно **быстро суммировать документ Word**, это руководство покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, который позволяет **выбрать AI‑провайдера** (OpenAI или Google) и обрабатывать сценарий **summarize large document** без выхода из IDE.
@@ -230,15 +226,8 @@ options.Timeout = TimeSpan.FromMinutes(2);
 
 Счастливого кодинга и наслаждайтесь силой AI‑управляемого суммирования документов!
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن نص واستبداله في Aspose.Words لـ Java
-
 
 ## مقدمة للبحث عن النص واستبداله في Aspose.Words لـ Java
 
@@ -364,14 +357,3 @@ doc.save("modified-document.docx");
 ### ما هو خيار UseLegacyOrder؟
 
 ال `UseLegacyOrder` الخيار في `FindReplaceOptions` يسمح لك باستخدام الترتيب القديم عند إجراء عمليات البحث والاستبدال. قد يكون هذا مفيدًا في بعض الحالات التي يُفضّل فيها استخدام الترتيب القديم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

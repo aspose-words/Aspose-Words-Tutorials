@@ -49,10 +49,6 @@ title: Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu
 url: /tr/python/document-conversion/save-word-as-pdf-with-shape-tagging-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF Olarak Kaydet ve Şekil Etiketleme – Tam Python Rehberi
 
 Word'ü **PDF olarak kaydet**irken yüzen şekillerin erişilebilir kalmasını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok uyumluluk‑ağırlıklı ortamda, sade bir PDF yeterli değildir—ekran okuyucuların özellikle metnin üzerindeki şekiller için doğru etiketlere ihtiyacı vardır.  
@@ -236,8 +232,3 @@ Word'ü **PDF olarak kaydet**irken yüzen şekillerin doğru şekilde etiketlenm
 
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

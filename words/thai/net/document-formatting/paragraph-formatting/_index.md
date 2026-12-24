@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบย่อหน้าในเอกสาร Word
 
 ## การแนะนำ
@@ -116,14 +110,3 @@ Aspose.Words สำหรับ .NET เป็น API การจัดกา�
 
 ### ฉันสามารถหาเอกสารและการสนับสนุนโดยละเอียดเพิ่มเติมได้ที่ไหน
 คุณสามารถเข้าถึงเอกสารรายละเอียดได้ [ที่นี่](https://reference.aspose.com/words/net/) และหาการสนับสนุน [ที่นี่](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Игнорировать текст внутри полей
 
 ## Введение
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### Как я могу получить техническую поддержку по Aspose.Words?
 Для получения технической помощи посетите [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8) где вы можете размещать свои вопросы и взаимодействовать с сообществом.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

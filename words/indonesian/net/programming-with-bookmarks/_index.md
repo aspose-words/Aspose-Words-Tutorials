@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Bookmark
-
 
 Tutorial Aspose.Words untuk .NET memandu Anda melalui berbagai fitur dan teknik pemrograman untuk Pemrosesan Kata dengan bookmark di dokumen Word Anda. Dalam tutorial ini, Anda akan mempelajari cara membuat, mengganti nama, menghapus, dan menavigasi antar-bookmark. Anda juga akan mempelajari cara mengekstrak dan mengganti konten bookmark, serta cara menambahkan bookmark dinamis dan menggunakannya untuk membuat laporan khusus.
 
@@ -34,14 +27,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tampilkan Sembunyikan Konten yang Ditandai di Dokumen Word](./show-hide-bookmarked-content/) | Pelajari cara menampilkan dan menyembunyikan konten yang ditandai dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah terperinci ini. Bahasa Indonesia:
 | [Menguraikan Dalam Dokumen Word](./untangle/) | Kuasai cara mengurai penanda buku dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah terperinci kami. Sempurna untuk pengembang .NET. Bahasa Indonesia:
 | [Hapus Baris Berdasarkan Bookmark di Dokumen Word](./delete-row-by-bookmark/) | Pelajari cara menghapus baris berdasarkan penanda dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk manajemen dokumen yang efisien. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

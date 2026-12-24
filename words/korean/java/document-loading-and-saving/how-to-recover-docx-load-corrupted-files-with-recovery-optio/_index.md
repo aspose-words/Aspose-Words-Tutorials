@@ -22,10 +22,6 @@ title: DOCX 복구 방법 – 복구 옵션을 사용해 손상된 파일 불러
 url: /ko/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 복구 방법 – 복구 옵션으로 손상된 파일 로드하기
 
 DOCX 파일이 열리지 않을 때 **DOCX 복구 방법**을 고민해 본 적 있나요? 동료가 보낸 워드 문서가 두 번 클릭할 때마다 크래시가 발생하거나, 배치 작업이 밤새 여러 보고서를 손상시켰을 수도 있습니다. 이런 순간에는 *복구 옵션으로 DOCX 로드*하여 내용을 살리고 프로젝트를 진행할 수 있는 신뢰할 만한 방법이 필요합니다.
@@ -247,8 +243,3 @@ Aspose.Words for Java를 사용해 **DOCX 복구 방법**을 살펴보고, **복
 다루기 어려운 시나리오가 있나요? 아래 댓글에 남겨 주세요. 함께 해결해 보겠습니다. 즐거운 코딩 되시고, 문서가 언제나 깨지지 않길 바랍니다! 
 
 ![How to recover docx – visual overview of recovery flow](/images/recover-docx-flow.png "how to recover docx workflow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hogyan töltsünk be fájlt a könyvtárból az Aspose.Words segítségé
 url: /hu/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be fájlt könyvtárból az Aspose.Words használatával C#‑ban
 
 Ha **fájlt kell betölteni egy könyvtárból** egy Word feldolgozási munkafolyamatba, az Aspose.Words ezt egyszerűvé teszi. Ez az útmutató bemutatja, hogyan használjuk az **alapértelmezett betöltési beállításokat**, hogyan **állítsuk be a dokumentum kódolását**, és hogyan **állítsuk be a betöltési opciókat** a konkrét forgatókönyvnek megfelelően.
@@ -263,8 +259,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [sérült docx helyreállítása Aspose.Words segítségével – helyreállítási mód és betöltési beállítások beállítása](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Hogyan töltsünk be RTF dokumentumokat az RTF betöltési beállítások konfigurálásával az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Markdown betöltési beállítások mesterfokon az Aspose.Words for Java segítségével](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

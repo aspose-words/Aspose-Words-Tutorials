@@ -37,10 +37,6 @@ title: Téglalap alakzat beszúrása Java-ban – Alakzatok csoportosítása és
 url: /hu/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rectangle alakzat beszúrása Java‑ban – Alakzatok csoportosítása és pozicionálása
 
 Szükséged volt már **rectangle alakzat beszúrására** egy Word dokumentumba Java kód írása közben? Nem vagy egyedül – a jelentéseket, számlákat vagy egyedi sablonokat készítő fejlesztők gyakran ütköznek ebbe a problémába. A jó hír, hogy néhány sor Aspose.Words for Java‑val könnyedén **beszúrhatod a rectangle alakzatot**, **beállíthatod az alakzat méretét**, **pozicionálhatod az alakzatot**, és még **hogyan csoportosítsuk az alakzatokat**, hogy egy egységként mozogjanak.
@@ -180,16 +176,9 @@ Mi a következő? Próbálj ki például:
 
 - Szöveg hozzáadása minden rectangle‑hez via
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, segítve, hogy további API‑funkciókat saját projektjeidben is elsajátítsd és alternatív megvalósítási megközelítéseket fedezz fel.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

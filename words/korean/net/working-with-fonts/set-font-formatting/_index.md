@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 서식 설정
 
 ## 소개
@@ -110,14 +104,3 @@ Aspose 커뮤니티와 지원팀으로부터 지원을 받을 수 있습니다. 
 
 ### 텍스트의 특정 부분을 다르게 서식 지정할 수 있나요?
 예, 텍스트의 특정 부분에 다른 서식을 적용하려면 다음을 조정하면 됩니다. `Font` 의 속성 `DocumentBuilder` 필요에 따라.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Πώς να αποθηκεύσετε ένα έγγραφο ως PDF με 
 url: /el/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το έγγραφο ως PDF με προσαρμοσμένο σχήμα ορθογωνίου σε Python
 
 Αν χρειάζεστε **αποθήκευση εγγράφου ως PDF** ενώ προσθέτετε προσαρμοσμένα γραφικά, αυτός ο οδηγός σας δείχνει πώς. Θα περάσουμε από τη δημιουργία ενός κεντρικού αρχείου Word, **σχεδίαση σχήματος ορθογωνίου**, ορισμό του μεγέθους του, εφαρμογή ορατής σκιάς και τέλος **εξαγωγή Word σε PDF** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words for Python.
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Save Document as PDF with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

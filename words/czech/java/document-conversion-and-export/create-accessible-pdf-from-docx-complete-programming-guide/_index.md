@@ -51,10 +51,6 @@ title: Vytvořte přístupný PDF z DOCX – kompletní programovací průvodce
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit přístupný PDF z DOCX – kompletní programovací průvodce
 
 Pokud potřebujete **vytvořit přístupný PDF** soubory z dokumentů Microsoft Word, jste na správném místě. Ať už budujete portál s vysokými požadavky na soulad nebo jen chcete, aby každý čtenář – včetně uživatelů čteček obrazovky – měl přístup k vašemu obsahu, tento tutoriál vás provede převodem DOCX na PDF, který splňuje standardy značkování PDF/UA‑1.
@@ -221,11 +217,6 @@ Nyní víte, jak **convert docx to pdf**, **export word to pdf** a **save docume
 **Tested with:** Aspose.Words 23.12 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ## Často kladené otázky
 
 **Q: Mohu tento přístup použít ve webové aplikaci?**  
@@ -281,11 +272,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [Převést Docx na Pdf v Javě – kompletní průvodce krok za krokem](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [Uložit dokument jako Pdf v Javě – kompletní průvodce krok za krokem](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [Vytvořit Pdf z Wordu – průvodce krok za krokem pro vývojáře Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

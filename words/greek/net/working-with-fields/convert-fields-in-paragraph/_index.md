@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή πεδίων σε παράγραφο
 
 ## Εισαγωγή
@@ -99,14 +93,3 @@ doc.Save(dataDir + "WorkingWithFields.TestFile.docx");
 
 ### Μπορώ να επαναφέρω τις αλλαγές μετά την αποσύνδεση των πεδίων;
 Όχι, μόλις τα πεδία αποσυνδεθούν και μετατραπούν σε απλό κείμενο, δεν μπορείτε να τα επαναφέρετε σε πεδία.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

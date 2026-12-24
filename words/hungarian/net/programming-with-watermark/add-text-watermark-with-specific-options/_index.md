@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges vízjel hozzáadása meghatározott beállításokkal
 
 ## Bevezetés
@@ -118,14 +112,3 @@ A `WatermarkLayout` tulajdonság határozza meg az irányt, de a pontos pozicion
 ### Mi van, ha félig átlátszó vízjelre van szükségem?
 
 Állítsa be a `IsSemitrasparent` ingatlan `true` hogy a vízjel félig átlátszó legyen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

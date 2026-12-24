@@ -74,10 +74,6 @@ title: Как восстановить файлы DOCX в Python – Полно
 url: /ru/python/document-operations/how-to-recover-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить файлы DOCX в Python – Полное руководство
 
 Когда‑нибудь задумывались **как восстановить docx**‑файлы, которые отказываются открываться? Возможно, внезапное отключение электроэнергии оставило ваш контракт наполовину написанным, или коллега отправил вам файл, который сразу выдаёт ошибку «недопустимый формат». Хорошая новость: вам не придётся плакать над повреждённым DOCX — Aspose.Words предоставляет удобный **repair corrupted docx**‑рабочий процесс, работающий прямо из Python.
@@ -353,8 +349,3 @@ A: Восстановление работает эвристически. Пр�
 - [Восстановление повреждённого DOCX – открыть и загрузить Word‑документ](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [how to recover docx – установить режим восстановления и открыть повреждённые Word‑файлы](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Восстановление повреждённого docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تصدير ماركداون من وورد – دليل شام�
 url: /ar/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Markdown من Word – دليل كامل
 
 هل تساءلت يومًا **كيف تصدر markdown** من مستند Word دون فقدان أي من الصور المدمجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ملف Markdown نظيف ومجلد صور منظم لمولدات المواقع الثابتة، مواقع الوثائق، أو ملفات README على GitHub.  
@@ -236,8 +232,3 @@ public class Main {
 ---  
 
 ![مخطط يوضح كيفية تصدير markdown من Word – التدفق من DOCX إلى Markdown مع الصور في مجلد فرعي](https://example.com/placeholder.png "مخطط تصدير markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

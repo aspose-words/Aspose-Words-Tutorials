@@ -50,10 +50,6 @@ title: Jak podepsat docx v Javě – krok za krokem
 url: /cs/java/document-security/how-to-sign-docx-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podepsat docx v Javě – krok za krokem průvodce
 
 Pokud potřebujete **jak podepsat docx** soubory z Java aplikace, tento průvodce vás provede celým procesem. Naučíte se programově podepisovat dokumenty Word pomocí PFX certifikátu a úrovně podpisu XAdES EPES.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Správa digitálního podpisu Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Jak vytvořit editovatelné oblasti v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

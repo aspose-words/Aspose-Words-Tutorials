@@ -38,10 +38,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word και πρ�
 url: /el/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα κενό έγγραφο Word και προσθέστε χρωματιστά σχήματα με Aspose.Words
 
 Αν χρειάζεστε **δημιουργία κενών εγγράφων Word** προγραμματιστικά, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words. Θα μάθετε πώς να **ορίζετε το μέγεθος του σχήματος**, **ορίζετε τη θέση του σχήματος**, **ορίζετε το χρώμα του σχήματος**, και τέλος **αποθηκεύετε το αρχείο .docx** χωρίς να φύγετε από το IDE σας.
@@ -253,8 +249,3 @@ class Program
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

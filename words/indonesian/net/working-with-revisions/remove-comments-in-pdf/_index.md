@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Komentar Dalam File Pdf
 
 ## Perkenalan
@@ -45,7 +39,6 @@ Ruang nama ini memberi kita akses ke opsi penanganan dan tata letak dokumen yang
 
 Mari kita mulai dengan memuat dokumen yang berisi komentar. Dokumen ini harus disimpan di direktori yang dapat Anda akses.
 
-
 ```csharp
 // Jalur ke direktori dokumen.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Baris kode ini memberitahu Aspose.Words untuk menyembunyikan komentar saat meren
 ## Langkah 3: Simpan Dokumen sebagai PDF
 
 Terakhir, kami menyimpan dokumen yang dimodifikasi sebagai PDF. Langkah ini memastikan komentar kami dihapus dalam berkas keluaran.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Anda dapat mengunjungi [forum dukungan](https://forum.aspose.com/c/words/8) untu
 
 ### Bagaimana saya dapat membeli lisensi untuk Aspose.Words?
 Anda dapat membeli lisensi dari [Di Sini](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

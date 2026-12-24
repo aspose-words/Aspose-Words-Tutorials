@@ -23,10 +23,6 @@ title: Save Word Document – Set Font Settings, Handle Missing Fonts
 url: /java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word Document – Set Font Settings, Handle Missing Fonts
 
 Ever needed to **save Word document** but the source file uses fonts that your server doesn’t have? It’s a common snag that can turn a smooth automation pipeline into a headache.  
@@ -207,8 +203,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

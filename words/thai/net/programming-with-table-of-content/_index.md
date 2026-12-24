@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วยสารบัญ
 
 บทช่วยสอน Aspose.Words for .NET เกี่ยวกับการประมวลผลคำพร้อมสารบัญจะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ในการจัดการและปรับแต่งสารบัญในเอกสาร Word ของคุณ คุณจะได้เรียนรู้วิธีสร้าง อัปเดต และปรับแต่งสารบัญเพื่อจัดระเบียบเนื้อหาของเอกสารของคุณอย่างมีประสิทธิภาพ
@@ -26,14 +20,3 @@
 -
 - [การเปลี่ยนรูปแบบ TOC ในเอกสาร Word](./change-style-of-toc-level/) | เรียนรู้วิธีการเปลี่ยนรูปแบบ TOC ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ ปรับแต่ง TOC ของคุณได้อย่างง่ายดาย -
 | [การเปลี่ยนจุดหยุดแท็บ TOC ในเอกสาร Word](./change-toc-tab-stops/) | เรียนรู้วิธีเปลี่ยนแท็บหยุดของสารบัญในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET คำแนะนำทีละขั้นตอนนี้จะช่วยให้คุณสร้างสารบัญที่ดูเป็นมืออาชีพได้ |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

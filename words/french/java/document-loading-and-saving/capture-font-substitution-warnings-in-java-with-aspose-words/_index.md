@@ -26,10 +26,6 @@ title: Capturer les avertissements de substitution de police en Java avec Aspose
 url: /fr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capture des avertissements de substitution de police – Tutoriel complet Java
 
 Vous avez déjà eu besoin de **capturer les avertissements de substitution de police** lors de l'ouverture d'un document Word avec des polices manquantes ? C’est un problème fréquent, surtout lorsque vous générez des PDF ou imprimez sur un serveur qui ne possède pas toutes les polices installées. Bonne nouvelle ? Aspose.Words for Java rend cela simple — il suffit de configurer un objet `LoadOptions` et d’y brancher un rappel d’avertissement. Dans ce guide, vous verrez exactement comment faire, pourquoi c’est important, et à quoi vous attendre lorsque l’avertissement se déclenche.
@@ -219,8 +215,3 @@ Vous savez maintenant comment **capturer les avertissements de substitution de p
 N’hésitez pas à ajuster le rappel, à diriger les avertissements vers un framework de journalisation, ou même à lancer une exception personnalisée si une police critique est manquante. Les possibilités sont infinies, et vous disposez maintenant d’une base solide pour construire.
 
 Bon codage, et que vos documents s’affichent toujours exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

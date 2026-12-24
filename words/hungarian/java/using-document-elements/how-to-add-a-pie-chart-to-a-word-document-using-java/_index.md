@@ -60,10 +60,6 @@ title: Hogyan lehet kördiagramot hozzáadni egy Word-dokumentumhoz Java segíts
 url: /hu/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram (pie chart) hozzáadása Word dokumentumhoz – teljes Java útmutató
 
 Ha **programozottan szeretnél kördiagramot hozzáadni egy Word dokumentumhoz**, ez a tutorial pontosan megmutatja, hogyan teheted meg az Aspose.Words for Java segítségével. Láthatod a teljes munkafolyamatot: DOCX betöltése, kördiagram létrehozása, az első szelet „kibontása”, és a diagram torta‑formából fánk‑formává alakítása a lyukméret beállításával.
@@ -320,8 +316,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Hogyan bonts ki egy kördiagram szeletet Java‑ban – Aspose.Words diagram tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Kördiagram létrehozása Aspose.Words Java‑val – Teljes lépés‑ről‑lépésre útmutató](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

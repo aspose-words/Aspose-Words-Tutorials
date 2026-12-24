@@ -57,10 +57,6 @@ title: πώς να αποκτήσετε διαχωριστικό σε έγγρα
 url: /el/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να λάβετε το διαχωριστικό σε έγγραφα Word με Java
 
 Αν χρειάζεστε **how to get separator** από ένα αρχείο Word, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα σε Java. Θα μάθετε πώς να **load a Word document**, να εντοπίσετε το πρώτο υποσημείωμα, να ανακτήσετε το χαρακτήρα του διαχωριστικού του και να **display footnote separator** στην κονσόλα.
@@ -300,8 +296,3 @@ Footnote ID 3 separator: -
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

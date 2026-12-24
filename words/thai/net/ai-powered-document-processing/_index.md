@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลเอกสารที่ขับเคลื่อนด้วย AI ด้วย Aspose.Words
 
 ## การแนะนำ
@@ -72,13 +66,4 @@
 | [วิธีสรุปไฟล์ Word ด้วย Aspose.Words.AI ใน C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | เรียนรู้วิธีใช้ Aspose.Words.AI เพื่อสรุปไฟล์ Word ใน C# อย่างง่ายและรวดเร็ว - 
 - [วิธีโหลด docx และแปลเป็นภาษาฝรั่งเศสใน C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | เรียนรู้วิธีโหลดไฟล์ docx และแปลเป็นภาษาฝรั่งเศสโดยใช้ Aspose.Words สำหรับ .NET ใน C# -
 
-
 | [วิธีแปลไฟล์ docx เป็นภาษาฝรั่งเศสด้วย Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | เรียนรู้วิธีใช้ Aspose.Words AI เพื่อแปลไฟล์ docx เป็นภาษาฝรั่งเศสใน C# อย่างง่ายและรวดเร็ว -
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

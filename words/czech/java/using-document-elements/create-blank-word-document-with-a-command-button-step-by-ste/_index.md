@@ -47,10 +47,6 @@ title: Vytvořte prázdný dokument Word pomocí tlačítka příkazu – krok z
 url: /cs/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného dokumentu Word s tlačítkem příkazu – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit prázdný dokument Word**, který obsahuje interaktivní tlačítko, tento tutoriál vám ukáže, jak to provést pomocí Aspose.Words pro .NET. Naučíte se **vložit tlačítko příkazu**, upravit jeho vzhled a učinit ho kliknutelným – vše během několika řádků C#.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

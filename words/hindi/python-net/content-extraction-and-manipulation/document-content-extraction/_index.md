@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में कुशल सामग्री निष्कर्षण
-
 
 ## परिचय
 
@@ -122,14 +115,3 @@ Python के लिए Aspose.Words को स्थापित करने �
 ### मैं Python के लिए Aspose.Words के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और संदर्भ के लिए, यहां जाएं [यहाँ](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

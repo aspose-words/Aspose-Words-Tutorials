@@ -74,23 +74,11 @@ og_description: Behåll ditt diagram proportionellt genom att automatiskt ändra
 og_image_alt: Skärmbild som visar ett stapeldiagram som automatiskt har ändrats i storlek för att passa ett A4‑storat Word‑dokument med Aspose.Words för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra diagrammets storlek proportionellt när du ändrar sidstorlek i Word med Aspose.Words för .NET
 Denna handledning visar hur man infogar ett stapeldiagram i ett Word‑dokument, byter dokumentets sidstorlek till A4 och låter diagrammet automatiskt ändra storlek så att det förblir proportionellt mot den nya sidbredden. Genom att följa stegen kommer du att se diagrammet anpassa sina dimensioner utan manuell skalning, vilket säkerställer en konsekvent layout över olika sidformat.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -133,12 +121,3 @@ A: `if (chartContainer.HasChart)`‑kontrollen förhindrar att koden tilldelar `
 
 **Q: Kan jag ändra 80 %‑skalningsfaktorn till ett annat värde?**  
 A: Absolut—byt ut multiplikatorn `0.8` mot vilken proportion du föredrar; resten av storleksändringslogiken kommer fortfarande att bevara det ursprungliga bildförhållandet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

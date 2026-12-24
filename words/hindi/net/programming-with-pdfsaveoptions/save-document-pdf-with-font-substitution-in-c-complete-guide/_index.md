@@ -32,10 +32,6 @@ title: C# में फ़ॉन्ट प्रतिस्थापन के 
 url: /hi/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में फ़ॉन्ट प्रतिस्थापन के साथ दस्तावेज़ PDF सहेजें – पूर्ण गाइड
 
 क्या आपको कभी **Word फ़ाइल से दस्तावेज़ PDF सहेजना** पड़ा और फ़ॉन्ट अंतिम PDF में गलत दिखे? आप अकेले नहीं हैं—फ़ॉन्ट मिसमैच एक आम समस्या है, ख़ासकर जब लक्ष्य मशीन पर मूल टाइपफ़ेस स्थापित नहीं होते।  
@@ -240,8 +236,3 @@ class Program
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

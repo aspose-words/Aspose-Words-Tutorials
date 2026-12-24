@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorhandene Signaturzeile im Word-Dokument signieren
 
 ## Einführung
@@ -115,14 +109,3 @@ Digitale Zertifikate können Sie online bei verschiedenen Anbietern erwerben. Ac
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 
 Umfangreiche Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

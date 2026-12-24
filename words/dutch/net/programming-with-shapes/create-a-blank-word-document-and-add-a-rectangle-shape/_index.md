@@ -53,10 +53,6 @@ title: Maak een leeg Word‑document en voeg een rechthoekvorm toe
 url: /nl/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document en voeg een rechthoekige vorm toe
 
 Als je een **leeg Word‑document** wilt maken dat ook een vorm bevat die je niet in de lay‑out wilt laten verschijnen, laat deze gids je precies zien hoe je dat doet met Aspose.Words voor .NET. Je ziet een volledig, uitvoerbaar voorbeeld dat een nieuw document maakt, een rechthoekige vorm toevoegt, die vorm verbergt en het bestand opslaat — zonder extra hulpmiddelen.
@@ -228,9 +224,3 @@ Een verborgen vorm voegt dezelfde XML‑payload toe als een zichtbare, dus de to
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

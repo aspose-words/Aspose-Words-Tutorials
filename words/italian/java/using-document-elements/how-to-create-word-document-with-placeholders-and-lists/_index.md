@@ -62,10 +62,6 @@ title: Come creare un documento Word con segnaposti e elenchi
 url: /it/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento Word con segnaposti e elenchi
 
 Se hai bisogno di **creare un documento Word** programmaticamente, questa guida ti mostra esattamente come fare. Ti guideremo attraverso **impostare il testo del segnaposto**, **aggiungere elementi di elenco** e **come utilizzare i controlli SDT** (Structured Document Tag) con Aspose.Words per .NET.
@@ -230,8 +226,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Creare documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Creare documento Word con intestazione e piè di pagina usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Creare tabella stilizzata in documento Word usando Aspose.Words per .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

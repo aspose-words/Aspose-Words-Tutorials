@@ -48,10 +48,6 @@ title: 使用 Java 在 Word 中建立空白文件並加入互動指令按鈕
 url: /zh-hant/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Word 中建立帶有互動指令按鈕的空白文件
 
 如果您需要 **create blank document** 且其中包含可點擊的按鈕，本指南將向您展示如何使用 Aspose.Words for Java 完成此操作。您將學會建立互動表單、加入 ActiveX 按鈕，最後儲存 Word 檔案——只需幾個簡潔步驟。
@@ -221,8 +217,3 @@ Document created: CommandButton.docx
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [在 Word 文件中建立 VBA 專案](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 跳過 PDF 影像
 
 ## 介紹
@@ -108,15 +102,3 @@ Document doc = new Document(dataDir + "Pdf Document.pdf", loadOptions);
 ### 如果 PDF 沒有圖像會發生什麼情況？
 
 文件照常加載，對流程沒有影響。這 `SkipPdfImages` 在這種情況下，選項根本沒有效果。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

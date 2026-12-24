@@ -69,10 +69,6 @@ title: Jak exportovat markdown a obnovit poškozený DOCX pomocí Aspose.Words
 url: /cs/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat markdown a obnovit poškozený DOCX pomocí Aspose.Words
 
 Pokud potřebujete **jak exportovat markdown** z Word souboru, který může být poškozený, tento průvodce vám ukáže přesné kroky. Také se zabývá **jak obnovit dokument**, **export docx do txt** a **uložit Word jako pdf** pomocí Aspose.Words for Python API.
@@ -281,8 +277,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

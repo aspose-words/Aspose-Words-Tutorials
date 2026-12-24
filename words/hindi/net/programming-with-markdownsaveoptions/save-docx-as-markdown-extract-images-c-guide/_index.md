@@ -26,12 +26,6 @@ title: docx को markdown के रूप में सहेजें और
 url: /hi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown & extract images – Complete C# guide
 
 क्या आपको कभी **docx को markdown में सेव** करना पड़ा है लेकिन साथ ही Word फ़ाइल के अंदर मौजूद हर चित्र, डायग्राम या SVG को भी रखना पड़ा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—static‑site generators, documentation pipelines, या साधारण नोट‑टेकिंग टूल्स—में हमें **word को markdown में कन्वर्ट** करना होता है जबकि एसेट्स को संरक्षित रखना पड़ता है, नहीं तो आउटपुट फ़ाइल एक ख़ाली जगह जैसा दिखेगा।
@@ -256,8 +250,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Question | Answer |
 |----------|--------|
 | *Do I need a license for Aspose.Words?* | The library works in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

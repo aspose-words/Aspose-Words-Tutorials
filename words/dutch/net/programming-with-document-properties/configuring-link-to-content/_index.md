@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link naar inhoud configureren
 
 ## Invoering
@@ -104,15 +98,3 @@ Aspose.Words voor .NET is een commercieel product, maar u kunt beginnen met een 
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 Ondersteuning voor Aspose.Words voor .NET is beschikbaar op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

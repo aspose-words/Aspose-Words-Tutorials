@@ -22,10 +22,6 @@ title: สร้างรูปสี่เหลี่ยมใน Python – �
 url: /th/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยม – คำแนะนำฉบับเต็มสำหรับนักพัฒนา Python
 
 เคยต้อง **สร้างรูปสี่เหลี่ยม** ในเอกสาร Word แล้วสงสัยว่าจะเพิ่มเงาที่ดูเป็นมืออาชีพได้อย่างไรหรือไม่? บางทีคุณอาจกำลังสร้างตัวสร้างรายงานและความสวยงามของภาพมีความสำคัญ—โดยเฉพาะเมื่อผลลัพธ์สุดท้ายเป็น PDF ข่าวดีคือ ด้วย Aspose.Words for Python คุณไม่เพียงแต่ **วิธีเพิ่มรูป** แต่ยังสามารถปรับคุณสมบัติของเงาทั้งหมด ตั้งแต่สีจนถึงระยะห่าง แล้ว **บันทึกเอกสารเป็น pdf** ในขั้นตอนเดียวอย่างราบรื่น
@@ -202,8 +198,3 @@ print(f"PDF saved to {output_path}")
 ลองทดลองเปลี่ยน `blur_radius`, เล่นกับ `direction`, หรือสลับ `gray` เป็นสีที่สอดคล้องกับแบรนด์ของคุณ API มีความยืดหยุ่นพอที่การปรับเล็กน้อยจะเปลี่ยนผลลัพธ์อย่างมาก
 
 มีคำถามหรือกรณีที่ท้าทาย? แสดงความคิดเห็นด้านล่างหรือเข้าร่วมฟอรั่มชุมชน Aspose. Happy coding, และสนุกกับสี่เหลี่ยมที่มีเงาสวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-pdfloadoptions/load-encrypted-pdf/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Encrypted Pdf
 
 ## Introduction
@@ -118,15 +111,3 @@ Unfortunately, without the correct password, the PDF cannot be decrypted. Always
 
 ### How do I get a free trial of Aspose.Words for .NET?
 You can download a free trial from [here](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

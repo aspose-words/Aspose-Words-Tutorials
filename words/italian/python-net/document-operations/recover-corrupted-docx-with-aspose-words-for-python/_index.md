@@ -38,10 +38,6 @@ title: Recupera docx corrotto con Aspose.Words per Python
 url: /it/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperare docx corrotti con Aspose.Words per Python
 
 Se hai bisogno di **recuperare docx corrotti**, questa guida ti mostra un modo affidabile per farlo in Python. Configurando Aspose.Words per Python puoi *aprire file Word corrotti* in modo sicuro, abilitare la modalità di recupero e **riparare automaticamente il documento Word** senza intervento manuale.
@@ -217,8 +213,6 @@ if __name__ == "__main__":
 
 **Output previsto** (quando il recupero ha successo):
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -226,8 +220,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Recuperare DOCX Corrotti – Guida Completa con Aspose.Words per Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Recuperare DOCX Corrotti – Guida Completa per Abilitare la Modalità di Recupero & Ottenere la Pagina](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Recuperare DOCX Corrotti e Convertire in PDF con Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

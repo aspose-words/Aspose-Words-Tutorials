@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení písem Složky Více složek
 
 ## Zavedení
@@ -109,14 +103,3 @@ Neexistuje žádný striktní limit pro počet složek s fonty. Mějte však na 
 
 ### Jak mohu zkontrolovat, která písma jsou v mém dokumentu použita?
 Můžete použít `FontSettings.GetFontsSources` metoda pro načtení a kontrolu zdrojů písem aktuálně nastavených pro váš dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

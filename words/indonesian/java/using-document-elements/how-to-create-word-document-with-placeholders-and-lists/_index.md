@@ -62,10 +62,6 @@ title: Cara membuat dokumen Word dengan placeholder dan daftar
 url: /id/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word dengan placeholder dan daftar
 
 Jika Anda perlu **membuat dokumen word** secara programatis, panduan ini menunjukkan cara melakukannya secara tepat. Kami akan membahas **menetapkan teks placeholder**, **menambahkan item daftar**, dan **cara menggunakan kontrol SDT** (Structured Document Tag) dengan Aspose.Words untuk .NET.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Buat Tabel Bergaya di Dokumen Word menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

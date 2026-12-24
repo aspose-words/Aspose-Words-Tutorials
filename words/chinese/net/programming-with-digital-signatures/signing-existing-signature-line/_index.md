@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中签署现有签名行
 
 ## 介绍
@@ -115,14 +109,3 @@ Aspose.Words 支持各种图像格式，但使用增强型图元文件 (EMF) 可
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 
 您可以找到大量文档 [这里](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Como exportar LaTeX do Word e converter DOCX para Markdown
 url: /pt/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar LaTeX do Word e converter DOCX para Markdown
 
 Se você precisa **como exportar latex** de um arquivo Microsoft Word, este guia mostra os passos exatos. Você aprenderá como converter um DOCX que contém equações em um arquivo Markdown limpo onde cada equação é renderizada como LaTeX. A solução funciona com Aspose.Words para Python via `pip`.
@@ -200,8 +196,3 @@ Ao dominar **como exportar latex**, você desbloqueia uma forma rápida e confi�
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Como Exportar LaTeX do Word – Converter Word para TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

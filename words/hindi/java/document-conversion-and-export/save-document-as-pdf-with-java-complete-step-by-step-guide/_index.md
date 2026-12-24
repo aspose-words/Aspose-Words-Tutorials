@@ -23,10 +23,6 @@ title: जावा के साथ दस्तावेज़ को PDF क�
 url: /hi/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ दस्तावेज़ को PDF के रूप में सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी Java एप्लिकेशन से **save document as PDF** करने की ज़रूरत पड़ी है लेकिन आपको नहीं पता था कि कौन सा API कॉल इस्तेमाल करें? आप अकेले नहीं हैं; कई डेवलपर्स रिपोर्ट, इनवॉइस या किसी भी Word‑आधारित वर्कफ़्लो को ऑटोमेट करते समय इस समस्या का सामना करते हैं। अच्छी खबर? कुछ ही कोड लाइनों से आप तुरंत **convert Word to PDF** कर सकते हैं, और आप फ्लोटिंग शैप्स के रेंडरिंग पर नियंत्रण भी पा सकते हैं।
@@ -192,8 +188,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 अगली चुनौती के लिए तैयार हैं? एक वॉटरमार्क जोड़ने, PDF को एन्क्रिप्ट करने, या कई PDFs को एक साथ जोड़ने की कोशिश करें—ये सब Aspose.Words और उसकी सिस्टर लाइब्रेरी, Aspose.Pdf के साथ संभव है। कोडिंग का आनंद लें!
 
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

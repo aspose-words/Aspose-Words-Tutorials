@@ -25,10 +25,6 @@ title: Comment appliquer une ombre à une forme en C# – Ajoutez facilement une
 url: /fr/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer une ombre à une forme en C# – Ajouter facilement une ombre de forme
 
 Vous vous êtes déjà demandé **comment appliquer une ombre** à une forme sans fouiller dans d'innombrables documents API ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une ombre portée subtile pour faire ressortir un diagramme, mais ils ne trouvent pas d'exemple clair montrant *à la fois* le “quoi” et le “pourquoi”.
@@ -262,8 +258,3 @@ Nous venons de couvrir **comment appliquer une ombre** à une forme avec C#. En 
 Prêt pour le prochain défi ? Essayez de combiner cette technique avec **la rotation de forme**, ou générez un rapport complet où chaque graphique reçoit sa propre ombre de marque. Les possibilités sont infinies, et le code que vous venez d’apprendre constitue un excellent tremplin.
 
 Si ce guide vous a été utile, n’hésitez pas à mettre une étoile au dépôt, laisser un commentaire, ou partager vos propres astuces de réglage d’ombre ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

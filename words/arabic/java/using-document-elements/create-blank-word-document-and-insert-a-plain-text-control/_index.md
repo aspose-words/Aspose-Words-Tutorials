@@ -57,10 +57,6 @@ title: إنشاء مستند Word فارغ وإدراج عنصر تحكم نص �
 url: /ar/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإدراج عنصر تحكم نص عادي
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجياً، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام C#. ستتعلم **إدراج عنصر تحكم نص عادي**، **تعيين نص العنصر النائب**، **إضافة اسم العنصر النائب**، وأخيراً **حفظ المستند كملف docx**. الخطوات مكتملة ذاتياً، لذا يمكنك نسخ الكود إلى أي مشروع .NET وتشغيله فوراً.
@@ -237,8 +233,3 @@ namespace WordSdtExample
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

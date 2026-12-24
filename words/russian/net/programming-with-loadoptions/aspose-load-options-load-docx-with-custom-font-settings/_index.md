@@ -25,10 +25,6 @@ title: Опции загрузки Aspose – Загрузка DOCX с поль�
 url: /ru/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Load Options – Загрузка DOCX с пользовательскими настройками шрифтов
 
 Вы когда‑нибудь задумывались, как загрузить файл DOCX в C# без проблем с отсутствующими шрифтами? Вы не одиноки. **Aspose Load Options** дают вам возможность точно контролировать, как открывается документ Word, позволяя задавать пользовательские настройки шрифтов и даже обнаруживать отсутствующие шрифты до того, как они станут проблемой.
@@ -265,8 +261,3 @@ First paragraph text: This is the first line of my DOCX file.
 Отсюда вы можете исследовать связанные темы, такие как конверсия **load word document** в PDF, добавление водяных знаков или пакетная обработка десятков файлов в папке. Та же схема — создать `LoadOptions`, присоединить обратные вызовы и вызвать `new Document(...)` — работает по всему API Aspose.Words.
 
 Есть вопросы о конкретном edge case, например обработка языков справа налево или зашифрованных файлов DOCX? Оставьте комментарий или проверьте документацию Aspose.Words для более глубокого изучения. Приятного кодинга, и пусть ваши документы всегда отображаются точно так, как задумано!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 将 Word 保存为 Markdown – 在 Java 中导出表格为 HTML
 url: /zh/java/document-conversion-and-export/save-word-as-markdown-export-tables-to-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 在 Java 中导出表格为 HTML
 
 有没有想过在 **将 Word 保存为 Markdown** 时，如何保持那些恼人的表格完整？你并不孤单。许多开发者在需要 **将 Word 转换为 Markdown** 并且想要 **导出表格** 而不丢失格式时，常常卡住。本文将通过一个完整、可直接运行的示例，演示如何——在 Markdown 文件中将 Word 表格导出为 HTML 片段。
@@ -229,14 +225,8 @@ public class WordToMarkdownDemo {
 
 ![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

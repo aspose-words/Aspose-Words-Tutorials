@@ -37,10 +37,6 @@ title: Come aggiungere SDT in C# – guida completa per i segnaposto di Word
 url: /it/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere SDT in C# – guida completa per i segnaposto Word
 
 Se hai bisogno di **how to add sdt** in un file Word, questo tutorial ti mostra i passaggi esatti usando Aspose.Words per .NET. Alla fine della guida sarai in grado di **create word placeholder** tag che consentono agli utenti finali di digitare direttamente in un documento, e comprenderai come **insert plain text control** in modo affidabile.
@@ -226,8 +222,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Aggiungere segnalibri Word con Aspose.Words per Java – Inserire, aggiornare, eliminare](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

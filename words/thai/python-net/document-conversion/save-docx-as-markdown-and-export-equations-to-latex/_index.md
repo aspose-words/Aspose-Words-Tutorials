@@ -67,10 +67,6 @@ title: บันทึกไฟล์ docx เป็น markdown และส่
 url: /th/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown และส่งออกสมการเป็น LaTeX
 
 หากคุณต้องการ **บันทึก docx เป็น markdown** พร้อมคงสมการ Office Math ที่ซับซ้อน ไกด์นี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด โดยการกำหนดโหมดการส่งออกที่เหมาะสม คุณสามารถ **แปลงสมการ Word เป็น latex** และสร้างไฟล์ Markdown ที่สะอาดซึ่งทำงานได้กับเครื่องสร้างเว็บไซต์แบบสถิตหรือสายงานเอกสารใด ๆ
@@ -242,9 +238,3 @@ if __name__ == "__main__":
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในไกด์นี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

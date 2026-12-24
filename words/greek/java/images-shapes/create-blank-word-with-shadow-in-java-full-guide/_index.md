@@ -23,10 +23,6 @@ title: Δημιουργήστε κενή λέξη με σκιά σε Java – Π
 url: /el/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής Word με σκιά σε Java – Πλήρης οδηγός
 
 Ποτέ χρειάστηκε να **δημιουργήσετε κενά αρχεία Word** από κώδικα και να τα κάνετε λίγο πιο εντυπωσιακά; Δεν είστε οι μόνοι. Σε πολλά έργα αναφορών ή δημιουργίας προτύπων, το πρώτο βήμα είναι να δημιουργήσετε ένα κενό έγγραφο Word, έπειτα να προσθέσετε ένα σχήμα με σκιά για να του δώσετε ένα πιο επαγγελματικό αίσθημα.  
@@ -183,8 +179,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - **Εξερευνήστε άλλες επιλογές μορφοποίησης** όπως στυλ γραμμής, χρώμα γεμίσματος ή διαβαθμίσεις—το Aspose.Words προσφέρει πλούσιο API για όλα αυτά.
 
 Πειραματιστείτε με την ακτίνα blur, τα offsets ή τα χρώματα μέχρι η σκιά να ταιριάζει ακριβώς με το σχεδιαστικό σας ύφος. Καλό προγραμματισμό, και ας είναι τα παραγόμενα Word αρχεία σας πάντα λίγο πιο επαγγελματικά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

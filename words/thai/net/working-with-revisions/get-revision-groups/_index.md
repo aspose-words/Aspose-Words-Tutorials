@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับกลุ่มการแก้ไข
 
 ## การแนะนำ
@@ -110,14 +104,3 @@ Aspose.Words สำหรับ .NET นำเสนอฟีเจอร์ต�
 ### ฉันสามารถซื้อ Aspose.Words สำหรับ .NET ได้อย่างไร?
 
 คุณสามารถซื้อ Aspose.Words สำหรับ .NET ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

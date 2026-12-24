@@ -51,10 +51,6 @@ title: Docx ke markdown c# – Panduan lengkap untuk pengembang
 url: /id/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx ke markdown c# – Panduan lengkap untuk pengembang
 
 Jika Anda perlu **convert docx to markdown c#** sambil menjaga setiap gambar di tempat yang tepat, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words. Anda akan belajar cara mengekspor gambar dari file DOCX, mengontrol struktur folder gambar, dan mengubah jalur gambar dalam markdown yang dihasilkan. Contoh langkah‑demi‑langkah ini bekerja dengan aplikasi konsol .NET 6+ dan hanya memerlukan paket NuGet Aspose.Words.
@@ -245,8 +241,3 @@ A: Contoh ini diuji dengan Aspose.Words 22.12 dan yang lebih baru. API telah s
 - [Simpan Gambar Word Konversi Docx ke Markdown dengan Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Konversi Docx ke Markdown Ekspor Persamaan Matematika ke LaTeX dengan](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Unggah Gambar ke CDN Saat Mengonversi Docx ke Markdown Lengkap](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

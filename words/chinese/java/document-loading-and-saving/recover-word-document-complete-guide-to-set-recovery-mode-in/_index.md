@@ -20,10 +20,6 @@ title: 恢复 Word 文档 – Java 中设置恢复模式的完整指南
 url: /zh/java/document-loading-and-saving/recover-word-document-complete-guide-to-set-recovery-mode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复 Word 文档 – 在 Java 中设置恢复模式的完整指南
 
 是否曾经盯着一个 **损坏的 .docx** 文件，想知道是否还能挽救其中的内容？这对于任何以编程方式处理 Word 文档的人来说都是常见的噩梦。好消息是？只需配置正确的恢复模式，就可以 **recover word document** 文件。在本教程中，我们将逐步演示如何使用 Aspose.Words for Java **set recovery mode**，捕获任何警告，并得到一个可用的文档。
@@ -252,8 +248,3 @@ try {
 准备好进一步实践了吗？尝试将此技术与批处理器结合，扫描 DOCX 文件夹，将所有警告记录到 CSV，并将无法恢复的文件移动到隔离目录。或者探索 Aspose.Words 更丰富的功能——如提取文本、转换为 PDF，或以编程方式修复常见问题，例如缺失样式。
 
 如果您有任何问题，请在下方留言或查阅 Aspose.Words Java 文档，以深入了解 `RecoveryMode` 和 `WarningInfo`。祝编码愉快，愿您的文档永远可恢复！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

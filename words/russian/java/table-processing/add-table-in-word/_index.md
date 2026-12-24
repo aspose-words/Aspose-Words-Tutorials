@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в Word
 
-
 Microsoft Word — мощный инструмент для обработки текста, позволяющий пользователям с легкостью создавать и форматировать документы. Таблицы — это фундаментальная функция документов Word, позволяющая пользователям организовывать и представлять данные в структурированном виде. В этом пошаговом руководстве мы проведем вас через процесс добавления таблиц в Word с помощью библиотеки Aspose.Words для Java. Aspose.Words — это надежный API Java, который предлагает различные функции для обработки документов, что делает его отличным выбором для разработчиков. Давайте начнем с этого руководства и рассмотрим, как эффективно добавлять таблицы в Word.
-
 
 ## Шаг 1: Настройка среды разработки
 
@@ -114,13 +106,3 @@ doc.save("output.docx");
 ### В5: Как часто обновляется Aspose.Words?
 
 Aspose.Words регулярно обновляется и улучшается для обеспечения совместимости с последними версиями Microsoft Word и Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

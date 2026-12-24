@@ -24,10 +24,6 @@ title: डॉक्‍स को कैसे रिकवर करें – �
 url: /hi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को पुनर्प्राप्त करने का तरीका – .NET डेवलपर्स के लिए एक पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **how to recover docx** फ़ाइलें जो खुल नहीं रही हैं, उन्हें कैसे पुनर्प्राप्त किया जाए? शायद आपको क्लाइंट की रिपोर्ट मिली, उसे खोला, और *बूम* – Word “फ़ाइल भ्रष्ट है” त्रुटि देता है। यह निराशाजनक है, विशेषकर जब दस्तावेज़ में कई घंटे का काम हो।  
@@ -180,8 +176,3 @@ foreach (var file in Directory.GetFiles(folder, "*.docx"))
 * रिकवरी के बाद शेष आर्टिफैक्ट्स को प्रोग्रामेटिकली साफ़ करने के लिए Aspose.Words के `DocumentVisitor` में गहराई से जाएँ।  
 
 कोई प्रश्न या कठिन फ़ाइल जो अभी भी नहीं खुल रही है? नीचे टिप्पणी छोड़ें, और हम मिलकर समस्या हल करेंगे। कोडिंग का आनंद लें, और आपके दस्तावेज़ हमेशा पुनर्प्राप्त योग्य रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

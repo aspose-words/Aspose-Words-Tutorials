@@ -7,12 +7,7 @@ weight: 15
 url: /ko/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 시각화 및 포맷팅
-
 
 ## Aspose.Words 튜토리얼에서 데이터 시각화 및 포맷팅 소개
 
@@ -46,9 +41,3 @@ Aspose.Words for Python을 사용하여 리치 미디어 이미지로 문서의 
 Aspose.Words for Python을 사용하여 고급 수학 표현식을 위해 Office Math를 활용하는 방법을 알아보세요. 단계별로 방정식을 만들고, 서식을 지정하고, 삽입합니다.
 ### [시각적으로 인상적인 문서 모양 및 레이아웃 제작](./document-shape-handling-formatting/)
 Aspose.Words for Python을 사용하여 시각적으로 멋진 문서 레이아웃을 만드세요. 모양을 추가하고, 스타일을 사용자 지정하고, 이미지를 삽입하고, 텍스트 흐름을 관리하고, 매력을 높이는 방법을 알아보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

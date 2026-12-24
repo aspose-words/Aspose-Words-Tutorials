@@ -24,10 +24,6 @@ title: Uložte Word jako PDF pomocí Aspose Words – Kompletní průvodce C#
 url: /cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF pomocí Aspose Words – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli, jak **uložit Word jako PDF** bez ztráty přesnosti rozvržení? Možná jste vyzkoušeli několik bezplatných konvertorů a skončili s nesprávně umístěnými obrázky nebo poškozenými tabulkami. Tato frustrace je příliš častá, zejména při práci s plovoucími tvary, které rády skáčou.
@@ -198,8 +194,3 @@ Pouze několika řádky C# nyní víte, jak **spolehlivě uložit Word jako PDF*
 Neváhejte kód upravit, přidat vlastní logování nebo jej integrovat do webového API. Možnosti jsou neomezené, když máte pevný základ pro úkoly *convert word document pdf*.
 
 Šťastné programování a ať se vaše PDF vždy vykreslují přesně tak, jak očekáváte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

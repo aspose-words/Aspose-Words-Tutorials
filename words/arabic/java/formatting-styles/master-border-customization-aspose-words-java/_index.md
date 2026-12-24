@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تخصيص الحدود في مستندات Java باستخدام Aspose.Words
 
 ## مقدمة
@@ -170,13 +163,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BorderCollection.RemoveAllBorders.docx");
 - [منتدى الدعم](https://forum.aspose.com/c/words/10)
 
 استمتع بالبرمجة السعيدة، وإنشاء مستندات ذات حدود جميلة باستخدام Aspose.Words لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

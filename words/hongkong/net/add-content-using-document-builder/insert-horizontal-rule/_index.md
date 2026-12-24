@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立帶有水平線的 Word 文檔
 此範例示範如何使用 Aspose.Words for .NET 建立 Word 文件並使用 DocumentBuilder 新增水平規則。請按照以下步驟了解如何有效地格式化您的文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 安裝 Aspose.Words：在 Visual Studio 中使用 NuGet 套件管理器。
    - 在 Visual Studio 中開啟您的專案。
@@ -35,17 +23,6 @@
    using Aspose.Words.Drawing;
    ```
 
-
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

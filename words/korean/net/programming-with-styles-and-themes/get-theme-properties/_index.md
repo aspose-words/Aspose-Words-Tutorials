@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 문서 테마 속성 가져오기
 
 ## 소개
@@ -121,14 +115,3 @@ Aspose.Words for .NET을 다음에서 설치할 수 있습니다. [다운로드 
 ### Aspose.Words for .NET에 대한 지원은 어디에서 받을 수 있나요?
 
 지원을 받으려면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/words/8) 일반적인 문제에 대한 질문을 하고 해결책을 찾을 수 있는 곳입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

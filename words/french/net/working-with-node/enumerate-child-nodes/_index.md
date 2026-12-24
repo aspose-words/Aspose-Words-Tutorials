@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Énumérer les nœuds enfants
 
 ## Introduction
@@ -111,15 +105,3 @@ Vous pouvez commencer avec un essai gratuit ou obtenir une licence temporaire au
 
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Visitez le [Documentation de l'API Aspose.Words pour .NET](https://reference.aspose.com/words/net/) pour plus d'exemples et une documentation détaillée.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

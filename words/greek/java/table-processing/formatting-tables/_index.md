@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση πινάκων σε έγγραφα
 
 ## Εισαγωγή
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", ψευδές
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Words για Java;  
 Ελέγξτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/java/) ή το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8/) για λεπτομερείς οδηγούς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

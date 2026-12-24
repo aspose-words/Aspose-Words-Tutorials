@@ -67,23 +67,11 @@ og_description: Přidejte komentář autora do konkrétního odstavce a exportuj
 og_image_alt: Průvodce ukazující, jak přidat komentář k odstavci ve Word dokumentu pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložte Comment do konkrétního odstavce ve Word dokumentu pomocí Aspose.Words pro .NET
 S Aspose.Words pro .NET můžete programově přidávat komentáře do souborů Word. Tento tutoriál vás provede vytvořením nového dokumentu, vložením tří odstavců, nalezením druhého odstavce a připojením komentáře, který obsahuje informace o autorovi a datu. Nakonec je dokument uložen jako soubor DOCX s zachováním komentáře.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: V tomto úryvku je komentář spojen s celým `Paragraph` pomocí `AppendChil
 
 **Q: Musím ručně vkládat značky komentáře, nebo to zařídí `AppendChild`?**  
 A: `AppendChild` přidá uzel `Comment` do kolekce podřízených uzlů odstavce a Aspose.Words automaticky vygeneruje požadované značky začátku/konce komentáře při uložení dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

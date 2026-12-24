@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Tùy chọn và Cài đặt Tài liệu trong Aspose.Words cho Java
-
 
 ## Giới thiệu về cách sử dụng tùy chọn và cài đặt tài liệu trong Aspose.Words cho Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Ngôn ngữ biên tập đóng vai trò quan trọng trong quá trình xử lý tài liệu. Với Aspose.Words for Java, bạn có thể thiết lập và tùy chỉnh ngôn ngữ biên tập để phù hợp với nhu cầu ngôn ngữ của tài liệu.
 
-
 ## Phần kết luận
 
 Trong hướng dẫn này, chúng tôi đã đi sâu vào các tùy chọn và cài đặt tài liệu khác nhau có sẵn trong Aspose.Words for Java. Từ tối ưu hóa và hiển thị lỗi đến tùy chọn dọn dẹp kiểu dáng và xem, thư viện mạnh mẽ này cung cấp các khả năng mở rộng để quản lý và tùy chỉnh tài liệu của bạn.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

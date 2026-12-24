@@ -21,10 +21,6 @@ title: 从 Word 创建 PNG – 完整的逐步指南
 url: /zh/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 PNG – 完整分步指南
 
 是否曾经需要 **create png from word** 但不确定该使用哪个 API？你并不孤单。无论是为文档管理门户构建缩略图生成器，还是需要快速获取合同的快照用于邮件，将 DOCX 转换为 PNG 图像都是常见且有时令人头疼的任务。  
@@ -232,8 +228,3 @@ namespace WordToPngDemo
 尝试不同的 DPI、布局和流式处理，以满足你的特定需求——无论是构建实时返回缩略图的 Web 服务，还是用于归档的桌面批量转换器。  
 
 如果对处理大型文件有疑问
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

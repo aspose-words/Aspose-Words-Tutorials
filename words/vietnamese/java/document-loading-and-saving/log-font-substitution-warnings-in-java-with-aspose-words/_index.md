@@ -47,10 +47,6 @@ title: Ghi lại các cảnh báo thay thế phông chữ trong Java với Aspos
 url: /vi/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi lại Cảnh báo Thay thế Phông chữ trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ thắc mắc cách **ghi lại cảnh báo thay thế phông chữ** khi một tài liệu Word kéo một phông chữ mà bạn không có trên máy chủ chưa? Bạn không phải là người duy nhất bối rối vì các phông chữ thiếu bị thay thế một cách im lặng. Tin tốt là gì? Aspose.Words for Java cung cấp cho bạn một cách sạch sẽ để bắt những lần thay thế ngay khi tài liệu được tải.
@@ -266,8 +262,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

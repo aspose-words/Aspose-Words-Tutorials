@@ -7,13 +7,6 @@ weight: 20
 url: /java/using-document-elements/using-nodes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Nodes in Aspose.Words for Java
 
 In this comprehensive tutorial, we will delve into the world of working with nodes in Aspose.Words for Java. Nodes are fundamental elements of a document's structure, and understanding how to manipulate them is crucial for document processing tasks. We will explore various aspects, including obtaining parent nodes, enumerating child nodes, and creating and adding paragraph nodes.
@@ -130,15 +123,3 @@ You can obtain a temporary license for Aspose.Words for Java [here](https://purc
 For support and discussions, visit the [Aspose.Words for Java forum](https://forum.aspose.com/).
 
 Get started with Aspose.Words for Java now and unlock the full potential of document processing!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

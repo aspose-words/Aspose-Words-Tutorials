@@ -46,10 +46,6 @@ title: Guardar docx como markdown – Guía completa para convertir Word a Markd
 url: /es/python/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar docx como markdown – Guía completa para convertir Word a Markdown
 
 ¿Alguna vez te has preguntado **cómo convertir docx** a archivos Markdown limpios y legibles? Tal vez tengas un informe técnico lleno de ecuaciones de Office Math y necesites esas fórmulas en LaTeX para un generador de sitios estáticos. **Save docx as markdown** es la respuesta, y con Aspose.Words para Python puedes hacerlo en solo unas pocas líneas de código.
@@ -203,8 +199,3 @@ Ahora tienes una receta completa y lista para producción para **save docx as ma
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

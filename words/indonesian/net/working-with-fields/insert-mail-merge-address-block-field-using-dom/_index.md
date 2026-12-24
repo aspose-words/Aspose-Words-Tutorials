@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Kolom Blok Alamat Gabungan Surat Menggunakan DOM
 
 ## Perkenalan
@@ -131,14 +125,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dan tim teknis [Di Sini](ht
 
 ### Bisakah saya mengotomatiskan aspek lain dari dokumen Word dengan Aspose.Words?
 Tentu saja! Aspose.Words untuk .NET menyediakan berbagai fitur untuk mengotomatiskan pembuatan dokumen, pengeditan, konversi, dan banyak lagi. Lihat [dokumentasi](https://reference.aspose.com/words/net/) untuk lebih jelasnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: حفظ Word كـ Markdown – تصدير الجداول إلى HTML با�
 url: /ar/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Word كـ Markdown – تصدير الجداول إلى HTML باستخدام Aspose.Words
 
 هل تساءلت يومًا كيف **save Word as markdown** مع الحفاظ على مظهر الجداول تمامًا كما هو في ملف `.docx` الأصلي؟ لست وحدك. في العديد من خطوط تقارير البيانات، يُعد تنسيق markdown خيارًا مثاليًا للتحكم في الإصدارات، لكن محولات markdown المدمجة إما تزيل الجداول أو تحولها إلى نص عادي.  
@@ -258,8 +254,3 @@ Console.WriteLine(containsTable
 
 - [كيفية تصدير Markdown من Word – دليل C# كامل](/words/english/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/)
 - [حفظ صور Word – تحويل Word إلى Markdown باستخدام Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování slov s poli
 
 Toto je komplexní zdroj pro výuku práce s poli v dokumentech Word pomocí knihovny Aspose.Words pro .NET. Výukové programy poskytují podrobná vysvětlení, podrobný zdrojový kód a praktické příklady pro efektivní manipulaci a správu polí, jako jsou kódy polí, aktualizace, zobrazení výsledků, podmínky IF, hromadná korespondence a další. Tento zdroj je nezbytný pro vývojáře, kteří chtějí automatizovat generování a manipulaci s dokumenty Word pomocí knihovny Aspose.Words pro .NET.
@@ -46,13 +40,3 @@ Toto je komplexní zdroj pro výuku práce s poli v dokumentech Word pomocí kni
 | [Převést pole v dokumentu](./convert-fields-in-document/) | Naučte se, jak převádět pole v dokumentech Word pomocí Aspose.Words pro .NET v tomto průvodci. Postupujte podle našeho tutoriálu a efektivně spravujte a transformujte pole ve svých dokumentech. |
 | [Převést pole v těle](./convert-fields-in-body/) | Naučte se, jak pomocí Aspose.Words pro .NET převést pole Stránky na text v těle dokumentu Word. |
 | [Změnit národní prostředí](./change-locale/) Naučte se v tomto průvodci, jak změnit národní prostředí v dokumentech Word pomocí Aspose.Words pro .NET. Ideální pro práci s mezinárodními klienty a projektech. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

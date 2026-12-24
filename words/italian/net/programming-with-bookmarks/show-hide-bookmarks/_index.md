@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostra Nascondi segnalibri nel documento di Word
 
 ## introduzione
@@ -158,9 +154,3 @@ Se il segnalibro non esiste, il metodo genererà un errore. Assicurarsi che il s
 
 ### Come posso ottenere supporto se riscontro problemi?
  Puoi ottenere supporto dalla comunità Aspose[Qui](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

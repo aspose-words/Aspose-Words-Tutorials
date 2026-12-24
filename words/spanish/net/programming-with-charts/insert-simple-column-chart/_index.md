@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar un gráfico de columnas simple en un documento de Word
 
 ## Introducción
@@ -103,14 +97,3 @@ Sí, Aspose.Words para .NET le permite completar dinámicamente gráficos con da
 
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Words para .NET?
 Visita el [Documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/) Para obtener referencias detalladas de la API y ejemplos. Para obtener ayuda, también puede visitar [Foro de Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

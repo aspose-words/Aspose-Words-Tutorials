@@ -55,10 +55,6 @@ title: สร้างแผนภูมิเรดาร์ในเอกส�
 url: /th/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิเรดาร์ในเอกสาร Word – คู่มือ C# ฉบับสมบูรณ์
 
 หากคุณต้องการ **สร้างแผนภูมิเรดาร์** ในไฟล์ Word, บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ คุณจะได้เห็นวิธี **แทรกแผนภูมิลงในเอกสาร Word** ด้วย Aspose.Words, กำหนดการแบ่งระดับแกน, และเพิ่มชุดข้อมูลเพื่อให้แผนภูมิพร้อมสำหรับการนำเสนอ
@@ -213,7 +209,6 @@ document.Save("RadialChartGraduations.docx");
 
 ขอให้สนุกกับการเขียนโค้ด!  
 
-
 ## สิ่งที่คุณควรเรียนต่อไปคืออะไร?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -221,8 +216,3 @@ document.Save("RadialChartGraduations.docx");
 - [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [สร้างแผนภูมิกระจายใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

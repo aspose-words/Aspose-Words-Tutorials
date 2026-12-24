@@ -23,10 +23,6 @@ title: إنشاء مستند PDF UA باستخدام Aspose.Words – دليل J
 url: /ar/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF UA – دليل Java كامل
 
 هل تحتاج إلى **إنشاء مستند PDF UA** من ملف Word مع معالجة المحتوى التالف؟ في هذا الدرس سنرشدك إلى تحميل DOCX مع الاسترداد، وتصدير المعادلات إلى LaTeX، وحفظ Markdown من Word، واسترجاع الخطوط المفقودة — كل ذلك باستخدام Aspose.Words for Java.  
@@ -246,8 +242,3 @@ public class LatestFeaturesDemo {
 ## الخلاصة  
 
 لقد أظهرنا لك الآن كيفية **إنشاء مستند PDF UA** من مصدر Word، مع **تحميل docx باستخدام الاسترداد**، **تصدير المعادلات إلى LaTeX**، **حفظ markdown من Word**، و**استرجاع الخطوط المفقودة**. الشيفرة مكتوبة بالكامل ذاتيًا، تعمل على أي بيئة Java 17+، وتنتج ملفات جاهزة لكل من تدقيق القدرة على الوصول وتطوير التطبيقات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

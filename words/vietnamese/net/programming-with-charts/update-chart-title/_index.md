@@ -69,23 +69,11 @@ og_description: Học cách đặt tiêu đề biểu đồ tùy chỉnh và ki�
 og_image_alt: Hướng dẫn hiển thị mã cập nhật tiêu đề biểu đồ và bật/tắt legend trong tài liệu Word bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật tiêu đề biểu đồ và bật/tắt hiển thị legend trong Word bằng Aspose.Words
 Hướng dẫn này chỉ cách chỉnh sửa biểu đồ trong tài liệu Word một cách lập trình bằng Aspose.Words for .NET. Bạn sẽ học cách chèn biểu đồ cột, thay thế tiêu đề của nó bằng văn bản do người dùng cung cấp, và kiểm soát việc hiển thị và overlay của legend dựa trên tùy chọn của người dùng. Những bước này cho phép bạn tùy chỉnh cách trình bày biểu đồ một cách động mà không cần chỉnh sửa thủ công.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Có—`InsertChart` trả về một `Shape` mà nên chứa một chart, nh�
 
 **Q: Tôi có thể đặt legend ở vị trí khác ngoài phía bên phải không?**  
 A: Chắc chắn; gán bất kỳ giá trị nào từ enum `LegendPosition` (ví dụ: `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) cho `chartLegend.Position` để di chuyển legend theo nhu cầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

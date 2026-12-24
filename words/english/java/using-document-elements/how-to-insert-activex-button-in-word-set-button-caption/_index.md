@@ -33,10 +33,6 @@ title: How to Insert ActiveX Button in Word – Set Button Caption
 url: /java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert ActiveX Button in Word – Set Button Caption
 
 Ever wondered **how to insert ActiveX** controls into a Word file without opening the UI? You're not the only one. In many enterprise apps you need a clickable button that runs a macro, and doing it programmatically saves hours. This guide shows you exactly **how to insert ActiveX** CommandButton using Aspose.Words for Java, and—yes—how to **set button caption** so the user knows what to click.
@@ -216,17 +212,10 @@ public class ActiveXButtonDemo {
 
 You now know **how to insert ActiveX** CommandButton controls into a Word document programmatically with Aspose.Words, and you’ve seen exactly how to **set button caption**, position, and size the control. This approach eliminates manual UI work, integrates cleanly into automated report generators, and gives you full control over the
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

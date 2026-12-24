@@ -22,10 +22,6 @@ title: วิธีบันทึก Markdown – คู่มือเต็�
 url: /th/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Markdown – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก markdown** ขณะคงรูปภาพที่ฝังอยู่ทั้งหมดไว้ไหม? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อไลบรารีของพวกเขาใส่รูปภาพลงในโฟลเดอร์สุ่มหรือแย่กว่านั้นคือไม่ได้ใส่เลย ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.Words คุณสามารถส่งออกเอกสารเป็น markdown, ดึงรูปภาพทุกภาพ, และควบคุมตำแหน่งที่ไฟล์แต่ละไฟล์จะถูกเก็บได้
@@ -240,8 +236,3 @@ class Program
 --- 
 
 ![ตัวอย่างการบันทึก markdown](/assets/how-to-save-markdown.png "ตัวอย่างการบันทึก markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

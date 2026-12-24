@@ -54,10 +54,6 @@ title: Jak uložit soubor DOCX v Javě – Průvodce vkládáním ovládacích p
 url: /cs/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit soubor DOCX v Javě – Průvodce vkládáním Content Control
 
 Ukládání souboru docx je běžnou překážkou pro vývojáře Java, kteří potřebují generovat Word dokumenty za běhu. Pokud se také zajímáte o **jak přidat content control**, jste na správném místě – tento tutoriál vás provede oběma úkoly v jediném spustitelném příkladu.
@@ -253,8 +249,3 @@ Další kroky, které můžete prozkoumat:
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak uložit dokument jako PDF s Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

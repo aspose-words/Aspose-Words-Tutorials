@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل بين وحدات القياس
 
 ## مقدمة
@@ -108,14 +102,3 @@ doc.Save("ConvertedDocument.docx");
 
 ### ما هي الميزات الأخرى التي يقدمها Aspose.Words؟
 يدعم Aspose.Words مجموعة واسعة من الميزات، بما في ذلك تحويل المستندات، ودمج البريد، وخيارات التنسيق الشاملة. تحقق من [التوثيق](https://reference.aspose.com/words/net/) لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

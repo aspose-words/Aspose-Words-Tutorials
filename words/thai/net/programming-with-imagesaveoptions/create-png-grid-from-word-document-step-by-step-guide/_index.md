@@ -22,10 +22,6 @@ title: สร้างกริด PNG จากเอกสาร Word – ค�
 url: /th/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG Grid จากไฟล์ Word – คำแนะนำเต็มรูปแบบด้วย C#
 
 เคยต้องการ **create png grid** จากไฟล์ Word หลายหน้าและสงสัยว่าจะทำอย่างไรโดยไม่ต้องต่อภาพด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์เช่นการรายงานหรือการเก็บถาวร คุณอาจมีไฟล์ .docx ยาวและต้องการภาพเดียวที่แสดงหลายหน้าในคราวเดียว—เช่นแผ่นภาพย่อหรือภาพตัวอย่างแบบด่วน  
@@ -192,8 +188,3 @@ namespace WordToPngGrid
 ### สรุป
 
 คุณมีวิธีที่ครบถ้วนและพร้อมใช้งานในการ **create png grid** จากไฟล์ Word หลายหน้า ด้วยการโหลดเอกสาร, ตั้งค่า `ImageSaveOptions` ให้เป็นกริด, และบันทึกด้วยคำสั่งเดียว คุณได้ครอบคลุมทุกขั้นตอนตั้งแต่ **convert word to png** ถึง **set image resolution** และ **save docx as png** ลองปรับจำนวนคอลัมน์, DPI, และดูผลลัพธ์ที่ได้อย่างรวดเร็ว สร้างแผ่นพรีวิวระดับมืออาชีพได้เลย! Happy coding!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

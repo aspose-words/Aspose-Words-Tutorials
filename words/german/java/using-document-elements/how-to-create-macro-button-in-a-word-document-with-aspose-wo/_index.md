@@ -59,10 +59,6 @@ title: Wie man eine Makrotaste in einem Word‑Dokument mit Aspose.Words für Ja
 url: /de/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Makro‑Schaltfläche in einem Word‑Dokument mit Aspose.Words für Java erstellt
 
 Wenn Sie eine **Makro‑Schaltfläche** in einer Word‑Datei erstellen müssen, führt Sie dieser Leitfaden durch die erforderlichen Schritte. Sie lernen, wie man **Befehlsschaltfläche einfügt**, **Schaltflächentext festlegt** und **Makro mit Schaltfläche verknüpft**, sodass das Dokument vollständig interaktiv wird.
@@ -248,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Befehlsschaltfläche in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Wie man die Schaltflächenposition in einem Word‑Dokument mit Java festlegt](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Wie man eine ActiveX‑Schaltfläche in Word einfügt – Schaltflächenbeschriftung festlegen](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

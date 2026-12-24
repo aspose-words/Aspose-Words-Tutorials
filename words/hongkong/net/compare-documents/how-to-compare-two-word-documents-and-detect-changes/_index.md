@@ -48,10 +48,6 @@ title: 如何比較兩個 Word 文件並偵測變更
 url: /zh-hant/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何比較兩個 Word 文件並偵測變更
 
 如果您需要以程式方式 **compare two Word documents**，本指南將向您展示在 C# 中的完整解決方案。您將學習如何 **compare docx files**、**detect changes in Word**，以及 **save comparison result** 為一個突顯差異的新檔案。無論您是追蹤修訂還是建立文件審閱工作流程，以下步驟皆涵蓋所需內容。
@@ -237,8 +233,3 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 - [Word 文件中的比較選項](/words/english/net/compare-documents/compare-options/)
 - [Word 文件的相等比較](/words/english/net/compare-documents/compare-for-equal/)
 - [使用 Aspose.Words LoadOptions 載入 Word 文件的方法](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

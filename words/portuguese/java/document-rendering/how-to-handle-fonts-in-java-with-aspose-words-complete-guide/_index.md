@@ -24,10 +24,6 @@ title: Como lidar com fontes em Java com Aspose.Words – Guia completo
 url: /pt/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como lidar com fontes em Java – Guia completo
 
 Já se perguntou **como lidar com fontes** quando um documento Word referencia uma tipografia que não está instalada no seu servidor? É um cenário que confunde muitos desenvolvedores, especialmente quando você está automatizando a geração ou conversão de documentos com Aspose.Words. A boa notícia? Você pode capturar cada evento de substituição de fonte e reagir a ele — sem adivinhações.
@@ -229,8 +225,3 @@ Seguindo esses passos, você obtém total visibilidade sobre fontes ausentes, po
 Pronto para o próximo desafio? Experimente trocar o callback para registrar *todos* os avisos, teste `FontSettings` para regras de substituição personalizadas ou integre essa lógica em um microserviço Spring‑Boot que processa documentos em tempo real.
 
 Feliz codificação, e que seus documentos sempre sejam renderizados com a tipografia correta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

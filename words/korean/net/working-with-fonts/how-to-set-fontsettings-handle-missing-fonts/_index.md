@@ -27,10 +27,6 @@ title: FontSettings 설정 방법 – 누락된 글꼴 처리
 url: /ko/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FontSettings 설정 방법 – 누락된 폰트 처리
 
 Aspose.Words를 사용할 때 **FontSettings를 설정하는 방법**을 궁금해 본 적이 있나요? 그리고 설치되지 않은 폰트를 참조하는 문서를 만나본 적이 있나요? 특히 최소한의 폰트만 설치된 서버에서 클라이언트가 제공한 파일을 처리할 때 흔히 발생하는 문제입니다. 좋은 소식은? 이러한 빈틈을 포착하고 **누락된 폰트를 처리**하여 앱이 충돌하거나 보기 흉한 PDF가 생성되는 것을 방지할 수 있습니다.
@@ -204,8 +200,3 @@ Document processed and saved successfully.
 ## 다음에 배울 내용은?
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

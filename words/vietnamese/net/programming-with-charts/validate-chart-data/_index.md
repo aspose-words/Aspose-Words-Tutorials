@@ -76,23 +76,11 @@ og_description: Hướng dẫn từng bước để thêm biểu đồ cột, ki
 og_image_alt: Hướng dẫn cách xác thực chuỗi biểu đồ và điểm dữ liệu trong tài liệu Word bằng Aspose.Words cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực Chuỗi Biểu đồ và Điểm Dữ liệu trong Tài liệu Word bằng Aspose.Words cho .NET
 Trong hướng dẫn này, bạn sẽ học cách tạo một tài liệu Word chứa biểu đồ cột, thêm các chuỗi dữ liệu mong muốn một cách lập trình, và xác thực rằng biểu đồ có số lượng chuỗi và điểm dữ liệu mong đợi trước khi lưu. Điều này đảm bảo các biểu đồ bạn tạo ra đầy đủ và chính xác.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Thay thế hằng số `requiredPointsPerSeries` bằng một kiểm tra theo
 
 **Q: Nếu tôi tải một tài liệu đã chứa biểu đồ với các chuỗi đã được điền sẵn, tôi vẫn cần phải xóa chúng không?**  
 A: Chỉ khi các chuỗi hiện có làm cho `chartObj.Series.Count` vượt quá `requiredSeriesCount` dự kiến; nếu không, bạn có thể giữ chúng và điều chỉnh `requiredSeriesCount` để khớp với số lượng chuỗi thực tế mà bạn muốn xác thực.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

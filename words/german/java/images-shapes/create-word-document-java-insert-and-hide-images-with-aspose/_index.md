@@ -70,10 +70,6 @@ title: Word-Dokument mit Java erstellen – Bilder einfügen und ausblenden mit 
 url: /de/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word‑Dokument in Java erstellen – Bilder einfügen und ausblenden mit Aspose.Words
 
 Haben Sie sich jemals gefragt, wie man **create Word document java** Projekte erstellt, die ein Logo einbetten müssen, das für den Leser unsichtbar bleibt? Sie sind nicht allein. Egal, ob Sie Verträge, Berichte oder Seriendruck‑Briefe erzeugen, die Möglichkeit, **insert image into docx** und dann **hide image in word** zu nutzen, kann ein echter Lebensretter sein.
@@ -277,17 +273,10 @@ Experimentieren Sie, passen Sie das Snippet an Ihren Anwendungsfall an und lasse
 
 ![Diagram illustrating the flow of creating a Word document, inserting an image, hiding it, and saving the file](image.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

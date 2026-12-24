@@ -54,10 +54,6 @@ title: Hur man får separator i Word-dokument med Java
 url: /sv/java/using-document-elements/how-to-get-separator-in-word-docs-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man får separator i Word-dokument med Java
 
 Om du behöver **how to get separator** från en Word‑fil visar den här guiden de exakta stegen i Java. Du kommer att lära dig hur du **load word document**, hittar den första fotnoten, hämtar dess separator‑tecken och **display footnote separator** i konsolen.
@@ -297,8 +293,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man laddar Word-dokument med Aspose.Words Java: Omfattande guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Hur man tar bort sidhuvuden från Word-dokument med Aspose.Words för Java](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

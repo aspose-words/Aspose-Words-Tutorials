@@ -53,10 +53,6 @@ title: Tạo hình chữ nhật trong Python – Hướng dẫn đầy đủ Asp
 url: /vi/python/images-shapes/create-rectangle-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Chữ Nhật trong Python – Hướng Dẫn Toàn Diện Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create rectangle shape** trong một tài liệu Word bằng Python chưa? Có thể bạn cần một hộp chú thích đậm, một chỉ dẫn trực quan cho sơ đồ, hoặc chỉ một hình chữ nhật đẹp mắt cho báo cáo. Dù sao, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quá trình — từ chèn hình chữ nhật, thêm bóng nhẹ, điều chỉnh góc bóng, và cuối cùng **save document as PDF** để bạn có thể chia sẻ với bất kỳ ai.
@@ -255,14 +251,8 @@ Bạn có cách nào khác mà bạn đã thử? Hãy chia sẻ trong phần bì
 
 ![Hình chữ nhật có bóng – ví dụ về create rectangle shape trong Python](/images/rectangle-shadow.png)
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Tài Liệu Word Java – Thêm Hình Chữ Nhật với Hiệu Ứng Bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

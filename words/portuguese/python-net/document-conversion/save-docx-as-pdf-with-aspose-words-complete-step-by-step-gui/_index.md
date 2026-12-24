@@ -60,10 +60,6 @@ title: Salvar DOCX como PDF com Aspose.Words – Guia Completo Passo a Passo
 url: /pt/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar DOCX como PDF com Aspose.Words – Guia Completo Passo a Passo
 
 Já se perguntou como **salvar DOCX como PDF** sem perder o layout das suas formas flutuantes? Você não está sozinho — desenvolvedores enfrentam constantemente gráficos fora de lugar quando simplesmente chamam um conversor genérico. A boa notícia é que o Aspose.Words oferece controle granular para que seu PDF fique exatamente como o arquivo Word original.
@@ -228,7 +224,6 @@ Bom código, e sinta‑se à vontade para experimentar as opções extras — se
 
 ![Diagrama mostrando a conversão de DOCX para PDF com tratamento de formas](image.png "diagrama de salvar docx como pdf")
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -236,8 +231,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

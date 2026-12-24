@@ -23,10 +23,6 @@ title: วิธีตั้งความละเอียดเมื่อ�
 url: /th/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าความละเอียดเมื่อบันทึก Word เป็น Markdown
 
 เคยสงสัย **วิธีตั้งค่าความละเอียด** สำหรับรูปภาพที่ปรากฏในไฟล์ Markdown ที่สร้างจากเอกสาร Word หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อรูปคณิตศาสตร์ที่แปลงเป็น raster ดูเบลอ โดยเฉพาะบนหน้าจอที่มี DPI สูง  
@@ -177,8 +173,3 @@ Aspose.Words ตั้งค่า DPI ทั้งหมดผ่าน `setIma
 หากคุณพบว่าคู่มือฉบับนี้มีประโยชน์ อย่าลืมกดดาวบน GitHub, แชร์ให้ทีมงาน, หรือแสดงความคิดเห็นด้านล่างพร้อมเคล็ดลับของคุณเอง. Happy coding!  
 
 ![ตัวอย่างการตั้งค่าความละเอียด](resolution.png "วิธีตั้งค่าความละเอียดเมื่อบันทึก Word เป็น Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

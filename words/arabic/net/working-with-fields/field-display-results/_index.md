@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نتائج عرض الحقل
 
 ## مقدمة
@@ -106,14 +100,3 @@ foreach (Field field in document.Range.Fields)
 
 ### هل من الممكن عرض نتائج الحقل بتنسيق مختلف؟  
 ال `DisplayResult` توفر الخاصية الناتج المُنسّق. إذا كنت بحاجة إلى تنسيق مختلف، ففكّر في معالجة إضافية بناءً على متطلباتك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

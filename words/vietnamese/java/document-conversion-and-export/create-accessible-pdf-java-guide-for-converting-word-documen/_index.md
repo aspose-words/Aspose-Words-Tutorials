@@ -24,10 +24,6 @@ title: Tạo PDF Truy cập được – Hướng dẫn Java để Chuyển đ�
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được – Hướng dẫn Java cho việc Chuyển đổi Tài liệu Word
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** từ một tệp Word nhưng không chắc làm sao để đảm bảo tuân thủ PDF/UA? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn với vấn đề “chuyển đổi Word sang PDF”, đặc biệt khi khả năng truy cập là yêu cầu cho các hợp đồng chính phủ hoặc tiêu chuẩn thiết kế bao trùm.
@@ -193,8 +189,3 @@ A: Các thư viện như **iText 7** hoặc **PDFBox** cũng hỗ trợ PDF/UA
 A: Có. Sử dụng `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` và đăng ký phông chữ bằng `FontSettings`.
 
 Vậy là xong! Bạn giờ đã có một cách đáng tin cậy, sẵn sàng cho sản xuất để **tạo PDF truy cập được** từ tài liệu Word bằng Java. Nếu gặp vấn đề hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

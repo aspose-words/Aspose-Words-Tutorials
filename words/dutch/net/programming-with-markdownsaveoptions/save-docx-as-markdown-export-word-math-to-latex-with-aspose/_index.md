@@ -25,10 +25,6 @@ title: docx opslaan als markdown – Exporteer Word-wiskunde naar LaTeX met Aspo
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx opslaan als markdown – Export Word Math naar LaTeX met Aspose.Words
 
 Heb je ooit **docx opslaan als markdown** moeten doen, maar zat je vast bij het behouden van die Office‑Math‑vergelijkingen in een scherpe weergave? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer de standaardconversie vergelijkingen als wazige afbeeldingen oplevert, waardoor je ze handmatig moet herschrijven in LaTeX.  
@@ -211,8 +207,3 @@ Wat nu? Probeer het gegenereerde `.md`‑bestand in een static‑site generator 
 Heb je een eigen twist in je workflow, bijvoorbeeld het ophalen van Word‑bestanden uit Azure Blob storage of het streamen ervan vanuit een API? Hetzelfde patroon is van toepassing; vervang alleen de bestands‑system `Document`‑constructor door een op stream gebaseerde versie.  
 
 Experimenteer gerust, en laat ons in de reacties weten hoe deze aanpak jouw conversie‑problemen heeft opgelost. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

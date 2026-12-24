@@ -25,10 +25,6 @@ title: Aspose Words के साथ Word को PDF के रूप मे�
 url: /hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words के साथ Word को PDF में सहेजें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **save Word as PDF** कैसे किया जाए बिना लेआउट की सटीकता खोए? शायद आपने कुछ मुफ्त कन्वर्टर्स आज़माए हों और परिणामस्वरूप छवियाँ गलत जगह पर या टेबल टूटे हुए मिले हों। यह निराशा बहुत आम है, विशेष रूप से जब आप उन फ़्लोटिंग शैप्स से निपटते हैं जो इधर‑उधर कूदते रहते हैं।  
@@ -199,8 +195,3 @@ A: हाँ। `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFile("input.docx",
 कोड को अपनी मर्ज़ी से ट्यून करने, अपना लॉगिंग जोड़ने, या इसे वेब API में इंटीग्रेट करने में संकोच न करें। जब आपके पास *convert word document pdf* कार्यों के लिए एक ठोस आधार हो, तो संभावनाएँ असीमित हैं।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा ठीक वैसा ही रेंडर हों जैसा आप उम्मीद करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

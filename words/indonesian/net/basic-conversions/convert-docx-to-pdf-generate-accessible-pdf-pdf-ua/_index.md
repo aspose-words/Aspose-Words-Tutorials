@@ -24,10 +24,6 @@ title: Ubah DOCX ke PDF – Hasilkan PDF yang Aksesibel (PDF/UA)
 url: /id/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi DOCX ke PDF – Hasilkan PDF yang Aksesibel (PDF/UA)
 
 Pernah perlu **convert DOCX to PDF** tetapi juga harus memenuhi standar aksesibilitas? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka menyadari bahwa PDF biasa tidak cukup bagi pengguna yang mengandalkan pembaca layar.  
@@ -201,8 +197,3 @@ Sekarang Anda dapat mengintegrasikan potongan kode ini ke dalam alur kerja yang 
 - Menambahkan tanda tangan digital dengan `PdfSignatureOptions`.  
 - Menggabungkan beberapa file DOCX menjadi satu dokumen PDF/UA.  
 - Mengotomatiskan langkah validasi menggunakan `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

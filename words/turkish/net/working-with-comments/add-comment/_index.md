@@ -65,23 +65,11 @@ og_description: Belirli bir paragrafa yazar yorumu ekleyin ve dosyayı Aspose.Wo
 og_image_alt: Aspise.Words for .NET kullanarak bir Word belgesindeki bir paragrafa yorum eklemenin gösterildiği rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word belgesindeki belirli bir paragraf üzerine Comment ekleyin
 Aspose.Words for .NET ile Word dosyalarına programlı olarak yorum ekleyebilirsiniz. Bu öğreticide yeni bir belge oluşturma, üç paragraf ekleme, ikinci paragrafı bulma ve yazar ile tarih bilgilerini içeren bir yorum ekleme adımları gösterilmektedir. Son olarak, belge yorum korunarak bir DOCX dosyası olarak kaydedilir.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Bu kod parçasında yorum, `AppendChild` aracılığıyla tüm `Paragraph` ö
 
 **Q: Yorum işaretçilerini manuel olarak eklemem gerekiyor mu, yoksa `AppendChild` bunu otomatik olarak yapıyor mu?**  
 A: `AppendChild`, `Comment` düğümünü paragrafın çocuk koleksiyonuna ekler ve Aspose.Words belge kaydedildiğinde gerekli yorum başlangıç/bitiş işaretçilerini otomatik olarak oluşturur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

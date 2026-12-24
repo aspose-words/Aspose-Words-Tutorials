@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất theo chiều dọc
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Không, Aspose.Words for .NET hoạt động độc lập với Microsoft Word. 
 
 ### Tôi có thể sử dụng Aspose.Words cho .NET để xử lý các tài liệu Word hiện có không?
 Hoàn toàn đúng! Aspose.Words for .NET cho phép bạn tạo, chỉnh sửa và quản lý các tài liệu Word hiện có một cách dễ dàng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

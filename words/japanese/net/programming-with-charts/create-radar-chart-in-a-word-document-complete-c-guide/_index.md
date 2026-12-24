@@ -53,10 +53,6 @@ title: Word文書にレーダーチャートを作成する – 完全なC#ガ�
 url: /ja/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントでレーダーチャートを作成 – 完全 C# ガイド
 
 Word ファイルに **レーダーチャートを作成** する必要がある場合、このチュートリアルで正確な手順を示します。Aspose.Words を使用して **Word ドキュメントにチャートを挿入** する方法、軸の目盛りを設定する方法、データ系列を追加してチャートをプレゼンテーション用に準備する方法が分かります。
@@ -216,8 +212,3 @@ Happy coding!
 - [Word ドキュメントにエリアチャートを挿入 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET を使用して Word に列チャートを挿入](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET を使用して Word 散布図チャートを作成](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vlastní ukládání stránek a obrázků pomocí zpětných volání Aspose.Words v Javě
 
 ## Zavedení
@@ -316,13 +309,3 @@ Vyzkoušejte implementaci řešení ještě dnes a zažijte výhody přizpůsobe
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/words/10)
 
 Dodržováním tohoto návodu můžete efektivně implementovat vlastní funkce ukládání dokumentů ve vašich Java aplikacích pomocí zpětných volání Aspose.Words. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

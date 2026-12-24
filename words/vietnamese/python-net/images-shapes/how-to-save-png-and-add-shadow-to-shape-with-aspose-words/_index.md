@@ -49,10 +49,6 @@ title: Cách lưu PNG và thêm bóng cho hình dạng với Aspose.Words
 url: /vi/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PNG và thêm bóng cho hình dạng với Aspose.Words
 
 Nếu bạn cần **cách lưu PNG** từ một tệp Word, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn cũng sẽ thấy cách **thêm bóng cho hình dạng**, **lưu tài liệu dưới dạng PDF**, và **xuất Word sang PNG** mà không rời khỏi môi trường Aspose.Words.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 
 - [Cách Chuyển DOCX sang PNG trong Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Lưu Tài liệu Word dưới dạng PostScript trong Python bằng Aspose.Words: Hướng dẫn Toàn diện](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

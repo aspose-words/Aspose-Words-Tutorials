@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文件中渲染形狀和圖形
 
 ## 介紹
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### 我怎樣才能按特定順序排列形狀？
 
 您可以使用 Z-order 屬性控制形狀的順序。設定 `ZOrder` 形狀的屬性來決定其在形狀堆疊中的位置。較低的值被送到後面，而較高的值被送到前面。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

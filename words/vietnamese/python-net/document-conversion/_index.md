@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tài liệu
-
 
 Chuyển đổi tài liệu là một khía cạnh quan trọng của quản lý tài liệu và xử lý tài liệu Word. Aspose.Words for Python cung cấp hướng dẫn toàn diện về chuyển đổi tài liệu, cho phép các nhà phát triển chuyển đổi tài liệu giữa nhiều định dạng khác nhau một cách liền mạch.
 
@@ -212,11 +205,3 @@ Xuất các phương trình Word sang LaTeX bằng Python. Hướng dẫn này c
 
 ### [Cách chuyển đổi docx sang pdf có khả năng truy cập bằng Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Chuyển đổi docx sang pdf trong khi giữ nguyên khả năng truy cập. Tìm hiểu cách xuất tài liệu Word thành pdf tuân thủ tiêu chuẩn PDF/UA bằng Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /tr/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgelerinde Dipnot ve Son Notları Keşfetme
-
 
 Dipnotlar ve son notlar, içeriğinizin ana akışını bozmadan ek bilgi veya referanslar sağlamanıza olanak tanıyan Word belgelerindeki temel öğelerdir. Bu araçlar, çalışmanızın netliğini ve güvenilirliğini artırmak için akademik, profesyonel ve hatta yaratıcı yazılarda yaygın olarak kullanılır. Bu kılavuzda, Python API'si için Aspose.Words'ü kullanarak Word belgelerinizde dipnotları ve son notları etkili bir şekilde nasıl kullanacağınızı inceleyeceğiz.
 
@@ -113,9 +108,3 @@ Dipnotları veya son notları, belgenin dipnot veya son not koleksiyonundaki diz
 ### Dipnotları sonnota dönüştürebilir miyim?
 
 Evet, Python için Aspose.Words'ü kullanarak dipnotu kaldırıp yerine karşılık gelen bir sonnot oluşturarak dipnotları sonnota dönüştürebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

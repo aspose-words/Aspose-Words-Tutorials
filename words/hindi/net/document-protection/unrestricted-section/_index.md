@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में अप्रतिबंधित अनुभाग
 
 ## परिचय
@@ -150,14 +144,3 @@ Aspose.Words कई सुरक्षा प्रकारों का सम
 
 ### मैं कैसे जांच सकता हूं कि कोई अनुभाग संरक्षित है या नहीं?
 आप जाँच कर सकते हैं `ProtectedForForms` किसी अनुभाग की संपत्ति की जांच करके यह निर्धारित किया जाता है कि वह संरक्षित है या नहीं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

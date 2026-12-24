@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentsamenwerking en -beoordeling
-
 
 ## Inleiding tot Aspose.Words voor Java
 
@@ -91,14 +84,3 @@ Ja, Aspose.Words voor Java is een uitstekende keuze voor collaboratief documentb
 ### Waar kan ik meer informatie en documentatie vinden over Aspose.Words voor Java?
 
 Uitgebreide documentatie voor Aspose.Words voor Java vindt u op [hier](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

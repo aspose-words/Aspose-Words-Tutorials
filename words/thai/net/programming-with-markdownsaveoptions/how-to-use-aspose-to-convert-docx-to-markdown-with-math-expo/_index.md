@@ -22,10 +22,6 @@ title: วิธีใช้ Aspose แปลง DOCX เป็น Markdown พ�
 url: /th/net/programming-with-markdownsaveoptions/how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose เพื่อแปลง DOCX เป็น Markdown พร้อมการส่งออก Math
 
 เคยสงสัย **วิธีใช้ Aspose** ว่าจะเปลี่ยนไฟล์ Word ที่เต็มไปด้วยสมการให้เป็น Markdown ที่สะอาดได้อย่างไรไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องการวิธีที่เชื่อถือได้ในการ *แปลง docx เป็น markdown* พร้อมคงไว้ซึ่งวัตถุ Math ที่ซับซ้อน ข่าวดีคือ? ด้วย Aspose.Words สำหรับ .NET คุณทำได้เพียงไม่กี่บรรทัดของ C#.
@@ -213,8 +209,3 @@ class DocxToMarkdown
 ลองใช้งาน ปรับแต่ง `MarkdownSaveOptions` ให้เหมาะกับกระบวนการทำงานของคุณ แล้วปล่อยให้พลังของ Aspose จัดการงานหนัก หากคุณเจอปัญหาใด ๆ ฟอรั่มชุมชนของ Aspose และเอกสารอ้างอิง API เป็นแหล่งข้อมูลที่ดีสำหรับการสำรวจต่อ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้สมการของคุณแสดงผลอย่างสวยงามเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

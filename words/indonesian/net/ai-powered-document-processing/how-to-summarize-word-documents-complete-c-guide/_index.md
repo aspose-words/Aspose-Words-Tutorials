@@ -22,10 +22,6 @@ title: Cara Meringkas Dokumen Word – Panduan Lengkap C#
 url: /id/net/ai-powered-document-processing/how-to-summarize-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meringkas Dokumen Word – Panduan Lengkap C#
 
 Pernah bertanya-tanya **cara meringkas Word** tanpa menyalin dan menempel paragraf ke aplikasi catatan? Anda tidak sendirian. Dalam banyak proyek—ulasan hukum, ringkasan riset, atau laporan status cepat—mendapatkan gambaran singkat dari sebuah `.docx` besar menjadi masalah harian.  
@@ -198,8 +194,3 @@ Cobalah, sesuaikan temperatur, dan saksikan file Word Anda menjadi langsung dapa
 --- 
 
 *Siap menjelajah lebih jauh? Lihat tutorial kami tentang “**generate PDF with Aspose.Words**” dan “**integrate Azure OpenAI with C#**” untuk pendalaman otomatisasi dokumen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

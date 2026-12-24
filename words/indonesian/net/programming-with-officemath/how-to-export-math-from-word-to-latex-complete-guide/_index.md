@@ -32,10 +32,6 @@ title: Cara Mengekspor Matematika dari Word ke LaTeX – Panduan Lengkap
 url: /id/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Matematika dari Word ke LaTeX – Panduan Lengkap
 
 Pernah bertanya-tanya **cara mengekspor matematika** dari file Microsoft Word tanpa harus mengetik ulang setiap persamaan secara manual? Anda tidak sendirian. Dalam banyak proyek ilmiah atau akademik, kebutuhan untuk mengubah persamaan Word menjadi kode LaTeX muncul lebih sering daripada yang Anda kira. Kabar baiknya? Dengan beberapa baris C# dan perpustakaan yang tepat, Anda dapat mengotomatiskan seluruh proses—tanpa harus melakukan copy‑paste yang rumit.
@@ -256,8 +252,3 @@ Cobalah, sesuaikan opsi, dan biarkan kode melakukan pekerjaan berat. Selamat cod
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

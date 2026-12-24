@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Navigace v oblastech dokumentů pro přesné úpravy
-
 
 ## Zavedení
 
@@ -159,14 +152,3 @@ K záhlavím a zápatím každé sekce se můžete procházet jednotlivě pomoc�
 ### Kde mohu získat přístup k dokumentaci k Aspose.Words pro Python?
 
 Podrobnou dokumentaci a reference naleznete na [zde](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

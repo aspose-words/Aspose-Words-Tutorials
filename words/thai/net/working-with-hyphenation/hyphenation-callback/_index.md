@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโทรกลับการแบ่งคำ
-
 
 ## การแนะนำ
 
@@ -155,14 +148,3 @@ Aspose.Words เสนอให้ทดลองใช้งานฟรี ค
 
 ### จะเกิดอะไรขึ้นถ้าพจนานุกรมการแบ่งคำขาดหายไป?
 ถ้าพจนานุกรมหายไป `RequestDictionary` วิธีการนี้จะส่งข้อยกเว้นซึ่งคุณสามารถจัดการเพื่อแจ้งให้ผู้ใช้ทราบหรือให้ทางเลือกสำรองได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

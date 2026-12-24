@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -182,14 +175,3 @@ Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java cho
 - **Dùng thử miễn phí:** Hãy thử các tính năng trước khi mua [đây](https://releases.aspose.com/words/java/)
 - **Yêu cầu cấp giấy phép tạm thời:** Kiểm tra các tính năng không có giới hạn [đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Nhận trợ giúp và chia sẻ thông tin chi tiết với những người dùng khác tại [Diễn đàn Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PNG‑Gitter aus Word‑Dokument erstellen – Schritt‑für‑Schritt�
 url: /de/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-Gitter aus Word-Dokument erstellen – Vollständiges C#-Tutorial
 
 Haben Sie jemals **create png grid** aus einer mehrseitigen Word-Datei erstellen müssen und sich gefragt, wie man das ohne manuelles Zusammenfügen von Bildern erledigt? Sie sind nicht allein. In vielen Reporting‑ oder Archivierungsszenarien haben Sie ein langes .docx und möchten ein einzelnes Bild, das mehrere Seiten gleichzeitig zeigt – denken Sie an ein Thumbnail‑Blatt oder eine Schnellvorschau.  
@@ -193,8 +189,3 @@ All dies baut auf denselben Kernkonzepten von **convert word to image**, **set i
 Sie haben nun eine vollständige, produktionsreife Methode, um **create png grid** aus jedem mehrseitigen Word‑Dokument zu erstellen. Durch das Laden des Dokuments, das Konfigurieren von `ImageSaveOptions` für ein Rasterlayout und das Speichern mit einem einzigen Aufruf haben Sie alles von **convert word to png** über **set image resolution** bis **save docx as png** abgedeckt.
 
 Probieren Sie es aus, passen Sie die Spaltenanzahl an, experimentieren Sie mit DPI, und sehen Sie, wie schnell Sie professionell aussehende Vorschaublätter erzeugen können. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

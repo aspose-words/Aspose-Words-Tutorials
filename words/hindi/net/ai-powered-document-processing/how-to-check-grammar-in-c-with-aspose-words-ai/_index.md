@@ -22,10 +22,6 @@ title: C# में Aspose.Words AI के साथ व्याकरण क�
 url: /hi/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Words AI के साथ व्याकरण कैसे जांचें
 
 क्या आपने कभी **Word दस्तावेज़ में व्याकरण जांच** को सीधे अपने C# एप्लिकेशन से करने के बारे में सोचा है? आप अकेले नहीं हैं—कई डेवलपर्स को बिना Word को मैन्युअली खोले प्रूफ़रीडिंग को ऑटोमेट करने की जरूरत पड़ती है और वे रुक जाते हैं। अच्छी खबर? Aspose.Words AI के साथ आप एक .docx लोड कर सकते हैं, स्थानीय LLM के खिलाफ व्याकरण‑जांच अनुरोध भेज सकते हैं, और तुरंत सुझाव प्राप्त कर सकते हैं।
@@ -271,8 +267,3 @@ namespace GrammarDemo
 - Aspose.Words AI में आगे डुबकी लगाएँ—स्टाइल‑चेक, स्पेल‑चेक, या कस्टम लैंग्वेज‑मॉडल इंटीग्रेशन देखें।
 
 बिना झिझक कोड को कस्टमाइज़ करें, लॉगिंग जोड़ें, या इसे अपने प्रोजेक्ट में इंटीग्रेट करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

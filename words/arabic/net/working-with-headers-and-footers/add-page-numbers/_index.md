@@ -53,23 +53,11 @@ og_description: كود خطوة بخطوة لإضافة أرقام صفحات ح
 og_image_alt: دليل يوضح كيفية إضافة أرقام صفحات تلقائية إلى تذييل مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أرقام صفحات إلى تذييل مستند Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية استخدام Aspose.Words Document و DocumentBuilder لإدراج أرقام صفحات تُحدَّث تلقائيًا في التذييل الأساسي لمستند Word. من خلال إضافة أرقام الصفحات برمجيًا، تضمن ترقيمًا ثابتًا عبر الملف بأكمله دون تعديل يدوي. الكود المثال جاهز للتنفيذ في بيئة .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: `InsertField` يأخذ رمز الحقل ونتيجة اختيارية؛ تم
 
 **Q: هل يمكنني وضع حقول "Page X of Y" نفسها في الترويسة بدلاً من التذييل؟**  
 A: نعم—استبدل `HeaderFooterType.FooterPrimary` بـ `HeaderFooterType.HeaderPrimary` (أو نوع ترويسة آخر) قبل إدراج الحقول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

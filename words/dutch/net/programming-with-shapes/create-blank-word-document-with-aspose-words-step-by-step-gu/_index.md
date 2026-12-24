@@ -24,10 +24,6 @@ title: Maak een leeg Word‑document met Aspose.Words – Stapsgewijze handleidi
 url: /nl/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document – Volledige C#‑tutorial
 
 Heb je je ooit afgevraagd hoe je **een leeg Word‑document** programmatically kunt maken zonder Microsoft Word te openen? Je bent niet de enige. In veel automatiseringsprojecten hebben we een nieuw .docx‑bestand nodig, plaatsen we er een vorm op, geven die vorm een mooie schaduw, en **slaan we Word met vorm** op voor later gebruik.  
@@ -213,8 +209,3 @@ Vanaf hier kun je experimenteren—probeer verschillende vormtypes, speel met kl
 Heb je meer vragen? Laat een reactie achter, en happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

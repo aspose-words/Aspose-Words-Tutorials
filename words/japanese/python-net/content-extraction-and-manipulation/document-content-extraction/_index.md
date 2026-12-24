@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書からの効率的なコンテンツ抽出
-
 
 ## 導入
 
@@ -122,14 +115,3 @@ Aspose.Words for Python をインストールするには、次のコマンド�
 ### Aspose.Words for Python の詳細情報はどこで入手できますか?
 
 包括的なドキュメントと参考資料については、 [ここ](https://reference。aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

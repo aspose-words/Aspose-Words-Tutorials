@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tanda Air Teks Dengan Opsi Tertentu
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Itu `WatermarkLayout` properti menentukan orientasi, tetapi penyesuaian posisi y
 ### Bagaimana jika saya membutuhkan tanda air semi-transparan?
 
 Mengatur `IsSemitrasparent` properti untuk `true` untuk membuat tanda air Anda semi-transparan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

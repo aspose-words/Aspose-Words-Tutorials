@@ -23,10 +23,6 @@ title: حفظ ملف Word كملف PDF باستخدام Aspose Words – دل�
 url: /ar/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كـ PDF باستخدام Aspose Words – دليل C# الكامل
 
 هل تساءلت يوماً كيف **تحفظ Word كـ PDF** دون فقدان دقة التخطيط؟ ربما جرّبت بعض المحولات المجانية وانتهى بك الأمر بصور غير موضوعة بشكل صحيح أو جداول مكسورة. هذا الإحباط شائع جداً، خاصةً عند التعامل مع الأشكال العائمة التي تحب القفز حول المستند.  
@@ -197,8 +193,3 @@ foreach (var file in docxFiles)
 لا تتردد في تعديل الكود، إضافة سجلاتك الخاصة، أو دمجه في واجهة ويب API. السماء هي الحد عندما يكون لديك أساس صلب لمهام *convert word document pdf*.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تتوقع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan készítsünk PDF-et Wordből – Teljes C# útmutató
 url: /hu/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan készítsünk pdf-et Wordből – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan készítsünk pdf-et** egy Word dokumentumból anélkül, hogy zavaros harmadik féltől származó eszközökkel küzdenél? Nem vagy egyedül. Sok projektben – gondolj az automatizált jelentésgenerátorokra, számlázási folyamatokra vagy a megfelelőség‑alapú archívumokra – a `.docx` megbízható, hozzáférhető PDF‑é alakítása napi feladat.  
@@ -172,8 +168,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 Mi a következő? Próbálj meg tartalomjegyzéket hozzáadni, beágyazni hiperhivatkozásokat, vagy kísérletezni a PDF/A‑1a‑val archiválási célokra. Ha bármilyen problémába ütközöl – például hiányzó betűtípus vagy összetett egyenlet – hagyj megjegyzést, és együtt megoldjuk.
 
 Boldog kódolást, és élvezd a nyugalmat, amit a valóban hozzáférhető PDF‑ek nyújtanak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

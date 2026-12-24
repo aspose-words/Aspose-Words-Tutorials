@@ -49,10 +49,6 @@ title: Загрузка подчеркивания Markdown в Java — пол�
 url: /ru/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка подчеркивания markdown в Java – полное руководство по программированию
 
 Если вам нужно **load markdown underline** при преобразовании файла Markdown в объект `Document`, это руководство покажет, как это сделать. Вы также узнаете, как **load markdown into document** без потери подчеркивания, гарантируя полное сохранение исходного форматирования Markdown.
@@ -206,8 +202,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

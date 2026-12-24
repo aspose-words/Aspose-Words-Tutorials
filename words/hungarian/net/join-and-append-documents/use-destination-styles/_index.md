@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Célstílusok használata
 
 ## Bevezetés
@@ -97,14 +91,3 @@ Az Aspose.Words lehetővé teszi különböző formátumú dokumentumok hozzáf�
 
 ### Hogyan szerezhetek ingyenes próbaverziót az Aspose.Words for .NET-hez?
 Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

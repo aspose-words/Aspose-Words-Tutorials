@@ -60,10 +60,6 @@ title: Word denklemlerini LaTeX'e dönüştür – .md olarak kaydet
 url: /tr/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word denklemlerini LaTeX'e dönüştür – .md olarak kaydet
 
 Word denklemlerini **LaTeX'e dönüştürmeyi** manuel olarak her formülü kopyalamadan nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok teknik belgede denklemler bir *.docx* dosyasının içinde bulunur, ancak nihai çıktı LaTeX snippet'leri içeren bir Markdown dosyası olmalıdır. İyi haber? Birkaç satır Python ve Aspose.Words ile **Word belgesini .md olarak kaydedebilir** ve kütüphanenin işi sizin yerinize yapmasını sağlayabilirsiniz.
@@ -301,8 +297,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [docx'i markdown'a dönüştür – Math Denklemlerini LaTeX'e Aspose.Words ile Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Belgeyi Txt Olarak Kaydet – Word Math'i C#'ta LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: اكتشاف استبدال الخط المفقود في Java – دلي�
 url: /ar/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف استبدال الخط المفقود في Java – دليل Aspose.Words الكامل
 
 هل تساءلت يومًا كيف **تكتشف استبدال الخط المفقود** عند تحميل مستند Word في Java؟ لست وحدك. الخطوط المفقودة يمكن أن تتسبب في تشويه ملفات PDF أو الصفحات المعروضة بصمت، واكتشافها مبكرًا يوفر ساعات من وقت التصحيح. في هذا الدرس سنستعرض حلًا عمليًا لا يقوم فقط بتحميل المستند بل يخبرك أيضًا بالضبط متى يحدث استبدال الخط.
@@ -268,8 +264,3 @@ Document loaded successfully.
 
 - [التقاط تحذيرات استبدال الخط في Java باستخدام Aspose.Words – دليل كامل](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [استخدام خيارات وإعدادات المستند في Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

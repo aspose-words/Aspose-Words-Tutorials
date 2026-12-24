@@ -41,10 +41,6 @@ title: Установить текст‑заполнитель в элемен�
 url: /ru/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить текст-заполнитель в элемент управления содержимым Word с помощью C#
 
 Если вам нужно **установить текст-заполнитель** в документ Word программно, это руководство покажет, как это сделать. С помощью Aspose.Words for .NET вы можете создать пользовательский тег, вставить элемент управления plain‑text и добавить заполнитель к тегу, чтобы документ был готов к вводу пользователем.
@@ -235,8 +231,3 @@ namespace WordPlaceholderDemo
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的警告回調
 
 ## 介紹
@@ -112,14 +106,3 @@ private class DocumentLoadingWarningCallback : IWarningCallback
 
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 您可以參考 [文件](https://reference.aspose.com/words/net/) 了解詳細資訊和範例。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

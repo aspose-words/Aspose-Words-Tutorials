@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un grafico a colonne in Word utilizzando Aspose.Words
 
 Aspose.Words per .NET semplifica incredibilmente la creazione e la manipolazione di documenti Word a livello di codice. Questo esempio mostra come inserire un istogramma in un documento Word con poche righe di codice. Utilizzando la potente API, è possibile aggiungere grafici, definire categorie e valori e salvare il documento nel formato desiderato. Segui questa guida per scoprire quanto è semplice generare grafici professionali direttamente dalle tue applicazioni .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 1. Scarica Aspose.Words per .NET  
@@ -47,12 +35,3 @@ Aspose.Words per .NET semplifica incredibilmente la creazione e la manipolazione
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

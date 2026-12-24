@@ -34,10 +34,6 @@ title: Hur man laddar markdown med formatering i Java
 url: /sv/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar markdown med formatering i Java
 
 Om du behöver **how to load markdown** medan du behåller dess visuella stilar, ger den här handledningen dig en färdig‑att‑köra lösning. Du kommer att se exakt hur du **read markdown with formatting** såsom understruken text, så att det renderade dokumentet matchar originalkällan.
@@ -237,8 +233,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Hur man laddar markdown‑dokument i Java med anpassade importalternativ](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Hur man laddar Markdown i Java – Komplett guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,13 +21,6 @@ title: Word'de şekle gölge ekleyin – Tam Aspose.Words Rehberi
 url: /tr/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de şekle gölge ekleme – Tam Aspose.Words Rehberi
 
 Bir Word belgesinde **şekle gölge eklemek** istediğinizde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sık sık *Word'de gölge rengini nasıl değiştiririm* sorusunu sorar, ekstra görsel etki elde etmek isterler.  
@@ -244,8 +237,3 @@ Bir sonraki meydan okumaya hazır mısınız? Tek tek şekillere farklı renkler
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın, Aspose.Words deposuna yıldız verin ya da kendi denemelerinizle ilgili bir yorum bırakın. Kodlamanın tadını çıkarın!  
 
 ![Mavi gölgeyle Word şekli – gölge ekleme örneği](https://example.com/images/shape-shadow.png "gölge ekleme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 창 제목 표시줄에 문서 제목 표시
 
 ## 소개
@@ -94,15 +88,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.DisplayDocTitleInWindowTitlebar.pd
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Words 지원 포럼](https://forum.aspose.com/c/words/8) 문제나 질문이 있을 경우 도움을 드리겠습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

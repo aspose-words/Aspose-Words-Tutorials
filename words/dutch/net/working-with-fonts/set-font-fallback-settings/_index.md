@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype-fallbackinstellingen instellen
 
 ## Invoering
@@ -124,14 +118,3 @@ Het XML-bestand kan met elke teksteditor worden aangemaakt. Het moet de structuu
 ### V5: Is er ondersteuning beschikbaar voor Aspose.Words?
 
 Ja, u kunt ondersteuning vinden op de [Aspose.Words ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

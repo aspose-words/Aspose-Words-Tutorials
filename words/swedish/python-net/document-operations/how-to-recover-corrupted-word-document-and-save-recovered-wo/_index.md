@@ -51,10 +51,6 @@ title: Hur du återställer ett korrupt Word‑dokument och sparar den återstä
 url: /sv/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så återställer du en korrupt Word-dokument och sparar den återställda Word-filen
 
 Om du behöver **recover corrupted Word document**, visar den här handledningen exakt hur du gör det med Aspose.Words för Python. Du får också lära dig det rekommenderade sättet att **save recovered Word file** så att du kan fortsätta bearbeta den utan manuella reparationer.
@@ -250,8 +246,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Återställ korrupt DOCX – Öppna & ladda Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Spara Word-dokument som PostScript i Python med Aspose.Words: En omfattande guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

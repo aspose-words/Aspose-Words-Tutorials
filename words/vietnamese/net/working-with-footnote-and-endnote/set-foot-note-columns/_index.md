@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Cột Chú thích
 
 ## Giới thiệu
@@ -89,14 +83,3 @@ Không, việc thiết lập các cột chú thích chỉ ảnh hưởng đến 
 
 ### Tôi có thể xem trước những thay đổi trước khi lưu tài liệu không?  
 Có, bạn có thể sử dụng tùy chọn kết xuất của Aspose.Words để xem trước tài liệu. Tuy nhiên, điều này đòi hỏi các bước và thiết lập bổ sung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

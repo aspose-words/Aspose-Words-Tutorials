@@ -34,10 +34,6 @@ title: DOCX nach PDF exportieren – barrierefreies PDF erzeugen
 url: /de/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx nach pdf exportieren – barrierefreies PDF erzeugen
 
 Wenn Sie **docx nach pdf exportieren** und das Dokument vollständig barrierefrei erhalten möchten, bietet dieser Leitfaden eine komplette Lösung. Sie lernen, wie Sie ein barrierefreies PDF erzeugen, das den Standards PDF/A‑1a und PDF/UA entspricht und die Word‑zu‑PDF‑Barrierefreiheit für Screen‑Reader‑Benutzer sicherstellt.
@@ -151,8 +147,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Barrierefreies PDF aus DOCX erstellen – Komplett‑Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Barrierefreies PDF in C# erstellen – PDF‑Barrierefreiheits‑Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

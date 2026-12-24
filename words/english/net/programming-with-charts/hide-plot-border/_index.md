@@ -62,23 +62,11 @@ og_description: Remove the plot area border while keeping axis lines visible in 
 og_image_alt: Guide showing a Word document with a column chart where the plot area border is hidden but axis lines remain visible using Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Plot Area Border in a Column Chart with Aspose.Words
 In this tutorial you’ll learn how to generate a Word document, insert a column chart, fill it with sample data, and then hide the chart’s plot area border while keeping the axis lines visible. The step‑by‑step code demonstrates each operation and ends with saving the document, so you can see the result immediately.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Yes, the `Stroke` property is independent of `ChartType`, so setting its `Wei
 
 **Q: After calling `columnChart.Series.Clear()`, do I need to refresh the chart before saving the document?**  
 A: No additional refresh is required; clearing the series and adding a new one updates the chart internally, and `wordDoc.Save(...)` writes the current state to the .docx file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

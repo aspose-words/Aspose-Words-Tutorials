@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση των δυνατοτήτων σχολίων σε έγγραφα του Word
-
 
 Τα σχόλια παίζουν κρίσιμο ρόλο στη συνεργασία και την αναθεώρηση εγγράφων, επιτρέποντας σε πολλά άτομα να μοιράζονται τις σκέψεις και τις προτάσεις τους μέσα σε ένα έγγραφο του Word. Το Aspose.Words για Python παρέχει ένα ισχυρό API που επιτρέπει στους προγραμματιστές να εργάζονται εύκολα με σχόλια σε έγγραφα του Word. Σε αυτό το άρθρο, θα εξερευνήσουμε πώς να χρησιμοποιήσουμε τις λειτουργίες σχολίων σε έγγραφα του Word χρησιμοποιώντας το Aspose.Words για Python.
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Υποστηρίζει το Aspose.Words για Python την προσθήκη σχολίων σε συγκεκριμένα εύρη κειμένου;
 
 Απολύτως, μπορείτε να προσθέσετε σχόλια σε συγκεκριμένα εύρη κειμένου μέσα σε ένα έγγραφο χρησιμοποιώντας το Aspose.Words για το πλούσιο API της Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

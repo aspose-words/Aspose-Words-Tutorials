@@ -45,10 +45,6 @@ title: Cara Menetapkan Callback untuk Mengekspor Gambar dari DOCX
 url: /id/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menetapkan Callback untuk Mengekspor Gambar dari DOCX
 
 Pernah bertanya-tanya **bagaimana cara menetapkan callback** sehingga Anda dapat **mengekspor gambar dari DOCX** saat mengonversinya ke Markdown? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika konversi default menumpahkan semua gambar ke dalam folder umum atau, lebih buruk lagi, kehilangan grafik SVG sepenuhnya.  
@@ -256,9 +252,3 @@ Ada pertanyaan lebih lanjut tentang **cara mengekstrak gambar** dari format Offi
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

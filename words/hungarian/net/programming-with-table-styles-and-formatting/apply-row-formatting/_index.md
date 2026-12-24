@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorformázás alkalmazása
 
 ## Bevezetés
@@ -117,14 +111,3 @@ Természetesen! A sorokhoz szegélyeket a következő beállítással adhatsz ho
 
 ### Hogyan alkalmazhatok feltételes formázást sorokra?  
 A kódban feltételes logikát használhatsz, hogy adott feltételek alapján eltérő formázást alkalmazz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη λίστας με τις διαθέσιμες γραμματοσειρές
 
 ## Εισαγωγή
@@ -120,14 +114,3 @@ foreach (PhysicalFontInfo fontInfo in updatedFontSources[0].GetAvailableFonts())
 
 ### Υποστηρίζει το Aspose.Words για .NET την αντικατάσταση γραμματοσειρών;
 Ναι, υποστηρίζει την αντικατάσταση γραμματοσειράς για να διασφαλιστεί ότι το κείμενο αποδίδεται σωστά, ακόμη και αν η αρχική γραμματοσειρά δεν είναι διαθέσιμη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

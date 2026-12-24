@@ -56,10 +56,6 @@ title: Sammanfatta Word‑dokument i C# – steg‑för‑steg guide med AI
 url: /sv/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfatta Word-dokument i C# – steg‑för‑steg guide med AI
 
 Om du behöver **sammanfatta word-dokument**-innehåll programatiskt, visar den här handledningen exakt hur. Du kommer att lära dig att **ladda docx‑fil**, anropa **ai‑funktionen summarize**, och skapa en **snabb Word‑sammanfattning** som du kan visa eller lagra.
@@ -288,8 +284,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Ladda krypterat i Word‑dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Använd temporär mapp i Word‑dokument](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

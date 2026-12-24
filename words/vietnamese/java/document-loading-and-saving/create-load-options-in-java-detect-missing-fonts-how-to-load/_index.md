@@ -22,10 +22,6 @@ title: Tạo tùy chọn tải trong Java – Phát hiện phông chữ thiếu 
 url: /vi/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Load Options trong Java – Phát hiện Phông chữ Thiếu & Cách Tải DOCX
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo load options** không chỉ đọc một file DOCX mà còn thông báo khi một phông chữ bị thiếu chưa? Bạn không phải là người duy nhất. Các phông chữ thiếu có thể biến một tài liệu được định dạng hoàn hảo thành một mớ hỗn độn, và việc phát hiện sớm chúng sẽ tiết kiệm hàng giờ gỡ lỗi. Trong tutorial này, chúng ta sẽ đi qua các bước chính xác để **phát hiện phông chữ thiếu** đồng thời chỉ cho bạn **cách tải file DOCX** bằng một callback cảnh báo tùy chỉnh.
@@ -177,8 +173,3 @@ Hãy thử nghiệm: thay thế constructor `Document` bằng một stream (`new
 Chúng tôi đã chỉ cho bạn cách **tạo load options** trong Java, thiết lập một callback **phát hiện phông chữ thiếu**, và cuối cùng **tải một file DOCX** một cách an toàn. Chỉ với ba bước ngắn gọn, bạn đã có một mẫu có thể tái sử dụng trong bất kỳ dự án Aspose.Words nào.
 
 Có câu hỏi về các định dạng file khác hoặc cần trợ giúp tùy chỉnh callback cho môi trường của bạn? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

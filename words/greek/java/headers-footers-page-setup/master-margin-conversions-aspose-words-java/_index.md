@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπές κύριων περιθωρίων στο Aspose.Words για Java: Ένας πλήρης οδηγός για τη διαμόρφωση σελίδας
 
 ## Εισαγωγή
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Αυτός ο οδηγός παρείχε μια ολοκληρωμένη επισκόπηση της μετατροπής περιθωρίων σελίδας χρησιμοποιώντας το Aspose.Words για Java. Ακολουθώντας τη δομημένη προσέγγιση και τα παραδείγματα, μπορείτε να διαχειριστείτε αποτελεσματικά τις διατάξεις εγγράφων στις εφαρμογές σας.
 
 **Επόμενα βήματα:** Εξερευνήστε πρόσθετες λειτουργίες του Aspose.Words για να βελτιώσετε περαιτέρω τις δυνατότητες επεξεργασίας εγγράφων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

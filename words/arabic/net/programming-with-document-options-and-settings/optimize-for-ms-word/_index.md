@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين مايكروسوفت وورد
 
 ## مقدمة
@@ -91,15 +85,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### ماذا لو كنت بحاجة إلى مساعدة؟
 إذا واجهت أي مشاكل، يمكنك دائمًا طلب المساعدة على [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

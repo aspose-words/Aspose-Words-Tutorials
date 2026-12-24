@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerű szövegkeresés és -csere Wordben
 
 ## Bevezetés
@@ -123,14 +117,3 @@ Több dokumentumon keresztül is végighaladhat, és programozottan alkalmazhatj
 
 ### Az Aspose.Words támogat más szövegszerkesztési funkciókat is?
 Igen, az Aspose.Words egy hatékony könyvtár, amely különféle szövegszerkesztési és dokumentumfeldolgozási funkciókat támogat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

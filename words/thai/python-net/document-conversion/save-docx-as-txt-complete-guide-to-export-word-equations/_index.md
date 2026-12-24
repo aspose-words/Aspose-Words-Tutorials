@@ -40,10 +40,6 @@ title: บันทึก docx เป็น txt – คู่มือเต็�
 url: /th/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – คู่มือฉบับสมบูรณ์สำหรับการส่งออกสมการ Word
 
 เคยสงสัยไหมว่าจะแปลง **save docx as txt** อย่างไรโดยยังคงรักษาสูตรคณิตศาสตร์ที่น่ารำคาญไว้ได้? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพวกเขาต้องการผลลัพธ์เป็นข้อความธรรมดาแต่ยังต้องการให้สมการแสดงผลในรูปแบบที่ใช้งานได้  
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

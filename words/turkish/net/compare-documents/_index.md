@@ -7,14 +7,7 @@
 "weight": 1480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Karşılaştır
-
 
 Compare Documents, Aspose.Words for .NET kullanarak belgeleri karşılaştırmaya yönelik kapsamlı bir eğitimdir. Bu eğitim, karşılaştırma seçeneklerini ayarlama, sonuçları analiz etme ve tespit edilen farklılıkları ele alma gibi belgeleri karşılaştırmak için kullanılabilen çeşitli yöntemler ve özellikler hakkında ayrıntılı bilgi sağlar. Anlamayı kolaylaştırmak için çok sayıda kod örneği ve ekran görüntüsüyle birlikte gelir. İster yeni başlayan ister deneyimli bir geliştirici olun, bu kaynak sizi Aspose.Words for .NET ile belge karşılaştırma sürecinde adım adım yönlendirecektir.
 
@@ -26,14 +19,3 @@ Compare Documents, Aspose.Words for .NET kullanarak belgeleri karşılaştırmay
 | [Word Belgesinde Karşılaştırma Hedefi](./comparison-target/) | Bu ayrıntılı, adım adım kılavuzla Aspose.Words for .NET kullanarak Word belgelerini zahmetsizce karşılaştırın. Zamandan tasarruf edin ve belge karşılaştırmasında doğruluğu artırın. |
 | [Word Belgesinde Karşılaştırma Granülaritesi](./comparison-granularity/) | Aspose.Words for .NET'in Word belgelerindeki granülariteyi karşılaştırma özelliğini öğrenin; bu özellik, belgelerin karakter karakter karşılaştırılmasını ve yapılan değişikliklerin raporlanmasını sağlar. |
 | [İki Word belgesini karşılaştırma ve değişiklikleri tespit etme](./how-to-compare-two-word-documents-and-detect-changes/) | Aspose.Words for .NET kullanarak iki Word belgesini karşılaştırıp değişiklikleri nasıl tespit edeceğinizi öğrenin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

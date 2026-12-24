@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل إلى نهاية الإشارة المرجعية في مستند Word
 
 ## مقدمة
@@ -110,7 +104,6 @@ builder.MoveToBookmark("MyBookmark1", false, true);
 
 ## الخطوة 5: إدراج النص في نهاية الإشارة المرجعية
 
-
 بمجرد وصولك إلى نهاية الإشارة المرجعية، يمكنك إدراج نص أو أي محتوى آخر. لنُضِف سطرًا نصيًا بسيطًا:
 
 ```csharp
@@ -120,7 +113,6 @@ builder.Writeln("This is a bookmark.");
 وهذا كل شيء! لقد انتقلت بنجاح إلى نهاية الإشارة المرجعية وأدرجت النص هناك.
 
 ## الخطوة 6: حفظ المستند
-
 
 وأخيرًا، لا تنس حفظ التغييرات:
 
@@ -155,15 +147,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 5. هل Aspose.Words لـ .NET مجاني؟
 
 Aspose.Words for .NET هو منتج تجاري، ولكن يمكنك الحصول على نسخة تجريبية مجانية من [موقع Aspose](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

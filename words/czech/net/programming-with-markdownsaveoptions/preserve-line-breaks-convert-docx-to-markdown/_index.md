@@ -23,10 +23,6 @@ title: 'Zachovat zalomení řádků: převést DOCX na Markdown'
 url: /cs/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachování zalomení řádků: Převod DOCX do Markdownu
 
 Už jste někdy potřebovali **zachovat zalomení řádků** při převodu souboru DOCX do Markdownu? Je to častý problém – váš krásný Word dokument se změní v masivní blok textu a úmyslné prázdné řádky zmizí. Dobrá zpráva? Každé zalomení řádku, včetně prázdných odstavců, můžete zachovat pomocí několika jednoduchých nastavení.
@@ -222,8 +218,3 @@ Spuštěním tohoto kódu před uložením získáte jistotu, že konverze zvlá
 ## Časté úskalí a profesionální tipy
 
 - **Úskalí:**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

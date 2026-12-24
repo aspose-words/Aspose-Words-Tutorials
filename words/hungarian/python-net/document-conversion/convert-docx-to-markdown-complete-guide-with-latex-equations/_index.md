@@ -60,10 +60,6 @@ title: Docx konvertálása markdownra – Teljes útmutató LaTeX egyenletekkel
 url: /hu/python/document-conversion/convert-docx-to-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdownra – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **convert docx to markdown**-t lehet elvégezni anélkül, hogy elveszítenéd a makacs egyenleteket? Nem vagy egyedül. Sok projektben—technikai blogokban, tudományos jegyzetekben vagy statikus weboldalkészítőknél—egy tiszta Markdown fájl, amely még mindig megjeleníti a LaTeX matematikát, óriási előny.
@@ -257,8 +253,3 @@ Van kérdésed a széljegyekkel, licenceléssel vagy nagy dokumentumok teljesít
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Word képek mentése – Word konvertálása Markdownra Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

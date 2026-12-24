@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات مع جدول المحتويات
 
 دروس Aspose.Words لـ .NET حول معالجة النصوص باستخدام جدول المحتويات، تشرح لك خطوات التعامل مع جداول المحتويات وتخصيصها في مستندات Word. ستتعلم كيفية إنشاء جداول المحتويات وتحديثها وتخصيصها لتنظيم محتوى مستنداتك بفعالية.
@@ -26,14 +20,3 @@
 | --- | --- |
 | [تغيير نمط جدول المحتويات في مستند Word](./change-style-of-toc-level/) تعلّم كيفية تغيير نمط جدول المحتويات في مستندات Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل المفصل. خصّص جدول المحتويات الخاص بك بسهولة.
 | [تغيير علامات التبويب في مستند Word](./change-toc-tab-stops/) تعلّم كيفية تغيير علامات تبويب جدول المحتويات في مستندات Word باستخدام Aspose.Words لـ .NET. سيساعدك هذا الدليل التفصيلي على إنشاء جدول محتويات احترافي.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

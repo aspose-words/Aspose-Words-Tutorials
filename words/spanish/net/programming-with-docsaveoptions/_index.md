@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de palabras con DocSaveOptions
 
 Los tutoriales de Aspose.Words para .NET sobre procesamiento de textos con DocSaveOptions ofrecen una guía completa sobre procesamiento de textos con opciones para guardar documentos en Aspose.Words. Estos tutoriales le guiarán por diferentes funciones, como guardar documentos en PDF, XPS, HTML y más. También aprenderá a administrar las opciones de compresión, la seguridad de los documentos, los metadatos, las fuentes incrustadas y más.
@@ -27,13 +21,3 @@ Siguiendo estos tutoriales, aprenderá las mejores prácticas para guardar sus d
 | [Cifrar documento con contraseña](./encrypt-document-with-password/) Aprenda a cifrar un documento con contraseña usando Aspose.Words para .NET con esta guía detallada paso a paso. Proteja su información confidencial fácilmente.
 | [No comprima metarchivos pequeños](./do-not-compress-small-metafiles/) Aprenda a usar Aspose.Words para .NET para garantizar que los metarchivos pequeños en documentos de Word no se compriman, preservando así su calidad e integridad. Incluye una guía paso a paso.
 | [No guardar viñetas de imágenes](./do-not-save-picture-bullet/) Aprenda a manejar viñetas de imágenes en Aspose.Words para .NET con nuestra guía paso a paso. Simplifique la gestión de documentos y cree documentos profesionales de Word sin esfuerzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

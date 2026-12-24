@@ -38,10 +38,6 @@ title: Niestandardowe rozmieszczenie etykiet danych w wykresach w C#
 url: /pl/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowe rozmieszczenie etykiet danych w wykresach w C#
 
 **Custom Data‑Label Placement for Charts** pozwala dokładnie kontrolować, gdzie pojawia się każda etykieta na wykresie w dokumencie Word. W tym samouczku nauczysz się, jak wyśrodkować wszystkie etykiety danych na każdym kawałku przy użyciu C# i API wykresów Aspose.Words.
@@ -219,8 +215,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dostosuj etykietę danych wykresu](/words/english/net/programming-with-charts/chart-data-label/)
 - [Formatuj liczbę etykiet danych w wykresie](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Etykieta danych wykresu](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

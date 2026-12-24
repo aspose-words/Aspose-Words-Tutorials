@@ -66,10 +66,6 @@ title: Отделить часть круговой диаграммы в C# с 
 url: /ru/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Взрывной срез круговой диаграммы в C# с Aspose.Words – Полное руководство
 
 Когда‑нибудь задумывались, как **взять срез круговой диаграммы** в документе Word с помощью C#? Вы не одиноки. Будь то подготовка презентации продаж или визуализация результатов опроса, взрывной срез привлекает внимание именно туда, куда вам нужно. В этом руководстве мы пройдем весь процесс — загрузка документа, получение диаграммы, взрыв первого среза, настройка отверстия кольца и даже изменение точек данных диаграммы.
@@ -254,8 +250,3 @@ Aspose.Words хранит числовые значения как `double`, н�
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

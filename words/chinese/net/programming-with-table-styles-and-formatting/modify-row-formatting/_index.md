@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改行格式
 
 ## 介绍
@@ -121,14 +115,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员使用 C# 
 
 ### 是否可以对文档的不同部分应用不同的格式？
 当然！Aspose.Words for .NET 为文档中各个章节、段落和元素的格式化提供了广泛的支持。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

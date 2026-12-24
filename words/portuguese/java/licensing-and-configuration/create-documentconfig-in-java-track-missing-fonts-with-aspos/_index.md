@@ -41,10 +41,6 @@ title: Criar DocumentConfig em Java – Rastrear fontes ausentes com Aspose.Word
 url: /pt/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar DocumentConfig em Java – Rastrear Fontes Ausentes com Aspose.Words
 
 **Create DocumentConfig in Java** para monitorar avisos de substituição de fontes ao carregar um documento Word. Já se perguntou por que alguns caracteres parecem estranhos depois de abrir um DOCX? É provável que a fonte original não esteja na máquina, e o Aspose.Words a substitua silenciosamente. Neste tutorial, mostraremos exatamente como **rastrear fontes ausentes** para que você nunca seja surpreendido por um glifo fora do lugar novamente.
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

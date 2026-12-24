@@ -21,10 +21,6 @@ title: 使用 Aspose.Words 在 C# 中處理缺少字型 – 完整指南
 url: /zh-hant/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Words 處理缺失字型 – 完整指南
 
 曾經在 C# 載入 Word 文件時需要 **處理缺失字型**，卻發現輸出結果怪怪的嗎？你並不孤單。當來源檔案引用了機器上未安裝的字型時，Aspose.Words 會悄悄替換成其他字型，這可能會破壞版面配置或品牌形象。  
@@ -221,8 +217,3 @@ static void Main()
 接下來，你可以探索 **嵌入缺失字型** (`FontSettings.SubstitutionSettings`) 或 **自動從企業字型伺服器下載字型**——這兩者都是本模式的自然延伸。
 
 對 **Aspose.Words 字型警告**、**C# LoadOptions** 或 **載入缺失字型的文件** 有更多疑問嗎？歡迎留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

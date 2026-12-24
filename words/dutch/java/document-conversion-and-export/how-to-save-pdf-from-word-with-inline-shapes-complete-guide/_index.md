@@ -49,10 +49,6 @@ title: Hoe PDF opslaan vanuit Word met inline-afbeeldingen – Complete gids
 url: /nl/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF opslaan vanuit Word met inline shapes – Complete gids
 
 Heb je je ooit afgevraagd **hoe je PDF kunt opslaan** vanuit een Word‑bestand zonder de lay-out van zwevende afbeeldingen te verliezen? Je bent niet de enige. In veel rapportage‑ of facturatie‑apps eindigen die zwevende shapes—denk aan tekstvakken, bijschriften of decoratieve iconen—vaak op de verkeerde plaats wanneer je simpelweg op “Opslaan als PDF” klikt.  
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [aspose word to pdf – Converteer DOCX naar PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Hoe Word naar PDF te converteren met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [docx opslaan als pdf met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

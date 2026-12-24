@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الحقول
 
 ## مقدمة
@@ -109,15 +103,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Words؟
 قم بزيارة [توثيقات واجهة برمجة تطبيقات Aspose.Words لـ .NET](https://reference.aspose.com/words/net/) و ال [منتدى Aspose.Words](https://forum.aspose.com/c/words/8) لمزيد من المساعدة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

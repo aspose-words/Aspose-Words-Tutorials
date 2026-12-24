@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizuális tartalom javítása szövegdobozokkal Word dokumentumokban
-
 
 szövegdobozok a Word-dokumentumok hatékony funkciói, amelyek lehetővé teszik vizuálisan vonzó és szervezett tartalomelrendezések létrehozását. Az Aspose.Words for Python segítségével a következő szintre emelheti a dokumentumgenerálást a szövegdobozok zökkenőmentes integrálásával a dokumentumokba. Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan javítható a vizuális tartalom szövegdobozokkal az Aspose.Words Python API használatával.
 
@@ -131,13 +124,3 @@ Természetesen! A szövegdoboz tartalmába hiperhivatkozásokat szúrhat be tov�
 Igen, másolhat egy szövegdobozt az egyik dokumentumból, és beillesztheti egy másikba a `builder.insert_node` módszer.
 
 Az Aspose.Words for Python segítségével olyan eszközöket használhatsz, amelyekkel vizuálisan vonzó és jól strukturált dokumentumokat hozhatsz létre, amelyek zökkenőmentesen tartalmazzák a szövegdobozokat. Kísérletezz különböző stílusokkal, elrendezésekkel és tartalmakkal, hogy fokozd Word-dokumentumaid hatását. Jó dokumentumtervezést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

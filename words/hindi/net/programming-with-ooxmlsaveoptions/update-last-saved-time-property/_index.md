@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अंतिम सहेजे गए समय की संपत्ति अपडेट करें
 
 ## परिचय
@@ -101,15 +95,3 @@ Aspose.Words for .NET निःशुल्क परीक्षण प्र�
 
 ### मैं .NET के लिए Aspose.Words पर अधिक ट्यूटोरियल कहां पा सकता हूं?
 आप अधिक ट्यूटोरियल और दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

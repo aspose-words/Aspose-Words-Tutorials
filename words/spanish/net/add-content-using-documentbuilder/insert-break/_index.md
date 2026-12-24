@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar salto en un documento de Word
 
 ## Introducción
@@ -136,14 +130,3 @@ Sí, Aspose.Words es compatible con .NET Core y .NET Framework.
 
 ### ¿Puedo automatizar tareas de documentos complejos con Aspose.Words?
 ¡Por supuesto! Aspose.Words está diseñado para gestionar tareas complejas de automatización de documentos, lo que lo convierte en una herramienta potente para desarrolladores.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

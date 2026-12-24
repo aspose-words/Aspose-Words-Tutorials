@@ -48,10 +48,6 @@ title: Δημιουργία κενού εγγράφου Word με κουμπί �
 url: /el/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word με κουμπί εντολής – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **create blank word document** που περιέχει ένα διαδραστικό κουμπί, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for .NET. Θα μάθετε να **insert command button**, να προσαρμόσετε την εμφάνισή του και να το κάνετε κλικ‑αξιό—όλα σε λίγες γραμμές C#.
@@ -232,8 +228,3 @@ namespace WordButtonDemo
 
 - [Δημιουργία ομάδας σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

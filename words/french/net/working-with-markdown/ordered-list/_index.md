@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste ordonnée
 
 ## Introduction
@@ -103,14 +97,3 @@ Oui, vous pouvez continuer à numéroter en utilisant le même format de liste. 
 
 ### Comment puis-je supprimer le format de liste ?  
 Vous pouvez supprimer le format de liste en appelant `ListFormat.RemoveNumbers()`Cela transformera les éléments de la liste en paragraphes normaux.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

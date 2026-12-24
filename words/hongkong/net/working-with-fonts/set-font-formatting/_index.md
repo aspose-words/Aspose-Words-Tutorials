@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定字體格式
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，用於以程式設計�
 
 ### 我可以對文字的特定部分設定不同的格式嗎？
 是的，您可以透過調整 `Font` 的屬性 `DocumentBuilder` 根據需要。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

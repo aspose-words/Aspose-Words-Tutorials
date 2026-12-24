@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Присоединяйтесь к новой странице
 
 ## Введение
@@ -103,14 +97,3 @@ Aspose.Words поддерживает добавление документов 
 
 ### Можно ли автоматизировать задачи по добавлению документов в пакетном режиме с помощью Aspose.Words?
 Aspose.Words для .NET позволяет автоматизировать задачи добавления документов в пакетные процессы, повышая производительность управления документами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

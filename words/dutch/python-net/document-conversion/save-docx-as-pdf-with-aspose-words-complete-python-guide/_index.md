@@ -23,10 +23,6 @@ title: Docx opslaan als PDF met Aspose.Words – Complete Python‑gids
 url: /nl/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als pdf met Aspose.Words – Complete Python-gids
 
 Heb je ooit **docx als pdf opslaan** moeten, maar wist je niet welke bibliotheek je lay-out intact houdt? Je bent niet de enige—veel ontwikkelaars struikelen over Word‑documenten met zwevende afbeeldingen of tekstvakken. Het goede nieuws is dat Aspose.Words for Python het hele proces moeiteloos maakt, zelfs wanneer je **word naar pdf moet converteren** en elke vorm wilt behouden.
@@ -177,8 +173,3 @@ Je hebt nu een solide, end‑to‑end oplossing om **docx als pdf op te slaan** 
 Klaar voor de volgende uitdaging? Probeer DOCX naar PDF te converteren met aangepaste paginamarges, hyperlinks in te sluiten, of zelfs PDF's on‑the‑fly te genereren in een webservice. De mogelijkheden zijn eindeloos—experimenteer, breek dingen, en herstel ze vervolgens met de kennis die je zojuist hebt opgedaan.
 
 Veel plezier met coderen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

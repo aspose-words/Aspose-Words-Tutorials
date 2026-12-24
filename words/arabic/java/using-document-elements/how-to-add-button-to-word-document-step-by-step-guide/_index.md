@@ -45,10 +45,6 @@ title: كيفية إضافة زر إلى مستند Word – دليل خطوة �
 url: /ar/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة زر إلى مستند Word – دليل Aspose.Words الكامل
 
 هل تساءلت يومًا **كيفية إضافة زر إلى مستند Word** دون فتح واجهة المستخدم والنقر هنا وهناك؟ لست وحدك. يحتاج العديد من المطورين إلى تضمين عناصر تحكم تفاعلية برمجيًا — فكر في زر “إرسال” في قالب يُملأ لاحقًا من قبل المستخدم النهائي. الخبر السار؟ باستخدام Aspose.Words for Java يمكنك القيام بذلك في بضع أسطر.
@@ -250,8 +246,3 @@ public class AddButtonExample {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

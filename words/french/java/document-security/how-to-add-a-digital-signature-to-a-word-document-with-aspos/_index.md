@@ -51,10 +51,6 @@ title: Comment ajouter une signature numérique à un document Word avec Aspose.
 url: /fr/java/document-security/how-to-add-a-digital-signature-to-a-word-document-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une signature numérique à un document Word avec Aspose.Words
 
 Si vous avez besoin d’une **digital signature word** dans un fichier Word, ce guide vous montre comment intégrer une signature basée sur un certificat en utilisant RSA‑SHA256. À la fin du tutoriel, vous disposerez d’un *.docx* signé qui pourra être validé dans Microsoft Word ou tout visualiseur compatible. La solution fonctionne avec Aspose.Words for Java, vous permettant de l’intégrer dans des applications serveur ou desktop sans dépendances natives supplémentaires.
@@ -199,17 +195,10 @@ Ensuite, explorez des sujets connexes comme les **signatures horodatées**, **la
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Vérifier la signature numérique avec Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Gestion des signatures numériques Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
 - [Gestion des signatures numériques Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Új Word-dokumentum létrehozása – Lépésről lépésre útmutató a 
 url: /hu/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Word dokumentum létrehozása – Strukturált dokumentumcímke hozzáadása
 
 Gondolkodtál már azon, hogyan **create new word document** készíthetsz, amely már tartalmaz egy azonnal használható helyőrzőt a felhasználói bevitelhez? Nem vagy egyedül. Sok üzleti alkalmazásban szükség van egy Word fájlra vezérlővel – gondolj egy űrlapmezőre, amely azt mondja, hogy „Enter text here”, amíg a felhasználó nem ír be valamit.  
@@ -216,8 +212,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

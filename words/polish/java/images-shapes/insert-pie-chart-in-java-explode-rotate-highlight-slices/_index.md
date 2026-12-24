@@ -37,10 +37,6 @@ title: Wstaw wykres kołowy w Javie – rozdziel, obróć i podświetl kawałki
 url: /pl/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wykres kołowy w Javie – Rozdziel, Obróć i Podświetl fragmenty
 
 Czy kiedykolwiek potrzebowałeś **wstawić wykres kołowy** w raporcie Java, ale nie byłeś pewien, jak sprawić, by pojedynczy fragment wystawał? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz pulpit nawigacyjny, generujesz fakturę, czy po prostu wizualizujesz wyniki ankiety, dobrze sformatowany wykres kołowy może przekształcić surowe liczby w od razu zrozumiałe wnioski.
@@ -223,8 +219,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Wstaw wykres punktowy](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Wstaw wykres powierzchniowy](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

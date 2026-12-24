@@ -26,10 +26,6 @@ title: Πώς να ανακτήσετε αρχεία docx – Πλήρης οδ�
 url: /el/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε docx – Πλήρης Οδηγός για την Ανάγνωση Κατεστραμμένων Αρχείων Word
 
 Έχετε αναρωτηθεί ποτέ **πώς να ανακτήσετε docx** αρχεία που αρνούνται να ανοίξουν; Συμβαίνει και στους καλύτερους μας—ίσως μια διακοπή ρεύματος κατά τη διάρκεια αποθήκευσης ή ένα τυχαίο σφάλμα δικτύου να αφήσει το έγγραφο Word σε κατεστραμμένη κατάσταση. Το καλό νέο είναι ότι δεν χρειάζεται να πετάξετε το αρχείο· μπορείτε προγραμματιστικά να διαβάσετε το κατεστραμμένο αρχείο Word και να εξάγετε ό,τι είναι ακόμη ανακτήσιμο.
@@ -185,8 +181,3 @@ Recovered document saved to: YOUR_DIRECTORY/Recovered.docx
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το `RecoveryMode.RECOVER_WITH_WARNINGS` με `RECOVER_SILENTLY` σε μια εργασία παρτίδας υψηλής απόδοσης, ή πειραματιστείτε με την εξαγωγή μόνο του απλού κειμένου χρησιμοποιώντας το `doc.getText()`. Μπορείτε επίσης να εξερευνήσετε τη μετατροπή του ανακτημένου εγγράφου σε PDF ή HTML—και τα δύο είναι μια κλήση μακριά με το Aspose.Words.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με την ανάκτηση εγγράφων Word, ή θέλετε να δείτε πώς να διαχειριστείτε κρυπτογραφημένα αρχεία; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

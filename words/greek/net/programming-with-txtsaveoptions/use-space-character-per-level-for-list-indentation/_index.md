@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση κενού διαστήματος ανά επίπεδο για εσοχή λίστας
 
 ## Εισαγωγή
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### Ποιες άλλες μορφές εγγράφων υποστηρίζουν ρυθμίσεις εσοχής λίστας;
 Εκτός από τα αρχεία κειμένου, οι ρυθμίσεις εσοχής λίστας μπορούν να εφαρμοστούν σε άλλες μορφές όπως DOCX, PDF και HTML κατά τη χρήση του Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

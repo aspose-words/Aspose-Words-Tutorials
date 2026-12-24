@@ -24,10 +24,6 @@ title: DOCX mentése TXT formátumba – Word egyenletek exportálása LaTeX‑b
 url: /hu/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése TXT‑ként – Word egyenletek exportálása LaTeX‑be
 
 Valaha szükséged volt **save docx as txt**-re, de aggódtál, hogy a bonyolult egyenletek eltűnnek? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor a Word fájlból próbál tiszta szöveget kinyerni, és még mindig szükségük van a matematikára egy olyan formátumban, amelyet a további eszközök megértenek.  
@@ -212,8 +208,3 @@ Most már van egy `.tex` kódrészletekből álló gyűjteményed, amely készen
 ## Teljes vég‑től‑végig minta (hiánytalan)
 
 Below is the **entire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

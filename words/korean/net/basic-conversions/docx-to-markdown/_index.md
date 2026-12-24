@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx 파일을 마크다운으로 변환
 
 ## 소개
@@ -74,15 +68,3 @@ Aspose.Words는 DOCX, DOC, PDF, HTML, Markdown을 포함한 다양한 문서 형
 
 ### Aspose.Words for .NET에 대한 커뮤니티 지원은 어디서 받을 수 있나요?
 커뮤니티 지원을 받고 다른 사용자와 소통할 수 있습니다. [여기](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

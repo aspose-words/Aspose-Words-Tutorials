@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste Girintisi İçin Seviye Başına Sekme Karakteri Kullan
 
 ## giriiş
@@ -133,14 +127,3 @@ Ne yazık ki, sekme boyutu `TxtSaveOptions` sabittir. Girinti boyutunu ayarlamak
 
 ### PDF veya DOCX gibi diğer formatlara aktarım yaparken bu ayarları kullanabilir miyim?
 Belirli sekme karakteri ayarları metin dosyalarına uygulanır. PDF veya DOCX gibi biçimler için, bu biçimler içindeki biçimlendirme seçeneklerini ayarlamanız gerekir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

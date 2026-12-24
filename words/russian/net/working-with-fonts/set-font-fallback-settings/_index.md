@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить настройки резервного шрифта
 
 ## Введение
@@ -124,14 +118,3 @@ Font Fallback — это функция, которая позволяет за�
 ### В5: Доступна ли поддержка для Aspose.Words?
 
 Да, вы можете найти поддержку на [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

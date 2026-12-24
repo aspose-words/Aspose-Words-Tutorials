@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블을 함께 두세요
 
 ## 소개
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### 표를 그대로 유지하면서 다른 서식을 적용할 수 있나요?  
 물론입니다! 한 페이지에 함께 표시되도록 하면서 필요에 따라 표를 서식 지정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

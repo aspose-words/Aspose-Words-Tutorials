@@ -22,13 +22,6 @@ title: Сохранить docx как txt – экспортировать ур�
 url: /ru/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – экспорт уравнений Word в LaTeX с помощью Aspose.Words
 
 Когда‑то вам нужно было **сохранить docx как txt**, но вы сталкивались с проблемой, если документ содержит Office Math? Вы не одиноки. Большинство разработчиков полагают, что экспорт в простой текст просто удалит всё, однако уравнения исчезают, оставляя нечитаемый беспорядок.  
@@ -171,8 +164,3 @@ Aspose.Words использует сопоставление Office Math → LaT
 Если вам нужно **преобразовать docx в txt** для дальнейшей обработки, или вы просто хотите **как экспортировать уравнения** для научной статьи, этот метод надёжен и легко расширяется. Далее вы можете исследовать **как экспортировать математику** в другие разметки (MathML, ASCIIMath) или комбинировать TXT‑вывод со статическим генератором сайтов для документации.
 
 Счастливого кодинга и безошибочных конвертаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

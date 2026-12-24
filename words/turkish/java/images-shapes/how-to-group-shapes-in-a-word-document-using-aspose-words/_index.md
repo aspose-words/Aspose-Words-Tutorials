@@ -58,10 +58,6 @@ title: Aspose.Words ile bir Word belgesindeki şekilleri nasıl gruplayabilirsin
 url: /tr/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak bir Word belgesinde şekilleri nasıl gruplandırılır
 
 Bir Word dosyasında **how to group shapes** yapmanız gerekiyorsa, bu öğretici tam Java çözümünü gösterir. **set shape size**, **insert image into document**, **add picture to group** ve **create rectangle shape** nasıl yapılacağını göreceksiniz—tüm bunlar net açıklamalar ve çalıştırılabilir bir kod örneği ile.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java'da Belge Şekillerini Kullanma](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [.NET için Aspose.Words Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

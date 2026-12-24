@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 그룹 모양 만들기
 
 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 Word 문서에서 그룹 도형을 만들고 관리하는 방법을 보여줍니다. 이 강력한 라이브러리를 사용하면 강조 테두리 설명선과 작업 단추와 같은 여러 도형을 하나의 그룹 도형으로 손쉽게 결합할 수 있습니다. 이 가이드에서는 문서 초기화부터 도형 추가, 크기 사용자 지정, Word 파일에 그룹 도형 삽입까지 모든 단계를 다룹니다. 마지막으로, 이 예제에서는 문서를 저장하여 시각적으로 매력적인 결과를 위해 Word 문서에 동적 도형을 원활하게 통합하는 방법을 보여줍니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 1. Aspose.Words for .NET을 다운로드하세요:  
@@ -41,12 +29,3 @@
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

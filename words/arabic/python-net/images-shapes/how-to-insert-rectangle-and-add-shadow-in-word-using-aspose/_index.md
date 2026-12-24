@@ -53,10 +53,6 @@ title: كيفية إدراج مستطيل وإضافة ظل في Word باستخ
 url: /ar/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج مستطيل وإضافة ظل في Word باستخدام Aspose
 
 هل تساءلت يومًا **كيفية إدراج مستطيل** في ملف Word دون فتح الواجهة؟ لست وحدك. يحتاج العديد من المطورين إلى إنشاء تقارير، فواتير، أو شهادات بسرعة، ورسم مستطيل بسيط بظل جميل يمكن أن يجعل المخرجات تبدو مصقولة. في هذا الدرس سنستعرض الخطوات الدقيقة لإنشاء مستند Word، وإضافة شكل مستطيل، وتطبيق ظل واقعي باستخدام Aspose.Words للغة Python.
@@ -225,8 +221,3 @@ print(f"Document saved to {output_path}")
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

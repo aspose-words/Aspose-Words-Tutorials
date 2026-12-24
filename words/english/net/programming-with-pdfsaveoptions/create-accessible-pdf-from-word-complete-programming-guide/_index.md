@@ -59,10 +59,6 @@ title: Create Accessible PDF from Word – Complete Programming Guide
 url: /net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF from Word – Complete Programming Guide
 
 Ever needed to **create accessible PDF** files straight from a Word document but weren’t sure which settings to flip? You’re not alone—many developers hit a wall when they discover that a simple `doc.Save()` call doesn’t automatically embed the accessibility information required for PDF/UA‑2 compliance.  
@@ -300,13 +296,7 @@ Got questions or run into a snag? Drop a comment below, and let’s troubleshoot
 
 ![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
 
-
 ## What Should You Learn Next?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

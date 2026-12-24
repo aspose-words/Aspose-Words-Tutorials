@@ -53,10 +53,6 @@ title: Barrierefreies PDF aus DOCX erstellen – Vollständige Schritt‑für‑
 url: /de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein barrierefreies PDF aus DOCX – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **ein barrierefreies PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen die Datei tatsächlich für Screen‑Reader lesbar machen? Sie sind nicht allein. In vielen compliance‑getriebenen Projekten reicht es nicht aus, einfach ein *.docx* in PDF zu konvertieren – Sie müssen dem PDF‑Engine mitteilen, wie Inhalte getaggt werden, welches Compliance‑Level angestrebt wird und sogar, wie visuelle Elemente wie horizontale Linien behandelt werden.
@@ -217,8 +213,3 @@ Haben Sie Fragen oder möchten Ihre eigene Erfolgsgeschichte zur Barrierefreihei
 - [Erstellen Sie ein barrierefreies PDF – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
 - [Wie man LaTeX aus Word exportiert: DOCX nach Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

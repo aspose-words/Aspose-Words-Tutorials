@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezpieczeństwo dokumentów
-
 
 Zapewnienie bezpieczeństwa dokumentów jest najważniejsze w przetwarzaniu tekstu i dokumentów. Aspose.Words for Java oferuje kompleksowe samouczki dotyczące bezpieczeństwa dokumentów, obejmujące różne aspekty ochrony dokumentów. Programiści dowiedzą się, jak wdrożyć solidne środki bezpieczeństwa, aby chronić poufne informacje i zapobiegać nieautoryzowanemu dostępowi.
 
@@ -59,13 +52,3 @@ Dowiedz się, jak podpisać dokument Word w C# przy użyciu certyfikatu X509, za
 Dowiedz się, jak używać plików PFX do podpisywania dokumentów cyfrowych w Javie przy użyciu Aspose.Words.
 ### [Jak dodać podpis cyfrowy do dokumentu Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Dowiedz się, jak dodać podpis cyfrowy do dokumentu Word przy użyciu Aspose.Words for Java, krok po kroku z przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생
 url: /ko/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성
 
 Word를 PDF로 **저장**해야 하는데 결과 파일이 접근성 표준을 충족해야 한다고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 일반 PDF만으로는 화면 읽기 프로그램이나 법적 보관에 충분하지 않다는 것을 알게 될 때 이 문제에 부딪히곤 합니다.
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 
 - [Aspose.Words로 Word를 PDF로 저장 – 완전한 C# 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word에서 접근성 있는 PDF 만들기 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

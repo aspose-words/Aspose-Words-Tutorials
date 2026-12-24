@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tytuł i opis tabeli
 
 ## Wstęp
@@ -102,14 +96,3 @@ Oczywiście! Możesz dostosować niemal każdy aspekt swoich tabel i dokumentów
 
 ### Co zrobić, jeśli chcę zapisać dokument w innym formacie?
 Aspose.Words obsługuje zapisywanie w różnych formatach, takich jak PDF, HTML i innych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

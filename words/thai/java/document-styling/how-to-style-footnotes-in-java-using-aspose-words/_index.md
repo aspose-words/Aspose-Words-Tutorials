@@ -47,10 +47,6 @@ title: วิธีจัดรูปแบบเชิงอรรถใน Jav
 url: /th/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบเชิงอรรถใน Java ด้วย Aspose.Words
 
 หากคุณต้องการจัดรูปแบบเชิงอรรถในเอกสาร Word ด้วย Java คำแนะนำนี้จะแสดง **วิธีจัดรูปแบบเชิงอรรถ** ด้วย Aspose.Words คุณจะได้เรียนรู้วิธีเปลี่ยนตัวคั่นเชิงอรรถ, แก้ไขการจัดรูปแบบตัวคั่นเชิงอรรถ, และบันทึกเอกสารที่แก้ไขแล้วในไม่กี่ขั้นตอนที่ชัดเจน
@@ -241,8 +237,3 @@ public class FootnoteStyler {
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

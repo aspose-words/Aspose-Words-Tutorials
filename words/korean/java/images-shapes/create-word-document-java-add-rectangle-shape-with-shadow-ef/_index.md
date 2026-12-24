@@ -21,10 +21,6 @@ title: Java로 워드 문서 만들기 – 그림자 효과가 있는 사각형 
 url: /ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 Java 만들기 – 사각형 모양에 그림자 효과 추가
 
 Ever needed to **create word document java** and make it look a bit more polished? Maybe you’re building a report generator and a plain page just won’t cut it. The good news? With Aspose.Words for Java you can drop a rectangle shape onto a document, give it a splash of color, and even toss a subtle shadow on it—all in a handful of lines.
@@ -202,8 +198,3 @@ public class ShadowEffectDemo {
 다음 단계는 무엇일까요? 여러 모양을 겹쳐 보거나 `ShadowStyle.ETCHED` 를 사용해 다른 시각 효과를 실험해 보세요. 혹은 테이블 생성과 결합해 완전한 보고서를 만들어 보는 것도 좋습니다. 가능성은 여러분의 상상력(그리고 Aspose 라이선스 등급)에 달려 있습니다.
 
 사용 중 문제가 발생하거나 추가 아이디어가 있다면 아래 댓글로 알려 주세요. 즐거운 코딩 되시고, Word 문서가 조금이라도 덜 밋밋해지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

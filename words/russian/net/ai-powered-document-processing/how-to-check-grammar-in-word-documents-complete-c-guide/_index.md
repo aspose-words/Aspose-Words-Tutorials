@@ -25,10 +25,6 @@ title: Как проверять грамматику в документах Wo
 url: /ru/net/ai-powered-document-processing/how-to-check-grammar-in-word-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять грамматику в документах Word – Полное руководство на C#
 
 Вы когда‑нибудь задумывались **как проверять грамматику в документах Word** без ручного открытия файла? Вы не одиноки — разработчики, создающие инструменты отчетности, платформы e‑learning или любые приложения с большим объемом контента, часто сталкиваются с этой проблемой. Хорошая новость? С Aspose.Words AI вы можете позволить облачной модели выполнить тяжелую работу и автоматически вставлять отслеживаемые правки, так что конечный пользователь видит каждое предложение, как в нативной функции Word «Track Changes».
@@ -165,8 +161,3 @@ namespace GrammarCheckDemo
 
 - **Что насчёт лицензирования?**  
   Вам нужен действительный файл лицензии Aspose.Words (`Aspose.Words.lic
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toon revisies in ballonnen
 
 ## Invoering
@@ -97,14 +91,3 @@ Aspose.Words is primair ontworpen voor .NET, maar u kunt het gebruiken met ieder
 
 ### Ondersteunt Aspose.Words andere documentformaten dan Word?
 Ja, Aspose.Words ondersteunt verschillende documentformaten, waaronder PDF, HTML, EPUB en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

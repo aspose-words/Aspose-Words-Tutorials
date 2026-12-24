@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de tablas y filas en documentos
-
 
 ## Introducción
 Crear tablas y filas en documentos es fundamental para el procesamiento de documentos, y Aspose.Words para Java facilita esta tarea más que nunca. En esta guía paso a paso, exploraremos cómo usar Aspose.Words para Java para crear tablas y filas en sus documentos. Ya sea que esté creando informes, generando facturas o creando cualquier documento que requiera una presentación de datos estructurados, esta guía le ayudará.
@@ -127,14 +120,3 @@ Aspose.Words para Java te permite guardar tu documento en varios formatos, como 
 
 ## Conclusión
 Crear tablas y filas en documentos con Aspose.Words para Java es una potente función para la automatización de documentos. Con el código fuente y la guía de esta completa guía, estará bien preparado para aprovechar el potencial de Aspose.Words para Java en sus aplicaciones Java. Ya sea que cree informes, documentos o presentaciones, la presentación de datos estructurados está a solo un fragmento de código.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

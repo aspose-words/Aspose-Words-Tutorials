@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Fileformat
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec ce format de fichier constituent une ressource complète pour les développeurs souhaitant manipuler et utiliser différents formats de fichiers dans leurs applications. Ces tutoriels abordent divers aspects du traitement de texte avec des formats de fichiers, notamment la lecture, l'écriture, la conversion et la manipulation de documents Word.
@@ -27,14 +21,3 @@ Que vous ayez besoin de générer des rapports, de créer des documents personna
 | [Détecter le format du fichier de document](./detect-file-format/) | Apprenez à détecter les formats de fichiers de documents à l'aide d'Aspose.Words pour .NET avec ce guide complet, étape par étape. |
 | [Détecter la signature numérique sur un document Word](./detect-document-signatures/) | Apprenez à détecter les signatures numériques dans les documents Word à l'aide d'Aspose.Words pour .NET avec notre guide étape par étape. |
 | [Vérifier le document Word crypté](./verify-encrypted-document/) | Apprenez à vérifier l'état de cryptage d'un document Word à l'aide d'Aspose.Words pour .NET avec ce guide étape par étape. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

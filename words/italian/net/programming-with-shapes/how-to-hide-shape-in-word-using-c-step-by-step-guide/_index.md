@@ -35,10 +35,6 @@ title: come nascondere una forma in Word usando C# – guida passo passo
 url: /it/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come nascondere una forma in Word usando C# – guida completa di programmazione
 
 Se hai bisogno di **come nascondere una forma** all'interno di un file Microsoft Word, questa guida ti mostra i passaggi esatti in C#. Vedrai come caricare un documento Word, individuare la prima forma, impostare la sua proprietà Hidden e salvare il file aggiornato—tutto con un unico esempio eseguibile.
@@ -205,8 +201,3 @@ Buona programmazione!
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea forma di gruppo in documento Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

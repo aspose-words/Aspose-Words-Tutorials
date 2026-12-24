@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط فقاعي في مستند Word
 
 ## مقدمة
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertBubbleChart.docx");
 ### أين يمكنني العثور على المزيد من البرامج التعليمية والدعم لـ Aspose.Words for .NET؟
 
 لمزيد من الدروس التعليمية والدعم، قم بزيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

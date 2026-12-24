@@ -49,10 +49,6 @@ title: Hogyan exportáljunk LaTeX-et a Wordből, és konvertáljuk a DOCX-et Mar
 url: /hu/python/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX-et Wordből és konvertáljunk DOCX-et Markdownba
 
 Ha **how to export latex**-t szeretnél egy Microsoft Word fájlból exportálni, ez az útmutató bemutatja a pontos lépéseket. Megtanulod, hogyan konvertálj egy egyenleteket tartalmazó DOCX-et egy tiszta Markdown fájlba, ahol minden egyenlet LaTeX‑ként jelenik meg. A megoldás az Aspose.Words for Python‑on keresztül működik a `pip`‑el.
@@ -203,8 +199,3 @@ A **how to export latex** elsajátításával egy gyors, megbízható módot nyi
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan exportáljunk LaTeX-et Wordből – Word konvertálása TXT‑be](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

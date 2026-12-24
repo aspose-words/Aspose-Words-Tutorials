@@ -19,10 +19,6 @@ title: 폰트 대체 경고 캡처 – 누락된 폰트 감지
 url: /ko/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 폰트 대체 경고 캡처 – 누락된 폰트 감지
 
 Word 파일을 열 때 **폰트 대체 경고를 캡처**해야 했지만, 중요한 서체가 없다는 사실을 뒤늦게 알게 된 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 기업 워크플로우에서 누락된 폰트는 완벽하게 포맷된 보고서를 엉망으로 만들 수 있으며, 대부분의 개발자는 거의 보지 못하는 조용한 경고만을 받게 됩니다.
@@ -179,8 +175,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **전체 폴더를 스캔**해 누락된 폰트를 찾아 요약 보고서 생성
 
 지금까지 읽어 주셔서 감사합니다. 즐거운 코딩 되시고, 문서가 항상 올바른 서체로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

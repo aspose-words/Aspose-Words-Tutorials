@@ -67,10 +67,6 @@ title: Java'da pasta grafiği kelimesi ekle – tam rehber
 url: /tr/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da pie chart word ekleme – tam rehber
 
 Eğer bir DOCX dosyasına **insert pie chart word** eklemeniz gerekiyorsa, bu öğretici Aspose.Words for Java ile bunu tam olarak nasıl yapacağınızı gösterir. Belge oluşturulmasından grafiğin dilimini patlatmaya, delik boyutunu sıfıra ayarlamaya ve dilimi vurgulamaya kadar tam iş akışını göreceksiniz.
@@ -217,8 +213,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Using Word Chart API](/words/english/net/programming-with-charts/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

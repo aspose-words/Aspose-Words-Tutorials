@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znakowanie wodne dokumentów i konfiguracja strony
 
 ## Wstęp
@@ -149,14 +143,3 @@ Tekst w nagłówku lub stopce można wyrównać do środka, używając metody se
 tym obszernym przewodniku zbadaliśmy sztukę znakowania wodnego dokumentów i konfiguracji stron przy użyciu Aspose.Words for Java. Uzbrojony w dostarczone fragmenty kodu źródłowego i spostrzeżenia, posiadasz teraz narzędzia do manipulowania i formatowania dokumentów z finezją. Aspose.Words for Java umożliwia tworzenie profesjonalnych, markowych dokumentów dostosowanych do Twoich dokładnych specyfikacji.
 
 Opanowanie manipulacji dokumentami to cenna umiejętność dla programistów, a Aspose.Words for Java jest Twoim zaufanym towarzyszem w tej podróży. Zacznij tworzyć oszałamiające dokumenty już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

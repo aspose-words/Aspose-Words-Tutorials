@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentstruktur und Inhaltsbearbeitung
-
 
 ## Einführung in die Dokumentstruktur und Inhaltsmanipulation in Aspose.Words-Tutorials
 
@@ -70,13 +63,3 @@ Erfahren Sie, wie Sie Dokumentabschnitte und Layouts mit Aspose.Words für Pytho
 Optimieren Sie die Dokumentdarstellung mit Aspose.Words Python! Erfahren Sie Schritt für Schritt, wie Sie Textfelder in Word-Dokumenten erstellen und anpassen. Verbessern Sie Layout, Formatierung und Stil für ansprechende Dokumente.
 ### [Erweiterte Automatisierung mit VBA-Makros in Word-Dokumenten freischalten](./document-vba-macros/)
 Schalten Sie erweiterte Automatisierung in Word-Dokumenten mit der Aspose.Words Python-API und VBA-Makros frei. Lernen Sie Schritt für Schritt mit Quellcode und FAQs. Steigern Sie jetzt Ihre Produktivität. Zugriff unter [Link].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

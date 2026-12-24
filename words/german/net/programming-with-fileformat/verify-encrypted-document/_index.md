@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschlüsseltes Word-Dokument überprüfen
 
 ## Überprüfen Sie verschlüsselte Word-Dokumente mit Aspose.Words für .NET
@@ -82,14 +76,3 @@ Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://rel
 
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

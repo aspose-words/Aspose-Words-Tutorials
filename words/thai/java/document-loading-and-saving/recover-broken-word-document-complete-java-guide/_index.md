@@ -22,10 +22,6 @@ title: กู้คืนเอกสาร Word ที่เสียหาย 
 url: /th/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนเอกสาร Word ที่เสีย – คู่มือ Java ฉบับสมบูรณ์
 
 เคยมองที่ **recover broken word document** แล้วสงสัยว่าจะต้องพิมพ์ใหม่ทั้งหมดหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอไฟล์ *.docx* ที่เสียหายเมื่อการเขียนไฟล์ถูกขัดจังหวะ, ฮาร์ดไดรฟ์ขัดข้อง, หรือแม้กระทั่งไฟล์แนบอีเมลถูกทำลาย ข่าวดีคือ? คุณไม่จำเป็นต้องทิ้งไฟล์นั้นไป ในบทแนะนำนี้เราจะพาคุณผ่านวิธีการเชิงปฏิบัติในการ **open corrupted docx** และ **recover damaged word** ด้วย Aspose.Words for Java
@@ -179,8 +175,3 @@ Microsoft Word มีโหมดกู้คืนในตัวเช่น�
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

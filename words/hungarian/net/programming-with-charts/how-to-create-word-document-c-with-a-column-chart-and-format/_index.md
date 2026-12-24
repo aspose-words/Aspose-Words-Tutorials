@@ -55,10 +55,6 @@ title: Hogyan készítsünk Word-dokumentumot C#-ban oszlopdiagrammal és formá
 url: /hu/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Word document C# with a column chart and formatted labels
 
 If you need to **create Word document C#** that includes a chart, this guide shows you exactly how to do it. You’ll learn how to insert a column chart, position its data label, and display the label’s values—all with Aspose.Words for .NET.
@@ -207,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

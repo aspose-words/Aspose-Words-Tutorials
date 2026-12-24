@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 Word 转换为 Markdown – 完整 C# 指南
 url: /zh/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 Markdown – 完整 C# 教程  
 
 是否曾经需要**从 Word 创建 markdown**但不知从何入手？你并不孤单；许多开发者在项目需要一个干净的 .docx 文件的 Markdown 版本，并且图片放在正确的文件夹时，都会遇到同样的难题。  
@@ -206,8 +202,3 @@ dotnet run
 祝编码愉快！  
 
 ![显示从 DOCX 到 Markdown 的转换管道示意图，图片存储在 img 文件夹中 – create markdown from word](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: C# में Aspose.Words के साथ कंटेंट कंट�
 url: /hi/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Words के साथ कंटेंट कंट्रोल कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से Word दस्तावेज़ में **कंटेंट कंट्रोल कैसे बनाएं** की आवश्यकता है, तो यह गाइड बिल्कुल वही दिखाता है। आप देखेंगे कि कैसे एक SDT जोड़ें, प्लेसहोल्डर सेट करें, डिफ़ॉल्ट टेक्स्ट लिखें, और एक प्लेन‑टेक्स्ट कंट्रोल डालें—सभी Aspose.Words for .NET के साथ।
@@ -223,8 +219,3 @@ Aspose.Words ड्रॉपडाउन लिस्ट, डेट पिकर
 - [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

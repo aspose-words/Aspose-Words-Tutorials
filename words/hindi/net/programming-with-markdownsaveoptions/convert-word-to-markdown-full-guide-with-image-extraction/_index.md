@@ -23,10 +23,6 @@ title: वर्ड को मार्कडाउन में बदलें
 url: /hi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड को मार्कडाउन में बदलें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको **वर्ड को मार्कडाउन में बदलने** की ज़रूरत पड़ी है लेकिन एम्बेडेड चित्रों को बनाए रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स इस समस्या का सामना करते हैं जहाँ टेक्स्ट तो सही से कनवर्ट हो जाता है, लेकिन इमेजेज़ गायब हो जाती हैं। अच्छी खबर? कुछ ही लाइनों के C# कोड और शक्तिशाली Aspose.Words लाइब्रेरी के साथ आप **वर्ड को मार्कडाउन में बदल सकते** हैं *और* **docx से इमेजेज़ निकाल सकते** हैं एक ही सहज ऑपरेशन में।
@@ -269,8 +265,3 @@ More paragraphs…
 ---
 
 ![वर्ड को मार्कडाउन में बदलें उदाहरण](convert-word-to-markdown.png "वर्ड को मार्कडाउन में बदलें उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

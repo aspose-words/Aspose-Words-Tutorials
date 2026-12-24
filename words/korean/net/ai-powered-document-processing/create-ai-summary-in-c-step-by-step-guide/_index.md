@@ -35,10 +35,6 @@ title: C#에서 AI 요약 만들기 – 단계별 가이드
 url: /ko/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 AI 요약 만들기 – 단계별 가이드
 
 대용량 Word 파일의 **AI 요약 만들기**가 필요하다면, 이 튜토리얼에서는 C#와 GroupDocs AI SDK를 사용하여 정확히 수행하는 방법을 보여줍니다. **Word 문서 요약**, **OpenAI API 키 설정**, 그리고 **문서 요약 자동화**를 반복 가능한 워크플로우에 적용하는 방법을 배울 수 있습니다.
@@ -251,8 +247,3 @@ class Program
 - [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET으로 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [.NET에서 목차가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Kata dengan Ooxmlsaveoptions
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan OOXMLSaveOptions menyediakan petunjuk langkah demi langkah untuk memanipulasi opsi penyimpanan OOXML dalam dokumen Anda. Tutorial ini memandu Anda melalui langkah-langkah untuk menyesuaikan pengaturan cadangan, seperti kompatibilitas mundur, kompresi gambar, dan penanganan font tertanam. Anda akan mempelajari cara menggunakan opsi ini untuk mencapai hasil cadangan akurat yang dioptimalkan untuk kebutuhan spesifik Anda.
@@ -29,13 +23,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Perbarui Properti Waktu Terakhir yang Disimpan](./update-last-saved-time-property/) | Pelajari cara memperbarui properti waktu terakhir yang disimpan dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan terperinci kami, langkah demi langkah. Bahasa Indonesia:
 | [Pertahankan Karakter Kontrol Legacy](./keep-legacy-control-chars/) | Pelajari cara mempertahankan karakter kontrol lama dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah ini. Bahasa Indonesia:
 | [Atur Tingkat Kompresi](./set-compression-level/) | Pelajari cara mengatur tingkat kompresi dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk mengoptimalkan penyimpanan dan kinerja dokumen Anda. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách lưu DOCX thành TXT với xuất công thức LaTeX
 url: /vi/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu DOCX thành TXT với xuất LaTeX cho công thức toán học
 
 Bạn đã bao giờ tự hỏi **cách lưu docx** thành file văn bản thuần khi vẫn giữ được các công thức toán học có thể đọc được chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi họ cần một phiên bản `.txt` nhẹ của tài liệu Word để kiểm soát phiên bản hoặc lập chỉ mục tìm kiếm.  
@@ -189,8 +185,3 @@ Bước tiếp theo?
 - Khám phá các định dạng xuất khác của Aspose.Words (HTML, PDF) để xem chúng xử lý hình ảnh và kiểu dáng như thế nào.  
 
 Hãy thoải mái chỉnh sửa mã, chia sẻ mẹo của bạn trong phần bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

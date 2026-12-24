@@ -59,10 +59,6 @@ title: Word 수식을 LaTeX로 변환 – .md로 저장
 url: /ko/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 수식을 LaTeX 로 변환 – .md 로 저장하기
 
 Word 수식을 **수동으로 복사하지 않고** **Word 수식을 LaTeX 로 변환**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 기술 문서에서 수식은 *.docx* 파일 안에 들어 있지만, 최종 출력물은 LaTeX 스니펫이 포함된 Markdown 파일이어야 합니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose.Words만 있으면 **Word 문서를 .md 로 저장**하면서 라이브러리가 무거운 작업을 대신해 줍니다.
@@ -296,16 +292,9 @@ python convert_word_to_latex_md.py
 
 특별히 공유하고 싶은 팁이 있나요? 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

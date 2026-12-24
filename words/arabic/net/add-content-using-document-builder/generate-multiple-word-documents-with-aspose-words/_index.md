@@ -54,10 +54,6 @@ title: إنشاء مستندات Word متعددة باستخدام Aspose.Words
 url: /ar/net/add-content-using-document-builder/generate-multiple-word-documents-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستندات Word متعددة باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مستندات Word متعددة** في C#، فإن Aspose.Words توفر واجهة برمجة تطبيقات مختصرة تُزيل الحاجة إلى كتابة كود التعامل مع الملفات. سواءً كنت تبني نظام فواتير أو تحتاج إلى إنتاج مجموعة من الرسائل المخصصة، يوضح لك هذا الدليل كيفية **إنشاء فواتير من قالب** و**إنشاء ملفات Word دفعةً** باستخدام بضع أسطر من الشيفرة فقط.
@@ -245,8 +241,3 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
 - [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

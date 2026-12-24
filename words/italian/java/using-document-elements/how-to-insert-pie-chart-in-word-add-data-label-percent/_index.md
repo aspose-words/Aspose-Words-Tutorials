@@ -37,10 +37,6 @@ title: come inserire un grafico a torta in Word – aggiungere la percentuale de
 url: /it/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come inserire un grafico a torta in Word – aggiungere la percentuale dell’etichetta dati
 
 Ti sei mai chiesto **come inserire un grafico a torta** in un documento Word senza impazzire con l’interfaccia? Non sei solo. In molti scenari di reporting è necessario *aggiungere un grafico a torta a Word* e, cosa più importante, **mostrare la percentuale sul grafico a torta** affinché i lettori comprendano immediatamente la distribuzione dei dati.
@@ -209,8 +205,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che ampliano le te
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

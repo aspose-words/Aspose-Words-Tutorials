@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezők konvertálása a törzsben
 
 ## Bevezetés
@@ -92,14 +86,3 @@ Részletes dokumentáció és API-referenciák állnak rendelkezésre [itt](http
 
 ### Van elérhető próbaverzió az Aspose.Words for .NET-hez?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

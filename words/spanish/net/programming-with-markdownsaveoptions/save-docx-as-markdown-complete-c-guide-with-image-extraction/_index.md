@@ -24,10 +24,6 @@ title: Guardar docx como markdown – Guía completa de C# con extracción de im
 url: /es/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar docx como markdown – Guía completa de C# con extracción de imágenes
 
 ¿Alguna vez te has preguntado cómo **guardar docx como markdown** sin perder las imágenes incrustadas? No eres el único. Muchos desarrolladores necesitan extraer contenido de Word a sitios estáticos, pipelines de documentación o CMS sin cabeza, y los trucos habituales de copiar‑pegar simplemente no sirven.  
@@ -237,8 +233,3 @@ Ahora tienes una solución robusta, de extremo a extremo, para **guardar docx co
 ¿Listo para el siguiente paso? Intenta convertir un lote de archivos DOCX en un bucle, o experimenta con la bandera `ExportImagesAsBase64` para incrustar imágenes directamente en el Markdown – ambos están a solo unas líneas de distancia. Si encontraste útil esta guía, siéntete libre de compartirla, darle una estrella al repositorio donde guardas tus fragmentos, o dejar un comentario con tus propias mejoras. ¡Feliz codificación!
 
 ![Diagrama de flujo que muestra el proceso de guardar docx como markdown](https://example.com/placeholder.png "flujo de guardar docx como markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

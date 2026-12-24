@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Bentuk Ke Matematika Kantor
 
 ## Perkenalan
@@ -95,15 +89,3 @@ Aspose.Words untuk .NET dirancang untuk digunakan dengan bahasa .NET, terutama C
 
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Words?  
 Ya, Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

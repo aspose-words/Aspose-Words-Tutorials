@@ -7,12 +7,7 @@ weight: 12
 url: /hu/python-net/data-visualization-and-formatting/office-math-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Office Math használata haladó matematikai kifejezésekhez
-
 
 ## Az Office Math bemutatása
 
@@ -163,9 +158,3 @@ Természetesen az API segítségével összetett matematikai kifejezések széle
 ### Hol találhatok további forrásokat az Aspose.Words for Python használatához?
 
 Részletesebb dokumentációért és példákért látogassa meg a[Aspose.Words for Python API References](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

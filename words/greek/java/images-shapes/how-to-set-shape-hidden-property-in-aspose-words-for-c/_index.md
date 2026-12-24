@@ -38,10 +38,6 @@ title: Πώς να ορίσετε την ιδιότητα «κρυφό» του 
 url: /el/java/images-shapes/how-to-set-shape-hidden-property-in-aspose-words-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την ιδιότητα κρυφής μορφής στο Aspose.Words για C#
 
 Αν χρειάζεται να **ορίσετε την ιδιότητα κρυφής μορφής** σε ένα έγγραφο Word, αυτό το tutorial σας δείχνει τα ακριβή βήματα χρησιμοποιώντας το Aspose.Words για .NET. Είτε δημιουργείτε μια μηχανή προτύπων, παράγετε αναφορές ή ενσωματώνετε ένα λογότυπο που πρέπει να παραμείνει αόρατο, θα μάθετε πώς να εισάγετε μια εικόνα και να κρύψετε τη μορφή ώστε να μην εμφανίζεται ποτέ στη διεπαφή χρήστη ή στην εκτύπωση.
@@ -201,8 +197,3 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 - [Δημιουργία σχήματος ορθογωνίου στο Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

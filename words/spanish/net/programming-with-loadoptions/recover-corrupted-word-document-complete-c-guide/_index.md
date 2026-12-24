@@ -24,12 +24,6 @@ title: Recuperar documento de Word corrupto – Guía completa de C#
 url: /es/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar documento Word dañado – Guía completa en C#
 
 ¿Alguna vez intentaste **recuperar un documento Word dañado** y te encontraste con un error que parece una pared de ladrillos? No estás solo. En muchos proyectos, un .docx dañado aparece justo cuando más lo necesitas, y el mensaje habitual de “el archivo no se puede leer” se siente como un callejón sin salida. ¿La buena noticia? Aspose.Words te ofrece una forma incorporada de **abrir docx corruptos** sin lanzar una excepción.
@@ -244,8 +238,3 @@ Acabamos de cubrir todo lo que necesitas para **recuperar documentos Word corrup
 ¿Tienes más preguntas sobre cómo manejar patrones de corrupción específicos? ¡Deja un comentario abajo y feliz codificación! 
 
 ![Recuperar proceso de documento Word dañado](/images/recover-corrupted-word-document.png "Diagrama que muestra el flujo de recuperación de documento Word dañado desde la carga hasta el guardado de un archivo reparado")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

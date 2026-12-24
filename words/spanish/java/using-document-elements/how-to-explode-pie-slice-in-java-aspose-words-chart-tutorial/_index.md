@@ -36,10 +36,6 @@ title: Cómo separar una porción de pastel en Java – tutorial de gráficos As
 url: /es/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo explotar una porción de pastel en Java – Tutorial de gráficos Aspose.Words
 
 Si necesitas saber **cómo explotar una porción de pastel** en un documento Word usando Java, este tutorial te cubre. También te mostraremos **cómo agregar líneas guía al pastel** en los gráficos, **java create word chart** objects, y **personalizar las porciones del gráfico de pastel** para un resultado pulido. Al final de esta guía tendrás un ejemplo completo y ejecutable que podrás insertar en cualquier proyecto Java.
@@ -241,8 +237,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cómo cargar documentos Word con Aspose.Words Java: Guía completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ của tài liệu
-
 
 ## Giới thiệu về Tạo hình thu nhỏ của tài liệu
 
@@ -91,14 +84,3 @@ Có, Aspose.Words for Java yêu cầu giấy phép hợp lệ để sử dụng 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và tham chiếu API trên trang tài liệu Aspose.Words for Java [đây](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

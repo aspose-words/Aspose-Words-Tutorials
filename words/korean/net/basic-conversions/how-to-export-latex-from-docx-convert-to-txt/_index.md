@@ -21,10 +21,6 @@ title: DOCX에서 LaTeX를 내보내는 방법 – TXT로 변환
 url: /ko/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 LaTeX 내보내기 – TXT로 변환
 
 Word *.docx* 파일을 직접 열지 않고 **LaTeX를 내보내는 방법**을 궁금해 본 적 있나요? 혼자가 아닙니다. 많은 프로젝트에서 우리는 **docx를 txt로 변환**하고 원시 텍스트를 추출하며, 성가신 OfficeMath 수식을 깨끗한 LaTeX 또는 MathML로 보존해야 합니다.  
@@ -189,8 +185,3 @@ class Program
 다음 과제에 도전해 보시겠어요? `OfficeMathExportMode.MathML`로 교체해 MathML을 생성하거나, 이 방식을 배치 프로세서와 결합해 전체 Word 파일 폴더를 한 번에 처리해 보세요. 결과 `.txt`를 정적 사이트 생성기에 파이프라인으로 연결하면 검색 가능한 지식 베이스를 만들 수도 있습니다.
 
 이 가이드가 도움이 되었다면 GitHub에 별을 달고, 동료와 공유하거나 아래 댓글에 여러분만의 팁을 남겨 주세요. 즐거운 코딩 되시고, LaTeX 내보내기가 언제나 완벽하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

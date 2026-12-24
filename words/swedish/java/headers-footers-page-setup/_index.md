@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för sidhuvuden, sidfot och sidinställningar för Aspose.Words Java
 
 Utforska omfattande steg-för-steg-guider för sidhuvud, sidfot och sidlayout med Aspose.Words för Java. Dessa handledningar innehåller kompletta kodexempel och detaljerade förklaringar.
@@ -46,13 +40,3 @@ Lär dig hur du smidigt konverterar sidmarginaler mellan punkter, tum, millimete
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

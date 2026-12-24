@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить цифровую подпись в PDF с помощью Certificate Holder
 
 ## Введение
@@ -103,14 +97,3 @@ Aspose.Words for .NET — это коммерческий продукт, но �
 
 ### Могу ли я использовать Aspose.Words for .NET для подписи других типов документов?
 Да, Aspose.Words for .NET можно использовать для подписания различных типов документов, а не только PDF-файлов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

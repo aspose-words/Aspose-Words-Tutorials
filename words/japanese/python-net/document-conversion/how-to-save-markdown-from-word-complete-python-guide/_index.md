@@ -22,10 +22,6 @@ title: WordからMarkdownを保存する方法 – 完全Pythonガイド
 url: /ja/python/document-conversion/how-to-save-markdown-from-word-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordからMarkdownを保存する方法 – 完全なPythonガイド
 
 Word文書から**markdownを保存する方法**に悩んだことはありませんか？髪の毛を引っ張るほどではありません。多くの開発者が、静的サイトジェネレータやドキュメントパイプラインのため、あるいは単に軽量化のために**Wordをmarkdownに変換**する必要があるときに壁にぶつかります。  
@@ -258,8 +254,3 @@ $$E = mc^2$$
 
 | 落とし穴 | 発生理由 | 対策 |
 |---------|----------------
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

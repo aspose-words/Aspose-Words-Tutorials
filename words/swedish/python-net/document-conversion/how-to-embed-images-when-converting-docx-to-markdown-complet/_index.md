@@ -26,10 +26,6 @@ title: Hur du bäddar in bilder när du konverterar DOCX till Markdown – Kompl
 url: /sv/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder när man konverterar DOCX till Markdown – Komplett guide
 
 Har du någonsin undrat **hur man bäddar in bilder** i en Markdown‑fil som har sitt ursprung i ett Word‑dokument? Du är inte ensam. Många utvecklare stöter på problem när de försöker konvertera DOCX till Markdown och får trasiga bildlänkar. Den goda nyheten? Med några rader Python och Aspose.Words kan du behålla varje bild intakt, även som en Base64‑data‑URI.
@@ -253,8 +249,3 @@ Vill du gå vidare? Prova dessa nästa steg:
 Känn dig fri att experimentera—kanske ersätter du Base64‑inbäddningen med en CDN‑URL för stora filer, eller så lägger du till OCR för skannade bilder. Himlen är gränsen, och nu har du en solid grund.
 
 If you hit any sn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

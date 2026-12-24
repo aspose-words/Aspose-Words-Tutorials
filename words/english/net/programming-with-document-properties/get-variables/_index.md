@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-document-properties/get-variables/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Variables
 
 ## Introduction
@@ -102,7 +95,6 @@ Now, let's extract the variables from our document.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Think of this step as flipping through the book and jotting down all the important notes. We're going through the document, extracting the key-value pairs, and storing them in a string to display later.
 
 ## Conclusion
@@ -125,15 +117,3 @@ Yes, you can integrate Aspose.Words into web applications, desktop applications,
 
 ### Where can I find more examples and documentation?
 Check out the [Aspose.Words documentation](https://reference.aspose.com/words/net/) for more examples and detailed guides.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

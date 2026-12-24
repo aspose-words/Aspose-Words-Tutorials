@@ -49,10 +49,6 @@ url: /ja/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word コメントの削除と Java での注釈管理方法
 
 最新の文書中心アプリケーションでは、**delete word comments** は Java 開発者にとって頻繁な要件です。共同レビュー ツールや自動フィードバック エンジンを構築する場合でも、プログラムで Word ファイルを整理するだけでも、コメントと注釈の取り扱いをマスターすれば時間を節約し、エラーを減らすことができます。本チュートリアルでは、注釈の追加、コメントの挿入、注釈の削除、Word コメントの削除、コメントを完了としてマークするという重要なテクニックを、強力な Aspose.Words for Java ライブラリを使用して解説します。
@@ -214,10 +210,3 @@ A: コメントをバッチ処理し、文書全体を繰り返しロードし�
 - [Aspose.Words を使用した Java でのコメント追加方法](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Aspose.Words Java で Word 文書をロードする方法：包括的ガイド](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Words で Word を PDF に保存するステップバイステップ Java ガイド](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

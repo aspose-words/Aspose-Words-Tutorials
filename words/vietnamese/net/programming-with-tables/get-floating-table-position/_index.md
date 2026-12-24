@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận vị trí bảng nổi
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Chắc chắn rồi! Aspose.Words for .NET được thiết kế để tự đ�
 
 ### Tôi có thể tìm thêm thông tin và tài nguyên về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu và tài nguyên chi tiết trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

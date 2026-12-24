@@ -59,10 +59,6 @@ title: Hogyan fordítsuk le a docx-et franciára az Aspose.Words AI segítségé
 url: /hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet docx fájlt franciára fordítani az Aspose.Words AI segítségével
 
 Ha **docx fájlt franciára szeretnél fordítani**, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan lehet egy Word dokumentumot lefordítani, angolról franciára konvertálni, és a teljes dokumentumot néhány C# sorral lefordítani.
@@ -202,17 +198,10 @@ Most már tudod, hogyan kell **docx fájlt franciára fordítani** az Aspose.Wor
 
 Készen állsz a többnyelvű jelentés automatizálására? Kezdd el ezt a kódrészletet beépíteni a meglévő dokumentum‑generálási szolgáltatásodba, és egy megbízható **hogyan fordítsunk word dokumentumot** megoldásod lesz, amely skálázható. Jó kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

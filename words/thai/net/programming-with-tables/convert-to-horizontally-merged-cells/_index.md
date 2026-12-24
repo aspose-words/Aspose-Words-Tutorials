@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเป็นเซลล์ที่ผสานในแนวนอน
 
 ## การแนะนำ
@@ -89,14 +83,3 @@ Aspose.Words สำหรับ .NET ได้รับการออกแบ�
 
 ### Aspose.Words สำหรับ .NET มีคุณลักษณะอื่นๆ อะไรอีกบ้าง?  
 Aspose.Words สำหรับ .NET นำเสนอฟีเจอร์มากมาย เช่น การสร้างเอกสาร การแก้ไข การแปลง และการเรนเดอร์ ลองดู [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir ASKField sem o Document Builder
 
 ## Introdução
@@ -129,14 +123,3 @@ Sim, atualizar o campo ASK garante que todas as propriedades sejam aplicadas cor
 
 ### Posso personalizar o texto do prompt e a resposta padrão?
 Com certeza! Você pode definir textos de prompt personalizados e respostas padrão para adaptar o campo PERGUNTAR às suas necessidades específicas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

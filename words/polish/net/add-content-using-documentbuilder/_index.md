@@ -7,24 +7,11 @@
 "weight": 1460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie treści za pomocą DocumentBuilder
-
 
 Dodawanie zawartości za pomocą DocumentBuilder to kompleksowe źródło, które przeprowadzi Cię przez proces dodawania zawartości do dokumentów Word za pomocą klasy DocumentBuilder z biblioteki Aspose.Words dla .NET. Samouczki krok po kroku zawierają instrukcje krok po kroku, kompleksowe przykłady kodu i wyjaśnienia krok po kroku dotyczące tworzenia akapitów, wstawiania tekstu, formatowania tekstu, dodawania obrazów, tabel i nie tylko. Ponadto. Ten zasób jest niezbędny dla programistów, którzy chcą zautomatyzować generowanie dokumentów Word za pomocą Aspose.Words dla .NET i łatwo dodawać niestandardową zawartość, aby spełnić swoje specyficzne potrzeby.
 
  ## Samouczki
-
-{{< tutorial-card link="./insert-horizontal-rule-shape/" title="Wstaw kształt poziomej linii w dokumencie Word przy użyciu Aspose.Words for .NET" imgSrc="./insert-horizontal-rule-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-aligned-html/" title="Wstaw wyrównany HTML do dokumentu Word przy użyciu Aspose.Words for .NET" imgSrc="./insert-aligned-html/images/thumb.png" >}}
-
-
 
 | Tytuł | Opis |
 | --- | --- |
@@ -52,14 +39,3 @@ Dodawanie zawartości za pomocą DocumentBuilder to kompleksowe źródło, któr
 | [Przenieś do komórki tabeli w dokumencie Word](./move-to-table-cell/) | Dowiedz się, jak przejść do komórki tabeli w dokumencie Word za pomocą Aspose.Words dla .NET dzięki temu kompleksowemu przewodnikowi krok po kroku. Idealne dla programistów. |
 | [Przenieś do końca zakładki w dokumencie Word](./move-to-bookmark-end/) | Dowiedz się, jak przejść do końca zakładki w dokumencie Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem krok po kroku, aby uzyskać precyzyjną manipulację dokumentem. |
 | [Przenieś do pola scalania w dokumencie Word](./move-to-merge-field/) Dowiedz się, jak przejść do pola scalania w dokumencie Word za pomocą Aspose.Words dla .NET dzięki naszemu kompleksowemu przewodnikowi krok po kroku. Idealne dla programistów .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

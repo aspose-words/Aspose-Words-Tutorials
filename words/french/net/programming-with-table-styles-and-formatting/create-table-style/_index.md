@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un style de tableau
 
 ## Introduction
@@ -115,14 +109,3 @@ Oui, vous pouvez personnaliser les styles de tableau de plusieurs manières, not
 
 ### Où puis-je trouver plus de documentation sur Aspose.Words pour .NET ?
 Vous pouvez trouver une documentation plus détaillée [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

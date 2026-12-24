@@ -48,10 +48,6 @@ title: Aspose.Words を使用して docx を markdown に変換し、LaTeX 方�
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して LaTeX 方程式付きの docx を markdown に変換する
 
 docx を **markdown に変換** し、数式を完璧に表示させたい場合は、ここが最適です。Word の Office Math オブジェクトは、単純な変換では読めないプレースホルダーに変わり、Markdown が途中で止まってしまいます。このチュートリアルでは、数式を LaTeX にするかプレーンテキストにするかを選択できる、単一の Java プログラムで **docx を markdown に変換** する信頼できる方法を学びます。
@@ -312,9 +308,3 @@ A: `MarkdownSaveOptions` を `HtmlSaveOptions` に置き換えるだけで、残
 - [Convert Docx To Markdown With Math Export Full Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Save Docx As Markdown In Java Complete Step By Step Guide](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [How To Export Markdown From Word Step By Step Java Guide](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

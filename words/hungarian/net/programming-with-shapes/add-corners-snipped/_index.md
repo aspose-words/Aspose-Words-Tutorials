@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sarkok hozzávágása
 
 ## Bevezetés
@@ -106,14 +100,3 @@ Az Aspose.Words által biztosított további tulajdonságokat és metódusokat h
 
 ### Az Aspose.Words kompatibilis más formátumokkal?
 Igen, az Aspose.Words több dokumentumformátumot is támogat, beleértve a DOCX-et, PDF-et, HTML-t és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

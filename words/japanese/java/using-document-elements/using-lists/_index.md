@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でリストを使用する
-
 
 この包括的なチュートリアルでは、Microsoft Word文書をプログラムで操作するための強力なAPIであるAspose.Words for Javaでリストを効果的に使用する方法を説明します。リストは、文書内のコンテンツを構造化し整理するために不可欠です。リストの操作における2つの重要な側面、つまりセクションごとにリストを再開することと、リストのレベルを指定することについて解説します。それでは、早速始めましょう！
 
@@ -242,15 +235,3 @@ Aspose.Words for Javaは以下からダウンロードできます。 [ここ](h
 
 ### Aspose.Words for Java の一時ライセンスはどこで入手できますか?
 臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen van documentthema's in Word ophalen
 
 ## Invoering
@@ -121,14 +115,3 @@ Om een nieuw thema toe te passen, moet u de thema-eigenschappen op uw `Document`
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 
 Voor ondersteuning kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/words/8) waar u vragen kunt stellen en oplossingen kunt vinden voor veelvoorkomende problemen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

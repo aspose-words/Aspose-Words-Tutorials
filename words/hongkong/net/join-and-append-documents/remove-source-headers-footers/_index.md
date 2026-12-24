@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除來源頁首頁腳
 
 ## 介紹
@@ -107,15 +101,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.RemoveSourceHeadersFooters.docx");
 
 ### 在哪裡可以找到更多有關 Aspose.Words for .NET 的資源和支援？
 訪問 [Aspose.Words for .NET 文檔](https://reference.aspose.com/words/net/) 以獲得詳細的 API 參考和範例。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

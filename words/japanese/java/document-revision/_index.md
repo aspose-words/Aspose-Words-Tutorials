@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文書の改訂
-
 
 文書の改訂は、ワードプロセッサやドキュメント処理において非常に重要な要素であり、文書を徹底的にレビューし、更新する必要があります。Aspose.Words for Java は、文書の改訂に関する包括的なチュートリアルを提供しており、開発者が効率的に改訂を管理し、バージョン管理を維持できるようにします。
 
@@ -45,13 +38,3 @@ Aspose.Words for Java を使って、ドキュメントの変更をスムーズ�
 Aspose.Words for Java を使った効率的なドキュメントバージョン管理を学びましょう。変更管理、シームレスな共同作業、そしてリビジョンの追跡を簡単に行うことができます。
 ### [ドキュメントの共同作業とレビュー](./document-collaboration-review/)
 Aspose.Words for Javaで、効率的なドキュメントの共同作業とレビューを実現します。変更の追跡、ドキュメントの共有、ワークフローの合理化の方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

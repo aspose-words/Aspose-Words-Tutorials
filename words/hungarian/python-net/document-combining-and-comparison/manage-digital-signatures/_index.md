@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírások és hitelesség kezelése
 
 ## Bevezetés a digitális aláírásokba
@@ -105,14 +99,3 @@ Az Aspose.Words támogatja az X.509 tanúsítványokat, beleértve a PFX fájlok
 ### Jogilag érvényesek-e a digitális aláírások?
 
 Igen, a digitális aláírások jogilag sok országban érvényesek, és gyakran egyenértékűnek tekintik őket a kézzel írott aláírásokkal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

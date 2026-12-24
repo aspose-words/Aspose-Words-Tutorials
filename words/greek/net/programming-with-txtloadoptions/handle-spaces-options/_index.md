@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές κενών χειρισμού
 
 ## Εισαγωγή
@@ -120,14 +114,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.HandleSpacesOptions.docx");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;  
 Μπορείτε να επισκεφθείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) για πιο λεπτομερείς πληροφορίες και πόρους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

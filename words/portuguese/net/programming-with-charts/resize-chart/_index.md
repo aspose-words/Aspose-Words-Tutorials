@@ -78,23 +78,11 @@ og_description: Mantenha seu gráfico proporcional redimensionando‑lo automati
 og_image_alt: Captura de tela mostrando um gráfico de colunas redimensionado automaticamente para caber em um documento Word tamanho A4 usando Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionar Gráfico Proporcionalmente ao Alterar o Tamanho da Página no Word Usando Aspose.Words
 Este tutorial mostra como inserir um gráfico de colunas em um documento Word, mudar o tamanho da página do documento para A4 e fazer com que o gráfico seja redimensionado automaticamente para que permaneça proporcional à nova largura da página. Ao seguir os passos, você verá o gráfico ajustar suas dimensões sem escalonamento manual, garantindo um layout consistente em diferentes formatos de página.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/resize-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: A verificação `if (chartContainer.HasChart)` impede que o código atribua `
 
 **Q: Posso alterar o fator de escala de 80 % para outro valor?**  
 A: Com certeza—substitua o multiplicador `0.8` por qualquer proporção que desejar; o restante da lógica de redimensionamento ainda preservará a proporção original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

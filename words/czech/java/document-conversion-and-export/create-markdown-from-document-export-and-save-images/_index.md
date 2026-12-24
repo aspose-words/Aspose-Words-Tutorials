@@ -73,10 +73,6 @@ title: Jak převést docx na markdown s obrázky v podsložce
 url: /cs/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést docx na markdown s obrázky v podsložce
 
 Pokud potřebujete **convert docx to markdown** a zároveň udržet každý vložený obrázek přehledně uspořádaný, jste na správném místě. Mnoho vývojářů generuje zprávy, manuály nebo návrhy blogů programově a skončí s chaotickým mixem souborů obrázků rozptýlených po výstupním adresáři. Tento tutoriál vám ukazuje čistý, callback‑driven přístup pomocí Aspose.Words pro .NET, který exportuje dokument do markdown, uloží každý obrázek do vyhrazené složky *md‑resources* a uloží výsledný markdown soubor připravený k publikaci.
@@ -313,8 +309,3 @@ Máte další otázky nebo jste objevili okrajový případ, který jsme neřeš
 - [Vytvořit Markdown z exportu dokumentu a uložit obrázky](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Mistrovská konverze Markdown s Aspose.Words: Průvodce tabulkami a obrázky](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Převést Docx na PDF s exportem vložených tvarů krok za krokem Gu](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: जावा के साथ वर्ड दस्तावेज़ �
 url: /hi/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में Java के साथ डोनट चार्ट कैसे बनाएं
 
 यदि आपको Word फ़ाइल के अंदर **डोनट चार्ट बनाना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे **पाई चार्ट डालें**, उसे डोनट में बदलें, बेहतर संतुलन के लिए **पाई चार्ट घुमाएँ**, और **पाई चार्ट को फ़ॉर्मेट करें** ताकि वह आपके ब्रांडिंग से मेल खाए। अंत तक आपके पास एक पेशेवर Word दस्तावेज़ होगा जिसे रिपोर्ट, डैशबोर्ड, या स्वचालित ईमेल अटैचमेंट में उपयोग किया जा सकता है।
@@ -211,8 +207,3 @@ Document saved successfully.
 - [Java के लिए Aspose.Words का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word दस्तावेज़ में कॉलम चार्ट डालें](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Word दस्तावेज़ में स्कैटर चार्ट डालें](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Python'da dikdörtgen şekli oluşturma – Gölge ekleme ve PDF olarak k
 url: /tr/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dikdörtgen şekli oluşturma – Python Geliştiricileri için Tam Kılavuz
 
 Word belgesinde **create rectangle shape** ihtiyacı hiç duydunuz mu ve ona cilalı bir gölge nasıl eklenir merak ettiniz mi? Belki bir rapor oluşturucu geliştiriyorsunuz ve görsel şıklık önem taşıyor—özellikle son çıktı bir PDF olduğunda. İyi haber? Aspose.Words for Python ile sadece **how to add shape** değil, aynı zamanda gölgenin renginden mesafesine kadar her özelliğini ayarlayabilir ve ardından **save document as pdf** tek bir akıcı adımda yapabilirsiniz.
@@ -205,8 +201,3 @@ Betik çalıştırın, ortaya çıkan `ShadowedShape.pdf` dosyasını açın ve 
 Denemekten çekinmeyin—`blur_radius`'ı değiştirin, `direction` ile oynayın veya `gray`'i marka‑özel bir renkle değiştirin. API o kadar esnek ki birkaç ayar görsel etkiyi büyük ölçüde değiştirebilir.
 
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya yorum bırakın ya da Aspose topluluk forumlarında soruyu yöneltin. Kodlamanın tadını çıkarın ve o güzel gölgeli dikdörtgenlerin keyfini çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

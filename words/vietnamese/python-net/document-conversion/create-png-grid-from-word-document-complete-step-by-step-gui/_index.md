@@ -30,10 +30,6 @@ title: Tạo lưới PNG từ tài liệu Word – Hướng dẫn chi tiết t�
 url: /vi/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Lưới PNG từ Tài liệu Word – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PNG grid** từ một tệp Word đa trang mà không cần chụp màn hình thủ công? Bạn không phải là người duy nhất. Trong nhiều dự án báo cáo hoặc lưu trữ, chúng ta cần chuyển một DOCX thành một hình ảnh duy nhất hiển thị nhiều trang cạnh nhau — nghĩ đến một bản xem trước nhanh mà bạn có thể gửi email cho khách hàng. Tin tốt là Aspose.Words for Python làm cho việc này trở nên dễ dàng.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

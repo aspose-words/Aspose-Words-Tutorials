@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 変数を取得する
 
 ## 導入
@@ -101,7 +95,6 @@ Word文書をアプリケーションに読み込みましょう。シンプル�
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 このステップは、本をめくって重要なメモをすべて書き留めるようなものだと考えてください。文書を読み進め、キーと値のペアを抽出し、後で表示できるように文字列に保存します。
 
 ## 結論
@@ -124,15 +117,3 @@ Word文書をアプリケーションに読み込みましょう。シンプル�
 
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 チェックしてください [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/) さらに多くの例と詳細なガイドについては、こちらをご覧ください。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

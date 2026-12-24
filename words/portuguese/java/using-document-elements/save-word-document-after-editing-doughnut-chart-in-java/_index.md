@@ -38,10 +38,6 @@ title: Salvar documento Word após editar gráfico de rosca em Java
 url: /pt/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar documento Word após editar gráfico de rosquinha em Java
 
 Se você precisa **salvar documento Word** que contém um gráfico de rosquinha personalizado, este guia mostra exatamente como fazer. Em apenas algumas linhas de Java você pode alterar o buraco da rosquinha, girar o gráfico de rosquinha e, em seguida, gravar o resultado de volta no disco.
@@ -187,8 +183,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word with Password using Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

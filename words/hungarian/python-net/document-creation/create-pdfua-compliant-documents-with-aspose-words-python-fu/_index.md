@@ -66,10 +66,6 @@ title: PDF/UA-kompatibilis dokumentumok létrehozása az Aspose.Words Python seg
 url: /hu/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdfua-kompatibilis dokumentumok létrehozása az Aspose.Words Python segítségével – Teljes útmutató
 
 Valaha is elgondolkodtál, hogyan **hozz létre pdfua-kompatibilis** fájlokat anélkül, hogy órákat töltenél a hozzáférhetőségi címkék kezelésekkel? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor PDF/UA‑1‑kész dokumentumra van szüksége jogi vagy kormányzati benyújtásokhoz, és a szokásos PDF könyvtárak vagy hiányos támogatást nyújtanak, vagy egy kézi címke‑kezelési labirintust igényelnek.
@@ -260,8 +256,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Haladó PDF manipuláció az Aspose.Words for Python segítségével: Átfogó útmutató](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [PDF könyvjelzők optimalizálása az Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [PDF betöltés optimalizálása Pythonban az Aspose Words segítségével – Képek kihagyása](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

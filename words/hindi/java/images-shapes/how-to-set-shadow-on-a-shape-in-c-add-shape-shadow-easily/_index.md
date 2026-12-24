@@ -24,10 +24,6 @@ title: C# में आकृति पर शैडो कैसे सेट �
 url: /hi/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में किसी आकार पर शैडो कैसे सेट करें – आसानी से आकार की शैडो जोड़ें
 
 क्या आपने कभी **शैडो कैसे सेट करें** यह सोचा है बिना अनगिनत API दस्तावेज़ों में खोए? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक सूक्ष्म ड्रॉप‑शैडो चाहिए जो डायग्राम को उभारे, लेकिन उन्हें ऐसा साफ़ उदाहरण नहीं मिलता जो *दोनों* “क्या” और “क्यों” दिखाए।
@@ -261,8 +257,3 @@ shadow.Color = Color.FromArgb(128, 255, 0, 0); // 50 % transparent red
 अगली चुनौती के लिए तैयार हैं? इस तकनीक को **आकार घुमाव** के साथ मिलाएँ, या एक पूरी रिपोर्ट जेनरेट करें जहाँ प्रत्येक चार्ट को अपना ब्रांडेड शैडो मिले। संभावनाएँ अनंत हैं, और अभी-अभी सीखा कोड एक परिपूर्ण स्प्रिंगबोर्ड है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो कृपया रेपो को स्टार दें, टिप्पणी छोड़ें, या नीचे अपने शैडो‑ट्यूनिंग ट्रिक्स साझा करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

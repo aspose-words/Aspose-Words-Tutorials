@@ -38,10 +38,6 @@ title: Téglalap rajzolása PDF-ben az Aspose.Words for Python segítségével
 url: /hu/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap rajzolása PDF-ben az Aspose.Words for Python segítségével
 
 Ha Pythonban kell **draw rectangle in PDF**, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatja pontosan, hogyan **add shadow to shape**, hogyan konfigurálja azt az árnyékot, és végül hogyan **save document as PDF** a terjesztéshez vagy archiváláshoz.
@@ -205,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [PDF betöltés optimalizálása Pythonban Aspose Words Képek kihagyásával](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF manipuláció](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

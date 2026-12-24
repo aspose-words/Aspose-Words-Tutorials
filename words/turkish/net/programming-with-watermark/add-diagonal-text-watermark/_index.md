@@ -61,23 +61,11 @@ og_description: Kendi yazı tipinizle eğik bir metin filigranını dakikalar i�
 og_image_alt: Aspose.Words for .NET kullanarak bir Word belgesine özel yazı tipiyle diyagonal metin filigranı eklemeyi gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak bir Word belgesinde Özel Yazı Tipiyle Diyagonal Metin Filigranı Oluşturun
 Bu öğretici, yeni bir Word belgesi oluşturmayı, seçtiğiniz yazı tipi ayarlarıyla diyagonal bir metin filigranı yapılandırmayı, bunu Document.Watermark.SetText API'si aracılığıyla uygulamayı ve sonucu .docx dosyası olarak kaydetmeyi adım adım gösterir. Sonunda, markanızı veya sahipliğinizi sergileyen profesyonel bir filigranlı belgeye sahip olacaksınız. Adım adım kod, herhangi bir .NET projesine kopyalanmaya hazırdır.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Word, filigran için varsayılan yazı tipine geri döner, böylece metin hâ
 
 **Q: Yeni bir dosya oluşturmak yerine mevcut bir `.docx` dosyasına filigran eklemek mümkün mü?**  
 A: Mevcut dosyayı `Document document = new Document("Existing.docx");` ile yükleyin, ardından `TextWatermarkOptions`'ı yapılandırın ve gösterildiği gibi `document.Watermark.SetText`'i çağırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

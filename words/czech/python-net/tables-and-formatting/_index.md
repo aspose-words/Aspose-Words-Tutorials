@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulky a formátování
-
-
 
 ## Úvod do tabulek a formátování v Aspose.Words – tutoriály
 
@@ -48,13 +40,3 @@ Naučte se, jak vytvářet a formátovat vodoznaky v dokumentech pomocí Aspose.
 Naučte se, jak optimalizovat tabulky pro prezentaci dat v dokumentech Wordu pomocí Aspose.Words pro Python. Zlepšete čitelnost a vizuální atraktivitu pomocí podrobných pokynů a příkladů zdrojového kódu.
 ### [Styly a formátování tabulek dokumentů](./document-table-styles-formatting/)
 Naučte se, jak stylovat a formátovat tabulky dokumentů pomocí Aspose.Words pro Python. Vytvářejte, upravujte a exportujte tabulky pomocí podrobných návodů a příkladů kódu. Vylepšete své prezentace dokumentů ještě dnes! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

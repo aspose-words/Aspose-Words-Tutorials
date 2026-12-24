@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste à puces
 
 ## Introduction
@@ -105,14 +99,3 @@ N'hésitez pas à tester différents styles et formats de listes selon vos besoi
 
 ### Comment puis-je créer une liste à puces à plusieurs colonnes ?
    Vous pouvez utiliser la mise en forme de tableau pour créer des listes à plusieurs colonnes, où chaque cellule contient une liste à puces distincte.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

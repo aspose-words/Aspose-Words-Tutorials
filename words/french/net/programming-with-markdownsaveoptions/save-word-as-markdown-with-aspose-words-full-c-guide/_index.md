@@ -25,10 +25,6 @@ title: Enregistrer Word en Markdown avec Aspose.Words – Guide complet C#
 url: /fr/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en Markdown – Guide complet C#
 
 Vous avez déjà eu besoin de **enregistrer Word en markdown** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de transformer un .docx riche en un .md propre tout en conservant les images. La bonne nouvelle ? Avec Aspose.Words, vous pouvez convertir word to markdown en quelques lignes, extraire les images de Word, et même pousser ces images vers un CDN pour une livraison rapide.
@@ -174,8 +170,3 @@ Nous venons de vous montrer comment **enregistrer Word en markdown** avec Aspose
 - Étendez le rappel pour générer des miniatures ou ajouter des métadonnées d’image.
 
 Testez-le, ajustez le rappel pour qu’il corresponde à votre infrastructure, et laissez la sortie markdown faire le gros du travail pour vos sites statiques ou vos pipelines de documentation. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

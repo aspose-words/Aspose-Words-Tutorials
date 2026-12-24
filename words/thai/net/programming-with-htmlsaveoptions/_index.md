@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Htmlsaveoptions
 
 Aspose.Words for .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการจัดการและสร้างเอกสาร Word ในแอปพลิเคชัน .NET บทช่วยสอนในไซต์อ้างอิง Aspose.Words for .NET มอบแหล่งข้อมูลอันมีค่าสำหรับนักพัฒนาที่ต้องการเชี่ยวชาญไลบรารีนี้และใช้ประโยชน์จากฟังก์ชันต่างๆ ของมันอย่างเต็มที่
@@ -33,14 +27,3 @@ Aspose.Words for .NET เป็นไลบรารีที่มีประ�
 - [ส่งออก URL Cid สำหรับทรัพยากร Mhtml](./export-cid-urls-for-mhtml-resources/) | เรียนรู้วิธีการส่งออก URL ของ Cid สำหรับทรัพยากร MHTML โดยใช้ Aspose.Words สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนนี้ เหมาะสำหรับนักพัฒนาในทุกระดับ -
 | [แก้ไขชื่อแบบอักษร](./resolve-font-names/) เรียนรู้วิธีการแก้ไขชื่อแบบอักษรในเอกสาร Word เมื่อแปลงเป็น HTML โดยใช้ Aspose.Words สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมคำอธิบายโดยละเอียด -
 | [การส่งออกฟอร์มอินพุตข้อความเป็นข้อความ](./export-text-input-form-field-as-text/) | เรียนรู้วิธีการส่งออกฟิลด์ฟอร์มอินพุตข้อความเป็นข้อความธรรมดาโดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

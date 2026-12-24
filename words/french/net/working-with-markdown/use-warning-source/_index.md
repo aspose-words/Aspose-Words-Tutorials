@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser la source d'avertissement
 
 ## Introduction
@@ -114,14 +108,3 @@ Oui, vous pouvez personnaliser la gestion des avertissements en implémentant le
 
 ### Comment enregistrer un document dans différents formats à l'aide d'Aspose.Words ?
 Vous pouvez enregistrer un document dans différents formats (tels que DOCX, PDF, Markdown) à l'aide de l' `Save` méthode de la `Document` classe, en spécifiant le format souhaité comme paramètre.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

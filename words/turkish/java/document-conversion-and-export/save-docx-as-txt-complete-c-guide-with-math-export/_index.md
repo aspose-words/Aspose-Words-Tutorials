@@ -24,10 +24,6 @@ title: docx'i txt olarak kaydet – Matematik Dışa Aktarmalı Tam C# Rehberi
 url: /tr/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Tam C# Kılavuzu ve Matematik Dışa Aktarma
 
 Hiç **save docx as txt** yapmak zorunda kaldınız ama denklemlerinizi bozulmadan nasıl koruyacağınızı bilmiyor muydunuz? Tek başınıza değilsiniz. Birçok geliştirici, düz‑metin çıktısı ya matematiği kaldırdığında ya da özel karakterleri bozduğunda bir duvara çarpar.  
@@ -204,8 +200,3 @@ Artık denklemleri koruyarak **save docx as txt** nasıl yapılacağını, **con
 Kodu çalıştırın, üç dışa aktarım moduyla deneyler yapın ve ardından toplu‑dönüştürme hatları için **save word as text** gibi ilgili görevlere geçin veya çıktıyı bir arama indeksine besleyin.
 
 Herhangi bir sorunla karşılaşırsanız—belki eksik bir NuGet paketi ya da beklenmedik bir Unicode karakteri—aşağıya yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

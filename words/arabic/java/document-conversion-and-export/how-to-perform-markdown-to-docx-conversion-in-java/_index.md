@@ -52,10 +52,6 @@ title: كيفية تحويل markdown إلى docx في Java
 url: /ar/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء تحويل markdown إلى docx في Java
 
 إذا كنت بحاجة إلى **تحويل markdown إلى docx** موثوق في Java، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم أيضًا **كيفية تحويل markdown** مع **الحفاظ على تنسيق النص**، بما في ذلك النص المُسطّر.
@@ -306,8 +302,3 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [كيفية تضمين الصور في Markdown عند تحويل DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

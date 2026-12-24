@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг документов с использованием Aspose.Words Java
-
 
 В сегодняшнюю цифровую эпоху рендеринг документов играет решающую роль в различных приложениях, от создания отчетов до создания удобных для пользователя интерфейсов. Если вы разработчик Java, который хочет использовать возможности рендеринга документов, вы попали по адресу. В этой статье мы подробно рассмотрим рендеринг документов с помощью Aspose.Words для Java, предоставив вам все необходимые идеи и рекомендации.
 
@@ -41,13 +34,3 @@
 ## Учебники по визуализации документов
 ### [Отображение фигур в Aspose.Words для Java](./rendering-shapes/)
 Изучите визуализацию фигур в Aspose.Words для Java с помощью этого пошагового руководства. Создавайте изображения EMF программно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

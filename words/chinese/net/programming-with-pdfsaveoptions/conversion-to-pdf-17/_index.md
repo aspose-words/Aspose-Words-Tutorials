@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将Word文档转换为PDF 1.7
 
 ## 介绍
@@ -98,15 +92,3 @@ PDF 1.7 包括改进的安全性和增强的文档导航等功能，与早期版
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多文档？
 
 您可以找到全面的文档 [这里](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

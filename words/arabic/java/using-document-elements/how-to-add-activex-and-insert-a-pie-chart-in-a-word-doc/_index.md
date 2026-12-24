@@ -35,10 +35,6 @@ title: كيفية إضافة ActiveX وإدراج مخطط دائري في مس�
 url: /ar/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ActiveX وإدراج مخطط دائري في مستند Word
 
 إذا كنت بحاجة إلى **how to add ActiveX** عناصر تحكم وتضمين مخطط في مستند Word، فإن هذا الدرس يوضح لك حلاً كاملاً قابلاً للتنفيذ. باستخدام Aspose.Words يمكنك وضع زر **CommandButton** من نوع ActiveX، إنشاء مخطط دائري، تفجير شريحة لتسليط الضوء، وأخيرًا **save as DOCX** في بضع أسطر من C#.
@@ -213,8 +209,3 @@ class Program
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [إدراج مخطط فقاعة في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

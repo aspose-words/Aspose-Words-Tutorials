@@ -22,10 +22,6 @@ title: Khôi phục tài liệu Word bị hỏng – Hướng dẫn Java toàn d
 url: /vi/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục tài liệu Word bị hỏng – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ nhìn vào một **recover broken word document** và tự hỏi liệu có phải phải gõ lại toàn bộ không? Bạn không phải là người duy nhất. Các tệp *.docx* bị hỏng xuất hiện khi quá trình ghi bị gián đoạn, ổ cứng gặp trục trặc, hoặc thậm chí khi tệp đính kèm email bị hỏng. Tin tốt là gì? Bạn không cần phải xóa tệp. Trong hướng dẫn này, chúng ta sẽ đi qua cách thực tế để **open corrupted docx** và **recover damaged word** bằng Aspose.Words for Java.
@@ -179,8 +175,3 @@ Có thêm câu hỏi về khôi phục tài liệu, hoặc muốn xem demo xử 
 ![Diagram showing the recovery flow for a broken Word document](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Figyelmeztető visszahívás létrehozása Word-dokumentumok betöltésé
 url: /hu/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztető visszahívás létrehozása – Word dokumentum betöltése és hiányzó betűtípusok észlelése
 
 Volt már szükséged **figyelmeztető visszahívás** létrehozására egy Word dokumentum betöltésekor, és azon tűnődtél, miért tűnnek el egyszerűen a betűtípusok? Nem vagy egyedül. Sok vállalati alkalmazásban a hiányzó betűtípusok elrendezési katasztrófákat okoznak, és megfelelő visszahívás nélkül előfordulhat, hogy egyáltalán nem veszed észre a problémát.  
@@ -262,8 +258,3 @@ Következő lépések? Próbáld megcserélni a `FontWarningHandler`-t egy adatb
 Van kérdésed egy adott széljeggyel kapcsolatban – például OpenType funkciók kezelése vagy titkosított DOCX fájlok kezelése? Hagyj egy megjegyzést alább, és jó kódolást!  
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

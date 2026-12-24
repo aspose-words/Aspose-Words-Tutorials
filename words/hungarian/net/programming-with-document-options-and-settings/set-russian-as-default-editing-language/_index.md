@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orosz beállítása alapértelmezett szerkesztési nyelvként
 
 ## Bevezetés
@@ -122,15 +116,3 @@ Igen, az Aspose.Words által támogatott bármely nyelvet beállíthatja a megfe
 ### Hogyan kaphatok támogatást az Aspose.Words for .NET-hez?
 
 Támogatást kaphatsz a [Aspose támogatás](https://forum.aspose.com/c/words/8) fórum, ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és az Aspose fejlesztőitől.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

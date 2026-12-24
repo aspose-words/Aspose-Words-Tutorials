@@ -9,12 +9,6 @@ url: /hi/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ दिशा सेट करने और टेक्स्ट फ़ाइलें लोड करने का तरीका
 
 ## Aspose.Words for Java के साथ टेक्स्ट फ़ाइलें लोड करने का परिचय
@@ -224,11 +218,3 @@ public void documentTextDirection() throws Exception {
 **अंतिम अपडेट:** 2025-12-27  
 **परिक्षण किया गया:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

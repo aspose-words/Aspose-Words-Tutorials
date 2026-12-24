@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word ドキュメントに水平ルール シェイプを挿入する
 このチュートリアルでは、Aspose.Words for .NET を使用してプログラムで Word ドキュメントに水平ルール シェイプを挿入する方法を学びます。Document と DocumentBuilder クラスを使用して新しいドキュメントを作成し、テキストの段落を追加し、目的の位置に水平線シェイプを配置します。水平ルールは、セクション区切りや視覚的強調に役立つビジュアルセパレーターを提供します。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: もちろんです。ルールは .docx ファイル内のシェイプとし�
 
 **Q: `doc.Save(...)` を呼び出す前に `dataDir` フォルダーが存在しない場合、どうなりますか？**  
 A: `doc.Save` は `DirectoryNotFoundException` をスローします。保存する前に対象ディレクトリが存在することを確認するか、プログラムで作成してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

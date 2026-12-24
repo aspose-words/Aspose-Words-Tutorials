@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypeopmaak instellen
 
 ## Invoering
@@ -110,14 +104,3 @@ U kunt ondersteuning krijgen van de Aspose-community en het ondersteuningsteam [
 
 ### Kan ik specifieke tekstdelen anders opmaken?
 Ja, u kunt verschillende opmaak toepassen op specifieke delen van de tekst door de `Font` eigenschappen van de `DocumentBuilder` indien nodig.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

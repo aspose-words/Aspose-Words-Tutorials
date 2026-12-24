@@ -48,10 +48,6 @@ title: Pythonでdocxをtxtに変換する – 完全ガイド
 url: /ja/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでdocxをtxtに変換する – 完全ガイド
 
 プログラムで **docxをtxtに変換** したい場合は、このガイドがPythonとAspose.Wordsライブラリを使った全工程を案内します。ドキュメント処理パイプラインを構築する場合でも、分析のためにdocxファイルからテキストを抽出したいだけの場合でも、Wordをプレーンテキストとして保存し、さらに **Wordの数式をLaTeXにエクスポート** する方法が学べます。
@@ -204,8 +200,3 @@ Happy coding, and feel free to adapt the script to fit your own document‑proce
 
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

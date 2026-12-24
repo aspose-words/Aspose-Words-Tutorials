@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός φακέλου γραμματοσειρών True Type
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetTrueTypeFontsFolder.pdf");
 
 ### Σε ποιες μορφές μπορώ να αποθηκεύσω το έγγραφό μου;
 Το Aspose.Words υποστηρίζει μια ποικιλία μορφών, όπως PDF, DOCX, HTML και πολλά άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Word nach Markdown exportieren – Vollständige Anleitung mit Bildextrak
 url: /de/python/document-conversion/export-word-to-markdown-full-guide-with-image-extraction-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word nach Markdown exportieren – Vollständige Anleitung mit Bildextraktion in Python
 
 Haben Sie sich jemals gefragt, wie man **export Word to markdown** ohne die im Dokument eingebetteten Bilder zu verlieren? Sie sind nicht allein – Entwickler fragen ständig nach einer unkomplizierten Möglichkeit, von `.docx` zu sauberem markdown zu wechseln und dabei jedes Bild intakt zu behalten.  
@@ -294,8 +290,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Markdown aus Word speichert – Vollständige Python‑Anleitung](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Beschädigtes DOCX wiederherstellen & Word zu Markdown konvertieren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Word‑Bilder speichern – Word zu Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

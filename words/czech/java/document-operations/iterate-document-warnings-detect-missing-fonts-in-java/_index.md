@@ -24,10 +24,6 @@ title: 'Iterovat varování dokumentu: Detekovat chybějící fonty v Javě'
 url: /cs/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procházení varování dokumentu – Detekce chybějících fontů v Javě
 
 Už jste někdy potřebovali **procházet varování dokumentu** při otevírání souboru Word a přemýšleli, které fonty chybí? Nejste v tom sami. Chybějící fonty mohou narušit vzhled zprávy a bez možnosti je odhalit můžete odeslat dokument, který vůbec nepřipomíná originál.  
@@ -150,8 +146,3 @@ Právě jste se naučili, jak **procházet varování dokumentu** v Aspose.Words
 Dále byste se mohli chtít podívat na to, jak **načíst Word dokument** s vlastními zdroji fontů (např. přidáním složky s firemními fonty) nebo jak vložit chybějící fonty přímo do souboru, aby byl vzhled zachován napříč počítači. Obě témata navazují přirozeně na to, co jsme zde probírali.
 
 Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak jste zamýšleli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Spara Word-dokument – Ställ in teckensnittsinställningar, hantera sak
 url: /sv/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word‑dokument – Ställ in teckensnittinställningar, hantera saknade teckensnitt
 
 Har du någonsin behövt **spara Word‑dokument** men källfilen använder teckensnitt som din server inte har? Det är ett vanligt hinder som kan förvandla en smidig automationspipeline till ett huvudvärkstillstånd.  
@@ -209,8 +205,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Kör programmet, håll ett öga på konsolen för eventuella **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

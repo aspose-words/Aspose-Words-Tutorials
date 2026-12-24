@@ -25,10 +25,6 @@ title: Markdown maken vanuit Word – Volledige C#‑gids
 url: /nl/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown maken vanuit Word – Volledige C#‑handleiding
 
 Heb je ooit **markdown uit Word moeten maken** maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze inhoud van een .docx‑bestand naar een static‑site generator of een documentatierepository willen verplaatsen. Het goede nieuws? Met Aspose.Words kun je **docx naar markdown converteren**, elke afbeelding uit het oorspronkelijke bestand halen en precies bepalen waar die bronnen terechtkomen — alles met een eenvoudige callback.
@@ -246,8 +242,3 @@ Heb je meer vragen of een lastig Word‑bestand dat niet wil converteren? Laat e
 ---
 
 ![Diagram dat het conversieproces van Word naar Markdown toont](image.png "Diagram van Word naar Markdown conversie")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Pie chart szó beszúrása Java-ban – teljes útmutató
 url: /hu/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram szó beszúrása Java-ban – teljes útmutató
 
 If you need to **insert pie chart word** in a DOCX file, this tutorial shows you exactly how to do it with Aspose.Words for Java. You’ll see the full workflow from creating the document to customizing the chart so that the slice is exploded, the hole size is set to zero, and the slice is highlighted.
@@ -223,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Chart API használata](/words/english/net/programming-with-charts/)
 - [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

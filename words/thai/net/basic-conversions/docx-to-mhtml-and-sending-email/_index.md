@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Docx เป็น Mhtml และส่งอีเมล
 
 ## การแนะนำ
@@ -107,15 +101,3 @@ client.Send(message);
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดสำหรับ Aspose.Words ได้ [ที่นี่](https://reference.aspose.com/words/net/) และสำหรับ Aspose.อีเมล [ที่นี่](https://reference-aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

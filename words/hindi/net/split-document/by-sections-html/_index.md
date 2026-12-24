@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ को अनुभागों HTML द्वारा विभाजित करें
 
 ## परिचय
@@ -107,14 +101,3 @@ Aspose.Words for .NET एक वाणिज्यिक उत्पाद ह�
 ### मैं Word दस्तावेज़ों को अन्य किन प्रारूपों में परिवर्तित कर सकता हूँ?
 
 .NET के लिए Aspose.Words विभिन्न प्रारूपों का समर्थन करता है, जिसमें PDF, DOCX, TXT, और कई अन्य शामिल हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Aspose.Words के साथ जावा में फुटनोट �
 url: /hi/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Words के साथ फुटनोट कैसे संपादित करें
 
 यदि आपको Java का उपयोग करके Word दस्तावेज़ में **how to edit footnote** करने की आवश्यकता है, तो यह गाइड पूरी कार्यप्रणाली दिखाता है। आप कस्टम डैश जोड़ना, फुटनोट लाइन बदलना, और पैराग्राफ एलाइमेंट सेट करना सीखेंगे ताकि फुटनोट सेपरेटर पेशेवर दिखे।
@@ -209,7 +205,6 @@ public class FootnoteSeparatorDemo {
 
 *हैप्पी कोडिंग! यदि ट्यूटोरियल ने आपको फुटनोट संपादन में महारत हासिल करने में मदद की, तो इसे अपनी टीम के साथ साझा करने या उदाहरण को और बेहतर बनाने के लिए एक पुल रिक्वेस्ट योगदान करने पर विचार करें।*
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर सीखने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -217,8 +212,3 @@ public class FootnoteSeparatorDemo {
 - [फुटनोट और एंड नोट पोजीशन सेट करें](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java में LoadOptions सेट करना](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování textu označeného záložkou v dokumentu Word
 
 ## Zavedení
@@ -130,14 +124,3 @@ Neexistuje žádný konkrétní limit, ale výkon se může u extrémně velkýc
 
 ### Mohu kopírovat text mezi různými formáty dokumentů Wordu?
 Ano, Aspose.Words podporuje různé formáty Wordu a metoda funguje napříč těmito formáty.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

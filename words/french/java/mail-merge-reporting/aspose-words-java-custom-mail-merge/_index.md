@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le publipostage avec des sources de données personnalisées dans Aspose.Words pour Java
 
 ## Introduction
@@ -260,13 +253,3 @@ Prêt à créer des documents sophistiqués ? Commencez dès aujourd'hui à int
    - C'est une implémentation de `IMailMergeDataSource` vous permettant d'utiliser des objets Java personnalisés pour les fusions de courrier dans Aspose.Words.
 2. **Comment gérer les structures de données imbriquées dans les publipostages ?**
    - Utilisez le `getChildDataSource` méthode dans vos classes de source de données pour gérer efficacement les relations hiérarchiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentkryptering och dekryptering
 
 Absolut! Här är en steg-för-steg-guide om hur man krypterar och dekrypterar dokument med Aspose.Words för Java.
@@ -110,13 +104,3 @@ Det är viktigt att komma ihåg att dokumentkryptering är en värdefull säkerh
 Genom att följa stegen som beskrivs i den här handledningen kan du förbättra säkerheten för dina Java-applikationer och effektivt skydda känslig information i dina dokument.
 
 Aspose.Words för Java förenklar processen för dokumenthantering och säkerhet, vilket ger utvecklare möjlighet att skapa robusta applikationer som uppfyller deras behov av dokumentbehandling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

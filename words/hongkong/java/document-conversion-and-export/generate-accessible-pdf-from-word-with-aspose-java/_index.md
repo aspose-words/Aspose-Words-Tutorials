@@ -22,10 +22,6 @@ title: 使用 Aspose – Java 從 Word 產生可存取的 PDF
 url: /zh-hant/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose – Java 從 Word 產生可存取的 PDF
 
 有沒有想過如何直接從 Word 文件 **generate accessible pdf** 而不抓狂？你並不是唯一有此困擾的人——可存取性如今是必備，而 PDF/UA 合規感覺像迷宮。好消息是？使用 Aspose.Words for Java 只需幾行程式碼，即可完成，還能了解如何 **convert word accessible pdf**，甚至精通 **aspose convert docx pdf** 工作流程。
@@ -175,8 +171,3 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 接下來可以嘗試加入表單欄位、嵌入 JavaScript 以製作互動式 PDF，或將此流程整合到 Spring Boot 服務中，讓系統即時轉換使用者上傳的文件。原理相同，函式庫同樣能確保 PDF 的可存取性。
 
 若在實作過程中遇到任何問題，歡迎在下方留言或前往 Aspose 論壇尋求協助——社群相當活躍，隨時願意提供幫助。祝程式開發順利，享受打造人人都能閱讀的 PDF 的成就感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

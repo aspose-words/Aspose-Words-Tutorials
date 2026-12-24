@@ -43,10 +43,6 @@ title: Δημιουργία εγγράφου συμβατού με pdf/ua – Π
 url: /el/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # δημιουργία εγγράφου συμβατού με pdf/ua – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε έγγραφο συμβατό με pdf/ua** χωρίς να σκάβετε μέσα σε ατελείωτες τεκμηριώσεις API; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν χρειάζονται ένα PDF που όχι μόνο φαίνεται σωστό, αλλά επίσης ικανοποιεί τα αυστηρά πρότυπα προσβασιμότητας PDF/UA‑1.  
@@ -221,8 +217,3 @@ public class AccessiblePdfCreator {
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

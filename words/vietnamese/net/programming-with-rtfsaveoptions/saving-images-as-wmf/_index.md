@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh dưới dạng Wmf
 
 ## Giới thiệu
@@ -90,14 +84,3 @@ Chắc chắn rồi! Aspose cung cấp hỗ trợ toàn diện thông qua diễn
 
 ### Có yêu cầu hệ thống cụ thể nào cho Aspose.Words dành cho .NET không?
 Aspose.Words cho .NET tương thích với .NET Framework, .NET Core và .NET Standard. Đảm bảo môi trường phát triển của bạn đáp ứng các yêu cầu này.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

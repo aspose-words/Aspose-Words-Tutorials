@@ -34,10 +34,6 @@ title: วิธีสร้างเอกสาร Word ด้วย C# พร
 url: /th/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Word document C# พร้อมปุ่มคำสั่ง ActiveX
 
 หากคุณต้องการ **create Word document C#** ที่มีปุ่มโต้ตอบ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน หลังจากสองประโยคแรกคุณจะเข้าใจแนวทางโดยรวม และขั้นตอนต่อไปจะพาคุณผ่านทุกบรรทัดของโค้ดที่ต้องเขียน
@@ -196,8 +192,3 @@ class Program
 
 - [วิธีเพิ่มปุ่ม ActiveX ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [สร้าง Word Document พร้อมปุ่ม ActiveX – คู่มือ C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

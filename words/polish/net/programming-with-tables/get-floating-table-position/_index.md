@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj pozycję pływającego stołu
 
 ## Wstęp
@@ -118,14 +112,3 @@ Oczywiście! Aspose.Words dla .NET jest przeznaczony do wydajnej automatyzacji d
 
 ### Gdzie mogę znaleźć więcej informacji i zasobów na temat Aspose.Words dla .NET?
 Szczegółową dokumentację i zasoby można znaleźć na stronie [Strona dokumentacji Aspose.Words dla .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

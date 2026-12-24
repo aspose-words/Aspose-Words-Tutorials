@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ομάδων αναθεώρησης
 
 ## Εισαγωγή
@@ -110,14 +104,3 @@ foreach (RevisionGroup group in doc.Revisions.Groups)
 ### Πώς μπορώ να αγοράσω το Aspose.Words για .NET;
 
 Μπορείτε να αγοράσετε το Aspose.Words για .NET [εδώ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

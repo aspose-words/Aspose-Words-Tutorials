@@ -36,10 +36,6 @@ title: Cách định dạng chuỗi trong biểu đồ đường Word bằng C#
 url: /vi/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách định dạng series trong biểu đồ đường của Word bằng C#
 
 Nếu bạn cần **cách định dạng series** trong biểu đồ đường của Word, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **tạo tài liệu Word**, **chèn biểu đồ đường**, và **áp dụng định dạng số tùy chỉnh** cho các giá trị Y — tất cả đều sử dụng Aspose.Words for .NET.
@@ -180,8 +176,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: KI‑Zusammenfassung in C# erstellen – Schritt‑für‑Schritt‑Anlei
 url: /de/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # KI‑Zusammenfassung in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **eine KI‑Zusammenfassung** einer großen Word‑Datei erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit C# und dem GroupDocs AI SDK erledigen. Sie lernen, wie Sie **Word‑Dokumentinhalt** zusammenfassen, **den OpenAI‑API‑Schlüssel setzen** und **die Dokumentzusammenfassung** für wiederholbare Workflows automatisieren.
@@ -251,14 +247,8 @@ Viel Spaß beim Programmieren und genießen Sie den Produktivitäts‑Boost, den
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

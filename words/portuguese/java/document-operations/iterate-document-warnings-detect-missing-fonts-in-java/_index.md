@@ -24,10 +24,6 @@ title: 'Iterar avisos de documento: detectar fontes ausentes em Java'
 url: /pt/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterar avisos de documento – Detectar fontes ausentes em Java
 
 Já precisou **iterar avisos de documento** ao abrir um arquivo Word e se perguntou quais fontes estão ausentes? Você não está sozinho. Fontes ausentes podem comprometer a aparência de um relatório e, sem uma forma de identificá‑las, você pode enviar um documento que não se parece em nada com o original.  
@@ -150,8 +146,3 @@ Você acabou de aprender como **iterate document warnings** no Aspose.Words for 
 Em seguida, você pode querer explorar como **load word document** com fontes personalizadas (por exemplo, adicionando uma pasta de fontes corporativas) ou como incorporar fontes ausentes diretamente no arquivo para preservar o layout em diferentes máquinas. Ambos os tópicos se desenvolvem naturalmente a partir do que cobrimos aqui.
 
 Feliz codificação, e que seus PDFs sempre pareçam exatamente como você pretende!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

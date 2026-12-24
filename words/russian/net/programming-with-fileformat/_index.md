@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка слов с помощью формата файла
 
 Учебники Aspose.Words for .NET по обработке Words с форматом файла предлагают комплексный ресурс для разработчиков, желающих манипулировать и работать с различными форматами файлов в своих приложениях. Учебники охватывают различные аспекты обработки Words с форматами файлов, включая чтение, запись, конвертацию и манипулирование документами Word.
@@ -27,14 +21,3 @@
 | [Определить формат файла документа](./detect-file-format/) | Узнайте, как определять форматы файлов документов с помощью Aspose.Words для .NET с помощью этого всеобъемлющего пошагового руководства. |
 | [Определить цифровую подпись в документе Word](./detect-document-signatures/) | Узнайте, как обнаруживать цифровые подписи в документах Word с помощью Aspose.Words для .NET, с помощью нашего пошагового руководства. |
 | [Проверить зашифрованный документ Word](./verify-encrypted-document/) | Узнайте, как проверить статус шифрования документа Word с помощью Aspose.Words для .NET с помощью этого пошагового руководства. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

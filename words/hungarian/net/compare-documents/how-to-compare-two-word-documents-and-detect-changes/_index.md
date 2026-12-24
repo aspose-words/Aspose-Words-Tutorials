@@ -51,10 +51,6 @@ title: Hogyan hasonlítsunk össze két Word-dokumentumot és észleljük a vál
 url: /hu/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hasonlítsunk össze két Word dokumentumot és észleljük a változásokat
 
 Ha **programozott módon szeretnél két Word dokumentumot összehasonlítani**, ez az útmutató egy komplett megoldást mutat be C#‑ban. Megtanulod, hogyan **hasonlítsd össze a docx fájlokat**, **észleld a változásokat a Wordben**, és **mentsd el az összehasonlítás eredményét** új fájlként, amely kiemeli a különbségeket. Akár revíziókat követsz, akár dokumentum‑áttekintő munkafolyamatot építesz, az alábbi lépések mindent lefednek, amire szükséged van.
@@ -234,17 +230,10 @@ Ezek a kiegészítések lehetővé teszik, hogy teljes körű dokumentum‑átte
 
 Most már tudod, hogyan **két Word dokumentumot** hasonlíts össze az Aspose.Words segítségével, hogyan **észleld a változásokat a Wordben**, és hogyan **save comparison result**‑ként egy új fájlt készíts, amely egyértelműen jelzi a beszúrásokat és törléseket. A fenti lépéseket követve megbízhatóan **compare word document versions** tudsz végrehajtani, testre szabhatod a diff‑et igényeid szerint, és beépítheted a folyamatot nagyobb alkalmazásokba. Jó kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
 - [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
 - [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

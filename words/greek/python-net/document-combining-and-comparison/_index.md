@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνδυασμός και Σύγκριση Εγγράφων
 
 ## Εισαγωγή στον συνδυασμό και τη σύγκριση εγγράφων με το Aspose.Words
@@ -48,13 +42,3 @@
 Ασφαλίστε τα έγγραφά σας με προηγμένη προστασία χρησιμοποιώντας το Aspose.Words για Python. Μάθετε πώς να προσθέτετε κωδικούς πρόσβασης, να κρυπτογραφείτε περιεχόμενο, να εφαρμόζετε ψηφιακές υπογραφές και πολλά άλλα.
 ### [Διαχείριση Ψηφιακών Υπογραφών και Αυθεντικότητας](./manage-digital-signatures/)
 Μάθετε πώς να διαχειρίζεστε ψηφιακές υπογραφές και να διασφαλίζετε την αυθεντικότητα των εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

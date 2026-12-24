@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med revisioner
 
 Handledningar för ordbehandling med revisioner guidar dig genom funktionerna i ordbehandling med revisioner i Aspose.Words för .NET. Dessa handledningar visar hur du lägger till, accepterar, avvisar och visar revisioner i ett Word-dokument. Du lär dig också hur du bläddrar bland revisioner, hämtar detaljerad information om varje revision och utför avancerade åtgärder som att slå samman revisioner.
@@ -33,14 +27,3 @@ Oavsett om du är nybörjare eller en erfaren utvecklare, kommer dessa handledni
 | [Åtkomst till reviderad version](./access-revised-version/) Lär dig hur du får åtkomst till och visar den reviderade versionen av ett dokument med Aspose.Words för .NET. Följ vår steg-för-steg-guide för smidig dokumenthantering. |
 | [Flytta nod i spårat dokument](./move-node-in-tracked-document/) | Lär dig hur du flyttar noder i ett spårat Word-dokument med Aspose.Words för .NET med vår detaljerade steg-för-steg-guide. Perfekt för utvecklare. |
 | [Formrevision](./shape-revision/) | Lär dig hur du hanterar formändringar i Word-dokument med Aspose.Words för .NET med den här omfattande guiden. Bemästra spårning av ändringar, infogning av former och mer. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

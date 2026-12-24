@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání tvarů do dokumentů Wordu pomocí Aspose.Words
 Tato příručka ukazuje, jak používat Aspose.Words pro .NET k vkládání a manipulaci s tvary, jako jsou textová pole, v dokumentech Word. Naučíte se, jak umístit tvary absolutně nebo relativně, nastavit úhly natočení a uložit dokument ve formátu ISO 29500:2008 Transitional DOCX pomocí... `OoxmlSaveOptions`Tento příklad zjednodušuje práci s tvary v dokumentech aplikace Word a umožňuje vývojářům snadno vytvářet vizuálně atraktivní obsah.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/insert-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 1. Stáhněte si Aspose.Words pro .NET:  
    Získejte nejnovější verzi Aspose.Words pro .NET z [stránka ke stažení](https://releases.aspose.com/words/net/).  
@@ -46,12 +34,3 @@ Tato příručka ukazuje, jak používat Aspose.Words pro .NET k vkládání a m
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preferované nastavení šířky
 
 ## Zavedení
@@ -137,14 +131,3 @@ Ano, na buňky můžete použít různé styly a formátování bez ohledu na je
 
 ### Co se stane, když je celková šířka tabulky menší než součet šířek všech buněk?
 Tabulka automaticky upraví šířku buněk tak, aby se vešla do dostupného prostoru, což může způsobit zmenšení některých buněk.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

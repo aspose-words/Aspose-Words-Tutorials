@@ -23,10 +23,6 @@ title: Carica DOCX corrotto in C# – Guida completa ad Aspose.Words
 url: /it/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica DOCX Corrotto – Guida Completa a Aspose.Words
 
 Hai mai provato a **caricare un docx corrotto** e visto la tua app andare in crash sul colpo? È una vista frustrante—soprattutto quando il resto del file è perfettamente a posto. La buona notizia? Aspose.Words ti offre un controllo granulare su come gestire le parti danneggiate, così puoi ancora estrarre ciò che è utilizzabile.
@@ -297,8 +293,3 @@ Con queste conoscenze puoi trasformare un errore potenzialmente fatale in un fal
 Hai domande o un file ostinato che non collabora? Lascia un commento qui sotto e risolveremo il problema insieme. Buona programmazione!
 
 ![Diagramma che mostra il flusso di lavoro per caricare docx corrotto](/images/load-corrupted-docx-workflow.png "diagramma del flusso di lavoro per caricare docx corrotto")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

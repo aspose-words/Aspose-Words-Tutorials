@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista com marcadores
 
 ## Introdução
@@ -105,14 +99,3 @@ Sinta-se à vontade para experimentar diferentes estilos e formatos de lista par
 
 ### Como posso criar uma lista com marcadores de várias colunas?
    Você pode usar a formatação de tabela para criar listas com várias colunas, onde cada célula contém uma lista com marcadores separada.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Utwórz dokument Word z przyciskiem ActiveX – przewodnik C#
 url: /pl/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu Word z przyciskiem ActiveX – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **utworzyć dokument Word**, który zawiera działający przycisk ActiveX? Być może automatyzujesz raport i potrzebujesz klikalnej kontrolki „Zatwierdź” bezpośrednio w pliku. W tym samouczku przejdziemy krok po kroku przez to właśnie – używając Aspose.Words for .NET, aby dodać przycisk polecenia ActiveX, ustawić jego rozmiar i wstawić go w wybrane miejsce.  
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

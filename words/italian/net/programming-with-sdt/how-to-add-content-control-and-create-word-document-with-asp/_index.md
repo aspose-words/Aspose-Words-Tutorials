@@ -59,10 +59,6 @@ title: Come aggiungere i controlli di contenuto e creare un documento Word con A
 url: /it/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un controllo contenuto – Creare un documento Word con Aspose
 
 Ti sei mai chiesto **come aggiungere un controllo contenuto** a un file Word senza aprire l'interfaccia utente? Forse devi generare contratti, fatture o modelli al volo e preferisci lasciare che sia il codice a fare il lavoro pesante. La buona notizia è che Aspose.Words rende tutto questo un gioco da ragazzi. In questa guida percorreremo passo passo le istruzioni per **creare un documento Word in stile Aspose**, inserire un controllo contenuto di testo semplice e salvare il risultato—tutto in C#.
@@ -297,8 +293,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
 - [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

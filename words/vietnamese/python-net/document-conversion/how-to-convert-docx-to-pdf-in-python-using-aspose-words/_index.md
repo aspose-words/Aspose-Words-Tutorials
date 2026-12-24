@@ -36,10 +36,6 @@ title: Cách chuyển đổi DOCX sang PDF trong Python bằng Aspose.Words
 url: /vi/python/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển DOCX sang PDF trong Python bằng Aspose.Words
 
 Khi bạn tự hỏi **how to convert docx to pdf python**, câu trả lời là sử dụng Aspose.Words for Python via .NET. Hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy, giải thích lý do mỗi bước quan trọng và chỉ ra cách tránh các lỗi thường gặp. Khi hoàn thành, bạn sẽ có một tệp PDF khớp với bố cục gốc của Word, sẵn sàng để phân phối hoặc lưu trữ.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển DOCX sang XAML dạng cố định trong Python bằng Aspose.Words: Hướng dẫn toàn diện](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Tạo PDF từ Word – Hướng dẫn Python hoàn chỉnh với Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Hướng dẫn Word sang PDF: Chuyển DOCX sang PDF với Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

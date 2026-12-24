@@ -63,10 +63,6 @@ title: Πώς να ανακτήσετε κατεστραμμένα αρχεία 
 url: /el/python/document-options-and-settings/how-to-recover-corrupted-docx-files-with-aspose-words-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε κατεστραμμένα αρχεία docx με το Aspose.Words σε Python
 
 Αν χρειάζεστε **ανάκτηση κατεστραμμένων docx** αρχείων, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε. Χρησιμοποιώντας το Aspose.Words for Python μπορείτε να ενεργοποιήσετε τη σιωπηλή λειτουργία ανάκτησης, να επισκευάσετε ζημιές σε αρχεία docx και να συνεχίσετε την επεξεργασία του εγγράφου χωρίς χειροκίνητη παρέμβαση.
@@ -245,8 +241,3 @@ Repaired document saved to YOUR_DIRECTORY/repaired.docx
 - [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Ανάκτηση Κατεστραμμένου DOCX – Πλήρης Οδηγός για Ενεργοποίηση Λειτουργίας Ανάκτησης & Λήψη Σελίδας](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Ανάκτηση κατεστραμμένου docx με Aspose.Words – ορισμός λειτουργίας ανάκτησης και επιλογών φόρτωσης](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

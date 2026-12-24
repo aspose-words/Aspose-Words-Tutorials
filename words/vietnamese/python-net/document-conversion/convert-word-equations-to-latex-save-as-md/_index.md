@@ -60,10 +60,6 @@ title: Chuyển đổi các phương trình Word sang LaTeX – Lưu dưới d�
 url: /vi/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi công thức Word sang LaTeX – Lưu dưới dạng .md
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi công thức Word sang LaTeX** mà không cần sao chép từng công thức một không? Bạn không phải là người duy nhất. Trong nhiều tài liệu kỹ thuật, các công thức nằm trong tệp *.docx*, nhưng kết quả cuối cùng cần là một tệp Markdown chứa các đoạn LaTeX. Tin tốt? Chỉ với vài dòng Python và Aspose.Words, bạn có thể **lưu tài liệu Word dưới dạng .md** trong khi để thư viện thực hiện phần công việc nặng.
@@ -303,8 +299,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Chuyển docx sang markdown – Xuất công thức Math sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Lưu tài liệu dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

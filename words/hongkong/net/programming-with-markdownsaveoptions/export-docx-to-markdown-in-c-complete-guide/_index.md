@@ -22,10 +22,6 @@ title: 在 C# 中將 docx 匯出為 markdown – 完整指南
 url: /zh-hant/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx to markdown in C# – 完整指南
 
 有沒有曾經需要 **export docx to markdown**，卻不確定哪個函式庫能在不失去格式的情況下完成？你並不孤單。許多開發者在嘗試 *convert Word to markdown* 時會卡關，因為內建工具要嘛會去除重要的空白，要嘛會把表格弄得亂七八糟。
@@ -225,8 +221,3 @@ foreach (var file in docxFiles)
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

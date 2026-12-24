@@ -49,10 +49,6 @@ title: Cómo dar estilo a las notas al pie en Java usando Aspose.Words
 url: /es/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo aplicar estilo a notas al pie en Java usando Aspose.Words
 
 Si necesitas aplicar estilo a las notas al pie en un documento Word usando Java, esta guía te muestra **cómo aplicar estilo a las notas al pie** con Aspose.Words. Aprenderás a cambiar el separador de notas al pie, editar el formato del separador y guardar el documento modificado en unos pocos pasos claros.
@@ -243,8 +239,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cómo cambiar los bordes de celdas en tablas – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Cómo añadir una marca de agua – Conversión y exportación de documentos con Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

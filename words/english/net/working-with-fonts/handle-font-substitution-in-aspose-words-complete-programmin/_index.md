@@ -44,10 +44,6 @@ title: Handle Font Substitution in Aspose.Words – Complete Programming Guide
 url: /net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handle Font Substitution in Aspose.Words – Complete Programming Guide
 
 Ever wondered how to **handle font substitution** when a Word document references a font that isn’t installed on the server? You’re not alone. In many real‑world apps—think invoice generators or automated report services—missing fonts cause silent fallbacks that ruin the layout.  
@@ -291,15 +287,8 @@ What’s next? Try combining this logic with **dynamic font loading** (`FontSett
 
 Got a tricky font‑substitution scenario you’re wrestling with? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw foldery czcionek, system i niestandardowy folder
 
 ## Wstęp
@@ -119,14 +113,3 @@ Aspose.Words obsługuje różne formaty, w tym DOCX, PDF, HTML i inne.
 ### Jak postępować w przypadku powiadomień o zamianie czcionek?
 
 Powiadomienia o zamianie czcionek można obsługiwać za pomocą `FontSettings` klasa `FontSubstitutionWarning` wydarzenie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

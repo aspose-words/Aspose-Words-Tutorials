@@ -64,10 +64,6 @@ title: Crea forma di casella di testo in Java – Guida completa per aggiungere 
 url: /it/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea forma di casella di testo in Java – Guida completa per aggiungere ombre
 
 Ti sei mai chiesto come **create text box shape** in Java e dargli un'ombra elegante? Non sei l'unico. Che tu stia generando report, creando volantini di marketing, o semplicemente giocando con lo stile dei documenti, una casella di testo con ombra può rendere il tuo output molto più professionale.
@@ -279,8 +275,3 @@ Abbiamo appena percorso un esempio completo, end‑to‑end, che ti mostra come
 ## Cosa dovresti imparare dopo?
 
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

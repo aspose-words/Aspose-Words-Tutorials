@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-headers-and-footers/create-header-footer/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Header Footer
 
 ## Introduction
@@ -197,15 +190,3 @@ You can find comprehensive documentation on the [Aspose.Words API documentation 
 ### Is there support available for Aspose.Words?
 
 Yes, Aspose offers support through their [support forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

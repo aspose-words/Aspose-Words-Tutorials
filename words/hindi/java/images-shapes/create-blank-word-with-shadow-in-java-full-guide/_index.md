@@ -22,10 +22,6 @@ title: जावा में छाया के साथ खाली शब�
 url: /hi/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank word with shadow in Java – Full guide
 
 क्या आपको कभी कोड से **blank word** फ़ाइलें बनानी पड़ी हैं और उन्हें थोड़ा अधिक आकर्षक बनाना था? आप अकेले नहीं हैं। कई रिपोर्टिंग या टेम्प्लेट‑जनरेशन प्रोजेक्ट्स में, पहला काम एक खाली Word दस्तावेज़ बनाना होता है, फिर उसमें एक शैडो वाला आकार जोड़कर उसे पॉलिश्ड लुक देना होता है।  
@@ -182,8 +178,3 @@ private static void applyShadow(Shape shape, java.awt.Color color,
 - **अन्य फ़ॉर्मेटिंग विकल्पों** जैसे लाइन स्टाइल, फ़िल कलर, या ग्रेडिएंट फ़िल्स को एक्सप्लोर करें—Aspose.Words इन सभी के लिए समृद्ध API प्रदान करता है।
 
 ब्लर रेडियस, ऑफ़सेट या रंगों को तब तक ट्यून करें जब तक शैडो आपके दस्तावेज़ की डिज़ाइन लैंग्वेज के लिए बिल्कुल सही न लगें। हैप्पी कोडिंग, और आपके जेनरेटेड Word फ़ाइलें हमेशा थोड़ा और पॉलिश्ड दिखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

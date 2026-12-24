@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการจัดรูปแบบเซลล์ตาราง
 
 ## การแนะนำ
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableC
 
 ### มีวิธีเพิ่มเส้นขอบให้กับเซลล์ตารางหรือไม่
 ใช่ คุณสามารถเพิ่มเส้นขอบให้กับเซลล์ตารางได้โดยการตั้งค่า `Borders` ทรัพย์สินของ `CellFormat` ระดับ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

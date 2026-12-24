@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントファイル形式の検出
 
 ## 導入
@@ -180,15 +174,3 @@ Aspose.Words は、DOC、DOCX、RTF、HTML、MHTML、ODT など、さまざま�
 
 ### Aspose.Words のドキュメントはどこにありますか?
 Aspose.Wordsのドキュメントは以下にあります。 [ここ](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

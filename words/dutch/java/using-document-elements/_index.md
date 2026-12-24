@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentelementen gebruiken
-
 
 Ben je een Java-ontwikkelaar die de kracht van Aspose.Words voor Java wil benutten voor je documentverwerking? Dan ben je hier aan het juiste adres. In dit artikel leggen we je uit hoe je documentelementen effectief kunt gebruiken met behulp van Aspose.Words voor Java-tutorials.
 
@@ -142,13 +135,3 @@ Leer hoe u placeholder-tekst instelt in een Word-inhoudsbesturingselement met C#
 ### [Hoe een gestructureerde documenttag te maken in Java met Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
 Leer hoe u een gestructureerde documenttag maakt in Java met Aspose.Words. Stapsgewijze handleiding voor documentstructurering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

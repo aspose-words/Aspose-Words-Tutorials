@@ -20,10 +20,6 @@ title: 恢复损坏的 Word 文档 – 完整的 Java 指南
 url: /zh/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 Word 文档 – 完整 Java 指南
 
 是否曾经盯着 **恢复损坏的 Word 文档** 发呆，想知道是否需要重新输入所有内容？你并不是唯一遇到这种情况的人。当写入操作被中断、硬盘出现故障，甚至电子邮件附件损坏时，*.docx* 文件会变得损坏。好消息是？你不必丢弃该文件。在本教程中，我们将演示一种使用 Aspose.Words for Java **打开损坏的 docx** 文件并 **恢复受损的 Word** 文档的实用方法。
@@ -177,8 +173,3 @@ Microsoft Word 也有内置的恢复模式，但无法脚本化。使用 Aspose.
 ![显示损坏的 Word 文档恢复流程的图示](/images/recover-broken-word-document.png "恢复损坏的 Word 文档")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

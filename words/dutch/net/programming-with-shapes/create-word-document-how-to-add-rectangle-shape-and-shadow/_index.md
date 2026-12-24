@@ -23,10 +23,6 @@ title: Word-document maken – Hoe een rechthoekvorm en schaduw toe te voegen
 url: /nl/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document maken – Hoe een rechthoekvorm en schaduw toe te voegen
 
 Altijd al een **create word document** programmatically nodig gehad en je afgevraagd waar je moet beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst proberen een .docx‑bestand te genereren dat aangepaste grafische elementen bevat. In deze tutorial lopen we het volledige proces door – hoe je een vorm toevoegt, specifiek een **add rectangle shape**, deze een stijlvolle **add shadow to shape** geeft, en uiteindelijk **save document as docx**.  
@@ -232,8 +228,3 @@ Als je klaar bent om verder te gaan, probeer dan de rechthoek te vervangen door 
 Heb je vragen over andere vorm‑typen of heb je hulp nodig bij het integreren hiervan in een ASP.NET Core‑service? Laat een reactie achter hieronder, en happy coding! 
 
 ![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

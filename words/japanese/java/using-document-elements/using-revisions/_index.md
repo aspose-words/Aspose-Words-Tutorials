@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java でリビジョンを使用する
-
 
 Java開発者で、ドキュメントを扱い、リビジョン管理を実装する必要がある場合、Aspose.Words for Javaは、リビジョン管理を効果的に行うための強力なツールセットを提供します。このチュートリアルでは、Aspose.Words for Javaのリビジョン機能の使い方を段階的に説明します。 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 ご質問や問題がある場合は、 [Aspose.Words for Java サポートフォーラム](https://forum。aspose.com/).
 
 今すぐ Aspose.Words for Java を使い始めて、ドキュメント管理プロセスを効率化しましょう。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

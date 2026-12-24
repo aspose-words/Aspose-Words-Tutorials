@@ -37,10 +37,6 @@ title: Rysowanie prostokąta w PDF przy użyciu Aspose.Words dla Pythona
 url: /pl/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie prostokąta w PDF przy użyciu Aspose.Words for Python
 
 Jeśli potrzebujesz **rysować prostokąt w PDF** pracując w Pythonie, ten przewodnik dostarczy Ci kompletne, gotowe do uruchomienia rozwiązanie. Zobaczysz dokładnie, jak **dodać cień do kształtu**, skonfigurować ten cień i w końcu **zapisać dokument jako PDF** do dystrybucji lub archiwizacji.
@@ -199,17 +195,10 @@ Następnie możesz zgłębić:
 
 Śmiało eksperymentuj z parametrami, aby dopasować je do swojej marki lub wytycznych projektowych. Miłego skryptowania PDF!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde z nich zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

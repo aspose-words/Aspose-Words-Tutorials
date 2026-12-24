@@ -36,10 +36,6 @@ title: Cómo crear un documento Word en blanco y agrupar formas en C#
 url: /es/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento Word en blanco y agrupar formas en C#
 
 Si necesitas **crear un documento Word en blanco** de forma programática, esta guía te muestra exactamente cómo hacerlo. Verás cómo **añadir una forma rectangular**, **insertar una forma de imagen** y **agrupar varias formas** para que se comporten como un solo objeto cuando **agregues una imagen a Word** más adelante.
@@ -225,13 +221,7 @@ class Program
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear forma de grupo en un documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insertar imagen en línea en un documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

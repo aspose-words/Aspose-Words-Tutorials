@@ -43,10 +43,6 @@ title: 使用 Aspose.Words 在 Java 中簽署 Word 文件 – 完整指南
 url: /zh-hant/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Java 中簽署 Word 文件 – 完整指南
 
 有沒有需要 **簽署 Word 文件**，卻不曉得該怎麼在 Java 裡完成？你並不孤單。在許多企業應用中，都必須證明文件的完整性，而以程式方式完成簽署可以省下大量手動操作的時間。
@@ -234,8 +230,3 @@ public class XadesEpesSignatureDemo {
 - [簽署 Word 文件](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Aspose.Words Java：完整的 Word 文件處理指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

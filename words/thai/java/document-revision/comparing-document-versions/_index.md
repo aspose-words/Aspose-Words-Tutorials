@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปรียบเทียบเวอร์ชันเอกสาร
 
 ## การแนะนำ
@@ -27,7 +21,6 @@
 2. Aspose.Words สำหรับ Java: ดาวน์โหลด [เวอร์ชันล่าสุดอยู่ที่นี่](https://releases-aspose.com/words/java/).  
 3. สภาพแวดล้อมการพัฒนาแบบบูรณาการ (IDE): ใช้ Java IDE ใดๆ ที่คุณต้องการ เช่น IntelliJ IDEA หรือ Eclipse
 4. ใบอนุญาต Aspose: คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อรับคุณสมบัติครบถ้วนหรือทดลองใช้งานฟรี
-
 
 ## แพ็คเกจนำเข้า
 
@@ -56,7 +49,6 @@ import java.util.Date;
 
 2. เปิดโปรเจ็กต์ของคุณใน IDE และตรวจสอบให้แน่ใจว่าไลบรารี Aspose.Words ถูกเพิ่มลงในคลาสพาธอย่างถูกต้อง
 
-
 ## ขั้นตอนที่ 2: โหลดเอกสาร Word
 
 ในการเปรียบเทียบเอกสาร Word สองฉบับ คุณจะต้องโหลดเอกสารเหล่านั้นลงในแอปพลิเคชันของคุณโดยใช้ `Document` ระดับ.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`:ตัวแปรนี้เก็บเส้นทางไปยังโฟลเดอร์ที่มีเอกสาร Word ของคุณ
 - `DocumentA.doc` และ `DocumentB.doc`:แทนที่ด้วยชื่อไฟล์จริงของคุณ
-
 
 ## ขั้นตอนที่ 3: เปรียบเทียบเอกสาร
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`:นับจำนวนการแก้ไข (ความแตกต่าง) ระหว่างเอกสาร
 - คอนโซลจะพิมพ์ว่าเอกสารเหมือนกันหรือไม่ขึ้นอยู่กับการนับ
 
-
 ## ขั้นตอนที่ 5: บันทึกเอกสารที่เปรียบเทียบ (ทางเลือก)
 
 หากคุณต้องการบันทึกเอกสารที่เปรียบเทียบกับการแก้ไข คุณก็สามารถทำได้อย่างง่ายดาย
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - การ `save` วิธีการเขียนการเปลี่ยนแปลงลงในไฟล์ใหม่โดยรักษาการแก้ไขไว้
-
 
 ## บทสรุป
 
@@ -129,14 +118,3 @@ docA.save(dataDir + "ComparedDocument.docx");
 
 ### อะไรจะเกิดขึ้นกับการจัดรูปแบบความแตกต่างระหว่างการเปรียบเทียบ?  
 Aspose.Words สามารถตรวจจับและทำเครื่องหมายการเปลี่ยนแปลงการจัดรูปแบบเป็นการแก้ไขได้ ขึ้นอยู่กับการตั้งค่าของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

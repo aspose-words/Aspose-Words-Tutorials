@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografa Docx con password
 
 ## Introduzione
@@ -100,15 +94,3 @@ Se dimentichi la password, non c'è modo di recuperare il documento crittografat
 ### Aspose.Words per .NET supporta la crittografia batch di più documenti?
 
 Sì, puoi scrivere uno script per scorrere più documenti e applicare la crittografia a ciascuno di essi seguendo gli stessi passaggi descritti in questo tutorial.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

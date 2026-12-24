@@ -22,10 +22,6 @@ title: Ustaw tryb odzyskiwania, aby przywrócić uszkodzony dokument Word
 url: /pl/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Jak odzyskać uszkodzony dokument Word przy użyciu Aspose.Words
 
 Czy kiedykolwiek próbowałeś otworzyć plik Word, który nagle odmawia załadowania? Możesz patrzeć na uszkodzony *.docx* i zastanawiać się, czy musisz zacząć od nowa. Dobra wiadomość? **set recovery mode** w Aspose.Words daje elegancki sposób na *load document with recovery* i zachowanie większości zawartości.
@@ -192,8 +188,3 @@ Omówiliśmy wszystko, co potrzebne, aby **set recovery mode** w Aspose.Words, o
 Gotowy na kolejny wyzwanie? Spróbuj połączyć **set recovery mode** z API **document cleaning** Aspose.Words — usuwanie ukrytych akapitów, naprawianie zepsutych hiperłączy lub nawet konwersję odzyskanego pliku do PDF w jednym kroku. Możliwości są nieograniczone, a Ty masz solidne podstawy do radzenia sobie z uszkodzonymi plikami Word.
 
 Miłego kodowania i niech Twoje dokumenty pozostaną zdrowe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

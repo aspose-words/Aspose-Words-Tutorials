@@ -35,10 +35,6 @@ title: Como explodir uma fatia em um gráfico do Word e personalizar sua aparên
 url: /pt/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como explodir fatia em um gráfico do Word e personalizar sua aparência
 
 Se você precisa **how to explode slice** em um gráfico do Word, este guia mostra exatamente como. Seja preparando uma apresentação de vendas ou um relatório financeiro, explodir uma fatia de gráfico de pizza ou ajustar o buraco de um gráfico de rosquinha pode fazer os dados mais importantes se destacarem. Nas seções a seguir, você também aprenderá como **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, e **customize pie chart word** documentos usando Aspose.Words for Java.
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Ocultar eixo do gráfico em um documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Inserir gráfico de bolhas em documento Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

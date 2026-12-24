@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中不受限制的可編輯區域
 
 ## 介紹
@@ -140,15 +134,3 @@ Aspose.Words 支援各種保護類型，如 AllowOnlyComments、AllowOnlyFormFie
 
 ### 如何申請 Aspose.Words 的授權？
 您可以透過從檔案或流載入來套用許可證。查看文件以了解詳細步驟。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

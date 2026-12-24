@@ -56,10 +56,6 @@ title: Резюмировать Word‑документ в C# – пошаго�
 url: /ru/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводка Word‑документа в C# – пошаговое руководство с использованием ИИ
 
 Если вам нужно **сводить содержимое Word‑документа** программно, это руководство покажет, как это сделать. Вы узнаете, как **загрузить файл docx**, вызвать **ai feature summarize** и получить **быструю сводку Word**, которую можно отобразить или сохранить.
@@ -288,8 +284,3 @@ dotnet run
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng số cho trục trong biểu đồ
 
 ## Giới thiệu
@@ -128,15 +122,3 @@ Có, Aspose.Words cho .NET tương thích với bất kỳ ngôn ngữ .NET nào
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Tài liệu chi tiết có sẵn trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

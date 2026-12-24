@@ -31,10 +31,6 @@ title: Registrare il callback di avviso in Java – Guida completa alla programm
 url: /it/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrare il Callback di Avviso in Java – Guida Completa alla Programmazione
 
 Hai mai dovuto **registrare un callback di avviso** in Java ma non sapevi come intercettare i problemi di font mancanti? Non sei solo. Quando i documenti dipendono da caratteri personalizzati, le sostituzioni silenziose dei font possono rovinare il layout, e l’unico modo affidabile per individuarle è ascoltare gli avvisi. In questa guida percorreremo una soluzione pratica che non solo **registra un callback di avviso**, ma anche **rileva i font mancanti** prima che interrompano silenziosamente il risultato.
@@ -238,8 +234,3 @@ Buona programmazione, e che i tuoi PDF vengano sempre renderizzati esattamente c
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

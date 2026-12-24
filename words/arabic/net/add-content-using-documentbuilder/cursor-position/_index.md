@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # موضع المؤشر في مستند Word
 
 ## مقدمة
@@ -145,15 +139,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words؟
 
 يمكنك العثور على وثائق شاملة لـ Aspose.Words لـ .NET [هنا](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

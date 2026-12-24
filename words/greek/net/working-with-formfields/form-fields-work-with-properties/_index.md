@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τα πεδία φόρμας λειτουργούν με ιδιότητες
 
 ## Εισαγωγή
@@ -130,14 +124,3 @@ doc.Save(dataDir + "ModifiedFormFields.docx");
 
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Words για .NET;
 Μπορείτε να βρείτε την πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

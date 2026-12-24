@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वामी दस्तावेज़
 
 ## परिचय
@@ -122,14 +116,3 @@ Console.WriteLine("Paragraph has a parent node: " + (para.ParentNode != null));
 
 ### यदि मैं किसी भिन्न दस्तावेज़ में नोड जोड़ूं तो क्या होगा?  
 एक नोड केवल एक दस्तावेज़ से संबंधित हो सकता है। यदि आप इसे किसी अन्य दस्तावेज़ में जोड़ने का प्रयास करते हैं, तो आपको नए दस्तावेज़ में एक नया नोड बनाना होगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

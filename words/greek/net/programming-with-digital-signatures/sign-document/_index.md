@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπογραφή εγγράφου Word
 
 ## Εισαγωγή
@@ -116,14 +110,3 @@ doc.Save(dataDir + "Document.Signed.docx");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Words για .NET;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/) και υποστήριξη [εδώ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

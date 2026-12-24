@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spis treści Generowanie
 
 ## Wstęp
@@ -42,7 +36,6 @@ Aby wygenerować dynamiczny spis treści w dokumencie Word, wykonaj poniższe cz
 
 Pierwszym krokiem jest utworzenie nowego dokumentu i użycie `DocumentBuilder` klasa, aby nią manipulować.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Krok 2: Wstaw spis treści
 
 Teraz wstawmy spis treści na początku dokumentu.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Krok 3: Dodaj nagłówki, aby wypełnić spis treści
 
 Aby uzupełnić spis treści, należy dodać akapity ze stylami nagłówków.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Aby zademonstrować poziomy spisu treści, należy zastosować zagnieżdżone nagłówki.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Aby wyświetlić najnowsze nagłówki, należy zaktualizować pole spisu treści.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Krok 6: Zapisz dokument
 
 Na koniec zapisz dokument w wybranym formacie.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Tak, spis treści pojawi się w pliku PDF, jeśli zapiszesz dokument w formacie 
 
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Sprawdź [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/) aby zobaczyć więcej przykładów i szczegółów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

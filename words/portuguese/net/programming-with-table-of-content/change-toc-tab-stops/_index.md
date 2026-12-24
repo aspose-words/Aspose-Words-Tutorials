@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar paradas de tabulação de sumário em documento do Word
 
 ## Introdução
@@ -129,14 +123,3 @@ Sim, você pode especificar diferentes alinhamentos e estilos de guia ao adicion
 
 ### Preciso de uma licença para usar o Aspose.Words para .NET?
 Sim, você precisa de uma licença válida para usar o Aspose.Words para .NET além do período de teste. Você pode obter uma [licença temporária](https://purchase.aspose.com/tempouary-license/) or [compre um](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

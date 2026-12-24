@@ -22,10 +22,6 @@ title: Cara Mengekspor LaTeX dari DOCX – Mengonversi ke TXT
 url: /id/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari DOCX – Konversi ke TXT
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari file Word *.docx* tanpa membuka dokumen secara manual? Anda tidak sendirian. Dalam banyak proyek kami perlu **mengonversi docx ke txt**, mengambil teks mentah, dan mempertahankan persamaan OfficeMath yang mengganggu sebagai LaTeX atau MathML yang bersih.  
@@ -190,8 +186,3 @@ Kami baru saja membahas **cara mengekspor LaTeX** dari file DOCX, mengubah dokum
 Siap untuk tantangan berikutnya? Coba ganti `OfficeMathExportMode.MathML` untuk menghasilkan MathML, atau gabungkan pendekatan ini dengan pemroses batch yang menelusuri seluruh folder file Word. Anda juga dapat mengalirkan `.txt` yang dihasilkan ke generator situs statis untuk basis pengetahuan yang dapat dicari.
 
 Jika Anda menemukan panduan ini berguna, beri bintang di GitHub, bagikan kepada rekan, atau tinggalkan komentar di bawah dengan tip Anda sendiri. Selamat coding, semoga ekspor LaTeX Anda selalu sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pdfsaveoptions ile Kelime İşlemeyi
 
 Aspose.Words for .NET eğitimleri, PdfSaveOptions ile Words Processing'in PDF kaydetme seçenekleriyle Words Processing'in çeşitli özellikleri ve teknikleri konusunda size yol gösterir. Bu eğitimler, düzen ayarlarını, yazı tiplerini, görüntüleri, meta verileri ve daha fazlasını değiştirerek Word'den PDF'ye dönüştürmeyi nasıl özelleştireceğinizi anlamanıza yardımcı olur.
@@ -76,10 +70,3 @@ Görüntü kalitesi seçeneklerini ayarlamayı, görüntüler için sıkıştır
 
 | [C#'ta DOCX'i PDF Olarak Kaydet – Tam Aspose.Words Kılavuzu](./save-docx-as-pdf-in-c-complete-aspose-words-guide/) | Aspose.Words for .NET kullanarak C# ile DOCX dosyalarını PDF'ye dönüştürmeyi adım adım öğrenin. |
 | [C#'ta PDF Seçeneklerini Ayarlama – Word'ü PDF'ye Dönüştürme](./how-to-set-pdf-options-in-c-convert-word-to-pdf/) | Aspose.Words for .NET kullanarak C# ile PDF seçeneklerini ayarlayıp Word belgelerini PDF'ye dönüştürmeyi öğrenin. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

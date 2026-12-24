@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern von Dokumenten im OOXML-Format in Aspose.Words für Java
-
 
 ## Einführung in das Speichern von Dokumenten im OOXML-Format in Aspose.Words für Java
 
@@ -185,14 +178,3 @@ Ja, Sie können benutzerdefinierte Eigenschaften für ein Dokument festlegen, be
 ### Was ist die Standardkomprimierungsstufe beim Speichern eines Dokuments im OOXML-Format?
 
 Die Standardkomprimierungsstufe beim Speichern eines Dokuments im OOXML-Format mit Aspose.Words für Java ist `NORMAL`Sie können die Komprimierungsstufe ändern auf `SUPER_FAST` oder `MAXIMUM` nach Bedarf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

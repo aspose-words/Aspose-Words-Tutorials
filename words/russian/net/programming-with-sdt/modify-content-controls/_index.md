@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить элементы управления содержимым
 
 ## Введение
@@ -148,7 +142,6 @@ SDT — это элементы в документах Word, которые п�
 
 Убедитесь, что SDT не скрыт и не защищен. Проверьте настройки документа и убедитесь, что ваш код правильно нацелен на тип SDT.
 
-
 ### Пример исходного кода для изменения элементов управления содержимым с помощью Aspose.Words для .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Вот и все! Вы успешно изменили различные типы элементов управления содержимым в документе Word с помощью Aspose.Words для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

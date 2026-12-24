@@ -86,23 +86,11 @@ og_description: Προσθέστε έναν δευτερεύοντα άξονα 
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε έναν δευτερεύοντα άξονα X σε ένα γράφημα γραμμής Word και να μορφοποιήσετε τις ετικέτες του ώστε να εμφανίζουν μονάδες σε χιλιάδες χρησιμοποιώντας το Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση Δευτερεύοντος Άξονα X και Ορισμός Μονάδων Εμφάνισης σε Χιλιάδες σε Γραφήματα Γραμμής Word χρησιμοποιώντας το Aspose.Words
 Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός εγγράφου Word που περιέχει ένα γράφημα γραμμής, στην προσθήκη ενός δευτερεύοντα άξονα X και στη ρύθμιση του άξονα ώστε να εμφανίζει τιμές σε χιλιάδες. Θα μάθετε επίσης πώς να εφαρμόζετε μια προσαρμοσμένη αριθμητική μορφή στις ετικέτες του δευτερεύοντος άξονα, δίνοντάς σας ακριβή έλεγχο του τρόπου παρουσίασης των δεδομένων. Ακολουθήστε τα βήματα για να βελτιώσετε την αναγνωσιμότητα των πολυάξονων γραφημάτων στις αναφορές Word σας.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: Όχι – ο κώδικας μορφής εφαρμόζεται μόνο σ�
 
 **Q: Τι συμβαίνει αν ξεχάσω να καθαρίσω τη σειρά demo με `lineChart.Series.Clear();`;**  
 A: Το γράφημα θα περιέχει τη προεπιλεγμένη σειρά demo επιπλέον των σειρών που προσθέτετε, κάτι που μπορεί να οδηγήσει σε επιπλέον γραμμές και ασυμφωνίες κατηγοριών· ο καθαρισμός της συλλογής εξασφαλίζει ότι εμφανίζονται μόνο τα δεδομένα που προορίζονται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

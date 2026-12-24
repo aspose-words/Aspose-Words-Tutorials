@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取表格周围文本之间的距离
 
 ## 介绍
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### Aspose.Words 支持的文档类型有任何限制吗？
 Aspose.Words 支持多种文档格式，包括 DOCX、DOC、PDF、HTML 等。查看 [文档](https://reference.aspose.com/words/net/) 以获取受支持格式的完整列表。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: C# और DocumentBuilder का उपयोग करके Word मे
 url: /hi/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में C# और DocumentBuilder के साथ शैप्स को समूहित कैसे करें
 
 यदि आपको C# एप्लिकेशन से Word में **शैप्स को समूहित** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाएगा कि इसे कैसे किया जाए। आप देखेंगे कि *रेक्टैंगल शैप कैसे डालें*, कई ड्रॉइंग को एक समूह में कैसे मिलाएँ, और अंत में **एक खाली Word फ़ाइल बनाएँ** जिसमें समूहित ऑब्जेक्ट्स हों।
@@ -290,8 +286,3 @@ static Document CreateBlankWordFile()
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में ग्रुप शैप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

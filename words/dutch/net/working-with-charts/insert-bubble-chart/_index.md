@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een bellendiagram invoegen in Word met Aspose.Words
 
 Voeg eenvoudig een bellendiagram toe aan uw Word-document met Aspose.Words voor .NET! Deze handleiding begeleidt u bij het maken van een nieuw document, het invoegen van een bellendiagram, het toevoegen van gegevensreeksen met X-, Y- en groottewaarden en het opslaan van het document. Met Aspose.Words is het programmatisch verwerken van Word-documenten nog nooit zo eenvoudig geweest.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 1. Download Aspose.Words voor .NET  
@@ -46,12 +34,3 @@ Voeg eenvoudig een bellendiagram toe aan uw Word-document met Aspose.Words voor 
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

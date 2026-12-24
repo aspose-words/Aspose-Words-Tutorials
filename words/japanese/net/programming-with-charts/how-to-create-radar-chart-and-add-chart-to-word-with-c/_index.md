@@ -32,10 +32,6 @@ title: C#でレーダーチャートを作成し、Wordにチャートを追加�
 url: /ja/net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でレーダーチャートを作成し、Wordにチャートを追加する方法
 
 Word ファイル内に **レーダーチャートを作成** したい場合は、このガイドが全工程を案内します。**空白の Word ドキュメントを生成**し、レーダーチャートを挿入し、**チャートのサイズを Word で設定**し、軸の目盛りを有効化する方法を数行の C# コードで学びます。
@@ -203,8 +199,3 @@ namespace RadarChartDemo
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Aspose.Words for Java를 사용하여 Word 차트에 그림자 설정하�
 url: /ko/java/document-styling/how-to-set-shadow-on-a-word-chart-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 Word 차트에 그림자 설정하는 방법
 
 Word 차트에 그림자를 설정하는 방법을 빠르게 알아야 한다면, 이 가이드는 Aspose.Words for Java를 사용한 정확한 단계들을 보여줍니다. **Word 문서 로드** 방법, 첫 번째 차트를 가져오는 방법, 그리고 그림자 효과와 사용자 정의 테두리를 적용하는 방법을 배울 수 있습니다.
@@ -228,8 +224,3 @@ for (Shape shape : charts) {
 - [Aspose.Words for Java를 사용하여 컬럼 차트 만들기](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

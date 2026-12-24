@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce a manipulace s obsahem
 
 ## Úvod do extrakce a manipulace s obsahem v Aspose.Words – tutoriály
@@ -48,13 +42,3 @@ Naučte se pokročilé techniky hledání a nahrazování v dokumentech Wordu po
 Naučte se, jak efektivně odstraňovat a upravovat obsah v dokumentech Wordu pomocí Aspose.Words pro Python. Podrobný návod s příklady zdrojového kódu.
 ### [Jak nastavit zpětné volání pro export obrázků z DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Naučte se nastavit callback pro export obrázků při převodu DOCX pomocí Aspose.Words pro Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

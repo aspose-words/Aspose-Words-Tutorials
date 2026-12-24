@@ -43,10 +43,6 @@ title: Buat dokumen yang mematuhi PDF/UA – Panduan Java Lengkap
 url: /id/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # buat dokumen yang mematuhi pdf/ua – Panduan Java Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create pdf/ua compliant document** tanpa harus menyelam ke dalam dokumentasi API yang tak berujung? Anda bukan satu‑satunya. Banyak pengembang menemui kebuntuan ketika mereka membutuhkan PDF yang tidak hanya tampak bagus, tetapi juga memenuhi standar aksesibilitas ketat PDF/UA‑1.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

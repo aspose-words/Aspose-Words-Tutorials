@@ -7,12 +7,6 @@
 "weight": 1630
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con Imagesaveoptions
 
 tutorial di Aspose.Words per .NET sull'elaborazione di testi con ImageSaveOptions ti aiuteranno a padroneggiare le funzionalità avanzate di manipolazione delle immagini nei tuoi documenti Word. Questi tutorial passo passo ti guideranno nell'utilizzo delle opzioni di salvataggio delle immagini, tra cui la compressione, la scelta del formato, l'impostazione della qualità e altro ancora. Imparerai a personalizzare l'elaborazione delle immagini durante la generazione o la conversione di documenti, ottenendo un controllo preciso sull'aspetto e le dimensioni delle immagini nei tuoi file Word.
@@ -31,13 +25,3 @@ tutorial trattano anche i concetti base della manipolazione delle immagini, tra 
 | [Crea una griglia PNG da documento Word – Guida passo‑passo](./create-png-grid-from-word-document-step-by-step-guide/) | Scopri come generare una griglia di immagini PNG da un documento Word usando Aspose.Words per .NET, passo dopo passo. |
 | [Come impostare la risoluzione durante la conversione da Word a PNG – Guida completa](./how-to-set-resolution-when-converting-word-to-png-complete-g/) | Scopri come impostare la risoluzione per la conversione di documenti Word in PNG usando Aspose.Words per .NET con esempi passo passo. |
 | [Converti docx in png – Guida completa passo‑per‑passo](./convert-docx-to-png-complete-step-by-step-guide/) | Scopri come convertire file DOCX in PNG con Aspose.Words per .NET, passo dopo passo, includendo impostazioni di qualità e DPI. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

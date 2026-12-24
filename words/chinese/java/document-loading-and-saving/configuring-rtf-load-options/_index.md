@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/configuring-rtf-load-options/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中配置 RTF 加载选项
 
 ## Aspose.Words for Java 中配置 RTF 加载选项简介
@@ -134,11 +128,3 @@ A: 实例化 `License` 并在使用任何 API 方法前调用 `setLicense("Aspos
 **最后更新：** 2026-02-22  
 **测试环境：** Aspose.Words 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

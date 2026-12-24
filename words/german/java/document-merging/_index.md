@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenführen von Dokumenten
-
 
 Die Dokumentzusammenführung ist ein wichtiger Aspekt der Text- und Dokumentverarbeitung und ermöglicht es Benutzern, mehrere Dokumente zu einer einzigen, einheitlichen Datei zusammenzufassen. Aspose.Words für Java ist eine leistungsstarke und vielseitige Bibliothek, die die nahtlose Dokumentzusammenführung in Java-Anwendungen ermöglicht. In diesem Artikel vertiefen wir uns in die Grundlagen der Dokumentzusammenführung und untersuchen, wie Aspose.Words den Prozess für Java-Entwickler vereinfacht.
 
@@ -42,13 +35,3 @@ Erfahren Sie, wie Sie Dokumente mit Aspose.Words für Java zusammenfügen und an
 Erfahren Sie, wie Sie Dokumente mit Aspose.Words in Java auf Unterschiede prüfen. Unsere Schritt-für-Schritt-Anleitung sorgt für präzises Dokumentenmanagement.
 ### [Zusammenführen von Dokumenten mit DocumentBuilder](./merging-documents-documentbuilder/)
 Erfahren Sie, wie Sie Word-Dokumente mit Aspose.Words für Java bearbeiten. Erstellen, bearbeiten, zusammenführen und konvertieren Sie Dokumente programmgesteuert in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

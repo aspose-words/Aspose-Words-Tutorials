@@ -45,10 +45,6 @@ title: Tạo tài liệu Word trống bằng nút lệnh – hướng dẫn từ
 url: /vi/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống với nút lệnh – hướng dẫn từng bước
 
 Nếu bạn cần **tạo tài liệu Word trống** có chứa một nút tương tác, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.Words for .NET. Bạn sẽ học cách **chèn nút lệnh**, điều chỉnh giao diện của nó và làm cho nó có thể nhấp – tất cả chỉ trong vài dòng C#.
@@ -223,16 +219,9 @@ Bạn đã biết cách **tạo tài liệu Word trống**, **chèn nút lệnh*
 
 Happy coding, and enjoy building richer Word documents with interactive controls!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

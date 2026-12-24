@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 스타일 및 서식을 사용한 단어 처리
 
 Aspose.Words for .NET의 표 스타일 및 서식을 활용한 워드 프로세싱 튜토리얼은 Word 문서에서 표를 효과적으로 조작하고 서식을 지정하려는 개발자에게 유용한 자료를 제공합니다. 이 튜토리얼에서는 표 스타일 생성, 수정 및 삭제 등 표 스타일의 기본 개념을 다룹니다. 또한 표에 미리 정의된 스타일과 사용자 지정 스타일을 적용하는 방법, 그리고 셀, 테두리 및 기타 표 요소의 서식을 지정하는 방법도 설명합니다.
@@ -40,14 +34,3 @@ Aspose.Words for .NET의 표 스타일 및 서식을 활용한 워드 프로세�
 | [조건부 서식 정의](./define-conditional-formatting/) | Aspose.Words for .NET을 사용하여 Word 문서에 조건부 서식을 정의하는 방법을 알아보세요. 가이드를 통해 문서의 시각적인 매력과 가독성을 높여 보세요. |
 | [표 셀 서식 설정](./set-table-cell-formatting/) | Aspose.Words for .NET을 사용하여 전문적인 표 셀 서식으로 Word 문서를 더욱 멋지게 만들어 보세요. 이 단계별 가이드는 작업을 간소화해 줍니다. |
 | [표 행 서식 설정](./set-table-row-formatting/) | Aspose.Words for .NET을 사용하여 Word 문서에서 표 행 서식을 설정하는 방법을 가이드를 통해 알아보세요. 보기 좋고 전문적인 문서를 만드는 데 적합합니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

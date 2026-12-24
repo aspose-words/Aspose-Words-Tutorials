@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विभाजन
-
 
 दस्तावेज़ विभाजन वर्ड प्रोसेसिंग और दस्तावेज़ प्रसंस्करण का एक महत्वपूर्ण पहलू है, जो उपयोगकर्ताओं को बड़े दस्तावेज़ों को छोटे, प्रबंधनीय भागों में तोड़ने में सक्षम बनाता है। Aspose.Words for Java दस्तावेज़ विभाजन पर व्यापक ट्यूटोरियल प्रदान करता है, जो डेवलपर्स को विशिष्ट मानदंडों के आधार पर दस्तावेज़ों को कुशलतापूर्वक विभाजित करने में सक्षम बनाता है।
 
@@ -43,13 +36,3 @@ Java के लिए Aspose.Words का उपयोग करके दस्
 जावा के लिए Aspose.Words का उपयोग करके पृष्ठों द्वारा दस्तावेज़ सामग्री को निकालना सीखें। स्रोत कोड के साथ यह चरण-दर-चरण मार्गदर्शिका आपको कुछ ही समय में विशेषज्ञ बना देगी।
 ### [दस्तावेज़ विभाजन और निष्कर्षण तकनीक](./document-splitting-extraction-techniques/)
 Aspose.Words for Java का उपयोग करके दस्तावेज़ विभाजन और निष्कर्षण सीखें। कुशल हेरफेर के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका। Aspose की शक्ति को अनलॉक करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

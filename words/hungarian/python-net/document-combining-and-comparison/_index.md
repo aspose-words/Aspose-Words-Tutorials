@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése és összehasonlítása
 
 ## Bevezetés a dokumentumok kombinálásába és összehasonlításába az Aspose.Words segítségével
@@ -48,13 +42,3 @@ Készíts könnyen olvasható tartalomjegyzéket az Aspose.Words Pythonhoz kész
 Biztosítsa dokumentumait fejlett védelemmel az Aspose.Words for Python segítségével. Ismerje meg, hogyan adhat hozzá jelszavakat, titkosíthat tartalmat, alkalmazhat digitális aláírásokat és sok mást.
 ### [Digitális aláírások és hitelesség kezelése](./manage-digital-signatures/)
 Tanulja meg, hogyan kezelheti a digitális aláírásokat és biztosíthatja a dokumentumok hitelességét az Aspose.Words for Python használatával. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

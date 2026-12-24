@@ -24,10 +24,6 @@ title: Rij verbergen in tabel met C# – Eenvoudige gids voor het verwijderen va
 url: /nl/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij verbergen in tabel – Complete C# Tutorial
 
 Heb je ooit **rij verbergen in tabel** nodig gehad bij het programmatisch genereren van een Word‑document? Je bent niet de enige—ontwikkelaars vragen constant *hoe een rij te verbergen* zonder de lay-out te breken. Het goede nieuws? Met een paar regels C# en de krachtige Aspose.Words‑bibliotheek kun je een rij verbergen, waardoor deze effectief uit de uiteindelijke output wordt verwijderd, en houd je code schoon.
@@ -203,8 +199,3 @@ We hebben zojuist **hoe een rij te verbergen** in een Word‑tabel met C# behand
 Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met conditionele logica—rijen verbergen op basis van gebruikersinvoer, of dynamische rapporten genereren waarbij bepaalde secties automatisch verdwijnen. Je kunt ook **rij verbergen in Word** verkennen voor kopteksten, voetteksten of zelfs volledige secties.
 
 Heb je vragen over *rij verbergen c#* of heb je hulp nodig bij het integreren hiervan in een grotere workflow? Laat een reactie achter hieronder of bekijk onze gerelateerde tutorials over **tabellen manipuleren in Word met Aspose.Words**. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

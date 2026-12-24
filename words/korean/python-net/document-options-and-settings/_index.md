@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 옵션 및 설정
-
 
 ## Aspose.Words 튜토리얼의 문서 옵션 및 설정 소개
 
@@ -74,13 +67,3 @@ Aspose.Words for Python을 사용하여 손상된 Word 문서를 복구 모드�
 
 ### [Python과 Aspose.Words를 사용하여 손상된 docx 파일 복구 방법](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Aspose.Words를 사용하여 Python에서 손상된 docx 파일을 복구하는 방법을 배웁니다. 이 가이드는 손상된 워드 파일을 복구하고 복구 옵션으로 워드 문서를 로드하는 방법도 보여줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

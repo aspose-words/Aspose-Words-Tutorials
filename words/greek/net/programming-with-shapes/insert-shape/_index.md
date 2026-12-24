@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχήματος
 
 ## Εισαγωγή
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithShapes.InsertShape.docx", saveOptions);
 
 ### Μπορώ να ομαδοποιήσω πολλά σχήματα μαζί;
 Ναι, το Aspose.Words για .NET σάς επιτρέπει να ομαδοποιείτε σχήματα χρησιμοποιώντας το `GroupShape` τάξη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Hoe docx naar het Frans te vertalen met Aspose.Words AI
 url: /nl/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx naar Frans vertalen met Aspose.Words AI
 
 Als je **docx naar Frans wilt vertalen**, toont deze tutorial een complete, kant‑klaar oplossing. Je ziet hoe je een Word‑document vertaalt, Engels naar Frans converteert, en het volledige document vertaalt in slechts een paar regels C#‑code.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DOCX naar Frans vertalen en documentvertaling automatiseren](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Maak een leeg Word‑document en vertaal het naar Frans](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Hoe docx naar Frans vertalen met AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

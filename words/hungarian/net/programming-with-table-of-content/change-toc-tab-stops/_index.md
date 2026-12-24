@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék tabulátormegállításainak módosítása Word dokumentumban
 
 ## Bevezetés
@@ -129,14 +123,3 @@ Igen, új tabulátor hozzáadásakor megadhat különböző igazításokat és v
 
 ### Szükségem van licencre az Aspose.Words for .NET használatához?
 Igen, érvényes licencre van szüksége az Aspose.Words for .NET használatához a próbaidőszakon túl. Szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/tempvagyary-license/) or [vegyél egyet](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

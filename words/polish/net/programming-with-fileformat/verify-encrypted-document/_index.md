@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zweryfikuj zaszyfrowany dokument Word
 
 ## Weryfikacja zaszyfrowanego dokumentu Word przy użyciu Aspose.Words dla .NET
@@ -82,14 +76,3 @@ Tak, możesz pobrać bezpłatną wersję próbną z [Tutaj](https://releases.asp
 
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Pełną dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Words dla .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

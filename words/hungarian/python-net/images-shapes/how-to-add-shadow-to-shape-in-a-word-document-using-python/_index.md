@@ -36,10 +36,6 @@ title: Hogyan adjunk árnyékot egy alakzathoz egy Word-dokumentumban Python has
 url: /hu/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk árnyékot alakzatnak egy Word dokumentumban Python segítségével
 
 Ha **árnyékot kell adni egy alakzathoz** egy Word dokumentumban, ez az útmutató egy teljes, futtatható megoldást mutat be. Megmutatjuk, hogyan hozhatsz létre egy Word fájlt, hogyan szúrj be egy téglalap alakzatot, és hogyan alkalmazz 30 %-os átlátszó árnyékot – mindezt az Aspose.Words for Python könyvtárral.
@@ -197,8 +193,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozz létre téglalap alakzatot egy Word dokumentumban Python segítségével](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

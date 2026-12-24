@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unione di documenti
-
 
 L'unione di documenti è un aspetto cruciale dell'elaborazione di testi e documenti, poiché consente agli utenti di combinare più documenti in un unico file unificato. Aspose.Words per Java è una libreria potente e versatile che facilita l'unione di documenti senza soluzione di continuità nelle applicazioni Java. In questo articolo, approfondiremo i fondamenti dell'unione di documenti e scopriremo come Aspose.Words semplifichi il processo per gli sviluppatori Java.
 
@@ -42,13 +35,3 @@ Scopri come unire e aggiungere documenti utilizzando Aspose.Words per Java. Guid
 Scopri come confrontare i documenti per individuare le differenze utilizzando Aspose.Words in Java. La nostra guida passo passo garantisce una gestione accurata dei documenti.
 ### [Unire documenti con DocumentBuilder](./merging-documents-documentbuilder/)
 Scopri come manipolare i documenti Word con Aspose.Words per Java. Crea, modifica, unisci e converti documenti programmaticamente in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

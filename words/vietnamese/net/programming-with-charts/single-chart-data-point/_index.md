@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh một điểm dữ liệu biểu đồ đơn lẻ trong biểu đồ
 
 ## Giới thiệu
@@ -149,14 +143,3 @@ Mặc dù Aspose.Words không hỗ trợ sử dụng hình ảnh trực tiếp l
 ### Có thể tạo hiệu ứng động cho các điểm dữ liệu trong biểu đồ không?
 
 Aspose.Words for .NET không hỗ trợ hoạt ảnh cho các điểm dữ liệu biểu đồ. Tuy nhiên, bạn có thể tạo biểu đồ hoạt ảnh bằng các công cụ khác và nhúng chúng vào tài liệu Word của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل تضمين النص بدون منشئ المستندات
 
 ## مقدمة
@@ -119,14 +113,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Words لـ .NET؟  
 يمكنك الحصول على نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

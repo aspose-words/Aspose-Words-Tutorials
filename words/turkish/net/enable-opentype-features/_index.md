@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenType özelliklerini etkinleştir
 
 Aspose.Words for .NET ile Word belgelerinizde OpenType özelliklerini nasıl etkinleştireceğinizi öğrenin. Bu ayrıntılı eğitim, bağlar, stilistik alternatifler, bağlamsal ikameler ve daha fazlası gibi OpenType özelliklerini adım adım kullanmanızı sağlar. Word belgelerinizin tipografisini ve görünümünü iyileştirmek için bu özellikleri nasıl etkinleştireceğinizi öğrenin.
@@ -21,13 +15,3 @@ Aspose.Words for .NET ile Word belgelerinizde OpenType özelliklerini nasıl etk
 | Başlık | Açıklama |
 | --- | --- |
 | [Açık Tip Özellikleri](./open-type-features/) | Bu ayrıntılı, adım adım kılavuzla Aspose.Words for .NET'i kullanarak Word belgelerinde OpenType özelliklerinin nasıl etkinleştirileceğini öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

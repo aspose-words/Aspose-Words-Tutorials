@@ -52,10 +52,6 @@ title: Word dokumentum összefoglalása OpenAI API-val C#-ban
 url: /hu/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum összefoglalása az OpenAI API-val C#-ban
 
 Ha programozott módon szeretnéd **összefoglalni a Word dokumentumot** tartalmát, ez az útmutató pontosan megmutatja, hogyan. A Word fájl C#-ban történő betöltésével és az OpenAI szolgáltatás meghívásával néhány másodperc alatt generálhatsz tömör összefoglalókat. A megoldás az hivatalos OpenAI API-val és a népszerű GroupDocs Viewer SDK-val működik, így megbízható eredményeket kapsz anélkül, hogy saját nyelvi modellt kellene építened.
@@ -264,8 +260,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan összefoglaljunk Word dokumentumot AI szolgáltatókkal C#-ban](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Word dokumentum összefoglalása C#‑ban – lépésről‑lépésre útmutató AI használatával](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

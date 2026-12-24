@@ -49,10 +49,6 @@ title: Como estilizar notas de rodapé em Java usando Aspose.Words
 url: /pt/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como estilizar notas de rodapé em Java usando Aspose.Words
 
 Se você precisar estilizar notas de rodapé em um documento Word usando Java, este guia mostra **como estilizar notas de rodapé** com Aspose.Words. Você aprenderá como alterar o separador de nota de rodapé, editar a formatação do separador de nota de rodapé e salvar o documento modificado em algumas etapas claras.
@@ -241,8 +237,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como salvar documento como PDF com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Como alterar bordas de células em tabelas – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Como adicionar marca d'água – Conversão e exportação de documentos com Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

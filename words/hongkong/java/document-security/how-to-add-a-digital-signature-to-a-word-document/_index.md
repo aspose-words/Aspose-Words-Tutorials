@@ -55,10 +55,6 @@ title: 如何在 Word 文件中加入數位簽署
 url: /zh-hant/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 文件中加入數位簽章
 
 如果您需要在合約、報告或任何正式文件中加入數位簽章，本指南將一步步帶您完成整個流程。您將學會如何使用憑證簽署 Word 檔案、設定 XAdES‑EPES 選項，並在不離開 Java 專案的情況下儲存已簽署的文件。
@@ -205,8 +201,3 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에서 XY 축 속성 정의
 
 ## 소개
@@ -135,15 +129,3 @@ Aspose.Words for .NET을 다음에서 다운로드할 수 있습니다. [여기]
 
 ### 더 많은 튜토리얼과 문서는 어디에서 찾을 수 있나요?
 더 많은 튜토리얼과 자세한 문서는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

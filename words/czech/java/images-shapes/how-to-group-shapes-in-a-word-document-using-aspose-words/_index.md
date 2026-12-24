@@ -59,10 +59,6 @@ title: Jak seskupit tvary ve Word dokumentu pomocí Aspose.Words
 url: /cs/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary v dokumentu Word pomocí Aspose.Words
 
 Pokud potřebujete **jak seskupit tvary** v souboru Word, tento tutoriál ukazuje kompletní řešení v Javě. Uvidíte, jak **nastavit velikost tvaru**, **vložit obrázek do dokumentu**, **přidat obrázek do skupiny** a **vytvořit obdélníkový tvar** — vše s jasnými vysvětleními a spustitelným ukázkovým kódem.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Používání tvarů dokumentu v Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

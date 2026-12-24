@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan dan Mendahului Konten dalam Dokumen Word
 
 Aspose.Words untuk .NET adalah pustaka yang hebat untuk membuat, memanipulasi, dan mengubah dokumen Word dalam aplikasi .NET. Contoh ini menunjukkan cara menambahkan dan mengawali konten dari satu bagian ke bagian lain dalam dokumen Word. Dengan menggunakan API yang sederhana dan intuitif, Anda dapat memanipulasi bagian, menggabungkan konten, dan melakukan tugas pengeditan dokumen tingkat lanjut dengan mudah. Baik Anda sedang membangun alur kerja otomatisasi atau editor dokumen kustom, Aspose.Words menyederhanakan proses pengembangan Anda.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-sections/append-section-content" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 
 Untuk menggunakan Aspose.Words untuk .NET, ikuti langkah-langkah berikut:  
@@ -51,16 +39,6 @@ Untuk menggunakan Aspose.Words untuk .NET, ikuti langkah-langkah berikut:
      ```  
    - Untuk evaluasi atau pengujian, Anda dapat meminta [lisensi sementara gratis](https://purchase.aspose.com/temporary-license/).  
 
-
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj układ strony
 
 ## Wstęp
@@ -115,7 +109,6 @@ Ta ostateczna operacja zapisu spowoduje uwzględnienie wprowadzonych zmian i zas
 
 Aktualizowanie układów stron w dokumentach Word za pomocą Aspose.Words for .NET to skuteczny sposób na zapewnienie, że dokumenty wyglądają dokładnie tak, jak chcesz. Wykonując te kroki, możesz załadować dokument, zastosować modyfikacje, zaktualizować układ i zapisać zmiany bezproblemowo. Niezależnie od tego, czy dostosowujesz czcionki, zmieniasz orientację, czy modyfikujesz marginesy, ten proces pomaga zachować integralność wizualną dokumentów.
 
-
 ## Najczęściej zadawane pytania
 
 ### Do czego służy Aspose.Words dla .NET?  
@@ -132,14 +125,3 @@ Aspose oferuje bezpłatną wersję próbną biblioteki, którą możesz pobrać 
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words dla .NET?  
 Możesz uzyskać wsparcie poprzez [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

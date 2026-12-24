@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaakceptuj poprawki
 
 ## Wstęp
@@ -155,14 +149,3 @@ Tak, możesz odrzucić konkretne poprawki, przechodząc do nich i używając `Re
 ### Gdzie mogę pobrać Aspose.Words dla .NET?
 
 Aspose.Words dla .NET można pobrać ze strony [link do pobrania](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

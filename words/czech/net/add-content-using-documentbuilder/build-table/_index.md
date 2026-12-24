@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit tabulku v dokumentu Word
 
 ## Zavedení
@@ -143,14 +137,3 @@ Kromě vytváření tabulek umožňuje Aspose.Words pracovat s textem, obrázky,
 
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 Pokud potřebujete podporu, podívejte se na [Fórum Aspose.Words](https://forum.aspose.com/c/words/8) kde můžete klást otázky a získat pomoc od komunity a vývojářů Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose docx'ten markdown'a – Dönüştürme ve Görüntüleri Çıkarma
 url: /tr/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Dönüştürme ve Görüntü Çıkarma İçin Tam Kılavuz
 
 Hiç **aspose docx to markdown** yaparken gömülü resimleri kaybetmek zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok geliştirici, raporların içinde grafikler veya ekran görüntüleri olduğunda Word raporlarını hafif markdown dosyalarına dönüştürürken sorun yaşar. Bu öğreticide, **docx'ten görüntüleri çıkaran**, markdown dosyasını kaydeden ve her ayarın neden önemli olduğunu açıklayan pratik, uçtan uca bir çözümü adım adım inceleyeceğiz.
@@ -269,9 +265,3 @@ Herhangi bir sorunla karşılaşırsanız, yorum bırakmaktan veya Aspose foruml
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir. Her biri adım adım açıklamalarla API özelliklerini daha iyi kavramanızı ve projelerinizde alternatif uygulama yaklaşımları denemenizi sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

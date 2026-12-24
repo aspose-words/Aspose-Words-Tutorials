@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección de documentos en Aspose.Words para Java
-
 
 ## Introducción a la protección de documentos
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 El `getProtectionType` El método devuelve un entero que representa el tipo de protección aplicado al documento.
 
-
 ## Conclusión
 
 En este artículo, exploramos cómo proteger documentos de Word con Aspose.Words para Java. Aprendimos a establecer una contraseña para restringir el acceso, eliminar la protección y comprobar el tipo de protección. La seguridad de los documentos es esencial, y con Aspose.Words para Java, puede garantizar la confidencialidad de su información.
@@ -79,14 +71,3 @@ Sí, puede proteger secciones específicas de un documento aplicando protección
 ### ¿Es posible proteger documentos en otros formatos como PDF o HTML?
 
 Aspose.Words para Java se ocupa principalmente de documentos de Word, pero puede convertir sus documentos a otros formatos como PDF o HTML y luego aplicar protección si es necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

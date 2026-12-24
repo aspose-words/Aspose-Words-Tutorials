@@ -20,10 +20,6 @@ title: 如何使用 Aspose.Words 恢复 docx – 启用恢复模式
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 恢复 DOCX 文件 – 启用恢复模式
 
 是否曾经想过 **如何恢复 docx** 当文件无法打开时该怎么办？也许你收到的客户报告会导致查看器崩溃，亦或是网络故障导致 Word 文档只写了一半。在这种情况下，你最不想做的就是手动重新构建页面——还有更好的办法。
@@ -202,8 +198,3 @@ public class RecoveryModeDemo {
 现在你已经掌握 **如何启用恢复模式**，可以将此逻辑集成到任何文档处理流水线中——无论是自动化的邮件附件扫描、批量迁移工具，还是面向用户的上传服务。后续可以进一步探索 `RecoveryWarning` 细节，或将示例扩展至 PDF 与其他 Office 格式。
 
 还有其他疑问吗？欢迎留言、实验代码，祝你恢复顺利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

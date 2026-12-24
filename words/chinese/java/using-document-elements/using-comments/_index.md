@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用注释
-
 
 在文档处理领域，为文档添加注释是一项必不可少的功能。它允许协作、反馈和对内容进行注释。Aspose.Words for Java 提供了一个强大且多功能的 API 来处理文档，在本分步教程中，我们将探索如何在 Aspose.Words for Java 中使用注释。
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. 结论
 在本教程中，我们学习了如何在 Aspose.Words for Java 中使用注释。现在，您可以创建带有解释和注解的动态文档，从而增强协作并提高文档清晰度。
 
@@ -96,15 +88,3 @@ Aspose.Words for Java 允许您添加不同长度的注释，以容纳广泛的�
 ### 5. 在哪里可以访问 Aspose.Words for Java？
 
 现在您已经全面了解了如何在 Aspose.Words for Java 中使用注释，您可以轻松开始创建动态且信息丰富的文档。祝您编码愉快！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

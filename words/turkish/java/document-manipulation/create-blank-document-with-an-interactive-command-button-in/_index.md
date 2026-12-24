@@ -52,10 +52,6 @@ title: Java kullanarak Word'de etkileşimli bir komut düğmesiyle boş belge ol
 url: /tr/java/document-manipulation/create-blank-document-with-an-interactive-command-button-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Word'de etkileşimli bir komut düğmesiyle boş belge oluşturma
 
 Eğer tıklanabilir bir düğme içeren **boş belge oluşturma** ihtiyacınız varsa, bu kılavuz size Aspose.Words for Java ile bunu tam olarak nasıl yapacağınızı gösterir. Etkileşimli bir form oluşturmayı, bir ActiveX düğmesi eklemeyi ve sonunda Word dosyasını kaydetmeyi öğreneceksiniz — birkaç özlü adımda.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word Belgesinde VBA Projesi Oluşturma](/words/english/net/working-with-vba-macros/create-vba-project/)
 - [Yeni Word Belgesi Oluşturma](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

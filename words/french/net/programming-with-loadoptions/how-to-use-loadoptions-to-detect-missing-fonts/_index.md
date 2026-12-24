@@ -59,10 +59,6 @@ title: Comment utiliser LoadOptions pour détecter les polices manquantes
 url: /fr/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser LoadOptions pour détecter les polices manquantes
 
 Vous êtes-vous déjà demandé **comment utiliser LoadOptions** lors du chargement d’un document Word avec Aspose.Words ? Dans ce tutoriel, nous vous montrerons exactement **comment utiliser LoadOptions** pour **détecter les polices manquantes** et les gérer de façon élégante. Que vous construisiez un service de conversion de documents ou un moteur de reporting, les polices manquantes peuvent provoquer des surprises de mise en page, il est donc indispensable de les repérer tôt.
@@ -270,8 +266,3 @@ Document loaded successfully.
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

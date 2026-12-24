@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek mappa beállítása
 
 ## Bevezetés
@@ -121,15 +115,3 @@ A próbaverziónak vannak bizonyos korlátozásai, például vízjelek a kimenet
 ### Hol találok további példákat és dokumentációt az Aspose.Words-höz?
 
 Részletes dokumentációt és példákat talál a következő címen: [Aspose weboldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

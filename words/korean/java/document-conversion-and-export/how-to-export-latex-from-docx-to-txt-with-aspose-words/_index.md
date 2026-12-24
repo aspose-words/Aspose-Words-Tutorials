@@ -47,10 +47,6 @@ title: Aspose.Words를 사용하여 DOCX에서 TXT로 LaTeX 내보내는 방법
 url: /ko/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 LaTeX를 TXT로 내보내는 방법 (Aspise.Words 사용)
 
 워드 문서에서 아름다운 수식을 잃지 않고 **LaTeX를 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 보고서의 깔끔하고 검색 가능한 일반 텍스트 버전이 필요할 때마다 *LaTeX를 내보내는 방법*을 지속적으로 묻습니다.  
@@ -211,8 +207,3 @@ Aspose.Words는 출력을 스트리밍하지만, `txtOptions.setMemoryOptimizati
 - [Aspose.Words for Java로 일반 텍스트 파일 만들기](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [docx를 마크다운으로 변환 – Aspose.Words로 수식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word에서 LaTeX 내보내기: DOCX를 마크다운으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

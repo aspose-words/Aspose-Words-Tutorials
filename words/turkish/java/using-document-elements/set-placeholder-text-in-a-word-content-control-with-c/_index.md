@@ -38,10 +38,6 @@ title: C# ile Word içerik denetiminde yer tutucu metni ayarlama
 url: /tr/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir Word içerik denetiminde yer tutucu metni ayarlama
 
 Bir Word belgesinde programlı olarak **yer tutucu metni ayarla** ihtiyacınız varsa, bu rehber tam olarak nasıl yapılacağını gösterir. Aspose.Words for .NET kullanarak özel bir etiket oluşturabilir, düz‑met denetimi ekleyebilir ve etikete yer tutucu ekleyerek belgenin kullanıcı girişi için hazır olmasını sağlayabilirsiniz.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Programlı olarak Word belgesi oluşturma – içerik denetimi ve yer tutucu ekleme](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words'ta Yer Tutucu Metni Ayarlama – Tam C# Rehberi](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Yeni Word belgesi oluşturma ve C#'ta içerik denetimi ekleme](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

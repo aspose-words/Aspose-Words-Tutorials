@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoport alakzat hozzáadása
 
 ## Bevezetés
@@ -143,14 +137,3 @@ Igen, szöveget adhatsz hozzá alakzatokhoz a `AppendChild` módszer egy hozzáa
 
 ### Lehetséges az alakzatokat dinamikusan csoportosítani a felhasználói bevitel alapján?
 Igen, dinamikusan létrehozhat és csoportosíthat alakzatokat a felhasználói bevitel alapján a tulajdonságok és metódusok megfelelő módosításával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

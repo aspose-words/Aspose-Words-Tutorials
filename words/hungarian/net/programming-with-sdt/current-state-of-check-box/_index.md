@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A jelölőnégyzet jelenlegi állapota
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Teljesen. Egy jelölőnégyzet állapotát a következőképpen olvashatja le: `
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Words for .NET-hez?
 Ideiglenes jogosítványt igényelhet a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/), amely lehetővé teszi a könyvtár teljes funkcionalitásának kiértékelését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

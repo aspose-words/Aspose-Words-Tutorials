@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estado atual da caixa de seleção
 
 ## Introdução
@@ -110,14 +104,3 @@ Com certeza. Você pode ler o estado de uma caixa de seleção acessando o `Chec
 
 ### Como obtenho uma licença temporária para o Aspose.Words para .NET?
 Você pode obter uma licença temporária no [Página de compra Aspose](https://purchase.aspose.com/temporary-license/), que permite avaliar a funcionalidade completa da biblioteca.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachovat formátování zdrojového kódu
 
 ## Zavedení
@@ -103,14 +97,3 @@ Aspose.Words poskytuje efektivní API pro práci s velkými dokumenty, včetně 
 
 ### Kde najdu další zdroje a podporu pro Aspose.Words?
 Navštivte [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/) pro podrobné reference API, příklady a průvodce.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

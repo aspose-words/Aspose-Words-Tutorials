@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件拆分
-
 
 文件拆分是文字處理和文件處理的一個重要方面，它使用戶能夠將大型文件分成更小、更易於管理的部分。 Aspose.Words for Java 提供了有關文件分割的全面教程，使開發人員能夠根據特定標準有效地劃分文件。
 
@@ -43,13 +36,3 @@
 了解如何使用 Aspose.Words for Java 按頁面擷取文件內容。這份帶有原始程式碼的分步指南將使您立即成為專家。
 ### [文件分割和擷取技術](./document-splitting-extraction-techniques/)
 學習使用 Aspose.Words for Java 進行文件分割和擷取。具有原始程式碼的逐步指南，可實現高效操作。釋放 Aspose 的力量
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

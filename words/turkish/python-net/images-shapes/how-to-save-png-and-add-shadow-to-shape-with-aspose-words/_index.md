@@ -49,10 +49,6 @@ title: Aspose.Words ile PNG kaydetme ve şekle gölge ekleme
 url: /tr/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG Kaydetme ve Aspose.Words ile Şekle Gölge Ekleme
 
 Bir Word dosyasından **PNG nasıl kaydedilir** ihtiyacınız varsa, bu rehber size eksiksiz, çalıştırılabilir bir çözüm sunar. Ayrıca **şekle gölge ekleme**, **belgeyi PDF olarak kaydetme** ve **Word'ü PNG olarak dışa aktarma** işlemlerini Aspose.Words ortamından çıkmadan göreceksiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

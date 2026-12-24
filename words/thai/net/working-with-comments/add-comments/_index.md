@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความคิดเห็น
 
 ## การแนะนำ
@@ -121,14 +115,3 @@ Aspose.Words สำหรับ .NET เป็น API อันทรงพล�
 ### ฉันสามารถเพิ่มการตอบกลับความคิดเห็นได้หรือไม่
 
 Aspose.Words ช่วยให้คุณสามารถทำงานกับความคิดเห็นแบบเธรด ซึ่งทำให้คุณสามารถเพิ่มการตอบกลับให้กับความคิดเห็นที่มีอยู่เพื่อการสนทนาโดยละเอียดมากขึ้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

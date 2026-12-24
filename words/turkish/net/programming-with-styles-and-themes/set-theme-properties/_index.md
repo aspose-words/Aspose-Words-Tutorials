@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Tema Özelliklerini Ayarlama
 
 ## giriiş
@@ -98,14 +92,3 @@ Kesinlikle! Aspose.Words for .NET, yazı tipleri ve renklerin ötesinde tema öz
 
 ### Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?  
 Aspose bir sağlar [destek forumu](https://forum.aspose.com/c/words/8) Topluluktan ve Aspose ekibinden yardım alabileceğiniz yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 'สร้างโครงการ CMake: กำหนดค่า, �
 url: /th/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโครงการ CMake: กำหนดค่า, สร้าง & ทดสอบ
 
 เคยสงสัยไหมว่า **build CMake project** อย่างไรโดยไม่ต้องเสียเวลาหลายชั่วโมงค้นหาใน StackOverflow? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ นักพัฒนาส่วนใหญ่ก็เจออุปสรรคเดียวกันเมื่อพยายามย้ายจาก `CMakeLists.txt` แบบง่ายไปสู่ pipeline การสร้างที่ทำซ้ำได้  
@@ -160,8 +156,3 @@ cmake -E chdir "$BUILD" ctest --verbose
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
 - [วิธีแสดงเวอร์ชัน Aspose.Words ใน Python และ .NET: คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

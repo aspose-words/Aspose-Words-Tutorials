@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s Pdfloadoptions
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí PDFLoadOptions jsou cenným zdrojem pro vývojáře, kteří pracují s PDF soubory v jejich aplikacích. Tyto výukové programy poskytují podrobný přehled o použití třídy PDFLoadOptions k přizpůsobení načítání PDF souborů.
@@ -26,14 +20,3 @@ S těmito tutoriály budete schopni optimalizovat proces načítání PDF soubor
 | --- | --- |
 | [Načíst šifrovaný PDF](./load-encrypted-pdf/) Naučte se, jak načítat šifrované PDF soubory pomocí Aspose.Words pro .NET s naším podrobným návodem. Zvládněte šifrování a dešifrování PDF raz dva. |
 | [Načíst rozsah stránek PDF](./load-page-range-of-pdf/) | Naučte se v tomto komplexním a podrobném tutoriálu, jak načíst určité rozsahy stránek z PDF pomocí Aspose.Words pro .NET. Ideální pro vývojáře .NET. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

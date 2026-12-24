@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení písem do dokumentu PDF
 
 ## Zavedení
@@ -102,14 +96,3 @@ Aspose.Words pro .NET nabízí bezplatnou zkušební verzi, ale pro plné funkce
 
 ### Mohu vkládat písma do jiných formátů dokumentů pomocí Aspose.Words pro .NET?
 Ano, Aspose.Words pro .NET podporuje různé formáty dokumentů a do mnoha z nich můžete vkládat písma.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

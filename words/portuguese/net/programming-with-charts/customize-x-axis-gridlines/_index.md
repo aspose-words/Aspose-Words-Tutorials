@@ -62,23 +62,11 @@ og_description: Ative e personalize a cor das linhas de grade do eixo X primári
 og_image_alt: Guia que mostra um documento Word com um gráfico de colunas onde as linhas de grade principais do eixo X primário são destacadas em uma cor personalizada usando Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalize as linhas de grade do eixo X em um gráfico de colunas usando Aspose.Words
 Neste tutorial você aprenderá como criar um documento Word, inserir um gráfico de colunas, substituir seus dados padrão e, em seguida, habilitar as linhas de grade principais no eixo X primário. Você também verá como alterar a cor da linha das linhas de grade para combinar com seu design. Siga o código passo a passo para obter controle preciso sobre a visibilidade e o estilo das linhas de grade do eixo X.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Use `horizontalAxis.Format.Stroke.Weight` e atribua um valor double (por exem
 
 **Q: Posso alterar o padrão de traço das linhas de grade principais do eixo X?**  
 A: Sim, defina `horizontalAxis.Format.Stroke.DashStyle` para um valor do enum `DashStyle`, como `DashStyle.Dash` ou `DashStyle.Dot`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

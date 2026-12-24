@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除Word文檔中的分節符
 
 ## 介紹
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 一般來說，不會。但是，修改後請務必檢查文件以確保格式保持完整。
 
 ### 使用 Aspose.Words for .NET 刪除分節符的範例原始碼
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

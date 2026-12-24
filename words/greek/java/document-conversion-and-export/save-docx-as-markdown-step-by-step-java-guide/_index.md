@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως markdown – Οδηγός Java βήμα‑
 url: /el/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Java Tutorial
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως markdown** αλλά δεν ήξερες ποια βιβλιοθήκη μπορεί να το κάνει χωρίς δεκάδες παρακάμψεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα έγγραφα Word περιέχουν εξισώσεις Office Math και θέλουν καθαρό LaTeX για στατικούς δημιουργούς ιστοσελίδων.  
@@ -217,8 +213,3 @@ $$
 **Επόμενα βήματα** – εξερευνήστε σχετικές θεματικές όπως *«convert docx to markdown with images embedded as Base64»*, *«batch convert a folder of Word files»*, ή *«integrate the conversion into a Spring Boot REST endpoint»*. Κάθε ένα από αυτά επεκτείνει τις βασικές έννοιες που καλύφθηκαν εδώ και εμπλουτίζει το εργαλείο αυτοματοποίησής σας.
 
 Καλή προγραμματιστική, και ας αποδίδει πάντα τέλεια το Markdown σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

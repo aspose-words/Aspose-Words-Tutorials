@@ -23,10 +23,6 @@ title: 從 DOCX 建立無障礙 PDF – 完整 Aspose 指南
 url: /zh-hant/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DOCX 建立可存取的 PDF – 完整 Aspose 指南
 
 是否曾需要 **建立可存取的 PDF** 從 Word 文件，但不確定要調整哪些設定？你並非唯一遇到此問題的人。可存取性不只是流行語；對許多行業而言，它是法律與道德的要求。好消息是？使用 Aspose.Words，你只需幾行 C# 程式碼即可將 `.docx` 轉換為符合 PDF/UA‑2 標準的檔案。
@@ -224,8 +220,3 @@ foreach (var file in docxFiles)
 ![建立可存取 PDF 範例，顯示 Adobe Acrobat 中的 PDF/UA‑2 標籤樹](accessible-pdf-example.png){: .align-center alt="建立可存取 PDF 範例，顯示 Adobe Acrobat 中的 PDF/UA‑2 標籤樹"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

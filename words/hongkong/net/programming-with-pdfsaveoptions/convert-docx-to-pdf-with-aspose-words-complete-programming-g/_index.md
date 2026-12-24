@@ -26,10 +26,6 @@ title: 使用 Aspose.Words 將 DOCX 轉換為 PDF – 完整程式設計指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 轉換 DOCX 為 PDF – 完整程式設計指南
 
 有沒有想過 **將 DOCX 轉換為 PDF** 時不必與雜亂的版面問題糾纏？你並不孤單。許多開發者在嘗試 **將 Word 儲存為 PDF** 時，結果往往與原始檔相差甚遠，尤其是當文件中有浮動圖片時。  
@@ -206,8 +202,3 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 - [如何使用 Aspose.Words for Java 轉換 Word 為 PDF](/words/english/java/document-converting/using-document-converting/)
 - [使用 Aspose.Words – 完整 C# 教學：將 docx 儲存為 pdf](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

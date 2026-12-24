@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のヘッダーとフッターの操作
 
 Word文書のヘッダーとフッターは、コンテンツにコンテキスト、ブランディング、そして追加情報を提供する上で重要な役割を果たします。Aspose.Words for Python APIを使用してこれらの要素を操作することで、文書の外観と機能性を大幅に向上させることができます。このステップバイステップガイドでは、Aspose.Words for Pythonを使用してヘッダーとフッターを操作する方法を説明します。
-
 
 ## Aspose.Words for Python を使い始める
 
@@ -137,15 +130,3 @@ section.page_setup.odd_and_even_pages_header_footer = False
 ### Aspose.Words for Python について詳しくはどこで知ることができますか?
 
 より詳細なドキュメントと例については、 [Aspose.Words for Python API リファレンス](https://reference。aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

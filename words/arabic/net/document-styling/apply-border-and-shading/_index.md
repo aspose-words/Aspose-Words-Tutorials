@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الحدود والتظليل على الفقرة في Aspose.Words
 يُمكّن Aspose.Words for .NET المطورين من إنشاء مستندات Word بتنسيق غني برمجيًا. يوضح هذا المثال كيفية إضافة حدود وتظليل إلى فقرة في مستند Word باستخدام Aspose.Words. ستتعلم كيفية تعيين حدود مزدوجة الخطوط وتظليل متقاطع قطري بألوان مخصصة لمظهر أنيق واحترافي. يُبسط مُقتطف الكود المُرفق بلغة C# عملية التنفيذ، مما يجعله حلاً مثاليًا للمطورين الذين يتطلعون إلى تحسين جماليات المستندات برمجيًا.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 1. تنزيل Aspose.Words لـ .NET  
@@ -39,16 +27,6 @@
    using Aspose.Words.Drawing;
    ```  
 
-
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

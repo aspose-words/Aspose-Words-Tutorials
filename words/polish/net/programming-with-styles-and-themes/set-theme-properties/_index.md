@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw właściwości motywu w dokumencie Word
 
 ## Wstęp
@@ -98,14 +92,3 @@ Możesz zapoznać się z [Dokumentacja Aspose.Words](https://reference.aspose.co
 
 ### Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?  
 Aspose zapewnia [forum wsparcia](https://forum.aspose.com/c/words/8) gdzie możesz uzyskać pomoc od społeczności i zespołu Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

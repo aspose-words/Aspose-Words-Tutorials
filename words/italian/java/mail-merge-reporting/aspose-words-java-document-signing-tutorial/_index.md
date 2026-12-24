@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizzare la firma dei documenti in Java con Aspose.Words: una guida completa
 
 ## Introduzione
@@ -244,13 +237,3 @@ In questo tutorial, hai imparato come automatizzare la creazione e la firma di d
 - Esplora altre funzionalità di Aspose.Words come la stampa unione o la generazione di report.
 - Consulta la documentazione di Aspose per guide dettagliate e riferimenti API.
 - Sperimenta diversi formati di documenti supportati da Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

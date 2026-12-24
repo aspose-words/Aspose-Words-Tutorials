@@ -46,10 +46,6 @@ title: Jak wstawić obraz do pliku docx i ukryć obraz w Wordzie przy użyciu Ja
 url: /pl/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić obraz do docx i ukryć obraz w Wordzie przy użyciu Java
 
 Jeśli potrzebujesz **wstawić obraz do docx**, jednocześnie zapewniając, że obraz nigdy nie pojawi się podczas drukowania lub przeglądania dokumentu, ten przewodnik oferuje pełne rozwiązanie. Nauczysz się, jak ukryć obraz w Wordzie, przekształcając go w ukryty kształt, przy użyciu kilku linii kodu Java.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Java – pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Tworzenie dokumentu Word w Java – dodanie prostokątnego kształtu z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /sv/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Word till PostScript med bokviktinställningar i Java
 
 Upptäck hur du enkelt **konverterar Word till PostScript** och skapar professionellt utseende häften med Aspose.Words för Java. Denna steg‑för‑steg‑guide visar dig hur du ställer in din Java‑miljö, konfigurerar de nödvändiga sparalternativen och tillämpar bokvikt‑utskriftsinställningar för högkvalitativt resultat.
@@ -224,11 +218,3 @@ A: Inställningen tillämpas per sektion; se till att varje sektion har korrekt 
 **Senast uppdaterad:** 2026-02-06  
 **Testad med:** Aspose.Words 25.3 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

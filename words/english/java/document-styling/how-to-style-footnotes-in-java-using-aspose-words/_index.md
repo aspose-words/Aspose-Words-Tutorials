@@ -48,10 +48,6 @@ title: how to style footnotes in Java using Aspose.Words
 url: /java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to style footnotes in Java using Aspose.Words
 
 If you need to style footnotes in a Word document using Java, this guide shows you **how to style footnotes** with Aspose.Words. You’ll learn how to change footnote separator, edit footnote separator formatting, and save the modified document in a few clear steps.
@@ -235,17 +231,10 @@ public class FootnoteStyler {
 | *Does this work with .doc files?* | Aspose.Words supports both `.doc` and `.docx`. Load the appropriate path and the same API calls apply. |
 | *How do I revert to the original style?* | Store the original `Font`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

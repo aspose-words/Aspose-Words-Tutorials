@@ -57,10 +57,6 @@ title: Cara menyisipkan tombol ActiveX dalam dokumen Word (C#)
 url: /id/net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan tombol ActiveX dalam dokumen Word (C#)
 
 Jika Anda perlu mengetahui **cara menyisipkan ActiveX** ke dalam file Word, panduan ini menunjukkan langkah‑langkah tepat dengan Aspose.Words untuk .NET. Anda akan **menambahkan tombol perintah**, **mengatur caption tombol**, dan **menghasilkan tombol interaktif** yang berfungsi saat dokumen dibuka.
@@ -240,16 +236,9 @@ Sekarang Anda tahu **cara menyisipkan ActiveX** dan memiliki contoh **membuat to
 - Menambahkan kontrol ActiveX lain seperti `CheckBox`, `ComboBox`, atau `TextBox` (ubah enum `OleControlType`)  
 - Menyetel gaya tombol
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara menambahkan tombol ActiveX dalam dokumen Word dengan Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Buat Dokumen Word dengan Tombol ActiveX – Panduan C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

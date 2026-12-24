@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Используйте управляющие символы
 
 ## Введение
@@ -125,15 +119,3 @@ Aspose.Words для .NET — это библиотека, которая поз�
 
 ### Где я могу найти дополнительную информацию или получить поддержку?
 Проверьте [Документация Aspose.Words](https://reference.aspose.com/words/net/) или посетите [форум поддержки](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

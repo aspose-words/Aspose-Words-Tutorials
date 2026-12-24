@@ -20,10 +20,6 @@ title: 將 docx 轉換為 txt – Word 數學轉 LaTeX 完整指南
 url: /zh-hant/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 txt – 完整 C# 教學
 
 是否曾經需要 **convert docx to txt**，卻不確定如何保留數學公式的可讀性？你並不孤單。許多開發者在嘗試從包含 Office Math 物件的 Word 文件中提取純文字時，常會卡關。好消息是，只要幾行 C# 程式碼加上正確的儲存選項，你不僅可以取得 *plain text from Word*，還能將公式匯出為 LaTeX。  
@@ -187,8 +183,3 @@ class DocxToTxtConverter
 ### TL;DR
 
 現在你已完全掌握在 C# 中 **how to convert docx to txt** 的方法，包含將 **convert word math** 轉換為 LaTeX 的關鍵步驟。此解決方案自成一體，適用於最新的 Aspose.Words 函式庫，並能處理編碼與表格版面等常見邊緣情況。歡迎自行實驗——更改匯出模式、調整編碼，或將程式碼整合至更大的自動化流程中。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

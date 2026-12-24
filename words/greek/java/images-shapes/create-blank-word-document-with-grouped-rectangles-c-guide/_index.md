@@ -55,10 +55,6 @@ title: Δημιουργήστε κενό έγγραφο Word με ομαδοπο
 url: /el/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word με ομαδοποιημένα ορθογώνια – Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε κενό έγγραφο Word** που ήδη περιέχει ένα σύνολο σχημάτων, αλλά δεν ήσασταν σίγουροι πώς να τα ομαδοποιήσετε όμορφα; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς ή δημιουργίας προτύπων θέλετε έναν καθαρό καμβά με μερικά ορθογώνια που λειτουργούν ως σύμβολα κράτησης θέσης, και θα θέλατε να μετακινούνται μαζί ως μία μονάδα.
@@ -256,8 +252,3 @@ group.Top  = 200;   // move 200 pt from the top of the page
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

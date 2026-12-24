@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # A szegély testreszabásának elsajátítása Java dokumentumokban az Aspose.Words segítségével
 
 ## Bevezetés
@@ -170,13 +163,3 @@ Kereskedelmi célú felhasználáshoz teljes licenc beszerzése szükséges a pr
 - [Támogatási fórum](https://forum.aspose.com/c/words/10)
 
 Jó programozást, és élvezd a gyönyörűen keretezett dokumentumok készítését az Aspose.Words for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Stili
-
 
 Aspose.Words for Java, geliştiricilerin belgelerinin görünümünü ve düzenini kolayca geliştirmelerine olanak tanıyan güçlü belge stili araçları sunar. Bu kapsamlı eğitimlerde, Aspose.Words for Java kullanarak belge stilini geliştirme sanatına dalacağız ve görsel olarak çekici ve profesyonel belgeler oluşturmak için çeşitli biçimlendirme seçeneklerine odaklanacağız. Yazı tipi stillerini, renkleri ve boyutları ayarlamaktan paragraf aralığını ve hizalamayı özelleştirmeye kadar, bu eğitimler belge stili olasılıklarının tüm yelpazesini kapsar. İster yeni başlayan ister deneyimli bir geliştirici olun, bu adım adım kılavuzlar belge stilinde ustalaşmanızı ve belge işleme becerilerinizi bir üst seviyeye taşımanızı sağlayacaktır.
 
@@ -59,13 +52,3 @@ Aspose.Words for Java ile Word grafiğindeki dilimi nasıl patlatıp görünüm�
 Aspose.Words for Java ile DOCX dosyalarında dipnot aralığını nasıl ayarlayacağınızı adım adım öğrenin.
 ### [Java'da Aspose.Words ile dipnotu düzenleme](./how-to-edit-footnote-in-java-with-aspose-words/)
 Aspose.Words for Java kullanarak belgelerdeki dipnotları nasıl düzenleyeceğinizi öğrenin. Adım adım kod örnekleriyle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

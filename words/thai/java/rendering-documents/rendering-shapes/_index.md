@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์รูปทรงใน Aspose.Words สำหรับ Java
-
 
 ในโลกของการประมวลผลและจัดการเอกสาร Aspose.Words สำหรับ Java ถือเป็นเครื่องมือที่มีประสิทธิภาพอย่างยิ่ง ช่วยให้นักพัฒนาสามารถสร้าง แก้ไข และแปลงเอกสารได้อย่างง่ายดาย หนึ่งในคุณสมบัติหลักคือความสามารถในการเรนเดอร์รูปร่าง ซึ่งอาจมีประโยชน์อย่างยิ่งเมื่อต้องจัดการกับเอกสารที่ซับซ้อน ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการเรนเดอร์รูปร่างใน Aspose.Words สำหรับ Java ทีละขั้นตอน
 
@@ -108,15 +101,3 @@ render.save(outPath + "RenderShape.RenderShapeAsEmf.emf", imageOptions);
 หากมีคำถามหรือต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose.Words สำหรับ Java](https://forum-aspose.com/).
 
 ตอนนี้คุณได้เชี่ยวชาญการเรนเดอร์รูปร่างด้วย Aspose.Words สำหรับ Java แล้ว คุณก็พร้อมที่จะปลดปล่อยศักยภาพทั้งหมดของ API อเนกประสงค์นี้ในโครงการประมวลผลเอกสารของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

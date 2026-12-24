@@ -19,10 +19,6 @@ title: Convert DOCX to Markdown in C# – Complete Guide
 url: /net/programming-with-markdownsaveoptions/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DOCX to Markdown with Aspose.Words
 
 Ever needed to **convert DOCX to markdown** but weren’t sure how to keep the embedded pictures intact? You’re not alone—many developers hit this snag when they try to move Word content into a static‑site generator or a documentation repo.  
@@ -266,8 +262,3 @@ The callback receives the original image stream. If you want to convert PNG to J
 
 **Is the `ResourceSavingCallback` thread‑safe?**  
 Aspose.Words invokes the callback for each resource synchronously. If you perform asynchronous work inside the callback or share mutable state, you must provide your own synchronization.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле формы ввода текста в документ Word
 
 ## Введение
@@ -105,15 +99,3 @@ Aspose.Words предлагает бесплатную пробную верси
 
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 Дополнительные руководства и документацию можно найти на сайте [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

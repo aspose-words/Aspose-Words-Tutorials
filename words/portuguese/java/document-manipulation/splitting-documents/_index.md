@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividindo documentos no Aspose.Words para Java
-
 
 ## Introdução à divisão de documentos no Aspose.Words para Java
 
@@ -121,14 +114,3 @@ Com certeza. O Aspose.Words para Java permite mesclar documentos divididos perfe
 ### Onde posso acessar o Aspose.Words para Java e começar a usá-lo?
 
 Você pode acessar e baixar o Aspose.Words para Java no site do Aspose. Comece hoje mesmo visitando [Baixar Aspose.Words para Java](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

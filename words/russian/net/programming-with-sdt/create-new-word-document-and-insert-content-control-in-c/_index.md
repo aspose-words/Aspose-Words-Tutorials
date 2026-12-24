@@ -51,10 +51,6 @@ title: Создать новый документ Word и вставить эл�
 url: /ru/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новый документ Word и вставить элемент управления содержимым в C#
 
 Если вам нужно **programmatically create new Word document**, это руководство покажет, как сделать это с помощью Aspose.Words for .NET. Вы узнаете, как **insert content control**, задать **placeholder text** и, наконец, **save Word document C#**‑код, который можно скопировать в свой проект.
@@ -231,8 +227,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

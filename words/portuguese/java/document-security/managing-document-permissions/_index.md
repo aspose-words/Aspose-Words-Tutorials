@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando permissões de documentos
-
 
 ## Introdução
 
@@ -102,13 +95,3 @@ Gerenciar permissões de documentos é crucial para manter a confidencialidade e
 Agora que você já tem uma sólida compreensão do gerenciamento de permissões de documentos usando o Aspose.Words para Java, é hora de colocar esse conhecimento em prática. Aprimore seus processos de gerenciamento de documentos e proteja seus dados com facilidade.
 
 Lembre-se de que a segurança de documentos é um processo contínuo, portanto, fique atento e use os recursos poderosos oferecidos pelo Aspose.Words para Java para proteger seus documentos valiosos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Maak een rechthoekvorm in Java met Aspose.Words – Volledige gids
 url: /nl/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken in Java met Aspose.Words – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **create rectangle shape** in Java kunt maken zonder te worstelen met low‑level teken‑API's? Je bent niet de enige. Veel ontwikkelaars hebben een snelle, betrouwbare manier nodig om een rechthoek in een Word‑document te plaatsen, er een subtiele schaduw aan te geven, de transparantie aan te passen en vervolgens het resultaat als PDF te leveren.  
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

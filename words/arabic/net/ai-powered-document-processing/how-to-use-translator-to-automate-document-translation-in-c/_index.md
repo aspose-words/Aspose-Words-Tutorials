@@ -35,10 +35,6 @@ title: كيفية استخدام المترجم لأتمتة ترجمة المس
 url: /ar/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام المترجم لأتمتة ترجمة المستندات في C#
 
 إذا كنت بحاجة إلى **how to use translator** لتحويل سريع وموثوق للغة، فإن هذا الدليل يوضح لك ذلك بالضبط. سترى كيفية ترجمة ملف DOCX إلى الإسبانية باستخدام نموذج Google التوليدي، مما يحول سير عمل النسخ‑اللصق اليدوي إلى خط أنابيب ترجمة مستندات مؤتمت بالكامل.
@@ -195,8 +191,3 @@ Translation complete. Output saved to output.docx
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [مستند Word - كيفية إزالة المحتوى](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

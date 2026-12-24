@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký tài liệu Word được mã hóa
 
 ## Giới thiệu
@@ -117,14 +111,3 @@ Có, Aspose.Words cũng cho phép bạn thêm chữ ký số có thể nhìn th�
 
 ### Có cách nào để xác minh chữ ký không?
 Có, bạn có thể sử dụng `DigitalSignatureUtil.Verify` phương pháp xác minh chữ ký.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

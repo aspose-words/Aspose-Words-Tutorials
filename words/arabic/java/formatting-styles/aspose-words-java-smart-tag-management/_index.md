@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء العلامات الذكية الرئيسية في Aspose.Words Java: دليل كامل
 
 في مجال أتمتة المستندات، يُمكن أن يُحدث إنشاء العلامات الذكية وإدارتها نقلة نوعية. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Words لجافا لإنشاء العلامات الذكية وإزالتها ومعالجتها، مما يُعزز مستنداتك بعناصر ديناميكية مثل التواريخ أو مؤشرات الأسهم.
@@ -219,13 +212,3 @@ public class SmartTagProperties {
 
 **س: ما هي بعض الميزات المتقدمة لـ Aspose.Words Java؟**
 أ: استكشف تخصيص المستندات والتكامل مع البرامج الأخرى والمزيد لتحسين الإمكانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

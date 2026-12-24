@@ -36,10 +36,6 @@ title: Как сохранить Word в PDF с тегированием фиг�
 url: /ru/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить Word как PDF с тегированием фигур в Python
 
 Если вам нужно **сохранить Word как PDF** и сохранить каждую рисунок ровно на своём месте, это руководство покажет надёжный способ сделать это с помощью Aspose.Words for Python. Вы также узнаете **как экспортировать фигуры** и **как тегировать фигуры**, чтобы плавающие объекты стали встроенными элементами во время конвертации.
@@ -207,17 +203,10 @@ if __name__ == "__main__":
 
 Попробуйте скрипт, поэкспериментируйте с дополнительными настройками и интегрируйте его в ваш конвейер обработки документов уже сегодня. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

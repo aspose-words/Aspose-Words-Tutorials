@@ -7,12 +7,7 @@ weight: 10
 url: /ko/python-net/document-intelligence/master-document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 인텔리전스를 마스터하세요
-
 
 ## 문서 인텔리전스 이해
 
@@ -308,10 +303,3 @@ Aspose.Words를 사용하면 Word 문서 내에서 표, 차트, 이미지 및 �
 
 ### 기계 학습 알고리즘을 Aspose.Words와 함께 문서 분류에 사용할 수 있습니까?
 네, 사용자는 scikit-learn에서 제공하는 것과 같은 머신 러닝 알고리즘을 Aspose.Words와 함께 사용하여 문서를 내용에 따라 분류하고 대규모 문서 저장소를 구성하고 범주화하는 데 도움을 얻을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

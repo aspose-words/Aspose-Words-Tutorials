@@ -33,10 +33,6 @@ title: 使用 Aspose.Words 在 Word 文件中新增內容控制項
 url: /zh-hant/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中使用 Aspose.Words 添加內容控制項
 
 如果您需要以程式方式 **在 Word 文件中添加內容控制項**，本教學將會示範如何使用 Aspose.Words for .NET 完成。無論您是建立文件產生服務或是自動化表單建立，都會學會插入純文字的 Structured Document Tag (SDT) 並賦予有意義的標題。
@@ -223,8 +219,3 @@ Ready to go further? Explore these related topics:
 - [在 Aspose.Words for .NET 中使用 Document Builder 添加內容](/words/english/net/add-content-using-document-builder/)
 - [在 Word 文件中使用 Aspose.Words 插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [使用 Aspose.Words 建立帶表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

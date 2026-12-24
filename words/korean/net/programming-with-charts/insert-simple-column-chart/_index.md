@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 간단한 막대형 차트 삽입
 
 ## 소개
@@ -103,14 +97,3 @@ doc.Save(dataDir + "InsertSimpleColumnChart.docx");
 
 ### Aspose.Words for .NET에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문하세요 [.NET 문서용 Aspose.Words](https://reference.aspose.com/words/net/) 자세한 API 참조 및 예제를 확인하세요. 지원은 다음 웹사이트를 방문하세요. [Aspose.Words 포럼](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

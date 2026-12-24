@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du texte marqué d'un signet dans un document Word
 
 ## Introduction
@@ -130,14 +124,3 @@ Oui, vous pouvez ajouter le texte à n’importe quelle position en naviguant ju
 
 ### Que faire si je dois ajouter du texte d’un signet à une nouvelle section ?
 Vous pouvez créer une nouvelle section dans le document de destination et y ajouter le texte.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

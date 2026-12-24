@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Suchen- und Ersetzen-Techniken in Word-Dokumenten
-
 
 ## Einführung in erweiterte Suchen- und Ersetzen-Techniken in Word-Dokumenten
 
@@ -127,14 +120,3 @@ Ja, Sie können Platzhalter und reguläre Ausdrücke verwenden, um erweiterte Su
 ### Kann ich Text ersetzen und dabei die vorgenommenen Änderungen verfolgen?
 
 Ja, Sie können Änderungen verfolgen, indem Sie das `revision` Funktion von Aspose.Words. Sie ermöglicht es Ihnen, alle am Dokument vorgenommenen Änderungen zu verfolgen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

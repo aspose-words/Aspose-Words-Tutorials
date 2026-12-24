@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρατήστε το τραπέζι ενωμένο
 
 ## Εισαγωγή
@@ -139,14 +133,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 ### Είναι το Aspose.Words για .NET μια δωρεάν βιβλιοθήκη;
 
 Το Aspose.Words για .NET προσφέρει μια δωρεάν δοκιμαστική έκδοση, αλλά για πλήρη πρόσβαση σε όλες τις λειτουργίες, θα χρειαστεί να αγοράσετε μια άδεια χρήσης. Μπορείτε να εξερευνήσετε επιλογές αδειοδότησης στο [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

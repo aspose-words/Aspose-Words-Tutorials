@@ -25,10 +25,6 @@ title: Word से LaTeX निर्यात कैसे करें – प
 url: /hi/net/basic-conversions/how-to-export-latex-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX निर्यात करने का तरीका – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **कि कैसे LaTeX निर्यात किया जाए** Microsoft Word फ़ाइल से बिना प्रत्येक समीकरण को मैन्युअल रूप से कॉपी किए? आप अकेले नहीं हैं। कई डेवलपर्स को गणित‑भारी दस्तावेज़ों को LaTeX‑अनुकूल वर्कफ़्लो में ले जाना पड़ता है—जैसे शोध पत्र, होमवर्क समाधान, या स्वचालित रिपोर्ट पाइपलाइन।
@@ -204,8 +200,3 @@ A: सीधे नहीं। LaTeX और Word अलग‑अलग स्�
 * इस एप्रोच को Markdown जेनरेटर के साथ मिलाकर पूरी डॉक्यूमेंटेशन साइट बनाएं।
 
 इसे अपने प्रोजेक्ट में आज़माएँ—शायद आपका थिसिस जो अभी Word में है, अब LaTeX में रह सकता है बिना हर समीकरण को फिर से टाइप किए। यदि कोई समस्या आती है, तो नीचे कमेंट करें; Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

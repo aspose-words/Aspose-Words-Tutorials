@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำซ้ำแถวในหน้าถัดไป
 
 ## การแนะนำ
@@ -127,14 +121,3 @@ doc.Save(dataDir + "WorkingWithTables.RepeatRowsOnSubsequentPages.docx");
 
 ### มีตัวเลือกการจัดรูปแบบตารางอื่น ๆ อะไรอีกบ้างใน Aspose.Words สำหรับ .NET?
 Aspose.Words สำหรับ .NET มีตัวเลือกการจัดรูปแบบตารางมากมาย รวมถึงการผสานเซลล์ การตั้งค่าขอบ และการจัดตำแหน่งตาราง ลองดู [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายละเอียดเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

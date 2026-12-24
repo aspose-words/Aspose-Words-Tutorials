@@ -33,10 +33,6 @@ title: Word에서 ActiveX 버튼 삽입 방법 – 버튼 캡션 설정
 url: /ko/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에 ActiveX 버튼 삽입 방법 – 버튼 캡션 설정
 
 Ever wondered **how to insert ActiveX** controls into a Word file without opening the UI? You're not the only one. In many enterprise apps you need a clickable button that runs a macro, and doing it programmatically saves hours. This guide shows you exactly **how to insert ActiveX** CommandButton using Aspose.Words for Java, and—yes—how to **set button caption** so the user knows what to click.
@@ -272,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words for .NET를 사용한 Word 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
 - [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Aspose.Words for .NET를 사용한 Word 문서 헤더에 이미지 삽입](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

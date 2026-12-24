@@ -61,10 +61,6 @@ title: Lưu Word thành PDF với Aspose.Words – Hướng dẫn Java hoàn ch�
 url: /vi/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng PDF – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **lưu Word dưới dạng PDF** từ một ứng dụng Java nhưng không chắc thư viện nào đáng tin cậy? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi chuyển đổi tệp DOCX đồng thời giữ nguyên bố cục, đặc biệt khi có các hình dạng nổi.
@@ -253,8 +249,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Chuyển Word sang PDF với Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

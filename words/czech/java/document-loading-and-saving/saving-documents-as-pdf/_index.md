@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit dokument jako PDF pomocí Aspose.Words pro Java
 
 V tomto komplexním tutoriálu se dozvíte **jak uložit dokument jako PDF** pomocí výkonné knihovny Aspose.Words pro Java. Ať už vytváříte reportingový engine, automatizovaný fakturační systém, nebo jen potřebujete archivovat soubory Word jako PDF, tento průvodce vás provede každým krokem – od základní konverze po jemné ladění výstupu PDF pomocí pokročilých možností.
@@ -197,11 +191,3 @@ Pro zlepšení kvality obrázků povolte interpolaci obrázků nastavením `setI
 **Poslední aktualizace:** 2025-12-24  
 **Testováno s:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

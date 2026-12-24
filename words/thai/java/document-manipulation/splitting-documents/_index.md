@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำสู่การแยกเอกสารใน Aspose.Words สำหรับ Java
 
@@ -121,14 +114,3 @@ Aspose.Words สำหรับ Java มีคุณสมบัติมาก�
 ### ฉันสามารถเข้าถึง Aspose.Words สำหรับ Java และเริ่มใช้งานได้ที่ไหน
 
 คุณสามารถเข้าถึงและดาวน์โหลด Aspose.Words สำหรับ Java ได้จากเว็บไซต์ Aspose เริ่มต้นวันนี้โดยเยี่ยมชม [ดาวน์โหลด Aspose.Words สำหรับ Java](https://releases-aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Java 将文档保存为 PDF – 完整的分步指南
 url: /zh/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将文档保存为 PDF – 完整分步指南
 
 是否曾经需要在 Java 应用程序中 **save document as PDF**，但不确定该使用哪个 API 调用？你并不孤单；许多开发者在自动化报告、发票或任何基于 Word 的工作流时都会遇到这个难题。好消息是，只需几行代码，你就可以立即 **convert Word to PDF**，并且还能控制浮动形状的渲染方式。
@@ -208,8 +204,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ![将文档保存为 PDF 示例](https://example.com/images/save-document-as-pdf.png "Word 文件保存为 PDF 的示意图")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

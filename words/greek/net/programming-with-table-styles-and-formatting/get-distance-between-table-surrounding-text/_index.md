@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη απόστασης μεταξύ πίνακα που περιβάλλει κείμενο
 
 ## Εισαγωγή
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### Υπάρχουν περιορισμοί στους τύπους εγγράφων που υποστηρίζονται από το Aspose.Words;
 Το Aspose.Words υποστηρίζει ένα ευρύ φάσμα μορφών εγγράφων, όπως DOCX, DOC, PDF, HTML και άλλα. Ελέγξτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για μια πλήρη λίστα με τις υποστηριζόμενες μορφές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

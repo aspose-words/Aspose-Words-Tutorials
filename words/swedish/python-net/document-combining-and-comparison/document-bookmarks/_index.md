@@ -7,12 +7,7 @@ weight: 11
 url: /sv/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utnyttja kraften i dokumentbokmärken
-
 
 ## Introduktion
 
@@ -158,9 +153,3 @@ Absolut! Du kan extrahera text och annat innehåll från bokmärken, vilket är 
 ### Var kan jag komma åt Aspose.Words för Python API-dokumentation?
 
  Du hittar dokumentationen för Aspose.Words for Python API på[här](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

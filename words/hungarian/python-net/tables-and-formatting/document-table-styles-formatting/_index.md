@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtáblázat-stílusok és formázás az Aspose.Words Python használatával
-
 
 A dokumentumtáblázatok kulcsszerepet játszanak az információk szervezett és vizuálisan vonzó megjelenítésében. Az Aspose.Words for Python hatékony eszközkészletet biztosít, amely lehetővé teszi a fejlesztők számára a táblázatokkal való hatékony munkát, valamint a stílusok és formázás testreszabását. Ebben a cikkben azt vizsgáljuk meg, hogyan lehet manipulálni és javítani a dokumentumtáblázatokat az Aspose.Words for Python API használatával. Vágjunk bele!
 
@@ -205,15 +198,3 @@ A táblázatokat különböző formátumokba, például PDF-be vagy DOCX-be expo
 ### Hol tudhatok meg többet az Aspose.Words Pythonhoz való használatáról?
 
 Átfogó dokumentációért és referenciákért látogasson el a következő oldalra: [Aspose.Words Python API-hivatkozásokhoz](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

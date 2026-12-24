@@ -24,10 +24,6 @@ title: Enregistrer le docx en txt – Exporter les formules Word en LaTeX avec C
 url: /fr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer docx en txt – Exporter les formules Word en LaTeX avec C#
 
 Vous avez déjà eu besoin d'**enregistrer docx en txt** mais vous craigniez que vos équations disparaissent ou se transforment en charabia illisible ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent ce problème lorsqu'ils essaient d'**convertir word en txt** pour un traitement en aval, en particulier dans les applications scientifiques ou éducatives où des formules prêtes pour LaTeX sont indispensables.
@@ -218,8 +214,3 @@ Essayez, ajustez le code à votre environnement, et faites‑nous savoir comment
 ---
 
 ![Capture d'écran d'un fichier txt généré en enregistrant docx en txt, affichant des équations LaTeX](/images/save-docx-as-txt-latex.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

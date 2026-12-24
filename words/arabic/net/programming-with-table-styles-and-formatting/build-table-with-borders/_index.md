@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول مع حدود
 
 ## مقدمة
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.BuildTableWithBorders.do
 
 ### هل من الضروري مسح الحدود الحالية قبل إنشاء حدود جديدة؟
 على الرغم من أنه ليس إلزاميًا، فإن مسح الحدود الحالية قبل تعيين حدود جديدة يضمن تطبيق إعدادات الحدود الجديدة دون أي تدخل من الأنماط السابقة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses yang diketik
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Tentu saja! Typed Access dirancang untuk menangani dokumen dengan berbagai ukura
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat mengakses dokumentasi terperinci [Di Sini](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

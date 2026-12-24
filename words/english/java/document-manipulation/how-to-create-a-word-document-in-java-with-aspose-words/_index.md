@@ -35,10 +35,6 @@ title: How to create a Word document in Java with Aspose.Words
 url: /java/document-manipulation/how-to-create-a-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a Word document in Java with Aspose.Words
 
 If you need to **create a Word document in Java**, this tutorial shows the complete process from start to finish. You will learn how to insert a plain‑text control, add a placeholder, write surrounding text, and finally **save the document to file**.
@@ -240,17 +236,10 @@ By mastering these building blocks you can automate virtually any Word‑process
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Optimize Document to Text Conversion with Aspose.Words Java: Mastering Efficiency and Performance](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

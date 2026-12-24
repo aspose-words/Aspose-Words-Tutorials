@@ -61,10 +61,6 @@ title: Jak přidat popisky dat do grafu ve Wordu v C# – krok za krokem
 url: /cs/net/programming-with-charts/how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat popisky dat do grafu ve Wordu v C# – krok‑za‑krokem
 
 Pokud potřebujete **how to add data labels** do grafu, který je součástí dokumentu Word, tento průvodce vám ukáže přesný kód, který musíte spustit. Uvidíte, jak upravit vlastnosti grafu, centrovat popisky dat v grafu, zobrazit procenta v grafu a přizpůsobit popisky dat v grafu pro jakýkoli scénář.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přizpůsobit popisek grafu](/words/english/net/programming-with-charts/chart-data-label/)
 - [Nastavit výchozí možnosti pro popisky dat v grafu](/words/english/net/programming-with-charts/default-options-for-data-labels/)
 - [Přizpůsobit jeden datový bod v grafu](/words/english/net/programming-with-charts/single-chart-data-point/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

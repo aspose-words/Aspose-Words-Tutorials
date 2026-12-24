@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – 수학 내보내기가 포함된 완전 C# 가�
 url: /ko/java/document-conversion-and-export/save-docx-as-txt-complete-c-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – 수학 내보내기가 포함된 완전 C# 가이드
 
 Ever needed to **save docx as txt** but weren’t sure how to keep your equations intact? You’re not alone. Many developers hit a wall when the plain‑text output either strips out the math or mangles special characters.  
@@ -232,8 +228,3 @@ Give the code a spin, experiment with the three export modes, and then move on t
 If you hit any snags—perhaps a missing NuGet package or an unexpected Unicode character—drop a comment below. Happy coding!
 
 문제가 발생하면—예를 들어 누락된 NuGet 패키지나 예상치 못한 유니코드 문자—아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

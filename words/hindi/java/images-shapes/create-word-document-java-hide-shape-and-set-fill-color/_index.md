@@ -37,10 +37,6 @@ title: जावा में वर्ड दस्तावेज़ बना
 url: /hi/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document java – hide shape and set fill color
 
 यदि आपको **create word document java** के साथ प्रोग्रामेटिक शैप हैंडलिंग की आवश्यकता है, तो यह ट्यूटोरियल आपको दिखाता है कि कैसे करें। आप सीखेंगे कि कैसे एक शैप डालें, उसका फ़िल रंग सेट करें, और Aspose.Words for Java का उपयोग करके Word में शैप को छिपाएँ।
@@ -145,16 +141,9 @@ Aspose.Words कई ज्यामितीय शैप्स को सपो
 
 और अधिक Word फीचर्स ऑटोमेट करने के लिए तैयार हैं? Aspose.Words for Java डॉक्यूमेंटेशन पर [working with shapes](https://docs.aspose.com/words/java/working-with-shapes/) देखें और आज ही प्रोग्रामेटिकली जेनरेटेड डॉक्यूमेंट्स बनाना शुरू करें।
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

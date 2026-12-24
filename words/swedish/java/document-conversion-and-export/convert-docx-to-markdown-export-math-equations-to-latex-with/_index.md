@@ -51,10 +51,6 @@ title: Konvertera docx till markdown med LaTeX‑ekvationer med Aspose.Words
 url: /sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera docx till markdown med LaTeX-ekvationer med Aspose.Words
 
 Om du behöver **konvertera docx till markdown** och hålla matematiken perfekt, har du kommit till rätt ställe. Office Math-objekt i Word blir ofta till oläsliga platshållare när en naiv konvertering körs, vilket lämnar din Markdown halvfärdig. I den här handledningen kommer du att lära dig ett pålitligt sätt att **konvertera docx till markdown** samtidigt som du väljer om ekvationer blir LaTeX eller vanlig text, allt med ett enda Java‑program.
@@ -315,9 +311,3 @@ Har du fler frågor om **save document as markdown** eller behöver hjälp med a
 - [Konvertera Docx till Markdown med Math Export Full Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [Spara Docx som Markdown i Java Komplett steg‑för‑steg‑guide](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [Hur man exporterar Markdown från Word steg‑för‑steg Java‑guide](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

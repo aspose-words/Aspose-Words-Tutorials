@@ -62,10 +62,6 @@ title: Nhúng hình ảnh dưới dạng base64 khi chuyển DOCX sang Markdown 
 url: /vi/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng hình ảnh dưới dạng base64 khi chuyển DOCX sang Markdown trong Java
 
 Bạn đã bao giờ cần **nhúng hình ảnh dưới dạng base64** khi chuyển một tệp Word DOCX sang Markdown chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi Markdown được tạo ra tham chiếu tới các tệp hình ảnh bên ngoài, làm mất tính di động cho các trình tạo site tĩnh hoặc quy trình tài liệu.
@@ -295,10 +291,3 @@ Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn di đ�
 - [Cách Nhúng Hình Ảnh Trong Markdown Khi Chuyển Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Tải Hình Ảnh Lên CDN Khi Chuyển Docx Sang Markdown (Full)](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Chuyển Docx Sang Markdown Xuất Phương Trình Toán Sang Latex](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

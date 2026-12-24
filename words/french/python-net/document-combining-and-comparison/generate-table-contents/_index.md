@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rédaction d'une table des matières complète pour les documents Word
-
 
 ## Introduction à la table des matières
 
@@ -104,14 +97,3 @@ Oui, vous pouvez générer une table des matières pour des documents existants.
 ### Comment supprimer la table des matières de mon document ?
 
 Si vous décidez de supprimer la table des matières, supprimez simplement la section qui la contient. N'oubliez pas de mettre à jour les numéros de page restants pour refléter les modifications.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

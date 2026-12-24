@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografia e descriptografia de documentos
 
 Com certeza! Aqui está um guia passo a passo sobre como criptografar e descriptografar documentos usando o Aspose.Words para Java.
@@ -110,13 +104,3 @@ Começamos configurando nosso projeto Java e nos certificando de que tínhamos o
 Seguindo as etapas descritas neste tutorial, você pode aumentar a segurança dos seus aplicativos Java e proteger informações confidenciais em seus documentos de forma eficaz.
 
 O Aspose.Words para Java simplifica o processo de manipulação e segurança de documentos, capacitando os desenvolvedores a criar aplicativos robustos que atendem às suas necessidades de processamento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

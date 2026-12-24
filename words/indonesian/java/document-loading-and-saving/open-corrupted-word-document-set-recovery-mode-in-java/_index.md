@@ -52,10 +52,6 @@ title: Buka Dokumen Word yang Rusak – Atur Mode Pemulihan di Java
 url: /id/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka Dokumen Word Rusak – Atur Mode Pemulihan di Java
 
 Pernah mencoba membuka dokumen Word yang rusak dan melihat program terhenti karena pengecualian? Anda tidak sendirian—file .docx yang rusak memang menyebalkan. Kabar baiknya, Aspose.Words untuk Java memberi Anda kontrol yang detail sehingga Anda dapat **membuka dokumen word yang rusak** tanpa aplikasi crash, bahkan dapat memilih apakah ingin menampilkan peringatan, pemulihan diam-diam, atau penolakan keras.
@@ -184,8 +180,3 @@ Apa selanjutnya? Cobalah mengganti mode pemulihan menjadi `RECOVER_WITHOUT_WARNI
 - [Aspose.Words Java&#58; Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
 - [Cara Membandingkan Dua File Word dengan Aspose.Words untuk Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

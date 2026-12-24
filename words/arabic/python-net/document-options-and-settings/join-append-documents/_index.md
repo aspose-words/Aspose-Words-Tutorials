@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات متقدمة لضم وإلحاق المستندات
-
 
 ## مقدمة
 
@@ -125,14 +118,3 @@ pip install aspose-words
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words for Python؟
 
 لمزيد من المعلومات التفصيلية والوثائق والأمثلة، قم بزيارة [مراجع واجهة برمجة تطبيقات Aspose.Words للغة Python](https://reference.aspose.com/words/python-net/) صفحة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

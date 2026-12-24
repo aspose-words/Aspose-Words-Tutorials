@@ -22,10 +22,6 @@ title: إنشاء PDF من Word باستخدام C# – دليل كامل
 url: /ar/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من Word باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF من Word** لكن لم تكن متأكدًا من أي استدعاء API ينجز المهمة؟ لست وحدك—المطورون يواصلون السؤال عن كيفية تحويل ملف `.docx` إلى PDF نظيف دون فقدان التخطيط، خاصةً عندما تكون هناك أشكال عائمة.  
@@ -184,8 +180,3 @@ foreach (var file in Directory.GetFiles(@"C:\MyDocs\", "*.docx"))
 **الخلاصة**: بثلاث أسطر فقط من الشيفرة—تحميل، تكوين، حفظ—يمكنك بثقة **إنشاء PDF من Word** باستخدام C#. سواء كنت تبني محرك تقارير، نظام إدارة مستندات، أو أداة سطح مكتب بسيطة، فإن هذا النمط يمنحك أساسًا قويًا وجاهزًا للإنتاج. جرّبه، عدّل الخيارات لتناسب احتياجاتك، ودع تحويل PDF يصبح سهلًا كقطعة من الكعك.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

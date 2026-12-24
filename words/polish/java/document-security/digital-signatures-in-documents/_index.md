@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpisy cyfrowe w dokumentach
 
 ## Wstęp
@@ -157,14 +151,3 @@ Tak, podpisy cyfrowe zapewniają poziom bezpieczeństwa, gwarantując, że dokum
 
 ### Gdzie mogę dowiedzieć się więcej na temat Aspose.Words?
 Możesz zbadać [Dokumentacja Aspose.Words](https://reference.aspose.com/words/java/) aby uzyskać więcej szczegółów i poznać zaawansowane funkcje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

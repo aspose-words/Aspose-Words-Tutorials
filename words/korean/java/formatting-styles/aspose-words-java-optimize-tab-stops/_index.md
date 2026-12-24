@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java를 사용하여 Word 문서에서 탭 정지 마스터하기
 
 ## 소개
@@ -203,13 +196,3 @@ Aspose.Words for Java를 사용하여 탭 스톱 최적화를 마스터하면 �
 - **구입**: [Aspose.Words 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [임시 면허 요청](https://releases.aspose.com/words/java/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

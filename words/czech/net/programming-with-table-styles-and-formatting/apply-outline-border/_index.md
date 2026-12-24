@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít obrysový okraj
 
 ## Zavedení
@@ -138,14 +132,3 @@ Rozhodně! Můžete použít jakoukoli barvu dostupnou v `System.Drawing.Color` 
 
 ### Jak zarovnám tabulku vodorovně na střed?  
 Ten/Ta/To `table.Alignment = TableAlignment.Center;` řádek v kódu vycentruje tabulku vodorovně na stránce.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

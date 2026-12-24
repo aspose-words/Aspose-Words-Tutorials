@@ -85,10 +85,6 @@ title: Word dokumentum létrehozása programozottan és alakzatok csoportosítá
 url: /hu/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott létrehozása és alakzatok csoportosítása C#‑ban
 
 Ha **programozottan kell Word dokumentumot létrehozni**, ez a bemutató megmutatja, hogyan építsünk egy DOCX fájlt az Aspose.Words segítségével, és **csoportosítsuk a több alakzatot Word‑ben**. Kitérünk arra is, hogyan **adjunk hozzá téglalapot Word‑höz** és **hogyan hozzunk létre csoportos alakzatot**, amely egy téglalapot és egy ellipszist tartalmaz, valamint egy egyszerű szöveges StructuredDocumentTag‑et a felhasználói bevitelhez.
@@ -251,8 +247,3 @@ Az összes csoportos alakzat és az SDT (szövegmezőként megjelenítve) megjel
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

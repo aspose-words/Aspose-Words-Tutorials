@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Builder Bladwijzer invoegen in Word-document
 
 ## Invoering
@@ -121,14 +115,3 @@ Absoluut! Je kunt tekst, tabellen, afbeeldingen of andere elementen aan een blad
 
 ### Is Aspose.Words voor .NET gratis te gebruiken?
 Aspose.Words voor .NET is een commercieel product, maar u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

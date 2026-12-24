@@ -51,10 +51,6 @@ title: Create word document with a plain‑text control in C# using Aspose.Words
 url: /net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create word document with a plain‑text control in C# using Aspose.Words
 
 If you need to **create word document** that contains interactive fields, this guide shows you how to **insert plain text control** (a Structured Document Tag, or SDT) using the Aspose.Words library. By the end of the tutorial you will have a fully‑functional `.docx` file with a titled plain‑text content control ready for user input.
@@ -259,17 +255,10 @@ You now know how to **create word document** programmatically and **insert plain
 
 Feel free to experiment with the code, adapt the titles, and integrate the solution into larger document‑generation pipelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

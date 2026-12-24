@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combo Box İçerik Kontrolü
 
 ## giriiş
@@ -122,14 +116,3 @@ Birleşik kutucukların yanı sıra, metin girişi denetimleri, onay kutuları, 
 
 ### Aspose.Words for .NET hakkında daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı belgeler için şu adresi ziyaret edin: [Aspose.Words for .NET belgeleri](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

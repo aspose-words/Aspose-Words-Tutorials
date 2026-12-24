@@ -49,10 +49,6 @@ title: Crear un documento de Word en blanco y agregar un botón ActiveX en C#
 url: /es/java/document-manipulation/create-a-blank-word-document-and-add-an-activex-button-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un documento Word en blanco y agregar un botón ActiveX en C#
 
 Si necesitas **crear un documento Word en blanco** de forma programática, esta guía te muestra exactamente cómo. Verás un ejemplo completo y ejecutable que crea un nuevo documento, inserta un CommandButton ActiveX y guarda el archivo, todo con Aspose.Words para .NET.
@@ -220,8 +216,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cómo agregar un botón ActiveX en un documento Word con Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Crear documento Word con botón ActiveX – Guía C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

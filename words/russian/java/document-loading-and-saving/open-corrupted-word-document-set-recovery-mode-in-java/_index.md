@@ -53,10 +53,6 @@ title: Открыть повреждённый документ Word – уст
 url: /ru/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие повреждённого документа Word – Установка режима восстановления в Java
 
 Когда‑либо пытались открыть повреждённый документ Word и видели, как программа падает с исключением? Вы не одиноки — такие сломанные .docx файлы могут стать настоящей головной болью. Хорошая новость в том, что Aspose.Words for Java предоставляет детальный контроль, позволяя **открыть повреждённый документ Word** без краха приложения, а также решать, хотите ли вы предупреждения, тихое восстановление или жёсткое отклонение.
@@ -185,8 +181,3 @@ try {
 - [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur ID Penyedia Tanda Tangan di Dokumen Word
 
 ## Perkenalan
@@ -124,15 +118,3 @@ Ya, Anda dapat mengulang beberapa dokumen dan menerapkan proses penandatanganan 
 ### Bagaimana jika saya tidak memiliki baris tanda tangan di dokumen saya?
 
 Anda harus memasukkan baris tanda tangan terlebih dahulu. Aspose.Words menyediakan metode untuk menambahkan baris tanda tangan secara terprogram.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

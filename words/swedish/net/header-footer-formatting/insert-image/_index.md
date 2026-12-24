@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga en bild i Word-dokumentets rubrik
 
 Aspose.Words för .NET förenklar bearbetning av Word-dokument genom att låta utvecklare automatisera uppgifter som att infoga bilder i rubriker. Den här handledningen visar hur man använder klasserna Document och DocumentBuilder för att lägga till en bild med exakta justerings-, dimensions- och radbrytningsalternativ i den primära rubriken i ett Word-dokument. Processen är enkel, vilket gör den idealisk för utvecklare som strävar efter att förbättra dokumentmallar dynamiskt. Med detaljerade steg och exempelkod kan du enkelt integrera den här funktionen i dina .NET-applikationer.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att komma igång med Aspose.Words för .NET, följ dessa enkla steg:  
@@ -51,12 +39,3 @@ För att komma igång med Aspose.Words för .NET, följ dessa enkla steg:
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

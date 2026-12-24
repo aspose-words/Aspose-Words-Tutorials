@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarz Sahibi Bir Masa Oluşturun
 
 ## giriiş
@@ -154,14 +148,3 @@ Kesinlikle! Aspose.Words for .NET, DOCX, PDF, HTML ve daha fazlası dahil olmak 
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose.Words for .NET dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

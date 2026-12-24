@@ -23,10 +23,6 @@ title: Ladda upp bilder till molnet när du konverterar Word till Markdown
 url: /sv/net/programming-with-markdownsaveoptions/upload-images-to-cloud-when-converting-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda upp bilder till molnet när du konverterar Word till Markdown
 
 Har du någonsin behövt **ladda upp bilder till molnet** medan du omvandlar en Word‑fil till markdown? Du är inte ensam – utvecklare jonglerar ständigt med dokumentkonvertering och resurshantering, och att göra båda i ett smidigt flöde kan kännas som att jaga ett rörligt mål.  
@@ -241,8 +237,3 @@ När du kör programmet med `sample.docx` som innehåller två bilder får du:
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
   ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

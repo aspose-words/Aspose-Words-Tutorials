@@ -51,10 +51,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก DOCX
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 หากคุณต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Microsoft Word คุณมาถูกที่แล้ว ไม่ว่าคุณจะกำลังสร้างพอร์ทัลที่ต้องปฏิบัติตามข้อกำหนดอย่างเข้มงวด หรือแค่ต้องการให้ผู้อ่านทุกคน—รวมถึงผู้ใช้โปรแกรมอ่านหน้าจอ—สามารถเข้าถึงเนื้อหาของคุณได้ บทแนะนำนี้จะพาคุณผ่านขั้นตอนการแปลง DOCX เป็น PDF ที่ตรงตามมาตรฐานการแท็ก PDF/UA‑1
@@ -221,11 +217,6 @@ You now know how to **convert docx to pdf**, **export word to pdf**, and **save 
 **Tested with:** Aspose.Words 23.12 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ## คำถามที่พบบ่อย
 
 **Q: ฉันสามารถใช้วิธีนี้ในแอปพลิเคชันเว็บได้หรือไม่?**  
@@ -281,11 +272,3 @@ Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-comp
 - [แปลง Docx เป็น Pdf ใน Java คู่มือขั้นตอนเต็ม](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 - [บันทึกเอกสารเป็น Pdf ด้วย Java คู่มือขั้นตอนเต็ม](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
 - [สร้าง Pdf จาก Word คู่มือขั้นตอนสำหรับนักพัฒนา Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

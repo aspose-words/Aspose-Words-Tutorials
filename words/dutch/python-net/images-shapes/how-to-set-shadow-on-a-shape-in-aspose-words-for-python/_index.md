@@ -36,10 +36,6 @@ title: Hoe een schaduw op een vorm instellen in Aspose.Words voor Python
 url: /nl/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe schaduw op een vorm instellen in Aspose.Words voor Python
 
 Als je **hoe je schaduw instelt** voor een tekenobject nodig hebt, laat deze gids het volledige proces zien. Je zult zien hoe je schaduw aan een vorm toevoegt, de vervaging, offset en kleur van de schaduw configureert, en het bijgewerkte document opslaat zonder de code te verlaten.
@@ -213,8 +209,3 @@ Je hebt nu een complete, uitvoerbare oplossing voor **hoe je schaduw instelt** o
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Schaduw toevoegen aan vorm in Word – Complete Aspose.Words‑gids](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

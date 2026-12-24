@@ -44,10 +44,6 @@ title: 啟用復原模式以復原受損的 Word 文件
 url: /zh-hant/python/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 啟用復原模式以修復損毀的 Word 文件
 
 如果您需要在載入 Word 檔案時**啟用復原模式**，本指南將向您展示如何使用 Aspose.Words for Python 完成此操作。開啟復原模式後，您可以**修復損毀的 Word 文件**，避免拋出例外。
@@ -203,7 +199,6 @@ if __name__ == "__main__":
 
 ---
 
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
@@ -211,8 +206,3 @@ if __name__ == "__main__":
 - [修復損毀的 DOCX – 完整指南：啟用復原模式與取得頁數](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [使用 Aspose.Words 修復受損的 docx – 設定復原模式與載入選項](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

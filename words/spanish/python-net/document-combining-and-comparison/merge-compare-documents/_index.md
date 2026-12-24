@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionar y comparar documentos en Word
-
 
 ## Introducción a Aspose.Words para Python
 
@@ -116,14 +109,3 @@ Sí, puedes fusionar cualquier cantidad de documentos usando el `append_document
 ### ¿Dónde puedo acceder a la biblioteca y los recursos?
 
 Accede a la biblioteca y aprende más en [aquí](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

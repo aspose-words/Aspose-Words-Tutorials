@@ -65,23 +65,11 @@ og_description: Thay đổi dữ liệu mặc định của biểu đồ bằng 
 og_image_alt: Ảnh chụp màn hình hiển thị tài liệu Word với biểu đồ cột tùy chỉnh được tạo bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Biểu Đồ Cột Tùy Chỉnh vào Tài Liệu Word bằng Aspose.Words
 Hướng dẫn này sẽ dẫn bạn qua quá trình tạo tài liệu Word, chèn biểu đồ cột, xóa dữ liệu mặc định, và điền biểu đồ bằng các giá trị tùy chỉnh từ một mảng hai chiều—gán mỗi hàng cho một series và mỗi cột cho một danh mục. Bạn cũng sẽ thấy cách thêm tiêu đề biểu đồ trước khi lưu tệp. Thực hiện các bước để tạo một biểu đồ hoàn toàn tùy chỉnh trực tiếp trong tệp Word của bạn.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -121,12 +109,3 @@ A: Điều chỉnh các thuộc tính `Width` và `Height` của `Shape` trả v
 
 **Q: Có cách nhanh để hiển thị nhãn dữ liệu trên mỗi cột của biểu đồ không?**  
 A: Đặt `chartObj.Series[i].HasDataLabel = true;` cho mỗi series sau khi thêm, hoặc lặp qua `chartObj.Series` và bật `HasDataLabel` để hiển thị các giá trị trên biểu đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

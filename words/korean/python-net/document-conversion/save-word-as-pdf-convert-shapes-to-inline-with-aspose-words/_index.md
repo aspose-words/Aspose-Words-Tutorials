@@ -58,10 +58,6 @@ title: Word를 PDF로 저장 – Aspose.Words를 사용하여 도형을 인라�
 url: /ko/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PDF로 저장 – Aspose.Words로 도형을 인라인으로 변환
 
 Word를 **PDF로 저장**하면서 떠다니는 도형들을 정확히 원하는 위치에 유지하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—이미지, 텍스트 상자, 차트가 포함된 DOCX 파일을 PDF로 변환했을 때 내용이 어긋나는 문제에 부딪히는 개발자가 많습니다.  
@@ -220,8 +216,3 @@ A: 전역 플래그는 *모든* 떠다니는 도형에 적용됩니다. 선택�
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

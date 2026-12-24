@@ -22,10 +22,6 @@ title: docx를 markdown으로 저장하기 – 단계별 Java 가이드
 url: /ko/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장 – Complete Java Tutorial
 
 Word 문서에 Office Math 수식이 포함되어 있고 정적 사이트 생성기용 깨끗한 LaTeX 출력을 원할 때, **docx를 markdown으로 저장**할 수 있는 라이브러리를 찾기 어려운 경우가 많습니다. 여러분만 그런 것이 아닙니다. 많은 개발자들이 이 문제에 부딪히곤 합니다.
@@ -215,8 +211,3 @@ A: `markdownOptions.setExportImagesAsBase64(false)`(기본값)를 사용하고, 
 **다음 단계** – *“이미지를 Base64로 임베드한 채 docx를 markdown으로 변환”*, *“폴더에 있는 Word 파일을 일괄 변환”*, *“Spring Boot REST 엔드포인트에 변환 로직 통합”* 같은 주제를 탐색해 보세요. 모두 여기서 다룬 핵심 개념을 기반으로 하며 자동화 도구 상자를 확장합니다.
 
 Happy coding, and may your Markdown always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

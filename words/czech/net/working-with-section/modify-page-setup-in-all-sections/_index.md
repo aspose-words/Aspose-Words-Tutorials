@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit nastavení stránky ve Wordu ve všech sekcích
 
 ## Zavedení
@@ -120,14 +114,3 @@ Podpora je k dispozici prostřednictvím [Fórum podpory Aspose](https://forum.a
 ### 5. Mohu pomocí Aspose.Words pro .NET manipulovat s jinými formáty dokumentů?
 
 Ano, Aspose.Words podporuje více formátů dokumentů, včetně DOCX, DOC, RTF, HTML a PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Vytvoření nového dokumentu Word – krok za krokem průvodce přidán�
 url: /cs/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového dokumentu Word – Přidání strukturované značky dokumentu
 
 Už jste se někdy zamýšleli, jak **vytvořit nový dokument Word**, který už obsahuje připravený zástupný prvek pro zadání uživatelem? Nejste v tom sami. V mnoha firemních aplikacích potřebujete soubor Word s ovládacím prvkem – představte si pole formuláře, které zobrazuje „Zadejte text zde“, dokud uživatel něco nenapíše.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

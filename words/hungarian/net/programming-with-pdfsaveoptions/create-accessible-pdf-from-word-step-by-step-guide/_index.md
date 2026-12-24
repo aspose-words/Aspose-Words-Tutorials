@@ -24,10 +24,6 @@ title: Akadálymentes PDF létrehozása Wordből – Lépésről lépésre útmu
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et Word-ből – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **akadálymentes PDF** fájlok létrehozására közvetlenül egy Word dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor a hozzáférhetőségi szabályozások megjelennek egy projekt ellenőrzőlistáján. A jó hír? Néhány C# és az Aspose.Words sorával *.docx*-et konvertálhatsz PDF‑be, amely megfelel a PDF/UA‑1 szabványoknak, és megtanulod, **hogyan tegyük a PDF-et hozzáférhetővé** a képernyőolvasó felhasználók számára.
@@ -230,8 +226,3 @@ Most már tudod, hogyan **hozz létre akadálymentes PDF** fájlokat Word‑ből
 Készen állsz a következő kihívásra? Próbáld megadni a PDF/A‑2b megfelelőséget archiválási célokra, vagy kísérletezz a PDF jelszóval való védelmével, miközben a címkék érintetlenek maradnak. Ugyanaz a minta érvényes – csak cseréld ki a megfelelő `PdfSaveOptions` tulajdonságokra.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést a saját tippjeiddel. Boldog kódolást, és tedd a webet egyre hozzáférhetőbbé – egy PDF‑et egyszerre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

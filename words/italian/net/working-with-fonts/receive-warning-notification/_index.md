@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ricevi notifica di avviso
 
 ## Introduzione
@@ -119,14 +113,3 @@ Visita il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8
 ### D5: È possibile ottenere una licenza temporanea per Aspose.Words?
 
 Sì, puoi ottenere una licenza temporanea dall' [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

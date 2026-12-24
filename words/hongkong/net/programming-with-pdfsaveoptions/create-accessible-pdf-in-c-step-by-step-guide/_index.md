@@ -19,10 +19,6 @@ title: 在 C# 中建立可存取的 PDF – 步驟指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立可存取的 PDF – 步驟指南
 
 是否曾需要從 C# 應用程式 **create accessible PDF** 檔案，但不知從何開始？依我的經驗，最大障礙是確保 PDF 符合 PDF/UA 標準，同時外觀與原始文件完全相同。  
@@ -265,8 +261,3 @@ class AccessiblePdfDemo
 * 使用 Aspose 的高階物件（標題、表格）建立內容，讓函式庫自動處理標籤。  
 
 接下來，你可以探索為圖片加入替代文字、嵌入符合 PDF/UA 的字型，或自動批次處理數百份報告。所有情境皆遵循我們所說的模式——只需依需求調整儲存選項或標籤樹即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

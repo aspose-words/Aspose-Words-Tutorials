@@ -32,10 +32,6 @@ title: 如何在 Word 中插入圓餅圖 – 加上資料標籤百分比
 url: /zh-hant/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中插入圓餅圖 – 添加資料標籤百分比
 
 有沒有想過 **如何在 Word 中插入圓餅圖**，卻不想與繁雜的 UI 纏鬥？你並不孤單。在許多報表情境下，你需要 *將圓餅圖加入 Word*，更重要的是 **在圓餅圖上顯示百分比**，讓讀者能立即掌握資料分佈。
@@ -204,8 +200,3 @@ public class PieChartExample {
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

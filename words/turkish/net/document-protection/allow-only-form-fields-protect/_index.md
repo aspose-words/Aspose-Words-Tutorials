@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yalnızca Form Alanlarını Korumaya İzin Ver
 
 ## giriiş
@@ -107,15 +101,3 @@ Yanlış şifre kullanılması durumunda belge korunmaya devam edecek ve belirti
 
 ###	 Bir belgenin korunup korunmadığını program aracılığıyla kontrol edebilir miyim?  
 Evet, kullanabilirsiniz `doc.ProtectionType` Bir belgenin koruma durumunu kontrol etmeye yarayan özellik.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

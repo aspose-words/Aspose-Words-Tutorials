@@ -18,10 +18,6 @@ title: Use Aspose.Words IWarningCallback to Load a .docx Word Document in Java
 url: /java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – Load Word Document in Java
 
 Ever tried to load a **.docx** file in Java only to see a cryptic warning about missing fonts? You’re not alone. In this **warning callback tutorial**, we’ll walk through a complete, ready‑to‑run example that not only loads a Word document but also captures font‑substitution warnings so you can react to them programmatically.
@@ -239,10 +235,3 @@ Give those ideas a try, and you’ll quickly see how powerful a well‑placed wa
 ### Got Questions?
 
 Feel free to drop a comment below or ping me on GitHub. Happy coding, and may your documents always render with the fonts you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

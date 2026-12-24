@@ -37,10 +37,6 @@ title: Změna rozestupů poznámek pod čarou v DOCX – Kompletní průvodce
 url: /cs/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna rozestupů poznámek pod čarou v DOCX – Kompletní průvodce
 
 Už jste někdy potřebovali **změnit rozestupy poznámek pod čarou** v dokumentu Word, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už vylepšujete diplomovou práci nebo upravujete smlouvu, správné nastavení oddělovače poznámek pod čarou může udělat velký rozdíl.  
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Změna asijského řádkování a odsazení odstavců](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Změna asijského řádkování a odsazení odstavců](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

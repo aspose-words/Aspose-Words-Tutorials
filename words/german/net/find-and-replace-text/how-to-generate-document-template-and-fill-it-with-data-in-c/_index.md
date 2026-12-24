@@ -34,10 +34,6 @@ title: Wie man eine Dokumentvorlage erstellt und sie mit Daten in C# füllt
 url: /de/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Dokumentvorlagen erstellt und mit Daten in C# füllt
 
 Wenn Sie **generate document template** Dateien erstellen müssen, die für Rechnungen, Verträge oder Berichte wiederverwendet werden können, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie lernen, **populate word template** Platzhalter zu befüllen, sie durch reale Werte zu ersetzen und schließlich **fill docx template** Dateien programmgesteuert zu füllen.
@@ -217,7 +213,6 @@ Experimentieren Sie mit diesen Varianten, um eine voll ausgestattete Dokumentgen
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -225,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /th/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารพร้อมลายน้ำโดยใช้ Aspose.Words for Java
 
 ในบทแนะนำนี้คุณจะ **สร้างเอกสารพร้อมลายน้ำ** โดยใช้ API ของ Aspose.Words for Java ลายน้ำ—ไม่ว่าจะเป็นข้อความหรือรูปภาพ—ช่วยให้คุณระบุไฟล์ว่าเป็นความลับ, ฉบับร่าง, หรือได้รับการอนุมัติ และสามารถนำไปใช้โดยอัตโนมัติกับเอกสาร Word ใดก็ได้ เราจะอธิบายขั้นตอนการตั้งค่าห้องสมุด, การเพิ่มลายน้ำข้อความและรูปภาพ, การปรับแต่งลักษณะของลายน้ำ, และแม้กระทั่งการลบลายน้ำเมื่อไม่ต้องการใช้แล้ว
@@ -149,14 +143,6 @@ A: ตั้งค่า `options.setSemitransparent(true)` ใน `TextWatermar
 
 **Q: ฉันสามารถเพิ่มลายน้ำให้กับส่วนเฉพาะของเอกสารได้หรือไม่?**  
 A: ได้. วนผ่าน `doc.getSections()` และเพิ่มลายน้ำเฉพาะในส่วนที่ต้องการเท่านั้น.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

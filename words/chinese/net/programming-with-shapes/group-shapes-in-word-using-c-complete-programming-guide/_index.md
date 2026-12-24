@@ -53,10 +53,6 @@ title: 使用 C# 在 Word 中对形状进行分组 – 完整编程指南
 url: /zh/net/programming-with-shapes/group-shapes-in-word-using-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 Word 中对形状进行分组 – 完整编程指南
 
 如果您需要以编程方式**在 Word 中对形状进行分组**，本指南将精准演示如何操作。阅读前两句话后，您将了解所需代码、每一步背后的原理，以及如何**将形状添加到组**而不会出现意外。
@@ -240,15 +236,9 @@ class Program
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，可帮助您在项目中进一步使用 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

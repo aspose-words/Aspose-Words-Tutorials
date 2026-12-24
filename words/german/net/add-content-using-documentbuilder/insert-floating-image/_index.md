@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schwebendes Bild in Word-Dokument einfügen
 
 ## Einführung
@@ -151,14 +145,3 @@ Ja, Aspose.Words unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG
 ### Wie erhalte ich eine kostenlose Testversion von Aspose.Words für .NET?
 
 Sie erhalten eine kostenlose Testversion von der [Kostenlose Testseite von Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

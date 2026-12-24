@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in gelöschten Revisionen ignorieren
 
 ## Einführung
@@ -93,15 +87,3 @@ Aspose.Words für .NET ist für die effiziente Verarbeitung großer Dokumente op
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Words für .NET?
 Sie können die umfassende Dokumentation erkunden und Unterstützung von der Aspose.Words für .NET-Community erhalten unter [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메타파일을 PNG로 변환
 
 ## 소개
@@ -103,15 +97,3 @@ Aspose.Words for .NET은 다양한 파일 형식을 광범위하게 지원합니
 
 ### JPEG나 GIF 등 다른 그래픽 형식에도 이 방법을 사용할 수 있나요?
 이 특정 방법은 메타파일용이지만 Aspose.Words for .NET은 다양한 이미지 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/words/net/) 자세한 내용은.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

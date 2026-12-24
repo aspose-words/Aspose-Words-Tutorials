@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط المنطقة في مستند Word 
 
 يُسهّل Aspose.Words for .NET إضافة مخططات ديناميكية وجذابة بصريًا إلى مستندات Word. يوضح هذا البرنامج التعليمي كيفية إدراج مخطط مساحي في مستند Word برمجيًا. يتضمن الدليل المُقدم خطوة بخطوة تهيئة المستند، وإدراج مخطط مساحي، وإضافة سلسلة بيانات بنقاط بيانات مخصصة، وحفظ المستند النهائي. مثالي للمطورين الذين يتطلعون إلى تحسين سير عمل أتمتة المستندات لديهم من خلال إمكانيات إنشاء المخططات.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لمتابعة هذا المثال، تأكد من تثبيت Aspose.Words لـ .NET. إليك كيفية البدء:  
@@ -50,12 +38,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

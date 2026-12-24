@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ तत्वों का उपयोग करना
-
 
 यदि आप एक जावा डेवलपर हैं और अपने दस्तावेज़ प्रसंस्करण कार्यों में Aspose.Words for Java की शक्ति का उपयोग करना चाहते हैं, तो आप सही जगह पर आए हैं। इस लेख में, हम आपको Aspose.Words for Java ट्यूटोरियल का उपयोग करके दस्तावेज़ तत्वों का प्रभावी ढंग से उपयोग करने के बारे में मार्गदर्शन करेंगे।
 
@@ -45,11 +38,9 @@ Aspose.Words for Java के साथ, आप तुरंत गतिशी�
 ## दस्तावेज़ तत्वों का उपयोग ट्यूटोरियल
 ### [How to add a pie chart to a Word document using Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
-
 ### [कमांड बटन के साथ खाली Word दस्तावेज़ बनाना – चरण‑दर‑चरण मार्गदर्शिका](./create-blank-word-document-with-a-command-button-step-by-ste/)
 कमांड बटन का उपयोग करके खाली Word दस्तावेज़ बनाने की प्रक्रिया सीखें।
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Java के लिए Aspose.Words में टिप्पणियों का उपयोग करना](./using-comments/)
 Java के लिए Aspose.Words में टिप्पणियों का उपयोग करना सीखें। अपने दस्तावेज़ों में टिप्पणियाँ जोड़ने और उन्हें अनुकूलित करने के लिए चरण-दर-स्टेप ट्यूटोरियल।
@@ -141,11 +132,3 @@ Java में Aspose.Words चार्ट का उपयोग करके 
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में मैक्रो बटन कैसे जोड़ें।
 
 ### [Java में Aspose.Words का उपयोग करके संरचित दस्तावेज़ टैग बनाना](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

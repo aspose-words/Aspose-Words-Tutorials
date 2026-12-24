@@ -70,10 +70,6 @@ title: Document opslaan als PDF met Aspose.Words Java – Volledige toegankelijk
 url: /nl/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF met Aspose.Words Java – Volledige Toegankelijkheidsgids
 
 Heb je je ooit afgevraagd hoe je **document opslaan als PDF** kunt doen terwijl het toegankelijk blijft voor schermlezers? Je bent niet de enige. Veel ontwikkelaars moeten *docx naar pdf converteren* en toch voldoen aan de PDF/UA‑2-standaarden, vooral wanneer de bron horizontale regels bevat die correct getagd moeten worden. In deze tutorial lopen we de exacte stappen door om **document opslaan als PDF** te doen met Aspose.Words voor Java, automatisch **toegankelijkheid aan PDF toevoegen**, en ervoor te zorgen dat elke horizontale regel **getagd** wordt als een artefact.
@@ -268,14 +264,8 @@ Heb je vragen over PDF/UA‑naleving, licenties, of het omgaan met andere Word�
 
 ![document opslaan als pdf met Aspose.Words Java – toegankelijk PDF‑voorbeeld](placeholder-image.png "document opslaan als pdf met Aspose.Words Java – toegankelijk PDF‑voorbeeld")
 
-
 ## Gerelateerde tutorials
 
 - [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – DOCX naar PDF converteren in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

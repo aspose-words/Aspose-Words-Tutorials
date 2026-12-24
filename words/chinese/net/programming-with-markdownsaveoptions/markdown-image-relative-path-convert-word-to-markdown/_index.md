@@ -21,10 +21,6 @@ title: Markdown 图像相对路径 – 将 Word 转换为 Markdown
 url: /zh/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – 将 Word 转换为 Markdown
 
 是否曾在 **markdown image relative path** 的同时 **convert Word to markdown** 时遇到需求？你并不孤单。大多数开发者在生成的 Markdown 将图片指向平铺文件夹时会卡住，这会破坏你在静态站点或 GitHub 仓库中期望的相对链接结构。
@@ -178,8 +174,3 @@ And a picture inside a table:
 下一步？尝试将生成的 markdown 输入到 Hugo 或 Jekyll 等静态站点生成器，或实验回调以直接将图片嵌入为 Base64 字符串。如果遇到边缘情况——例如 SVG 图片或异常大的文件——请参考 “Common pitfalls” 表格；通常只需微调即可解决。
 
 祝编码愉快，愿你的 markdown 永远指向正确的文件夹！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

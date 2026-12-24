@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان دمج البريد مع HTML والصور باستخدام Aspose.Words لـ Java
 
 ## مقدمة
@@ -235,13 +228,3 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* توفير با
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/words/10)
 
 من خلال اتباع هذا الدليل، ستكون مجهزًا بشكل جيد لاستخدام Aspose.Words for Java في مشاريع دمج البريد الخاصة بك، مما يتيح لك إنشاء مستندات غنية وديناميكية بكل سهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

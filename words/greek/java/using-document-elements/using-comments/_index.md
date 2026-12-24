@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση σχολίων στο Aspose.Words για Java
-
 
 Στον κόσμο της επεξεργασίας εγγράφων, η προσθήκη σχολίων στα έγγραφά σας μπορεί να είναι ένα απαραίτητο χαρακτηριστικό. Επιτρέπει τη συνεργασία, την ανατροφοδότηση και τις σχολιασμούς στο περιεχόμενο. Το Aspose.Words για Java παρέχει ένα ισχυρό και ευέλικτο API για εργασία με έγγραφα και σε αυτό το βήμα προς βήμα σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιείτε σχόλια στο Aspose.Words για Java.
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. Συμπέρασμα
 Σε αυτό το σεμινάριο, μάθαμε πώς να χρησιμοποιούμε σχόλια στο Aspose.Words για Java. Τώρα μπορείτε να δημιουργείτε δυναμικά έγγραφα με εξηγήσεις και σχολιασμούς, βελτιώνοντας τη συνεργασία και τη σαφήνεια των εγγράφων.
 
@@ -96,15 +88,3 @@ doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ### 5. Πού μπορώ να αποκτήσω πρόσβαση στο Aspose.Words για Java;
 
 Τώρα που έχετε μια ολοκληρωμένη κατανόηση της εργασίας με σχόλια στο Aspose.Words για Java, μπορείτε να ξεκινήσετε να δημιουργείτε δυναμικά και ενημερωτικά έγγραφα με ευκολία. Καλή κωδικοποίηση!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/document-manipulation/adding-content-using-documentbuilder/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 的 DocumentBuilder 添加內容
 
 ## 使用 Aspose.Words for Java 的 DocumentBuilder 添加內容簡介
@@ -348,11 +342,3 @@ builder.writeln("This is the 3rd paragraph.");
 **最後更新：** 2026-01-01  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

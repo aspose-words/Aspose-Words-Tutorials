@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén hình ảnh trong tài liệu PDF
 
 ## Giới thiệu
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 Giảm kích thước tài liệu PDF bằng cách nén hình ảnh là một bước quan trọng trong việc tối ưu hóa hiệu suất và lưu trữ tài liệu. Với Aspose.Words for .NET, bạn có các công cụ mạnh mẽ để kiểm soát việc nén hình ảnh hiệu quả. Bằng cách làm theo các bước được nêu trong hướng dẫn này, bạn có thể đảm bảo rằng tài liệu PDF của mình vừa có chất lượng cao vừa nhỏ gọn. Cho dù bạn cần nén cơ bản hay nâng cao, Aspose.Words đều cung cấp tính linh hoạt để đáp ứng nhu cầu của bạn.
 
-
 ## Câu hỏi thường gặp
 
 ### Nén hình ảnh trong PDF là gì?
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Ανίχνευση έλλειψης αντικατάστασης γραμ
 url: /el/java/document-loading-and-saving/detect-missing-font-substitution-in-java-complete-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση ελλιπών αντικαταστάσεων γραμματοσειρών σε Java – Πλήρης Οδηγός Aspose.Words
 
 Αναρωτηθήκατε ποτέ πώς να **ανιχνεύσετε ελλιπείς αντικαταστάσεις γραμματοσειρών** κατά τη φόρτωση ενός εγγράφου Word σε Java; Δεν είστε ο μόνος. Οι ελλιπείς γραμματοσειρές μπορούν σιωπηρά να χαλάσουν τα PDF ή τις αποδομένες σελίδες, και η έγκαιρη ανίχνευσή τους εξοικονομεί ώρες εντοπισμού σφαλμάτων. Σε αυτό το tutorial θα περάσουμε από μια πρακτική λύση που όχι μόνο φορτώνει ένα έγγραφο αλλά και σας λέει ακριβώς πότε συμβαίνει μια αντικατάσταση γραμματοσειράς.
@@ -258,8 +254,3 @@ Document loaded successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

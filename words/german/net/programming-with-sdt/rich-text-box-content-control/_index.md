@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rich-Text-Box-Inhaltssteuerung
 
 ## Einführung
@@ -129,15 +123,3 @@ Sie können mehrere `StructuredDocumentTag` Instanzen und fügen Sie sie nachein
 
 ### Kann ich Aspose.Words verwenden, um vorhandene Dokumente zu ändern?
 Ja, mit Aspose.Words können Sie vorhandene Word-Dokumente öffnen, ändern und speichern, einschließlich des Hinzufügens oder Aktualisierens von SDTs.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

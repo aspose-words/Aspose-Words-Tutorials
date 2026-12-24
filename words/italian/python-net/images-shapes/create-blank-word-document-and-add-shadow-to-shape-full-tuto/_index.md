@@ -58,10 +58,6 @@ title: Crea un documento Word vuoto e aggiungi l'ombra alla forma – Tutorial c
 url: /it/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto e aggiungi ombra alla forma – Tutorial completo
 
 Hai mai avuto bisogno di **creare un documento Word vuoto** e poi far risaltare una forma con un'ombra sottile? Non sei l'unico. In molti report, volantini o dashboard interne, un po' di profondità può trasformare un rettangolo piatto in un'indicazione visiva che attira l'attenzione.  
@@ -249,8 +245,3 @@ Hai provato una variante? Lascia un commento qui sotto—condividere modifiche r
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea forma rettangolare in Word con Aspose.Words – Guida passo‑passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

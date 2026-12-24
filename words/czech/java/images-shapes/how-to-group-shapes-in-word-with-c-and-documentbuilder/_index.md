@@ -68,10 +68,6 @@ title: Jak seskupit tvary ve Wordu pomocí C# a DocumentBuilder
 url: /cs/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak seskupit tvary ve Wordu pomocí C# a DocumentBuilder
 
 Pokud potřebujete **seskupit tvary ve Wordu** z C# aplikace, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak *vložit obdélníkový tvar*, spojit několik kreslení do jedné skupiny a nakonec **vytvořit prázdný soubor Word**, který obsahuje seskupené objekty.
@@ -290,8 +286,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vložit tvary do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

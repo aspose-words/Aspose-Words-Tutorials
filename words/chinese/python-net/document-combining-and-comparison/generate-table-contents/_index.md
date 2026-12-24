@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为Word文档制作全面的目录
-
 
 ## 目录简介
 
@@ -104,14 +97,3 @@ def generate_table_of_contents(document_path):
 ### 如何从我的文档中删除目录？
 
 如果您决定删除目录，只需删除包含目录的部分即可。别忘了更新剩余页码以反映更改。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

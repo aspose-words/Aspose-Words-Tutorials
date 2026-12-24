@@ -68,10 +68,6 @@ title: Markdown létrehozása Wordből – Teljes C# útmutató
 url: /hu/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown létrehozása Wordből – Teljes C# útmutató
 
 Valaha szükséged volt **markdown létrehozására Wordből**, de nem tudtad, hol kezdjed? Ebben az útmutatóban lépésről lépésre végigvezetünk a DOCX fájl Markdown formátumba konvertálásának folyamatán, megőrizve a képleteket és minden apró formázási sajátosságot, amely általában elveszik.  
@@ -283,11 +279,3 @@ Következő lépések? Próbáld meg összekapcsolni ezt a konverziót egy stati
 - [DOCX konvertálása Markdown-be az Aspose Words teljes útmutatóval](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [DOCX konvertálása Markdown-be, matematikai képletek exportálása LaTeX-be](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan exportáljunk Markdown-t Wordből lépésről lépésre Java útmutató](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

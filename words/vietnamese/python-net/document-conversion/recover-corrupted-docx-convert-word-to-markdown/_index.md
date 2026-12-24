@@ -23,10 +23,6 @@ title: Khôi phục DOCX bị hỏng & Chuyển Word sang Markdown
 url: /vi/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục DOCX hỏng & Chuyển Word sang Markdown
 
 Bạn đã bao giờ gặp khó khăn khi **khôi phục docx bị hỏng** và tự hỏi liệu có thể chuyển chúng thành Markdown sạch không? Bạn không đơn độc. Trong nhiều quy trình thực tế, một tài liệu Word bị hỏng xuất hiện, và bạn cần cứu lại nội dung, nhúng hình ảnh, và thậm chí xuất công thức dưới dạng LaTeX—đôi khi còn cần một phiên bản PDF/UA.
@@ -205,8 +201,3 @@ Bạn vừa học cách **khôi phục docx bị hỏng**, **chuyển word sang 
 Bước tiếp theo? Thử thay `MarkdownSaveOptions` bằng `HtmlSaveOptions` nếu bạn cần HTML thay vì Markdown, hoặc khám phá các cờ `PdfSaveOptions` cho mã hoá và chữ ký số. Chế độ khôi phục cũng hoạt động với các tệp `.dotx` và `.rtf`, vì vậy bạn có thể mở rộng phạm vi công cụ sửa chữa tài liệu của mình.
 
 Bạn có cách tiếp cận nào độc đáo—có thể là một callback lưu tài nguyên tùy chỉnh cho SVGs? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

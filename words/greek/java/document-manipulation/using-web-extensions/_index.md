@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση επεκτάσεων ιστού στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση επεκτάσεων ιστού στο Aspose.Words για Java
 
@@ -112,14 +105,3 @@ for (TaskPane taskPaneInfo : doc.getWebExtensionTaskPanes())
 ### Πώς μπορώ να βρω περισσότερες πληροφορίες και πόρους σχετικά με τη χρήση επεκτάσεων ιστού στο Aspose.Words για Java;
 
 Για λεπτομερή τεκμηρίωση και πόρους σχετικά με τη χρήση επεκτάσεων ιστού στο Aspose.Words για Java, μπορείτε να ανατρέξετε στην τεκμηρίωση του Aspose στη διεύθυνση [εδώ](https://reference.aspose.com/words/java/)Παρέχει αναλυτικές πληροφορίες, παραδείγματα και οδηγίες για την εργασία με επεκτάσεις ιστού για τη βελτίωση της λειτουργικότητας του εγγράφου σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

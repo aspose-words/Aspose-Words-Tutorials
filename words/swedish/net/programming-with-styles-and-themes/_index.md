@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda teman och stilar i Word-dokument
 
 Aspose.Words för .NET-handledningarna om användning av teman och stilar i Word-dokument är en utmärkt resurs för att lära sig arbeta med stilar och teman i Word-dokument. Dessa detaljerade handledningar tar dig steg för steg genom olika aspekter, som att skapa, tillämpa och ändra stilar, samt att använda fördefinierade teman. Du kommer också att lära dig hur du anpassar stilar och teman genom att ändra egenskaper som teckensnitt, storlek, färg, ramar med mera.
@@ -29,14 +23,3 @@ Oavsett om du är nybörjare eller en erfaren utvecklare, ger Aspose.Words för 
 | [Hämta dokumenttemaegenskaper i Word](./get-theme-properties/) Upptäck hur du kommer åt och hanterar dokumenttemaegenskaper i Word med Aspose.Words för .NET. Lär dig hämta teckensnitt och färger med vår guide. |
 | [Ange temaegenskaper i Word-dokument](./set-theme-properties/) | Lär dig hur du ställer in temaegenskaper i Word-dokument med Aspose.Words för .NET. Följ vår steg-för-steg-guide för att enkelt anpassa teckensnitt och färger. |
 | [Infoga dokumentformatavgränsare i Word](./insert-style-separator/) | Lär dig hur du infogar en dokumentstilsavgränsare i Word med Aspose.Words för .NET. Den här guiden innehåller instruktioner och tips för att hantera dokumentstilar. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

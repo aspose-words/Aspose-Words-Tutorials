@@ -62,10 +62,6 @@ title: Odzyskiwanie uszkodzonego pliku DOCX w Javie – Kompletny przewodnik pro
 url: /pl/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odzyskiwanie uszkodzonych plików DOCX w Javie – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek próbowałeś otworzyć plik DOCX, który nagle odmawia załadowania? Prawdopodobnie patrzysz na *uszkodzony* plik i zastanawiasz się, czy jest jeszcze jakaś nadzieja. **Odzyskiwanie uszkodzonych docx** w Javie jest łatwiejsze niż myślisz — Aspose.Words dostarcza wbudowany silnik odzyskiwania, który automatycznie naprawia większość problemów.
@@ -285,8 +281,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Odzyskiwanie uszkodzonych docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [Jak konwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Javy](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

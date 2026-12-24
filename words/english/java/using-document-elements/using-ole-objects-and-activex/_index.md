@@ -7,13 +7,6 @@ weight: 21
 url: /java/using-document-elements/using-ole-objects-and-activex/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using OLE Objects and ActiveX Controls in Aspose.Words for Java
 
 In this tutorial, we will explore how to work with OLE (Object Linking and Embedding) objects and ActiveX controls in Aspose.Words for Java. OLE objects and ActiveX controls are powerful tools that allow you to enhance your documents by embedding or linking external content, such as spreadsheets, multimedia files, or interactive controls. Follow along as we delve into the code examples and learn how to use these features effectively.
@@ -141,15 +134,3 @@ Congratulations! You've learned how to work with OLE objects and ActiveX control
    - You can download Aspose.Words for Java from [here](https://releases.aspose.com/words/java/).
 
 Get started with Aspose.Words for Java today and unlock the full potential of document automation and customization!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

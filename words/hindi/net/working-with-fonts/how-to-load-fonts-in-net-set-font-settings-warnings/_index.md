@@ -47,10 +47,6 @@ title: .NET में फ़ॉन्ट लोड करना – फ़ॉन
 url: /hi/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में फ़ॉन्ट लोड करना – फ़ॉन्ट सेटिंग्स और चेतावनियाँ सेट करें
 
 क्या आपने कभी **फ़ॉन्ट लोड करने** के बारे में सोचा है बिना सिरदर्द के? आप अकेले नहीं हैं। गायब ग्लिफ़, चुपचाप फॉलबैक, और रहस्यमयी चेतावनियाँ एक साधारण रिपोर्ट जेनरेटर को दुःस्वप्न बना सकती हैं।  
@@ -248,8 +244,3 @@ Loaded font sources:
 
 - [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

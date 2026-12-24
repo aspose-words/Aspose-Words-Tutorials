@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csatlakozás új oldalhoz
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Az Aspose.Words támogatja a dokumentumok makrókkal és űrlapmezőkkel való h
 
 ### Automatizálhatom a dokumentum hozzáfűzési feladatokat kötegelt feldolgozásban az Aspose.Words használatával?
 Az Aspose.Words for .NET lehetővé teszi a dokumentumok hozzáfűzési feladatainak automatizálását kötegelt folyamatokban, növelve a dokumentumkezelés termelékenységét.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

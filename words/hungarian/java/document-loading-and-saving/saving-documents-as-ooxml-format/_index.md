@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok mentése OOXML formátumban az Aspose.Words for Java programban
-
 
 ## Bevezetés a dokumentumok OOXML formátumban történő mentéséhez az Aspose.Words for Java programban
 
@@ -185,14 +178,3 @@ Igen, beállíthat egyéni tulajdonságokat egy dokumentumhoz, mielőtt OOXML fo
 ### Mi az alapértelmezett tömörítési szint OOXML formátumú dokumentum mentésekor?
 
 Az alapértelmezett tömörítési szint OOXML formátumú dokumentum mentésekor az Aspose.Words for Java használatával: `NORMAL`A tömörítési szintet a következőre módosíthatja: `SUPER_FAST` vagy `MAXIMUM` szükség szerint.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

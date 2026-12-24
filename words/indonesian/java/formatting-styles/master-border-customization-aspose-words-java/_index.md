@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Kustomisasi Border dalam Dokumen Java dengan Aspose.Words
 
 ## Perkenalan
@@ -170,13 +163,3 @@ Untuk penggunaan komersial, memperoleh lisensi penuh diperlukan untuk menghindar
 - [Forum Dukungan](https://forum.aspose.com/c/words/10)
 
 Selamat membuat kode dan nikmatilah pembuatan dokumen berbingkai indah dengan Aspose.Words untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

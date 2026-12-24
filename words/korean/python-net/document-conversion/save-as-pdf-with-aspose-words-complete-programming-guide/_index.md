@@ -50,10 +50,6 @@ title: Aspose.Words로 PDF 저장 – 완전한 프로그래밍 가이드
 url: /ko/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 PDF 저장 – 완전 프로그래밍 가이드
 
 Word 문서에서 **PDF로 저장**해야 하는데 접근성이나 복잡한 수식이 사라질까 걱정된 적 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 실제 시나리오를 따라가 보겠습니다: 손상될 가능성이 있는 *.docx* 파일을 로드하고, 접근 가능한 PDF로 변환하며, 같은 파일을 **export equations latex** 옵션으로 Markdown으로 변환하고, 마지막 PDF에 사용자 정의 그림자(shape)를 추가하는 과정입니다.  
@@ -256,8 +252,3 @@ print("All tasks completed successfully.")
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

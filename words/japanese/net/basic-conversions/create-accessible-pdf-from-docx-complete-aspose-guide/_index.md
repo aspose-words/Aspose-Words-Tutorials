@@ -21,16 +21,6 @@ title: DOCXからアクセシブルPDFを作成する – 完全なAsposeガイ�
 url: /ja/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX からアクセシブル PDF を作成 – 完全 Aspose ガイド
 
 Word 文書から **アクセシブル PDF を作成** したいけど、どの設定を変更すればいいか分からないことはありませんか？ あなただけではありません。アクセシビリティは単なる流行語ではなく、多くの業界で法的・倫理的な要件です。朗報は、Aspose.Words を使えば `.docx` を数行の C# で PDF/UA‑2 準拠ファイルに変換できることです。
@@ -228,8 +218,3 @@ Aspose.Words を使って DOCX から **アクセシブル PDF を作成** す�
 ![Adobe Acrobat で PDF/UA‑2 タグツリーを示すアクセシブル PDF の例](accessible-pdf-example.png){: .align-center alt="Adobe Acrobat で PDF/UA‑2 タグツリーを示すアクセシブル PDF の例"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

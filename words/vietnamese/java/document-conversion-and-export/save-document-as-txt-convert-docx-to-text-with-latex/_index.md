@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng TXT – Chuyển DOCX sang văn bản b�
 url: /vi/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Tài liệu dưới dạng TXT – Chuyển DOCX sang Văn bản với LaTeX
 
 Bạn đã bao giờ cần **save document as txt** nhưng không chắc làm sao để giữ lại các công thức toán học? Bạn không phải là người duy nhất. Trong nhiều dự án—nghĩ đến các pipeline khoa học dữ liệu hoặc các static‑site generator—bạn sẽ muốn có một phiên bản plain‑text của file Word, và đồng thời muốn các phương trình vẫn tồn tại sau quá trình chuyển đổi.  
@@ -224,8 +220,3 @@ Chạy chương trình, mở `output.txt`, và bạn sẽ thấy nội dung gố
 ## Kết luận
 
 Chúng ta vừa trình diễn cách **save document as txt**, **convert docx to txt**, và **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

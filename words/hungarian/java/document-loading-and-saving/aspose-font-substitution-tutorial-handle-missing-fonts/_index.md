@@ -24,10 +24,6 @@ title: Aspose betűtípus helyettesítés útmutató – Hiányzó betűtípusok
 url: /hu/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose betűtípus helyettesítés oktatóanyag – Hiányzó betűtípusok kezelése
 
 Valaha szükséged volt egy **aspose font substitution tutorial**-ra, mert egy betöltött DOCX hirtelen rosszul nézett ki? Nem vagy egyedül – a hiányzó betűtípusok alattomos hibaforrás, amely egy tökéletesen formázott jelentést összekuszálttá változtathat. A jó hír, hogy az Aspose.Words tiszta módot biztosít a **missing fonts** kezelésére, mielőtt tönkretennék az elrendezést.
@@ -165,8 +161,3 @@ Innen tovább felfedezheted:
 - A callback kiterjesztése statisztikák gyűjtésére egy dokumentumköteg során.
 
 Próbáld ki, finomítsd a helyettesítő betűtípusokat, és hagyd, hogy dokumentumaid szépnek maradjanak még akkor is, ha az eredeti betűtípusok eltűnnek. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

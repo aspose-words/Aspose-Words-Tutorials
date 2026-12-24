@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文档中添加文本水印
 使用 Aspose.Words for .NET 为 Word 文档添加文本水印非常简单。本教程演示了如何在文档中添加可自定义的文本水印。借助字体系列、大小、颜色、布局和透明度控制等功能，您可以根据自己的具体需求定制水印。无论是品牌推广、保密性还是美观性，Aspose.Words 都能让您轻松使用专业的水印来提升文档的品质。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 1. 下载 Aspose.Words for .NET：  
    从 [Aspose 下载页面](https://releases。aspose.com/words/net/).  
@@ -45,12 +33,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

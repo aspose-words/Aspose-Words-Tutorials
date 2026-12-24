@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में केवल फ़ॉर्म फ़ील्ड को सुरक्षित रखने की अनुमति दें
 
 ## परिचय
@@ -107,15 +101,3 @@ doc.Save(dataDir + "DocumentProtection.AllowOnlyFormFieldsProtect.docx");
 
 ###	 क्या मैं प्रोग्रामेटिक रूप से जांच सकता हूं कि कोई दस्तावेज़ सुरक्षित है या नहीं?  
 हां, आप इसका उपयोग कर सकते हैं `doc.ProtectionType` किसी दस्तावेज़ की सुरक्षा स्थिति की जांच करने के लिए संपत्ति का उपयोग करें।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover rodapés em documentos do Word
 
 ## Introdução
@@ -113,14 +107,3 @@ O Aspose.Words suporta várias versões do .NET Framework, incluindo o .NET Core
 
 ### Onde posso encontrar documentação e suporte mais detalhados?
 Você pode acessar informações detalhadas [documentação](https://reference.aspose.com/words/net/) e obter suporte no [Fórum Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

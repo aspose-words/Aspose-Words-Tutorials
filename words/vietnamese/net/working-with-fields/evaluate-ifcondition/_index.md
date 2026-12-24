@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh giá điều kiện IF
 
 ## Giới thiệu
@@ -108,14 +102,3 @@ Có, bạn có thể sử dụng các điều kiện phức tạp với trườn
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 Để biết thêm thông tin, bạn có thể truy cập [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/)hoặc khám phá các tài nguyên bổ sung và tùy chọn hỗ trợ do Aspose cung cấp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

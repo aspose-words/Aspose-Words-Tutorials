@@ -51,10 +51,6 @@ title: Vytvořte obdélníkový tvar v Javě s Aspose.Words – kompletní prův
 url: /cs/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru v Javě s Aspose.Words – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit obdélníkový tvar** v Javě, aniž byste se museli potýkat s nízkoúrovňovými kreslícími API? Nejste v tom sami. Mnoho vývojářů potřebuje rychlý a spolehlivý způsob, jak vložit obdélník do dokumentu Word, přidat mu jemný stín, upravit jeho průhlednost a poté výsledek odeslat jako PDF.  
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

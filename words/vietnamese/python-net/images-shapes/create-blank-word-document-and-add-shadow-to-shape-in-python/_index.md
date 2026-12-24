@@ -37,10 +37,6 @@ title: Tạo tài liệu Word trống và thêm bóng cho hình dạng trong Pyt
 url: /vi/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word trống và thêm bóng cho hình dạng trong Python
 
 Nếu bạn cần **tạo tài liệu Word trống** với Aspose.Words cho Python, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ khám phá **cách thêm bóng** cho một hình dạng, **áp dụng hiệu ứng bóng**, và **thay đổi độ mờ của bóng** để có vẻ ngoài chuyên nghiệp.
@@ -207,8 +203,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Tài liệu Word Trống và Thêm Bóng cho Hình Dạng – Hướng Dẫn Python Đầy Đủ](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [Cách thêm bóng vào hình dạng Word bằng Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Thêm Bóng vào Hình Dạng trong Word với Python – Hướng Dẫn Toàn Diện](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

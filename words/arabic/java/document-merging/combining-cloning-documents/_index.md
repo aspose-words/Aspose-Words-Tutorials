@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج واستنساخ المستندات
-
 
 ## مقدمة
 
@@ -157,14 +150,3 @@ Aspose.Words لجافا أداة فعّالة لدمج واستنساخ المس
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Words for Java؟
 
 يمكنك العثور على وثائق شاملة وموارد إضافية لـ Aspose.Words for Java على [هنا](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

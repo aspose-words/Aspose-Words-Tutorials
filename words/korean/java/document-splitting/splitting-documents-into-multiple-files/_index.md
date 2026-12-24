@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 여러 파일로 분할
 
 ## 소개
@@ -93,14 +87,3 @@ Aspose.Words는 DOCX, PDF, HTML 등 다양한 형식을 지원합니다. [선적
 
 ### 이 코드를 웹 애플리케이션에 사용할 수 있나요?
 물론입니다! 파일 I/O 작업에 필요한 권한이 구성되어 있는지 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

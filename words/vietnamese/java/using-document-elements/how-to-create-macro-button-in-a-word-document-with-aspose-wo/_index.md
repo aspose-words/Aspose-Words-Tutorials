@@ -58,10 +58,6 @@ title: Cách tạo nút macro trong tài liệu Word bằng Aspose.Words cho Jav
 url: /vi/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo nút macro trong tài liệu Word bằng Aspose.Words cho Java
 
 Nếu bạn cần **tạo nút macro** trong một tệp Word, hướng dẫn này sẽ đưa bạn qua các bước chính xác cần thiết. Bạn sẽ học cách **chèn nút lệnh**, **đặt văn bản nút**, và **liên kết macro với nút** để tài liệu trở nên hoàn toàn tương tác.
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách chèn nút lệnh vào tài liệu Word bằng Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Cách đặt vị trí nút trong tài liệu Word bằng Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Cách chèn nút ActiveX trong Word – Đặt Caption cho nút](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

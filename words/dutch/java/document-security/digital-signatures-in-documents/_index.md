@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekeningen in documenten
 
 ## Invoering
@@ -157,14 +151,3 @@ Ja, digitale handtekeningen bieden een beveiligingslaag, zodat het document na o
 
 ### Waar kan ik meer te weten komen over Aspose.Words?
 Je kunt de [Aspose.Words-documentatie](https://reference.aspose.com/words/java/) voor meer details en geavanceerde functies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

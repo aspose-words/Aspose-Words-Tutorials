@@ -22,10 +22,6 @@ title: How to Set PDF Options in C# – Convert Word to PDF
 url: /net/programming-with-pdfsaveoptions/how-to-set-pdf-options-in-c-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set PDF Options in C# – Convert Word to PDF
 
 Ever wondered **how to set PDF** options in C# so that a Word document becomes a compliant, accessible PDF? You're not the only one. In many corporate apps you need to **convert Word to PDF** on the fly, and often the result must pass accessibility audits (PDF/UA‑2).  
@@ -283,8 +279,3 @@ A: Yes—`Document` auto‑detects the format, so the same code works for `.doc`
 We’ve covered **how to set PDF** options in C# to **convert Word to PDF**, **export docx to PDF**, and **save word as pdf** while ensuring the file is a **generate accessible PDF**. The key takeaway is the `PdfSaveOptions.Compliance` property—without it, accessibility compliance is just a pipe dream.  
 
 Now you can integrate this snippet into web services, background jobs, or desktop tools. Want to go further? Try adding OCR layers, digital signatures, or merging multiple PDFs—each of those topics builds on the foundation we’ve laid today
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

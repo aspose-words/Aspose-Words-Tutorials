@@ -46,10 +46,6 @@ title: Word 中的群組圖形 – 完整程式設計指南
 url: /zh-hant/java/images-shapes/group-shapes-in-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中群組形狀 – 完整程式指南
 
 如果您需要在 Word 中**群組形狀**，本教學將帶您一步步完成整個流程，使用 Java 與 Aspose.Words。您將學會如何**建立空白 Word 文件**、**建立矩形形狀**、**設定形狀尺寸**，以及最終**群組多個形狀**，使它們如同單一物件般運作。
@@ -226,8 +222,3 @@ public class GroupShapesDemo {
 - [在 Aspose.Words for Java 中使用文件形狀](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [建立 Word 文件（Java）— 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

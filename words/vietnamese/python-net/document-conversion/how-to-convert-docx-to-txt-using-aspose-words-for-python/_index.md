@@ -57,10 +57,6 @@ title: Cách chuyển đổi docx sang txt bằng Aspose.Words cho Python
 url: /vi/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi docx sang txt bằng Aspose.Words cho Python
 
 Nếu bạn cần **cách chuyển đổi docx sang txt**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách tải một tệp Word, cấu hình các tùy chọn plain‑text, và xuất mọi phương trình nhúng dưới dạng đánh dấu LaTeX. Cùng một cách tiếp cận cũng cho phép bạn **chuyển đổi tài liệu Word sang plain text** trong một lần gọi, vì vậy bạn có thể tích hợp nó vào các công việc batch hoặc dịch vụ web.
@@ -216,14 +212,8 @@ Sẵn sàng tự động hoá pipeline tài liệu của mình? Hãy thử chuy�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

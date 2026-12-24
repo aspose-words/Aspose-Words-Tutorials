@@ -61,10 +61,6 @@ title: Come raggruppare le forme in un documento Word utilizzando Aspose.Words
 url: /it/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come raggruppare le forme in un documento Word usando Aspose.Words
 
 Se hai bisogno di **come raggruppare le forme** in un file Word, questo tutorial mostra la soluzione completa in Java. Vedrai come **impostare la dimensione della forma**, **inserire un'immagine nel documento**, **aggiungere un'immagine al gruppo** e **creare una forma rettangolare** — tutto con spiegazioni chiare e un esempio di codice eseguibile.
@@ -240,8 +236,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Utilizzare le forme del documento in Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Creare forma di gruppo in documento Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

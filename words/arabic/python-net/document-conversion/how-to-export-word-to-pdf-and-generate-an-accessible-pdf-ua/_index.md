@@ -48,10 +48,6 @@ title: كيفية تصدير ملف Word إلى PDF وإنشاء PDF/UA قابل
 url: /ar/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Word إلى PDF وإنشاء PDF/UA يمكن الوصول إليه
 
 إذا كنت بحاجة إلى تصدير Word إلى PDF مع الحفاظ على إمكانية الوصول إلى الملف، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Words. ستتعلم كيفية تحميل مستند Word، تحويل docx إلى PDF، وإنشاء PDF/UA يمكن الوصول إليه ببضع أسطر من الشيفرة فقط.
@@ -231,8 +227,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [تصدير بنية مستند Word إلى مستند PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,19 +24,6 @@ title: Как работать со шрифтами в Java с Aspose.Words –
 url: /ru/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как работать со шрифтами в Java – Полное руководство
 
 Когда в документе Word указана гарнитура, которой нет на вашем сервере, вы когда‑нибудь задумывались **как работать со шрифтами**? Это ситуация, в которой запутывается множество разработчиков, особенно при автоматизации генерации или конвертации документов с помощью Aspose.Words. Хорошая новость: вы можете отлавливать каждое событие подстановки шрифта и реагировать на него — без догадок.
@@ -240,8 +227,3 @@ loadOptions.setFontSettings(fontSettings);
 Готовы к следующему вызову? Попробуйте изменить обратный вызов, чтобы логировать *все* предупреждения, поэкспериментировать с `FontSettings` для пользовательских правил подстановки или интегрировать эту логику в микросервис Spring‑Boot, обрабатывающий документы «на лету».
 
 Счастливого кодинга, и пусть ваши документы всегда отображаются нужным шрифтом!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

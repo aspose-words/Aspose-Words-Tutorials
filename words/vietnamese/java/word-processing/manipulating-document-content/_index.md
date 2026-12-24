@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác nội dung tài liệu với Cleanup, Fields và dữ liệu XML
 
 ## Giới thiệu
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Aspose.Words for Java có phù hợp để tạo tài liệu động với dữ liệu XML không?
 
 Có, Aspose.Words for Java rất phù hợp để tạo tài liệu động với dữ liệu XML. Nó cung cấp các tính năng mạnh mẽ để liên kết dữ liệu XML với các mẫu và tạo tài liệu được cá nhân hóa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

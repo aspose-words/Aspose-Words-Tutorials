@@ -38,10 +38,6 @@ title: Aspose.Words का उपयोग करके नए दस्ता�
 url: /hi/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके नए दस्तावेज़ के लिए DocumentBuilder को कैसे इनिशियलाइज़ करें
 
 यदि आपको Java प्रोजेक्ट में **initialize DocumentBuilder for new document** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे एक खाली Word फ़ाइल बनाएं, एक ActiveX कमांड बटन संलग्न करें, और परिणाम को सहेजें—सभी एक ही स्व-समाहित कोड नमूने के साथ।
@@ -199,7 +195,6 @@ Microsoft Word 2016 या बाद के संस्करण में उ�
 
 *और जटिल Word ऑटोमेशन बनाना चाहते हैं? हमारे गाइड देखें **insert table with DocumentBuilder**, **apply styles programmatically**, और **export to PDF with Aspose.Words** पर।*
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
@@ -207,8 +202,3 @@ Microsoft Word 2016 या बाद के संस्करण में उ�
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java में दस्तावेज़ को PDF के रूप में सहेजना](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Aspose.Words for Java में दस्तावेज़ में वॉटरमार्क जोड़ना](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

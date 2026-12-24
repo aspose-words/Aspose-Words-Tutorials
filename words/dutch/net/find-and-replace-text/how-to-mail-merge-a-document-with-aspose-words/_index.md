@@ -51,10 +51,6 @@ title: Hoe een document mail samenvoegen met Aspose.Words
 url: /nl/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een document te mailen samenvoegen met Aspose.Words
 
 Als je **how to mail merge** data in een Word‑sjabloon moet invoegen, laat deze gids je een complete end‑to‑end oplossing zien. Je leert hoe je samengevoegde documentbestanden maakt, bulk‑plaatsaanduidingen vervangt en een grote DOCX op basis van koppen splitst — allemaal met de Aspose.Words LowCode API.
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe plaatsaanduidingen te vervangen in docx‑bestanden met Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Hoe mail merge en DOCX naar PDF te converteren in C# – Complete Aspose‑gids](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Hoe meerdere DOCX‑bestanden te combineren met Aspose.Words voor Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

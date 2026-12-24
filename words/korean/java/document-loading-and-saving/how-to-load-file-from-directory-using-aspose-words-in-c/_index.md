@@ -32,10 +32,6 @@ title: C#에서 Aspose.Words를 사용하여 디렉터리에서 파일을 로드
 url: /ko/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 C#에서 디렉터리의 파일을 로드하는 방법
 
 디렉터리에서 **파일을 로드**하여 워드 처리 워크플로에 사용해야 할 때, Aspose.Words를 사용하면 매우 간단합니다. 이 가이드에서는 **기본 로드 옵션**, **문서 인코딩 설정**, 그리고 **로드 옵션 설정**을 활용하는 방법을 보여줍니다.
@@ -259,8 +255,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

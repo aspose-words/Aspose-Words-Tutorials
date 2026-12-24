@@ -25,10 +25,6 @@ title: Skapa markdown från Word – Fullständig C#‑guide
 url: /sv/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa markdown från Word – Komplett C#‑handledning
 
 Har du någonsin behövt **skapa markdown från Word** men inte vetat var du ska börja? Du är inte ensam; många utvecklare stöter på detta hinder när de försöker flytta innehåll från en .docx‑fil till en static‑site‑generator eller ett dokumentations‑repo. Den goda nyheten? Med Aspose.Words kan du **konvertera docx till markdown**, extrahera varje bild från den ursprungliga filen och exakt styra var dessa resurser hamnar – allt med ett enkelt callback.
@@ -246,8 +242,3 @@ Har du fler frågor eller en knepig Word‑fil som vägrar konverteras? Lämna e
 ---
 
 ![Diagram som visar Word‑till‑Markdown‑konverteringsprocessen](image.png "Skapa markdown från Word‑diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

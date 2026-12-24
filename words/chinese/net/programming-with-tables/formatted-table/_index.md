@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 格式化表格
 
 ## 介绍
@@ -183,14 +177,3 @@ Aspose.Words for .NET 是一个付费库，但你可以获得 [免费试用](htt
 
 ### 我可以使用 Aspose.Words for .NET 创建其他类型的文档吗？
 是的，Aspose.Words for .NET 支持各种文档格式，包括 PDF、HTML 和 TXT。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

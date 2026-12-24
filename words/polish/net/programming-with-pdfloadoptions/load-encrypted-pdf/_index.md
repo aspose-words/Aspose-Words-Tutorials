@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj zaszyfrowany plik PDF
 
 ## Wstęp
@@ -117,15 +111,3 @@ Niestety, bez prawidłowego hasła, PDF nie może zostać odszyfrowany. Zawsze p
 
 ### Jak mogę uzyskać bezpłatną wersję próbną Aspose.Words dla .NET?
 Możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

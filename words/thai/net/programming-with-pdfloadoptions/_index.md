@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย Pdfloadoptions
 
 บทช่วยสอน Aspose.Words สำหรับ .NET เกี่ยวกับการประมวลผลคำด้วย PDFLoadOptions เป็นแหล่งข้อมูลอันมีค่าสำหรับนักพัฒนาการประมวลผลคำด้วยไฟล์ PDF ในแอปพลิเคชันของตน บทช่วยสอนเหล่านี้ให้ภาพรวมโดยละเอียดเกี่ยวกับการใช้คลาส PDFLoadOptions เพื่อปรับแต่งการโหลดไฟล์ PDF
@@ -26,14 +20,3 @@
 -
 - [โหลด PDF ที่เข้ารหัส](./load-encrypted-pdf/) เรียนรู้วิธีโหลด PDF ที่เข้ารหัสโดยใช้ Aspose.Words สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนของเรา เรียนรู้การเข้ารหัสและถอดรหัส PDF อย่างรวดเร็ว -
 | [โหลดช่วงหน้าของ PDF](./load-page-range-of-pdf/) | เรียนรู้วิธีโหลดช่วงหน้าเฉพาะจาก PDF โดยใช้ Aspose.Words สำหรับ .NET ในบทช่วยสอนแบบทีละขั้นตอนที่ครอบคลุมนี้ เหมาะสำหรับนักพัฒนา .NET |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

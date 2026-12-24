@@ -36,10 +36,6 @@ title: Infoga rektangelform i Java – gruppera och placera former
 url: /sv/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga rektangelform i Java – Gruppera och positionera former
 
 Har du någonsin behövt **infoga rektangelform** i ett Word‑dokument medan du skriver Java‑kod? Du är inte ensam—utvecklare som bygger rapporter, fakturor eller anpassade mallar stöter på detta problem hela tiden. Den goda nyheten är att med några rader Aspose.Words for Java kan du **infoga rektangelform**, **ange formens storlek**, **positionera formen**, och till och med **hur man grupperar former** så att de rör sig som en enhet.
@@ -183,8 +179,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 
 - [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

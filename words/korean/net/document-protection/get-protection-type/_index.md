@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 보호 유형 가져오기
 
 ## 소개
@@ -93,14 +87,3 @@ Aspose.Words는 NoProtection, ReadOnly, AllowOnlyRevisions, AllowOnlyComments, A
 
 ### Aspose.Words는 .NET Core와 호환됩니까?
 네, Aspose.Words는 .NET Framework와 .NET Core 모두와 호환됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

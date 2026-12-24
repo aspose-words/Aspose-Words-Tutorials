@@ -52,10 +52,6 @@ title: Cách xuất markdown từ Word trong Java bằng Aspose.Words
 url: /vi/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất markdown từ Word trong Java bằng Aspose.Words
 
 Bạn đã bao giờ cần **xuất Word sang markdown** nhưng luôn gặp rào cản với hình ảnh hoặc tệp bị hỏng? Bạn không phải là người duy nhất. Trong nhiều dự án, các nhà phát triển phải chuyển một tệp `.docx` thành markdown sạch cho các trình tạo trang tĩnh, quy trình tài liệu, hoặc thậm chí cơ sở tri thức cho chatbot.  
@@ -293,11 +289,3 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có trường hợp sử d�
 - [Cách Khôi Phục Tệp Docx Với Aspose Words Bước‑Bước GUI](/words/java/document-loading-and-saving/how-to-recover-docx-files-with-aspose-words-step-by-step-gui/)
 - [Hướng Dẫn Java Chuyển Đổi Docx Sang Markdown Với Trích Xuất Hình Ảnh](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
 - [Cách Xuất LaTeX Từ Word Chuyển Đổi Docx Sang Markdown Lưu](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

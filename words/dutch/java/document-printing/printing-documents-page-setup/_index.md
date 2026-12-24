@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten afdrukken met pagina-instelling
-
 
 ## Invoering
 
@@ -100,14 +93,3 @@ Zeker! U kunt een specifieke printer opgeven met behulp van de `setPrintService`
 ### Hoe kan ik het afgedrukte document opslaan als PDF?
 
 Om het afgedrukte document als PDF op te slaan, kunt u Aspose.Words voor Java gebruiken om het document na het afdrukken als PDF-bestand op te slaan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

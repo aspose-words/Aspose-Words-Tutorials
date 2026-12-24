@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link
 
 ## Introdução
@@ -89,14 +83,3 @@ Sim, você pode criar hiperlinks de e-mail usando o `mailto:` protocolo no URL d
 
 ### E se eu precisar vincular a um documento armazenado em um serviço de nuvem?
 Você pode criar um link para qualquer URL, incluindo aqueles que apontam para documentos armazenados em serviços de nuvem, desde que a URL seja acessível.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

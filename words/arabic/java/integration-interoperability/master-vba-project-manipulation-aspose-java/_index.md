@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مشاريع VBA باستخدام Aspose.Words للغة Java
 
 ## مقدمة
@@ -224,13 +217,3 @@ System.out.println("Is VBA Project Protected? " + isProtected);
 
 5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Words for Java؟**
    - قم بزيارة [وثائق Aspose](https://docs.aspose.com/words/java/) واستكشف المنتديات المجتمعية للحصول على الدعم الإضافي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

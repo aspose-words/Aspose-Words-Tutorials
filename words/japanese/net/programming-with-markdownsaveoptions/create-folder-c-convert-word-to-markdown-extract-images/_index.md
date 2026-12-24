@@ -20,10 +20,6 @@ title: C#でフォルダーを作成 – WordをMarkdownに変換＆画像を抽
 url: /ja/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォルダー作成 C# – Word を Markdown に変換し画像を抽出
 
 Word 文書を Markdown に変換しながら、すべての画像を取り出すために **フォルダー作成 C#** が必要だったことはありませんか？ 同じ悩みを抱えている人は多いです。多くの自動化パイプラインでは、ファイルシステムの操作、フォーマット変換、バイナリデータの処理を同時に行う必要があります。
@@ -271,8 +267,3 @@ public class ImageSavingCallback : IResourceSavingCallback
 | **Markdown の画像パスが間違っているようです** | `args.ResourceFileName` に設定した相対パスが、Markdown ファイルの保存先と一致しているか確認してください。パスの区切り文字は OS に合わせて `Path.Combine` を使用すると安全です。 |
 | **大容量の DOCX を処理するとメモリが足りなくなる** | ストリームベースで処理しているため、`CopyTo` のバッファサイズを調整したり、`using` ブロックで適切に解放することでメモリ使用量を抑えられます。 |
 | **Aspose.Words の無料トライアルで制限がありますか？** | トライアル版は機能に制限がありますが、基本的な変換と画像抽出は可能です。商用利用や高度なオプションが必要な場合は正式ライセンスをご購入ください。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

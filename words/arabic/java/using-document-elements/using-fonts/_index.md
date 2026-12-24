@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الخطوط في Aspose.Words للغة Java
-
 
 في عالم معالجة المستندات، يبرز Aspose.Words for Java كأداة فعّالة تُمكّن المطورين من إنشاء مستندات Word ومعالجتها بسهولة. يُعدّ استخدام الخطوط أحد الجوانب الأساسية لتنسيق المستندات، وفي هذا البرنامج التعليمي المُفصّل، سنستكشف كيفية استخدام الخطوط بفعالية في Aspose.Words for Java.
 
@@ -99,14 +92,3 @@ public class FontFormattingDemo {
 
 ### س: هل هناك أي قيود على عدد الخطوط التي يمكنني استخدامها في المستند؟
 ج: يدعم Aspose.Words for Java مجموعة واسعة من الخطوط، ولا توجد عمومًا قيود صارمة على عدد الخطوط التي يمكنك استخدامها في مستند.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

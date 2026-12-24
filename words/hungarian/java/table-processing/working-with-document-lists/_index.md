@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumlisták használata
-
 
 Készen állsz belemerülni a Java dokumentummanipuláció világába az Aspose.Words segítségével? Ebben az átfogó útmutatóban feltárjuk a dokumentumlisták használatának bonyolultságait az Aspose.Words for Java használatával. Lépésről lépésre bemutatjuk a hasznos utasításokat és forráskódpéldákat, amelyek segítenek kihasználni ennek a sokoldalú Java API-nak a teljes erejét. Kezdjük is!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 Ebben az átfogó útmutatóban az Aspose.Words for Java segítségével felfedeztük a dokumentumlisták kezelésének világát. Megtanultad, hogyan hozhatsz létre, módosíthatsz és kinyerhetsz információkat dokumentumlistákból, mindezt az Aspose.Words for Java erejével és rugalmasságával. Kezdd el alkalmazni ezeket a technikákat Java-projekteidben még ma, és egyszerűsítsd a dokumentumautomatizálási feladataidat.
 
-
 ## GYIK
 
 ### Hogyan adhatok hozzá felsorolásjeleket egy dokumentumlistához?
@@ -120,14 +112,3 @@ Dokumentumlista PDF-be konvertálásához egyszerűen töltse be a dokumentumot 
 
 ### Az Aspose.Words for Java támogatja a dokumentumokban lévő táblázatok használatát?
 Igen, az Aspose.Words for Java széleskörű támogatást nyújt a táblázatokkal való munkához, lehetővé téve a táblázatos adatok egyszerű létrehozását, módosítását és kinyerését.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

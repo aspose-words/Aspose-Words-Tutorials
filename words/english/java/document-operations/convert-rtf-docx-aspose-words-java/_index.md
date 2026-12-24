@@ -10,12 +10,6 @@ keywords:
 - document conversion in Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effortless rtf to docx conversion with Aspose.Words for Java: A Complete Guide
 
 ## Introduction
@@ -181,11 +175,3 @@ When working with large documents, consider these tips to optimize performance:
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

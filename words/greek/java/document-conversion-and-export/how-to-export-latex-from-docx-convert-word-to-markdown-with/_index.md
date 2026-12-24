@@ -24,10 +24,6 @@ title: Πώς να εξάγετε LaTeX από DOCX – Μετατροπή Word 
 url: /el/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε LaTeX από DOCX – Μετατροπή Word σε Markdown με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε LaTeX** από ένα έγγραφο Word όταν χρειάζεστε ένα καθαρό αρχείο Markdown; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν προβλήματα όταν οι εξισώσεις τους εξαφανίζονται ή μετατρέπονται σε παραμορφωμένες εικόνες κατά τη μετατροπή. Τα καλά νέα; Με λίγες γραμμές C# και τις σωστές επιλογές αποθήκευσης, μπορείτε να διατηρήσετε κάθε μαθηματικό τύπο ως σωστό LaTeX και να αποκτήσετε ένα όμορφα μορφοποιημένο αρχείο Markdown.
@@ -218,8 +214,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 Αν αντιμετωπίσετε προβλήματα—όπως ελλιπείς εξισώσεις ή απροσδόκητο μέγεθος εικόνας—επιστρέψτε στην ενότητα συμβουλών ή αφήστε ένα σχόλιο παρακάτω. Καλή μετατροπή!
 
 ![Διάγραμμα που δείχνει τη ροή μετατροπής από DOCX σε Markdown με εξαγωγή LaTeX – how to export latex](https://example.com/convert-flow.png "Διάγραμμα που απεικονίζει πώς να εξάγετε latex κατά τη μετατροπή DOCX σε Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

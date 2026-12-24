@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom kinyerése és manipulálása
 
 ## Bevezetés a tartalom kinyerésébe és manipulációjába az Aspose.Words-ben - Oktatóanyagok
@@ -48,13 +42,3 @@ Sajátítson el haladó keresési és csere technikákat Word dokumentumokban az
 Tanuld meg, hogyan távolíthatsz el és finomíthassz hatékonyan tartalmat a Word dokumentumokban az Aspose.Words for Python segítségével. Lépésről lépésre útmutató forráskód példákkal.
 ### [Hogyan állíts be visszahívást a DOCX-ből történő képek exportálásához](./how-to-set-callback-for-exporting-images-from-docx/)
 Tanulja meg, hogyan használhat visszahívást a DOCX dokumentumok képeinek exportálásához az Aspose.Words for Python segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

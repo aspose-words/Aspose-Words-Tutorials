@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 桌子
 
 ## 介紹
@@ -100,13 +94,3 @@ builder.Writeln("d");
 
 ### 如何刪除表格的邊框？
 您可以將邊框樣式設定為 `LineStyle.None` 對於每種邊框類型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

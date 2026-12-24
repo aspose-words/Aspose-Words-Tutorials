@@ -37,10 +37,6 @@ title: Cómo crear una etiqueta de documento estructurado en Java usando Aspose.
 url: /es/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una etiqueta de documento estructurado en Java usando Aspose.Words
 
 Si necesitas **crear una etiqueta de documento estructurado** en un archivo Word, esta guía te muestra exactamente cómo hacerlo con Java. Aprenderás a **agregar un control de contenido de texto sin formato**, asignarle un título amigable y **guardar el documento Word en una carpeta específica**—todo en unos pocos pasos concisos.
@@ -211,17 +207,10 @@ Siéntete libre de experimentar con diferentes tipos de etiqueta, títulos y ubi
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear nuevo documento Word – Guía paso a paso para agregar una etiqueta estructurada](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Crear documento Word con un control de contenido de texto sin formato](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Agregar control de contenido en documento Word con Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

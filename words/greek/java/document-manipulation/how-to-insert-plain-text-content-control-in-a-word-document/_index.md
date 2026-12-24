@@ -61,10 +61,6 @@ title: Πώς να εισαγάγετε έλεγχο περιεχομένου α
 url: /el/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ελέγχου περιεχομένου απλού κειμένου σε έγγραφο Word με C#
 
 Αν χρειάζεστε **να εισάγετε έλεγχο περιεχομένου απλού κειμένου** σε ένα αρχείο Word, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας το Aspose.Words for .NET. Είτε δημιουργείτε μια υπηρεσία δημιουργίας εγγράφων είτε αυτοματοποιείτε τη δημιουργία φορμών, τα παρακάτω βήματα σας επιτρέπουν να προσθέσετε μια επαναχρησιμοποιήσιμη, επεξεργάσιμη περιοχή που οι τελικοί χρήστες μπορούν να συμπληρώσουν.
@@ -254,8 +250,3 @@ namespace InsertPlainTextContentControl
 - [Πώς να δημιουργήσετε έλεγχο περιεχομένου σε C# με Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Δημιουργία νέου εγγράφου Word και εισαγωγή ελέγχου περιεχομένου σε C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

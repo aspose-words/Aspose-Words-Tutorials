@@ -45,10 +45,6 @@ title: जावा में वर्ड को मार्कडाउन �
 url: /hi/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Word को Markdown में निर्यात करें – दस्तावेज़ को Markdown के रूप में सहेजें
 
 क्या आपको कभी **Word को markdown में निर्यात** करना पड़ा है लेकिन इमेजेज़ को व्यवस्थित रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—स्टैटिक साइट जेनरेटर्स, डॉक्यूमेंटेशन पाइपलाइन, या तेज‑प्रोटोटाइप—में *.docx* से एक साफ़ *.md* फ़ाइल प्राप्त करना समय बचाता है।  
@@ -273,8 +269,3 @@ public class WordToMarkdown {
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

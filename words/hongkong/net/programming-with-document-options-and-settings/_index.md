@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文件選項和設定進行文字處理
 
 Aspose.Words for .NET「使用文件選項和設定進行文字處理」教學課程將引導您了解在 Aspose.Words for .NET 中操作文件選項和設定的各種功能和技術。這些教學課程可以幫助您了解如何自訂上傳設定、管理字型、文件格式、範本等。
@@ -31,14 +25,3 @@ Aspose.Words for .NET「使用文件選項和設定進行文字處理」教學�
 | [加入日語作為編輯語言](./add-japanese-as-editing-languages/) |透過本詳細的逐步指南了解如何使用 Aspose.Words for .NET 在文件中新增日文作為編輯語言。 |
 | [將俄語設定為預設編輯語言](./set-russian-as-default-editing-language/) |了解如何使用 Aspose.Words for .NET 將俄語設定為 Word 文件中的預設編輯語言。請按照我們的逐步指南取得詳細說明。 |
 | [設定頁面設定和章節格式](./set-page-setup-and-section-formatting/) |透過我們的逐步指南了解如何使用 Aspose.Words for .NET 在 Word 文件中設定頁面設定和章節格式。輕鬆增強文件的呈現效果。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

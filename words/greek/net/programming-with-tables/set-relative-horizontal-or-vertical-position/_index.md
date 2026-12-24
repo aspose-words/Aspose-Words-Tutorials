@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός σχετικής οριζόντιας ή κάθετης θέσης
 
 ## Εισαγωγή
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.SetFloatingTablePosition.docx");
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;  
 Για περισσότερες πληροφορίες σε βάθος, ανατρέξτε στην τεκμηρίωση του Aspose.Words. [εδώ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx を markdown に保存 – 画像抽出付き 完全 C# ガイド
 url: /ja/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に保存 – 画像抽出付き 完全 C# ガイド
 
 埋め込まれた画像を失わずに **save docx as markdown** できるか、疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が Word のコンテンツを静的サイトやドキュメントパイプライン、ヘッドレス CMS に取り込む必要があり、従来のコピー＆ペーストの手法ではうまくいきません。  
@@ -235,8 +231,3 @@ Aspose.Words はほとんどの書式（見出し、太字、リスト、テー�
 このガイドが役立ったと思ったら、ぜひ共有したり、スニペットを保管しているリポジトリにスターを付けたり、独自の調整点をコメントで残してください。ハッピーコーディング！
 
 ![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

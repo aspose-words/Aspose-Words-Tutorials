@@ -23,10 +23,6 @@ title: Docx opslaan als txt – Snelle C#‑gids met LaTeX‑wiskunde‑export
 url: /nl/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als txt – Complete C# Tutorial (inclusief LaTeX Math Export)
 
 Heb je je ooit afgevraagd hoe je **docx als txt kunt opslaan** zonder de wiskunde die je uren hebt getypt te verliezen? Je bent niet de enige. Veel ontwikkelaars hebben een platte‑tekst dump van een Word‑bestand *en* een nette LaTeX‑representatie van de formules erin nodig. In deze gids lopen we een beknopte, productie‑klare oplossing door die beide doet.
@@ -187,8 +183,3 @@ We hebben zojuist laten zien hoe je **docx als txt kunt opslaan** terwijl je elk
 Volgende stappen? Probeer deze conversie te koppelen aan een static‑site generator om automatisch LaTeX‑klaar documentatie te bouwen, of voer de TXT‑output in een aangepaste parser die alleen de formules voor een wiskunde‑gerichte database extraheert. Je kunt ook **convert word file txt** verkennen voor meertalige corpora, of experimenteren met de `convert word math latex`‑vlag op complexe onderzoeksartikelen.
 
 Voel je vrij om een reactie achter te laten als je een probleem tegenkomt, of deel je eigen aanpassingen. Veel plezier met coderen, en moge je tekstbestanden altijd schoon zijn en je LaTeX foutloos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

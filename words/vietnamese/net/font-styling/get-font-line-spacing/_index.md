@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy khoảng cách dòng chữ trong tài liệu Word
 Aspose.Words for .NET đơn giản hóa việc tạo và thao tác tài liệu Word. Ví dụ này minh họa cách khởi tạo tài liệu Word, đặt phông chữ tùy chỉnh và lấy khoảng cách dòng của một phông chữ cụ thể. Cho dù bạn đang tự động tạo tài liệu hay phân tích kiểu văn bản, hướng dẫn này cung cấp hướng dẫn rõ ràng và đoạn mã thực tế để đạt được mục tiêu của bạn một cách hiệu quả. Aspose.Words for .NET là một thư viện mạnh mẽ dành cho các nhà phát triển làm việc với tài liệu Word trong C# hoặc VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để sử dụng ví dụ này, hãy làm theo các bước sau:  
 1. Tải xuống và cài đặt Aspose.Words cho .NET  
@@ -45,12 +33,3 @@ Aspose.Words for .NET đơn giản hóa việc tạo và thao tác tài liệu W
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

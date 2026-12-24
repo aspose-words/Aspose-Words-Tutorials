@@ -34,10 +34,6 @@ title: วิธีเปลี่ยนรูปแบบเชิงอรร�
 url: /th/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนรูปแบบเชิงอรรถในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **เปลี่ยนรูปแบบเชิงอรรถ** ในเอกสาร Word, บทแนะนำนี้จะพาคุณผ่านขั้นตอนที่แน่นอนโดยใช้ Aspose.Words for Java ไม่ว่าคุณจะกำลังสร้าง pipeline การเผยแพร่หรือเพียงต้องการ **วิธีแก้ไขเชิงอรรถ** อย่างโปรแกรม, โซลูชันด้านล่างครอบคลุมทุกอย่างตั้งแต่การโหลดไฟล์จนถึงการบันทึกเวอร์ชันที่อัปเดต
@@ -197,8 +193,3 @@ footnoteSeparator.appendChild(customRun);
 - [การประมวลผลคำด้วยเชิงอรรถและอ้างอิงท้ายหน้า](/words/english/net/working-with-footnote-and-endnote/)
 - [ตั้งตำแหน่งเชิงอรรถและอ้างอิงท้ายหน้า](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [วิธีแสดงข้อมูลเวอร์ชันของ Aspose.Words ใน Java: คู่มือฉบับสมบูรณ์](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

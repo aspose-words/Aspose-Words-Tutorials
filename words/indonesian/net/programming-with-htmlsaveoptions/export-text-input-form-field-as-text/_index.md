@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Bidang Formulir Input Teks Sebagai Teks
 
 ## Perkenalan
@@ -137,15 +131,3 @@ Tentu saja! Aspose.Words menyediakan berbagai pilihan untuk menyesuaikan output 
 ### Apakah Aspose.Words kompatibel dengan .NET Core?
 
 Ya, Aspose.Words kompatibel dengan .NET Core, .NET Framework, dan platform .NET lainnya.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

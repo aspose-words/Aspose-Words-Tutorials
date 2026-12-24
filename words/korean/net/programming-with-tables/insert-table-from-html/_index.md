@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 테이블 삽입
 
 ## 소개
@@ -107,14 +101,3 @@ Aspose.Words for .NET은 큰 표를 자동으로 처리하여 Word 문서의 여
 
 ### 웹 애플리케이션에서 Aspose.Words for .NET을 사용할 수 있나요?
 네, Aspose.Words for .NET은 데스크톱과 웹 애플리케이션 모두에서 사용할 수 있어 문서 조작을 위한 다재다능한 도구입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

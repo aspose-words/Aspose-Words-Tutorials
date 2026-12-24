@@ -29,10 +29,6 @@ title: Utwórz dostępny PDF z Worda – Kompletny przewodnik programistyczny
 url: /pl/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF z Word – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **tworzyć dostępne pliki PDF** bezpośrednio z dokumentu Word, nie przeszukując nieskończonych ustawień? Nie jesteś jedyny — dostępność to konieczność, szczególnie w treściach prawnych, edukacyjnych czy korporacyjnych, które muszą spełniać standardy PDF/UA‑1. W tym przewodniku przeprowadzimy Cię krok po kroku przez konwersję `.docx` do w pełni zgodnego PDF.
@@ -169,8 +165,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Konwertuj plik Word do PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

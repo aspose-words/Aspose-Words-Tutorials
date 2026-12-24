@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ với thuộc tính tài liệu
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với các thuộc tính tài liệu cung cấp cái nhìn sâu sắc về việc quản lý các thuộc tính tài liệu trong các dự án của bạn. Trong các hướng dẫn này, bạn sẽ học cách truy cập, sửa đổi và xóa các thuộc tính như tiêu đề, tác giả, từ khóa, v.v. để cá nhân hóa các tài liệu Word của bạn. Bạn cũng sẽ học cách thêm các thuộc tính tùy chỉnh để đáp ứng các nhu cầu cụ thể của mình.
@@ -33,13 +27,3 @@ Cho dù bạn là người mới bắt đầu hay là nhà phát triển có kin
 | [Chuyển đổi giữa các đơn vị đo lường](./convert-between-measurement-units/) | Tìm hiểu cách chuyển đổi đơn vị đo lường trong Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để đặt lề, tiêu đề và chân trang tài liệu theo inch và điểm. |
 | [Sử dụng ký tự điều khiển](./use-control-characters/) | Khám phá cách tự động hóa các tác vụ tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn này bao gồm thiết lập, thay thế văn bản và nhiều hơn nữa, giúp quy trình làm việc của bạn hiệu quả hơn. |
 | [Cách Đếm Số Trang trong Tài liệu Word – Khôi phục & Đếm](./how-to-count-pages-in-a-word-document-recover-count/) | Học cách đếm số trang trong tài liệu Word bằng Aspose.Words cho .NET, bao gồm khôi phục và đếm chính xác. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

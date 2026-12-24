@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Proyek VBA di Dokumen Word
-
 
 ## Perkenalan
 
@@ -146,14 +139,3 @@ Modul VBA dapat memiliki beberapa jenis, seperti Modul Prosedural (untuk fungsi 
 
 ### Di mana saya dapat membeli Aspose.Words untuk .NET?  
 Anda dapat membeli Aspose.Words untuk .NET dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

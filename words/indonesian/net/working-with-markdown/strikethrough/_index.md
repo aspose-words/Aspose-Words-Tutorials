@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dicoret
 
 ## Perkenalan
@@ -85,14 +79,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dan para ahli di [forum duk
 
 ### Dapatkah saya menerapkan opsi pemformatan teks lain menggunakan Aspose.Words untuk .NET?
 Tentu saja! Aspose.Words untuk .NET mendukung berbagai pilihan format teks termasuk cetak tebal, miring, garis bawah, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

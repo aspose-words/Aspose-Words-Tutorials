@@ -60,10 +60,6 @@ title: كيفية إنشاء عنصر تحكم ActiveX في مستند Word با
 url: /ar/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء عنصر تحكم ActiveX في مستند Word باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء عنصر تحكم ActiveX** داخل ملف Microsoft Word، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية **إضافة زر إلى Word**، ضبط أبعاد الزر، وجعل العنصر قابلًا للنقر—كل ذلك باستخدام برنامج C# قصير ومستقل.
@@ -258,8 +254,3 @@ for (int i = 0; i < 3; i++)
 - [إنشاء مستند Word مع صورة عائمة في .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

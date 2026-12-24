@@ -34,10 +34,6 @@ title: Python का उपयोग करके Word दस्तावेज�
 url: /hi/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word दस्तावेज़ में चार्ट को स्टाइल कैसे करें
 
 यदि आपको Word फ़ाइल में **चार्ट को स्टाइल करने** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। पहले दो वाक्यों के अंत तक आप जान जाएंगे कि Python से Word दस्तावेज़ कैसे लोड करें, एक चार्ट प्राप्त करें, और पूर्वनिर्धारित चार्ट स्टाइल लागू करें। यह समाधान Aspose.Words for Python लाइब्रेरी के साथ काम करता है और दस्तावेज़ को मैन्युअल रूप से संपादित करने की आवश्यकता नहीं होती।
@@ -212,8 +208,3 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

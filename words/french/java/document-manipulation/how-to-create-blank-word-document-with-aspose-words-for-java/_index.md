@@ -35,10 +35,6 @@ title: Comment créer un document Word vierge avec Aspose.Words pour Java
 url: /fr/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word vierge avec Aspose.Words pour Java
 
 Si vous devez **créer un document Word vierge** de manière programmatique, ce guide vous montre une solution complète, prête à l’emploi. Vous verrez comment ajouter un **contrôle de contenu texte brut**, lui attribuer un titre significatif, fournir du texte de substitution, et enfin **enregistrer le docx** sur le disque — le tout avec la bibliothèque Aspose.Words for Java.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Comment créer un fichier texte brut avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Comment ajouter un filigrane – Conversion et exportation de documents avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

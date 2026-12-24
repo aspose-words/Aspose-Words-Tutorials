@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhiều phần
 
 ## Giới thiệu
@@ -109,8 +103,6 @@ Bạn có thể lọc và truy xuất các loại SDT khác nhau bằng cách đ
 ### Tôi có thể nhận thêm trợ giúp về Aspose.Words cho .NET ở đâu?
 Để được hỗ trợ thêm, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Mã nguồn ví dụ cho Multi Section sử dụng Aspose.Words cho .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Vậy là xong! Bạn đã truy xuất và xử lý thành công các thẻ tài liệu có cấu trúc nhiều phần trong tài liệu Word của mình bằng Aspose.Words cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

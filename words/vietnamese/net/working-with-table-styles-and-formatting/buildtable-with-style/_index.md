@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng có kiểu trong Word với Aspose.Words
 
 Ví dụ này trình bày cách tạo một tài liệu Word bao gồm một bảng được định kiểu bằng cách sử dụng Aspose.Words cho .NET. Nó hướng dẫn bạn qua quy trình thiết lập một tài liệu mới, bằng cách sử dụng `DocumentBuilder` để quản lý cấu trúc tài liệu và định dạng bảng với tiêu đề và hàng dữ liệu để tăng khả năng đọc. Tài liệu kết quả thể hiện các kỹ thuật định dạng và tạo kiểu phù hợp có thể áp dụng cho bảng, giúp nội dung rõ ràng hơn và dễ trình bày hơn.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 1. Tải xuống Aspose.Words: Truy cập [Aspose.Words cho .NET](https://www.nuget.org/packages/Aspose.Words/) trên NuGet và tải xuống phiên bản mới nhất.
 
@@ -39,16 +27,6 @@ Ví dụ này trình bày cách tạo một tài liệu Word bao gồm một b�
    using Aspose.Words.Tables;
    ```
 
-
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

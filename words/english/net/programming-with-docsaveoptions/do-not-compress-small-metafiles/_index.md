@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-docsaveoptions/do-not-compress-small-metafiles/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Do Not Compress Small Metafiles
 
 ## Introduction
@@ -117,13 +110,3 @@ pdfOptions.Compliance = PdfCompliance.PdfA1a;
 ### Where can I find more information about Aspose.Words for .NET?
 
 You can find comprehensive documentation [here](https://reference.aspose.com/words/net/), and you can download the latest version [here](https://releases.aspose.com/words/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

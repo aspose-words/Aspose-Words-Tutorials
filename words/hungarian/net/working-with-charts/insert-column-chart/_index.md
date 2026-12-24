@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopdiagram beszúrása Wordbe az Aspose.Words használatával
 
 Az Aspose.Words for .NET hihetetlenül egyszerűvé teszi a Word-dokumentumok programozott létrehozását és kezelését. Ez a példa bemutatja, hogyan szúrhat be oszlopdiagramot egy Word-dokumentumba mindössze néhány sor kóddal. A hatékony API segítségével diagramokat adhat hozzá, kategóriákat és értékeket definiálhat, és a dokumentumot a kívánt formátumban mentheti. Kövesse ezt az útmutatót, hogy megtudja, milyen egyszerűen hozhat létre professzionális diagramokat közvetlenül a .NET-alkalmazásaiból.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 1. Aspose.Words letöltése .NET-hez  
@@ -47,12 +35,3 @@ Az Aspose.Words for .NET hihetetlenül egyszerűvé teszi a Word-dokumentumok pr
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

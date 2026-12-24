@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XY tengely tulajdonságainak definiálása egy diagramban
 
 ## Bevezetés
@@ -135,15 +129,3 @@ Igen, kérhetsz ingyenes próbaverziót [itt](https://releases.aspose.com/).
 
 ### Hol találok további oktatóanyagokat és dokumentációkat?
 További oktatóanyagokat és részletes dokumentációt talál a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

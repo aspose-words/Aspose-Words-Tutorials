@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení stylu ovládacího prvku obsahu
 
 ## Zavedení
@@ -112,14 +106,3 @@ Rozhodně! Tato metoda funguje pro různé prvky dokumentu. Stačí upravit kód
 
 ### Podporuje Aspose.Words i jiné platformy než .NET?  
 Ano, Aspose.Words je k dispozici pro Javu, C++ a další platformy. Zkontrolujte jejich [dokumentace](https://reference.aspose.com/words/net/) pro více informací.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

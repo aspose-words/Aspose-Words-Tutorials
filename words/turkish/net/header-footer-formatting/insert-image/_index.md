@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Başlığına Bir Resim Ekleme
 
 .NET için Aspose.Words, geliştiricilerin başlıklara resim ekleme gibi görevleri otomatikleştirmesini sağlayarak Word belge işlemeyi basitleştirir. Bu eğitim, bir Word belgesinin birincil başlığına hassas hizalama, boyutlar ve sarma seçenekleriyle bir resim eklemek için Document ve DocumentBuilder sınıflarının nasıl kullanılacağını gösterir. İşlem basittir ve bu da belge şablonlarını dinamik olarak geliştirmeyi amaçlayan geliştiriciler için idealdir. Ayrıntılı adımlar ve örnek kodla, bu işlevselliği .NET uygulamalarınıza zahmetsizce entegre edebileceksiniz.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 Aspose.Words for .NET'i kullanmaya başlamak için şu basit adımları izleyin:  
@@ -51,12 +39,3 @@ Aspose.Words for .NET'i kullanmaya başlamak için şu basit adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 使用 Aspose.Words 恢复损坏的 Word 文档 – 指南
 url: /zh/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 Word 文档 – 完整 Java 教程
 
 是否曾经需要**恢复损坏的 Word 文档**，并且想知道是否有可靠的方法在不丢失所有内容的情况下打开受损的 .docx？你并不孤单。在许多真实项目中，用户可能会上传在传输过程中被损坏的文件，或者自动化流程可能会生成部分写入的文档。好消息是？Aspose.Words 为你提供了内置的恢复模式，能够**打开受损的 docx 文件**并尽可能保留内容。
@@ -180,8 +176,3 @@ Recovered document saved to YOUR_DIRECTORY/recovered-output.docx
 - 将逻辑扩展为批量处理目录中的多个损坏文件。
 
 尝试不同的 `RecoveryMode` 值，记录详细的诊断信息，你会发现即使是最混乱的 Word 文件也常常可以被拯救。祝编码愉快，愿你的文档保持完整！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

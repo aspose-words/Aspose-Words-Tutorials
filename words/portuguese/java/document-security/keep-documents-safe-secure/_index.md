@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como manter seus documentos seguros e protegidos
-
 
 Nesta era digital, em que a informação é fundamental, manter seus documentos seguros e protegidos é de extrema importância. Sejam arquivos pessoais, documentos comerciais ou dados confidenciais, protegê-los contra acesso não autorizado e potenciais ameaças é crucial. Neste guia completo, mostraremos como proteger seus documentos usando o Aspose.Words para Java, uma poderosa biblioteca de processamento de texto e manipulação de documentos.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Convertendo documentos seguros para outros formatos
 
 O Aspose.Words para Java também permite que você converta seus documentos protegidos para vários formatos, como PDF ou HTML:
@@ -200,13 +192,3 @@ Não, o Aspose.Words não oferece recursos de recuperação de senha. Certifique
 
 ### Posso personalizar a aparência das marcas d'água?
 Sim, você pode personalizar totalmente a aparência das marcas d'água, incluindo texto, fonte, cor, tamanho e rotação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

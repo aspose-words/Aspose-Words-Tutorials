@@ -24,10 +24,6 @@ title: Δημιουργία σχήματος ορθογωνίου στο Word μ
 url: /el/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε σχήμα ορθογωνίου** σε ένα έγγραφο Word αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να σχεδιάσουν γραφικά προγραμματιστικά στο Word. Τα καλά νέα; Με το Aspose.Words for Java μπορείτε να τοποθετήσετε ένα ορθογώνιο σε μια σελίδα, να του προσθέσετε μια ωραία σκιά και να αποθηκεύσετε το αρχείο σε δευτερόλεπτα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα πώς **να προσθέσετε σκιά**, **να ορίσετε το χρώμα της σκιάς**, και **να δημιουργήσετε έγγραφο Word** από το μηδέν.  
@@ -211,8 +207,3 @@ private static void applyStandardShadow(Shape shape) {
 * **How to set shadow color** για κείμενα – δίνει στους τίτλους μια διακριτική άνοδο.
 * **Create word document** με πίνακες και εικόνες – συνδυάστε σχήματα με άλλο περιεχόμενο.
 * **How to create shape** animations using Word’s built‑in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

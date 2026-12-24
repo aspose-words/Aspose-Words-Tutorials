@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Words में मास्टर मार्जिन रूपांतरण: पेज सेटअप के लिए एक संपूर्ण गाइड
 
 ## परिचय
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 इस गाइड में जावा के लिए Aspose.Words का उपयोग करके पेज मार्जिन को परिवर्तित करने का एक व्यापक अवलोकन प्रदान किया गया है। संरचित दृष्टिकोण और उदाहरणों का पालन करके, आप अपने अनुप्रयोगों में दस्तावेज़ लेआउट को कुशलतापूर्वक प्रबंधित कर सकते हैं।
 
 **अगले कदम:** अपने दस्तावेज़ प्रसंस्करण क्षमताओं को और बढ़ाने के लिए Aspose.Words की अतिरिक्त सुविधाओं का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte inhoudsextractie in Word-documenten
-
 
 ## Invoering
 
@@ -122,14 +115,3 @@ Ja, u kunt inhoud uit zowel kop- als voetteksten halen met behulp van de juiste 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor Python?
 
 Voor uitgebreide documentatie en referenties, bezoek [hier](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

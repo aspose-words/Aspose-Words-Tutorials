@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Web 擴充功能來擴充文件功能
-
 
 ## 介紹
 
@@ -122,14 +115,3 @@ Aspose.Words 支援各種儲存文件的格式，包括 DOCX、PDF、HTML 等。
 ### 有沒有辦法優化 Web 擴充的效能？
 
 為了優化Web擴充功能的效能，盡量減少外部請求，使用非同步加載，並在不同的瀏覽器和裝置上進行徹底的測試。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

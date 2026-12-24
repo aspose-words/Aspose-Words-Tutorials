@@ -47,10 +47,6 @@ title: Akadálymentes PDF létrehozása DOCX-ből – Teljes programozási útmu
 url: /hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre akadálymentes PDF-et DOCX-ből – Teljes programozási útmutató
 
 Valaha is szüksége volt **akadálymentes PDF** létrehozására egy Word-fájlból, de nem tudta, mely beállításokat kell módosítani? Ön sem egyedül van – sok fejlesztő akad el, amikor az akadálymentesség követelmény lesz. A jó hír? Néhány kódsorral átalakíthat egy DOCX-et teljesen megfelelõ PDF/UA‑2 dokumentummá, és megtanulhatja, hogyan **mentse a Word‑öt PDF‑ként** és **tegye a PDF‑et akadálymentessé** külső eszközök nélkül.
@@ -275,8 +271,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

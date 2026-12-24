@@ -7,10 +7,6 @@ weight: 14
 url: /hi/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ संरक्षण
 
 संवेदनशील जानकारी की सुरक्षा और दस्तावेज़ सुरक्षा सुनिश्चित करने के लिए दस्तावेज़ सुरक्षा आवश्यक है। Aspose.Words for Python दस्तावेज़ सुरक्षा पर व्यापक ट्यूटोरियल प्रदान करता है, जो डेवलपर्स को मजबूत सुरक्षा उपायों को लागू करने और उनके दस्तावेज़ों तक पहुँच को नियंत्रित करने में सक्षम बनाता है।
@@ -30,9 +26,3 @@ Aspose.Words for Python के साथ दस्तावेज़ सुर�
 ## पायथन के साथ दस्तावेज़ सुरक्षा
 ### [पायथन के साथ दस्तावेज़ सुरक्षा - एक चरण-दर-चरण मार्गदर्शिका](./document-security-python/)
 Aspose.Words for Python के साथ अपने संवेदनशील दस्तावेज़ों को सुरक्षित करें! प्रोग्रामेटिक रूप से अपनी Word फ़ाइलों तक पहुँच को एन्क्रिप्ट, सुरक्षित और नियंत्रित करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

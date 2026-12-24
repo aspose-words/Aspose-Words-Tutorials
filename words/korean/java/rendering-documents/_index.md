@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java를 사용하여 문서 렌더링
-
 
 오늘날의 디지털 시대에 문서 렌더링은 보고서 생성부터 사용자 친화적인 인터페이스 구축까지 다양한 애플리케이션에서 중요한 역할을 합니다. 문서 렌더링의 강력한 기능을 활용하고자 하는 Java 개발자라면, 잘 찾아오셨습니다. 이 글에서는 Aspose.Words for Java를 사용하여 문서를 렌더링하는 방법을 자세히 살펴보고, 필요한 모든 정보와 가이드를 제공합니다.
 
@@ -41,13 +34,3 @@
 ## 렌더링 문서 튜토리얼
 ### [Java용 Aspose.Words에서 모양 렌더링](./rendering-shapes/)
 이 단계별 튜토리얼을 통해 Aspose.Words for Java에서 도형을 렌더링하는 방법을 배워보세요. 프로그래밍 방식으로 EMF 이미지를 생성하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

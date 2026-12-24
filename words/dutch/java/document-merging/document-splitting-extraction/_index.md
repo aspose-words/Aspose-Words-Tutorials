@@ -7,12 +7,7 @@ weight: 14
 url: /nl/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten splitsen en extraheren
-
 
 ## Invoering
 
@@ -117,9 +112,3 @@ Ja, Aspose.Words voor Java kan tekst uit gescande documenten extraheren met OCR-
 ### Waar kan ik de documentatie voor Aspose.Words voor Java vinden?
 
  U kunt de documentatie voor Aspose.Words voor Java vinden[hier](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

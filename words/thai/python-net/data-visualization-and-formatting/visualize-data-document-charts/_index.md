@@ -7,12 +7,7 @@ weight: 10
 url: /th/python-net/data-visualization-and-formatting/visualize-data-document-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงภาพข้อมูลด้วยแผนภูมิเอกสารแบบไดนามิก
-
 
 ## การแนะนำ
 
@@ -125,9 +120,3 @@ doc.save("dynamic_chart_document.pdf", aw.SaveFormat.PDF)
 
 ### ฉันสามารถเข้าถึงทรัพยากร Aspose.Words ได้ที่ไหน
  เข้าถึงทรัพยากรและเอกสาร Aspose.Words ได้ที่:[ที่นี่](https://reference.aspose.com/words/python-net/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

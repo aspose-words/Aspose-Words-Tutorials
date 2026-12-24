@@ -24,10 +24,6 @@ title: PDF UA létrehozása Wordből – Lépésről lépésre útmutató
 url: /hu/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA létrehozása Word‑ből – Lépés‑ről‑lépésre útmutató
 
 Volt már, hogy **PDF UA‑t** kellett volna létrehozni egy Word‑fájlból, de nem tudtad, melyik API‑hívás garantálja a hozzáférhetőséget? Nem vagy egyedül. Sok fejlesztő néz egy DOCX‑et, rákattint a „Mentés PDF‑ként” gombra, és azon töpreng, miért bukik el a fájl a WCAG‑ellenőrzéseknél.  
@@ -228,8 +224,3 @@ Nyugodtan kísérletezz ezekkel a variációkkal; az alapminta változatlan: bet
 ### TL;DR
 
 Megmutattuk, hogyan **hozz létre PDF UA‑t** egy Word‑dokumentumból az Aspose.Words for Python segítségével. A szkript betölti az `input.docx`‑et, beállítja a `PdfSaveOptions`‑t `PDF_UA_1`‑re, és kiírja az `output.pdf`‑t. Néhány opcionális validációs lépéssel biztos lehetsz benne, hogy a kapott fájl valóban hozzáférhető. Most már **word‑ot pdf‑re konvertálhatsz**, **docx‑et pdf‑ként exportálhatsz**, **hozzáférhető pdf‑t generálhatsz**, és **dokumentumot pdf‑ként menthetsz** — mindezt egyetlen, tömör kódbázissal. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

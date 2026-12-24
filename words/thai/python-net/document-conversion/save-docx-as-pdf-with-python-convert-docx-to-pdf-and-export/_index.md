@@ -30,10 +30,6 @@ title: บันทึกไฟล์ docx เป็น PDF ด้วย Python 
 url: /th/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น pdf – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก docx เป็น pdf** โดยไม่สูญเสียรูปทรงลอยที่ซับซ้อนหรือไม่? บางทีคุณอาจลองคัดลอก‑วางอย่างรวดเร็วแล้วได้ PDF ที่เต็มไปด้วยข้อผิดพลาด, หรือโปรแกรมตรวจสอบการเข้าถึงเริ่มส่งสัญญาณเตือน. คุณไม่ได้เป็นคนเดียวที่เจออุปสรรคนี้.  
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

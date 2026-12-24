@@ -23,10 +23,6 @@ title: Сохранить документ как TXT – экспорт ур�
 url: /ru/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ как TXT – экспорт уравнений Word в LaTeX
 
 Когда‑нибудь вам нужно было **save document as txt**, но вы боялись, что ваши красивые уравнения Word исчезнут? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда пытаются извлечь обычный текст из .docx, содержащего объекты Office Math. Хорошая новость? С Aspose.Words вы можете **save document as txt** *и* сохранить каждое уравнение в чистом синтаксисе LaTeX.
@@ -195,8 +191,3 @@ Document protectedDoc = new Document(@"C:\Path\Protected.docx", loadOpts);
 ---
 
 *Счастливого кодинга, и пусть ваши уравнения всегда красиво отображаются!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

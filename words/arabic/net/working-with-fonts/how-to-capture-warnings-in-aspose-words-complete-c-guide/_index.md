@@ -22,10 +22,6 @@ title: كيفية التقاط التحذيرات في Aspose.Words – دليل
 url: /ar/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط التحذيرات في Aspose.Words – دليل C# كامل
 
 هل تساءلت يومًا **كيف يمكنك التقاط التحذيرات** التي تظهر عندما تقوم بتحميل مستند Word باستخدام Aspose.Words؟ ربما تلاحظ تغييرات غريبة في الخط وتحتاج إلى معرفة السبب بالضبط. باختصار، يمكنك ربط نظام التحذير الخاص بالمكتبة، **الحصول على رسائل التحذير**، وحتى **معالجة الخطوط المفقودة** قبل أن تفسد تخطيطك.
@@ -249,8 +245,3 @@ class Program
 - توسيع رد الاتصال لاستبدال الخطوط المفقودة تلقائيًا بأنماط ذات علامة تجارية.
 
 لا تتردد في التجربة—غيّر الخط الاحتياطي، أضف مستندات أكثر إلى الدفعة، أو دمج جامع التحذيرات في خط أنابيب CI يُعلم عن الانحرافات المتعلقة بالخطوط. برمجة سعيدة، ولتظهر مستنداتك دائمًا كما تتوقع!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में हाइपरलिंक डालें
 
 ## परिचय
@@ -131,14 +125,3 @@ The `InsertHyperlink` विधि URL को मान्य नहीं क�
 ### क्या किसी हाइपरलिंक को डालने के बाद उसे हटाना संभव है?
 
 हां, आप हाइपरलिंक को एक्सेस करके हटा सकते हैं `FieldHyperlink` और फोन करके `Remove` तरीका।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

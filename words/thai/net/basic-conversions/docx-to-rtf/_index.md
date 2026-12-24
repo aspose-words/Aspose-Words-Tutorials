@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Docx เป็น Rtf
 
 ## การแนะนำ
@@ -112,15 +106,3 @@ using (MemoryStream dstStream = new MemoryStream())
 
 ### ฉันสามารถหาความช่วยเหลือเพิ่มเติมได้ที่ไหนหากประสบปัญหา?
 เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/words/8) สำหรับความช่วยเหลือและการสนับสนุนจากชุมชนที่เกี่ยวข้องกับ Aspose.Words
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Skapa ett tomt Word‑dokument och lägg till skugga på en form – Full
 url: /sv/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument och lägg till skugga på form – Fullständig handledning
 
 Har du någonsin behövt **skapa tomt Word-dokument** och sedan få en form att sticka ut med en subtil skugga? Du är inte ensam. I många rapporter, flyers eller interna instrumentpaneler kan lite djup förvandla en platt rektangel till en visuell ledtråd som fångar ögat.  
@@ -243,15 +239,8 @@ Nästa steg kan vara att utforska **add shadow effect** för bilder, experimente
 
 Har du ett eget knep du provat? Lägg en kommentar nedan – att dela verkliga justeringar gör communityn starkare. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

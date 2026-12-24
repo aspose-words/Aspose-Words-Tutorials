@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listák használata az Aspose.Words Java-ban
-
 
 Ebben az átfogó oktatóanyagban megvizsgáljuk, hogyan használhatjuk hatékonyan a listákat az Aspose.Words for Java-ban, amely egy hatékony API a Microsoft Word dokumentumok programozott használatához. A listák elengedhetetlenek a dokumentumok tartalmának strukturálásához és rendszerezéséhez. A listákkal való munka két kulcsfontosságú aspektusát fogjuk áttekinteni: a listák újraindítását minden szakaszban és a listaszintek megadását. Vágjunk bele!
 
@@ -242,15 +235,3 @@ Abszolút! Az Aspose.Words for Java támogatja a fejlett dokumentumformázást, 
 
 ### Hol szerezhetek ideiglenes licencet az Aspose.Words for Java-hoz?
 Ideiglenes jogosítványt szerezhet [itt](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

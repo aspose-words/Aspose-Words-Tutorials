@@ -46,10 +46,6 @@ title: Πώς να δημιουργήσετε διάγραμμα στήλης Py
 url: /el/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γράφημα στήλης Python με Aspose.Words
 
 Εάν χρειάζεστε να δημιουργήσετε γράφημα στήλης Python, αυτός ο οδηγός δείχνει τον ακριβή κώδικα και τη λογική που χρειάζεστε. Χρησιμοποιώντας το API γραφημάτων του Aspose.Words, μπορείτε να ορίσετε ακριβείς διαστάσεις, να εφαρμόσετε ένα ενσωματωμένο στυλ και να εξάγετε το αποτέλεσμα χωρίς να αφήσετε το Python.
@@ -184,8 +180,3 @@ print(f"Chart saved to {output_path}")
 - [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

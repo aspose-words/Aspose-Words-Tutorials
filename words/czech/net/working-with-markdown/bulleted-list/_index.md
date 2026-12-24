@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam s odrážkami
 
 ## Zavedení
@@ -105,14 +99,3 @@ Nebojte se experimentovat s různými styly a formáty seznamů podle svých pot
 
 ### Jak mohu vytvořit seznam s odrážkami s více sloupci?
    Formátování tabulky můžete použít k vytvoření seznamů s více sloupci, kde každá buňka obsahuje samostatný seznam s odrážkami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

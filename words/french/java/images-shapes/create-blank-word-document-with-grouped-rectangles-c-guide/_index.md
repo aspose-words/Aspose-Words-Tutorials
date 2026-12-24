@@ -54,10 +54,6 @@ title: Créer un document Word vierge avec des rectangles groupés – Guide C#
 url: /fr/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge avec des rectangles groupés – Guide C#  
 
 Vous avez déjà eu besoin de **créer un document Word vierge** contenant déjà un ensemble de formes, mais vous ne saviez pas comment les regrouper proprement ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting ou de génération de modèles, vous souhaitez une toile propre avec quelques rectangles servant de zones réservées, et vous aimeriez qu'ils se déplacent ensemble comme une seule unité.
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

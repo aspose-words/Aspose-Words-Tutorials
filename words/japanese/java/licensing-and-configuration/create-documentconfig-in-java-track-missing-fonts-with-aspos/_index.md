@@ -39,10 +39,6 @@ title: JavaでDocumentConfigを作成 – Aspose.Wordsで欠落フォントを�
 url: /ja/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で DocumentConfig を作成 – Aspose.Words で欠落フォントを追跡
 
 **Java で DocumentConfig を作成** して、Word 文書を読み込む際のフォント置換警告を監視します。DOCX を開いたときに文字が変になっていることはありませんか？ 多くの場合、元のフォントがマシンに存在せず、Aspose.Words が静かに置き換えているためです。このチュートリアルでは、**欠落フォントを追跡**する方法を正確に示し、予期せぬ文字化けに悩まされないようにします。
@@ -224,8 +220,3 @@ Happy coding, and may your PDFs always render with the fonts you expect!
 - [Aspose.Words for Java でフォントを使用する](/words/english/java/using-document-elements/using-fonts/)
 - [Aspose.Words Java でテーマカラーとフォントをカスタマイズする完全ガイド](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Aspose.Words for Java で PDF 文書を作成する方法 | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar estilo de parágrafo em documento do Word
 
 ## Introdução
@@ -109,15 +103,3 @@ Sim, o Aspose.Words para .NET é compatível com qualquer linguagem .NET, como V
 ### Existe uma avaliação gratuita disponível do Aspose.Words para .NET?
 
 Sim, você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

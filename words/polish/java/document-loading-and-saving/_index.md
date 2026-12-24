@@ -10,12 +10,6 @@ url: /pl/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obrazy z Word – Ładowanie i zapisywanie dokumentów
 
 Aspose.Words for Java ułatwia **save images from Word** w dokumentach, a jednocześnie zapewnia potężne możliwości ładowania i zapisywania. W tym przewodniku dowiesz się, jak wyodrębniać obrazy, ładować różne typy dokumentów i zapisywać swoją pracę w formatach takich jak PDF, HTML i inne — wszystko z jasnymi, krok po kroku wyjaśnieniami.
@@ -218,11 +212,3 @@ Dowiedz się, jak ustawić kodowanie znaków przy ładowaniu dokumentów w Aspos
 **Ostatnia aktualizacja:** 2025-12-19  
 **Testowano z:** Aspose.Words for Java 24.12 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

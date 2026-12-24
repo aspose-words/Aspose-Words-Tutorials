@@ -25,10 +25,6 @@ title: Hur man ställer in upplösning när man sparar Word som Markdown
 url: /sv/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in upplösning när du sparar Word som Markdown
 
 Har du någonsin funderat på **hur man ställer in upplösning** för bilder som visas i en Markdown‑fil som genererats från ett Word‑dokument? Du är inte ensam. Många utvecklare stöter på problem när de standardrasteriserade matematikbilderna ser suddiga ut, särskilt på hög‑DPI‑skärmar.  
@@ -179,8 +175,3 @@ Redo för nästa steg? Prova att kombinera detta tillvägagångssätt med Aspose
 Om du fann den här guiden användbar, ge den ett stjärnmärke på GitHub, dela den med kollegor, eller lämna en kommentar nedan med dina egna tips. Lycka till med kodandet!  
 
 ![Exempel på hur man ställer in upplösning](resolution.png "Hur man ställer in upplösning när man sparar Word som Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /es/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar imágenes de Word – Carga y guardado de documentos
 
 Aspose.Words for Java lo hace sencillo para **guardar imágenes de Word** documentos mientras también proporciona potentes capacidades de carga y guardado. En esta guía descubrirá cómo extraer imágenes, cargar varios tipos de documentos y guardar su trabajo en formatos como PDF, HTML y más, todo con explicaciones claras paso a paso.
@@ -215,11 +209,3 @@ Las configuraciones de documento son la clave para entregar documentos adaptados
 **Última actualización:** 2025-12-19  
 **Probado con:** Aspose.Words for Java 24.12 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

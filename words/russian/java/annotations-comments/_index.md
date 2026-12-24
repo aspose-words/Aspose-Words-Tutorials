@@ -51,10 +51,6 @@ url: /ru/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить комментарии Word и управлять аннотациями в Java
 
 В современных приложениях, ориентированных на работу с документами, **удаление комментариев Word** является частой задачей для Java‑разработчиков. Независимо от того, создаёте ли вы инструмент совместного рецензирования, автоматический механизм обратной связи или просто нужно программно привести в порядок файл Word, освоение работы с комментариями и аннотациями экономит время и снижает количество ошибок. В этом руководстве мы рассмотрим основные приёмы — добавление аннотации, вставку комментария, удаление аннотации, удаление комментариев Word и пометку комментария как выполненного — с использованием мощной библиотеки Aspose.Words for Java.
@@ -208,11 +204,3 @@ A: Обрабатывайте комментарии пакетами, избе�
 - [Как добавить комментарий Java с Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Сохранить Word как PDF с Aspose Words пошаговое руководство Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

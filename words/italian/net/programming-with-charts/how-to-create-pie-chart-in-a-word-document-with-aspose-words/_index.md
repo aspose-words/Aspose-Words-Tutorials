@@ -56,10 +56,6 @@ title: Come creare un grafico a torta in un documento Word con Aspose.Words
 url: /it/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a torta in un documento Word con Aspose.Words
 
 Se hai bisogno di **creare un grafico a torta** programmaticamente, Aspose.Words lo rende semplice. In questo tutorial vedrai come **inserire un grafico in Word**, configurare le serie, **aggiungere etichette dati al grafico a torta**, e infine **mostrare le percentuali sul grafico a torta** in modo che il visual trasmetta valori esatti. Alla fine avrai un esempio completo e eseguibile che potrai inserire in qualsiasi progetto .NET.
@@ -286,8 +282,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Inserire un grafico ad area in un documento Word | Aspose.Words per .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

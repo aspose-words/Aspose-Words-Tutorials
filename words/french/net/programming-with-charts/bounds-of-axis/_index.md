@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limites des axes dans un graphique
 
 ## Introduction
@@ -130,14 +124,3 @@ Une documentation détaillée est disponible [ici](https://reference.aspose.com/
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Words ?
 Vous pouvez visiter le [forum d'assistance](https://forum.aspose.com/c/words/8) pour obtenir de l'aide.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

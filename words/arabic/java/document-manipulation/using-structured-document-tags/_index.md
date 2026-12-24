@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام علامات المستندات المنظمة (SDT) في Aspose.Words لـ Java
-
 
 ## مقدمة حول استخدام علامات المستندات المنظمة (SDT) في Aspose.Words لـ Java
 
@@ -248,14 +241,3 @@ doc.save("ModifiedMultiSectionDocument.docx");
 ### ما هي الأقسام المتكررة في SDTs؟
 
 تتيح لك الأقسام المتكررة في SDTs إنشاء جداول تحتوي على بيانات ديناميكية، حيث يمكن تكرار الصفوف استنادًا إلى بيانات XML المرسومة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

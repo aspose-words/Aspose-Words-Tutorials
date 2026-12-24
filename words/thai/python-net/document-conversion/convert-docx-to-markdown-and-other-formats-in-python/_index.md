@@ -32,10 +32,6 @@ title: แปลง docx เป็น markdown และรูปแบบอื
 url: /th/python/document-conversion/convert-docx-to-markdown-and-other-formats-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown และรูปแบบอื่นใน Python
 
 หากคุณต้องการ **convert docx to markdown** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีแก้ที่พร้อมใช้งานโดยตรง การใช้ Aspose.Words for Python คุณยังสามารถ **how to convert docx to pdf** และ **convert docx to plain text** ได้โดยไม่ต้องออกจากโค้ดเบสของคุณ
@@ -201,8 +197,3 @@ python convert_docx.py
 - [วิธีแปลง docx เป็น markdown ด้วย Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [วิธีแปลง DOCX เป็น PDF ใน Python ด้วย Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [วิธีแปลง markdown เป็น docx ด้วย Aspose.Words ใน Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

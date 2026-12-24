@@ -24,10 +24,6 @@ title: Word naar Markdown converteren in C# – Volledige gids met afbeeldingsex
 url: /nl/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word naar Markdown converteren in C# – Volledige gids met afbeeldingsextractie
 
 Heb je ooit **Word naar Markdown moeten converteren** en liep je vast bij het verwerken van de ingesloten afbeeldingen? Je bent niet de enige. Veel ontwikkelaars komen tegen een muur wanneer de conversie afbeeldingen in een willekeurige rommel plaatst, waardoor het markdown‑bestand gebroken links bevat.  
@@ -247,8 +243,3 @@ Voel je vrij om te experimenteren: pas het naamgevingsschema aan, pipe de markdo
 Heb je meer scenario’s waar je nieuwsgierig naar bent — zoals tabellen converteren, aangepaste stijlen behouden, of grote batches verwerken? Laat een reactie achter of bekijk onze gerelateerde gidsen over **c# convert docx markdown** en geavanceerde Aspose.Words‑technieken.
 
 Happy coding, en moge je markdown altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Создание доступного PDF — пошаговое руко
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF – Полный C#‑урок
 
 Когда‑нибудь задумывались, как **создать доступные PDF**‑файлы, не тратя часы на изучение спецификаций? Вы не одиноки. Многие разработчики должны **сделать PDF доступным** для пользователей скрин‑ридеров, но API часто выглядят как лабиринт.  
@@ -223,8 +219,3 @@ namespace AccessiblePdfDemo
 Попробуйте, поэкспериментируйте с несколькими PDF, и посмотрите, как быстро они пройдут проверки PDF/UA. Если возникнут проблемы, сообщения об ошибках от `PdfValidator` обычно предельно понятны — следуйте рекомендациям, и вы быстро вернётесь в рабочий процесс.
 
 **Готовы вывести ваш документооборот на новый уровень?** Оставьте комментарий с вашим кейсом или поделитесь фрагментом сложного PDF, который вы пытаетесь сделать доступным. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

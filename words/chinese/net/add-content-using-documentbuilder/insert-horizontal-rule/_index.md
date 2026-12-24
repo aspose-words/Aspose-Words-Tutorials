@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入水平线
 
 ## 介绍
@@ -134,14 +128,3 @@ Aspose.Words 提供 [免费试用](https://releases.aspose.com/) 因此您可以
 ### 如果遇到问题，如何获得支持？
 
 您可以通过访问 [Aspose.Words 支持论坛](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

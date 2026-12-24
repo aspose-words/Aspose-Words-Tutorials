@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çok Bölümlü
 
 ## giriiş
@@ -109,8 +103,6 @@ Farklı SDT türlerini filtreleyebilir ve alabilirsiniz. `NodeType` parametre i�
 ### Aspose.Words for .NET konusunda daha fazla yardımı nereden alabilirim?
 Ek destek için şu adresi ziyaret edebilirsiniz: [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8).
 
-
-
 ### .NET için Aspose.Words kullanılarak Çoklu Bölüm için örnek kaynak kodu 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 İşte bu kadar! Aspose.Words for .NET kullanarak Word belgenizdeki çok bölümlü yapılandırılmış belge etiketlerini başarıyla aldınız ve işlediniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

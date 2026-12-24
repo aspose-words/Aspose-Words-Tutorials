@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 요약 옵션 사용
 
 ## 소개
@@ -124,14 +118,3 @@ Aspose.Words는 주로 Word 문서를 처리합니다. PDF를 요약하려면 As
 
 ### 문제가 발생하면 어떻게 해야 하나요?
 문제가 발생하거나 질문이 있는 경우 다음을 방문하세요. [지원 포럼](https://forum.aspose.com/c/words/8/) 지침을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

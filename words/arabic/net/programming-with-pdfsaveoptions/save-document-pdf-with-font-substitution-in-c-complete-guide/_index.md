@@ -30,10 +30,6 @@ title: حفظ مستند PDF مع استبدال الخطوط في C# – دلي
 url: /ar/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند PDF مع استبدال الخط في C# – دليل شامل
 
 هل احتجت يوماً إلى **حفظ مستند PDF** من ملف Word لكن الخطوط تظهر بشكل غير صحيح في الـ PDF النهائي؟ لست وحدك—تعارض الخطوط مشكلة شائعة، خاصة عندما لا تكون الخطوط الأصلية مثبتة على الجهاز الهدف.  
@@ -238,8 +234,3 @@ class Program
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

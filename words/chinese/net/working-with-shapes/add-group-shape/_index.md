@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文档中创建组形状
 
 本教程演示如何使用 Aspose.Words for .NET 在 Word 文档中创建和管理组形状。借助这个强大的库，您可以轻松将多个形状（例如强调边框标注和操作按钮）组合成一个组形状。本指南涵盖了从初始化文档到添加形状、自定义尺寸以及将组形状插入 Word 文件的每个步骤。最后，该示例保存文档，展示了如何将动态形状无缝集成到 Word 文档中，以获得美观的效果。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-shapes/add-group-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 1. 下载 Aspose.Words for .NET：  
@@ -41,12 +29,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

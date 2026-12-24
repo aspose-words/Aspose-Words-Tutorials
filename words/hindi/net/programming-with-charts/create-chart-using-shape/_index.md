@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकृति का उपयोग करके चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -111,15 +105,3 @@ doc.Save(dataDir + "WorkingWithCharts.CreateChartUsingShape.docx");
 ### यदि मुझे किसी अल्पकालिक परियोजना के लिए अस्थायी लाइसेंस की आवश्यकता हो तो क्या होगा?
 
 Aspose अस्थायी लाइसेंस प्रदान करता है, जिसका आप अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

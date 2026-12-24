@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word فارغ مع عنصر تحكم ن�
 url: /ar/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ مع عنصر تحكم نصي
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجياً، فإن هذا الدليل يوضح لك الخطوات بالضبط. ستتعرف على كيفية إضافة عنصر تحكم نص عادي، تعيين نص العنصر النائب، وأخيراً **حفظ ملف docx** على القرص.
@@ -200,8 +196,3 @@ class Program
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

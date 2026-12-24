@@ -52,10 +52,6 @@ title: Tạo hình chữ nhật trong tài liệu Word bằng Java
 url: /vi/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật trong tài liệu Word bằng Java
 
 Nếu bạn cần **tạo hình chữ nhật** bên trong một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java. Bạn sẽ thấy cách **thêm hình vào Word**, kiểm soát **đặt kích thước hình**, và cuối cùng **lưu tài liệu Word** mà không rời khỏi IDE.
@@ -233,8 +229,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

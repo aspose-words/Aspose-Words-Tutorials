@@ -42,10 +42,6 @@ title: जावा में वर्ड दस्तावेज़ बना
 url: /hi/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आकार जोड़ें
 
 क्या आपको कभी **create word document java** कोड की जरूरत पड़ी है जो एक आयत बनाता है और उसे हल्का शैडो देता है? आप अकेले नहीं हैं। चाहे आप रिपोर्ट, इनवॉइस, या एक साधारण फ़्लायर बना रहे हों, प्रोग्रामेटिक रूप से **add shape to word document** करने से मैन्युअल समायोजन में घंटों की बचत होती है।  
@@ -238,8 +234,3 @@ public class ShadowEffectDemo {
 - [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयत आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | दस्तावेज़ प्रोसेसिंग API](/words/english/java/)
 - [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

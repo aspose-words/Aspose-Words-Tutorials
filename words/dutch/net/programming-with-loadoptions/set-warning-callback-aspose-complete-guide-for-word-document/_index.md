@@ -49,10 +49,6 @@ title: Waarschuwingscallback instellen in Aspose – Complete gids voor het lade
 url: /nl/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Complete gids voor het laden van Word-documenten
 
 Heb je je ooit afgevraagd hoe je **set warning callback aspose** kunt instellen zodat je nooit meer een waarschuwing voor lettertype‑substitutie mist? Je bent niet de enige. Wanneer een DOCX een lettertype verwijst dat niet geïnstalleerd is, vervangt Aspose.Words het stilletjes, en zonder een juiste callback kun je nooit weten dat er iets is veranderd.
@@ -272,8 +268,3 @@ Probeer het met je eigen DOCX‑bestanden, pas de `FontSettings` aan, en zie hoe
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

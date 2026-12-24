@@ -25,10 +25,6 @@ title: Сохранить изображения Word – конвертиро
 url: /ru/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображений Word – Конвертация DOCX в Markdown с помощью Java
 
 Нужно **сохранить изображения Word** при конвертации файла DOCX в Markdown? Вы не одиноки в этой проблеме. Многие разработчики спрашивают: *«Как извлечь изображения из Word и при этом получить чистый markdown‑файл?»* В этом руководстве мы пройдем весь процесс — загрузка DOCX, настройка Aspose.Words так, чтобы каждое изображение помещалось в папку `assets/`, и окончательная запись markdown‑документа со ссылками на эти изображения. К концу вы сможете **конвертировать docx в markdown**, **экспортировать изображения из docx** и **создавать markdown из docx** всего несколькими строками Java.
@@ -230,8 +226,3 @@ public class MarkdownResourceDemo {
 ## Заключение
 
 Теперь вы знаете **как сохранять изображения Word** при **конвертации docx в markdown** с помощью Aspose.Words for Java. Ключевые шаги — загрузка документа, настройка `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

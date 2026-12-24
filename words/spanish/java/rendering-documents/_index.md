@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación de documentos con Aspose.Words Java
-
 
 En la era digital actual, la renderización de documentos desempeña un papel crucial en diversas aplicaciones, desde la generación de informes hasta la creación de interfaces intuitivas. Si eres desarrollador Java y buscas aprovechar el potencial de la renderización de documentos, estás en el lugar indicado. En este artículo, profundizaremos en la renderización de documentos con Aspose.Words para Java, brindándote toda la información y la orientación que necesitas.
 
@@ -41,13 +34,3 @@ Para cualquier pregunta, soporte o asistencia, siempre puede comunicarse con la 
 ## Tutoriales de renderizado de documentos
 ### [Representación de formas en Aspose.Words para Java](./rendering-shapes/)
 Aprende a renderizar formas en Aspose.Words para Java con este tutorial paso a paso. Crea imágenes EMF mediante programación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

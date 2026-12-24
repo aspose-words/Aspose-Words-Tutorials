@@ -24,10 +24,6 @@ title: Rechteckform mit Schatten in C# mit Aspose.Words erstellen
 url: /de/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform mit Schatten in C# mit Aspose.Words erstellen
 
 Haben Sie jemals **eine Rechteckform** in einem Word‑Dokument erstellen wollen, waren sich aber nicht sicher, wie Sie ihr einen dezenten Drop‑Shadow geben? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie das erste Mal mit Dokumenten‑Automatisierung experimentieren. In diesem Leitfaden zeigen wir Ihnen Schritt für Schritt, wie Sie **einem Shape einen Schatten hinzufügen** mit Aspose.Words, und wir beantworten dabei „**how to add shadow**“, „**how to create rectangle**“ und „**how to set shadow**“.
@@ -180,8 +176,3 @@ Experimentieren Sie gern mit verschiedenen Farben, Winkeln oder sogar Farbverlä
 ---
 
 Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder besuchen Sie die Aspose.Words‑Foren – die Community hilft schnell.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

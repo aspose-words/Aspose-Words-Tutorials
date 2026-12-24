@@ -36,10 +36,6 @@ title: C#でWordコンテンツコントロールのプレースホルダー文�
 url: /ja/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word コンテンツ コントロールにプレースホルダー テキストを設定する
 
 Word ドキュメントに **プレースホルダー テキスト** をプログラムで設定したい場合は、このガイドに従ってください。Aspose.Words for .NET を使用すると、カスタム タグを作成し、プレーンテキスト コントロールを挿入し、タグにプレースホルダーを追加して、ユーザー入力の準備ができたドキュメントを作成できます。
@@ -232,8 +228,3 @@ namespace WordPlaceholderDemo
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

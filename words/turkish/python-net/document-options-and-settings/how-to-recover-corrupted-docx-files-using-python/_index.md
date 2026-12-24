@@ -49,10 +49,6 @@ title: Python kullanarak bozuk docx dosyalarını nasıl kurtarılır
 url: /tr/python/document-options-and-settings/how-to-recover-corrupted-docx-files-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile bozuk docx dosyalarını nasıl kurtarabilirsiniz
 
 Eğer **bozuk docx** dosyalarını **kurtarmanız** gerekiyorsa, bu kılavuz Python’da bunu yapmanın güvenilir bir yolunu gösterir. Kurtarma modunu etkinleştirerek bozuk bir Word dosyasını açabilir, ardından **sayfa sayısını kontrol ederek** belgenin doğru yüklendiğinden emin olabilirsiniz.
@@ -229,14 +225,8 @@ Betik üzerinde toplu işlemler için uyarlamalar yapın, belge‑yönetim siste
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalar ve çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
 - [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

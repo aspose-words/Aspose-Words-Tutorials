@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปลี่ยนชื่อฟิลด์ผสานคำด้วย Aspose.Words สำหรับ Java: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -221,13 +214,3 @@ doc.save("YOUR_DOCUMENT_DIRECTORY/RenameMergeFields.Rename.docx");
 - **สนับสนุน**- [รับความช่วยเหลือ](https://forum.aspose.com/c/words/10)
 
 หากทำตามบทช่วยสอนนี้ คุณจะสามารถเปลี่ยนชื่อฟิลด์ผสานในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Java ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีสร้างเอกสาร Word พร้อมแผ�
 url: /th/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create word document with a customized pie chart in C#
 
 หากคุณต้องการ **create word document** อย่างโปรแกรมเมติก, บทแนะนำนี้จะแสดงวิธี **insert pie chart** และปรับแต่งป้ายข้อมูลของมันโดยใช้ Aspose.Words for .NET คุณยังจะได้เรียนรู้วิธี **generate word file** ที่มีแผนภูมิที่ออกแบบเต็มรูปแบบ ครอบคลุมตั้งแต่การตั้งค่าโครงการจนถึงการบันทึกเอกสารขั้นสุดท้าย
@@ -170,8 +166,3 @@ class Program
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

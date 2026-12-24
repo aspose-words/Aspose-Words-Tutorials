@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать и добавить узел абзаца
 
 ## Введение
@@ -90,14 +84,3 @@ Aspose.Words for .NET — мощная библиотека для програ�
 
 ### Может ли Aspose.Words для .NET обрабатывать большие документы?
 Конечно! Aspose.Words для .NET разработан для эффективной обработки больших документов, что делает его идеальным для приложений корпоративного уровня.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

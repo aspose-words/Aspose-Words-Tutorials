@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučit řádky
 
 ## Zavedení
@@ -121,14 +115,3 @@ Rozhodně! Můžete si vytvořit skript pro automatizaci tohoto procesu pro víc
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 
 Ten/Ta/To [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) je skvělým místem pro získání pomoci a nalezení řešení běžných problémů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak zachytit varování – nakonfigurujte možnosti načítání pro chy
 url: /cs/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zachytit varování – nakonfigurujte možnosti načítání pro chybějící fonty
 
 Už jste se někdy zamysleli **jak zachytit varování**, která se objeví, když se dokument pokusí použít font, který nemáte nainstalovaný? Jedná se o situaci, která mnohé vývojáře pracující s knihovnami pro zpracování textu zaskočí, zejména když potřebujete **detekovat chybějící fonty**, než naruší váš PDF exportní řetězec.
@@ -228,8 +224,3 @@ Dalším krokem může být integrace této logiky do vašeho PDF konverzního �
 - **Automatizujte testování** – napište unit testy, které načtou dokumenty s vědomě chybějícími fonty a ověří, že seznam varování obsahuje očekávané zprávy.  
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, neváhejte zanechat komentář. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

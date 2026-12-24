@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga ASKField utan dokumentbyggare
 
 ## Introduktion
@@ -129,14 +123,3 @@ Ja, uppdatering av ASK-fältet säkerställer att alla egenskaper tillämpas kor
 
 ### Kan jag anpassa prompttexten och standardsvaret?
 Absolut! Du kan ställa in anpassad prompttext och standardsvar för att skräddarsy FRÅGA-fältet efter dina specifika behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

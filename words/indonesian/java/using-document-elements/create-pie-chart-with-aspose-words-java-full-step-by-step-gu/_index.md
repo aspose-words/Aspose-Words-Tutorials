@@ -51,10 +51,6 @@ title: Membuat Diagram Lingkaran dengan Aspose.Words Java – Panduan Langkah-de
 url: /id/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Diagram Pai dengan Aspose.Words Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **membuat diagram pai** secara programatis di Java tanpa berurusan dengan API menggambar tingkat‑rendah? Anda bukan satu‑satunya. Banyak pengembang membutuhkan visual cepat untuk laporan, dasbor, atau dokumen otomatis, dan mereka menggunakan Aspose.Words karena menangani pekerjaan berat.  
@@ -195,14 +191,8 @@ Jika Anda penasaran dengan tipe diagram lain—kolom, batang, garis—cukup gant
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang erat dan membangun atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
 - [Cara Menambahkan Watermark ke Dokumen Menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

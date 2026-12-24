@@ -48,10 +48,6 @@ title: C#에서 DOCX를 PDF로 만들기 – 완전한 프로그래밍 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DOCX를 PDF로 만들기 – 완전한 프로그래밍 가이드
 
 이 가이드에서는 Aspose.Words for .NET을 사용하여 **DOCX에서 PDF 만들기** 방법을 배우게 됩니다. Word 파일 로드부터 떠다니는 도형을 내보내 레이아웃을 완벽하게 유지하는 과정까지 모두 다룹니다. 문서 생성 서비스를 구축하거나 내부 도구에 원클릭 내보내기 버튼을 추가하려는 경우, 아래 단계는 프로덕션 수준의 솔루션을 제공합니다.
@@ -164,8 +160,6 @@ A: 프로덕션 배포에는 상용 라이선스가 필요하며, 평가용으�
 **Tested with:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -256,11 +250,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Java에서 Aspose.Words를 사용해 DOCX를 PDF로 변환 – Document Converting 사용](/words/java/document-converting/using-document-converting/)
 - [Java용 Aspose.Words로 문서를 PDF로 저장하는 방법](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [바코드 생성으로 Word에서 PDF 만들기 – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή πεδίων σε έγγραφο
 
 ## Εισαγωγή
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFields.ConvertFieldsInDocument.docx");
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο και παραδείγματα για το Aspose.Words για .NET;
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά βοηθήματα και παραδείγματα στο [Aspose.Words για τεκμηρίωση .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

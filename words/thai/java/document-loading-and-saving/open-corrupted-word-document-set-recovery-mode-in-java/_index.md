@@ -51,10 +51,6 @@ title: เปิดไฟล์ Word ที่เสียหาย – ตั�
 url: /th/java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดไฟล์ Word ที่เสีย – ตั้งค่าโหมดการกู้คืนใน Java
 
 เคยลองเปิดไฟล์ Word ที่เสียและเห็นโปรแกรมหยุดทำงานด้วยข้อยกเว้นหรือไม่? คุณไม่ได้เป็นคนเดียว—ไฟล์ .docx ที่เสียเหล่านั้นอาจทำให้ศีรษะปวด ข่าวดีคือ Aspose.Words for Java ให้คุณควบคุมได้ละเอียดเพื่อที่คุณจะสามารถ **เปิดไฟล์ Word ที่เสีย** โดยไม่ทำให้แอปพัง, และยังสามารถเลือกว่าจะให้แสดงคำเตือน, การกู้คืนแบบเงียบ, หรือการปฏิเสธอย่างเด็ดขาด
@@ -183,8 +179,3 @@ try {
 - [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [วิธีเปรียบเทียบไฟล์ Word สองไฟล์ด้วย Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

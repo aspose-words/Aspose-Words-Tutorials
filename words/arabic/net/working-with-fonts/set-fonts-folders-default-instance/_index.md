@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مثيلات مجلدات الخطوط الافتراضية
 
 ## مقدمة
@@ -100,14 +94,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersDefaultInstance.pdf");
 
 ### ماذا يحدث إذا لم يتم العثور على الخط في المجلد المحدد؟
 سيستخدم Aspose.Words خطًا احتياطيًا إذا لم يتم العثور على الخط المحدد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

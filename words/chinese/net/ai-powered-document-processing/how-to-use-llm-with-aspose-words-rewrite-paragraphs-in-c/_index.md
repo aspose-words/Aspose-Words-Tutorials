@@ -21,10 +21,6 @@ title: 如何在 Aspose.Words 中使用 LLM – 用 C# 重写段落
 url: /zh/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中使用 LLM – 用 C# 重写段落
 
 有没有想过 **如何使用 LLM** 在不手动打开的情况下润色 Word 文档？你并不是唯一有此困惑的人。许多开发者在需要以编程方式 *替换段落文本* 时会遇到瓶颈，因为缺乏干净的 AI 驱动工作流。
@@ -265,8 +261,3 @@ Document saved as output.docx
 我们已经完整演示了在 Aspose.Words 中使用 **how to use llm** 的整个流程：加载文档、**connect to local llm**、提取段落、**rewrite text using ai**、**replace paragraph text**，最后保存结果。代码自包含、开箱即用，展示了将 AI 与传统文档自动化相结合的实用方法。
 
 试一试，调整提示词，然后让
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzővel ellátott tartalom megjelenítése és elrejtése Word-dokumentumban
 
 ## Bevezetés
@@ -140,14 +134,3 @@ Az Aspose.Words ingyenes próbaverziót kínál [itt](https://releases.aspose.co
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

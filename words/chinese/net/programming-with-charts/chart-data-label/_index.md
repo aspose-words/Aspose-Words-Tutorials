@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义图表数据标签
 
 ## 介绍
@@ -141,15 +135,3 @@ Aspose.Words for .NET 是一个强大的文档处理库，允许开发人员以�
 
 ### 在哪里可以获得 Aspose.Words for .NET 的支持？
 您可以访问 [支持论坛](https://forum.aspose.com/c/words/8) 寻求 Aspose 社区和专家的帮助和协助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

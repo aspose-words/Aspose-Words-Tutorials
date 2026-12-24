@@ -53,10 +53,6 @@ title: docx opslaan als txt – Exporteer Word-wiskunde naar LaTeX met Python
 url: /nl/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Export Word Math naar LaTeX met Python
 
 Heb je je ooit afgevraagd **hoe je wiskunde kunt exporteren** uit een Word‑bestand zonder de mooie opmaak te verliezen? Misschien heb je geprobeerd formules handmatig te kopiëren en eindigde je met een wirwar van Unicode‑symbolen. Het goede nieuws is dat je dat niet hoeft te doen. Met een paar regels Python en Aspose.Words kun je **save docx as txt** terwijl je **exporting word equations latex** automatisch uitvoert.  
@@ -268,15 +264,9 @@ Probeer het script, pas het aan je eigen pipelines aan, en laat de **export word
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Document opslaan als TXT – Snelle gids voor het exporteren van Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

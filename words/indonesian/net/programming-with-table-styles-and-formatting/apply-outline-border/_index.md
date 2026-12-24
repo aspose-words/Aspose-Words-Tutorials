@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Batas Garis Besar
 
 ## Perkenalan
@@ -138,14 +132,3 @@ Tentu saja! Anda dapat menggunakan warna apa pun yang tersedia di `System.Drawin
 
 ### Bagaimana cara menyelaraskan tabel secara horizontal dan berpusat?  
 Itu `table.Alignment = TableAlignment.Center;` Baris dalam kode memusatkan tabel secara horizontal pada halaman.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

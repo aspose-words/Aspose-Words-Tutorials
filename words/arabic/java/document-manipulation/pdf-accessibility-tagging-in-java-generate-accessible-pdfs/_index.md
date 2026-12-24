@@ -54,10 +54,6 @@ title: وسم إمكانية الوصول لملفات PDF في جافا – إ�
 url: /ar/java/document-manipulation/pdf-accessibility-tagging-in-java-generate-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع علامات إمكانية الوصول لملفات PDF في Java – إنشاء ملفات PDF قابلة للوصول
 
 هل احتجت يومًا إلى **pdf accessibility tagging** في Java لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تبني منصة تعلم إلكتروني أو بوابة حكومية، فإن تقديم ملفات PDF تتوافق مع معايير PDF/UA‑1 أمر ضروري لتصميم شامل. في هذا الدليل سنستعرض مثالًا كاملًا جاهزًا للتنفيذ يوضح لك كيفية **generate accessible pdf**، **export accessible pdf**، و **add accessibility tags** باستخدام مكتبة Aspose.PDF for Java.
@@ -268,8 +264,3 @@ public class AccessiblePdfDemo {
 - [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [إنشاء PDF قابل للوصول من DOCX – دليل كامل](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

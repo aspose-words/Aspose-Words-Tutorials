@@ -50,10 +50,6 @@ title: Ρύθμιση διαστήματος γραμμής παραγράφου
 url: /el/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός διαστήματος γραμμής παραγράφου σε έγγραφο Word με Java
 
 Αν χρειάζεστε να **ορίσετε το διάστημα γραμμής παραγράφου** σε ένα έγγραφο Word, αυτό το tutorial σας δείχνει πώς να το κάνετε με Java και Aspose.Words. Θα μάθετε επίσης **πώς να ορίσετε το διάστημα γραμμής** για τους διαχωριστές υποσημειώσεων—μια κοινή απαίτηση κατά τη μορφοποίηση επαγγελματικών εγγράφων.
@@ -216,8 +212,3 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 - [Πώς να ορίσετε επιλογές στο Aspose.Words for Java – πλήρης οδηγός](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Πώς να ορίσετε LoadOptions στο Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Αλλαγή διαστήματος και εσοχών ασιατικών παραγράφων σε έγγραφο Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

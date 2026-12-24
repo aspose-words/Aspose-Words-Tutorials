@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokumentum felosztása oldalak szerint
 
 ## Bevezetés
@@ -86,14 +80,3 @@ Az Aspose.Words megőrzi az egyes oldalak eredeti formázását és tájolását
 
 ### Automatizálhatom ezt a folyamatot több dokumentum esetében?
 Igen, létrehozhat egy szkriptet, amely automatizálja a könyvtárban lévő több dokumentum felosztási folyamatát.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

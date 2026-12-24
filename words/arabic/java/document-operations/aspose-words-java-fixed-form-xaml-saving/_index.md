@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Words في Java لحفظ مستندات XAML ذات الصيغة الثابتة
 
 ## مقدمة
@@ -228,13 +221,3 @@ try {
 
 **3. هل يمكنني استخدام Aspose.Words لـ Java بدون ترخيص؟**
 نعم، ولكنك ستواجه قيودًا مثل وضع علامات مائية على المستندات. فكّر في التقدم بطلب للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) إذا لزم الأمر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

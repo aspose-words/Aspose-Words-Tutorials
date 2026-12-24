@@ -51,10 +51,6 @@ title: Substituir texto em docx com Python – Guia completo passo a passo
 url: /pt/python/word-automation/replace-text-docx-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # substituir texto docx com Python – Guia Completo Passo a Passo
 
 Precisa **substituir texto docx** programaticamente? Neste guia vamos mostrar como **substituir texto docx** usando Python e a poderosa biblioteca Aspose.Words. Seja limpando um lote de contratos ou ajustando um modelo para mesclagem de correspondência, a técnica que abordaremos é confiável e fácil de adaptar.
@@ -237,8 +233,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Simple Text Find And Replace In Word](/words/english/net/find-and-replace-text/simple-find-replace/)
 - [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

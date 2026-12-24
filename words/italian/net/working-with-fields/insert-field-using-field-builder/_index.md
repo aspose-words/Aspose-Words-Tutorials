@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo utilizzando Field Builder
 
 ## Introduzione
@@ -125,14 +119,3 @@ FieldBuilder supporta un'ampia gamma di campi, tra cui IF, MERGEFIELD e altri. Ã
 
 ### Dove posso ottenere supporto per Aspose.Words?
 Per qualsiasi domanda o supporto, visita il forum di supporto di Aspose.Words [Qui](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

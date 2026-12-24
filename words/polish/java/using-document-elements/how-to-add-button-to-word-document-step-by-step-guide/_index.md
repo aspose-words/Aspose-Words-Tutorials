@@ -46,10 +46,6 @@ title: Jak dodać przycisk do dokumentu Word – przewodnik krok po kroku
 url: /pl/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać przycisk do dokumentu Word – Kompletny samouczek Aspose.Words
 
 Zastanawiałeś się kiedyś **jak dodać przycisk do dokumentu Word** bez otwierania interfejsu i klikania? Nie jesteś jedyny. Wielu programistów musi programowo osadzać interaktywne kontrolki — pomyśl o przycisku „Submit” w szablonie, który później wypełnia użytkownik końcowy. Dobre wieści? Dzięki Aspose.Words for Java możesz to zrobić w kilku linijkach.
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć pola formularzy i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Tworzenie grupy kształtów w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

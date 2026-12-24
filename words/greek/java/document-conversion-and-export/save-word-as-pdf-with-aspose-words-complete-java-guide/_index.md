@@ -61,10 +61,6 @@ title: Αποθήκευση Word ως PDF με το Aspose.Words – Πλήρη�
 url: /el/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως PDF – Πλήρης Οδηγός Java
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε Word ως PDF** από μια εφαρμογή Java αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να εμπιστευτείτε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν προβλήματα με τη μετατροπή αρχείων DOCX διατηρώντας τη διάταξη, ειδικά όταν υπάρχουν αιωρούμενα σχήματα.  
@@ -253,8 +249,3 @@ public class PdfFloatingShapeTagDemo {
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

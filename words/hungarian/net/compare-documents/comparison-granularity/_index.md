@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összehasonlítási részletesség Word-dokumentumban
 
 Az alábbiakban egy lépésről lépésre bemutatjuk a C# forráskódot, amely az Aspose.Words for .NET „Compare Granularity in Word document” funkcióját használja.
@@ -115,14 +109,3 @@ A: Az Aspose.Words for .NET három szintű összehasonlítási részletességet 
 #### K: Hogyan értelmezhetem a karakter szintű részletességgel végzett összehasonlítás eredményeit?
 
 V: Karakter szintű részletességgel az összehasonlított dokumentumokban minden egyes karaktert elemez a rendszer a különbségek szempontjából. Az összehasonlítás eredményei az egyes karakterek szintjén mutatnak változásokat, beleértve a kiegészítéseket, törléseket és módosításokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

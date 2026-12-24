@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo modulo di immissione testo nel documento Word
 
 ## Introduzione
@@ -105,15 +99,3 @@ I campi modulo di immissione testo vengono utilizzati nei documenti Word per con
 
 ### Dove posso trovare altri tutorial su Aspose.Words per .NET?
 Puoi trovare ulteriori tutorial e documentazione su [Pagina di documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

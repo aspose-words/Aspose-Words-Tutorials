@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy khoảng cách giữa bảng xung quanh văn bản
 
 ## Giới thiệu
@@ -104,14 +98,3 @@ Bạn có thể cài đặt Aspose.Words cho .NET thông qua NuGet Package Manag
 
 ### Có bất kỳ hạn chế nào đối với các loại tài liệu được Aspose.Words hỗ trợ không?
 Aspose.Words hỗ trợ nhiều định dạng tài liệu, bao gồm DOCX, DOC, PDF, HTML, v.v. Kiểm tra [tài liệu](https://reference.aspose.com/words/net/) để biết danh sách đầy đủ các định dạng được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Uzantıları ile Belge İşlevselliğini Genişletme
-
 
 ## giriiş
 
@@ -122,14 +115,3 @@ Aspose.Words, DOCX, PDF, HTML ve daha fazlası dahil olmak üzere belgeleri kayd
 ### Web uzantılarının performansını optimize etmenin bir yolu var mı?
 
 Web uzantılarının performansını optimize etmek, dışarıdan gelen istekleri en aza indirmek, eş zamanlı olmayan yükleme kullanmak ve farklı tarayıcılarda ve cihazlarda kapsamlı testler gerçekleştirmek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

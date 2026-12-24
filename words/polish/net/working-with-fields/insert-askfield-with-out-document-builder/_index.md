@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw ASKField bez Document Builder
 
 ## Wstęp
@@ -129,14 +123,3 @@ Tak, aktualizacja pola ASK zapewnia, że wszystkie właściwości zostaną popra
 
 ### Czy mogę dostosować tekst komunikatu i domyślną odpowiedź?
 Oczywiście! Możesz ustawić niestandardowy tekst monitu i domyślne odpowiedzi, aby dostosować pole ASK do swoich konkretnych potrzeb.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

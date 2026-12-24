@@ -37,10 +37,6 @@ title: Hogyan adjunk árnyékot egy alakzathoz a Wordben Python segítségével
 url: /hu/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk árnyékot alakzatnak a Wordben Python segítségével
 
 Ha **hogyan adjunk árnyékot alakzatnak a Wordben**, ez az útmutató pontos lépéseket mutat be az Aspose.Words for Python használatával. A tutorial végére egy Word dokumentumot kap, ahol az első alakzat fekete árnyékot jelenít meg egyedi eltolással és elmosással.
@@ -155,8 +151,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Árnyék hozzáadása alakzathoz Pythonban az Aspose.Words segítségével – Teljes útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [Hogyan alkalmazzunk árnyékhatást egy Word alakzatra az Aspose.Words segítségével](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Word dokumentum létrehozása Pythonban – Árnyék hozzáadása alakzathoz útmutató](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

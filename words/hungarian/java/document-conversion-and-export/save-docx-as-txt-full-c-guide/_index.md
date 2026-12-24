@@ -24,10 +24,6 @@ title: DOCX mentése TXT‑ként – Teljes C# útmutató
 url: /hu/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése TXT‑ként – Teljes C# útmutató
 
 Valaha is szükséged volt **save docx as txt** funkcióra, de nem tudtad, hogyan tartsd meg az egyenleteket? Nem vagy egyedül. Sok fejlesztő akad el, amikor a sima szöveg kimenet eltávolítja a matematikát, és csak szimbólumok kusza halmaza marad.
@@ -241,8 +237,3 @@ Ha kíváncsi vagy a többi export módra, próbáld ki a `OfficeMathExportMode.
 - Integrálás egy LaTeX renderelővel (pl. `MathJax`) az egyenletek webes UI‑ban való előnézetéhez.
 
 Van kérdésed a **export latex equations** témában, vagy segítségre van szükséged a folyamat finomhangolásához a saját munkafolyamatodban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать ячейку таблицы Word с отступом в Aspose.Words
 
 Aspose.Words for .NET делает работу с документами Word легкой! В этом руководстве показано, как создать таблицу Word с отформатированной ячейкой, включающей настраиваемый отступ. Используя мощный `DocumentBuilder` class, вы можете без усилий определить отступы для ячеек таблицы и добавить профессионально отформатированный контент. Независимо от того, автоматизируете ли вы создание отчетов, создаете сложные таблицы или создаете шаблоны Word, Aspose.Words для .NET гарантирует, что ваши задачи будут эффективными и простыми.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/cell-padding" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы запустить пример и использовать Aspose.Words для .NET, выполните следующие действия:  
 
@@ -46,12 +34,3 @@ Aspose.Words for .NET делает работу с документами Word �
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

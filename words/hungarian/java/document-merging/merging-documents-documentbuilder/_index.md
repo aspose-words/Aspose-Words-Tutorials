@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése a DocumentBuilderrel
-
 
 ## Bevezetés a dokumentumok DocumentBuilderrel történő egyesítésébe
 
@@ -102,14 +95,3 @@ Igen, az Aspose.Words különféle dokumentumformátumokat támogat, beleértve 
 ### Hol találok további dokumentációt és forrásokat?
 
 Az Aspose.Words for Java átfogó dokumentációját és forrásait az Aspose weboldalán találja: [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

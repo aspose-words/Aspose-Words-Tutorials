@@ -60,10 +60,6 @@ title: Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words
 url: /vi/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **cách nhóm các hình dạng** trong một tệp Word, hướng dẫn này sẽ trình bày giải pháp Java đầy đủ. Bạn sẽ thấy cách **đặt kích thước hình dạng**, **chèn hình ảnh vào tài liệu**, **thêm ảnh vào nhóm**, và **tạo hình chữ nhật** — tất cả đều kèm giải thích rõ ràng và mẫu mã có thể chạy được.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

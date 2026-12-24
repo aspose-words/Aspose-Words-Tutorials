@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar dados de marcadores em documento do Word
 
 ## Introdução
@@ -132,14 +126,3 @@ Sim, o Aspose.Words fornece o `Remove` método sobre o `Bookmarks` coleção par
 ### Há alguma limitação no conteúdo dos favoritos?
 
 Embora seja possível inserir texto e até mesmo HTML formatado nos favoritos, pode haver limitações em relação a objetos complexos, como imagens ou tabelas. Consulte a documentação para obter detalhes específicos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

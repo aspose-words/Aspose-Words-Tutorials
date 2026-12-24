@@ -36,10 +36,6 @@ title: Jak vytvořit obdélníkový tvar ve Word dokumentu pomocí Pythonu
 url: /cs/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obdélníkový tvar ve Word dokumentu pomocí Pythonu
 
 Pokud potřebujete **vytvořit obdélníkový tvar** ve Word souboru, tento návod vám ukáže kompletní, spustitelné řešení. Uvidíte, jak přidat tvar, aplikovat efekt stínu, nastavit rozostření a nakonec **uložit Word s tvarem**, aby výsledek šel otevřít v Microsoft Word nebo jakémkoli kompatibilním prohlížeči.
@@ -199,8 +195,3 @@ Neváhejte přizpůsobit kód pro své vlastní reporty nebo šablony a podělte
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

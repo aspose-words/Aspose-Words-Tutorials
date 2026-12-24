@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение страниц документа в виде изображений
-
 
 ## Введение в Aspose.Words для Java
 
@@ -101,14 +94,3 @@ for (int pageIndex = 0; pageIndex < doc.getPageCount(); pageIndex++) {
 ### Где я могу найти больше документации и примеров?
 
 Подробную документацию и примеры можно найти в справочнике API Aspose.Words for Java по адресу [здесь](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

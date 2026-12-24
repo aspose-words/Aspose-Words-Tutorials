@@ -24,10 +24,6 @@ title: Hoe een schaduw op een vorm in Aspose.Words instellen – Complete gids
 url: /nl/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe schaduw op een vorm instellen in Aspose.Words – Complete gids
 
 Heb je je ooit afgevraagd **hoe je schaduw** op een vorm kunt instellen zonder eindeloos door de API‑documentatie te ploeteren? Je bent niet de enige. Veel ontwikkelaars komen vast te zitten wanneer ze een subtiele slagschaduw nodig hebben voor een diagram, logo of call‑out in een Word‑document. Het goede nieuws? Het is een eitje met Aspose.Words for Java, en je kunt het in slechts een handvol regels doen.
@@ -231,8 +227,3 @@ Klaar voor de volgende uitdaging? Probeer deze schaduwinstellingen te combineren
 Als je deze gids nuttig vond, laat dan een reactie achter, deel je eigen variaties, of bekijk onze andere tutorials over **shape formatting**, **text effects**, en **document conversion**. Veel programmeerplezier!
 
 ![how to set shadow on a shape example](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

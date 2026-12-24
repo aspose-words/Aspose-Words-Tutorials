@@ -24,10 +24,6 @@ title: Utwórz pusty dokument Word przy użyciu Aspose.Words – przewodnik krok
 url: /pl/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word – Pełny samouczek C#
 
 Zastanawiałeś się kiedyś, jak **create blank word document** programowo bez otwierania Microsoft Word? Nie jesteś sam. W wielu projektach automatyzacji potrzebujemy nowego pliku .docx, umieścić na nim kształt, dodać mu ładny cień, a następnie **save word with shape** do późniejszego użycia.  
@@ -209,8 +205,3 @@ Od tego momentu możesz eksperymentować — wypróbować różne typy kształt�
 Masz więcej pytań? zostaw komentarz i powodzenia w kodowaniu!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

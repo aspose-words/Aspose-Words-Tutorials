@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta titolo e descrizione della tabella
 
 ## Introduzione
@@ -102,14 +96,3 @@ Assolutamente! Puoi personalizzare quasi ogni aspetto delle tue tabelle e dei tu
 
 ### Cosa succede se voglio salvare il documento in un formato diverso?
 Aspose.Words supporta il salvataggio in vari formati come PDF, HTML e altri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

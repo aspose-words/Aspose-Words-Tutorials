@@ -54,10 +54,6 @@ title: Document opslaan als DOCX met Aspose.Words – Complete Java-gids
 url: /nl/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als DOCX met Aspose.Words – Complete Java‑gids
 
 Heb je je ooit afgevraagd hoe je **document opslaan als docx** kunt doen terwijl je een beetje visuele flair aan je vormen toevoegt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze snel een Word‑bestand moeten genereren met een rechthoek die een aangepaste vulkleur en een subtiele schaduw heeft. In deze tutorial lopen we precies dat door – hoe je een rechthoekvorm invoegt, de vulkleur instelt, de transparantie bijstelt en uiteindelijk **document opslaan als docx** met één regel code.
@@ -257,17 +253,10 @@ Voel je vrij om te experimenteren – wissel kleuren, wijzig de schaduw‑opacit
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

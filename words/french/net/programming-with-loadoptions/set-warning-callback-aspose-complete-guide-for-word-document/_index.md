@@ -49,10 +49,6 @@ title: Définir le rappel d’avertissement Aspose – Guide complet du chargeme
 url: /fr/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # définir le rappel d'avertissement aspose – Guide complet pour le chargement de documents Word
 
 Vous vous êtes déjà demandé comment **set warning callback aspose** afin de ne jamais manquer une alerte de substitution de police à nouveau ? Vous n'êtes pas seul. Lorsqu'un DOCX fait référence à une police qui n'est pas installée, Aspose.Words la remplace silencieusement, et sans un rappel approprié vous pourriez ne jamais savoir qu'un changement a eu lieu.
@@ -276,8 +272,3 @@ Essayez-le avec vos propres fichiers DOCX, ajustez les `FontSettings`, et observ
 
 - [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Comment définir LoadOptions dans Aspose.Words pour Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

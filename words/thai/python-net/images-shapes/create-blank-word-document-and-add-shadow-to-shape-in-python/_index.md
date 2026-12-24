@@ -35,10 +35,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรงใน Python
 
 หากคุณต้องการ **สร้างเอกสาร Word ว่าง** ด้วย Aspose.Words for Python คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ คุณจะได้ค้นพบ **วิธีเพิ่มเงา** ให้กับรูปทรง, **ใช้เอฟเฟกต์เงา**, และ **เปลี่ยนความทึบของเงา** เพื่อให้ได้ลุคระดับมืออาชีพ
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [วิธีเพิ่มเงาให้รูปทรง Word ด้วย Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [เพิ่มเงาให้รูปทรงใน Word ด้วย Python – คู่มือฉบับสมบูรณ์](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

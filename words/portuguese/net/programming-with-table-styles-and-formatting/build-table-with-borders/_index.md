@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construir tabela com bordas
 
 ## Introdução
@@ -117,14 +111,3 @@ Sim, você pode usar qualquer cor para as bordas especificando a `Color` proprie
 
 ### É necessário limpar as fronteiras existentes antes de definir novas?
 Embora não seja obrigatório, limpar as bordas existentes antes de definir novas garante que suas novas configurações de borda sejam aplicadas sem qualquer interferência de estilos anteriores.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

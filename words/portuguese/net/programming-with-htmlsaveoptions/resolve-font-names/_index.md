@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resolver nomes de fontes
 
 ## Introdução
@@ -108,14 +102,3 @@ Isso pode acontecer se as fontes não forem resolvidas corretamente durante a co
 
 ### Onde posso obter suporte para o Aspose.Words para .NET?
 Você pode obter suporte do [Fórum de suporte Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

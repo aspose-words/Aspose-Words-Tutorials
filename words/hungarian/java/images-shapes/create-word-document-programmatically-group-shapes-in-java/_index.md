@@ -39,10 +39,6 @@ title: Word dokumentum létrehozása programozott módon, alakzatok csoportosít
 url: /hu/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása programozottan, alakzatok csoportosítása Java-ban
 
 Ha **programozottan szeretnél Word dokumentumot létrehozni**, ez az útmutató egy teljes megoldáson keresztül vezet végig. Megmutatja, hogyan **csoportosíthatók alakzatok a Wordben**, hogyan szúrj be egy téglalapot, állítsd be a méretét, és adj hozzá további alakzatokat – mindezt Java és az Aspose.Words for Java könyvtár segítségével.
@@ -190,8 +186,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

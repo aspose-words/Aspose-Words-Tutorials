@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Bookmark di Dokumen Word
 
 ## Perkenalan
@@ -139,15 +133,3 @@ Ya, Anda dapat menghapus penanda dengan memanggil `Remove` metode pada objek pen
 
 ### Apakah Aspose.Words untuk .NET kompatibel dengan .NET Core?
 Ya, Aspose.Words untuk .NET kompatibel dengan .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: How to format series in a Word line chart with C#
 url: /net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to format series in a Word line chart with C#
 
 If you need to **how to format series** in a Word line chart, this guide gives you a complete, ready‑to‑run solution. You’ll see how to **create a Word document**, **insert line chart**, and **apply custom number format** to the Y‑values—all with Aspose.Words for .NET.
@@ -173,17 +169,10 @@ You now know **how to format series** in a Word line chart using C#. The tutoria
 
 Feel free to adapt this pattern to generate dashboards, financial reports, or any document that needs programmatic charting. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

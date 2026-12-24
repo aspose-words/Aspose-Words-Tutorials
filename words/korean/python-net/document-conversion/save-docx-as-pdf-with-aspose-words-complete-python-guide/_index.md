@@ -22,10 +22,6 @@ title: Aspose.Words로 docx를 PDF로 저장하기 – 완전한 Python 가이�
 url: /ko/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 docx를 pdf로 저장 – 완전한 Python 가이드
 
 Ever needed to **save docx as pdf** but weren’t sure which library would keep your layout intact? You’re not alone—many developers stumble when their Word documents contain floating images or text boxes. The good news is that Aspose.Words for Python makes the whole process painless, even when you have to **convert word to pdf** and preserve every shape.
@@ -176,8 +172,3 @@ You now have a solid, end‑to‑end solution to **save docx as pdf** using Aspo
 Ready for the next challenge? Try converting DOCX to PDF with custom page margins, embed hyperlinks, or even generate PDFs on the fly in a web service. The possibilities are endless—experiment, break things, and then fix them with the knowledge you’ve just gained.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

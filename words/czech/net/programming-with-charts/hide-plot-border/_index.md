@@ -67,23 +67,11 @@ og_description: Odeberte okraj oblasti vykreslování a zachovejte viditelné os
 og_image_alt: Návod ukazující dokument Word se sloupcovým grafem, kde je okraj oblasti vykreslování skrytý, ale osové čáry zůstávají viditelné, pomocí Aspose.Words pro .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrytí okraje oblasti vykreslování ve sloupcovém grafu pomocí Aspose.Words pro .NET
 Cílem tohoto tutoriálu je naučit se, jak vytvořit dokument Word, vložit sloupcový graf, naplnit jej ukázkovými daty a poté skrýt okraj oblasti vykreslování grafu při zachování viditelných osových čar. Kód krok za krokem ukazuje každou operaci a končí uložením dokumentu, takže výsledek můžete vidět okamžitě.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -123,12 +111,3 @@ A: Ano, vlastnost `Stroke` je nezávislá na `ChartType`, takže nastavení jej�
 
 **Q: Po zavolání `columnChart.Series.Clear()` musím graf před uložením dokumentu obnovit?**  
 A: Není potřeba žádné další obnovení; vymazání řad a přidání nové aktualizuje graf interně a `wordDoc.Save(...)` zapíše aktuální stav do souboru .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

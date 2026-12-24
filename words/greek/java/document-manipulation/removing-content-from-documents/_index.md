@@ -11,12 +11,6 @@ url: /el/java/document-manipulation/removing-content-from-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε υποσέλιδα από έγγραφα Word χρησιμοποιώντας το Aspose.Words for Java
 
 ## Εισαγωγή στο Aspose.Words for Java
@@ -143,11 +137,3 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 **Τελευταία ενημέρωση:** 2026-01-06  
 **Δοκιμή με:** Aspose.Words for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF-document maken met een rechthoekvorm – volledige C#-gids
 url: /nl/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑document maken met een rechthoekige vorm – Volledige C#‑gids
 
 Heb je ooit een **PDF‑document** moeten **maken** dat een op maat gestylede vorm bevat, maar wist je niet waar je moest beginnen? Je bent niet de enige. Of je nu een rapportgenerator of een marketingflyer bouwt, een rechthoek programmatisch tekenen, de vulkleur instellen, de grootte aanpassen en zelfs de transparantie regelen kan je PDF’s er veel professioneler uit laten zien.
@@ -226,8 +222,3 @@ Als je deze gids nuttig vond, geef hem dan een ster op GitHub, deel hem met een 
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cara membuat bentuk persegi panjang dan mengelompokkan bentuk di Word men
 url: /id/java/images-shapes/how-to-create-rectangle-shape-and-group-shapes-in-word-using/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat bentuk persegi panjang dan mengelompokkan bentuk di Word menggunakan C#
 
 Jika Anda perlu **membuat bentuk persegi panjang** dalam dokumen Word, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara mengatur ukuran bentuk, mengatur posisi bentuk, dan mengelompokkan bentuk di Word sehingga mereka berperilaku sebagai satu objek.
@@ -247,8 +243,3 @@ Silakan bereksperimen dengan ukuran, posisi, dan tipe bentuk tambahan untuk meny
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

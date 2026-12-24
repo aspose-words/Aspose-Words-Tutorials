@@ -66,10 +66,6 @@ title: C# में Aspose.Words के साथ पाई चार्ट स�
 url: /hi/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Words के साथ पाई चार्ट स्लाइस को एक्सप्लोड करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **explode pie chart slice** को C# का उपयोग करके Word दस्तावेज़ में कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप एक सेल्स डेक तैयार कर रहे हों या सर्वे परिणामों को विज़ुअलाइज़ कर रहे हों, एक एक्सप्लोडेड स्लाइस ठीक वही जगह ध्यान आकर्षित कर सकता है जहाँ आप चाहते हैं। इस ट्यूटोरियल में हम पूरी प्रक्रिया को कवर करेंगे—दस्तावेज़ लोड करना, चार्ट निकालना, पहली स्लाइस को एक्सप्लोड करना, डोनट होल को समायोजित करना, और यहाँ तक कि चार्ट डेटा पॉइंट्स को बदलना।
@@ -242,8 +238,3 @@ Aspose.Words संख्यात्मक मानों को डबल क
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

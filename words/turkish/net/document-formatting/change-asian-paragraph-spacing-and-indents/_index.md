@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Asya Paragraf Aralığını ve Girintilerini Değiştirme
 
 ## giriiş
@@ -115,15 +109,3 @@ Kesinlikle! Bir belge koleksiyonunda döngüye girebilir ve bu ayarları her bir
 
 ### Ya sorunlarla karşılaşırsam veya sorularım olursa?
 Herhangi bir sorunla karşılaşırsanız veya başka sorularınız varsa, [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8) yardım almak için harika bir yerdir.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

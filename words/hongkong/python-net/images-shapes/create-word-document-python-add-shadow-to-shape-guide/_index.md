@@ -44,10 +44,6 @@ title: 使用 Python 建立 Word 文件 – 為圖形添加陰影指南
 url: /zh-hant/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Word 文件 Python – 為圖形加入陰影教學
 
 有沒有想過 **create Word document python** 的程式碼不只可以插入圖形，還能為它加上時尚的陰影？你並不是唯一有此需求的人。在許多報告、發票或行銷傳單中，細緻的陰影能讓矩形彷彿從頁面上浮起，增添層次感而不需要額外的圖形。
@@ -208,8 +204,3 @@ A: 對一般文件影響很小。若一次產生上千個圖形，建議使用�
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

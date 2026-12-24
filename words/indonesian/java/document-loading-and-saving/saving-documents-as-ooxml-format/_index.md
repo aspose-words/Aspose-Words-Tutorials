@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Dokumen sebagai Format OOXML di Aspose.Words untuk Java
-
 
 ## Pengantar Menyimpan Dokumen sebagai Format OOXML di Aspose.Words untuk Java
 
@@ -185,14 +178,3 @@ Ya, Anda dapat mengatur properti khusus untuk dokumen sebelum menyimpannya dalam
 ### Berapa tingkat kompresi default saat menyimpan dokumen dalam format OOXML?
 
 Tingkat kompresi default saat menyimpan dokumen dalam format OOXML menggunakan Aspose.Words untuk Java adalah `NORMAL`Anda dapat mengubah tingkat kompresi menjadi `SUPER_FAST` atau `MAXIMUM` sesuai kebutuhan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

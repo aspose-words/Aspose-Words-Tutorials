@@ -22,10 +22,6 @@ title: Come aggiungere l'ombra in C# – Guida completa alla programmazione
 url: /it/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere l'ombra in C# – Guida completa di programmazione
 
 Aggiungere un'ombra in C# è una necessità comune quando vuoi che le tue grafiche spicchino dalla pagina. In questo tutorial ti guideremo passo passo nella configurazione dell'ombra di una forma, includendo come impostare la distanza dell'ombra, regolare la sfocatura e scegliere il colore giusto.  
@@ -250,8 +246,3 @@ Ora che hai padroneggiato le basi, prova a sperimentare:
 Ogni variazione rafforza gli stessi concetti fondamentali, così ti sentirai a tuo agio nel personalizzare le ombre per qualsiasi scenario.  
 
 Hai altre domande? Lascia un commento, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

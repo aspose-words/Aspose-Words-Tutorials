@@ -22,10 +22,6 @@ title: c# memuat dokumen Word – mendeteksi & menangani font yang hilang
 url: /id/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Deteksi & Menangani Font yang Hilang
 
 Pernahkah Anda perlu **c# load word document** dan bertanya-tanya apakah setiap font akan ditampilkan dengan benar? Anda tidak sendirian. Font yang hilang adalah penyebab diam-diam yang dapat mengubah laporan yang terformat sempurna menjadi berantakan.
@@ -204,8 +200,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 - **Integrasi dengan ASP.NET Core:** Ekspos endpoint API yang menerima file Word, menjalankan rutinitas deteksi, dan mengembalikan laporan JSON.
 
 Cobalah ide‑ide tersebut, dan Anda akan menjadi orang yang diandalkan untuk rendering dokumen yang handal di tim Anda. Selamat coding, semoga font Anda selalu ditemukan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

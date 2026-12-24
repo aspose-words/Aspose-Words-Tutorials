@@ -32,10 +32,6 @@ title: كيفية تحميل ملف من الدليل باستخدام Aspose.Wo
 url: /ar/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف من دليل باستخدام Aspose.Words في C#
 
 إذا كنت بحاجة إلى **load file from directory** في سير عمل معالجة Word، فإن Aspose.Words يجعل ذلك بسيطًا. يوضح هذا الدليل كيفية استخدام **default load options**، **set document encoding**، و **set load options** لتناسب السيناريو الخاص بك.
@@ -259,8 +255,3 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 - [استعادة ملف docx التالف باستخدام Aspose.Words – تعيين وضع الاسترداد وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [كيفية تحميل مستندات RTF مع تكوين خيارات تحميل RTF في Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [إتقان خيارات تحميل Markdown مع Aspose.Words للـ Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

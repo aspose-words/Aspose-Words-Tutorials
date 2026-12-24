@@ -24,10 +24,6 @@ title: Αποθήκευση docx ως txt και εξαγωγή εξισώσεω
 url: /el/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt και εξαγωγή εξισώσεων Word σε LaTeX
 
 Έχετε ποτέ χρειαστεί να **save docx as txt** αλλά επίσης να διατηρήσετε εκείνες τις επίμονες εξισώσεις Word; Δεν είστε ο μόνος που σκεπάζει το κεφάλι του για αυτό. Σε πολλές αυτοματοποιημένες ροές, απαιτείται μια εκστραφή plain‑text για επεξεργασία downstream, όμως οι εξισώσεις πρέπει να παραμείνουν – κατά προτίμηση ως LaTeX ώστε να μπορούν να αποδοθούν αργότερα.
@@ -189,8 +185,3 @@ File.WriteAllText(outputPath, txt);
 * Αυτοματοποίηση μετατροπών batch σε έναν φάκελο εγγράφων.  
 
 Μη διστάσετε να πειραματιστείτε με τις προαιρετικές ρυθμίσεις που εμφανίζονται παραπάνω, και αφήστε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

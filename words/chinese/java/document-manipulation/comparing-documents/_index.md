@@ -8,12 +8,6 @@ url: /zh/java/document-manipulation/comparing-documents/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 比较两个 Word 文件
 
 ## 文档比较简介
@@ -150,11 +144,3 @@ builderA.getDocument().compare(builderB.getDocument(), "author", new Date(), com
 **最后更新：** 2026-01-01  
 **测试环境：** Aspose.Words for Java 最新稳定版  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

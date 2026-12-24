@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PrintDialog 列印文檔
-
-
 
 ## 介紹
 
@@ -113,14 +105,3 @@ pageSetup.setPaperSize(PaperSize.A4);
 ### 在哪裡可以找到更多文件和範例？
 
 您可以在網站上找到 Aspose.Words for Java 的全面文件和範例： [Aspose.Words for Java 文檔](https://reference。aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

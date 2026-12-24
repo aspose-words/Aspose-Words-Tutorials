@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Dokumen dan Manajemen Metadata
-
 
 ## Pengantar Properti Dokumen dan Metadata
 
@@ -148,14 +141,3 @@ Untuk melindungi informasi sensitif dalam metadata, Anda dapat menghapus propert
 - Memanfaatkan properti khusus untuk konteks tambahan.
 - Tinjau dan perbarui metadata secara berkala.
 - Lindungi informasi sensitif yang terkandung dalam metadata.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

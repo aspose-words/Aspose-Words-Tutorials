@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกฟิลด์ TOA โดยไม่ต้องใช้ตัวสร้างเอกสาร
 
 ## การแนะนำ
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertTOAFieldWithoutDocumentBuilder.docx"
 
 ### ฉันจะจัดการฟิลด์ TOA หลายฟิลด์ในเอกสารเดียวได้อย่างไร
 คุณสามารถจัดการฟิลด์ TOA หลายฟิลด์ได้โดยการกำหนดฟิลด์ที่แตกต่างกัน `EntryCategory` ค่าต่างๆ และทำให้แน่ใจว่าแต่ละฟิลด์ TOA กรองรายการตามหมวดหมู่ของมัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

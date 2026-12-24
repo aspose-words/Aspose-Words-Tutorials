@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档页眉和页脚样式
 
 您是否希望提升使用 Java 进行文档格式化的技能？在本指南中，我们将引导您使用 Aspose.Words for Java 设置文档页眉和页脚的样式。无论您是经验丰富的开发人员还是刚刚入门，我们的分步说明和源代码示例都将帮助您掌握文档处理这一关键方面。
-
 
 ## 介绍
 
@@ -132,13 +125,3 @@ Aspose.Words for Java 支持多种文档格式，包括 DOC、DOCX、PDF 等。�
 记住要练习这些技能，并尝试不同的风格，找到最适合您文档的格式。Aspose.Words for Java 使您能够完全控制文档格式，为创建精彩内容开辟无限可能。
 
 所以，开始创作令人印象深刻的文档吧！你新学到的文档页眉和页脚样式设计技巧无疑将助你迈向完美文档之路。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

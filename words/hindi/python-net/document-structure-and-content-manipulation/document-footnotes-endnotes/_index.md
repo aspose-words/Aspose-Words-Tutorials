@@ -7,12 +7,7 @@ weight: 14
 url: /hi/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में फ़ुटनोट्स और एंडनोट्स का अन्वेषण
-
 
 फ़ुटनोट और एंडनोट Word दस्तावेज़ों में आवश्यक तत्व हैं जो आपको अपनी सामग्री के मुख्य प्रवाह को बाधित किए बिना अतिरिक्त जानकारी या संदर्भ प्रदान करने की अनुमति देते हैं। इन उपकरणों का उपयोग आमतौर पर अकादमिक, पेशेवर और यहां तक कि रचनात्मक लेखन में आपके काम की स्पष्टता और विश्वसनीयता बढ़ाने के लिए किया जाता है। इस गाइड में, हम यह पता लगाएंगे कि Aspose.Words for Python API का उपयोग करके अपने Word दस्तावेज़ों में फ़ुटनोट और एंडनोट का प्रभावी ढंग से उपयोग कैसे करें।
 
@@ -113,9 +108,3 @@ Aspose.Words for Python का उपयोग करके अपने Word �
 ### क्या मैं फ़ुटनोट्स को एंडनोट्स में परिवर्तित कर सकता हूँ?
 
 हां, आप Aspose.Words for Python का उपयोग करके फुटनोट को एंडनोट में परिवर्तित कर सकते हैं, इसके लिए आपको फुटनोट को हटाकर उसके स्थान पर संबंधित एंडनोट बनाना होगा।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

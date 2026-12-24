@@ -25,10 +25,6 @@ title: सुलभ PDF बनाएं – वर्ड दस्तावे�
 url: /hi/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सुलभ PDF बनाएं – जावा गाइड वर्ड दस्तावेज़ों को परिवर्तित करने के लिए
 
 क्या आपको कभी Word फ़ाइल से **सुलभ PDF** बनाने की ज़रूरत पड़ी है लेकिन PDF/UA अनुपालन की गारंटी कैसे दें, यह नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स “Word को PDF में बदलें” समस्या से जूझते हैं, विशेष रूप से जब सुलभता सरकारी अनुबंधों या समावेशी डिज़ाइन मानकों के लिए आवश्यक होती है।
@@ -194,8 +190,3 @@ if (compliance == com.aspose.words.PdfCompliance.PDF_UA_1) {
 **उत्तर:** हाँ। `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` का उपयोग करें और फ़ॉन्ट को `FontSettings` के साथ रजिस्टर करें।
 
 बस इतना ही! अब आपके पास जावा में Word दस्तावेज़ों से **सुलभ PDF** फ़ाइलें बनाने का एक विश्वसनीय, प्रोडक्शन‑रेडी तरीका है। यदि आपको कोई अजीब बात मिलती है या विस्तार के लिए विचार हैं, तो नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

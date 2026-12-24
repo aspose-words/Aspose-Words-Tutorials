@@ -58,10 +58,6 @@ title: Jak použít LoadOptions k detekci chybějících písem
 url: /cs/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít LoadOptions k detekci chybějících fontů
 
 Už jste se někdy zamýšleli **jak použít LoadOptions** při načítání Word dokumentu pomocí Aspose.Words? V tomto tutoriálu vám přesně ukážeme **jak použít LoadOptions** k **detekci chybějících fontů** a jejich elegantnímu zpracování. Ať už vytváříte službu pro konverzi dokumentů nebo reportingový engine, chybějící fonty mohou způsobit překvapivé problémy s rozvržením, takže jejich včasné zachycení je nutností.
@@ -267,8 +263,3 @@ Document loaded successfully.
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

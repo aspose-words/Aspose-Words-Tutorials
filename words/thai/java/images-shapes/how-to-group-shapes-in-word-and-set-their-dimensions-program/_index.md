@@ -53,10 +53,6 @@ title: วิธีจัดกลุ่มรูปร่างใน Word แ�
 url: /th/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจัดกลุ่มรูปร่างใน Word และกำหนดขนาดของพวกมันโดยโปรแกรม
 
 หากคุณต้องการ **วิธีการจัดกลุ่มรูปร่างใน Word** และควบคุมขนาดที่แม่นยำ คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ โดยใช้ Aspose.Words for Java คุณสามารถสร้างสี่เหลี่ยมผืนผ้า, วงรี, เพิ่มพวกมันเข้าไปใน `GroupShape` แล้ว **วิธีการตั้งค่าขนาดของรูปร่าง** เช่น ความกว้างและความสูงในไฟล์ DOCX เดียว
@@ -220,8 +216,3 @@ ellipse.getStroke().setWeight(2.0);
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

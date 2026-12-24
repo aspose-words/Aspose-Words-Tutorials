@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feld „Kulturquelle aktualisieren“ ändern
 
 ## Einführung
@@ -104,14 +98,3 @@ Ja, Sie können einstellen `FieldUpdateCultureSource` Zu `FieldUpdateCultureSour
 
 ### Wie formatiere ich Datumsangaben in einem anderen Muster?
 Sie können das Datumsformatmuster im `InsertField` Methode durch Ändern der `\\@` Schalterwert.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

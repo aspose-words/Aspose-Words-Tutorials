@@ -52,10 +52,6 @@ title: Comment fusionner un document avec Aspose.Words
 url: /fr/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer un mail merge d'un document avec Aspose.Words
 
 Si vous devez **effectuer un mail merge** de données dans un modèle Word, ce guide vous montre une solution complète de bout en bout. Vous apprendrez comment créer des fichiers de documents fusionnés, remplacer des espaces réservés en masse, et diviser un gros DOCX par titre — le tout avec l'API LowCode d'Aspose.Words.
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment remplacer des espaces réservés dans des fichiers docx avec Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Comment faire un Mail Merge et convertir DOCX en PDF en C# – Guide complet Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Comment fusionner plusieurs fichiers DOCX en utilisant Aspose.Words pour Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

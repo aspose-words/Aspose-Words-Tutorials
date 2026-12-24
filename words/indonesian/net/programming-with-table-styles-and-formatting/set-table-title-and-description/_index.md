@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Judul dan Deskripsi Tabel
 
 ## Perkenalan
@@ -102,14 +96,3 @@ Tentu saja! Anda dapat menyesuaikan hampir setiap aspek tabel dan dokumen Anda.
 
 ### Bagaimana jika saya ingin menyimpan dokumen dalam format yang berbeda?
 Aspose.Words mendukung penyimpanan dalam berbagai format seperti PDF, HTML, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

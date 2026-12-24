@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص UTF8
 
 ## مقدمة
@@ -106,14 +100,3 @@ UTF-8 هو معيار ترميز أحرف يُمكنه تمثيل أي حرف ف
 ### أين يمكنني العثور على مزيد من الوثائق والدعم؟
 
 لمزيد من الوثائق، قم بزيارة [وثائق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/)إذا كنت بحاجة إلى الدعم، تحقق من [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

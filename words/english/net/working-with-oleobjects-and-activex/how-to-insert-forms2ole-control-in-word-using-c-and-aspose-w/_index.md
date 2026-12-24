@@ -34,10 +34,6 @@ title: How to programmatically insert a Forms2Ole control in Word using C# and A
 url: /net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to programmatically insert a Forms2Ole control in Word using C# and Aspose.Words
 
 If you need to **insert Forms2Ole control in Word**, this tutorial shows you exactly how to do it with C#. Whether you’re building a fillable template or automating form creation, the solution below lets you add a command button programmatically.
@@ -205,11 +201,6 @@ Happy coding, and enjoy building richer Word documents with C# and Aspose.Words!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert an ActiveX command button into a Word document using Aspose.Words for .NET (C#)]({{< relref "../how-to-insert-activex-button-in-a-word-document-c/" >}})
-- [How to create ActiveX command button in Word using C#]({{< relref "../how-to-create-activex-command-button-in-word-using-c/" >}})
-- [Create Word Document with ActiveX Button – C# Guide]({{< relref "../create-word-document-with-activex-button-c-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Insert an ActiveX command button into a Word document using Aspose.Words for .NET (C#)](../how-to-insert-activex-button-in-a-word-document-c/)
+- [How to create ActiveX command button in Word using C#](../how-to-create-activex-command-button-in-word-using-c/)
+- [Create Word Document with ActiveX Button – C# Guide](../create-word-document-with-activex-button-c-guide/)

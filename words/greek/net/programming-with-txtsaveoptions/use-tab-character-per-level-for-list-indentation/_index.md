@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση χαρακτήρα Tab ανά επίπεδο για εσοχή λίστας
 
 ## Εισαγωγή
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### Μπορώ να χρησιμοποιήσω αυτές τις ρυθμίσεις κατά την εξαγωγή σε άλλες μορφές όπως PDF ή DOCX;
 Οι συγκεκριμένες ρυθμίσεις χαρακτήρων tab ισχύουν για αρχεία κειμένου. Για μορφές όπως PDF ή DOCX, θα χρειαστεί να προσαρμόσετε τις επιλογές μορφοποίησης σε αυτές τις μορφές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

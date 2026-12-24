@@ -25,10 +25,6 @@ title: Zapisz docx jako markdown – Kompletny przewodnik C# z wyodrębnianiem o
 url: /pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako markdown – Kompletny przewodnik C# z wyodrębnianiem obrazów
 
 Zastanawiałeś się kiedyś, jak **save docx as markdown** bez utraty osadzonych obrazów? Nie jesteś jedyny. Wielu programistów musi przenosić zawartość Worda do statycznych stron, potoków dokumentacji lub bezgłowych CMS‑ów, a zwykłe triki kopiuj‑wklej po prostu nie działają.  
@@ -238,8 +234,3 @@ Gotowy na kolejny krok? Spróbuj konwertować partię plików DOCX w pętli lub 
 Jeśli ten przewodnik okazał się pomocny, śmiało udostępnij go, dodaj gwiazdkę do repozytorium, w którym przechowujesz swoje fragmenty kodu, lub zostaw komentarz z własnymi modyfikacjami. Szczęśliwego kodowania!
 
 ![Diagram przepływu pokazujący proces zapisywania docx jako markdown](https://example.com/placeholder.png "przepływ zapisywania docx jako markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

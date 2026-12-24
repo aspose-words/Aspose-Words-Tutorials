@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Pdfsaveoptions
 
 Hướng dẫn Aspose.Words for .NET về Xử lý văn bản với PdfSaveOptions hướng dẫn bạn qua các tính năng và kỹ thuật khác nhau để Xử lý văn bản với tùy chọn lưu PDF. Các hướng dẫn này giúp bạn hiểu cách tùy chỉnh chuyển đổi Word sang PDF bằng cách thay đổi cài đặt bố cục, phông chữ, hình ảnh, siêu dữ liệu và nhiều hơn nữa.
@@ -74,13 +68,3 @@ Cho dù bạn muốn chuyển đổi tài liệu Word sang PDF để phân phố
 | [Tạo tệp PDF/UA tuân thủ từ Word – Hướng dẫn xuất đầy đủ](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Hướng dẫn đầy đủ cách tạo tệp PDF/UA tuân thủ tiêu chuẩn từ tài liệu Word. |
 | [Tạo PDF có thể truy cập trong C# – Hướng dẫn từng bước](./create-accessible-pdf-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo PDF có thể truy cập trong C# bằng Aspose.Words cho .NET, bao gồm các bước thiết lập và tối ưu hoá. |
 | [Lưu tài liệu dưới dạng PDF trong C# – Xuất hình dạng nội tuyến](./save-document-as-pdf-in-c-export-inline-shapes/) | Hướng dẫn chi tiết cách xuất các hình dạng nội tuyến khi lưu tài liệu Word thành PDF bằng Aspose.Words cho .NET trong C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

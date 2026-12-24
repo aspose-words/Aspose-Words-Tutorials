@@ -63,10 +63,6 @@ title: ActiveXボタンでWord文書を作成する – C#ガイド
 url: /ja/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX ボタン付き Word 文書の作成 – 完全 C# ガイド
 
 Word 文書に機能する ActiveX ボタンを含めて **Word 文書を作成** したいと思ったことはありませんか？レポートを自動化して、ファイル内にクリック可能な「承認」コントロールが必要な場合などに最適です。このチュートリアルでは、Aspose.Words for .NET を使用して ActiveX コマンドボタンを追加し、サイズを設定し、必要な場所に挿入する方法をステップバイステップで解説します。
@@ -255,8 +251,3 @@ class Program
 - [Aspose.Words for .NET を使用した Word 文書の作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words for .NET を使用した Word 文書へのグループ シェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words を使用した Word 文書へのインライン画像挿入](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

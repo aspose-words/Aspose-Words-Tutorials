@@ -66,10 +66,6 @@ title: How to group shapes in Word with C# and DocumentBuilder
 url: /java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to group shapes in Word with C# and DocumentBuilder
 
 If you need to **group shapes in Word** from a C# application, this tutorial shows you exactly how to do it. You’ll see how to *insert rectangle shape*, combine several drawings into a single group, and finally **create a blank Word file** that contains the grouped objects.
@@ -282,16 +278,9 @@ You can then replace the `new Document()` line in the main program with `CreateB
 | Saved file is empty | `DocumentBuilder` was never used to add a node, or `doc.Save` was called on a different `Document` instance. | Verify you are saving the same `Document` you built. |
 | Compatibility warnings in Word | Using newer shape features not supported
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

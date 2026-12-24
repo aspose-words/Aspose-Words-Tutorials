@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีช่วยเหลือในการแยกเนื้อหาใน Aspose.Words สำหรับ Java
-
 
 ## การแนะนำวิธีช่วยเหลือในการแยกเนื้อหาใน Aspose.Words สำหรับ Java
 
@@ -171,14 +164,3 @@ public static Document generateDocument(Document srcDoc, ArrayList<Node> nodes) 
 ### ฉันสามารถหาเอกสารและตัวอย่างเพิ่มเติมสำหรับ Aspose.Words สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบและตัวอย่างที่ครอบคลุมสำหรับ Aspose.Words สำหรับ Java ได้ที่เว็บไซต์ Aspose เข้าไปที่ [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) สำหรับเอกสารและทรัพยากรโดยละเอียด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

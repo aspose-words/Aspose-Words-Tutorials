@@ -22,10 +22,6 @@ title: DOCX nach PDF in Java konvertieren – Leitfaden für barrierefreie PDFs
 url: /de/java/document-converting/convert-docx-to-pdf-in-java-accessible-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX in PDF in Java konvertieren – Vollständige Anleitung
 
 Haben Sie jemals **DOCX in PDF** in Java konvertieren müssen und waren sich nicht sicher, wie Sie das Ergebnis barrierefrei halten können? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie feststellen, dass ein einfaches PDF für Nutzer, die auf Bildschirmleser oder andere Hilfstechnologien angewiesen sind, nicht ausreicht.  
@@ -220,8 +216,3 @@ Denken Sie daran, PDFs barrierefrei zu machen, ist keine einmalige Aufgabe; es i
 *Viel Spaß beim Coden und halten Sie Ihre PDFs freundlich für alle!*
 
 ![DOCX in PDF mit Aspose.Words Java Beispiel](https://example.com/images/convert-docx-to-pdf-java.png "DOCX in PDF Beispiel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

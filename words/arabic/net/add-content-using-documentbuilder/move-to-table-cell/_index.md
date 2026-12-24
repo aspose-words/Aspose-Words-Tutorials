@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل إلى خلية جدول في مستند Word
 
 ## مقدمة
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### كيف أحفظ المستند المعدل؟
 استخدم `Save` طريقة `Document` لحفظ تغييراتك. على سبيل المثال: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

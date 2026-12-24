@@ -22,10 +22,6 @@ title: 'Duyệt các cảnh báo tài liệu: Phát hiện phông chữ thiếu 
 url: /vi/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp lại cảnh báo tài liệu – Phát hiện phông chữ thiếu trong Java
 
 Bạn đã bao giờ cần **iterate document warnings** khi mở một tệp Word và tự hỏi những phông chữ nào bị thiếu chưa? Bạn không phải là người duy nhất. Các phông chữ thiếu có thể làm hỏng giao diện của báo cáo, và nếu không có cách phát hiện chúng, bạn có thể phát hành một tài liệu trông hoàn toàn khác so với bản gốc.  
@@ -148,8 +144,3 @@ Bạn vừa học cách **iterate document warnings** trong Aspose.Words for Jav
 Tiếp theo, bạn có thể muốn khám phá cách **load word document** với các nguồn phông chữ tùy chỉnh (ví dụ, thêm một thư mục chứa phông chữ công ty) hoặc cách nhúng các phông chữ thiếu trực tiếp vào tệp để giữ bố cục trên các máy khác nhau. Cả hai chủ đề đều phát triển tự nhiên dựa trên những gì chúng tôi đã trình bày ở đây.
 
 Chúc lập trình vui vẻ, và hy vọng các tệp PDF của bạn luôn hiển thị chính xác như bạn mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

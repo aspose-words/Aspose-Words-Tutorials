@@ -25,10 +25,6 @@ title: Как экспортировать LaTeX из Word – преобраз�
 url: /ru/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать LaTeX из Word – Конвертировать DOCX в TXT с уравнениями
 
 Когда‑нибудь задавались вопросом **как экспортировать LaTeX** из документа Word без ручного копирования каждой формулы? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужно извлечь уравнения из *.docx* и передать их в LaTeX‑ориентированный конвейер.  
@@ -217,8 +213,3 @@ Aspose не предоставляет нативный писатель `.tex`,
 ---
 
 ![Диаграмма, показывающая поток: DOCX → Aspose.Words → TXT с LaTeX уравнениями](https://example.com/flow-diagram.png "how to export latex flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

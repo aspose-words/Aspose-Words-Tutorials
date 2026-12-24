@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj obramowanie konturu
 
 ## Wstęp
@@ -138,14 +132,3 @@ Oczywiście! Możesz użyć dowolnego koloru dostępnego w `System.Drawing.Color
 
 ### Jak wyrównać tabelę do środka w poziomie?  
 Ten `table.Alignment = TableAlignment.Center;` Linia w kodzie centruje tabelę poziomo na stronie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení dokumentů pomocí nástroje DocumentBuilder
-
 
 ## Úvod do slučování dokumentů pomocí nástroje DocumentBuilder
 
@@ -102,14 +95,3 @@ Ano, Aspose.Words podporuje různé formáty dokumentů, včetně DOC, RTF, HTML
 ### Kde najdu další dokumentaci a zdroje?
 
 Komplexní dokumentaci a zdroje pro Aspose.Words pro Javu naleznete na webových stránkách Aspose: [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

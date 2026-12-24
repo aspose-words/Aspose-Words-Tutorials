@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java ile VBA Proje Manipülasyonunda Ustalaşma
 
 ## giriiş
@@ -224,13 +217,3 @@ Word belgeleri içinde VBA projeleri oluşturmak, klonlamak, yönetmek ve güven
 
 5. **Aspose.Words for Java hakkında daha fazla kaynağı nerede bulabilirim?**
    - Ziyaret edin [Aspose belgeleri](https://docs.aspose.com/words/java/) ve ek destek için topluluk forumlarını keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

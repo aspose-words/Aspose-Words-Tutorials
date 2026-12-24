@@ -23,10 +23,6 @@ title: Tạo PDF có thể truy cập từ Word bằng Aspose – Hướng dẫn
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập từ Word với Aspose – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **tạo PDF có thể truy cập** từ một tài liệu Word nhưng không chắc thư viện nào sẽ xử lý các chi tiết tuân thủ? Bạn không cô đơn. Nhiều nhà phát triển đang vội vã tìm cách *chuyển đổi Word sang PDF* sao cho tệp vẫn có thể sử dụng được cho các trình đọc màn hình và các công nghệ hỗ trợ khác.  
@@ -256,8 +252,3 @@ Chúng ta vừa trình bày cách **tạo PDF có thể truy cập** từ file W
 - Kết hợp chuyển đổi này với một API web để người dùng có thể tải lên file DOCX và nhận ngay PDF có thể truy cập.
 
 Có thêm câu hỏi? Hãy để lại bình luận, hoặc xem tài liệu chính thức của Aspose để khám phá các kịch bản nâng cao. Chúc lập trình vui vẻ, và chúc mọi PDF của bạn đều có thể truy cập!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

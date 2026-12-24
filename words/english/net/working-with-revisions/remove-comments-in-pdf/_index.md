@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-revisions/remove-comments-in-pdf/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Comments In Pdf File
 
 ## Introduction
@@ -46,7 +39,6 @@ These namespaces give us access to the document handling and layout options weâ€
 
 Let's start by loading the document that contains the comments. This document should be stored in a directory you have access to.
 
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -69,7 +61,6 @@ This line of code tells Aspose.Words to hide comments when rendering the documen
 ## Step 3: Save the Document as PDF
 
 Finally, we save the modified document as a PDF. This step ensures our comments are removed in the output file.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -99,14 +90,3 @@ You can visit the [support forum](https://forum.aspose.com/c/words/8) for help w
 
 ### How can I purchase a license for Aspose.Words?
 You can buy a license from [here](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

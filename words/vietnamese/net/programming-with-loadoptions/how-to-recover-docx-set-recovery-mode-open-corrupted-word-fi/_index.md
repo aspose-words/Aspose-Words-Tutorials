@@ -24,10 +24,6 @@ title: cách khôi phục docx – thiết lập chế độ khôi phục & mở
 url: /vi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách khôi phục docx – Hướng dẫn toàn diện cho các nhà phát triển .NET
 
 Bạn đã bao giờ tự hỏi **cách khôi phục docx** khi các tệp không mở được chưa? Có thể bạn nhận được báo cáo từ khách hàng, mở lên và *bam* – Word hiện thông báo lỗi “tệp bị hỏng”. Thật gây bực bội, nhất là khi tài liệu chứa hàng giờ làm việc.
@@ -182,8 +178,3 @@ Bạn giờ đã có một công thức tự chứa, sẵn sàng cho môi trư�
 * Tìm hiểu `DocumentVisitor` của Aspose.Words để lập trình làm sạch các artefact còn lại sau khi khôi phục.
 
 Có câu hỏi hoặc tệp khó mở vẫn còn? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn có thể được khôi phục!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

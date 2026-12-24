@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentieverlening toepassen op Aspose.Words voor Java
-
 
 In deze tutorial leiden we je door het proces van het aanvragen van licenties voor Aspose.Words voor Java. Licenties zijn essentieel om het volledige potentieel van Aspose.Words te benutten en ervoor te zorgen dat je applicatie er zonder beperkingen gebruik van kan maken. We voorzien je van de benodigde broncode en begeleiden je bij het effectief instellen van licenties.
 
@@ -111,7 +104,6 @@ Metered-licentie aanvragen
 
 In deze tutorial hebben we de essentiële stappen behandeld voor het toepassen van licenties op Aspose.Words voor Java. Licenties zijn essentieel om het volledige potentieel van deze krachtige bibliotheek te benutten. Nu kunt u naadloos Word-documenten maken, bewerken en manipuleren in uw Java-applicaties.
 
-
 ## Veelgestelde vragen
 
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.Words voor Java?
@@ -130,15 +122,3 @@ Aspose.Words voor Java wordt regelmatig bijgewerkt om compatibiliteit met de nie
 Ja, u kunt voorbeeldprojecten en codevoorbeelden vinden in de Aspose.Words voor Java-documentatie.
 
 Nu u goed begrijpt hoe u licenties kunt toepassen op Aspose.Words voor Java, kunt u de krachtige functies ervan voor documentverwerking in uw Java-toepassingen gaan benutten.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование таблиц в документах
 
 ## Введение
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", ложь);
 
 ### Где я могу найти больше ресурсов по Aspose.Words для Java?  
 Проверьте [документация](https://reference.aspose.com/words/java/) или [форум поддержки](https://forum.aspose.com/c/words/8/) для получения подробных руководств.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Tạo một tài liệu Word trống và dịch nó sang tiếng Pháp
 url: /vi/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu Word trống và dịch nó sang tiếng Pháp
 
 Nếu bạn cần **tạo một tài liệu Word trống** và sau đó **dịch văn bản sang tiếng Pháp**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện cả hai bằng Aspose.Words AI chỉ trong vài dòng C#. Bạn sẽ có được một tệp Word chứa Rich‑Text StructuredDocumentTag và bản dịch tiếng Pháp của bất kỳ chuỗi đầu vào nào.
@@ -223,14 +219,8 @@ Chạy chương trình sẽ tạo tệp Word `BlankDocument_WithFrenchText.docx`
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

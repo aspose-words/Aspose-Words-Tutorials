@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja stylów programu Word za pomocą Aspose.Words Java: usuwanie nieużywanych i duplikowanych stylów
 
 ## Wstęp
@@ -176,13 +169,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak używać Aspose.Words for Java do
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną licencję](https://releases.aspose.com/words/java/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

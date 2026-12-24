@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng PDF bằng Java – Hướng dẫn đầy
 url: /vi/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng pdf với Java – Hướng dẫn đầy đủ Aspose
 
 Bạn đã bao giờ cần **save document as pdf** nhưng không chắc thư viện nào sẽ cho bạn cả tốc độ và độ chính xác? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi *how to convert docx to pdf* mà không làm mất các chi tiết bố cục.  
@@ -208,8 +204,3 @@ Tiếp theo, bạn có thể khám phá các tính năng **aspose convert docx p
 Có kịch bản chuyển đổi khó khăn hoặc lỗi không thể khắc phục? Hãy để lại bình luận, chúng ta cùng nhau giải quyết. Chúc lập trình vui vẻ, và tận hưởng các PDF mới của bạn!  
 
 ![sơ đồ quy trình lưu tài liệu dưới dạng pdf](https://example.com/images/save-document-as-pdf.png "quy trình lưu tài liệu dưới dạng pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di note a piè di pagina e note di chiusura in Aspose.Words per Java
-
 
 In questo tutorial, ti guideremo attraverso l'utilizzo di note a piè di pagina e di chiusura in Aspose.Words per Java. Note a piè di pagina e di chiusura sono elementi essenziali nella formattazione dei documenti, spesso utilizzati per citazioni, riferimenti e informazioni aggiuntive. Aspose.Words per Java offre funzionalità avanzate per gestire note a piè di pagina e di chiusura in modo fluido.
 
@@ -134,14 +127,3 @@ Sì, puoi personalizzare la formattazione delle note a piè di pagina e delle no
 Sì, le note a piè di pagina e le note finali sono essenziali per fornire riferimenti e informazioni aggiuntive nei documenti.
 
 Sentiti libero di esplorare altre funzionalità di Aspose.Words per Java e migliorare le tue capacità di creazione di documenti. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

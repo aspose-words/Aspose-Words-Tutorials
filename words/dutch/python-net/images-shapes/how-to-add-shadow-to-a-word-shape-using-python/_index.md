@@ -58,10 +58,6 @@ title: Hoe voeg je een schaduw toe aan een Word‑vorm met Python
 url: /nl/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een schaduw toe te voegen aan een Word‑vorm met Python
 
 Als je **hoe je een schaduw toevoegt** aan een vorm in een Word‑document, laat deze gids je de exacte stappen zien. Je leert hoe je een schaduweffect toepast, een schaduweffect maakt en een Word‑document opslaat zonder je IDE te verlaten.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

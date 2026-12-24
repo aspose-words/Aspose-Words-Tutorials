@@ -24,10 +24,6 @@ title: Word'ten LaTeX Nasıl Dışa Aktarılır – Denklemlerle DOCX'i TXT'ye D
 url: /tr/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-docx-to-txt-with-equat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den LaTeX Nasıl Dışa Aktarılır – DOCX'i Eşitliklerle TXT'ye Dönüştürme
 
 Hiç **LaTeX dışa aktarmanın** bir Word belgesinden, her formülü manuel olarak kopyalamadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, *.docx* dosyasından denklemleri alıp LaTeX‑uyumlu bir iş akışına beslemek zorunda kaldığında bir çıkmaza girer.  
@@ -216,8 +212,3 @@ Bir sonraki meydan okumaya hazır mısınız? Çok dilli belgeler için **docx'i
 ---
 
 ![DOCX → Aspose.Words → LaTeX denklemlerine sahip TXT akışını gösteren diyagram](https://example.com/flow-diagram.png "LaTeX dışa aktarma akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

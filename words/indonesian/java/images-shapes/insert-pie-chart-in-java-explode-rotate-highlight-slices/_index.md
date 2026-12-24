@@ -37,10 +37,6 @@ title: Sisipkan Diagram Lingkaran di Java – Pecah, Putar & Sorot Irisan
 url: /id/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Diagram Pai di Java – Meledakkan, Memutar & Menyorot Irisan
 
 Pernahkah Anda perlu **insert pie chart** dalam laporan Java tetapi tidak yakin bagaimana membuat satu irisan menonjol? Anda bukan satu-satunya. Baik Anda sedang membangun dasbor, menghasilkan faktur, atau sekadar memvisualisasikan hasil survei, diagram pai yang bergaya dengan baik dapat mengubah angka mentah menjadi wawasan yang langsung dapat dipahami.
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Sisipkan Diagram Sebar](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Sisipkan Diagram Area](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

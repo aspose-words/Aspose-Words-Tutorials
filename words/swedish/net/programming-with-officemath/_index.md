@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Officemath
 
 Aspose.Words för .NET-handledningarna om ordbehandling med OfficeMath guidar dig genom hur du använder OfficeMaths funktioner för att manipulera och formatera matematiska ekvationer i dina Word-dokument. Du lär dig hur du skapar, ändrar och tar bort matematiska ekvationer, samt hur du tillämpar specifika stilar och formateringar. Dessa handledningar ger dig en djupgående förståelse för hur du manipulerar matematiska ekvationer i dina Word-dokument.
@@ -35,13 +29,3 @@ Aspose.Words för .NET-handledningarna om ordbehandling med OfficeMath guidar di
 | [Exportera LaTeX från Word – Komplett programmeringsguide](./how-to-export-latex-from-word-complete-programming-guide/) | Lär dig hur du exporterar LaTeX från Word-dokument med en komplett guide för C#-programmering. |
 | [Konvertera Word-ekvationer till LaTeX – Komplett C#-guide](./convert-word-equations-to-latex-complete-c-guide/) | Lär dig hur du konverterar Word-ekvationer till LaTeX med en komplett C#-guide. |
 | [Spara docx som txt – Exportera Word-ekvationer till MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | Lär dig hur du sparar ett docx som txt och exporterar Word-ekvationer till MathML med C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

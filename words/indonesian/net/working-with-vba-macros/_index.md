@@ -7,12 +7,6 @@
 "weight": 1350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Makro Word VBA
 
 Pemrosesan Kata dengan makro VBA merupakan sumber daya yang berharga bagi para pengembang. Tutorial ini akan memandu Anda melalui langkah-langkah untuk memanipulasi dan mengelola makro VBA dalam dokumen Word Anda. Anda akan mempelajari cara menambahkan, menghapus, mengkloning, dan memodifikasi modul VBA, serta cara memuat dan menyimpan dokumen yang berisi makro. Contoh kode yang jelas dan penjelasan terperinci akan memungkinkan Anda untuk menguasai teknik manipulasi makro VBA secara efektif di Aspose.Words untuk .NET.
@@ -29,14 +23,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Memodifikasi Makro VBA](./modify-vba-macros/) Pelajari cara memodifikasi makro VBA dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan terperinci kami, langkah demi langkah untuk otomatisasi dokumen yang lancar! Bahasa Indonesia:
 | [Proyek klon VBA](./clone-vba-project/) | Pelajari cara mengkloning proyek VBA dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk manipulasi dokumen yang lancar!Bahasa Indonesia:
 | [Modul Klon VBA](./clone-vba-module/) | Kloning modul VBA dalam dokumen Word dengan mudah menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami untuk manipulasi dokumen yang lancar! |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

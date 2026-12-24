@@ -61,23 +61,11 @@ og_description: Leer binnen enkele minuten een scheve tekstwatermark met je eige
 og_image_alt: Handleiding die laat zien hoe je een diagonale tekstwatermark met aangepast lettertype toevoegt aan een Word‑document met Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een diagonale tekstwatermark met aangepast lettertype in een Word‑document met Aspose.Words
 Deze tutorial leidt je stap voor stap door het maken van een nieuw Word‑document, het configureren van een diagonale tekstwatermark met de door jou gekozen lettertype‑instellingen, het toepassen ervan via de Document.Watermark.SetText‑API, en het opslaan van het resultaat als een .docx‑bestand. Aan het einde heb je een professioneel watergemarkeerd document dat je merk of eigendom toont. De stap‑voor‑stap code staat klaar om te kopiëren in elk .NET‑project.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Word zal terugvallen op het standaardlettertype voor de watermark, zodat de t
 
 **Q: Is het mogelijk om een watermark toe te voegen aan een bestaand `.docx`‑bestand in plaats van een nieuw bestand te maken?**  
 A: Laad het bestaande bestand met `Document document = new Document("Existing.docx");` configureer vervolgens `TextWatermarkOptions` en roep `document.Watermark.SetText` aan zoals getoond.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

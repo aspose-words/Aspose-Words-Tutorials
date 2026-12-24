@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jpegページ範囲を取得
 
 ## 導入
@@ -92,14 +86,3 @@ Aspose.Words には組み込みのプレビュー機能がないため、プレ�
 
 ### Aspose.Words の一時ライセンスを取得するにはどうすればよいですか?
 リクエストできます [仮免許証はこちら](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

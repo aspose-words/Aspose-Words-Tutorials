@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng phông chữ
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và n
 
 ### Tôi có thể định dạng các phần cụ thể của văn bản theo cách khác không?
 Có, bạn có thể áp dụng định dạng khác nhau cho các phần cụ thể của văn bản bằng cách điều chỉnh `Font` tính chất của `DocumentBuilder` khi cần thiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyetlen diagramadatpont testreszabása egy diagramban
 
 ## Bevezetés
@@ -149,14 +143,3 @@ Bár az Aspose.Words nem támogatja a képek közvetlen jelölőként való hasz
 ### Lehetséges az adatpontok animálása a diagramon?
 
 Az Aspose.Words for .NET nem támogatja a diagram adatpontjainak animációját. Animált diagramokat azonban más eszközökkel is létrehozhat, és beágyazhatja azokat Word-dokumentumaiba.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

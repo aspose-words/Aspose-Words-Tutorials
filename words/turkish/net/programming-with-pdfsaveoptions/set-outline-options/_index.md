@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde Anahat Seçeneklerini Ayarlama
 
 ## giriiş
@@ -109,14 +103,3 @@ Evet, PDF düzenleme yazılımlarını kullanarak ana hatları kaldırabilirsini
 ### Aspose.Words ile başka hangi PDF kaydetme seçeneklerini yapılandırabilirim?
 
 Aspose.Words, PDF uyumluluk düzeyini ayarlama, yazı tiplerini yerleştirme ve görüntü kalitesini ayarlama gibi çeşitli seçenekler sunar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

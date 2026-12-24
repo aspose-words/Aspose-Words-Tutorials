@@ -33,10 +33,6 @@ title: How to generate document template and fill it with data in C#
 url: /net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate document template and fill it with data in C#
 
 If you need to **generate document template** files that can be reused for invoices, contracts, or reports, this guide shows you exactly how. You’ll learn to **populate word template** placeholders, replace them with real values, and finally **fill docx template** files programmatically.
@@ -218,17 +214,10 @@ Experiment with these variations to build a full‑featured document generation 
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية إدراج عنصر التحكم Forms2Ole في Word باست�
 url: /ar/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج عنصر Forms2Ole في Word باستخدام C# و Aspose.Words
 
 إذا كنت بحاجة إلى **إدراج عنصر Forms2Ole في Word**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام C#. سواء كنت تبني قالبًا قابلًا للملء أو تقوم بأتمتة إنشاء النماذج، فإن الحل أدناه يتيح لك إضافة زر أمر برمجيًا.
@@ -206,8 +202,3 @@ namespace InsertForms2OleDemo
 - [كيفية إدراج زر أمر OLE في مستند Word باستخدام C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [كيفية إضافة عنصر ActiveX في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [إضافة زر أمر إلى مستند Word باستخدام Aspose.Words – دليل كامل](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

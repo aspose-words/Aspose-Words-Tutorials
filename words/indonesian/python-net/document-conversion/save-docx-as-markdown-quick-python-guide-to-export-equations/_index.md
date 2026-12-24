@@ -27,10 +27,6 @@ title: Simpan DOCX sebagai Markdown – Panduan Python Cepat untuk Mengekspor Pe
 url: /id/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai markdown – Konversi Word ke Markdown dengan Persamaan LaTeX
 
 Pernah membutuhkan **save docx as markdown** tetapi terjebak pada bagian matematika? Anda bukan satu-satunya—pengembang sering berjuang mempertahankan persamaan saat memindahkan dari Word ke format teks biasa. Kabar baik? Dengan Aspose.Words untuk Python Anda dapat **convert word to markdown** dan setiap objek Office Math akan dirender sebagai LaTeX dalam satu proses lancar.
@@ -204,8 +200,3 @@ Sekarang Anda dapat dengan andal **convert word to markdown** dalam proyek Pytho
 Ada pertanyaan tentang lisensi, penanganan gambar tersemat, atau mengintegrasikan ini ke API Flask? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![contoh save docx as markdown](image.png){: .img-fluid alt="ilustrasi alur kerja save docx as markdown"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

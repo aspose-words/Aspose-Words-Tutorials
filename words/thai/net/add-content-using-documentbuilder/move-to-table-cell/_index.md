@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายไปยังเซลล์ตารางในเอกสาร Word
 
 ## การแนะนำ
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### ฉันจะบันทึกเอกสารที่แก้ไขได้อย่างไร?
 ใช้ `Save` วิธีการของ `Document` คลาสที่จะบันทึกการเปลี่ยนแปลงของคุณ ตัวอย่างเช่น: `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

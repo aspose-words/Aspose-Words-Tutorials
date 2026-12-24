@@ -85,10 +85,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά και ομαδοποίηση σχημάτων σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο Word προγραμματιστικά**, αυτό το tutorial σας δείχνει πώς να δημιουργήσετε ένα αρχείο DOCX με το Aspose.Words και να **ομαδοποιήσετε πολλαπλά σχήματα στο Word** μαζί. Θα καλύψουμε επίσης **προσθήκη ορθογωνίου στο Word** και **πώς να δημιουργήσετε ομαδικό σχήμα** που περιέχει τόσο ένα ορθογώνιο όσο και μια έλλειψη, συν ένα StructuredDocumentTag απλού κειμένου για είσοδο χρήστη.
@@ -248,8 +244,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

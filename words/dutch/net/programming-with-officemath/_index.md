@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Officemath
 
 De Aspose.Words voor .NET-tutorials over tekstverwerking met OfficeMath begeleiden u bij het gebruik van de OfficeMath-functionaliteit om wiskundige vergelijkingen in uw Word-documenten te bewerken en op te maken. U leert hoe u wiskundige vergelijkingen kunt maken, wijzigen en verwijderen, en hoe u specifieke stijlen en opmaak kunt toepassen. Deze tutorials geven u een diepgaand inzicht in het bewerken van wiskundige vergelijkingen in uw Word-documenten.
@@ -35,13 +29,3 @@ De Aspose.Words voor .NET-tutorials over tekstverwerking met OfficeMath begeleid
 | [Hoe LaTeX vanuit Word exporteren – Complete programmeergids](./how-to-export-latex-from-word-complete-programming-guide/) | Leer hoe u LaTeX-code uit een Word-document exporteert met Aspose.Words voor .NET. |
 | [Word-vergelijkingen converteren naar LaTeX – Complete C#-gids](./convert-word-equations-to-latex-complete-c-guide/) | Leer hoe u Word-vergelijkingen omzet naar LaTeX met een volledige C#‑stap‑voor‑stap gids. |
 | [Docx opslaan als txt – Exporteer Word-vergelijkingen naar MathML](./save-docx-as-txt-export-word-equations-to-mathml/) | Leer hoe u een DOCX-bestand opslaat als TXT en wiskundige vergelijkingen exporteert naar MathML. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

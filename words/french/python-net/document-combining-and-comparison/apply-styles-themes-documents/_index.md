@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application de styles et de thèmes pour transformer des documents
-
 
 ## Introduction aux styles et aux thèmes
 
@@ -118,14 +111,3 @@ Les thèmes offrent une apparence cohérente en regroupant les styles, ce qui do
 ### Est-il possible d’effacer la mise en forme de mon document ?
 
 Oui, vous pouvez facilement supprimer la mise en forme et les styles à l'aide de l' `clear_formatting()` méthode fournie par Aspose.Words pour Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

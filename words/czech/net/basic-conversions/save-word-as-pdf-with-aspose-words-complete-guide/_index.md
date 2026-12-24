@@ -22,10 +22,6 @@ title: Uložte Word jako PDF pomocí Aspose.Words – Kompletní průvodce
 url: /cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF pomocí Aspose.Words – Kompletní průvodce
 
 Už jste někdy potřebovali **save Word as PDF** za běhu a přemýšleli, jestli vám někde chybí písmo? Nejste sami — vývojáři se neustále potýkají s problémy chybějících fontů při konverzi dokumentů. V tomto průvodci projdeme praktickým řešením, které nejen **convert docx to pdf**, ale také **detect missing fonts** pomocí varování o substituci fontů v Aspose.Words.
@@ -251,8 +247,3 @@ Pokud se neobjeví žádná varování, vaše operace **save word as pdf** použ
 Nyní máte robustní, připravený vzor pro **save Word as PDF**, který **detect missing fonts** a řeší scénáře **Aspose.Words font substitution**. Připojením zpětného volání varování, přizpůsobením složek s fonty a volitelným úpravám `PdfSaveOptions` můžete spolehlivě **convert docx to pdf** a udržet své uživatele informované o jakýchkoli problémech s fonty, které by mohly ovlivnit věrnost rozvržení.
 
 Jste připraveni na další krok? Zkuste generovat PDF z více dokumentů paralelně, nebo prozkoumejte přidávání vodoznaků a digitálních podpisů — obojí jsou jednoduché rozšíření kódu, který jste právě zvládli. Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak mají!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

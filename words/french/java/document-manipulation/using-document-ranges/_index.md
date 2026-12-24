@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des plages de documents dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des plages de documents dans Aspose.Words pour Java
 
@@ -82,14 +75,3 @@ Absolument ! Les plages de documents sont pratiques pour extraire du texte de p
 ### Où puis-je trouver la bibliothèque Aspose.Words pour Java ?
 
 Vous pouvez télécharger la bibliothèque Aspose.Words pour Java à partir du site Web d'Aspose [ici](https://releases.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

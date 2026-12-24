@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圧縮レベルの設定
 
 ## 導入
@@ -132,15 +126,3 @@ Aspose.Words for .NET は、標準、最大、高速、超高速など、複数�
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 
 Asposeコミュニティからのサポートを受けるには、 [サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hoe docx naar txt te converteren in Python met Aspose.Words
 url: /nl/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe docx naar txt te converteren in Python met Aspose.Words
 
 Als je snel **docx naar txt wilt converteren**, laat deze gids je een complete oplossing zien in Python. Je leert hoe je **word document python laadt**, UTF‑8‑codering configureert, en **word document txt exporteert** met slechts een paar regels code.
@@ -179,15 +175,9 @@ Door de bovenstaande stappen onder de knie te krijgen, kun je **word document tx
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert docx to txt – Complete gids voor het opslaan van Word als platte tekst](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [Word naar PDF‑tutorial: DOCX converteren naar PDF met Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

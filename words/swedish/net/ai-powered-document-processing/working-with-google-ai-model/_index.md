@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med Googles AI-modell
 
 ## Introduktion
@@ -134,15 +128,3 @@ Du kan välja mellan korta, medellånga och långa sammanfattningar baserat på 
 
 ### Var kan jag hitta fler Aspose.Words-resurser?
 Kolla in [dokumentation](https://reference.aspose.com/words/net/) för fler exempel och vägledning.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

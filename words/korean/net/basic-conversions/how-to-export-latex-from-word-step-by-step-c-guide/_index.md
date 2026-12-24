@@ -23,10 +23,6 @@ title: Word에서 LaTeX 내보내는 방법 – 단계별 C# 가이드
 url: /ko/net/basic-conversions/how-to-export-latex-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 LaTeX 내보내기 – 완전 C# 튜토리얼
 
 수동으로 각 방정식을 복사하지 않고 **Word에서 LaTeX를 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.docx` 파일에 포함된 방정식의 기본 LaTeX 코드를 필요로 할 때 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Words 라이브러리만 있으면 Word를 TXT로 변환하고 LaTeX를 자동으로 추출할 수 있다는 것입니다.
@@ -215,8 +211,3 @@ A: `TxtSaveOptions`는 의도적으로 순수 텍스트만 출력합니다. HTML
 다음 도전 과제가 준비되셨나요? 연구 논문 폴더 전체를 변환해 보거나, 텍스트와 방정식을 모두 포함한 전체 LaTeX 보고서를 생성하도록 코드를 확장해 보세요. 가능성은 무한하며, 이제 신뢰할 수 있는 도구가 여러분의 도구 상자에 추가되었습니다.
 
 코딩 즐겁게 하시고, LaTeX 내보내기가 오류 없이 이루어지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

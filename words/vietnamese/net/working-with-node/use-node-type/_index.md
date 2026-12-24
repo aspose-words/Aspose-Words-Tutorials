@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng loại nút
 
 ## Giới thiệu
@@ -88,14 +82,3 @@ Bạn có thể lặp lại các nút trong một tài liệu và đếm chúng 
 ### Tôi có thể tìm thêm thông tin về Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tìm thêm thông tin trong [tài liệu](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

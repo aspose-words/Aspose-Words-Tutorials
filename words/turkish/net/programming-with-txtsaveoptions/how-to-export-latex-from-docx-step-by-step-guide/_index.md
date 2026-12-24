@@ -25,10 +25,6 @@ title: DOCX'ten LaTeX Nasıl Dışa Aktarılır – Adım Adım Rehber
 url: /tr/net/programming-with-txtsaveoptions/how-to-export-latex-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten LaTeX Nasıl Dışa Aktarılır – Tam C# Rehberi
 
 Bir Word belgesinden **LaTeX dışa aktarmayı** nasıl yapacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici *.docx* dosyalarındaki denklemleri alıp düz metin boru hatlarına (plain‑text pipelines) yerleştirmek zorunda kalıyor ve geleneksel kopyala‑yapıştır yöntemi çabucak bir kabusa dönüşüyor.
@@ -171,8 +167,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.Text;
 - Aspose.Words’ün **MailMerge** özelliğiyle çok sayıda DOCX dosyasını programatik olarak üretin, ardından burada gösterilen yöntemle toplu dönüştürme yapın.
 
 Daha fazla sorunuz mu var? Yorum bırakın, deneyin ve LaTeX akışını hissedin! Mutlu kodlamalar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

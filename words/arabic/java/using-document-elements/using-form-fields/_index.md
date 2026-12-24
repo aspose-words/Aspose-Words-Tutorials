@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام حقول النموذج في Aspose.Words للغة Java
-
 
 في عصرنا الرقمي، تُعدّ أتمتة المستندات ومعالجتها جانبين أساسيين في تطوير البرمجيات. يوفر Aspose.Words for Java حلاً فعّالاً للعمل مع مستندات Word برمجياً. في هذا البرنامج التعليمي، سنرشدك خلال عملية استخدام حقول النماذج في Aspose.Words for Java. تُعد حقول النماذج أساسية لإنشاء مستندات تفاعلية حيث يُمكن للمستخدمين إدخال البيانات أو إجراء اختيارات.
 
@@ -106,15 +99,3 @@ public void formFieldsGetByName() throws Exception {
    للحصول على الدعم والمساعدة، قم بزيارة [منتدى Aspose.Words](https://forum.aspose.com/).
 
 ابدأ باستخدام Aspose.Words لجافا واكتشف إمكانيات إنشاء مستندات Word ديناميكية وتفاعلية. برمجة ممتعة!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

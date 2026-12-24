@@ -22,10 +22,6 @@ title: docx'i txt olarak kaydet – Aspose.Words ile denklemleri LaTeX'e aktar
 url: /tr/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını txt olarak kaydet – Word Denklemlerini LaTeX'e Aktar Aspose.Words
 
 Hiç **docx dosyasını txt olarak kaydet**meniz gerektiğinde, belgeniz Office Math içerdiğinde bir engelle karşılaştınız mı? Yalnız değilsiniz. Çoğu geliştirici, düz metin dışa aktarmanın her şeyi basitçe sileceğini varsayar, ancak denklemler kaybolur ve okunamaz bir karışıklık ortaya çıkar.
@@ -168,8 +164,3 @@ Kesinlikle. Aynı desen `HtmlSaveOptions`, `MarkdownSaveOptions` vb. için de ç
 Eğer **docx'i txt'ye dönüştürmek** istiyorsanız veya sadece bir bilimsel makale için **denklemleri dışa aktarmak** gerekiyorsa, bu yöntem hem güvenilir hem de genişletmesi kolaydır. Sonraki adımda, **matematiği dışa aktarmanın** diğer işaretleme dillerine (MathML, ASCIIMath) nasıl yapılacağını keşfedebilir ya da TXT çıktısını bir statik site oluşturucu ile birleştirerek dokümantasyon siteleri oluşturabilirsiniz.
 
 Kodlamanın tadını çıkarın, dönüşümleriniz hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

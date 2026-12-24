@@ -31,10 +31,6 @@ title: 'Docx mentése markdownként: Docx konvertálása markdownba az Aspose.Wo
 url: /hu/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése markdown formátumba – Teljes Java útmutató
 
 Valaha szükséged volt **save docx as markdown**-ra, de nem tudtad, melyik könyvtár tudja ezt megtenni anélkül, hogy eltávolítaná az üres bekezdéseket? Nem vagy egyedül. Sok dokumentációs folyamatban a Word fájlok Markdown‑ra konvertálása, miközben a vizuális távolságot megőrzik, mindennapi problémát jelent. Szerencsére néhány Java sorral **convert docx to markdown**, megőrizheted az üres sorokat, és exportálhatod a Word‑ot Markdown‑ba egyetlen, tiszta műveletben.  
@@ -213,8 +209,3 @@ Ha minden helyesen van beállítva, láthatod a megerősítő üzenetet, és a M
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

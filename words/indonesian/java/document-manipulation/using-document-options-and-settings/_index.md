@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Opsi dan Pengaturan Dokumen di Aspose.Words untuk Java
-
 
 ## Pengantar Penggunaan Opsi dan Pengaturan Dokumen di Aspose.Words untuk Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Bahasa penyuntingan memegang peranan penting dalam pemrosesan dokumen. Dengan Aspose.Words untuk Java, Anda dapat mengatur dan menyesuaikan bahasa penyuntingan agar sesuai dengan kebutuhan linguistik dokumen Anda.
 
-
 ## Kesimpulan
 
 Dalam panduan ini, kami telah membahas berbagai opsi dan pengaturan dokumen yang tersedia di Aspose.Words untuk Java. Dari pengoptimalan dan tampilan kesalahan hingga pembersihan gaya dan opsi tampilan, pustaka yang hebat ini menawarkan kemampuan yang luas untuk mengelola dan menyesuaikan dokumen Anda.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

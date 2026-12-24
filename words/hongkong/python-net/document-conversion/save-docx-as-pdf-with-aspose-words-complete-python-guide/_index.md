@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 將 docx 另存為 PDF – 完整 Python 指南
 url: /zh-hant/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 pdf（使用 Aspose.Words）– 完整 Python 指南
 
 是否曾需要 **save docx as pdf**，卻不確定哪個函式庫能完整保留版面？你並不孤單——許多開發者在 Word 文件中包含浮動圖片或文字方塊時都會卡關。好消息是 Aspose.Words for Python 讓整個流程變得輕鬆，即使你必須 **convert word to pdf** 並保留每個形狀。
@@ -180,8 +176,3 @@ Aspose.Words 預設會忽略 VBA 巨集，因此不會影響轉換。但若需�
 準備好迎接下一個挑戰了嗎？試著以自訂頁邊距轉換 DOCX 為 PDF、嵌入超連結，或在 Web 服務中即時產生 PDF。可能性無限——盡情實驗、挑戰、再以剛學到的知識修正。
 
 祝開發順利！🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

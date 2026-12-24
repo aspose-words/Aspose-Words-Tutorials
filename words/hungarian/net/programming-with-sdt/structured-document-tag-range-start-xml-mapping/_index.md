@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturált dokumentum címketartomány kezdete XML-megfeleltetés
 
 ## Bevezetés
@@ -128,14 +122,3 @@ Teljesen! Komplex XML struktúrákat leképezhet SDT-kké részletes XPath kifej
 
 ### Hogyan távolíthatok el egy XML részt egy dokumentumból?
 XML részt a következő meghívásával távolíthatsz el: `Remove` módszer a `CustomXmlParts` gyűjtés, átadva a `xmlPartId` az eltávolítani kívánt XML részből.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

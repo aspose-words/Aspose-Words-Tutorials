@@ -52,10 +52,6 @@ title: วิธีบันทึกไฟล์ DOCX ด้วย Java – ค
 url: /th/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ DOCX ด้วย Java – คู่มือการแทรก Content Control
 
 การบันทึกไฟล์ docx เป็นอุปสรรคทั่วไปสำหรับนักพัฒนา Java ที่ต้องการสร้างเอกสาร Word แบบไดนามิก หากคุณกำลังสงสัย **วิธีเพิ่ม content control** คุณมาถูกที่แล้ว—บทแนะนำนี้จะพาคุณผ่านทั้งสองงานในตัวอย่างที่สามารถรันได้หนึ่งเดียว
@@ -263,8 +259,3 @@ public class InsertContentControlDemo {
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [วิธีโหลด HTML และบันทึกเป็น DOCX ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

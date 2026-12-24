@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Warna Tema & Font di Aspose.Words Java: Panduan Lengkap
 
 ## Perkenalan
@@ -182,14 +175,3 @@ Menyesuaikan warna dan font tema di Aspose.Words Java memungkinkan pengembang me
 - **Uji Coba Gratis:** Cobalah fitur sebelum membeli [Di Sini](https://releases.aspose.com/words/java/)
 - **Permintaan Lisensi Sementara:** Uji fitur tanpa batasan [Di Sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** Dapatkan bantuan dan bagikan wawasan dengan pengguna lain di [Forum Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

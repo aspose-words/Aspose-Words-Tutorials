@@ -22,10 +22,6 @@ title: docx를 txt로 저장하는 방법 – docx 변환, LaTeX 추출
 url: /ko/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장하는 방법 – 완전한 C# 워크스루
 
 Word 문서의 **docx** 파일을 일반 텍스트로 저장하면서 삽입된 수식을 LaTeX 형태로 유지하는 방법을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word 문서를 `.txt` 파일로 **빠르게** 변환하고 수학 마크업을 그대로 보존해야 할 때 난관에 부딪히곤 합니다.  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 이 코드를 배치하세요
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

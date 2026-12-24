@@ -7,12 +7,7 @@ weight: 12
 url: /es/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inteligencia documental
-
 
 Document Intelligence es un campo de vanguardia que aprovecha la inteligencia artificial y el aprendizaje automático para extraer información de los documentos. Aspose.Words para Python ofrece tutoriales completos sobre Document Intelligence, lo que permite a los desarrolladores descubrir el valor oculto de sus documentos.
 
@@ -31,9 +26,3 @@ Al dominar Document Intelligence con Aspose.Words para Python, los desarrollador
 ## Tutoriales de inteligencia de documentos de Python
 ### [Inteligencia documental maestra](./master-document-intelligence/)
 Domine la inteligencia documental con Aspose.Words para Python. Automatice flujos de trabajo, analice datos y procese documentos de manera eficiente. ¡Comience ahora!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok és formázás
-
-
 
 ## Bevezetés a táblázatokba és formázásba az Aspose.Words-ben - Oktatóanyagok
 
@@ -48,13 +40,3 @@ Tanuld meg, hogyan hozhatsz létre és formázhatsz vízjeleket dokumentumokban 
 Tanulja meg, hogyan optimalizálhatja a táblázatokat az adatok megjelenítéséhez Word-dokumentumokban az Aspose.Words for Python használatával. Növelje az olvashatóságot és a vizuális vonzerőt lépésről lépésre bemutatott útmutatással és forráskódpéldákkal.
 ### [Dokumentumtáblázat-stílusok és formázás](./document-table-styles-formatting/)
 Tanuld meg, hogyan formázhatod és formázhatod a dokumentumtáblákat az Aspose.Words for Python segítségével. Hozz létre, szabj testre és exportálj táblázatokat lépésről lépésre útmutatók és kódpéldák segítségével. Turbózd fel dokumentumbemutatóidat még ma! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

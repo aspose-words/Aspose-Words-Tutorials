@@ -54,10 +54,6 @@ title: Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guid
 url: /net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide
 
 Ever needed to create a **blank word document** and then hide a shape inside it? Maybe you’re generating a template where certain markers must stay invisible until a later step. In this tutorial we’ll walk through exactly **how to hide shape**, how to **create hidden object**, and even how to **create ellipse shape** using Aspose.Words for .NET. By the end you’ll have a ready‑to‑run C# snippet that produces a DOCX file containing an invisible ellipse.
@@ -219,16 +215,9 @@ Feel free to experiment: change the size, move the position, or insert multiple 
 
 If you hit a snag or have ideas for extending this pattern, drop a comment below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

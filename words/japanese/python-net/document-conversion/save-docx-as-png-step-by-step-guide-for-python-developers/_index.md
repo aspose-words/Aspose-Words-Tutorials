@@ -32,10 +32,6 @@ title: docx を png に保存 – Python 開発者向けステップバイステ
 url: /ja/python/document-conversion/save-docx-as-png-step-by-step-guide-for-python-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を png として保存 – 完全な Python チュートリアル
 
 **save docx as png** が必要な場合、このガイドでは Aspose.Words for Python を使用した全工程をご案内します。ドキュメントプレビュー機能を構築する場合や、コンテンツ管理システム向けにサムネイルを生成する場合でも、**convert word to png** の方法、出力サイズの制御、そして **export all pages png** を1回の呼び出しで行う方法が分かります。
@@ -216,8 +212,3 @@ image_options.save(document, "YOUR_DIRECTORY/output.png")
 - [Word を PNG に変換する際の DPI 設定方法 – 完全な C# ガイド](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Java で DOCX を PNG に変換する方法 – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Java で DOCX を PNG に変換する方法（スペイン語） – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

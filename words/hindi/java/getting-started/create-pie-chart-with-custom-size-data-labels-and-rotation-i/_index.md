@@ -65,10 +65,6 @@ title: जावा में कस्टम आकार, डेटा ले�
 url: /hi/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में कस्टम आकार, डेटा लेबल और रोटेशन के साथ पाई चार्ट बनाएं
 
 यदि आपको Java में **create pie chart** बनाने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप सीखेंगे कि कैसे **set chart size** सेट करें, **show percentages pie chart** सक्षम करें, **data labels pie chart** जोड़ें, और **rotate pie chart slice** ताकि पहला स्लाइस 45‑डिग्री कोण पर शुरू हो।
@@ -244,8 +240,3 @@ chart.setFirstSliceAngle(45);
 - [Word में पाई चार्ट कैसे सम्मिलित करें – डेटा लेबल प्रतिशत जोड़ें](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस हाइलाइट करें](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

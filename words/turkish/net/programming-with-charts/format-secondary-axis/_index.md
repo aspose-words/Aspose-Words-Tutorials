@@ -79,23 +79,11 @@ og_description: Bir Word line chart'a secondary X‑axis ekleyin ve etiketlerini
 og_image_alt: Aspose.Words for .NET kullanarak bir Word line chart'a secondary X‑axis eklemeyi ve etiketlerini bin birimlerde gösterecek şekilde biçimlendirmeyi gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word line chart'larında Secondary X‑Axis'i biçimlendirin ve Display Units'i bin olarak ayarlayın.
 Bu öğretici, içinde bir line chart bulunan bir Word belgesi oluşturmayı, ikincil X‑axis eklemeyi ve bu ekseni bin değerler gösterecek şekilde yapılandırmayı adım adım gösterir. Ayrıca ikincil eksen etiketlerine özel bir sayısal format uygulamayı öğrenerek verinin nasıl sunulduğu üzerinde hassas kontrol elde edersiniz. Word raporlarınızdaki çoklu eksenli grafiklerin okunabilirliğini artırmak için adımları izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Hayır – format kodu yalnızca değiştirdiğiniz eksene (`secondaryGroup.A
 
 **Q: `lineChart.Series.Clear();` ile demo serisini temizlemeyi unutsam ne olur?**  
 A: Grafik, eklediğiniz serilerin yanı sıra varsayılan demo serisini de içerecek ve bu ekstra çizgilere ve uyumsuz kategorilere yol açabilir; koleksiyonu temizlemek yalnızca istediğiniz verilerin görünmesini sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

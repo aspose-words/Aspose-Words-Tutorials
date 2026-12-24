@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrakcja i manipulacja treścią
 
 ## Wprowadzenie do ekstrakcji i manipulacji treścią w samouczkach Aspose.Words
@@ -48,13 +42,3 @@ Poznaj zaawansowane techniki znajdowania i zamieniania w dokumentach Worda za po
 Dowiedz się, jak skutecznie usuwać i udoskonalać zawartość dokumentów Word za pomocą Aspose.Words dla Pythona. Przewodnik krok po kroku z przykładami kodu źródłowego.
 ### [Jak ustawić wywołanie zwrotne przy eksportowaniu obrazów z DOCX](./how-to-set-callback-for-exporting-images-from-docx/)
 Dowiedz się, jak skonfigurować callback, aby kontrolować eksport obrazów z dokumentu DOCX przy użyciu Aspose.Words dla Pythona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

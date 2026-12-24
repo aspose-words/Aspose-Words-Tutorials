@@ -23,10 +23,6 @@ title: hur man bäddar in bilder i Markdown från DOCX – Fullständig guide
 url: /sv/python/document-conversion/how-to-embed-images-in-markdown-from-docx-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man bäddar in bilder i Markdown från DOCX – Fullständig guide
 
 Har du någonsin undrat **hur man bäddar in bilder** i Markdown när du konverterar en DOCX‑fil? Den här guiden visar dig exakt **hur man bäddar in bilder** med Python och Aspose.Words, och den fungerar även när källdokumentet är delvis skadat. Vi kommer också att gå igenom **convert docx to markdown**, förklara **how to convert docx**, demonstrera **embed images as base64**, och visa hur du **recover corrupted docx**‑filer utan att svettas.
@@ -180,8 +176,3 @@ Om bilder saknas, dubbelkolla:
 | **Korrupt DOCX kastar fortfarande fel** | Ställ in `load_options.password` om filen är lösenordsskyddad, eller försök öppna filen i Word och spara om den. |
 | **Mycket stora bilder orsakar enorma Markdown‑filer** | Ändra storlek på bilder innan konvertering eller modifiera callback‑en för att minska dem med Pillow (`PIL.Image`). |
 | **Du behöver externa bildfiler istället för | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

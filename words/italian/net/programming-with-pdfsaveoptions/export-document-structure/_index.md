@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta la struttura del documento Word in un documento PDF
 
 ## Introduzione
@@ -93,14 +87,3 @@ Puoi ottenere una prova gratuita da [Sito web di Aspose](https://releases.aspose
 
 ### Cosa devo fare se riscontro dei problemi?
 Puoi chiedere aiuto al [Forum di supporto di Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

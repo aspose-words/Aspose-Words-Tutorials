@@ -24,10 +24,6 @@ title: Docx mentése txt formátumban – Egyenletek exportálása LaTeX-be az A
 url: /hu/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx mentése txt‑ként – Word egyenletek exportálása LaTeX‑be az Aspose.Words segítségével
 
 Valaha is szükséged volt **docx mentésére txt‑ként**, de akadályba ütköztél, amikor a dokumentum Office Math‑ot tartalmaz? Nem vagy egyedül. A legtöbb fejlesztő azt hiszi, hogy egy egyszerű szöveges export csak eltávolít mindent, ám az egyenletek eltűnnek, és olvashatatlan káosz marad.
@@ -170,8 +166,3 @@ Megmutattuk, hogyan **menthetsz docx‑et txt‑ként**, miközben minden egyenl
 Ha **docx‑et txt‑be szeretnél konvertálni** az utófeldolgozáshoz, vagy egyszerűen csak **egyenletek exportálására** van szükséged egy tudományos cikkhez, ez a módszer megbízható és könnyen bővíthető. Legközelebb érdemes lehet **matematikát exportálni** más jelölőnyelvekre (MathML, ASCIIMath), vagy a TXT kimenetet egy statikus weboldalkészítővel kombinálni a dokumentációs oldalakhoz.
 
 Boldog kódolást, és legyenek a konverzióid hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

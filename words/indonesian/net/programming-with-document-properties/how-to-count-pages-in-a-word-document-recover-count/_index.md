@@ -23,10 +23,6 @@ title: Cara Menghitung Halaman dalam Dokumen Word – Pulihkan & Hitung
 url: /id/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Halaman dalam Dokumen Word – Recover & Count
 
 Pernah bertanya‑tanya **cara menghitung halaman** dalam file Word yang tidak dapat dibuka? Mungkin dokumennya rusak, atau Anda hanya membutuhkan total halaman tanpa meluncurkan Microsoft Word. Anda tidak sendirian—para pengembang sering menghadapi masalah ini saat membangun mesin pelaporan atau alat migrasi.  
@@ -242,8 +238,3 @@ Umpan balik yang jelas inilah mengapa kami menekankan pemulihan ketat.
 ---
 
 ## Penutup
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

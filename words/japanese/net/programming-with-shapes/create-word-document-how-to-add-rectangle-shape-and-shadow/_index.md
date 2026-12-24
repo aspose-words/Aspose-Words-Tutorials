@@ -20,10 +20,6 @@ title: Word文書の作成 – 四角形の図形と影の追加方法
 url: /ja/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントの作成 – 長方形シェイプと影の追加方法
 
 プログラムで **Word ドキュメントを作成** したいと思ったことはありませんか？最初の一歩が分からないのはあなただけではありません。多くの開発者が、カスタムグラフィックを含む .docx ファイルを生成しようとしたときに同じ壁にぶつかります。このチュートリアルでは、全工程を解説します—シェイプの追加、特に **長方形シェイプの追加**、スタイリッシュな **シェイプへの影の追加**、そして最終的に **docx としてドキュメントを保存** します。  
@@ -229,8 +225,3 @@ class Program
 他のシェイプタイプについての質問や、ASP.NET Core サービスへの統合支援が必要な場合は、下にコメントを残してください。ハッピーコーディング！ 
 
 ![長方形シェイプと影付きの Word ドキュメント作成](placeholder-image.png "長方形シェイプと影付きの Word ドキュメント作成
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

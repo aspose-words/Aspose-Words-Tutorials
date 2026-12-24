@@ -50,10 +50,6 @@ title: Skapa brevfletningsmall & konvertera DOCX till PDF i C#
 url: /sv/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa mail merge‑mall & konvertera DOCX till PDF i C#
 
 Har du någonsin undrat hur man **skapar mail merge‑mall** utan att spendera timmar med Word‑makron? Du är inte ensam. I den här handledningen går vi igenom hur man bygger en återanvändbar mail‑merge‑mall, konverterar en DOCX‑fil till PDF, och till och med bearbetar en hel mapp med dokument på en gång – allt med LowCode‑biblioteket i C#.
@@ -223,13 +219,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 När vi sätter ihop allt, här är en minimal `Program.cs` som demonstrerar hela arbetsflödet från mallskapande till batch‑PDF‑generering:
 
-
-
 ## Relaterade handledningar
 
 - [Skapa tillgänglig PDF – steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: C# ile docx'i txt'ye dönüştür – Tam Programlama Rehberi
 url: /tr/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile docx'i txt'ye Dönüştür – Tam Programlama Rehberi
 
 Hiç **docx'i txt'ye dönüştürmek** isteyip denklemleri bozulmadan nasıl tutacağınızı merak ettiniz mi? Yalnız değilsiniz—çoğu geliştirici, belge OfficeMath nesneleri içerdiğinde bir duvara çarpar ve bu nesneler düz metin dosyasında bozuk karakterler olarak görünür.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [docx'i txt olarak kaydet – Word Matematiklerini LaTeX'e C# ile dışa aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Belgeyi Txt olarak kaydet – Word Matematiklerini C#'ta LaTeX'e dışa aktar](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Belgeyi TXT olarak kaydet – DOCX'i Düz Metne Dönüştürmek için Tam C# Rehberi](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

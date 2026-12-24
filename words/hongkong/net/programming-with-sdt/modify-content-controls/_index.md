@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改內容控件
 
 ## 介紹
@@ -148,7 +142,6 @@ SDT 是 Word 文件中的元素，有助於管理和格式化文件內容，如�
 
 確保 SDT 未被隱藏或保護。檢查文件設定並確保您的程式碼正確針對 SDT 類型。
 
-
 ### 使用 Aspose.Words for .NET 修改內容控制項的範例原始程式碼 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 就是這樣！您已成功使用 Aspose.Words for .NET 修改了 Word 文件中的不同類型的內容控制項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

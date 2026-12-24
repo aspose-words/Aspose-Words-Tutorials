@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een document met grafieken maken met Aspose.Words
 
 Deze tutorial laat zien hoe je een Word-document met een grafiek maakt met Aspose.Words voor .NET. Je leert hoe je een kolomdiagram invoegt, bestaande reeksen wist, nieuwe gegevens toevoegt en de grenzen van de Y-as aanpast. Met stapsgewijze instructies, inclusief initialisatie, gegevensbewerking en het opslaan van het document als een DOCX-bestand, vereenvoudigt deze handleiding het werken met grafieken in Aspose.Words voor .NET. Of je nu professionele rapporten of dynamische datavisualisaties ontwikkelt, dit voorbeeld helpt je moeiteloos aan de slag te gaan.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 1. Download Aspose.Words voor .NET  
@@ -48,12 +36,3 @@ Deze tutorial laat zien hoe je een Word-document met een grafiek maakt met Aspos
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

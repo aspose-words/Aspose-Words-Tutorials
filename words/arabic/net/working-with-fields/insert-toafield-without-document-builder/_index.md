@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل TOA بدون منشئ المستندات
 
 ## مقدمة
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertTOAFieldWithoutDocumentBuilder.docx"
 
 ### كيف يمكنني التعامل مع حقول TOA المتعددة في مستند واحد؟
 يمكنك إدارة حقول TOA المتعددة عن طريق تعيين حقول مختلفة `EntryCategory` القيم والتأكد من أن كل حقل TOA يقوم بتصفية الإدخالات بناءً على فئته.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

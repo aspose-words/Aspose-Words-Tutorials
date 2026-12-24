@@ -21,10 +21,6 @@ title: บทเรียนการเรียกคืนคำเตือ�
 url: /th/java/document-rendering/aspose-warning-callback-tutorial-detect-and-track-missing-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose warning callback tutorial – ตรวจจับและติดตามฟอนต์ที่หายไป
 
 เคยสงสัยหรือไม่ว่า **จะตรวจจับฟอนต์ที่หายไป** อย่างไรเมื่อทำการแปลงหรือแก้ไขไฟล์ Word ด้วย Aspose.Words? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลายโครงการจริง ๆ ฟอนต์ที่หายไปอาจทำให้เลย์เอาต์ผิดพลาด และคุณต้องการวิธีที่เชื่อถือได้เพื่อ **ติดตามฟอนต์ที่หายไป** ก่อนที่มันจะสร้างปัญหาให้คุณในภายหลัง  
@@ -201,8 +197,3 @@ public class BulkFontReporter {
 - ผสานรายงาน CSV เข้ากับ pipeline CI/CD เพื่อให้การ build ล้มเหลวเมื่อพบฟอนต์ที่ไม่ได้บันทึกไว้  
 
 ลองใช้งาน ปรับคอลแบ็กให้สอดคล้องกับเฟรมเวิร์กการบันทึกของคุณ แล้วคุณจะเห็นกระบวนการทำงานกับเอกสารของคุณแข็งแกร่งขึ้นอย่างมาก Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

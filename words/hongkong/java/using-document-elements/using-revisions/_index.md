@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用修訂版本
-
 
 如果您是 Java 開發人員，希望處理文件並需要實施修訂控制，Aspose.Words for Java 提供了一套強大的工具來幫助您有效地管理修訂。在本教程中，我們將逐步指導您使用 Aspose.Words for Java 中的修訂版。 
 
@@ -150,15 +143,3 @@ doc.save(outPath + "WorkingWithRevisions.AcceptRevisions.docx");
 如有任何疑問或問題，您可以訪問 [Aspose.Words for Java 支援論壇](https://forum。aspose.com/).
 
 立即開始使用 Aspose.Words for Java 並簡化您的文件管理流程。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

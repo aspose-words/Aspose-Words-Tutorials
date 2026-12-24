@@ -22,10 +22,6 @@ title: docx를 txt로 저장 – Word 수식을 LaTeX로 내보내는 완전 C# 
 url: /ko/net/programming-with-officemath/save-docx-as-txt-complete-c-guide-to-export-word-math-as-lat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – Word 수식을 LaTeX로 내보내는 완전 C# 가이드
 
 문서에서 **docx를 txt로 저장**하면서도 성가신 수식을 그대로 유지해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 검색 가능한 아카이브를 구축하거나, 머신러닝 파이프라인에 데이터를 공급하거나, 단순히 빠른 텍스트 덤프가 필요할 때 등 많은 프로젝트에서 수학 기호가 사라지는 것은 큰 골칫거리입니다.  
@@ -179,8 +175,3 @@ using (FileStream fs = new FileStream("output.txt", FileMode.Create, FileAccess.
 자유롭게 실험해 보세요: 파일 확장자를 `.md`로 바꾸고 `TxtSaveOptions`를 조정하면 Markdown으로 내보낼 수 있으며, 이 방식을 PDF 생성과 결합해 듀얼‑아웃풋 워크플로우를 만들 수도 있습니다. 가능성은 무한하며, Aspose.Words가 무거운 작업을 처리해 주므로 여러분은 애플리케이션 로직에 집중할 수 있습니다.
 
 표, 이미지, 혹은 사용자 정의 수식 번호 매기기에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /zh-hant/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 探索 Word 文件中的註腳和尾註
-
 
 註腳和尾註是 Word 文件中的基本元素，可讓您在不中斷內容主要流程的情況下提供附加資訊或參考。這些工具通常用於學術、專業甚至創意寫作，以提高作品的清晰度和可信度。在本指南中，我們將探索如何使用 Aspose.Words for Python API 在 Word 文件中有效使用腳註和尾註。
 
@@ -113,9 +108,3 @@ Aspose.Words 可讓您自訂腳註和尾註的外觀和格式：
 ### 我可以將腳註轉換為尾註嗎？
 
 是的，您可以使用 Aspose.Words for Python 將腳註轉換為尾註，方法是刪除腳註並在其位置建立相應的尾註。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

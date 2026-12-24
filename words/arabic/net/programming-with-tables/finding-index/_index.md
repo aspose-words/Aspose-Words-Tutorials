@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن الفهرس
 
 ## مقدمة
@@ -105,14 +99,3 @@ Console.WriteLine("\nCell index is " + cellIndex);
 
 ### هل يمكنني تعديل خصائص خلية معينة باستخدام فهرسها؟
 نعم، بمجرد حصولك على فهرس الخلية، يمكنك بسهولة تعديل خصائصه مثل النص والتنسيق والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

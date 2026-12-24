@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ nguyên định dạng nguồn
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Aspose.Words cung cấp các API hiệu quả để làm việc với các tài 
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Words ở đâu?
 Ghé thăm [Aspose.Words cho tài liệu .NET](https://reference.aspose.com/words/net/) để biết thông tin chi tiết về API, ví dụ và hướng dẫn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

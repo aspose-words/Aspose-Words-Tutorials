@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Föredragen kontrolltyp i Word-dokument
 
 ## Introduktion
@@ -119,15 +113,3 @@ Du hittar detaljerad dokumentation och exempel på [Dokumentationssida för Aspo
 
 ### Finns det en gratis testversion av Aspose.Words för .NET?
 Ja, du kan ladda ner en gratis provversion från [Aspose webbplats](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

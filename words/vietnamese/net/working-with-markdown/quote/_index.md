@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích dẫn
 
 ## Giới thiệu
@@ -105,14 +99,3 @@ Có, bạn có thể tìm thấy tài liệu chi tiết [đây](https://referenc
 ### Tôi có thể tải Aspose.Words cho .NET ở đâu?
 
 Bạn có thể tải xuống Aspose.Words cho .NET từ [đây](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

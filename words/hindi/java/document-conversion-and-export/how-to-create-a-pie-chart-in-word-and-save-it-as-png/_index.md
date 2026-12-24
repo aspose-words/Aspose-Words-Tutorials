@@ -50,10 +50,6 @@ title: Word में पाई चार्ट कैसे बनाएं औ
 url: /hi/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में पाई चार्ट कैसे बनाएं और उसे PNG के रूप में सहेजें
 
 यदि आपको Microsoft Word फ़ाइल के अंदर **pie chart** ऑब्जेक्ट बनाने की आवश्यकता है, तो यह गाइड आपको Java के साथ इसे कैसे करें, बिल्कुल दिखाएगा। आप यह भी सीखेंगे कि चार्ट में **डेटा सीरीज़ जोड़ें** और **चार्ट को PNG के रूप में सहेजें** ताकि विज़ुअल को Word के बाहर पुन: उपयोग किया जा सके।
@@ -166,8 +162,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 3. **चार्ट को PNG के रूप में सहेजें** (`radial.png`)।
 4. संशोधित Word फ़ाइल को `output.docx` के रूप में सहेजें।
 
-
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -175,8 +169,3 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 - [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
 - [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

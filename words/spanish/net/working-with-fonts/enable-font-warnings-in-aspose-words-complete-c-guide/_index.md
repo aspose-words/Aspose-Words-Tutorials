@@ -25,10 +25,6 @@ title: Activar advertencias de fuentes en Aspose.Words – Guía completa de C#
 url: /es/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar advertencias de fuentes en Aspose.Words – Guía completa de C# 
 
 ¿Alguna vez te has preguntado por qué un documento de Word se ve diferente de repente después de cargarlo programáticamente? **Enable Font Warnings** y sabrás al instante cuándo Aspose.Words sustituye una fuente faltante por una alternativa. En este tutorial recorreremos un ejemplo práctico que no solo captura esas sustituciones sino que también explica *por qué* ocurren.
@@ -163,8 +159,3 @@ Acabas de añadir una red de seguridad a tu flujo de trabajo de **Aspose.Words**
 - **Experimentar con diferentes formatos de documento** (`.doc`, `.rtf`, `.html`) para ver cómo cada uno maneja fuentes faltantes.  
 
 ¿Tienes preguntas o un caso curioso? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Como exportar matemática do Office para LaTeX em Python
 url: /pt/python/document-conversion/how-to-export-office-math-to-latex-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar Office Math para LaTeX em Python
 
 Se você precisa exportar Office Math para LaTeX, este guia mostra como exportar equações do Word usando Aspose.Words for Python. Você verá um exemplo completo e executável que converte um arquivo `.docx` contendo objetos Office Math em código LaTeX em texto simples.
@@ -192,8 +188,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Salvar docx como txt – Exportar Equações para LaTeX com Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
 - [Como Exportar LaTeX do Word – Converter DOCX para Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

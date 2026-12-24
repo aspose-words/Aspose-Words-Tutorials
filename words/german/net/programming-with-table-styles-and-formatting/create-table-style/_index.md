@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenstil erstellen
 
 ## Einführung
@@ -115,14 +109,3 @@ Ja, Sie können Tabellenstile auf viele Arten anpassen, einschließlich der Änd
 
 ### Wo finde ich weitere Dokumentation zu Aspose.Words für .NET?
 Eine ausführlichere Dokumentation finden Sie [Hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda stilar och teman för att omvandla dokument
-
 
 ## Introduktion till stilar och teman
 
@@ -118,14 +111,3 @@ Teman ger ett sammanhängande utseende och känsla genom att gruppera stilar, vi
 ### Är det möjligt att ta bort formateringen från mitt dokument?
 
 Ja, du kan enkelt ta bort formatering och stilar med hjälp av `clear_formatting()` metod tillhandahållen av Aspose.Words för Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

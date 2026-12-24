@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับประเภทคำแก้ไข
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ for (int i = 0; i < paragraphs.Count; i++)
 ### ฉันสามารถใช้ Aspose.Words สำหรับ .NET ในโครงการที่ไม่ใช่เชิงพาณิชย์ได้หรือไม่
 
 ใช่ Aspose.Words สำหรับ .NET สามารถใช้ได้ทั้งในโปรเจ็กต์เชิงพาณิชย์และไม่ใช่เชิงพาณิชย์ แต่โปรดตรวจสอบเงื่อนไขการอนุญาตสิทธิ์ให้ดี
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

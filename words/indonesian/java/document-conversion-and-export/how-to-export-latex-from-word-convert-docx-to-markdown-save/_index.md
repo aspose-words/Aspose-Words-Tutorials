@@ -78,10 +78,6 @@ title: 'Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpa
 url: /id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor LaTeX dari Word: mengonversi DOCX ke markdown & menyimpan sebagai PDF
 
 Pernah bertanya-tanya **bagaimana mengekspor LaTeX** dari file Word tanpa kehilangan persamaan rumit itu? Anda tidak sendirian. Dalam banyak proyek—makalah akademik, blog teknis, atau dokumen internal—orang perlu mengambil LaTeX dari sebuah `.docx`, mengubah seluruhnya menjadi markdown, dan tetap menjaga versi PDF yang rapi untuk distribusi.  
@@ -318,8 +314,3 @@ A: Tidak secara native; PDF tidak memahami LaTeX. Anda harus merender persamaan 
 - [Cara Mengekspor Latex Dari Docx Panduan Lengkap Java](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Mengonversi Docx Ke Markdown Panduan Lengkap Dengan Ekspor Math](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Menyimpan Docx Sebagai Txt Dengan Ekspor Math Latex Panduan Lengkap Java](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

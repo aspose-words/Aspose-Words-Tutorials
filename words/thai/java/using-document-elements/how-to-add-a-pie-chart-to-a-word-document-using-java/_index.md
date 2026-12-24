@@ -56,10 +56,6 @@ title: วิธีเพิ่มแผนภูมิวงกลมในเ�
 url: /th/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแผนภูมิวงกลมลงในเอกสาร Word – คู่มือ Java ฉบับเต็ม
 
 หากคุณต้องการ **เพิ่มแผนภูมิวงกลมลงในเอกสาร Word** อย่างอัตโนมัติ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดโดยใช้ Aspose.Words for Java คุณจะได้เห็นกระบวนการเต็มรูปแบบ: โหลดไฟล์ DOCX, สร้างแผนภูมิวงกลม, แยกชิ้นแรกออก, และแปลงแผนภูมิเป็นโดนัทโดยกำหนดขนาดรู
@@ -314,8 +310,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 개정
-
 
 문서 수정은 워드 프로세싱 및 문서 처리에 있어 매우 중요한 부분으로, 문서가 철저한 검토와 업데이트를 거치도록 보장합니다. Aspose.Words for Java는 문서 수정에 대한 포괄적인 튜토리얼을 제공하여 개발자가 효율적으로 수정 사항을 관리하고 버전 관리를 유지할 수 있도록 지원합니다.
 
@@ -45,13 +38,3 @@ Aspose.Words for Java를 사용하여 문서 변경 사항을 손쉽게 관리�
 Aspose.Words for Java를 사용하여 효율적인 문서 버전 관리에 대해 알아보세요. 변경 사항을 관리하고, 원활하게 협업하고, 수정 사항을 손쉽게 추적할 수 있습니다.
 ### [문서 협업 및 검토](./document-collaboration-review/)
 Aspose.Words for Java를 사용하여 효율적인 문서 협업 및 검토를 경험해 보세요. 변경 사항 추적, 문서 공유 및 워크플로우 간소화 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

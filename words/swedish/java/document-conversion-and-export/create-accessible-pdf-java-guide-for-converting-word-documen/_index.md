@@ -23,10 +23,6 @@ title: Skapa tillgänglig PDF – Java‑guide för att konvertera Word‑dokume
 url: /sv/java/document-conversion-and-export/create-accessible-pdf-java-guide-for-converting-word-documen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF – Java‑guide för konvertering av Word‑dokument
 
 Har du någonsin behövt **skapa tillgänglig PDF** från en Word‑fil men varit osäker på hur du garanterar PDF/UA‑efterlevnad? Du är inte ensam. Många utvecklare kämpar med problemet “konvertera Word till PDF”, särskilt när tillgänglighet är ett krav för offentliga kontrakt eller inkluderande designstandarder.
@@ -206,8 +202,3 @@ A: Ja. Använd `PdfSaveOptions.setEmbedStandardWindowsFonts(true)` och registrer
 ---
 
 Det var allt! Du har nu ett pålitligt, produktionsklart sätt att **create accessible PDF**‑filer från Word‑dokument i Java. Om du stöter på problem eller har idéer för utökningar, lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

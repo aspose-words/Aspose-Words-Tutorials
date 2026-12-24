@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの軸の境界
 
 ## 導入
@@ -130,14 +124,3 @@ Aspose.Words for .NET は、.NET フレームワークを使用して Word 文�
 
 ### Aspose.Words のサポートを受けるにはどうすればよいですか?
 訪問することができます [サポートフォーラム](https://forum.aspose.com/c/words/8) 援助をお願いします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

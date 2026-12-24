@@ -55,10 +55,6 @@ title: บันทึก DOCX เป็น PDF ด้วย Aspose.Words – �
 url: /th/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก DOCX เป็น PDF ด้วย Aspose.Words – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **บันทึก DOCX เป็น PDF** อย่างไรโดยไม่ทำให้รูปแบบลอยที่ซับซ้อนหายไป? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น ในหลายโครงการขององค์กร PDF สุดท้ายต้องดูเหมือนไฟล์ Word ดั้งเดิมอย่างแม่นยำ รวมถึงรูปแบบด้วย และการค้นหาใน Google อย่างรวดเร็วมักจะพาคุณไปยังคำตอบที่ยังไม่สมบูรณ์  
@@ -253,8 +249,3 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับเต็ม](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับเต็ม](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

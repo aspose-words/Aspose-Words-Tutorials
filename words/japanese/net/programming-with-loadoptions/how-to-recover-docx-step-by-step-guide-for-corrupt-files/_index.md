@@ -21,10 +21,6 @@ title: DOCXの復元方法 – 破損ファイルのステップバイステッ�
 url: /ja/net/programming-with-loadoptions/how-to-recover-docx-step-by-step-guide-for-corrupt-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX の回復方法 – 壊れたファイルのステップバイステップガイド
 
 DOCX を開こうとしてエラーダイアログが表示されたことはありませんか？特に数週間分の作業が保存されている場合はイライラします。良いニュースは、最初からやり直す必要はなく、Aspose.Words のリカバリーモードを使用すれば **how to recover docx** ファイルは思ったより簡単です。このガイドでは、**recover corrupted word document** のインスタンスの回復方法、**how to enable recovery** の方法、さらにはコンテンツの大部分を失わずに **fix corrupted docx** ファイルを修正する方法も紹介します。
@@ -238,8 +234,3 @@ Recovery process completed.
 次のステップは？このアプローチを Aspose.Words の変換機能と組み合わせて、修復した DOCX を PDF、HTML、あるいはプレーンテキストにエクスポートしてみてください。バッチ処理を行う場合は、ロジックをループで囲み、各ファイルのリカバリ状態をログに記録しましょう。  
 
 ドキュメントのリカバリについてさらに質問がある、またはカスタム XML パートの処理など高度なシナリオを探求したい場合は、コメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

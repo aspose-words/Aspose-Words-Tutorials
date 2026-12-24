@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un PDF au format Jpeg
 
 ## Introduction
@@ -100,15 +94,3 @@ Vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/) ou ache
 
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words ?
 Découvrez le [documentation](https://reference.aspose.com/words/net/) pour une pléthore de tutoriels et de guides.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

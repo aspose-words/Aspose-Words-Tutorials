@@ -35,10 +35,6 @@ title: Aspose.Words के साथ docx को markdown में बदले
 url: /hi/python/document-conversion/convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ docx को markdown में बदलें और PDF में निर्यात करें
 
 यदि आपको **docx को markdown में बदलने** की आवश्यकता है, तो Python के लिए Aspose.Words पूरे पाइपलाइन को एक‑लाइनर बना देता है। यह गाइड दिखाता है कि कैसे एक DOCX फ़ाइल लोड करें, यदि वह भ्रष्ट है तो उसे पुनर्प्राप्त करें, सभी Office Math समीकरणों को LaTeX के रूप में निर्यात करें, और अंत में उचित shape हैंडलिंग के साथ PDF उत्पन्न करें।
@@ -209,8 +205,3 @@ if shape is not None:
 
 - [DOCX को Markdown में बदलें – Aspose.Words का उपयोग करके पूर्ण गाइड](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
 - [docx को markdown में बदलें और Aspose.Words के साथ इमेजेज़ निकालें – पूर्ण C# गाइड](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서의 표 서식 지정
 
 ## 소개
@@ -154,14 +148,3 @@ builder.insertHyperlink("Google website", "https://www.google.com", 거짓);
 
 ### Aspose.Words for Java에 대한 추가 리소스는 어디에서 찾을 수 있나요?  
 확인하세요 [선적 서류 비치](https://reference.aspose.com/words/java/) 또는 [지원 포럼](https://forum.aspose.com/c/words/8/) 자세한 가이드는 여기를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

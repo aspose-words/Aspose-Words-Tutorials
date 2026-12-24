@@ -53,10 +53,6 @@ title: تجميع الأشكال في Word باستخدام Java – دليل خ
 url: /ar/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الأشكال في Word باستخدام Java – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **تجميع الأشكال في Word** باستخدام Java، فإن هذا الدليل يغطي كل ما تحتاجه. سواء كنت تبني مولد تقارير أو محرك قوالب ديناميكي، فإن تجميع الأشكال يجعل مستنداتك تبدو مصقولة ويحافظ على الرسومات المرتبطة معًا.
@@ -269,8 +265,3 @@ groupShape.setTop(200);
 - [استخدام أشكال المستند في Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [عرض الأشكال في Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

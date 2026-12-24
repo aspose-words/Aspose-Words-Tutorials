@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε ένα κενό έγγραφο Wor
 url: /el/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα κενό έγγραφο Word και να ομαδοποιήσετε σχήματα σε Java
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word** και στη συνέχεια να οργανώσετε πολλαπλά αντικείμενα σχεδίασης, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Με τη χρήση του Aspose.Words for Java μπορείτε να εισάγετε ένα group shape, να προσθέσετε ένα rectangle shape, να σχεδιάσετε μια γραμμή και να ελέγξετε το μέγεθος και τη θέση κάθε σχήματος — όλα σε ένα εκτελέσιμο πρόγραμμα.
@@ -203,8 +199,3 @@ public class GroupShapeDemo {
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

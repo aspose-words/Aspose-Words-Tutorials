@@ -32,10 +32,6 @@ title: एक खाली Word दस्तावेज़ बनाएं औ�
 url: /hi/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक खाली Word दस्तावेज़ बनाएं और उसमें एक आयताकार आकार जोड़ें
 
 यदि आपको **एक खाली Word दस्तावेज़ बनाना** है, तो यह गाइड Aspose.Words for .NET के साथ इसे करने का तरीका दिखाता है। आप यह भी सीखेंगे **कैसे shape डालें**—विशेष रूप से एक rectangle—और **shape word को hide करें** ताकि यह लेआउट को प्रभावित न करे।
@@ -189,17 +185,10 @@ class Program
 
 Happy coding, and feel free to experiment with other shape types and visibility options to fit your document automation needs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

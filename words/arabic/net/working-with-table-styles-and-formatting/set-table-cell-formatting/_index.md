@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول وتنسيقه في مستند Word باستخدام Aspose.Words
 
 يُبسّط Aspose.Words for .NET التعامل مع مستندات Word، مما يُسهّل مهامًا مثل إنشاء الجداول وتنسيقها. باستخدام الميزات القوية `DocumentBuilder` باستخدام Class، يمكن للمطورين بسهولة إنشاء الجداول، وتعديل تنسيق الخلايا، وإدراج المحتوى برمجيًا. يوضح هذا البرنامج التعليمي خطوة بخطوة كيفية إنشاء جدول، وضبط خصائص الخلايا مثل الحشو والعرض، وإضافة نص إلى الخلايا. سواء كنت تُؤتمت التقارير أو تُنشئ مستندات، يساعدك هذا الدليل على الاستفادة القصوى من إمكانات Aspose.Words في تنسيق جداول Word. انطلق وحسّن مشاريع أتمتة Word الخاصة بك اليوم!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 اتبع الخطوات التالية لتثبيت Aspose.Words لـ .NET واستخدامه في مشروعك:  
 
@@ -57,12 +45,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableau
 
 ## Introduction
@@ -100,13 +94,3 @@ Oui, vous pouvez appliquer différents styles à des cellules individuelles en y
 
 ### Comment supprimer les bordures du tableau ?
 Vous pouvez supprimer les bordures en définissant le style de bordure sur `LineStyle.None` pour chaque type de bordure.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

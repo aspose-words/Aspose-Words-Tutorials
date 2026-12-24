@@ -31,10 +31,6 @@ title: ドーナツグラフの作成方法と円グラフの挿入方法
 url: /ja/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドーナツチャートの作成と円グラフの挿入方法
 
 Javaで**ドーナツチャートを作成**する必要がある場合、このチュートリアルでは正確な手順を案内します。また、同じビルダー API を使用して**円グラフを挿入**する方法も示すので、視覚スタイルを簡単に切り替えることができます。ガイドの最後までに、両方のチャートタイプを生成し、一般的なカスタマイズを示す完全な実行可能プログラムが手に入ります。
@@ -190,8 +186,3 @@ public class DoughnutAndPieDemo {
 - [How to create doughnut chart in a Word document with Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Save Word document after editing doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

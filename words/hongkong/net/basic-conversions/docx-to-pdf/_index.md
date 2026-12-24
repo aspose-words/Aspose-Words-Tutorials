@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將Word檔案轉換為PDF
 
 ## 介紹
@@ -112,14 +106,3 @@ doc.Save(dataDir + "ConvertedDocument.pdf");
 
 ### 我可以為 Aspose.Words for .NET 申請臨時授權嗎？
 是的，您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des marques Bidi dans un document Word
 
 ## Introduction
@@ -98,14 +92,3 @@ Dans l'exemple fourni, le document est enregistré au format texte. Cependant, A
 
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?
 Vous pouvez en savoir plus sur Aspose.Words pour .NET via le [Documentation Aspose](https://reference.aspose.com/words/net/) et accéder au [Forum d'assistance](https://forum.aspose.com/c/words/8) pour une aide supplémentaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,23 +78,11 @@ og_description: Postupný návod, jak přidat sloupcový graf, zkontrolovat jeho
 og_image_alt: Návod ukazující, jak ověřit řady grafu a datové body v dokumentu Word pomocí Aspose.Words pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověřte řady grafu a datové body v dokumentu Word pomocí Aspose.Words pro .NET
 V tomto tutoriálu se naučíte, jak vygenerovat dokument Word obsahující sloupcový graf, programově přidat požadované datové řady a ověřit, že graf obsahuje očekávaný počet řad a datových bodů před uložením. Tím zajistíte, že vytvořené grafy jsou kompletní a přesné.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -137,12 +125,3 @@ A: Nahraďte konstantu `requiredPointsPerSeries` kontrolou na úrovni řady (nap
 
 **Q: Pokud načtu dokument, který již obsahuje graf s předem naplněnými řadami, musím je stále vymazat?**  
 A: Pouze pokud by existující řady způsobily, že `chartObj.Series.Count` překročí očekávaný `requiredSeriesCount`; jinak je můžete ponechat a upravit `requiredSeriesCount` tak, aby odpovídal skutečnému počtu řad, které chcete validovat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

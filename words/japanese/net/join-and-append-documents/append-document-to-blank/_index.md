@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白にドキュメントを追加
 
 ## 導入
@@ -143,14 +137,3 @@ Aspose.Words for .NET を使えば、手順さえ覚えてしまえばドキュ�
 ### 添付されたドキュメントが正しく表示されない場合は、どうすればトラブルシューティングできますか?
 
 追加する前に、対象のドキュメントが完全に空であることを確認してください。コンテンツが残っていると、書式設定の問題が発生する可能性があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

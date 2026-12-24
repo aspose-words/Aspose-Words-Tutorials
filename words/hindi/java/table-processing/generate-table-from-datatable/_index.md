@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटाटेबल से टेबल बनाएं
 
 ## परिचय
@@ -215,14 +209,3 @@ builder.endTable();
 
 ### मुझे Aspose.Words के लिए समर्थन कहां मिल सकता है?
 आप सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

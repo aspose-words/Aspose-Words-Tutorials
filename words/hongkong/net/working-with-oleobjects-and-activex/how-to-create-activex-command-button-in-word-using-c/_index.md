@@ -35,10 +35,6 @@ title: 如何使用 C# 在 Word 中建立 ActiveX 指令按鈕
 url: /zh-hant/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Word 中建立 ActiveX 命令按鈕
 
 如果您需要在 Word 檔案中 **建立 ActiveX 命令按鈕**，本指南會向您展示完整步驟。使用 Aspose.Words for .NET，您可以完全透過 C# 程式碼新增、定位與設定按鈕。
@@ -205,8 +201,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

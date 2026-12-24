@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde İşaretlenmiş İçeriği Göster Gizle
 
 ## giriiş
@@ -140,14 +134,3 @@ Aspose.Words ücretsiz deneme sunuyor [Burada](https://releases.aspose.com/), an
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

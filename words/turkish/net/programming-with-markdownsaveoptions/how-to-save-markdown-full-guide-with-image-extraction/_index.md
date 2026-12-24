@@ -22,10 +22,6 @@ title: Markdown Nasıl Kaydedilir – Görsel Çıkarma ile Tam Rehber
 url: /tr/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown Nasıl Kaydedilir – Tam C# Rehberi
 
 Hiç **markdown nasıl kaydedilir** diye merak ettiniz mi ve gömülü tüm resimlerin bozulmadan kalmasını istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, kütüphanelerinin resimleri rastgele bir klasöre atması ya da daha da kötüsü hiç eklememesiyle karşılaşıyor. İyi haber? Birkaç C# satırı ve Aspose.Words ile bir belgeyi markdown olarak dışa aktarabilir, tüm resimleri çıkarabilir ve her dosyanın tam olarak nereye kaydedileceğini kontrol edebilirsiniz.
@@ -241,8 +237,3 @@ Buradan itibaren şunları yapabilirsiniz:
 Deneyin, klasör mantığını projenize göre ayarlayın ve markdown çıktısının dokümantasyon hattınızda parlamasını sağlayın.
 
 ![markdown kaydetme örneği](/assets/how-to-save-markdown.png "markdown kaydetme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

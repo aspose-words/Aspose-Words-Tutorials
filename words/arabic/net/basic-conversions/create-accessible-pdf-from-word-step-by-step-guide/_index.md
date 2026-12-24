@@ -22,10 +22,6 @@ title: إنشاء PDF قابل للوصول من Word – دليل خطوة بخ
 url: /ar/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للوصول من Word – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للوصول** من مستند Word لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. في العديد من بيئات الشركات، الوصولية ليست مجرد ميزة إضافية—إنها ضرورة، خاصةً عندما يتعين عليك الالتزام بمعايير PDF/UA‑2.  
@@ -203,8 +199,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 إذا كنت مستعدًا للتحدي التالي؟ جرّب **تصدير docx إلى pdf** مع إضافة علامات مائية، أو جرب **تحويل word إلى pdf** في واجهة ويب API تُعيد الـ PDF كمصفوفة بايت. السماء هي الحد، والآن لديك أساس قوي لبناء تدفقات عمل مستندات قابلة للوصول.
 
 *برمجة سعيدة، ولتظل ملفات PDF الخاصة بك قابلة للقراءة دائمًا!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

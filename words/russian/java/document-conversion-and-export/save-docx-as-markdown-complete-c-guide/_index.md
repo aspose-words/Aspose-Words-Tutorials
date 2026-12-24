@@ -24,10 +24,6 @@ title: Сохранить docx в markdown – Полное руководс
 url: /ru/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как markdown – Полное руководство по C#
 
 Когда‑то вам нужно было **сохранить docx как markdown**, но вы не знали, какая библиотека справится с задачей без потери ваших сложных формул? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при переносе документации из Word в генератор статических сайтов, только чтобы обнаружить, что математические формулы исчезают или превращаются в мусор.
@@ -236,8 +232,3 @@ A: Используйте `LoadOptions` с паролем: `new LoadOptions { Pa
 ---
 
 ![пример сохранения docx в markdown](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

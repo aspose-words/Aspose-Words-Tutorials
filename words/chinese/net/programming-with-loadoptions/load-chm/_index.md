@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中加载 Chm 文件
 
 ## 介绍
@@ -130,15 +124,3 @@ doc.Save(outputPath);
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多信息？
 
 您可以访问 [文档](https://reference.aspose.com/words/net/) 以获取更多详细信息和示例。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

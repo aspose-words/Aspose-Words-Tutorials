@@ -32,10 +32,6 @@ title: Cara Mengekspor PDF dari Word dengan Aspose – Panduan Lengkap Langkah d
 url: /id/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor PDF dari Word dengan Aspose – Panduan Langkah‑demi‑Langkah Lengkap
 
 Pernah bertanya-tanya **cara mengekspor PDF** dari file Word tanpa kehilangan tata letak atau gambar mengambang? Anda bukan satu-satunya. Dalam banyak proyek—seperti pelaporan otomatis, pembuatan faktur, atau konten e‑learning—mendapatkan PDF yang dapat diandalkan dari .docx adalah masalah harian.  
@@ -196,15 +192,9 @@ Ada pertanyaan tentang kasus tepi—seperti menangani makro, file Word terenkrip
 
 ![cara mengekspor pdf menggunakan Aspose.Words – tag figure inline untuk bentuk](/images/how-to-export-pdf-aspose.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Ekspor Penanda Buku Header Footer Dokumen Word ke Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

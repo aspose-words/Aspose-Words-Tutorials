@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Words Java: En omfattande guide till anpassade zoom- och visningsalternativ
 
 ## Introduktion
@@ -243,13 +236,3 @@ Spara ditt flersidiga dokument med synliga sidgränser.
 
 ## Slutsats
 I den här guiden har du lärt dig hur du använder Aspose.Words för Java för att anpassa zoomfaktorer, ställa in olika zoomtyper och hantera visuella element som bakgrundsformer och sidgränser. Dessa funktioner låter dig förbättra presentationen av dina dokument programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 섹션을 사용한 단어 처리
 
 섹션이 포함된 워드 프로세싱은 Word 문서에서 섹션이 포함된 워드 프로세싱을 마스터하려는 개발자에게 유용한 리소스를 제공합니다. 이 튜토리얼은 Aspose.Words의 섹션 관련 기능을 이해하고 효과적으로 사용할 수 있도록 단계별 지침, 샘플 코드 및 단계별 설명을 제공합니다.
@@ -36,14 +30,3 @@
 | [섹션 콘텐츠 삭제](./delete-section-content/) | Aspose.Words for .NET을 사용하여 Word 문서에서 섹션 콘텐츠를 삭제하는 방법을 알아보세요. 이 단계별 가이드는 효율적인 문서 관리를 보장합니다. |
 | [모든 섹션에서 Word 페이지 설정 수정](./modify-page-setup-in-all-sections/) 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 Word 문서의 모든 섹션에서 Word 페이지 설정을 수정하는 방법을 알아봅니다. |
 | [인덱스별 섹션 액세스](./sections-access-by-index/) | Aspose.Words for .NET을 사용하여 Word 문서의 섹션에 액세스하고 조작하는 방법을 알아보세요. 이 단계별 가이드는 효율적인 문서 관리를 보장합니다. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

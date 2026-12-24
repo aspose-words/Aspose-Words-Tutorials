@@ -33,10 +33,6 @@ title: JavaのChart APIで円グラフにリーダーラインを追加する方
 url: /ja/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでChart APIを使用して円グラフにリーダーラインを追加する方法
 
 Javaで**円グラフにリーダーラインを追加**する必要がある場合、このガイドではその全工程を順を追って説明します。円グラフの挿入、強調表示のためのスライスの分離、色の変更、そして最後に分離したセグメントにラベルを付けるリーダーラインの有効化方法が分かります。
@@ -207,8 +203,3 @@ public class AddLeaderLinesDemo {
 - [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
 - [チャートの軸に日付時刻値を追加する](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Aspose.Words for .NET を使用して Word に縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

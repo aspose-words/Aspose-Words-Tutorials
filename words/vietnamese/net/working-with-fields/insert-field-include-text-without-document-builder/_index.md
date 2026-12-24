@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường bao gồm văn bản mà không cần trình tạo tài liệu
 
 ## Giới thiệu
@@ -119,14 +113,3 @@ Có, Aspose.Words cho .NET hỗ trợ .NET Framework, .NET Core và .NET 5/6.
 
 ### Làm thế nào tôi có thể dùng thử miễn phí Aspose.Words cho .NET?  
 Bạn có thể nhận được bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

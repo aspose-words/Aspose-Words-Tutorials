@@ -32,10 +32,6 @@ title: Cara memuat file dari direktori menggunakan Aspose.Words di C#
 url: /id/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat file dari direktori menggunakan Aspose.Words di C#
 
 Jika Anda perlu **memuat file dari direktori** ke dalam alur kerja pemrosesan Word, Aspose.Words membuatnya sederhana. Panduan ini menunjukkan cara menggunakan **default load options**, **set document encoding**, dan **set load options** untuk menyesuaikan skenario spesifik Anda.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [memulihkan docx yang rusak dengan Aspose.Words – mengatur mode pemulihan dan load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Cara Memuat Dokumen RTF dengan Mengonfigurasi RTF Load Options di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Menguasai Markdown Load Options dengan Aspose.Words untuk Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

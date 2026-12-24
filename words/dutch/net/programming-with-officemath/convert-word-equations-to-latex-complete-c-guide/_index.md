@@ -45,10 +45,6 @@ title: Converteer Word‑vergelijkingen naar LaTeX – Complete C#‑gids
 url: /nl/net/programming-with-officemath/convert-word-equations-to-latex-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordvergelijkingen omzetten naar LaTeX – Complete C# Gids
 
 Heb je ooit **Word‑vergelijkingen naar LaTeX moeten omzetten** maar wist je niet welke API‑aanroep het zware werk zou doen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan bij het ophalen van OfficeMath‑objecten uit een *.docx*-bestand en deze omzetten naar nette LaTeX‑opmaak.  
@@ -175,8 +171,3 @@ Heb je vragen over lastige vergelijkingen, licenties, of prestatie‑afstemming?
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

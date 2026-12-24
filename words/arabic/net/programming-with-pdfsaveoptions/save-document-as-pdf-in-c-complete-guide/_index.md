@@ -23,10 +23,6 @@ title: حفظ المستند كملف PDF في C# – دليل كامل
 url: /ar/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF في C# – دليل كامل
 
 هل تساءلت يوماً كيف **save document as pdf** مباشرةً من ملف Word دون الحاجة إلى محولات طرف ثالث؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى PDF يمكن الوصول إليه ويتوافق مع PDF/UA‑1، خاصةً في الصناعات المنظمة. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.Words يمكنك **convert word to pdf**، **generate accessible pdf**، و**export docx to pdf** في سير عمل واحد قابل للتكرار.
@@ -228,8 +224,3 @@ namespace SaveDocumentAsPdfDemo
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة علامات مائية، حماية بكلمة مرور، أو حتى دمج عدة ملفات PDF معًا—Aspose.Words يجعل هذه الإضافات سهلة بنفس القدر. إذا واجهت أي مشاكل، راجع جدول “المشكلات الشائعة” أو شغّل أداة التحقق PDF/UA للحفاظ على توافق ملفات PDF الخاصة بك.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا جميلة *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés a Pdfsaveoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagok a PdfSaveOptions segítségével végzett szövegszerkesztésről bemutatják a PDF mentési lehetőségekkel végzett szövegszerkesztés különböző funkcióit és technikáit. Ezek az oktatóanyagok segítenek megérteni, hogyan szabhatja testre a Word PDF-be konvertálását az elrendezési beállítások, betűtípusok, képek, metaadatok és egyebek módosításával.
@@ -76,10 +70,3 @@ Akár Word dokumentumokat szeretne PDF formátumba konvertálni online terjeszt�
 
 | [Word mentése PDF-be – Teljes útmutató hozzáférhetőséggel](./save-word-as-pdf-complete-guide-with-accessibility/) | Lépésről lépésre útmutató a Word dokumentumok PDF-be mentéséhez hozzáférhetőségi szempontok figyelembevételével. |
 | [Dokumentum mentése PDF-be C#-ban – Inline alakzatok exportálása](./save-document-as-pdf-in-c-export-inline-shapes/) | Ismerje meg, hogyan exportálhat inline alakzatokat PDF-be C#-ban az Aspose.Words for .NET használatával. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

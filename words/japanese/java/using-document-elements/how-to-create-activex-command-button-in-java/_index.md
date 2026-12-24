@@ -54,10 +54,6 @@ title: JavaでActiveXコマンドボタンを作成する方法
 url: /ja/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでActiveX command buttonを作成する方法
 
 Javaを使用してWord文書に**ActiveX command button**を作成する必要がある場合、本ガイドでその手順を詳しく解説します。**プログラムでコマンドボタンを追加**し、`setLeft` と `setTop` で位置を設定し、結果を `.docx` ファイルとして保存する完全な実行可能サンプルをご覧いただけます。
@@ -226,8 +222,3 @@ public class ActiveXButtonDemo {
 - [Word 文書への OLE オブジェクトと ActiveX コントロールの埋め込み](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java で Word に矩形シェイプを作成する – 完全ガイド](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

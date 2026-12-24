@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางในเอกสาร Word
 
 ## การแนะนำ
@@ -143,14 +137,3 @@ Aspose.Words เสนอ [ทดลองใช้งานฟรี](https://r
 
 ### ฉันจะได้รับความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 หากคุณต้องการความช่วยเหลือ โปรดดู [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8) ซึ่งคุณสามารถถามคำถามและรับความช่วยเหลือจากชุมชนและนักพัฒนา Aspose ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

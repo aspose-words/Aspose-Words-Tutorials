@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szyfrowanie i deszyfrowanie dokumentów
 
 Oczywiście! Oto przewodnik krok po kroku, jak wykonać szyfrowanie i deszyfrowanie dokumentów za pomocą Aspose.Words dla Java.
@@ -110,13 +104,3 @@ Ważne jest, aby pamiętać, że szyfrowanie dokumentów jest cennym środkiem b
 Postępując zgodnie z instrukcjami przedstawionymi w tym samouczku, możesz zwiększyć bezpieczeństwo swoich aplikacji Java i skutecznie chronić poufne informacje zawarte w dokumentach.
 
 Aspose.Words for Java upraszcza proces manipulowania dokumentami i zapewniania ich bezpieczeństwa, umożliwiając programistom tworzenie niezawodnych aplikacji spełniających ich potrzeby w zakresie przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

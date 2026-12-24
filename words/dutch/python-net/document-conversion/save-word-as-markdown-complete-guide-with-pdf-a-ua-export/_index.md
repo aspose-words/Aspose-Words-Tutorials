@@ -24,10 +24,6 @@ title: Word opslaan als markdown – Complete gids met PDF/A‑UA‑export
 url: /nl/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word opslaan als markdown – Complete gids met PDF/A‑UA‑export
 
 Heb je ooit **Word als markdown willen opslaan** maar wist je niet hoe je LaTeX‑vergelijkingen en afbeeldingen met hoge resolutie intact kon houden? In deze tutorial laten we je zien hoe je **Word als markdown kunt opslaan** met Aspose.Words voor Python, en behandelen we ook hoe je **docx naar markdown converteert**, **markdown‑afbeeldingsresolutie instelt**, en **Word naar PDF/A‑UA converteert**.
@@ -205,8 +201,3 @@ Als een van deze controles faalt, controleer dan de `LoadOptions`‑recovery‑v
 Je weet nu hoe je **Word als markdown kunt opslaan** terwijl je vergelijkingen, afbeeldingen met hoge resolutie en lege alinea’s behoudt, en je hebt geleerd hoe je **word to pdf** converteert naar het PDF/A‑UA‑formaat. Hetzelfde script laat zien hoe je **docx met recovery laadt**, **markdown‑afbeeldingsresolutie instelt**, en randgevallen afhandelt die je in real‑world projecten kunt tegenkomen.
 
 Klaar voor de volgende stap? Probeer dit script te integreren in een CI‑pipeline zodat elke commit van een `.docx` automatisch verse markdown‑ en PDF‑assets oplevert. Of experimenteer met `HtmlSaveOptions` om een web‑klare versie naast de markdown te genereren. De mogelijkheden zijn eindeloos—pas gewoon de opties aan en kijk
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Format Font di Word Menggunakan Aspose.Words
 
 Panduan ini memberikan contoh sederhana tentang cara membuat dan memformat dokumen Word menggunakan Aspose.Words untuk .NET. Anda akan belajar cara menyesuaikan properti font seperti ukuran, gaya, dan warna, lalu menulis teks ke dalam dokumen. Petunjuk langkah demi langkah memudahkan pengembang pemula dan berpengalaman untuk memasukkan Aspose.Words ke dalam aplikasi mereka.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/font-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi 
 1. Prasyarat: Pastikan Anda telah menginstal .NET di komputer Anda.
 2. Instal Aspose.Words: 
@@ -37,13 +25,3 @@ Panduan ini memberikan contoh sederhana tentang cara membuat dan memformat dokum
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

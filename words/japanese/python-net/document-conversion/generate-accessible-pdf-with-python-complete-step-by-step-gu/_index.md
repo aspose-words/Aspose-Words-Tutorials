@@ -66,10 +66,6 @@ title: PythonでアクセシブルなPDFを生成する – 完全ステップ�
 url: /ja/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでアクセシブルなPDFを生成 – 完全ステップバイステップガイド
 
 Word 文書から **アクセシブルな PDF** を生成したいが、PDF/UA 標準を満たす方法が分からない…という経験はありませんか？政府、教育、金融など多くの業界では、PDF が本当にアクセシブルであることはオプションではなく、法的要件です。幸い、Aspose.Words for Python を使用すれば、数行のコードで **PDF をアクセシブルにする** のが簡単です。
@@ -277,8 +273,3 @@ if __name__ == "__main__":
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

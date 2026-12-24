@@ -7,12 +7,7 @@ weight: 15
 url: /zh-hant/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 數據可視化和格式化
-
 
 ## Aspose.Words 教學中的資料視覺化與格式化簡介
 
@@ -46,9 +41,3 @@ url: /zh-hant/python-net/data-visualization-and-formatting/
 了解如何使用 Aspose.Words for Python 利用 Office Math 進行進階數學運算式。逐步建立、格式化和插入方程式。
 ### [製作令人印象深刻的文檔形狀和佈局](./document-shape-handling-formatting/)
 使用 Aspose.Words for Python 創建視覺上令人驚嘆的文件佈局。了解如何新增形狀、自訂樣式、插入圖像、管理文字流以及增強吸引力。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

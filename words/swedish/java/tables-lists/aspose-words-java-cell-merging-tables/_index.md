@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra vertikal och horisontell cellsammanslagning i tabeller med Aspose.Words Java
 
 ## Introduktion
@@ -197,13 +190,3 @@ A2: Aspose.Words hanterar formatering konsekvent över olika format. Se till att
 
 **F3: Finns det begränsningar för att sammanfoga celler med bilder eller komplext innehåll?**
 A3: Enkel text fungerar smidigt, men se till att alla komplexa element behåller sitt format under sammanfogningsprocessen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

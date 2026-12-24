@@ -53,10 +53,6 @@ title: 如何使用 PFX 证书签署 docx 文件——分步指南
 url: /zh/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 PFX 证书对 docx 文件进行签名 – 步骤指南
 
 如果您需要以编程方式 **how to sign docx** 文件，本指南将向您展示具体步骤。您将学习如何 **sign document pfx** 文件，配置 XAdES‑EPES，并生成可验证的 DOCX 输出——全部使用纯 Java。
@@ -248,8 +244,3 @@ Both signatures created successfully.
 - [签署 Word 文档](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [签署文档](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [签署文档](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

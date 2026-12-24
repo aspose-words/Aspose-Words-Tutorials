@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入 Hml
 
 ## 介紹
@@ -116,14 +110,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertHtml.docx");
 
 ### 在哪裡可以找到更多教學和範例？  
 這 [文件](https://reference.aspose.com/words/net/) 和 [支援論壇](https://forum.aspose.com/c/words/8) 是獲取更詳細指南和社區支持的好地方。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

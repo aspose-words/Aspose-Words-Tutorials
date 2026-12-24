@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководства по заголовочным и нижним колонтитулам, а также настройкам страниц для Aspose.Words Java
 
 Изучите комплексные пошаговые руководства по операциям с заголовками, колонтитулами и настройками страниц с использованием Aspose.Words для Java. Эти руководства включают полные примеры кода и подробные объяснения.
@@ -46,13 +40,3 @@
 - [Форум Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

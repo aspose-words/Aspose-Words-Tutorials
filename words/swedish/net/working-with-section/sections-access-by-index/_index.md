@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avsnittsåtkomst via index
-
 
 ## Introduktion
 
@@ -148,15 +141,3 @@ Ja, Aspose.Words stöder olika Word-format, inklusive DOC, DOCX, RTF och fler.
 ### Var kan jag hitta mer dokumentation om Aspose.Words för .NET?
 
 Du kan hitta detaljerad API-dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: حفظ المستند كملف TXT – تصدير معادلات Word إ�
 url: /ar/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – تصدير معادلات Word إلى LaTeX
 
 هل احتجت يومًا إلى **save document as txt** لكنك خفت أن تختفي معادلات Word الجميلة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحاولون استخراج النص العادي من ملف .docx يحتوي على كائنات Office Math. الخبر السار؟ مع Aspose.Words يمكنك **save document as txt** *و* الاحتفاظ بكل معادلة بصيغة LaTeX نظيفة.
@@ -193,8 +189,3 @@ Document protectedDoc = new Document(@"C:\Path\Protected.docx", loadOpts);
 جرّبه، العب مع وضع التصدير، ودع ملفات LaTeX النصية تقوم بالعمل الشاق لورقتك البحثية أو مشروع الوثائق القادم.
 
 *برمجة سعيدة، ولتظهر معادلاتك دائمًا بشكل جميل!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

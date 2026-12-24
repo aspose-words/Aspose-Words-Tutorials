@@ -68,10 +68,6 @@ title: Hogyan csoportosítsuk a formákat a Wordben C# és a DocumentBuilder seg
 url: /hu/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csoportosítsunk alakzatokat a Wordben C# és DocumentBuilder segítségével
 
 Ha **alakzatokat kell csoportosítania a Wordben** egy C# alkalmazásból, ez a bemutató pontosan megmutatja, hogyan teheti meg. Látni fogja, hogyan *szúrjon be egy téglalap alakzatot*, hogyan kombináljon több rajzot egyetlen csoportba, és végül hogyan **hozzon létre egy üres Word fájlt**, amely a csoportosított objektumokat tartalmazza.
@@ -290,8 +286,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

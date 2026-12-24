@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Bidang Perbarui Budaya Sumber
 
 ## Perkenalan
@@ -104,14 +98,3 @@ Ya, Anda dapat mengaturnya `FieldUpdateCultureSource` ke `FieldUpdateCultureSour
 
 ### Bagaimana cara memformat tanggal dalam pola yang berbeda?
 Anda dapat mengubah pola format tanggal di `InsertField` metode dengan memodifikasi `\\@` nilai saklar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

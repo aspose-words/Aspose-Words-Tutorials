@@ -22,10 +22,6 @@ title: Word를 Markdown으로 변환하고 DOCX에서 이미지 추출 (C#)
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-from-docx-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 변환하고 DOCX에서 이미지 추출하기 (C#)
 
 Word를 **Markdown으로 변환**하려고 했는데 이미지가 사라지는 문제에 직면한 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—정적 사이트 생성기, 문서 파이프라인, 헤드리스 CMS 등—에서는 Markdown 텍스트 **와** 원본 이미지를 *assets* 폴더에 깔끔하게 보관해야 합니다.  
@@ -214,8 +210,3 @@ Console.WriteLine($"📁 Extracted images are in: {Path.Combine(outputDir, "asse
 - **의미 있는 파일명 사용** – 사람이 읽기 쉬운 이미지 이름이 필요하면 `args.ResourceFileName`에 포함된 원본 `AltText`(존재하는 경우)를 추출해 파일명에 반영하세요.  
 - **버전 관리** – 레포에는 Markdown만 저장하고, assets 폴더는 CI 파이프라인에서 자동 생성하도록 하면 저장소가 가볍게 유지됩니다.  
 - **성능** – 대용량 문서의 경우 `markdownOptions.SaveFormat = SaveFormat.Markdown;`을 설정하고 `MemoryStream`에 먼저 쓰는 방식을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

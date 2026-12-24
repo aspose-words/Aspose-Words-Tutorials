@@ -48,10 +48,6 @@ title: Cách thêm Content Control vào tài liệu Word bằng Aspose.Words
 url: /vi/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm content control word vào tài liệu Word bằng Aspose.Words
 
 Nếu bạn cần **add content control word** vào một tệp Word, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác bằng thư viện Aspose.Words cho .NET. Dù bạn đang xây dựng một tài liệu dạng biểu mẫu hay tự động nhập dữ liệu, bạn sẽ học **how to create content control** để ghi lại ID của nhân viên trong một bước duy nhất.
@@ -150,8 +146,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm Nội Dung Bằng Document Builder trong Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/)
 - [Thêm Trường Form Combo Box vào Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Thêm Trường Form Check Box vào Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Comment enregistrer Word en PDF et convertir DOCX en Markdown
 url: /fr/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Word en PDF et convertir DOCX en Markdown
 
 Si vous devez **enregistrer Word en PDF** tout en convertissant le même fichier DOCX en Markdown, ce tutoriel vous montre un flux de travail unique et reproductible. Vous verrez comment Aspose.Words for Python peut gérer les fichiers source corrompus, exporter les équations en LaTeX et vous offrir un contrôle fin sur les formes flottantes dans la sortie PDF.
@@ -208,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown et enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Enregistrer Word en PDF en C# – Guide complet pour convertir DOCX en PDF avec exportation des formes](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Comment exporter LaTeX depuis Word et convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

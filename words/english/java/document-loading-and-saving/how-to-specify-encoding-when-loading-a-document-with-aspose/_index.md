@@ -53,10 +53,6 @@ title: How to specify encoding with Aspose.Words for Java using LoadOptions
 url: /java/document-loading-and-saving/how-to-specify-encoding-when-loading-a-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to specify encoding when loading a document with Aspose.Words for Java
 
 If you need to **how to specify encoding** for a source file in Java, this tutorial shows you the exact steps. Whether the document uses Big5, UTF‑8, or another character set, you can control the reading process with `LoadOptions`. By the end of the guide you will understand why character encoding matters, how to apply the `setEncoding` method, and how to verify that the document loads correctly.
@@ -262,17 +258,10 @@ Explore related topics such as **document loading options**, **saving with speci
 
 Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

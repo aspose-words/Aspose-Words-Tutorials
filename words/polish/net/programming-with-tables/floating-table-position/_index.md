@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozycja pływającego stołu
 
 ## Wstęp
@@ -120,14 +114,3 @@ Tak, Aspose.Words obsługuje względne pozycjonowanie zarówno w poziomie, jak i
 ### Czy Aspose.Words obsługuje tabele pływające w różnych sekcjach dokumentu?
 
 Tak, możesz umieszczać tabele pływające w różnych sekcjach, uzyskując dostęp do konkretnej sekcji i jej tabel w dokumencie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

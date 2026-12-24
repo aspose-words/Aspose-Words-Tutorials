@@ -32,10 +32,6 @@ title: Cách xuất công thức toán từ Word sang LaTeX – Hướng dẫn �
 url: /vi/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Công Thức Toán từ Word sang LaTeX – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất công thức toán** từ một tệp Microsoft Word mà không phải gõ lại từng phương trình chưa? Bạn không phải là người duy nhất. Trong nhiều dự án khoa học hoặc học thuật, nhu cầu chuyển các công thức Word sang mã LaTeX xuất hiện thường xuyên hơn bạn nghĩ. Tin tốt là gì? Chỉ với vài dòng C# và thư viện phù hợp, bạn có thể tự động hoá toàn bộ quá trình—không cần các thao tác sao chép‑dán phức tạp.
@@ -238,8 +234,3 @@ Hãy thử, điều chỉnh các tùy chọn, và để mã thực hiện công 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu Tài Liệu dưới dạng Txt – Xuất Công Thức Word sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

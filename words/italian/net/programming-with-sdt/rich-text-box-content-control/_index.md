@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo del contenuto della casella di testo avanzata
 
 ## Introduzione
@@ -129,15 +123,3 @@ Puoi crearne più di uno `StructuredDocumentTag` istanze e aggiungerle in sequen
 
 ### Posso usare Aspose.Words per modificare documenti esistenti?
 Sì, Aspose.Words consente di aprire, modificare e salvare documenti Word esistenti, inclusa l'aggiunta o l'aggiornamento di SDT.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

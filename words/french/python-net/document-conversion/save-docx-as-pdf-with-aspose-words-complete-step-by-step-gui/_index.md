@@ -62,10 +62,6 @@ title: Enregistrer un DOCX en PDF avec Aspose.Words – Guide complet étape par
 url: /fr/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer DOCX en PDF avec Aspose.Words – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **enregistrer DOCX en PDF** sans perdre la mise en page de vos formes flottantes ? Vous n'êtes pas le seul — les développeurs se battent constamment contre des graphiques mal placés lorsqu'ils appellent simplement un convertisseur générique. La bonne nouvelle, c’est qu’Aspose.Words vous offre un contrôle granulaire afin que votre PDF ressemble exactement au fichier Word d’origine.
@@ -230,17 +226,10 @@ Bon codage, et n’hésitez pas à expérimenter avec les options supplémentair
 
 ![Diagramme montrant la conversion DOCX en PDF avec gestion des formes](image.png "diagramme enregistrer docx en pdf")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

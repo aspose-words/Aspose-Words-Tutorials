@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với mô hình AI mở
 
 ## Giới thiệu
@@ -152,14 +146,3 @@ Bạn có thể cài đặt nó thông qua NuGet Package Manager trong Visual St
 
 ### Có bản dùng thử miễn phí Aspose.Words không?  
 Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Words thông qua [trang web](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

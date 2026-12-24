@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java kullanarak HTML ve Görsellerle Posta Birleştirmeyi Ustalaştırma
 
 ## giriiş
@@ -235,13 +228,3 @@ Artık HTML ve URL'lerden resim ekleme gibi gelişmiş posta birleştirme işlem
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/words/10)
 
 Bu kılavuzu takip ederek, Aspose.Words for Java'yı birleştirme projelerinizde kullanmak için gereken donanıma sahip olacak ve zengin ve dinamik belgeleri kolaylıkla oluşturabileceksiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

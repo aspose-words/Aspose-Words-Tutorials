@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau formaté dans Word avec Aspose.Words
 
 Cet exemple montre comment créer un document Word contenant un tableau formaté avec Aspose.Words pour .NET. Vous apprendrez à initialiser un nouveau document, à configurer un tableau avec un formatage et un remplissage de ligne spécifiques, et à enregistrer le document dans un chemin d'accès spécifié. Ce guide est idéal pour les développeurs souhaitant améliorer leurs capacités de génération de documents avec Aspose.Words.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Installer Aspose.Words pour .NET : utilisez le gestionnaire de packages NuGet pour installer Aspose.Words. Vous pouvez exécuter la commande suivante dans la console du gestionnaire de packages :
    ```
@@ -39,12 +27,3 @@ Cet exemple montre comment créer un document Word contenant un tableau formaté
 ## Voir aussi
 [Documentation Aspose.Word pour .NET](https://docs.aspose.com/words/net/)
 [Références Aspose.Word pour .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

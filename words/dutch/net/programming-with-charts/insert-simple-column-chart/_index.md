@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een eenvoudige kolomgrafiek invoegen in een Word-document
 
 ## Invoering
@@ -103,14 +97,3 @@ Ja, met Aspose.Words voor .NET kunt u grafieken dynamisch vullen met gegevens ui
 
 ### Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Words voor .NET?
 Bezoek de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/) voor gedetailleerde API-referenties en voorbeelden. Voor ondersteuning kunt u ook terecht op de [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

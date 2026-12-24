@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zoptymalizować ładowanie plików PDF w Javie za pomocą Aspose.Words: samouczek dotyczący pomijania obrazów
 
 ## Wstęp
@@ -162,14 +155,3 @@ Rozważ zapoznanie się z innymi funkcjami Aspose.Words w celu uzyskania zaawans
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/words/10)
 
 Wykorzystując Aspose.Words dla Java, możesz zoptymalizować zadania przetwarzania PDF i zwiększyć wydajność aplikacji. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití dočasné složky v dokumentu Word
 
 ## Zavedení
@@ -86,14 +80,3 @@ Ano, může to výrazně zlepšit výkon tím, že část využití paměti pře
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Můžete se odvolat na [dokumentace](https://reference.aspose.com/words/net/) pro více podrobností a příkladů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

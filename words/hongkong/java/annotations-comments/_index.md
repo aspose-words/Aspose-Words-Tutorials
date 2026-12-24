@@ -47,10 +47,6 @@ url: /zh-hant/java/annotations-comments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中刪除 Word 評論並管理註釋
 
 在現代以文件為中心的應用程式中，**刪除 Word 評論** 是 Java 開發人員的常見需求。無論您是在構建協作審閱工具、自動化回饋引擎，或只是需要以程式方式整理 Word 檔案，掌握評論與註釋的處理都能節省時間並降低錯誤。本教學將帶您了解關鍵技術——新增註釋、插入評論、移除註釋、刪除 Word 評論，以及將評論標記為完成——使用功能強大的 Aspose.Words for Java 函式庫。
@@ -184,8 +180,6 @@ doc.save("resolved.docx");
 - [免費支援](https://forum.aspose.com/)
 - [臨時授權](https://purchase.aspose.com/temporary-license/)
 
-
-
 ## 常見問題
 
 **Q: 可以以程式方式更新現有評論的作者嗎？**  
@@ -214,11 +208,3 @@ A: 請分批處理評論，避免重複載入整個文件，並及時釋放物�
 - [How to Add Comment Java with Aspose.Words](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/java/document-operations/aspose-words-java-master-word-processing/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

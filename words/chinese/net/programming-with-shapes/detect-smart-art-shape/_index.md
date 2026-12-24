@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测智能艺术形状
-
 
 ## 介绍
 
@@ -111,14 +104,3 @@ Aspose.Words for .NET 是一个功能强大的库，允许开发人员以编程�
 ### 5. 我可以通过编程方式操作 SmartArt 形状吗？
 
 是的，Aspose.Words 允许您通过编程方式操作 SmartArt 形状。请查看 [文档](https://reference.aspose.com/words/net/) 以获得详细说明。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

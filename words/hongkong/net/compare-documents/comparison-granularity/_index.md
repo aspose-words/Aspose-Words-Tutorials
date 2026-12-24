@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的比較粒度
 
 以下是逐步指南，解釋下面的 C# 原始程式碼，它使用了 Aspose.Words for .NET 的 Word 文件中的比較粒度功能。
@@ -115,14 +109,3 @@ builderA.Document.Compare(builderB.Document, "author", DateTime.Now, compareOpti
 #### Q：如何解讀字元級粒度的比較結果？
 
 答：字元級粒度，對比較文件中的每個字元進行差異分析。比對結果會顯示單一字元層級的變化，包括新增、刪除、修改。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt als Symbol in Word-Dokument einfügen
 
 ## Einführung
@@ -98,14 +92,3 @@ Ja, Aspose.Words für .NET erfordert eine Lizenz. Sie können es erwerben bei [A
 ### Wo finde ich weitere Tutorials zu Aspose.Words für .NET?
 
 Weitere Tutorials und Dokumentationen finden Sie auf der [Aspose-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

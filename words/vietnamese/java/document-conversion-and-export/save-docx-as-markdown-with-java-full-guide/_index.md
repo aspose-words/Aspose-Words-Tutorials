@@ -22,10 +22,6 @@ title: Lưu file docx thành markdown bằng Java – Hướng dẫn đầy đ�
 url: /vi/java/document-conversion-and-export/save-docx-as-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown với Java – Hướng dẫn hoàn chỉnh
 
 Bạn đã bao giờ cần **lưu docx thành markdown** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển Java gặp cùng một khó khăn khi họ cố gắng xuất nội dung Word phong phú sang định dạng Markdown nhẹ. Tin tốt là Aspose.Words for Java làm cho việc chuyển đổi này trở nên đơn giản, và với một callback nhỏ bạn có thể quyết định chính xác cách xử lý các hình ảnh được nhúng.
@@ -254,8 +250,3 @@ public class MarkdownResources {
 | **You want inline Base64 images** | Một số trình render Markdown ưu tiên data URI. | Đặt `saveOptions.setExportImagesAsBase64(true)` và **xóa** `args.setCancel(true)` trong callback. |
 
 ## Mẹo chuyên nghiệp & Những lưu ý
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

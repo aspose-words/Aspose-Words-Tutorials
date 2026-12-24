@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्ति प्रारूप पृष्ठों में विराम अक्षम करें
 
 ## परिचय
@@ -93,14 +87,3 @@ doc.Save(dataDir + "WorkingWithTables.RowFormatDisableBreakAcrossPages.docx");
 
 ### क्या किसी दस्तावेज़ में सभी तालिकाओं पर यह सेटिंग लागू करने का कोई तरीका है?  
 हां, आप दस्तावेज़ में सभी तालिकाओं को लूप कर सकते हैं और प्रत्येक पर यह सेटिंग लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum felosztása címsorok szerint HTML
 
 ## Bevezetés
@@ -104,14 +98,3 @@ Az Aspose.Words ingyenes próbaverziót kínál, de a teljes funkciók elérés�
 
 ### Hogyan kaphatok támogatást?
 Támogatásért látogassa meg az Aspose.Words oldalt. [fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

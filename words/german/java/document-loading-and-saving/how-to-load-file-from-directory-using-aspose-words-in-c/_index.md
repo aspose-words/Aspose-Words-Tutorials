@@ -34,10 +34,6 @@ title: Wie man eine Datei aus einem Verzeichnis mit Aspose.Words in C# lädt
 url: /de/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So laden Sie eine Datei aus einem Verzeichnis mit Aspose.Words in C#
 
 Wenn Sie eine **Datei aus einem Verzeichnis** in einen Word‑Verarbeitungs‑Workflow laden müssen, macht Aspose.Words das unkompliziert. Dieser Leitfaden zeigt, wie Sie die **default load options**, **set document encoding** und **set load options** für Ihr konkretes Szenario verwenden.
@@ -253,8 +249,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [beschädigtes docx mit Aspose.Words wiederherstellen – Wiederherstellungsmodus und LoadOptions festlegen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [Wie man RTF‑Dokumente mit Konfiguration von RTF‑Load‑Options in Aspose.Words für Java lädt](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Markdown‑Load‑Options meistern mit Aspose.Words für Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

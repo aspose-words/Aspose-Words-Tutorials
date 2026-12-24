@@ -34,10 +34,6 @@ title: 如何使用 C# 與 Aspose.Words 在 Word 中插入 Forms2Ole 控制項
 url: /zh-hant/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 與 Aspose.Words 插入 Forms2Ole 控制項
 
 如果您需要 **在 Word 中插入 Forms2Ole 控制項**，本教學將示範如何使用 C# 完成。無論是建立可填寫的範本或是自動化表單產生，以下解決方案都能讓您以程式方式加入指令按鈕。
@@ -208,8 +204,3 @@ namespace InsertForms2OleDemo
 - [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

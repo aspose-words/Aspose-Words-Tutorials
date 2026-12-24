@@ -36,10 +36,6 @@ title: Создать пустой документ Word с группой фи�
 url: /ru/java/images-shapes/create-blank-word-document-with-grouped-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого документа Word с группой фигур в Java
 
 Если вам нужно **создать пустой документ Word**, содержащий несколько фигур, объединённых в единый объект, этот учебник покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, демонстрирующий **как группировать объекты shape**, изменять их размеры и **добавлять фигуры в Word** с помощью Aspose.Words for Java.
@@ -191,17 +187,10 @@ public class GroupShapeDemo {
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

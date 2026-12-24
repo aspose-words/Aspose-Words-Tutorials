@@ -65,10 +65,6 @@ title: Hogyan készítsünk egy üres Word-dokumentumot, és adjunk hozzá radar
 url: /hu/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres Word dokumentumot és adjunk hozzá radar diagramot C#-ban
 
 Ha **üres Word dokumentumot** kell létrehozni és beágyazni egy radar (radiális) diagramot, ez a tutorial egy azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan használhatja az Aspose.Words .NET-et a fájl generálásához, a diagram beszúrásához és az eredmény mentéséhez – mindezt néhány tömör lépésben.
@@ -272,8 +268,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

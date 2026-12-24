@@ -23,10 +23,6 @@ title: Crea callback di avviso per il caricamento di documenti Word – Guida co
 url: /it/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea callback di avviso – Carica documento Word e rileva i font mancanti
 
 Ti è mai capitato di dover **creare un callback di avviso** durante il caricamento di un documento Word e di chiederti perché alcuni font scompaiono? Non sei l'unico. In molte applicazioni aziendali, i font mancanti causano disastri di layout e, senza un callback adeguato, potresti non accorgerti nemmeno del problema.  
@@ -262,8 +258,3 @@ Hai domande su un caso limite particolare—come gestire le funzionalità OpenTy
 ---
 
 ![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

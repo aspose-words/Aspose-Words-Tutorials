@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टिप्पणी समाधान और उत्तर
 
 ## परिचय
@@ -115,14 +109,3 @@ Word दस्तावेज़ों में टिप्पणियों 
 
 ### मैं .NET के लिए Aspose.Words हेतु विस्तृत दस्तावेज़ कहां पा सकता हूं?  
 आप दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

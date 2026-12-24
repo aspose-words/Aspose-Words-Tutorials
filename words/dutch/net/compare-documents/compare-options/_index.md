@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opties vergelijken in Word-document
 
 ## Invoering
@@ -138,14 +132,3 @@ Ja, maar u moet eerst de documenten ontgrendelen met het juiste wachtwoord.
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?  
 Meer voorbeelden en gedetailleerde documentatie vindt u op de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

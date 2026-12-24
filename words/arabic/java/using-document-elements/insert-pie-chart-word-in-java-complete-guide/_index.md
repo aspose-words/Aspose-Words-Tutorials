@@ -67,10 +67,6 @@ title: إدراج مخطط دائري في جافا – دليل كامل
 url: /ar/java/using-document-elements/insert-pie-chart-word-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مخطط دائري في Java – دليل كامل
 
 إذا كنت بحاجة إلى **إدراج مخطط دائري** في ملف DOCX، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words for Java. سترى سير العمل الكامل من إنشاء المستند إلى تخصيص المخطط بحيث يتم تفجير الشريحة، وتعيين حجم الفتحة إلى صفر، وتحديد الشريحة.
@@ -219,8 +215,3 @@ public class PieChartFormattingDemo {
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [استخدام واجهة برمجة تطبيقات مخططات Word](/words/english/net/programming-with-charts/)
 - [إدراج مخطط فقاعة في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

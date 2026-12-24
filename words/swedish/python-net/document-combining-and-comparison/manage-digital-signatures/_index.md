@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera digitala signaturer och autenticitet
 
 ## Introduktion till digitala signaturer
@@ -105,14 +99,3 @@ Aspose.Words stöder X.509-certifikat, inklusive PFX-filer, vilka vanligtvis anv
 ### Är digitala signaturer juridiskt giltiga?
 
 Ja, digitala signaturer är juridiskt giltiga i många länder och anses ofta likvärdiga med handskrivna signaturer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

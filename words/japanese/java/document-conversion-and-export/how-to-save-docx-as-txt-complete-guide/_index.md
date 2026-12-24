@@ -21,10 +21,6 @@ title: DOCX を TXT に保存する方法 – 完全ガイド
 url: /ja/java/document-conversion-and-export/how-to-save-docx-as-txt-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を TXT に保存する方法 – 完全ガイド
 
 Ever wondered **how to save docx** files as plain‑text without losing the math equations you painstakingly typed? You’re not the only one. Many developers need to pipe Word documents into downstream pipelines that only accept `.txt`, yet they still want the math to survive—maybe as LaTeX, MathML, or even simple text.  
@@ -253,8 +249,3 @@ Ready for the next step? Try chaining this routine with a file‑watcher service
 ![DOCX を TXT に保存する方法の図](https://example.com/placeholder.png "DOCX を TXT に保存するフローを示す図")
 
 *画像の代替テキスト:* **Aspose.Words を使用して DOCX を TXT に保存する手順を示す図で、ドキュメントの読み込みから数式を MathML としてエクスポートするまでの各ステップをハイライトしています。**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

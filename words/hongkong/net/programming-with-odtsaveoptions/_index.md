@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Odtsaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學是學習如何在開發專案中操作和充分利用軟體功能的寶貴資源。 「使用 OdtSaveOptions 進行文字處理」教學課程將逐步指導您使用 OdtSaveOptions 類別儲存 Word 文件並將其轉換為 ODT（開啟文件文字）格式。您將學習如何指定各種備份選項，例如圖片壓縮、字型管理、文字格式選項等。
@@ -25,14 +19,3 @@ Aspose.Words for .NET 教學是學習如何在開發專案中操作和充分利�
 |標題 |描述 |
 | --- | --- |
 | [測量單位](./measure-unit/) |了解如何設定 Aspose.Words for .NET 中的測量單位功能以在 ODT 轉換期間保留文件格式。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

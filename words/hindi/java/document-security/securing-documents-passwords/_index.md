@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड से दस्तावेज़ सुरक्षित करना
 
-
 अपने दस्तावेज़ों को पासवर्ड से सुरक्षित करने के लिए Aspose.Words for Java की शक्ति को अनलॉक करें। इस व्यापक गाइड में, हम आपको हर चरण पर मार्गदर्शन करेंगे, आपको स्रोत कोड और विशेषज्ञ अंतर्दृष्टि प्रदान करेंगे। Aspose.Words for Java के साथ अपने संवेदनशील डेटा को आसानी से सुरक्षित रखें।
-
 
 ## परिचय
 
@@ -94,14 +86,3 @@ Aspose.Words for Java आपको दस्तावेज़ के विभ�
 अपने दस्तावेज़ों को पासवर्ड से सुरक्षित करना डेटा सुरक्षा में एक बुनियादी कदम है। Aspose.Words for Java इस प्रक्रिया को सरल बनाता है, जिससे यह डेवलपर्स के लिए सुलभ हो जाता है। इस चरण-दर-चरण मार्गदर्शिका का पालन करके और प्रदान किए गए स्रोत कोड का उपयोग करके, आप आत्मविश्वास से अपने मूल्यवान दस्तावेज़ों को सुरक्षित कर सकते हैं।
 
 Aspose.Words for Java के साथ अपने डेटा को सुरक्षित रखें, और आज ही अपने दस्तावेज़ सुरक्षा को सशक्त बनाएं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

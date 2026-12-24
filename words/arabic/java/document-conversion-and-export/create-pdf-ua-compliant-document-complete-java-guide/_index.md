@@ -41,10 +41,6 @@ title: إنشاء مستند متوافق مع PDF/UA – دليل جافا ال
 url: /ar/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند متوافق مع pdf/ua – دليل جافا الكامل
 
 هل تساءلت يومًا كيف **create pdf/ua compliant document** دون الغوص في وثائق API اللامتناهية؟ أنت لست الوحيد. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى PDF لا يبدو صحيحًا فحسب، بل يفي أيضًا بمعايير إمكانية الوصول الصارمة PDF/UA‑1.
@@ -219,8 +215,3 @@ public class AccessiblePdfCreator {
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words للـ Java | Document Processing API](/words/english/java/)
 - [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

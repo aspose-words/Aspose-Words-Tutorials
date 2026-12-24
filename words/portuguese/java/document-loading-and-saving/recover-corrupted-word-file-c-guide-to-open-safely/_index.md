@@ -21,10 +21,6 @@ title: Recuperar Arquivo Word Corrompido – Guia C# para Abrir com Segurança
 url: /pt/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar Arquivo Word Corrompido – Tutorial Completo em C#
 
 Já tentou **recuperar um arquivo Word corrompido** e acabou encarando uma mensagem de erro enigmática? Você não está sozinho. Em muitos escritórios, um único *.docx* danificado pode impedir o cumprimento de um prazo, e o truque usual de “apenas abrir” muitas vezes falha.  
@@ -286,8 +282,3 @@ Agora você tem uma base sólida para lidar com documentos Word danificados em q
 <img src="recover-word.png" alt="Ilustração de recuperação de arquivo Word corrompido">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

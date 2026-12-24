@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Memformat Tabel di Dokumen Word dengan Aspose.Words
 
 Aspose.Words untuk .NET menyederhanakan manipulasi dokumen Word, membuat tugas seperti membuat dan memformat tabel menjadi mudah. Menggunakan `DocumentBuilder` kelas, pengembang dapat dengan mudah membuat tabel, menyesuaikan format sel, dan menyisipkan konten secara terprogram. Tutorial ini menunjukkan langkah demi langkah cara membuat tabel, mengatur properti sel seperti padding dan lebar, dan menambahkan teks ke sel. Baik Anda mengotomatiskan laporan atau membuat dokumen, panduan ini membantu Anda membuka potensi penuh Aspose.Words untuk format tabel Word. Terjunlah dan tingkatkan proyek otomatisasi Word Anda hari ini!
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi  
 Ikuti langkah-langkah berikut untuk menginstal dan menggunakan Aspose.Words untuk .NET di proyek Anda:  
 
@@ -57,12 +45,3 @@ Ikuti langkah-langkah berikut untuk menginstal dan menggunakan Aspose.Words untu
 ## Lihat Juga
 [Dokumentasi Aspose.Word untuk .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word untuk Referensi .NET](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

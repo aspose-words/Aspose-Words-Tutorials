@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ταξινομημένη λίστα
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ builder.Writeln("Item 2b");
 
 ### Πώς μπορώ να καταργήσω τη μορφή λίστας;  
 Μπορείτε να καταργήσετε τη μορφή λίστας καλώντας `ListFormat.RemoveNumbers()`Αυτό θα μετατρέψει τα στοιχεία της λίστας ξανά σε κανονικές παραγράφους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ title: Programlı olarak Word belgesi oluştur ve C#'ta şekilleri grupla
 url: /tr/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programlı olarak Word belgesi oluşturma ve C#'ta şekilleri gruplama
 
 Programlı olarak **create word document programmatically** ihtiyacınız varsa, bu öğretici Aspose.Words ile bir DOCX dosyası oluşturmayı ve **group multiple shapes word** birlikte gruplamayı gösterir. Ayrıca **add rectangle to word** ve **how to create group shape** konularını da ele alacağız; bu, bir dikdörtgen ve bir elips içeren bir grup şekli ve kullanıcı girişi için düz metin StructuredDocumentTag içerir.
@@ -247,8 +243,3 @@ Tüm grup şekilleri ve SDT (metin alanı olarak render edilmiş) PDF'de görün
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

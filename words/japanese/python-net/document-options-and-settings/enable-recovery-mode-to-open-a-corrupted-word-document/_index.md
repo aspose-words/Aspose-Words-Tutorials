@@ -32,10 +32,6 @@ title: 破損したWord文書を開くためにリカバリモードを有効に
 url: /ja/python/document-options-and-settings/enable-recovery-mode-to-open-a-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した Word 文書を開くためにリカバリモードを有効にする
 
 破損した Word 文書を開く際に **リカバリモードを有効にする** 必要がある場合、このチュートリアルでは Aspose.Words for Python を使用した具体的な手順を示します。転送中にファイルが損傷したり、互換性のないプログラムで編集された場合でも、リカバリモードを有効にすると例外をスローする代わりにライブラリが文書の修復を試みます。
@@ -192,8 +188,3 @@ Happy coding, and may your documents stay healthy!
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

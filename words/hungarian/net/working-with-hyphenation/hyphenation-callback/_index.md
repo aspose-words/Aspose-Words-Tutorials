@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elválasztó visszahívás
-
 
 ## Bevezetés
 
@@ -155,14 +148,3 @@ A kötőjeles szótárakat különböző online forrásokból töltheti le, vagy
 
 ### Mi történik, ha hiányzik egy elválasztási szótár?
 Ha hiányzik egy szótár, akkor a `RequestDictionary` A metódus kivételt dob, amelynek kezelésével tájékoztathatod a felhasználót, vagy tartalék megoldást biztosíthatsz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

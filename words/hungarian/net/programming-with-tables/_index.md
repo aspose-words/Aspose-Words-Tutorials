@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás táblázatokkal
 
 Az Aspose.Words for .NET szövegszerkesztési útmutatói táblázatokkal végigvezetnek a Word-dokumentumokban található táblázatok kezelésének különböző funkcióin és technikáin. Megtanulod, hogyan hozhatsz létre, módosíthatsz és formázhatsz táblázatokat, valamint hogyan adhatsz hozzá dinamikusan cellákat, sorokat és oszlopokat. Ezek az oktatóanyagok részletes, lépésről lépésre bemutatott utasításokat, világos kódpéldákat és magyarázatokat tartalmaznak, amelyek segítenek elsajátítani a táblázatkezelést az Aspose.Words for .NET-ben.
@@ -48,13 +42,3 @@ Ezeket az oktatóanyagokat követve teljes mértékben kiaknázhatod az Aspose.W
 | [Lebegő táblázat pozíciója](./floating-table-position/) | Tanulja meg, hogyan szabályozhatja a táblázatok lebegő pozícióját Word-dokumentumokban az Aspose.Words for .NET segítségével részletes, lépésről lépésre szóló útmutatónkkal. |
 | [Relatív vízszintes vagy függőleges pozíció beállítása](./set-relative-horizontal-or-vertical-position/) Tanulja meg, hogyan állíthatja be a táblázatok relatív vízszintes és függőleges pozícióit Word-dokumentumokban az Aspose.Words for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. |
 | [Sor elrejtése a táblázatban C#-al – Egyszerű útmutató a táblázatsorok eltávolításához](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Tanulja meg, hogyan rejthet el sorokat a táblázatban C#-al az Aspose.Words for .NET segítségével, egyszerű lépésről-lépésre útmutató. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

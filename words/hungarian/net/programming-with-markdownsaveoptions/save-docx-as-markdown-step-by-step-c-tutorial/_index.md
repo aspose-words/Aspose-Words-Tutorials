@@ -24,10 +24,6 @@ title: DOCX mentése markdownként – Lépésről lépésre C# útmutató
 url: /hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése markdownként – Lépés‑ről‑lépésre C# útmutató
 
 Gondolkodtál már azon, hogyan **mentheted a docx fájlt markdownként** anélkül, hogy a hajadba ragadnál? Nem vagy egyedül – a fejlesztőknek állandóan szükségük van egy megbízható módra, hogy **word‑ot markdown‑ra konvertáljanak** statikus oldalak, dokumentációs pipeline‑ok vagy headless CMS‑ek esetén. A jó hír? Az Aspose.Words for .NET‑tel ezt három rendezett kódsorral megteheted, és még szabályozhatod is, hogy az üres bekezdések megmaradjanak‑e a kimenetben.
@@ -180,8 +176,3 @@ Most már szilárd alapod van a **docx konvertálásához markdownra** bármely 
 ---
 
 **Boldog kódolást!** Ha elakadsz, vagy ötleteid vannak fejlettebb forgatókönyvekre (például lábjegyzetek vagy beágyazott diagramok kezelése), nyugodtan hagyj megjegyzést alább. Folytassuk a beszélgetést, és tegyük a Markdown konverziót még simábbá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить документ при слиянии почты
 
 ## Введение
@@ -160,14 +154,3 @@ private static void InsertDocument(Node insertionDestination, Document docToInse
 
 ### Как обрабатывать ошибки в процессе вставки документа?
 Реализуйте обработку ошибок в обработчике обратного вызова, чтобы контролировать любые исключения, которые могут возникнуть.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

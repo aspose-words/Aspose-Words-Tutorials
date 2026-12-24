@@ -30,10 +30,6 @@ title: Salvar Word como Markdown – Guia Completo Usando Aspose.Words
 url: /pt/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como Markdown – Tutorial Completo do Aspose.Words
 
 Já se perguntou como **salvar Word como Markdown** sem perder aquelas equações sofisticadas? Você não está sozinho. Desenvolvedores frequentemente esbarram em um obstáculo quando um arquivo DOCX contém matemática, e os conversores usuais transformam as fórmulas em imagens ou texto simples. A boa notícia? Com Aspose.Words você pode **salvar Word como Markdown** e manter cada equação em sintaxe LaTeX limpa.
@@ -199,16 +195,9 @@ Experimente esses recursos assim que estiver confortável com o fluxo básico. A
 
 *Pronto para transformar seus documentos Word em Markdown limpo e pronto para LaTeX? Baixe o Aspose.Words, siga os passos acima e veja a conversão acontecer em segundos. Se encontrar algum problema, deixe um comentário abaixo – ficarei feliz em ajudar.*
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

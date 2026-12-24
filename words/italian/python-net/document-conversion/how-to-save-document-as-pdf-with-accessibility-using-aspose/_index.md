@@ -36,10 +36,6 @@ title: Come salvare un documento come PDF con accessibilità usando Aspose.Words
 url: /it/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un documento come PDF con accessibilità usando Aspose.Words
 
 Se hai bisogno di **salvare un documento come PDF** rispettando gli standard di accessibilità PDF/UA, questa guida ti mostra esattamente come fare. Imparerai a generare un PDF accessibile da un file Word in Python, usando le funzionalità integrate di Aspose.Words.
@@ -201,8 +197,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

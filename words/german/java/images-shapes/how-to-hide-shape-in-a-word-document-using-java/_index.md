@@ -38,10 +38,6 @@ title: Wie man eine Form in einem Word‑Dokument mit Java ausblendet
 url: /de/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So verbergen Sie eine Form in einem Word-Dokument mit Java
 
 Wenn Sie eine Form in einer Word-Datei ausblenden müssen, zeigt Ihnen diese Anleitung genau **wie man eine Form ausblendet** programmgesteuert. Egal, ob Sie Berichte erstellen, Vorlagen bereinigen oder Dokumente für die Compliance vorbereiten, Sie können eine Form unsichtbar machen, ohne sie aus der Dateistruktur zu entfernen.
@@ -218,8 +214,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Rechteckige Form in Word mit Java erstellen – Vollständige Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Schatten zu Form in Word hinzufügen – Vollständige Aspose.Words-Anleitung](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Word-Dokument mit Java erstellen – Rechteckige Form mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

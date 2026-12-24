@@ -25,10 +25,6 @@ title: Barrierefreies PDF aus DOCX erstellen – Vollständiger Aspose-Leitfaden
 url: /de/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines barrierefreien PDFs aus DOCX – Vollständiger Aspose-Leitfaden
 
 Haben Sie jemals **ein barrierefreies PDF** aus einem Word-Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie ändern müssen? Sie sind nicht allein. Barrierefreiheit ist nicht nur ein Modewort; sie ist für viele Branchen eine rechtliche und ethische Anforderung. Die gute Nachricht? Mit Aspose.Words können Sie eine `.docx` in eine PDF/UA‑2‑konforme Datei mit nur wenigen Zeilen C# verwandeln.
@@ -208,8 +204,3 @@ Haben Sie Fragen zu Sonderfällen oder benötigen Hilfe beim Debuggen eines best
 ![Erstellen eines barrierefreien PDF‑Beispiels, das den PDF/UA‑2‑Tag‑Baum in Adobe Acrobat zeigt](accessible-pdf-example.png){: .align-center alt="erstellen eines barrierefreien pdf beispiel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

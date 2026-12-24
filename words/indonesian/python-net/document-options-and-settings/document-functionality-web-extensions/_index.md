@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperluas Fungsionalitas Dokumen dengan Ekstensi Web
-
 
 ## Perkenalan
 
@@ -122,14 +115,3 @@ Aspose.Words mendukung berbagai format untuk menyimpan dokumen, termasuk DOCX, P
 ### Apakah ada cara untuk mengoptimalkan kinerja ekstensi web?
 
 Untuk mengoptimalkan kinerja ekstensi web, minimalkan permintaan eksternal, gunakan pemuatan asinkron, dan lakukan pengujian menyeluruh pada berbagai browser dan perangkat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

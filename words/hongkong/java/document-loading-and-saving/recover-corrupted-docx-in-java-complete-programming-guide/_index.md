@@ -58,10 +58,6 @@ title: 在 Java 中修復損毀的 DOCX – 完整程式設計指南
 url: /zh-hant/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中修復損毀的 DOCX – 完整程式指南
 
 有沒有試過打開一個突然無法載入的 DOCX？你可能正盯著一個 *損毀* 的檔案，想知道是否還有希望。**在 Java 中修復損毀的 docx** 檔案其實比你想像的更簡單——Aspose.Words 為你提供內建的修復引擎，能自動清理大多數問題。
@@ -275,8 +271,3 @@ A: 在大型檔案上通常慢 2‑3 倍，但差異多在秒級，而非分鐘�
 - [修復損毀的 docx – 完整指南：修復與處理文件](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [如何使用 Aspose.Words for Java 合併多個 DOCX 檔案](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

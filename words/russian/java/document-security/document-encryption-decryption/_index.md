@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование и дешифрование документов
 
 Конечно! Вот пошаговое руководство по шифрованию и расшифровке документов с помощью Aspose.Words для Java.
@@ -110,13 +104,3 @@ Aspose.Words for Java использует алгоритм шифрования
 Выполняя шаги, описанные в этом руководстве, вы сможете повысить безопасность своих приложений Java и эффективно защитить конфиденциальную информацию в своих документах.
 
 Aspose.Words для Java упрощает процесс обработки документов и обеспечивает их безопасность, позволяя разработчикам создавать надежные приложения, отвечающие их потребностям в обработке документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

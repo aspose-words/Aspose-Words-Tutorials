@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Sürümlerini Karşılaştırma
 
 ## giriiş
@@ -27,7 +21,6 @@ Koda geçmeden önce ihtiyacınız olan her şeye sahip olduğunuzdan emin olal�
 2. Java için Aspose.Words: İndirin [son sürüm burada](https://releases.aspose.com/words/java/).  
 3. Entegre Geliştirme Ortamı (IDE): IntelliJ IDEA veya Eclipse gibi tercih ettiğiniz herhangi bir Java IDE'sini kullanın.
 4. Aspose Lisansı: Bir tane alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Tüm özellikler için tıklayın veya ücretsiz denemeyle keşfedin.
-
 
 ## Paketleri İçe Aktar
 
@@ -56,7 +49,6 @@ Süreci yönetilebilir adımlara bölelim. Başlamaya hazır mısınız? Hadi ba
 
 2. Projenizi IDE'nizde açın ve Aspose.Words kütüphanesinin sınıf yoluna doğru şekilde eklendiğinden emin olun.
 
-
 ## Adım 2: Word Belgelerini Yükleyin
 
 İki Word belgesini karşılaştırmak için bunları uygulamanıza yüklemeniz gerekir. `Document` sınıf.
@@ -69,7 +61,6 @@ Document docB = new Document(dataDir + "DocumentB.doc");
 
 - `dataDir`Bu değişken Word belgelerinizi içeren klasörün yolunu tutar.
 - `DocumentA.doc` Ve `DocumentB.doc`: Bunları gerçek dosyalarınızın adlarıyla değiştirin.
-
 
 ## Adım 3: Belgeleri Karşılaştırın
 
@@ -97,7 +88,6 @@ else
 - `getRevisions().getCount()`: Belgeler arasındaki revizyon (fark) sayısını sayar.
 - Sayıma bağlı olarak konsol belgelerin aynı olup olmadığını yazdıracaktır.
 
-
 ## Adım 5: Karşılaştırılan Belgeyi Kaydedin (İsteğe bağlı)
 
 Karşılaştırılan belgeyi revizyonlarıyla birlikte kaydetmek isterseniz bunu kolayca yapabilirsiniz.
@@ -107,7 +97,6 @@ docA.save(dataDir + "ComparedDocument.docx");
 ```
 
 - The `save` yöntem, revizyonları koruyarak değişiklikleri yeni bir dosyaya yazar.
-
 
 ## Çözüm
 
@@ -129,14 +118,3 @@ Hayır, ancak bunu bir [ücretsiz deneme](https://releases.aspose.com/) veya bir
 
 ### Karşılaştırma sırasında biçimlendirme farklılıklarına ne olur?  
 Aspose.Words, ayarlarınıza bağlı olarak biçimlendirme değişikliklerini algılayabilir ve revizyon olarak işaretleyebilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

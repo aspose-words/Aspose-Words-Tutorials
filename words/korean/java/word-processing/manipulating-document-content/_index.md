@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 정리, 필드 및 XML 데이터를 사용하여 문서 콘텐츠 조작
 
 ## 소개
@@ -147,14 +141,3 @@ doc.save("cleaned_document.docx");
 ### Aspose.Words for Java는 XML 데이터로 동적 문서를 생성하는 데 적합합니까?
 
 네, Aspose.Words for Java는 XML 데이터를 사용하여 동적 문서를 생성하는 데 적합합니다. XML 데이터를 템플릿에 바인딩하고 개인화된 문서를 생성하는 강력한 기능을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

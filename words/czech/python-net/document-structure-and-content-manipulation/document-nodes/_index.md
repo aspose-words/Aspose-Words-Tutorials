@@ -7,12 +7,7 @@ weight: 20
 url: /cs/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pochopení uzlů dokumentu a navigace
-
 
 Zpracování dokumentů je základním aspektem mnoha aplikací a Aspose.Words pro Python poskytuje výkonné API pro programovou manipulaci s dokumenty Wordu. Tento tutoriál vás provede procesem porozumění a navigace v uzlových bodech dokumentu pomocí Aspose.Words pro Python. Na konci této příručky budete moci využít možnosti tohoto rozhraní API k vylepšení úloh manipulace s dokumenty.
 
@@ -217,9 +212,3 @@ Absolutně můžete extrahovat text z konkrétních sekcí, odstavců nebo dokon
 ### Kde získám přístup k dalším zdrojům a dokumentaci?
 
  Pro komplexní dokumentaci a příklady navštivte[Aspose.Words for Python API Reference](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

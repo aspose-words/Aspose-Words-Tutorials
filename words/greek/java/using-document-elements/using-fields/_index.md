@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση πεδίων στο Aspose.Words για Java
-
 
 Σε αυτό το βήμα προς βήμα σεμινάριο, θα σας καθοδηγήσουμε στον τρόπο χρήσης πεδίων στο Aspose.Words για Java για εύκολο χειρισμό εγγράφων. Το Aspose.Words για Java είναι ένα ισχυρό API που σας επιτρέπει να εργάζεστε με έγγραφα του Word μέσω προγραμματισμού, δίνοντάς σας πλήρη έλεγχο του περιεχομένου και της μορφοποίησής τους.
 
@@ -386,16 +379,3 @@ doc.save(outPath + "WorkingWithFields.MailMergeFormFields.docx");
 Το Aspose.Words για Java είναι ένα εμπορικό προϊόν, αλλά μπορείτε να εξερευνήσετε τις δυνατότητές του με μια δωρεάν δοκιμαστική έκδοση που είναι διαθέσιμη. [εδώ](https://releases.aspose.com/).
 
 Ξεκινήστε με το Aspose.Words για Java σήμερα και αποκτήστε τον έλεγχο των εγγράφων του Word σας όπως ποτέ άλλοτε!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

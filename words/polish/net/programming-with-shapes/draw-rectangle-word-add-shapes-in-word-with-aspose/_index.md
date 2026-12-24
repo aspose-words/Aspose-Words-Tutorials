@@ -36,10 +36,6 @@ title: Rysowanie prostokąta w Word – Dodawanie kształtów w Word przy użyci
 url: /pl/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Kompletny przewodnik po dodawaniu kształtów w Wordzie
 
 Zastanawiałeś się kiedyś, jak **draw rectangle word** dokumenty bez otwierania interfejsu za każdym razem? Nie jesteś sam. Wielu programistów musi generować pliki Word w locie, a najprostszym sposobem jest pozwolić bibliotece wykonać ciężką pracę. W tym samouczku pokażemy dokładnie **jak dodawać kształty** — konkretnie prostokąt i linię — używając Aspose.Words for .NET, i skupimy się na frazie *draw rectangle word*, abyś nigdy się nie zgubił.
@@ -210,8 +206,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz kształt prostokąta w Wordzie z Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

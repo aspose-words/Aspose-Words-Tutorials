@@ -24,10 +24,6 @@ title: Word konvertálása LaTeX-re – Teljes C# útmutató az Office Math LaTe
 url: /hu/net/programming-with-officemath/convert-word-to-latex-complete-c-guide-to-export-office-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása LaTeX-re – Teljes C# útmutató
 
 Valaha szükséged volt **Word konvertálásra LaTeX-re**, de elakadtál az „Office Math” részben? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja megőrizni a képleteket egy .docx fájlból LaTeX forrásba való átvitel során. A jó hír? Néhány C# sorral és az Aspose.Words könyvtárral automatizálhatod az egész folyamatot – manuális másolás‑beillesztés nélkül.
@@ -208,8 +204,3 @@ Most már tudod, **hogyan konvertálj Word-et LaTeX-re** az Aspose.Words segíts
 Készen állsz a következő lépésre? Próbáld meg a generált `.txt`‑t egy LaTeX sablonba betáplálni, automatizáld a PDF fordítást a `pdflatex`‑szel, vagy fedezd fel az Aspose egyéb formátumait, például a `SaveFormat.Pdf`‑et egykattintásos PDF exporthoz. A határ csak a képzeleted, ha egy megbízható könyvtárat kombinálsz egy világos konverziós stratégiával.
 
 Boldog kódolást, és legyenek a képleteid mindig tökéletesen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Word を Markdown に保存するときに解像度を設定する方法
 url: /ja/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存する際の解像度設定方法
 
 Ever wondered **解像度の設定方法** for images that appear in a Markdown file generated from a Word document? You're not the only one. Many developers hit a snag when the default rasterized math images look blurry, especially on high‑DPI screens.  
@@ -175,8 +171,3 @@ Aspose.Words は `setImageResolution` により DPI をグローバルに適用�
 このガイドが役立ったと思ったら、GitHub でスターを付けたり、チームメンバーと共有したり、以下にコメントであなたのヒントを投稿してください。ハッピーコーディング！  
 
 ![解像度設定例](resolution.png "Word を Markdown として保存する際の解像度設定")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

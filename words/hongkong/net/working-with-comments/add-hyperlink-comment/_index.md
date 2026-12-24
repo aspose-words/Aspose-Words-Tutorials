@@ -52,23 +52,11 @@ og_description: 學習在 Word 註解中嵌入可點擊的連結，並將其轉�
 og_image_alt: 指南說明如何在 Word 文件中加入帶有可點擊超連結的註解，並使用 Aspose.Words for .NET 匯出為 PDF 標註。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 新增超連結註解並匯出為 PDF 標註
 在本教學中，您將看到如何建立 Word 文件、插入包含可點擊超連結的註解（指向外部網站）、將該註解設定為 PDF 標註、將文件匯出為 PDF，並驗證產生的 PDF 檔案。一步一步的程式碼示範讓您能新增富含連結的註解，並在轉換為 PDF 時保留它們，讓與讀者分享互動式筆記變得更簡單。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-hyperlink-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -108,12 +96,3 @@ A: 會——您在段落中加入的每個 `Comment` 都可以包含各自的 `I
 
 **Q: 如何驗證 PDF 產生後，註解內的超連結確實可正常運作？**  
 A: 開啟產生的 PDF，找到註解標註（通常顯示為備註圖示），點擊以展開註解文字，然後點擊藍色底線連結；它應會在瀏覽器中開啟目標 URL。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

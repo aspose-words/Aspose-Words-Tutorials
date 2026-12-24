@@ -32,10 +32,6 @@ title: สร้างเอกสาร Word ว่างและเพิ่�
 url: /th/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าและเพิ่มรูปสี่เหลี่ยมผืนผ้า
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Words for .NET คุณยังจะได้เรียนรู้ **วิธีแทรกรูปร่าง**—โดยเฉพาะสี่เหลี่ยมผืนผ้า—และ **ซ่อนรูปร่างใน Word** เพื่อไม่ให้ส่งผลต่อการจัดวาง
@@ -196,8 +192,3 @@ class Program
 - [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

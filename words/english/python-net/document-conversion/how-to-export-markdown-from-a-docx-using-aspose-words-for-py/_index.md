@@ -37,10 +37,6 @@ title: How to export markdown from a DOCX using Aspose.Words for Python
 url: /python/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export markdown from a DOCX using Aspose.Words for Python
 
 If you need to **how to export markdown** from a Word document, this guide provides a ready‑to‑run solution. You’ll see how to **convert docx to markdown**, how to **convert equations to LaTeX**, how to **save document as txt**, and **how to save pdf** – all with a single Aspose.Words for Python script.
@@ -211,17 +207,10 @@ You now know **how to export markdown** from a DOCX with Aspose.Words for Python
 
 Ready to integrate this into your document‑processing pipeline? Try swapping the output paths, experiment with other `SaveOptions` classes, and explore Aspose.Words’ rich feature set for even more conversion formats. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
 - [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
 - [How to save PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

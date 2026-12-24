@@ -38,10 +38,6 @@ title: Créer un document vierge, ajouter un contrôle ActiveX avec un résumé 
 url: /fr/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document vierge, ajouter un contrôle ActiveX avec résumé IA
 
 Si vous devez **créer un document vierge** et intégrer des éléments interactifs, ce guide vous montre comment **ajouter un contrôle ActiveX**, exécuter un **résumeur IA**, **traduire le texte en espagnol**, et enfin **enregistrer le document Word**. Vous verrez un programme C# complet et exécutable qui utilise Aspose.Words, Aspose.Words.AI, et les clés cloud requises.
@@ -80,15 +76,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Créer un document Word avec tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

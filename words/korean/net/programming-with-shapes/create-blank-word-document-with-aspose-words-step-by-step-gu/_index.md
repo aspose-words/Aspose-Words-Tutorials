@@ -22,10 +22,6 @@ title: Aspose.Words로 빈 워드 문서 만들기 – 단계별 가이드
 url: /ko/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 워드 문서 만들기 – 전체 C# 튜토리얼
 
 Microsoft Word를 열지 않고 프로그래밍 방식으로 **create blank word document**를 만들고 싶었던 적 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 우리는 새로운 .docx 파일이 필요하고, 그 위에 도형을 삽입하고, 도형에 멋진 그림자를 주고, 이후에 **save word with shape**를 저장합니다.  
@@ -211,8 +207,3 @@ rectangleShape.FillColor = Color.LightBlue;
 추가 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

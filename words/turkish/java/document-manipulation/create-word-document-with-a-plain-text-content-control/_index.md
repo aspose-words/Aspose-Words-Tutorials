@@ -66,10 +66,6 @@ title: Düz metin içerik denetimiyle Word belgesi oluştur
 url: /tr/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düz metin içerik denetimiyle Word belgesi oluşturma
 
 Kullanıcı tarafından düzenlenebilir bir bölge içeren **Word belgesi oluşturmanız** gerekiyorsa, düz metin içerik denetimi en güvenilir yaklaşımdır. Bu öğreticide Structured Document Tag (SDT) nasıl eklenir, yer tutucu nasıl ayarlanır ve sonuç **yer tutuculu docx** olarak nasıl kaydedilir, adım adım gösterilmektedir. Aspose.Words for Java 23.8 ile çalışan eksiksiz, çalıştırılabilir bir Java örneği göreceksiniz. Kılavuz, tüm önkoşulları kapsar, her API çağrısının neden önemli olduğunu açıklar ve çok dilli yer tutucular veya iç içe etiketler gibi uç durumları ele almak için ipuçları sunar. Sonunda, kullanıcıları doğrudan belge içinde “Enter text…” yazmaya yönlendiren bir Word dosyası üretebileceksiniz.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

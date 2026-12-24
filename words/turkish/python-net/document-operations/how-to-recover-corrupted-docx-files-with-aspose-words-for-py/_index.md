@@ -38,10 +38,6 @@ title: Aspose.Words for Python ile bozuk docx dosyalarını nasıl kurtarabilirs
 url: /tr/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bozuk docx dosyalarını Aspose.Words for Python ile nasıl kurtarılır
 
 Eğer **recover corrupted docx** dosyalarını kurtarmanız gerekiyorsa, Aspose.Words for Python bunu basit hale getirir. Bu öğreticide **enable recovery mode**'u nasıl etkinleştireceğiniz, hasarlı belgeyi nasıl yükleyeceğiniz ve **check page count**'ı nasıl kontrol edeceğiniz gösterilerek **recover word document** işleminin başarılı olduğu doğrulanır.
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Bozuk DOCX Kurtarma – Recovery Mode'u Etkinleştirme ve Sayfa Alma Tam Kılavuzu](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [docx nasıl kurtarılır – recovery mode ayarla ve bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [docx nasıl kurtarılır – Recovery Mode'u Etkinleştir ve Uyarıları Oku](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

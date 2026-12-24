@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista con viñetas
 
 ## Introducción
@@ -105,14 +99,3 @@ Experimenta con diferentes estilos y formatos de lista para adaptarlos a tus nec
 
 ### ¿Cómo puedo crear una lista con viñetas de varias columnas?
    Puede utilizar el formato de tabla para crear listas de varias columnas, donde cada celda contiene una lista con viñetas independiente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

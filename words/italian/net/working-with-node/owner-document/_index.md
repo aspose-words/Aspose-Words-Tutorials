@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documento del proprietario
 
 ## Introduzione
@@ -122,14 +116,3 @@ Sì, finché il nodo appartiene a un documento, puoi modificarne le proprietà a
 
 ### Cosa succede se aggiungo un nodo a un documento diverso?  
 Un nodo può appartenere a un solo documento. Se provi ad aggiungerlo a un altro documento, dovrai creare un nuovo nodo nel nuovo documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

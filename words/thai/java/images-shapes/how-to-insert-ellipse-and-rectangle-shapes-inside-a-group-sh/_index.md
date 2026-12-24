@@ -34,10 +34,6 @@ title: วิธีแทรกรูปวงรีและสี่เหล�
 url: /th/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกรูปวงรีและสี่เหลี่ยมภายในรูปกลุ่มด้วย Aspose.Words
 
 หากคุณต้องการทราบ **วิธีแทรกรูปวงรี** ในเอกสาร Word อย่างโปรแกรมมิ่ง คู่มือนี้จะแสดงขั้นตอนทั้งหมด คุณจะได้เห็น **วิธีเพิ่มรูปสี่เหลี่ยม** เรียนรู้ **การย้ายเคอร์เซอร์ไปยังรูป** และค้นพบ **วิธีสร้างรูปกลุ่ม** ที่บรรจุวัตถุการวาดหลายรายการ
@@ -169,8 +165,3 @@ class GroupShapeDemo
 
 - [วิธีสร้างเอกสาร Word เปล่าและเพิ่มรูปวงรีซ่อนใน C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [วิธีสร้างรูปกลุ่ม docx และเพิ่มคอนโทรลแบบโต้ตอบใน C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

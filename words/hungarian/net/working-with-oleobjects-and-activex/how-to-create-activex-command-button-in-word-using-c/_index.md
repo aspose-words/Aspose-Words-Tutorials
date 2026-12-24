@@ -39,10 +39,6 @@ title: Hogyan hozzunk létre ActiveX parancsgombot a Wordben C#‑val
 url: /hu/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ActiveX command button-t a Wordben C# használatával
 
 Ha **ActiveX command button**-t kell létrehoznia egy Word fájlban, ez az útmutató pontos lépéseket mutat. Az Aspose.Words for .NET használatával a gombot teljesen C# kódból adhatja hozzá, helyezheti el és konfigurálhatja.
@@ -207,8 +203,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Téglalap alakzat létrehozása Wordben Aspose.Words‑szel – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Word dokumentum létrehozása táblázattal Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

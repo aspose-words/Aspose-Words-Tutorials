@@ -22,10 +22,6 @@ title: DOCX से LaTeX कैसे निर्यात करें – TXT
 url: /hi/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से LaTeX निर्यात कैसे करें – TXT में बदलें
 
 क्या आपने कभी मैन्युअल रूप से दस्तावेज़ खोले बिना Word *.docx* फ़ाइल से **LaTeX निर्यात करने** के बारे में सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में हमें **docx को txt में बदलने** की आवश्यकता होती है, कच्चा टेक्स्ट निकालना होता है, और उन कष्टप्रद OfficeMath समीकरणों को साफ़ LaTeX या MathML के रूप में संरक्षित करना होता है।  
@@ -190,8 +186,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? `OfficeMathExportMode.MathML` को बदलकर MathML उत्पन्न करने का प्रयास करें, या इस विधि को बैच प्रोसेसर के साथ मिलाएँ जो Word फ़ाइलों के पूरे फ़ोल्डर को प्रोसेस करे। आप उत्पन्न `.txt` को एक स्थैतिक‑साइट जेनरेटर में पाइप करके खोज योग्य ज्ञान आधार भी बना सकते हैं।
 
 यदि आपको यह गाइड उपयोगी लगा, तो GitHub पर इसे स्टार दें, किसी सहयोगी के साथ साझा करें, या नीचे अपनी टिप्स के साथ टिप्पणी छोड़ें। कोडिंग का आनंद लें, और आपकी LaTeX निर्यात हमेशा flawless रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

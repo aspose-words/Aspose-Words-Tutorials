@@ -20,10 +20,6 @@ title: 遍历文档警告：在 Java 中检测缺失字体
 url: /zh/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 迭代文档警告 – 检测 Java 中缺失的字体
 
 是否曾在打开 Word 文件时需要 **迭代文档警告**，并想知道缺少了哪些字体？你并不是唯一遇到这种情况的人。缺失的字体会破坏报告的外观，如果没有办法发现它们，你可能会发布一个看起来与原始文档截然不同的文件。
@@ -146,8 +142,3 @@ Substituted with: Liberation Sans
 接下来，你可能想了解如何 **加载 word 文档** 并使用自定义字体源（例如添加公司字体文件夹），或如何直接将缺失字体嵌入文件，以确保跨机器的布局一致性。这两个主题都自然延伸自本教程的内容。
 
 祝编码愉快，愿你的 PDF 始终如你所愿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

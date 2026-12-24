@@ -24,10 +24,6 @@ title: Εξαγωγή docx σε markdown σε C# – Πλήρης οδηγός
 url: /el/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή docx σε markdown σε C# – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **εξάγετε docx σε markdown** αλλά δεν ήξερες ποια βιβλιοθήκη μπορεί να το κάνει χωρίς να χάσει τη μορφοποίηση; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να *μετατρέψουν Word σε markdown* επειδή τα ενσωματωμένα εργαλεία είτε αφαιρούν σημαντικά κενά είτε αλλοιώνουν τους πίνακες.
@@ -227,8 +223,3 @@ foreach (var file in docxFiles)
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

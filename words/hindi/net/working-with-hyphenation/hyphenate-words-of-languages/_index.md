@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भाषाओं के शब्दों को हाइफ़न करें
 
 ## परिचय
@@ -83,14 +77,3 @@ doc.Save(dataDir + "TreatmentByCesure.pdf");
 
 ### मैं एक ही दस्तावेज़ में एकाधिक भाषाओं को कैसे प्रबंधित करूँ?
 जैसा कि उदाहरण में दिखाया गया है, आप एकाधिक हाइफ़नेशन शब्दकोश पंजीकृत कर सकते हैं, और Aspose.Words उन्हें तदनुसार संभालेगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

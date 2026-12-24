@@ -27,10 +27,6 @@ title: Μεταφόρτωση εικόνων σε CDN κατά τη μετατρ
 url: /el/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανέβασμα Εικόνων σε CDN Κατά τη Μετατροπή DOCX σε Markdown
 
 Ποτέ χρειάστηκε να **ανεβάσετε εικόνες σε CDN** ως μέρος μιας μετατροπής DOCX‑σε‑Markdown; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο markdown δείχνει σε τοπικά αρχεία εικόνας που δεν φτάνουν ποτέ στην παραγωγή. Τα καλά νέα; Με το Aspose.Words for Java μπορείτε να ελέγχετε ακριβώς πού καταλήγει κάθε εικόνα — είτε παραμένει σε τοπικό φάκελο “imgs” είτε σπρώχνεται σε ένα CDN της επιλογής σας.
@@ -209,8 +205,3 @@ More text follows...
 Αν αντιμετωπίσατε κάποιο πρόβλημα ή βρήκατε μια έξυπνη βελτίωση, αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε την ταχύτητα της εξυπηρέτησης εικόνων από την άκρη!
 
 ![Diagram illustrating the upload images to cdn workflow during DOCX to Markdown conversion](upload-images-to-cdn-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

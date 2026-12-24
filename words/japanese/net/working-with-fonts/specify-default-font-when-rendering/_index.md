@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レンダリング時にデフォルトのフォントを指定する
 
 ## 導入
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 これらの手順に従うことで、Word文書が指定されたデフォルトフォントでレンダリングされ、異なるプラットフォーム間で一貫性が維持されます。これは、文書を広く共有する場合や、フォントの可用性が異なるシステムで閲覧する場合に特に役立ちます。
 
-
 ## よくある質問
 
 ### Aspose.Words でデフォルトのフォントを指定するのはなぜですか?
@@ -101,14 +94,3 @@ Aspose.Words は、ドキュメントの外観を可能な限り維持するた�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 Asposeコミュニティと開発者からのサポートは、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

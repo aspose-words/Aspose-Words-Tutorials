@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés
-
 
 Az Aspose.Words for Java egy hatékony és sokoldalú függvénytár, amely lehetővé teszi a Java-fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek, manipuláljanak és kezeljenek Microsoft Word dokumentumokat. Az Aspose.Words segítségével a fejlesztők könnyedén elvégezhetnek számos szövegszerkesztési feladatot, például jelentések készítését, dokumentumok létrehozásának automatizálását és adatok kinyerését fájlokból.
 
@@ -53,13 +46,3 @@ Ismerd meg, hogyan hozhatsz létre Word-dokumentumot Java‑ban részletes, lép
 ### [Radiális diagram létrehozása és beillesztése Word dokumentumba Java-val](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Tanulja meg, hogyan hozhat létre radiális diagramot és illesztheti be Word dokumentumba Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

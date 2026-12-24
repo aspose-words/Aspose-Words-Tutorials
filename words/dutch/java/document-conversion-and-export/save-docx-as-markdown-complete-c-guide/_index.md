@@ -23,10 +23,6 @@ title: Docx opslaan als markdown – Complete C#‑gids
 url: /nl/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete C#‑gids
 
 Heb je ooit **docx als markdown moeten opslaan** maar wist je niet welke bibliotheek het werk aankan zonder je mooie formules te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze documentatie van Word naar een static‑site generator verplaatsen, alleen om te ontdekken dat de wiskundige formules verdwijnen of in onleesbare tekens veranderen.  
@@ -235,8 +231,3 @@ Veel succes met converteren, en laat gerust een reactie achter als je ergens teg
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

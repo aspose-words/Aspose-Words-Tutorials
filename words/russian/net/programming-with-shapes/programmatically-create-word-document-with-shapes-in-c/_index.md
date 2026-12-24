@@ -47,10 +47,6 @@ title: Программно создавать документ Word с фигу
 url: /ru/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное создание Word‑документа с фигурами на C#
 
 Если вам нужно **программно создать Word‑документ**, содержащий пользовательскую графику, это руководство покажет, как сделать это с помощью Aspose.Words for .NET. Вы научитесь вставлять прямоугольную фигуру, добавлять дополнительные фигуры, группировать их и, наконец, записывать фигуры в Word — всё в нескольких строках C#.
@@ -172,8 +168,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Создать Word‑документ – вставить прямоугольную фигуру и тень на C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Создать Word‑документ программно и группировать фигуры на C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Программно создать Word‑документ с групповой фигурой](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

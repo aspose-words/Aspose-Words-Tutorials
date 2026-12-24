@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Связь
 
 ## Введение
@@ -89,14 +83,3 @@ builder.InsertHyperlink("Aspose", "https://www.aspose.com", ложь);
 
 ### Что делать, если мне нужно сделать ссылку на документ, хранящийся в облачном сервисе?
 Вы можете ссылаться на любой URL-адрес, включая те, которые указывают на документы, хранящиеся в облачных сервисах, при условии, что URL-адрес доступен.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

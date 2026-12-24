@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Word文件中插入浮動影像
 
 ## 介紹
@@ -151,14 +145,3 @@ Aspose.Words 支援各種換行類型，例如 `Inline`， `TopBottom`， `Tight
 ### 如何免費試用 Aspose.Words for .NET？
 
 您可以從 [Aspose 免費試用頁面](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить знак выделения шрифта
 
 ## Введение
@@ -112,14 +106,3 @@ Aspose.Words for .NET требует лицензию для полной фун
 ### Могу ли я использовать Aspose.Words для .NET с другими фреймворками .NET?
 
 Да, Aspose.Words для .NET совместим с различными фреймворками .NET, включая .NET Core и .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

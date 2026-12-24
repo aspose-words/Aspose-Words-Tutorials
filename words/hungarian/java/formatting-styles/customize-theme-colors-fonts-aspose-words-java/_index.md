@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Témaszínek és betűtípusok testreszabása az Aspose.Words Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -182,14 +175,3 @@ Az Aspose.Words Java témaszíneinek és betűtípusainak testreszabása lehető
 - **Ingyenes próbaverzió:** Vásárlás előtt próbálja ki a funkciókat [itt](https://releases.aspose.com/words/java/)
 - **Ideiglenes engedélykérelem:** Tesztfunkciók korlátozások nélkül [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Kérjen segítséget és ossza meg tapasztalatait más felhasználókkal a következő címen: [Aspose Fórum](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

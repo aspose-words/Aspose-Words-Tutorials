@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートスタイル行動
 
 ## 導入
@@ -138,15 +132,3 @@ Aspose.Words for .NETは有料製品ですが、 [一時ライセンス](https:/
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 問題がある場合は、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

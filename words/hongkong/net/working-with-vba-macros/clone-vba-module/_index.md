@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 文件複製 Vba 模組
-
 
 ## 介紹
 
@@ -135,14 +128,3 @@ Word 文件中的 VBA 通常用於自動執行重複任務、建立自訂函數�
 
 ### 哪裡可以買到 Aspose.Words for .NET？  
 您可以從 [Aspose.購買](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

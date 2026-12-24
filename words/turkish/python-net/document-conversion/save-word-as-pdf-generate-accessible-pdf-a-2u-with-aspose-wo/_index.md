@@ -59,10 +59,6 @@ title: Word'ü PDF olarak kaydet – Aspose.Words ile Erişilebilir PDF/A‑2U O
 url: /tr/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF – Generate Accessible PDF/A‑2U with Aspose.Words
 
 Hiç **Word’ü PDF olarak kaydetmek** istediğinizde, ortaya çıkan dosyanın erişilebilirlik standartlarını karşılamasını da garanti altına almanız gerektiğini düşündünüz mü? Yalnız değilsiniz—birçok geliştirici, düz bir PDF’in ekran okuyucular veya yasal arşivleme için yeterli olmadığını fark ettiğinde bu engelle karşılaşıyor.  
@@ -228,16 +224,9 @@ Bir sonraki meydan okumaya hazır mısınız? PDF/A‑3 desteği eklemeyi, özel
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspose.Words for Python belgelerine göz atın—uyarlayabileceğiniz çok sayıda örnek bulacaksınız. Mutlu kodlamalar ve hem güzel **hem** erişilebilir PDF’ler oluşturmanın tadını çıkarın!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

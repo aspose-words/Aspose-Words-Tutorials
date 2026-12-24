@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo proteger documentos con contraseñas
 
-
 Descubra el poder de Aspose.Words para Java y proteja sus documentos con contraseñas. En esta guía completa, le guiaremos paso a paso, proporcionándole el código fuente y la información de expertos. Proteja sus datos confidenciales fácilmente con Aspose.Words para Java.
-
 
 ## Introducción
 
@@ -94,14 +86,3 @@ Sí, puede automatizar el proceso de solicitud de contraseña mediante scripts o
 Proteger sus documentos con contraseñas es fundamental para la protección de datos. Aspose.Words para Java simplifica este proceso, haciéndolo accesible para los desarrolladores. Siguiendo esta guía paso a paso y utilizando el código fuente proporcionado, podrá proteger sus valiosos documentos con total confianza.
 
 Mantenga sus datos seguros con Aspose.Words para Java y mejore la seguridad de sus documentos hoy mismo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂圖表中的單一圖表系列
 
 ## 介紹
@@ -130,14 +124,3 @@ Aspose.Words for .NET 是一個功能強大的程式庫，可讓您以程式設�
 
 ### 在哪裡可以找到更多文件？
 查看 [文件](https://reference.aspose.com/words/net/) 以獲得更詳細的指南和範例。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

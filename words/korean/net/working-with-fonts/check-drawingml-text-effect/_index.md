@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DrawingML 텍스트 효과 확인
 
 ## 소개
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 축하합니다! Aspose.Words for .NET을 사용하여 Word 문서에서 DrawingML 텍스트 효과를 확인하는 방법을 알아보았습니다. 이 강력한 기능을 사용하면 복잡한 텍스트 서식을 프로그래밍 방식으로 감지하고 조작할 수 있어 문서 처리 작업을 더욱 효율적으로 제어할 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### DrawingML 텍스트 효과란 무엇인가요?
@@ -107,14 +100,3 @@ DrawingML 텍스트 효과는 그림자, 3D 효과, 반사, 윤곽선, 채우기
 
 ### Aspose.Words for .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 찾을 수 있습니다. [.NET 문서 페이지용 Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

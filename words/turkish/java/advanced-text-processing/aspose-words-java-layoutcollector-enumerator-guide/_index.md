@@ -13,12 +13,6 @@ url: /tr/java/advanced-text-processing/aspose-words-java-layoutcollector-enumera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java ile Sayfa Numaralandırmayı Yeniden Başlatma – LayoutCollector & LayoutEnumerator
 
 ## Giriş
@@ -306,11 +300,3 @@ C: `LayoutCollector` 2020'nin başındaki sürümlerde mevcuttu; örnekler sür�
 **Son Güncelleme:** 2026-01-14  
 **Test Edilen Sürüm:** Aspose.Words for Java 25.3  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε PDF από DOCX με το Aspose.Wor
 url: /el/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PDF από DOCX με Aspose.Words – Πλήρης Εκπαιδευτικό Σεμινάριο
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε PDF** από ένα έγγραφο Word χωρίς να χάσετε τη διάταξη των αιωρούμενων σχημάτων; Δεν είστε ο μόνος. Σε πολλά έργα—γεννήτριες τιμολογίων, εξαγωγείς αναφορών ή απλοί αρχειοθέτες εγγράφων—οι προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο να μετατρέπουν DOCX σε PDF διατηρώντας όλα ακριβώς όπως εμφανίζονται στο Word.
@@ -192,8 +188,3 @@ class Program
 Καλή προγραμματιστική, και τα PDF σας να φαίνονται πάντα ακριβώς όπως τα φανταζόσασταν! 
 
 ![Διάγραμμα που απεικονίζει πώς ένα αρχείο DOCX φορτώνεται, εφαρμόζονται επιλογές και παράγεται PDF – πώς να αποθηκεύσετε pdf](https://example.com/images/how-to-save-pdf-diagram.png "διάγραμμα αποθήκευσης pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

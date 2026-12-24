@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u het laden van PDF-bestanden in Java optimaliseert met Aspose.Words: Tutorial over het overslaan van afbeeldingen
 
 ## Invoering
@@ -162,14 +155,3 @@ Overweeg om andere functies van Aspose.Words te verkennen voor geavanceerde docu
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Door Aspose.Words voor Java te gebruiken, kunt u uw PDF-verwerkingstaken optimaliseren en de applicatieprestaties verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

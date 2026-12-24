@@ -35,10 +35,6 @@ title: Come aggiungere un controllo ActiveX in Word con C#
 url: /it/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una parola di controllo ActiveX in Word con C#
 
 Se hai bisogno di incorporare una **ActiveX control word** all'interno di un file Microsoft Word, questa guida ti mostra esattamente come farlo. Vedrai un esempio completo e eseguibile che inserisce un pulsante cliccabile, salva il documento e funziona con l'ultima versione di Aspose.Words per .NET.
@@ -202,14 +198,8 @@ Ora sai come aggiungere una **ActiveX control word** a un documento Word usando 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Incorporare oggetti OLE e controlli ActiveX nei documenti Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Aggiungere un campo modulo Combo Box a un documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aggiungere un campo modulo Check Box a un documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

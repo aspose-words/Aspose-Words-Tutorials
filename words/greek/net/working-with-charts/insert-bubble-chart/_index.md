@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραφήματος φυσαλίδων στο Word χρησιμοποιώντας το Aspose.Words
 
 Προσθέστε εύκολα ένα γράφημα φυσαλίδων στο έγγραφο του Word σας χρησιμοποιώντας το Aspose.Words για .NET! Αυτός ο οδηγός σας καθοδηγεί στη δημιουργία ενός νέου εγγράφου, στην εισαγωγή ενός γραφήματος φυσαλίδων, στην προσθήκη σειρών δεδομένων με τιμές X, Y και μεγέθους και στην αποθήκευση του εγγράφου. Με το Aspose.Words, η διαχείριση εγγράφων του Word μέσω προγραμματισμού δεν ήταν ποτέ ευκολότερη.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-bubble-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 1. Λήψη Aspose.Words για .NET  
@@ -46,12 +34,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

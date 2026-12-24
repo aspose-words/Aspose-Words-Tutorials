@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 為 Word 文件新增下拉式方塊表單欄位
 本教學示範如何使用 Aspose.Words for .NET 的 DocumentBuilder 建立新 Word 文件，並插入填入預先定義項目的下拉式方塊表單欄位。透過一步一步的程式碼，您將了解如何設定下拉式方塊的選項，並將文件儲存以供互動式表單使用。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 可以——在呼叫 `InsertComboBox` 之前，使用 `MoveToParagraph`、`I
 
 **Q: 此程式碼產生的檔案格式為何？是否能在較舊版本的 Word 中開啟？**
 A: 程式碼會儲存為 `.docx` 檔案，可由 Word 2007 及之後的版本開啟，也可被任何支援 OpenXML 格式的應用程式開啟。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

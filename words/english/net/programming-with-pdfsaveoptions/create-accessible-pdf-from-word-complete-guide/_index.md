@@ -22,10 +22,6 @@ title: Create Accessible PDF from Word – Complete Guide
 url: /net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Accessible PDF from Word – Complete Guide
 
 Ever needed to **create accessible PDF** from a Word document but weren’t sure which settings to tweak? You’re not alone. Many developers hit a wall when they discover that a plain PDF export often leaves screen‑reader users in the dark.  
@@ -198,8 +194,3 @@ If you’re ready to go further, try experimenting with:
 Remember, an accessible PDF isn’t just a nice‑to‑have—it’s a requirement for inclusive software. Give it a try, tweak the options to fit your project, and let your users enjoy content that works for everyone.
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

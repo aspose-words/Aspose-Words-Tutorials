@@ -34,10 +34,6 @@ title: C#에서 빈 Word 문서를 만들고 도형을 그룹화하는 방법
 url: /ko/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 빈 Word 문서를 만들고 도형을 그룹화하는 방법
 
 프로그램matically **빈 Word 문서를 만들** 필요가 있다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. **사각형 도형 추가**, **이미지 도형 삽입**, 그리고 **여러 도형을 그룹화**하여 나중에 **Word에 이미지 추가** 시 단일 객체처럼 동작하도록 하는 방법을 확인할 수 있습니다.
@@ -227,8 +223,3 @@ class Program
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 将 docx 保存为 txt – 使用 C# 将 Word 数学导出为 LaTeX
 url: /zh/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 docx 为 txt – 使用 C# 将 Word 数学导出为 LaTeX
 
 是否曾经需要 **save docx as txt**，但担心你的公式会消失或变成难以阅读的乱码？你并不是唯一遇到这种情况的人。许多开发者在尝试 **convert word to txt** 进行下游处理时都会碰到这个难题，尤其是在科学或教育类应用中，LaTeX‑ready 公式是必不可少的。
@@ -218,8 +214,3 @@ Word Interop 往往会直接剥离 Office Math，留下乱码。Aspose 的 `Offi
 ---
 
 ![保存 docx 为 txt 生成的 txt 文件截图，显示 LaTeX 公式](/images/save-docx-as-txt-latex.png "save docx as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

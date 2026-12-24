@@ -50,10 +50,6 @@ title: Aspose.Words を使用して C# でプレーンテキスト コントロ�
 url: /ja/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用した C# でプレーンテキスト コントロール付き Word ドキュメントの作成
 
 インタラクティブなフィールドを含む **create word document** が必要な場合、このガイドでは Aspose.Words ライブラリを使用して **insert plain text control**（構造化ドキュメントタグ、または SDT）を挿入する方法を示します。チュートリアルの最後までに、タイトル付きプレーンテキスト コンテンツ コントロールが設定された、ユーザー入力が可能な完全な `.docx` ファイルが手に入ります。
@@ -265,8 +261,3 @@ Document doc = new Document("Template.docx");
 - [Aspose.Words for .NET (C#) を使用して空白の Word ドキュメントを作成し、プレーンテキスト コンテンツ コントロールを挿入する方法](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Aspose.Words API for .NET (C#) を使用して Word ドキュメントにプレーンテキスト コンテンツ コントロールを挿入する方法](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する方法 – 完全版](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

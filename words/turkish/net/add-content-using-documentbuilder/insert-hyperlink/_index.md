@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Köprü Ekleme
 
 ## giriiş
@@ -131,14 +125,3 @@ The `InsertHyperlink` yöntemi URL'leri doğrulamaz, bu yüzden eklemeden önce 
 ### Eklenen bir köprü metnini kaldırmak mümkün müdür?
 
 Evet, bir köprü metnini şuraya erişerek kaldırabilirsiniz: `FieldHyperlink` ve çağırarak `Remove` yöntem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

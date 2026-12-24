@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام علامات الوصل مع Aspose.Words في Java
 
 ## مقدمة
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 لتحسين الأداء عند استخدام ميزات الوصل في Aspose.Words:
 - **تخزين ملفات القاموس مؤقتًا**:احتفظ بملفات القاموس في الذاكرة إذا كنت تستخدمها بشكل متكرر.
 - **إدارة التدفق**:إدارة التدفقات بكفاءة لتجنب استخدام الموارد غير الضرورية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

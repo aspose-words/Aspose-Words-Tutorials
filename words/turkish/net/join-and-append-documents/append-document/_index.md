@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Ekle
-
 
 ## giriiş
 
@@ -108,14 +101,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](http
 ### 5. Farklı formatlardaki belgeleri ekleyebilir miyim?
 
 Evet, Aspose.Words çeşitli formatları destekler ve DOCX, DOC, RTF gibi farklı formatlardaki belgeleri ekleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

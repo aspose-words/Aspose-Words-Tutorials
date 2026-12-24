@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter les signets d'en-tête, de pied de page et de document Word vers un document PDF
 
 ## Introduction
@@ -97,14 +91,3 @@ Si votre document ne contient pas de signets, le PDF sera généré sans aucun p
 ### Puis-je utiliser cette méthode pour d’autres types de documents comme DOCX ou RTF ?
 
 Oui, Aspose.Words pour .NET prend en charge différents types de documents, notamment DOCX, RTF et autres.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

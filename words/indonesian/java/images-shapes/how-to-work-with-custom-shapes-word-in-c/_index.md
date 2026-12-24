@@ -55,10 +55,6 @@ title: Cara bekerja dengan custom shapes Word di C#
 url: /id/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara bekerja dengan custom shapes word di C#
 
 Jika Anda perlu bekerja dengan custom shapes word dalam file .docx, panduan ini menunjukkan proses lengkapnya. Anda akan belajar cara menyisipkan bentuk persegi panjang, mengelompokkan beberapa bentuk, dan menyembunyikan bentuk word menggunakan Aspose.Words untuk .NET.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menyisipkan bentuk dan mengelompokkan beberapa bentuk menggunakan Aspose.Words DocumentBuilder di C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Membuat bentuk persegi panjang dan mengelompokkan beberapa bentuk di C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Cara mengelompokkan bentuk di Word menggunakan C# dan Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

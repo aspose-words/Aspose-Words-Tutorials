@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alan Görüntüleme Sonuçları
 
 ## giriiş
@@ -106,14 +100,3 @@ Kullanıcı girişi gerektiren alanların (form alanları gibi) manuel olarak ve
 
 ### Saha sonuçlarını farklı bir formatta görüntülemek mümkün mü?  
 The `DisplayResult` özellik biçimlendirilmiş çıktıyı sağlar. Farklı bir biçime ihtiyacınız varsa, gereksinimlerinize göre ek işlemeyi göz önünde bulundurun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

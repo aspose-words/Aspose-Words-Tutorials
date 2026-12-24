@@ -58,10 +58,6 @@ title: Hogyan mentheted a docx fájlt egyszerű szövegként, és exportálhatod
 url: /hu/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk docx fájlt egyszerű szövegként és exportáljuk a képleteket LaTeX-be
 
 Ha **hogyan mentsünk docx** fájlokat egyszerű szövegként, miközben minden képletet LaTeX formátumban tartunk meg, ez az útmutató pontosan ezt mutatja be. A tutorial végére képes lesz egy Word dokumentumot `.txt` fájlba konvertálni, az összes Office Math képletet LaTeX‑ként exportálni, és megőrizni az eredeti szöveg elrendezését.
@@ -234,8 +230,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

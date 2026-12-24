@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar rótulo de dados do gráfico
 
 ## Introdução
@@ -141,15 +135,3 @@ Sim, o Aspose.Words para .NET é compatível com .NET Core, .NET Standard e .NET
 
 ### Onde posso obter suporte para o Aspose.Words para .NET?
 Você pode visitar o [fórum de suporte](https://forum.aspose.com/c/words/8) para obter ajuda e assistência da comunidade e especialistas da Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

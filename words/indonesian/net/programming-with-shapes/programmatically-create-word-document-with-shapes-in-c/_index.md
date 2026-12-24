@@ -49,10 +49,6 @@ title: Membuat dokumen Word dengan bentuk secara programatis di C#
 url: /id/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word Secara Programatis dengan Bentuk di C#
 
 Jika Anda perlu **membuat dokumen Word secara programatis** yang berisi grafik khusus, panduan ini menunjukkan cara melakukannya dengan Aspose.Words untuk .NET. Anda akan belajar menyisipkan bentuk persegi panjang, menambahkan bentuk tambahan, mengelompokkannya, dan akhirnya menulis bentuk-bentuk tersebut ke Word—semua dalam beberapa baris kode C#.
@@ -174,8 +170,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Dokumen Word – Sisipkan Bentuk Persegi Panjang & Bayangan dalam C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Buat dokumen word secara programatis dan kelompokkan bentuk dalam C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Buat dokumen Word secara programatis dengan grup bentuk](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

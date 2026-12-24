@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทิศทางข้อความเอกสาร
 
 ## การแนะนำ
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DocumentTextDirection.docx");
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ไหน
 
 สำหรับรายละเอียดเพิ่มเติมโปรดตรวจสอบ [Aspose.Words สำหรับเอกสาร .NET](https://reference.aspose.com/words/net/)คุณยังสามารถสำรวจแหล่งข้อมูลเพิ่มเติมได้ เช่น [ลิงค์ดาวน์โหลด](https://releases.aspose.com/words/net/)- [ซื้อ](https://purchase.aspose.com/buy)- [ทดลองใช้งานฟรี](https://releases.aspose.com/)- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/), และ [สนับสนุน](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

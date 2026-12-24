@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列印文件
-
 
 如果您希望利用 Aspose.Words for Java 的強大功能來無縫列印文檔，那麼您來對地方了。在本綜合指南中，我們將引導您完成各種教學課程，使您能夠建立、格式化和自訂 Java 文件列印解決方案。 
 
@@ -39,13 +32,3 @@
 ## 列印文件教學
 ### [在 Aspose.Words for Java 中列印文檔](./printing-documents/)
 了解如何使用 Aspose.Words for Java 列印文件。在 Java 應用程式中實現無縫列印的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

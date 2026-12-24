@@ -49,10 +49,6 @@ title: Mentés egyszerű szövegként – A Word egyenletek exportálásának te
 url: /hu/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mentés egyszerű szövegként – Full‑Stack útmutató a DOCX egyenletekkel való konvertáláshoz
 
 Valaha szükséged volt **save as plain text**-re, de a Word fájlod matematikai képleteket tartalmaz, amelyek összekuszálódnak? Nem vagy egyedül. Akár kutatási anyagokat archiválsz, keresőindexet táplálsz, vagy csak egy könnyű verzióra van szükséged egy szerződésből, a kihívás az, hogy a konverzió után az OfficeMath objektumok olvashatóak maradjanak.
@@ -217,8 +213,3 @@ Boldog kódolást, és legyenek a egyszerű szövegű konverzióid örökké ves
 - [Dokumentum mentése TXT‑ként – Gyors útmutató a Word matematika exportálásához](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

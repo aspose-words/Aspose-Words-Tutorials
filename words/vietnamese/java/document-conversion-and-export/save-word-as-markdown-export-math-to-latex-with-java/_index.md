@@ -50,10 +50,6 @@ title: Lưu Word dưới dạng Markdown – Xuất công thức sang LaTeX bằ
 url: /vi/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word thành markdown – Xuất công thức toán học sang LaTeX với Java
 
 Bạn đã bao giờ cần **save word as markdown** nhưng lo lắng các công thức của mình sẽ biến thành một mớ hỗn độn? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn **how to export math** từ tệp `.docx` trực tiếp sang LaTeX trong khi phần còn lại của tài liệu trở thành Markdown sạch sẽ.
@@ -213,8 +209,3 @@ Có câu hỏi hoặc công thức khó khăn nào không hiển thị như mong
 - [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Chuyển docx sang markdown – Xuất Công thức Toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Cách Chuyển Word sang PDF Sử dụng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

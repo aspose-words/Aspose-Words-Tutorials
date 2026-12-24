@@ -24,10 +24,6 @@ title: Αποθήκευση DOCX ως TXT – Εξαγωγή εξισώσεων 
 url: /el/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση DOCX ως TXT – Εξαγωγή Εξισώσεων Word σε LaTeX
 
 Έχετε ποτέ χρειαστεί να **save docx as txt** αλλά ανησυχείτε ότι οι εντυπωσιακές εξισώσεις σας θα εξαφανιστούν; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να εξάγουν απλό κείμενο από ένα αρχείο Word και χρειάζονται ακόμη τα μαθηματικά σε μορφή που καταλαβαίνουν τα επόμενα εργαλεία.  
@@ -212,8 +208,3 @@ foreach (OfficeMath math in doc.GetChildNodes(NodeType.OfficeMath, true))
 Τώρα έχετε μια συλλογή από αποσπάσματα `.tex` έτοιμα για ενσωμάτωση σε ένα μεγαλύτερο έγγραφο LaTeX.
 
 ## Πλήρες Παράδειγμα Από‑Αρχή‑Μέχρι‑Τέλος (Χωρίς Ελλείψεις)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

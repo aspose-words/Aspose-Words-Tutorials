@@ -22,10 +22,6 @@ title: สร้างเอกสาร PDF ด้วยรูปสี่เ�
 url: /th/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF พร้อมรูปสี่เหลี่ยม – คู่มือเต็ม C# 
 
 เคยต้องการ **สร้างเอกสาร PDF** ที่มีรูปแบบที่กำหนดเองหรือไม่ แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหน? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเครื่องมือสร้างรายงานหรือโบรชัวร์การตลาด การที่สามารถวาดสี่เหลี่ยมโดยโปรแกรม ตั้งค่าสีเติม ปรับขนาด และแม้แต่ปรับความโปร่งใส จะทำให้ PDF ของคุณดูเป็นมืออาชีพมากขึ้น
@@ -221,8 +217,3 @@ A: เพียงทำซ้ำขั้นตอน 2‑4 สำหรับ�
 หากคุณพบว่าคู่มือนี้มีประโยชน์ ให้กดดาวบน GitHub, แชร์ให้เพื่อนร่วมทีม, หรือแสดงความคิดเห็นพร้อมตัวอย่างของคุณเอง ขอให้เขียนโค้ดอย่างสนุก!
 
 ![สร้างเอกสาร pdf ด้วยรูปสี่เหลี่ยมตัวอย่าง](/images/rectangle-shadow.png "ภาพหน้าจอแสดง PDF ที่สร้างขึ้นพร้อมสี่เหลี่ยมสีเหลืองและเงานอกสีเทา")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

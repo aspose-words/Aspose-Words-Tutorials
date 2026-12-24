@@ -32,10 +32,6 @@ title: Como salvar um documento com um retângulo sombreado – Guia completo de
 url: /pt/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar um Documento com um Retângulo com Sombra – Guia Completo em Python
 
 Já se perguntou **como salvar um documento** que contém um retângulo elegantemente sombreado? Talvez você esteja criando um gerador de relatórios e precise daquele toque visual extra—​você não está sozinho. Neste tutorial vamos percorrer **como adicionar sombra** a uma forma, **como criar um retângulo**, **como aplicar a sombra**, e finalmente **como definir opacidade** antes de realmente **salvar o documento**.
@@ -209,8 +205,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

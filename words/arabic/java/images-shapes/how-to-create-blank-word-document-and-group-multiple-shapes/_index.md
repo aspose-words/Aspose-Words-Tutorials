@@ -34,10 +34,6 @@ title: كيفية إنشاء مستند Word فارغ وتجميع أشكال م
 url: /ar/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word فارغ وتجميع أشكال متعددة
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** برمجيًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية إدراج شكل مجموعة، ثم **إضافة مستطيل** إلى تلك المجموعة، مع تغطية سير العمل الكامل من مستند فارغ إلى رسم مجمع.
@@ -157,8 +153,3 @@ class Program
 
 - [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

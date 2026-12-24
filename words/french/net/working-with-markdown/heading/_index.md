@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titre
 
 ## Introduction
@@ -99,14 +93,3 @@ Oui, Aspose.Words pour .NET est optimisé pour les performances et peut gérer e
 ### Où puis-je trouver plus de documentation et d’assistance ?
 
 Pour une documentation détaillée, visitez [ici](https://reference.aspose.com/words/net/)Pour obtenir de l'aide, consultez leur [forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

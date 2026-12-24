@@ -72,10 +72,6 @@ title: Mengelompokkan Bentuk di Word dengan Aspose.Words – Panduan Lengkap C#
 url: /id/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelompokkan Bentuk di Word – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **mengelompokkan bentuk di Word** tanpa harus bermain‑main dengan UI? Anda tidak sendirian. Baik Anda membuat kontrak, selebaran, atau diagram secara programatik, kemampuan untuk **menambahkan bentuk persegi panjang**, **mendefinisikan bentuk elips**, dan kemudian **mengelompokkan bentuk di Word** dapat menghemat berjam‑jam pekerjaan manual.
@@ -315,8 +311,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

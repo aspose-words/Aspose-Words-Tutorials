@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить папки шрифтов
 
 ## Введение
@@ -111,14 +105,3 @@ Aspose.Words поддерживает широкий спектр формато
 ### Как получить временную лицензию для Aspose.Words?
 
 Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) с сайта Aspose, чтобы опробовать все функции Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

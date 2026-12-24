@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formatação de linhas de tabela
 
 ## Introdução
@@ -118,15 +112,3 @@ Sim, você pode mesclar células usando o `CellFormat.HorizontalMerge` e `CellFo
 
 ### Existe uma maneira de estilizar a tabela com estilos predefinidos?
 Sim, o Aspose.Words para .NET permite que você aplique estilos de tabela predefinidos usando o `Table.Style` propriedade.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

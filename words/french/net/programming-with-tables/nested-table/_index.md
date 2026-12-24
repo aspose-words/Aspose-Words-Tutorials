@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableau imbriqué
 
 ## Introduction
@@ -147,14 +141,3 @@ Aspose.Words pour .NET est compatible avec une large gamme de formats de documen
 ### Comment puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

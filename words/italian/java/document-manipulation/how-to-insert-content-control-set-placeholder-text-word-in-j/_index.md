@@ -33,10 +33,6 @@ title: Come inserire un controllo di contenuto, impostare il testo segnaposto in
 url: /it/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire un controllo contenuto, impostare la parola di testo segnaposto in Java
 
 Se hai bisogno di **come inserire un controllo contenuto** in un file Word, questo tutorial ti mostra una soluzione completa, pronta all'uso. Imparerai come aggiungere uno StructuredDocumentTag modificabile, assegnargli un titolo significativo e **impostare la parola di testo segnaposto** che appare quando il tag è vuoto.
@@ -185,8 +181,6 @@ Il segnaposto “Enter text here” appare in grigio chiaro. Cliccando all'inter
 
 ## Riepilogo della soluzione completa
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -194,8 +188,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка формы горизонтального правила в документ Word с помощью Aspose.Words
 В этом учебнике вы узнаете, как программно вставить форму горизонтального правила в документ Word с помощью Aspose.Words for .NET. С помощью классов Document и DocumentBuilder мы создаём новый документ, добавляем абзац текста и затем размещаем форму горизонтальной линии в нужном месте. Горизонтальное правило служит визуальным разделителем, который может быть полезен для разрывов разделов или визуального акцента.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Абсолютно; правило сохраняется как форма �
 
 **Q: Что произойдёт, если папка `dataDir` не существует перед вызовом `doc.Save(...)`?**  
 A: `doc.Save` выбросит `DirectoryNotFoundException`; убедитесь, что целевая директория существует, или создайте её программно перед сохранением.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

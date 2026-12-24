@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange språkinställning på fältnivå
 
 ## Introduktion
@@ -108,14 +102,3 @@ Du hittar listan över språk-ID:n i Microsofts dokumentation eller i Aspose.Wor
 ### Hur uppdaterar jag Aspose.Words-biblioteket till den senaste versionen?
 
 Du kan ladda ner den senaste versionen av Aspose.Words för .NET från [nedladdningssida](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

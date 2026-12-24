@@ -66,10 +66,6 @@ title: C# के साथ docx को markdown में बदलें – �
 url: /hi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ docx को markdown में बदलें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **docx को markdown में कैसे बदलें** बिना सिर खुजलाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे static‑site generators, documentation pipelines, या quick‑look previews—आपको एक Word फ़ाइल को साफ़ Markdown में बदलना होगा जबकि हर चित्र को उसकी सही जगह पर रखना होगा।
@@ -265,8 +261,3 @@ class Program
 
 - [docx को markdown के रूप में सहेजें – इमेज एक्सट्रैक्शन के साथ पूर्ण C# गाइड](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [docx को markdown में बदलें – चरण‑दर‑चरण C# गाइड](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

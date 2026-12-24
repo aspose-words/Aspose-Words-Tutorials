@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenzellenformatierung festlegen
 
 ## Einführung
@@ -132,14 +126,3 @@ Ja, Sie können die Textausrichtung ändern, indem Sie `ParagraphFormat` Eigentu
 
 ### Gibt es eine Möglichkeit, den Tabellenzellen Rahmen hinzuzufügen?
 Ja, Sie können den Tabellenzellen Rahmen hinzufügen, indem Sie die `Borders` Eigentum der `CellFormat` Klasse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

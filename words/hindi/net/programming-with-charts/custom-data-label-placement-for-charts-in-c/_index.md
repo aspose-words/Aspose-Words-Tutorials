@@ -37,10 +37,6 @@ title: C# में चार्ट्स के लिए कस्टम ड�
 url: /hi/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में चार्ट्स के लिए कस्टम डेटा‑लेबल प्लेसमेंट
 
 **Custom Data‑Label Placement for Charts** आपको Word दस्तावेज़ के भीतर चार्ट पर प्रत्येक लेबल के सटीक स्थान को नियंत्रित करने की सुविधा देता है। इस ट्यूटोरियल में आप सीखेंगे कि कैसे C# और Aspose.Words चार्ट API का उपयोग करके प्रत्येक स्लाइस पर सभी डेटा लेबल को केंद्रित किया जाए।
@@ -218,8 +214,3 @@ class Program
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

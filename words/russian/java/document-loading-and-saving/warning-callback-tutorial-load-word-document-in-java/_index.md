@@ -23,10 +23,6 @@ title: Учебник по callback‑предупреждениям – заг�
 url: /ru/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial по обработке предупреждений – загрузка Word‑документа в Java
 
 Когда‑то пытались загрузить **.docx** файл в Java и получали загадочное предупреждение о недостающих шрифтах? Вы не одиноки. В этом **tutorial по обработке предупреждений** мы пройдём полный, готовый к запуску пример, который не только загружает Word‑документ, но и перехватывает предупреждения о замене шрифтов, чтобы вы могли реагировать на них программно.
@@ -244,8 +240,3 @@ public class WordLoader {
 ### Есть вопросы?
 
 Оставляйте комментарий ниже или пишите мне на GitHub. Счастливого кодинга, и пусть ваши документы всегда отображаются с ожидаемыми шрифтами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: สร้างเอกสาร Word ใหม่และแทรก�
 url: /th/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word ใหม่และแทรกคอนเทนท์คอนโทรลใน C#
 
 หากคุณต้องการ **สร้างเอกสาร Word ใหม่** อย่างโปรแกรมเมติก คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Words for .NET คุณจะได้เรียนรู้การ **แทรกคอนเทนท์คอนโทรล**, กำหนด **ข้อความตัวแทน**, และสุดท้าย **บันทึกเอกสาร Word ด้วย C#** โค้ดที่คุณสามารถคัดลอกไปใช้ในโปรเจกต์ของคุณ
@@ -229,8 +225,3 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [แทรกฟิลด์ฟอร์มข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

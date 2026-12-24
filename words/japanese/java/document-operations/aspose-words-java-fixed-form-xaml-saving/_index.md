@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 固定形式の XAML ドキュメントを保存するための Aspose.Words Java の習得
 
 ## 導入
@@ -228,13 +221,3 @@ try {
 
 **3. ライセンスなしで Aspose.Words for Java を使用できますか?**
 はい、ただし、書類に透かしを入れるなどの制限があります。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 必要であれば。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

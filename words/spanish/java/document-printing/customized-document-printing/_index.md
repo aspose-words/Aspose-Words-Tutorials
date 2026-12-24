@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión de documentos personalizados
-
 
 ## Introducción
 
@@ -93,14 +86,3 @@ Si tiene problemas con la impresión de documentos, consulte la documentación d
 ### ¿Hay una versión de prueba de Aspose.Words para Java disponible?
 
 Sí, puedes acceder a una versión de prueba de Aspose.Words para Java desde su sitio web.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

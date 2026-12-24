@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Txtloadoptions
 
 تشرح لك دروس Aspose.Words لـ .NET مختلف ميزات وجوانب معالجة النصوص باستخدام Aspose.Words، وهي مكتبة فعّالة لمعالجة مستندات Word. يوضح لك درس "معالجة النصوص باستخدام TxtLoadOptions" كيفية تحميل الملفات النصية ومعالجتها في Aspose.Words. ستتعلم كيفية تحديد خيارات التحميل، واستخراج النص من ملف نصي وإدراجه في مستند Word، بالإضافة إلى عمليات معالجة نصوص أخرى.
@@ -27,14 +21,3 @@
 | [اكتشاف الترقيم باستخدام المسافات البيضاء](./detect-numbering-with-whitespaces/) |اكتشف كيفية استخدام Aspose.Words لـ .NET لاكتشاف الترقيم بالمسافات البيضاء في المستندات النصية العادية والتأكد من التعرف على القوائم الخاصة بك بشكل صحيح. |
 | [خيارات التعامل مع المسافات](./handle-spaces-options/) تعلّم كيفية التعامل مع المسافات البادئة واللاحقة في المستندات النصية باستخدام Aspose.Words لـ .NET. يوفر هذا البرنامج التعليمي دليلاً لتحسين تنسيق النص.
 | [اتجاه نص المستند](./document-text-direction/) تعلّم كيفية ضبط اتجاه النص في مستند Word باستخدام Aspose.Words لـ .NET من خلال هذا الدليل المفصل. مثالي للتعامل مع اللغات التي تُكتب من اليمين إلى اليسار.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

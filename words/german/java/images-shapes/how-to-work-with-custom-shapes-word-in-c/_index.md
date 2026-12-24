@@ -54,10 +54,6 @@ title: Wie man mit benutzerdefinierten Formen in Word in C# arbeitet
 url: /de/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierte Shapes in Word mit C# verwendet
 
 Wenn Sie mit benutzerdefinierten Shapes in einer .docx‑Datei arbeiten müssen, zeigt Ihnen dieser Leitfaden den gesamten Prozess. Sie lernen, wie man ein Rechteck‑Shape einfügt, mehrere Shapes gruppiert und ein Word‑Shape mit Aspose.Words für .NET ausblendet.
@@ -274,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Shape einfügt und mehrere Shapes mit Aspose.Words DocumentBuilder in C# gruppiert](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Rechteck‑Shape erstellen und mehrere Shapes in C# gruppieren](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Wie man Shapes in Word mit C# und Aspose.Words gruppiert](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

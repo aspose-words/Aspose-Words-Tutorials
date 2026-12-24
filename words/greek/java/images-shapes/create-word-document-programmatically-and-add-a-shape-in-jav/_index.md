@@ -36,10 +36,6 @@ title: Δημιουργία εγγράφου Word προγραμματιστικ
 url: /el/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word προγραμματιστικά και προσθήκη σχήματος σε Java
 
 Αν χρειάζεστε να **create Word document programmatically**, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε, να προσθέσετε ένα σχήμα και στη συνέχεια να κρύψετε το αντικείμενο στο Word. Είτε δημιουργείτε έναν γεννήτρια αναφορών είτε ένα αυτοματοποιημένο σύστημα συμβάσεων, θα λάβετε μια πλήρη, έτοιμη‑για‑εκτέλεση λύση σε λίγα μόνο λεπτά.
@@ -210,8 +206,3 @@ Document created successfully.
 - [Πώς να δημιουργήσετε κενό έγγραφο Word με Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

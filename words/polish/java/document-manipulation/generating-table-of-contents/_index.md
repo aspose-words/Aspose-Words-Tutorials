@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie spisu treści w Aspose.Words dla Java
-
 
 ## Wprowadzenie do generowania spisu treści w Aspose.Words dla Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Teraz masz w swoim dokumencie dostosowany spis treści z dostosowanymi tabulatorami do wyrównania numerów stron.
 
-
 ## Wniosek
 
 W tym samouczku sprawdziliśmy, jak wygenerować spis treści (TOC) za pomocą Aspose.Words for Java, potężnej biblioteki do pracy z dokumentami Word. Dobrze ustrukturyzowany spis treści jest niezbędny do organizowania i nawigacji po długich dokumentach, a Aspose.Words zapewnia narzędzia do łatwego tworzenia i dostosowywania spisów treści.
@@ -108,14 +100,3 @@ Aby dodać więcej poziomów do spisu treści, możesz zmodyfikować pole spisu 
 ### Czy mogę zmienić położenie tabulatorów dla konkretnych wpisów spisu treści?
 
 Tak, jak pokazano w przykładzie kodu powyżej, można zmienić położenie tabulatorów dla konkretnych wpisów spisu treści, przechodząc przez akapity i odpowiednio modyfikując położenia tabulatorów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

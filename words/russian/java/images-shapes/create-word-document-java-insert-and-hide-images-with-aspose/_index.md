@@ -70,10 +70,6 @@ title: Создание Word‑документа на Java – вставка �
 url: /ru/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word документа Java – Вставка и скрытие изображений с Aspose.Words
 
 Задумывались ли вы когда‑нибудь, как **create Word document java** проекты, которым нужно внедрить логотип, но оставить его невидимым для читателя? Вы не одиноки. Независимо от того, генерируете ли вы контракты, отчёты или письма с слиянием почты, возможность **insert image into docx** и затем **hide image in word** может стать настоящим спасением.
@@ -282,8 +278,3 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 - [Создать Word Document Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Полное руководство по обработке Word документов](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

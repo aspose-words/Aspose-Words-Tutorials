@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posisi Meja Mengambang
 
 ## Perkenalan
@@ -120,14 +114,3 @@ Ya, Aspose.Words mendukung posisi relatif untuk perataan horizontal dan vertikal
 ### Apakah Aspose.Words mendukung tabel mengambang di berbagai bagian dokumen?
 
 Ya, Anda dapat memposisikan tabel mengambang di bagian berbeda dengan mengakses bagian tertentu dan tabelnya dalam dokumen Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

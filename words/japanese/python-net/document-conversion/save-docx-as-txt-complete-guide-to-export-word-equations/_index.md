@@ -39,10 +39,6 @@ title: docx を txt に保存 – Word の数式をエクスポートする完�
 url: /ja/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Word 方程式エクスポート 完全ガイド
 
 Ever wondered how to **save docx as txt** while keeping those pesky math formulas intact? You're not the only one. Many developers hit a wall when they need plain‑text output but still want the equations rendered in a usable format.  
@@ -251,8 +247,3 @@ Got questions about edge cases or need help integrating this into a larger pipel
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [DOCX をプレーンテキストに変換する完全 C# ガイド – Save Document as TXT](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

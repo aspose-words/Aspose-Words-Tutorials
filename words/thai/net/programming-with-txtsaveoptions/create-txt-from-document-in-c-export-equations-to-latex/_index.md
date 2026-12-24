@@ -43,10 +43,6 @@ title: สร้างไฟล์ txt จากเอกสารใน C# – 
 url: /th/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง txt จากเอกสารใน C# – ส่งออกสมการเป็น LaTeX
 
 เคยสงสัยไหมว่าจะแบบ **create txt from document** อย่างไรโดยไม่สูญเสียสมการที่คุณพิมพ์หลายชั่วโมง? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการรายงานคุณต้องการเวอร์ชันข้อความธรรมดาของไฟล์ Word แต่ยังต้องการให้สมการแสดงเป็น LaTeX เพื่อให้เครื่องมือต่อไปสามารถประมวลผลได้  
@@ -262,8 +258,3 @@ Found 3 equation(s).
 - [บันทึกเอกสารเป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบวงจรเพื่อแปลง DOCX เป็น Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

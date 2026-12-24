@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Échapper à l'URI dans un document PDF
 
 ## Introduction
@@ -107,15 +101,3 @@ Vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Words pour .NET ?
 
 Vous pouvez trouver la documentation détaillée [ici](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجاهل النص داخل مراجعات الإدراج
 
 ## مقدمة
@@ -101,14 +95,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### هل يوجد منتدى مجتمعي لمناقشة الاستعلامات المتعلقة بـ Aspose.Words لـ .NET؟
 نعم يمكنك زيارة [منتدى Aspose.Words](https://forum.aspose.com/c/words/8) لدعم المجتمع والمناقشات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

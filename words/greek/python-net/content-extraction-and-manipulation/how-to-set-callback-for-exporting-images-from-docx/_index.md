@@ -45,10 +45,6 @@ title: Πώς να ορίσετε την κλήση επιστροφής για 
 url: /el/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε Callback για την Εξαγωγή Εικόνων από DOCX
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε callback** ώστε να μπορείτε **να εξάγετε εικόνες από DOCX** κατά τη μετατροπή του σε Markdown; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η προεπιλεγμένη μετατροπή αποθηκεύει όλες τις εικόνες σε έναν γενικό φάκελο ή, χειρότερα, χάνει εντελώς τα γραφικά SVG.  
@@ -254,9 +250,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

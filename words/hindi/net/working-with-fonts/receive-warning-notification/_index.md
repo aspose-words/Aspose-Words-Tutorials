@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेतावनी अधिसूचना प्राप्त करें
 
 ## परिचय
@@ -119,14 +113,3 @@ doc.Save(dataDir + "WorkingWithFonts.ReceiveWarningNotification.pdf");
 ### प्रश्न 5: क्या Aspose.Words के लिए अस्थायी लाइसेंस प्राप्त करना संभव है?
 
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: save office math latex – Exporteer Word‑vergelijkingen naar LaTeX in 
 url: /nl/net/programming-with-officemath/save-office-math-latex-export-word-equations-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save office math latex – Exporteer Word‑vergelijkingen naar LaTeX met Aspose.Words
 
 Heb je ooit **save office math latex** nodig gehad uit een `.docx`‑bestand maar wist je niet waar te beginnen? Je bent niet de enige, en het goede nieuws is dat de oplossing vrij eenvoudig is. In deze gids lopen we de exacte stappen door om Word‑vergelijkingen latex (en zelfs MathML) te exporteren met Aspose.Words voor .NET, terwijl we je laten zien hoe je **save word plain text** naast de wiskunde kunt opslaan.
@@ -215,8 +211,3 @@ class Program
 
 - **Prestatiezorgen voor enorme documenten?**  
   De bibliotheek streamt de output, zodat het geheugenverbruik bescheiden blijft. Echter
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst šifrovaný PDF
 
 ## Zavedení
@@ -117,15 +111,3 @@ Bohužel bez správného hesla nelze PDF soubor dešifrovat. Vždy si uchovávej
 
 ### Jak získám bezplatnou zkušební verzi Aspose.Words pro .NET?
 Zkušební verzi zdarma si můžete stáhnout z [zde](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

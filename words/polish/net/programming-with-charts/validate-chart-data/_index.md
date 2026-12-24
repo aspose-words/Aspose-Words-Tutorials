@@ -81,23 +81,11 @@ og_description: Przewodnik krok po kroku, jak dodać wykres słupkowy, sprawdzi�
 og_image_alt: Poradnik pokazujący, jak zweryfikować serie wykresu i punkty danych w dokumencie Word przy użyciu Aspose.Words dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja serii wykresu i punktów danych w dokumencie Word przy użyciu Aspose.Words dla .NET
 W tym tutorialu dowiesz się, jak wygenerować dokument Word zawierający wykres słupkowy, programowo dodać pożądane serie danych oraz zweryfikować, że wykres posiada oczekiwaną liczbę serii i punktów danych przed zapisaniem. Dzięki temu Twoje wygenerowane wykresy będą kompletne i dokładne.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -140,12 +128,3 @@ A: Zastąp stałą `requiredPointsPerSeries` kontrolą per‑seria (np. przechow
 
 **Q: Jeśli wczytam dokument, który już zawiera wykres z wstępnie wypełnionymi seriami, czy nadal muszę je usuwać?**  
 A: Tylko jeśli istniejące serie spowodują, że `chartObj.Series.Count` przekroczy oczekiwany `requiredSeriesCount`; w przeciwnym razie możesz je pozostawić i dostosować `requiredSeriesCount` do rzeczywistej liczby serii, które chcesz zweryfikować.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Lưu tài liệu dưới dạng PDF với Aspose.Words Java – Hướng 
 url: /vi/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF với Aspose.Words Java – Hướng dẫn đầy đủ về khả năng truy cập
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save document as PDF** mà vẫn giữ được khả năng truy cập cho các trình đọc màn hình chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần *convert docx to pdf* và vẫn đáp ứng tiêu chuẩn PDF/UA‑2, đặc biệt khi nguồn tài liệu chứa các đường kẻ ngang phải được gắn thẻ đúng cách. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để **save document as PDF** bằng Aspose.Words cho Java, tự động **add accessibility to PDF**, và đảm bảo mọi đường kẻ ngang đều **tagged** như một artifact.
@@ -274,8 +270,3 @@ Có câu hỏi về tuân thủ PDF/UA, giấy phép, hoặc cách xử lý các
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

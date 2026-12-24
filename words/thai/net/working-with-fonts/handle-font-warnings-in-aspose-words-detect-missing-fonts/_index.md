@@ -19,10 +19,6 @@ title: จัดการคำเตือนฟอนต์ใน Aspose.Words
 url: /th/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการคำเตือนฟอนต์ใน Aspose.Words – ตรวจจับฟอนต์ที่หายไป
 
 เคยต้อง **จัดการคำเตือนฟอนต์** ขณะโหลดเอกสาร Word แล้วสงสัยว่าทำไมข้อความบางส่วนดูแปลกหรือไม่? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปจะทำให้เกิดคำเตือนการแทนที่ซึ่งอาจทำให้รูปแบบการแสดงผลเสียหายโดยไม่รู้สึก และหากคุณไม่ **ตรวจจับฟอนต์ที่หายไป** คุณจะไม่มีทางรู้ว่าอะไรผิดพลาด
@@ -211,8 +207,3 @@ class Program
 ---
 
 *ขอให้สนุกกับการเขียนโค้ด! หากคุณเจอปัญหาใด ๆ ขณะพยายาม **ตรวจจับฟอนต์ที่หายไป**, ฝากคอมเมนต์ไว้ด้านล่างได้เลย. ฉันยินดีช่วยแก้ไขปัญหา*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

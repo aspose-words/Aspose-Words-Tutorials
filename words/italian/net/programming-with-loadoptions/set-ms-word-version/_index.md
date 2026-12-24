@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la versione di Ms Word
 
 ## Introduzione
@@ -94,15 +88,3 @@ Sì, Aspose.Words è una libreria completa che consente di manipolare quasi tutt
 
 ### Dove posso trovare altri esempi e documentazione?
 Dai un'occhiata al [documentazione](https://reference.aspose.com/words/net/) per ulteriori esempi e informazioni dettagliate.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

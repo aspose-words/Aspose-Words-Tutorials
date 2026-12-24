@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Területdiagram beszúrása Word dokumentumba 
 
 Az Aspose.Words for .NET segítségével könnyedén adhat hozzá dinamikus és vizuálisan vonzó diagramokat a Word-dokumentumokhoz. Ez az oktatóanyag bemutatja, hogyan szúrhat be programozottan egy területdiagramot egy Word-dokumentumba. A mellékelt lépésenkénti útmutató magában foglalja a dokumentum inicializálását, a területdiagram beszúrását, az adatsorok hozzáadását egyéni adatpontokkal és a végleges dokumentum mentését. Tökéletes azoknak a fejlesztőknek, akik diagramkészítési lehetőségekkel szeretnék fejleszteni dokumentumautomatizálási munkafolyamataikat.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 A példa követéséhez győződjön meg arról, hogy telepítve van az Aspose.Words for .NET. Így kezdheti el:  
@@ -50,12 +38,3 @@ A példa követéséhez győződjön meg arról, hogy telepítve van az Aspose.W
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

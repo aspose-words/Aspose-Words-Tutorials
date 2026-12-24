@@ -52,10 +52,6 @@ title: docx'i markdown'a dönüştür – Tam Aspose.Words Rehberi
 url: /tr/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown'a dönüştür – Tam Aspose.Words Rehberi
 
 Hiç **docx'i markdown'a dönüştür**ürken görüntü kalitesini kaybetmek istemediniz mi? Tek başınıza değilsiniz. İster bir bilgi tabanını taşıyor olun, ister raporları dışa aktarıyor olun, bir Word dosyasından temiz markdown elde etmek yaygın bir sorun. İyi haber? Birkaç satır Python ve Aspose.Words ile **Word'ü markdown olarak kaydedebilir** ve hatta görüntü DPI'sını kontrol edebilirsiniz—evet, gömülü resimler için **görüntü çözünürlüğünü 300 dpi olarak ayarlayabilirsiniz**.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

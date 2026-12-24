@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Âncora vertical
 
 ## Introdução
@@ -111,14 +105,3 @@ Com certeza! Basta usar `TextBoxAnchor.Center` para centralizar o texto vertical
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Confira o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/) para mais detalhes e guias.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

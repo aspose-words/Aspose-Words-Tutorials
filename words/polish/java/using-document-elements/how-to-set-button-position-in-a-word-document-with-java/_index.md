@@ -79,10 +79,6 @@ title: Jak ustawić pozycję przycisku w dokumencie Word w Javie
 url: /pl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić pozycję przycisku w dokumencie Word przy użyciu Javy
 
 Jeśli potrzebujesz **ustawić pozycję przycisku** w pliku Word, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy tworzysz szablon wymagający interakcji użytkownika, czy automatyzujesz formularz, dowiesz się dokładnie **jak wstawić przycisk** przy użyciu Aspose.Words for Java i kontrolować jego położenie.
@@ -287,17 +283,10 @@ Teraz wiesz, jak **ustawić pozycję przycisku** w dokumencie Word przy użyciu 
 
 Miłego kodowania i udanej automatyzacji dokumentów Word przy użyciu Javy!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

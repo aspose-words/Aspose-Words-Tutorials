@@ -58,10 +58,6 @@ title: Boş Word belgesi oluştur ve düz metin denetimi ekle
 url: /tr/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve düz metin denetimi ekleyin
 
 Programatik olarak **boş Word belgesi oluşturmanız** gerektiğinde, bu kılavuz C# ile bunu nasıl yapacağınızı gösterir. **Düz metin denetimi eklemeyi**, **yer tutucu metin ayarlamayı**, **yer tutucu ad eklemeyi** ve sonunda **belgeyi docx olarak kaydetmeyi** öğreneceksiniz. Adımlar tamamen bağımsızdır, böylece kodu herhangi bir .NET projesine kopyalayıp hemen çalıştırabilirsiniz.
@@ -233,14 +229,8 @@ Diğer denetim tipleriyle denemeler yapın, birden fazla yer tutucu birleştirin
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan örnekler içerir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar sunar.
 
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Converter DOCX para PDF – Gerar PDF Acessível (PDF/UA)
 url: /pt/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter DOCX para PDF – Gerar PDF Acessível (PDF/UA)
 
 Já precisou **converter DOCX para PDF** e ainda atender a padrões de acessibilidade? Você não está sozinho. Muitos desenvolvedores se deparam com a dificuldade de que um PDF simples não basta para usuários que dependem de leitores de tela.  
@@ -215,8 +211,3 @@ Agora você pode integrar este trecho em fluxos de trabalho maiores — processa
 - Adicionar assinaturas digitais com `PdfSignatureOptions`.  
 - Mesclar vários arquivos DOCX em um único documento PDF/UA.  
 - Automatizar a etapa de validação usando `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

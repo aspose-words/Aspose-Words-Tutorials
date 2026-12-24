@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj brudne pola w dokumencie Word
-
 
 ## Wstęp
 
@@ -101,15 +94,3 @@ Tak, Aspose.Words to potężna biblioteka, która upraszcza proces programistycz
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Words?
 Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać szczegółowe wskazówki i przykłady.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

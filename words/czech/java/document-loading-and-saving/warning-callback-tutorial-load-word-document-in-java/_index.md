@@ -21,10 +21,6 @@ title: Návod na varování callback – Načíst Word dokument v Javě
 url: /cs/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial varování zpětného volání – Načtení Word dokumentu v Javě
 
 Už jste někdy zkusili načíst **.docx** soubor v Javě a místo toho se vám zobrazil záhadný varovný hláška o chybějících fontech? Nejste v tom sami. V tomto **tutorialu varování zpětného volání** vás provedeme kompletním, připraveným příkladem, který nejen načte Word dokument, ale také zachytí varování o substituci fontů, abyste na ně mohli programově reagovat.
@@ -242,8 +238,3 @@ Vyzkoušejte tyto nápady a rychle zjistíte, jak mocná může být dobře umí
 ### Máte otázky?
 
 Neváhejte zanechat komentář níže nebo mě kontaktovat na GitHubu. Šťastné kódování a ať se vaše dokumenty vždy vykreslují s fonty, které očekáváte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

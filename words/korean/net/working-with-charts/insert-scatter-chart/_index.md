@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 단어 분산형 차트 만들기
 
 Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 만들고 조작하는 것을 간소화합니다. 이 예제는 Word 문서에 분산형 차트를 삽입하는 방법을 보여줍니다. 문서를 초기화하여 `DocumentBuilder` 콘텐츠 생성 및 차트 데이터 프로그래밍 삽입을 위해 전문가급 분산형 차트를 문서에 효율적으로 추가할 수 있습니다. Aspose.Words는 직관적인 API를 통해 .NET 개발자의 문서 자동화를 간소화하여 시간과 노력을 절약해 줍니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 이 예제를 실행하려면 다음 단계를 따르세요.  
 
@@ -49,12 +37,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 만들고 �
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

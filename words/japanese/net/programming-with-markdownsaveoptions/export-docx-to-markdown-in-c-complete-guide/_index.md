@@ -21,10 +21,6 @@ title: C#でdocxをMarkdownにエクスポートする完全ガイド
 url: /ja/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で docx を markdown にエクスポート – 完全ガイド
 
 Word の書式を失わずに **docx を markdown にエクスポート** したいことはありませんか？ 同じ悩みを抱えている開発者は多いです。*Word を markdown に変換*しようとすると、組み込みツールが重要な空白を削除したり、テーブルを崩したりして壁にぶつかります。
@@ -224,8 +220,3 @@ foreach (var file in docxFiles)
 ---
 
 ![docx を markdown にエクスポートするイラスト](https://example.com/placeholder.png "docx を markdown にエクスポートする例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

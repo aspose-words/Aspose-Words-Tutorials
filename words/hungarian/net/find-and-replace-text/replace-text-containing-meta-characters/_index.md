@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szócsere metakaraktereket tartalmazó szöveggel
 
 ## Bevezetés
@@ -131,14 +125,3 @@ Igen, testreszabhatja a betűtípusokat és más formázási beállításokat a 
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 Meglátogathatod a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) további részletekért és példákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

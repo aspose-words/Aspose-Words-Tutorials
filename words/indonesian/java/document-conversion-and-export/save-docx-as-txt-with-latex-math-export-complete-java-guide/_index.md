@@ -57,10 +57,6 @@ title: Simpan docx sebagai txt dengan Ekspor Matematika LaTeX – Panduan Java L
 url: /id/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt dengan Ekspor Matematika LaTeX – Panduan Java Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyimpan docx sebagai txt** sambil mempertahankan persamaan yang mengganggu itu? Anda tidak sendirian. Banyak pengembang menemui kendala ketika file Word berisi objek Office Math dan ekspor teks biasa hanya menghasilkan karakter tak terbaca.  
@@ -228,13 +224,7 @@ Ada pertanyaan lebih lanjut tentang mengonversi persamaan Word ke LaTeX atau men
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

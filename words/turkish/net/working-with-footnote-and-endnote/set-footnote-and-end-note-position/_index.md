@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dipnot ve Sonnot Pozisyonunu Ayarla
 
 ## giriiş
@@ -102,14 +96,3 @@ Evet, ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Words for .NET için daha detaylı dokümanları nerede bulabilirim?
 
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

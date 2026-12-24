@@ -11,12 +11,6 @@ url: /zh-hant/java/content-management/aspose-words-java-document-manipulation-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定頁面背景顏色（使用 Aspose.Words for Java）
 
 在本教學中，您將了解 **如何設定頁面背景顏色**，使用 Aspose.Words for Java，並探索相關任務，例如 **變更 Word 文件的頁面顏色**、**合併文件節**、**建立文件背景圖像**，以及 **從文件匯入節**。完成後，您將擁有一套穩固、可投入生產環境的工作流程，以程式方式自訂 Word 檔案的外觀與結構。
@@ -275,11 +269,3 @@ A: 使用 `new Document("file.doc")` 載入文件，呼叫 `setPageColor`，再�
 **最後更新：** 2025-11-26  
 **測試於：** Aspose.Words for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

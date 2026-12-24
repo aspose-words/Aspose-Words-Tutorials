@@ -28,10 +28,6 @@ title: 如何在 Java 中插入内容控件并设置占位符文字
 url: /zh/java/document-manipulation/how-to-insert-content-control-set-placeholder-text-word-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入内容控件并设置占位符文本
 
 如果您需要在 Word 文件中 **how to insert content control**，本教程为您提供一个完整、可直接运行的解决方案。您将学习如何添加可编辑的 StructuredDocumentTag，给它一个有意义的标题，并 **set placeholder text word**，该文本在标签为空时显示。
@@ -180,8 +176,6 @@ Word 中的 *content control* 由 `StructuredDocumentTag`（SDT）表示。下�
 
 ## 完整解决方案回顾
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -189,8 +183,3 @@ Word 中的 *content control* 由 `StructuredDocumentTag`（SDT）表示。下�
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 - [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
 - [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

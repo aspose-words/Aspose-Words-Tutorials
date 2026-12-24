@@ -22,10 +22,6 @@ title: アクセシブルPDFを作成 – WordからPDFへのアクセシビリ�
 url: /ja/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセシブルな PDF を作成 – Word を PDF アクセシビリティに変換
 
 Word ファイルから **アクセシブルな PDF を作成** したいと思ったことはありませんか？でもどの設定が実際に効果があるのか分からない…という方は多いです。多くの開発者が `docx` を見て、生成された PDF がスクリーンリーダーのチェックに合格しない理由に悩んでいます。良いニュースは、C# の数行と適切な保存オプションさえあれば、**Word を PDF に変換**、**docx を PDF としてエクスポート**、そして **PDF にアクセシビリティを追加** という一連の流れをスムーズに実行できるということです。
@@ -176,8 +172,3 @@ A: はい、問題なく動作します。Aspose.Words は .NET Standard 2.0+ �
 
 **Q: バッチで多数のファイルを変換する必要がある場合は？**  
 A: ロジックを … にラップします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

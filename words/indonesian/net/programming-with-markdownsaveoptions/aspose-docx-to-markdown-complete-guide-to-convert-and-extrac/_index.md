@@ -49,10 +49,6 @@ title: Aspose docx ke markdown – Panduan Lengkap untuk Mengonversi dan Mengeks
 url: /id/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Panduan Lengkap untuk Mengonversi dan Mengekstrak Gambar
 
 Pernah bertanya-tanya bagaimana cara **aspose docx to markdown** tanpa kehilangan gambar yang disematkan? Anda bukan satu-satunya. Banyak pengembang mengalami kesulitan ketika mereka harus mengubah laporan Word menjadi file markdown yang ringan, terutama ketika laporan tersebut berisi diagram atau tangkapan layar. Dalam tutorial ini kami akan membahas solusi praktis, end‑to‑end yang **mengekstrak gambar dari docx**, menyimpan file markdown, dan menjelaskan mengapa setiap pengaturan penting.
@@ -270,9 +266,3 @@ Jika Anda mengalami kendala, jangan ragu meninggalkan komentar atau membuka isu 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

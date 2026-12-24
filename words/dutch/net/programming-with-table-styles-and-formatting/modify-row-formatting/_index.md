@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijopmaak wijzigen
 
 ## Invoering
@@ -121,14 +115,3 @@ Ja, u kunt een vaste hoogte instellen met behulp van de `HeightRule` eigenschap 
 
 ### Is het mogelijk om verschillende opmaak toe te passen op verschillende delen van het document?
 Absoluut! Aspose.Words voor .NET biedt uitgebreide ondersteuning voor het opmaken van afzonderlijke secties, alinea's en elementen in een document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

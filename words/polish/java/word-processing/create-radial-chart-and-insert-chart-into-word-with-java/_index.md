@@ -36,10 +36,6 @@ title: Utwórz wykres radialny i wstaw go do Worda przy użyciu Javy
 url: /pl/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres radialny i wstaw wykres do Worda przy użyciu Javy
 
 Jeśli potrzebujesz **create radial chart** w pliku Word przy użyciu Javy, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak **insert chart into Word**, ustawić wymiary wykresu i stworzyć **blank Word document** od podstaw.
@@ -236,8 +232,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Wstaw wykres obszarowy do dokumentu Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

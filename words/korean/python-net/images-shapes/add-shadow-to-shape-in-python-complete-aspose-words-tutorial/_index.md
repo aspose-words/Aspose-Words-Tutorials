@@ -52,10 +52,6 @@ title: Python에서 도형에 그림자 추가 – 완전한 Aspose.Words 튜토
 url: /ko/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 도형에 그림자 추가 – 완전한 Aspose.Words 튜토리얼
 
 Aspose.Words for Python으로 문서를 생성할 때 **도형에 그림자 추가** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 보고서 템플릿, 마케팅 전단지, 기술 다이어그램을 만들든, 은은한 그림자는 사각형을 돋보이게 하고 보다 전문적으로 보이게 합니다.  
@@ -224,8 +220,3 @@ Aspose.Words for Python에서 **도형에 그림자 추가**와 **도형 채우�
 
 - [Python에서 Aspose.Words 라이선스 설정](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Aspose.Words로 Word에 사각형 도형 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

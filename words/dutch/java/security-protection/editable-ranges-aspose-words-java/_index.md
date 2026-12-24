@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bewerkbare bereiken maken in alleen-lezen documenten met Aspose.Words voor Java
 
 Het creëren van bewerkbare bereiken in alleen-lezen documenten is een krachtige functie waarmee u gevoelige informatie kunt beschermen en tegelijkertijd specifieke gebruikers of groepen toestemming kunt geven om wijzigingen aan te brengen. Deze tutorial begeleidt u bij het implementeren en beheren van deze bewerkbare bereiken met Aspose.Words voor Java, waarbij het aanmaken, nesten, beperken van bewerkingsrechten en het afhandelen van uitzonderingen aan bod komen.
@@ -189,13 +182,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u bewerkbare bereiken in all
 - Steun: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Implementeer vandaag nog bewerkbare bereiken in uw documenten en stroomlijn het bewerkingsproces voor specifieke gebruikers of groepen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

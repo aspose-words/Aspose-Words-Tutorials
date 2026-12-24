@@ -24,10 +24,6 @@ title: Word에서 마크다운을 저장하는 방법 – 완전 가이드
 url: /ko/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Markdown 저장하기 – 완전 가이드
 
 Word 파일에서 **markdown을 직접 저장**하는 방법을 궁금해 본 적 있나요? 방정식이나 이미지가 사라지지 않으면서 말이죠. 당신만 그런 것이 아닙니다. 많은 개발자들이 풍부한 Word 콘텐츠를 가벼운 Markdown 워크플로우로 옮기려다 막히곤 합니다. 좋은 소식은? 몇 줄의 Java 코드와 Aspose.Words 라이브러리만 있으면 `.docx`를 `.md`로 내보내고, 모든 Office Math 객체를 깔끔한 LaTeX로 변환하며, 삽입된 그림의 해상도까지 지정할 수 있다는 것입니다.
@@ -186,8 +182,3 @@ Java와 Aspose.Words를 활용해 Word 문서에서 **markdown을 저장하는 �
 다음 단계는? 이 스니펫을 CI/CD 작업에 통합해 Word 형식으로 보관된 문서를 자동으로 사이트의 Markdown 소스로 변환해 보세요. 혹은 `MarkdownSaveOptions`를 다른 포맷 클래스(HTML, PDF, plain text 등)로 교체해 다양한 출력 형식도 실험해 볼 수 있습니다. Aspose.Words의 유연성을 활용하면 Word 파일 하나만으로 여러 플랫폼에 동시에 게시할 수 있습니다.
 
 경우에 따른 질문이 있거나 이미지 해상도 커스터마이징 경험을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

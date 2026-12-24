@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trường biểu mẫu nhập văn bản vào tài liệu Word
 
 ## Giới thiệu
@@ -105,15 +99,3 @@ Bạn có thể tùy chỉnh giao diện của các trường biểu mẫu bằn
 
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thêm hướng dẫn và tài liệu trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

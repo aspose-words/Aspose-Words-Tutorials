@@ -10,12 +10,6 @@ url: /de/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere DOCX-Dateien mit Aspose.Words für Java zusammenführen
 
 Das Zusammenführen mehrerer DOCX-Dateien ist ein häufiges Anliegen, wenn Sie Berichte, Verträge oder stapelweise generierte Briefe zu einem einzigen, professionellen Dokument zusammenstellen müssen. In diesem Tutorial lernen Sie **wie man mehrere DOCX-Dateien** schnell und zuverlässig mit Aspose.Words für Java zusammenführt, dabei die Formatierung beibehält und gängige Herausforderungen wie Stilkonflikte und das Einfügen von Seitenumbrüchen bewältigt.
@@ -218,11 +212,3 @@ Aspose.Words für Java befähigt Java‑Entwickler, **mehrere DOCX-Dateien** mü
 **Last Updated:** 2026-02-11  
 **Tested With:** Aspose.Words 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

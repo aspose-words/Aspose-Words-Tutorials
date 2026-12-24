@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Catatan Kaki dan Catatan Akhir di Aspose.Words untuk Java
-
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses penggunaan catatan kaki dan catatan akhir di Aspose.Words untuk Java. Catatan kaki dan catatan akhir merupakan elemen penting dalam pemformatan dokumen, yang sering digunakan untuk kutipan, referensi, dan informasi tambahan. Aspose.Words untuk Java menyediakan fungsionalitas yang kuat untuk bekerja dengan catatan kaki dan catatan akhir dengan lancar.
 
@@ -134,14 +127,3 @@ Ya, Anda dapat menyesuaikan format catatan kaki dan catatan akhir menggunakan As
 Ya, catatan kaki dan catatan akhir penting untuk menyediakan referensi dan informasi tambahan dalam dokumen.
 
 Jangan ragu untuk menjelajahi lebih banyak fitur Aspose.Words untuk Java dan meningkatkan kemampuan pembuatan dokumen Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

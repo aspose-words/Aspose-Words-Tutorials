@@ -26,10 +26,6 @@ title: Πώς να αποθηκεύσετε το DOCX ως κείμενο – Π
 url: /el/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε DOCX – Ένας πλήρης οδηγός για τη μετατροπή DOCX σε TXT και την εξαγωγή μαθηματικών
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε docx** ως ένα καθαρό, αναζητήσιμο αρχείο κειμένου χωρίς να χάσετε τις ενσωματωμένες εξισώσεις; Ίσως χρειάζεται να τροφοδοτήσετε το περιεχόμενο σε έναν δείκτη αναζήτησης, μια αλυσίδα μηχανικής μάθησης, ή απλώς θέλετε έναν γρήγορο τρόπο να εξάγετε το απλό κείμενο από ένα έγγραφο Word. Κατά την εμπειρία μου, η πιο εύκολη διαδρομή είναι να χρησιμοποιήσετε μια εξειδικευμένη βιβλιοθήκη που ξέρει πώς να χειρίζεται αντικείμενα Office Math και να σας δώσει τη δυνατότητα να τα εξάγετε ως LaTeX.  
@@ -227,8 +223,3 @@ A: Wrap the core logic inside a `foreach (string file in Directory.GetFiles(fold
 3. Εξετάστε την απαρίθμηση `SaveFormat` του Aspose.Words αν ποτέ χρειαστεί να **convert docx to txt** σε άλλες κωδικοποιήσεις (UTF‑8, UTF‑16).
 
 Έχετε ερωτήσεις ή ένα δύσκολο αρχείο DOCX που δεν μπορείτε να σπάσετε; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 再開リスト番号
 
 ## 導入
@@ -129,17 +123,3 @@ Aspose.Words for .NET を使えば、Word 文書のリスト番号を最初か�
 ### 再開するのではなく、前のリストから番号付けを継続したい場合はどうすればよいでしょうか?
 
 番号付けを継続したい場合は、リストのコピーを作成する必要はありません。元のリストに項目を追加し続けるだけです。
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

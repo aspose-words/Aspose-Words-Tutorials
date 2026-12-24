@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zasoby eksportowe
 
 ## Wstęp
@@ -113,14 +107,3 @@ Tak, obsługuje różne formaty, w tym PDF, DOCX, TXT i inne. Sprawdź [dokument
 
 ### Gdzie mogę uzyskać więcej wsparcia i zasobów?
 Aby uzyskać więcej pomocy, odwiedź stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8). Szczegółową dokumentację i przykłady można znaleźć również na [Strona internetowa Aspose](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /el/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε HTML και Διαίρεση Εγγράφων σε Σελίδες HTML με Aspose.Words για Java
 
 ## Εισαγωγή στη Διαίρεση Εγγράφων σε Σελίδες HTML με Aspose.Words για Java
@@ -190,11 +184,3 @@ private void saveTableOfContents(ArrayList<Topic> topics) throws Exception
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

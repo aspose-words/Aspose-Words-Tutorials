@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile Word Belgelerinde Satır Biçimlendirmeyi Uygulayın
 
 .NET için Aspose.Words, Word belgelerini programatik olarak oluşturmak ve değiştirmek için güçlü araçlar sunar. Bu örnekte, Aspose.Words kullanarak bir Word belgesinde satır biçimlendirmesinin nasıl uygulanacağını gösteriyoruz. Satır yüksekliklerini ayarlamayı, dolguyu yapılandırmayı ve iyi yapılandırılmış tablolar oluşturmak için hassas biçimlendirme uygulamayı öğreneceksiniz. Bu adım adım kılavuz, bu özellikleri .NET uygulamalarınızda hızlı bir şekilde uygulamanıza yardımcı olacak kod parçacıkları ve talimatlar içerir.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-row-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Projenizde Aspose.Words for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -53,12 +40,3 @@ Projenizde Aspose.Words for .NET'i kullanmak için şu adımları izleyin:
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

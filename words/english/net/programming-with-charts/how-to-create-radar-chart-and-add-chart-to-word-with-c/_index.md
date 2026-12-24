@@ -35,10 +35,6 @@ title: How to create radar chart and add chart to Word with C#
 url: /net/programming-with-charts/how-to-create-radar-chart-and-add-chart-to-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create radar chart and add chart to Word with C#
 
 If you need to **create radar chart** inside a Word file, this guide walks you through the entire process. You’ll learn how to **generate blank word document**, insert a radar chart, **set chart size word**, and enable axis graduations—all with a few lines of C# code.
@@ -212,17 +208,10 @@ You now know how to **create radar chart** and **add chart to Word** documents u
 
 * Explore other chart types with `ChartType` (e.g., `Bar`, `Line`) – see the **add radar chart** keyword for related examples.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

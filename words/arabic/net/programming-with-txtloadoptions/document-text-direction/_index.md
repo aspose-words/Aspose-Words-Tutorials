@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اتجاه نص المستند
 
 ## مقدمة
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DocumentTextDirection.docx");
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Words لـ .NET؟
 
 لمزيد من التفاصيل، راجع [توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/)يمكنك أيضًا استكشاف موارد إضافية مثل [رابط التحميل](https://releases.aspose.com/words/net/)، [يشتري](https://purchase.aspose.com/buy)، [نسخة تجريبية مجانية](https://releases.aspose.com/)، [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)، و [يدعم](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

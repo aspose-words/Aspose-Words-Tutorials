@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar fuentes como base 64
 
 ## Introducción
@@ -86,7 +80,6 @@ Asegúrese de que "Rendering.docx" esté en el directorio especificado.
 
 Para exportar fuentes como Base64, necesitamos configurar el `HtmlSaveOptions`.
 
-
 Crear una instancia de `HtmlSaveOptions` y establecer el `ExportFontsAsBase64` propiedad a `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Paso 4: Guardar el documento como HTML
 
 Por último, guardemos el documento con las opciones configuradas.
-
 
 Utilice el `Save` método de la `Document` clase para guardar su documento:
 
@@ -126,15 +118,3 @@ El uso de Base64 garantiza que las fuentes se incrusten directamente en el HTML,
 
 ### ¿Aspose.Words para .NET es de uso gratuito?
 Aspose.Words para .NET es una biblioteca comercial. Sin embargo, puede descargar una versión de prueba gratuita desde [Lanzamientos de Aspose](https://releases.aspose.com/) página.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

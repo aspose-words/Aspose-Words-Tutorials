@@ -11,12 +11,6 @@ url: /ar/java/annotations-comments/aspose-words-java-comment-management-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تعليق Java باستخدام Aspose.Words
 
 إدارة التعليقات برمجياً في مستند Word قد تشعر كأنك تتنقل في متاهة، خاصة عندما تحتاج إلى **how to add comment java** بطريقة نظيفة وقابلة للتكرار. في هذا الدرس سنستعرض العملية الكاملة لإضافة التعليقات، الرد عليها، طباعتها، إزالتها، تعليمها كمنجزة، وحتى استخراج الطوابع الزمنية UTC — كل ذلك باستخدام Aspose.Words for Java. في النهاية ستعرف أيضاً **how to delete comment replies** عندما تحتاج إلى تنظيم المستند.
@@ -211,11 +205,3 @@ assert currentComment.getDateTimeUtc().toString() == dateTime.toString();
 **آخر تحديث:** 2025-11-25  
 **تم الاختبار مع:** Aspose.Words for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

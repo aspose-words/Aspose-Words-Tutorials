@@ -7,12 +7,6 @@
 "weight": 1540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Chart APIの使用
 
 Aspose.Words for .NET グラフィックスプログラミングチュートリアルは、Word文書でグラフィックスを作成および操作する方法を学習するための包括的なリソースです。チュートリアルでは、グラフの追加、外観のカスタマイズ、データの編集などの手順を順を追って説明します。初心者の方でも経験豊富な開発者の方でも、これらのチュートリアルは Aspose.Words のグラフィックス機能を習得するのに役立ちます。
@@ -23,32 +17,6 @@ Aspose.Words for .NET グラフィックスプログラミングチュートリ�
 
  ## チュートリアル
 タイトル | 説明 |
-
-{{< tutorial-card link="./uniform-data-labels/" title="Aspose.Words for .NET を使用して列チャートのデータ ラベルを均一に設定する" imgSrc="./uniform-data-labels/images/thumb.png" >}}
-
-{{< tutorial-card link="./resize-chart/" title="Aspose.Words for .NET を使用して Word のページサイズを変更する際に、チャートを比例的にリサイズする" imgSrc="./resize-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-custom-chart/" title="Aspose.Words for .NET を使用して Word ドキュメントにカスタム column chart を挿入する" imgSrc="./insert-custom-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./hide-plot-border/" title="Aspose.Words for .NET を使用した列グラフのプロット領域枠線を非表示にする" imgSrc="./hide-plot-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./remove-chart-series/" title="Aspose.Words for .NET を使用して Word ドキュメントからチャート系列を削除する" imgSrc="./remove-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./insert-sample-column-chart/" title="Aspose.Words for .NET を使用して Word ドキュメントにサンプル縦棒グラフを挿入する" imgSrc="./insert-sample-column-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-named-series/" title="Aspose.Words for .NET を使用して Word のヒストグラム チャートに名前付きデータ系列を追加する" imgSrc="./add-named-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./validate-chart-data/" title="Aspose.Words for .NET を使用して Word 文書内のチャート系列とデータポイントを検証する" imgSrc="./validate-chart-data/images/thumb.png" >}}
-
-{{< tutorial-card link="./customize-x-axis-gridlines/" title="Aspose.Words for .NET を使用した列グラフの X 軸グリッドラインのカスタマイズ" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
-
-{{< tutorial-card link="./format-secondary-axis/" title="Aspose.Words for .NET を使用して Word の折れ線グラフでセカンダリ X 軸をフォーマットし、表示単位を千単位に設定する" imgSrc="./format-secondary-axis/images/thumb.png" >}}
-
-{{< tutorial-card link="./update-chart-title/" title="Aspose.Words for .NET を使用して Word でチャートタイトルを更新し、凡例の表示を切り替える" imgSrc="./update-chart-title/images/thumb.png" >}}
-
-{{< tutorial-card link="./single-chart-series/" title="Aspose.Words for .NET を使用して、Word 文書内の単一のグラフ系列をカスタマイズする方法を学びましょう。ステップバイステップのガイドに従って、シームレスに操作できます。" imgSrc="./single-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Aspose.Words for .NET を使用して Word に円グラフを作成する" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 | --- | --- |
 | [グラフのデータラベルの数値の書式設定](./format-number-of-data-label/) Aspose.Words for .NET を使用してグラフのデータラベルを書式設定する方法をステップバイステップで解説します。Word文書を簡単に魅力的に仕上げることができます。 |
@@ -80,11 +48,3 @@ Aspose.Words for .NET グラフィックスプログラミングチュートリ�
 | [C# で列グラフと書式設定されたラベルを含む Word 文書を作成する方法](./how-to-create-word-document-c-with-a-column-chart-and-format/) Aspose.Words for .NET を使用して、C# で列グラフと書式設定ラベルを持つ Word 文書を作成する手順を解説します。 |
 | [C# でカスタマイズされた円グラフを含む Word 文書を作成する方法](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) Aspose.Words for .NET を使用して、カスタマイズされた円グラフを含む Word 文書を作成する手順をステップバイステップで解説します。 |
 | [C# でレーダーチャートを作成し、Word にチャートを追加する方法](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) Aspose.Words for .NET を使用して、C# でレーダーチャートを作成し、Word 文書に挿入する手順をステップバイステップで解説します。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

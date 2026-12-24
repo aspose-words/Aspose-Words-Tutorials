@@ -22,10 +22,6 @@ title: 접근성 PDF 만들기 – 워드를 PDF로 변환하는 단계별 가�
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 PDF 만들기 – 완전 가이드
 
 워드 문서에서 **접근성 PDF**를 만들어야 하는데 어떤 API 설정이 PDF/UA 준수를 보장하는지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 기업에서 법무팀은 시각적 레이아웃이 완벽해도 접근성 태그가 없는 PDF를 거부합니다.  
@@ -201,8 +197,3 @@ Adobe Acrobat Reader에서 `Accessible.pdf`를 엽니다:
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="Acrobat에서 열어본 접근성 PDF 예시"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

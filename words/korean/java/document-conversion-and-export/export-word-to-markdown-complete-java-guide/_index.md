@@ -43,10 +43,6 @@ title: Word를 Markdown으로 내보내기 – 완전한 Java 가이드
 url: /ko/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 내보내기 – 완전한 Java 가이드
 
 Ever wondered how to **export Word to markdown** without losing your fancy equations? You're not alone. Many developers need to move content from a `.docx` file into a clean, version‑control‑friendly markdown format, especially when their docs live in GitHub or a static site generator.  
@@ -227,14 +223,8 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 ![Export Word to Markdown workflow diagram](export-word-to-markdown.png "Export Word to Markdown workflow")
 
-
 ## 다음에 배울 내용은?
 
 - [Convert docx to markdown – Aspose.Words로 수식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

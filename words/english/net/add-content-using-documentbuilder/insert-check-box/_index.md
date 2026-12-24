@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a Check Box Form Field to a Word Document with Aspose.Words
 This tutorial shows how to create a fresh Word document and use Aspose.Words for .NET's DocumentBuilder to insert a check box form field. By following the steps, you’ll see the exact code needed to add the interactive element and then save the document to a file. It’s a quick way to build simple form-enabled Word files programmatically.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Load the document first (e.g., `Document doc = new Document("Existing.docx");
 
 **Q: How can I read the state of the inserted check box after the document is saved?**
 A: Retrieve the form field via `doc.Range.FormFields["CheckBox"]` and inspect its `Checked` property to see whether it was checked.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

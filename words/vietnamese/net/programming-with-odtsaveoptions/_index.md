@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Odtsaveoptions
 
 Hướng dẫn Aspose.Words for .NET là nguồn tài nguyên giá trị để học cách thao tác và khai thác đầy đủ các tính năng của phần mềm trong các dự án phát triển của bạn. Hướng dẫn "Xử lý văn bản với OdtSaveOptions" hướng dẫn bạn từng bước sử dụng lớp OdtSaveOptions để lưu và chuyển đổi tài liệu Word sang định dạng ODT (Open Document Text). Bạn sẽ học cách chỉ định nhiều tùy chọn sao lưu khác nhau, chẳng hạn như nén hình ảnh, quản lý phông chữ, tùy chọn định dạng văn bản, v.v.
@@ -25,14 +19,3 @@ Cho dù bạn cần chuyển đổi tài liệu, thao tác nội dung, quản l�
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Đơn vị đo lường](./measure-unit/) | Tìm hiểu cách cấu hình tính năng đơn vị đo lường trong Aspose.Words cho .NET để giữ nguyên định dạng tài liệu trong quá trình chuyển đổi ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

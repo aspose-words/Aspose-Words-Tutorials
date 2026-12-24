@@ -56,10 +56,6 @@ title: Helyi LLM útmutató – Hogyan hívjunk meg egy helyi LLM-et és végezz
 url: /hu/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyi LLM Bemutató – Helyi LLM Hívása és Nyelvtani Ellenőrzés Futtatása
 
 Valaha is elgondolkodtál, hogyan **futtathatsz nyelvtani ellenőrzést** egy Word fájlon anélkül, hogy bármit is a felhőbe küldenél? Ebben a **helyi llm bemutatóban** összekapcsolunk egy ön‑hostolt nagy nyelvi modellt, betöltünk egy `.docx` fájlt, és hagyjuk, hogy az AI rendbe tegye a szöveget. Nincsenek API kulcsok, nincs külső forgalom – csak a saját géped végzi a nehéz munkát.
@@ -262,8 +258,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Betöltés Kódolással Word Dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Titkosított Betöltés Word Dokumentumban](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Sérült DOCX helyreállítása – Word Dokumentum Megnyitása és Betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

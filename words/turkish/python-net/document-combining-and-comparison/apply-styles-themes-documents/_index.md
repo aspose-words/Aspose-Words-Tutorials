@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeleri Dönüştürmek İçin Stiller ve Temalar Uygulama
-
 
 ## Stiller ve Temalara Giriş
 
@@ -118,14 +111,3 @@ Temalar, stilleri bir araya getirerek tutarlı bir görünüm ve his sağlar ve 
 ### Belgemdeki biçimlendirmeyi temizlemem mümkün mü?
 
 Evet, biçimlendirmeyi ve stilleri kullanarak kolayca kaldırabilirsiniz. `clear_formatting()` Python için Aspose.Words tarafından sağlanan yöntem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

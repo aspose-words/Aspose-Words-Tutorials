@@ -61,10 +61,6 @@ title: DOCX を Markdown に保存 – 完全な Java ガイド
 url: /ja/java/document-conversion-and-export/save-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown として保存 – 完全な Java ガイド
 
 テーブルの構造を失わずに **save docx as markdown** する方法を考えたことがありますか？ あなただけが頭を抱えているわけではありません。静的サイトジェネレータやドキュメントパイプラインを構築している場合でも、Word のレポートを Markdown ファイルに素早く変換したいだけの場合でも、適切なアプローチを取れば手作業の調整に費やす時間を何時間も節約できます。
@@ -230,8 +226,3 @@ public class DocxToMarkdown {
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [save docx as markdown – 画像抽出付き完全 C# ガイド](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リストのインデントにはレベルごとにスペース文字を使用する
 
 ## 導入
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### リストのインデント設定をサポートする他のドキュメント形式は何ですか?
 Aspose.Words を使用すると、テキスト ファイル以外にも、DOCX、PDF、HTML などの他の形式にリストのインデント設定を適用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

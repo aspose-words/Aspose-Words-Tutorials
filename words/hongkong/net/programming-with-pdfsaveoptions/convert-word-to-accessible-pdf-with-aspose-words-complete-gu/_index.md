@@ -50,10 +50,6 @@ title: 使用 Aspose.Words 將 Word 轉換為無障礙 PDF – 完整指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 Word 為可存取 PDF – 完整 Aspose.Words 教程
 
 需要 **將 Word 轉換為可存取的 PDF** 嗎？您並不孤單。許多開發者在將 `.docx` 轉成符合嚴格 PDF/UA‑2 可存取標準的 PDF 時，都會遇到挑戰，尤其是當輸出必須通過自動化稽核時。在本指南中，我們將一步步示範一個乾淨、端對端的解決方案——使用 Aspose.Words for .NET，這個經過實戰驗證的函式庫會為您處理繁重的工作。
@@ -236,15 +232,8 @@ class Program
 
 有時您需要將特定段落標記為 *note*，讓輔助技術能辨識。以下示範在儲存前注入自訂標籤的快速方法：
 
-
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能，或探索在專案中實作其他方式的可能性。
 
 - [Word 文件轉 PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

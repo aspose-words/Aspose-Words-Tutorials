@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordでセクションを追加する
-
 
 ## 導入
 
@@ -138,14 +131,3 @@ Word文書のセクションとは、ヘッダー、フッター、列など、�
 ### Aspose.Words に関するその他のリソースはどこで見つかりますか?
 
 詳細については、 [Aspose.Words ドキュメント](https://reference.aspose.com/words/net/) または [サポートフォーラム](https://forum.aspose.com/c/words/8) ヘルプとディスカッションのため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

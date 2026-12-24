@@ -38,10 +38,6 @@ title: Comment enregistrer un document Word en PDF avec le marquage des formes e
 url: /fr/python/document-conversion/how-to-save-word-as-pdf-with-shape-tagging-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Word en PDF avec le marquage des formes en Python
 
 Si vous devez **enregistrer Word en PDF** et conserver chaque dessin exactement à sa place, ce guide vous montre une méthode fiable pour le faire avec Aspose.Words for Python. Vous apprendrez également **comment exporter des formes** et **comment marquer des formes** afin que les objets flottants deviennent des éléments en ligne lors de la conversion.
@@ -216,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer Word en PDF – Convertir les formes en ligne avec Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 - [Comment enregistrer Word en PDF avec Aspose.Words pour Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
 - [Comment convertir DOCX en PDF en Python avec Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

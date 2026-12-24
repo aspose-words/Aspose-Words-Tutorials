@@ -50,10 +50,6 @@ title: Jak zapisać dokument Word z SDT przy użyciu Aspose.Words w C#
 url: /pl/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument Word z SDT przy użyciu Aspose.Words w C#
 
 Jeśli potrzebujesz **jak zapisać dokument Word z SDT**, ten tutorial dostarcza gotowe rozwiązanie do uruchomienia. Zobaczysz, jak utworzyć Structured Document Tag (SDT), dodać domyślną zawartość i zapisać zmiany na dysku — wszystko przy użyciu Aspose.Words dla .NET.
@@ -239,8 +235,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

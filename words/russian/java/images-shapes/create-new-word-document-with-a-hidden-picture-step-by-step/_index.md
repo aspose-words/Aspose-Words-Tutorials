@@ -37,10 +37,6 @@ title: Создайте новый документ Word со скрытой к�
 url: /ru/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новый документ Word с скрытой картинкой – пошаговое руководство
 
 Если вам нужно **create new Word document**, содержащий логотип, но вы не хотите, чтобы логотип влиял на макет страницы, это руководство покажет, как это сделать. Вы узнаете, как **insert image shape**, поймёте **how to hide shape** и, наконец, **add hidden picture** в файл без визуального воздействия.
@@ -183,8 +179,3 @@ anotherShape.setHidden(true);
 - [Создать прямоугольную форму в Word с Java – Полное руководство](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Добавить тень к фигуре в Word – Полное руководство Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

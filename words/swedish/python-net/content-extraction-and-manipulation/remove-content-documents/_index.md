@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort och förfina innehåll i Word-dokument
-
 
 ## Introduktion till att ta bort och förfina innehåll i Word-dokument
 
@@ -150,14 +143,3 @@ Använd `save` metod på dokumentobjektet, som anger sökvägen till utdatafilen
 ### Var kan jag komma åt dokumentationen för Aspose.Words för Python?
 
 Du hittar detaljerad dokumentation och API-referenser på [Aspose.Words för Python-dokumentation](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

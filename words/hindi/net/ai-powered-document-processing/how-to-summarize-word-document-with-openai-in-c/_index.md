@@ -35,10 +35,6 @@ title: C# में OpenAI के साथ Word दस्तावेज़ क
 url: /hi/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI के साथ C# में Word दस्तावेज़ का सारांश कैसे बनाएं
 
 यदि आपको **summarize Word document** जल्दी और सटीक रूप से बनाना है, तो यह गाइड आपको OpenAI के साथ C# में यह करने का तरीका दिखाता है। हम बड़े दस्तावेज़ को लोड करने, **generate summary OpenAI** का उपयोग करके, और डिस्क पर **write summary file** लिखने की प्रक्रिया को चरणबद्ध रूप से समझेंगे, ताकि प्रक्रिया पूरी तरह स्वचालित हो सके।
@@ -236,15 +232,8 @@ class Program
 
 जब आप प्रोग्राम चलाते हैं (जैसे `dotnet run`), तो आपको कुछ इस तरह दिखना चाहिए:
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरणबद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [C# में Word दस्तावेज़ का सारांश – AI का उपयोग करके चरण‑दर‑चरण गाइड](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spolupráce a revize dokumentů
-
 
 ## Úvod do Aspose.Words pro Javu
 
@@ -91,14 +84,3 @@ Ano, Aspose.Words pro Javu je vynikající volbou pro spolupráci na dokumentech
 ### Kde najdu více informací a dokumentaci k Aspose.Words pro Javu?
 
 Komplexní dokumentaci k Aspose.Words pro Javu naleznete na adrese [zde](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

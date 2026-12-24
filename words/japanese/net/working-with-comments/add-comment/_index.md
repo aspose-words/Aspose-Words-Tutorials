@@ -47,23 +47,11 @@ og_description: 特定の段落に著者コメントを追加し、Aspose.Words 
 og_image_alt: Aspose.Words for .NET を使用して、Word ドキュメントの段落にコメントを追加する方法を示すガイド。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して、Word ドキュメントの特定の段落に Comment を挿入する
 Aspose.Words for .NET を使用すると、プログラムから Word ファイルにコメントを追加できます。このチュートリアルでは、新しいドキュメントの作成、3 つの段落の挿入、2 番目の段落の検索、著者と日付情報を含むコメントの添付手順を解説します。最後に、コメントを保持したまま DOCX ファイルとしてドキュメントを保存します。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -103,12 +91,3 @@ A: このスニペットでは、コメントは `AppendChild` によって `Par
 
 **Q: コメントマーカーを手動で挿入する必要がありますか、それとも `AppendChild` が処理してくれますか？**  
 A: `AppendChild` は `Comment` ノードを段落の子コレクションに追加し、Aspose.Words はドキュメント保存時に必要なコメント開始/終了マーカーを自動的に生成します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

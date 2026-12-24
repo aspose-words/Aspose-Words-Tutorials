@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم حرف المسافة لكل مستوى لتجويف القائمة
 
 ## مقدمة
@@ -113,14 +107,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseSpaceCharacterPerLevelForListIn
 
 ### ما هي تنسيقات المستندات الأخرى التي تدعم إعدادات المسافة البادئة للقائمة؟
 بالإضافة إلى ملفات النصوص، يمكن تطبيق إعدادات المسافة البادئة للقائمة على تنسيقات أخرى مثل DOCX وPDF وHTML عند استخدام Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

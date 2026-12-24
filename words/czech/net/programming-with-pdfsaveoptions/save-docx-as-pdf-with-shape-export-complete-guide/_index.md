@@ -22,10 +22,6 @@ title: Uložte docx jako pdf s exportem tvarů – kompletní průvodce
 url: /cs/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako pdf – Full‑stack tutoriál (C#)
 
 Už jste někdy potřebovali **save docx as pdf** a zachovat ty plovoucí diagramy přesně tak, jak vypadají? Nejste sami. Mnoho vývojářů narazí na problém, když se tvary ve Wordu po konverzi ztratí nebo se zkreslí. Dobrá zpráva? S několika řádky C# můžete knihovně říct, aby každý tvar zacházela jako blokový prvek, a výsledek je věrná replika PDF.
@@ -185,8 +181,3 @@ Probrali jsme **how to save docx as pdf** při zachování všech plovoucích tv
 - Prozkoumejte další výstupní formáty (např. XPS, HTML) pomocí stejného objektu `Document`; jediná změna je argument formátu metody `Save`.
 
 Máte další otázky? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

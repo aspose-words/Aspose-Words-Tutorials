@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání a upřesnění obsahu v dokumentech Wordu
-
 
 ## Úvod do odebírání a upřesňování obsahu v dokumentech aplikace Word
 
@@ -150,14 +143,3 @@ Použijte `save` metodu na objektu dokumentu, která určuje cestu k výstupním
 ### Kde mohu získat přístup k dokumentaci k Aspose.Words pro Python?
 
 Podrobnou dokumentaci a reference API naleznete na adrese [Dokumentace k Aspose.Words pro Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

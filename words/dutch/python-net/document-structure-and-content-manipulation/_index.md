@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentstructuur en inhoudsmanipulatie
-
 
 ## Inleiding tot documentstructuur en inhoudsmanipulatie in Aspose.Words-zelfstudies
 
@@ -70,13 +63,3 @@ Leer hoe u documentsecties en -lay-outs beheert met Aspose.Words voor Python. Ma
 Verbeter de visuele weergave van documenten met Aspose.Words Python! Leer stap voor stap hoe u tekstvakken in Word-documenten kunt maken en aanpassen. Verbeter de lay-out, opmaak en stijl van de inhoud voor aantrekkelijke documenten.
 ### [Geavanceerde automatisering ontgrendelen met VBA-macro's in Word-documenten](./document-vba-macros/)
 Ontgrendel geavanceerde automatisering in Word-documenten met Aspose.Words Python API en VBA-macro's. Leer stap voor stap met broncode en veelgestelde vragen. Verbeter nu uw productiviteit. Toegang via [Link].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

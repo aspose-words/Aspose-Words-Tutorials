@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで簡単なテキストの検索と置換
 
 ## 導入
@@ -123,14 +117,3 @@ Aspose.Words for .NETは無料トライアルを提供していますが、フ�
 
 ### Aspose.Words は他のテキスト操作機能もサポートしていますか?
 はい、Aspose.Words はさまざまなテキスト操作およびドキュメント処理機能をサポートする強力なライブラリです。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

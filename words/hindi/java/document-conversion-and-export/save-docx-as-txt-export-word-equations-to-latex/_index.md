@@ -24,10 +24,6 @@ title: docx को txt के रूप में सहेजें – Word �
 url: /hi/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करें
 
 क्या आपने कभी सोचा है कि **save docx as txt** कैसे करें बिना उस गणित को खोए जो आपने Word में मेहनत से टाइप किया था? आप अकेले नहीं हैं। कई डेवलपर्स को Word फ़ाइल को plain‑text में डंप करने की ज़रूरत होती है जबकि समीकरण पढ़ने योग्य रहें, और सामान्य copy‑paste ट्रिक सिर्फ प्रतीकों को बिगाड़ देती है।  
@@ -205,8 +201,3 @@ Looking for more?
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें या Aspose की आधिकारिक डॉक्यूमेंटेशन देखें—वे आश्चर्यजनक रूप से विस्तृत हैं और दर्जनों वास्तविक‑दुनिया के परिदृश्य शामिल करते हैं।
 
 कोडिंग का आनंद लें, और समृद्ध Word फ़ाइलों को हल्के, LaTeX‑तैयार टेक्स्ट में बदलने की सरलता का आनंद उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: 在 C# 中将文档保存为 PDF – 导出内联形状
 url: /zh/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将文档保存为 PDF – 导出内联形状
 
 是否曾想过如何直接在 C# 中 **save document as PDF** 而不丢失浮动图像的布局？你并不是唯一遇到这种情况的人。许多开发者在 Word 文件包含浮动在文本上方的图片或文本框时会遇到麻烦——当你仅仅调用 `doc.Save("output.pdf")` 时，这些元素常常会消失或移动。  
@@ -223,8 +219,3 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 - [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

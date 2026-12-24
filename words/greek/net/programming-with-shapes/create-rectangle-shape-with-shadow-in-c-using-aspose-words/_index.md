@@ -24,10 +24,6 @@ title: Δημιουργία σχήματος ορθογωνίου με σκιά 
 url: /el/net/programming-with-shapes/create-rectangle-shape-with-shadow-in-c-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου με σκιά σε C# χρησιμοποιώντας Aspose.Words
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε σχήμα ορθογωνίου** σε ένα έγγραφο Word αλλά δεν ήξερες πώς να του προσθέσεις μια διακριτική σκιά πτώσης; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αρχίζουν να πειραματίζονται με την αυτοματοποίηση εγγράφων. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα πώς να **προσθέσετε σκιά σε σχήμα** χρησιμοποιώντας Aspose.Words, και θα απαντήσουμε στις ερωτήσεις «**πώς να προσθέσετε σκιά**», «**πώς να δημιουργήσετε ορθογώνιο**» και «**πώς να ορίσετε σκιά**» καθ' όλη τη διάρκεια.
@@ -180,8 +176,3 @@ rounded.Shadow.Enabled = true; // shadow works the same way
 ---
 
 Καλή προγραμματιστική! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα φόρουμ του Aspose.Words – η κοινότητα είναι γρήγορη να βοηθήσει.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

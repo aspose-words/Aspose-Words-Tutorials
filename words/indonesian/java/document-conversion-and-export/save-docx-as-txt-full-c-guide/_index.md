@@ -23,10 +23,6 @@ title: Simpan docx sebagai txt – Panduan Lengkap C#
 url: /id/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Tutorial Lengkap C#
 
 Pernah perlu **menyimpan docx sebagai txt** tapi tidak yakin bagaimana menjaga persamaan tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika output teks biasa menghilangkan matematika, meninggalkan kumpulan simbol yang berantakan.  
@@ -240,8 +236,3 @@ Jika Anda penasaran dengan mode ekspor lainnya, coba ganti `OfficeMathExportMode
 - Mengintegrasikan dengan renderer LaTeX (misalnya `MathJax`) untuk menampilkan persamaan di UI web.
 
 Punya pertanyaan tentang **mengekspor persamaan latex** atau butuh bantuan menyesuaikan proses untuk alur kerja spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

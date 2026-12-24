@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni i nomi dei campi di unione posta
 
 ## Introduzione
@@ -118,14 +112,3 @@ Per supporto, puoi visitare il [Forum di Aspose](https://forum.aspose.com/c/word
 
 ### Come posso ottenere una licenza temporanea per Aspose.Words?
 Puoi richiedere una licenza temporanea tramite [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

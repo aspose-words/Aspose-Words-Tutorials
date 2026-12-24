@@ -45,10 +45,6 @@ title: C#でプログラム的に図形付きWord文書を作成する
 url: /ja/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でシェイプを含む Word 文書をプログラムで作成する
 
 カスタムグラフィックを含む **Word 文書をプログラムで作成** する必要がある場合、このガイドでは Aspose.Words for .NET を使用してその方法を示します。矩形シェイプの挿入、追加シェイプの追加、グループ化、そして最終的にシェイプを Word に書き出す方法を、数行の C# で学びます。
@@ -170,8 +166,3 @@ Microsoft Word で `GroupShape.docx` を開くと、コードが挿入した通�
 - [C# で Word 文書を作成 – 矩形シェイプと影の挿入](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [C# でプログラム的に Word 文書を作成しシェイプをグループ化](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [プログラムでグループシェイプを含む Word 文書を作成](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

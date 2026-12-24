@@ -22,10 +22,6 @@ title: Vytvořte PDF z DOCX v C# – Kompletní průvodce s exportem tvarů
 url: /cs/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z DOCX v C# – Kompletní průvodce s exportem tvarů
 
 Už jste někdy potřebovali **vytvořit PDF z DOCX** v .NET projektu, ale nevedeli ste, kde začít? Můžete to udělat během několika řádků pomocí výkonné knihovny Aspose.Words. V tomto tutoriálu projdeme převod Word dokumentu do PDF, zpracování plovoucích tvarů a zajištění, aby výstup vypadal přesně jako zdroj.
@@ -248,8 +244,3 @@ Dále můžete zkusit:
 - **Integraci této logiky do ASP.NET Core API**, aby uživatelé mohli nahrávat DOCX soubory a okamžitě získávat PDF.
 
 Vyzkoušejte to a budete mít robustní pipeline pro zpracování dokumentů připravenou do produkce. Šťastné programování a klidně zanechte komentář, pokud narazíte na nějaké problémy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

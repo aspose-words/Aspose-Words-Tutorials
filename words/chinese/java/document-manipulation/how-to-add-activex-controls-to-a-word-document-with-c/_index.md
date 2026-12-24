@@ -53,10 +53,6 @@ title: 如何使用 C# 向 Word 文档添加 ActiveX 控件
 url: /zh/java/document-manipulation/how-to-add-activex-controls-to-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 向 Word 文档添加 ActiveX 控件
 
 如果您需要 **how to add activex** 到 Microsoft Word 文件，本指南将向您展示具体步骤。您将看到如何插入 ActiveX 控件、添加命令按钮，最后在不离开 IDE 的情况下 **save document as docx**。
@@ -237,8 +233,3 @@ Document created successfully: ActiveXExample.docx
 - [如何在 Word 中使用 C# 添加 ActiveX 控件](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [如何在 Word 文档中以编程方式添加命令按钮](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [以编程方式创建 Word 文档并添加 ActiveX 按钮](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Hogyan állítsunk helyre docx fájlokat, és konvertáljuk őket markdow
 url: /hu/python/document-conversion/how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk helyre docx fájlokat, és konvertáljuk őket markdownra, PDF-re vagy txt-re az Aspose.Words for Python segítségével
 
 Ha **hogyan állítsuk helyre a docx** fájlok részben sérültek, ez az útmutató egy megbízható módszert mutat be az Aspose.Words for Python használatával. A helyreállítási mód engedélyezésével megnyithat egy sérült DOCX-et, majd **docx konvertálása markdownra**, **docx mentése pdf-ként**, és **docx konvertálása txt-re** anélkül, hogy elveszítené a beágyazott Office Math egyenleteket.
@@ -238,8 +234,3 @@ Nyugodtan kísérletezzen a beállításokkal, és ossza meg eredményeit a megj
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [DOCX konvertálása Markdownra – Teljes útmutató az Aspose.Words használatával](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

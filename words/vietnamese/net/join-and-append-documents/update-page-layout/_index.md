@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật bố cục trang
 
 ## Giới thiệu
@@ -115,7 +109,6 @@ Thao tác lưu cuối cùng này sẽ ghi lại những thay đổi bạn đã t
 
 Cập nhật bố cục trang trong tài liệu Word bằng Aspose.Words for .NET là một cách mạnh mẽ để đảm bảo tài liệu của bạn trông chính xác như bạn muốn. Bằng cách làm theo các bước này, bạn có thể tải tài liệu, áp dụng các sửa đổi, cập nhật bố cục và lưu các thay đổi của mình một cách liền mạch. Cho dù bạn đang điều chỉnh phông chữ, thay đổi hướng hay điều chỉnh lề, quy trình này giúp duy trì tính toàn vẹn trực quan của tài liệu.
 
-
 ## Câu hỏi thường gặp
 
 ### Aspose.Words for .NET được sử dụng để làm gì?  
@@ -132,14 +125,3 @@ Aspose cung cấp phiên bản dùng thử miễn phí của thư viện, bạn 
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Words dành cho .NET ở đâu?  
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

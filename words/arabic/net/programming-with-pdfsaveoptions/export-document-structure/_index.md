@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير هيكل مستند Word إلى مستند PDF
 
 ## مقدمة
@@ -93,14 +87,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟
 يمكنك طلب المساعدة من [منتدى دعم Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

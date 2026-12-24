@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 斜体文本
 
 ## 介绍
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### 如果我想以特定的字体大小或颜色制作斜体文本怎么办？
 您可以设置其他属性，例如 `builder.Font.Size = 14;` 或者 `builder.Font.Color = Color.Red;` 进一步自定义文本外观。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

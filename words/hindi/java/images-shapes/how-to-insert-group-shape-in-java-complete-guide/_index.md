@@ -61,10 +61,6 @@ title: Java में ग्रुप शैप कैसे डालें –
 url: /hi/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में ग्रुप शेप कैसे इन्सर्ट करें – पूर्ण गाइड
 
 क्या आपने कभी Java का उपयोग करके Word दस्तावेज़ में **ग्रुप शेप कैसे इन्सर्ट करें** के बारे में सोचा है? आप अकेले नहीं हैं। चाहे आप रिपोर्ट जेनरेटर बना रहे हों या डायनामिक फ्लायर क्रिएटर, शेप्स को ग्रुप करने से आपका लेआउट साफ़ रहता है और आपका कोड मैनेज करने योग्य बनता है।
@@ -226,8 +222,3 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 - [Word दस्तावेज़ Java बनाएं – शैडो इफ़ेक्ट के साथ रेक्टैंगल शेप जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words के साथ Word में रेक्टैंगल शेप बनाना – चरण‑दर‑चरण गाइड](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

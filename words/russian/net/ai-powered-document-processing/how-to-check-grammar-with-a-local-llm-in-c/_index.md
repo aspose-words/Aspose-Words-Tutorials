@@ -22,10 +22,6 @@ title: Как проверить грамматику с помощью лока
 url: /ru/net/ai-powered-document-processing/how-to-check-grammar-with-a-local-llm-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять грамматику с помощью локального LLM на C#
 
 Когда‑нибудь задавались вопросом **как проверять грамматику** в документе Word, не отправляя ваш текст в облако? Вы не одиноки. Многие разработчики хотят приватность самохостинговой модели, получая при этом предложения, основанные на ИИ. В этом руководстве мы пройдем процесс регистрации пользовательского LLM, настройки Aspose.Words для его использования и, наконец, **как сохранять исправленные** файлы — всё на чистом C#.
@@ -189,8 +185,3 @@ Corrected file saved to: YOUR_DIRECTORY/checked.docx
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже — я с радостью помогу вам настроить всё до совершенства.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

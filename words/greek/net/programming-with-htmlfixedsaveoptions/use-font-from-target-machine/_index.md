@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση γραμματοσειράς από μηχανή προορισμού
 
 ## Εισαγωγή
@@ -119,15 +113,3 @@ System.Diagnostics.Process.Start(dataDir + "WorkingWithHtmlFixedSaveOptions.UseF
 
 ### Μπορώ να προσαρμόσω περαιτέρω την έξοδο HTML;
 Απολύτως! Το `HtmlFixedSaveOptions` Η κλάση παρέχει διάφορες ιδιότητες για την προσαρμογή της εξόδου HTML. Εξερευνήστε την [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για όλες τις διαθέσιμες επιλογές.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

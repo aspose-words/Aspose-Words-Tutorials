@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में अनुभाग विराम हटाएँ
 
 ## परिचय
@@ -115,14 +109,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 आम तौर पर ऐसा नहीं होता। हालाँकि, संशोधन के बाद हमेशा अपने दस्तावेज़ की समीक्षा करें ताकि यह सुनिश्चित हो सके कि फ़ॉर्मेटिंग बरकरार है।
 
 ### .NET के लिए Aspose.Words का उपयोग करके सेक्शन ब्रेक्स हटाने के लिए नमूना स्रोत कोड
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

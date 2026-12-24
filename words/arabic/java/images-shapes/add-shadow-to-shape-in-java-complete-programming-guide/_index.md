@@ -62,10 +62,6 @@ title: إضافة ظل إلى الشكل في جافا – دليل البرمج
 url: /ar/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ظل إلى الشكل في Java – دليل برمجة شامل
 
 هل احتجت يوماً إلى **إضافة ظل إلى الشكل** في مستند Word لكن لم تكن متأكدًا من أين تبدأ؟ في هذا الدليل سنستعرض تحميل مستند Word، تعديل ضبابية الظل، زاويته، وحتى تغيير لون الظل—كل ذلك باستخدام كود Java نظيف.
@@ -251,14 +247,8 @@ public class ShadowDemo {
 
 ![Add shadow to shape example in Java](add-shadow-to-shape-java.png)
 
-
 ## دروس ذات صلة
 
 - [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

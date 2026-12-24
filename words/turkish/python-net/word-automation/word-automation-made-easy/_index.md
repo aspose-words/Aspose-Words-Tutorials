@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelime Otomasyonu Kolaylaştırıldı
 
 ## giriiş
@@ -185,14 +179,3 @@ Kesinlikle! Aspose.Words, Word belgelerinden metin çıkarmanıza olanak tanır 
 
 ### Aspose.Words bulut tabanlı belge düzenleme desteği sunuyor mu?
 Evet, Aspose.Words bulut platformlarıyla sorunsuz bir şekilde entegre edilebilir ve bu da onu bulut tabanlı uygulamalar için mükemmel bir seçim haline getirir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bölünmüş Tablo
 
 ## giriiş
@@ -128,14 +122,3 @@ Evet, Aspose.Words for .NET iç içe geçmiş tablolardaki işlemleri de destekl
 
 ### Bu süreci birden fazla belge için otomatikleştirebilir miyim?
 Kesinlikle! Birden fazla belge için tablo bölme işlemini otomatikleştirmek için bir betik veya uygulama oluşturabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

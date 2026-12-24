@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 목록 작업
-
 
 Aspose.Words를 사용하여 Java에서 문서 조작의 세계로 뛰어들 준비가 되셨나요? 이 포괄적인 가이드에서는 Aspose.Words for Java를 사용하여 문서 목록을 다루는 복잡한 과정을 살펴보겠습니다. 이 다재다능한 Java API의 모든 기능을 활용할 수 있도록 단계별 지침과 소스 코드 예제를 제공합니다. 자, 시작해 볼까요!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 이 종합 가이드에서는 Aspose.Words for Java를 사용하여 문서 목록을 다루는 방법을 살펴보았습니다. Aspose.Words for Java의 강력함과 유연성을 활용하여 문서 목록을 생성, 수정하고 정보를 추출하는 방법을 알아보았습니다. 지금 바로 Java 프로젝트에 이러한 기술을 구현하여 문서 자동화 작업을 간소화해 보세요.
 
-
 ## 자주 묻는 질문
 
 ### 문서 목록에 글머리 기호를 추가하려면 어떻게 해야 하나요?
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### Aspose.Words for Java는 문서에서 표 작업을 지원합니까?
 네, Aspose.Words for Java는 표 작업에 대한 광범위한 지원을 제공하여 손쉽게 표 형식의 데이터를 만들고, 수정하고, 추출할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

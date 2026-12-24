@@ -25,10 +25,6 @@ title: Lưu docx thành markdown – Hướng dẫn C# đầy đủ với Aspose
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành markdown – Hướng dẫn C# đầy đủ với Aspose.Words
 
 Bạn đã bao giờ cần **save docx as markdown** nhưng không chắc thư viện nào có thể thực hiện mà không phải can thiệp thủ công quá nhiều? Bạn không đơn độc. Trong nhiều dự án, chúng ta phải chuyển một báo cáo Word thành tệp Markdown nhẹ, giữ lại hình ảnh và vẫn bảo toàn bố cục gốc. Tin tốt? Với Aspose.Words, bạn có thể **convert word to markdown**, trích xuất mọi hình ảnh ra khỏi tài liệu, và **export docx as markdown** trong một thao tác gọn gàng.
@@ -248,8 +244,3 @@ Chạy chương trình sẽ tạo `output.md` và một thư mục `assets` ch�
 Bây giờ bạn đã có một mẫu đã được kiểm chứng để **save docx as markdown** bằng Aspose.Words, kèm callback **extract images from word** và lưu chúng vào thư mục `assets` sạch sẽ. Dù bạn đang xây dựng một trình tạo tài liệu, một pipeline site tĩnh, hay chỉ cần lưu trữ báo cáo dưới dạng Markdown nhẹ, cách tiếp cận này sẽ mở rộng tốt.
 
 Hãy nhớ, bạn có thể **convert word to markdown** cho toàn bộ thư mục, tùy chỉnh callback để đổi tên tệp theo cách bạn muốn, hoặc thậm chí thay thế
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

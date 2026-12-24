@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstverwerking met Txtsave-opties
 
 De tutorials van Aspose.Words voor .NET leiden u door de verschillende functies en toepassingen van de bibliotheek in de context van het bewerken van Word-documenten. Een van de tutorials richt zich op tekstverwerking met TXT-opslagopties en laat u zien hoe u tekstbestanden uit Word-documenten kunt genereren met behoud van de opmaak en structuur van de inhoud. U leert hoe u de verschillende beschikbare opties kunt gebruiken om de conversie van documenten naar tekstbestanden aan te passen, zoals het opgeven van het kolomscheidingsteken en het beheren van spaties.
@@ -41,13 +35,3 @@ Dankzij deze tutorials kunt u de functionaliteiten van Aspose.Words voor .NET op
 | [Hoe LaTeX exporteren vanuit Word – Complete gids voor het exporteren van LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Leer hoe u LaTeX-bestanden vanuit een Word-document exporteert met Aspose.Words voor .NET, inclusief alle benodigde opties en voorbeeldcode. |
 | [Docx opslaan als txt – Complete gids voor het exporteren van Word‑vergelijkingen naar LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Leer hoe u een DOCX‑bestand als TXT exporteert en Word‑vergelijkingen omzet naar LaTeX met Aspose.Words voor .NET. |
 | [Docx opslaan als txt – Wiskunde exporteren naar LaTeX met Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Leer hoe u wiskundige formules uit een DOCX exporteert naar LaTeX bij het opslaan als TXT met Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

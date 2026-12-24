@@ -24,10 +24,6 @@ title: Criar Opções de Carregamento em Java – Detectar Fontes Ausentes e Com
 url: /pt/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Opções de Carregamento em Java – Detectar Fontes Ausentes e Como Carregar DOCX
 
 Já se perguntou como **criar opções de carregamento** que não apenas leiam um DOCX, mas também avisem quando uma fonte está ausente? Você não está sozinho. Fontes ausentes podem transformar um documento perfeitamente formatado em uma bagunça ilegível, e detectá‑las cedo economiza horas de depuração. Neste tutorial vamos percorrer os passos exatos para **detectar fontes ausentes** enquanto mostramos **como carregar arquivos DOCX** com um callback de aviso personalizado.
@@ -179,8 +175,3 @@ Sinta‑se à vontade para experimentar: troque o construtor `Document` por um s
 Mostramos como **criar opções de carregamento** em Java, configurar um callback que **detecta fontes ausentes** e, finalmente, **carregar um DOCX** com segurança. Com apenas três passos concisos você agora tem um padrão reutilizável que pode ser inserido em qualquer projeto Aspose.Words.
 
 Tem perguntas sobre outros formatos de arquivo ou precisa de ajuda para ajustar o callback ao seu ambiente específico? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

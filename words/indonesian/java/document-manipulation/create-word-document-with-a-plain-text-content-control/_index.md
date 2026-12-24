@@ -66,10 +66,6 @@ title: Buat dokumen Word dengan kontrol konten teks biasa
 url: /id/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word dengan kontrol konten teks biasa
 
 Jika Anda perlu **create word document** yang berisi wilayah yang dapat diedit pengguna, kontrol konten teks biasa adalah pendekatan yang paling dapat diandalkan. Tutorial ini menunjukkan secara tepat cara menyisipkan Structured Document Tag (SDT), mengatur placeholder, dan menyimpan hasilnya sebagai **docx with placeholder**. Anda akan melihat contoh Java lengkap yang dapat dijalankan yang bekerja dengan Aspose.Words for Java 23.8.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

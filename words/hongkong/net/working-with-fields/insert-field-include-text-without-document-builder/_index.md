@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 插入欄位包含文字（無需文件產生器）
 
 ## 介紹
@@ -119,14 +113,3 @@ FieldIncludeText 專門用於 Word 文件。對於其他格式，您可能需要
 
 ### 如何免費試用 Aspose.Words for .NET？  
 您可以從 [這裡](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

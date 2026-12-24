@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のオプションを比較する
 
 ## 導入
@@ -138,14 +132,3 @@ Aspose.Words for .NET は一度に 2 つのドキュメントを比較します�
 
 ### さらに詳しい例やドキュメントはどこで見つかりますか?  
 さらに多くの例と詳細なドキュメントについては、 [Aspose.Words for .NET ドキュメント](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

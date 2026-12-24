@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός τίτλου και περιγραφής πίνακα
 
 ## Εισαγωγή
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetTableTitleAndDescript
 
 ### Τι γίνεται αν θέλω να αποθηκεύσω το έγγραφο σε διαφορετική μορφή;
 Το Aspose.Words υποστηρίζει την αποθήκευση σε διάφορες μορφές όπως PDF, HTML και άλλες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

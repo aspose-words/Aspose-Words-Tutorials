@@ -48,10 +48,6 @@ title: 创建可访问的 PDF – 使用 Python 将 Word 转换为 PDF
 url: /zh/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问的 PDF – 使用 Python 将 Word 转换为 PDF
 
 是否曾想过 **直接从 Word 文档创建可访问的 PDF**，而无需在晦涩的设置中苦苦挣扎？你并不是唯一有此需求的人。无论是为了满足政府合同的 PDF/UA‑2 标准，还是仅仅希望每位用户都能顺畅阅读你的报告，这个过程其实可以非常简单。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [创建可访问的 PDF – PDF/UA 合规的分步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

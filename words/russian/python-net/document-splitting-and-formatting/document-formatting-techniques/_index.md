@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение методов форматирования документов для визуального воздействия
 
 Форматирование документов играет ключевую роль в представлении контента с визуальным воздействием. В сфере программирования Aspose.Words для Python выделяется как мощный инструмент для освоения методов форматирования документов. Создаете ли вы отчеты, генерируете счета или разрабатываете брошюры, Aspose.Words дает вам возможность программно манипулировать документами. Эта статья проведет вас через различные методы форматирования документов с использованием Aspose.Words для Python, гарантируя, что ваш контент будет выделяться с точки зрения стиля и представления.
@@ -165,14 +159,3 @@ pip install aspose-words
 Aspose.Words позволяет экспортировать документы в различные форматы, включая PDF, DOCX и другие.
 
 Для получения более подробной информации и доступа к документации и загрузкам Aspose.Words for Python посетите сайт [здесь](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

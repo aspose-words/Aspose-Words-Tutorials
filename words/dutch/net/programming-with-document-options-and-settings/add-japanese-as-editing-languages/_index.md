@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japans toevoegen als bewerkingstaal
 
 ## Invoering
@@ -114,15 +108,3 @@ Absoluut! Je kunt een gratis proefversie downloaden [hier](https://releases.aspo
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

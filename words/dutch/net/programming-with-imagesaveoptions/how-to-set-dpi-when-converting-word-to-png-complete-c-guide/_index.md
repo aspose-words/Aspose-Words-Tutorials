@@ -23,10 +23,6 @@ title: Hoe DPI in te stellen bij het converteren van Word naar PNG – Complete 
 url: /nl/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DPI in te stellen bij het converteren van Word naar PNG – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je DPI kunt instellen** terwijl je een Word‑document naar PNG converteert? Misschien heb je scherpe schermafbeeldingen nodig voor een presentatie, of genereer je afdrukbare assets die er scherp uit moeten zien op 300 dpi. Hoe dan ook, je bent op de juiste plek. In deze tutorial lopen we stap voor stap door het converteren van een multi‑page `.docx` naar PNG‑afbeeldingen met hoge resolutie met behulp van Aspose.Words, en laten we je precies zien hoe je de beeldresolutie instelt zodat de output niet onscherp is.
@@ -224,8 +220,3 @@ Volgende stappen? Experimenteer met verschillende DPI‑waarden, schakel over na
 Happy coding, en moge je PNG’s altijd vlijmscherp zijn! 
 
 ![Hoe DPI in te stellen bij het converteren van Word naar PNG – voorbeeldoutput](/images/how-to-set-dpi-word-to-png.png "hoe DPI instellen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

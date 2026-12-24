@@ -24,10 +24,6 @@ title: Μετατροπή Word σε Markdown με το Aspose.Words – Πλήρ
 url: /el/net/programming-with-markdownsaveoptions/convert-word-to-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε Markdown – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **convert word to markdown** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις εικόνες ανέπαφες; Σε αυτόν τον οδηγό θα σας περάσουμε βήμα‑βήμα μια πλήρη λύση C# που επίσης σας επιτρέπει να **extract images from word** ενώ **export word as markdown**.  
@@ -266,8 +262,3 @@ class Program
 
 1. **Missing Images** – Αν ένα έγγραφο αναφέρει μια εικόνα που έχει διαγραφεί, το callback δεν θα εκτελεστεί. Το παραγόμενο markdown θα περιέχει σπασμένο σύνδεσμο. Μπορείτε να προστατέψετε αυτό ελέγχοντας το `args.Stream.Length` πριν την εγγραφή.  
 2. **File Name Length**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

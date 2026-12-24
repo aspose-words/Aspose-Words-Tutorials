@@ -67,10 +67,6 @@ title: Java'da Aspose.Words ile dipnot nasıl düzenlenir
 url: /tr/java/document-styling/how-to-edit-footnote-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Words'da dipnotu nasıl düzenlenir
 
 Eğer Java kullanarak bir Word belgesinde **dipnotu nasıl düzenleyeceğinizi** öğrenmek istiyorsanız, bu rehber tam süreci gösterir. Özel bir tire eklemeyi, dipnot satırını değiştirmeyi ve paragraf hizalamasını ayarlamayı öğrenecek ve dipnot ayırıcıyı profesyonel bir görünüme kavuşturacaksınız.
@@ -213,14 +209,8 @@ Bu uzantıların her biri, *add custom dash*, *change footnote line* ve *set par
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη συγχώνευση αλληλογραφίας με προσαρμοσμένες πηγές δεδομένων στο Aspose.Words για Java
 
 ## Εισαγωγή
@@ -260,13 +253,3 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
    - Είναι μια υλοποίηση του `IMailMergeDataSource` επιτρέποντάς σας να χρησιμοποιείτε προσαρμοσμένα αντικείμενα Java για συγχωνεύσεις αλληλογραφίας στο Aspose.Words.
 2. **Πώς μπορώ να χειριστώ ένθετες δομές δεδομένων σε συγχωνεύσεις αλληλογραφίας;**
    - Χρησιμοποιήστε το `getChildDataSource` μέθοδο στις κλάσεις πηγών δεδομένων σας για την αποτελεσματική διαχείριση ιεραρχικών σχέσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

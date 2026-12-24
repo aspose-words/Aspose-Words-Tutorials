@@ -37,10 +37,6 @@ title: Como adicionar ActiveX e inserir um gráfico de pizza em um documento do 
 url: /pt/java/using-document-elements/how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar ActiveX e inserir um gráfico de pizza em um documento Word
 
 Se você precisa **how to add ActiveX** controls e incorporar um gráfico em um documento Word, este tutorial mostra uma solução completa e executável. Usando Aspose.Words você pode colocar um ActiveX CommandButton, criar um gráfico de pizza, explodir uma fatia para ênfase e, finalmente, **save as DOCX** em apenas algumas linhas de C#.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserir um Gráfico de Colunas Simples no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Inserir um Gráfico de Bolhas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

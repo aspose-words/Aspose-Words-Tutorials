@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ξεμπερδέματα σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -118,14 +112,3 @@ row1.LastCell.LastParagraph.AppendChild(bookmark.BookmarkEnd);
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Words για .NET;
 
 Ναι, το Aspose.Words για .NET απαιτεί άδεια χρήσης για πλήρη λειτουργικότητα. Μπορείτε να αγοράσετε μια άδεια χρήσης. [εδώ](https://purchase.aspose.com/buy) ή να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license) για σκοπούς αξιολόγησης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

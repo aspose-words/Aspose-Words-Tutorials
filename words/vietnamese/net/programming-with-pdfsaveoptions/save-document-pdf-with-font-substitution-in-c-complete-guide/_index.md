@@ -32,10 +32,6 @@ title: Lưu tài liệu PDF với thay thế phông chữ trong C# – Hướng 
 url: /vi/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu PDF với Thay thế phông chữ trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **save document PDF** từ một tệp Word nhưng phông chữ lại hiển thị sai trên PDF cuối cùng chưa? Bạn không phải là người duy nhất—sự không khớp phông chữ là một vấn đề phổ biến, đặc biệt khi máy đích không có các kiểu chữ gốc được cài đặt.  
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Nhúng Phông chữ Con Trái trong Tài liệu PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Nhúng Phông chữ trong Tài liệu PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Java ile docx'i txt'ye Dışa Aktarma – Tam Programlama Rehberi
 url: /tr/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile docx'i txt'ye Dışa Aktarma – Tam Programlama Rehberi
 
 Hiç **export docx to txt** yapmanız gerekti ama özel karakterlerin kaybolmasından endişelendiniz mi? Tek başınıza değilsiniz. Word belgelerini düz‑metin dosyalarına dönüştürdüğünüzde Unicode sembolleri, tablolar ve hatta basit biçimlendirme sihir gibi yok olabilir.  
@@ -217,8 +213,3 @@ Kodlamanız keyifli olsun, ve metin dosyalarınız her zaman Unicode‑zengin ka
 - [Convert Docx To Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

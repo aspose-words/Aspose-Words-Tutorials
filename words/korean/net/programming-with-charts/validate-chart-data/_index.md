@@ -59,23 +59,11 @@ og_description: 열 차트를 추가하고, 시리즈와 포인트를 확인한 
 og_image_alt: Aspose.Words for .NET을 사용하여 Word 문서에서 차트 시리즈와 데이터 포인트를 검증하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET을 사용하여 Word 문서에서 차트 시리즈 및 데이터 포인트를 검증합니다.
 이 튜토리얼에서는 열 차트가 포함된 Word 문서를 생성하고, 원하는 데이터 시리즈를 프로그래밍 방식으로 추가한 뒤, 저장하기 전에 차트에 예상되는 시리즈 수와 데이터 포인트 수가 포함되어 있는지 확인하는 방법을 배웁니다. 이를 통해 생성된 차트가 완전하고 정확함을 보장할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: 상수 `requiredPointsPerSeries`를 시리즈별 검사(예: 예상 개수를
 
 **Q: 이미 사전 채워진 시리즈가 포함된 차트가 있는 문서를 로드하면 여전히 이를 삭제해야 하나요?**  
 A: `chartObj.Series.Count`가 예상 `requiredSeriesCount`를 초과하게 되는 경우에만 기존 시리즈를 삭제하면 됩니다. 그렇지 않다면 시리즈를 유지하고 검증하려는 실제 시리즈 수에 맞게 `requiredSeriesCount`를 조정하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

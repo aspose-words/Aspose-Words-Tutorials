@@ -55,10 +55,6 @@ title: Comment regrouper des formes dans Word et définir leurs dimensions par p
 url: /fr/java/images-shapes/how-to-group-shapes-in-word-and-set-their-dimensions-program/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment regrouper des formes dans Word et définir leurs dimensions par programme
 
 Si vous avez besoin de **comment regrouper des formes dans Word** et de contrôler leur taille exacte, ce guide vous montre une solution complète et exécutable. En utilisant Aspose.Words for Java, vous pouvez créer un rectangle, une ellipse, les ajouter à un `GroupShape`, puis **comment définir les dimensions d’une forme** telles que la largeur et la hauteur dans un seul fichier DOCX.
@@ -216,16 +212,9 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, de **comment r
 
 N’hésitez pas à expérimenter avec différents types de formes, tailles et positions — le regroupement vous offre un contrôle puissant sur des mises en page complexes dans les documents Word.
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 - [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

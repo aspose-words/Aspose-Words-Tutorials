@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo TOA sem o Construtor de Documentos
 
 ## Introdução
@@ -132,14 +126,3 @@ Sim, você pode adicionar campos TA em locais específicos inserindo-os nos par�
 
 ### Como lidar com vários campos TOA em um único documento?
 Você pode gerenciar vários campos TOA atribuindo diferentes `EntryCategory` valores e garantindo que cada campo TOA filtre entradas com base em sua categoria.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

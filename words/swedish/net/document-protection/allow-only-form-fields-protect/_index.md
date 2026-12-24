@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillåt endast skydd av formulärfält i Word-dokument
 
 ## Introduktion
@@ -107,15 +101,3 @@ Om ett felaktigt lösenord används förblir dokumentet skyddat och de angivna �
 
 ###	 Kan jag programmatiskt kontrollera om ett dokument är skyddat?  
 Ja, du kan använda `doc.ProtectionType` egenskap för att kontrollera ett dokuments skyddsstatus.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

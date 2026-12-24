@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenType機能を有効にする
 
 Aspose.Words for .NET を使って、Word 文書で OpenType 機能を有効にする方法を学びましょう。この詳細なチュートリアルでは、合字、スタイル代替、文脈依存の置換など、OpenType 機能の使い方をステップバイステップで解説します。これらの機能を有効にして、Word 文書のタイポグラフィと外観を向上させる方法を学びましょう。
@@ -21,14 +15,3 @@ Aspose.Words for .NET を使って、Word 文書で OpenType 機能を有効に�
 タイトル | 説明 |
 | --- | --- |
 | [オープンタイプの機能](./open-type-features/) この詳細なステップバイステップ ガイドでは、Aspose.Words for .NET を使用して Word 文書で OpenType 機能を有効にする方法を学習します。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

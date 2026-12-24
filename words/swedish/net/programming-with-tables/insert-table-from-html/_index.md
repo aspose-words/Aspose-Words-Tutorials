@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga tabell från HTML
 
 ## Introduktion
@@ -107,14 +101,3 @@ Aspose.Words för .NET hanterar automatiskt stora tabeller och säkerställer at
 
 ### Kan jag använda Aspose.Words för .NET i en webbapplikation?
 Ja, Aspose.Words för .NET kan användas i både skrivbords- och webbapplikationer, vilket gör det till ett mångsidigt verktyg för dokumenthantering.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

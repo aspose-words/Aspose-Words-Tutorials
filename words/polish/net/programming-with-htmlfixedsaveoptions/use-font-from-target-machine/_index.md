@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj czcionki z komputera docelowego
 
 ## Wstęp
@@ -119,15 +113,3 @@ Tak, możesz użyć `DocumentRenderer` klasa do podglądu dokumentu przed zapisa
 
 ### Czy mogę dodatkowo dostosować wynik HTML?
 Absolutnie! `HtmlFixedSaveOptions` Klasa zapewnia różne właściwości do dostosowywania wyjścia HTML. Poznaj [dokumentacja](https://reference.aspose.com/words/net/) dla wszystkich dostępnych opcji.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

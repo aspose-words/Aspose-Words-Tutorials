@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat substituci bez přípon
 
 ## Zavedení
@@ -129,14 +123,3 @@ Pro podporu navštivte [Fórum podpory Aspose.Words](https://forum.aspose.com/c/
 ### Je možné si zakoupit dočasnou licenci?
 
 Ano, můžete získat dočasnou licenci od [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy 
 url: /cs/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recover damaged docx – Kompletní průvodce režimem obnovy Aspose.Words
 
 Už jste někdy narazili na **recover damaged docx** soubor, který se odmítá otevřít? Nejste v tom sami – poškozené Word dokumenty se objevují častěji, než bychom si přáli, zejména po náhlém vypnutí nebo síťových výpadcích. Dobrá zpráva? S Aspose.Words můžete **recover damaged docx** soubory během několika řádků C# kódu a během chvilky budete opět upravovat.
@@ -217,8 +213,3 @@ Další kroky? Zkuste změnit výstupní formát na PDF, prozkoumejte vlastní l
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

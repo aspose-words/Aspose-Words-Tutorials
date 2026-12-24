@@ -33,10 +33,6 @@ title: Jak uložit PDF a převést DOCX na Markdown
 url: /cs/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF a převést DOCX na Markdown
 
 Pokud potřebujete **jak uložit PDF** z dokumentu Word a zároveň převést stejný soubor na Markdown, tento průvodce vám ukáže kompletní řešení od začátku až do konce. Naučíte se, jak obnovit poškozený DOCX, exportovat vložený Office Math jako LaTeX a označit plovoucí tvary jako inline prvky – vše pomocí několika řádků kódu v Pythonu.
@@ -186,8 +182,3 @@ Dále prozkoumejte související témata, jako je **hromadné zpracování více
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İtalik Metin
 
 ## giriiş
@@ -97,14 +91,3 @@ Kesinlikle! Aynısını kullan `DocumentBuilder` Tablolar veya başlıklar için
 
 ### Belirli bir yazı tipi boyutunda veya renginde italik metin yapmak istersem ne olur?
 Aşağıdaki gibi ek özellikler ayarlayabilirsiniz: `builder.Font.Size = 14;` veya `builder.Font.Color = Color.Red;` metin görünümünü daha da özelleştirmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat folder aset dan konversi DOCX ke Markdown dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat folder assets dan konversi DOCX ke Markdown dengan Aspose.Words
 
 Pernah perlu **membuat folder assets** saat mengubah file Word menjadi Markdown? Anda bukan satu‑satunya—para pengembang terus menanyakan cara menjaga gambar tetap rapi saat mereka *mengonversi docx ke markdown*. Kabar baiknya, Aspose.Words memberi Anda cara bersih dan programatik untuk melakukan keduanya dalam satu proses.
@@ -241,8 +237,3 @@ Kita baru saja menelusuri solusi lengkap, end‑to‑end yang **membuat folder a
 Cobalah, ubah format gambar, atau bungkus logika ini ke dalam layanan yang dapat dipakai kembali—apa pun yang Anda pilih, kini Anda memiliki fondasi yang kuat untuk alur kerja *convert docx to markdown* yang perlu *extract images from word* dan *save word as markdown*.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

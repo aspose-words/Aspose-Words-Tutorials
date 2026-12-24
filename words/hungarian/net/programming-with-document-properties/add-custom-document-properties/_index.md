@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni dokumentumtulajdonságok hozzáadása
 
 ## Bevezetés
@@ -141,15 +135,3 @@ Igen, az Aspose.Words által biztosított hasonló módszerek segítségével k�
 
 ### Használhatók egyéni tulajdonságok dokumentumok szűrésére?
 Abszolút! Az egyéni tulajdonságok kiválóak dokumentumok kategorizálására és szűrésére adott metaadatok alapján.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

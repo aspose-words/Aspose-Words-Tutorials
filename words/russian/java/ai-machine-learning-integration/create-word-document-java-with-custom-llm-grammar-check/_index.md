@@ -21,10 +21,6 @@ title: Создать документ Word на Java с пользовател�
 url: /ru/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа Java с пользовательской проверкой грамматики LLM
 
 Когда‑то задумывались, как **создать word document java** проекты, которые сами себя проверяют? Вы не одиноки — многие разработчики хотят единый конвейер, который выдаёт отшлифованный *.docx* файл без необходимости переключаться между множеством инструментов. В этом руководстве мы пройдём весь процесс: покажем, **как создавать docx** файлы с помощью Aspose.Words, подключим локально развернутый LLM и, наконец, **как автоматически проверять грамматику**. К концу вы получите автономную Java‑программу, которая пишет, валидирует и сохраняет Word‑документ, используя **пользовательские LLM**‑эндпоинты, которыми вы управляете.
@@ -196,8 +192,3 @@ builder.endTable();
 | Ошибка `Connection refused` | Сервер LLM не запущен или указан неверный порт | Запустите Ollama (`ollama serve`) и проверьте, что `http://localhost:11434/api/generate` отвечает через `curl`. |
 | В ответе JSON отсутствует поле `completion` | Несоответствие имени модели | Убедитесь, что выбранная модель (`llama3.1:8b`) установлена (`ollama list`). |
 | Проверка грамматики возвращает оригинальный текст без изменений | Промпт не распознан LLM | Скорректируйте системный запрос модели |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

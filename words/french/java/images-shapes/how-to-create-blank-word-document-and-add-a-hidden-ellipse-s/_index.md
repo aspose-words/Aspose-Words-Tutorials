@@ -50,10 +50,6 @@ title: Comment créer un document Word vierge et ajouter une forme d’ellipse c
 url: /fr/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document Word vierge et ajouter une forme d’ellipse cachée en C#
 
 Si vous devez **créer un document Word vierge** contenant un graphique invisible, ce guide vous montre exactement comment procéder. À la fin du tutoriel, vous disposerez d’un fichier .docx qui semble vide mais qui stocke en réalité une forme d’ellipse cachée du rendu.
@@ -228,8 +224,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Créer un document Word avec un rectangle ombré – Guide étape par étape](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

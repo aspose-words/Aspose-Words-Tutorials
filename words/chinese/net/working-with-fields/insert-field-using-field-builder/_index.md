@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用字段生成器插入字段
 
 ## 介绍
@@ -125,14 +119,3 @@ FieldBuilder 支持多种字段，包括 IF、MERGEFIELD 等。您可以查看�
 
 ### 我可以在哪里获得 Aspose.Words 的支持？
 如有任何疑问或需要支持，请访问 Aspose.Words 支持论坛 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

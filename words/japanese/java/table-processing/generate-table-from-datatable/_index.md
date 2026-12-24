@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データテーブルからテーブルを生成する
 
 ## 導入
@@ -215,14 +209,3 @@ Aspose.Words for Java は、Word 文書をプログラムで作成、操作、�
 
 ### Aspose.Words のサポートはどこで受けられますか?
 サポートを見つけたり質問したりできます [Asposeフォーラム](https://forum。aspose.com/c/words/8/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

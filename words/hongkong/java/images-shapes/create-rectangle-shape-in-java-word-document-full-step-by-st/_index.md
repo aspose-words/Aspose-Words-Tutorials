@@ -45,10 +45,6 @@ title: 在 Java Word 文件中建立矩形形狀 – 完整逐步指南
 url: /zh-hant/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Word 文件中建立矩形形狀 – 完整步驟指南
 
 是否曾需要在 Java Word 文件中 **建立矩形形狀**，卻不知從何下手？你並不孤單——許多開發者在程式化產生報表或發票時都會碰到這個問題。在本教學中，我們將一步步說明如何 **建立矩形形狀**、套用精緻的陰影，並微調陰影距離，讓最終效果看起來更專業。
@@ -247,14 +243,8 @@ Aspose.Words 只支援每個形狀單一陰影。若想模擬多重陰影，可�
 
 祝 coding 愉快！
 
-
 ## 相關教學
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create PDF from Word with Barcode Generation – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podziel tabelę
 
 ## Wstęp
@@ -128,14 +122,3 @@ Tak, Aspose.Words dla .NET obsługuje również operacje na tabelach zagnieżdż
 
 ### Czy mogę zautomatyzować ten proces dla wielu dokumentów?
 Oczywiście! Możesz utworzyć skrypt lub aplikację, aby zautomatyzować proces dzielenia tabeli dla wielu dokumentów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

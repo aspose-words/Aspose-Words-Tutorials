@@ -35,10 +35,6 @@ title: Hoe een Forms2Ole‑besturingselement in Word in te voegen met C# en Aspo
 url: /nl/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Forms2Ole‑besturingselement in Word in te voegen met C# en Aspose.Words
 
 Als je **Forms2Ole‑besturingselement in Word** moet invoegen, laat deze tutorial precies zien hoe je dat doet met C#. Of je nu een invulbare sjabloon maakt of het maken van formulieren automatiseert, de onderstaande oplossing laat je een commandoknop programmatisch toevoegen.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: حفظ مستند Word كملف PDF باستخدام Aspose.Words – د�
 url: /ar/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف Word كـ PDF باستخدام Aspose.Words – دليل Java كامل
 
 هل احتجت يوماً إلى **حفظ ملف word كـ pdf** لكن لم تكن متأكدًا أي استدعاء API سيحافظ على تنسيق المستند؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يحتوي ملف DOCX على صور عائمة أو صناديق نصية، وتقوم عملية التحويل الافتراضية إما بحذف تلك الأشكال أو إزاحتها.
@@ -206,8 +202,3 @@ public static void verifyPdf(String pdfPath) {
 لا تتردد في التجربة: استبدل `BLOCK` بـ `INLINE`، فعّل توافق PDF/A، أو عالج مجلد كامل من ملفات Word. النمط نفسه يتوسع بسهولة.
 
 هل لديك أسئلة حول ميزات أخرى في Aspose.Words — مثل الحفاظ على الروابط التشعبية أو تضمين الخطوط؟ اترك تعليقًا وسنغوص أعمق معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

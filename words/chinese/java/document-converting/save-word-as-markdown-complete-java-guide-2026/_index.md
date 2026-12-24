@@ -20,10 +20,6 @@ title: 将 Word 保存为 Markdown – 完整 Java 指南 (2026)
 url: /zh/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 Java 指南
 
 是否曾经需要 **将 Word 保存为 markdown**，但不确定该信任哪个库？你并不是唯一的——许多开发者在需要将文档从 .docx 转换为轻量级格式以用于静态站点或维基时都会遇到这个难题。  
@@ -229,8 +225,3 @@ Second paragraph.
 ![Screenshot of output.md after saving word as markdown](/images/save-word-as-markdown-example.png "save word as markdown example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Eksport docx do markdown w C# – Kompletny przewodnik
 url: /pl/net/programming-with-markdownsaveoptions/export-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport docx do markdown w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **eksportować docx do markdown**, ale nie byłeś pewien, która biblioteka wykona to bez utraty formatowania? Nie jesteś sam. Wielu programistów napotyka problem przy *konwersji Word na markdown*, ponieważ wbudowane narzędzia albo usuwają istotne białe znaki, albo psują tabele.
@@ -227,8 +223,3 @@ Masz pytania o **eksport dokumentu Word do markdown** lub potrzebujesz pomocy pr
 ---
 
 ![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java에 라이선스 적용
-
 
 이 튜토리얼에서는 Aspose.Words for Java에 라이선스를 적용하는 과정을 안내합니다. 라이선스는 Aspose.Words의 잠재력을 최대한 활용하고 애플리케이션에서 제한 없이 사용할 수 있도록 하는 데 필수적입니다. 필요한 소스 코드를 제공하고 효과적인 라이선스 설정 방법을 안내해 드립니다.
 
@@ -111,7 +104,6 @@ try {
 
 이 튜토리얼에서는 Aspose.Words for Java에 라이선스를 적용하는 필수 단계를 살펴보았습니다. 라이선스는 이 강력한 라이브러리의 잠재력을 최대한 활용하는 데 필수적입니다. 이제 Java 애플리케이션에서 Word 문서를 원활하게 생성, 편집 및 조작할 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Words for Java에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?
@@ -130,15 +122,3 @@ Aspose.Words for Java는 최신 Java 릴리스와의 호환성을 보장하기 �
 네, Aspose.Words for Java 설명서에서 샘플 프로젝트와 코드 예제를 찾을 수 있습니다.
 
 이제 Aspose.Words for Java에 라이선스를 적용하는 방법을 포괄적으로 이해했으므로 Java 애플리케이션에서 문서 처리를 위한 강력한 기능을 활용할 수 있습니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

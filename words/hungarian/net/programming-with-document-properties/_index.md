@@ -7,12 +7,6 @@
 "weight": 1520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés dokumentumtulajdonságokkal
 
 Az Aspose.Words for .NET szövegszerkesztéssel és dokumentumtulajdonságokkal foglalkozó oktatóanyagai mélyreható betekintést nyújtanak a projektekben lévő dokumentumtulajdonságok kezelésébe. Ezekben az oktatóanyagokban megtanulhatja, hogyan férhet hozzá olyan tulajdonságokhoz, mint a cím, a szerző, a kulcsszavak stb., hogy személyre szabhassa Word-dokumentumait. Azt is megtanulja, hogyan adhat hozzá egyéni tulajdonságokat az Ön igényeinek megfelelően.
@@ -33,14 +27,3 @@ Akár kezdő, akár tapasztalt fejlesztő vagy, az Aspose.Words for .NET szöveg
 | [Mértékegységek közötti átváltás](./convert-between-measurement-units/) | Tanulja meg, hogyan válthat mértékegységeket az Aspove.Words for .NET programban. Kövesse lépésről lépésre szóló útmutatónkat a dokumentum margóinak, fejléceinek és lábléceinek hüvelykben és pontokban történő beállításához. |
 | [Használjon vezérlőkaraktereket](./use-control-characters/) | Fedezze fel, hogyan automatizálhatja a Word-dokumentumokkal kapcsolatos feladatokat az Aspose.Words for .NET segítségével. Ez az útmutató a beállítást, a szövegcserét és egyebeket ismerteti, így a munkafolyamat hatékonyabbá válik. |
 | [Hogyan számoljuk meg a lapokat egy Word-dokumentumban – Recover & Count](./how-to-count-pages-in-a-word-document-recover-count/) | Tanulja meg, hogyan számolhatja meg a Word-dokumentum lapjait az Aspose.Words for .NET használatával. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

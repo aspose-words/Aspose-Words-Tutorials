@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les sauts de section dans un document Word
 
 ## Introduction
@@ -115,14 +109,3 @@ Absolument ! Vous pouvez créer un script pour parcourir plusieurs documents et
 En général, ce n'est pas le cas. Cependant, relisez toujours votre document après chaque modification pour vous assurer que la mise en forme reste intacte.
 
 ### Exemple de code source pour supprimer les sauts de section avec Aspose.Words pour .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρατήστε το τραπέζι ενωμένο
 
 ## Εισαγωγή
@@ -101,14 +95,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 
 ### Μπορώ να εφαρμόσω άλλη μορφοποίηση στον πίνακα διατηρώντας παράλληλα την ενότητα;  
 Απολύτως! Μπορείτε να μορφοποιήσετε τον πίνακά σας όπως απαιτείται, διασφαλίζοντας παράλληλα ότι παραμένει ενωμένος σε μία σελίδα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

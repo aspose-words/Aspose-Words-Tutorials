@@ -51,10 +51,6 @@ title: Open Corrupted Word Document – Set Recovery Mode in Java
 url: /java/document-loading-and-saving/open-corrupted-word-document-set-recovery-mode-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Corrupted Word Document – Set Recovery Mode in Java
 
 Ever tried to open a corrupted Word document and watched the program choke on an exception? You're not alone—those broken .docx files can be a real headache. The good news is that Aspose.Words for Java gives you fine‑grained control so you can **open corrupted word document** without the app crashing, and even decide whether you want warnings, silent recovery, or a hard reject.
@@ -178,14 +174,8 @@ You now know exactly **how to recover corrupted word file** using Aspose.Words f
 
 What’s next? Try swapping the recovery mode to `RECOVER_WITHOUT_WARNINGS` and compare the console output, or experiment with loading encrypted documents (you’ll need to supply a password via
 
-
 ## Related Tutorials
 
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [How to Compare Two Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

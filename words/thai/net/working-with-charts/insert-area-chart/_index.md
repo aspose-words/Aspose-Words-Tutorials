@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกแผนภูมิพื้นที่ในเอกสาร Word 
 
 Aspose.Words สำหรับ .NET ช่วยให้การเพิ่มแผนภูมิแบบไดนามิกและน่าสนใจให้กับเอกสาร Word เป็นเรื่องง่าย บทช่วยสอนนี้จะแสดงวิธีการแทรกแผนภูมิพื้นที่ลงในเอกสาร Word ด้วยโปรแกรม คำแนะนำทีละขั้นตอนที่ให้มาประกอบด้วยการเริ่มต้นเอกสาร การแทรกแผนภูมิพื้นที่ การเพิ่มชุดข้อมูลที่มีจุดข้อมูลที่กำหนดเอง และการบันทึกเอกสารขั้นสุดท้าย เหมาะอย่างยิ่งสำหรับนักพัฒนาที่ต้องการปรับปรุงเวิร์กโฟลว์การทำงานอัตโนมัติของเอกสารด้วยความสามารถในการสร้างแผนภูมิ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 หากต้องการทำตามตัวอย่างนี้ โปรดตรวจสอบให้แน่ใจว่าคุณได้ติดตั้ง Aspose.Words สำหรับ .NET แล้ว วิธีเริ่มต้นใช้งานมีดังนี้:  
@@ -50,12 +38,3 @@ Aspose.Words สำหรับ .NET ช่วยให้การเพิ่�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

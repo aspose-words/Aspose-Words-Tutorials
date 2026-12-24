@@ -61,10 +61,6 @@ title: Ví dụ bóng hình dạng Aspose.Words trong Python
 url: /vi/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ bóng đổ cho shape trong Aspose.Words bằng Python
 
 Ví dụ bóng đổ cho shape trong Aspose.Words minh họa cách thêm hiệu ứng bóng đổ vào một shape trong tài liệu Word bằng Python. Trong hướng dẫn này, bạn sẽ nhận được một script hoàn chỉnh, có thể chạy được, tải tài liệu, cấu hình bóng đổ và lưu kết quả.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm bóng đổ cho Shape trong Python – Hướng dẫn Aspose.Words đầy đủ](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Cách đặt bóng đổ cho shape trong Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Cách lưu PNG và thêm bóng đổ cho shape với Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

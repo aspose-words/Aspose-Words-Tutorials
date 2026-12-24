@@ -54,10 +54,6 @@ title: Aspose.Words का उपयोग करके Word दस्ताव�
 url: /hi/python/document-conversion/how-to-export-latex-from-word-documents-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word दस्तावेज़ों से LaTeX निर्यात कैसे करें
 
 Word दस्तावेज़ से LaTeX निर्यात करना एक सामान्य आवश्यकता है जब आप वैज्ञानिक लेखों में गणितीय सामग्री को पुन: उपयोग करना चाहते हैं। यदि आपको Office Math ऑब्जेक्ट्स को संरक्षित रखते हुए DOCX को LaTeX में बदलने की आवश्यकता है, तो यह ट्यूटोरियल Aspose.Words for Python का उपयोग करके सटीक चरणों को दिखाता है।
@@ -223,8 +219,3 @@ for i, eq in enumerate(eqs, 1):
 - [DOCX को TXT के रूप में सहेजें – Word समीकरणों को LaTeX में निर्यात करें](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx को txt में बदलें – Word समीकरणों को LaTeX के रूप में निर्यात करें](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
 - [Word में समीकरणों को LaTeX में कैसे बदलें – TXT के रूप में सहेजें](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

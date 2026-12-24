@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Thuộc tính Tài liệu Tùy chỉnh
 
 ## Giới thiệu
@@ -141,15 +135,3 @@ Có, bạn có thể dễ dàng chỉnh sửa hoặc xóa các thuộc tính tù
 
 ### Có thể sử dụng thuộc tính tùy chỉnh để lọc tài liệu không?
 Hoàn toàn đúng! Thuộc tính tùy chỉnh rất tuyệt vời để phân loại và lọc tài liệu dựa trên siêu dữ liệu cụ thể.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

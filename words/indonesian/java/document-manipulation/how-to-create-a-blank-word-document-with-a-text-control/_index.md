@@ -35,10 +35,6 @@ title: Cara membuat dokumen Word kosong dengan kontrol teks
 url: /id/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen Word kosong dengan kontrol teks
 
 Jika Anda perlu **membuat dokumen Word kosong** secara programatik, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan melihat cara menambahkan kontrol teks biasa, mengatur teks placeholder, dan akhirnya **menyimpan file docx** ke disk.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas tekn
 - [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

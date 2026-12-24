@@ -9,12 +9,6 @@ url: /th/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก HTML ด้วย Aspose.Words Java: ตัวเลือกขั้นสูง
 
 ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีส่งออก HTML** จากเอกสาร Word ด้วย Aspose.Words for Java ไม่ว่าคุณจะต้องการ **บันทึก Word เป็น HTML** เพื่อเผยแพร่บนเว็บหรือ **แปลง Word เป็น HTML** เพื่อการประมวลผลต่อไป ตัวเลือกการบันทึกขั้นสูงจะให้การควบคุมที่ละเอียดอ่อนต่อผลลัพธ์ เราจะเดินผ่านแต่ละตัวเลือกทีละขั้นตอน อธิบายเมื่อใดควรใช้ และแสดงสถานการณ์จริงที่การตั้งค่าเหล่านี้ทำให้เกิดความแตกต่าง
@@ -246,11 +240,3 @@ A: ใช้ `SaveFormat.MHTML` พร้อม `exportCidUrlsForMhtmlResources`
 **อัปเดตล่าสุด:** 2025-12-19  
 **ทดสอบกับ:** Aspose.Words for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

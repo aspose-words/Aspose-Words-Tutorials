@@ -23,10 +23,6 @@ title: PNG rács létrehozása Word dokumentumból – Lépésről lépésre út
 url: /hu/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG rács létrehozása Word dokumentumból – Teljes C# útmutató
 
 Valaha szükséged volt **create png grid** egy többoldalas Word fájlból, és elgondolkodtál, hogyan lehet ezt megtenni anélkül, hogy kézzel összeillesztenéd a képeket? Nem vagy egyedül. Sok jelentés‑ vagy archiválási helyzetben van egy hosszú .docx fájlod, és egyetlen képet szeretnél, amely egyszerre több oldalt mutat – gondolj egy bélyegkép‑lapra vagy egy gyors‑előnézetre.  
@@ -193,8 +189,3 @@ Mindegyik ugyanazokra az alapvető koncepciókra épül: **convert word to image
 Most már egy teljes, termelésre kész módszered van a **create png grid** létrehozására bármely többoldalas Word dokumentumból. A dokumentum betöltésével, az `ImageSaveOptions` rács elrendezésre való konfigurálásával és egyetlen hívással történő mentéssel mindent lefedtél a **convert word to png**‑től a **set image resolution**‑ig és a **save docx as png**‑ig.  
 
 Próbáld ki, finomhangold az oszlopszámot, kísérletezz a DPI‑val, és nézd meg, milyen gyorsan tudsz professzionális megjelenésű előnézeti lapokat generálni. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

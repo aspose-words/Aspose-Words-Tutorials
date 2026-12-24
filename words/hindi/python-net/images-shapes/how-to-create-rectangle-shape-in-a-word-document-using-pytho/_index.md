@@ -36,10 +36,6 @@ title: Python का उपयोग करके Word दस्तावेज�
 url: /hi/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके Word दस्तावेज़ में आयताकार आकार कैसे बनाएं
 
 यदि आपको Word फ़ाइल में **आयताकार आकार बनाना** है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि आकार कैसे जोड़ें, शैडो इफ़ेक्ट कैसे लागू करें, ब्लर को कैसे समायोजित करें, और अंत में **आकार के साथ Word सहेजें** ताकि परिणाम को Microsoft Word या किसी भी संगत व्यूअर में खोला जा सके।
@@ -199,8 +195,3 @@ print(f"Document saved to {output_path}")
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
 
 - [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Inserir forma de retângulo no Word usando C# – guia completo
 url: /pt/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir forma retangular no Word usando C# – guia completo
 
 Se você precisa **inserir forma retangular** em um documento Word usando C#, este tutorial mostra exatamente como fazer. Você também aprenderá **como agrupar formas** no Word, **salvar documento como docx** e **como usar Builder** para um código limpo e de fácil manutenção.
@@ -222,8 +218,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

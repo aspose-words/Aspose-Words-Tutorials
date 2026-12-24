@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng giấy phép từ Stream
 
 ## Giới thiệu
@@ -106,15 +100,3 @@ Lưu trữ nó ở một vị trí an toàn trong thư mục dự án của bạ
 
 ###5. Tôi có thể áp dụng giấy phép từ các nguồn khác như luồng web không?
 Có, nguyên tắc tương tự được áp dụng. Chỉ cần đảm bảo luồng chứa dữ liệu tệp giấy phép.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

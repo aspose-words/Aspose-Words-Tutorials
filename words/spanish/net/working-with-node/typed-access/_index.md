@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceso tipificado
 
 ## Introducción
@@ -118,14 +112,3 @@ Si bien puedes comenzar con un [prueba gratuita](https://releases.aspose.com/), 
 
 ### ¿Dónde puedo encontrar documentación más detallada?
 Puede acceder a la documentación detallada [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

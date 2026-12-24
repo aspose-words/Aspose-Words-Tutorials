@@ -7,12 +7,7 @@ weight: 10
 url: /hu/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumbiztonság Python segítségével – Útmutató lépésről lépésre
-
 
 ## Bevezetés
 
@@ -208,9 +203,3 @@ Igen, az Aspose.Words for Python lehetővé teszi a Word-dokumentumok bizonyos s
 ### Vannak bevált módszerek a dokumentumbiztonság Aspose.Words for Python segítségével való megvalósítására?
 
 Igen, a dokumentumbiztonság Aspose.Words for Python segítségével valósításakor fontolja meg az erős jelszavak használatát, a megfelelő titkosítási algoritmusok kiválasztását, a jogosult felhasználók hozzáférésének korlátozását, valamint az Aspose.Words könyvtár rendszeres frissítését a legújabb biztonsági javítások érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

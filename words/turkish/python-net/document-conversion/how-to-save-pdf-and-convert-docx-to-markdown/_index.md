@@ -34,10 +34,6 @@ title: PDF'yi nasıl kaydedip DOCX'i Markdown'a dönüştürürsünüz
 url: /tr/python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF kaydetme ve DOCX'i Markdown'a dönüştürme
 
 Bir Word belgesinden **PDF kaydetme** işlemini yaparken aynı dosyayı Markdown'a dönüştürmek istiyorsanız, bu rehber size tam bir uçtan‑uca çözüm sunar. Bozuk bir DOCX dosyasını nasıl kurtaracağınızı, gömülü Office Math'i LaTeX olarak dışa aktaracağınızı ve yüzen şekilleri satır içi öğeler olarak etiketleyeceğinizi birkaç satır Python kodu ile öğreneceksiniz.
@@ -179,15 +175,8 @@ Artık bir Word belgesinden **PDF kaydetme**, **DOCX'i Markdown'a dönüştürme
 
 Sonraki adımda, **birden çok DOCX dosyasını toplu işleme**, **PDF'lerde özel yazı tipleri gömme** veya **Aspose.Words Cloud API** kullanarak sunucusuz dönüşümler gibi ilgili konuları keşfedin. Burada gösterilen seçenekleri deneyerek çıktıyı kendi iş akışınıza göre ince ayar yapın. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

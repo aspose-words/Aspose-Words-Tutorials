@@ -10,12 +10,6 @@ keywords:
 - Java Document Conversion
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PostScript with Book Fold Settings in Java
 
 Discover how to effortlessly **convert Word to PostScript** and create professional‑looking booklets using Aspose.Words for Java. This step‑by‑step guide walks you through setting up your Java environment, configuring the necessary save options, and applying book‑fold printing settings for high‑quality output.
@@ -223,11 +217,3 @@ A: The setting is applied per section; ensure each section has the correct page 
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

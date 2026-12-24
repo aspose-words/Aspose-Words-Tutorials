@@ -22,10 +22,6 @@ title: 在 C# 中从 Word 创建可访问的 PDF – 步骤指南
 url: /zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 从 Word 创建可访问的 PDF – 完整指南
 
 需要 **create accessible pdf** 吗？在本教程中，我们将展示如何使用 Aspose.Words **convert Word to pdf**，并满足严格的 PDF/UA‑1 可访问性标准。无论您是构建以合规为重点的门户，还是只想让每位用户都能阅读您的文档，下面的步骤都能让您在几行 C# 代码中将 .docx 转换为完整标记的 PDF。
@@ -198,8 +194,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 如果您觉得本指南有帮助，请分享、留下您自己的技巧评论，或浏览其他 Aspose.Words 教程，如 **saving Word as PDF**、**PDF/UA validation** 和 **document automation**。祝编码愉快，享受构建真正可访问文档的过程！  
 
 ![创建可访问的 PDF 示例](image-placeholder.png "创建可访问的 PDF 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

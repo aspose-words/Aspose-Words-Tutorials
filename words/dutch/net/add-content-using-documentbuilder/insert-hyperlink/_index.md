@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink invoegen in Word-document
 
 ## Invoering
@@ -131,14 +125,3 @@ De `InsertHyperlink` De methode valideert geen URL's. Daarom is het belangrijk o
 ### Is het mogelijk om een hyperlink te verwijderen nadat deze is ingevoegd?
 
 Ja, u kunt een hyperlink verwijderen door naar de `FieldHyperlink` en de `Remove` methode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

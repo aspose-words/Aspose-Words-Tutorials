@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε στυλιζαρισμένο πίνακα σε έγγραφο του Word χρησιμοποιώντας το Aspose.Words
 
 Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία δημιουργίας ενός εγγράφου Word με έναν προσαρμοσμένο πίνακα χρησιμοποιώντας το Aspose.Words για .NET. Θα μάθετε πώς να αρχικοποιείτε ένα νέο έγγραφο, να εισάγετε γραμμές και στήλες πίνακα και να εφαρμόζετε ένα προσαρμοσμένο στυλ πίνακα με συγκεκριμένες ρυθμίσεις περιγράμματος και συμπλήρωση. Στο τέλος, θα μπορείτε να αποθηκεύσετε ένα πλήρως μορφοποιημένο έγγραφο Word με έναν στυλιζαρισμένο πίνακα που ταιριάζει στις ανάγκες σας.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης:
 Για να ξεκινήσετε με το Aspose.Words για .NET, ακολουθήστε τα εξής βήματα:
 
@@ -43,12 +31,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

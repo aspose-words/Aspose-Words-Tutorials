@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Seçenekleri ve Ayarları ile Kelime İşleme
 
 Aspose.Words for .NET "Belge Seçenekleri ve Ayarlarıyla Kelime İşleme" eğitimleri, Aspose.Words for .NET'te belge seçeneklerini ve ayarlarını düzenlemeye yönelik çeşitli özellikler ve teknikler konusunda size yol gösterir. Bu eğitimler, yükleme ayarlarını özelleştirmeyi, yazı tiplerini, belge biçimlerini, şablonları ve daha fazlasını yönetmeyi anlamanıza yardımcı olur.
@@ -31,14 +25,3 @@ Eğitimler, belge yükleme seçeneklerinin nasıl özelleştirileceğini açıkl
 | [Japoncayı Düzenleme Dilleri Olarak Ekle](./add-japanese-as-editing-languages/) Bu ayrıntılı, adım adım kılavuzla Aspose.Words for .NET'i kullanarak belgelerinize Japoncayı düzenleme dili olarak nasıl ekleyeceğinizi öğrenin.
 | [Rusça'yı Varsayılan Düzenleme Dili Olarak Ayarla](./set-russian-as-default-editing-language/) | Aspose.Words for .NET kullanarak Word belgelerinde varsayılan düzenleme dili olarak Rusçayı nasıl ayarlayacağınızı öğrenin. Ayrıntılı talimatlar için adım adım kılavuzumuzu izleyin. |
 | [Sayfa Düzeni ve Bölüm Biçimlendirmesini Ayarla](./set-page-setup-and-section-formatting/) | Aspose.Words for .NET'i kullanarak Word belgelerinde sayfa düzenini ve bölüm biçimlendirmesini adım adım kılavuzumuzla nasıl ayarlayacağınızı öğrenin. Belgenizin sunumunu zahmetsizce geliştirin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

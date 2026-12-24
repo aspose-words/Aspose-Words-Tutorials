@@ -25,10 +25,6 @@ title: 'Substitution de polices Aspose : détecter les polices manquantes dans 
 url: /fr/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Détecter les polices manquantes dans les documents Word
 
 Vous êtes‑vous déjà demandé pourquoi un document Word apparaît incorrect sur une autre machine ? Souvent, le coupable est une police manquante, et **Aspose font substitution** est l’outil qui vous permet de repérer ces lacunes avant qu’elles ne deviennent un désastre visuel. Dans ce tutoriel, nous allons vous montrer comment **detect missing fonts** dès que vous **load a Word document**, puis **retrieve missing font** les détails afin que vous puissiez les corriger ou les remplacer.
@@ -259,8 +255,3 @@ Prêt à passer à l’étape suivante ? Essayez d’intégrer cette logique d
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

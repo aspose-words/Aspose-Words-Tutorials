@@ -24,10 +24,6 @@ title: Μετατροπή Word σε Markdown – Πλήρης Οδηγός με 
 url: /el/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε Markdown – Πλήρης Οδηγός με Εξαγωγή Εικόνων
 
 Ποτέ δεν χρειάστηκε να **μετατρέψετε Word σε markdown** αλλά ανησυχείτε ότι οι εικόνες θα χαθούν; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν μεταφέρουν τεκμηρίωση ή στατικούς ιστότοπους, και οι ελλιπείς εικόνες κάνουν όλο το έργο ακατάστατο.  
@@ -248,8 +244,3 @@ namespace WordToMarkdownDemo
 - **Προσαρμοσμένο στυλ markdown:** Ρύθμιση του `MarkdownSaveOptions` (π.χ., `ExportHeadersAsHtml`) ώστε να ταιριάζει με τις απαιτήσεις του static‑site generator σας.  
 
 Πειραματιστείτε ελεύθερα, και αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε τη seamless γέφυρα από το Word στο markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man skapar ett donutdiagram i ett Word‑dokument med Java
 url: /sv/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar donutdiagram i ett Word-dokument med Java
 
 Om du behöver **create doughnut chart** i en Word‑fil, visar den här handledningen en komplett, färdig‑att‑köra lösning. Du kommer att se hur du **insert pie chart**, omvandlar den till en donut, **rotate pie chart** för bättre balans och **format pie chart** för att matcha ditt varumärke. I slutet har du ett professionellt Word‑dokument som kan användas i rapporter, instrumentpaneler eller automatiska e‑postbilagor.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

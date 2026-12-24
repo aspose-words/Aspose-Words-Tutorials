@@ -24,10 +24,6 @@ title: markdown image relative path – Convert Word to Markdown
 url: /net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown image relative path – Convert Word to Markdown
 
 Ever needed a **markdown image relative path** while you **convert Word to markdown**? You’re not alone. Most developers hit a snag when the generated Markdown points to images in a flat folder, breaking the relative link structure you expect in a static site or a GitHub repo.
@@ -200,8 +196,3 @@ You now have a fully functional C# program that **converts Word to markdown**, *
 Next steps? Try feeding the generated markdown into a static site generator like Hugo or Jekyll, or experiment with the callback to embed images directly as Base64 strings. If you run into edge cases—say, SVG images or unusually large files—refer back to the “Common pitfalls” table; a tiny tweak usually solves the problem.
 
 Happy coding, and may your markdown always point to the right folder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

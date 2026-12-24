@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποσύνδεση Κεφαλίδων Υποσέλιδων
 
 ## Εισαγωγή
@@ -109,15 +103,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.UnlinkHeadersFooters.docx");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και υποστήριξη για το Aspose.Words για .NET;  
 Μπορείτε να βρείτε πλήρη τεκμηρίωση στο [Aspose.Words για τη σελίδα τεκμηρίωσης .NET](https://reference.aspose.com/words/net/)και η υποστήριξη είναι διαθέσιμη στο [Φόρουμ Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

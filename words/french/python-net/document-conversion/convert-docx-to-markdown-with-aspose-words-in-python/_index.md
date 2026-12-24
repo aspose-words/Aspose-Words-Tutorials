@@ -32,10 +32,6 @@ title: Convertir docx en markdown avec Aspose.Words en Python
 url: /fr/python/document-conversion/convert-docx-to-markdown-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx en markdown avec Aspose.Words en Python
 
 Si vous devez **convertir docx en markdown** rapidement, ce tutoriel vous propose une solution prête à l’emploi. Vous verrez comment Aspose.Words pour Python peut charger un fichier éventuellement endommagé, exporter les équations en LaTeX et produire du Markdown, du texte brut ou du PDF — le tout en quelques lignes de code.
@@ -184,8 +180,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Récupérer un DOCX corrompu & convertir Word en Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Comment exporter du LaTeX depuis Word – Convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

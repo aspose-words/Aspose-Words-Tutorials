@@ -37,10 +37,6 @@ title: C# में AI सारांश बनाएं – चरण-दर-�
 url: /hi/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में AI सारांश बनाएं – चरण-दर-चरण गाइड
 
 यदि आपको बड़े Word फ़ाइल का **AI सारांश बनाना** है, तो यह ट्यूटोरियल आपको C# और GroupDocs AI SDK के साथ इसे कैसे करें, बिल्कुल दिखाता है। आप सीखेंगे कि **Word दस्तावेज़** की सामग्री का **सारांश कैसे बनाएं**, **OpenAI API कुंजी सेट करें**, और **दस्तावेज़ सारांशण को स्वचालित करें** दोहराने योग्य कार्यप्रवाहों के लिए।
@@ -255,8 +251,3 @@ class Program
 - [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [.NET में तालिका‑सामग्री (Table of Contents) के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

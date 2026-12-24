@@ -9,12 +9,6 @@ url: /zh/java/document-loading-and-saving/advance-html-documents-saving-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words Java 导出 HTML：高级选项
 
 在本教程中，您将了解 **如何使用 Aspose.Words for Java 将 Word 文档导出为 HTML**。无论是需要 **将 Word 保存为 HTML** 以进行网页发布，还是 **将 Word 转换为 HTML** 以进行后续处理，高级保存选项都能让您对输出进行细粒度控制。我们将逐步演示每个选项，说明何时使用，并展示这些设置在实际场景中的作用。
@@ -248,11 +242,3 @@ public void exportTextInputFormFieldAsText() throws Exception {
 **最后更新：** 2025-12-19  
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

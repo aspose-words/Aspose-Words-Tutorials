@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 访问Word文档中的书签
 
 ## 介绍
@@ -139,15 +133,3 @@ Word 文档中的书签是一个占位符，用于标记文档的特定位置或
 
 ### Aspose.Words for .NET 是否与 .NET Core 兼容？
 是的，Aspose.Words for .NET 与 .NET Core 兼容。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

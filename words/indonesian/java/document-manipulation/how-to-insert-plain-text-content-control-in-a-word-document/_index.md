@@ -60,10 +60,6 @@ title: Cara memasukkan kontrol konten teks biasa ke dalam dokumen Word dengan C#
 url: /id/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan kontrol konten teks biasa dalam dokumen Word dengan C#
 
 Jika Anda perlu **menyisipkan kontrol konten teks biasa** ke dalam file Word, tutorial ini menunjukkan secara tepat cara melakukannya menggunakan Aspose.Words untuk .NET. Baik Anda sedang membangun layanan pembuatan dokumen atau mengotomatisasi pembuatan formulir, langkah‑langkah di bawah ini memungkinkan Anda menambahkan wilayah yang dapat digunakan kembali dan dapat diedit yang dapat diisi oleh pengguna akhir.
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara membuat kontrol konten di C# dengan Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
 - [Buat dokumen Word baru dan sisipkan kontrol konten di C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

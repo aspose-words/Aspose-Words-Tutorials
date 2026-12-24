@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade tekniker för att sammanfoga och lägga till dokument
-
 
 ## Introduktion
 
@@ -125,14 +118,3 @@ Absolut, du kan kapsla in sammanslagningslogiken i funktioner eller klasser för
 ### Var kan jag hitta mer information om Aspose.Words för Python?
 
 För mer detaljerad information, dokumentation och exempel, besök [Aspose.Words för Python API-referenser](https://reference.aspose.com/words/python-net/) sida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

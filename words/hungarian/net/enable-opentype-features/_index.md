@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenType funkciók engedélyezése
 
 Ismerje meg, hogyan engedélyezheti az OpenType funkciókat Word-dokumentumokban az Aspose.Words for .NET segítségével. Ez a részletes oktatóanyag lépésről lépésre bemutatja az OpenType funkciók, például a ligatúrák, stilisztikai alternatívák, kontextuális helyettesítések és egyebek használatát. Ismerje meg, hogyan engedélyezheti ezeket a funkciókat Word-dokumentumai tipográfiájának és megjelenésének javítása érdekében.
@@ -21,14 +15,3 @@ Ismerje meg, hogyan engedélyezheti az OpenType funkciókat Word-dokumentumokban
 | Cím | Leírás |
 | --- | --- |
 | [Nyílt típusú funkciók](./open-type-features/) | Ismerje meg, hogyan engedélyezheti az OpenType funkciókat a Word-dokumentumokban az Aspose.Words for .NET használatával ebből a részletes, lépésről lépésre szóló útmutatóból. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

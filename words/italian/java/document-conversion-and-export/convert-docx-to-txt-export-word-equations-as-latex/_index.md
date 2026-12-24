@@ -58,10 +58,6 @@ title: Come usare Aspose per convertire docx in txt con equazioni LaTeX
 url: /it/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Aspose per convertire docx in txt con equazioni LaTeX
 
 Se stai cercando **come usare Aspose** per trasformare un file Word .docx in testo semplice mantenendo ogni equazione come LaTeX pulito, sei nel posto giusto. Questo tutorial ti guida passo passo attraverso le esatte istruzioni C#, spiega perché ogni impostazione è importante e fornisce consigli pratici per progetti reali come pipeline di analisi dei dati o generatori di siti statici.
@@ -259,11 +255,3 @@ Sentiti libero di sperimentare e condividere i tuoi risultati. Se incontri un pr
 - [Converti Docx in Markdown con Aspose Words Guida Completa](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Salva documento come Docx Converti Markdown in Word con Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Esporta Word in Markdown Guida Java usando Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

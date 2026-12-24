@@ -57,10 +57,6 @@ title: Как создать элемент управления содержи�
 url: /ru/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать элемент управления содержимым в C# с помощью Aspose.Words
 
 Если вам нужно **как создать элемент управления содержимым** в документе Word программно, это руководство покажет, как это сделать. Вы увидите, как добавить SDT, установить заполнитель, записать текст по умолчанию и вставить элемент управления простым текстом — всё с помощью Aspose.Words для .NET.
@@ -225,8 +221,3 @@ Aspose.Words поддерживает выпадающие списки, выб�
 - [Элемент управления Rich Text Box](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
 - [Элемент управления Rich Text Box](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
 - [Элемент управления Rich Text Box](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

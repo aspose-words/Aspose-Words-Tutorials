@@ -7,12 +7,6 @@
 "weight": 1610
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Loadoptions
 
 Hướng dẫn Aspose.Words for .NET cung cấp một nguồn tài nguyên giá trị cho các nhà phát triển muốn thành thạo Words Processing với LoadOptions. Các hướng dẫn này trình bày chi tiết các tính năng và kỹ thuật khác nhau để tải tài liệu Word vào các ứng dụng .NET. Cho dù bạn cần chỉ định các tùy chọn tải cụ thể, xử lý lỗi khi tải tài liệu hay tùy chỉnh cài đặt phông chữ, các hướng dẫn này sẽ hướng dẫn bạn từng bước để đạt được mục tiêu của mình.
@@ -51,13 +45,3 @@ Trong các hướng dẫn này, bạn sẽ học cách sử dụng LoadOptions �
 | [Khôi phục DOCX bị hỏng – Hướng dẫn C# đầy đủ để sửa và lưu tệp](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Hướng dẫn chi tiết cách khôi phục và sửa các tệp DOCX bị hỏng bằng Aspose.Words trong C#, bao gồm các bước sửa lỗi và lưu lại tài liệu. |
 | [Bật chế độ khôi phục – Khôi phục tài liệu Word bị hỏng](./enable-recovery-mode-recover-corrupted-word-document/) | Hướng dẫn bật chế độ khôi phục trong Aspose.Words để mở và sửa tài liệu Word bị hỏng. |
 | [Cách chuyển đổi markdown sang docx trong C# – hướng dẫn từng bước](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách chuyển đổi tệp markdown sang docx trong C# bằng Aspose.Words, từng bước một. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

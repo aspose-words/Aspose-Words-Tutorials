@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šifrování a dešifrování dokumentů
 
 Jistě! Zde je podrobný návod, jak provést šifrování a dešifrování dokumentů pomocí Aspose.Words pro Javu.
@@ -110,13 +104,3 @@ Je důležité si uvědomit, že šifrování dokumentů je cenné bezpečnostn�
 Dodržováním kroků popsaných v tomto tutoriálu můžete zvýšit zabezpečení svých aplikací Java a efektivně chránit citlivé informace ve svých dokumentech.
 
 Aspose.Words pro Javu zjednodušuje proces manipulace s dokumenty a jejich zabezpečení a umožňuje vývojářům vytvářet robustní aplikace, které splňují jejich potřeby v oblasti zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

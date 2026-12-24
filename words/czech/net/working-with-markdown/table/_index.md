@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulka
 
 ## Zavedení
@@ -100,13 +94,3 @@ Ano, na jednotlivé buňky můžete použít různé styly přístupem k nim pro
 
 ### Jak odstraním ohraničení z tabulky?
 Okraje můžete odstranit nastavením stylu okraje na `LineStyle.None` pro každý typ ohraničení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

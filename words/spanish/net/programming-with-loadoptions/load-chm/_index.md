@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar archivos CHM en un documento de Word
 
 ## Introducción
@@ -130,15 +124,3 @@ Sí, puede crear un script o una función para automatizar el proceso de carga y
 ### ¿Dónde puedo encontrar más información sobre Aspose.Words para .NET?
 
 Puedes visitar el [documentación](https://reference.aspose.com/words/net/) para obtener información más detallada y ejemplos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

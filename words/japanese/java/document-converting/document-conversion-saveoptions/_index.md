@@ -9,12 +9,6 @@ url: /ja/java/document-converting/document-conversion-saveoptions/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words SaveOptions (Java) を使用して docx から epub を作成する
 
 ## はじめに
@@ -161,11 +155,3 @@ Aspose.Words はほとんどの書式設定を自動的に保持しますが、�
 **最終更新日:** 2026-02-19  
 **テスト環境:** Aspose.Words 24.12 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

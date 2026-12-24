@@ -24,10 +24,6 @@ title: Cara Mengekspor LaTeX dari DOCX – Mengonversi Word ke Markdown dengan C
 url: /id/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX dari DOCX – Mengonversi Word ke Markdown dengan C#
 
 Pernah bertanya-tanya **bagaimana cara mengekspor LaTeX** dari dokumen Word ketika Anda membutuhkan file Markdown yang bersih? Anda bukan satu-satunya. Banyak pengembang mengalami kendala ketika persamaan mereka menghilang atau berubah menjadi gambar yang berantakan selama konversi. Kabar baiknya? Dengan beberapa baris C# dan opsi penyimpanan yang tepat, Anda dapat mempertahankan setiap rumus matematika sebagai LaTeX yang benar dan tetap mendapatkan file Markdown yang diformat dengan indah.
@@ -218,8 +214,3 @@ Siap untuk tantangan berikutnya? Cobalah menggabungkan pipeline ini dengan peker
 Jika Anda mengalami kendala—seperti persamaan yang hilang atau ukuran gambar yang tidak terduga—kembali ke bagian tips atau tinggalkan komentar di bawah. Selamat mengonversi! 
 
 ![Diagram yang menunjukkan alur konversi dari DOCX ke Markdown dengan ekspor LaTeX – how to export latex](https://example.com/convert-flow.png "Diagram yang menggambarkan cara mengekspor latex saat mengonversi DOCX ke Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

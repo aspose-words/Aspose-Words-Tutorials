@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat sekci v dokumentu Word
-
 
 ## Zavedení
 
@@ -169,14 +162,3 @@ Ano, Aspose.Words podporuje různé formáty Wordu, včetně DOC, DOCX, RTF a da
 ### Kde najdu další zdroje na Aspose.Words?
 
 Pro více informací můžete navštívit [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) nebo [fórum podpory](https://forum.aspose.com/c/words/8) pro pomoc a diskuzi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,23 +68,11 @@ og_description: Aspose.Words ile toplu bir grup Word belgesine kırmızı çapra
 og_image_alt: Aspose.Words for .NET kullanarak Word belgelerine kırmızı çapraz metin filigranı eklemenin gösterildiği rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word Belgelerine Kırmızı Çapraz Metin Filigranı Ekleyin
 Bu öğretici, toplu rapor oluşturma sırasında oluşturulan her Word belgesine otomatik olarak kırmızı çapraz metin filigranı yerleştirmenin nasıl yapılacağını gösterir. Aspose.Words for .NET'in Document ve DocumentBuilder sınıfları kullanılarak, dosyalar üretildiği anda programlı olarak filigran uygulanır; böylece her belge aynı marka ya da gizlilik uyarısını manuel çaba harcamadan taşır.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Parça yeni bir **Document** örneği oluşturur, ancak herhangi bir mevcut d
 
 **Q: Önceden tanımlı **Color.Red** yerine filigran için özel bir RGB rengi nasıl kullanabilirim?**  
 A: **TextWatermarkOptions**'ın **Color** özelliğine **Color.FromArgb(red, green, blue)** ile özel bir renk atayın; örneğin mor için `Color = Color.FromArgb(128, 0, 128)`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

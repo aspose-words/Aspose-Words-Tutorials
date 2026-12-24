@@ -61,10 +61,6 @@ title: Hur man skapar en ActiveX‑kontroll i ett Word‑dokument med C#
 url: /sv/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du ActiveX‑kontroll i ett Word‑dokument med C#
 
 Om du behöver **create ActiveX control** i en Microsoft Word‑fil, visar den här guiden exakt hur du gör det. Du kommer att se hur du **add button to Word**, ställer in knappens dimensioner och gör kontrollen klickbar—allt med ett kort, självständigt C#‑program.
@@ -249,8 +245,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word‑dokument med flytande bild i .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Skapa Word‑dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

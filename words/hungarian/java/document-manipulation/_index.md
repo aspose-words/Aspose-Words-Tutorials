@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentummanipuláció
-
-
 
 Szeretnéd elsajátítani a dokumentumkezelés művészetét Java nyelven? Ne keress tovább! Ebben a cikkben végigvezetünk az Aspose.Words Java oktatóanyagok világán, felvértezve a dokumentumfeldolgozásban való kiemelkedő teljesítményhez szükséges ismeretekkel és készségekkel.
 
@@ -150,13 +142,3 @@ Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérl
 
 ### [Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők használatával](./insert-command-button-into-a-document-using-activex-controls/)
 Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan adjon hozzá interaktív gombot, állítsa be a gomb szövegét, és néhány lépésben helyezzen el ActiveX vezérlőt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

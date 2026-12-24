@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड डॉक्यूमेंट में उलझन सुलझाएँ
 
 ## परिचय
@@ -118,14 +112,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 ### क्या मुझे .NET के लिए Aspose.Words का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 
 हां, Aspose.Words for .NET को पूर्ण कार्यक्षमता के लिए लाइसेंस की आवश्यकता होती है। आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy) या अनुरोध करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license) मूल्यांकन प्रयोजनों के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

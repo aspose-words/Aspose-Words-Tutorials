@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การปรับแต่งสีธีมและแบบอักษรใน Aspose.Words Java: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -182,14 +175,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Themes.CustomColorsAndFonts.docx");
 - **ทดลองใช้งานฟรี:** ทดลองใช้คุณสมบัติต่างๆ ก่อนซื้อ [ที่นี่](https://releases.aspose.com/words/java/)
 - **คำร้องขอใบอนุญาตชั่วคราว:** ทดสอบคุณสมบัติโดยไม่มีข้อจำกัด [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** รับความช่วยเหลือและแบ่งปันข้อมูลเชิงลึกกับผู้ใช้รายอื่นได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

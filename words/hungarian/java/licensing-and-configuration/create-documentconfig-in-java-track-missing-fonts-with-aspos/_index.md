@@ -44,10 +44,6 @@ title: DocumentConfig létrehozása Java-ban – Hiányzó betűtípusok nyomon 
 url: /hu/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DocumentConfig létrehozása Java‑ban – Hiányzó betűkészletek nyomon követése az Aspose.Words segítségével
 
 **DocumentConfig létrehozása Java‑ban**, hogy nyomon követhesse a betűkészlet‑helyettesítési figyelmeztetéseket egy Word‑dokumentum betöltésekor. Gondolkodott már azon, miért néznek furcsán ki bizonyos karakterek, miután megnyit egy DOCX‑et? Valószínűleg az eredeti betűkészlet nincs telepítve a gépen, és az Aspose.Words csendben helyettesíti azt. Ebben az útmutatóban pontosan megmutatjuk, hogyan **kövessük nyomon a hiányzó betűkészleteket**, hogy többé ne érjen meglepetés egy eltévedt glif miatt.
@@ -222,7 +218,6 @@ Mi a következő lépés? Próbálja meg a konzolkimenetet helyettesíteni egy s
 
 Boldog kódolást, és legyenek a PDF‑jei mindig a várt betűkkel renderelve!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak saját projektjeihez.
@@ -230,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatot
 - [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

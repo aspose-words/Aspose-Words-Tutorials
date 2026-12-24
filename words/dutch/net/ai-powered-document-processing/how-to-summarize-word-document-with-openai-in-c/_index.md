@@ -37,10 +37,6 @@ title: Hoe een Word-document samenvatten met OpenAI in C#
 url: /nl/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word‑document samenvatten met OpenAI in C#
 
 Als je snel en nauwkeurig een **Word‑document wilt samenvatten**, laat deze gids je zien hoe je dat doet met OpenAI in C#. We lopen door het laden van een groot document, **generate summary OpenAI** met een ingebouwde samenvatter, en **write summary file** naar schijf zodat het proces volledig geautomatiseerd kan worden.
@@ -242,15 +238,8 @@ Wanneer je het programma uitvoert (bijv. `dotnet run`), zie je iets vergelijkbaa
 Loaded document: C:\Projects\Summarizer
 ```
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Samenvatten van Word-document in C# – stapsgewijze gids met AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

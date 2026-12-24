@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words के साथ जावा दस्तावेज़ों में बॉर्डर अनुकूलन में निपुणता प्राप्त करें
 
 ## परिचय
@@ -170,13 +163,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BorderCollection.RemoveAllBorders.docx");
 - [सहयता मंच](https://forum.aspose.com/c/words/10)
 
 कोडिंग का आनंद लें, और Aspose.Words for Java के साथ सुंदर बॉर्डर वाले दस्तावेज़ बनाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

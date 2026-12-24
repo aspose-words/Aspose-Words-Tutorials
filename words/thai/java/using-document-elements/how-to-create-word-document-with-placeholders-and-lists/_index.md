@@ -60,10 +60,6 @@ title: วิธีสร้างเอกสาร Word พร้อมตั�
 url: /th/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง word document พร้อม placeholders และ lists
 
 หากคุณต้องการ **สร้าง word document** ด้วยโปรแกรม โค้ดนี้จะแสดงขั้นตอนอย่างละเอียด เราจะอธิบายการ **ตั้งค่า placeholder text**, **เพิ่มรายการใน list**, และ **วิธีใช้ SDT** (Structured Document Tag) คอนโทรลด้วย Aspose.Words for .NET
@@ -228,8 +224,3 @@ drop‑down list ช่วยเพิ่มความสอดคล้อง
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Uložte docx jako markdown – Kompletní průvodce C# s Aspose.Words
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-c-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit docx jako markdown – Kompletní průvodce C# s Aspose.Words
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale nebyli jste si jisti, která knihovna to zvládne bez spousty ručního ladění? Nejste v tom sami. V mnoha projektech musíme převést Word report na lehký soubor Markdown, zachovat obrázky a zároveň udržet původní rozložení. Dobrá zpráva? S Aspose.Words můžete **převést word na markdown**, vytáhnout každý obrázek z dokumentu a **exportovat docx jako markdown** v jedné přehledné operaci.
@@ -248,8 +244,3 @@ Spuštěním programu se vytvoří `output.md` a složka `assets` naplněná sou
 Nyní máte osvědčený vzor, jak **uložit docx jako markdown** pomocí Aspose.Words, včetně callbacku, který **extrahuje obrázky z word** a ukládá je do čisté složky `assets`. Ať už budujete generátor dokumentace, pipeline pro statické stránky, nebo jen potřebujete archivovat reporty v lehkém Markdownu, tento přístup dobře škáluje.
 
 Pamatujte, že můžete **převést word na markdown** pro celé složky, upravit callback pro přejmenování souborů podle libosti, nebo dokonce vyměnit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

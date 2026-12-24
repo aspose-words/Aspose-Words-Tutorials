@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fractionnement et formatage de documents
-
 
 ## Introduction au fractionnement et au formatage de documents avec Aspose.Words (Tutoriels)
 
@@ -50,13 +43,3 @@ Apprenez à combiner et cloner efficacement des documents avec Aspose.Words pour
 Apprenez à comparer efficacement les versions de documents avec Aspose.Words pour Python. Guide étape par étape avec code source pour le contrôle des révisions. Améliorez la collaboration et évitez les erreurs.
 ### [Maîtriser les techniques de mise en forme des documents pour un impact visuel](./document-formatting-techniques/)
 Apprenez à maîtriser la mise en forme de vos documents avec Aspose.Words pour Python. Créez des documents attrayants avec des styles de police, des tableaux, des images et bien plus encore. Guide étape par étape avec exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

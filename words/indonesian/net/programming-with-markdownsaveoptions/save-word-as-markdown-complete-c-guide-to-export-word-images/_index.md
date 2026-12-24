@@ -23,10 +23,6 @@ title: Simpan Word sebagai Markdown – Panduan Lengkap C# untuk Mengekspor Gamb
 url: /id/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai Markdown – Panduan Lengkap C#
 
 Pernah perlu **menyimpan Word sebagai markdown** tetapi tidak yakin bagaimana cara menjaga gambar tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala saat mencoba mengonversi file DOCX ke markdown dan tetap menginginkan gambar asli muncul dengan benar.  
@@ -264,8 +260,3 @@ Kami baru saja membahas cara **menyimpan Word sebagai markdown** sambil memperta
 Dari sini Anda dapat memperluas—mungkin menghasilkan blog situs statis, mengalirkan markdown ke generator dokumentasi, atau mengintegrasikan konversi ke pipeline CI. Jika Anda perlu **convert docx to markdown** secara massal untuk puluhan file, cukup bungkus kode dalam loop dan Anda siap.
 
 Ada pertanyaan lebih lanjut tentang Aspose.Words, penanganan tabel, atau kustomisasi sintaks markdown? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

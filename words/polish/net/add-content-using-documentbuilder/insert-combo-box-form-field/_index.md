@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole formularza Combo Box do dokumentu Word
 
 ## Wstęp
@@ -127,14 +121,3 @@ Tak, Aspose.Words obsługuje różne pola formularzy, takie jak pola tekstowe, p
 
 ### Gdzie mogę znaleźć więcej dokumentacji?  
 Szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

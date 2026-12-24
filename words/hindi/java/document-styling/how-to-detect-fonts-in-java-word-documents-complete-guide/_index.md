@@ -24,10 +24,6 @@ title: जावा वर्ड दस्तावेज़ों में फ
 url: /hi/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word दस्तावेज़ों में फ़ॉन्ट्स का पता कैसे लगाएँ – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Java कोड लिखते समय Word फ़ाइल में **फ़ॉन्ट्स का पता कैसे लगाएँ**? आप अकेले नहीं हैं—गायब फ़ॉन्ट्स एक पूरी तरह से फ़ॉर्मेटेड रिपोर्ट को गड़बड़ बना सकते हैं, और अधिकांश डेवलपर्स समस्या तभी पता लगाते हैं जब दस्तावेज़ पहले ही सार्वजनिक हो चुका होता है।  
@@ -226,8 +222,3 @@ A: दस्तावेज़ लोड करने से पहले `FontS
 अब इस हेल्पर मेथड को विस्तारित करके स्वचालित फ़ॉलबैक फ़ॉन्ट एम्बेड करने या अपनी QA टीम के लिए रिपोर्ट जनरेट करने की कोशिश करें। आप Aspose.Words की **फ़ॉन्ट सब्स्टिट्यूशन टेबल्स** को और अधिक सूक्ष्म नियंत्रण के लिए भी देख सकते हैं।  
 
 हैप्पी कोडिंग, और आपके सभी दस्तावेज़ ठीक उसी तरह रेंडर हों जैसा आप चाहते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

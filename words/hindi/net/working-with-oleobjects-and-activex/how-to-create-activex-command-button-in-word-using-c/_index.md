@@ -38,10 +38,6 @@ title: C# का उपयोग करके Word में ActiveX कमा�
 url: /hi/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Word में ActiveX कमांड बटन कैसे बनाएं
 
 यदि आपको Word फ़ाइल के भीतर **ActiveX कमांड बटन बनाएं** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। Aspose.Words for .NET का उपयोग करके आप बटन को पूरी तरह से C# कोड से जोड़ सकते हैं, उसकी स्थिति निर्धारित कर सकते हैं, और कॉन्फ़िगर कर सकते हैं।
@@ -206,8 +202,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

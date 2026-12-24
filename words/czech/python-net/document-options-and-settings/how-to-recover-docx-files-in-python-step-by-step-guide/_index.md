@@ -56,10 +56,6 @@ title: Jak obnovit soubory docx v Pythonu – průvodce krok za krokem
 url: /cs/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit soubory DOCX v Pythonu – krok za krokem
 
 Pokud potřebujete **obnovit soubory DOCX**, které byly poškozeny během přenosu nebo úprav, tento návod vám přesně ukáže, jak to provést v Pythonu. Aktivací režimu obnovy a nastavením odpovídajících `LoadOptions` můžete otevřít poškozený dokument, aniž by došlo k zhroucení vaší aplikace.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

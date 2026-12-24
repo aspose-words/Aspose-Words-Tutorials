@@ -36,10 +36,6 @@ title: Jak vytvořit prázdný dokument a přidat tvary do Wordu
 url: /cs/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument a přidat tvary do Wordu
 
 Pokud potřebujete **vytvořit prázdný dokument** a poté jej obohatit o grafiku, tento návod vám ukáže přesně jak. Provedeme vás vytvořením souboru Word od nuly a **přidáním tvarů do Wordu**, včetně **vložení trojúhelníkového** tvaru, pomocí Aspose.Words pro Java.
@@ -182,16 +178,9 @@ Odtud můžete zkoumat další hodnoty `ShapeType`, aplikovat vlastní stylován
 
 *Připraven(a) automatizovat další zprávu? Naklonujte příklad, upravte rozměry a integrujte kód do své vlastní aplikace ještě dnes.*
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

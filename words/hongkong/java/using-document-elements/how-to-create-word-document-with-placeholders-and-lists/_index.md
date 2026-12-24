@@ -59,10 +59,6 @@ title: 如何建立帶有佔位符與清單的 Word 文件
 url: /zh-hant/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立帶有佔位符與清單的 Word 文件
 
 如果您需要 **以程式方式建立 Word 文件**，本指南將一步步示範。內容涵蓋 **設定佔位文字**、**新增清單項目**，以及 **如何使用 SDT**（結構化文件標記）控制項，搭配 Aspose.Words for .NET。
@@ -227,8 +223,3 @@ namespace WordSdtDemo
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

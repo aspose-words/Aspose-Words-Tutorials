@@ -21,10 +21,6 @@ title: Crear PNG desde Word – Guía completa paso a paso
 url: /es/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG desde Word – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **create png from word** pero no estabas seguro de qué API usar? No estás solo. Ya sea que estés construyendo un generador de miniaturas para un portal de gestión de documentos o necesites una captura rápida de un contrato para un correo electrónico, convertir un DOCX en una imagen PNG es una tarea común, a veces dolorosa.  
@@ -232,8 +228,3 @@ Ahora tienes una solución sólida de extremo a extremo para **create png from w
 Experimenta con DPI, diseños y streaming para adaptarlos a tus necesidades específicas — ya sea que estés construyendo un servicio web que devuelva miniaturas al instante o un conversor por lotes de escritorio para propósitos de archivo.  
 
 Got questions about handling large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

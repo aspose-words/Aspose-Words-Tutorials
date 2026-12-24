@@ -33,10 +33,6 @@ title: जावा में प्रोग्रामेटिक रूप 
 url: /hi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं और एक shape जोड़ें
 
 यदि आपको **प्रोग्रामेटिकली Word दस्तावेज़ बनाना** है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाता है कि इसे कैसे करें, एक shape कैसे जोड़ें, और फिर Word में ऑब्जेक्ट को कैसे छुपाएँ। चाहे आप रिपोर्ट जेनरेटर बना रहे हों या स्वचालित कॉन्ट्रैक्ट सिस्टम, आपको कुछ ही मिनटों में एक पूर्ण, तैयार‑चलाने‑योग्य समाधान मिलेगा।
@@ -207,8 +203,3 @@ Happy coding, and enjoy automating your Word documents!
 - [Aspose.Words for Java के साथ खाली Word दस्तावेज़ कैसे बनाएं](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Java का उपयोग करके Word दस्तावेज़ में shape कैसे छुपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Word दस्तावेज़ Java – Rectangle shape को शैडो इफ़ेक्ट के साथ जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

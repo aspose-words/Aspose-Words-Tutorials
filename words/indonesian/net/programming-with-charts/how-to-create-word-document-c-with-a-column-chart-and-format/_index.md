@@ -53,10 +53,6 @@ title: Cara membuat dokumen Word C# dengan diagram kolom dan label yang diformat
 url: /id/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat Word document C# dengan diagram kolom dan label yang diformat
 
 Jika Anda perlu **create Word document C#** yang mencakup diagram, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar cara menyisipkan **column chart**, memposisikan label data‑nya, dan menampilkan nilai label—semua dengan Aspose.Words for .NET.
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Kolom Sederhana di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Poin
 
 ## Perkenalan
@@ -105,14 +99,3 @@ Jangan ragu untuk bereksperimen dengan berbagai gaya dan format daftar yang sesu
 
 ### Bagaimana cara membuat daftar berpoin multi-kolom?
    Anda dapat menggunakan pemformatan tabel untuk membuat daftar multikolom, yang mana setiap sel berisi daftar berpoin terpisah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

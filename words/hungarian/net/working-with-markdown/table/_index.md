@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat
 
 ## Bevezetés
@@ -100,13 +94,3 @@ Igen, az egyes cellákra különböző stílusokat alkalmazhat, ha a `Cells` egy
 
 ### Hogyan tudom eltávolítani a szegélyeket a táblázatból?
 A szegélyeket a szegélystílus beállításával távolíthatja el. `LineStyle.None` minden egyes szegélytípushoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

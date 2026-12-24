@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange tabellrubrik och beskrivning
 
 ## Introduktion
@@ -102,14 +96,3 @@ Absolut! Du kan anpassa nästan alla aspekter av dina tabeller och dokument.
 
 ### Vad händer om jag vill spara dokumentet i ett annat format?
 Aspose.Words stöder sparande i olika format som PDF, HTML och mer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

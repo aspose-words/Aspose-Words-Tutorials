@@ -71,10 +71,6 @@ title: Konfigurera dokumentladdningsalternativ i C# – Komplett guide
 url: /sv/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera dokumentladdningsalternativ i C# – Komplett guide
 
 Har du någonsin behövt **konfigurera dokumentladdningsalternativ** i C# eftersom standardbeteendet för laddning helt enkelt inte räckte till? Kanske ser du oväntade teckensnittsbyten eller vill logga varje varning som dyker upp under en filimport. I den här handledningen går vi igenom en praktisk, end‑to‑end‑lösning som inte bara ställer in dessa alternativ utan också demonstrerar ett **varnings‑callback** för varningar om teckensnittsbyten.
@@ -261,17 +257,10 @@ Nästa steg? Prova att byta ut konsolloggen mot ett mer robust telemetrisystem, 
 
 Lycka till med kodandet, och må dina dokument alltid renderas exakt som du tänkt dig!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Behärska Aspose.Words Markdown Load Options i Python för förbättrad dokumentbehandling](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Optimera dokumentladdning med HTML-, RTF- och TXT‑alternativ](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Använda dokumentalternativ och inställningar i Aspose.Words för Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

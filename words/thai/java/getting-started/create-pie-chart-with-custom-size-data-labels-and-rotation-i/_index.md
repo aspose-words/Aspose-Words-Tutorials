@@ -65,10 +65,6 @@ title: สร้างแผนภูมิวงกลมด้วยขนา�
 url: /th/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลมด้วยขนาดที่กำหนดเอง, ป้ายข้อมูล, และการหมุนใน Java
 
 หากคุณต้องการ **create pie chart** ใน Java คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธี **set chart size**, เปิดใช้งาน **show percentages pie chart**, เพิ่ม **data labels pie chart**, และ **rotate pie chart slice** เพื่อให้ส่วนแรกของแผนภูมิเริ่มที่มุม 45 องศา
@@ -244,8 +240,3 @@ chart.setFirstSliceAngle(45);
 - [วิธีแทรกแผนภูมิวงกลมใน Word – เพิ่มป้ายข้อมูลเปอร์เซ็นต์](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [วิธีแยกส่วนแผนภูมิวงกลมใน Java – บทแนะนำแผนภูมิ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [แทรกแผนภูมิวงกลมใน Java – แยกส่วน, หมุน & ไฮไลท์ส่วน](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

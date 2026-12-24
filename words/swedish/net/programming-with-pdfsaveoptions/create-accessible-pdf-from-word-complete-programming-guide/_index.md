@@ -59,10 +59,6 @@ title: Skapa tillgänglig PDF från Word – Komplett programmeringsguide
 url: /sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från Word – Komplett programmeringsguide
 
 Har du någonsin behövt **skapa tillgängliga PDF**‑filer direkt från ett Word‑dokument men varit osäker på vilka inställningar du ska ändra? Du är inte ensam—många utvecklare stöter på problem när de upptäcker att ett enkelt `doc.Save()`‑anrop inte automatiskt bäddar in den tillgänglighetsinformation som krävs för PDF/UA‑2‑kompatibilitet.  
@@ -300,13 +296,7 @@ Har du frågor eller stöter på problem? Lämna en kommentar nedan, så felsök
 
 ![Skapa tillgänglig PDF‑exempel](https://example.com/images/create-accessible-pdf.png "Skapa tillgänglig PDF‑exempel")
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑kompatibilitet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

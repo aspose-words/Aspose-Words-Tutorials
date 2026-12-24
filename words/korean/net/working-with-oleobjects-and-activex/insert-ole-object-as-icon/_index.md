@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 Ole 개체를 아이콘으로 삽입
 
 ## 소개
@@ -98,14 +92,3 @@ OLE(Object Linking and Embedding)는 Microsoft에서 개발한 기술로, 문서
 ### Aspose.Words for .NET에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?
 
 더 많은 튜토리얼과 문서는 다음에서 찾을 수 있습니다. [Aspose 문서 페이지](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta till avsnitt i Word-dokument
 
 ## Introduktion
@@ -103,15 +97,3 @@ Du kan få stöd från [Aspose.Words-forum](https://forum.aspose.com/c/words/8).
 
 ### Kan jag använda Aspose.Words för .NET i ett kommersiellt projekt?
 Ja, men du måste köpa en licens från [köplänk](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

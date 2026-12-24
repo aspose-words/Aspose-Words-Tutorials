@@ -7,12 +7,6 @@
 "weight": 1660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z Ooxmlsaveoptions
 
 Samouczki Aspose.Words for .NET dotyczące przetwarzania słów za pomocą OOXMLSaveOptions zawierają instrukcje krok po kroku dotyczące manipulowania opcjami zapisu OOXML w dokumentach. Te samouczki przeprowadzą Cię przez kroki dostosowywania ustawień kopii zapasowej, takich jak wsteczna zgodność, kompresja obrazu i obsługa osadzonych czcionek. Dowiesz się, jak używać tych opcji, aby uzyskać dokładne wyniki kopii zapasowej zoptymalizowane pod kątem Twoich konkretnych potrzeb.
@@ -29,13 +23,3 @@ Niezależnie od tego, czy chcesz tworzyć dokumenty zgodne ze starszymi wersjami
 | [Aktualizuj ostatnio zapisaną właściwość czasu](./update-last-saved-time-property/) | Dowiedz się, jak zaktualizować właściwość ostatnio zapisanego czasu w dokumentach Worda przy użyciu Aspose.Words dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem krok po kroku. |
 | [Zachowaj starsze znaki kontrolne](./keep-legacy-control-chars/) | Dowiedz się, jak zachować starsze znaki kontrolne w dokumentach programu Word za pomocą Aspose.Words dla platformy .NET, korzystając z tego przewodnika krok po kroku. |
 | [Ustaw poziom kompresji](./set-compression-level/) | Dowiedz się, jak ustawić poziom kompresji w dokumentach Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zoptymalizować przechowywanie i wydajność dokumentów. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

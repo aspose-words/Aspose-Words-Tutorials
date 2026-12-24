@@ -72,23 +72,11 @@ og_description: شاهد كيفية إضافة تعليقات برمجيًا و�
 og_image_alt: لقطة شاشة تُظهر مستند Word بنص تعليق مُنسق تم إنشاؤه باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق نمط مخصص على نص التعليق في مستندات Word باستخدام Aspose.Words
 يُظهر هذا البرنامج التعليمي كيفية استخدام Aspose.Words for .NET لإضافة تعليقات إلى ملف Word برمجيًا ثم تطبيق نمط فقرة مخصص على كل فقرة تعليق. من خلال تنسيق نص التعليق يمكنك التأكد من أن جميع الملاحظات تتبع العلامة التجارية لشركتك دون تنسيق يدوي. يغطي المثال إنشاء التعليقات، تعريف نمط، وتعيين ذلك النمط إلى كل كتلة تعليق.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -131,12 +119,3 @@ A: إنها تُعيد كل عقدة `Comment` في شجرة المستند، ب
 
 **Q: إذا شغّلت الكود عدة مرات على نفس المستند، هل سيتم إنشاء أنماط "BrandComment" مكررة؟**  
 A: لا، `document.Styles.Add` ينشئ نمطًا فقط إذا لم يكن هناك نمط بهذا الاسم موجودًا مسبقًا؛ التشغيلات اللاحقة ستعيد استخدام نمط "BrandComment" الموجود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

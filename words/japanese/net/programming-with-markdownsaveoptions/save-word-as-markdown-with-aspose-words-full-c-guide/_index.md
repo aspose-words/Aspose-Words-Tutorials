@@ -22,10 +22,6 @@ title: Aspose.WordsでWordをMarkdownとして保存 – 完全なC#ガイド
 url: /ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown に保存 – 完全な C# チュートリアル
 
 Word を **markdown に保存** したいことはありますか？でもどこから始めればいいか分からない…そんな方は多いです。リッチな .docx をクリーンな .md に変換しつつ、画像を保持するのはなかなか壁にぶつかります。良いニュースは、Aspose.Words を使えば数行のコードで Word を markdown に変換し、画像を抽出し、さらに CDN にプッシュして高速配信が可能です。
@@ -187,8 +183,3 @@ markdown の参照は相対パスではなくフル URL になることに気付
 - コールバックを拡張してサムネイル生成や画像メタデータの付与を行う。
 
 ぜひ試してみて、インフラに合わせてコールバックを調整し、静的サイトやドキュメントパイプラインで markdown 出力を活用してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

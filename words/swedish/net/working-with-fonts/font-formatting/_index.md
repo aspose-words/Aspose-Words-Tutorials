@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Typsnittsformatering
 
 ## Introduktion
@@ -98,14 +92,3 @@ Använd flera `DocumentBuilder` instanser eller växla teckensnittsinställninga
 
 ### Stöder Aspose.Words för .NET andra dokumentformat förutom DOCX?
 Ja, den stöder en mängd olika format, inklusive PDF, HTML, EPUB och mer. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

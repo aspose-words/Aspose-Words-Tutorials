@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generación de una tabla de contenido en Aspose.Words para Java
-
 
 ## Introducción a la generación de tablas de contenido en Aspose.Words para Java
 
@@ -90,7 +83,6 @@ doc.save("output.docx");
 
 Ahora tiene una tabla de contenido personalizada en su documento con tabulaciones ajustadas para la alineación de los números de página.
 
-
 ## Conclusión
 
 En este tutorial, hemos explorado cómo generar una tabla de contenido (TOC) con Aspose.Words para Java, una potente biblioteca para trabajar con documentos de Word. Una TOC bien estructurada es esencial para organizar y navegar por documentos extensos, y Aspose.Words proporciona las herramientas para crear y personalizar TOC fácilmente.
@@ -108,14 +100,3 @@ Para incluir más niveles en su TOC, puede modificar el campo TOC y especificar 
 ### ¿Puedo cambiar las posiciones de las tabulaciones para entradas específicas de la tabla de contenidos?
 
 Sí, como se muestra en el ejemplo de código anterior, puede cambiar las posiciones de las tabulaciones para entradas de TOC específicas iterando a través de los párrafos y modificando las tabulaciones en consecuencia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

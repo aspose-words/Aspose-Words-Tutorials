@@ -65,10 +65,6 @@ title: ActiveX 버튼으로 워드 문서 만들기 – C# 가이드
 url: /ko/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX 버튼이 있는 Word 문서 만들기 – 완전한 C# 가이드
 
 활성화된 ActiveX 버튼이 포함된 **create word document**를 만드는 방법이 궁금하셨나요? 보고서를 자동화하면서 파일 안에 클릭 가능한 “Approve” 컨트롤이 필요할 수도 있습니다. 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 ActiveX 커맨드 버튼을 추가하고, 크기를 설정하며, 필요한 위치에 삽입하는 과정을 단계별로 안내합니다.  
@@ -257,8 +253,3 @@ class Program
 - [Aspose.Words for .NET를 사용하여 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words for .NET를 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

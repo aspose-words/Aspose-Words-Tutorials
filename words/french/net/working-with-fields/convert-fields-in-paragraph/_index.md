@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir les champs dans un paragraphe
 
 ## Introduction
@@ -99,14 +93,3 @@ La méthode n’apportera simplement aucune modification, car il n’y a aucun c
 
 ### Puis-je annuler les modifications après avoir dissocié les champs ?
 Non, une fois les champs dissociés et convertis en texte brut, vous ne pouvez pas les rétablir en champs.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

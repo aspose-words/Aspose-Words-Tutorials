@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posizione della tabella mobile
 
 ## Introduzione
@@ -120,14 +114,3 @@ Sì, Aspose.Words supporta il posizionamento relativo per allineamenti sia orizz
 ### Aspose.Words supporta tabelle mobili in sezioni diverse di un documento?
 
 Sì, puoi posizionare le tabelle mobili in sezioni diverse accedendo alla sezione specifica e alle relative tabelle all'interno del documento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

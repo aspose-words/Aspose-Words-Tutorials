@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen benutzerdefinierter Dokumenteigenschaften
 
 ## Einführung
@@ -141,15 +135,3 @@ Ja, Sie können benutzerdefinierte Eigenschaften mithilfe ähnlicher Methoden wi
 
 ### Können benutzerdefinierte Eigenschaften zum Filtern von Dokumenten verwendet werden?
 Absolut! Benutzerdefinierte Eigenschaften eignen sich hervorragend zum Kategorisieren und Filtern von Dokumenten anhand bestimmter Metadaten.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

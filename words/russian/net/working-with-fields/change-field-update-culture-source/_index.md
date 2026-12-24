@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить поле Обновить источник культуры
 
 ## Введение
@@ -104,14 +98,3 @@ The `LocaleId` определяет параметры языка и регио�
 
 ### Как отформатировать даты по другому шаблону?
 Вы можете изменить шаблон формата даты в `InsertField` метод путем модификации `\\@` переключить значение.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บันทึกไฟล์ docx เป็น markdown – คู่�
 url: /th/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **บันทึก docx เป็น markdown** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการได้โดยไม่ทำให้สมการสวย ๆ ของคุณหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อนำเอกสารจาก Word ไปยัง static‑site generator แล้วพบว่าสูตรคณิตศาสตร์หายไปหรือกลายเป็นตัวอักษรไร้ความหมาย  
@@ -216,8 +212,3 @@ class Program
 ขอให้แปลงสำเร็จ และอย่าลังเลที่จะคอมเมนต์หากเจอปัญหาใด! 🚀
 
 ![ตัวอย่างการบันทึก docx เป็น markdown](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

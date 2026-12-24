@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट स्वरूपण सेट करें
 
 ## परिचय
@@ -110,14 +104,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों को प्र�
 
 ### क्या मैं पाठ के विशिष्ट भागों को अलग ढंग से प्रारूपित कर सकता हूँ?
 हां, आप टेक्स्ट के विशिष्ट भागों पर अलग-अलग स्वरूपण लागू कर सकते हैं। `Font` के गुण `DocumentBuilder` जरुरत के अनुसार।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

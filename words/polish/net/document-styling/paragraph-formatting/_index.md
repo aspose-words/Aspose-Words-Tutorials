@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatuj akapity za pomocą Aspose.Words
 Ten przewodnik zawiera przykład formatowania akapitów w dokumencie Word przy użyciu Aspose.Words dla .NET. Dowiesz się, jak ustawić różne opcje formatowania akapitów, takie jak wyrównanie, wcięcie i odstęp po akapicie. Przykład ilustruje użycie klas Document i DocumentBuilder, umożliwiając programowe tworzenie dobrze ustrukturyzowanych dokumentów.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/multilevel-list-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Pobierz Aspose.Words dla .NET: Odwiedź [Strona internetowa Aspose](https://www.aspose.com/downloads/words/net) aby pobrać najnowszą wersję Aspose.Words dla platformy .NET.
 
@@ -41,13 +29,6 @@ Ten przewodnik zawiera przykład formatowania akapitów w dokumencie Word przy u
 5. Zastosuj licencję (opcjonalnie):  
    Aby korzystać z pełnej wersji, [zastosować licencję](https://purchase.aspose.com/temporary-license/) lub użyj [bezpłatny okres próbny](https://releases.aspose.com/words/net/).  
 
-
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

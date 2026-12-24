@@ -53,10 +53,6 @@ title: إنشاء ملف متوافق مع PDF/UA من Word – دليل الت�
 url: /ar/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف متوافق مع PDF/UA – دليل التصدير الكامل
 
 هل احتجت يومًا إلى **إنشاء ملف متوافق مع PDF/UA** لكن لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. يواجه العديد من المطورين صعوبة عند تحويل مستند Word إلى PDF *قابل للوصول*، خاصةً عندما يكون الالتزام بـ PDF/UA (إمكانية الوصول الشاملة) أمرًا ضروريًا.
@@ -261,15 +257,9 @@ dotnet run
 
 ![مخطط يوضح التدفق من مستند Word إلى ملف PDF/UA متوافق](/images/create-pdf-ua-compliant-file-diagram.png "مخطط تدفق إنشاء ملف PDF/UA متوافق")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [إنشاء PDF قابل للوصول في C# – دليل إمكانية الوصول إلى PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

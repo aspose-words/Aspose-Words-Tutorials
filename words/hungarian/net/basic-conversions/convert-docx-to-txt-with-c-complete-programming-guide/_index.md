@@ -57,10 +57,6 @@ title: Docx konvertálása txt‑be C#‑val – Teljes programozási útmutató
 url: /hu/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása TXT-re C#-al – Teljes programozási útmutató
 
 Valaha is szükséged volt **convert docx to txt**-re, de nem tudtad, hogyan tartsd meg a képleteket érintetlenül? Nem vagy egyedül – a legtöbb fejlesztő akadályba ütközik, amikor a dokumentum OfficeMath objektumokat tartalmaz, és azok összezavart karakterekként jelennek meg a sima szövegfájlban.
@@ -245,8 +241,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [DOCX mentése TXT-ként – Word Math exportálása LaTeX-be C#-al](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Dokumentum mentése TXT-ként – Word Math exportálása LaTeX-be C#-ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX konvertálásához sima szöveggé](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

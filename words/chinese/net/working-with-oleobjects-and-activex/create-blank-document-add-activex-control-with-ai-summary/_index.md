@@ -33,10 +33,6 @@ title: 创建空白文档，添加带 AI 摘要的 ActiveX 控件
 url: /zh/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空白文档，添加带 AI 摘要的 ActiveX 控件
 
 如果您需要 **创建空白文档** 并嵌入交互式元素，本指南将向您展示如何 **添加 ActiveX 控件**、运行 **AI 摘要器**、**将文本翻译为西班牙语**，以及最终 **保存 Word 文档**。您将看到一个完整、可运行的 C# 程序，使用 Aspose.Words、Aspose.Words.AI 以及所需的云密钥。
@@ -75,15 +71,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程展示的技巧之上。每个资源都包含完整的可运行代码示例以及逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan dan Membandingkan Dokumen di Word
-
 
 ## Pengantar Aspose.Words untuk Python
 
@@ -116,14 +109,3 @@ Ya, Anda dapat menggabungkan sejumlah dokumen menggunakan `append_document` meto
 ### Di mana saya dapat mengakses perpustakaan dan sumber daya?
 
 Akses perpustakaan dan pelajari lebih lanjut di [Di Sini](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

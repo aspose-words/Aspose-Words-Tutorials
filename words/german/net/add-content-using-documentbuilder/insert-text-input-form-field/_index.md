@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texteingabeformularfeld in Word-Dokument einfügen
 
 ## Einführung
@@ -105,15 +99,3 @@ Sie können das Erscheinungsbild von Formularfeldern mithilfe verschiedener Eige
 
 ### Wo finde ich weitere Tutorials zu Aspose.Words für .NET?
 Weitere Tutorials und Dokumentationen finden Sie auf der [Aspose.Words für .NET-Dokumentationsseite](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

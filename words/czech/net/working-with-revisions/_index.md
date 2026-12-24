@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s revizemi
 
 Výukové programy pro zpracování textu s revizemi vás provedou funkcemi aplikace Word pro zpracování textu s revizemi v Aspose.Words pro .NET. Tyto výukové programy vám ukážou, jak přidávat, přijímat, odmítat a zobrazovat revize v dokumentu Word. Naučíte se také, jak procházet revize, načítat podrobné informace o každé revizi a provádět pokročilé operace, jako je slučování revizí.
@@ -33,14 +27,3 @@ Ať už jste začátečník nebo zkušený vývojář, tyto tutoriály vám pomo
 | [Přístup k revidované verzi](./access-revised-version/) Naučte se, jak přistupovat k revidované verzi dokumentu a jak ji zobrazit pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu pro bezproblémovou správu dokumentů. |
 | [Přesunout uzel ve sledovaném dokumentu](./move-node-in-tracked-document/) | Naučte se, jak přesouvat uzly ve sledovaném dokumentu Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem krok za krokem. Ideální pro vývojáře. |
 | [Revize tvaru](./shape-revision/) | Naučte se, jak v tomto komplexním průvodci zpracovávat revize tvarů v dokumentech Word pomocí Aspose.Words pro .NET. Zvládněte sledování změn, vkládání tvarů a další. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

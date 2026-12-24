@@ -7,12 +7,7 @@ weight: 11
 url: /th/python-net/data-visualization-and-formatting/document-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มผลกระทบของเอกสารด้วยรูปภาพสื่อสมบูรณ์
-
 
 ## การแนะนำ
 
@@ -168,9 +163,3 @@ Aspose.Words รองรับการส่งออกเอกสารเ�
 ### ฉันจะมั่นใจได้อย่างไรว่าขนาดไฟล์เอกสารของฉันจะไม่ใหญ่เกินไป
 
 ในการจัดการขนาดไฟล์ โปรดพิจารณาเพิ่มประสิทธิภาพรูปภาพสำหรับเว็บ และใช้การตั้งค่าการบีบอัดที่เหมาะสมเมื่อบันทึกเอกสาร
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

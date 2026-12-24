@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säulendiagramm in Word einfügen mit Aspose.Words
 
 Aspose.Words für .NET macht das programmgesteuerte Erstellen und Bearbeiten von Word-Dokumenten unglaublich einfach. Dieses Beispiel zeigt, wie Sie mit nur wenigen Codezeilen ein Säulendiagramm in ein Word-Dokument einfügen. Mit der leistungsstarken API können Sie Diagramme hinzufügen, Kategorien und Werte definieren und das Dokument im gewünschten Format speichern. Folgen Sie dieser Anleitung, um zu erfahren, wie einfach es ist, professionelle Diagramme direkt aus Ihren .NET-Anwendungen zu erstellen.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 1. Laden Sie Aspose.Words für .NET herunter  
@@ -47,12 +35,3 @@ Aspose.Words für .NET macht das programmgesteuerte Erstellen und Bearbeiten von
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

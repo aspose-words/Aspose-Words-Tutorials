@@ -54,10 +54,6 @@ title: Восстановление повреждённого DOCX – Полн
 url: /ru/python/document-operations/recover-corrupted-docx-complete-guide-to-opening-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого DOCX – Полное руководство по открытию файлов Word с помощью Aspose
 
 Вы когда‑нибудь пытались **восстановить повреждённые DOCX** файлы, но сталкивались с кучей сообщений об ошибках? Вы не одиноки. Будь то повреждение файла при передаче по сети или внезапное отключение питания, вы всё равно можете извлечь большую часть его содержимого — если знаете правильный приём. В этом руководстве мы покажем, как именно **установить режим восстановления**, **открыть Word с восстановлением** и даже **получить количество страниц aspose**, когда документ загружен.
@@ -229,8 +225,3 @@ load_options.recovery_mode = aw.loading.RecoveryMode.REPAIR
 
 - [Восстановление повреждённого DOCX – открыть и загрузить документ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

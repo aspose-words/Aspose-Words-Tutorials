@@ -49,10 +49,6 @@ title: Java ile bir Word belgesinde paragraf satır aralığını ayarlayın
 url: /tr/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile bir Word belgesinde paragraf satır aralığını ayarlama
 
 Eğer bir Word belgesinde **paragraf satır aralığını ayarlamanız** gerekiyorsa, bu öğretici Java ve Aspose.Words ile bunu nasıl yapacağınızı gösterir. Ayrıca profesyonel belgeleri biçimlendirirken yaygın bir gereksinim olan dipnot ayırıcıları için **satır aralığını nasıl ayarlayacağınızı** öğreneceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words for Java’da seçenekleri nasıl ayarlarsınız – tam kılavuz](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Aspose.Words for Java’da LoadOptions nasıl ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Word Belgesinde Asya Paragraf Aralığını ve Girintilerini Değiştir](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

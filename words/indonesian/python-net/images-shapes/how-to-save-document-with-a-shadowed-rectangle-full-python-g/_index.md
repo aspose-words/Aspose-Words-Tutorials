@@ -33,10 +33,6 @@ title: Cara Menyimpan Dokumen dengan Persegi Panjang Berbayang – Panduan Pytho
 url: /id/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Dokumen dengan Persegi Panjang Berbayang – Panduan Python Lengkap
 
 Pernah bertanya-tanya **cara menyimpan dokumen** yang berisi persegi panjang berbayang dengan indah? Mungkin Anda sedang membangun generator laporan dan membutuhkan sentuhan visual tambahan—​Anda tidak sendirian. Dalam tutorial ini kami akan membahas **cara menambahkan bayangan** ke sebuah bentuk, **cara membuat persegi panjang**, **cara menerapkan bayangan**, dan akhirnya **cara mengatur opacity** sebelum kita benar‑benar **menyimpan dokumen**.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

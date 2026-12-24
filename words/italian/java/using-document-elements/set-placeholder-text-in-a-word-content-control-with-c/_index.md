@@ -39,10 +39,6 @@ title: Imposta testo segnaposto in un controllo contenuto di Word con C#
 url: /it/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta testo segnaposto in un controllo di contenuto Word con C#
 
 Se hai bisogno di **impostare testo segnaposto** in un documento Word in modo programmatico, questa guida ti mostra esattamente come farlo. Utilizzando Aspose.Words per .NET puoi creare un tag personalizzato, inserire un controllo di testo semplice e aggiungere un segnaposto al tag in modo che il documento sia pronto per l'immissione dell'utente.
@@ -233,8 +229,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea documento Word programmaticamente – aggiungi controllo di contenuto e segnaposto](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Imposta testo segnaposto in Aspose.Words – Guida completa C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Crea nuovo documento Word e inserisci controllo di contenuto in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

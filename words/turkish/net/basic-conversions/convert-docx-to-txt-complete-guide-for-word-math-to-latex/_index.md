@@ -22,10 +22,6 @@ title: docx'i txt'ye dönüştür – Word Matematik'ten LaTeX'e Tam Kılavuz
 url: /tr/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to txt – Full C# Tutorial
 
 Hiç **docx dosyasını txt’ye dönüştürmek** istediğinizde, matematik denklemlerinin okunabilir kalmasını nasıl sağlayacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Office Math nesneleri içeren bir Word belgesinden düz metin çıkarmaya çalışırken bir engelle karşılaşıyor. İyi haber? Birkaç satır C# kodu ve doğru kaydetme seçenekleriyle, *Word’den düz metin* elde etmenin yanı sıra bu denklemleri LaTeX olarak dışa aktarabilirsiniz.  
@@ -191,8 +187,3 @@ Bu programı (`dotnet run` ya da Visual Studio’dan) çalıştırın ve `output
 ### TL;DR
 
 Artık C# ile **docx dosyasını txt’ye nasıl dönüştüreceğinizi**, ayrıca **kelime matematiğini LaTeX’e dönüştürme** adımını da biliyorsunuz. Çözüm bağımsız, en yeni Aspose.Words kütüphanesiyle çalışıyor ve kodlama, tablo düzeni gibi yaygın kenar durumlarını ele alıyor. Deneyin—dışa aktarım modunu değiştirin, kodlamayı ayarlayın ya da kodu daha büyük bir otomasyon hattına entegre edin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

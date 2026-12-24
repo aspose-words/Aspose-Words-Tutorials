@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τραπέζι
 
 ## Εισαγωγή
@@ -100,13 +94,3 @@ builder.Writeln("d");
 
 ### Πώς μπορώ να αφαιρέσω τα περιγράμματα από τον πίνακα;
 Μπορείτε να αφαιρέσετε τα περιγράμματα ορίζοντας το στυλ περιγράμματος σε `LineStyle.None` για κάθε τύπο περιγράμματος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

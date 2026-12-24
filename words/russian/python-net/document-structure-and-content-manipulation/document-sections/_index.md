@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление разделами и макетом документа
 
 В сфере манипуляции документами Aspose.Words для Python выступает в качестве мощного инструмента для легкого управления разделами и макетом документа. Это руководство проведет вас через основные шаги использования API Aspose.Words Python для манипуляции разделами документа, изменения макетов и улучшения рабочего процесса обработки документов.
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### Где можно скачать последнюю версию Aspose.Words для Python?
 Вы можете загрузить последнюю версию Aspose.Words для Python с сайта [Страница релизов Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

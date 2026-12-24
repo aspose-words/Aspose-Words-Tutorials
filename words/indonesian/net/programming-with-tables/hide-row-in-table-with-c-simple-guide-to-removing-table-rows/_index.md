@@ -25,10 +25,6 @@ title: Sembunyikan Baris dalam Tabel dengan C# – Panduan Sederhana untuk Mengh
 url: /id/net/programming-with-tables/hide-row-in-table-with-c-simple-guide-to-removing-table-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Baris dalam Tabel – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **menyembunyikan baris dalam tabel** saat menghasilkan dokumen Word secara programatis? Anda bukan satu-satunya—para pengembang terus bertanya *bagaimana menyembunyikan baris* tanpa merusak tata letak. Kabar baik? Dengan beberapa baris C# dan pustaka Aspose.Words yang kuat, Anda dapat menyembunyikan baris, secara efektif menghapusnya dari output akhir, dan menjaga kode Anda tetap bersih.
@@ -198,8 +194,3 @@ Kami baru saja membahas **cara menyembunyikan baris** dalam tabel Word menggunak
 Siap untuk tantangan berikutnya? Coba gabungkan teknik ini dengan logika bersyarat—sembunyikan baris berdasarkan input pengguna, atau hasilkan laporan dinamis di mana bagian tertentu menghilang secara otomatis. Anda juga dapat mengeksplorasi **menyembunyikan baris di Word** untuk header, footer, atau bahkan seluruh bagian.
 
 Ada pertanyaan tentang *menyembunyikan baris c#* atau membutuhkan bantuan mengintegrasikan ini ke alur kerja yang lebih besar? Tinggalkan komentar di bawah atau lihat tutorial terkait kami tentang **manipulasi tabel di Word dengan Aspose.Words**. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

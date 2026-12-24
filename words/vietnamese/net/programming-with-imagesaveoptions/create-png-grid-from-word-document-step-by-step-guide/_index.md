@@ -23,10 +23,6 @@ title: Tạo lưới PNG từ tài liệu Word – Hướng dẫn từng bước
 url: /vi/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Lưới PNG từ Tài Liệu Word – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **tạo lưới png** từ một tệp Word đa trang và tự hỏi làm sao mà không phải ghép các hình ảnh lại với nhau thủ công? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc lưu trữ, bạn có một file .docx dài và muốn có một hình ảnh duy nhất hiển thị nhiều trang cùng lúc — như một tấm hình thu nhỏ hoặc bản xem trước nhanh.  
@@ -195,8 +191,3 @@ Tất cả những việc này đều dựa trên các khái niệm cốt lõi c
 Bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trường sản xuất để **tạo lưới png** từ bất kỳ tài liệu Word đa trang nào. Bằng cách tải tài liệu, cấu hình `ImageSaveOptions` cho bố cục lưới, và lưu bằng một lệnh duy nhất, bạn đã bao quát mọi khía cạnh từ **chuyển đổi word sang png** đến **đặt độ phân giải ảnh** và **lưu docx dưới dạng png**.  
 
 Hãy thử, điều chỉnh số cột, thay đổi DPI, và xem nhanh chóng bạn có thể tạo ra những tấm preview chuyên nghiệp như thế nào. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

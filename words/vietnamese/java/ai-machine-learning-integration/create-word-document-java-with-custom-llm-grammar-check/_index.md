@@ -22,10 +22,6 @@ title: Tạo tài liệu Word bằng Java với Kiểm tra Ngữ pháp LLM tùy 
 url: /vi/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu word java với Kiểm tra Ngữ pháp LLM Tùy chỉnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create word document java** mà tự kiểm tra lại nội dung chưa? Bạn không đơn độc—nhiều nhà phát triển muốn có một quy trình duy nhất tạo ra file *.docx* hoàn chỉnh mà không cần dùng nhiều công cụ. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **how to create docx** bằng Aspose.Words, kết nối với một LLM được lưu trữ cục bộ, và cuối cùng là **how to check grammar** một cách tự động. Khi hoàn thành, bạn sẽ có một chương trình Java tự chứa, có khả năng viết, xác thực và lưu tài liệu Word—tất cả trong khi **using custom LLM** các endpoint mà bạn kiểm soát.
@@ -195,8 +191,3 @@ Khi **using custom llm** các endpoint, một số trục trặc thường gặp
 | `Connection refused` error | Máy chủ LLM không chạy hoặc cổng sai | Khởi động Ollama (`ollama serve`) và xác minh `http://localhost:11434/api/generate` hoạt động với `curl`. |
 | Response JSON missing `completion` field | Tên mô hình không khớp | Đảm bảo mô hình bạn đã thiết lập (`llama3.1:8b`) đã được cài đặt (`ollama list`). |
 | Grammar check returns the original text unchanged | Prompt không được LLM nhận diện | Điều chỉnh hệ thống của mô hình |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

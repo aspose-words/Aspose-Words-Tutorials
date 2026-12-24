@@ -55,10 +55,6 @@ title: كيفية استعادة ملفات docx في بايثون – دليل 
 url: /ar/python/document-options-and-settings/how-to-recover-docx-files-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملفات docx في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية استعادة docx** التي تضررت أثناء النقل أو التحرير، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في بايثون. من خلال تمكين وضع الاستعادة وتكوين LoadOptions المناسبة، يمكنك فتح مستند تالف دون تعطل تطبيقك.
@@ -250,8 +246,3 @@ Repaired document saved to: YOUR_DIRECTORY/repaired.docx
 - [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [استعادة docx تالف باستخدام Aspose.Words – تعيين وضع الاستعادة وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

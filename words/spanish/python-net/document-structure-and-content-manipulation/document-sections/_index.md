@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar secciones y diseño de documentos
 
 En el ámbito de la manipulación de documentos, Aspose.Words para Python es una herramienta potente para gestionar fácilmente las secciones y el diseño de documentos. Este tutorial le guiará por los pasos esenciales para utilizar la API de Python de Aspose.Words y así manipular secciones de documentos, modificar diseños y optimizar su flujo de trabajo de procesamiento.
@@ -108,14 +102,3 @@ Puedes utilizar el `Shape` Clase para agregar imágenes a encabezados o pies de 
 
 ### ¿Dónde puedo descargar la última versión de Aspose.Words para Python?
 Puede descargar la última versión de Aspose.Words para Python desde [Página de lanzamiento de Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

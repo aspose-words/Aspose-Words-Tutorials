@@ -82,10 +82,6 @@ title: C#でプログラム的にWord文書を作成し、シェイプをグル�
 url: /ja/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でプログラム的に Word 文書を作成し、シェイプをグループ化する
 
 プログラム的に **create word document programmatically** する必要がある場合、このチュートリアルでは Aspose.Words を使用して DOCX ファイルを作成し、**group multiple shapes word** を一緒にグループ化する方法を示します。また、**add rectangle to word** と **how to create group shape** についても取り上げ、矩形と楕円の両方を含むグループシェイプと、ユーザー入力用のプレーンテキスト StructuredDocumentTag を作成します。
@@ -246,8 +242,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

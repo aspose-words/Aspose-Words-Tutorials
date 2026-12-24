@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membandingkan Dokumen untuk Menemukan Perbedaan
 
 ## Perkenalan
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Pastikan paket-paket ini ditambahkan dengan benar ke dependensi proyek Anda.
 
-
 Di bagian ini, kami akan menguraikan prosesnya menjadi beberapa langkah sederhana.
-
 
 ## Langkah 1: Siapkan Dokumen Anda
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Ini menciptakan dua dokumen dalam memori dengan konten dasar. Anda juga dapat memuat dokumen Word yang ada menggunakan `new Document("path/to/document.docx")`.
 
-
 ## Langkah 2: Periksa Revisi yang Ada
 
 Revisi dalam dokumen Word merupakan perubahan yang terlacak. Sebelum membandingkan, pastikan tidak ada dokumen yang memuat revisi yang sudah ada sebelumnya:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Jika ada revisi, Anda mungkin ingin menerima atau menolaknya sebelum melanjutkan.
 
-
 ## Langkah 3: Bandingkan Dokumen
 
 Gunakan `compare` metode untuk menemukan perbedaan. Metode ini membandingkan dokumen target (`doc2`) dengan dokumen sumber (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Di Sini:
 - AuthorName adalah nama orang yang membuat perubahan.
 - Tanggal adalah stempel waktu perbandingan.
-
 
 ## Langkah 4: Revisi Proses
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Putaran ini menyediakan informasi terperinci tentang setiap revisi, seperti jenis perubahan dan teks yang terpengaruh.
 
-
 ## Langkah 5: Terima Semua Revisi
 
 Jika Anda menginginkan dokumen sumber (`doc1`) untuk mencocokkan dokumen target (`doc2`), terima semua revisi:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Pembaruan ini `doc1` untuk mencerminkan semua perubahan yang dibuat di `doc2`.
-
 
 ## Langkah 6: Simpan Dokumen yang Diperbarui
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Langkah 7: Verifikasi Kesetaraan Dokumen
 
 Untuk memastikan dokumennya identik, bandingkan teksnya:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Jika teksnya cocok, selamat—Anda telah berhasil membandingkan dan menyinkronkan dokumen!
-
 
 ## Kesimpulan
 
@@ -163,14 +148,3 @@ Ya, Aspose.Words memungkinkan Anda menyesuaikan bagaimana revisi ditampilkan, se
 
 ### Apakah fitur ini tersedia dalam bahasa pemrograman lain?  
 Ya, Aspose.Words mendukung banyak bahasa, termasuk .NET dan Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

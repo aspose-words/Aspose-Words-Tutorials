@@ -36,10 +36,6 @@ title: Como criar um documento Word em branco e agrupar várias formas
 url: /pt/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um documento Word em branco e agrupar várias formas
 
 Se você precisa **criar um documento Word em branco** programaticamente, este tutorial mostra exatamente como fazer. Você verá como inserir uma forma de grupo e, em seguida, **adicionar um retângulo** a esse grupo, cobrindo todo o fluxo de trabalho desde um documento vazio até um desenho agrupado.
@@ -159,8 +155,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Como criar um documento Word em branco e agrupar formas em C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Como agrupar formas no Word e adicionar formas ao documento Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

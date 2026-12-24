@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie korespondencji seryjnej z HTML i obrazami przy użyciu Aspose.Words dla Java
 
 ## Wstęp
@@ -235,13 +228,3 @@ Poznałeś już sposób wykorzystania Aspose.Words for Java do wykonywania zaawa
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/words/10)
 
 Dzięki temu przewodnikowi będziesz dobrze przygotowany do korzystania z pakietu Aspose.Words for Java w projektach korespondencji seryjnej, co pozwoli Ci z łatwością tworzyć bogate i dynamiczne dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

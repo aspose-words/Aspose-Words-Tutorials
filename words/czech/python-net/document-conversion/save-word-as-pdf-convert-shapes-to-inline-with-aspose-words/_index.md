@@ -60,10 +60,6 @@ title: Uložit Word jako PDF – převést tvary na vložené pomocí Aspose.Wor
 url: /cs/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako PDF – Převod tvarů na inline pomocí Aspose.Words
 
 Už jste se někdy ptali, jak **uložit Word jako PDF** a přitom zachovat ty otravné plovoucí tvary přesně tam, kde je chcete? Nejste sami – mnoho vývojářů narazí na problém, když DOCX s obrázky, textovými poli nebo grafy skončí v PDF s nesprávně zarovnaným obsahem.  
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Uložte Word jako PDF s Aspose.Words – Kompletní průvodce v C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: บทเรียน Aspose.Words ActiveX – แทรกปุ่ม�
 url: /th/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX tutorial – insert a CommandButton with Java
 
 หากคุณต้องการฝัง ActiveX control ลงในไฟล์ Word, **Aspose.Words ActiveX tutorial** นี้จะพาคุณผ่านขั้นตอนทั้งหมด คุณจะได้เห็นวิธีสร้างเอกสารเปล่า, แทรก CommandButton, ตั้งค่าคุณสมบัติต่าง ๆ และบันทึกผลลัพธ์—ทั้งหมดด้วยโค้ด Java ธรรมดา
@@ -220,17 +216,10 @@ public class ActiveXDemo {
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมาพร้อมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบต่าง ๆ ในโครงการของคุณ
 
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

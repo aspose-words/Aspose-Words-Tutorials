@@ -42,10 +42,6 @@ title: Aspose.Wordsでフォント置換を処理する – 完全プログラ�
 url: /ja/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words のフォント置換の処理 – 完全プログラミングガイド
 
 サーバーにインストールされていないフォントが Word 文書で参照されたときに、**フォント置換を処理**する方法を考えたことはありませんか？ あなただけではありません。実際のアプリケーション、たとえば請求書ジェネレータや自動レポートサービスなどでは、フォントが欠如するとレイアウトを崩すサイレントなフォールバックが発生します。  
@@ -262,8 +258,3 @@ Aspose.Words における **フォント置換の処理** に必要なすべて�
 以下のチュートリアルは、本ガイドで示したテクニックに密接に関連するテーマを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能習得や代替実装アプローチの探求に役立ちます。
 
 - [Aspose.Words でフォントを検出する方法 – 警告と設定の処理](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

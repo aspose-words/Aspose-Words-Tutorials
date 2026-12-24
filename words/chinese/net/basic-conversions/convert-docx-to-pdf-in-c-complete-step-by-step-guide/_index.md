@@ -57,10 +57,6 @@ title: 使用 C# 将 docx 转换为 PDF – 完整的逐步指南
 url: /zh/net/basic-conversions/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 docx 转换为 pdf – 完整分步指南
 
 有没有想过如何在不手动打开 Word 的情况下 **convert docx to pdf**？你并不是唯一有此需求的人。无论是构建发票生成器、报告导出器，还是仅仅需要一个文档归档的批量转换工具，从代码中 **save Word document as pdf** 的能力都能为你节省大量点击时间。
@@ -272,8 +268,3 @@ public IActionResult Convert(IFormFile file)
 ## 接下来你应该学习什么？
 
 - [将 Word 文件转换为 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

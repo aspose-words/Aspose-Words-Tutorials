@@ -23,10 +23,6 @@ title: แปลง Word เป็น Markdown – คู่มือเต็�
 url: /th/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Word เป็น Markdown – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **convert Word to Markdown** แต่ไม่แน่ใจว่าจะทำให้รูปภาพที่ฝังอยู่คงอยู่ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคที่ข้อความแปลงสำเร็จ แต่รูปภาพหายไปอย่างไม่มีร่องรอย ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.Words ที่ทรงพลัง คุณสามารถ **convert Word to Markdown** *และ* **extract images from docx** ในการทำงานเดียวที่ราบรื่น
@@ -249,8 +245,3 @@ A: ปรับคุณสมบัติ `mdOptions.ExportFootnotes` หรื
 พร้อมก้าวต่อไปหรือยัง? ลองทำการแปลงเป็นชุดจำนวนมากอัตโนมัติ, ผสานโลจิกนี้เข้าใน ASP.NET API, หรือขยาย callback เพื่อสร้าง thumbnail ให้แต่ละรูปที่สกัดได้ ไม่ว่าคุณจะทำอะไร Sky’s the limit เมื่อคุณมีพื้นฐานการแปลงที่แข็งแรงแล้ว
 
 ![convert word to markdown example](convert-word-to-markdown.png "convert word to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

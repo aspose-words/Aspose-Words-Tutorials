@@ -35,10 +35,6 @@ title: 프로그래밍으로 워드 문서 만들기, Java에서 도형 그룹�
 url: /ko/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 프로그래밍으로 워드 문서 만들기, 도형 그룹화
 
 프로그래밍으로 워드 문서를 **생성**해야 한다면, 이 가이드는 전체 솔루션을 단계별로 안내합니다. **Word에서 도형을 그룹화**하고, 사각형을 삽입하고, 크기를 설정하며, 다른 도형을 추가하는 방법을 Java와 Aspose.Words for Java 라이브러리를 사용하여 보여줍니다.
@@ -186,8 +182,3 @@ public class GroupShapeExample {
 - [Word 문서 생성 Java – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [.NET용 Aspose.Words를 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

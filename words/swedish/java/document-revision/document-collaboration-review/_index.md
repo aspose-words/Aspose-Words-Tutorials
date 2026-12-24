@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentsamarbete och granskning
-
 
 ## Introduktion till Aspose.Words för Java
 
@@ -91,14 +84,3 @@ Ja, Aspose.Words för Java är ett utmärkt val för gemensam dokumenthantering.
 ### Var kan jag hitta mer information och dokumentation för Aspose.Words för Java?
 
 Du hittar omfattande dokumentation för Aspose.Words för Java på [här](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

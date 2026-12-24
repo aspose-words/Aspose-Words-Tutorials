@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 개요 옵션 설정
 
 ## 소개
@@ -109,14 +103,3 @@ PDF 문서에 개요 옵션을 설정하면 탐색성이 크게 향상되어 사
 ### Aspose.Words로 어떤 다른 PDF 저장 옵션을 구성할 수 있나요?
 
 Aspose.Words는 PDF 준수 수준 설정, 글꼴 포함, 이미지 품질 조정 등 다양한 옵션을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

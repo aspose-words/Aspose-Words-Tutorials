@@ -52,10 +52,6 @@ title: Chèn Hình ảnh vào Word – Hướng dẫn từng bước Aspose.Word
 url: /vi/java/images-shapes/insert-image-into-word-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Hình ảnh vào Word – Hướng dẫn Bước‑bước Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách chèn hình ảnh vào Word** trong khi giữ cho tệp gọn gàng chưa? Có thể bạn cần một logo mà sẽ ẩn trừ khi ai đó bật lên một cách rõ ràng. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thực hiện—cách chèn một hình ảnh vào tài liệu Word và sau đó ẩn shape để nó không làm lộn xộn bố cục.  
@@ -206,8 +202,6 @@ Chỉ cần đặt `picture.setHidden(false)` và lưu lại. Nếu bạn đang 
 
 Dưới đây là lớp Java hoàn chỉnh, tự chứa mà bạn có thể sao chép‑dán vào bất kỳ IDE nào. Nó bao gồm tất cả các import, xử lý lỗi và bước xác minh.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -215,8 +209,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

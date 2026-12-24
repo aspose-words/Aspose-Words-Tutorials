@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpetas de fuentes como instancia predeterminada
 
 ## Introducción
@@ -100,14 +94,3 @@ Al configurar el `FontSettings` correctamente y asegurándose de que las fuentes
 
 ### ¿Qué sucede si no se encuentra una fuente en la carpeta especificada?
 Aspose.Words utilizará una fuente alternativa si no se encuentra la fuente especificada.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

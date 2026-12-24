@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používejte řídicí znaky
 
 ## Zavedení
@@ -125,15 +119,3 @@ Základní znalost C# je užitečná, ale knihovna je navržena tak, aby byla u�
 
 ### Kde najdu více informací nebo získám podporu?
 Podívejte se na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) nebo navštivte [fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

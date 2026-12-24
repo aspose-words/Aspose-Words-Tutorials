@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stile dell'intestazione e del piè di pagina del documento
 
 Desideri migliorare le tue competenze di formattazione dei documenti con Java? In questa guida completa, ti guideremo attraverso il processo di formattazione di intestazioni e piè di pagina dei documenti utilizzando Aspose.Words per Java. Che tu sia uno sviluppatore esperto o alle prime armi, le nostre istruzioni dettagliate e gli esempi di codice sorgente ti aiuteranno a padroneggiare questo aspetto cruciale dell'elaborazione dei documenti.
-
 
 ## Introduzione
 
@@ -132,13 +125,3 @@ In questa guida completa, abbiamo esplorato l'arte di definire lo stile di intes
 Ricordatevi di mettere in pratica queste competenze e di sperimentare stili diversi per trovare quello più adatto ai vostri documenti. Aspose.Words per Java vi permette di avere il pieno controllo della formattazione dei vostri documenti, aprendo infinite possibilità per creare contenuti straordinari.
 
 Quindi, vai avanti e inizia a creare documenti che lascino un'impressione duratura. La tua nuova competenza nello stile di intestazioni e piè di pagina ti metterà senza dubbio sulla strada della perfezione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

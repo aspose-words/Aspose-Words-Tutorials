@@ -11,12 +11,6 @@ url: /ar/java/document-operations/aspose-words-java-html-features-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ميزات HTML الشاملة مع Aspose.Words for Java: دليل المطور
 
 ## المقدمة
@@ -304,11 +298,3 @@ if (!sdt.getTagName().equals("Select")) {
 **آخر تحديث:** 2026-02-06  
 **تم الاختبار مع:** Aspose.Words for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

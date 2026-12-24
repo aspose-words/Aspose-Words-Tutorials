@@ -23,10 +23,6 @@ title: Создание PDF‑документа с прямоугольной �
 url: /ru/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа с прямоугольной фигурой – Полное руководство на C#
 
 Когда‑нибудь вам нужно **создать PDF‑документ**, содержащий пользовательскую форму, но вы не знали, с чего начать? Вы не одиноки. Будь то генератор отчётов или рекламный листовка, возможность программно нарисовать прямоугольник, задать его цвет заливки, изменить размер и даже настроить прозрачность делает ваши PDF‑файлы гораздо более профессиональными.
@@ -226,8 +222,3 @@ class Program
 ---
 
 ![create pdf document with rectangle shape example](/images/rectangle-shadow.png "Screenshot showing the created PDF with a yellow rectangle and gray outer shadow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

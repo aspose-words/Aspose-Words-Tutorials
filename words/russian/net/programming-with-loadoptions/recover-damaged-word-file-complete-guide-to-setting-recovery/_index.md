@@ -44,10 +44,6 @@ title: Восстановление повреждённого файла Word �
 url: /ru/net/programming-with-loadoptions/recover-damaged-word-file-complete-guide-to-setting-recovery/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Восстановление повреждённого файла Word – Полное руководство по настройке режима восстановления
 
 Когда‑нибудь открывали файл **Word**, который просто не загружался из‑за повреждения? Вы не одиноки. Сценарии **Recover damaged word file** возникают постоянно — будь то сбой, плохая синхронизация сети или озорной макрос. Хорошая новость? С правильным режимом восстановления вы часто можете вернуть документ к жизни без ручного ремонта.
@@ -260,14 +256,8 @@ A: Используйте `RecoveryMode.Fast` в сочетании с пост�
 
 ---
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

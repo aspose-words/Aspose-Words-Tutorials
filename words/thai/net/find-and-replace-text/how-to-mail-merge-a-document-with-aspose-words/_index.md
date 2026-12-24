@@ -51,10 +51,6 @@ title: วิธีทำเมลเมิร์จเอกสารด้ว�
 url: /th/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ mail merge เอกสารด้วย Aspose.Words
 
 หากคุณต้องการ **how to mail merge** ข้อมูลลงในเทมเพลต Word คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจร คุณจะได้เรียนรู้วิธีสร้างไฟล์เอกสารที่รวมกัน, แทนที่ placeholder จำนวนมาก, และแยกไฟล์ DOCX ขนาดใหญ่ตามหัวข้อ — ทั้งหมดนี้ด้วย Aspose.Words LowCode API.
@@ -257,8 +253,3 @@ All operations completed successfully.
 - [วิธีแทนที่ placeholder ในไฟล์ docx ด้วย Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [วิธีทำ Mail Merge และแปลง DOCX เป็น PDF ใน C# – คู่มือ Aspose ฉบับสมบูรณ์](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [วิธีรวมไฟล์ DOCX หลายไฟล์โดยใช้ Aspose.Words สำหรับ Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

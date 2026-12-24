@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la fusión de celdas verticales y horizontales en tablas con Aspose.Words Java
 
 ## Introducción
@@ -197,13 +190,3 @@ A2: Aspose.Words gestiona el formato de forma uniforme en todos los formatos. As
 
 **P3: ¿Existen limitaciones para fusionar celdas con imágenes o contenido complejo?**
 A3: El texto básico funciona sin problemas, pero asegúrese de que los elementos complejos mantengan su formato durante el proceso de fusión.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

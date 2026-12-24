@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση παλαιών χαρακτήρων ελέγχου
 
 ## Εισαγωγή
@@ -108,15 +102,3 @@ using Aspose.Words.Saving;
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Words για .NET;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

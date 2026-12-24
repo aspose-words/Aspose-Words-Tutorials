@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Word-dokumentets sidhuvud, sidfot, bokmärken till PDF-dokument
 
 ## Introduktion
@@ -97,14 +91,3 @@ Om ditt dokument inte har några bokmärken genereras PDF-filen utan bokmärkesk
 ### Kan jag använda den här metoden för andra dokumenttyper som DOCX eller RTF?
 
 Ja, Aspose.Words för .NET stöder olika dokumenttyper, inklusive DOCX, RTF och andra.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

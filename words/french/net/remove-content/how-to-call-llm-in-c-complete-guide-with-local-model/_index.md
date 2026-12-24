@@ -23,10 +23,6 @@ title: Comment appeler un LLM en C# – Guide complet avec modèle local
 url: /fr/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appeler un LLM en C# – Guide complet avec modèle local
 
 Vous vous êtes déjà demandé **comment appeler un LLM** depuis une application .NET sans envoyer de données vers le cloud ? Vous n'êtes pas seul. De nombreux développeurs souhaitent garder leurs prompts et documents sur site, surtout lorsqu'ils traitent du texte sensible. Dans ce tutoriel, nous parcourrons un scénario réel : utiliser un point de terminaison LLM auto‑hébergé pour réécrire un document Word, supprimer tout le contenu, modifier le fichier, et enfin **comment enregistrer un docx** sur le disque.  
@@ -179,8 +175,3 @@ Chacune de ces extensions s’appuie sur le modèle de base que nous avons couve
 Dans ce guide, nous avons couvert **comment appeler le LLM** depuis C# en utilisant un point de terminaison auto‑hébergé, démontré **l’utilisation d’un LLM local**, montré la bonne façon de **supprimer tout le contenu** d’un fichier Word, expliqué **comment modifier Word** par programmation, et conclu le tout avec un exemple clair de **comment enregistrer le docx**. L’exemple complet et exécutable est prêt à être intégré dans n’importe quel projet .NET, et les explications vous donnent le « pourquoi » de chaque étape—vous permettant d’ajuster, d’étendre ou de déboguer en toute confiance.
 
 Essayez, expérimentez avec différentes invites, et laissez le LLM local faire le gros du travail pour vos pipelines d’automatisation de documents. Si vous rencontrez des problèmes, la section dépannage devrait vous orienter dans la bonne direction. Bon codage, et profitez de la puissance des LLMs on‑prem !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

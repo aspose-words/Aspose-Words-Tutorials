@@ -22,10 +22,6 @@ title: Uložit Word jako text – Exportovat rovnice do LaTeXu pomocí Aspose.Wo
 url: /cs/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako text – Exportujte rovnice do LaTeXu pomocí Aspose.Words
 
 Potřebujete **uložit Word jako text** a přitom zachovat ty otravné matematické vzorce? Nejste v tom sami. V mnoha vědeckých pracovních postupech je finální výstupem prostý textový soubor, který stále obsahuje rovnice připravené pro LaTeX. Naštěstí Aspose.Words pro Java to umožňuje jedním nastavením – stačí nastavit správné volby a nechat knihovnu udělat těžkou práci.
@@ -152,8 +148,3 @@ Prošli jsme kompletním, samostatným řešením, jak **uložit Word jako text*
 Dále můžete zkoumat **export word equations latex** pro jiné formáty, jako HTML nebo Markdown, nebo experimentovat s režimem `OMathXml` pro vlastní zpracování rovnic. Ať už tak či tak, nyní máte spolehlivý základ pro převod bohatých Word dokumentů na lehké, LaTeX‑připravené textové soubory.
 
 Máte otázky nebo narazíte na podivnou rovnici, která se nechce vykreslit? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

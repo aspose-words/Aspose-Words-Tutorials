@@ -59,10 +59,6 @@ title: บันทึก Word เป็น PDF – แปลงรูปทร�
 url: /th/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Word เป็น PDF – แปลงรูปร่างเป็น Inline ด้วย Aspose.Words
 
 เคยสงสัยไหมว่า **บันทึก Word เป็น PDF** อย่างไรให้รูปแบบลอยอยู่ (floating shapes) อยู่ในตำแหน่งที่ต้องการ? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเมื่อ DOCX ที่มีรูปภาพ, กล่องข้อความ หรือแผนภูมิ กลายเป็นเนื้อหาที่จัดตำแหน่งผิดพลาดใน PDF ที่ได้  
@@ -221,8 +217,3 @@ doc = aw.Document(source_path, load_opts)
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

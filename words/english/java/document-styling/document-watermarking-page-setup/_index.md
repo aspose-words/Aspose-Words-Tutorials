@@ -7,13 +7,6 @@ weight: 13
 url: /java/document-styling/document-watermarking-page-setup/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Watermarking and Page Setup
 
 ## Introduction
@@ -150,14 +143,3 @@ You can center-align text in the header or footer by using the setAlignment meth
 In this extensive guide, we've explored the art of document watermarking and page setup using Aspose.Words for Java. Armed with the provided source code snippets and insights, you now possess the tools to manipulate and format your documents with finesse. Aspose.Words for Java empowers you to create professional, branded documents tailored to your exact specifications.
 
 Mastering document manipulation is a valuable skill for developers, and Aspose.Words for Java is your trusted companion in this journey. Start creating stunning documents today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

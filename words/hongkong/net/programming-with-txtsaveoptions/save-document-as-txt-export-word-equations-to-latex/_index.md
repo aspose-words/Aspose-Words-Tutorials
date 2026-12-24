@@ -21,10 +21,6 @@ title: 將文件另存為 TXT – 匯出 Word 方程式至 LaTeX
 url: /zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 TXT – 匯出 Word 方程式為 LaTeX
 
 是否曾想 **將文件另存為 txt**，卻擔心美觀的 Word 方程式會消失？你並非唯一遇到此問題的人。許多開發者在嘗試從含有 Office Math 物件的 .docx 取出純文字時，都會卡在這裡。好消息是：使用 Aspose.Words，你可以 **將文件另存為 txt**，同時保留每個方程式的乾淨 LaTeX 語法。
@@ -193,8 +189,3 @@ A: 可以。遍歷 `doc.GetChildNodes(NodeType.OfficeMath, true)`，將每個節
 ---
 
 *祝開發順利，願你的方程式永遠渲染得漂亮！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

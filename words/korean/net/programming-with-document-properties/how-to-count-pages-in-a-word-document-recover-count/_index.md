@@ -21,10 +21,6 @@ title: 워드 문서에서 페이지 수 세는 방법 – 복구 및 카운트
 url: /ko/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 페이지 수 세는 방법 – 복구 및 카운트
 
 열리지 않는 Word 파일에서 **페이지 수를 세는 방법**을 궁금해 본 적 있나요? 문서가 손상되었거나 Microsoft Word를 실행하지 않고도 페이지 총합이 필요할 수도 있습니다. 여러분만 그런 것이 아닙니다—개발자들은 보고서 엔진이나 마이그레이션 도구를 만들 때 이 문제에 자주 부딪힙니다.  
@@ -240,8 +236,3 @@ class Program
 ---
 
 ## Wrap‑Up
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

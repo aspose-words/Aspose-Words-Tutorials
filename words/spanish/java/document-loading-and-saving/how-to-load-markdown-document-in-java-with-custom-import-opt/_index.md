@@ -52,10 +52,6 @@ title: Cómo cargar un documento markdown en Java con opciones de importación p
 url: /es/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar un documento markdown en Java con opciones de importación personalizadas
 
 Si necesitas **cargar un documento markdown** manteniendo un formato específico, esta guía te muestra una solución concisa y lista para producción. Configurando una instancia de `LoadOptions` puedes controlar cómo se importan los estilos de subrayado y otras características desde el archivo fuente.
@@ -203,14 +199,8 @@ A partir de aquí puedes explorar banderas adicionales como `setImportTables`, c
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cargar subrayado markdown en Java – guía de programación completa](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Cómo cargar Markdown en Java – Guía completa](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Cómo leer y cargar un archivo Markdown en Java con Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

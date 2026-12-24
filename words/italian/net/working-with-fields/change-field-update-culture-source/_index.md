@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia campo Aggiorna cultura origine
 
 ## Introduzione
@@ -104,14 +98,3 @@ Sì, puoi impostare `FieldUpdateCultureSource` A `FieldUpdateCultureSource.Docum
 
 ### Come posso formattare le date seguendo uno schema diverso?
 È possibile modificare il modello del formato della data in `InsertField` metodo modificando il `\\@` valore di commutazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

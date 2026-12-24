@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт закладок верхнего и нижнего колонтитула документа Word в документ PDF
 
 ## Введение
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### Могу ли я использовать этот метод для других типов документов, таких как DOCX или RTF?
 
 Да, Aspose.Words для .NET поддерживает различные типы документов, включая DOCX, RTF и другие.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

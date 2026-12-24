@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση πλήρους πίνακα
 
 ## Εισαγωγή
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTables.CloneCompleteTable.docx");
 
 ### Είναι δυνατή η κλωνοποίηση πινάκων από άλλες μορφές εγγράφων;
 Το Aspose.Words υποστηρίζει διάφορες μορφές, επομένως μπορείτε να κλωνοποιήσετε πίνακες από μορφές όπως DOC, DOCX και RTF, υπό την προϋπόθεση ότι υποστηρίζονται από το Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

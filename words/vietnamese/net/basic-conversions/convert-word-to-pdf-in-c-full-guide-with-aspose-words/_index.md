@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang PDF trong C# – Hướng dẫn đầy đủ v�
 url: /vi/net/basic-conversions/convert-word-to-pdf-in-c-full-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang PDF trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **convert word to pdf** mà không phải vật lộn với các công cụ dòng lệnh rắc rối hay dịch vụ bên thứ ba chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải rào cản này khi khách hàng yêu cầu một PDF có khả năng truy cập ngay từ file DOCX. Tin tốt là gì? Chỉ với vài dòng C# và thư viện mạnh mẽ Aspose.Words, bạn có thể biến tài liệu Word thành PDF tuân thủ tiêu chuẩn trong chớp mắt.
@@ -200,8 +196,3 @@ class Program
 ## Kết luận
 
 Chúng ta vừa đi qua một giải pháp toàn diện, đầu‑cuối‑đầu‑cuối cho cách **convert word to pdf** bằng C# và Aspose.Words. Bằng cách **load word document**, cấu hình đúng `PdfSaveOptions`, và cuối cùng **save docx as pdf**, bạn sẽ có một PDF chất lượng cao, có khả năng truy cập, với ít mã nhất. Dù bạn đang xây dựng một microservice tạo tài liệu, một công cụ chuyển đổi batch tại chỗ,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

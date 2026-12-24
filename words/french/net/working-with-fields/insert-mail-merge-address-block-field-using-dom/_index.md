@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un champ de bloc d'adresse de publipostage à l'aide de DOM
 
 ## Introduction
@@ -131,14 +125,3 @@ Vous pouvez obtenir du soutien de la communauté Aspose et de l'équipe techniqu
 
 ### Puis-je automatiser d’autres aspects des documents Word avec Aspose.Words ?
 Absolument ! Aspose.Words pour .NET offre un large éventail de fonctionnalités pour automatiser la génération, l'édition, la conversion de documents, et bien plus encore. Découvrez-le. [documentation](https://reference.aspose.com/words/net/) pour plus de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van bladwijzers in Aspose.Words voor Java
 
@@ -122,14 +115,3 @@ Bladwijzers worden vaak gebruikt voor het genereren van een inhoudsopgave, het e
 ### Waar kan ik meer informatie vinden over Aspose.Words voor Java?
 
 Voor gedetailleerde documentatie en downloads, bezoek [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

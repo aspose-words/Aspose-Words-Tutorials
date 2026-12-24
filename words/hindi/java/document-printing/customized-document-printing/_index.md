@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुकूलित दस्तावेज़ मुद्रण
-
 
 ## परिचय
 
@@ -93,14 +86,3 @@ Java के लिए Aspose.Words स्थापित करने के ल
 ### क्या Java के लिए Aspose.Words का कोई परीक्षण संस्करण उपलब्ध है?
 
 हां, आप उनकी वेबसाइट से Aspose.Words for Java के परीक्षण संस्करण तक पहुंच सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

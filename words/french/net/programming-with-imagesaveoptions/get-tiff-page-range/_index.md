@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la plage de pages Tiff
 
 ## Introduction
@@ -114,14 +108,3 @@ Oui, vous pouvez utiliser Aspose.Words pour ajouter des annotations ou des filig
 ### Quels autres formats d’image sont pris en charge par Aspose.Words pour .NET ?
 
 Aspose.Words pour .NET prend en charge une large gamme de formats d'image, notamment PNG, JPEG, BMP et GIF. Vous pouvez spécifier le format souhaité dans le champ `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

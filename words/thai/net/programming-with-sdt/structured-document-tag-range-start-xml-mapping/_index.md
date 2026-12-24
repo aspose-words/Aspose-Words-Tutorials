@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ช่วงแท็กเอกสารที่มีโครงสร้าง เริ่มต้นการแมป XML
 
 ## การแนะนำ
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.StructuredDocumentTagRangeStartXmlMapping.doc
 
 ### ฉันจะลบส่วน XML ออกจากเอกสารได้อย่างไร
 คุณสามารถลบส่วน XML ได้โดยเรียกใช้ `Remove` วิธีการบน `CustomXmlParts` การรวบรวม, การส่งต่อ `xmlPartId` ของส่วน XML ที่คุณต้องการลบออก
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

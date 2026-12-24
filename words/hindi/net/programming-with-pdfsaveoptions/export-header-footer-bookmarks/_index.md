@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ हेडर फ़ुटर बुकमार्क को PDF दस्तावेज़ में निर्यात करें
 
 ## परिचय
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.ExportHeaderFooterBookmarks.pdf", 
 ### क्या मैं इस विधि का उपयोग अन्य दस्तावेज़ प्रकारों जैसे DOCX या RTF के लिए कर सकता हूँ?
 
 हां, .NET के लिए Aspose.Words विभिन्न दस्तावेज़ प्रकारों का समर्थन करता है, जिसमें DOCX, RTF और अन्य शामिल हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Criar modelo de mala direta e converter DOCX para PDF em C#
 url: /pt/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Modelo de Mala Direta & Converter DOCX para PDF em C#
 
 Já se perguntou como **criar um modelo de mala direta** sem passar horas mexendo em macros do Word? Você não está sozinho. Neste tutorial vamos percorrer a construção de um modelo reutilizável de mala‑direta, converter um arquivo DOCX para PDF e até processar uma pasta inteira de documentos de uma só vez — tudo com a biblioteca LowCode em C#.
@@ -224,14 +220,6 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Juntando tudo, aqui está um `Program.cs` mínimo que demonstra todo o fluxo, da criação do modelo à geração em lote de PDFs:
 
-
-
-
 ## Tutoriais Relacionados
 
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

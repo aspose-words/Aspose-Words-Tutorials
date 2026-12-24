@@ -24,10 +24,6 @@ title: Tutoriel de substitution de polices Aspose – Gérer les polices manquan
 url: /fr/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel de substitution de police Aspose – Gérer les polices manquantes
 
 Vous avez déjà eu besoin d’un **tutoriel de substitution de police Aspose** parce qu’un DOCX que vous chargez apparaît soudainement incorrect ? Vous n’êtes pas seul — les polices manquantes sont une source sournoise de bugs qui peuvent transformer un rapport parfaitement formaté en un fouillis illisible. La bonne nouvelle, c’est qu’Aspose.Words vous offre un moyen propre de **gérer les polices manquantes** avant qu’elles ne cassent votre mise en page.
@@ -165,8 +161,3 @@ Vous disposez maintenant d’un **tutoriel complet de substitution de police Asp
 - Étendre le callback pour collecter des statistiques sur un lot de documents.
 
 Testez-le, ajustez les polices de secours, et laissez vos documents rester magnifiques même lorsque les polices d’origine disparaissent. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

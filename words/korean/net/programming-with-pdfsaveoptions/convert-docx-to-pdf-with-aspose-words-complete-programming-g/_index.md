@@ -27,10 +27,6 @@ title: Aspose.Words로 DOCX를 PDF로 변환 – 완전한 프로그래밍 가�
 url: /ko/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-with-aspose-words-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용한 DOCX를 PDF로 변환 – 완전 프로그래밍 가이드
 
 DOCX를 **PDF로 변환**하면서 복잡한 레이아웃 문제와 씨름해 본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **Word를 PDF로 저장**하려 할 때, 특히 떠다니는 이미지가 포함된 경우 결과물이 원본과 전혀 다르게 나오는 문제에 부딪히곤 합니다.  
@@ -207,8 +203,3 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

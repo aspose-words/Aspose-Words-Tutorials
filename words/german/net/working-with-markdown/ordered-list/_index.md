@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geordnete Liste
 
 ## Einführung
@@ -103,14 +97,3 @@ Ja, Sie können die Nummerierung im gleichen Listenformat fortsetzen. Mit Aspose
 
 ### Wie kann ich das Listenformat entfernen?  
 Sie können das Listenformat entfernen, indem Sie `ListFormat.RemoveNumbers()`. Dadurch werden die Listenelemente wieder in normale Absätze umgewandelt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

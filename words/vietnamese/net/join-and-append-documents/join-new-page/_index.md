@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tham gia trang mới
 
 ## Giới thiệu
@@ -103,14 +97,3 @@ Aspose.Words hỗ trợ thêm macro và trường biểu mẫu vào tài liệu,
 
 ### Tôi có thể tự động hóa các tác vụ thêm tài liệu trong quy trình hàng loạt bằng Aspose.Words không?
 Aspose.Words for .NET cho phép bạn tự động hóa các tác vụ thêm tài liệu theo quy trình hàng loạt, nâng cao năng suất trong quản lý tài liệu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

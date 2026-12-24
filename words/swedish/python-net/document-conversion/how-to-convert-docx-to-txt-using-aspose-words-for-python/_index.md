@@ -56,10 +56,6 @@ title: Hur man konverterar docx till txt med Aspose.Words för Python
 url: /sv/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar docx till txt med Aspose.Words för Python
 
 Om du behöver **how to convert docx to txt**, visar den här guiden en komplett, färdig‑att‑köra lösning. Du får se hur du laddar en Word‑fil, konfigurerar plain‑text‑alternativ och exporterar eventuella inbäddade ekvationer som LaTeX‑markup. Samma tillvägagångssätt låter dig också **convert word document to plain text** i ett enda anrop, så att du kan integrera det i batch‑jobb eller webbtjänster.
@@ -220,8 +216,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar docx till txt i Python med Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [konvertera docx till txt och exportera ekvationer från Word som LaTeX – Komplett guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Konvertera docx till txt – Komplett guide för att spara Word som plain text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

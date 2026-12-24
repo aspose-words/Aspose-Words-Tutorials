@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込まれたArialとTimes RomanフォントをスキップしてPDFサイズを最適化
 
 ## 導入
@@ -93,14 +87,3 @@ Aspose.Words for .NETは、ダウンロードできる無料トライアルを�
 
 ### Aspose.Words for .NET に関するその他のチュートリアルはどこで見つかりますか?
 包括的なドキュメントとチュートリアルが見つかります [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

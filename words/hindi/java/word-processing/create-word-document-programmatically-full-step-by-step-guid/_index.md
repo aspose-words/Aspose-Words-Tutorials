@@ -62,10 +62,6 @@ title: प्रोग्रामेटिक रूप से वर्ड द
 url: /hi/java/word-processing/create-word-document-programmatically-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिक रूप से Word दस्तावेज़ बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **प्रोग्रामेटिक रूप से Word दस्तावेज़ बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को पहली बार Office फ़ाइलों को ऑटोमेट करने पर यही समस्या आती है। अच्छी खबर? कुछ ही C# लाइनों और सही लाइब्रेरी के साथ आप एक .docx बना सकते हैं, उसमें एक कंटेंट कंट्रोल डाल सकते हैं, और इसे डिस्क पर किसी भी फ़ोल्डर में लिख सकते हैं।
@@ -273,8 +269,3 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 - [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
 - [.NET में टेबल ऑफ कंटेंट्स के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

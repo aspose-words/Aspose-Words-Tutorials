@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-tables/floating-table-position/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Floating Table Position
 
 ## Introduction
@@ -121,14 +114,3 @@ Yes, Aspose.Words supports relative positioning for both horizontal and vertical
 ### Does Aspose.Words support floating tables in different sections of a document?
 
 Yes, you can position floating tables in different sections by accessing the specific section and its tables within your document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

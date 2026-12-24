@@ -36,10 +36,6 @@ title: Comment ajouter une ombre à une forme dans Word en utilisant Python
 url: /fr/python/images-shapes/how-to-add-shadow-to-shape-in-word-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une ombre à une forme dans Word avec Python
 
 Si vous avez besoin de **comment ajouter une ombre à une forme dans Word**, ce guide vous montre les étapes exactes avec Aspose.Words for Python. À la fin du tutoriel, vous disposerez d’un document Word où la première forme affiche une ombre noire avec un décalage et un flou personnalisés.
@@ -147,17 +143,10 @@ Ensuite, essayez de combiner cette technique avec d’autres options de formatag
 
 *Prêt à automatiser davantage de fonctionnalités Word ? Consultez nos tutoriels sur « comment changer la couleur de remplissage d’une forme dans Word » et « comment insérer des filigranes avec Aspose.Words ».*
   
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Ajouter une ombre à une forme en Python avec Aspose.Words – Guide complet](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
 - [Comment appliquer un effet d’ombre à une forme Word avec Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
 - [Créer un document Word en Python – Guide d’ajout d’ombre à une forme](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

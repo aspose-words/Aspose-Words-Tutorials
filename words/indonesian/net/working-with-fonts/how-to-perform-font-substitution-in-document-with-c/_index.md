@@ -37,10 +37,6 @@ title: Cara melakukan substitusi font dalam dokumen dengan C#
 url: /id/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggantian font dalam dokumen – tutorial lengkap C#
 
 Jika Anda membutuhkan **font substitution in document** untuk menampilkan file Chinese lama dengan benar, panduan ini menunjukkan secara tepat cara melakukannya. Dengan mengonfigurasi pengkodean teks yang tepat dan menukar font yang usang dengan yang modern, Anda menjamin bahwa DOCX akhir ditampilkan sebagaimana mestinya.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Catat Peringatan Penggantian Font – Panduan Lengkap Aspose.Words](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Muat dengan Pengkodean dalam Dokumen Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

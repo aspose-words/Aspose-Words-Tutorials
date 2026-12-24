@@ -9,12 +9,6 @@ url: /tr/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile Yön Ayarlama ve Metin Dosyalarını Yükleme
 
 ## Aspose.Words for Java ile Metin Dosyalarını Yüklemeye Giriş
@@ -224,11 +218,3 @@ Artık **txt dosyalarını yükleme**, **listeleri algılama**, **boşlukları k
 **Son Güncelleme:** 2025-12-27  
 **Test Edilen Versiyon:** Aspose.Words for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szóközök kezelése beállítások
 
 ## Bevezetés
@@ -120,14 +114,3 @@ Az Aspose.Words elsősorban a kezdő és záró szóközökre összpontosít. Az
 
 ### Hol találok további információt az Aspose.Words for .NET-ről?  
 Meglátogathatod a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) részletesebb információkért és forrásokért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

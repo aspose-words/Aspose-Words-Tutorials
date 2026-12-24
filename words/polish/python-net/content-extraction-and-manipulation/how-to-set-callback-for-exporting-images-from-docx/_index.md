@@ -45,10 +45,6 @@ title: Jak ustawić wywołanie zwrotne przy eksportowaniu obrazów z DOCX
 url: /pl/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić callback do eksportowania obrazów z DOCX
 
 Zastanawiałeś się kiedyś **jak ustawić callback**, aby **wyeksportować obrazy z DOCX** podczas konwersji do Markdown? Nie jesteś sam. Wielu programistów napotyka problem, gdy domyślna konwersja zapisuje wszystkie obrazy w ogólnym folderze lub, co gorsza, traci grafiki SVG całkowicie.  
@@ -260,9 +256,3 @@ Masz więcej pytań o **jak wyodrębnić obrazy** z innych formatów Office lub 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

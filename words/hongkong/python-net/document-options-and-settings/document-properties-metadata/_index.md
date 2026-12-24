@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件屬性和元資料管理
-
 
 ## 文件屬性和元資料簡介
 
@@ -148,14 +141,3 @@ pip install aspose-words
 - 利用自訂屬性來取得更多上下文。
 - 定期審查和更新元資料。
 - 保護元資料中包含的敏感資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

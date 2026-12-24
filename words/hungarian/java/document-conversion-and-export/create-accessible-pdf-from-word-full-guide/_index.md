@@ -63,10 +63,6 @@ title: Hogyan készítsünk akadálymentes PDF-et Word-ből az Aspose.Words hasz
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk akadálymentes PDF-et Word-ből az Aspose.Words használatával
 
 Creating an accessible PDF from a Word document is a common requirement for government forms, e‑learning content, and corporate reports. In this guide you’ll learn **how to make accessible PDF** with Aspose.Words for Java, covering how to **convert word to pdf**, **save docx as pdf**, embed the necessary fonts, and achieve full PDF/UA compliance.
@@ -232,11 +228,6 @@ Happy coding, and enjoy building truly inclusive PDFs!
 **Tesztelve:** Aspose.Words for Java 24.11  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.words.*;
 
@@ -264,11 +255,3 @@ public class AccessiblePdfDemo {
 - [Word konvertálása PDF-be az Aspose.Words for Java Document Conversion API-val](/words/java/document-converting/)
 - [Docx mentése PDF-ként az Aspose Words teljes Java útmutatóval](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Word dokumentumok renderelése PDF-be, XPS-be, HTML-be az Aspose.Words for Java API-val](/words/java/document-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

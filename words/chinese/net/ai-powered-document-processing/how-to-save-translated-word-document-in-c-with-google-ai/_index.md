@@ -35,10 +35,6 @@ title: 如何使用 Google AI 在 C# 中保存已翻译的 Word 文档
 url: /zh/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Google AI 保存已翻译的 Word 文档
 
 如果您需要以编程方式 **保存已翻译的 Word 文档**，本指南将逐步演示如何操作。您将加载现有的 .docx 文件，将其中的段落文本发送至 Google 的 AI 翻译服务，替换原始内容，最后在磁盘上 **保存已翻译的 Word 文档**。
@@ -258,8 +254,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [如何在 C# 中使用 Aspose.Words 保存带 SDT 的 Word 文档](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [在 Word 文档中使用 Aspose.Words for .NET 插入动态页眉日期](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [使用 Aspose.Words for .NET 在 Word 文档中添加文字水印](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

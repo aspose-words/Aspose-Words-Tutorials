@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CHM fájlok betöltése Word dokumentumba
 
 ## Bevezetés
@@ -130,15 +124,3 @@ Igen, létrehozhat egy szkriptet vagy függvényt több CHM-fájl betöltési é
 ### Hol találok további információt az Aspose.Words for .NET-ről?
 
 Meglátogathatod a [dokumentáció](https://reference.aspose.com/words/net/) részletesebb információkért és példákért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

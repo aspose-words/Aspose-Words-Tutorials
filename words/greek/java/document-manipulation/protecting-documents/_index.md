@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία εγγράφων στο Aspose.Words για Java
-
 
 ## Εισαγωγή στην προστασία εγγράφων
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 Ο `getProtectionType` Η μέθοδος επιστρέφει έναν ακέραιο αριθμό που αντιπροσωπεύει τον τύπο προστασίας που εφαρμόζεται στο έγγραφο.
 
-
 ## Σύναψη
 
 Σε αυτό το άρθρο, εξερευνήσαμε πώς να προστατεύσουμε έγγραφα του Word χρησιμοποιώντας το Aspose.Words για Java. Μάθαμε πώς να ορίσουμε έναν κωδικό πρόσβασης για να περιορίσουμε την πρόσβαση, να καταργήσουμε την προστασία και να ελέγξουμε τον τύπο προστασίας. Η ασφάλεια των εγγράφων είναι απαραίτητη και με το Aspose.Words για Java, μπορείτε να διασφαλίσετε την εμπιστευτικότητα των πληροφοριών σας.
@@ -79,14 +71,3 @@ int protectionType = doc.getProtectionType();
 ### Είναι δυνατή η προστασία εγγράφων σε άλλες μορφές όπως PDF ή HTML;
 
 Το Aspose.Words για Java ασχολείται κυρίως με έγγραφα του Word, αλλά μπορείτε να μετατρέψετε τα έγγραφά σας σε άλλες μορφές όπως PDF ή HTML και στη συνέχεια να εφαρμόσετε προστασία εάν χρειάζεται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

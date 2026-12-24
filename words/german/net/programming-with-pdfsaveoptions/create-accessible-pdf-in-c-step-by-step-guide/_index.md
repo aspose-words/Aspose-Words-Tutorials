@@ -23,10 +23,6 @@ title: Barrierefreies PDF in C# erstellen – Schritt‑für‑Schritt‑Anleitu
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von barrierefreien PDFs in C# – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **barrierefreie PDFs** aus einer C#‑Anwendung erstellen müssen, wussten aber nicht, wo Sie anfangen sollten? Nach meiner Erfahrung besteht die größte Hürde darin, sicherzustellen, dass das PDF dem PDF/UA‑Standard entspricht und gleichzeitig exakt wie das Originaldokument aussieht.  
@@ -262,8 +258,3 @@ Wir haben gerade **barrierefreie PDFs** in C# von Grund auf **erstellt**, gelern
 * Erstellen Sie Ihren Inhalt mit Asposes High‑Level‑Objekten (Überschriften, Tabellen), damit die Bibliothek das Tagging automatisch übernimmt.  
 
 Als Nächstes könnten Sie das Hinzufügen von Bildern mit Alternativtext, das Einbetten von PDF/UA‑kompatiblen Schriften oder die Automatisierung der Stapelverarbeitung von Hunderten von Berichten erkunden. All diese Szenarien folgen dem von uns beschriebenen Muster – passen Sie einfach die Speicheroptionen oder den Tag‑Baum nach Bedarf an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Szöveg összefoglalása AI-val C#-ban – Teljes programozási útmutat�
 url: /hu/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg összefoglalása AI-val C#-ban – Teljes programozási útmutató
 
 Gondoltad már, hogyan **összefoglalhatod a szöveget AI-val** anélkül, hogy elhagynád a fejlesztői környezetet? Lehet, hogy egy csomó jelentésed van *.docx* formátumban, és gyors vezetői összefoglalóra van szükséged. A jó hír, hogy mindezt megteheted C#-ban – betöltheted a Word dokumentumot, meghívhatod az AI összefoglalót, és kiírhatod az öt mondatos áttekintést.
@@ -284,8 +280,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

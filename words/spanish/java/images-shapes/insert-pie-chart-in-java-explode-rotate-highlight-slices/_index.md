@@ -37,10 +37,6 @@ title: Insertar gráfico de pastel en Java – Explotar, rotar y resaltar porcio
 url: /es/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar gráfico circular en Java – Explotar, Rotar y Resaltar Segmentos
 
 ¿Alguna vez necesitaste **insertar un gráfico circular** en un informe Java pero no estabas seguro de cómo hacer que una sola porción sobresalga? No eres el único. Ya sea que estés construyendo un panel de control, generando una factura o simplemente visualizando los resultados de una encuesta, un gráfico circular bien diseñado puede convertir números crudos en una visión instantáneamente comprensible.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Insertar gráfico de dispersión](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
 - [Insertar gráfico de áreas](/words/hindi/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

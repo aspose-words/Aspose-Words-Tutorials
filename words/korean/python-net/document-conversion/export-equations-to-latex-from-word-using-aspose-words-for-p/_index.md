@@ -37,10 +37,6 @@ title: Aspose.Words for Python을 사용하여 Word에서 LaTeX로 방정식 내
 url: /ko/python/document-conversion/export-equations-to-latex-from-word-using-aspose-words-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Aspose.Words for Python을 사용하여 방정식을 LaTeX로 내보내기
 
 Microsoft Word 파일에서 **방정식을 LaTeX로 내보내야** 할 경우, 이 가이드는 Aspose.Words for Python을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 연구 논문을 준비하거나, 정적 사이트 생성기를 구축하거나, 문서 파이프라인을 자동화하든, 몇 줄의 코드만으로 *Word 방정식을 LaTeX로 변환* 할 수 있습니다.
@@ -191,8 +187,3 @@ for doc_file in source_dir.glob("*.docx"):
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [docx를 markdown으로 변환 – Aspose.Words를 사용해 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

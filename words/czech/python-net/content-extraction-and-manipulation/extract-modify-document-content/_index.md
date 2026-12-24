@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce a úprava obsahu v dokumentech Wordu
-
 
 ## Úvod do Aspose.Words pro Python
 
@@ -150,14 +143,3 @@ Jistě, hypertextové odkazy můžete do dokumentu přidat pomocí `insert_hyper
 ### Do jakých dalších formátů mohu převést dokumenty Wordu?
 
 Aspose.Words podporuje převod do různých formátů, jako je PDF, HTML, EPUB a další.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

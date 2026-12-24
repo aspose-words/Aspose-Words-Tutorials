@@ -35,10 +35,6 @@ title: كيفية إنشاء مستند فارغ وإضافة أشكال إلى 
 url: /ar/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند فارغ وإضافة أشكال إلى Word
 
 إذا كنت بحاجة إلى **إنشاء مستند فارغ** ثم إغنائه بالرسومات، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سنستعرض إنشاء ملف Word من الصفر و **إضافة أشكال إلى Word**، بما في ذلك **كيفية إدراج شكل مثلث**، باستخدام Aspose.Words for Java.
@@ -185,8 +181,3 @@ public class ShapeDemo {
 
 - [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

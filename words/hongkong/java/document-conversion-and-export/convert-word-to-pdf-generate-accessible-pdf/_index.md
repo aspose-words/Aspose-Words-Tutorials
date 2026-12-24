@@ -21,10 +21,6 @@ title: 將 Word 轉換為 PDF – 產生可存取的 PDF
 url: /zh-hant/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 Word 為 PDF – 產生可存取的 PDF
 
 是否曾經需要 **convert Word to PDF**，卻不確定產生的檔案是否能通過可存取性檢查？你並不孤單。許多開發者交付的 PDF 看起來沒問題，但因缺少正確的標記或合規設定，會讓螢幕閱讀器卡住。
@@ -186,8 +182,3 @@ namespace WordToPdfAccessible
 盡情實驗吧——換掉來源文件、嘗試不同的合規等級，或加入封面頁。玩得越多，你就越能自信地在任何專案中 **save as accessible pdf**。
 
 祝程式開發順利，願你的 PDF 永遠可讀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में सामग्री निकालने के लिए सहायक विधियाँ
-
 
 ## जावा के लिए Aspose.Words में सामग्री निकालने के लिए सहायक विधियों का परिचय
 
@@ -171,14 +164,3 @@ Word दस्तावेज़ों से सामग्री निका
 ### मैं Java के लिए Aspose.Words के लिए अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 आप Aspose.Words for Java के लिए Aspose वेबसाइट पर विस्तृत दस्तावेज़ और उदाहरण पा सकते हैं। [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) विस्तृत दस्तावेज़ीकरण और संसाधनों के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

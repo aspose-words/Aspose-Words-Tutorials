@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi il sommario nel documento Word
 
 ## Introduzione
@@ -110,14 +104,3 @@ Sebbene Visual Studio sia altamente consigliato per la semplicità di sviluppo, 
 ### Dove posso trovare maggiori informazioni su Aspose.Words?
 
 Per una documentazione più dettagliata, visitare il sito [Documentazione di Aspose.Words per l'API .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

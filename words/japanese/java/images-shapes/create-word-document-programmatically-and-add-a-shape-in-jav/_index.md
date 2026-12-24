@@ -32,10 +32,6 @@ title: Javaでプログラム的にWord文書を作成し、図形を追加す�
 url: /ja/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書をプログラム的に作成し、シェイプを追加する
 
 Word文書をプログラム的に作成する必要がある場合、このチュートリアルではその手順、シェイプの追加、そしてWordでオブジェクトを非表示にする方法を正確に示します。レポートジェネレータや自動契約システムを構築している場合でも、数分で完全に実行可能なソリューションが手に入ります。
@@ -206,8 +202,3 @@ Document created successfully.
 - [Aspose.Words for Java を使用して空白の Word 文書を作成する方法](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [Java を使用して Word 文書でシェイプを非表示にする方法](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [Java で Word 文書を作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

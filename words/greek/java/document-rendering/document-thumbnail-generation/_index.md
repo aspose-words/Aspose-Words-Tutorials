@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφιών εγγράφου
-
 
 ## Εισαγωγή στη δημιουργία μικρογραφιών εγγράφων
 
@@ -91,14 +84,3 @@ stream.writeTo(outputStream);
 ### Πού μπορώ να βρω επιπλέον τεκμηρίωση για το Aspose.Words για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και αναφορές API στη σελίδα τεκμηρίωσης Aspose.Words για Java. [εδώ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

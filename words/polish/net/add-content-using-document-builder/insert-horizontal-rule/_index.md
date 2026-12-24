@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z linią poziomą
 Ten przykład pokazuje użycie Aspose.Words dla .NET do utworzenia dokumentu Word i dodania poziomej linii za pomocą DocumentBuilder. Wykonaj poniższe kroki, aby dowiedzieć się, jak skutecznie formatować dokumenty.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-horizontal-rule" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Zainstaluj Aspose.Words: Użyj Menedżera pakietów NuGet w programie Visual Studio.
    - Otwórz projekt w programie Visual Studio.
@@ -35,17 +23,6 @@ Ten przykład pokazuje użycie Aspose.Words dla .NET do utworzenia dokumentu Wor
    using Aspose.Words.Drawing;
    ```
 
-
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

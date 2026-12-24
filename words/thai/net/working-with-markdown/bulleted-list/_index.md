@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการแบบมีหัวข้อย่อย
 
 ## การแนะนำ
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // กลับไปยังระดับ�
 
 ### ฉันจะสร้างรายการแบบมีหัวข้อย่อยหลายคอลัมน์ได้อย่างไร
    คุณสามารถใช้การจัดรูปแบบตารางเพื่อสร้างรายการหลายคอลัมน์ โดยที่แต่ละเซลล์จะมีรายการหัวข้อย่อยแยกจากกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

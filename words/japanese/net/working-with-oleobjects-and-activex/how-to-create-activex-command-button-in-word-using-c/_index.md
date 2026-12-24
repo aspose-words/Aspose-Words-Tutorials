@@ -35,10 +35,6 @@ title: C# を使用して Word に ActiveX コマンドボタンを作成する�
 url: /ja/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordでActiveXコマンドボタンをC#で作成する方法
 
 Wordファイル内に **ActiveX コマンド ボタン** を作成する必要がある場合、このガイドでは正確な手順を示します。Aspose.Words for .NET を使用すると、ボタンを C# コードだけで追加、配置、設定できます。
@@ -205,8 +201,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Aspose.Words で Word に長方形シェイプを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

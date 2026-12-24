@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Pemformatan Sel Tabel
 
 ## Perkenalan
@@ -132,14 +126,3 @@ Ya, Anda dapat mengubah perataan teks menggunakan `ParagraphFormat` milik `Docum
 
 ### Apakah ada cara untuk menambahkan batas ke sel tabel?
 Ya, Anda dapat menambahkan batas ke sel tabel dengan mengatur `Borders` milik `CellFormat` kelas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

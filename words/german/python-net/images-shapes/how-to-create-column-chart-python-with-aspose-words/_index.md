@@ -47,10 +47,6 @@ title: Wie man ein Säulendiagramm in Python mit Aspose.Words erstellt
 url: /de/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Säulendiagramm in Python mit Aspose.Words erstellt
 
 Wenn Sie ein Säulendiagramm in Python erstellen müssen, zeigt Ihnen diese Anleitung den genauen Code und die erforderliche Logik. Mit der Aspose.Words Chart‑API können Sie präzise Abmessungen festlegen, einen integrierten Stil anwenden und das Ergebnis exportieren, ohne Python zu verlassen.
@@ -183,8 +179,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
 - [Einfügen eines Säulendiagramms in Word mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Einfügen eines einfachen Säulendiagramms in Word mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

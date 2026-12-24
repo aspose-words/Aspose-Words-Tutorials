@@ -9,12 +9,6 @@ url: /hi/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड के साथ Word सहेजें और उन्नत विकल्प – Aspose.Words for Java
 
 आधुनिक Java अनुप्रयोगों में, **पासवर्ड के साथ Word सहेजना** संवेदनशील सामग्री की सुरक्षा के लिए एक सामान्य आवश्यकता है। Aspose.Words for Java न केवल दस्तावेज़ों को एन्क्रिप्ट करने की सुविधा देता है, बल्कि मेटाफाइल संपीड़न, चित्र बुलेट्स और कई अन्य सहेजने वाली सुविधाओं पर सूक्ष्म नियंत्रण भी प्रदान करता है। इस चरण‑दर‑चरण ट्यूटोरियल में हम Aspose.Words Java API के साथ लागू किए जा सकने वाले सबसे उपयोगी *उन्नत सहेजने वाले विकल्पों* को देखेंगे।
@@ -165,11 +159,3 @@ public void doNotSavePictureBullet() throws Exception {
 **अंतिम अपडेट:** 2026-02-22  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

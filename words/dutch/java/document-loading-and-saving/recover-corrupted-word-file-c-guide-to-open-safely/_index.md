@@ -21,10 +21,6 @@ title: Herstel beschadigd Word‑bestand – C#‑gids voor veilig openen
 url: /nl/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herstel beschadigd Word‑bestand – Complete C# Tutorial
 
 Heb je ooit geprobeerd om **een beschadigd Word‑bestand te herstellen** en eindigde je met het staren naar een cryptische foutmelding? Je bent niet de enige. In veel kantoren kan één beschadigd *.docx* een deadline doen stilvallen, en de gebruikelijke “gewoon openen” truc faalt vaak.  
@@ -288,8 +284,3 @@ Nu heb je een solide basis om beschadigde Word‑documenten te verwerken in elk 
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten opsplitsen in meerdere bestanden
 
 ## Invoering
@@ -93,14 +87,3 @@ Download de bibliotheek van [hier](https://releases.aspose.com/words/java/) en v
 
 ### Kan ik deze code gebruiken in een webapplicatie?
 Absoluut! Zorg er alleen voor dat de benodigde machtigingen voor bestands-I/O-bewerkingen zijn geconfigureerd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

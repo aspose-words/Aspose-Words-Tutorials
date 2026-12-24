@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como renderizar páginas de documentos como miniaturas usando Aspose.Words para Java
 
 ## Introdução
@@ -215,13 +208,3 @@ R3: Sim, definindo dicas de renderização, como suavização de serrilhado de t
 
 **T4: Quais são alguns problemas comuns ao renderizar documentos?**
 R4: Problemas comuns incluem caminhos de documentos incorretos, permissões insuficientes ou limitações de memória. Certifique-se de que seu ambiente esteja configurado corretamente para um desempenho ideal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

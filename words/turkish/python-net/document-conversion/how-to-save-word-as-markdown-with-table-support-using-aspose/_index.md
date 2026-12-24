@@ -38,10 +38,6 @@ title: Aspose.Words kullanarak tablo desteğiyle Word belgesini markdown olarak 
 url: /tr/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesini tablo desteğiyle markdown olarak kaydetme (Aspose.Words kullanarak)
 
 Word belgesini **markdown olarak kaydetmek** ve tablo düzenlerini korumak istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. Markdown kaydetme seçeneklerini yapılandırarak **tabloları HTML olarak dışa aktarabilir** ve çoğu markdown görüntüleyicide tabloları doğru şekilde render eden temiz bir markdown dosyası elde edebilirsiniz.
@@ -170,8 +166,3 @@ Artık **Word'ü markdown olarak kaydetmeyi**, **tabloları HTML olarak dışa a
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri adım adım açıklamalar ve çalışan kod örnekleri içerir, böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

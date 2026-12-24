@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 创建 PDF UA 文档 – 完整 Java 指南
 url: /zh/java/document-conversion-and-export/create-pdf-ua-document-with-aspose-words-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF UA 文档 – 完整 Java 教程
 
 需要 **从 Word 文件创建 PDF UA 文档** 并处理损坏的内容吗？在本教程中，我们将演示如何使用 Aspose.Words for Java 加载带恢复模式的 DOCX、将公式导出为 LaTeX、从 Word 保存 Markdown，以及获取缺失的字体——全部一步到位。  
@@ -245,8 +241,3 @@ public class LatestFeaturesDemo {
 ## 小结  
 
 我们已经演示了如何 **从 Word 源文件创建 PDF UA 文档**，同时 **使用恢复模式加载 docx**、**将公式导出为 LaTeX**、**从 Word 保存 markdown**，以及 **检索缺失字体**。代码完整自包含，可在任意 Java 17+ 环境下运行，生成的资产既适用于可访问性审计，也适合开发者使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

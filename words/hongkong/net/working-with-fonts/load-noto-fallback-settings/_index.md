@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 Noto 後備設置
 
 ## 介紹
@@ -111,14 +105,3 @@ Noto 後備設定提供了一套全面的後備字體，以確保文件中的所
 
 ### Aspose.Words for .NET 有免費試用版嗎？
 是的，您可以下載免費試用版 [這裡](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

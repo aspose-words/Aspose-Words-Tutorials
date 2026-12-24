@@ -48,10 +48,6 @@ title: วิธีแทรกปุ่มคำสั่งในเอกส�
 url: /th/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกปุ่มคำสั่งในเอกสาร Word ด้วย Java
 
 หากคุณต้องการ **แทรกปุ่มคำสั่ง** ลงในไฟล์ Word, บทแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจรด้วย Aspose.Words for Java คุณจะได้เห็นวิธีเพิ่มฟอร์มคอนโทรล, ตั้งค่าคำบรรยายของมัน, และกำหนดชื่อปุ่มโดยไม่ต้องออกจาก IDE
@@ -219,8 +215,3 @@ public class InsertCommandButtonDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Insert Combo Box Form Field in Word Document](/words/english/net/working-with-form-fields/insert-form-fields/)
 - [Insert Check Box Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

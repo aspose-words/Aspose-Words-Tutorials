@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संशोधनों को गुब्बारों में दिखाएं
 
 ## परिचय
@@ -97,14 +91,3 @@ Aspose.Words मुख्य रूप से .NET के लिए डिज़
 
 ### क्या Aspose.Words Word के अलावा अन्य दस्तावेज़ प्रारूपों का समर्थन करता है?
 हां, Aspose.Words पीडीएफ, HTML, EPUB, आदि सहित विभिन्न दस्तावेज़ स्वरूपों का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

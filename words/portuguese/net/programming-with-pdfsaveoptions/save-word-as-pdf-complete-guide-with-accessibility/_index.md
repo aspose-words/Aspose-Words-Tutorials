@@ -44,10 +44,6 @@ title: Salvar Word como PDF – Guia Completo com Acessibilidade
 url: /pt/net/programming-with-pdfsaveoptions/save-word-as-pdf-complete-guide-with-accessibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como PDF – Guia Completo com Acessibilidade  
 
 Já precisou **salvar Word como PDF** mas também garantir que o arquivo resultante seja utilizável por leitores de tela? Você não está sozinho. Em muitos projetos corporativos e do setor público precisamos **converter docx para PDF** e garantir que a saída atenda aos requisitos PDF/UA (PDF para Acessibilidade Universal).  
@@ -178,8 +174,3 @@ Experimente, ajuste as opções e deixe seus PDFs falarem com todos — leitores
 ## Tutoriais Relacionados
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

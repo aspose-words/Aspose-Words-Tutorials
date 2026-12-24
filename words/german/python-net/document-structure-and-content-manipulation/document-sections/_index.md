@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Dokumentabschnitten und Layout
 
 Im Bereich der Dokumentbearbeitung ist Aspose.Words für Python ein leistungsstarkes Tool zur mühelosen Verwaltung von Dokumentabschnitten und Layouts. Dieses Tutorial führt Sie durch die wichtigsten Schritte der Aspose.Words Python-API, um Dokumentabschnitte zu bearbeiten, Layouts zu ändern und Ihren Dokumentenverarbeitungs-Workflow zu verbessern.
@@ -108,14 +102,3 @@ Sie können die `Shape` Klasse zum Hinzufügen von Bildern zu Kopf- und Fußzeil
 
 ### Wo kann ich die neueste Version von Aspose.Words für Python herunterladen?
 Sie können die neueste Version von Aspose.Words für Python herunterladen von der [Aspose.Words-Releaseseite](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

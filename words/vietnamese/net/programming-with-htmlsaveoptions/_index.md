@@ -7,12 +7,6 @@
 "weight": 1620
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Htmlsaveoptions
 
 Aspose.Words for .NET là một thư viện mạnh mẽ để thao tác và tạo tài liệu Word trong các ứng dụng .NET. Các hướng dẫn trên trang tham khảo Aspose.Words for .NET cung cấp một nguồn tài nguyên có giá trị cho các nhà phát triển muốn làm chủ thư viện này và khai thác đầy đủ chức năng của nó.
@@ -33,14 +27,3 @@ Cho dù bạn muốn chuyển đổi tài liệu Word sang HTML để hiển th�
 | [Xuất URL Cid cho Tài nguyên Mhtml](./export-cid-urls-for-mhtml-resources/) | Tìm hiểu cách xuất URL Cid cho tài nguyên MHTML bằng Aspose.Words cho .NET trong hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển ở mọi cấp độ. |
 | [Giải quyết tên phông chữ](./resolve-font-names/) Tìm hiểu cách giải quyết tên phông chữ trong tài liệu Word khi chuyển đổi sang HTML bằng Aspose.Words cho .NET. Hướng dẫn từng bước có giải thích chi tiết. |
 | [Xuất trường biểu mẫu nhập văn bản dưới dạng văn bản](./export-text-input-form-field-as-text/) | Tìm hiểu cách xuất các trường biểu mẫu nhập văn bản dưới dạng văn bản thuần túy bằng Aspose.Words cho .NET với hướng dẫn toàn diện, từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

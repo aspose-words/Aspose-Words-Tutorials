@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 创建带有表格的 Word 文档
   
 此示例演示如何使用 .NET 的 Aspose.Words 库创建包含表格的 Word 文档。代码会初始化一个新文档，构建一个包含两行的表格，并使用各种样式和方向设置单元格的格式。您将学习如何以编程方式操作单元格内容、对齐方式以及构建结构化文档。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：  
 1. 安装 Aspose.Words for .NET：
    - 使用 NuGet 包管理器：
@@ -38,13 +26,3 @@
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

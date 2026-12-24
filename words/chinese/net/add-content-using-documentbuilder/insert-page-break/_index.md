@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文档中插入分页符
 在本交互式教程中，您将学习如何使用 Aspose.Words for .NET 以编程方式向 Word 文档添加分页符。通过创建 Document 对象并使用 DocumentBuilder，您可以控制新页面的起始位置，这对于格式化报告、发票或任何多节文档至关重要。按照逐步示例查看代码运行效果并预览生成的文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 如果 dataDir 缺少结尾的斜杠，文件名将直接拼接（例如 "C:\
 
 **Q: 我可以重复使用同一个 DocumentBuilder 实例在文档中插入多个分页符吗？**
 A: 可以，同一个 DocumentBuilder 可以重复使用；每次调用 InsertBreak 都会在构建器当前光标位置插入一个分隔符。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

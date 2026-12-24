@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pelacakan dan Peninjauan Revisi Dokumen
-
 
 Revisi dan pelacakan dokumen merupakan aspek penting dari lingkungan kerja kolaboratif. Aspose.Words untuk Python menyediakan alat yang hebat untuk memfasilitasi pelacakan dan peninjauan revisi dokumen secara efisien. Dalam panduan komprehensif ini, kita akan membahas cara mencapainya menggunakan Aspose.Words untuk Python langkah demi langkah. Di akhir tutorial ini, Anda akan memiliki pemahaman yang kuat tentang cara mengintegrasikan kemampuan pelacakan revisi ke dalam aplikasi Python Anda.
 
@@ -131,14 +124,3 @@ Ya, riwayat revisi dipertahankan saat Anda mengonversi dokumen ke format lain me
 ### Bagaimana saya bisa menerima atau menolak revisi secara terprogram?
 
 Anda dapat mengulangi koleksi revisi dan secara terprogram menerima atau menolak setiap revisi menggunakan fungsi API Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

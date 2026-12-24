@@ -34,10 +34,6 @@ title: Hur man skapar ett tomt Word‑dokument och grupperar former i Java
 url: /sv/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word‑dokument och grupperar former i Java
 
 Om du behöver **skapa ett tomt Word‑dokument** och sedan organisera flera ritobjekt, visar den här guiden exakt hur du gör. Med Aspose.Words för Java kan du infoga en gruppform, lägga till en rektangel, rita en linje och styra varje forms storlek och position – allt i ett enda körbart program.
@@ -199,8 +195,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa rektangel i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Skapa Word‑dokument Java – Lägg till rektangel med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

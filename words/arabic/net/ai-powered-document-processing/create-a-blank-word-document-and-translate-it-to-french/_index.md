@@ -33,10 +33,6 @@ title: إنشاء مستند Word فارغ وترجمته إلى الفرنسي�
 url: /ar/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وترجمته إلى الفرنسية
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** ثم **ترجمة النص إلى الفرنسية**، يوضح لك هذا الدليل كيفية القيام بالأمرين باستخدام Aspose.Words AI في بضع أسطر فقط من C#. ستحصل في النهاية على ملف Word يحتوي على StructuredDocumentTag بنص غني وترجمة فرنسية لأي سلسلة إدخال.
@@ -228,8 +224,3 @@ namespace AsposeDemo
 - [إنشاء مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء مستند Word متعدد الصفحات باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [إنشاء وتنسيق مستند Word في Aspose.Words لـ .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

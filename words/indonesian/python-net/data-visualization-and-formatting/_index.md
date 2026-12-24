@@ -7,12 +7,7 @@ weight: 15
 url: /id/python-net/data-visualization-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualisasi dan Pemformatan Data
-
 
 ## Pengantar Visualisasi dan Pemformatan Data di Aspose.Words Tutorial
 
@@ -46,9 +41,3 @@ Tingkatkan dampak dokumen dengan gambar media kaya menggunakan Aspose.Words untu
 Pelajari cara memanfaatkan Office Math untuk ekspresi matematika tingkat lanjut menggunakan Aspose.Words untuk Python. Buat, format, dan sisipkan persamaan langkah demi langkah.
 ### [Membuat Bentuk dan Tata Letak Dokumen yang Menarik Secara Visual](./document-shape-handling-formatting/)
 Buat tata letak dokumen yang memukau secara visual menggunakan Aspose.Words untuk Python. Pelajari cara menambahkan bentuk, menyesuaikan gaya, menyisipkan gambar, mengelola alur teks, dan meningkatkan daya tarik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

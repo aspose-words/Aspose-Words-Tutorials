@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أعمدة الحواشي السفلية
 
 ## مقدمة
@@ -89,14 +83,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### هل يمكنني معاينة التغييرات قبل حفظ المستند؟  
 نعم، يمكنك استخدام خيارات عرض Aspose.Words لمعاينة المستند. مع ذلك، يتطلب هذا خطوات وإعدادات إضافية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

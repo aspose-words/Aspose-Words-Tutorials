@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนระยะห่างย่อหน้าและการเยื้องย่อหน้าแบบเอเชียในเอกสาร Word
 
 ## การแนะนำ
@@ -115,15 +109,3 @@ doc.Save(dataDir + "DocumentFormatting.ChangeAsianParagraphSpacingAndIndents.doc
 
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาหรือมีคำถาม?
 หากคุณประสบปัญหาใดๆ หรือมีคำถามเพิ่มเติม [ฟอรั่มสนับสนุน Aspose.Words](https://forum.aspose.com/c/words/8) เป็นสถานที่ที่ดีในการขอความช่วยเหลือ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1590
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec tableaux
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec tableaux vous guideront à travers les différentes fonctionnalités et techniques de manipulation des tableaux dans vos documents Word. Vous apprendrez à créer, modifier et mettre en forme des tableaux, ainsi qu'à ajouter dynamiquement des cellules, des lignes et des colonnes. Ces tutoriels vous fourniront des instructions détaillées étape par étape, des exemples de code clairs et des explications pour vous aider à maîtriser la manipulation des tableaux dans Aspose.Words pour .NET.
@@ -48,14 +42,3 @@ En suivant ces tutoriels, vous pourrez exploiter pleinement les fonctionnalités
 | [Position de la table flottante](./floating-table-position/) | Apprenez à contrôler la position flottante des tableaux dans les documents Word à l'aide d'Aspose.Words pour .NET avec notre guide détaillé étape par étape. |
 | [Définir la position horizontale ou verticale relative](./set-relative-horizontal-or-vertical-position/) Apprenez à définir des positions horizontales et verticales relatives pour les tableaux dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide étape par étape. |
 | [Masquer une ligne dans un tableau avec C#](./hide-row-in-table-with-c-simple-guide-to-removing-table-rows/) | Apprenez à masquer ou supprimer des lignes de tableau dans Word avec Aspose.Words pour .NET en C#. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

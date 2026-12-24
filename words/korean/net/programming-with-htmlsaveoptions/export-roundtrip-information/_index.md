@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 왕복 정보 내보내기
 
 ## 소개
@@ -91,14 +85,3 @@ Aspose 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://fo
 
 ### Word 문서를 HTML로 변환할 때 서식을 유지하는 것이 가능합니까?
 네, HtmlSaveOptions의 ExportRoundtripInformation 속성을 사용하면 변환하는 동안 모든 서식을 보존할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

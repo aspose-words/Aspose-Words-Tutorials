@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terepi megjelenítési eredmények
 
 ## Bevezetés
@@ -106,14 +100,3 @@ felhasználói bevitelt igénylő mezőket (például űrlapmezőket) manuálisa
 
 ### Lehetséges a mezőeredményeket más formátumban megjeleníteni?  
 A `DisplayResult` A tulajdonság biztosítja a formázott kimenetet. Ha más formátumra van szüksége, fontolja meg a további feldolgozást az igényei alapján.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Uložte docx jako markdown – Kompletní průvodce s extrakcí obrázků
 url: /cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako markdown – Kompletní průvodce s extrakcí obrázků
 
 Už jste se někdy zamýšleli, jak **uložit docx jako markdown** bez ztráty obrázků ukrytých ve vašem souboru Word? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést dokument s bohatým formátováním na čistý markdown a skončí s nefunkčními odkazy na obrázky.  
@@ -295,8 +291,3 @@ Od tady můžete:
 
 - [Jak vložit obrázky do Markdownu při převodu DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Uložit obrázky z Wordu – převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

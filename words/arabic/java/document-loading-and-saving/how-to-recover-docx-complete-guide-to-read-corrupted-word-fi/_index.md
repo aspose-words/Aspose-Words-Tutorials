@@ -23,10 +23,6 @@ title: كيفية استعادة ملفات docx – دليل كامل لقرا�
 url: /ar/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة ملف docx – دليل كامل لقراءة ملفات Word التالفة
 
 هل تساءلت يومًا **how to recover docx** عن الملفات التي ترفض الفتح؟ يحدث ذلك لأفضلنا—ربما انقطاع التيار الكهربائي أثناء الحفظ أو خلل عشوائي في الشبكة يترك مستند Word في حالة مكسورة. الخبر السار هو أنك لا تحتاج إلى حذف الملف؛ يمكنك قراءة ملف Word التالف برمجيًا واستخراج ما يزال قابلًا للإنقاذ.
@@ -182,8 +178,3 @@ Recovered document saved to: YOUR_DIRECTORY/Recovered.docx
 ما الخطوة التالية؟ جرّب استبدال `RecoveryMode.RECOVER_WITH_WARNINGS` بـ `RECOVER_SILENTLY` في مهمة دفعات عالية السرعة، أو استكشف استخراج النص العادي فقط باستخدام `doc.getText()`. يمكنك أيضًا تجربة تحويل المستند المستعاد إلى PDF أو HTML—كلاهما نداء سطر واحد بعيدًا باستخدام Aspose.Words.
 
 هل لديك أسئلة إضافية حول استعادة مستندات Word، أو تريد معرفة كيفية التعامل مع الملفات المشفرة؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

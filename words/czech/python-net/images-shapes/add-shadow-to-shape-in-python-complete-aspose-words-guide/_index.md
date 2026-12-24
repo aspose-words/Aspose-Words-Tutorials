@@ -55,10 +55,6 @@ title: Přidat stín k tvaru v Pythonu – kompletní průvodce Aspose.Words
 url: /cs/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání stínu k tvaru v Pythonu – kompletní průvodce Aspose.Words
 
 Pokud potřebujete **přidat stín k tvaru** v dokumentu Word, tento tutoriál vám ukáže přesně, jak to provést pomocí Aspose.Words pro Python. Ať už vytváříte generátor zpráv nebo službu pro šablonování dokumentů, naučíte se přidat stín tvaru, aplikovat rozostření a jemně doladit vzhled stínu během několika řádků kódu.
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renommer les champs de fusion
 
 ## Introduction
@@ -112,14 +106,3 @@ Aspose.Words pour .NET est un produit commercial, mais vous pouvez utiliser un [
 ### Où puis-je trouver plus de documentation sur Aspose.Words pour .NET ?
 
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

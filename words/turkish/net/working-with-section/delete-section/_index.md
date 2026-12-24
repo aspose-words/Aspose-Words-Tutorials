@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bölümü Sil
 
 ## giriiş
@@ -55,7 +49,6 @@ Bölüm belirlendikten sonra artık onu kaldırmanın zamanı geldi.
 doc.FirstSection.Remove();
 ```
 
-
 ## Çözüm
 
 Word belgelerini programatik olarak düzenlemek size çok fazla zaman ve emek kazandırabilir. .NET için Aspose.Words ile bölümleri silmek gibi görevler çocuk oyuncağı haline gelir. Kapsamlı [belgeleme](https://reference.aspose.com/words/net/) daha güçlü özelliklerin kilidini açmak için. Mutlu kodlama!
@@ -76,14 +69,3 @@ Kesinlikle! Aspose.Words DOCX, PDF, HTML ve daha fazlası dahil olmak üzere çe
 
 ### Sorun yaşarsam nereden yardım alabilirim?
 Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

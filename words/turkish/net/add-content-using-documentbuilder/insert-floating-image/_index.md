@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Yüzen Resim Ekleme
 
 ## giriiş
@@ -151,14 +145,3 @@ Evet, Aspose.Words JPEG, PNG, BMP ve GIF dahil olmak üzere çok çeşitli resim
 ### Aspose.Words for .NET'in ücretsiz deneme sürümünü nasıl edinebilirim?
 
 Ücretsiz deneme sürümünü şuradan alabilirsiniz: [Aspose ücretsiz deneme sayfası](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

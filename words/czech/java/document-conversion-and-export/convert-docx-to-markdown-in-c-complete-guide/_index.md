@@ -51,10 +51,6 @@ title: Docx na markdown c# – Kompletní průvodce pro vývojáře
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx do markdown c# – Kompletní průvodce pro vývojáře
 
 Pokud potřebujete **převést docx do markdown c#** a zachovat každou obrázek na správném místě, tento průvodce vám ukáže přesně, jak to provést pomocí Aspose.Words. Naučíte se, jak exportovat obrázky z DOCX souboru, řídit strukturu složky s obrázky a změnit cestu k obrázkům ve vygenerovaném markdownu. Příkladem krok za krokem funguje v .NET 6+ konzolových aplikacích a vyžaduje pouze NuGet balíček Aspose.Words.
@@ -245,9 +241,3 @@ A: Příklad byl testován s Aspose.Words 22.12 a novějšími. API je stabiln
 - [Uložit obrázky Wordu a převést Docx na Markdown pomocí Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Převést Docx na Markdown a exportovat matematické rovnice do LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Nahrát obrázky na CDN během převodu Docx na Markdown – kompletní](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

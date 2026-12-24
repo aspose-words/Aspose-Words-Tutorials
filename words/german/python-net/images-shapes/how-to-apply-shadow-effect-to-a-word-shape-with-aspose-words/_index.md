@@ -39,10 +39,6 @@ title: Wie man einen Schatteneffekt auf eine Word‑Form mit Aspose.Words anwend
 url: /de/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Schatteneffekt auf eine Word‑Form mit Aspose.Words anwendet
 
 Wenn Sie **einen Schatteneffekt** auf eine Form in einem Word‑Dokument anwenden müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Mit Aspose.Words für Python können Sie **einen Schatten zur Form hinzufügen**, die **Schattenfarbe festlegen** und das **bearbeitete Dokument speichern**, ohne Word manuell zu öffnen.
@@ -186,16 +182,9 @@ Sie wissen jetzt, wie man **einen Schatteneffekt** auf eine Word‑Form mit Aspo
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

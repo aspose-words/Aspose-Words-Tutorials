@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words kullanarak Word'de bir tabloya anahat kenarlığı uygulayın
 
 .NET için Aspose.Words, Word belge işleme için güçlü bir kütüphanedir. Bu örnek, bir anahat kenarlığı uygulayarak, tabloyu ortalayarak ve tablo hücrelerine açık yeşil bir arka plan ekleyerek bir tablonun nasıl biçimlendirileceğini gösterir. Karmaşık Word belgeleriyle çalışıyor veya biçimlendirme üzerinde hassas bir kontrole ihtiyaç duyuyor olun, Aspose.Words süreci basitleştirir. Bu kütüphane tarafından sağlanan sağlam ve özelleştirilebilir özelliklerle Word belgelerinizi programatik olarak geliştirin.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 ### Ön koşullar  
@@ -48,12 +35,3 @@
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

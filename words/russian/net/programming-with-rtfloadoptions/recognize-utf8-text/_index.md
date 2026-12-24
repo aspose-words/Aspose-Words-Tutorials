@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознать текст UTF8
 
 ## Введение
@@ -106,14 +100,3 @@ UTF-8 — это стандарт кодировки символов, кото�
 ### Где я могу найти дополнительную документацию и поддержку?
 
 Для получения дополнительной документации посетите [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/). Если вам нужна поддержка, ознакомьтесь с [Форум поддержки Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

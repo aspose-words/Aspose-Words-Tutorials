@@ -52,10 +52,6 @@ title: Utwórz dokument Word z kontrolką tekstową w C# przy użyciu Aspose.Wor
 url: /pl/net/programming-with-sdt/create-word-document-with-a-plain-text-control-in-c-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z kontrolą tekstu zwykłego w C# przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **create word document**, który zawiera interaktywne pola, ten przewodnik pokazuje, jak **insert plain text control** (Structured Document Tag, czyli SDT) przy użyciu biblioteki Aspose.Words. Po zakończeniu tutorialu będziesz mieć w pełni funkcjonalny plik `.docx` z nazwanym kontrolą tekstu zwykłego gotową do wprowadzania danych przez użytkownika.
@@ -267,8 +263,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz pusty dokument Word i wstaw kontrolę treści tekstu zwykłego przy użyciu Aspose.Words dla .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
 - [Jak wstawić kontrolę treści tekstu zwykłego w dokumencie Word przy użyciu API Aspose.Words dla .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
 - [Jak dodać kontrolę treści i utworzyć dokument Word z Aspose – kompletny przewodnik](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

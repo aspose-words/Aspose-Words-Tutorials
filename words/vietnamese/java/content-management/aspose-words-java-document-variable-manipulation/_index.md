@@ -71,10 +71,6 @@ url: /vi/java/content-management/aspose-words-java-document-variable-manipulatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mẫu hóa đơn với Aspose.Words cho Java
 
 Trong tutorial này, bạn sẽ **tạo một mẫu hóa đơn** và học cách **điều khiển các biến tài liệu** với Aspose.Words cho Java. Cho dù bạn đang xây dựng hệ thống thanh toán, tạo báo cáo động, hay tự động tạo hợp đồng, việc nắm vững các bộ sưu tập biến cho phép bạn chèn dữ liệu cá nhân hoá vào tài liệu Word một cách nhanh chóng và đáng tin cậy.
@@ -249,12 +245,3 @@ A: Có – kết hợp việc điều khiển biến với xử lý batch và qu
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Thao tác bảng chuyên sâu trong tài liệu Word bằng Aspose.Words cho Java: Hướng dẫn toàn diện](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [Tự động ký tài liệu trong Java với Aspose.Words: Hướng dẫn toàn diện](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

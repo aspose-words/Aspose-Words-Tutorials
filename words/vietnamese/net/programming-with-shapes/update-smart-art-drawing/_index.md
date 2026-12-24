@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Bản vẽ nghệ thuật thông minh
 
 ## Giới thiệu
@@ -136,14 +130,3 @@ Cần có giấy phép Aspose.Words hợp lệ để sử dụng các tính năn
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Words ở đâu?
 Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

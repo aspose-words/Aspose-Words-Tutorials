@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna layout di pagina
 
 ## Introduzione
@@ -115,7 +109,6 @@ Questa operazione di salvataggio finale acquisirà le modifiche apportate e appl
 
 Aggiornare i layout di pagina nei documenti Word con Aspose.Words per .NET è un modo efficace per garantire che i documenti abbiano esattamente l'aspetto desiderato. Seguendo questi passaggi, è possibile caricare il documento, applicare modifiche, aggiornare il layout e salvare le modifiche senza problemi. Che si tratti di modificare i font, l'orientamento o i margini, questo processo contribuisce a mantenere l'integrità visiva dei documenti.
 
-
 ## Domande frequenti
 
 ### A cosa serve Aspose.Words per .NET?  
@@ -132,14 +125,3 @@ Aspose offre una versione di prova gratuita della libreria, che puoi ottenere [Q
 
 ### Dove posso ottenere supporto per Aspose.Words per .NET?  
 Puoi ottenere supporto tramite [Forum di supporto di Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

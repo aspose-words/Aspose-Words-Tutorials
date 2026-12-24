@@ -69,23 +69,11 @@ og_description: Pelajari cara menetapkan judul diagram khusus dan mengontrol tam
 og_image_alt: Panduan yang menampilkan kode untuk memperbarui judul diagram dan mengalihkan legenda dalam dokumen Word menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Judul Diagram dan Alihkan Visibilitas Legenda di Word Menggunakan Aspose.Words
 Tutorial ini menunjukkan cara memodifikasi diagram secara programatis di dalam dokumen Word dengan Aspose.Words for .NET. Anda akan belajar menyisipkan diagram kolom, mengganti judulnya dengan teks yang diberikan pengguna, dan mengontrol visibilitas serta overlay legenda berdasarkan preferensi pengguna. Langkah‑langkah ini memungkinkan Anda menyesuaikan tampilan diagram secara dinamis tanpa penyuntingan manual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -125,12 +113,3 @@ A: Ya—`InsertChart` mengembalikan `Shape` yang seharusnya berisi diagram, teta
 
 **Q: Apakah saya dapat menempatkan legenda di tempat selain sisi kanan?**  
 A: Tentu saja; tetapkan nilai apa pun dari enum `LegendPosition` (misalnya, `LegendPosition.Top`, `LegendPosition.Bottom`, `LegendPosition.Left`) ke `chartLegend.Position` untuk memindahkan posisi legenda sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

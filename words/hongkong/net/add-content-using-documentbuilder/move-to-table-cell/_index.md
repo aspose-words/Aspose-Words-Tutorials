@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移至 Word 文件中的表格儲存格
 
 ## 介紹
@@ -103,16 +97,3 @@ Console.WriteLine(table.Rows[2].Cells[3].GetText().Trim());
 
 ### 如何儲存修改後的文件？
 使用 `Save` 方法 `Document` 類別來保存您的變更。例如： `doc.Save(dataDir + "UpdatedTables.docx");`
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

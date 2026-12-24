@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение позиций табуляции оглавления в документе Word
 
 ## Введение
@@ -129,14 +123,3 @@ doc.Save(dataDir + "WorkingWithTableOfContent.ChangeTocTabStops.docx");
 
 ### Нужна ли мне лицензия для использования Aspose.Words для .NET?
 Да, вам нужна действующая лицензия для использования Aspose.Words for .NET после окончания пробного периода. Вы можете получить [временная лицензия](https://purchase.aspose.com/tempилиary-license/) or [купить один](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

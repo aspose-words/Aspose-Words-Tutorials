@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı
 
 ## giriiş
@@ -89,14 +83,3 @@ Evet, kullanarak e-posta köprü metinleri oluşturabilirsiniz. `mailto:` örne�
 
 ### Bulut hizmetinde saklanan bir belgeye bağlanmam gerekirse ne olur?
 Bulut hizmetlerinde saklanan belgelere işaret edenler de dahil olmak üzere, URL erişilebilir olduğu sürece herhangi bir URL'ye bağlantı verebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

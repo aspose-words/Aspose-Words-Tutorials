@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng bảng với phong cách
 
 ## Giới thiệu
@@ -154,14 +148,3 @@ Chắc chắn rồi! Aspose.Words for .NET hỗ trợ nhiều loại tài liệu
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Trang tài liệu Aspose.Words cho .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

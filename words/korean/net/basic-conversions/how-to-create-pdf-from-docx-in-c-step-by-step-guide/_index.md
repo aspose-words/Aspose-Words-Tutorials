@@ -23,10 +23,6 @@ title: C#에서 DOCX를 PDF로 만드는 방법 – 단계별 가이드
 url: /ko/net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DOCX를 PDF로 만드는 방법 – 완전 가이드
 
 워드 문서를 **PDF로 만드는 방법**을 명령줄 도구 없이 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 엔터프라이즈 애플리케이션에서 `.docx` 파일을 실시간으로 PDF로 변환해야 합니다—예를 들어 청구서, 보고서, 법률 계약서 등이 있습니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Words 라이브러리만 있으면 전체 과정이 아주 쉬워집니다.
@@ -199,8 +195,3 @@ C#을 사용해 워드 파일을 PDF로 만드는 **how to create pdf** 방법�
 코드를 실행해 보고 옵션을 조정하면서 라이브러리가 무거운 작업을 대신하도록 해보세요. Happy coding!
 
 ![how to create pdf using Aspose.Words in C#](path/to/image.png "how to create pdf using Aspose.Words in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

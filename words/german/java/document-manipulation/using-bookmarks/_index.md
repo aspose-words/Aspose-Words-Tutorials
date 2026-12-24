@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Lesezeichen in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von Lesezeichen in Aspose.Words für Java
 
@@ -122,14 +115,3 @@ Lesezeichen werden häufig zum Erstellen von Inhaltsverzeichnissen, Extrahieren 
 ### Wo finde ich weitere Informationen zu Aspose.Words für Java?
 
 Ausführliche Dokumentation und Downloads finden Sie unter [Aspose.Words für Java-Dokumentation](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

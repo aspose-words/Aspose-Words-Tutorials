@@ -29,10 +29,6 @@ title: كيفية استخدام IWarningCallback – اكتشاف الخطوط 
 url: /ar/net/working-with-fonts/how-to-use-iwarningcallback-detect-missing-fonts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام IWarningCallback – اكتشاف الخطوط المفقودة باستخدام Aspose.Words
 
 استخدام **IWarningCallback** أمر أساسي عندما تعمل مع Aspose.Words وتحتاج إلى **اكتشاف الخطوط المفقودة** في ملف DOCX. في هذا الدليل سنستعرض مثالًا كاملاً يمكن نسخه ولصقه يوضح لك بالضبط كيفية استخدام IWarningCallback لالتقاط تحذيرات استبدال الخطوط، ولماذا هذا مهم، وما الذي يجب فعله بعد التقاطها.
@@ -215,8 +211,3 @@ File.AppendAllText("font-warnings.log", $"{DateTime.Now}: {info.Description}{Env
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية اكتشاف الخطوط في Aspose.Words – معالجة التحذيرات والإعدادات](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

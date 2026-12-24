@@ -10,14 +10,6 @@ url: /hu/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum létrehozása vízjellel az Aspose.Words for Java használatával
 
 Ebben az oktatóanyagban **dokumentumot hoz létre vízjellel** az Aspose.Words for Java API segítségével. A vízjelek—legyenek azok szövegesek vagy képek—segítenek egy fájlt titkosnak, tervezetnek vagy jóváhagyottnak jelölni, és programozottan alkalmazhatók bármely Word dokumentumra. Lépésről lépésre bemutatjuk a könyvtár beállítását, a szöveges és képes vízjelek hozzáadását, megjelenésük testreszabását, valamint azok eltávolítását, ha már nincs rájuk szükség.
@@ -153,14 +145,6 @@ Válasz: Állítsa be a `options.setSemitransparent(true)`-t a `TextWatermarkOpt
 
 **K: Hozzáadhatok vízjeleket a dokumentum egyes szakaszaihoz?**  
 Válasz: Igen. Iteráljon a `doc.getSections()`-en, és csak a kívánt szakaszokhoz adja hozzá a vízjelet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -60,10 +60,6 @@ title: Cara Menyimpan PNG dari Word – Panduan Lengkap Langkah demi Langkah
 url: /id/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PNG dari Word – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **cara menyimpan PNG** langsung dari dokumen Word tanpa harus repot dengan konverter pihak ketiga? Anda bukan satu-satunya. Dalam banyak proyek—bayangkan pembuatan laporan otomatis atau pemrosesan batch kontrak—Anda membutuhkan cara yang andal untuk mengubah file `.docx` menjadi gambar PNG yang tajam. Kabar baik? Dengan beberapa baris Java dan Aspose.Words Anda dapat **mengonversi Word ke PNG**, memilih halaman yang tepat, dan bahkan mengatur output dalam **tata letak strip horizontal**.
@@ -223,8 +219,3 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi
 - [Cara Mengonversi DOCX ke PNG dalam Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cara Mengatur DPI Saat Mengonversi Word ke PNG – Panduan Lengkap C#](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

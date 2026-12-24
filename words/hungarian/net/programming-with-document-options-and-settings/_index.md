@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés dokumentumbeállításokkal és -opciókkal
 
 Az Aspose.Words for .NET „Szövegszerkesztés dokumentumbeállításokkal és -opciókkal” című oktatóanyagok végigvezetik az Aspose.Words for .NET dokumentumbeállításainak és -opcióinak manipulálására szolgáló különféle funkciókon és technikákon. Ezek az oktatóanyagok segítenek megérteni, hogyan szabhatja testre a feltöltési beállításokat, hogyan kezelheti a betűtípusokat, a dokumentumformátumokat, a sablonokat és egyebeket.
@@ -31,14 +25,3 @@ Az oktatóanyagok elmagyarázzák, hogyan szabhatja testre a dokumentumbetölté
 | [Japán hozzáadása szerkesztési nyelvként](./add-japanese-as-editing-languages/) Tanulja meg, hogyan adhat hozzá japán nyelvet szerkesztőnyelvként a dokumentumaihoz az Aspose.Words for .NET használatával ezzel a részletes, lépésről lépésre szóló útmutatóval. |
 | [Orosz beállítása alapértelmezett szerkesztési nyelvként](./set-russian-as-default-editing-language/) | Ismerje meg, hogyan állíthatja be az oroszt alapértelmezett szerkesztési nyelvként a Word-dokumentumokban az Aspose.Words for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat a részletes utasításokért. |
 | [Oldalbeállítás és szakaszformázás beállítása](./set-page-setup-and-section-formatting/) | Tanulja meg, hogyan állíthatja be az oldalbeállítást és a szakaszformázást Word-dokumentumokban az Aspose.Words for .NET használatával lépésről lépésre bemutató útmutatónkkal. Könnyedén javíthatja dokumentuma megjelenését. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

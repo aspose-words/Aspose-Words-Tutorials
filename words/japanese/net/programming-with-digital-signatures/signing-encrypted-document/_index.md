@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 暗号化されたWord文書への署名
 
 ## 導入
@@ -117,14 +111,3 @@ DigitalSignatureUtil.Sign(
 
 ### 署名を検証する方法はありますか?
 はい、使えます `DigitalSignatureUtil.Verify` 署名を検証する方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

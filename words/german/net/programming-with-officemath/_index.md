@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textverarbeitung mit Officemath
 
 Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit OfficeMath führen Sie durch die Verwendung der OfficeMath-Funktionen zum Bearbeiten und Formatieren mathematischer Gleichungen in Ihren Word-Dokumenten. Sie lernen, wie Sie mathematische Gleichungen erstellen, ändern und löschen sowie bestimmte Stile und Formatierungen anwenden. Diese Tutorials vermitteln Ihnen ein umfassendes Verständnis der Bearbeitung mathematischer Gleichungen in Ihren Word-Dokumenten.
@@ -35,13 +29,3 @@ Die Aspose.Words für .NET-Tutorials zur Textverarbeitung mit OfficeMath führen
 | [Word-Gleichungen in LaTeX konvertieren – Vollständige C#‑Anleitung](./convert-word-equations-to-latex-complete-c-guide/) | Konvertieren Sie Word-Gleichungen in LaTeX mit einer vollständigen C#‑Anleitung. |
 
 | [DOCX als TXT speichern – Word-Formeln nach MathML exportieren](./save-docx-as-txt-export-word-equations-to-mathml/) | Erfahren Sie, wie Sie DOCX-Dateien in TXT konvertieren und mathematische Formeln nach MathML exportieren, mithilfe von C# und Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

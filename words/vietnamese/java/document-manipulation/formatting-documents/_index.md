@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng tài liệu trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Định dạng Tài liệu trong Aspose.Words cho Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Phần kết luận
 
 Trong bài viết này, chúng tôi đã khám phá nhiều khía cạnh khác nhau của việc định dạng tài liệu trong Aspose.Words for Java. Được trang bị những hiểu biết sâu sắc này, bạn có thể tạo các tài liệu được định dạng đẹp mắt cho các ứng dụng Java của mình. Hãy nhớ tham khảo [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/) để được hướng dẫn chi tiết hơn.
@@ -190,14 +182,3 @@ Có, Aspose.Words for Java cung cấp hỗ trợ tuyệt vời cho việc tạo 
 ### Làm thế nào để tối ưu hóa khoảng cách đoạn văn cho văn bản tiếng Châu Á?
 
 Bạn có thể tinh chỉnh khoảng cách đoạn văn cho văn bản tiếng Châu Á bằng cách điều chỉnh các cài đặt liên quan trong Aspose.Words cho Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,16 +24,6 @@ title: Δημιουργία Προσβάσιμου PDF από το Word – Οδ
 url: /el/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF από Word – Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε προσβάσιμο PDF** από ένα έγγραφο Word αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις πρέπει να αλλάξετε; Δεν είστε μόνοι. Σε πολλά εταιρικά περιβάλλοντα, η προσβασιμότητα δεν είναι κάτι ευπρόσδεκτο—είναι απαραίτητη, ειδικά όταν πρέπει να τηρήσετε τα πρότυπα PDF/UA‑2.  
@@ -211,8 +201,3 @@ using (FileStream outStream = new FileStream(outputPath, FileMode.Create))
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να **εξάγετε docx σε pdf** προσθέτοντας υδατογραφήματα, ή πειραματιστείτε με **μετατροπή word σε pdf** σε ένα web API που επιστρέφει το PDF ως byte array. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση για την κατασκευή προσβάσιμων ροών εργασίας εγγράφων.
 
 *Καλό κώδικα, και οι PDF σας να είναι πάντα αναγνώσιμα!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

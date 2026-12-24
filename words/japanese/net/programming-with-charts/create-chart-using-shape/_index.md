@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 図形を使用してグラフを作成およびカスタマイズする
 
 ## 導入
@@ -111,15 +105,3 @@ doc.Save(dataDir + "WorkingWithCharts.CreateChartUsingShape.docx");
 ### 短期プロジェクトのために一時ライセンスが必要な場合はどうすればいいですか?
 
 Asposeは一時ライセンスを提供しており、リクエストすることができます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

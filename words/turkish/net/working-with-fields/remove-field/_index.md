@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alanı Kaldır
 
 ## giriiş
@@ -96,14 +90,3 @@ Belgeyi kaldırıp kaydettiğinizde, eylemi geri alamazsınız. Her zaman bir ye
 
 ### Bu yöntem tüm Word belge formatlarında işe yarıyor mu?
 Evet, Aspose.Words tarafından desteklenen DOCX, DOC ve diğer Word formatlarıyla çalışır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

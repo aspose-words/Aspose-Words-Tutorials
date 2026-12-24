@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revizyonları Kabul Et
 
 ## giriiş
@@ -155,14 +149,3 @@ Evet, belirli düzeltmeleri, bunlara giderek ve kullanarak reddedebilirsiniz. `R
 ### Aspose.Words for .NET'i nereden indirebilirim?
 
 Aspose.Words for .NET'i şu adresten indirebilirsiniz: [indirme bağlantısı](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose docx sang markdown – Hướng dẫn đầy đủ để chuyển 
 url: /vi/net/programming-with-markdownsaveoptions/aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose docx to markdown – Hướng Dẫn Toàn Diện để Chuyển Đổi và Trích Xuất Hình Ảnh
 
 Bạn đã bao giờ tự hỏi làm sao **aspose docx to markdown** mà không mất bất kỳ hình ảnh nhúng nào chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần chuyển các báo cáo Word sang các tệp markdown nhẹ, đặc biệt khi các báo cáo chứa biểu đồ hoặc ảnh chụp màn hình. Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu đến cuối để **trích xuất hình ảnh từ docx**, lưu tệp markdown, và giải thích lý do mỗi thiết lập lại quan trọng.
@@ -270,9 +266,3 @@ Nếu gặp bất kỳ khó khăn nào, đừng ngần ngại để lại bình 
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

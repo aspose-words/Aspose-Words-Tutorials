@@ -22,10 +22,6 @@ title: كيفية تضمين الصور في ماركداون من DOCX
 url: /ar/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في Markdown من DOCX
 
 هل تساءلت يومًا **كيف يتم تضمين الصور** أثناء تحويل ملف Word إلى مستند Markdown نظيف؟ لست وحدك—المطورون يواجهون دائمًا مشكلة فقدان الصور أو ظهورها غير واضحة بعد التحويل. الخبر السار؟ ببضع أسطر من C# يمكنك الحفاظ على كل صورة بوضوح، وتصدير الرياضيات كـ LaTeX، والحصول على ملف `.md` جاهز للنشر.
@@ -226,8 +222,3 @@ $$
 جرّبه، عدّل الخيارات، ودع مستندات Markdown تبدو مصقولة كما هي ملفات Word الأصلية. لديك أسئلة أو حالة خاصة؟ اترك تعليقًا—برمجة سعيدة!  
 
 ![مثال على كيفية تضمين الصور](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

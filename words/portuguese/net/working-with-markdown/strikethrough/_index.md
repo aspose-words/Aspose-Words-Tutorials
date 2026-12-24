@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tachado
 
 ## Introdução
@@ -85,14 +79,3 @@ Você pode obter suporte da comunidade Aspose e especialistas no [fórum de supo
 
 ### Posso aplicar outras opções de formatação de texto usando o Aspose.Words para .NET?
 Com certeza! O Aspose.Words para .NET suporta uma ampla gama de opções de formatação de texto, incluindo negrito, itálico, sublinhado e muito mais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

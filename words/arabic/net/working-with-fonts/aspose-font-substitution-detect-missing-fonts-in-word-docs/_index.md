@@ -21,10 +21,6 @@ title: 'استبدال الخطوط في Aspose: اكتشاف الخطوط ال�
 url: /ar/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخطوط في Aspose – اكتشاف الخطوط المفقودة في مستندات Word
 
 هل تساءلت يوماً لماذا يبدو مستند Word غير صحيح على جهاز آخر؟ غالباً ما يكون السبب هو خط مفقود، و**استبدال الخطوط في Aspose** هو الأداة التي تتيح لك اكتشاف هذه الفجوات قبل أن تتحول إلى كارثة بصرية. في هذا الدرس سنستعرض كيفية **اكتشاف الخطوط المفقودة** في لحظة **تحميل مستند Word**، ثم **استرجاع تفاصيل الخط المفقود** لتتمكن من إصلاحه أو استبداله.
@@ -273,8 +269,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![لقطة شاشة ل
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak používat LLM s Aspose.Words – Přepisovat odstavce v C#
 url: /cs/net/ai-powered-document-processing/how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat LLM s Aspose.Words – Přepsat odstavce v C#
 
 Už jste se někdy zamýšleli **jak používat LLM** k vylepšení dokumentu Word, aniž byste jej otevírali ručně? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují *nahradit text odstavce* programově, ale postrádají čistý AI‑řízený workflow.  
@@ -267,8 +263,3 @@ Nyní, když jste zvládli **how to use llm** pro jeden odstavec, zvažte násle
 Prošli jsme celý proces **how to use llm** s Aspose.Words: načtení dokumentu, **connect to local llm**, extrakci odstavce, **rewrite text using ai**, **replace paragraph text** a nakonec uložení výsledku. Kód je samostatný, funguje ihned a ukazuje praktický způsob, jak spojit AI s tradiční automatizací dokumentů.
 
 Give it a spin, tweak the prompts, and let
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

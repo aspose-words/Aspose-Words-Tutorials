@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Водяные знаки на документах и параметры страницы
 
 ## Введение
@@ -149,14 +143,3 @@ doc.getFirstSection().getPageSetup().setPageStartingNumber(5);
 В этом обширном руководстве мы изучили искусство нанесения водяных знаков на документы и настройки страниц с помощью Aspose.Words для Java. Вооружившись предоставленными фрагментами исходного кода и идеями, вы теперь обладаете инструментами для обработки и форматирования ваших документов с изяществом. Aspose.Words для Java позволяет вам создавать профессиональные, фирменные документы, соответствующие вашим точным спецификациям.
 
 Мастерство работы с документами — ценный навык для разработчиков, и Aspose.Words for Java — ваш надежный спутник в этом путешествии. Начните создавать потрясающие документы уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

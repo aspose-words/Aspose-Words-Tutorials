@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραφήματος περιοχής σε έγγραφο του Word 
 
 Το Aspose.Words για .NET διευκολύνει την προσθήκη δυναμικών και οπτικά ελκυστικών γραφημάτων σε έγγραφα του Word. Αυτό το σεμινάριο δείχνει πώς να εισαγάγετε ένα γράφημα περιοχής σε ένα έγγραφο του Word μέσω προγραμματισμού. Ο παρεχόμενος οδηγός βήμα προς βήμα περιλαμβάνει την αρχικοποίηση του εγγράφου, την εισαγωγή ενός γραφήματος περιοχής, την προσθήκη σειρών δεδομένων με προσαρμοσμένα σημεία δεδομένων και την αποθήκευση του τελικού εγγράφου. Ιδανικό για προγραμματιστές που θέλουν να βελτιώσουν τις ροές εργασίας αυτοματοποίησης εγγράφων με δυνατότητες δημιουργίας γραφημάτων.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 Για να ακολουθήσετε αυτό το παράδειγμα, βεβαιωθείτε ότι έχετε εγκαταστήσει το Aspose.Words για .NET. Δείτε πώς μπορείτε να ξεκινήσετε:  
@@ -50,12 +38,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

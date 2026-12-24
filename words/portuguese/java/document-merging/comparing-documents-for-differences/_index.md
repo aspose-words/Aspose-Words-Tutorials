@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparando documentos para verificar diferenças
 
 ## Introdução
@@ -39,9 +33,7 @@ import java.util.Date;
 
 Certifique-se de que esses pacotes sejam adicionados corretamente às dependências do seu projeto.
 
-
 Nesta seção, dividiremos o processo em etapas simples.
-
 
 ## Etapa 1: Configure seus documentos
 
@@ -59,7 +51,6 @@ builder.writeln("This is the edited document.");
 
 Isso cria dois documentos na memória com conteúdo básico. Você também pode carregar documentos do Word existentes usando `new Document("path/to/document.docx")`.
 
-
 ## Etapa 2: verificar revisões existentes
 
 As revisões em documentos do Word representam alterações rastreadas. Antes de comparar, certifique-se de que nenhum dos documentos contenha revisões preexistentes:
@@ -72,7 +63,6 @@ if (doc1.getRevisions().getCount() == 0 && doc2.getRevisions().getCount() == 0) 
 
 Se houver revisões, você pode aceitá-las ou rejeitá-las antes de prosseguir.
 
-
 ## Etapa 3: Compare os documentos
 
 Use o `compare` método para encontrar diferenças. Este método compara o documento de destino (`doc2`) com o documento de origem (`doc1`):
@@ -84,7 +74,6 @@ doc1.compare(doc2, "AuthorName", new Date());
 Aqui:
 - AuthorName é o nome da pessoa que fez as alterações.
 - Data é o registro de data e hora da comparação.
-
 
 ## Etapa 4: Revisões de Processo
 
@@ -100,7 +89,6 @@ for (Revision r : doc1.getRevisions()) {
 
 Este loop fornece informações detalhadas sobre cada revisão, como o tipo de alteração e o texto afetado.
 
-
 ## Etapa 5: aceitar todas as revisões
 
 Se você quiser o documento de origem (`doc1`) para corresponder ao documento de destino (`doc2`), aceitar todas as revisões:
@@ -110,7 +98,6 @@ doc1.getRevisions().acceptAll();
 ```
 
 Esta atualização `doc1` para refletir todas as mudanças feitas em `doc2`.
-
 
 ## Etapa 6: Salve o documento atualizado
 
@@ -129,7 +116,6 @@ if (doc1.getRevisions().getCount() == 0) {
 }
 ```
 
-
 ## Etapa 7: Verificar a igualdade do documento
 
 Para garantir que os documentos sejam idênticos, compare o texto deles:
@@ -141,7 +127,6 @@ if (doc1.getText().trim().equals(doc2.getText().trim())) {
 ```
 
 Se os textos corresponderem, parabéns — você comparou e sincronizou os documentos com sucesso!
-
 
 ## Conclusão
 
@@ -163,14 +148,3 @@ Sim, o Aspose.Words permite que você personalize como as revisões são exibida
 
 ### Esse recurso está disponível em outras linguagens de programação?  
 Sim, o Aspose.Words suporta várias linguagens, incluindo .NET e Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

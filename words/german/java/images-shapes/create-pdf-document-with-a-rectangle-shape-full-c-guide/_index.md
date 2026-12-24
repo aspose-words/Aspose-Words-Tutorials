@@ -24,10 +24,6 @@ title: PDF-Dokument mit Rechteckform erstellen – Vollständige C#‑Anleitung
 url: /de/java/images-shapes/create-pdf-document-with-a-rectangle-shape-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument mit einer Rechteckform erstellen – Vollständige C#‑Anleitung
 
 Haben Sie jemals ein **PDF-Dokument erstellen** müssen, das eine benutzerdefinierte Form enthält, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Egal, ob Sie einen Berichtsgenerator oder einen Marketing‑Flyer erstellen, die Möglichkeit, programmgesteuert ein Rechteck zu zeichnen, dessen Füllfarbe festzulegen, die Größe anzupassen und sogar die Transparenz zu steuern, kann Ihre PDFs deutlich professioneller wirken lassen.
@@ -215,8 +211,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, das Rechteck durch eine
 Wenn Ihnen diese Anleitung gefallen hat, geben Sie ihr einen Stern auf GitHub, teilen Sie sie mit einem Teamkollegen oder hinterlassen Sie einen Kommentar mit Ihren eigenen Varianten. Viel Spaß beim Coden!
 
 ![PDF-Dokument mit Rechteckform Beispiel](/images/rectangle-shadow.png "Screenshot, der das erstellte PDF mit einem gelben Rechteck und einem grauen äußeren Schatten zeigt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

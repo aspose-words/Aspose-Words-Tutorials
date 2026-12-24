@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentegenskaper och metadatahantering
-
 
 ## Introduktion till dokumentegenskaper och metadata
 
@@ -148,14 +141,3 @@ För att skydda känslig information i metadata kan du ta bort specifika egenska
 - Använd anpassade egenskaper för ytterligare kontext.
 - Granska och uppdatera metadata regelbundet.
 - Skydda känslig information i metadata.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

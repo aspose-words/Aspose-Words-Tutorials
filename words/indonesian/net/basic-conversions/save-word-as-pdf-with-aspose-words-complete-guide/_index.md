@@ -24,10 +24,6 @@ title: Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap
 url: /id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap
 
 Pernah perlu **save Word as PDF** secara langsung dan bertanya-tanya apakah Anda akan kehilangan font di sepanjang proses? Anda tidak sendirian—para pengembang terus-menerus berurusan dengan masalah font yang hilang saat mengonversi dokumen. Dalam panduan ini kami akan membahas solusi praktis yang tidak hanya **convert docx to pdf** tetapi juga **detect missing fonts** menggunakan peringatan substitusi font Aspose.Words.
@@ -253,8 +249,3 @@ Jika tidak ada peringatan yang muncul, operasi **save word as pdf** Anda menggun
 Anda kini memiliki pola yang solid dan siap produksi untuk **save Word as PDF** sambil **detecting missing fonts** dan menangani skenario **Aspose.Words font substitution**. Dengan menambahkan warning callback, menyesuaikan folder font, dan secara opsional menyesuaikan `PdfSaveOptions`, Anda dapat dengan andal **convert docx to pdf** dan memberi tahu pengguna tentang masalah font apa pun yang mungkin memengaruhi kesetiaan tata letak.
 
 Siap untuk langkah selanjutnya? Cobalah menghasilkan PDF dari beberapa dokumen secara paralel, atau jelajahi penambahan watermark dan tanda tangan digital—keduanya merupakan ekstensi sederhana dari kode yang baru saja Anda kuasai. Selamat coding, semoga PDF Anda selalu terlihat persis seperti yang diharapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

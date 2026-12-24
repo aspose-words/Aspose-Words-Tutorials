@@ -65,10 +65,6 @@ url: /th/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบุ๊กมาร์กใน PDF ด้วย Aspose.Words สำหรับ Java
 
 ## บทนำ
@@ -259,10 +255,3 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 - [เพิ่มบุ๊กมาร์กใน Word ด้วย Aspose.Words สำหรับ Java – แทรก, ปรับปรุง, ลบ](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [บันทึก Word เป็น PDF ด้วย Aspose Words ขั้นตอนโดยขั้นตอน คู่มือ Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [แปลง Word เป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/java/document-converting/convert-word-to-pdf-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

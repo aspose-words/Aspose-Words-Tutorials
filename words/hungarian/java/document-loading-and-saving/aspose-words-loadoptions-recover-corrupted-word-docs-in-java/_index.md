@@ -24,10 +24,6 @@ title: aspose words loadoptions – Sérült Word dokumentumok helyreállítása
 url: /hu/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Sérült Word dokumentumok helyreállítása Java-ban
 
 Próbált már megnyitni egy Word fájlt, amely hirtelen nem akar betöltődni? Az a kellemetlen érzés, amikor egy ügyfél egy **sérült docx**‑et küld, és nincs ötlete, hogy meg tudja‑e menteni. A jó hír? Az **aspose words loadoptions**‑szal pontosan megmondhatja az Aspose.Words‑nek, hogyan viselkedjen, ha a dokumentum sérült: dobjon kivételt vagy próbáljon meg csendes javítást végrehajtani.  
@@ -174,8 +170,3 @@ Most már rendelkezik egy szilárd, vég‑től‑végig tartó recepttel a **as
 Készen áll a továbblépésre? Próbálja ki a `RecoveryMode.STRICT` helyett a `REPAIR`‑et egy kötegelt feladatban, vagy bővítse a példát úgy, hogy automatikusan elmentse a javított fájlt egy biztonságos mappába. A lehetőségek végtelenek, és az Aspose.Words‑szal fel van készülve a legmakacsabb Word‑fájl hibák kezelésére.
 
 Boldog kódolást, és legyenek a dokumentumai mindig tisztán betöltve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

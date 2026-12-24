@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código de campo
 
 ## Introdução
@@ -124,14 +118,3 @@ O Aspose.Words suporta vários tipos de campos, como favoritos, mala direta e mu
 ### Onde posso obter mais informações sobre o Aspose.Words?
 
 Para documentação detalhada, tutoriais e suporte, visite o [Documentação do Aspose.Words](https://reference.aspose.com/words/net/), [Página de download](https://releases.aspose.com/words/net/), ou [Fórum de Suporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Juntar e anexar documentos
 
 Os tutoriais do Aspose.Words para .NET mostram diferentes recursos e técnicas para processamento de texto com documentos do Word em seus aplicativos. Um desses tutoriais é "Unir e Mesclar Documentos", que mostra como combinar vários documentos do Word em um. Você aprenderá a usar o `Document` classe para abrir e manipular documentos, bem como a `AppendDocument` Método para anexar o conteúdo de um documento a outro. Este tutorial fornece instruções passo a passo para realizar essa operação com facilidade.
@@ -48,14 +42,3 @@ Estes tutoriais do Aspose.Words para .NET oferecem recursos valiosos para domina
 | [Link Cabeçalhos Rodapés](./link-headers-footers/) | Aprenda a vincular cabeçalhos e rodapés entre documentos no Aspose.Words para .NET. Garanta consistência e integridade de formatação sem esforço. |
 | [Remover cabeçalhos e rodapés de origem](./remove-source-headers-footers/) | Aprenda a remover cabeçalhos e rodapés em documentos do Word usando o Aspose.Words para .NET. Simplifique seu gerenciamento de documentos com nosso guia passo a passo. |
 | [Desvincular cabeçalhos e rodapés](./unlink-headers-footers/) Aprenda a desvincular cabeçalhos e rodapés em documentos do Word usando o Aspose.Words para .NET. Siga nosso guia detalhado passo a passo para dominar a manipulação de documentos. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

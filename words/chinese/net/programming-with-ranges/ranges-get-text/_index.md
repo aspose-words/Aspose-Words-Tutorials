@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中获取文本范围
 
 ## 介绍
@@ -115,14 +109,3 @@ Aspose.Words for .NET 是一个强大的文档操作库，允许开发人员以�
 ### 如何获得 Aspose.Words for .NET 的支持？
 
 如需支持，您可以访问 Aspose.Words 论坛 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

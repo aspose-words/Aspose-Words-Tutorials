@@ -7,12 +7,7 @@ weight: 14
 url: /it/java/document-merging/document-splitting-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suddivisione ed estrazione di documenti
-
 
 ## Introduzione
 
@@ -117,9 +112,3 @@ Sì, Aspose.Words per Java può estrarre testo da documenti scansionati con funz
 ### Dove posso accedere alla documentazione di Aspose.Words per Java?
 
  Puoi trovare la documentazione per Aspose.Words per Java[Qui](https://reference.aspose.com/words/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

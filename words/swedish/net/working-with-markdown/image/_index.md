@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild
 
 ## Introduktion
@@ -84,14 +78,3 @@ Ja, du kan lägga till bilder från en URL genom att ange URL:en i `InsertImage`
 
 ### Hur får jag en gratis provversion av Aspose.Words för .NET?  
 Du kan få en gratis provperiod från [Aspose webbplats](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

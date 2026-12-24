@@ -22,10 +22,6 @@ title: Tạo PDF từ DOCX trong C# – Hướng dẫn đầy đủ với xuất
 url: /vi/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ DOCX trong C# – Hướng dẫn đầy đủ với xuất hình dạng
 
 Bạn đã bao giờ **tạo PDF từ DOCX** trong một dự án .NET nhưng không biết bắt đầu từ đâu chưa? Bạn có thể thực hiện chỉ trong vài dòng code nhờ thư viện mạnh mẽ Aspose.Words. Trong tutorial này, chúng ta sẽ đi qua quá trình chuyển đổi tài liệu Word sang PDF, xử lý các hình dạng nổi, và đảm bảo đầu ra trông giống hệt nguồn.
@@ -248,8 +244,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Tích hợp logic này vào một API ASP.NET Core** để người dùng có thể tải lên tệp DOCX và nhận PDF ngay lập tức.
 
 Hãy thử những điều trên, và bạn sẽ có một pipeline xử lý tài liệu mạnh mẽ, sẵn sàng cho môi trường production. Chúc bạn lập trình vui vẻ, và đừng ngần ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

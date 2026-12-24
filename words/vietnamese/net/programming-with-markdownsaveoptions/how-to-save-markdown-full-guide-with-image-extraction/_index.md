@@ -22,10 +22,6 @@ title: Cách Lưu Markdown – Hướng Dẫn Toàn Diện Kèm Trích Xuất H�
 url: /vi/net/programming-with-markdownsaveoptions/how-to-save-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Markdown – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách lưu markdown** mà vẫn giữ nguyên tất cả các hình ảnh được nhúng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi thư viện của họ lưu hình ảnh vào một thư mục ngẫu nhiên hoặc, tệ hơn, không lưu chúng cả. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Words, bạn có thể xuất tài liệu thành markdown, trích xuất mọi hình ảnh và kiểm soát chính xác nơi mỗi tệp được lưu.
@@ -243,8 +239,3 @@ Hãy thử nghiệm, điều chỉnh logic thư mục cho dự án của bạn, 
 --- 
 
 ![cách lưu markdown ví dụ](/assets/how-to-save-markdown.png "cách lưu markdown ví dụ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

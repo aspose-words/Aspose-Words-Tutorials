@@ -23,10 +23,6 @@ title: Aspose Words로 Word를 PDF로 저장 – 완전한 C# 가이드
 url: /ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words로 Word를 PDF로 저장 – 완전한 C# 가이드
 
 레이아웃 정확성을 잃지 않고 **Word를 PDF로 저장**하는 방법이 궁금하셨나요? 무료 변환기를 몇 번 사용해 보았지만 이미지가 잘못 배치되거나 표가 깨진 적이 있나요? 특히 떠다니는 도형이 여기저기 뛰어다니는 경우 이런 좌절감은 매우 흔합니다.  
@@ -197,8 +193,3 @@ A: 예. `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFile("input.docx", File.Re
 코드를 자유롭게 수정하고, 로깅을 추가하거나 웹 API에 통합해 보세요. *convert word document pdf* 작업을 위한 탄탄한 기반이 있다면 가능성은 무한합니다.
 
 코딩 즐겁게 하시고, PDF가 언제나 기대한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

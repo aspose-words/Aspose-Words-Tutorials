@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 인쇄
-
 
 Aspose.Words for Java의 강력한 기능을 활용하여 문서를 원활하게 인쇄하고 싶으시다면, 잘 찾아오셨습니다. 이 종합 가이드에서는 Java 문서 인쇄 솔루션을 만들고, 서식을 지정하고, 맞춤 설정하는 데 도움이 되는 다양한 튜토리얼을 안내해 드립니다. 
 
@@ -39,13 +32,3 @@ Aspose.Words for Java를 마스터하는 여정을 시작할 준비가 되셨나
 ## 문서 인쇄 튜토리얼
 ### [Java용 Aspose.Words에서 문서 인쇄](./printing-documents/)
 Aspose.Words for Java를 사용하여 문서를 인쇄하는 방법을 알아보세요. Java 애플리케이션에서 원활하게 인쇄하기 위한 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

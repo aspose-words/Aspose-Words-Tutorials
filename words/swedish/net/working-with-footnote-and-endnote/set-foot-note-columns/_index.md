@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in fotnotskolumner
 
 ## Introduktion
@@ -89,14 +83,3 @@ Nej, att ställa in fotnotskolumner påverkar bara fotnotsområdet. Huvudtextlay
 
 ### Kan jag förhandsgranska ändringarna innan jag sparar dokumentet?  
 Ja, du kan använda Aspose.Words renderingsalternativ för att förhandsgranska dokumentet. Detta kräver dock ytterligare steg och inställningar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

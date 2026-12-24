@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng đường viền và đổ bóng cho đoạn văn trong tài liệu Word
 
 ## Giới thiệu
@@ -131,15 +125,3 @@ Có, bạn có thể áp dụng đường viền và đổ bóng cho các đoạ
 
 ### Tôi có thể tự động hóa quy trình này cho nhiều đoạn văn không?  
 Chắc chắn rồi! Bạn có thể lặp lại các đoạn văn của mình và áp dụng cùng các đường viền và thiết lập đổ bóng theo chương trình.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

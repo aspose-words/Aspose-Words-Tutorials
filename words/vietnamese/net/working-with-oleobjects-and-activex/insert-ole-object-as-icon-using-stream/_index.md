@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Đối tượng Ole làm Biểu tượng Sử dụng Stream
 
 ## Giới thiệu
@@ -105,14 +99,3 @@ Phương pháp này sẽ đưa ra ngoại lệ. Đảm bảo đường dẫn đ�
 
 ### Có thể liên kết đối tượng nhúng thay vì nhúng nó không?
 Có, Aspose.Words cho phép bạn chèn các đối tượng OLE được liên kết, tham chiếu đến tệp mà không nhúng nội dung của tệp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

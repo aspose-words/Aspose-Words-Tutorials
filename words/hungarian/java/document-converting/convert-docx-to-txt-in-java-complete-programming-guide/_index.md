@@ -59,10 +59,6 @@ title: DOCX konvertálása TXT-re Java-ban – Teljes programozási útmutató
 url: /hu/java/document-converting/convert-docx-to-txt-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása TXT-re Java-ban – Teljes programozási útmutató
 
 Valaha szükséged volt **docx konvertálására txt-re**, de nem tudtad, melyik API hívás teszi ezt? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor egy könnyű, sor‑pontos szöveges kiíratásra van szükség egy Word fájlból. A jó hír? Néhány Java sorral **word dokumentumot menthetsz egyszerű szövegfájlként**, és minden sortörést érintetlenül megtarthatsz.
@@ -260,8 +256,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

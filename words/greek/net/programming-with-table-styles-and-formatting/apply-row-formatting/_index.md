@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή μορφοποίησης γραμμής
 
 ## Εισαγωγή
@@ -117,14 +111,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.ApplyRowFormatting.docx"
 
 ### Πώς μπορώ να εφαρμόσω μορφοποίηση υπό όρους σε γραμμές;  
 Μπορείτε να χρησιμοποιήσετε λογική υπό όρους στον κώδικά σας για να εφαρμόσετε διαφορετική μορφοποίηση με βάση συγκεκριμένες συνθήκες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Uložení docx jako markdown – krok za krokem průvodce v Javě
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale nebyli jste si jisti, která knihovna to zvládne bez desítek obcházek? Nejste sami. Mnoho vývojářů narazí na problém, když jejich Word dokumenty obsahují Office Math rovnice a chtějí čistý LaTeX výstup pro generátory statických stránek.  
@@ -217,8 +213,3 @@ Vyzkoušejte to: vložte Word soubor s několika rovnicemi do `YOUR_DIRECTORY`, 
 **Další kroky** – prozkoumejte související témata jako *„convert docx to markdown with images embedded as Base64“*, *„batch convert a folder of Word files“* nebo *„integrate the conversion into a Spring Boot REST endpoint“*. Každé z nich staví na základních konceptech zde pokrytých a rozšiřuje vaši automatizační sadu nástrojů.
 
 Šťastné kódování a ať se vám Markdown vždy vykresluje perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

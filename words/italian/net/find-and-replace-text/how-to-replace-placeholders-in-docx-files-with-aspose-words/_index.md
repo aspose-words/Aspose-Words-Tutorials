@@ -32,10 +32,6 @@ title: Come sostituire i segnaposto nei file docx con Aspose.Words
 url: /it/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come sostituire i segnaposto nei file docx con Aspose.Words
 
 Se hai bisogno di **sostituire i segnaposto nei file docx**, questa guida ti mostra come farlo con Aspose.Words per .NET. Imparerai anche a **riempire un modello Word con dati** così potrai generare documenti personalizzati automaticamente.
@@ -274,8 +270,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Inserire immagine inline in documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Inserire data dinamica nell'intestazione di un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Creare documento Word vuoto con Aspose.Words – Guida passo‑passo](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

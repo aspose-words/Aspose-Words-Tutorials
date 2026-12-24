@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Index vinden
 
 ## Invoering
@@ -105,14 +99,3 @@ Aspose.Words kan een groot aantal tabellen verwerken, maar de prestaties kunnen 
 
 ### Kan ik de eigenschappen van een specifieke cel wijzigen met behulp van de index?
 Ja, zodra u de celindex hebt, kunt u de eigenschappen ervan, zoals tekst, opmaak en meer, eenvoudig wijzigen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

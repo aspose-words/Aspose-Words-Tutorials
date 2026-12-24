@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 압축 레벨 설정
 
 ## 소개
@@ -132,15 +126,3 @@ Aspose.Words for .NET은 일반, 최대, 빠름, 초고속 등 다양한 압축 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 
 Aspose 커뮤니티를 방문하여 지원을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

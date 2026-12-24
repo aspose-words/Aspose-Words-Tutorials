@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับโมเดล AI
 
 ## การแนะนำ
@@ -140,14 +134,3 @@ Aspose เสนอรุ่นทดลองใช้งานฟรี ช่
 
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ไหน
 คุณสามารถตรวจสอบเอกสารได้ [ที่นี่](https://reference.aspose.com/words/net/) สำหรับคำแนะนำและข้อมูลเชิงลึกที่ครอบคลุม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione di stili e temi per trasformare i documenti
-
 
 ## Introduzione a stili e temi
 
@@ -118,14 +111,3 @@ I temi garantiscono un aspetto coerente raggruppando gli stili, dando vita a una
 ### È possibile cancellare la formattazione dal mio documento?
 
 Sì, puoi rimuovere facilmente la formattazione e gli stili utilizzando `clear_formatting()` metodo fornito da Aspose.Words per Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

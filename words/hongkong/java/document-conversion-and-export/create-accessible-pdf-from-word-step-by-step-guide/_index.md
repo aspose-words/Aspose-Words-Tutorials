@@ -49,10 +49,6 @@ title: 從 Word 建立可存取的 PDF – 步驟說明指南
 url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 步驟說明指南
 
 是否曾需要從 Word 文件 **建立可存取的 PDF**，卻不確定要調整哪些設定？你並不孤單。在許多專案中，PDF 必須通過 PDF/UA（PDF/Universal Accessibility）檢查，而遺漏的旗標會讓本來格式完好的報告變成螢幕閱讀器使用者的障礙。
@@ -248,11 +244,3 @@ doc.Save(outputPath, opt);
 - [將 Word 轉換為 PDF 產生可存取的 PDF](/words/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/)
 - [在 Java 中建立 PDF/UA 並將 Docx 轉換為 PDF](/words/java/document-conversion-and-export/create-pdf-ua-in-java-convert-docx-to-pdf/)
 - [Aspose Word 轉 PDF：在 Java 中將 Docx 轉換為 PDF](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

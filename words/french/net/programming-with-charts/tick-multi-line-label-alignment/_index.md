@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alignement des étiquettes multilignes dans un graphique
 
 ## Introduction
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Étape 1 : Configurez votre répertoire de documents
 
 Tout d'abord, nous devons spécifier le chemin d'accès à votre répertoire de documents. C'est là que votre document Word sera enregistré.
-
 
 Définissons le chemin d'accès à votre répertoire de documents. Remplacer `"YOUR DOCUMENT DIRECTORY"` avec le chemin réel où vous souhaitez enregistrer votre document.
 
@@ -133,14 +126,3 @@ Vous pouvez obtenir du soutien auprès du [Forum communautaire Aspose](https://f
 ### Quelle est la configuration système requise pour Aspose.Words pour .NET ?
 
 Aspose.Words pour .NET nécessite un environnement .NET. La configuration système requise est disponible dans le [documentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

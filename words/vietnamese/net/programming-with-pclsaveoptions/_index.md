@@ -7,12 +7,6 @@
 "weight": 1670
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Pclsaveoptions
 
 Hướng dẫn Aspose.Words cho .NET hướng dẫn bạn các tính năng và kỹ thuật thiết yếu để Xử lý văn bản bằng Aspose.Words trong môi trường .NET. Một trong những hướng dẫn này tập trung vào Xử lý văn bản bằng PclSaveOptions. Hướng dẫn này chỉ cho bạn cách sử dụng PclSaveOptions để chuyển đổi tài liệu Word sang PCL (Ngôn ngữ lệnh máy in) trong khi vẫn giữ nguyên định dạng và các thành phần của tài liệu. Bạn sẽ học cách cấu hình tùy chọn lưu, chỉ định định dạng đầu ra và quản lý các cài đặt nâng cao để có kết quả tối ưu.
@@ -23,14 +17,3 @@ Các hướng dẫn Aspose.Words for .NET cung cấp cho bạn một nguồn tà
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Rasterize các phần tử đã chuyển đổi](./rasterize-transformed-elements/) | Tìm hiểu cách rasterize các thành phần đã chuyển đổi khi chuyển đổi tài liệu Word sang định dạng PCL bằng Aspose.Words cho .NET. Có kèm hướng dẫn từng bước. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

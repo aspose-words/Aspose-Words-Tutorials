@@ -20,10 +20,6 @@ title: 如何從 DOCX 將圖片嵌入 Markdown
 url: /zh-hant/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Markdown 中嵌入圖片（來自 DOCX）
 
 有沒有想過在將 Word 檔案轉換成乾淨的 Markdown 文件時，**如何嵌入圖片**？你並不是唯一遇到這個問題的人——開發者在圖片遺失或轉換後變得模糊時常卡住。好消息是，只要幾行 C# 程式碼，就能讓每張圖片保持清晰、將數學公式匯出為 LaTeX，最終得到可直接發布的 `.md` 檔案。
@@ -224,8 +220,3 @@ $$
 試試看、微調選項，讓你的 Markdown 文件與原始 Word 檔一樣精緻。有任何問題或特殊情況，歡迎留言——祝編程愉快！
 
 ![如何嵌入圖片範例](placeholder-image.png)   <!-- alt 文字包含主要關鍵字 -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

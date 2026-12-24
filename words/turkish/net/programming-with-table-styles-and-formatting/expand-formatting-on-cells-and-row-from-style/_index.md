@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücrelerde ve Satırlarda Biçimlendirmeyi Stilden Genişlet
 
 ## giriiş
@@ -118,14 +112,3 @@ Stiller genişletildiğinde, doğrudan hücrelere uygulanır. Geri almak için b
 
 ### Bu yöntem Aspose.Words for .NET'in tüm sürümlerinde çalışıyor mu?
 Evet, `ExpandTableStylesToDirectFormatting` yöntem, .NET için Aspose.Words'ün son sürümlerinde mevcuttur. Her zaman kontrol edin [belgeleme](https://reference.aspose.com/words/net/) En son güncellemeler için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

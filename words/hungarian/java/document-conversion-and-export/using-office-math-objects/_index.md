@@ -10,12 +10,6 @@ url: /hu/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Office Math objektumok használata az Aspose.Words for Java-ban
 
 ## Bevezetés az Office Math objektumok használatába az Aspose.Words for Java-ban
@@ -139,11 +133,3 @@ A: A legújabb kiadást a hivatalos oldalról töltheti le: [Download Aspose.Wor
 **Last Updated:** 2025-12-15  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

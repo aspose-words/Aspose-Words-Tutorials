@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โครงสร้างเอกสารและการจัดการเนื้อหา
-
 
 ## บทนำเกี่ยวกับโครงสร้างเอกสารและการจัดการเนื้อหาในบทช่วยสอน Aspose.Words
 
@@ -70,13 +63,3 @@
 ปรับปรุงภาพเอกสารโดยใช้ Aspose.Words Python! เรียนรู้ทีละขั้นตอนในการสร้างและปรับแต่งกล่องข้อความในเอกสาร Word ยกระดับเค้าโครงเนื้อหา การจัดรูปแบบ และสไตล์สำหรับเอกสารที่ดึงดูดใจ
 ### [การปลดล็อกการทำงานอัตโนมัติขั้นสูงด้วย VBA Macros ในเอกสาร Word](./document-vba-macros/)
 ปลดล็อกการทำงานอัตโนมัติขั้นสูงในเอกสาร Word โดยใช้ Aspose.Words Python API และ VBA macros เรียนรู้ทีละขั้นตอนด้วยโค้ดต้นฉบับและคำถามที่พบบ่อย เพิ่มประสิทธิภาพการทำงานได้ทันที เข้าถึงได้ที่ [ลิงก์]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

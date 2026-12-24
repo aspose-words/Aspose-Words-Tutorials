@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga flytande bild i Word-dokument
 
 ## Introduktion
@@ -151,14 +145,3 @@ Ja, Aspose.Words stöder ett brett utbud av bildformat, inklusive JPEG, PNG, BMP
 ### Hur får jag en gratis provversion av Aspose.Words för .NET?
 
 Du kan få en gratis provperiod från [Aspose gratis provperiodsida](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

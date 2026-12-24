@@ -24,10 +24,6 @@ title: Создание PDF из Word – Полное руководство �
 url: /ru/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из Word – Полное руководство по C#
 
 Когда‑нибудь задумывались, как **create PDF from Word** без потери волос? Возможно, вы пробовали несколько библиотек, но получали искажённый текст, потому что исходный документ ссылается на шрифты, которых у вас нет. Хорошая новость в том, что Aspose.Words делает весь процесс безболезненным и даже позволяет **detect missing fonts** во время **convert Word to PDF**.
@@ -217,8 +213,3 @@ namespace WordToPdfWithFontDetection
 Готовы к следующему вызову? Попробуйте встраивать недостающие шрифты непосредственно в PDF или поэкспериментировать с `PdfSaveOptions` от Aspose.Words, чтобы настроить качество изображений, сжатие или соответствие PDF/A. Библиотека настолько богата, что покрывает практически любой сценарий автоматизации документов, который только можно представить.
 
 Если это руководство оказалось полезным, поделитесь им с коллегами, поставьте звёздочку репозиторию или оставьте комментарий со своими советами. Приятного кодинга, и пусть все ваши PDF отображаются идеально!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

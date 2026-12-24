@@ -36,10 +36,6 @@ title: Как создать пустой документ Word и сгрупп�
 url: /ru/java/images-shapes/how-to-create-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word и сгруппировать фигуры в Java
 
 Если вам нужно **создать пустой документ Word** программно, это руководство покажет, как сделать это с помощью Aspose.Words for Java. Вы также узнаете, как **группировать фигуры в Word**, задавать размер каждой фигуры, применять цвет заливки и **добавлять дочерний элемент в группу**, чтобы объекты вели себя как единое целое.
@@ -158,8 +154,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создать прямоугольную фигуру в Word с Java – Полное руководство](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Создать документ Word Java – Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Создать групповую фигуру в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

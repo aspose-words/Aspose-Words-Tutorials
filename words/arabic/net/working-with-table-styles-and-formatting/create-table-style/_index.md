@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول منسق في مستند Word باستخدام Aspose.Words
 
 في هذا البرنامج التعليمي، سنشرح لك عملية إنشاء مستند Word بجدول مُخصّص باستخدام Aspose.Words لـ .NET. ستتعلم كيفية تهيئة مستند جديد، وإدراج صفوف وأعمدة الجدول، وتطبيق نمط جدول مُخصّص بإعدادات حدود وتبطين مُحدّدة. في النهاية، ستتمكن من حفظ مستند Word بتنسيق كامل مع جدول مُخصّص يُناسب احتياجاتك.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:
 للبدء في استخدام Aspose.Words لـ .NET، اتبع الخطوات التالية:
 
@@ -43,12 +31,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

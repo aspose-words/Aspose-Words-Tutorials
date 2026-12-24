@@ -22,10 +22,6 @@ title: Comment intégrer des images dans Markdown à partir d’un DOCX
 url: /fr/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des images dans Markdown depuis DOCX
 
 Vous vous êtes déjà demandé **comment intégrer des images** lors de la conversion d’un fichier Word en un document Markdown propre ? Vous n’êtes pas le seul — les développeurs se heurtent constamment à la perte ou à la pixellisation des images après la conversion. Bonne nouvelle ? En quelques lignes de C#, vous pouvez conserver chaque image nette, exporter les formules en LaTeX, et obtenir un fichier `.md` prêt à publier.
@@ -226,8 +222,3 @@ Si vous souhaitez aller plus loin, envisagez :
 Essayez, ajustez les options, et laissez vos documents Markdown aussi soignés que les fichiers Word d’origine. Des questions ou un cas particulier ? Laissez un commentaire—bon codage !  
 
 ![exemple d'intégration d'images](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

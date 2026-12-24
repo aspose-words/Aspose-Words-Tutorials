@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci testo contenente metacaratteri
 
 ## Introduzione
@@ -131,14 +125,3 @@ Sì, puoi personalizzare i caratteri e altre opzioni di formattazione utilizzand
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 Puoi visitare il [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) per maggiori dettagli ed esempi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

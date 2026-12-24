@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia lo stile del sommario nel documento Word
 
 ## Introduzione
@@ -89,14 +83,3 @@ No, Aspose.Words per .NET non richiede l'installazione di Microsoft Word sul com
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 Puoi trovare una documentazione più dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

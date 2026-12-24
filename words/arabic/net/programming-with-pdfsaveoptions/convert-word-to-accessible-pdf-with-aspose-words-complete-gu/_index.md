@@ -51,10 +51,6 @@ title: تحويل Word إلى PDF قابل للوصول باستخدام Aspose.
 url: /ar/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Word إلى PDF قابل للوصول – دليل Aspose.Words الكامل
 
 هل تحتاج إلى **تحويل Word إلى PDF قابل للوصول**؟ لست وحدك. يواجه العديد من المطورين صعوبة في تحويل ملف `.docx` إلى PDF يلتزم بمعايير الوصول الصارمة PDF/UA‑2، خاصة عندما يجب أن يجتاز الفحص الآلي. في هذا الدليل، سنستعرض حلًا نظيفًا من البداية إلى النهاية يحقق ذلك تمامًا—باستخدام Aspose.Words for .NET، مكتبة مجربة تتولى عنك الجزء الأكبر من العمل.
@@ -237,15 +233,8 @@ class Program
 
 أحيانًا تحتاج إلى وضع علامة على فقرة معينة كـ *ملاحظة* لتقنيات المساعدة. إليك طريقة سريعة لإدخال وسم مخصص قبل الحفظ:
 
-
-
 ## ما الذي ينبغي أن تتعلمه لاحقًا؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شيفرة تعمل بالكامل وشروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [تحويل مستند Word إلى PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

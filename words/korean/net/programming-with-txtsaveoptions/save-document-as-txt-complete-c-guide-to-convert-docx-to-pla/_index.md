@@ -22,10 +22,6 @@ title: 문서를 TXT로 저장 – DOCX를 일반 텍스트로 변환하는 완�
 url: /ko/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 TXT로 저장 – DOCX를 일반 텍스트로 변환하는 완전한 C# 가이드
 
 문서를 **save document as txt** 해야 할 때가 있었지만, 성가신 수식을 그대로 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **convert docx to txt** 를 시도할 때 Word의 기본 “Save As” 기능이 수식을 망가뜨리거나 완전히 제거해 버려 난관에 부딪힙니다.
@@ -182,8 +178,3 @@ LaTeX 내보내기는 Aspose.Words 20.10에서 도입되었습니다. 이전 버
 문서 변환, 라이선스, 배치 처리 등에 대해 더 궁금한 점이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![DOCX를 TXT로 저장하는 C# 코드 스크린샷](/images/save-document-as-txt.png "save document as txt 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

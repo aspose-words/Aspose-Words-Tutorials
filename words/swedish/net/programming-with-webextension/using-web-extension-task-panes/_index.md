@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda aktivitetsfönster för webbtillägg
 
 ## Introduktion
@@ -173,14 +167,3 @@ Du kan binda ett webbtillägg till en del av dokumentet med hjälp av `WebExtens
 
 ### Var kan jag hitta mer information om Aspose.Words för .NET?
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

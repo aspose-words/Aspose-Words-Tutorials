@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir les métafichiers en PNG
 
 ## Introduction
@@ -103,15 +97,3 @@ Oui, une licence est requise pour bénéficier de toutes les fonctionnalités. V
 
 ### Puis-je utiliser cette méthode pour d’autres formats graphiques comme JPEG ou GIF ?
 Cette méthode spécifique est destinée aux métafichiers, mais Aspose.Words pour .NET prend en charge divers formats d'image. Consultez le [documentation](https://reference.aspose.com/words/net/) pour plus d'informations.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

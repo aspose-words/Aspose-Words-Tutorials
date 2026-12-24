@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページ番号を再開する
 
 ## 導入
@@ -37,7 +31,6 @@ using Aspose.Words.Settings;
 ```
 
 このコードスニペットは、 `Aspose.Words` 名前空間は、コアドキュメント操作クラスへのアクセスを提供します。さらに、 `Aspose.Words.Settings` 名前空間では、ドキュメントの動作をカスタマイズするためのオプションが提供されます。
-
 
 それでは、ドキュメント内のページ番号を再開するための実際的な手順を詳しく見ていきましょう。
 
@@ -118,14 +111,3 @@ dstDoc.Save(dataDir + "final_document.docx");
 ### さらに詳しいリソースやサポートはどこで見つかりますか?
 
 Asposeは包括的なドキュメントポータルを提供します [ドキュメントリンク](https://reference.aspose.com/words/net/) ページ番号機能やその他のAspose.Wordsの機能を詳細に解説したフォーラムも用意されています。また、活発なフォーラムも用意されています。 [サポートリンク](https://forum.aspose.com/c/words/8) 開発者コミュニティとつながり、特定の課題について支援を求めるのに最適なプラットフォームです。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

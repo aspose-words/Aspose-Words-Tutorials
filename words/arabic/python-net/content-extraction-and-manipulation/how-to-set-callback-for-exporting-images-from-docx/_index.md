@@ -45,10 +45,6 @@ title: كيفية تعيين رد النداء لتصدير الصور من DOCX
 url: /ar/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين رد نداء لتصدير الصور من DOCX
 
 هل تساءلت يومًا **كيفية تعيين رد نداء** حتى تتمكن من **تصدير الصور من DOCX** أثناء تحويله إلى Markdown؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تقوم عملية التحويل الافتراضية بإلقاء جميع الصور في مجلد عام أو، والأسوأ، تفقد رسومات SVG تمامًا.  
@@ -244,9 +240,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Docx to pdf java – konvertálja a DOCX-et PDF-re az Aspose.Words segít
 url: /hu/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx to pdf java – DOCX konvertálása PDF-be az Aspose.Words segítségével
 
 Ha gyorsan és megbízhatóan szeretne **docx to pdf java** megoldást, jó helyen jár. Sok vállalati folyamatban a Java alkalmazásoknak PDF verziókat kell generálniuk Word dokumentumokról, amelyek lebegő képeket, szövegdobozokat vagy összetett elrendezéseket tartalmaznak. Ez az útmutató végigvezeti Önt egy teljes, azonnal futtatható példán, amely az Aspose.Words for Java-t használja a konverzióhoz, elmagyarázza, miért fontos minden beállítás, és megmutatja, hogyan kezelje a licencelést és a gyakori buktatókat.
@@ -300,10 +296,3 @@ Kísérletezzen a `setExportFloatingShapesAsInlineTag(false)` kapcsolóval, hogy
 - [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/java/document-converting/converting-documents-images/)
 - [Aspose.Words Java: Képek és alakzatok útmutatók | Mesteri dokumentumok](/words/java/images-shapes/)
 - [PDF betöltés optimalizálása Java-ban az Aspose.Words használatával: Képek kihagyása a jobb teljesítményért](/words/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

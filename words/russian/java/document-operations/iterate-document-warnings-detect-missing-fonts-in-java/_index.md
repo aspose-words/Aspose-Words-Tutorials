@@ -24,10 +24,6 @@ title: 'Перебор предупреждений документа: обна
 url: /ru/java/document-operations/iterate-document-warnings-detect-missing-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Итерация предупреждений документа – обнаружение недостающих шрифтов в Java
 
 Когда‑то вам нужно было **итерировать предупреждения документа** при открытии файла Word и вы задавались вопросом, какие шрифты отсутствуют? Вы не одиноки. Отсутствующие шрифты могут испортить внешний вид отчёта, и без возможности их обнаружить вы можете отправить документ, который совсем не похож на оригинал.  
@@ -150,8 +146,3 @@ Substituted with: Liberation Sans
 Далее вы можете изучить, как **load word document** с пользовательскими источниками шрифтов (например, добавив папку с корпоративными шрифтами) или как встраивать недостающие шрифты непосредственно в файл, чтобы сохранить макет на разных машинах. Оба направления естественно продолжают то, что мы рассмотрели здесь.
 
 Счастливого кодинга, и пусть ваши PDF всегда выглядят точно так, как вы задумали!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

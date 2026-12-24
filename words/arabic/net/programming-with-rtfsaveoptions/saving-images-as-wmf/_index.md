@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الصور بتنسيق WMF
 
 ## مقدمة
@@ -90,14 +84,3 @@ doc.Save(dataDir + "WorkingWithRtfSaveOptions.SavingImagesAsWmf.rtf", saveOption
 
 ### هل هناك أي متطلبات نظام محددة لـ Aspose.Words لـ .NET؟
 Aspose.Words لـ .NET متوافق مع .NET Framework و.NET Core و.NET Standard. تأكد من أن بيئة التطوير لديك تلبي هذه المتطلبات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

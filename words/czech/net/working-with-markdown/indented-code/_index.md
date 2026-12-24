@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odsazený kód
 
 ## Zavedení
@@ -104,14 +98,3 @@ Ano, styl si můžete přizpůsobit pomocí různých možností formátování,
 
 ### Jak otevřu uložený dokument po jeho vytvoření?  
 Dokument můžete otevřít pomocí libovolného textového editoru, jako je Microsoft Word, nebo kompatibilního softwaru a zobrazit si stylizovaný obsah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Memisahkan Irisan Diagram Lingkaran di C# dengan Aspose.Words – Panduan
 url: /id/net/programming-with-charts/explode-pie-chart-slice-in-c-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspansi Irisan Diagram Pai di C# dengan Aspose.Words – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **explode pie chart slice** dalam dokumen Word menggunakan C#? Anda tidak sendirian. Baik Anda menyiapkan presentasi penjualan maupun memvisualisasikan hasil survei, irisan yang diekspansi dapat menarik perhatian tepat di tempat yang Anda inginkan. Pada tutorial ini kami akan membahas seluruh proses—memuat dokumen, mengambil diagram, mengekspansi irisan pertama, menyesuaikan lubang donat, dan bahkan mengubah titik data diagram.
@@ -247,17 +243,10 @@ Silakan bereksperimen: coba ekpansi irisan lain, ubah ukuran lubang menjadi 45�
 
 Punya pertanyaan lebih lanjut tentang manipulasi diagram, atau ingin mendalami tipe diagram lain? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

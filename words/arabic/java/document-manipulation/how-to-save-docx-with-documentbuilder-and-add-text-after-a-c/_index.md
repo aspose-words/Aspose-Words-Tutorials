@@ -49,10 +49,6 @@ title: كيفية حفظ ملف docx باستخدام DocumentBuilder وإضا
 url: /ar/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ docx باستخدام DocumentBuilder وإضافة نص بعد عنصر التحكم
 
 إذا كنت بحاجة إلى **حفظ docx باستخدام DocumentBuilder**، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية **إدراج عنصر تحكم نص عادي**، وتعيين عنوانه ومكانه النائب، ثم **إضافة نص بعد عنصر التحكم** بحيث يقرأ المستند النهائي بشكل طبيعي.
@@ -272,8 +268,3 @@ public class DocxBuilderDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

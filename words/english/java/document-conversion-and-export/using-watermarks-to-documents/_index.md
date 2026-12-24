@@ -8,10 +8,6 @@ url: /java/document-conversion-and-export/using-watermarks-to-documents/
 date: 2026-02-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a watermark to a document using Aspose.Words for Java
 
 In this tutorial you'll **create document with watermark** using the Aspose.Words for Java API. Watermarks—whether text or images—help you label a file as confidential, draft, or approved, and they can be applied programmatically to any Word document. We'll walk through setting up the library, adding both text and image watermarks, customizing their appearance, and even removing them when they’re no longer needed.
@@ -148,23 +144,8 @@ A: Set `options.setSemitransparent(true)` in `TextWatermarkOptions`. For images,
 **Q: Can I add watermarks to specific sections of a document?**  
 A: Yes. Iterate through `doc.getSections()` and add the watermark only to the desired sections.
 
-
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-02-19  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

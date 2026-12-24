@@ -23,10 +23,6 @@ title: 破損したDOCXを復元 – Word文書を開いて読み込む
 url: /ja/python/document-operations/recover-corrupted-docx-open-load-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した DOCX の復元 – Word ドキュメントのオープンとロード
 
 破損した docx を **recover corrupted docx** しようとして、ファイルが開かない壁にぶつかったことはありませんか？ あなただけではありません。実際のプロジェクトでは、損傷した Word ファイルがワークフローを停止させることがあります。特に文書に重要な契約書やレポートが含まれている場合はなおさらです。良いニュースは、Aspose.Words が **open corrupted docx** と **load word document recovery** のプロセスを Python だけで簡単に実行できる方法を提供してくれることです。
@@ -149,8 +145,3 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 さまざまな復元モードや出力形式を試したり、スキャンした文書に OCR ツールを組み合わせたりして実験してみてください。**load word document recovery** の基本をマスターすれば、可能性は無限に広がります。
 
 Happy coding, and may your documents stay intact!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

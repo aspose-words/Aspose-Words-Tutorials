@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificeer landinstellingen op veldniveau
 
 ## Invoering
@@ -108,14 +102,3 @@ Hoewel u Aspose.Words voor .NET zonder licentie in de evaluatiemodus kunt gebrui
 ### Hoe werk ik de Aspose.Words-bibliotheek bij naar de nieuwste versie?
 
 U kunt de nieuwste versie van Aspose.Words voor .NET downloaden van de [downloadpagina](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

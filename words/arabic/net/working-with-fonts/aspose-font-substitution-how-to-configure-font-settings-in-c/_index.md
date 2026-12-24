@@ -22,10 +22,6 @@ title: استبدال الخطوط في Aspose – كيفية تكوين إعد�
 url: /ar/net/working-with-fonts/aspose-font-substitution-how-to-configure-font-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – دليل كامل لتكوين إعدادات الخطوط
 
 هل صادفت مستندًا يقوم فجأة باستبدال الخط المخصص الخاص بك بشيء عام؟ هذا هو **aspose font substitution** يقوم بعمله — استبدال الخطوط المفقودة بأقرب تطابق يمكنه العثور عليه. إنه مفيد، ولكن إذا كنت بحاجة إلى معرفة *بالضبط* أي خط تم استبداله، عليك الاستفادة من نظام التحذير في المكتبة وتكوين إعدادات الخطوط بنفسك.
@@ -226,8 +222,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 ---  
 
 ![مخطط يوضح Aspose.Words يقوم بتحميل مستند، يستدعي FontSettings، يُطلق رد نداء التحذير، ويُخرج معلومات الاستبدال](image-placeholder.png "سير عمل استبدال خطوط Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

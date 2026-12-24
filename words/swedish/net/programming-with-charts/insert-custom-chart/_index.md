@@ -68,23 +68,11 @@ og_description: Byt ut ett diagrams standarddata mot din egen matris och sätt e
 og_image_alt: Skärmbild som visar ett Word‑dokument med ett anpassat stapeldiagram skapat med Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga anpassat stapeldiagram i Word‑dokument med Aspose.Words
 Denna handledning guidar dig genom att skapa ett Word‑dokument, infoga ett stapeldiagram, rensa dess standarddata och fylla diagrammet med anpassade värden från en tvådimensionell matris—där varje rad motsvarar en serie och varje kolumn en kategori. Du får också se hur du lägger till en diagramtitel innan du sparar filen. Följ stegen för att skapa ett helt anpassat diagram direkt i ditt Word‑dokument.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -124,12 +112,3 @@ A: Justera `Width`‑ och `Height`‑egenskaperna på den `Shape` som returneras
 
 **Q: Finns det ett snabbt sätt att visa datalabels på varje stapel i diagrammet?**  
 A: Ställ in `chartObj.Series[i].HasDataLabel = true;` för varje serie efter att den lagts till, eller loopa igenom `chartObj.Series` och aktivera `HasDataLabel` för att visa värdena i diagrammet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

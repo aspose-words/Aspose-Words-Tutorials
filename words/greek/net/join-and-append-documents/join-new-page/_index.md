@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εγγραφή στη Νέα Σελίδα
 
 ## Εισαγωγή
@@ -103,14 +97,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.JoinNewPage.docx");
 
 ### Μπορώ να αυτοματοποιήσω εργασίες προσάρτησης εγγράφων σε μια μαζική διαδικασία χρησιμοποιώντας το Aspose.Words;
 Το Aspose.Words για .NET σάς επιτρέπει να αυτοματοποιείτε εργασίες προσάρτησης εγγράφων σε μαζικές διαδικασίες, ενισχύοντας την παραγωγικότητα στη διαχείριση εγγράφων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

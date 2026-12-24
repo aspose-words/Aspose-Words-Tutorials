@@ -57,10 +57,6 @@ title: Chuyển đổi docx sang txt và xuất phương trình từ Word dướ
 url: /vi/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi docx sang txt – Xuất phương trình Word sang LaTeX
 
 Bạn đã bao giờ cần **convert docx to txt** nhưng lo lắng rằng các phương trình tinh vi của mình sẽ biến mất? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi họ cố gắng trích xuất plain‑text từ một tệp Word chứa Office Math. Tin tốt? Chỉ với vài dòng Python và Aspose.Words, bạn có thể **export equations from word** dưới dạng LaTeX sạch, sau đó **save word as txt** mà không mất bất kỳ ký tự nào.
@@ -226,8 +222,3 @@ Chúc lập trình vui vẻ, và hy vọng LaTeX của bạn luôn biên dịch 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu tài liệu dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

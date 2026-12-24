@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مناطق قابلة للتحرير غير مقيدة في مستند Word
 
 ## مقدمة
@@ -140,15 +134,3 @@ using Aspose.Words.Editing;
 
 ### كيف يمكنني التقدم بطلب للحصول على ترخيص لـ Aspose.Words؟
 يمكنك تطبيق ترخيص بتحميله من ملف أو مسار. راجع الوثائق للاطلاع على الخطوات التفصيلية.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

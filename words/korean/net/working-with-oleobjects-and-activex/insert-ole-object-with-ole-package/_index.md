@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE 패키지를 사용하여 Word에 OLE 개체 삽입
 
 ## 소개
@@ -110,14 +104,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectWithOlePackag
 
 ### Word 문서에 포함된 OLE 개체를 편집할 수 있나요?
 아니요, Word에서 OLE 개체를 직접 편집할 수 없습니다. 기본 응용 프로그램에서 열어야 합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

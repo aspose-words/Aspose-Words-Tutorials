@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med DocSaveOptions
 
 Aspose.Words för .NET-handledningarna om ordbehandling med DocSaveOptions ger en omfattande guide till ordbehandling med dokumentsparningsalternativ i Aspose.Words. Dessa handledningar guidar dig genom olika funktioner, inklusive att spara dokument i PDF, XPS, HTML med mera. Du lär dig också hur du hanterar komprimeringsalternativ, dokumentsäkerhet, metadata, inbäddade teckensnitt med mera.
@@ -27,13 +21,3 @@ Genom att följa dessa handledningar lär du dig de bästa metoderna för att sp
 | [Kryptera dokument med lösenord](./encrypt-document-with-password/) | Lär dig hur du krypterar ett dokument med ett lösenord med Aspose.Words för .NET i den här detaljerade steg-för-steg-guiden. Skydda din känsliga information utan ansträngning. |
 | [Komprimera inte små metafiler](./do-not-compress-small-metafiles/) | Lär dig hur du använder Aspose.Words för .NET för att säkerställa att små metafiler i Word-dokument inte komprimeras, vilket bevarar deras kvalitet och integritet. Steg-för-steg-guide ingår. |
 | [Spara inte bildpunkten](./do-not-save-picture-bullet/) lär dig hur man hanterar bildpunkter i Aspose.Words för .NET med vår steg-för-steg-guide. Förenkla dokumenthanteringen och skapa professionella Word-dokument utan ansträngning. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumszerkezet és tartalomkezelés
-
 
 ## Bevezetés a dokumentumszerkezetbe és a tartalommanipulációba az Aspose.Words-ben - Oktatóanyagok
 
@@ -70,13 +63,3 @@ Tanuld meg, hogyan kezelheted a dokumentum szakaszait és elrendezéseit az Aspo
 Javítsa dokumentumai vizuális megjelenését az Aspose.Words Python használatával! Tanulja meg lépésről lépésre, hogyan hozhat létre és szabhat testre szövegdobozokat Word-dokumentumokban. Emelje a tartalom elrendezését, formázását és stílusát a lebilincselő dokumentumok érdekében.
 ### [Fejlett automatizálás feloldása VBA-makrók segítségével Word-dokumentumokban](./document-vba-macros/)
 Fejlett automatizálási lehetőségek Word dokumentumokban az Aspose.Words Python API és VBA makrók használatával. Tanuljon lépésről lépésre forráskóddal és GYIK-kel. Növelje a termelékenységet most. Hozzáférés a [Link] címen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,11 +21,6 @@ title: 使用 Java 将 docx 保存为 PDF – 完整分步指南
 url: /zh/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 docx 保存为 pdf – 完整分步指南
 
 是否曾经需要 **将 docx 保存为 pdf**，却不确定该使用哪个 API 调用？你并不孤单——大多数开发者在首次尝试自动化 Word‑to‑PDF 工作流时都会遇到这个难题。
@@ -205,8 +200,3 @@ public class DocxToPdfConverter {
 ![将 docx 保存为 pdf 的输出预览](https://example.com/images/save-docx-as-pdf.png "将 docx 保存为 pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

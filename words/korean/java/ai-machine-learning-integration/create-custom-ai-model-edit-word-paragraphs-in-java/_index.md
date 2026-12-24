@@ -22,10 +22,6 @@ title: 맞춤형 AI 모델 만들기 – Java로 워드 단락 편집
 url: /ko/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤형 AI 모델 만들기 – Java에서 Word 단락 편집
 
 Word 파일 안의 단락을 다듬는 **맞춤형 AI 모델**을 만들고 싶었던 적이 있나요? 예를 들어, 계약서가 조금은 격식에 맞지 않게 느껴져서 한 줄의 코드만으로 텍스트를 더 공식적으로 바꾸고 싶을 때 말이죠. 좋은 소식은 바로 가능합니다—외부 서비스도, 무거운 SDK도 필요 없으며, Aspose.Words for Java와 OpenAI 호환 엔드포인트만 있으면 됩니다.
@@ -220,8 +216,3 @@ public class LlmDemo {
 ## 결론
 
 Aspose.Words와 OpenAI‑호환 엔드포인트를 활용해 **맞춤형 AI 모델**을 만들고, **AI로 단락 편집**하여 텍스트를 더 공식적으로 바꾸는 방법을 살펴보았습니다. 엔드포인트 정의, 문서 로드, 모델 초기화, 첫 번째 단락 재작성, 내용 교체, 저장의 6단계를 따라 하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

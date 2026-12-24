@@ -55,10 +55,6 @@ title: Aspose.Words for Python을 사용하여 docx를 txt로 변환하는 방�
 url: /ko/python/document-conversion/how-to-convert-docx-to-txt-using-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python을 사용하여 docx를 txt로 변환하는 방법
 
 docx를 txt로 변환하는 **how to convert docx to txt**가 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. Word 파일을 로드하고, plain‑text 옵션을 구성하며, 포함된 수식을 LaTeX 마크업으로 내보내는 방법을 확인할 수 있습니다. 동일한 접근 방식으로 **convert word document to plain text**를 한 번의 호출로 수행할 수 있어 배치 작업이나 웹 서비스에 통합할 수 있습니다.
@@ -219,8 +215,3 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 - [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
 - [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 - [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

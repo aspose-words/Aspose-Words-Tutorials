@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék eltávolítása Word dokumentumból
 
 ## Bevezetés
@@ -110,14 +104,3 @@ Bár a Visual Studio használata erősen ajánlott a fejlesztés megkönnyítés
 ### Hol találok további információt az Aspose.Words-ről?
 
 Részletesebb dokumentációért látogassa meg a [Aspose.Words .NET API dokumentációhoz](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

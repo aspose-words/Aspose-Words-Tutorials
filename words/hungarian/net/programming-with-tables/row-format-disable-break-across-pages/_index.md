@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorformátum Oldalak közötti sortörés letiltása
 
 ## Bevezetés
@@ -93,14 +87,3 @@ Ellenőrizheti, hogy egy sor lehetővé teszi-e az oldalak közötti tördelést
 
 ### Van mód arra, hogy ezt a beállítást egy dokumentum összes táblázatára alkalmazzam?  
 Igen, végigmehetsz a dokumentum összes táblázatán, és mindegyikre alkalmazhatod ezt a beállítást.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام خيارات حفظ النصوص
 
 تشرح لك دروس Aspose.Words لـ .NET مختلف ميزات المكتبة واستخداماتها في سياق معالجة مستندات Word. يركز أحد الدروس على معالجة النصوص باستخدام خيارات حفظ TXT، موضحًا لك كيفية إنشاء ملفات نصية من مستندات Word مع الحفاظ على تنسيق المحتوى وبنيته. ستتعلم كيفية استخدام الخيارات المختلفة المتاحة لتخصيص تحويل المستندات إلى ملفات نصية، مثل تحديد فاصل الأعمدة وإدارة المسافات الفارغة.
@@ -41,13 +35,3 @@
 | [كيفية تصدير LaTeX من Word – دليل كامل لتصدير LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | تعلم كيفية تصدير مستندات Word إلى صيغة LaTeX باستخدام Aspose.Words لـ .NET مع مثال كامل بلغة C#. |
 | [حفظ ملف docx كـ txt – دليل كامل لتصدير معادلات Word إلى LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | تعلم كيفية حفظ مستندات docx كملفات txt وتصدير المعادلات إلى تنسيق LaTeX باستخدام Aspose.Words لـ .NET. |
 | [حفظ ملف docx كـ txt – تصدير الرياضيات إلى LaTeX باستخدام Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | تعلم كيفية حفظ مستندات docx كملفات txt وتصدير المعادلات الرياضية إلى صيغة LaTeX باستخدام Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

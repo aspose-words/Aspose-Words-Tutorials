@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Words بلغة جافا: دليل شامل لخيارات التكبير/التصغير والعرض المخصصة
 
 ## مقدمة
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## خاتمة
 في هذا الدليل، تعلمت كيفية استخدام Aspose.Words لجافا لتخصيص عوامل التكبير/التصغير، وتعيين أنواع مختلفة من التكبير/التصغير، وإدارة العناصر المرئية مثل أشكال الخلفية وحدود الصفحات. تتيح لك هذه الميزات تحسين عرض مستنداتك برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

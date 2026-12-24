@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec des listes de documents
-
 
 Êtes-vous prêt à vous lancer dans la manipulation de documents en Java avec Aspose.Words ? Dans ce guide complet, nous explorerons les subtilités de la manipulation de listes de documents avec Aspose.Words pour Java. Nous vous fournirons des instructions étape par étape et des exemples de code source pour vous aider à exploiter toute la puissance de cette API Java polyvalente. C'est parti !
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 Dans ce guide complet, nous avons exploré l'utilisation des listes de documents avec Aspose.Words pour Java. Vous avez appris à créer, modifier et extraire des informations de listes de documents, grâce à la puissance et à la flexibilité d'Aspose.Words pour Java. Commencez dès aujourd'hui à implémenter ces techniques dans vos projets Java et simplifiez vos tâches d'automatisation de documents.
 
-
 ## FAQ
 
 ### Comment ajouter des puces à une liste de documents ?
@@ -120,14 +112,3 @@ Pour convertir une liste de documents au format PDF, chargez simplement le docum
 
 ### Aspose.Words pour Java prend-il en charge le travail avec des tableaux dans les documents ?
 Oui, Aspose.Words pour Java fournit une prise en charge étendue pour travailler avec des tableaux, vous permettant de créer, modifier et extraire des données tabulaires sans effort.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

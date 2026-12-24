@@ -24,10 +24,6 @@ title: 'επιλογές αποθήκευσης PDF: Μετατροπή DOCX σ�
 url: /el/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Μετατροπή DOCX σε PDF και Εξαγωγή Σχημάτων ως Inline Tags
 
 Έχετε αναρωτηθεί ποτέ πώς οι **pdf save options** μπορούν να σας βοηθήσουν να **convert docx to pdf** διατηρώντας τα αιωρούμενα σχήματα τακτοποιημένα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν τα έγγραφα Word τους περιέχουν εικόνες, πλαίσια κειμένου ή αντικείμενα σχεδίασης που μετακινούνται μετά τη μετατροπή.  
@@ -186,8 +182,3 @@ A: Ναι. Χρησιμοποιήστε `pdfSaveOptions.setImageDpi(300)` (ή ο
 ---
 
 ![Διάγραμμα που απεικονίζει τις pdf save options σε δράση](image.png "Διάγραμμα pdf save options")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo PDF từ Pages – Hướng dẫn Trích xuất các trang cụ th�
 url: /vi/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Các Trang – Hướng Dẫn Trích Xuất Các Trang Cụ Thể
 
 Bạn đã bao giờ cần **create PDF from pages** nhưng không chắc các cuộc gọi API nào thực sự lấy phần đúng từ một tài liệu lớn? Bạn không phải là người duy nhất. Trong nhiều dự án—như các gói pháp lý, trình tạo báo cáo, hoặc bộ tách e‑book—chúng ta phải **extract specific pages** từ một tệp nguồn và chuyển chúng thành một PDF hoàn toàn mới.  
@@ -180,8 +176,3 @@ Tất cả các chủ đề này mở rộng tự nhiên bộ kỹ năng bạn v
 Chúng tôi đã trình bày cách **create PDF from pages** bằng cách tải tài liệu nguồn, cấu hình `PageExtractOptions`, trích xuất phần mong muốn, và lưu nó dưới dạng PDF mới. Mẫu này cũng hoạt động cho **extract specific pages**, **extract multiple pages**, và bất kỳ kịch bản **extract range of pages** nào bạn gặp phải. Lấy mã, điều chỉnh các tùy chọn cho nhu cầu của bạn, và bạn sẽ có một công cụ tách trang đáng tin cậy trong vài phút.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu bạn gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

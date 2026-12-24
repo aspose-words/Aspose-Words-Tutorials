@@ -22,10 +22,6 @@ title: Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων 
 url: /el/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων Word σε LaTeX με Aspose.Words
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως txt** αλλά αντιμετωπίζετε πρόβλημα όταν το έγγραφό σας περιέχει Office Math; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές υποθέτουν ότι μια εξαγωγή plain‑text θα αφαιρέσει όλα, όμως οι εξισώσεις εξαφανίζονται, αφήνοντάς σας με ένα ακατανόητο χάος.  
@@ -168,8 +164,3 @@ saveOptions.DisplayMathDelimiter = @"\[\[";
 Αν θέλετε να **μετατρέψετε docx σε txt** για επεξεργασία downstream, ή απλώς χρειάζεστε **πώς να εξάγετε εξισώσεις** για ένα επιστημονικό άρθρο, αυτή η μέθοδος είναι αξιόπιστη και εύκολη στην επέκταση. Στη συνέχεια, μπορείτε να εξερευνήσετε **πώς να εξάγετε μαθηματικά** σε άλλες γλώσσες σήμανσης (MathML, ASCIIMath) ή να συνδυάσετε το TXT αποτέλεσμα με έναν στατικό γεννήτρια ιστοσελίδων για τεκμηριωτικές ιστοσελίδες.
 
 Καλό προγραμματισμό, και εύχομαι οι μετατροπές σας να είναι χωρίς σφάλματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

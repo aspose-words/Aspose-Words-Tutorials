@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj pojedynczą serię wykresów na wykresie
 
 ## Wstęp
@@ -130,14 +124,3 @@ Oczywiście! Aspose.Words obsługuje różne typy wykresów, takie jak wykresy s
 
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Sprawdź [dokumentacja](https://reference.aspose.com/words/net/) aby uzyskać bardziej szczegółowe wskazówki i przykłady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

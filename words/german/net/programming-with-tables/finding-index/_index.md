@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchindex
 
 ## Einführung
@@ -105,14 +99,3 @@ Aspose.Words kann eine große Anzahl von Tabellen verarbeiten, die Leistung kann
 
 ### Kann ich die Eigenschaften einer bestimmten Zelle über ihren Index ändern?
 Ja, sobald Sie den Zellenindex haben, können Sie dessen Eigenschaften wie Text, Formatierung und mehr problemlos ändern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

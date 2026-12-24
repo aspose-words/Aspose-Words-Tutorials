@@ -54,10 +54,6 @@ title: Jak pracować z własnymi kształtami w Wordzie w C#
 url: /pl/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pracować z niestandardowymi kształtami w Wordzie w C#
 
 Jeśli potrzebujesz pracować z niestandardowymi kształtami w pliku .docx, ten przewodnik pokaże Ci kompletny proces. Dowiesz się, jak wstawić prostokąt, grupować wiele kształtów oraz ukrywać kształt w Wordzie przy użyciu Aspose.Words for .NET.
@@ -274,8 +270,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wstawić kształt i grupować wiele kształtów przy użyciu Aspose.Words DocumentBuilder w C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Tworzenie prostokątnego kształtu i grupowanie wielu kształtów w C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Jak grupować kształty w Wordzie przy użyciu C# i Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Преобразовать docx в markdown и другие формат�
 url: /ru/python/document-conversion/convert-docx-to-markdown-and-other-formats-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование docx в markdown и другие форматы в Python
 
 Если вам нужно **конвертировать docx в markdown** быстро, это руководство покажет готовое к запуску решение. С помощью Aspose.Words for Python вы также можете **конвертировать docx в pdf** и **конвертировать docx в обычный текст** без выхода из вашей кодовой базы.
@@ -195,7 +191,6 @@ python convert_docx.py
 
 ---
 
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -203,8 +198,3 @@ python convert_docx.py
 - [Как конвертировать docx в markdown с помощью Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Как конвертировать DOCX в PDF в Python с использованием Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [Как конвертировать markdown в docx с помощью Aspose.Words в Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

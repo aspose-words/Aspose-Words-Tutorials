@@ -25,10 +25,6 @@ title: Lưu Word dưới dạng Markdown – Hướng dẫn C# toàn diện
 url: /vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **lưu Word dưới dạng markdown** nhưng không chắc thư viện nào có thể chuyển đổi mà không mất công thức toán học? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo tài liệu, pipeline static‑site, hoặc blog học thuật—các nhà phát triển nhìn vào một tệp `.docx` và ước mong nó có thể biến thành markdown sạch sẽ một cách tự động.  
@@ -185,8 +181,3 @@ Bạn vừa học cách **lưu Word dưới dạng markdown** bằng Aspose.Word
 Tiếp theo bạn muốn làm gì? Hãy thử thay `MarkdownSaveOptions` bằng `HtmlSaveOptions` nếu cần đầu ra HTML, hoặc khám phá flag `ExportImagesAsBase64` để nhúng hình ảnh trực tiếp vào markdown. Cả hai cách đều hữu ích khi bạn muốn một payload markdown duy nhất.
 
 Nếu gặp bất kỳ vấn đề nào—có thể là bảng layout lạ hoặc tính năng Word không được hỗ trợ—hãy để lại bình luận bên dưới. Chúc bạn chuyển đổi vui vẻ, và tận hưởng sự đơn giản của **convert word to markdown** với Aspose.Words!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

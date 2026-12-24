@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปร่างเป็นคณิตศาสตร์ในออฟฟิศ
 
 ## การแนะนำ
@@ -95,15 +89,3 @@ Aspose.Words สำหรับ .NET ได้รับการออกแบ�
 
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Words หรือไม่  
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: إدراج شكل مستطيل في C# باستخدام Aspose.Words – 
 url: /ar/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج شكل مستطيل في C# باستخدام Aspose.Words – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إدراج شكل مستطيل** في مستند Word من خلال C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعرف على كيفية تعيين لون التعبئة، إخفاء الشكل بحيث لا يظهر في التخطيط النهائي، وحفظ الملف—كل ذلك ببضع أسطر من الشيفرة فقط.
@@ -276,8 +272,3 @@ class InsertRectangleShapeDemo
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

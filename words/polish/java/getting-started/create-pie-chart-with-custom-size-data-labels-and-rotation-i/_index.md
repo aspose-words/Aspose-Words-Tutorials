@@ -69,10 +69,6 @@ title: Utwórz wykres kołowy o niestandardowym rozmiarze, etykietach danych i o
 url: /pl/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres kołowy o niestandardowym rozmiarze, etykietach danych i obrocie w Javie
 
 Jeśli potrzebujesz **create pie chart** w Javie, ten przewodnik przeprowadzi Cię przez cały proces. Dowiesz się, jak **set chart size**, włączyć **show percentages pie chart**, dodać **data labels pie chart** oraz **rotate pie chart slice**, tak aby pierwszy segment zaczynał się pod kątem 45 stopni.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [jak wstawić wykres kołowy w Word – dodać etykietę procentową](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Jak rozdzielić segment wykresu kołowego w Javie – samouczek wykresu Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Wstaw wykres kołowy w Javie – rozdziel, obróć i podświetl segmenty](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

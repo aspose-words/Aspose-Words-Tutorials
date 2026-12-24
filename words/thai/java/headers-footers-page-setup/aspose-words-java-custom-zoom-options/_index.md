@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Words Java อย่างเชี่ยวชาญ: คู่มือครอบคลุมสำหรับตัวเลือกการซูมและมุมมองแบบกำหนดเอง
 
 ## การแนะนำ
@@ -243,13 +236,3 @@ public class FeatureDisplayPageBoundaries {
 
 ## บทสรุป
 ในคู่มือนี้ คุณจะได้เรียนรู้วิธีใช้ Aspose.Words สำหรับ Java เพื่อปรับแต่งปัจจัยการซูม ตั้งค่าประเภทการซูมต่างๆ และจัดการองค์ประกอบภาพ เช่น รูปร่างพื้นหลังและขอบเขตหน้า คุณลักษณะเหล่านี้ช่วยให้คุณปรับปรุงการนำเสนอเอกสารของคุณโดยใช้โปรแกรมได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

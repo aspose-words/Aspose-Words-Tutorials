@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طاولة
 
 ## مقدمة
@@ -100,13 +94,3 @@ builder.Writeln("d");
 
 ### كيف يمكنني إزالة الحدود من الجدول؟
 يمكنك إزالة الحدود عن طريق ضبط نمط الحدود إلى `LineStyle.None` لكل نوع حدود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

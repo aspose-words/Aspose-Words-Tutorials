@@ -64,10 +64,6 @@ title: Criar Forma de Caixa de Texto em Java – Guia Completo para Adicionar So
 url: /pt/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Forma de Caixa de Texto em Java – Guia Completo para Adicionar Sombras
 
 Já se perguntou como **criar forma de caixa de texto** em Java e dar a ela uma sombra elegante? Você não está sozinho. Seja gerando relatórios, criando folhetos de marketing ou apenas brincando com a formatação de documentos, uma caixa de texto sombreada pode deixar sua saída muito mais profissional.
@@ -278,12 +274,6 @@ Cada um desses complementa a base que estabelecemos, permitindo que você produz
 
 Acabamos de percorrer um exemplo completo, de ponta a ponta, que mostra como
 
-
 ## O que Você Deve Aprender a Seguir?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

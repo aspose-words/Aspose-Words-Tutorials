@@ -26,10 +26,6 @@ title: C# ile DOCX Dosyalarındaki Dilbilgisi Hatalarını Nasıl Düzeltirsiniz
 url: /tr/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Dosyalarında Dilbilgisini C# ile Nasıl Düzeltirsiniz – Tam Adım‑Adım Kılavuz
 
 Word belgesini kendiniz açmadan **dilbilgisini nasıl düzelteceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici raporlar, sözleşmeler veya toplu oluşturulan mektuplar için düzeltme otomasyonuna ihtiyaç duyuyor ve bunu manuel yapmak otomasyonun amacını boşa çıkarıyor.  
@@ -245,8 +241,3 @@ Programı çalıştırın (`dotnet run`) ve konsolda herhangi bir sorunu listele
 Artık C# kullanarak bir DOCX dosyasında **dilbilgisini nasıl düzelteceğinize** dair sağlam, uçtan uca bir örneğiniz var. Belgeyi yükleyerek, **grammar checker**'ı çalıştırarak, **dilbilgisi sorunlarını inceleyerek**, **c# grammar correction** uygulayarak ve sonunda sonucu kaydederek, herhangi bir .NET uygulaması için düzeltme otomasyonu yapabilirsiniz.  
 
 Deneyin, AI modelini ayarlayın veya kodu daha büyük bir belge‑oluşturma servisine entegre edin—otomatik editörünüz hazır. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın; iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Wie man ein leeres Word‑Dokument erstellt und Formen in Java gruppiert
 url: /de/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word-Dokument erstellt und Formen in Java gruppiert
 
 Wenn Sie ein **leeres Word-Dokument erstellen** und anschließend mehrere Zeichenobjekte organisieren müssen, zeigt Ihnen dieses Handbuch genau, wie es geht. Mit Aspose.Words for Java können Sie eine Gruppenform einfügen, eine Rechteckform hinzufügen, eine Linie zeichnen und die Größe sowie Position jeder Form steuern – alles in einem einzigen, ausführbaren Programm.
@@ -200,8 +196,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Ha
 - [Rechteckform in Word mit Java erstellen – Vollständige Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

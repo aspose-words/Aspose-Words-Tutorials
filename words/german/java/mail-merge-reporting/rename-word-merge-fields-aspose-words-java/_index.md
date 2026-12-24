@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So benennen Sie Word-Seriendruckfelder mit Aspose.Words für Java um: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -221,13 +214,3 @@ Das Umbenennen von Seriendruckfeldern in Word-Dokumenten mit Aspose.Words für J
 - **Unterstützung**: [Hilfe erhalten](https://forum.aspose.com/c/words/10)
 
 Mit diesem Tutorial sind Sie bestens gerüstet, Seriendruckfelder in Word-Dokumenten mit Aspose.Words für Java umzubenennen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

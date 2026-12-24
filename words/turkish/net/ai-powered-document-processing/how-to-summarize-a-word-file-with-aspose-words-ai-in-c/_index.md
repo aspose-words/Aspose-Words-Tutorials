@@ -71,10 +71,6 @@ title: C#'ta Aspose.Words.AI kullanarak bir Word dosyasını özetleme
 url: /tr/net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words.AI ile C#’ta bir Word dosyasını nasıl özetlersiniz?
 
 Word dosyasını **hızlı ve güvenilir bir şekilde özetlemeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.Words.AI’yı OpenAI özetleme motoru ile birlikte kullanarak, **büyük belge AI** iş yüklerini herhangi bir özel NLP kodu yazmadan özetleyebilirsiniz.
@@ -317,17 +313,10 @@ Daha fazlasını keşfetmeye hazır mısınız? Şunları deneyin:
 
 Kodlamanın tadını çıkarın ve AI‑destekli belge özetlemenin gücünün keyfini sürün!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
 - [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

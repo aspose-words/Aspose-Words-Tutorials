@@ -47,10 +47,6 @@ title: Tạo hình chữ nhật trong tài liệu Word bằng Java – Hướng 
 url: /vi/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật trong tài liệu Word Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **create rectangle shape** trong một tài liệu Word Java nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi tạo báo cáo hoặc hoá đơn một cách tự động. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **create rectangle shape**, áp dụng một bóng đổ mịn, và tinh chỉnh khoảng cách bóng sao cho kết quả trông chuyên nghiệp.
@@ -252,8 +248,3 @@ Chúc lập trình vui vẻ!
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Tạo PDF từ Word với tạo mã vạch – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man döljer bildord i ett Word-dokument med Java
 url: /sv/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så döljer du bildord i ett Word-dokument med Java
 
 Om du behöver **dölja bildord** i ett Word-dokument, visar den här guiden exakt hur du gör det med Java. Du kommer också att lära dig **hur du döljer bild** programatiskt, se **kod för att dölja bild**, och förstå hur du **tar bort bildord** eller **gör form osynlig** när det behövs.
@@ -189,8 +185,3 @@ Lycka till med kodningen!
 - [Skapa nytt Word-dokument med en dold bild – steg‑för‑steg guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Skapa Word-dokument Java – Infoga och dölja bilder med Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Hur man döljer form i ett Word-dokument med Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Create rectangle shape and group multiple shapes in C#
 url: /net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create rectangle shape and group multiple shapes in C#
 
 If you need to **create rectangle shape** in a Word document, this tutorial shows a complete solution. You will see how to **add multiple shapes**, **add shapes to a group**, and **insert group shape** using the Aspose.Words API for .NET.
@@ -223,15 +219,8 @@ You now know how to **create rectangle shape**, **add multiple shapes**, **add s
 
 Next, explore related topics such as **positioning shapes relative to text**, **applying text wrapping**, and **exporting grouped shapes to PDF**. These extensions let you build sophisticated, programmatic document layouts with Aspose.Words.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

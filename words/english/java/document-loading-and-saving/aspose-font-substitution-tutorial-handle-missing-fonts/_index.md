@@ -20,10 +20,6 @@ title: Aspose.Words Font Substitution Tutorial – Handle Missing Fonts in DOCX
 url: /java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution Tutorial – Handle Missing Fonts
 
 Ever needed an **aspose font substitution tutorial** because a DOCX you load suddenly looks wrong? You’re not alone—missing fonts are a sneaky source of bugs that can turn a perfectly formatted report into a garbled mess. The good news is that Aspose.Words gives you a clean way to **handle missing fonts** before they break your layout.
@@ -161,10 +157,3 @@ From here you might explore:
 - Extending the callback to collect statistics across a batch of documents.
 
 Give it a spin, tweak the fallback fonts, and let your documents stay beautiful even when the original typefaces disappear. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

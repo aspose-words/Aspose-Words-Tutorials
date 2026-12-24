@@ -32,10 +32,6 @@ title: Wordで円グラフを挿入する方法 – データラベルにパー�
 url: /ja/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word に円グラフを挿入する方法 – データラベルのパーセンテージを追加
 
 Ever wondered **how to insert pie chart** into a Word document without wrestling with the UI? You’re not alone. In many reporting scenarios you need to *add pie chart to Word* and, more importantly, **show percent on pie chart** so readers instantly grasp the data distribution.
@@ -218,8 +214,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Word に列グラフを挿入する（Aspose.Words for .NET）](/words/english/net/working-with-charts/insert-column-chart/)
 - [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Word にバブルチャートを挿入する（Aspose.Words for .NET）](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

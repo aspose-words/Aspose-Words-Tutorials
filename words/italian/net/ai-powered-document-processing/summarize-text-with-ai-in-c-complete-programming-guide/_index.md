@@ -36,10 +36,6 @@ title: Riassumi il testo con l'IA in C# – Guida completa alla programmazione
 url: /it/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riassumere il testo con l'IA in C# – Guida completa alla programmazione
 
 Ti sei mai chiesto come **riassumere il testo con l'IA** senza uscire dal tuo IDE? Forse hai una pila di report in *.docx* e ti serve un breve riepilogo esecutivo. La buona notizia è che puoi farlo tutto in C#—caricare il documento Word, chiamare un riassuntore IA e stampare una panoramica di cinque frasi.
@@ -294,14 +290,8 @@ Se cambi `options.Model` in `SummarizationModel.Google`, otterrai un paragrafo c
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Documento Word - Trova e sostituisci testo](/words/english/net/find-and-replace-text/)
 - [Intervalli - Ottieni testo in documento Word](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copia testo contrassegnato in documento Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

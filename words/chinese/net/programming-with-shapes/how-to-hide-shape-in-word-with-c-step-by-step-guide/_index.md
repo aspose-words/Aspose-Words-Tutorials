@@ -45,10 +45,6 @@ title: 使用 C# 在 Word 中隐藏形状 – 步骤指南
 url: /zh/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中隐藏形状 – 完整 C# 教程
 
 是否曾想过 **如何在 Word 文件中隐藏形状** 而不手动删除它？你并不是唯一有此需求的人。在许多自动化报表场景中，你可能需要保留占位图形以维持布局，但又不希望它出现在最终交付给客户的 PDF 或 DOCX 中。
@@ -220,8 +216,3 @@ shape.Hidden = userWantsShape ? false : true;
 
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words 在 Word 中创建矩形形状 – 步骤指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

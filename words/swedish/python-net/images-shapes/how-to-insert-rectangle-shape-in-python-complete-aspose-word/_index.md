@@ -45,10 +45,6 @@ title: Hur man infogar en rektangel i Python – Komplett Aspose.Words-guide
 url: /sv/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar en rektangel i Python – Komplett Aspose.Words‑guide
 
 Har du någonsin undrat **hur man infogar en rektangel** i ett Word‑dokument med Python? Du är inte ensam—många utvecklare stöter på detta när de automatiserar rapporter eller skapar mallar. Den goda nyheten är att Aspose.Words gör det enkelt, och i den här handledningen går vi igenom hela processen, från att rita rektangeln till att ge den en snygg yttre skugga.
@@ -204,15 +200,8 @@ Om du tyckte att den här handledningen var hjälpsam, ge den en tumme upp, dela
 
 ![Diagram som visar hur man infogar en rektangel med en yttre skugga i ett Word‑dokument](/images/rectangle-shadow.png)
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

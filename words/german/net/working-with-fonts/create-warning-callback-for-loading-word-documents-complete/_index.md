@@ -24,10 +24,6 @@ title: Warn-Callback für das Laden von Word-Dokumenten erstellen – Komplettan
 url: /de/net/working-with-fonts/create-warning-callback-for-loading-word-documents-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungs‑Callback erstellen – Word‑Dokument laden & fehlende Schriftarten erkennen
 
 Haben Sie jemals einen **Warnungs‑Callback erstellen** müssen, wenn Sie ein Word‑Dokument laden, und sich gefragt, warum manche Schriftarten einfach verschwinden? Sie sind nicht allein. In vielen Unternehmens‑Apps führen fehlende Schriftarten zu Layout‑Desastern, und ohne einen geeigneten Callback bemerken Sie das Problem vielleicht nie.  
@@ -263,8 +259,3 @@ Haben Sie Fragen zu einem speziellen Sonderfall – etwa dem Umgang mit OpenType
 ---
 
 ![Warnungs‑Callback erstellen Diagramm](https://example.com/images/create-warning-callback.png "Warnungs‑Callback erstellen Diagramm")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: วิธีส่งออกไฟล์ Word เป็น PDF แล�
 url: /th/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้
 
 หากคุณต้องการส่งออก Word เป็น PDF พร้อมคงความสามารถในการเข้าถึง ไกด์นี้จะแสดงวิธีทำด้วย Aspose.Words คุณจะได้เรียนรู้การโหลดเอกสาร Word, แปลง docx เป็น PDF, และสร้าง PDF/UA ที่เข้าถึงได้เพียงไม่กี่บรรทัดของโค้ด
@@ -233,8 +229,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในไกด์นี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

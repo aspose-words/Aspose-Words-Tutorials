@@ -23,10 +23,6 @@ title: Word에서 접근 가능한 PDF 만들기 – 단계별 가이드
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 접근 가능한 PDF 만들기 – 단계별 가이드
 
 Ever needed to **create accessible PDF** files straight from a Word document but weren’t sure where to start? You’re not alone—many developers hit the same wall when accessibility regulations show up on a project’s checklist. The good news? With a few lines of C# and Aspose.Words you can convert *.docx* to a PDF that meets PDF/UA‑1 standards, and you’ll also learn **how to make PDF accessible** for screen‑reader users.
@@ -231,8 +227,3 @@ A: `Compliance = PdfCompliance.PdfUAX2`로 변경하고 동일한 Acrobat 전체
 다음 도전에 준비가 되셨나요? 보관용으로 PDF/A‑2b 준수를 추가하거나, 태그를 유지한 채 PDF에 비밀번호를 설정해 보세요. 동일한 패턴을 적용하면 되며, 적절한 `PdfSaveOptions` 속성만 교체하면 됩니다.
 
 이 가이드가 도움이 되었다면 별점을 주시고, 팀원과 공유하거나 직접 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 웹을 더 접근 가능하게 만드는 일을 계속해 나가세요—PDF 하나씩.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

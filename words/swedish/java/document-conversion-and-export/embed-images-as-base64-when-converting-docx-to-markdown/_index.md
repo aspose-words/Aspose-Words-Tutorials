@@ -55,10 +55,6 @@ title: Bädda in bilder som Base64 vid konvertering av DOCX till Markdown
 url: /sv/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in bilder som Base64 när du konverterar DOCX till Markdown
 
 Har du någonsin funderat på hur man **bäddar in bilder som base64** medan du **konverterar docx till markdown**? Du är inte ensam—utvecklare frågar ständigt hur man behåller bilder inline utan att hantera separata filer. Den goda nyheten är att Aspose.Words for Java gör det enkelt: du kan konvertera ett Word-dokument till Markdown och automatiskt bädda in varje bild som en Base64-sträng.
@@ -205,8 +201,3 @@ Lycka till med kodandet, och njut av dina rena, självständiga Markdown‑filer
 - [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Spara bilder från Word – Aspose.Words för Java‑guide](/words/english/java/document-loading-and-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

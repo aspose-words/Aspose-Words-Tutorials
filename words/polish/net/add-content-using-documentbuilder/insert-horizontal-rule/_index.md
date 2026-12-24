@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw linię poziomą do dokumentu Word
 
 ## Wstęp
@@ -134,14 +128,3 @@ Ten [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) to świ
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?
 
 Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

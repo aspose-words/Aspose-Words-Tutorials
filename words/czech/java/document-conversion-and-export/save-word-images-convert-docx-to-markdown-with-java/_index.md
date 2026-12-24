@@ -25,10 +25,6 @@ title: Uložte obrázky z Wordu – převod DOCX do Markdownu pomocí Javy
 url: /cs/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit obrázky z Wordu – Převést DOCX na Markdown pomocí Javy
 
 Potřebujete **uložit obrázky z Wordu** při převodu souboru DOCX na Markdown? Nejste jediní, kdo na tento problém narazí. Mnoho vývojářů se ptá: *„Jak extrahovat obrázky z Wordu a zároveň získat čistý markdown soubor?“* V tomto průvodci vás provedeme celým procesem – načtením DOCX, nastavením Aspose.Words tak, aby každá obrázek skončil ve složce `assets/`, a nakonec zápisem markdown dokumentu, který na tyto obrázky odkazuje. Na konci budete schopni **převést docx na markdown**, **exportovat obrázky z docx** a **vytvořit markdown z docx** pomocí několika řádků Javy.
@@ -230,8 +226,3 @@ public class MarkdownResourceDemo {
 ## Závěr
 
 Nyní víte, **jak uložit obrázky z Wordu** při **převodu docx na markdown** pomocí Aspose.Words for Java. Klíčové kroky jsou načtení dokumentu, nastavení `Markdown` callbacku a uložení výsledku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 将 docx 转换为 txt – 导出 Word 方程为 LaTeX
 url: /zh/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 txt – 将 Word 方程导出为 LaTeX
 
 是否曾经需要 **convert docx to txt**，但担心那些精美的方程会变成一团乱码？你并非唯一遇到这种情况的人。许多开发者在使用 Word 内置的“另存为 纯文本”时会发现 Office Math 被剥离，只剩下占位符。
@@ -212,8 +208,3 @@ A: 完全可以。将核心逻辑放入 `foreach (var file in Directory.GetFiles
 既然你已经可以 **export equations from Word**，可以考虑下一步：将生成的 `.txt` 输入静态站点生成器、通过 Pandoc 转换为 PDF，或导入 Jupyter notebook 进行科学报告。可能性无限，而这里的代码则是坚实的基础。
 
 对 **convert word equations latex** 还有其他疑问，或需要处理其他文件格式的帮助？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

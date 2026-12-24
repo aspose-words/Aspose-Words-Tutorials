@@ -35,10 +35,6 @@ title: Hur man använder översättaren för att automatisera dokumentöversätt
 url: /sv/net/ai-powered-document-processing/how-to-use-translator-to-automate-document-translation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du använder översättaren för att automatisera dokumentöversättning i C#
 
 Om du behöver **how to use translator** för en snabb, pålitlig språköversättning, visar den här guiden exakt det. Du kommer att se hur du översätter en DOCX-fil till spanska med Googles generativa modell, och förvandlar ett manuellt kopiera‑klistra‑arbetsflöde till en helt automatiserad dokumentöversättningspipeline.
@@ -195,8 +191,3 @@ Känn dig fri att experimentera med andra språk, lägga till felhantering eller
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Word-dokument – Hur man tar bort innehåll](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

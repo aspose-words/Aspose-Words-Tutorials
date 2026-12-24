@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zmienne
 
 ## Wstęp
@@ -101,7 +95,6 @@ Teraz wyodrębnijmy zmienne z naszego dokumentu.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Pomyśl o tym kroku jako o przewracaniu stron książki i notowaniu wszystkich ważnych notatek. Przechodzimy przez dokument, wyodrębniamy pary klucz-wartość i przechowujemy je w ciągu, aby wyświetlić je później.
 
 ## Wniosek
@@ -124,15 +117,3 @@ Tak, możesz zintegrować Aspose.Words z aplikacjami internetowymi, aplikacjami 
 
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Sprawdź [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) aby uzyskać więcej przykładów i szczegółowych przewodników.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

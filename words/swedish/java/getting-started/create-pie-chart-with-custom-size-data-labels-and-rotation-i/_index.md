@@ -67,10 +67,6 @@ title: Skapa cirkeldiagram med anpassad storlek, datamärkning och rotation i Ja
 url: /sv/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa pie chart med anpassad storlek, dataetiketter och rotation i Java
 
 Om du behöver **create pie chart** i Java, guidar den här guiden dig genom hela processen. Du kommer att lära dig hur du **set chart size**, aktiverar **show percentages pie chart**, lägger till **data labels pie chart**, och **rotate pie chart slice** så att den första delen startar vid en 45‑gradig vinkel.
@@ -246,8 +242,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [hur man infogar pie chart i Word – lägg till dataetikett procent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Hur man exploderar pie slice i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Infoga Pie Chart i Java – Explodera, Rotera & Markera Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

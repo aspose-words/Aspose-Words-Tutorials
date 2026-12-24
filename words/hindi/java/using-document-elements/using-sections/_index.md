@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में अनुभागों का उपयोग करना
 
-
 यदि आप Aspose.Words का उपयोग करके अपने जावा अनुप्रयोगों में अनुभागों को हेरफेर और प्रबंधित करना चाहते हैं, तो आप सही जगह पर आए हैं। इस व्यापक गाइड में, हम आपको दिए गए स्रोत कोड का उपयोग करके चरण दर चरण प्रक्रिया के माध्यम से चलेंगे।
-
 
 ## परिचय
 
@@ -127,15 +119,3 @@ public void cloneSection() throws Exception {
 आप Java के लिए Aspose.Words का लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 
 आज ही Aspose.Words for Java के साथ शुरुआत करें और अपने दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाएं!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

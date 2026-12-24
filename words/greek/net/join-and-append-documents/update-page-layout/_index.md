@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση διάταξης σελίδας
 
 ## Εισαγωγή
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 Η ενημέρωση των διατάξεων σελίδας σε έγγραφα του Word με το Aspose.Words για .NET είναι ένας ισχυρός τρόπος για να διασφαλίσετε ότι τα έγγραφά σας θα φαίνονται ακριβώς όπως τα θέλετε. Ακολουθώντας αυτά τα βήματα, μπορείτε να φορτώσετε το έγγραφό σας, να εφαρμόσετε τροποποιήσεις, να ενημερώσετε τη διάταξη και να αποθηκεύσετε τις αλλαγές σας απρόσκοπτα. Είτε προσαρμόζετε γραμματοσειρές, είτε αλλάζετε προσανατολισμούς είτε τροποποιείτε τα περιθώρια, αυτή η διαδικασία βοηθά στη διατήρηση της οπτικής ακεραιότητας των εγγράφων σας.
 
-
 ## Συχνές ερωτήσεις
 
 ### Σε τι χρησιμοποιείται το Aspose.Words για .NET;  
@@ -132,14 +125,3 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Words για .NET;  
 Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

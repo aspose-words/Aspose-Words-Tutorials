@@ -38,10 +38,6 @@ title: Word-dokumentum mentése Java-ban a gyűrűdiagram szerkesztése után
 url: /hu/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum mentése a fánkdiagram szerkesztése után Java-ban
 
 Ha **Word dokumentumot** kell mentened, amely testreszabott fánkdiagramot tartalmaz, ez az útmutató pontosan megmutatja, hogyan. Néhány Java sorral megváltoztathatod a fánk lyukát, elforgathatod a fánkdiagramot, majd visszaírhatod az eredményt a lemezre.
@@ -185,8 +181,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hogyan mentsünk dokumentumot PDF-ként az Aspose.Words for Java-val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Word mentése jelszóval az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

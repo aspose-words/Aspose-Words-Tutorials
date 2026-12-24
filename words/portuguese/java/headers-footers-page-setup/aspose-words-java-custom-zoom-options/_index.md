@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Words Java: um guia completo para opções personalizadas de zoom e visualização
 
 ## Introdução
@@ -243,13 +236,3 @@ Salve seu documento de várias páginas com limites de página visíveis.
 
 ## Conclusão
 Neste guia, você aprendeu a usar o Aspose.Words para Java para personalizar fatores de zoom, definir diferentes tipos de zoom e gerenciar elementos visuais, como formas de fundo e limites de página. Esses recursos permitem aprimorar a apresentação dos seus documentos programaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

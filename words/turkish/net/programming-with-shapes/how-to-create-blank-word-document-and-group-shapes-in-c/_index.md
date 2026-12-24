@@ -35,10 +35,6 @@ title: C#'ta boş Word belgesi oluşturma ve şekilleri gruplama
 url: /tr/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile boş Word belgesi oluşturma ve şekilleri gruplama
 
 Programatik olarak **create blank Word document** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **add rectangle shape**, **insert image shape** ve **group multiple shapes** nasıl yapılacağını göreceksiniz, böylece daha sonra **add image to Word** yaptığınızda tek bir nesne gibi davranırlar.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words Kullanarak Word Belgesine Satır İçi Görüntü Ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में चेतावनी कॉलबैक सेट करे
 url: /hi/net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में warning callback सेट करें – फ़ॉन्ट हैंडलिंग पर पूर्ण गाइड
 
 क्या आपको कभी **warning callback सेट** करने की ज़रूरत पड़ी है जब आप एक Word दस्तावेज़ लोड कर रहे हों और साथ‑साथ *डिफ़ॉल्ट फ़ॉन्ट* को कॉन्फ़िगर करना चाहते हों? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे ऑटोमेटेड रिपोर्ट जेनरेटर या डॉक्यूमेंट कन्वर्ज़न पाइपलाइन—में गायब फ़ॉन्ट्स लेआउट को चुपचाप बिगाड़ सकते हैं, और इन समस्याओं को पकड़ने का एकमात्र तरीका है **फ़ॉन्ट परिवर्तन** को एक warning callback के ज़रिए **monitor** करना।
@@ -239,8 +235,3 @@ PDF saved to C:\MyProject\output.pdf
 - **पैरेलल डॉक्यूमेंट प्रोसेसिंग** जहाँ प्रत्येक थ्रेड अपना `LoadOptions` प्राप्त करता है ताकि क्रॉस‑टॉक न हो।
 
 कोड को अपने आर्किटेक्चर के अनुसार एडेप्ट करें, प्रयोग करें, और कमेंट्स में अपने अनुभव साझा करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

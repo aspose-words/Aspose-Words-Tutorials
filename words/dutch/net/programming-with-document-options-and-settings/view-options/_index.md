@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekijk opties
 
 ## Invoering
@@ -107,14 +101,3 @@ Om consistentie te garanderen, slaat u uw document op met de gewenste weergaveop
 ### Waar kan ik meer gedetailleerde documentatie over Aspose.Words voor .NET vinden?
 
 Meer gedetailleerde documentatie en voorbeelden vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

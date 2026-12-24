@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قائمة نقطية
 
 ## مقدمة
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // العودة إلى مستوى القائم
 
 ### كيف يمكنني إنشاء قائمة نقطية متعددة الأعمدة؟
    يمكنك استخدام تنسيق الجدول لإنشاء قوائم متعددة الأعمدة، حيث تحتوي كل خلية على قائمة نقطية منفصلة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

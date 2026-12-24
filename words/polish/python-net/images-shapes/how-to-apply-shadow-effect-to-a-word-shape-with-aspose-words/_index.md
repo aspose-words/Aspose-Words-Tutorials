@@ -38,10 +38,6 @@ title: Jak zastosować efekt cienia do kształtu w Wordzie przy użyciu Aspose.W
 url: /pl/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować efekt cienia do kształtu Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **zastosować efekt cienia** do kształtu w dokumencie Word, ten tutorial pokazuje dokładnie, jak to zrobić. Korzystając z Aspose.Words for Python możesz **dodać cień do kształtu**, kontrolować **ustawienie koloru cienia** i **zapisać edytowany dokument** bez ręcznego otwierania Worda.
@@ -191,8 +187,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Dodaj cień do kształtu w Word – Kompletny przewodnik Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Utwórz prostokątny kształt w Word przy użyciu Aspose.Words – Przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

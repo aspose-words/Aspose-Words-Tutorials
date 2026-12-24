@@ -22,10 +22,6 @@ title: Vytvořte přístupný PDF z Wordu – krok za krokem
 url: /cs/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte přístupný PDF z Wordu – krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit přístupný PDF** z dokumentu Word, ale nebyli jste si jisti, jaká nastavení upravit? Nejste v tom sami. V mnoha firemních prostředích není přístupnost jen pěkný doplněk – je nutností, zejména když musíte splňovat standardy PDF/UA‑2.  
@@ -201,8 +197,3 @@ Pokud chcete **save word as pdf** v jiných scénářích – například genero
 Jste připraveni na další výzvu? Zkuste **export docx to pdf** a zároveň přidat vodoznaky, nebo experimentujte s **convert word to pdf** ve webovém API, které vrací PDF jako pole bajtů. Možnosti jsou neomezené a nyní máte pevný základ pro tvorbu přístupných dokumentových pracovních postupů.
 
 *Šťastné programování a ať jsou vaše PDF vždy čitelné!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

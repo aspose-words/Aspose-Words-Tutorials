@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z pól w Aspose.Words dla Java
 
- 
 ## Wprowadzenie do korzystania z pól w Aspose.Words dla języka Java
 
 W tym przewodniku krok po kroku pokażemy, jak używać pól w Aspose.Words for Java. Pola to potężne symbole zastępcze, które mogą dynamicznie wstawiać dane do dokumentów. Omówimy różne scenariusze, w tym podstawowe scalanie pól, pola warunkowe, pracę z obrazami i naprzemienne formatowanie wierszy. Dostarczymy fragmenty kodu Java i wyjaśnienia dla każdego scenariusza.
@@ -128,14 +121,3 @@ Jeśli potrzebujesz pomocy, masz pytania lub napotkasz problemy podczas korzysta
 ### Czy Aspose.Words for Java jest kompatybilny z różnymi środowiskami IDE Java?
 
 Tak, Aspose.Words for Java jest kompatybilny z różnymi zintegrowanymi środowiskami programistycznymi Java (IDE), takimi jak Eclipse, IntelliJ IDEA i NetBeans. Możesz zintegrować go ze swoim preferowanym IDE, aby usprawnić zadania przetwarzania dokumentów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

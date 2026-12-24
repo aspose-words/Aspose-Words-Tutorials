@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di stili e temi in Aspose.Words per Java
-
 
 ## Introduzione all'uso di stili e temi in Aspose.Words per Java
 
@@ -121,7 +114,6 @@ In questo codice creiamo uno stile di paragrafo personalizzato e inseriamo un se
 
 Questa guida ha trattato le basi dell'utilizzo di stili e temi in Aspose.Words per Java. Hai imparato come recuperare e copiare stili, gestire i temi e inserire separatori di stile per creare documenti visivamente accattivanti e ben formattati. Sperimenta queste tecniche per personalizzare i tuoi documenti in base alle tue esigenze.
 
-
 ## Domande frequenti
 
 ### Come posso recuperare le proprietà del tema in Aspose.Words per Java?
@@ -135,14 +127,3 @@ Questa guida ha trattato le basi dell'utilizzo di stili e temi in Aspose.Words p
 ### Come posso usare i separatori di stile per cambiare stile all'interno dello stesso paragrafo?
 
 È possibile inserire separatori di stile utilizzando `insertStyleSeparator` metodo del `DocumentBuilder` classe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

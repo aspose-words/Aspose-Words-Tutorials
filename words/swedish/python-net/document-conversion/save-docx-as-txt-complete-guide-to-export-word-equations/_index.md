@@ -40,10 +40,6 @@ title: Spara docx som txt – komplett guide för att exportera Word‑ekvatione
 url: /sv/python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara docx som txt – Komplett guide för att exportera Word‑ekvationer
 
 Har du någonsin undrat hur man **save docx as txt** samtidigt som man behåller de envisa matematiska formlerna intakta? Du är inte ensam. Många utvecklare stöter på problem när de behöver ren text‑utdata men ändå vill ha ekvationerna renderade i ett användbart format.  
@@ -243,8 +239,3 @@ Har du frågor om kantfall eller behöver hjälp med att integrera detta i en st
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

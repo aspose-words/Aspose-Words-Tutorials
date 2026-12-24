@@ -7,12 +7,6 @@
 "weight": 1220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás szekcióval
 
 szakaszos szövegszerkesztés értékes forrást kínál azoknak a fejlesztőknek, akik szeretnék elsajátítani a Word-dokumentumokban a szakaszos szövegszerkesztést. Ezek az oktatóanyagok lépésről lépésre bemutatják az Aspose.Words szakaszokkal kapcsolatos funkcióit, és segítenek hatékonyan használni azokat.
@@ -36,14 +30,3 @@ Ezeket az oktatóanyagokat követve könnyedén kezelheti Word-dokumentumainak s
 | [Szakasz tartalmának törlése](./delete-section-content/) | Ismerje meg, hogyan törölhet szakasztartalmat Word-dokumentumokban az Aspose.Words for .NET segítségével. Ez a lépésről lépésre szóló útmutató hatékony dokumentumkezelést biztosít. |
 | [Word oldalbeállításainak módosítása az összes szakaszban](./modify-page-setup-in-all-sections/) Ebben az oktatóanyagban megtudhatja, hogyan módosíthatja a Word-dokumentum összes szakaszának oldalbeállítását az Aspose.Words for .NET segítségével. |
 | [Szekciók elérése index alapján](./sections-access-by-index/) | Ismerje meg, hogyan férhet hozzá és kezelheti a Word-dokumentumok szakaszait az Aspose.Words for .NET segítségével. Ez a lépésről lépésre szóló útmutató hatékony dokumentumkezelést biztosít. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

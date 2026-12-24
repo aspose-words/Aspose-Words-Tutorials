@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat pole formuláře pro vstup textu jako text
 
 ## Zavedení
@@ -137,15 +131,3 @@ Rozhodně! Aspose.Words nabízí různé možnosti pro přizpůsobení HTML výs
 ### Je Aspose.Words kompatibilní s .NET Core?
 
 Ano, Aspose.Words je kompatibilní s .NET Core, .NET Framework a dalšími platformami .NET.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

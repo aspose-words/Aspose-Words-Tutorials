@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener texto en un documento de Word mediante rangos
 
 ## Introducción
@@ -115,14 +109,3 @@ Puede encontrar la documentación completa [aquí](https://reference.aspose.com/
 ### ¿Cómo puedo obtener soporte para Aspose.Words para .NET?
 
 Para obtener ayuda, puede visitar el foro de Aspose.Words [aquí](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

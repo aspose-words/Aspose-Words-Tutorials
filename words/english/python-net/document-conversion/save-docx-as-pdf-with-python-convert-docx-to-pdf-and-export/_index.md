@@ -30,10 +30,6 @@ title: save docx as pdf with Python – convert docx to pdf and export shapes
 url: /python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as pdf – Complete Python Guide
 
 Ever wondered **how to save docx as pdf** without losing those tricky floating shapes? Maybe you tried a quick‑copy‑paste and ended up with a garbled PDF, or the accessibility checker started screaming. You're not the only one hitting that wall.  
@@ -197,17 +193,10 @@ If you hit a snag or have ideas for extending this guide—maybe you want to **s
 
 ![save docx as pdf example – PDF output showing floating shapes as inline tags](placeholder-image.png "save docx as pdf example")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

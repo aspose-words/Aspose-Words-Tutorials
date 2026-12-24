@@ -35,10 +35,6 @@ title: Cách tạo tài liệu Word trống với điều khiển văn bản
 url: /vi/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu Word trống với điều khiển văn bản
 
 Nếu bạn cần **tạo một tài liệu Word trống** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách thêm một điều khiển plain‑text, đặt văn bản placeholder, và cuối cùng **lưu tệp docx** vào đĩa.
@@ -194,17 +190,10 @@ Bây giờ bạn đã biết cách **tạo một tài liệu Word trống**, **t
 
 Hãy thoải mái thử nghiệm với các giá trị placeholder và loại điều khiển khác nhau—tạo tài liệu là một cách mạnh mẽ để tự động hoá báo cáo, hợp đồng và bất kỳ đầu ra Word lặp đi lặp lại nào. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

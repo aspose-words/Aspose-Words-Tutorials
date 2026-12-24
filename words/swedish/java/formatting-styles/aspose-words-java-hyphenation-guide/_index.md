@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra bindestreck med Aspose.Words för Java
 
 ## Introduktion
@@ -223,13 +216,3 @@ class CustomHyphenationDictionaryRegister implements IHyphenationCallback {
 För att optimera prestandan när du använder Aspose.Words bindestrecksfunktioner:
 - **Cache-ordboksfiler**Spara ordboksfiler i minnet om de används ofta.
 - **Strömhantering**Hantera strömmar effektivt för att undvika onödig resursanvändning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

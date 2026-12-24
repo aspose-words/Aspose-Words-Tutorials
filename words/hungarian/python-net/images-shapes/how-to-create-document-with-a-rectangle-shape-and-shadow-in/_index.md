@@ -53,10 +53,6 @@ title: Hogyan készítsünk dokumentumot egy téglalap alakzattal és árnyékka
 url: /hu/python/images-shapes/how-to-create-document-with-a-rectangle-shape-and-shadow-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre dokumentumot téglalap alakzattal és árnyékkal Pythonban
 
 Ha **hogyan hozzunk létre dokumentumot**-ra van szükséged, amely egy stílusos téglalapot tartalmaz, ez az útmutató teljes megoldást nyújt. Meg fogod látni, hogyan **árnyék hozzáadása alakzathoz**, állíthatod be az árnyék színét, és szabályozhatod annak eltolását és elmosódását – mindezt az Aspose.Words for Python segítségével. A tutorial végére képes leszel egy `.docx` fájlt generálni, amely kifinomult és készen áll a terjesztésre.
@@ -256,8 +252,3 @@ Készen állsz több Word‑dokumentum automatizálására? Próbálj meg tábl�
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
 - [Hogyan kezeljünk dokumentumváltozókat az Aspose.Words segítségével Pythonban: Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

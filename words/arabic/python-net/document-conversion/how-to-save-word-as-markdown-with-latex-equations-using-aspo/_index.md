@@ -62,10 +62,6 @@ title: كيفية حفظ ملف Word كـ Markdown مع معادلات LaTeX ب�
 url: /ar/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مستند Word كملف Markdown مع معادلات LaTeX باستخدام Aspose.Words للغة Python
 
 إذا كنت بحاجة إلى **حفظ مستند Word كملف Markdown** مع الحفاظ على المعادلات المعقدة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. من خلال تكوين `MarkdownSaveOptions` يمكنك أيضًا **تصدير معادلات Word إلى LaTeX**، مما يمنحك ملف Markdown نظيفًا ومحمولًا يعرض الرياضيات بشكل صحيح في أي عارض يدعم LaTeX.
@@ -246,8 +242,3 @@ python convert_to_md.py
 - [حفظ Word كملف Markdown – دليل كامل لتحويل DOCX إلى Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [حفظ Word كملف markdown – تصدير الرياضيات إلى LaTeX باستخدام Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [حفظ docx كملف markdown – تصدير رياضيات Word إلى LaTeX باستخدام Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

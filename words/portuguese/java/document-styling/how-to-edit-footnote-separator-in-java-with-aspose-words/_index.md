@@ -52,10 +52,6 @@ title: Como editar o separador de notas de rodapé em Java com Aspose.Words
 url: /pt/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar o separador de nota de rodapé em Java com Aspose.Words
 
 Se você precisa **editar o separador de nota de rodapé** em um documento Word, este guia mostra exatamente como fazer isso em Java. Seja para **alterar o separador de nota de rodapé** para um traço, uma estrela ou qualquer **palavra separadora personalizada**, as etapas abaixo cobrem tudo o que você precisa.
@@ -261,8 +257,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Inserir separador de estilo de documento no Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Obter separador de estilo de parágrafo em documento Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

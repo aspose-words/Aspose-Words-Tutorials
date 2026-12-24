@@ -35,10 +35,6 @@ title: Archivo PFX de Firma Digital en Java – Guía Completa
 url: /es/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Archivo PFX de Firma Digital en Java – Guía Completa
 
 ¿Alguna vez te has preguntado cómo usar un **digital signature pfx file** para firmar un documento en Java? No estás solo—muchos desarrolladores se topan con el mismo obstáculo cuando necesitan aplicar una firma legalmente vinculante sin un servicio de terceros. ¿La buena noticia? En realidad es bastante sencillo una vez que tienes los pasos correctos y un pequeño fragmento de código.
@@ -257,8 +253,3 @@ Ahora que dominas el uso de un **digital signature pfx file** en Java, quizás q
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

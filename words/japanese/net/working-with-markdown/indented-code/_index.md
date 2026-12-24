@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # インデントされたコード
 
 ## 導入
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### ドキュメントを作成した後、保存したドキュメントを開くにはどうすればよいでしょうか?  
 Microsoft Word などの任意の Word プロセッサや互換性のあるソフトウェアを使用してドキュメントを開き、スタイル設定されたコンテンツを表示できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

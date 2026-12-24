@@ -59,10 +59,6 @@ title: 워드에서 PNG 저장하기 – 완전 단계별 가이드
 url: /ko/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PNG 저장하기 – 완전 단계별 가이드
 
 Word 문서에서 직접 **PNG 저장 방법**을 고민해 본 적 있나요? 서드파티 변환기를 사용하지 않고도 말이죠. 여러분만 그런 것이 아닙니다. 자동 보고서 생성이나 계약서 일괄 처리와 같은 많은 프로젝트에서 `.docx` 파일을 선명한 PNG 이미지로 변환할 신뢰할 수 있는 방법이 필요합니다. 좋은 소식은? Java와 Aspose.Words 몇 줄만으로 **Word를 PNG로 변환**하고, 원하는 페이지를 정확히 선택하며, 출력물을 **가로 스트립 레이아웃**으로 배치할 수 있습니다.
@@ -222,8 +218,3 @@ PNG는 이미 알파 채널을 지원하므로 Word 파일에 투명한 도형�
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

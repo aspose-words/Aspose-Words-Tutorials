@@ -26,10 +26,6 @@ title: Come controllare la grammatica e riassumere un documento Word con Aspose.
 url: /it/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come controllare la grammatica e riassumere un documento Word con Aspose.Words AI
 
 Ti sei mai chiesto **come controllare la grammatica** in un documento Word senza inviare il tuo file a un servizio di terze parti? Forse hai anche bisogno di estrarre rapidamente un riassunto per un report—sembra il classico dilemma dello sviluppatore, vero? In questo tutorial risolveremo entrambi i problemi in una sola volta: useremo Aspose.Words AI per **controllare la grammatica**, poi **riassumeremo il contenuto del documento Word**, il tutto da una semplice app console C#.
@@ -254,8 +250,3 @@ Ora hai un esempio solido, end‑to‑end, di **come controllare la grammatica**
 Pronto per il passo successivo? Prova a sostituire l'endpoint locale con un modello basato su cloud, sperimenta prompt personalizzati per riassunti più dettagliati, o collega il controllo grammaticale a una routine di correzione automatica. Il cielo è il limite quando combini Aspose.Words con l'AI moderna.
 
 Buon coding, e non dimenticare di condividere i tuoi risultati nei commenti! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

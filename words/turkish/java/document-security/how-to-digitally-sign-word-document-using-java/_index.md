@@ -34,10 +34,6 @@ title: Java ile Word belgesini dijital olarak imzalama
 url: /tr/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word belgesini dijital olarak imzalama
 
 Bir Java uygulamasında **Word belgesini dijital olarak imzalamanız** gerektiğinde, bu kılavuz tam adımları gösterir. **Word dosyası için dijital imza** eklemeyi ve GroupDocs.Signature (veya benzer bir kütüphane) kullanarak **docx’e dijital imza eklemeyi** nasıl yapacağınızı göreceksiniz.  
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

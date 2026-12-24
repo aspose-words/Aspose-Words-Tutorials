@@ -32,10 +32,6 @@ title: Spara PDF-dokument med teckensnittssubstitution i C# – Komplett guide
 url: /sv/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substitution-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument PDF med teckensnittssubstitution i C# – Komplett guide
 
 Har du någonsin behövt **save document PDF** från en Word‑fil men teckensnitten ser felaktiga ut i den slutliga PDF‑filen? Du är inte ensam—font‑mismatchar är ett vanligt huvudvärk, särskilt när målmaskinen inte har de ursprungliga teckensnitten installerade.  
@@ -233,7 +229,6 @@ class Program
 
 Kör programmet, öppna `vf.pdf`, och du kommer att se det nya teckensnittet tillämpat överallt där det ursprungliga *MyFont* förekom
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -241,8 +236,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
 - [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

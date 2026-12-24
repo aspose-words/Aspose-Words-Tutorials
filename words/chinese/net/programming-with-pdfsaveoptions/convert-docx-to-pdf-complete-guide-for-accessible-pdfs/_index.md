@@ -20,10 +20,6 @@ title: 将 docx 转换为 PDF – 可访问 PDF 的完整指南
 url: /zh/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 pdf – 可访问 PDF 的完整指南
 
 是否曾经需要 **convert docx to pdf**，但不确定哪个 API 能够提供真正可访问的输出？你并不孤单。在许多企业项目中，PDF 必须通过 PDF/UA 验证，否则会在可访问性审计中失败。  
@@ -183,8 +179,3 @@ PDF is UA‑compliant ✅
 准备好下一步了吗？尝试在 **export docx to pdf** 时添加水印，或探索 Aspose.Words API 将多个 Word 文件合并为单个可访问的 PDF。可能性无限，有了此基础，你将能够应对任何 PDF 生成挑战。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

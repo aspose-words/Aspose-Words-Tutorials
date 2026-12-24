@@ -25,10 +25,6 @@ title: 'Zastępowanie czcionek Aspose: wykrywanie brakujących czcionek w dokume
 url: /pl/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Wykrywanie brakujących czcionek w dokumentach Word
 
 Zastanawiałeś się kiedyś, dlaczego dokument Word wygląda niepoprawnie na innym komputerze? Często winowajcą jest brakująca czcionka, a **Aspose font substitution** jest narzędziem, które pozwala wykryć te luki, zanim staną się wizualną katastrofą. W tym samouczku przeprowadzimy Cię przez to, jak **detect missing fonts** w momencie **load a Word document**, a następnie **retrieve missing font** szczegóły, abyś mógł je naprawić lub zastąpić.
@@ -276,8 +272,3 @@ Gotowy na kolejny krok? Spróbuj zintegrować tę logikę z większym potokiem p
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

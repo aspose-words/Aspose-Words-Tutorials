@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus igazítás az ablakhoz
 
 ## Bevezetés
@@ -109,14 +103,3 @@ Az Aspose.Words elsősorban a Word dokumentumokat (.docx) támogatja. Más form�
 
 ### Hogyan szerezhetem meg az Aspose.Words próbaverzióját?  
 Letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Cách làm việc với các hình dạng tùy chỉnh trong Word bằng 
 url: /vi/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm việc với custom shapes word trong C#
 
 Nếu bạn cần làm việc với custom shapes word trong tệp .docx, hướng dẫn này sẽ chỉ cho bạn quy trình đầy đủ. Bạn sẽ học cách chèn hình chữ nhật, nhóm nhiều hình, và ẩn hình word bằng cách sử dụng Aspose.Words for .NET.
@@ -271,8 +267,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

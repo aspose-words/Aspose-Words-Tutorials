@@ -21,10 +21,6 @@ title: 맞춤형 LLM 문법 검사와 함께 Java로 워드 문서 만들기
 url: /ko/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom LLM 문법 검사와 함께 word document java 만들기
 
 스스로 교정을 수행하는 **create word document java** 프로젝트를 만들고 싶으신가요? 당신만 그런 것이 아닙니다—많은 개발자들이 여러 도구를 전환하지 않고도 깔끔한 *.docx* 파일을 출력하는 단일 파이프라인을 원합니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 안내하며, Aspose.Words를 사용해 **how to create docx** 파일을 만들고, 로컬에 호스팅된 LLM을 연결한 뒤, 마지막으로 **how to check grammar** 를 자동으로 수행하는 방법을 보여드립니다. 끝까지 따라오시면, Word 문서를 작성, 검증, 저장하는 자체 포함 Java 프로그램을 갖게 되며, **using custom LLM** 엔드포인트를 직접 제어할 수 있습니다.
@@ -194,8 +190,3 @@ builder.endTable();
 | `Connection refused` error | LLM 서버가 실행 중이 아니거나 포트가 잘못됨 | Ollama(`ollama serve`)를 시작하고 `curl`로 `http://localhost:11434/api/generate`가 동작하는지 확인하세요. |
 | Response JSON missing `completion` field | 모델 이름 불일치 | 설정한 모델(`llama3.1:8b`)이 설치되어 있는지(`ollama list`) 확인하세요. |
 | Grammar check returns the original text unchanged | 프롬프트가 LLM에 인식되지 않음 | 모델의 시스템 프롬프트를 조정하세요 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

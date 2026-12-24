@@ -47,10 +47,6 @@ title: Word dokumentum létrehozása Pythonban – Útmutató az alakzatra árny
 url: /hu/python/images-shapes/create-word-document-python-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása Python‑ban – Árnyék hozzáadása alakzathoz útmutató
 
 Ever wondered how to **create Word document python** code that not only inserts a shape but also gives it a sleek shadow? You're not the only one. In many reports, invoices, or marketing flyers, a subtle shadow can make a rectangle feel like it’s lifting off the page, adding depth without extra graphics.
@@ -205,16 +201,9 @@ What’s next? Try combining multiple shapes, layering text on top, or exporting
 
 Happy coding, and may your documents always have that extra depth!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

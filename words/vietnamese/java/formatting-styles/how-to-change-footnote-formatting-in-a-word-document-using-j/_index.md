@@ -36,10 +36,6 @@ title: Cách thay đổi định dạng chú thích dưới trang trong tài li�
 url: /vi/java/formatting-styles/how-to-change-footnote-formatting-in-a-word-document-using-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi định dạng chú thích trong tài liệu Word bằng Java
 
 Nếu bạn cần **thay đổi định dạng chú thích** trong tài liệu Word, hướng dẫn này sẽ chỉ cho bạn các bước chi tiết bằng cách sử dụng Aspose.Words for Java. Dù bạn đang xây dựng một quy trình xuất bản hay chỉ cần **cách chỉnh sửa giao diện chú thích** một cách lập trình, giải pháp dưới đây bao gồm mọi thứ từ tải tệp đến lưu phiên bản đã cập nhật.
@@ -201,8 +197,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
 - [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
 - [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

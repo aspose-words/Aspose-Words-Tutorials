@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ραστεροποίηση μετασχηματισμένων στοιχείων
 
 ## Εισαγωγή
@@ -105,15 +99,3 @@ doc.Save(dataDir + "WorkingWithPclSaveOptions.RasterizeTransformedElements.pcl",
 
 ### Υπάρχουν περιορισμοί στην δοκιμαστική έκδοση του Aspose.Words για .NET;  
 Η δοκιμαστική έκδοση έχει ορισμένους περιορισμούς, όπως το υδατογράφημα αξιολόγησης. Για μια πλήρως λειτουργική εμπειρία, σκεφτείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

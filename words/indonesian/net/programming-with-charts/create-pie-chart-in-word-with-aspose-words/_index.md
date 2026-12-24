@@ -61,10 +61,6 @@ title: Buat diagram lingkaran di Word dengan Aspose.Words
 url: /id/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat diagram lingkaran (pie chart) di Word dengan Aspose.Words
 
 Jika Anda perlu **membuat diagram lingkaran di Word**, panduan ini menunjukkan langkah‑langkah tepat untuk menghasilkan diagram yang tampak profesional langsung dari C#. Anda juga akan belajar cara **menambahkan garis pemimpin ke diagram**, yang meningkatkan keterbacaan label, serta melihat cara menyematkan diagram ke dalam dokumen Word.
@@ -260,17 +256,10 @@ Dari sini Anda dapat mengeksplorasi:
 
 * Menambahkan judul dan
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

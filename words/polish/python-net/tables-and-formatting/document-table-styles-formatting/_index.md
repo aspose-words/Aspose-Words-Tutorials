@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style i formatowanie tabeli dokumentu przy użyciu Aspose.Words Python
-
 
 Tabele dokumentów odgrywają kluczową rolę w prezentowaniu informacji w sposób uporządkowany i atrakcyjny wizualnie. Aspose.Words for Python zapewnia potężny zestaw narzędzi, które pozwalają programistom wydajnie pracować z tabelami i dostosowywać ich style i formatowanie. W tym artykule przyjrzymy się, jak manipulować tabelami dokumentów i ulepszać je za pomocą interfejsu API Aspose.Words for Python. Zanurzmy się!
 
@@ -205,15 +198,3 @@ Możesz eksportować swoje tabele do różnych formatów, takich jak PDF lub DOC
 ### Gdzie mogę dowiedzieć się więcej o Aspose.Words dla języka Python?
 
 Aby uzyskać pełną dokumentację i odniesienia, odwiedź stronę [Aspose.Words dla API Pythona Odwołania](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

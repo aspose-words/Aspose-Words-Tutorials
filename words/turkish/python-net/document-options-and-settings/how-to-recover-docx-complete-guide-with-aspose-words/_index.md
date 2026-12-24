@@ -51,10 +51,6 @@ title: DOCX Nasıl Kurtarılır – Aspose.Words ile Tam Rehber
 url: /tr/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Nasıl Kurtarılır – Aspose.Words ile Tam Kılavuz
 
 Ani bir elektrik kesintisi ya da hatalı bir üçüncü‑taraf düzenleyiciden sonra açılmayı reddeden **docx nasıl kurtarılır** dosyalarını hiç merak ettiniz mi? Yalnız değilsiniz. Gerçek projelerde bozuk bir DOCX, tüm iş akışını durma noktasına getirebilir, ancak Aspose.Words size programatik olarak kontrol edebileceğiniz bir güvenlik ağı sunar.
@@ -238,8 +234,3 @@ Birkaç bozuk dosyada deneyin—çoğu zaman kullanılabilir bir belge ve neyin 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [docx nasıl kurtarılır – kurtarma modunu ayarla & bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

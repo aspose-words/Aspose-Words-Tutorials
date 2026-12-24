@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení dokumentů
-
 
 Dělení dokumentů je klíčovým aspektem textového editoru a zpracování dokumentů, který umožňuje uživatelům rozdělit velké dokumenty na menší a lépe zvládnutelné části. Aspose.Words pro Javu nabízí komplexní návody na dělení dokumentů, které vývojářům umožňují efektivně dělit dokumenty na základě specifických kritérií.
 
@@ -43,13 +36,3 @@ Naučte se, jak provádět oddělování stránek dokumentu pomocí Aspose.Words
 Naučte se, jak extrahovat obsah dokumentu po stránkách pomocí Aspose.Words pro Javu. Tento podrobný návod se zdrojovým kódem z vás udělá experta raz dva.
 ### [Techniky dělení a extrakce dokumentů](./document-splitting-extraction-techniques/)
 Naučte se dělit a extrahovat dokumenty pomocí Aspose.Words pro Javu. Podrobný návod se zdrojovým kódem pro efektivní manipulaci. Odemkněte sílu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendeteksi Penomoran Dengan Spasi Putih
 
 ## Perkenalan
@@ -116,16 +110,3 @@ Fitur khusus ini dirancang untuk Aspose.Words untuk .NET, yang dirancang untuk m
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Words untuk .NET?
 Anda dapat memperoleh lisensi sementara dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

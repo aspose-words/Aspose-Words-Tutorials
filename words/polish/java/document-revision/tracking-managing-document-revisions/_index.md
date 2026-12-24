@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Śledzenie i zarządzanie wersjami dokumentów
-
 
 ## Wstęp
 
@@ -132,14 +125,3 @@ Możesz pobrać Aspose.Words dla Java ze strony internetowej: [https://releases.
 ## Wniosek
 
 W tym kompleksowym przewodniku przyjrzeliśmy się sposobowi śledzenia i zarządzania wersjami dokumentów za pomocą Aspose.Words for Java. Od zrozumienia podstaw Aspose.Words for Java po włączenie śledzenia wersji i zarządzania wersjami dokumentów, masz teraz wiedzę, aby skutecznie zarządzać wersjami dokumentów w swoich projektach. Aspose.Words for Java to potężne narzędzie, które upraszcza proces, niezależnie od tego, czy jesteś początkującym, czy doświadczonym programistą. Zacznij używać go już dziś i usprawnij swoje zadania związane z zarządzaniem dokumentami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

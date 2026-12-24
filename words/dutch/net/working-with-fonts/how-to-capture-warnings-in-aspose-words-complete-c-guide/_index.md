@@ -24,10 +24,6 @@ title: Hoe waarschuwingen vast te leggen in Aspose.Words – Complete C#-gids
 url: /nl/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe waarschuwingen vast te leggen in Aspose.Words – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je waarschuwingen** kunt vastleggen die verschijnen wanneer je een Word‑document laadt met Aspose.Words? Misschien zie je vreemde lettertype‑wijzigingen en moet je precies weten waarom. Kortom, je kunt je aansluiten op het waarschuwingssysteem van de bibliotheek, **waarschuwingsberichten ophalen**, en zelfs **ontbrekende lettertypen afhandelen** voordat ze je lay‑out verpesten.  
@@ -251,8 +247,3 @@ Vervolgens kun je verkennen:
 - De callback uitbreiden om automatisch ontbrekende lettertypen te vervangen door merk‑specifieke typografie.
 
 Voel je vrij om te experimenteren — verwissel het fallback‑lettertype, voeg meer documenten toe aan de batch, of integreer de warning‑collector in een CI‑pipeline die font‑gerelateerde regressies markeert. Veel programmeerplezier, en moge je documenten altijd exact renderen zoals je verwacht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

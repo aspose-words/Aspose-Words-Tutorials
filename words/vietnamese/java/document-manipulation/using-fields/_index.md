@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Fields trong Aspose.Words cho Java
 
- 
 ## Giới thiệu về cách sử dụng Fields trong Aspose.Words cho Java
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng các trường trong Aspose.Words cho Java. Các trường là các trình giữ chỗ mạnh mẽ có thể chèn dữ liệu động vào tài liệu của bạn. Chúng ta sẽ đề cập đến nhiều tình huống khác nhau, bao gồm hợp nhất trường cơ bản, trường có điều kiện, làm việc với hình ảnh và định dạng hàng xen kẽ. Chúng ta sẽ cung cấp các đoạn mã Java và giải thích cho từng tình huống.
@@ -128,14 +121,3 @@ Nếu bạn cần trợ giúp, có thắc mắc hoặc gặp sự cố khi sử 
 ### Aspose.Words for Java có tương thích với các IDE Java khác không?
 
 Có, Aspose.Words for Java tương thích với nhiều Môi trường phát triển tích hợp Java (IDE) như Eclipse, IntelliJ IDEA và NetBeans. Bạn có thể tích hợp nó vào IDE ưa thích của mình để hợp lý hóa các tác vụ xử lý tài liệu của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

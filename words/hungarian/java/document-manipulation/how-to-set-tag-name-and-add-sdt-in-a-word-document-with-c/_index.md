@@ -37,10 +37,6 @@ title: Hogyan állítsuk be a címke nevét és adjunk hozzá SDT-t egy Word-dok
 url: /hu/java/document-manipulation/how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a címke nevét és adjunk hozzá SDT-t egy Word dokumentumban C#-al
 
 Ha **címke nevet** kell **beállítania** egy StructuredDocumentTag (SDT) számára Word fájlokkal dolgozva, ez az útmutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát fog látni, amely **létrehozza a tartalomvezérlőt**, szöveget ír a címkébe, és **módosítja a Word dokumentumot** vég‑től‑végig.
@@ -224,8 +220,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
 - [Word dokumentum – Hogyan távolítsunk el tartalmat](/words/english/net/remove-content/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

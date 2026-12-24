@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกวัตถุ Ole เป็นไอคอนโดยใช้สตรีม
 
 ## การแนะนำ
@@ -105,14 +99,3 @@ doc.Save(dataDir + "WorkingWithOleObjectsAndActiveX.InsertOleObjectAsIconUsingSt
 
 ### สามารถเชื่อมโยงวัตถุที่ฝังไว้แทนการฝังลงไปได้หรือไม่?
 ใช่ Aspose.Words อนุญาตให้คุณแทรกวัตถุ OLE ที่เชื่อมโยง ซึ่งอ้างอิงไฟล์โดยไม่ต้องฝังเนื้อหา
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

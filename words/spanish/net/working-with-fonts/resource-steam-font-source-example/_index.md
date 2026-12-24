@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de fuente de recurso de Steam
 
 ## Introducción
@@ -117,15 +111,3 @@ Visita el [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8) 
 ### Q5: ¿Es posible obtener una licencia temporal para Aspose.Words?
 
 Sí, puede obtener una licencia temporal de la [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Wordで長方形を描く – AsposeでWordに図形を追加
 url: /ja/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Word で図形を追加する完全ガイド
 
 毎回 UI を開かずに **draw rectangle word** ドキュメントを作成したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者がリアルタイムで Word ファイルを生成する必要があり、最も簡単な方法はライブラリに重い処理を任せることです。このチュートリアルでは Aspose.Words for .NET を使用して **図形の追加方法** を正確に示します—具体的には矩形と直線です—そして、*draw rectangle word* というフレーズに焦点を当てて、迷わないようにします。
@@ -206,8 +202,3 @@ Aspose.Words は古い `.doc` 形式にも保存できますが、最新の図�
 
 - [Aspose.Words で Word に矩形を作成する – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Aspose.Words for .NET を使用して Word 文書に図形を挿入する](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

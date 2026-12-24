@@ -27,10 +27,6 @@ title: Hogyan állítsuk helyre a docx-et az Aspose.Words használatával – En
 url: /hu/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk helyre a DOCX fájlokat az Aspose.Words segítségével – Helyreállítási mód engedélyezése
 
 Gondolkodtál már azon, **hogyan állítsuk helyre a docx** fájlokat, amikor a fájl nem nyílik meg? Lehet, hogy egy ügyfél által generált jelentést kaptál, ami összeomlasztja a megjelenítőt, vagy egy hálózati hiba miatt egy Word dokumentum félkész maradt. Ilyenkor az utolsó dolog, amit szeretnél, hogy kézzel építsd újra az oldalakat – van egy jobb megoldás.
@@ -193,8 +189,3 @@ public class RecoveryModeDemo {
 Most, hogy tudod, **hogyan engedélyezzük a recovery mode‑t**, beépítheted ezt a logikát bármilyen dokumentum‑feldolgozó csővezetékbe – legyen az automatizált e‑mail melléklet‑szkenner, kötegelt migrációs eszköz vagy felhasználó‑szemléletű feltöltési szolgáltatás. A következő lépések közé tartozhat a `RecoveryWarning` részleteinek feltárása, vagy a demó kiterjesztése PDF‑ek és egyéb Office formátumok kezelésére.
 
 Van még kérdésed? Hagyj egy megjegyzést, kísérletezz a kóddal, és jó helyreállítást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

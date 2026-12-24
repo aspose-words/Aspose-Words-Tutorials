@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok nyomtatása
-
 
 Ha szeretnéd kihasználni az Aspose.Words for Java erejét a dokumentumok zökkenőmentes nyomtatásához, jó helyen jársz. Ebben az átfogó útmutatóban számos oktatóanyagon keresztül kalauzolunk végig, amelyek segítségével létrehozhatod, formázhatod és testreszabhatod Java dokumentumnyomtatási megoldásaidat. 
 
@@ -39,13 +32,3 @@ Ne feledd, ha bármilyen kérdésed van, vagy további segítségre van szüksé
 ## Dokumentumok nyomtatása – oktatóanyagok
 ### [Dokumentumok nyomtatása Aspose.Words programban Java-ban](./printing-documents/)
 Tanulja meg, hogyan nyomtathat dokumentumokat az Aspose.Words for Java segítségével. Lépésről lépésre útmutató a zökkenőmentes nyomtatáshoz Java-alkalmazásokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

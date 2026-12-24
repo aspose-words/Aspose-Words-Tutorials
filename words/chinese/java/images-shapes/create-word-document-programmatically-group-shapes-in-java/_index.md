@@ -34,10 +34,6 @@ title: 使用 Java 编程创建 Word 文档并对形状进行分组
 url: /zh/java/images-shapes/create-word-document-programmatically-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 编程创建 Word 文档并对形状进行分组
 
 如果您需要**以编程方式创建 Word 文档**，本指南将为您提供完整的解决方案。您将看到如何**在 Word 中对形状进行分组**，插入矩形、设置其大小，并添加其他形状——全部使用 Java 和 Aspose.Words for Java 库。
@@ -185,8 +181,3 @@ public class GroupShapeExample {
 - [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

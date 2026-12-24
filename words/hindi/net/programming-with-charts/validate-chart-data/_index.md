@@ -83,23 +83,11 @@ og_description: कॉलम चार्ट जोड़ने, उसकी �
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में चार्ट सीरीज़ और डेटा पॉइंट्स को वैलिडेट करने का गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में चार्ट सीरीज़ और डेटा पॉइंट्स को वैलिडेट करें।
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक Word दस्तावेज़ बनाएं जिसमें कॉलम चार्ट हो, प्रोग्रामेटिकली इच्छित डेटा सीरीज़ जोड़ें, और सहेजने से पहले यह सत्यापित करें कि चार्ट में अपेक्षित संख्या में सीरीज़ और डेटा पॉइंट्स हैं। इससे आपके निर्मित चार्ट पूर्ण और सटीक होते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -142,12 +130,3 @@ A: स्थिर `requiredPointsPerSeries` को प्रति‑सीर�
 
 **Q: यदि मैं ऐसा दस्तावेज़ लोड करता हूँ जिसमें पहले से प्री‑पॉप्युलेटेड सीरीज़ वाला चार्ट है, तो क्या मुझे अभी भी उन्हें क्लियर करना चाहिए?**  
 A: सिर्फ तब जब मौजूदा सीरीज़ `chartObj.Series.Count` को अपेक्षित `requiredSeriesCount` से अधिक कर दें; अन्यथा आप उन्हें रख सकते हैं और वैलिडेट करने के लिए इच्छित वास्तविक सीरीज़ संख्या के अनुसार `requiredSeriesCount` को समायोजित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

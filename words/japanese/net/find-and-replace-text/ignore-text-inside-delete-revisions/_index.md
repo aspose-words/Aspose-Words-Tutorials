@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 内部のテキストを無視してリビジョンを削除
 
 ## 導入
@@ -93,15 +87,3 @@ Aspose.Words for .NET は、大規模な追跡リビジョンを含む大規模�
 
 ### Aspose.Words for .NET に関するその他のリソースやサポートはどこで入手できますか?
 包括的なドキュメントを参照し、Aspose.Words for .NETコミュニティからサポートを受けることができます。 [Aspose.Words フォーラム](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

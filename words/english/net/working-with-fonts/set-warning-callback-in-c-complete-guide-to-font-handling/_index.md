@@ -21,10 +21,6 @@ title: Set warning callback in C# – Complete Guide to Font Handling
 url: /net/working-with-fonts/set-warning-callback-in-c-complete-guide-to-font-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set warning callback in C# – Complete Guide to Font Handling
 
 Ever needed to **set warning callback** when loading a Word document and wondered how to *configure default font* at the same time? You’re not alone. In many real‑world projects—like automated report generators or document conversion pipelines—missing fonts can silently break the layout, and the only way to catch those issues is to **monitor font changes** via a warning callback.
@@ -239,8 +235,3 @@ Ready for the next level? Try combining this approach with:
 - **Parallel document processing** where each thread gets its own `LoadOptions` to avoid cross‑talk.
 
 Feel free to experiment, adapt the code to your own architecture, and share any discoveries in the comments. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

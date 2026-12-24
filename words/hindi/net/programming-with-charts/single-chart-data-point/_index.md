@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में एकल चार्ट डेटा बिंदु को अनुकूलित करें
 
 ## परिचय
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### क्या चार्ट में डेटा बिंदुओं को एनिमेट करना संभव है?
 
 Aspose.Words for .NET चार्ट डेटा पॉइंट के लिए एनिमेशन का समर्थन नहीं करता है। हालाँकि, आप अन्य टूल का उपयोग करके एनिमेटेड चार्ट बना सकते हैं और उन्हें अपने Word दस्तावेज़ों में एम्बेड कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

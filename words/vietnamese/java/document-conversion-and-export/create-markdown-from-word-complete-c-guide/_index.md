@@ -68,10 +68,6 @@ title: Tạo markdown từ Word – Hướng dẫn đầy đủ C#
 url: /vi/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo markdown từ Word – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **create markdown from word** nhưng không chắc bắt đầu từ đâu? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước chuyển đổi tệp DOCX sang Markdown, giữ lại các phương trình và mọi chi tiết định dạng nhỏ thường bị mất.  
@@ -283,11 +279,3 @@ Bước tiếp theo? Hãy thử kết hợp chuyển đổi này với một cô
 - [Chuyển đổi Docx sang Markdown với Aspose Words – Hướng dẫn đầy đủ](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Chuyển đổi Docx sang Markdown, Xuất các phương trình Toán sang LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Cách xuất Markdown từ Word từng bước – Hướng dẫn Java](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

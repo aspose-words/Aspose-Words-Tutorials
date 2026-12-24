@@ -48,10 +48,6 @@ title: วิธีบันทึกเอกสาร Word พร้อม SDT
 url: /th/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสาร Word พร้อม SDT ด้วย Aspose.Words ใน C#
 
 หากคุณต้องการ **วิธีบันทึกเอกสาร word ด้วย sdt** บทแนะนำนี้มีโซลูชันพร้อม‑รันให้คุณเห็นวิธีสร้าง Structured Document Tag (SDT) เพิ่มเนื้อหาเริ่มต้น และบันทึกการเปลี่ยนแปลงลงดิสก์—all with Aspose.Words for .NET
@@ -237,8 +233,3 @@ class Program
 
 - [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

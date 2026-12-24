@@ -22,10 +22,6 @@ title: Create rectangle shape and how to add shadow in C#
 url: /net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create rectangle shape and how to add shadow in C#
 
 Ever needed to **create rectangle shape** in a Word document but weren’t sure how to give it a subtle drop‑shadow? You’re not alone. In many reporting or branding scenarios a simple rectangle with a soft, semi‑transparent shadow can make the layout feel polished without a lot of effort.
@@ -160,8 +156,3 @@ All of this was achieved with just a handful of lines, proving that sophisticate
 Feel free to tweak the blur radius, colour, or transparency until the shadow looks just right for your design language. The API is forgiving, and the changes are instantly visible when you re‑run the console app.
 
 Happy coding, and may your documents always have that extra touch of depth!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

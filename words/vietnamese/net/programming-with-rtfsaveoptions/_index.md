@@ -7,12 +7,6 @@
 "weight": 1690
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Rtfsaveoptions
 
 Hướng dẫn Aspose.Words for .NET được thiết kế để hướng dẫn bạn sử dụng thư viện Aspose.Words for .NET, cho phép bạn thao tác và quản lý tài liệu Word một cách dễ dàng và hiệu quả. Hướng dẫn "Xử lý Words với RTFSaveOptions" hướng dẫn bạn cách lưu tài liệu Word của mình ở định dạng RTF bằng các tùy chọn và cài đặt khác nhau. Bạn sẽ học cách tùy chỉnh chuyển đổi, quản lý hình ảnh, phông chữ và nhiều hơn nữa. Làm theo hướng dẫn từng bước và nhận được kết quả chất lượng chuyên nghiệp.
@@ -25,14 +19,3 @@ Bằng cách sử dụng hướng dẫn Aspose.Words for .NET, bạn sẽ có th
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Lưu hình ảnh dưới dạng Wmf](./saving-images-as-wmf/) | Tìm hiểu cách lưu hình ảnh dưới dạng WMF trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước chi tiết của chúng tôi. Tăng khả năng tương thích tài liệu và chất lượng hình ảnh của bạn. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

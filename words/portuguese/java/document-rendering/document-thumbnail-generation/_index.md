@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geração de miniaturas de documentos
-
 
 ## Introdução à geração de miniaturas de documentos
 
@@ -91,14 +84,3 @@ Sim, o Aspose.Words para Java requer uma licença válida para uso comercial. Vo
 ### Onde posso encontrar documentação adicional para Aspose.Words para Java?
 
 Você pode encontrar documentação abrangente e referências de API na página de documentação do Aspose.Words para Java [aqui](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

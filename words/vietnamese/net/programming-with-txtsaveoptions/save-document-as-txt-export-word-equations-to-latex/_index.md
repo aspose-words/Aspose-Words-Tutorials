@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng TXT – Xuất các phương trình Word 
 url: /vi/net/programming-with-txtsaveoptions/save-document-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng TXT – Xuất công thức Word sang LaTeX
 
 Bạn đã bao giờ cần **save document as txt** nhưng lo lắng rằng các công thức Word đẹp mắt của mình sẽ biến mất? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi họ cố gắng trích xuất văn bản thuần từ một tệp .docx chứa các đối tượng Office Math. Tin tốt là gì? Với Aspose.Words, bạn có thể **save document as txt** *và* giữ mọi công thức ở định dạng LaTeX sạch sẽ.
@@ -193,8 +189,3 @@ Hãy thử nghiệm, điều chỉnh chế độ xuất, và để các tệp La
 ---
 
 *Chúc lập trình vui vẻ, và hy vọng các công thức của bạn luôn hiển thị một cách tuyệt đẹp!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

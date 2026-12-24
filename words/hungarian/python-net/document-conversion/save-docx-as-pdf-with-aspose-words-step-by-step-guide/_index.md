@@ -65,10 +65,6 @@ title: DOCX mentése PDF-be az Aspose.Words segítségével – Lépésről lép
 url: /hu/python/document-conversion/save-docx-as-pdf-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a docx-et pdf-be az Aspose.Words segítségével – Teljes útmutató
 
 Szüksége van **docx pdf‑ként mentésére** anélkül, hogy megnyitná a Microsoft Word‑öt? Az Aspose.Words segítségével **Word‑ot PDF‑re konvertálhat** mindössze két Python sorral. Akár jelentéskészítő motoron, akár számlagenerálás automatizálásán dolgozik, a Word dokumentum PDF‑be exportálása mindennapi követelmény sok fejlesztő számára.
@@ -314,15 +310,9 @@ Boldog kódolást, és élvezze a Word fájlok PDF‑vé alakításának egyszer
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Hogyan mentse a dokumentumot pdf‑ként az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Word dokumentum szerkezetének exportálása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立具有自訂表格邊框和底紋的 Word 文檔
 
 此範例示範如何利用 Aspose.Words for .NET 建立一個 Word 文檔，其中包含一個表格，該表格的儲存格具有自訂邊框和陰影樣式。您將學習如何初始化文件、設定表格邊框、將背景顏色套用至各個儲存格以及以 DOCX 格式儲存文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/format-table-and-cell" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 下載 Aspose.Words for .NET：訪問 [Aspose 網站](https://www.aspose.com) 並下載最新版本的 Aspose.Words for .NET。
 2. 新增參考：在您的 .NET 專案中，新增對 Aspose.Words DLL 檔案的參考。
@@ -43,12 +31,3 @@
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

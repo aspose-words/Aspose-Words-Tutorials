@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering di documenti in HTML
-
 
 ## Introduzione al rendering di documenti in HTML
 
@@ -103,14 +96,3 @@ Sebbene Aspose.Words per Java gestisca senza problemi la maggior parte dei tipi 
 ### Posso riprodurre i documenti in formati diversi dall'HTML?
 
 Sì, Aspose.Words per Java supporta vari formati di output, tra cui PDF, DOCX e altri. Puoi scegliere il formato più adatto alle tue esigenze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

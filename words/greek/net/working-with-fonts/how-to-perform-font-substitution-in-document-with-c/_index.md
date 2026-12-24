@@ -37,10 +37,6 @@ title: Πώς να πραγματοποιήσετε αντικατάσταση �
 url: /el/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση γραμματοσειράς σε έγγραφο – πλήρης οδηγός C#
 
 Αν χρειάζεστε **font substitution in document** για να αποδώσετε σωστά παλαιά κινεζικά αρχεία, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Διαμορφώνοντας την κατάλληλη κωδικοποίηση κειμένου και αντικαθιστώντας μια παλιά γραμματοσειρά με μια σύγχρονη, εξασφαλίζετε ότι το τελικό DOCX εμφανίζεται όπως προβλέπεται.
@@ -234,8 +230,3 @@ Happy coding!
 
 - [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

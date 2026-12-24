@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvek obsahu pole se seznamem
 
 ## Zavedení
@@ -122,14 +116,3 @@ Kromě rozbalovacích seznamů můžete vytvářet ovládací prvky pro zadává
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Words pro .NET?
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

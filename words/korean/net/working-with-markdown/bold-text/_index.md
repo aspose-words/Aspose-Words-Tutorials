@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 굵은 글씨
 
 ## 소개
@@ -78,14 +72,3 @@ Aspose.Words는 글꼴 크기, 밑줄, 취소선 등 다양한 텍스트 서식 
 
 ### Aspose.Words를 사용하려면 라이센스가 필요합니까?
 Aspose.Words는 무료 평가판이나 임시 라이선스로 사용할 수 있지만, 모든 기능을 사용하려면 라이선스 구매를 권장합니다. [구입하다](https://purchase.aspose.com/buy) 자세한 내용은 페이지를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina campi
 
 ## Introduzione
@@ -109,15 +103,3 @@ Sì, il metodo mostrato qui prende di mira specificatamente solo i campi e lasci
 
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Words?
 Visita il [Documentazione di Aspose.Words per l'API .NET](https://reference.aspose.com/words/net/) e il [Forum di Aspose.Words](https://forum.aspose.com/c/words/8) per ulteriore assistenza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

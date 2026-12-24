@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट आर्ट ड्राइंग अपडेट करें
 
 ## परिचय
@@ -136,14 +130,3 @@ doc.Save(dataDir + "UpdatedSmartArt.docx");
 
 ### मैं Aspose.Words पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: مسار صورة ماركداون النسبي – تحويل Word إل�
 url: /ar/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسار صورة markdown النسبي – تحويل Word إلى Markdown
 
 هل احتجت إلى **مسار صورة markdown نسبي** أثناء **تحويل Word إلى markdown**؟ لست وحدك. يواجه معظم المطورين مشكلة عندما تشير ملفات Markdown المُولدة إلى الصور في مجلد مسطح، مما يكسر بنية الروابط النسبية التي تتوقعها في موقع ثابت أو مستودع GitHub.
@@ -198,8 +194,3 @@ And a picture inside a table:
 ما الخطوة التالية؟ جرّب إمداد الـ markdown المُولد إلى مولد موقع ثابت مثل Hugo أو Jekyll، أو جرب تعديل رد النداء لتضمين الصور مباشرة كـ Base64. إذا صادفت حالات خاصة—مثل صور SVG أو ملفات ضخمة جدًا—ارجع إلى جدول “المشكلات الشائعة”؛ تعديل بسيط عادةً ما يحل المشكلة.
 
 برمجة سعيدة، ولتظل روابط الـ markdown دائمًا تشير إلى المجلد الصحيح!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

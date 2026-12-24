@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mért licenc alkalmazása
 
 ## Bevezetés
@@ -116,13 +110,3 @@ Ha a kulcsok helytelenek, a licenc nem lesz alkalmazva, és az alkalmazás kivé
 
 ### Hogyan ellenőrizhetem, hogy a mért licenc helyesen van-e alkalmazva?
 A mért licencet úgy ellenőrizheti, hogy végrehajt egy műveletet egy Word-dokumentumon (például kinyomtatja az oldalszámot), és gondoskodik arról, hogy a művelet licencelési hibák nélkül végrehajtódjon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

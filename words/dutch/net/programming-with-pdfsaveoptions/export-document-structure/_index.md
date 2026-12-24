@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteer Word-documentstructuur naar PDF-document
 
 ## Invoering
@@ -93,14 +87,3 @@ U kunt een gratis proefperiode krijgen van de [Aspose-website](https://releases.
 
 ### Wat moet ik doen als ik problemen ondervind?
 U kunt hulp zoeken bij de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 'CMake projekt építése: konfigurálás, építés és tesztelés'
 url: /hu/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMake projekt építése: konfigurálás, építés és tesztelés
 
 Valaha is elgondolkodtál, hogyan **build CMake project** anélkül, hogy órákat töltenél a StackOverflow keresgélésével? Nem vagy egyedül. A legtöbb fejlesztő ugyanarra a problémára bukkan, amikor egy egyszerű `CMakeLists.txt`-ről egy reprodukálható építési csővezetékhez szeretne áttérni. 
@@ -160,8 +156,3 @@ Boldog építést, és legyenek a CMake építéseid mindig reprodukálhatóak!
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan jelenítsük meg az Aspose.Words verziót Pythonban és .NET‑ben&#58; Lépésről‑lépésre útmutató](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

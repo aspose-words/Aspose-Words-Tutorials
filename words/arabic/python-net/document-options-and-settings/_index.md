@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات وإعدادات المستند
-
 
 ## مقدمة لخيارات وإعدادات المستند في دروس Aspose.Words
 
@@ -74,13 +67,3 @@
 
 ### [كيفية استعادة ملفات docx التالفة في بايثون باستخدام Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 تعلم كيفية استعادة ملفات docx التالفة في بايثون باستخدام Aspose.Words. يوضح هذا الدليل أيضًا كيفية استعادة ملف Word التالف وتحميل مستند Word باستخدام خيارات الاستعادة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

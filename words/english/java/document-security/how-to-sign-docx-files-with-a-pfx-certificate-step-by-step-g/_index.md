@@ -53,10 +53,6 @@ title: How to sign docx files with a PFX certificate – step‑by‑step guide
 url: /java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to sign docx files with a PFX certificate – step‑by‑step guide
 
 If you need to **how to sign docx** files programmatically, this guide shows you the exact steps. You’ll learn how to **sign document pfx** files, configure XAdES‑EPES, and produce a verifiable DOCX output—all in plain Java.
@@ -243,17 +239,10 @@ In this tutorial you learned **how to sign docx** files using a **sign document 
 
 Next, explore related topics such as **sign PDF with a PFX certificate**, **embed visible signature images**, or **automate batch signing of multiple Word documents**. These extensions build on the same concepts presented here and further strengthen your document security workflow. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

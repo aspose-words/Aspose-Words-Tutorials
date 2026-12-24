@@ -10,12 +10,6 @@ keywords:
 - LayoutEnumerator traversal
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Restart Page Numbering with Aspose.Words Java – LayoutCollector & LayoutEnumerator
 
 ## Introduction
@@ -312,11 +306,3 @@ By mastering **restart page numbering**, `LayoutCollector`, and `LayoutEnumerato
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Words for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

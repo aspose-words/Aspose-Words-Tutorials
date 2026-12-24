@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborando um Sumário Abrangente para Documentos do Word
-
 
 ## Introdução ao Índice
 
@@ -104,14 +97,3 @@ Sim, você pode gerar um sumário para documentos existentes. Basta carregar o d
 ### Como faço para remover o índice do meu documento?
 
 Se decidir remover o sumário, basta excluir a seção que o contém. Não se esqueça de atualizar os números das páginas restantes para refletir as alterações.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

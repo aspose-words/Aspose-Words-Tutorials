@@ -49,10 +49,6 @@ title: Καταγραφή προειδοποιήσεων αντικατάστα�
 url: /el/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειράς σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **καταγράψετε προειδοποιήσεις αντικατάστασης γραμματοσειράς** όταν ένα έγγραφο Word φορτώνει μια γραμματοσειρά που δεν υπάρχει στον διακομιστή; Δεν είστε οι μόνοι που σκεπάζονται τις ελλείψεις γραμματοσειρών που αντικαθίστανται σιωπηρά. Το καλό νέο; Η Aspose.Words for Java παρέχει έναν καθαρό τρόπο για να πιάσετε αυτές τις αντικαταστάσεις τη στιγμή που φορτώνεται το έγγραφο.
@@ -280,8 +276,3 @@ Document has 3 sections.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

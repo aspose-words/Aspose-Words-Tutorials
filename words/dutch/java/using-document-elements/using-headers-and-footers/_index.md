@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kop- en voetteksten gebruiken in Aspose.Words voor Java
-
 
 In deze uitgebreide handleiding leiden we je door het proces van het werken met kop- en voetteksten in Aspose.Words voor Java. Kop- en voetteksten zijn essentiële elementen in de documentopmaak en Aspose.Words biedt krachtige tools om ze te maken en aan te passen aan jouw behoeften.
 
@@ -235,14 +228,3 @@ Ja, je kunt gebruiken `PageSetup.OddAndEvenPagesHeaderFooter` om verschillende k
 
 ### 5. Hoe ga ik aan de slag met Aspose.Words voor Java?
 Om te beginnen, bezoek de [Aspose.Words Java-documentatie](https://reference.aspose.com/words/java/) voor uitgebreide begeleiding bij het gebruik van de API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

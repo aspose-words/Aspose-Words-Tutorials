@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikowanie obramowań tabeli w programie Word za pomocą Aspose.Words
  
 Aspose.Words for .NET to potężna biblioteka do tworzenia, edytowania i manipulowania dokumentami Worda programowo. W tym przykładzie dowiesz się, jak pobrać istniejący dokument Worda, zmodyfikować obramowanie pierwszej tabeli i zastosować niestandardowe formatowanie za pomocą Aspose.Words. Ten przewodnik przeprowadzi Cię przez czyszczenie istniejących obramowań, stosowanie zielonych obramowań wokół i wewnątrz tabeli oraz zapisywanie zaktualizowanego dokumentu. Dzięki tej funkcjonalności możesz skutecznie ulepszyć prezentację tabel w dokumentach Worda.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby rozpocząć korzystanie z Aspose.Words dla platformy .NET, wykonaj następujące kroki:  
 
@@ -42,12 +30,3 @@ Aby rozpocząć korzystanie z Aspose.Words dla platformy .NET, wykonaj następuj
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

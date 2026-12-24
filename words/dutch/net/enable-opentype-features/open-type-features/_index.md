@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Type-functies
 
 ## Invoering
@@ -118,14 +112,3 @@ Aspose.Words ondersteunt verschillende .NET-versies, waaronder .NET Framework, .
 
 ### Hoe kan ik Aspose.Words uitproberen voordat ik het koop?
 U kunt een gratis proefversie downloaden van de [Aspose-website](https://releases.aspose.com/) en een tijdelijke licentie aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Jak zastąpić symbole zastępcze w plikach docx przy użyciu Aspose.Word
 url: /pl/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastąpić symbole zastępcze w plikach docx przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **zastąpić symbole zastępcze w docx** plikach, ten przewodnik pokaże Ci, jak zrobić to przy użyciu Aspose.Words for .NET. Dowiesz się także, jak **wypełnić szablon Word danymi**, aby automatycznie generować spersonalizowane dokumenty.
@@ -274,8 +270,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Wstaw dynamiczną datę w nagłówku dokumentu Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Utwórz pusty dokument Word z Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

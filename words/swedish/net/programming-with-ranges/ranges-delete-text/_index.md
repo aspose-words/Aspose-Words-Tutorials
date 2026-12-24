@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Områden Ta bort text i Word-dokument
 
 ## Introduktion
@@ -110,14 +104,3 @@ Om du inte har sparat dokumentet efter att du tagit bort texten kan du ladda om 
 ### Kan jag ta bort text från flera avsnitt samtidigt?
 
 Ja, du kan loopa igenom flera avsnitt och använda `Range.Delete` metod för att ta bort text från varje avsnitt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

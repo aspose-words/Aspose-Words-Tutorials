@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van samenvoegbewerkingen met aangepaste gegevensbronnen in Aspose.Words voor Java
 
 ## Invoering
@@ -260,13 +253,3 @@ Klaar om geavanceerde documenten te maken? Begin vandaag nog met de integratie v
    - Het is een implementatie van `IMailMergeDataSource` waarmee u aangepaste Java-objecten kunt gebruiken voor samenvoegingen in Aspose.Words.
 2. **Hoe ga ik om met geneste datastructuren bij samenvoegingen?**
    - Gebruik de `getChildDataSource` methode in uw gegevensbronklassen om hiërarchische relaties effectief te beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जोड़ना
 
 ## परिचय
@@ -89,14 +83,3 @@ Aspose.Words for .NET के साथ Word दस्तावेज़ों �
 
 ### यदि मुझे क्लाउड सेवा में संग्रहीत किसी दस्तावेज़ से लिंक करने की आवश्यकता हो तो क्या होगा?
 आप किसी भी URL से लिंक कर सकते हैं, जिसमें क्लाउड सेवाओं में संग्रहीत दस्तावेज़ों को इंगित करने वाले URL भी शामिल हैं, बशर्ते URL पहुंच योग्य हो।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

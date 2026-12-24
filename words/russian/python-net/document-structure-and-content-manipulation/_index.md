@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Структура документа и управление содержимым
-
 
 ## Введение в структуру документа и манипуляцию содержимым в учебных пособиях Aspose.Words
 
@@ -70,13 +63,3 @@
 Улучшите визуальные эффекты документов с помощью Aspose.Words Python! Изучите пошаговые инструкции по созданию и настройке текстовых полей в документах Word. Улучшите макет, форматирование и стили контента для создания привлекательных документов.
 ### [Разблокировка расширенной автоматизации с помощью макросов VBA в документах Word](./document-vba-macros/)
 Откройте для себя расширенную автоматизацию в документах Word с помощью API Python Aspose.Words и макросов VBA. Изучите пошаговое руководство с исходным кодом и часто задаваемыми вопросами. Повысьте производительность уже сейчас. Доступ по ссылке [Link].
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

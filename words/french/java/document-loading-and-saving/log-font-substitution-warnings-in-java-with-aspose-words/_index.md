@@ -49,10 +49,6 @@ title: Consigner les avertissements de substitution de police en Java avec Aspos
 url: /fr/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consigner les avertissements de substitution de police en Java – Guide complet
 
 Vous vous êtes déjà demandé comment **consigner les avertissements de substitution de police** lorsqu’un document Word utilise une police que vous n’avez pas sur le serveur ? Vous n’êtes pas le seul à vous creuser la tête face aux polices manquantes qui sont silencieusement remplacées. Bonne nouvelle : Aspose.Words for Java vous offre un moyen propre de capturer ces substitutions dès le chargement d’un document.
@@ -274,16 +270,9 @@ N’hésitez pas à expérimenter — remplacez le logger console par SLF4J,
 
 Vous avez une variante à partager ? Peut‑être avez‑vous intégré cela avec Spring Boot ou une fonction cloud. Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Capture des avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Utilisation des options et paramètres de document dans Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

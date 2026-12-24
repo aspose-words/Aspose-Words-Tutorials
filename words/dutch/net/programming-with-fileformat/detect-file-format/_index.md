@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbestandsindeling detecteren
 
 ## Invoering
@@ -180,15 +174,3 @@ U kunt een tijdelijke vergunning krijgen bij de [Aspose Aankoop](https://purchas
 
 ### Waar kan ik de documentatie voor Aspose.Words vinden?
 De documentatie voor Aspose.Words is te vinden [hier](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

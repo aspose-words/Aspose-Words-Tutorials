@@ -35,10 +35,6 @@ title: JavaでWordをHTMLテーブル付きのMarkdownに保存する方法
 url: /ja/java/document-conversion-and-export/how-to-save-word-as-markdown-with-html-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordをMarkdown（HTMLテーブル付き）として保存する方法
 
 Word文書を **Markdownとして保存** し、複雑なテーブルを保持したい場合、このチュートリアルで手順を詳しく解説します。Aspose.Words for Java を使用すれば **docx を markdown に変換** でき、 **word テーブルを html としてエクスポート** できるため、生成された Markdown ファイル内でテーブルが正しく表示されます。
@@ -190,8 +186,3 @@ Java で **Word を markdown として保存** し、 **テーブルを html と
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

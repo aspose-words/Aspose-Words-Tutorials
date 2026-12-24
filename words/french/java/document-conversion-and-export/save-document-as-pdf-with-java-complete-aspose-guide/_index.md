@@ -24,10 +24,6 @@ title: Enregistrer le document au format PDF avec Java – Guide complet d'Aspos
 url: /fr/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document au format pdf avec Java – Guide complet Aspose
 
 Vous avez déjà eu besoin de **save document as pdf** sans savoir quelle bibliothèque offrirait à la fois rapidité et fidélité ? Vous n’êtes pas seul — les développeurs demandent constamment *how to convert docx to pdf* sans perdre les particularités de mise en page.  
@@ -209,8 +205,3 @@ Ensuite, vous pourrez explorer les fonctionnalités **aspose convert docx pdf** 
 Vous avez un scénario de conversion difficile ou un bug que vous n’arrivez pas à éliminer ? Laissez un commentaire, et résolvons-le ensemble. Bon codage, et profitez de vos PDFs fraîchement créés !  
 
 ![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur du sätter skugga på en form i C# – Lägg enkelt till formskugga
 url: /sv/java/images-shapes/how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sätter du skugga på en form i C# – Lägg enkelt till formskugga
 
 Har du någonsin funderat **hur man sätter skugga** på en form utan att gräva igenom ändlösa API‑dokument? Du är inte ensam. Många utvecklare stöter på problem när de behöver en subtil drop‑shadow för att få ett diagram att sticka ut, men de kan inte hitta ett tydligt exempel som visar *både* “vad” och “varför”.
@@ -261,8 +257,3 @@ Vi har just gått igenom **hur man sätter skugga** på en form med C#. Genom at
 Redo för nästa utmaning? Prova att kombinera denna teknik med **shape rotation**, eller generera en hel rapport där varje diagram får sin egen varumärkta skugga. Möjligheterna är oändliga, och koden du just lärt dig är en perfekt språngbräda.
 
 Om du fann den här guiden hjälpsam, tveka inte att ge stjärna till repot, lämna en kommentar eller dela dina egna skugg‑justeringstricks nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

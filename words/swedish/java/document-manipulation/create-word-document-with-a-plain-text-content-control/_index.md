@@ -66,10 +66,6 @@ title: Skapa Word-dokument med en vanlig textinnehållskontroll
 url: /sv/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word‑dokument med en vanlig textinnehållskontroll
 
 Om du behöver **skapa Word‑dokument** som innehåller ett användar‑redigerbart område är en vanlig textinnehållskontroll det mest pålitliga tillvägagångssättet. Denna handledning visar exakt hur du infogar en Structured Document Tag (SDT), sätter ett platshållar‑text och sparar resultatet som en **docx med platshållare**. Du får ett komplett, körbart Java‑exempel som fungerar med Aspose.Words for Java 23.8.
@@ -231,8 +227,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

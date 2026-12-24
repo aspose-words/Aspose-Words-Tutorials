@@ -49,10 +49,6 @@ title: Figyelmeztető visszahívás beállítása az Aspose-nél – Teljes útm
 url: /hu/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Teljes útmutató a Word dokumentum betöltéséhez
 
 Gondolkodtál már azon, hogyan **set warning callback aspose**, hogy soha ne maradj le egy betűtípus‑helyettesítési riasztásról? Nem vagy egyedül. Amikor egy DOCX olyan betűtípust hivatkozik, amely nincs telepítve, az Aspose.Words csendben helyettesíti, és megfelelő callback nélkül előfordulhat, hogy soha nem veszed észre, hogy valami megváltozott.
@@ -286,8 +282,3 @@ Próbáld ki a saját DOCX fájljaiddal, finomhangold a `FontSettings`‑t, és 
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

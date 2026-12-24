@@ -52,10 +52,6 @@ title: DOCX konvertálása TXT-re Pythonban – teljes útmutató
 url: /hu/python/document-conversion/convert-docx-to-txt-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása TXT-re Pythonban – teljes útmutató
 
 Ha programozott módon **convert docx to txt**-t szeretnél, ez az útmutató végigvezet a teljes folyamaton Python és az Aspose.Words könyvtár segítségével. Akár dokumentum‑feldolgozó csővezetéket építesz, akár csak szöveget kell kinyerned docx fájlokból elemzés céljából, megtanulod, hogyan mentheted a Word-et egyszerű szövegként, és még **export word equations to LaTeX**-t is.
@@ -206,8 +202,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [DOCX konvertálása TXT-re – Teljes útmutató a Word egyszerű szövegként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [DOCX mentése TXT‑ként – Word Math exportálása LaTeX‑be C#‑vel](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

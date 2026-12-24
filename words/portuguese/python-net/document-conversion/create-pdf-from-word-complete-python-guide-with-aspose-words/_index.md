@@ -23,10 +23,6 @@ title: Criar PDF a partir do Word – Guia Completo de Python com Aspose.Words
 url: /pt/python/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir do Word – Guia Completo em Python com Aspose.Words
 
 Já precisou **criar PDF a partir do Word** mas não tinha certeza de qual biblioteca daria o resultado mais limpo? Na minha experiência, Aspose.Words for Python (via .NET) é a forma mais confiável de **converter docx para pdf** sem lutar contra falhas de layout.  
@@ -173,8 +169,3 @@ Sinta‑se à vontade para experimentar as opções — o Aspose.Words oferece m
 ---
 
 *Feliz codificação! Se você encontrar algum problema, deixe um comentário abaixo ou consulte a documentação oficial do Aspose.Words para Python para aprofundamentos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

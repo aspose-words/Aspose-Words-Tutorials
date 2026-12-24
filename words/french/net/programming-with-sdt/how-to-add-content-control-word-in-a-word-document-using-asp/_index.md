@@ -51,10 +51,6 @@ title: Comment ajouter un contrôle de contenu Word dans un document Word à l'a
 url: /fr/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un contrôle de contenu Word dans un document Word avec Aspose.Words
 
 Si vous devez **ajouter un contrôle de contenu Word** à un fichier Word, ce tutoriel vous montre exactement comment le faire avec la bibliothèque Aspose.Words for .NET. Que vous construisiez un document de type formulaire ou que vous automatisiez la saisie de données, vous apprendrez **comment créer un contrôle de contenu** qui capture l’ID d’un employé en une seule étape.
@@ -153,8 +149,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

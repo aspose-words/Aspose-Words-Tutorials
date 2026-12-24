@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover a encabezados y pies de página en un documento de Word
 
 ## Introducción
@@ -125,15 +119,3 @@ Puede utilizar tablas, imágenes y varias opciones de formato proporcionadas por
 
 ### ¿Dónde puedo encontrar más ejemplos y tutoriales?
 Echa un vistazo a la [documentación](https://reference.aspose.com/words/net/) y el [foro de soporte](https://forum.aspose.com/c/words/8) para más ejemplos y apoyo de la comunidad.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

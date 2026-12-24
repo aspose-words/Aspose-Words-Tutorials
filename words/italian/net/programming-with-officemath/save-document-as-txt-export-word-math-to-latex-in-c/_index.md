@@ -21,10 +21,6 @@ title: Salva documento come TXT – Esporta Word Math in LaTeX in C#
 url: /it/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento come TXT – Esporta Word Math in LaTeX in C#
 
 Hai mai avuto bisogno di **save document as txt** mantenendo intatte le tue eleganti equazioni? Non sei l'unico. La funzione integrata di Word “Save as plain text” elimina Office Math, lasciandoti con un incomprensibile nonsense. E se potessi conservare quelle equazioni, ma in LaTeX pulito?  
@@ -225,8 +221,3 @@ R: Per impostazione predefinita, `TxtSaveOptions` scrive in UTF‑8, che è sicu
 Ora sai come **save document as txt** preservando ogni equazione come markup LaTeX pulito. Questo approccio ti consente di **convert Word to LaTeX** senza strumenti di terze parti, e scala da un singolo file a intere cartelle. Successivamente, potresti esplorare **convert word equations to LaTeX** per l'elaborazione batch, o approfondire **export word math latex** per pipeline HTML o Markdown.
 
 Sentiti libero di sperimentare—sostituisci `OfficeMathExportMode` con MathML, modifica la gestione delle interruzioni di riga, o integra questo snippet in un flusso di lavoro più ampio di generazione documenti. Buona programmazione, e che le tue equazioni vengano sempre renderizzate perfettamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

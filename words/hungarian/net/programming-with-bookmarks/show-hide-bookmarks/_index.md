@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők elrejtése a Word-dokumentumban
 
 ## Bevezetés
@@ -158,9 +154,3 @@ Ha a könyvjelző nem létezik, a metódus hibát jelez. Győződjön meg arról
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
  Támogatást kaphat az Aspose közösségtől[itt](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

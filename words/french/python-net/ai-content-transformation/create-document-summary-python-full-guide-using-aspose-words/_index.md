@@ -52,10 +52,6 @@ title: Créer un résumé de document en Python – Guide complet avec Aspose.Wo
 url: /fr/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un résumé de document Python – Guide complet avec Aspose.Words IA
 
 Vous vous êtes déjà demandé comment **create document summary python**‑style sans parcourir manuellement les pages ? Vous n'êtes pas le seul. Lorsque vous avez un rapport volumineux, un examen annuel ou un mémoire juridique, la dernière chose que vous voulez est de lire ligne après ligne juste pour en saisir l'essentiel. Heureusement, Aspose.Words pour Python combiné au modèle Claude d'Anthropic rend cela très simple.
@@ -312,8 +308,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Maîtriser les options de chargement Markdown d’Aspose.Words en Python pour un traitement de documents amélioré](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Comment gérer les variables de document avec Aspose.Words en Python : guide complet](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [Débloquez la puissance de l’automatisation de documents : créer des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con revisioni
 
 I tutorial sull'Elaborazione testi con revisioni illustrano le funzionalità dell'Elaborazione testi con revisioni in Aspose.Words per .NET. Questi tutorial mostrano come aggiungere, accettare, rifiutare e visualizzare le revisioni in un documento Word. Imparerai anche come esplorare le revisioni, recuperare informazioni dettagliate su ciascuna revisione ed eseguire operazioni avanzate come l'unione delle revisioni.
@@ -33,14 +27,3 @@ Che siate principianti o sviluppatori esperti, questi tutorial vi aiuteranno a s
 | [Accedi alla versione rivista](./access-revised-version/) Scopri come accedere e visualizzare la versione rivista di un documento utilizzando Aspose.Words per .NET. Segui la nostra guida passo passo per una gestione ottimale dei documenti. |
 | [Sposta il nodo nel documento tracciato](./move-node-in-tracked-document/) | Scopri come spostare i nodi in un documento Word tracciato utilizzando Aspose.Words per .NET con la nostra guida dettagliata e passo passo. Perfetta per gli sviluppatori. |
 | [Revisione della forma](./shape-revision/) | Scopri come gestire le revisioni delle forme nei documenti Word utilizzando Aspose.Words per .NET con questa guida completa. Padroneggia il monitoraggio delle modifiche, l'inserimento di forme e altro ancora.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

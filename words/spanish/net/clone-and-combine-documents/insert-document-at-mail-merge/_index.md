@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar documento en la combinación de correspondencia
 
 ## Introducción
@@ -160,14 +154,3 @@ Sí, Aspose.Words admite varios formatos de archivos, incluidos DOCX, PDF y más
 
 ### ¿Cómo manejo los errores durante el proceso de inserción de documentos?
 Implemente el manejo de errores en su controlador de devolución de llamada para administrar cualquier excepción que pueda ocurrir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

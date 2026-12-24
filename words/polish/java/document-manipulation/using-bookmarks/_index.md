@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z zakładek w Aspose.Words dla Java
-
 
 ## Wprowadzenie do korzystania z zakładek w Aspose.Words dla Java
 
@@ -122,14 +115,3 @@ Zakładek powszechnie używa się do generowania spisu treści, wyodrębniania o
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Words dla Java?
 
 Aby uzyskać szczegółową dokumentację i pliki do pobrania, odwiedź stronę [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

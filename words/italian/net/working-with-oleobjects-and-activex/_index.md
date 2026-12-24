@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con OleObjects e ActiveX
-
 
 tutorial di Aspose.Words per .NET sull'elaborazione di testi con oggetti OLE e ActiveX illustrano le diverse funzionalità e tecniche per manipolare efficacemente gli oggetti OLE e ActiveX nei documenti Word. In questi tutorial, imparerai come inserire, estrarre, aggiornare ed eliminare oggetti OLE e ActiveX, come grafici, fogli di calcolo e controlli ActiveX, nei documenti Word. Imparerai anche come personalizzare l'aspetto e il comportamento di questi oggetti, nonché come gestire errori ed eccezioni relativi agli oggetti OLE e ActiveX.
 
@@ -37,13 +30,3 @@ Questi tutorial offrono un approccio pratico e passo dopo passo all'elaborazione
 | [Come inserire un pulsante ActiveX in un documento Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Scopri come inserire un pulsante ActiveX in un documento Word usando C# con Aspose.Words per .NET. |
 | [Crea documento Word programmaticamente e aggiungi pulsante ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Scopri come creare un documento Word tramite codice e inserire un pulsante ActiveX usando Aspose.Words per .NET. |
 | [Come inserire il controllo Forms2Ole in Word usando C# e Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Scopri come inserire il controllo Forms2Ole in un documento Word con C# e Aspose.Words passo passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

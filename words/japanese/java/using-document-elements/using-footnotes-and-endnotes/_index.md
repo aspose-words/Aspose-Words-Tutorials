@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java で脚注と文末脚注を使用する
-
 
 このチュートリアルでは、Aspose.Words for Java で脚注と文末脚注を使用する手順を詳しく説明します。脚注と文末脚注はドキュメントの書式設定に不可欠な要素であり、引用、参考文献、追加情報などによく使用されます。Aspose.Words for Java は、脚注と文末脚注をシームレスに操作するための強力な機能を提供します。
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 はい、脚注と文末注は文書内で参考文献や追加情報を提供するために不可欠です。
 
 Aspose.Words for Java のその他の機能をぜひお試しください。ドキュメント作成能力をさらに強化できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

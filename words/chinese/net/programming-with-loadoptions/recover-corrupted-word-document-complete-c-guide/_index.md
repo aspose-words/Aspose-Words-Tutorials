@@ -21,11 +21,6 @@ title: 恢复损坏的 Word 文档 – 完整 C# 指南
 url: /zh/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 恢复损坏的 Word 文档 – 完整 C# 指南
 
 有没有尝试过 **恢复损坏的 Word 文档**，结果却遇到像砖墙一样的错误？你并不孤单。在许多项目中，损坏的 .docx 往往在最需要的时候出现，而常见的 “file is unreadable” 信息感觉像是死胡同。好消息是？Aspose.Words 为你提供了一种内置的方式来 **打开损坏的 docx** 文件，而不会抛出异常。
@@ -240,8 +235,3 @@ First paragraph: This is the first line of the recovered document.
 对处理特定损坏模式还有疑问吗？在下方留言吧，祝编码愉快！ 
 
 ![恢复损坏的 Word 文档过程](/images/recover-corrupted-word-document.png "展示从加载到保存修复文件的恢复损坏的 Word 文档流程的图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

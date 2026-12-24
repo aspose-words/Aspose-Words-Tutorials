@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập nhiều thư mục phông chữ
 
 ## Giới thiệu
@@ -109,14 +103,3 @@ Không có giới hạn nghiêm ngặt về số lượng thư mục phông ch�
 
 ### Làm thế nào để kiểm tra phông chữ nào đang được sử dụng trong tài liệu của tôi?
 Bạn có thể sử dụng `FontSettings.GetFontsSources` phương pháp để truy xuất và kiểm tra các nguồn phông chữ hiện được thiết lập cho tài liệu của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

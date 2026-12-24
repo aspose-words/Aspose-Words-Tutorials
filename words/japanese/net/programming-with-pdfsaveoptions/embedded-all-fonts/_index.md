@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書にフォントを埋め込む
 
 ## 導入
@@ -102,14 +96,3 @@ Aspose.Words for .NET には無料試用版がありますが、完全な機能�
 
 ### Aspose.Words for .NET を使用して他のドキュメント形式にフォントを埋め込むことはできますか?
 はい、Aspose.Words for .NET はさまざまなドキュメント形式をサポートしており、その多くにフォントを埋め込むことができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

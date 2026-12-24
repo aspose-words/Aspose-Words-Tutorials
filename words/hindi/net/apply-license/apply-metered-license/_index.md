@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मीटर्ड लाइसेंस लागू करें
 
 ## परिचय
@@ -116,13 +110,3 @@ catch (Exception e)
 
 ### मैं कैसे सत्यापित करूँ कि मीटर्ड लाइसेंस सही ढंग से लागू किया गया है?
 आप वर्ड दस्तावेज़ पर कोई भी ऑपरेशन करके (जैसे पृष्ठ संख्या प्रिंट करना) मीटर्ड लाइसेंस को सत्यापित कर सकते हैं और यह सुनिश्चित कर सकते हैं कि यह लाइसेंसिंग त्रुटियों के बिना निष्पादित हो।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Java에서 ActiveX 명령 버튼을 만드는 방법
 url: /ko/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 ActiveX 명령 버튼 만들기
 
 Java를 사용하여 Word 문서에 **ActiveX 명령 버튼**을 **생성**해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. **프로그램matically 명령 버튼을 추가하고**, `setLeft`와 `setTop`으로 위치를 지정한 뒤, 결과를 `.docx` 파일로 저장하는 완전한 실행 예제를 확인할 수 있습니다.
@@ -225,14 +221,8 @@ public class ActiveXButtonDemo {
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Word 문서에 OLE 객체 및 ActiveX 컨트롤 삽입](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Java'da markdown alt çizgisi yükleme – tam programlama rehberi
 url: /tr/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da markdown alt çizgisi yükleme – tam programlama rehberi
 
 Eğer bir Markdown dosyasını `Document` nesnesine dönüştürürken **markdown alt çizgisini yüklemeniz** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Ayrıca **markdown'ı belgeye yüklemeyi** alt çizgi stilini kaybetmeden nasıl yapacağınızı öğrenecek ve orijinal Markdown biçimlendirmesinin tamamen korunmasını sağlayacaksınız.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

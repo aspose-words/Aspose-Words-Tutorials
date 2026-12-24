@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat rozvržení stránky
 
 ## Zavedení
@@ -115,7 +109,6 @@ Tato poslední operace uložení zachytí provedené změny a použije aktualizo
 
 Aktualizace rozvržení stránek v dokumentech Wordu pomocí Aspose.Words pro .NET je účinný způsob, jak zajistit, aby vaše dokumenty vypadaly přesně tak, jak chcete. Dodržováním těchto kroků můžete dokument načíst, provést úpravy, aktualizovat rozvržení a bez problémů uložit změny. Ať už upravujete písma, měníte orientaci nebo dolaďujete okraje, tento proces pomáhá zachovat vizuální integritu vašich dokumentů.
 
-
 ## Často kladené otázky
 
 ### K čemu se používá Aspose.Words pro .NET?  
@@ -132,14 +125,3 @@ Aspose nabízí bezplatnou zkušební verzi knihovny, kterou si můžete stáhno
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?  
 Podporu můžete získat prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

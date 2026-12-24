@@ -8,12 +8,6 @@ url: /zh-hant/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將文件另存為 PDF 並將文件轉換為不同格式
 
 ## 將文件轉換為不同格式的簡介
@@ -123,14 +117,6 @@ A: 兩者皆使用相同的 `save` 方法；差異僅在語意上。API 會自�
 
 **Q: 有沒有方法在將 Word 轉換為 HTML 時保留 CSS 樣式？**  
 A: 在呼叫 `save` 前，將 `HtmlSaveOptions` 的 `ExportCssClassNames = true` 設定好。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

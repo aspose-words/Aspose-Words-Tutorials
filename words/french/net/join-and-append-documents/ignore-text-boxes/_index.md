@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorer les zones de texte
 
 ## Introduction
@@ -129,15 +123,3 @@ Vous pouvez trouver la documentation complète [ici](https://reference.aspose.co
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 Pour obtenir de l'aide, visitez les forums Aspose [ici](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Guardar documento como PDF con Java – Guía completa paso a paso
 url: /es/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como PDF con Java – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **guardar documento como PDF** desde una aplicación Java pero no sabías qué llamada de API usar? No estás solo; muchos desarrolladores se topan con esa barrera al automatizar informes, facturas o cualquier flujo de trabajo basado en Word. ¿La buena noticia? Con unas pocas líneas de código puedes **convertir Word a PDF** al instante, y también tendrás control sobre cómo se renderizan las formas flotantes.
@@ -210,8 +206,3 @@ Ahora tienes una receta clara, de extremo a extremo, para **guardar documento co
 ![Guardar documento como PDF ejemplo](https://example.com/images/save-document-as-pdf.png "Ilustración de un archivo Word guardado como PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

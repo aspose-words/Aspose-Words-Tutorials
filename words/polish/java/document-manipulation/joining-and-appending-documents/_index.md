@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołączanie i dołączanie dokumentów w Aspose.Words dla Java
-
 
 ## Wprowadzenie do łączenia i dołączania dokumentów w Aspose.Words dla języka Java
 
@@ -149,14 +142,3 @@ Ustawić `importFormatOptions.setIgnoreTextBoxes(false)` aby uwzględnić pola t
 ### Co zrobić, jeśli chcę połączyć/odłączyć nagłówki i stopki w różnych dokumentach?
 
 Możesz łączyć nagłówki i stopki za pomocą `linkToPrevious(true)` lub odłącz je od `linkToPrevious(false)` w razie potrzeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

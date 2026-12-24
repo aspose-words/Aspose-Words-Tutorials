@@ -20,10 +20,6 @@ title: 如何恢复 DOCX 文件——一步一步的 Java 指南
 url: /zh/java/document-loading-and-saving/how-to-recover-docx-files-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何恢复 DOCX 文件 – 完整 Java 指南
 
 是否曾经想过 **如何恢复 docx** 文件却无法打开？也许你的同事发送了一个在文件资源管理器中看起来正常的 Word 文档，但打开时 Word 立即崩溃。这种情况非常令人沮丧，尤其是当内容时间紧迫时。好消息是？使用 Aspose.Words for Java，你可以 **设置恢复模式**、**修复受损的 Word 文件**，并 **保存恢复后的文档**，轻松搞定。
@@ -182,8 +178,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".docx"))) {
 *祝编码愉快，愿你的 DOCX 文件永远健康！*
 
 ![如何恢复 docx](/images/how-to-recover-docx.png "使用 Aspose.Words 恢复 docx 的示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

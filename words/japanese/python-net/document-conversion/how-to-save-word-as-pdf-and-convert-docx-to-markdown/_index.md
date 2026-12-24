@@ -36,10 +36,6 @@ title: WordをPDFとして保存し、DOCXをMarkdownに変換する方法
 url: /ja/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PDF に保存し、DOCX を Markdown に変換する方法
 
 Word を **PDF に保存** しながら同じ DOCX ファイルを Markdown に変換したい場合、このチュートリアルでは単一の繰り返し可能なワークフローをご紹介します。Aspose.Words for Python が破損したソースファイルを処理し、数式を LaTeX としてエクスポートし、PDF 出力における浮動形状の細かい制御を提供できることが分かります。
@@ -207,8 +203,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [LaTeX を Word からエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [C# で Word を PDF に保存 – Shape Export 付き DOCX から PDF への完全ガイド](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Word から LaTeX をエクスポートし DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

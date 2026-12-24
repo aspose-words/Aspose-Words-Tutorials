@@ -25,12 +25,6 @@ title: Docx opslaan als markdown & afbeeldingen extraheren – C#‑gids
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown & afbeeldingen extraheren – Complete C#‑gids
 
 Heb je ooit **docx als markdown moeten opslaan** maar ook elke afbeelding, diagram of SVG die in het Word‑bestand zit wilt behouden? Je bent niet de enige die tegen dat obstakel aanloopt. In veel projecten—statische‑site‑generatoren, documentatie‑pijplijnen of eenvoudige notitie‑tools—moeten we **word naar markdown converteren** terwijl we assets behouden, anders ziet het resulterende bestand eruit als een spookstad.
@@ -255,8 +249,3 @@ public class CustomResourceCallback : IResourceSavingCallback
 | Vraag | Antwoord |
 |----------|--------|
 | *Heb ik een licentie nodig voor Aspose.Words?* | De bibliotheek werkt in
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

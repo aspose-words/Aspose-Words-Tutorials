@@ -24,10 +24,6 @@ title: C#'ta Erişilebilir PDF Oluşturma – PDF Erişilebilirlik Eğitimi
 url: /tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Erişilebilir PDF Oluşturma – PDF Erişilebilirlik Öğreticisi
 
 C# uygulamanızdan doğrudan **erişilebilir PDF** dosyaları oluşturmanın nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz—dünya çapındaki geliştiriciler PDF/UA‑2 standartlarını karşılamak için saçlarını çekmeden çabalıyor.
@@ -203,8 +199,3 @@ Bu kodu çalıştırdığınızda, tamamen etiketlenmiş, dağıtıma hazır ve 
 ## Sonuç
 
 Artık C#'ta **erişilebilir PDF** dosyaları oluşturmak için sağlam, uçtan uca bir tarife sahipsiniz. Aspose.PDF'i kurarak, `PdfSaveOptions`'ı `PdfCompliance.PdfUa2` ile yapılandırarak ve sonucu dışa aktararak, **PDF'yi erişilebilirlik için etiketleme**, **dışa aktarma** konularını öğrendiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

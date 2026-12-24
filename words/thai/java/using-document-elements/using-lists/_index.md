@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้รายการใน Aspose.Words สำหรับ Java
-
 
 ในบทช่วยสอนที่ครอบคลุมนี้ เราจะมาสำรวจวิธีใช้รายการใน Aspose.Words for Java อย่างมีประสิทธิภาพ ซึ่งเป็น API ที่มีประสิทธิภาพสำหรับการทำงานกับเอกสาร Microsoft Word ในเชิงโปรแกรม รายการมีความจำเป็นสำหรับการจัดโครงสร้างและจัดระเบียบเนื้อหาในเอกสารของคุณ เราจะครอบคลุมประเด็นสำคัญสองประการของการทำงานกับรายการ ได้แก่ การเริ่มรายการใหม่ในแต่ละส่วนและการระบุระดับรายการ มาเจาะลึกกันเลย!
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Words สำหรับ Java ได้จากที่ใด
 คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Pulihkan File Word yang Rusak – Panduan C# untuk Membuka dengan Aman
 url: /id/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan File Word yang Rusak – Tutorial Lengkap C#
 
 Pernah mencoba **memulihkan file Word yang rusak** dan berakhir menatap pesan error yang membingungkan? Anda bukan satu-satunya. Di banyak kantor, satu file *.docx* yang rusak dapat menghentikan tenggat waktu, dan trik “buka saja” biasanya gagal.  
@@ -267,8 +263,3 @@ Sekarang Anda memiliki fondasi yang kuat untuk menangani dokumen Word yang rusak
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

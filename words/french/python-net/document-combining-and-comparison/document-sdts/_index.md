@@ -7,12 +7,7 @@ weight: 13
 url: /fr/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des balises de document structurées (SDT) pour les données structurées
-
 
 ## Introduction aux balises de documents structurés (SDT)
 
@@ -160,9 +155,3 @@ Les SDT sont compatibles avec Microsoft Word 2010 et les versions ultérieures. 
 ### Comment puis-je supprimer un SDT d’un document ?
 
 Vous pouvez supprimer un SDT d'un document en sélectionnant le SDT et en appuyant sur la touche « Supprimer » ou en utilisant la méthode appropriée dans l'API Aspose.Words.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

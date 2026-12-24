@@ -32,10 +32,6 @@ title: Trình xử lý cảnh báo phông chữ Aspose – Phát hiện phông c
 url: /vi/python/document-options-and-settings/aspose-font-warning-handler-detect-missing-fonts-customize-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Warning Handler – Phát hiện Phông chữ Thiếu & Tùy chỉnh Tải tài liệu
 
 Bạn đã bao giờ muốn khai thác **Aspose Font Warning Handler** để **phát hiện các phông chữ thiếu** trước khi chúng làm hỏng bố cục tài liệu của bạn chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **tùy chỉnh quá trình tải tài liệu** trong Aspose.Words bằng một trình xử lý cảnh báo đơn giản viết bằng Python.  
@@ -244,16 +240,9 @@ First page rendered to first_page.png
 
 Bạn giờ đã nắm vững cách sử dụng **Aspose Font Warning Handler** và cách
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

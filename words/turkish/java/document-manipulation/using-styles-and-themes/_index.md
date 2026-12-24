@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Stiller ve Temalar Kullanma
-
 
 ## Java için Aspose.Words'de Stil ve Temaların Kullanımına Giriş
 
@@ -121,7 +114,6 @@ Bu kodda, özel bir paragraf stili oluşturuyoruz ve aynı paragraf içinde stil
 
 Bu kılavuz, Java için Aspose.Words'de stiller ve temalarla çalışmanın temellerini ele aldı. Stilleri nasıl alacağınızı ve kopyalayacağınızı, temaları nasıl yöneteceğinizi ve görsel olarak çekici ve iyi biçimlendirilmiş belgeler oluşturmak için stil ayırıcıları nasıl ekleyeceğinizi öğrendiniz. Belgelerinizi gereksinimlerinize göre özelleştirmek için bu teknikleri deneyin.
 
-
 ## SSS
 
 ### Aspose.Words for Java'da tema özelliklerini nasıl alabilirim?
@@ -135,14 +127,3 @@ Tema nesnesinin özelliklerini değiştirerek tema özelliklerini ayarlayabilirs
 ### Aynı paragraf içinde stiller arasında geçiş yapmak için stil ayırıcılarını nasıl kullanabilirim?
 
 Stil ayırıcılarını kullanarak ekleyebilirsiniz. `insertStyleSeparator` yöntemi `DocumentBuilder` sınıf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

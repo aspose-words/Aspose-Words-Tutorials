@@ -51,23 +51,11 @@ og_description: Aspose.Words for .NET を使用して、Word 文書内でカス�
 og_image_alt: Aspose.Words for .NET を使用して、Word 文書内のチャートタイトルを更新し、凡例を切り替えるコードを示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word でチャートタイトルを更新し、凡例の表示を切り替える
 このチュートリアルでは、Aspose.Words for .NET を使用して Word 文書内のチャートをプログラムで変更する方法を示します。縦棒グラフの挿入、ユーザーが提供したテキストでタイトルを置き換える方法、そしてユーザーの設定に基づいて凡例の表示とオーバーレイを制御する方法を学びます。これらの手順により、手動で編集することなくチャートの表示を動的にカスタマイズできます。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/update-chart-title" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: はい。`InsertChart` はチャートを含むはずの `Shape` を返しま
 
 **Q: 凡例を右側以外の場所に配置できますか？**  
 A: もちろんです。`LegendPosition` 列挙体の任意の値（例: `LegendPosition.Top`、`LegendPosition.Bottom`、`LegendPosition.Left`）を `chartLegend.Position` に設定すれば、必要に応じて凡例の位置を変更できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

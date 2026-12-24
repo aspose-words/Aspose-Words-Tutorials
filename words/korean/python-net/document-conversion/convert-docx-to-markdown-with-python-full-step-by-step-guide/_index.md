@@ -29,10 +29,6 @@ title: Python으로 docx를 markdown으로 변환하기 – 완전 단계별 가
 url: /ko/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 docx를 markdown으로 변환 – 전체 단계별 가이드
 
 **docx를 markdown으로 변환**해야 하는데 수식이 유지되는 라이브러리를 찾지 못하셨나요? 혼자가 아닙니다— 기본 변환기는 수식을 제거하는 경우가 많습니다. 좋은 소식은 Aspose.Words for Python을 사용하면 **docx를 markdown으로 변환**하면서 수식을 LaTeX 형태로 그대로 렌더링할 수 있다는 점입니다.
@@ -257,8 +253,3 @@ preview(txt_path)
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

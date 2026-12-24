@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakładki do kolumn tabeli w dokumencie Word
 
 ## Wstęp
@@ -133,15 +127,3 @@ Możesz uzyskać wsparcie od społeczności i ekspertów Aspose, odwiedzając st
 
 ### Czy jest dostępna wersja próbna Aspose.Words dla .NET?
 Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

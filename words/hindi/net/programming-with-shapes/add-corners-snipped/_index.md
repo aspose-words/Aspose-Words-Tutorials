@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कटे हुए कोने जोड़ें
 
 ## परिचय
@@ -106,14 +100,3 @@ doc.Save(dataDir + "WorkingWithShapes.AddCornersSnipped.docx", saveOptions);
 
 ### क्या Aspose.Words अन्य प्रारूपों के साथ संगत है?
 हां, Aspose.Words DOCX, PDF, HTML, आदि सहित कई दस्तावेज़ स्वरूपों का समर्थन करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

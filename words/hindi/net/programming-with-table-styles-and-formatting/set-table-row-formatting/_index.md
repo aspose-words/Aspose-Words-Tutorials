@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका पंक्ति स्वरूपण सेट करें
 
 ## परिचय
@@ -118,15 +112,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.DocumentBuilderSetTableR
 
 ### क्या तालिका को पूर्वनिर्धारित शैलियों के साथ स्टाइल करने का कोई तरीका है?
 हां, .NET के लिए Aspose.Words आपको पूर्वनिर्धारित तालिका शैलियों को लागू करने की अनुमति देता है `Table.Style` संपत्ति।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

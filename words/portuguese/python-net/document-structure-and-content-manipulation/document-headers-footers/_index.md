@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulando cabeçalhos e rodapés em documentos do Word
 
 Cabeçalhos e rodapés em documentos do Word desempenham um papel crucial no fornecimento de contexto, identidade visual e informações adicionais ao seu conteúdo. Manipular esses elementos usando a API do Aspose.Words para Python pode melhorar significativamente a aparência e a funcionalidade dos seus documentos. Neste guia passo a passo, exploraremos como trabalhar com cabeçalhos e rodapés usando o Aspose.Words para Python.
-
 
 ## Introdução ao Aspose.Words para Python
 
@@ -137,15 +130,3 @@ Sim, você pode limpar o conteúdo dos cabeçalhos e rodapés para removê-los e
 ### Onde posso aprender mais sobre Aspose.Words para Python?
 
 Para documentação e exemplos mais detalhados, visite o [Referência da API Aspose.Words para Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

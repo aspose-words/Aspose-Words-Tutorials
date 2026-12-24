@@ -50,10 +50,6 @@ url: /ru/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство Aspose Words: управление контентом для Java
 
 В этом **уроке Aspose.Words** вы узнаете, как **создать пользовательский шаблон Word** на Java и управлять всеми аспектами управления контентом с помощью Aspose.Words for Java. Независимо от того, нужно ли вам **изменять документы Word**, создавать **пользовательские шаблоны Word** или **автоматизировать форматирование документов**, это руководство пошагово проведёт вас через реальные сценарии. К концу вы сможете генерировать закладки PDF, обновлять закладки Word и оптимизировать рабочие процессы с документами с уверенностью.
@@ -178,10 +174,3 @@ template.save("FinalDocument.pdf", options);
 - [Aspose Words Java PDF уровни контура закладок](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [Создать пустой документ Word в Java с Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [Извлечение гиперссылок Word Java – Освоение управления гиперссылками с Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

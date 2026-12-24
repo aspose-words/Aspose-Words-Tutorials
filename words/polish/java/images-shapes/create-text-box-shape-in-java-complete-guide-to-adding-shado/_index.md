@@ -65,10 +65,6 @@ title: Tworzenie kształtu pola tekstowego w Javie – Kompletny przewodnik po d
 url: /pl/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kształtu pola tekstowego w Javie – Kompletny przewodnik po dodawaniu cieni
 
 Zastanawiałeś się kiedyś, jak **utworzyć kształt pola tekstowego** w Javie i dodać mu elegancki cień? Nie jesteś sam. Niezależnie od tego, czy generujesz raporty, tworzysz ulotki marketingowe, czy po prostu bawisz się stylizacją dokumentów, pole tekstowe z cieniem może sprawić, że Twój wynik będzie wyglądał znacznie bardziej profesjonalnie.
@@ -282,8 +278,3 @@ Przeszliśmy właśnie przez kompletny, end‑to‑end przykład, który pokazuj
 ## Co powinieneś nauczyć się dalej?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

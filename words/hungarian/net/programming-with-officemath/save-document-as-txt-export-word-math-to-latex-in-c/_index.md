@@ -22,10 +22,6 @@ title: Dokumentum mentése TXT‑ként – Word‑matematika exportálása LaTeX
 url: /hu/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT‑ként – Word Math exportálása LaTeX‑be C#‑ban
 
 Valaha szükséged volt **save document as txt**‑re, miközben a bonyolult egyenleteket érintetlenül szeretnéd megtartani? Nem vagy egyedül. A Word beépített „Save as plain text” funkciója eldobja az Office Math‑ot, és olvashatatlan szöveget hagy hátra. Mi lenne, ha megtarthatnád az egyenleteket, de tiszta LaTeX formában?
@@ -224,8 +220,3 @@ V: Alapértelmezés szerint a `TxtSaveOptions` UTF‑8‑at ír, ami a legtöbb 
 Most már tudod, hogyan **save document as txt**‑t végezhetsz, miközben minden egyenletet tiszta LaTeX jelöléssel őrzöl meg. Ez a megközelítés lehetővé teszi a **convert Word to LaTeX**‑t külső eszközök nélkül, és skálázható egyetlen fájlból egész mappákra. Legközelebb érdemes lehet a **convert word equations to LaTeX**‑t batch feldolgozáshoz felfedezni, vagy belemerülni az **export word math latex** témába HTML vagy Markdown csővezetékekhez.
 
 Nyugodtan kísérletezz—cseréld le az `OfficeMathExportMode`‑t MathML‑re, finomítsd a sortörés‑kezelést, vagy integráld ezt a kódrészletet egy nagyobb dokumentum‑generálási munkafolyamatba. Boldog kódolást, és legyenek az egyenleteid mindig tökéletesen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

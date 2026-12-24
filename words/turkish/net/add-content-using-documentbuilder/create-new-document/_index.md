@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Word Belgesi Oluştur
 
 ## giriiş
@@ -112,15 +106,3 @@ DOC, DOCX, PDF, HTML ve daha birçok formatı oluşturabilir ve düzenleyebilirs
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Şuna bir göz atın: [Aspose.Words .NET Belgeleri için](https://reference.aspose.com/words/net/) Daha fazla örnek ve detaylı rehberler için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

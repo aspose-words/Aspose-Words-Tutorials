@@ -54,10 +54,6 @@ title: Zaregistrovat varovný callback v Javě – Sledovat chybějící fonty
 url: /cs/java/document-loading-and-saving/register-warning-callback-in-java-track-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaregistrovat varovné zpětné volání v Javě – Sledovat chybějící písma
 
 Už jste se někdy zamysleli, jak **sledovat chybějící písma** při načítání Word dokumentu pomocí Aspose.Words pro Java? Možná jste viděli ty tiché nahrazení písem a pomysleli si: „Co se stalo s mým rozvržením?“ Dobrou zprávou je, že nemusíte hádat. **Zaregistrováním varovného zpětného volání** můžete zachytit každou událost nahrazení písma v okamžiku, kdy je dokument načten, a také můžete **přizpůsobit načítání dokumentu**, aby vyhovovalo vašemu pipeline.
@@ -246,14 +242,8 @@ Další kroky? Zkuste rozšířit zpětné volání tak, aby zapisovalo varován
 
 ![Register warning callback diagram](register-warning-callback.png "Register warning callback flow")
 
-
 ## Co byste se měli naučit dál?
 
 - [Varovné zpětné volání ve Word dokumentu](/words/english/net/programming-with-loadoptions/warning-callback/)
 - [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Rechthoekvorm maken en hoe schaduw toe te voegen in C#
 url: /nl/net/programming-with-shapes/create-rectangle-shape-and-how-to-add-shadow-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekvorm maken en hoe schaduw toe te voegen in C#
 
 Heb je ooit **een rechthoekvorm** in een Word‑document moeten maken, maar wist je niet hoe je er een subtiele slagschaduw aan kon geven? Je bent niet de enige. In veel rapportage‑ of branding‑scenario’s kan een eenvoudige rechthoek met een zachte, half‑transparante schaduw de lay‑out een gepolijste uitstraling geven zonder veel moeite.
@@ -162,8 +158,3 @@ Dit alles werd bereikt met slechts een handvol regels, wat bewijst dat geavancee
 Voel je vrij om de blur‑radius, kleur of transparantie aan te passen totdat de schaduw er precies goed uitziet voor je ontwerp‑taal. De API is vergevingsgezind, en de wijzigingen zijn direct zichtbaar wanneer je de console‑app opnieuw uitvoert.
 
 Veel plezier met coderen, en moge je documenten altijd die extra diepte hebben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

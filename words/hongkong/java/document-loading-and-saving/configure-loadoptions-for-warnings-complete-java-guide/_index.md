@@ -28,10 +28,6 @@ title: 設定警告的 LoadOptions – 完整 Java 指南
 url: /zh-hant/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 LoadOptions 警告 – 完整 Java 指南
 
 是否曾在使用 Aspose.Words for Java 開啟 Word 文件時，需要 **設定 LoadOptions 以捕捉警告**？你並不孤單。許多開發者都會在缺少字型時，字型被悄悄替換，導致最終 PDF 與品牌形象不符。好消息是，只要在 `LoadOptions` 中加入 **Java 警告回呼**，即可即時捕捉每一次字型替換的警示。
@@ -249,7 +245,6 @@ public class FontSubstitutionDemo {
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化你的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，協助你在專案中靈活運用 API 或探索其他實作方式。
@@ -257,8 +252,3 @@ public class FontSubstitutionDemo {
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

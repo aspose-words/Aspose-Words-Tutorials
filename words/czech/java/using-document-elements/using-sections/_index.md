@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání sekcí v Aspose.Words pro Javu
 
-
 Pokud chcete manipulovat se sekcemi ve svých Java aplikacích pomocí Aspose.Words, jste na správném místě. V této komplexní příručce vás krok za krokem provedeme celým procesem s využitím poskytnutého zdrojového kódu.
-
 
 ## Zavedení
 
@@ -127,15 +119,3 @@ Pro podporu a pomoc můžete navštívit fórum Aspose.Words pro Javu [zde](http
 Můžete si zakoupit licenci pro Aspose.Words pro Javu [zde](https://purchase.aspose.com/buy).
 
 Začněte s Aspose.Words pro Javu ještě dnes a vylepšete si své schopnosti zpracování dokumentů!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

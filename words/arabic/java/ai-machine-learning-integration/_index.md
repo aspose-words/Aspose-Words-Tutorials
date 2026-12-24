@@ -8,12 +8,6 @@ url: /ar/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس دمج الذكاء الاصطناعي وتعلم الآلة مع Aspose.Words Java
 
 دمج **الذكاء الاصطناعي** في سير عمل المستندات لم يعد مفهومًا مست futur... (content unchanged)
@@ -110,11 +104,3 @@ weight: 20
 **المؤلف:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

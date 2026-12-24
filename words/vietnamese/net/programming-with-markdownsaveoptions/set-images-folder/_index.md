@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thư mục hình ảnh
 
 ## Giới thiệu
@@ -121,15 +115,3 @@ Phiên bản dùng thử có một số hạn chế như hình mờ trong các t
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Words ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết và ví dụ trên [Trang web Aspose](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

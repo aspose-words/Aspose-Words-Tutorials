@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renomear campos de mesclagem
 
 ## Introdução
@@ -112,14 +106,3 @@ Aspose.Words para .NET é um produto comercial, mas você pode usar um [teste gr
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

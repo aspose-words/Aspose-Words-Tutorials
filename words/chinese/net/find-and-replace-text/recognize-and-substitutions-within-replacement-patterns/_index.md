@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别替换模式中的替换
 
 ## 介绍
@@ -120,15 +114,3 @@ Aspose.Words for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 
 ### 如何获得 Aspose.Words for .NET 的支持？
 您可以从 Aspose 社区论坛获得支持 [这里](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

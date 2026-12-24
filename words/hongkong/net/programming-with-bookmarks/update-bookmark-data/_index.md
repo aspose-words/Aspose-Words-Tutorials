@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中更新書籤數據
 
 ## 介紹
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### 書籤內容有限制嗎？
 
 雖然您可以在書籤中插入文字甚至格式化的 HTML，但對於圖像或表格等複雜物件可能會受到限制。有關具體細節請參閱文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

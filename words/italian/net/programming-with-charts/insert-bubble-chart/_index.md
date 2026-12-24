@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci grafico a bolle nel documento Word
 
 ## Introduzione
@@ -114,14 +108,3 @@ Puoi ottenere una prova gratuita da [sito web](https://releases.aspose.com/)In q
 ### Dove posso trovare altri tutorial e supporto per Aspose.Words per .NET?
 
 Per ulteriori tutorial e supporto, visita il [Forum di supporto di Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

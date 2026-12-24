@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break,
 url: /net/add-content-using-documentbuilder/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar salto de página en un documento Word con Aspose.Words
 En este tutorial interactivo aprenderá cómo agregar programáticamente saltos de página a un documento Word usando Aspose.Words for .NET. Al crear un objeto Document y usar DocumentBuilder, puede controlar dónde comienzan las nuevas páginas, lo cual es esencial para formatear informes, facturas o cualquier documento de varias secciones. Siga el ejemplo paso a paso para ver el código en acción y previsualizar el archivo resultante.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-page-break" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Si dataDir no tiene una barra diagonal final, el nombre del archivo se concat
 
 **Q: ¿Puedo reutilizar la misma instancia de DocumentBuilder para insertar múltiples saltos a lo largo del documento?**
 A: Sí, la misma DocumentBuilder puede usarse repetidamente; cada llamada a InsertBreak inserta un salto en la posición actual del cursor del builder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

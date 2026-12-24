@@ -32,10 +32,6 @@ title: 使用 Java 创建径向图并将图表插入 Word
 url: /zh/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建径向图表并插入到 Word 中
 
 如果您需要在 Word 文件中 **使用 Java 创建径向图表**，本教程将一步步演示完整过程。您将了解如何 **将图表插入 Word**、设置图表尺寸，以及从头构建一个 **空白 Word 文档**。
@@ -232,8 +228,3 @@ public class RadialChartExample {
 - [使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [在 Word 文档中插入面积图](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

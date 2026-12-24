@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java'da Özel Veri Kaynaklarıyla Posta Birleştirmeyi Ustalaştırma
 
 ## giriiş
@@ -260,13 +253,3 @@ Karmaşık belgeler oluşturmaya hazır mısınız? Aspose.Words'ü projeleriniz
    - Bu bir uygulamadır `IMailMergeDataSource` Aspose.Words'de posta birleştirme için özel Java nesneleri kullanmanıza olanak tanır.
 2. **Posta birleştirmelerinde iç içe geçmiş veri yapılarını nasıl işlerim?**
    - Kullanın `getChildDataSource` Hiyerarşik ilişkileri etkin bir şekilde yönetmek için veri kaynağı sınıflarınızdaki yöntemi kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

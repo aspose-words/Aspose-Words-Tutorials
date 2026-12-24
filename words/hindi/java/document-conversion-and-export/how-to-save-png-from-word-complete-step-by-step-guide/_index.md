@@ -60,10 +60,6 @@ title: वर्ड से PNG कैसे सेव करें – पूर
 url: /hi/java/document-conversion-and-export/how-to-save-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से PNG कैसे सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **PNG कैसे सहेजें** सीधे Word दस्तावेज़ से, बिना थर्ड‑पार्टी कन्वर्टर्स के झंझट के, के बारे में सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्वचालित रिपोर्ट जनरेशन या अनुबंधों की बैच‑प्रोसेसिंग—आपको `.docx` फ़ाइलों को स्पष्ट PNG इमेजेज़ में बदलने का भरोसेमंद तरीका चाहिए। अच्छी खबर? कुछ ही Java लाइनों और Aspose.Words के साथ आप **Word को PNG में कन्वर्ट** कर सकते हैं, बिल्कुल वही पेज चुन सकते हैं जो आपको चाहिए, और आउटपुट को **horizontal strip layout** में भी व्यवस्थित कर सकते हैं।
@@ -223,8 +219,3 @@ PNG पहले से ही अल्फा चैनल सपोर्ट �
 - [Java में DOCX को PNG में कैसे कन्वर्ट करें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Word को PNG में कन्वर्ट करते समय DPI कैसे सेट करें – पूर्ण C# गाइड](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कन्वर्ट करें](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

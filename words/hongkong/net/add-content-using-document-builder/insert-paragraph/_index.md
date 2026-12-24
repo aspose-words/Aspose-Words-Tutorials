@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 建立 Word 文檔
 此範例示範如何使用 Aspose.Words for .NET 程式庫以程式設計方式建立 Word 文件。透過利用 DocumentBuilder 類，您可以將具有自訂字體設定的樣式段落插入到文件中。本指南將引導您完成每個步驟，確保您可以有效地為您的應用程式產生 Word 文件。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 安裝 Aspose.Words 函式庫：
    - 您可以透過 Visual Studio 中的 NuGet 套件管理器安裝 Aspose.Words for .NET：
@@ -46,13 +34,3 @@
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

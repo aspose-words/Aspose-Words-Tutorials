@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer DrawingML-texteffect
 
 ## Invoering
@@ -90,7 +84,6 @@ Deze coderegels worden afgedrukt `true` of `false` afhankelijk van of elk specif
 
 Gefeliciteerd! Je hebt zojuist geleerd hoe je met Aspose.Words voor .NET kunt controleren op DrawingML-teksteffecten in Word-documenten. Met deze krachtige functie kun je geavanceerde tekstopmaak programmatisch detecteren en bewerken, waardoor je meer controle hebt over je documentverwerkingstaken.
 
-
 ## Veelgestelde vragen
 
 ### Wat is een DrawingML-texteffect?
@@ -107,14 +100,3 @@ Ja, u kunt een [gratis proefperiode](https://releases.aspose.com/) om Aspose.Wor
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Gedetailleerde documentatie vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

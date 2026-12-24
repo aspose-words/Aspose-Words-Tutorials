@@ -35,10 +35,6 @@ title: Uložte Word jako PDF s Aspose.Words – průvodce pro Python
 url: /cs/python/document-conversion/save-word-as-pdf-with-aspose-words-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Wordu jako PDF s Aspose.Words – průvodce pro Python
 
 Pokud potřebujete **uložit Word jako PDF** v Python aplikaci, tento průvodce vás provede celým procesem. Uvidíte, jak převést docx na PDF pomocí Aspose.Words, nakonfigurovat možnosti exportu a ověřit výsledek, aniž byste opustili své IDE.
@@ -193,8 +189,6 @@ Tento vzor udržuje operaci **convert docx to pdf** bezstavovou a dobře škálu
 
 Níže je samostatný skript, který zahrnuje všechny diskutované kroky. Zkopírujte jej do `convert.py` a spusťte `python convert.py`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -202,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
 - [Uložení Wordu jako PDF s Aspose Words – kompletní C# průvodce](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Uložení PDF do formátu Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

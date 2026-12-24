@@ -32,10 +32,6 @@ title: 空白のWord文書を作成し、複数の図形をグループ化する
 url: /ja/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白の Word ドキュメントを作成し、複数の図形をグループ化する方法
 
 プログラムで **空白の Word ドキュメントを作成** したい場合、このチュートリアルで手順をすべて解説します。グループ図形を挿入し、そこに **矩形 (rectangle)** を追加する方法を見ていきます。空のドキュメントから図形のグループ化までのフルワークフローを網羅しています。
@@ -155,8 +151,3 @@ class Program
 
 - [空白の Word ドキュメントを作成し、C# で図形をグループ化する方法](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Word で図形をグループ化し、文書に図形を追加する方法](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

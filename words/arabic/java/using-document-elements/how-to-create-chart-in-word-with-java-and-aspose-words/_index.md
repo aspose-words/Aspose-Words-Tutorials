@@ -46,10 +46,6 @@ title: كيفية إنشاء مخطط في Word باستخدام Java و Aspose.
 url: /ar/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط في Word باستخدام Java و Aspose.Words
 
 إذا كنت بحاجة إلى **إنشاء مخطط في Word** من تطبيق Java، فإن هذا الدليل يوضح لك العملية بالكامل. ستتعرف على كيفية إضافة مخطط قطري، وإمكانية تعبئة سلسلة البيانات الخاصة به، وأخيرًا **حفظ المستند كملف docx** باستخدام مكتبة Aspose.Words for Java.
@@ -206,8 +202,3 @@ public class RadialChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

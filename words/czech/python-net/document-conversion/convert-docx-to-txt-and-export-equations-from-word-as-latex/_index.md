@@ -54,10 +54,6 @@ title: Převod DOCX na TXT a export rovnic z Wordu jako LaTeX – kompletní pr�
 url: /cs/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převod docx na txt – Export rovnic z Wordu do LaTeXu
 
 Už jste někdy potřebovali **convert docx to txt**, ale obávali se, že vaše složité rovnice zmizí? Nejste sami. Mnoho vývojářů narazí na tento problém, když se snaží získat čistý text z Word souboru, který obsahuje Office Math. Dobrá zpráva? Několik řádků Pythonu a Aspose.Words vám umožní **export equations from word** jako čistý LaTeX a následně **save word as txt** bez ztráty jediného symbolu.
@@ -225,8 +221,3 @@ Nebojte se experimentovat: měňte kódování, upravujte zacházení s tabulkam
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

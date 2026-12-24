@@ -7,12 +7,7 @@ weight: 13
 url: /ja/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 構造化データに構造化ドキュメントタグ (SDT) を活用する
-
 
 ## 構造化ドキュメントタグ (SDT) の概要
 
@@ -160,9 +155,3 @@ SDT は Microsoft Word 2010 以降のバージョンと互換性があります�
 ### ドキュメントから SDT を削除するにはどうすればよいですか?
 
 SDT を選択して「Delete」キーを押すか、Aspose.Words API の適切なメソッドを使用することで、ドキュメントから SDT を削除できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

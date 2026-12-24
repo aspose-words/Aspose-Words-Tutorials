@@ -35,10 +35,6 @@ title: Cara menyisipkan kontrol Forms2Ole di Word menggunakan C# dan Aspose.Word
 url: /id/net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan kontrol Forms2Ole di Word menggunakan C# dan Aspose.Words
 
 Jika Anda perlu **menyisipkan kontrol Forms2Ole di Word**, tutorial ini menunjukkan secara tepat cara melakukannya dengan C#. Baik Anda sedang membuat templat yang dapat diisi atau mengotomatisasi pembuatan formulir, solusi di bawah ini memungkinkan Anda menambahkan tombol perintah secara programatis.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyisipkan tombol perintah OLE dalam dokumen Word menggunakan C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
 - [cara menambahkan kontrol activex di Word dengan Aspose.Words – panduan langkah demi langkah](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
 - [Tambahkan Tombol Perintah ke Dokumen Word dengan Aspose.Words – Panduan Lengkap](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

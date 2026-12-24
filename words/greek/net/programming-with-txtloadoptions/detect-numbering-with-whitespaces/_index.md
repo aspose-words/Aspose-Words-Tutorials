@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός αρίθμησης με κενά διαστήματα
 
 ## Εισαγωγή
@@ -116,16 +110,3 @@ doc.Save(dataDir + "WorkingWithTxtLoadOptions.DetectNumberingWithWhitespaces.doc
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Words για .NET;
 Μπορείτε να λάβετε προσωρινή άδεια από το [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/) σελίδα.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

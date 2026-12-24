@@ -24,10 +24,6 @@ title: Word से PDF कैसे बनाएं – पूर्ण C# ग�
 url: /hi/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से PDF कैसे बनाएं – पूरा C# गाइड
 
 क्या आपने कभी सोचा है **Word दस्तावेज़ से PDF कैसे बनाएं** बिना झंझट वाले थर्ड‑पार्टी टूल्स के? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्वचालित रिपोर्ट जेनरेटर, इनवॉइस पाइपलाइन, या अनुपालन‑आधारित अभिलेख—`.docx` को एक भरोसेमंद, एक्सेसिबल PDF में बदलना रोज़मर्रा का काम है।  
@@ -191,8 +187,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 अगला क्या? टेबल ऑफ कंटेंट जोड़ें, हाइपरलिंक्स एम्बेड करें, या आर्काइविंग के लिए PDF/A‑1a के साथ प्रयोग करें। अगर आपको कोई अजीब समस्या आती है—जैसे फ़ॉन्ट मिसिंग या जटिल इक्वेशन—तो कमेंट करें, हम साथ में ट्रबलशूट करेंगे।
 
 हैप्पी कोडिंग, और वास्तव में एक्सेसिबल PDFs के साथ मिलने वाले शांति का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

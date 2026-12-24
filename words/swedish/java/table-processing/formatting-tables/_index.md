@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera tabeller i dokument
 
 ## Introduktion
@@ -154,14 +148,3 @@ Ja, du kan använda `DocumentBuilder` för att infoga bilder i tabellceller.
 
 ### Var kan jag hitta fler resurser om Aspose.Words för Java?  
 Kontrollera [dokumentation](https://reference.aspose.com/words/java/) eller den [supportforum](https://forum.aspose.com/c/words/8/) för detaljerade guider.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

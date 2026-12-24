@@ -36,10 +36,6 @@ title: Hoe voeg je een schaduw toe aan een vorm in een Word‑document met Pytho
 url: /nl/python/images-shapes/how-to-add-shadow-to-shape-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voeg je een schaduw toe aan een vorm in een Word‑document met Python
 
 Als je **schaduw wilt toevoegen aan een vorm** in een Word‑document, laat deze gids je een complete, uitvoerbare oplossing zien. Je ziet hoe je een Word‑bestand maakt, een rechthoekige vorm invoegt en een 30 % transparante schaduw toepast — allemaal met de Aspose.Words for Python‑bibliotheek.
@@ -197,8 +193,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een rechthoekige vorm in een Word‑document met Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
 - [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words‑tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Leeg Word‑document maken en schaduw toevoegen aan vorm – Volledige Python‑gids](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

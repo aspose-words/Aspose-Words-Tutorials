@@ -37,10 +37,6 @@ title: Hur man återställer korrupta docx-filer med Aspose.Words för Python
 url: /sv/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man återställer korrupta docx‑filer med Aspose.Words för Python
 
 Om du behöver **återställa korrupta docx**‑filer gör Aspose.Words för Python det enkelt. Denna handledning visar hur du **aktiverar återställningsläge**, laddar det skadade dokumentet och **kontrollerar sidantalet** för att bekräfta att **återställningsoperationen för Word‑dokumentet** lyckades.
@@ -212,8 +208,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Återställ korrupt DOCX – Komplett guide för att aktivera återställningsläge och hämta sidantal](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [hur man återställer docx – sätt återställningsläge & öppna korrupta Word‑filer](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [Hur man återställer docx – Aktivera återställningsläge & läs varningar](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

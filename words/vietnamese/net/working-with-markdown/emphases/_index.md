@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhấn mạnh
 
 ## Giới thiệu
@@ -132,14 +126,3 @@ Chắc chắn rồi! Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose.
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Words dành cho .NET?
 Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá toàn bộ năng lực của thư viện.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

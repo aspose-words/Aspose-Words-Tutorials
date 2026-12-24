@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 Aspose.Words AI 檢查語法
 url: /zh-hant/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Words AI 檢查文法
 
 有沒有想過 **如何在 Word 文件中直接從 C# 應用程式檢查文法**？你並不孤單——許多開發者在需要自動校對而不想手動開啟 Word 時，都會卡關。好消息是：使用 Aspose.Words AI，你可以載入 .docx，對本機 LLM 發送文法檢查請求，立刻取得建議。
@@ -269,8 +265,3 @@ namespace GrammarDemo
 - 深入探索 Aspose.Words AI，了解樣式檢查、拼寫檢查或自訂語言模型的整合方式。
 
 歡迎自行調整程式碼、加入日誌，或將它整合到更大的專案中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

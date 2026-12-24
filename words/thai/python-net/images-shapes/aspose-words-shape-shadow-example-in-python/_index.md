@@ -59,10 +59,6 @@ title: ตัวอย่างเงารูปร่าง Aspose.Words ใ�
 url: /th/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างเงารูปร่าง Aspose.Words ใน Python
 
 ตัวอย่างเงารูปร่าง Aspose.Words แสดงวิธีการเพิ่มเอฟเฟกต์เงาให้กับรูปร่างในเอกสาร Word ด้วย Python ในบทเรียนนี้คุณจะได้สคริปต์ที่ทำงานได้เต็มรูปแบบซึ่งโหลดเอกสาร ตั้งค่าเงา และบันทึกผลลัพธ์
@@ -232,8 +228,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [เพิ่มเงาให้กับรูปร่างใน Python – บทแนะนำ Aspose.Words ฉบับสมบูรณ์](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [วิธีตั้งค่าเงาบนรูปร่างใน Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [วิธีบันทึก PNG และเพิ่มเงาให้กับรูปร่างด้วย Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

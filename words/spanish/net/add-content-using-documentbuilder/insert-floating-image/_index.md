@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar imagen flotante en un documento de Word
 
 ## Introducción
@@ -151,14 +145,3 @@ Sí, Aspose.Words admite una amplia gama de formatos de imagen, incluidos JPEG, 
 ### ¿Cómo puedo obtener una prueba gratuita de Aspose.Words para .NET?
 
 Puede obtener una prueba gratuita en [Página de prueba gratuita de Aspose](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

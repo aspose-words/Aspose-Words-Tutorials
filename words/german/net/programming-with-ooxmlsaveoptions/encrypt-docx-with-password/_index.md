@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx mit Passwort verschlüsseln
 
 ## Einführung
@@ -100,15 +94,3 @@ Wenn Sie das Passwort vergessen, können Sie das verschlüsselte Dokument mit As
 ### Unterstützt Aspose.Words für .NET die Stapelverschlüsselung mehrerer Dokumente?
 
 Ja, Sie können ein Skript schreiben, das mehrere Dokumente durchläuft und auf jedes einzelne die Verschlüsselung anwendet, indem Sie die gleichen Schritte verwenden, die in diesem Lernprogramm beschrieben werden.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

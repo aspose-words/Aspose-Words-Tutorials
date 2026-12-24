@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать текстовый файл в документ Word
 
 ## Введение
@@ -74,14 +68,3 @@ Aspose.Words оптимизирован для повышения произво
 
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Words?
 Посетите [Документация Aspose.Words](https://reference.aspose.com/words/net/) и [форум поддержки](https://forum.aspose.com/c/words/8) для получения дополнительной информации и помощи.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

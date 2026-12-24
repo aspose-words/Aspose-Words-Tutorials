@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw foldery czcionek
 
 ## Wstęp
@@ -111,14 +105,3 @@ Aspose.Words obsługuje szeroką gamę formatów plików, w tym DOCX, DOC, PDF, 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Words?
 
 Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) ze strony internetowej Aspose, aby wypróbować pełną funkcjonalność Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

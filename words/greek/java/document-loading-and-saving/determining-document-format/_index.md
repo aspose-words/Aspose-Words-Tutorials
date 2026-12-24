@@ -9,12 +9,6 @@ url: /el/java/document-loading-and-saving/determining-document-format/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ανίχνευση μορφής εγγράφου java χρησιμοποιώντας το Aspose.Words for Java
 
 Όταν χρειάζεται να **detect document format java** σε μια δέσμη αρχείων, η δυνατότητα αυτόματης ταξινόμησής τους στους σωστούς φακέλους μπορεί να εξοικονομήσει ώρες χειροκίνητης εργασίας. Σε αυτό το σεμινάριο θα σας δείξουμε πώς το Aspose.Words for Java καθιστά εύκολη την αναγνώριση μορφών όπως Word, RTF, HTML, ODT και πολλές άλλες, και στη συνέχεια **move files by format** σε οργανωμένους καταλόγους.
@@ -239,11 +233,3 @@ A: Μετά την ανίχνευση, μπορείτε να καλέσετε `D
 **Τελευταία ενημέρωση:** 2026-02-22  
 **Δοκιμασμένο με:** Aspose.Words for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

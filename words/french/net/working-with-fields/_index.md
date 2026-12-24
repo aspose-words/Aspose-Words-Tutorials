@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec champs
 
 Il s'agit d'une ressource complète pour apprendre à utiliser les champs dans les documents Word avec la bibliothèque Aspose.Words pour .NET. Les tutoriels fournissent des explications étape par étape, du code source détaillé et des exemples pratiques pour manipuler et gérer efficacement les champs tels que les codes de champ, les mises à jour, l'affichage des résultats, les conditions IF, les publipostages, et bien plus encore. Cette ressource est essentielle pour les développeurs souhaitant automatiser la génération et la manipulation de documents Word avec Aspose.Words pour .NET.
@@ -46,13 +40,3 @@ Il s'agit d'une ressource complète pour apprendre à utiliser les champs dans l
 | [Convertir les champs dans le document](./convert-fields-in-document/) | Apprenez à convertir les champs de vos documents Word avec Aspose.Words pour .NET grâce à ce guide. Suivez notre tutoriel pour gérer et transformer efficacement les champs de vos documents. |
 | [Convertir les champs dans le corps](./convert-fields-in-body/) | Apprenez à utiliser Aspose.Words pour .NET pour convertir les champs de page en texte dans le corps d'un document Word. |
 | [Changer les paramètres régionaux](./change-locale/) Apprenez à modifier les paramètres régionaux de vos documents Word avec Aspose.Words pour .NET grâce à ce guide. Idéal pour gérer des clients et des projets internationaux. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

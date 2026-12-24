@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 將文件另存為 PDF
 
 在本完整教學中，您將學會使用功能強大的 Aspose.Words for Java 函式庫 **將文件另存為 PDF**。無論您是在建構報表引擎、自動化發票系統，或只是需要將 Word 檔案存檔為 PDF，本指南都會一步步帶您完成——從基本轉換到使用進階選項微調 PDF 輸出。
@@ -197,11 +191,3 @@ doc.save("output.pdf", saveOptions);
 **最後更新：** 2025-12-24  
 **測試於：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

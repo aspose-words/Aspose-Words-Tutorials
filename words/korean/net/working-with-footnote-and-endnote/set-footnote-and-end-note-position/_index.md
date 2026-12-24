@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 각주 및 미주 위치 설정
 
 ## 소개
@@ -102,14 +96,3 @@ Aspose.Words for .NET은 .NET 애플리케이션용으로 설계되었지만 C#,
 ### Aspose.Words for .NET에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?
 
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

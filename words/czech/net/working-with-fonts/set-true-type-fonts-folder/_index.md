@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení složky s fonty True Type
 
 ## Zavedení
@@ -103,14 +97,3 @@ Ano, Aspose.Words umožňuje vkládat do dokumentu písma, aby byla zajištěna 
 
 ### V jakých formátech mohu uložit svůj dokument?
 Aspose.Words podporuje řadu formátů včetně PDF, DOCX, HTML a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

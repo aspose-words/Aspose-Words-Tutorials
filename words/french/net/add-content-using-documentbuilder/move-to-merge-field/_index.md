@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer vers le champ de fusion dans le document Word
 
 ## Introduction
@@ -127,14 +121,3 @@ Vous pouvez obtenir une licence temporaire auprès de [ce lien](https://purchase
 
 ### Où puis-je trouver plus d'exemples et de support pour Aspose.Words pour .NET ?
 Pour plus d'exemples et de support, visitez le [Forum Aspose.Words pour .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

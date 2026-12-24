@@ -58,10 +58,6 @@ title: DOCX'ten Markdown'a Çevirirken Görselleri Nasıl Yeniden Adlandırılı
 url: /tr/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i Markdown'e Dönüştürürken Görselleri Nasıl Yeniden Adlandırılır
 
 Bir DOCX dosyasını Markdown'e dönüştürürken görsellerin **otomatik olarak nasıl yeniden adlandırılacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok dokümantasyon hattında varsayılan görsel adları (örneğin `image1.png`) izlemek için bir kabusa dönüşür, özellikle aynı markdown ekipler arasında sürüm kontrolüne alındığında.  
@@ -228,15 +224,8 @@ Bu, aynı kaynak görseli üzerinde betiği her çalıştırdığınızda aynı 
 
 ## Tam Çalışan Betik – Kopyala, Yapıştır, Çalıştır  
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

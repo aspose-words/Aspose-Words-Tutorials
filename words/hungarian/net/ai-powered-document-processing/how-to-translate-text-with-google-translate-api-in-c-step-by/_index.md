@@ -69,10 +69,6 @@ title: Hogyan fordítsunk szöveget a Google Translate API-val C#-ban – lépé
 url: /hu/net/ai-powered-document-processing/how-to-translate-text-with-google-translate-api-in-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fordítsunk szöveget a Google Translate API-val C#-ban – lépésről‑lépésre útmutató
 
 Ha **hogyan fordítsunk szöveget** kell egy .NET alkalmazásban, a Google Cloud Translation API megbízható, nyelvfüggetlen megoldást kínál. Ebben az útmutatóban egy **Google Translate példa** látsz, amely egy egyszerű karakterláncot fordít le, kiterjed a **több nyelv fordítására**, és a legjobb gyakorlatokat követi az API kulcsok és a hibakezelés terén.
@@ -309,8 +305,3 @@ Boldog kódolást, és élvezd a globálisan elérhető alkalmazások építés�
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan mentsünk lefordított Word dokumentumot C#-ban Google AI-val](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

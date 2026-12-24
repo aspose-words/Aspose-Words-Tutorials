@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载语言的连字词典
 
 ## 介绍
@@ -117,14 +111,3 @@ Aspose.Words 支持将文档保存为各种格式，包括 PDF、DOCX、DOC、HT
 ### 我需要许可证才能使用 Aspose.Words 吗？
 
 是的，Aspose.Words 需要许可证才能使用全部功能。您可以购买许可证 [这里](https://purchase.aspose.com/buy) 或获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

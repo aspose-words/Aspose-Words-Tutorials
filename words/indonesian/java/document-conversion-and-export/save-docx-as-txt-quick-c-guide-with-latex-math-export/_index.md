@@ -24,10 +24,6 @@ title: Simpan docx sebagai txt – Panduan Cepat C# dengan Ekspor Matematika LaT
 url: /id/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt – Tutorial C# Lengkap (termasuk Ekspor Matematika LaTeX)
 
 Pernah bertanya-tanya bagaimana cara **save docx as txt** tanpa kehilangan rumus yang Anda habiskan berjam‑jam mengetiknya? Anda tidak sendirian. Banyak pengembang membutuhkan dump teks biasa dari file Word *dan* representasi LaTeX bersih dari persamaan di dalamnya. Dalam panduan ini kami akan membahas solusi singkat yang siap produksi yang melakukan keduanya.
@@ -190,8 +186,3 @@ Kami baru saja menunjukkan cara **save docx as txt** sambil mempertahankan setia
 Langkah selanjutnya? Coba rangkaikan konversi ini dengan generator situs statis untuk secara otomatis membangun dokumentasi siap LaTeX, atau alirkan output TXT ke parser khusus yang mengekstrak hanya persamaan untuk basis data fokus matematika. Anda juga dapat menjelajahi **convert word file txt** untuk korpus multibahasa, atau bereksperimen dengan flag `convert word math latex` pada makalah riset yang kompleks.
 
 Jangan ragu tinggalkan komentar jika Anda menemui kendala, atau bagikan modifikasi Anda sendiri. Selamat coding, semoga file teks Anda selalu bersih dan LaTeX Anda selalu sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

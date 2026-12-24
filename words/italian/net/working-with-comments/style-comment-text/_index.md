@@ -85,23 +85,11 @@ og_description: Guarda come aggiungere commenti programmaticamente e assegnare l
 og_image_alt: Screenshot che mostra un documento Word con testo dei commenti stilizzato creato usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica uno stile personalizzato al testo dei commenti nei documenti Word usando Aspose.Words per .NET
 Questo tutorial mostra come utilizzare Aspose.Words per .NET per aggiungere programmaticamente commenti a un file Word e poi applicare uno stile di paragrafo personalizzato a ogni paragrafo di commento. Stilizzando il testo dei commenti è possibile garantire che tutte le osservazioni rispettino il branding aziendale senza formattazione manuale. L'esempio copre la creazione dei commenti, la definizione di uno stile e l'assegnazione di quello stile a ciascun blocco di commento.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -144,12 +132,3 @@ A: Restituisce ogni nodo `Comment` nell'albero del documento, incluse le rispost
 
 **Q: Se eseguo il codice più volte sullo stesso documento, verranno creati stili "BrandComment" duplicati?**  
 A: No, `document.Styles.Add` crea uno stile solo se non esiste già uno stile con quel nome; le esecuzioni successive riutilizzeranno lo stile "BrandComment" esistente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

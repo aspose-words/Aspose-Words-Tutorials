@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e gestione di elenchi nei documenti di Word
-
 
 Gli elenchi sono un componente fondamentale di molti documenti e offrono un modo strutturato e organizzato per presentare le informazioni. Con Aspose.Words per Python, puoi creare e gestire facilmente gli elenchi nei tuoi documenti Word. In questo tutorial, ti guideremo attraverso il processo di utilizzo degli elenchi utilizzando l'API Python di Aspose.Words.
 
@@ -131,14 +124,3 @@ Sì, Aspose.Words Python fornisce metodi per analizzare e formattare testo norma
 
 ### Come posso salvare il mio documento dopo aver creato gli elenchi?
 Puoi salvare il tuo documento utilizzando `doc.save()` metodo e specificando il formato di output desiderato, ad esempio DOCX o PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

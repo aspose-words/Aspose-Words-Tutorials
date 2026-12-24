@@ -10,12 +10,6 @@ keywords:
 - UTF-8 text handling in Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words
 
 ## Introduction
@@ -186,11 +180,3 @@ A: Aspose.Words 25.x supports Java 8 through Java 21.
 **Last Updated:** 2026-02-11  
 **Tested With:** Aspose.Words 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování projektu VBA z dokumentu Word
-
 
 ## Zavedení
 
@@ -122,14 +115,3 @@ VBA v dokumentech Word se často používá k automatizaci úloh, vytváření v
 
 ### Kde si mohu koupit Aspose.Words pro .NET?  
 Aspose.Words pro .NET si můžete zakoupit od [Aspose.Nákup](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

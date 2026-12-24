@@ -57,10 +57,6 @@ title: Cara menyimpan docx sebagai markdown dengan LaTeX menggunakan Aspose.Word
 url: /id/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan docx sebagai markdown dengan LaTeX menggunakan Aspose.Words
 
 Jika Anda perlu **save docx as markdown** sambil mempertahankan persamaan kompleks tetap utuh, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan menemukan cara **convert Word to markdown** dan **export math** dalam format LaTeX, semuanya dengan beberapa baris kode Python.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Konversi DOCX ke Markdown – Panduan Lengkap Menggunakan Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

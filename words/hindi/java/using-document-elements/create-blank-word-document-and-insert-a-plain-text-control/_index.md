@@ -59,10 +59,6 @@ title: खाली Word दस्तावेज़ बनाएं और ए�
 url: /hi/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक Word दस्तावेज़ बनाएं और प्लेन‑टेक्स्ट कंट्रोल डालें
 
 यदि आपको प्रोग्रामेटिक रूप से **ब्लैंक Word दस्तावेज़ बनाना** है, तो यह गाइड C# के साथ इसे करने का तरीका दिखाता है। आप सीखेंगे **प्लेन टेक्स्ट कंट्रोल डालना**, **प्लेसहोल्डर टेक्स्ट सेट करना**, **प्लेसहोल्डर नाम जोड़ना**, और अंत में **दस्तावेज़ को docx के रूप में सेव करना**। चरण पूरी तरह से स्वतंत्र हैं, इसलिए आप कोड को किसी भी .NET प्रोजेक्ट में कॉपी करके तुरंत चला सकते हैं।
@@ -239,8 +235,3 @@ namespace WordSdtExample
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

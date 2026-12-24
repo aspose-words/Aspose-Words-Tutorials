@@ -37,10 +37,6 @@ title: Cara menyisipkan bentuk elips dan persegi panjang di dalam grup bentuk de
 url: /id/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan bentuk elips dan persegi panjang di dalam bentuk grup dengan Aspose.Words
 
 Jika Anda perlu mengetahui **how to insert ellipse** dalam dokumen Word secara programatis, panduan ini menunjukkan proses lengkapnya. Anda juga akan melihat **how to add rectangle** shape, belajar **move cursor to shape**, dan menemukan **how to create group shape** yang menampung beberapa objek gambar.
@@ -172,8 +168,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara membuat dokumen Word kosong dan menambahkan bentuk elips tersembunyi dalam C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Cara membuat group shape docx dan menambahkan kontrol interaktif dalam C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

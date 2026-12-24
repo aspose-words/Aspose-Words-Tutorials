@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าตัวเลือกโครงร่างในเอกสาร PDF
 
 ## การแนะนำ
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.SetOutlineOptions.pdf", saveOption
 ### ฉันสามารถกำหนดค่าตัวเลือกการบันทึก PDF อื่น ๆ อะไรได้บ้างด้วย Aspose.Words
 
 Aspose.Words มีตัวเลือกต่างๆ เช่น การตั้งค่าระดับความสอดคล้องกับ PDF การฝังฟอนต์ และการปรับคุณภาพของรูปภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

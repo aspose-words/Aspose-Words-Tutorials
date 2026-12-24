@@ -25,10 +25,6 @@ title: Guardar documento de Word – Configurar ajustes de fuente, gestionar fue
 url: /es/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento de Word – Configurar ajustes de fuente, manejar fuentes faltantes
 
 ¿Alguna vez necesitaste **guardar documento de Word** pero el archivo fuente usa fuentes que tu servidor no tiene? Es un problema común que puede convertir una canalización de automatización fluida en un dolor de cabeza.  
@@ -209,8 +205,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Ejecuta el programa, observa la consola para cualquier **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

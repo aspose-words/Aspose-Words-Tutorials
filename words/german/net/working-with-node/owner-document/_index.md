@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigentümerdokument
 
 ## Einführung
@@ -122,14 +116,3 @@ Ja, solange der Knoten zu einem Dokument gehört, können Sie seine Eigenschafte
 
 ### Was passiert, wenn ich einem anderen Dokument einen Knoten hinzufüge?  
 Ein Knoten kann nur zu einem Dokument gehören. Wenn Sie versuchen, ihn einem anderen Dokument hinzuzufügen, müssen Sie im neuen Dokument einen neuen Knoten erstellen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

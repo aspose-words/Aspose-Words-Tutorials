@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vzdálenosti mezi okolním textem v tabulce
 
 ## Zavedení
@@ -104,14 +98,3 @@ Aspose.Words pro .NET můžete nainstalovat pomocí Správce balíčků NuGet ve
 
 ### Existují nějaká omezení ohledně typů dokumentů podporovaných službou Aspose.Words?
 Aspose.Words podporuje širokou škálu formátů dokumentů, včetně DOCX, DOC, PDF, HTML a dalších. Zkontrolujte [dokumentace](https://reference.aspose.com/words/net/) pro úplný seznam podporovaných formátů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

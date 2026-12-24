@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzőadatok frissítése Word-dokumentumban
 
 ## Bevezetés
@@ -132,14 +126,3 @@ Igen, az Aspose.Words biztosítja a következőket: `Remove` módszer a `Bookmar
 ### Vannak-e korlátozások a könyvjelzők tartalmára vonatkozóan?
 
 Bár a könyvjelzőkbe beszúrhat szöveget, sőt formázott HTML-t is, az összetett objektumok, például a képek vagy táblázatok esetében korlátozások lehetnek. A részletekért lásd a dokumentációt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

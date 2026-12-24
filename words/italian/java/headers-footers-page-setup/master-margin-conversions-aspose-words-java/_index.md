@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le conversioni dei margini in Aspose.Words per Java: una guida completa all'impostazione della pagina
 
 ## Introduzione
@@ -250,13 +243,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/UtilityClasses.PointsAndPixels.docx");
 Questa guida fornisce una panoramica completa sulla conversione dei margini di pagina utilizzando Aspose.Words per Java. Seguendo l'approccio strutturato e gli esempi, è possibile gestire in modo efficiente i layout dei documenti nelle applicazioni.
 
 **Prossimi passi:** Esplora le funzionalità aggiuntive di Aspose.Words per migliorare ulteriormente le tue capacità di elaborazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /zh/java/ai-machine-learning-integration/java-aspose-words-text-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose words maven 进行 Java 文本处理
 
 在 Java 中自动化文本摘要和翻译变得简单，只需将 **aspose words maven** 与现代 AI 模型（如 OpenAI GPT‑4 和 Google Gemini）结合。本教程将引导您完成 Maven 依赖的设置、加载 Word 文档、对其内容进行摘要以及将其翻译成其他语言——全部使用 Java 代码实现。
@@ -228,10 +224,3 @@ A: 将文档分段处理（例如按章节），并使用 Aspose.Words 的 `Docu
 - [如何使用 Aspose.Words for Java 提取文本](/words/java/document-manipulation/extracting-content-from-documents/)
 - [在 Aspose.Words for Java 中查找和替换文本](/words/java/document-manipulation/finding-and-replacing-text/)
 - [在 Aspose.Words for Java 中格式化文档](/words/java/document-manipulation/formatting-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

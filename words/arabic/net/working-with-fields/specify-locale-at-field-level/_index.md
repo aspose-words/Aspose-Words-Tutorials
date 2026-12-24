@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الموقع على مستوى الحقل
 
 ## مقدمة
@@ -108,14 +102,3 @@ builder.Document.Save(dataDir + "WorkingWithFields.SpecifyLocaleAtFieldLevel.doc
 ### كيف أقوم بتحديث مكتبة Aspose.Words إلى الإصدار الأحدث؟
 
 يمكنك تنزيل أحدث إصدار من Aspose.Words لـ .NET من [صفحة التحميل](https://releases.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

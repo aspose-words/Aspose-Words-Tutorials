@@ -61,10 +61,6 @@ title: Cách dịch file docx sang tiếng Pháp bằng AI trong C#
 url: /vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách dịch docx sang tiếng Pháp bằng AI trong C#
 
 Nếu bạn cần **dịch docx sang tiếng Pháp** nhanh chóng và đáng tin cậy, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh dựa trên dịch vụ dịch thuật sử dụng AI. Khi kết thúc hướng dẫn, bạn sẽ có thể **dịch toàn bộ tài liệu**, xử lý các trường hợp đặc biệt thường gặp, và lưu kết quả mà không rời khỏi dự án C# của mình.
@@ -296,8 +292,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề có liên quan chặt c
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/) – Lưu tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để chuyển DOCX sang văn bản thuần
 - [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/) – Chuyển DOCX sang Markdown – Hướng dẫn đầy đủ sử dụng Aspose.Words
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

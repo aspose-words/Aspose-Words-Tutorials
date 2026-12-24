@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 목차 탭 정지 변경
 
 ## 소개
@@ -129,14 +123,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 목차 탭 정지를 변
 
 ### Aspose.Words for .NET을 사용하려면 라이선스가 필요합니까?
 네, Aspose.Words for .NET을 평가판 기간 이후에도 사용하려면 유효한 라이선스가 필요합니다. [임시 면허](https://purchase.aspose.com/temp또는ary-license/) or [하나 사다](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Draw rectangle in PDF with Aspose.Words for Python
 url: /python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draw rectangle in PDF with Aspose.Words for Python
 
 If you need to **draw rectangle in PDF** while working in Python, this guide gives you a complete, ready‑to‑run solution. You’ll see exactly how to **add shadow to shape**, configure that shadow, and finally **save document as PDF** for distribution or archiving.
@@ -198,17 +194,10 @@ Next, you might explore:
 
 Feel free to experiment with the parameters to match your branding or design guidelines. Happy PDF scripting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

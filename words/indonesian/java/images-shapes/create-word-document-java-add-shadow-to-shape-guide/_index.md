@@ -32,10 +32,6 @@ title: Buat Dokumen Word dengan Java – Panduan Menambahkan Bayangan pada Bentu
 url: /id/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen Word dengan Java – Panduan Menambahkan Bayangan pada Bentuk
 
 Pernah membutuhkan **create word document java** kode yang menghasilkan file DOCX yang rapi tanpa membuka Microsoft Word? Anda tidak sendirian. Dalam banyak aplikasi perusahaan kami harus menghasilkan laporan, faktur, atau sertifikat secara dinamis, dan melakukannya langsung dari Java menghemat waktu serta lisensi.  
@@ -202,8 +198,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

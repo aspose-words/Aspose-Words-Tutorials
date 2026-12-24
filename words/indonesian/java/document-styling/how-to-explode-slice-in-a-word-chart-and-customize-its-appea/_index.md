@@ -34,10 +34,6 @@ title: Cara memisahkan irisan pada diagram Word dan menyesuaikan tampilannya
 url: /id/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara meledakkan irisan pada diagram Word dan menyesuaikan tampilannya
 
 Jika Anda perlu **meledakkan irisan** dalam diagram Word, panduan ini menunjukkan cara melakukannya secara tepat. Baik Anda menyiapkan presentasi penjualan maupun laporan keuangan, meledakkan irisan diagram pie atau menyesuaikan lubang doughnut dapat membuat data terpenting lebih menonjol. Pada bagian berikut Anda juga akan belajar cara **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, dan **customize pie chart word** dokumen menggunakan Aspose.Words for Java.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Sembunyikan Sumbu Diagram dalam Dokumen Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Sisipkan Diagram Buih dalam Dokumen Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

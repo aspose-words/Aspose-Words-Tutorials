@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Gambar & Bentuk untuk Aspose.Words Java
 
 Jelajahi panduan langkah demi langkah yang komprehensif untuk operasi gambar & bentuk menggunakan Aspose.Words untuk Java. Tutorial ini mencakup contoh kode lengkap dan penjelasan terperinci.
@@ -35,7 +29,6 @@ Dalam bidang pemrosesan dokumen, mengintegrasikan gambar dan bentuk sangat penti
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Cara membuat bentuk persegi panjang dan mengelompokkan bentuk di Word menggunakan C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-
 
 ### [Penyimpanan Halaman & Gambar Kustom di Java dengan Panggilan Balik Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Tutorial kode untuk Aspose.Words Java
@@ -193,14 +186,6 @@ Sisipkan bentuk menggunakan DocumentBuilder di C# untuk membuat bentuk yang dike
 
 ### [Cara bekerja dengan custom shapes Word di C#](./how-to-work-with-custom-shapes-word-in-c/)
 Pelajari cara menggunakan custom shapes di Word dengan C# untuk menyisipkan bentuk persegi panjang, mengelompokkan beberapa bentuk, dan menyembunyikan bentuk Word dalam dokumen Word.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [Buat Dokumen Word kosong dan tambahkan Bentuk Persegi Panjang](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 

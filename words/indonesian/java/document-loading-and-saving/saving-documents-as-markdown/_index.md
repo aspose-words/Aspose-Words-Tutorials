@@ -10,12 +10,6 @@ url: /id/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Markdown dengan Aspose.Words untuk Java
 
 ## Pengantar Mengekspor Markdown di Aspose.Words untuk Java
@@ -180,11 +174,3 @@ A: Untuk contoh lebih banyak, dokumentasi, dan informasi detail tentang Aspose.W
 **Terakhir Diperbarui:** 2025-12-22  
 **Diuji Dengan:** Aspose.Words untuk Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

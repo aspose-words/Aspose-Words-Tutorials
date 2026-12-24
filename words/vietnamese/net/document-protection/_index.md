@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tài liệu Word
 
 Hướng dẫn bảo vệ tài liệu Aspose.Words for .NET cung cấp hướng dẫn từng bước về cách bảo vệ tài liệu Word của bạn bằng các tính năng bảo vệ mạnh mẽ. Các hướng dẫn này hướng dẫn bạn cách áp dụng mật khẩu cho tài liệu, bảo vệ nội dung bằng các quyền cụ thể, hạn chế chỉnh sửa và sửa đổi, và thêm chữ ký số để đảm bảo tính toàn vẹn của tài liệu.
@@ -32,14 +26,3 @@ Hướng dẫn bảo vệ tài liệu Aspose.Words for .NET hướng dẫn bạn
 | [Nhận Loại Bảo Vệ Trong Tài Liệu Word](./get-protection-type/) | Tìm hiểu cách kiểm tra loại bảo vệ của tài liệu Word bằng Aspose.Words cho .NET. Hướng dẫn từng bước, ví dụ mã và câu hỏi thường gặp kèm theo. |
 | [Bảo vệ chỉ đọc trong tài liệu Word](./read-only-protection/) | Tìm hiểu cách bảo vệ tài liệu Word của bạn bằng cách áp dụng bảo vệ chỉ đọc bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi. |
 | [Xóa bỏ giới hạn chỉ đọc](./remove-read-only-restriction/) Dễ dàng xóa các hạn chế chỉ đọc khỏi tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước của chúng tôi. Hoàn hảo cho các nhà phát triển. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

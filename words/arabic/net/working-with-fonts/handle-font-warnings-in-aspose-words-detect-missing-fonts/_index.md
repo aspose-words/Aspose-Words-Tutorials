@@ -19,10 +19,6 @@ title: معالجة تحذيرات الخطوط في Aspose.Words – اكتشا
 url: /ar/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة تحذيرات الخطوط في Aspose.Words – اكتشاف الخطوط المفقودة
 
 هل احتجت يومًا إلى **معالجة تحذيرات الخطوط** عند تحميل مستند Word وتساءلت لماذا يبدو بعض النص غريبًا؟ لست وحدك. الخطوط المفقودة تُطلق تحذيرات استبدال يمكنها أن تُفسد التخطيط البصري بصمت، وإذا لم **تكتشف الخطوط المفقودة** فلن تعرف أبدًا ما الخطأ.
@@ -211,8 +207,3 @@ class Program
 ---
 
 *برمجة سعيدة! إذا صادفت أي مشاكل أثناء محاولة **اكتشاف الخطوط المفقودة**، اترك تعليقًا أدناه. سأساعدك بسرور في حلها.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

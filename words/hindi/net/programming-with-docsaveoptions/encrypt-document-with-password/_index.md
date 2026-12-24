@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड से दस्तावेज़ एन्क्रिप्ट करें
 
 ## परिचय
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithDocSaveOptions.EncryptDocumentWithPassword.docx",
 
 ### .NET के लिए Aspose.Words द्वारा प्रदान किया गया एन्क्रिप्शन कितना सुरक्षित है?
 .NET के लिए Aspose.Words मजबूत एन्क्रिप्शन मानकों का उपयोग करता है, यह सुनिश्चित करता है कि आपके दस्तावेज़ अच्छी तरह से संरक्षित हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

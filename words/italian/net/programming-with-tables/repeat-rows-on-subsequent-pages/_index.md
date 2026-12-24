@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ripeti le righe nelle pagine successive
 
 ## Introduzione
@@ -127,14 +121,3 @@ Sì, puoi modificare le tabelle esistenti accedendovi tramite `Document` oggetto
 
 ### Quali altre opzioni di formattazione delle tabelle sono disponibili in Aspose.Words per .NET?
 Aspose.Words per .NET offre un'ampia gamma di opzioni di formattazione delle tabelle, tra cui l'unione delle celle, le impostazioni dei bordi e l'allineamento delle tabelle. Scopri di più [documentazione](https://reference.aspose.com/words/net/) per maggiori dettagli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

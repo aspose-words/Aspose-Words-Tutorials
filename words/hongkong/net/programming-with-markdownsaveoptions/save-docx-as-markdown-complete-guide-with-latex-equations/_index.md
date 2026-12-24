@@ -53,10 +53,6 @@ title: 將 docx 另存為 markdown – 完整指南（含 LaTeX 方程式）
 url: /zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 另存為 markdown – 完整指南與 LaTeX 方程式
 
 有沒有想過如何 **save docx as markdown** 而不失去數學公式？你並非唯一遇到這個問題的人。許多開發者在需要一個乾淨的 Markdown 檔案，同時保留 OfficeMath 方程式時，常會卡關。在本教學中，我們將一步步說明一個直接的解決方案，**converts docx to markdown**，將方程式保留為 LaTeX，且可於任何 .NET 專案中使用。
@@ -192,8 +188,3 @@ foreach (var file in files)
 
 - [將 docx 轉為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [儲存 Word 圖片 – 使用 Aspose 將 Word 轉為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

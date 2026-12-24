@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi filigrana di testo con opzioni specifiche
 
 ## Introduzione
@@ -118,14 +112,3 @@ IL `WatermarkLayout` La proprietà determina l'orientamento, ma le regolazioni p
 ### Cosa succede se ho bisogno di una filigrana semitrasparente?
 
 Imposta il `IsSemitrasparent` proprietà a `true` per rendere la filigrana semitrasparente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

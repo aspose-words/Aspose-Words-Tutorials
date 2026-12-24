@@ -54,10 +54,6 @@ title: Δημιουργία εγγράφου Word με διάγραμμα πίτ
 url: /el/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Word με γράφημα πίτας χρησιμοποιώντας Aspose.Words
 
 Αν χρειάζεστε **να δημιουργήσετε έγγραφο Word με γράφημα πίτας** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα περάσουμε από την εισαγωγή ενός γραφήματος, **την προσαρμογή χρωμάτων γραφήματος πίτας**, και **την αλλαγή χρώματος φέτας πίτας** χρησιμοποιώντας το Aspose.Words for .NET.
@@ -237,8 +233,3 @@ namespace PieChartWordDemo
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

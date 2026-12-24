@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนเส้นขอบตารางใน Word โดยใช้ Aspose.Words
  
 Aspose.Words สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการสร้าง แก้ไข และจัดการเอกสาร Word ด้วยโปรแกรม ในตัวอย่างนี้ คุณจะได้เรียนรู้วิธีเรียกค้นเอกสาร Word ที่มีอยู่ ปรับเปลี่ยนเส้นขอบของตารางแรก และใช้การจัดรูปแบบแบบกำหนดเองโดยใช้ Aspose.Words คู่มือนี้จะแนะนำคุณเกี่ยวกับการล้างเส้นขอบที่มีอยู่ การใช้เส้นขอบสีเขียวรอบ ๆ และภายในตาราง และการบันทึกเอกสารที่อัปเดต ด้วยฟังก์ชันนี้ คุณสามารถปรับปรุงการนำเสนอตารางในเอกสาร Word ได้อย่างมีประสิทธิภาพ
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเริ่มต้นใช้งาน Aspose.Words สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -42,12 +30,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 ## ดูเพิ่มเติม
 [Aspose.Word สำหรับเอกสาร .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word สำหรับการอ้างอิง .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

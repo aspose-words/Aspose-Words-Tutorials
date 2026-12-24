@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección de documentos de Word
 
 Los tutoriales de protección de documentos de Aspose.Words para .NET ofrecen una guía paso a paso para proteger sus documentos de Word con funciones de protección robustas. Estos tutoriales le enseñan a aplicar contraseñas a los documentos, proteger el contenido con permisos específicos, restringir la edición y modificación, y agregar firmas digitales para garantizar la integridad de los documentos.
@@ -32,14 +26,3 @@ Los tutoriales de protección de documentos de Aspose.Words para .NET le guiará
 | [Obtener tipo de protección en un documento de Word](./get-protection-type/) Aprenda a comprobar el tipo de protección de documentos de Word con Aspose.Words para .NET. Incluye una guía paso a paso, ejemplos de código y preguntas frecuentes.
 | [Protección de solo lectura en documentos de Word](./read-only-protection/) Aprenda a proteger sus documentos de Word con la protección de solo lectura de Aspose.Words para .NET. Siga nuestra guía paso a paso.
 | [Eliminar restricción de solo lectura](./remove-read-only-restriction/) Elimine fácilmente las restricciones de solo lectura de documentos de Word con Aspose.Words para .NET con nuestra guía detallada paso a paso. Ideal para desarrolladores.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

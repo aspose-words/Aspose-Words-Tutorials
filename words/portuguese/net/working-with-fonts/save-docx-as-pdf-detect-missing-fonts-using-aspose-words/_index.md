@@ -30,10 +30,6 @@ title: Salvar docx como PDF e detectar fontes ausentes usando Aspose.Words
 url: /pt/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar docx como pdf & detectar fontes ausentes usando Aspose.Words
 
 Já precisou **salvar docx como pdf** mas temia que o PDF resultante trocasse silenciosamente fontes que você não possui? Você não está sozinho. Em muitas pipelines corporativas, um aviso de fonte ausente faz a diferença entre um relatório com aparência profissional e uma bagunça ilegível.  
@@ -201,15 +197,8 @@ Próximos passos? Experimente adicionar uma pasta de fontes personalizada, autom
 
 Boa codificação, e que seus PDFs sempre renderizem com as fontes que você pretendia!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Salvar PDF em formato Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

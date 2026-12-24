@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bygg en tabell med ramar
 
 ## Introduktion
@@ -117,14 +111,3 @@ Ja, du kan använda vilken färg som helst för kantlinjerna genom att ange `Col
 
 ### Är det nödvändigt att avgränsa befintliga gränser innan man sätter nya?
 Även om det inte är obligatoriskt, säkerställer du att dina nya kantinställningar tillämpas utan att tidigare stilar påverkas. genom att rensa befintliga kantlinjer innan du anger nya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

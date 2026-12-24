@@ -61,10 +61,6 @@ title: Ubah persamaan Word ke LaTeX – Simpan sebagai .md
 url: /id/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Persamaan Word ke LaTeX – Simpan sebagai .md
 
 Pernah bertanya-tanya bagaimana cara **mengonversi persamaan Word ke LaTeX** tanpa menyalin setiap formula secara manual? Anda bukan satu-satunya. Dalam banyak dokumen teknis, persamaan berada di dalam file *.docx*, tetapi output akhir harus berupa file Markdown dengan potongan LaTeX. Kabar baik? Dengan beberapa baris Python dan Aspose.Words Anda dapat **menyimpan dokumen Word sebagai .md** sambil membiarkan perpustakaan melakukan pekerjaan berat untuk Anda.
@@ -304,8 +300,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Simpan Dokumen sebagai Txt – Ekspor Word Math ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

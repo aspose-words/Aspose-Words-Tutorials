@@ -23,10 +23,6 @@ title: Ubah Word ke Markdown – Panduan Lengkap dengan Ekstraksi Gambar
 url: /id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Word ke Markdown – Tutorial C# Lengkap
 
 Pernahkah Anda perlu **mengonversi Word ke Markdown** tetapi tidak yakin bagaimana menjaga gambar tersemat tetap utuh? Anda tidak sendirian. Banyak pengembang mengalami kendala di mana teks berhasil dikonversi, namun gambar menghilang begitu saja. Kabar baiknya? Dengan beberapa baris C# dan pustaka Aspose.Words yang kuat, Anda dapat **mengonversi Word ke Markdown** *dan* **mengekstrak gambar dari docx** dalam satu operasi yang mulus.
@@ -269,8 +265,3 @@ Siap untuk langkah selanjutnya? Pertimbangkan mengotomatisasi konversi massal, m
 ---
 
 ![contoh mengonversi word ke markdown](convert-word-to-markdown.png "contoh mengonversi word ke markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

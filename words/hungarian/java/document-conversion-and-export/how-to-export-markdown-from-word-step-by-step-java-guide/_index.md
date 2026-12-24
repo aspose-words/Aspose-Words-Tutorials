@@ -25,10 +25,6 @@ title: Hogyan exportáljunk Markdown-et a Wordből – Lépésről lépésre Jav
 url: /hu/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk markdown-t Word‑ből – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk markdown-t** egy Word‑fájlból anélkül, hogy elveszítenénk a beágyazott képeket? Nem vagy egyedül. Sok projektben – gondoljunk csak a statikus weboldalkészítőkre vagy a dokumentációs folyamatokra – a fejlesztőknek megbízható módra van szükségük, hogy a `.docx`‑et tiszta markdown‑ra alakítsák, miközben a képek érintetlenek maradnak.  
@@ -214,8 +210,3 @@ Mi a következő lépés? Próbáld ki a markdown opciók helyett a HTML‑t, k�
 Van még kérdésed a **word‑ról markdown‑ra konvertálásról**, vagy segítségre van szükséged a kézkezelés finomhangolásához? Írj kommentet, és jó kódolást!  
 
 ![Diagram, amely bemutatja, hogyan exportáljunk markdown‑t Word‑ből](/assets/how-to-export-markdown-diagram.png "how to export markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

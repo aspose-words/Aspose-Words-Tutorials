@@ -48,10 +48,6 @@ title: Cara menyimpan Word sebagai markdown dan mempertahankan persamaan dengan 
 url: /id/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Word sebagai markdown dan mempertahankan persamaan dengan Aspose.Words untuk Python
 
 Jika Anda perlu **menyimpan Word sebagai markdown** sambil mempertahankan semua matematika tetap utuh, panduan ini menunjukkan cara melakukannya secara tepat. Baik Anda menerbitkan blog teknis, membangun dokumentasi situs statis, atau memigrasikan laporan warisan, Anda akan belajar **mengonversi docx ke markdown** dan **mengekspor persamaan Word ke LaTeX** dalam beberapa menit.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Ekspor Dokumen Word ke Markdown menggunakan Aspose.Words API untuk .NET dengan MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -89,23 +89,11 @@ og_description: Fügen Sie einem Word‑Liniendiagramm eine sekundäre X‑Achse
 og_image_alt: Anleitung, wie man einem Word‑Liniendiagramm eine sekundäre X‑Achse hinzufügt und deren Beschriftungen mit Aspose.Words für .NET so formatiert, dass die Anzeigeeinheiten in Tausend dargestellt werden.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sekundäre X‑Achse formatieren und Anzeigeeinheiten auf Tausend setzen in Word‑Liniendiagrammen mit Aspose.Words für .NET
 Dieses Tutorial führt Sie Schritt für Schritt durch das Erstellen eines Word‑Dokuments mit einem Liniendiagramm, das Hinzufügen einer sekundären X‑Achse und die Konfiguration dieser Achse, sodass Werte in Tausend angezeigt werden. Sie lernen außerdem, wie Sie ein benutzerdefiniertes Zahlenformat auf die Beschriftungen der sekundären Achse anwenden, um die Darstellung der Daten präzise zu steuern. Befolgen Sie die Schritte, um die Lesbarkeit von Diagrammen mit mehreren Achsen in Ihren Word‑Berichten zu verbessern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -145,12 +133,3 @@ A: Nein – der Formatcode wird nur auf die von Ihnen modifizierte Achse (`secon
 
 **Q: Was passiert, wenn ich vergesse, die Demo‑Serie mit `lineChart.Series.Clear();` zu löschen?**  
 A: Das Diagramm enthält dann zusätzlich zur von Ihnen hinzugefügten die standardmäßige Demo‑Serie, was zu zusätzlichen Linien und nicht übereinstimmenden Kategorien führen kann; das Leeren der Sammlung stellt sicher, dass nur die beabsichtigten Daten angezeigt werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csak űrlapmezők védelme engedélyezése Word-dokumentumban
 
 ## Bevezetés
@@ -107,15 +101,3 @@ Ha helytelen jelszót használ, a dokumentum védett marad, és a megadott módo
 
 ###	 Programozottan ellenőrizhetem, hogy egy dokumentum védett-e?  
 Igen, használhatod a `doc.ProtectionType` tulajdonság a dokumentum védelmi állapotának ellenőrzéséhez.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

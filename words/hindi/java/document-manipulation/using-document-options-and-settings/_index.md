@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में दस्तावेज़ विकल्प और सेटिंग्स का उपयोग करना
-
 
 ## जावा के लिए Aspose.Words में दस्तावेज़ विकल्प और सेटिंग्स का उपयोग करने का परिचय
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 संपादन भाषाएँ दस्तावेज़ प्रसंस्करण में महत्वपूर्ण भूमिका निभाती हैं। Aspose.Words for Java के साथ, आप अपने दस्तावेज़ की भाषाई ज़रूरतों के अनुरूप संपादन भाषाएँ सेट और कस्टमाइज़ कर सकते हैं।
 
-
 ## निष्कर्ष
 
 इस गाइड में, हमने Aspose.Words for Java में उपलब्ध विभिन्न दस्तावेज़ विकल्पों और सेटिंग्स के बारे में विस्तार से बताया है। ऑप्टिमाइज़ेशन और त्रुटि प्रदर्शन से लेकर स्टाइल क्लीनअप और देखने के विकल्पों तक, यह शक्तिशाली लाइब्रेरी आपके दस्तावेज़ों को प्रबंधित करने और अनुकूलित करने के लिए व्यापक क्षमताएँ प्रदान करती है।
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

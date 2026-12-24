@@ -36,10 +36,6 @@ title: Εισαγωγή σχήματος ορθογωνίου στο Word χρη
 url: /el/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχήματος ορθογωνίου σε Word με C# – πλήρης οδηγός
 
 Αν χρειάζεστε **εισαγωγή σχήματος ορθογωνίου** σε ένα έγγραφο Word χρησιμοποιώντας C#, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε επίσης **πώς να ομαδοποιείτε σχήματα** στο Word, **πώς να αποθηκεύετε το έγγραφο ως docx**, και **πώς να χρησιμοποιείτε το Builder** για καθαρό, συντηρήσιμο κώδικα.
@@ -224,8 +220,3 @@ class Program
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

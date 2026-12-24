@@ -7,10 +7,6 @@ weight: 14
 url: /it/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protezione dei documenti
 
 La protezione dei documenti è essenziale per salvaguardare le informazioni sensibili e garantire la sicurezza dei documenti. Aspose.Words for Python offre tutorial completi sulla protezione dei documenti, consentendo agli sviluppatori di implementare misure di sicurezza robuste e controllare l'accesso ai propri documenti.
@@ -30,9 +26,3 @@ Padroneggiando la protezione dei documenti con Aspose.Words per Python, gli svil
 ## Protezione dei documenti con Python
 ### [Sicurezza dei documenti con Python - Una guida passo passo](./document-security-python/)
 Proteggi i tuoi documenti sensibili con Aspose.Words per Python! Crittografa, proteggi e controlla l'accesso ai tuoi file Word in modo programmatico.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

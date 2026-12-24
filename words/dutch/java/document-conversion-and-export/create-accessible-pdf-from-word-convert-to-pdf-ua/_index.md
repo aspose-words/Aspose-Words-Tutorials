@@ -65,10 +65,6 @@ title: Maak toegankelijke PDF van Word – Converteer naar PDF/UA
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak toegankelijke PDF vanuit Word – Converteer naar PDF/UA
 
 Als u **toegankelijke PDF maken**-bestanden moet maken vanuit Microsoft Word-documenten en moet voldoen aan de PDF/UA 1-standaard, bent u hier aan het juiste adres. Veel organisaties hebben wettelijke of compliance‑vereisten die eisen dat PDF's leesbaar zijn voor schermlezers, en het ontwikkelingsteam zoekt vaak naar een betrouwbare, code‑first oplossing. Met Aspose.Words for Java kunt u Word naar PDF converteren, PDF/UA‑compliance inschakelen en een document produceren dat toegankelijkheidscontroles doorstaat zonder handmatige nabewerking.
@@ -284,11 +280,3 @@ Veel plezier met coderen, en voel u vrij om een reactie achter te laten als u te
 - [Aspose Word naar PDF Converteren Docx naar PDF in Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Word opslaan als PDF met Aspose Words stap‑voor‑stap Java‑gids](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options Docx naar PDF converteren in Java met volledige controle](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

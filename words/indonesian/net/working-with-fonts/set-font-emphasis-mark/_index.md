@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Tanda Penekanan Font
 
 ## Perkenalan
@@ -112,14 +106,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dan tim dukungan dengan men
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET dengan framework .NET lainnya?
 
 Ya, Aspose.Words untuk .NET kompatibel dengan berbagai kerangka kerja .NET, termasuk .NET Core dan .NET 5/6.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

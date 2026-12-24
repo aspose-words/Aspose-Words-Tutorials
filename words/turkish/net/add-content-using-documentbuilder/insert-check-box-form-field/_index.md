@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesine Onay Kutusu Form Alanı Ekle
 
 ## giriiş
@@ -119,15 +113,3 @@ Kesinlikle! Aspose.Words for .NET, onay kutusu form alanını özelleştirmek i�
 ### Aspose.Words for .NET hakkında daha fazla öğreticiyi nerede bulabilirim?
 
 Kapsamlı eğitimleri ve belgeleri şu adreste bulabilirsiniz: [Aspose.Words dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

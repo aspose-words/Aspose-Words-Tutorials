@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI-modell használata
 
 ## Bevezetés
@@ -140,14 +134,3 @@ Az Aspose ingyenes próbaverziót kínál, amely lehetővé teszi a funkciók te
 
 ### Hol találok további forrásokat az Aspose.Words-höz?
 Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/words/net/) átfogó útmutatókért és információkért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

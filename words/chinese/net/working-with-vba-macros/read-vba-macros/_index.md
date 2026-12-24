@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 文档中读取 Vba 宏
 
 ## 介绍
@@ -145,14 +139,3 @@ Aspose.Words for .NET 与多种 Word 版本兼容，确保您的文档在不同�
 
 ### 我可以在哪里购买 Aspose.Words for .NET？  
 您可以从 [官方购买页面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

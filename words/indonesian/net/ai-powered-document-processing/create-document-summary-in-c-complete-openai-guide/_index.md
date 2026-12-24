@@ -60,10 +60,6 @@ title: Buat Ringkasan Dokumen di C# – Panduan Lengkap OpenAI
 url: /id/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Ringkasan Dokumen dalam C# – Panduan Lengkap OpenAI
 
 Pernah bertanya-tanya bagaimana cara **membuat ringkasan dokumen** dari file Word yang sangat besar tanpa harus mengadakan hackathon semalaman? Anda bukan satu-satunya. Baik Anda membutuhkan briefing cepat untuk klien atau ringkasan otomatis untuk pipeline pelaporan, mengubah `.docx` menjadi potongan teks yang ringkas adalah masalah umum.
@@ -306,8 +302,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

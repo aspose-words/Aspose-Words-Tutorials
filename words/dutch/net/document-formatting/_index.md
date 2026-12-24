@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentopmaak
-
 
 De tutorial behandelt diverse aspecten, zoals het opmaken van tekst, alinea's, tabellen, afbeeldingen en nog veel meer. Duidelijke codevoorbeelden en stapsgewijze uitleg begeleiden je bij het opmaken van documenten met Aspose.Words. Of je nu een beginner of een ervaren ontwikkelaar bent, deze tutorial is een waardevolle bron om je vaardigheden in het opmaken van documenten met Aspose.Words voor .NET te verbeteren.
 
@@ -30,14 +23,3 @@ De tutorial behandelt diverse aspecten, zoals het opmaken van tekst, alinea's, t
 | [Wijzig de Aziatische alinea-afstand en inspringingen in een Word-document](./change-asian-paragraph-spacing-and-indents/) | Leer hoe u de afstand en inspringingen in Aziatische alinea's in Word-documenten kunt wijzigen met Aspose.Words voor .NET met deze uitgebreide, stapsgewijze handleiding. |
 | [Uitlijnen op raster in Word-document](./snap-to-grid/) | Leer hoe u 'Uitlijnen op raster' in Word-documenten kunt inschakelen met Aspose.Words voor .NET. Deze gedetailleerde tutorial behandelt de vereisten, een stapsgewijze handleiding en veelgestelde vragen. |
 | [Alinea-stijlscheidingsteken in Word-document verkrijgen](./get-paragraph-style-separator/) Leer hoe u scheidingstekens in alineastijlen in Word-documenten kunt herkennen en gebruiken met Aspose.Words voor .NET met deze uitgebreide, stapsgewijze zelfstudie. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

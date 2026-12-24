@@ -65,10 +65,6 @@ title: 破損したDOCXを復元し、Aspose.Words（Python）でPDFに変換
 url: /ja/python/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 破損した DOCX の復元と Aspose.Words (Python) を使用した PDF への変換
 
 Word で開けない **破損した DOCX** ファイルを復元したことがありますか？ あなた一人ではありません。自動化パイプラインやユーザーアップロードを扱うと、壊れたドキュメントが思った以上に頻繁に現れます。このチュートリアルでは、破損した DOCX を救出し、**DOCX を PDF に変換**、**図形に影を適用**、**DOCX を Markdown として保存**、そして最終的に **数式を LaTeX にエクスポート** する方法を、シンプルな Python スクリプトで紹介します。
@@ -302,8 +298,3 @@ A: LaTeX 変換は Aspose.Words の標準機能の一部です。ベースライ
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

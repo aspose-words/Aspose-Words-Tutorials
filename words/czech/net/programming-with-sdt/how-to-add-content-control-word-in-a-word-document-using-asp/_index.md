@@ -50,10 +50,6 @@ title: Jak přidat obsahový ovládací prvek do dokumentu Word pomocí Aspose.W
 url: /cs/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat obsahový ovládací prvek do dokumentu Word pomocí Aspose.Words
 
 Pokud potřebujete **přidat obsahový ovládací prvek** do souboru Word, tento tutoriál vám přesně ukáže, jak to provést pomocí knihovny Aspose.Words pro .NET. Ať už vytváříte dokument podobný formuláři nebo automatizujete zadávání dat, naučíte se **jak vytvořit obsahový ovládací prvek**, který zachytí ID zaměstnance v jediném kroku.
@@ -152,8 +148,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
 - [Přidání rozbalovacího seznamu (Combo Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Přidání zaškrtávacího políčka (Check Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

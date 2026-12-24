@@ -12,12 +12,6 @@ url: /de/java/document-operations/load-rtf-with-utf8-java-asposewords/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man RTF-Text mit UTF-8-Kodierung in Java mit Aspose.Words konvertiert
 
 ## Einleitung
@@ -186,11 +180,3 @@ A: Aspose.Words 25.x unterstützt Java 8 bis Java 21.
 **Zuletzt aktualisiert:** 2026-02-11  
 **Getestet mit:** Aspose.Words 25.3 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

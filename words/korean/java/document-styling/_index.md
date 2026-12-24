@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 스타일
-
 
 Aspose.Words for Java는 강력한 문서 스타일링 도구를 제공하여 개발자가 문서의 모양과 레이아웃을 손쉽게 개선할 수 있도록 지원합니다. 이 포괄적인 튜토리얼에서는 Aspose.Words for Java를 사용하여 시각적으로 매력적이고 전문적인 문서를 만드는 데 필요한 다양한 서식 옵션을 중심으로 문서 스타일링 기술을 심층적으로 다룹니다. 글꼴 스타일, 색상, 크기 조정부터 단락 간격 및 정렬 사용자 지정까지, 이 튜토리얼은 문서 스타일링의 모든 가능성을 다룹니다. 초보자든 숙련된 개발자든, 이 단계별 가이드를 통해 문서 스타일링을 완벽하게 익히고 문서 처리 기술을 한 단계 더 발전시킬 수 있습니다.
 
@@ -32,7 +25,6 @@ Aspose.Words for Java는 강력한 문서 스타일링 도구를 제공하여 �
 
 ## 문서 스타일링 튜토리얼
 ### [How to explode slice in a Word chart and customize its appearance](./how-to-explode-slice-in-a-word-chart-and-customize-its-appea/)
-
 
 ### [Word 문서 스타일링](./word-document-styling/)
 Aspose.Words for Java를 사용하여 문서에 스타일을 적용하고 처리하는 방법을 알아보세요! 소스 코드 예제를 활용하여 시각적으로 멋진 결과물을 만들어 보세요. 
@@ -60,13 +52,3 @@ Aspose.Words for Java를 활용해 문서의 각주에 스타일을 적용하고
 Aspose.Words for Java를 사용하여 DOCX 문서의 각주 간격을 조정하는 방법을 단계별로 안내합니다.
 ### [Java에서 Aspose.Words를 사용하여 각주 편집하기](./how-to-edit-footnote-in-java-with-aspose-words/)
 Aspose.Words for Java를 사용하여 문서의 각주를 편집하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

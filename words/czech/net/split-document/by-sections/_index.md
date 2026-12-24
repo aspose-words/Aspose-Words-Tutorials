@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit dokument Wordu podle sekcí
 
 ## Zavedení
@@ -116,14 +110,3 @@ Rozhodně! Aspose.Words pro .NET je navržen tak, aby efektivně zvládal rozsá
 
 ### Kde najdu další dokumentaci a podporu pro Aspose.Words pro .NET?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/words/net/)Pro podporu můžete navštívit [Fóra Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

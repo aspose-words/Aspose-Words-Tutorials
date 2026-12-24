@@ -7,12 +7,6 @@
 "weight": 1400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés Sdt-vel
 
 Az Aspose.Words for .NET oktatóanyagok segítségével mélyrehatóan megismerkedhet a könyvtár funkcióival, és megtanulhatja, hogyan programozhat strukturált tartalommal a Wordben strukturált tartalomvezérlők (SDT-k) segítségével. Ezek a lépésről lépésre haladó oktatóanyagok végigvezetik Önt a Word-dokumentumokban található SDT-vezérlők létrehozásához, kezeléséhez és az adatok kinyeréséhez szükséges lépéseken.
@@ -44,11 +38,3 @@ Az oktatóanyagokban található kódminták segítenek megérteni az SDT vezér
 | [Új Word dokumentum létrehozása és tartalomvezérlő beszúrása C#-ban](./create-new-word-document-and-insert-content-control-in-c/) | Ismerje meg, hogyan hozhat létre új Word dokumentumot, és szúrhat be tartalomvezérlőt C#-ban az Aspose.Words for .NET segítségével. |
 | [Word-dokumentum létrehozása tartalomvezérlőkkel C#-ban](./how-to-create-word-document-with-content-controls-in-c/) | Tanulja meg, hogyan hozhat létre Word-dokumentumot tartalomvezérlőkkel C#-ban az Aspose.Words for .NET segítségével. |
 | [Word dokumentum létrehozása egyszerű szövegvezérlővel C#-ban az Aspose.Words segítségével](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Ismerje meg, hogyan hozhat létre Word dokumentumot egyszerű szövegvezérlővel C#-ban az Aspose.Words segítségével. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

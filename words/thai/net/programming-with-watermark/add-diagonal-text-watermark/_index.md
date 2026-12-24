@@ -54,23 +54,11 @@ og_description: เรียนรู้การฝังลายน้ำข�
 og_image_alt: คู่มือแสดงวิธีเพิ่มลายน้ำข้อความแนวทแยงด้วยแบบอักษรกำหนดเองในเอกสาร Word โดยใช้ Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างลายน้ำข้อความแนวทแยงด้วยแบบอักษรกำหนดเองในเอกสาร Word โดยใช้ Aspose.Words
 บทแนะนำนี้จะพาคุณผ่านขั้นตอนการสร้างเอกสาร Word ใหม่, กำหนดค่าลายน้ำข้อความแนวทแยงด้วยการตั้งค่าแบบอักษรที่คุณเลือก, นำไปใช้ผ่าน API Document.Watermark.SetText, และบันทึกผลลัพธ์เป็นไฟล์ .docx. เมื่อเสร็จคุณจะได้เอกสารที่มีลายน้ำอย่างมืออาชีพซึ่งแสดงแบรนด์หรือความเป็นเจ้าของของคุณ. โค้ดแบบขั้นตอนต่อขั้นตอนพร้อมคัดลอกไปใส่ในโครงการ .NET ใดก็ได้.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-diagonal-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -110,12 +98,3 @@ A: Word จะใช้แบบอักษรเริ่มต้นของ
 
 **Q: สามารถเพิ่มลายน้ำในไฟล์ `.docx` ที่มีอยู่แล้วแทนการสร้างไฟล์ใหม่ได้หรือไม่?**  
 A: โหลดไฟล์ที่มีอยู่ด้วย `Document document = new Document("Existing.docx");` จากนั้นกำหนดค่า `TextWatermarkOptions` และเรียก `document.Watermark.SetText` ตามที่แสดง.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

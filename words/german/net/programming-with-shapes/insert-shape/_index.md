@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form einfügen
 
 ## Einführung
@@ -127,14 +121,3 @@ Verwenden Sie die `RelativeHorizontalPosition` Und `RelativeVerticalPosition` Ei
 
 ### Kann ich mehrere Formen gruppieren?
 Ja, Aspose.Words für .NET ermöglicht Ihnen das Gruppieren von Formen mithilfe der `GroupShape` Klasse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

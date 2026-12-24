@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word mới
 
 ## Giới thiệu
@@ -112,15 +106,3 @@ Bạn có thể tạo và chỉnh sửa DOC, DOCX, PDF, HTML và nhiều định
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Kiểm tra các [Aspose.Words cho Tài liệu .NET](https://reference.aspose.com/words/net/) để biết thêm ví dụ và hướng dẫn chi tiết.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

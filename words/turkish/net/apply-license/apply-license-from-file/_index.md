@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisansı Dosyadan Uygula
 
 ## giriiş
@@ -106,14 +100,3 @@ Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchas
 
 ### Lisans dosyası makineye özel mi?  
 Hayır, lisans dosyası belirli bir makineye bağlı değildir. Lisans sözleşmesinin şartlarına uygun olduğu sürece herhangi bir makinede kullanabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

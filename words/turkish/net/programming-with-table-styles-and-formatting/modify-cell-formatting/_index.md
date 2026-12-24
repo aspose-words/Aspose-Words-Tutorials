@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre Biçimlendirmesini Değiştir
 
 ## giriiş
@@ -123,14 +117,3 @@ Aspose.Words for .NET, C# gibi .NET dilleri için tasarlanmıştır, ancak diğe
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Tam dokümantasyonu burada bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

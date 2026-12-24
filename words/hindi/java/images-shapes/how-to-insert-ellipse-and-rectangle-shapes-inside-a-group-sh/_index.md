@@ -37,10 +37,6 @@ title: Aspose.Words के साथ समूह आकार के भीत�
 url: /hi/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ समूह आकार के भीतर दीर्घवृत्त और आयत आकार कैसे डालें
 
 यदि आपको प्रोग्रामेटिक रूप से Word दस्तावेज़ में **दीर्घवृत्त कैसे डालें** पता करना है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप **आयत आकार कैसे जोड़ें**, **आकार पर कर्सर कैसे ले जाएँ**, और **समूह आकार कैसे बनाएं** जो कई ड्राइंग ऑब्जेक्ट्स को रखता है, यह भी देखेंगे।
@@ -174,8 +170,3 @@ class GroupShapeDemo
 
 - [खाली Word दस्तावेज़ बनाएं और C# में छिपा दीर्घवृत्त आकार जोड़ें](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [C# में समूह आकार docx बनाएं और इंटरैक्टिव कंट्रोल्स जोड़ें](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

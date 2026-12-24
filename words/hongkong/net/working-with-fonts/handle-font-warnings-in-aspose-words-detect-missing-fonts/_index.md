@@ -17,10 +17,6 @@ title: 處理 Aspose.Words 的字型警告 – 偵測缺失字型
 url: /zh-hant/net/working-with-fonts/handle-font-warnings-in-aspose-words-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理 Aspose.Words 中的字型警告 – 偵測缺少的字型
 
 是否曾在載入 Word 文件時需要 **處理字型警告**，卻不明白為什麼某些文字顯示異常？你並不孤單。缺少的字型會觸發替換警告，悄悄破壞視覺版面，如果你不 **偵測缺少的字型**，就永遠不會知道出了什麼問題。
@@ -209,8 +205,3 @@ class Program
 ---
 
 *祝編程愉快！若在嘗試 **偵測缺少的字型** 時遇到任何問題，歡迎在下方留言。我很樂意協助你排除故障。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

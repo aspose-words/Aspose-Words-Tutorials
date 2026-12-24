@@ -49,10 +49,6 @@ title: Ορισμός callback προειδοποίησης Aspose – Πλήρ�
 url: /el/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός warning callback aspose – Πλήρης Οδηγός για Φόρτωση Εγγράφων Word
 
 Έχετε αναρωτηθεί ποτέ πώς να **set warning callback aspose** ώστε να μην χάσετε ποτέ ξανά μια ειδοποίηση αντικατάστασης γραμματοσειράς; Δεν είστε μόνοι. Όταν ένα DOCX αναφέρει μια γραμματοσειρά που δεν είναι εγκατεστημένη, το Aspose.Words την αντικαθιστά σιωπηλά, και χωρίς ένα κατάλληλο callback μπορεί να μην γνωρίζετε ποτέ ότι κάτι άλλαξε.
@@ -272,8 +268,3 @@ else
 
 - [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Πώς να Ορίσετε LoadOptions στο Aspose.Words για Java](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

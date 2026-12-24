@@ -45,10 +45,6 @@ title: 在 C# 中以程式方式建立含圖形的 Word 文件
 url: /zh-hant/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Word 文件（含圖形）— C# 範例
 
 如果您需要 **以程式方式建立 Word 文件**，且文件中包含自訂圖形，本教學將示範如何使用 Aspose.Words for .NET 完成。您將學會插入矩形圖形、加入其他圖形、將它們分組，最後將圖形寫入 Word——全部只需幾行 C# 程式碼。
@@ -170,8 +166,3 @@ Console.WriteLine($"Document saved to {outputPath}");
 - [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Create word document programmatically and group shapes in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody na záhlaví, zápatí a nastavení stránky pro Aspose.Words v Javě
 
 Prozkoumejte komplexní návody krok za krokem pro záhlaví, zápatí a nastavení stránky pomocí Aspose.Words pro Javu. Tyto návody obsahují kompletní příklady kódu a podrobná vysvětlení.
@@ -46,13 +40,3 @@ Naučte se, jak bez problémů převádět okraje stránky mezi body, palci, mil
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

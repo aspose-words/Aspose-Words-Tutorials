@@ -23,10 +23,6 @@ title: LLM Nasıl Yapılandırılır – DOCX'teki Metni AI ile Değiştir
 url: /tr/java/ai-machine-learning-integration/how-to-configure-llm-replace-text-in-docx-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LLM'yi Nasıl Yapılandırılır – DOCX'te Metni AI ile Değiştir
 
 Hiç **LLM'yi nasıl yapılandıracağınızı** merak ettiniz mi, böylece sizin için bir Word dosyasını düzenleyebilsin? Tek başınıza değilsiniz. Birçok geliştirici, Microsoft Word'ü açmadan programlı bir şekilde bir `.docx` içinde bir ifadeyi değiştirmesi gerektiğinde bir duvara çarpar. İyi haber? Yerel bir LLM ve küçük bir Document AI sarmalayıcı ile, sadece birkaç Java satırıyla bir DOCX dosyasındaki metni değiştirebilirsiniz.
@@ -212,8 +208,3 @@ Artık **DOCX'te metni AI ile nasıl değiştireceğinizi** bildiğinize göre, 
 - **Toplu işleme**: bir DOCX dosyaları dizini üzerinde döngü kurup aynı değişikliği uygulayın.  
 
 Bunların her biri aynı `AiModelConfig` ve `DocumentAi` temeli üzerine inşa edildiği için sıfırdan başlamak zorunda kalmayacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

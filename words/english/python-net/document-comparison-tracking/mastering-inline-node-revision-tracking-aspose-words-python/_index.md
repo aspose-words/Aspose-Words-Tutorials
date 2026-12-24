@@ -10,9 +10,7 @@ keywords:
 - document comparison and tracking
 
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Mastering Inline Node Revision Tracking in Python with Aspose.Words
 
 ## Introduction
@@ -134,7 +132,3 @@ You've now mastered the art of tracking inline node revisions using Aspose.Words
 - [Free Trial and Temporary Licenses](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/words/10)
 We hope this guide empowers you to effectively manage document revisions using Aspose.Words in Python. Happy coding!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

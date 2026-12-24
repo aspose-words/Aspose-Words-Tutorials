@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole TOA bez tworzenia dokumentów
 
 ## Wstęp
@@ -132,14 +126,3 @@ Tak, możesz dodać pola TA w określonych miejscach, wstawiając je do wybranyc
 
 ### Jak obsługiwać wiele pól TOA w jednym dokumencie?
 Możesz zarządzać wieloma polami TOA, przypisując im różne `EntryCategory` wartości i zapewnienie, że każde pole TOA filtruje wpisy na podstawie swojej kategorii.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

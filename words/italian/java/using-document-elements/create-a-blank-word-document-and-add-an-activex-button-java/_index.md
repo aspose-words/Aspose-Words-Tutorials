@@ -32,10 +32,6 @@ title: Crea un documento Word vuoto e aggiungi un pulsante ActiveX (Java)
 url: /it/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto e aggiungi un pulsante ActiveX (Java)
 
 Se hai bisogno di **creare un documento Word vuoto** programmaticamente, questa guida ti mostra come farlo con Java e Aspose.Words. Imparerai anche come **aggiungere un pulsante ActiveX**, **impostare la didascalia del pulsante** e **impostare le dimensioni del pulsante** in modo che il controllo appaia esattamente come ti aspetti.
@@ -196,8 +192,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aggiungi una filigrana a un documento usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

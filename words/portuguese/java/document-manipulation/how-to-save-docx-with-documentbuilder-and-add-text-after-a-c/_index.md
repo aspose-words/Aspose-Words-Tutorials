@@ -50,10 +50,6 @@ title: Como salvar docx com DocumentBuilder e adicionar texto após um controle
 url: /pt/java/document-manipulation/how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar docx com DocumentBuilder e adicionar texto após um controle
 
 Se você precisa **save docx with DocumentBuilder**, este tutorial mostra exatamente como fazer isso. Você verá como **insert plain text control**, definir seu título e placeholder, e então **add text after control** para que o documento final seja lido naturalmente.
@@ -273,8 +269,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Salvar docx como pdf com Java – Guia completo passo a passo](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [Salvar docx como markdown em Java – Guia completo passo a passo](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフのデータラベルのデフォルトオプションを設定する
 
 ## 導入
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## ステップ1：新しいドキュメントを作成する
-
 
 この旅は、新しいドキュメントを作成し、 `DocumentBuilder`。その `DocumentBuilder` クラスは、ドキュメントのコンテンツを簡単に操作するための一連のメソッドを提供します。
 
@@ -150,16 +143,3 @@ Aspose.Wordsは無料でご利用いただけます。 [一時ライセンス](h
 
 ### Aspose.Words のライセンスを購入するにはどうすればよいですか?
 ライセンスは以下から購入できます。 [Asposeストア](https://purchase。aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

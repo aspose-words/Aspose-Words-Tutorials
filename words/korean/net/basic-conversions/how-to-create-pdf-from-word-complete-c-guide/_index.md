@@ -22,10 +22,6 @@ title: Word에서 PDF를 만드는 방법 – 완전한 C# 가이드
 url: /ko/net/basic-conversions/how-to-create-pdf-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PDF 만들기 – 완전한 C# 가이드
 
 Word 문서에서 **PDF를 만드는 방법**을 고민해 본 적 있나요? 복잡한 서드파티 도구와 씨름하지 않고도 말이죠. 여러분만 그런 것이 아닙니다. 자동 보고서 생성기, 청구서 파이프라인, 혹은 규정 준수 아카이브와 같은 많은 프로젝트에서 `.docx`를 신뢰할 수 있고 접근 가능한 PDF로 변환하는 것은 일상적인 필수 작업입니다.  
@@ -173,8 +169,3 @@ pdfSaveOptions.CustomProperties["GeneratedBy"] = Environment.MachineName;
 다음은? 목차를 추가하거나, 하이퍼링크를 삽입하거나, 보관용으로 PDF/A‑1a를 실험해 보세요. 폰트가 없거나 복잡한 수식 등 문제가 발생하면 댓글을 남겨 주세요. 함께 해결해 드리겠습니다.
 
 코딩을 즐기세요, 그리고 진정으로 접근 가능한 PDF가 제공하는 안심을 누리시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

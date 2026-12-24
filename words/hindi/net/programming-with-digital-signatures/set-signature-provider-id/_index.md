@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में हस्ताक्षर प्रदाता आईडी सेट करें
 
 ## परिचय
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### यदि मेरे दस्तावेज़ में हस्ताक्षर पंक्ति नहीं है तो क्या होगा?
 
 आपको पहले एक हस्ताक्षर लाइन डालनी होगी। Aspose.Words प्रोग्रामेटिक रूप से हस्ताक्षर लाइन जोड़ने के तरीके प्रदान करता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

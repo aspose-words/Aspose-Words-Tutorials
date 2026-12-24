@@ -22,10 +22,6 @@ title: كيفية التحقق من القواعد النحوية في C# باس
 url: /ar/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص القواعد النحوية في C# باستخدام Aspose.Words AI
 
 هل تساءلت يومًا **كيف تتحقق من القواعد النحوية** في مستند Word مباشرةً من تطبيق C# الخاص بك؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى أتمتة التدقيق اللغوي دون فتح Word يدويًا. الخبر السار؟ باستخدام Aspose.Words AI يمكنك تحميل ملف .docx، وإرسال طلب فحص القواعد النحوية إلى نموذج LLM محلي، والحصول فورًا على الاقتراحات.
@@ -271,8 +267,3 @@ namespace GrammarDemo
 - اغص في تفاصيل Aspose.Words AI من خلال استكشاف فحص الأنماط، فحص الإملاء، أو دمج نموذج لغة مخصص.
 
 لا تتردد في تعديل الكود، إضافة سجلات، أو دمجه في 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

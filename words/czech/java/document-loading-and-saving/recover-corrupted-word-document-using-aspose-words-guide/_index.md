@@ -21,10 +21,6 @@ title: Obnovení poškozeného dokumentu Word pomocí Aspose.Words – průvodce
 url: /cs/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit poškozený dokument Word – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **obnovit poškozený dokument Word** a přemýšleli, zda existuje spolehlivý způsob, jak otevřít poškozený .docx, aniž byste přišli o vše? Nejste v tom sami. V mnoha reálných projektech může uživatel nahrát soubor, který se během přenosu poškodil, nebo automatizovaný proces může vytvořit částečně zapsaný dokument. Dobrá zpráva? Aspose.Words vám poskytuje vestavěný režim obnovy, který může **otevřít poškozený soubor docx** a zachovat co nejvíce obsahu.
@@ -188,8 +184,3 @@ Odtud můžete:
 - Rozšířit logiku pro dávkové zpracování více poškozených souborů v adresáři.
 
 Experimentujte s různými hodnotami `RecoveryMode`, logujte podrobné diagnostiky a zjistíte, že i ty nejnepořádanější soubory Word lze často zachránit. Šťastné programování a ať vaše dokumenty zůstávají nepoškozené!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

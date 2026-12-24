@@ -52,10 +52,6 @@ title: docx'i png'ye dönüştür – Tam Adım Adım Rehber
 url: /tr/net/programming-with-imagesaveoptions/convert-docx-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i png'ye dönüştür – Tam Adım‑Adım Kılavuz
 
 Hiç **convert docx to png** yapmak zorunda kaldınız mı ama hangi API çağrısını kullanacağınızdan emin değildiniz? Yalnız değilsiniz—birçok geliştirici, Word raporları için küçük resimler oluşturmak veya bir web galerisinde sayfa‑sayfa görüntüler yerleştirmek zorunda kaldığında bu sorunu yaşıyor.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Word'ü PNG'ye Dönüştürürken DPI Nasıl Ayarlanır – Tam C# Kılavuzu](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
 - [Word Görüntülerini Kaydet – Word'ü Aspose ile Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

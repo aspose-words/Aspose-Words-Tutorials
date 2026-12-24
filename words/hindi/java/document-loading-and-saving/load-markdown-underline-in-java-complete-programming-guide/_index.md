@@ -50,10 +50,6 @@ title: जावा में मार्कडाउन अंडरलाइ�
 url: /hi/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन अंडरलाइन लोड करें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको मार्कडाउन फ़ाइल को `Document` ऑब्जेक्ट में परिवर्तित करते समय **load markdown underline** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आप यह भी सीखेंगे कि **load markdown into document** कैसे करें बिना किसी अंडरलाइन स्टाइलिंग को खोए, जिससे मूल मार्कडाउन फ़ॉर्मेटिंग पूरी तरह संरक्षित रहे।
@@ -209,8 +205,3 @@ public class LoadMarkdownUnderlineDemo {
 
 - [Aspose.Words for Java के साथ Markdown लोड विकल्पों में महारत हासिल करें](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Aspose Words Java के साथ Markdown लोड विकल्पों में महारत](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

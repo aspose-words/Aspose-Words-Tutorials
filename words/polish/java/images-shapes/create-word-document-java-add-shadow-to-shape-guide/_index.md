@@ -32,10 +32,6 @@ title: Tworzenie dokumentu Word w Javie – Dodawanie cienia do kształtu – Po
 url: /pl/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu Word w Java – Przewodnik dodawania cienia do kształtu
 
 Czy kiedykolwiek potrzebowałeś **create word document java** kodu, który generuje dopracowany plik DOCX bez otwierania Microsoft Word? Nie jesteś sam. W wielu aplikacjach korporacyjnych musimy generować raporty, faktury lub certyfikaty w locie, a robienie tego bezpośrednio z Javy oszczędza czas i licencje.  
@@ -202,8 +198,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

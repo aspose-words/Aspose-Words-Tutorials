@@ -9,12 +9,6 @@ url: /sv/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa matematik inline med Office Math i Aspose.Words för Java
 
 ## Introduktion till att använda Office Math-objekt i Aspose.Words för Java
@@ -138,11 +132,3 @@ När allt sätts ihop visar följande kodsnutt ett minimalt, end‑to‑end‑ex
 **Senast uppdaterad:** 2025-12-15  
 **Testat med:** Aspose.Words för Java 24.12 (senaste vid skrivtillfället) 
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

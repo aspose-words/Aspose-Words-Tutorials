@@ -60,10 +60,6 @@ title: Hogyan hozzunk létre makrógombot egy Word dokumentumban az Aspose.Words
 url: /hu/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre makrógombot egy Word dokumentumban az Aspose.Words for Java segítségével
 
 Ha **makrógombot** kell **létrehoznod** egy Word fájlban, ez az útmutató végigvezet a szükséges lépéseken. Megtanulod, hogyan **parancsgombot illessz be**, **gomb szövegét állítsd be**, és **makrót a gombhoz kapcsolj**, hogy a dokumentum teljesen interaktív legyen.
@@ -249,8 +245,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan illessz be parancsgombot egy Word dokumentumba Java használatával](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Hogyan állítsd be a gomb pozícióját egy Word dokumentumban Java-val](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Hogyan illessz be ActiveX gombot Word-be – Gombcímke beállítása](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

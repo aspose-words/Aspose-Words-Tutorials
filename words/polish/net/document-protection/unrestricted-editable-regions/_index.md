@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieograniczone obszary edytowalne w dokumencie Word
 
 ## Wstęp
@@ -140,15 +134,3 @@ Nie, ochrona na poziomie dokumentu polega na zastosowaniu jednego hasła do cał
 
 ### Jak ubiegać się o licencję na Aspose.Words?
 Możesz zastosować licencję, ładując ją z pliku lub strumienia. Sprawdź dokumentację, aby uzyskać szczegółowe instrukcje.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

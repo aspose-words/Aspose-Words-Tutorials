@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Jenis Kata Revisi
 
 ## Perkenalan
@@ -109,14 +103,3 @@ Dokumentasi terperinci tersedia di [Situs web Aspose](https://reference.aspose.c
 ### Dapatkah saya menggunakan Aspose.Words untuk .NET dalam proyek nonkomersial?
 
 Ya, Aspose.Words untuk .NET dapat digunakan dalam proyek komersial dan nonkomersial, tetapi pastikan untuk memeriksa ketentuan lisensi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda sektioner i Aspose.Words för Java
 
-
 Om du vill manipulera och hantera sektioner i dina Java-applikationer med Aspose.Words har du kommit till rätt ställe. I den här omfattande guiden guidar vi dig genom processen steg för steg med hjälp av den medföljande källkoden.
-
 
 ## Introduktion
 
@@ -127,15 +119,3 @@ För support och hjälp kan du besöka Aspose.Words for Java-forumet. [här](htt
 Du kan köpa en licens för Aspose.Words för Java [här](https://purchase.aspose.com/buy).
 
 Kom igång med Aspose.Words för Java idag och förbättra dina dokumentbehandlingsmöjligheter!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

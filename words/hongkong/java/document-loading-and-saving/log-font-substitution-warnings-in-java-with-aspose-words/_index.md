@@ -44,10 +44,6 @@ title: 在 Java 中使用 Aspose.Words 記錄字型替換警告
 url: /zh-hant/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中記錄字型替換警告 – 完整指南
 
 有沒有想過在 Word 文件載入伺服器上沒有的字型時，如何**記錄字型替換警告**？你並不是唯一對靜默被替換的缺失字型感到困惑的人。好消息是？Aspose.Words for Java 為你提供了一個乾淨的方式，在文件載入的瞬間捕捉這些替換。
@@ -275,8 +271,3 @@ Document has 3 sections.
 
 - [在 Java 中捕獲字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [在 Aspose.Words for Java 中使用文件選項與設定](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

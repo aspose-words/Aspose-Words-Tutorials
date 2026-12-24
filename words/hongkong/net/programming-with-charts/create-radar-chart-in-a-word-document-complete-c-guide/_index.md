@@ -53,10 +53,6 @@ title: 在 Word 文件中建立雷達圖 – 完整 C# 指南
 url: /zh-hant/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中建立雷達圖 – 完整 C# 指南
 
 如果您需要在 Word 檔案中 **建立雷達圖**，本教學將向您展示完整步驟。您將會看到如何使用 Aspose.Words **將圖表插入 Word 文件**、設定軸刻度，並加入資料序列，使圖表可直接用於簡報。
@@ -216,8 +212,3 @@ document.Save("RadialChartGraduations.docx");
 - [在 Word 文件中插入區域圖表 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [使用 Aspose.Words for .NET 在 Word 中插入柱狀圖](/words/english/net/working-with-charts/insert-column-chart/)
 - [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメント要素の使用
-
 
 ドキュメント処理タスクでAspose.Words for Javaのパワーを活用したいJava開発者の方、この記事はまさにうってつけです。この記事では、Aspose.Words for Javaのチュートリアルを用いて、ドキュメント要素を効果的に活用する方法を解説します。
 
@@ -44,7 +37,6 @@ Aspose.Words for Javaを使えば、動的なドキュメントを即座に作�
 
 ## ドキュメント要素チュートリアルの使用
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Aspose.Words for Java でのコメントの使用](./using-comments/)
 Aspose.Words for Javaでコメントを使用する方法を学びましょう。ドキュメントにコメントを追加およびカスタマイズするためのステップバイステップのチュートリアルです。
@@ -151,11 +143,3 @@ C# を使用して Word のコンテンツ コントロールにプレースホ�
 
 ### [Aspose.Words for Java を使用して Word 文書にマクロ ボタンを作成する方法](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Aspose.Words for Java でマクロ ボタンを文書に追加し、機能させる手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código de campo
 
 ## Introducción
@@ -124,14 +118,3 @@ Aspose.Words admite varios tipos de campos, como marcadores, combinaciones de co
 ### ¿Dónde puedo obtener más información sobre Aspose.Words?
 
 Para obtener documentación detallada, tutoriales y soporte, visite el sitio [Documentación de Aspose.Words](https://reference.aspose.com/words/net/), [Página de descarga](https://releases.aspose.com/words/net/), o [Foro de soporte](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

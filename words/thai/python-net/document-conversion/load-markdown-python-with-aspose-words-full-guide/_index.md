@@ -58,10 +58,6 @@ title: โหลด markdown ด้วย Python และ Aspose.Words – ค�
 url: /th/python/document-conversion/load-markdown-python-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด markdown python ด้วย Aspose.Words – คู่มือเต็ม
 
 หากคุณต้องการ **โหลด markdown python** ไฟล์และแปลงเป็นเอกสาร Word, บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้การอ่านไฟล์ markdown, ตั้งค่า loader, และ **แปลง markdown เป็น docx** ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

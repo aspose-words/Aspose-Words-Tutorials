@@ -10,12 +10,6 @@ url: /pt/java/document-loading-and-saving/advance-saving-options/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word com Senha e Opções Avançadas – Aspose.Words for Java
 
 Em aplicações Java modernas, **saving Word with password** é uma necessidade comum para proteger conteúdo sensível. Aspose.Words for Java não apenas permite criptografar documentos, mas também oferece controle granular sobre compressão de metafiles, picture bullets e muitas outras funcionalidades de salvamento. Neste tutorial passo a passo, vamos percorrer as opções avançadas de salvamento mais úteis que você pode aplicar com a API Aspose.Words para Java.
@@ -166,11 +160,3 @@ A: Sim, `DocSaveOptions` funciona com todos os formatos suportados pelo Aspose.W
 **Última atualização:** 2026-02-22  
 **Testado com:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

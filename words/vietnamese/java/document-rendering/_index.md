@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất tài liệu
-
 
 Mở khóa sức mạnh của việc kết xuất tài liệu trong các ứng dụng Java của bạn với Aspose.Words! Các hướng dẫn toàn diện của chúng tôi bao gồm mọi thứ bạn cần biết về kết xuất tài liệu, từ các khái niệm cơ bản đến các kỹ thuật nâng cao. Tìm hiểu cách kết xuất tài liệu Word sang nhiều định dạng khác nhau như PDF, XPS và hình ảnh một cách dễ dàng. Các hướng dẫn này cũng khám phá các tùy chọn kết xuất như hình ảnh chất lượng cao, hình thu nhỏ và các phạm vi trang khác nhau. Với Aspose.Words for Java, bạn có thể tích hợp liền mạch các chức năng xử lý văn bản và xử lý tài liệu và đạt được kết xuất tài liệu hiệu quả và chính xác.
 
@@ -49,13 +42,3 @@ Hướng dẫn phát hiện và xử lý các cảnh báo khi tài liệu thiế
 Khám phá cách phát hiện và thay thế các phông chữ thiếu trong tài liệu Word khi sử dụng Aspose.Words cho Java.
 ### [Đăng ký Callback Cảnh báo trong Java – Hướng dẫn Lập trình Toàn diện](./register-warning-callback-in-java-complete-programming-guide/)
 Tìm hiểu cách đăng ký callback cảnh báo trong Aspose.Words cho Java để xử lý thông báo và lỗi một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

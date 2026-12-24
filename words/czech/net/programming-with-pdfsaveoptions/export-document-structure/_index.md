@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export struktury dokumentu Word do dokumentu PDF
 
 ## Zavedení
@@ -93,14 +87,3 @@ Bezplatnou zkušební verzi můžete získat od [Webové stránky Aspose](https:
 
 ### Co mám dělat, když narazím na problémy?
 Můžete požádat o pomoc od [Fórum podpory Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนตารางที่สมบูรณ์
 
 ## การแนะนำ
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTables.CloneCompleteTable.docx");
 
 ### สามารถโคลนตารางจากรูปแบบเอกสารอื่นได้หรือไม่
 Aspose.Words รองรับรูปแบบต่างๆ ดังนั้นคุณจึงโคลนตารางจากรูปแบบเช่น DOC, DOCX และ RTF ได้ โดยต้องได้รับการรองรับโดย Aspose.Words
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

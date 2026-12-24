@@ -46,10 +46,6 @@ title: Tạo PDF Truy cập được từ DOCX – Hướng dẫn Lập trình T
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập từ DOCX – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể truy cập** từ một tệp Word nhưng không chắc phải điều chỉnh cài đặt nào không? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi tính khả năng truy cập trở thành yêu cầu. Tin tốt? Chỉ với vài dòng code, bạn có thể chuyển đổi một DOCX thành tài liệu PDF/UA‑2 hoàn toàn tuân thủ, và bạn cũng sẽ học cách **lưu Word dưới dạng PDF** và **làm cho PDF có thể truy cập** mà không cần công cụ bên thứ ba.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Lưu Word dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

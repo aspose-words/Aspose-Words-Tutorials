@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों में तालिकाओं और लेआउट का प्रबंधन करना
-
 
 ## परिचय
 
@@ -129,14 +122,3 @@ table.getRows().get(0).getCells().get(0).getParagraphs().get(0).getRuns().get(0)
 ## निष्कर्ष
 
 इस व्यापक गाइड में, हमने Java के लिए Aspose.Words का उपयोग करके दस्तावेज़ों में तालिकाओं और लेआउट को प्रबंधित करने के बारे में विस्तार से बताया है। बुनियादी तालिका निर्माण से लेकर उन्नत लेआउट हेरफेर तक, अब आपके पास अपने दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाने के लिए ज्ञान और स्रोत कोड उदाहरण हैं। याद रखें कि पेशेवर दिखने वाले दस्तावेज़ बनाने के लिए प्रभावी दस्तावेज़ लेआउट आवश्यक है, और Aspose.Words आपको बस यही हासिल करने के लिए उपकरण प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Skapa ett nytt Word-dokument och infoga innehållskontroll i C#
 url: /sv/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa nytt Word-dokument och infoga innehållskontroll i C#
 
 Om du behöver **skapa ett nytt Word-dokument** programatiskt visar den här guiden hur du gör det med Aspose.Words för .NET. Du kommer att lära dig att **infoga innehållskontroll**, tilldela **platshållartext**, och slutligen **spara Word-dokument C#** kod som du kan kopiera in i ditt projekt.
@@ -230,8 +226,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Infoga textinmatningsformulärfält i Word-dokument](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

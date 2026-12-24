@@ -39,10 +39,6 @@ title: JavaでWord文書を作成 – 影効果付きシェイプを追加
 url: /ja/java/images-shapes/create-word-document-java-add-shape-with-shadow-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントを Java で作成 – 影効果付きシェイプの追加
 
 四角形を描画し、さりげない影を付ける **create word document java** コードが必要になったことはありませんか？ あなただけではありません。レポートや請求書、シンプルなチラシを生成する場合でも、プログラムで **add shape to word document** ができると手作業の調整にかかる時間を大幅に削減できます。  
@@ -223,8 +219,3 @@ public class ShadowEffectDemo {
 - [Word ドキュメントを Java で作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/english/java/)
 - [Aspose.Words Java: Word ドキュメント処理の包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

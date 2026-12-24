@@ -50,10 +50,6 @@ title: Barrierefreies PDF erstellen – Word mit Python in PDF konvertieren
 url: /de/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF erstellen – Word mit Python in PDF konvertieren
 
 Haben Sie sich schon einmal gefragt, wie man **barrierefreie PDF**‑Dateien direkt aus einem Word‑Dokument erstellt, ohne sich mit obskuren Einstellungen herumzuschlagen? Sie sind nicht allein. Egal, ob Sie PDF/UA‑2‑Standards für einen Regierungsauftrag erfüllen müssen oder einfach möchten, dass jeder Ihre Berichte problemlos lesen kann – der Prozess kann überraschend einfach sein.
@@ -231,14 +227,8 @@ Denken Sie daran: Der Schlüssel zu einem wirklich barrierefreien PDF ist ein gu
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Barrierefreies PDF aus Word erstellen – Konvertieren zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Barrierefreies PDF – Schritt‑für‑Schritt‑Leitfaden für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

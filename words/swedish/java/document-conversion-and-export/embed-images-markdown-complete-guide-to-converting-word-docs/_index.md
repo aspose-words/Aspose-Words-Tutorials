@@ -63,10 +63,6 @@ title: Hur du bäddar in bilder i markdown – komplett guide för att konverter
 url: /sv/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder i markdown – komplett guide till att konvertera Word-dokument
 
 Någonsin undrat hur man **embed images markdown** när du behöver omvandla en Word‑fil till ett rent Markdown‑dokument? Du är inte ensam. Många utvecklare stöter på problem när deras bilder försvinner eller blir brutna länkar efter en enkel konvertering‑docx‑till‑markdown‑operation. Den goda nyheten? Med några rader C# och Aspose.Words kan du bädda in varje bild direkt i Markdown‑filen som en Base64‑sträng—inga externa resurser behövs. I den här guiden kommer du att lära dig **how to embed images** så att ditt Markdown förblir självständigt och portabelt.
@@ -273,10 +269,3 @@ A: Ja, en kommersiell licens tar bort utvärderingsgränser; en gratis provversi
 - [Konvertera Docx till Markdown – Fullständig Java‑guide med Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Bädda in bilder som Base64 vid konvertering av Docx till Markdown i J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [Hur man sparar sida som JPEG och extraherar bilder från dokument med Aspose.Words för Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

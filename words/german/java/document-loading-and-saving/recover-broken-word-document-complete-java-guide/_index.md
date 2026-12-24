@@ -24,10 +24,6 @@ title: Beschädigtes Word‑Dokument wiederherstellen – Vollständiger Java‑
 url: /de/java/document-loading-and-saving/recover-broken-word-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschädigtes Word-Dokument wiederherstellen – Vollständiger Java-Leitfaden
 
 Haben Sie schon einmal auf ein **recover broken word document** gestarrt und sich gefragt, ob Sie alles neu tippen müssen? Sie sind nicht allein. Beschädigte *.docx*-Dateien tauchen auf, wenn ein Schreibvorgang unterbrochen wird, ein Festplatten‑Hickup passiert oder sogar ein E‑Mail‑Anhang beschädigt wird. Die gute Nachricht? Sie müssen die Datei nicht wegwerfen. In diesem Tutorial zeigen wir Ihnen Schritt für Schritt, wie Sie **corrupted docx**‑Dateien öffnen und **damaged word**‑Dokumente mit Aspose.Words für Java **recover** können.
@@ -181,8 +177,3 @@ Haben Sie weitere Fragen zur Dokumenten‑Wiederherstellung oder möchten Sie ei
 ![Diagramm, das den Wiederherstellungsablauf für ein beschädigtes Word‑Dokument](/images/recover-broken-word-document.png "recover broken word document")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

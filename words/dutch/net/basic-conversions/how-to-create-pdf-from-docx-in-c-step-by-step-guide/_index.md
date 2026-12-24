@@ -23,10 +23,6 @@ title: Hoe PDF te maken van DOCX in C# – Stapsgewijze handleiding
 url: /nl/net/basic-conversions/how-to-create-pdf-from-docx-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te maken van DOCX in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je PDF** kunt maken van een Word‑document zonder te worstelen met ingewikkelde command‑line tools? Je bent niet de enige. In veel enterprise‑applicaties moeten we `.docx`‑bestanden on‑the‑fly omzetten naar PDF’s — denk aan facturen, rapporten of juridische contracten. Het goede nieuws? Met een paar regels C# en de Aspose.Words‑bibliotheek is het hele proces een eitje.
@@ -195,8 +191,3 @@ Vervolgens kun je verkennen:
 Probeer het, pas de opties aan, en laat de bibliotheek het zware werk doen. Veel programmeerplezier!
 
 ![hoe pdf te maken met Aspose.Words in C#](path/to/image.png "hoe pdf te maken met Aspose.Words in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

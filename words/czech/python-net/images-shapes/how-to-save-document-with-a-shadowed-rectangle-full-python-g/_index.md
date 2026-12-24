@@ -31,10 +31,6 @@ title: Jak uložit dokument s obdélníkem se stínem – kompletní průvodce v
 url: /cs/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit dokument se stínovaným obdélníkem – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli nad **tím, jak uložit dokument**, který obsahuje pěkně stínovaný obdélník? Možná vytváříte generátor reportů a potřebujete ten extra vizuální efekt — nejste v tom sami. V tomto tutoriálu vás provedeme **tím, jak přidat stín** k tvaru, **jak vytvořit obdélník**, **jak aplikovat stín** a nakonec **jak nastavit neprůhlednost**, než skutečně **uložíme dokument**.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

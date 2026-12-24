@@ -33,10 +33,6 @@ title: 如何在 Java 中載入帶格式的 Markdown
 url: /zh-hant/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入具格式的 Markdown
 
 如果您需要 **how to load markdown** 同時保留其視覺樣式，本教學提供即用的解決方案。您將會看到如何 **read markdown with formatting** 如底線文字，讓渲染出的文件與原始來源相符。
@@ -236,8 +232,3 @@ Rendered HTML snippet:
 - [如何在 Java 中使用自訂匯入選項載入 markdown 文件](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [如何在 Java 中使用 Aspose.Words 讀取並載入 Markdown 檔案](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [如何在 Java 中載入 Markdown – 完整指南](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

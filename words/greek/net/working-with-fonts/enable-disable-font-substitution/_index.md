@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Απενεργοποίηση Υποκατάστασης Γραμματοσειράς
 
 ## Εισαγωγή
@@ -122,14 +116,3 @@ doc.Save(dataDir + "WorkingWithFonts.EnableDisableFontSubstitution.pdf");
 ### Μπορώ να χρησιμοποιήσω αυτήν τη μέθοδο για άλλες μορφές εγγράφων εκτός από το DOCX;
 
 Σίγουρα! Το Aspose.Words υποστηρίζει διάφορες μορφές και μπορείτε να εφαρμόσετε αυτές τις ρυθμίσεις γραμματοσειράς σε οποιαδήποτε υποστηριζόμενη μορφή.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

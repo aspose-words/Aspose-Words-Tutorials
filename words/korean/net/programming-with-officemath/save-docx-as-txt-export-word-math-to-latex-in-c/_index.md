@@ -23,10 +23,6 @@ title: docx를 txt로 저장 – C#에서 Word 수식을 LaTeX로 내보내기
 url: /ko/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – C#에서 Word 수학을 LaTeX로 내보내기
 
 Ever needed to **save docx as txt** but also keep those fancy Office Math equations intact? You're not the only one. In many projects—academic papers, automated report pipelines, or quick‑look previews—you’ll want a plain‑text version of a Word file while preserving the math in a format that LaTeX understands.
@@ -210,8 +206,3 @@ Each of these scenarios re‑uses the same core idea: configure the appropriate 
 We’ve shown how to **save docx as txt** while **convert word to latex** for every Office Math object, effectively answering **how to export math** and **export equations to latex** in C#. The complete, runnable example lives in the code snippets above, and with the optional verification step you can be confident the conversion succeeded. Feel free to tweak the options for your specific workflow, and happy coding!
 
 우리는 모든 Office Math 객체에 대해 **docx를 txt로 저장**하면서 **Word를 LaTeX로 변환**하는 방법을 보여주었습니다. 이는 C#에서 **수식을 내보내는 방법**과 **수식을 LaTeX로 내보내는 방법**에 대한 답변이 됩니다. 완전하고 실행 가능한 예제는 위의 코드 스니펫에 있으며, 선택적인 검증 단계로 변환이 성공했는지 확신할 수 있습니다. 특정 워크플로에 맞게 옵션을 자유롭게 조정하고, 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

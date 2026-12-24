@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈칸에 문서 추가
 
 ## 소개
@@ -143,14 +137,3 @@ Aspose.Words for .NET을 사용하면 문서 추가 작업이 매우 간편해�
 ### 첨부된 문서가 제대로 보이지 않으면 어떻게 문제를 해결할 수 있나요?
 
 추가하기 전에 대상 문서가 완전히 비어 있는지 확인하세요. 콘텐츠가 남아 있으면 서식 문제가 발생할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

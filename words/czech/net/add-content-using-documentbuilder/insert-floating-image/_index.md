@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit plovoucí obrázek do dokumentu Word
 
 ## Zavedení
@@ -151,14 +145,3 @@ Ano, Aspose.Words podporuje širokou škálu obrazových formátů včetně JPEG
 ### Jak získám bezplatnou zkušební verzi Aspose.Words pro .NET?
 
 Bezplatnou zkušební verzi můžete získat od [Zkušební stránka Aspose zdarma](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

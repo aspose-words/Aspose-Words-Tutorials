@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση Docx με κωδικό πρόσβασης
 
 ## Εισαγωγή
@@ -100,15 +94,3 @@ doc.Save(dataDir + "WorkingWithOoxmlSaveOptions.EncryptDocxWithPassword.docx", s
 ### Υποστηρίζει το Aspose.Words για .NET μαζική κρυπτογράφηση πολλαπλών εγγράφων;
 
 Ναι, μπορείτε να γράψετε ένα σενάριο για να κάνετε επανάληψη σε πολλά έγγραφα και να εφαρμόσετε κρυπτογράφηση σε καθένα από αυτά χρησιμοποιώντας τα ίδια βήματα που περιγράφονται σε αυτό το σεμινάριο.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

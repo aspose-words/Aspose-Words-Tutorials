@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नये पेज से जुड़ें
 
 ## परिचय
@@ -103,14 +97,3 @@ Aspose.Words मैक्रोज़ और फॉर्म फ़ील्ड 
 
 ### क्या मैं Aspose.Words का उपयोग करके बैच प्रक्रिया में दस्तावेज़ जोड़ने के कार्यों को स्वचालित कर सकता हूँ?
 .NET के लिए Aspose.Words आपको बैच प्रक्रियाओं में दस्तावेज़ जोड़ने के कार्यों को स्वचालित करने की अनुमति देता है, जिससे दस्तावेज़ प्रबंधन में उत्पादकता बढ़ जाती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

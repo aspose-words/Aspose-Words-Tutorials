@@ -35,10 +35,6 @@ title: 如何使用 Java 隐藏 Word 文档中的形状
 url: /zh/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 隐藏 Word 文档中的形状
 
 如果您需要在 Word 文件中隐藏形状，本指南将向您展示如何以编程方式**隐藏形状**。无论是生成报告、清理模板，还是为合规性准备文档，您都可以在不从文件结构中删除形状的情况下使其不可见。
@@ -217,8 +213,3 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 - [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

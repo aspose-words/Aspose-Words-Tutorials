@@ -58,10 +58,6 @@ title: Skapa ett tomt Word‑dokument och infoga en vanlig textkontroll
 url: /sv/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett tomt Word-dokument och infoga en plain‑text‑kontroll
 
 Om du behöver **create blank Word document** programatiskt, visar den här guiden hur du gör det med C#. Du kommer att lära dig att **insert plain text control**, **set placeholder text**, **add placeholder name**, och slutligen **save document as docx**. Stegen är helt självständiga, så du kan kopiera koden till vilket .NET‑projekt som helst och köra det omedelbart.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Infoga textinmatningsformulärfält i Word-dokument](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận vị trí bảng
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Bạn sẽ cần điều hướng qua cây nút của tài liệu để truy c�
 ### Có phiên bản dùng thử không?
 
 Vâng, bạn có thể nhận được một [dùng thử miễn phí](https://releases.aspose.com/) hoặc một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để dùng thử Aspose.Words cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

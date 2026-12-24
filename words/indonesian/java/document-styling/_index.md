@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penataan Dokumen
-
 
 Aspose.Words untuk Java menyediakan berbagai alat canggih untuk penataan dokumen, yang memungkinkan pengembang untuk meningkatkan tampilan dan tata letak dokumen mereka dengan mudah. Dalam tutorial komprehensif ini, kita akan mempelajari seni penataan dokumen menggunakan Aspose.Words untuk Java, dengan fokus pada berbagai opsi pemformatan untuk membuat dokumen yang menarik secara visual dan profesional. Dari menyesuaikan gaya, warna, dan ukuran font hingga menyesuaikan spasi dan perataan paragraf, tutorial ini mencakup spektrum penuh kemungkinan penataan dokumen. Baik Anda seorang pemula atau pengembang berpengalaman, panduan langkah demi langkah ini akan memberdayakan Anda untuk menguasai penataan dokumen dan membawa keterampilan pemrosesan dokumen Anda ke tingkat berikutnya.
 
@@ -58,13 +51,3 @@ Pelajari cara meledakkan irisan pada diagram Word dan menyesuaikan tampilannya m
 Pelajari cara mengubah jarak catatan kaki dalam file DOCX menggunakan Aspose.Words untuk Java. Panduan lengkap dengan contoh kode sumber.
 ### [Cara mengedit catatan kaki di Java dengan Aspose.Words](./how-to-edit-footnote-in-java-with-aspose-words/)
 Pelajari cara mengedit catatan kaki dalam dokumen menggunakan Aspose.Words untuk Java dengan contoh kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

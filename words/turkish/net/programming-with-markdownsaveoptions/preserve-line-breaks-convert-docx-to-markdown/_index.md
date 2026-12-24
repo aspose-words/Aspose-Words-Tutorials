@@ -24,13 +24,6 @@ title: 'Satır Sonlarını Koru: DOCX''i Markdown''a Dönüştür'
 url: /tr/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır Sonlarını Koru: DOCX'i Markdown'a Dönüştürme
 
 Bir DOCX dosyasını Markdown'a dönüştürürken **satır sonlarını koruma** ihtiyacı hiç duydunuz mu? Bu yaygın bir sorun—güzel Word belgeniz tek bir metin duvarına dönüşüyor ve o kasıtlı boş satırlar kayboluyor. İyi haber? Birkaç basit ayarla her satır sonunu, hatta boş paragrafları bile tutabilirsiniz.
@@ -226,8 +219,3 @@ Kaydetme adımından önce bu kodu çalıştırmak, beklediğiniz satır sayıs�
 ## Yaygın Tuzaklar & Pro İpuçları
 
 - **Tuzak:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

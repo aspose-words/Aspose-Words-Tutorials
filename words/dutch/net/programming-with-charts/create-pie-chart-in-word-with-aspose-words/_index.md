@@ -60,10 +60,6 @@ title: Maak een cirkeldiagram in Word met Aspose.Words
 url: /nl/net/programming-with-charts/create-pie-chart-in-word-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een cirkeldiagram in Word met Aspose.Words
 
 Als je een **cirkeldiagram in Word wilt maken**, laat deze gids je de exacte stappen zien om een professioneel uitziend diagram direct vanuit C# te genereren. Je leert ook hoe je **leidende lijnen aan het diagram kunt toevoegen**, wat de leesbaarheid van labels verbetert, en je ziet hoe je het diagram in een Word‑document kunt insluiten.
@@ -264,8 +260,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een cirkeldiagram in een Word‑document te maken met Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
 - [Cirkeldiagram Word‑document maken met Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
 - [Hoe een cirkeldiagram aan een Word‑document toe te voegen met Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

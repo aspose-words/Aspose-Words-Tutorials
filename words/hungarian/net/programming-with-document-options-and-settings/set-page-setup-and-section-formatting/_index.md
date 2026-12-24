@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalbeállítás és szakaszformázás beállítása
 
 ## Bevezetés
@@ -107,15 +101,3 @@ Ingyenes próbaverziót kaphatsz a [Aspose kiadási oldal](https://releases.aspo
 ### Hol találok támogatást az Aspose.Words for .NET-hez?
 
 Támogatásért látogassa meg a következőt: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és az Aspose fejlesztőitől.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

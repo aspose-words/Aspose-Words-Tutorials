@@ -34,10 +34,6 @@ title: ActiveX 컨트롤을 사용하여 문서에 명령 버튼 삽입
 url: /ko/java/document-manipulation/insert-command-button-into-a-document-using-activex-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX 컨트롤을 사용하여 문서에 명령 버튼 삽입
 
 문서에 **명령 버튼을 삽입**해야 하는 경우, 이 튜토리얼은 전체 과정을 보여줍니다. 인터랙티브 버튼을 추가하고, 캡션을 설정하며, 몇 줄의 코드만으로 ActiveX 컨트롤을 삽입하는 방법을 확인할 수 있습니다.
@@ -198,8 +194,3 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 - [Word에서 ActiveX 버튼 삽입 방법 – 버튼 캡션 설정](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
 - [Java로 Word 문서에서 버튼 위치 설정](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [빈 Word 문서를 만들고 ActiveX 버튼 추가 (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

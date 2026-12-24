@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar encabezados y pies de página de origen
 
 ## Introducción
@@ -107,15 +101,3 @@ Sí, Aspose.Words para .NET le permite eliminar encabezados y pies de página co
 
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Words para .NET?
 Visita el [Documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/) para obtener referencias API detalladas y ejemplos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

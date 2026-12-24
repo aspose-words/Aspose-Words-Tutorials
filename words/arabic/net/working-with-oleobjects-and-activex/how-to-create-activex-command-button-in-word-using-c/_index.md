@@ -37,10 +37,6 @@ title: كيفية إنشاء زر أمر ActiveX في Word باستخدام C#
 url: /ar/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء زر أمر ActiveX في Word باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء زر أمر ActiveX** داخل ملف Word، يوضح لك هذا الدليل الخطوات الدقيقة. باستخدام Aspose.Words for .NET يمكنك إضافة الزر وتحديد موقعه وتكوينه بالكامل من خلال كود C#.
@@ -207,8 +203,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

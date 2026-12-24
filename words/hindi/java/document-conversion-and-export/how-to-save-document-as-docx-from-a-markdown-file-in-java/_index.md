@@ -37,10 +37,6 @@ title: जावा में मार्कडाउन फ़ाइल से
 url: /hi/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन फ़ाइल से डॉक्यूमेंट को DOCX के रूप में कैसे सेव करें
 
 यदि आपको **डॉक्यूमेंट को DOCX के रूप में सेव** करना है किसी मार्कडाउन स्रोत से, तो यह गाइड जावा में परिवर्तन करने का एक भरोसेमंद तरीका दिखाता है। आप देखेंगे कि मार्कडाउन को DOCX में कैसे बदलें, आवश्यक सेटिंग्स को समझें, और तैयार‑से‑चलाने वाला कोड नमूना प्राप्त करें।
@@ -211,8 +207,3 @@ Stream.of(markdownDir.listFiles((d, name) -> name.endsWith(".md")))
 - [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

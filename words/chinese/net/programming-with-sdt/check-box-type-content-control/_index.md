@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 复选框类型内容控件
 
 ## 介绍
@@ -108,15 +102,3 @@ Aspose.Words for .NET 是一个强大的库，允许开发人员以编程方式�
 
 ### 如果遇到问题，我可以在哪里获得支持？
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/words/8) 寻求帮助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 10
 url: /th/python-net/document-protection/document-security-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษาความปลอดภัยเอกสารด้วย Python - คำแนะนำทีละขั้นตอน
-
 
 ## การแนะนำ
 
@@ -208,9 +203,3 @@ Aspose.Words for Python เป็นไลบรารีที่มีปร�
 ### มีแนวทางปฏิบัติที่ดีที่สุดสำหรับการนำการรักษาความปลอดภัยเอกสารไปใช้กับ Aspose.Words สำหรับ Python หรือไม่
 
 ใช่ เมื่อใช้งานการรักษาความปลอดภัยเอกสารด้วย Aspose.Words for Python โปรดพิจารณาใช้รหัสผ่านที่แข็งแรง เลือกอัลกอริทึมการเข้ารหัสที่เหมาะสม จำกัดการเข้าถึงเฉพาะผู้ใช้ที่ได้รับอนุญาต และอัปเดตไลบรารี Aspose.Words เป็นประจำเพื่อรับแพตช์ความปลอดภัยเวอร์ชันล่าสุด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

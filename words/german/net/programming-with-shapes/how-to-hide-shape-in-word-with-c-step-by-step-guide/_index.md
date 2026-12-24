@@ -47,10 +47,6 @@ title: Wie man Formen in Word mit C# ausblendet – Schritt‑für‑Schritt‑A
 url: /de/net/programming-with-shapes/how-to-hide-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen in Word ausblendet – Vollständiges C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man eine Form** in einer Word‑Datei ausblendet, ohne sie manuell zu löschen? Sie sind nicht allein. In vielen automatisierten Reporting‑Szenarien möchten Sie ein Platzhalter‑Grafik für Layout‑Zwecke behalten, aber verhindern, dass sie in der finalen PDF‑ oder DOCX‑Datei erscheint, die Sie an Kunden senden.  
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

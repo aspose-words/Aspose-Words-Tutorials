@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van samenvoegen met HTML en afbeeldingen met Aspose.Words voor Java
 
 ## Invoering
@@ -235,13 +228,3 @@ Je hebt nu ontdekt hoe je Aspose.Words voor Java kunt gebruiken voor geavanceerd
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/words/10)
 
 Als u deze handleiding volgt, bent u goed toegerust om Aspose.Words voor Java te gebruiken in uw samenvoegprojecten, zodat u eenvoudig rijke en dynamische documenten kunt maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

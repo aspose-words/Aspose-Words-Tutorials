@@ -23,11 +23,6 @@ title: Maak een toegankelijke PDF vanuit Word – Stapsgewijze handleiding
 url: /nl/net/basic-conversions/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een toegankelijke PDF van Word – Stapsgewijze handleiding
 
 Heb je ooit een **toegankelijke PDF** moeten maken van een Word‑document, maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige. In veel bedrijfsomgevingen is toegankelijkheid geen luxe, maar een vereiste, vooral wanneer je moet voldoen aan de PDF/UA‑2‑normen.  
@@ -205,8 +200,3 @@ Als je **word opslaat als pdf** in andere scenario’s wilt — bijvoorbeeld ser
 Klaar voor de volgende uitdaging? Probeer **docx naar pdf te exporteren** terwijl je ook watermerken toevoegt, of experimenteer met **word naar pdf converteren** in een web‑API die de PDF als byte‑array retourneert. De mogelijkheden zijn eindeloos, en je hebt nu een solide basis voor het bouwen van toegankelijke document‑workflows.
 
 *Veel plezier met coderen, en moge je PDF's altijd leesbaar zijn!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

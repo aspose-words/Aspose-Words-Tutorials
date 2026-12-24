@@ -38,10 +38,6 @@ title: ตั้งค่าฟอนต์เริ่มต้นใน Aspose
 url: /th/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าฟอนต์เริ่มต้นใน Aspose.Words for Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแ**ตั้งค่าฟอนต์เริ่มต้น**อย่างไรเมื่อโหลดเอกสาร Word ด้วย Aspose.Words for Java? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ตัวอักษรที่หายไปอาจทำให้รายงานที่ดูดีกลายเป็นข้อความสับสน และการจับคำเตือนการแทนที่ฟอนต์ตั้งแต่แรกจะช่วยประหยัดเวลาการดีบักหลายชั่วโมง  
@@ -225,8 +221,3 @@ public class FontConfig {
 - [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

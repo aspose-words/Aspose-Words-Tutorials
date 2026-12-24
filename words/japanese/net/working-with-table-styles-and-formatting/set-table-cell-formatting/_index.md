@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用して Word 文書に表を作成し、書式設定する
 
 Aspose.Words for .NETはWord文書の操作を簡素化し、表の作成や書式設定などの作業を容易にします。強力な `DocumentBuilder` クラスを使えば、開発者は簡単に表を作成し、セルの書式を調整し、プログラムでコンテンツを挿入できます。このチュートリアルでは、表の作成方法、セルのパディングや幅などのプロパティの設定方法、セルへのテキストの追加方法を段階的に説明します。レポートの自動化でもドキュメントの生成でも、このガイドはAspose.WordsのWord表書式設定における潜在能力を最大限に引き出すのに役立ちます。今すぐAspose.Wordsを使いこなして、Word自動化プロジェクトを強化しましょう！
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/set-table-cell-formatting" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 プロジェクトに Aspose.Words for .NET をインストールして使用するには、次の手順に従います。  
 
@@ -57,12 +45,3 @@ Aspose.Words for .NETはWord文書の操作を簡素化し、表の作成や書�
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

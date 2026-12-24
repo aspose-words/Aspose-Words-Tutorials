@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení jedné série grafů v grafu
 
 ## Zavedení
@@ -130,14 +124,3 @@ Rozhodně! Aspose.Words podporuje různé typy grafů, jako jsou sloupcové, kol
 
 ### Kde najdu další dokumentaci?
 Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro podrobnější návody a příklady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

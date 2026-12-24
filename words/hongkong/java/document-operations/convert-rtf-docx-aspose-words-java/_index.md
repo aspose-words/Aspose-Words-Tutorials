@@ -10,12 +10,6 @@ url: /zh-hant/java/document-operations/convert-rtf-docx-aspose-words-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輕鬆使用 Aspose.Words for Java 進行 rtf 轉 docx 轉換：完整指南
 
 ## 簡介
@@ -189,11 +183,3 @@ public class ConvertRTFToDOCX {
 **最後更新：** 2026-02-14  
 **測試環境：** Aspose.Words 25.3 for Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

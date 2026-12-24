@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # En Boy Oranı Kilitli
 
 ## giriiş
@@ -104,14 +98,3 @@ Evet, Aspose.Words for .NET hem .NET Framework'ü hem de .NET Core'u destekler.
 
 ### Aspose.Words for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

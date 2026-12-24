@@ -43,10 +43,6 @@ title: จัดการการแทนที่ฟอนต์ใน Aspose
 url: /th/net/working-with-fonts/handle-font-substitution-in-aspose-words-complete-programmin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการการแทนที่ฟอนต์ใน Aspose.Words – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะจัดการการแทนที่ฟอนต์** อย่างไรเมื่อเอกสาร Word อ้างอิงฟอนต์ที่ไม่ได้ติดตั้งบนเซิร์ฟเวอร์? คุณไม่ได้อยู่คนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัว—เช่น ตัวสร้างใบแจ้งหนี้หรือบริการรายงานอัตโนมัติ—ฟอนต์ที่หายไปทำให้เกิดการเปลี่ยนฟอนต์โดยอัตโนมัติที่ทำลายการจัดวาง  
@@ -263,8 +259,3 @@ public class DocumentController : ControllerBase
 บทแนะนำต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการการเตือนและการตั้งค่า](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

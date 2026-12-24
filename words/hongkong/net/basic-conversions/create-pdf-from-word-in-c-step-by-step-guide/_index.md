@@ -23,10 +23,6 @@ title: 在 C# 中從 Word 建立 PDF – 步驟指南
 url: /zh-hant/net/basic-conversions/create-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 Word 建立 PDF – 步驟指南
 
 曾經需要 **從 Word 建立 PDF**，卻不確定該選哪個 API 嗎？你並不孤單——許多開發者在自動化報告、發票或電子書時都會遇到這個問題。好消息是？使用 Aspose.Words for .NET，你只需幾行程式碼就能將 `.docx` 轉換成 PDF，甚至還能細緻控制浮動圖形的處理方式。
@@ -229,8 +225,3 @@ class Program
 接下來的步驟？試著一次轉換整個資料夾、探索其他 `PdfSaveOptions`（如 `EmbedFullFonts`），或將此轉換與 PDF 後處理函式庫（例如 Aspose.PDF）結合。只要把 **convert word to pdf** 與其他 .NET 自動化技巧結合，可能性無限。
 
 祝程式開發順利，願你的 PDF 永遠如你所預期的那樣完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Javaで警告コールバックを登録する – 完全プログラミ�
 url: /ja/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで警告コールバックを登録する – 完全プログラミングガイド
 
 カスタムフォントに依存する文書で、フォントが見つからない場合の警告を取得する方法が分からないことはありませんか？ あなただけではありません。文書がカスタム書体に依存していると、サイレントなフォント置換がレイアウトを崩すことがありますが、これを検出できる唯一の確実な方法は警告をリッスンすることです。このガイドでは、**警告コールバックを登録**し、**フォントが欠落していることを検出**する実用的な解決策を段階的に解説します。
@@ -235,8 +231,3 @@ Happy coding, and may your PDFs always render exactly as intended!
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z właściwości dokumentu w Aspose.Words dla Java
-
 
 ## Wprowadzenie do właściwości dokumentu
 
@@ -171,14 +164,3 @@ Aby usunąć określoną niestandardową właściwość dokumentu, możesz uży�
 ### W jaki sposób mogę konwertować różne jednostki miary w Aspose.Words dla Java?
 
 W Aspose.Words for Java możesz konwertować różne jednostki miary za pomocą `ConvertUtil` Klasa. Dostarcza metod konwersji jednostek, takich jak cale na punkty, punkty na centymetry i inne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

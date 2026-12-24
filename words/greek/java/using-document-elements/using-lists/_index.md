@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση λιστών στο Aspose.Words για Java
-
 
 Σε αυτό το ολοκληρωμένο σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιούμε αποτελεσματικά λίστες στο Aspose.Words για Java, ένα ισχυρό API για εργασία με έγγραφα του Microsoft Word μέσω προγραμματισμού. Οι λίστες είναι απαραίτητες για τη δομή και την οργάνωση του περιεχομένου στα έγγραφά σας. Θα καλύψουμε δύο βασικές πτυχές της εργασίας με λίστες: την επανεκκίνηση λιστών σε κάθε ενότητα και τον καθορισμό επιπέδων λιστών. Ας ξεκινήσουμε!
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### Πού μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Words για Java;
 Μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

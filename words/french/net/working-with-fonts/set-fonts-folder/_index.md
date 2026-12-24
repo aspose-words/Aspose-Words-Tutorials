@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le dossier des polices
 
 ## Introduction
@@ -106,14 +100,3 @@ Oui, Aspose.Words prend en charge .NET Core ainsi que .NET Framework.
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों में सामग्री हटाना और परिष्कृत करना
-
 
 ## वर्ड दस्तावेज़ों में सामग्री को हटाने और परिष्कृत करने का परिचय
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### मैं पायथन के लिए Aspose.Words दस्तावेज़ कहां से प्राप्त कर सकता हूं?
 
 आप विस्तृत दस्तावेज और API संदर्भ यहां पा सकते हैं [पायथन दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

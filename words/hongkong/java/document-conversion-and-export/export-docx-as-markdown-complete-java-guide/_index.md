@@ -60,10 +60,6 @@ title: 將 DOCX 匯出為 Markdown – 完整 Java 指南
 url: /zh-hant/java/document-conversion-and-export/export-docx-as-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 DOCX 為 Markdown – 完整 Java 指南
 
 有沒有想過如何 **export DOCX as markdown** 而不遺失任何嵌入的圖片？你並不是唯一有此需求的人。無論你是在建構 static‑site generator，或只是需要一個可讀的純文字報告版本，將 Word 文件轉換成 markdown 都能為你省下大量手動複製貼上的時間。
@@ -231,8 +227,3 @@ java -cp ".:aspose-words-23.10.jar" MarkdownExport
 ## 接下來該學什麼？
 
 - [將 DOCX 轉換為 Markdown 時如何嵌入圖片](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ जोड़ना और जोड़ना
-
 
 ## परिचय
 
@@ -104,14 +97,3 @@ Java के लिए Aspose.Words को इंस्टॉल करना ब
 ### क्या मुझे Java के लिए Aspose.Words का उपयोग करने के लिए लाइसेंस के लिए भुगतान करना होगा?
 
 हां, जावा के लिए Aspose.Words को व्यावसायिक उपयोग के लिए वैध लाइसेंस की आवश्यकता होती है। आप Aspose वेबसाइट से लाइसेंस प्राप्त कर सकते हैं [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

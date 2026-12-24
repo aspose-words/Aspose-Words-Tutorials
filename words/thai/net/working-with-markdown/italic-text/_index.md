@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความตัวเอียง
 
 ## การแนะนำ
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### หากฉันต้องการสร้างข้อความตัวเอียงตามขนาดหรือสีของตัวอักษรที่ต้องการจะต้องทำอย่างไร
 คุณสามารถตั้งค่าคุณสมบัติเพิ่มเติมได้ เช่น `builder.Font.Size = 14;` หรือ `builder.Font.Color = Color.Red;` เพื่อปรับแต่งลักษณะข้อความเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

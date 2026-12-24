@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση συγκεκριμένων σελίδων εγγράφων
-
 
 ## Εισαγωγή
 
@@ -107,14 +100,3 @@ doc.print(printOptions);
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Words για Java;
 
 Ναι, μπορείτε να κατεβάσετε μια δοκιμαστική έκδοση του Aspose.Words για Java από τον ιστότοπο. Αυτό σας επιτρέπει να εξερευνήσετε τις δυνατότητες της βιβλιοθήκης και να δείτε αν πληροί τις απαιτήσεις σας πριν αγοράσετε μια άδεια χρήσης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

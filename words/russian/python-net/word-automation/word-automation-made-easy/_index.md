@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация Word стала проще
 
 ## Введение
@@ -185,14 +179,3 @@ A6: Да, вы можете легко вставлять изображения
 
 ### Поддерживает ли Aspose.Words облачную обработку документов?
 Да, Aspose.Words легко интегрируется с облачными платформами, что делает его отличным выбором для облачных приложений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

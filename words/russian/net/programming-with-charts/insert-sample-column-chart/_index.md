@@ -61,23 +61,11 @@ og_description: Добавьте готовую диаграмму столбц�
 og_image_alt: Скриншот, показывающий документ Word с вставленной примерной диаграммой столбцов, созданной с помощью Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставьте пример диаграммы столбцов в документ Word с помощью Aspose.Words
 Этот учебный материал пошагово покажет, как создать новый документ Word и вставить диаграмму столбцов по умолчанию с помощью DocumentBuilder.InsertChart. Вы также увидите, как получить встроенный объект Chart для дальнейшего манипулирования. В конце руководство демонстрирует, как сохранить документ в файл .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Просто замените `ChartType.Column` другим значени�
 
 **Q: Нужно ли вызывать какой‑либо дополнительный метод для встраивания диаграммы перед сохранением документа?**  
 A: Нет — `docBuilder.InsertChart` автоматически встраивает диаграмму в `Shape`; вызов `wordDoc.Save` сохраняет диаграмму вместе с документом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

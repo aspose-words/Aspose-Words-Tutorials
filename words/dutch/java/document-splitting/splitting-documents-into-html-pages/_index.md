@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten opsplitsen in HTML-pagina's
-
 
 In deze uitgebreide handleiding leggen we uit hoe je documenten kunt opsplitsen in HTML-pagina's met Aspose.Words voor Java. Aspose.Words is een krachtige Java API waarmee ontwikkelaars programmatisch met Word-documenten kunnen werken. We leiden je stap voor stap door het proces en geven je gaandeweg voorbeelden van broncode.
 
@@ -24,7 +17,6 @@ Voordat we in de code duiken, moet u ervoor zorgen dat de volgende vereisten aan
 
 - Java Development Kit (JDK) op uw systeem geïnstalleerd.
 - Aspose.Words voor Java-bibliotheek. Je kunt het downloaden van [hier](https://releases.aspose.com/words/java/).
-
 
 ## Invoering
 
@@ -97,15 +89,4 @@ Ja, u kunt indien nodig HTML-pagina's terug converteren naar Word-documenten met
 
 Gedetailleerde documentatie en codevoorbeelden vindt u op de Aspose.Words voor Java-documentatiepagina [hier](https://reference.aspose.com/words/java/).
 
-
 Nu je een goed begrip hebt van hoe je Word-documenten kunt opsplitsen in HTML-pagina's met Aspose.Words voor Java, kun je deze functie in je projecten implementeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

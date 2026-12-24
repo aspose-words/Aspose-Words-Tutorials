@@ -43,10 +43,6 @@ title: Buat txt dari dokumen di C# – Ekspor persamaan ke LaTeX
 url: /id/net/programming-with-txtsaveoptions/create-txt-from-document-in-c-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat txt dari dokumen di C# – Ekspor persamaan ke LaTeX
 
 Pernah bertanya-tanya bagaimana cara **create txt from document** tanpa kehilangan matematika yang Anda habiskan berjam‑jam mengetik? Anda bukan satu‑satunya. Dalam banyak alur pelaporan Anda memerlukan versi teks biasa dari file Word, namun Anda tetap ingin persamaan ditampilkan sebagai LaTeX agar alat hilir dapat memprosesnya.  
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX di C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Simpan docx sebagai txt – Ekspor Matematika Word ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: como recuperar docx – definir modo de recuperação e abrir arquivos Wo
 url: /pt/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como recuperar docx – Um Guia Completo para Desenvolvedores .NET
 
 Já se perguntou **como recuperar docx** arquivos que se recusam a abrir? Talvez você tenha recebido um relatório de um cliente, aberto‑o, e *boom* – o Word lança um erro “arquivo está corrompido”. É frustrante, especialmente quando o documento contém horas de trabalho.  
@@ -182,8 +178,3 @@ Agora você tem uma receita autônoma e pronta para produção para resgatar arq
 * Mergulhe no `DocumentVisitor` do Aspose.Words para limpar programaticamente quaisquer artefatos restantes após a recuperação.
 
 Tem perguntas ou um arquivo complicado que ainda não abre? Deixe um comentário abaixo, e nós iremos solucionar juntos. Feliz codificação, e que seus documentos permaneçam sempre recuperáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

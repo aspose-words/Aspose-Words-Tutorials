@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakresy Pobierz tekst w dokumencie Word
 
 ## Wstęp
@@ -115,14 +109,3 @@ Pełną dokumentację można znaleźć [Tutaj](https://reference.aspose.com/word
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Words dla platformy .NET?
 
 Jeśli potrzebujesz wsparcia, możesz odwiedzić forum Aspose.Words [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

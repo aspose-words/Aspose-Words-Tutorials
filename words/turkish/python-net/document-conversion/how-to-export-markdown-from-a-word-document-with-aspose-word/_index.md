@@ -37,10 +37,6 @@ title: Aspose.Words ile bir Word belgesinden markdown nasıl dışa aktarılır
 url: /tr/python/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir Word belgesinden markdown nasıl dışa aktarılır
 
 Bir Word dosyasından **markdown nasıl dışa aktarılır** öğrenmek istiyorsanız, bu öğretici hazır‑çalıştır çözümünü sunar. DOCX belgesini Markdown’a nasıl dönüştüreceğinizi, boş paragrafları nasıl koruyacağınızı ve sonucu *.md* dosyası olarak nasıl kaydedeceğinizi birkaç satır Python kodu ile göreceksiniz.
@@ -214,8 +210,3 @@ Ek kaydetme seçeneklerini denemekten, birden çok dosyayı toplu olarak işlemd
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

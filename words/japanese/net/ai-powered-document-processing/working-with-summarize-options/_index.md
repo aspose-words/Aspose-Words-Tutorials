@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 要約オプションの操作
 
 ## 導入
@@ -124,14 +118,3 @@ Aspose.Wordsは主にWord文書を扱います。PDFを要約したい場合は�
 
 ### 問題が発生した場合はどうすればよいですか?
 問題が発生した場合やご質問がある場合は、 [サポートフォーラム](https://forum.aspose.com/c/words/8/) ガイダンスのため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

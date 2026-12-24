@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokumente zusammenführen
 
 ## Einführung
@@ -120,14 +114,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 ### Kann ich andere Dateiformate mit Aspose.Words für .NET zusammenführen?
 
 Ja, Aspose.Words unterstützt das Zusammenführen verschiedener Dateiformate, einschließlich DOCX, PDF und HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

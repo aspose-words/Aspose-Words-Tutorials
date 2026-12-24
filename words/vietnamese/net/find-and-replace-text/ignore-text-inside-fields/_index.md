@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ qua văn bản bên trong trường
 
 ## Giới thiệu
@@ -102,14 +96,3 @@ Thăm nom [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) đ
 
 ### Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Words bằng cách nào?
 Để được hỗ trợ kỹ thuật, hãy truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8) nơi bạn có thể đăng câu hỏi và tương tác với cộng đồng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

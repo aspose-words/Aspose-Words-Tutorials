@@ -55,10 +55,6 @@ title: Lưu tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Wo
 url: /vi/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word bằng Java
 
 Bạn đã bao giờ tự hỏi **cách lưu tài liệu dưới dạng DOCX** khi nguồn của bạn nằm trong một file Markdown chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi cần tạo báo cáo Word từ nội dung `.md` nhẹ. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp sạch sẽ, từ đầu đến cuối, không chỉ **lưu tài liệu dưới dạng docx** mà còn cho thấy cách tốt nhất để **chuyển đổi markdown sang docx** bằng Java và thư viện Aspose.Words.
@@ -221,8 +217,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

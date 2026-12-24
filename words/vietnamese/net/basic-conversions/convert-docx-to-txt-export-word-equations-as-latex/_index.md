@@ -24,10 +24,6 @@ title: Chuyển đổi docx sang txt – Xuất các phương trình Word dướ
 url: /vi/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang txt – Xuất công thức Word dưới dạng LaTeX
 
 Bạn đã bao giờ cần **convert docx to txt** nhưng lo lắng rằng các công thức tinh vi của mình sẽ biến thành một mớ hỗn độn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi tính năng “Save As Plain Text” tích hợp trong Word loại bỏ Office Math, để lại chỉ những chỗ trống.  
@@ -214,8 +210,3 @@ Bạn vừa học được **cách convert docx to txt** đồng thời giữ ng
 Bây giờ bạn đã có thể **export equations from Word**, hãy nghĩ tới các bước tiếp theo: đưa tệp `.txt` vào trình tạo site tĩnh, chuyển qua Pandoc để tạo PDF, hoặc thậm chí nhập vào Jupyter notebook cho báo cáo khoa học. Khả năng là vô hạn, và đoạn mã bạn có ở đây là nền tảng vững chắc.
 
 Có thêm câu hỏi về **convert word equations latex** hoặc cần trợ giúp với định dạng tệp khác? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

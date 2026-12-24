@@ -30,10 +30,6 @@ title: simpan docx sebagai txt – konversi Word ke TXT dengan LaTeX
 url: /id/python/document-conversion/save-docx-as-txt-convert-word-to-txt-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai txt – Konversi Word ke TXT dengan LaTeX
 
 Pernahkah Anda perlu **save docx as txt** tetapi khawatir persamaan Anda akan hilang dalam proses? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika mereka mencoba **convert word to txt** dan menjaga matematika tetap utuh.  
@@ -206,8 +202,3 @@ Ada variasi yang ingin Anda bagikan—mungkin mengekspor ke CSV atau memasukkan 
 
 - [Simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

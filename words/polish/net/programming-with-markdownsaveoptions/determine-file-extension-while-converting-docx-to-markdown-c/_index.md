@@ -25,10 +25,6 @@ title: Określenie rozszerzenia pliku podczas konwersji DOCX do Markdown – kom
 url: /pl/net/programming-with-markdownsaveoptions/determine-file-extension-while-converting-docx-to-markdown-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # określanie rozszerzenia pliku podczas konwersji DOCX do Markdown – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **określić rozszerzenie pliku** dla każdego zasobu, który pojawia się po konwersji DOCX na Markdown? Nie jesteś sam. W wielu rzeczywistych projektach musimy **konwertować docx do markdown**, wyciągać wszystkie obrazy i zachowywać wykresy jako ostre pliki SVG — bez kończenia z tajemniczym „resource_3.bin”.
@@ -249,8 +245,3 @@ Od tego momentu możesz:
 Masz pytania dotyczące przypadków brzegowych lub chcesz podzielić się własnymi usprawnieniami? zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
 ![diagram określania rozszerzenia pliku](determine_file_extension.png){: .align-center alt="przykład określania rozszerzenia pliku"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

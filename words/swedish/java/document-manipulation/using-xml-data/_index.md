@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda XML-data i Aspose.Words för Java
-
 
 ## Introduktion till användning av XML-data i Aspose.Words för Java
 
@@ -84,14 +77,3 @@ Ja, du kan styra om inledande och efterföljande blanksteg ska tas bort under do
 ### Vad är Mustache-syntaxen, och när ska jag använda den?
 
 Med Mustache-syntaxen kan du formatera fält för koppling av dokument på ett mer flexibelt sätt. `doc.getMailMerge().setUseNonMergeFields(true)` för att aktivera Mustache-syntax.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

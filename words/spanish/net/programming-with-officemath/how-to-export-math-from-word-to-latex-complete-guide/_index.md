@@ -32,10 +32,6 @@ title: Cómo exportar matemáticas de Word a LaTeX – Guía completa
 url: /es/net/programming-with-officemath/how-to-export-math-from-word-to-latex-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar matemáticas de Word a LaTeX – Guía completa
 
 ¿Alguna vez te has preguntado **cómo exportar matemáticas** de un archivo de Microsoft Word sin volver a escribir manualmente cada ecuación? No eres el único. En muchos proyectos científicos o académicos, la necesidad de convertir ecuaciones de Word a código LaTeX surge más a menudo de lo que piensas. ¿La buena noticia? Con unas pocas líneas de C# y la biblioteca adecuada, puedes automatizar todo el proceso—sin necesidad de trucos de copiar‑pegar.
@@ -238,8 +234,3 @@ Pruébalo, ajusta las opciones y deja que el código haga el trabajo pesado. ¡F
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Guardar documento como Txt – Exportar matemáticas de Word a LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,23 +72,11 @@ og_description: Aggiungere un commento dell'autore a un paragrafo specifico ed e
 og_image_alt: Guida che mostra come aggiungere un commento a un paragrafo in un documento Word utilizzando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un Comment su un paragrafo specifico in un documento Word utilizzando Aspose.Words per .NET
 Con Aspose.Words per .NET è possibile aggiungere commenti ai file Word in modo programmatico. Questo tutorial guida attraverso la creazione di un nuovo documento, l'inserimento di tre paragrafi, l'individuazione del secondo paragrafo e l'allegamento di un commento che include le informazioni sull'autore e sulla data. Infine, il documento viene salvato come file DOCX preservando il commento.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/add-comment" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -128,12 +116,3 @@ A: In questo snippet il commento è collegato all'intero `Paragraph` tramite `Ap
 
 **Q: Devo inserire manualmente i marcatori del commento o è `AppendChild` a gestirli?**  
 A: `AppendChild` aggiunge il nodo `Comment` alla collezione dei figli del paragrafo, e Aspose.Words genera automaticamente i marcatori di inizio/fine commento necessari quando il documento viene salvato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

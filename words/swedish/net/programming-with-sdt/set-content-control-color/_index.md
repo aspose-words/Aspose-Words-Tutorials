@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange färg för innehållskontroll
 
 ## Introduktion
@@ -102,14 +96,3 @@ Aspose.Words har inte direkt stöd för händelsehantering för SDT:er. Du kan d
 ### Är det möjligt att ta bort en SDT från dokumentet?
 
 Ja, du kan ta bort en SDT genom att anropa `Remove()` metod på SDT:ns föräldranod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

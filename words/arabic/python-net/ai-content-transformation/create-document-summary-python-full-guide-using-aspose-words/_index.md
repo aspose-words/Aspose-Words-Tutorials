@@ -50,10 +50,6 @@ title: إنشاء ملخص المستند بايثون – دليل كامل ب�
 url: /ar/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملخص مستند بايثون – دليل كامل باستخدام Aspose.Words AI
 
 هل تساءلت يومًا كيف تنشئ **create document summary python**‑style دون تصفح الصفحات يدويًا؟ لست وحدك. عندما يكون لديك تقرير ضخم، مراجعة سنوية، أو ملخص قانوني، آخر ما تريد هو قراءة سطرًا بعد سطر فقط للحصول على الفكرة العامة. لحسن الحظ، Aspose.Words for Python مع نموذج Claude من Anthropic يجعل الأمر سهلًا للغاية.
@@ -307,8 +303,3 @@ aw.License().set_license("Aspose.Words.lic")
 - [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

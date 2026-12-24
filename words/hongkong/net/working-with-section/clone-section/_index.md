@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文件中的克隆部分
-
 
 ## 介紹
 
@@ -169,14 +162,3 @@ Word 文件中的節是可以有自己的版面和格式的段，例如頁首、
 ### 在哪裡可以找到有關 Aspose.Words 的更多資源？
 
 欲了解更多信息，請訪問 [Aspose.Words 文檔](https://reference.aspose.com/words/net/) 或 [支援論壇](https://forum.aspose.com/c/words/8) 尋求幫助和討論。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

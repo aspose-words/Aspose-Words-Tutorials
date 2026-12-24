@@ -34,10 +34,6 @@ title: วิธีลงนามเอกสาร Word ด้วย C# โด
 url: /th/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเซ็นเอกสาร Word ด้วย C# โดยใช้ใบรับรอง X509
 
 หากคุณต้องการ **เซ็นเอกสาร Word** อย่างอัตโนมัติ บทเรียนนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์และพร้อมรัน คุณจะได้เรียนรู้วิธี **โหลดใบรับรอง x509** จากไฟล์ *.pfx* การกำหนดระดับลายเซ็น และการสร้างลายเซ็น XML ที่เป็นไปตามมาตรฐานซึ่งสามารถแนบไปกับสัญญาได้  
@@ -218,8 +214,3 @@ class Program
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

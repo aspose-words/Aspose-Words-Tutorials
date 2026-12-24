@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 텍스트 워터마크 추가
 Aspose.Words for .NET을 사용하면 Word 문서에 텍스트 워터마크를 간편하게 추가할 수 있습니다. 이 튜토리얼에서는 사용자 지정 가능한 텍스트 워터마크를 문서에 적용하는 방법을 보여줍니다. 글꼴, 크기, 색상, 레이아웃, 투명도 조절 등의 기능을 사용하여 원하는 대로 워터마크를 설정할 수 있습니다. 브랜딩, 기밀 유지, 또는 미적인 요소 등 어떤 목적이든 Aspose.Words를 사용하면 전문적인 워터마크로 문서를 더욱 돋보이게 할 수 있습니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 1. Aspose.Words for .NET을 다운로드하세요:  
    최신 버전을 받으세요 [Aspose 다운로드 페이지](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@ Aspose.Words for .NET을 사용하면 Word 문서에 텍스트 워터마크를 �
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

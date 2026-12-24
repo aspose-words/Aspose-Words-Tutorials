@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter nó pai
 
 ## Introdução
@@ -87,14 +81,3 @@ Sim, para obter a funcionalidade completa, você precisa de uma licença. Você 
 
 ### Onde posso encontrar documentação mais detalhada?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Aktifkan mode pemulihan – Pulihkan dokumen Word yang rusak
 url: /id/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan mode pemulihan – Pulihkan dokumen Word yang rusak
 
 Pernah mencoba membuka **docx yang rusak** dan melihat dialog error menatap kembali Anda? Itu menjengkelkan, terutama ketika file tersebut berisi minggu‑minggu kerja. Untungnya, Aspose.Words memberi Anda cara untuk *mengaktifkan mode pemulihan* sehingga Anda dapat mencoba menyelamatkan kontennya tanpa menyalin‑tempel secara manual.
@@ -244,8 +240,3 @@ Kami baru saja menunjukkan cara **mengaktifkan mode pemulihan** di Aspose.Words,
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

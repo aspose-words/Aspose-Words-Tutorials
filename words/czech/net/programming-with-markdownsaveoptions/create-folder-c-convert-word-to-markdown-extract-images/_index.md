@@ -22,10 +22,6 @@ title: Vytvořit složku C# – převést Word na Markdown a extrahovat obrázky
 url: /cs/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit složku C# – Převést Word na Markdown a Extrahovat Obrázky
 
 Už jste někdy potřebovali **create folder C#** a zároveň převést dokument Word na markdown a vytáhnout z něj všechny obrázky? Nejste v tom jediní, kdo se nad tím zamračí. V mnoha automatizačních pipelinech se musíte vypořádat s úkoly souvisejícími se souborovým systémem, konverzí formátů a manipulací s binárními daty – a to vše najednou.  
@@ -266,8 +262,3 @@ Otevřete markdown v libovolném prohlížeči (VS Code, GitHub nebo generáto
 | **Jak přidat vlastní prefix k názvům obrázků?** | Upravte `args.ResourceFileName` v callbacku, např. `args.ResourceFileName = $"MyImages/img_{args.ResourceFileName}";` |
 | **Mohu použít jinou knihovnu místo Aspose.Words?** | Ano, ale budete muset ručně implementovat konverzi a ukládání zdrojů. |
 | **Funguje to i s .doc soubory?** | Aspose.Words podporuje .doc, ale doporučujeme převést na .docx pro lepší kompatibilitu. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

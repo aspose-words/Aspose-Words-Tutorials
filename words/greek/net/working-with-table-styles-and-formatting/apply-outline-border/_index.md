@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιγράμματος περιγράμματος σε έναν πίνακα στο Word χρησιμοποιώντας το Aspose.Words
 
 Το Aspose.Words για .NET είναι μια ισχυρή βιβλιοθήκη για την επεξεργασία εγγράφων Word. Αυτό το παράδειγμα δείχνει πώς να μορφοποιήσετε έναν πίνακα εφαρμόζοντας ένα περίγραμμα, κεντράροντας τον πίνακα και προσθέτοντας ένα ανοιχτό πράσινο φόντο στα κελιά του πίνακα. Είτε εργάζεστε με σύνθετα έγγραφα Word είτε χρειάζεστε ακριβή έλεγχο της μορφοποίησης, το Aspose.Words απλοποιεί τη διαδικασία. Βελτιώστε τα έγγραφά σας στο Word μέσω προγραμματισμού με ισχυρές και προσαρμόσιμες λειτουργίες που παρέχονται από αυτήν τη βιβλιοθήκη.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 ### Προαπαιτούμενα  
@@ -48,12 +35,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Сохранить docx как txt с экспортом LaTeX‑мате
 url: /ru/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt с экспортом LaTeX‑формул – Полное руководство по Java
 
 Когда‑нибудь задумывались **как сохранить docx как txt**, при этом сохранив все назойливые уравнения? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда Word‑файл содержит объекты Office Math, а экспорт в простой текст выдаёт набор бессмысленных символов.  
@@ -234,8 +230,3 @@ Aspose.Words выводит данные потоково, поэтому пот
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

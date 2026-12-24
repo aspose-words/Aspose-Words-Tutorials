@@ -23,10 +23,6 @@ title: Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이�
 url: /ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-full-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 Markdown으로 변환 – 완전한 C# 튜토리얼
 
 Word를 Markdown으로 **변환**하고 삽입된 그림을 그대로 유지하는 방법을 찾고 계셨나요? 혼자만 그런 것이 아닙니다. 텍스트는 변환되지만 이미지가 사라지는 문제에 직면한 개발자가 많습니다. 좋은 소식은 몇 줄의 C# 코드와 강력한 Aspose.Words 라이브러리를 사용하면 **Word를 Markdown으로 변환**하면서 *docx에서 이미지 추출*까지 한 번에 처리할 수 있다는 것입니다.
@@ -269,8 +265,3 @@ A: 저장 전에 `mdOptions.ExportFootnotes` 또는 `mdOptions.ExportComments` �
 ---
 
 ![convert word to markdown example](convert-word-to-markdown.png "convert word to markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

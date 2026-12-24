@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理文档章节和布局
 
 在文档操作领域，Aspose.Words for Python 是一款功能强大的工具，可轻松管理文档章节和布局。本教程将指导您完成使用 Aspose.Words Python API 操作文档章节、更改布局以及增强文档处理工作流程的基本步骤。
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### 在哪里可以下载最新版本的 Aspose.Words for Python？
 您可以从 [Aspose.Words 发布页面](https://releases。aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create bookmarks in PDF with Aspose.Words for Java
 
 ## Introduction
@@ -261,11 +257,3 @@ A: Yes, you can use Aspose.PDF for Java to edit, add, or remove bookmarks in an 
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Convert Word to PDF with Aspose.Words for Java](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

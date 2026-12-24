@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołącz do nowej strony
 
 ## Wstęp
@@ -103,14 +97,3 @@ Aspose.Words obsługuje dołączanie do dokumentów makr i pól formularzy, zach
 
 ### Czy mogę zautomatyzować zadania dołączania dokumentów w procesie wsadowym za pomocą Aspose.Words?
 Aspose.Words for .NET umożliwia automatyzację zadań dołączania dokumentów w procesach wsadowych, zwiększając produktywność w zarządzaniu dokumentami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

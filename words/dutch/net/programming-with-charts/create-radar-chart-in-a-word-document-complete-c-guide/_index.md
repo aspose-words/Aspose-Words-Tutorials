@@ -57,10 +57,6 @@ title: radardiagram maken in een Word‑document – volledige C#‑gids
 url: /nl/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # radar‑diagram maken in een Word‑document – volledige C#‑gids
 
 Als je een **radar‑diagram** in een Word‑bestand moet **maken**, laat deze tutorial je de exacte stappen zien. Je ziet hoe je een **chart in Word‑document invoegt** met Aspose.Words, de as‑graduaties configureert en een gegevensreeks toevoegt zodat het diagram klaar is voor presentatie.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Area‑chart invoegen in Word‑document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Kolom‑chart invoegen in Word met Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Scatter‑chart maken in Word met Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

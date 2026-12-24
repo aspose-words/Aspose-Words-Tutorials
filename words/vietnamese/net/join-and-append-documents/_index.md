@@ -7,12 +7,6 @@
 "weight": 1500
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tham gia và thêm tài liệu
 
 Hướng dẫn Aspose.Words for .NET hướng dẫn bạn qua các tính năng và kỹ thuật khác nhau để Xử lý văn bản với các tài liệu Word trong ứng dụng của bạn. Một trong những hướng dẫn đó là "Nối và hợp nhất tài liệu", hướng dẫn bạn cách kết hợp nhiều tài liệu Word thành một. Bạn sẽ học cách sử dụng `Document` lớp để mở và thao tác tài liệu, cũng như `AppendDocument` phương pháp thêm nội dung của một tài liệu vào tài liệu khác. Hướng dẫn này cung cấp cho bạn hướng dẫn từng bước để thực hiện thao tác này một cách dễ dàng.
@@ -48,14 +42,3 @@ Các hướng dẫn Aspose.Words for .NET này cung cấp cho bạn các nguồn
 | [Liên kết Đầu trang Chân trang](./link-headers-footers/) | Tìm hiểu cách liên kết tiêu đề và chân trang giữa các tài liệu trong Aspose.Words cho .NET. Đảm bảo tính nhất quán và toàn vẹn định dạng một cách dễ dàng. |
 | [Xóa Nguồn Đầu Trang Chân Trang](./remove-source-headers-footers/) | Tìm hiểu cách xóa tiêu đề và chân trang trong tài liệu Word bằng Aspose.Words cho .NET. Đơn giản hóa việc quản lý tài liệu của bạn với hướng dẫn từng bước của chúng tôi. |
 | [Hủy liên kết Header Footer](./unlink-headers-footers/) Tìm hiểu cách hủy liên kết tiêu đề và chân trang trong tài liệu Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn chi tiết, từng bước của chúng tôi để thành thạo thao tác tài liệu. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

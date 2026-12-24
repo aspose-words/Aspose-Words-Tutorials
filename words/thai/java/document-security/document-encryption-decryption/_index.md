@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัสและถอดรหัสเอกสาร
 
 แน่นอน! นี่คือคำแนะนำทีละขั้นตอนเกี่ยวกับวิธีการเข้ารหัสและถอดรหัสเอกสารโดยใช้ Aspose.Words สำหรับ Java
@@ -110,13 +104,3 @@ Aspose.Words สำหรับ Java ใช้อัลกอริทึมก�
 หากปฏิบัติตามขั้นตอนที่ระบุไว้ในบทช่วยสอนนี้ คุณสามารถเพิ่มความปลอดภัยให้กับแอปพลิเคชัน Java และปกป้องข้อมูลสำคัญภายในเอกสารของคุณได้อย่างมีประสิทธิภาพ
 
 Aspose.Words สำหรับ Java ทำให้กระบวนการจัดการเอกสารและรักษาความปลอดภัยง่ายขึ้น ช่วยให้นักพัฒนาสามารถสร้างแอปพลิเคชันที่แข็งแกร่งที่ตอบสนองความต้องการในการประมวลผลเอกสารได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

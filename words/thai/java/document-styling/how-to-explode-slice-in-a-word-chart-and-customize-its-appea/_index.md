@@ -33,10 +33,6 @@ title: วิธีแยกชิ้นส่วนในแผนภูมิ 
 url: /th/java/document-styling/how-to-explode-slice-in-a-word-chart-and-customize-its-appea/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการ explode slice ในแผนภูมิ Word และปรับแต่งลักษณะของมัน
 
 หากคุณต้องการ **how to explode slice** ในแผนภูมิ Word คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน ไม่ว่าคุณจะกำลังเตรียมการนำเสนอการขายหรือรายงานการเงิน การ explode พาย‑chart slice หรือการปรับขนาด doughnut hole สามารถทำให้ข้อมูลที่สำคัญที่สุดโดดเด่นขึ้น ในส่วนต่อไปนี้คุณจะได้เรียนรู้วิธี **modify chart in Word**, **explode pie chart slice**, **change doughnut chart size**, และ **customize pie chart word** เอกสารโดยใช้ Aspose.Words for Java.
@@ -219,8 +215,3 @@ public class ChartExploder {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอกสาร Word - วิธีการลบเนื้อหา
 
 การลบเนื้อหาออกจากเอกสารจะแนะนำคุณทีละขั้นตอนเพื่อทำความเข้าใจวิธีใช้ไลบรารี Aspose.Words เพื่อลบเนื้อหาเฉพาะ เช่น ข้อความ รูปภาพ หรือตาราง ออกจากเอกสาร Word คุณจะได้เรียนรู้วิธีใช้ฟีเจอร์ค้นหาและลบของ Aspose.Words เพื่อลดความซับซ้อนของกระบวนการจัดการเอกสารและปรับปรุงการทำงานอัตโนมัติของงานของคุณ
@@ -29,13 +23,3 @@
 | [การลบส่วนท้ายของเอกสาร Word](./remove-footers/) เรียนรู้วิธีลบส่วนท้ายออกจากเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมนี้ -
 | [ลบสารบัญออกจากเอกสาร Word](./remove-table-of-contents/) | เรียนรู้วิธีลบสารบัญในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET |
 - [วิธีเรียกใช้ LLM ใน C# – คู่มือฉบับสมบูรณ์พร้อมโมเดลโลคัล](./how-to-call-llm-in-c-complete-guide-with-local-model/) | เรียนรู้วิธีการเรียกใช้โมเดลภาษาใหญ่ (LLM) ใน C# ด้วยโมเดลที่ทำงานบนเครื่องของคุณอย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

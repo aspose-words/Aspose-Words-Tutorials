@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование структурированных тегов документов (SDT) в Aspose.Words для Java
-
 
 ## Введение в использование структурированных тегов документов (SDT) в Aspose.Words для Java
 
@@ -248,14 +241,3 @@ doc.save("ModifiedMultiSectionDocument.docx");
 ### Что такое повторяющиеся разделы в SDT?
 
 Повторяющиеся разделы в SDT позволяют создавать таблицы с динамическими данными, в которых строки могут повторяться на основе сопоставленных XML-данных.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

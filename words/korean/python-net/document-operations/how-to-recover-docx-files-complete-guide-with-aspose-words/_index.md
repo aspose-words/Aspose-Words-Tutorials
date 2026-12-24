@@ -30,10 +30,6 @@ title: DOCX 파일 복구 방법 – Aspose.Words와 함께하는 완전 가이�
 url: /ko/python/document-operations/how-to-recover-docx-files-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 파일 복구 방법 – Aspose.Words 완전 가이드
 
 DOCX 파일을 복구하는 것은 많은 사람들이 최소 한 번은 겪는 골칫거리이며, 특히 중요한 보고서가 열리지 않을 때 더욱 그렇습니다. 손상된 Word 문서를 작업을 잃지 않고 복구하는 방법을 궁금해했다면, 이곳이 바로 정답입니다. 이 튜토리얼에서는 **how to recover docx** 파일을 복구하는 방법을 단계별로 살펴보고, **handle corrupted files** 방법을 보여주며, 파일이 정상화된 후 **display word page count** 를 어떻게 표시하는지도 시연합니다.
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [docx 복구 방법 – 복구 모드 설정 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

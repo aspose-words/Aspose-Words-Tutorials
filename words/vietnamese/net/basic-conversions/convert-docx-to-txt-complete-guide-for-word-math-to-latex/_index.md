@@ -22,10 +22,6 @@ title: Chuyển đổi docx sang txt – Hướng dẫn toàn diện cho Word Ma
 url: /vi/net/basic-conversions/convert-docx-to-txt-complete-guide-for-word-math-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang txt – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **chuyển đổi docx sang txt** nhưng không chắc làm sao để giữ các công thức toán học vẫn đọc được? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cố gắng trích xuất văn bản thuần từ một tài liệu Word chứa các đối tượng Office Math. Tin tốt là gì? Chỉ với vài dòng C# và các tùy chọn lưu phù hợp, bạn không chỉ có thể lấy *plain text from Word* mà còn xuất các công thức dưới dạng LaTeX.
@@ -191,8 +187,3 @@ Chạy chương trình này (`dotnet run` hoặc từ Visual Studio) và mở `o
 ### TL;DR
 
 Bạn đã biết chính xác **cách chuyển đổi docx sang txt** trong C#, bao gồm bước quan trọng **convert word math** sang LaTeX. Giải pháp tự chứa, hoạt động với thư viện Aspose.Words mới nhất, và xử lý các trường hợp đặc biệt như mã hoá và bố cục bảng. Hãy thoải mái thử nghiệm—thay đổi chế độ xuất, điều chỉnh mã hoá, hoặc tích hợp mã vào pipeline tự động hoá lớn hơn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

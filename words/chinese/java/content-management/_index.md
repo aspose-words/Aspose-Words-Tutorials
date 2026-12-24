@@ -47,10 +47,6 @@ url: /zh/java/content-management/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Words 教程：Java 内容管理
 
 在本 **Aspose.Words 教程** 中，您将学习如何在 Java 中 **创建自定义 Word 模板** 并使用 Aspose.Words for Java 处理内容管理的各个方面。无论您需要 **修改 Word 文档**、构建 **自定义 Word 模板**，还是 **自动化文档格式化**，本指南都会一步步带您通过真实场景。完成后，您将能够生成 PDF 书签、更新 Word 书签，并自信地简化文档工作流。
@@ -169,10 +165,3 @@ template.save("FinalDocument.pdf", options);
 - [Aspose Words Java PDF 书签大纲层级](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
 - [使用 Aspose Words 在 Java 中创建空白 Word 文档](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
 - [提取 Word 超链接 Java – 使用 Aspose.Words 的超链接管理](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

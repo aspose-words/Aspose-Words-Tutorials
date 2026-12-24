@@ -31,10 +31,6 @@ title: 'Bangun Proyek CMake: Konfigurasi, Bangun & Uji'
 url: /id/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Build CMake Project: Configure, Build & Test
 
 Pernah bertanya-tanya bagaimana **membangun proyek CMake** tanpa menghabiskan berjam‑jam mencari di StackOverflow? Anda tidak sendirian. Kebanyakan pengembang mengalami masalah yang sama ketika mencoba beralih dari `CMakeLists.txt` sederhana ke pipeline build yang dapat direproduksi.
@@ -157,15 +153,8 @@ Silakan bereksperimen dengan tipe build yang berbeda, tambahkan lebih banyak tes
 
 Selamat membangun, semoga build CMake Anda selalu dapat direproduksi!
 
-
 ## What Should You Learn Next?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word και με�
 url: /el/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα κενό έγγραφο Word και μεταφράστε το στα Γαλλικά
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word** και στη συνέχεια **να μεταφράσετε κείμενο στα Γαλλικά**, αυτός ο οδηγός σας δείχνει πώς να κάνετε και τα δύο με το Aspose.Words AI σε λίγες μόνο γραμμές C#. Θα καταλήξετε με ένα αρχείο Word που περιέχει ένα Rich‑Text StructuredDocumentTag και μια γαλλική μετάφραση οποιασδήποτε εισαγόμενης συμβολοσειράς.
@@ -230,8 +226,3 @@ namespace AsposeDemo
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

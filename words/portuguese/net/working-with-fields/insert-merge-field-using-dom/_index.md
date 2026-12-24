@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de mesclagem usando DOM
 
 ## Introdução
@@ -129,14 +123,3 @@ Aspose.Words oferece suporte a várias versões do .NET, incluindo .NET Framewor
 
 ###  Onde posso encontrar a documentação da API para Aspose.Words?
 A documentação da API está disponível [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

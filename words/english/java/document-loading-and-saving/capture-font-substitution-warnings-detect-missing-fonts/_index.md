@@ -20,10 +20,6 @@ title: Capture Font Substitution Warnings – Detect Missing Fonts
 url: /java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capture Font Substitution Warnings – Detect Missing Fonts
 
 Ever needed to **capture font substitution warnings** when opening a Word file, only to discover that a crucial typeface is missing? You're not alone. In many enterprise workflows a missing font can turn a perfectly formatted report into a garbled mess, and the only clue you get is a silent warning that most developers never see.
@@ -178,8 +174,3 @@ Want to go further? Try:
 * **Scanning an entire folder** of documents for missing fonts and producing a summary report.
 
 That’s all for now—happy coding, and may your documents always render with the right typeface!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

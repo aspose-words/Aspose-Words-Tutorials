@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận điểm giới hạn hình dạng thực tế
 
 ## Giới thiệu
@@ -99,14 +93,3 @@ Bộ `shape.AspectRatioLocked = true;` để duy trì tỷ lệ ban đầu khi t
 
 ### Có thể lấy giới hạn theo đơn vị khác ngoài điểm không?
 Có, bạn có thể chuyển đổi điểm sang các đơn vị khác như inch hoặc centimet bằng cách sử dụng các hệ số chuyển đổi phù hợp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

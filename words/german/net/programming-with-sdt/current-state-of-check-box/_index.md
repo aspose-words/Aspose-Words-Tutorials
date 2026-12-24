@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktueller Status des Kontrollkästchens
 
 ## Einführung
@@ -110,14 +104,3 @@ Absolut. Sie können den Status eines Kontrollkästchens lesen, indem Sie auf di
 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Words für .NET?
 Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/), wodurch Sie die volle Funktionalität der Bibliothek bewerten können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover comentários em arquivo PDF
 
 ## Introdução
@@ -45,7 +39,6 @@ Esses namespaces nos dão acesso às opções de layout e manuseio de documentos
 
 Vamos começar carregando o documento que contém os comentários. Este documento deve ser armazenado em um diretório ao qual você tenha acesso.
 
-
 ```csharp
 // O caminho para o diretório de documentos.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -68,7 +61,6 @@ Esta linha de código informa ao Aspose.Words para ocultar comentários ao rende
 ## Etapa 3: Salve o documento como PDF
 
 Por fim, salvamos o documento modificado como PDF. Essa etapa garante que nossos comentários sejam removidos do arquivo de saída.
-
 
 ```csharp
 doc.Save(dataDir + "WorkingWithRevisions.RemoveCommentsInPdf.pdf");
@@ -98,14 +90,3 @@ Você pode visitar o [fórum de suporte](https://forum.aspose.com/c/words/8) par
 
 ### Como posso comprar uma licença para o Aspose.Words?
 Você pode comprar uma licença de [aqui](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

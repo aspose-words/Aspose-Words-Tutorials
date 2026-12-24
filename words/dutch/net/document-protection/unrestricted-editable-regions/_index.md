@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onbeperkte bewerkbare gebieden in Word-document
 
 ## Invoering
@@ -140,15 +134,3 @@ Nee, bij beveiliging op documentniveau gebruikt u één wachtwoord voor het gehe
 
 ### Hoe vraag ik een licentie aan voor Aspose.Words?
 U kunt een licentie toepassen door deze te laden vanuit een bestand of stream. Raadpleeg de documentatie voor gedetailleerde stappen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

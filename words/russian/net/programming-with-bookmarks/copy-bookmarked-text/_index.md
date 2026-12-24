@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать закладку текста в документе Word
 
 ## Введение
@@ -130,14 +124,3 @@ The `Range.Bookmarks` собственность вернется `null`, поэ
 
 ### Можно ли копировать текст между различными форматами документов Word?
 Да, Aspose.Words поддерживает различные форматы Word, и метод работает во всех этих форматах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

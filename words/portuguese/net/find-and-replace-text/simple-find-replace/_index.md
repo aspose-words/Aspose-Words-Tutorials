@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Localizar e substituir texto simples no Word
 
 ## Introdução
@@ -123,14 +117,3 @@ Você pode percorrer vários documentos e aplicar a funcionalidade de localizar 
 
 ### O Aspose.Words suporta outros recursos de manipulação de texto?
 Sim, o Aspose.Words é uma biblioteca poderosa que suporta vários recursos de manipulação de texto e processamento de documentos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

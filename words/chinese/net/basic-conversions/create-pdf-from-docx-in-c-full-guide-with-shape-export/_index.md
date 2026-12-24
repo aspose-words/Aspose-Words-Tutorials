@@ -22,10 +22,6 @@ title: 在 C# 中将 DOCX 转换为 PDF – 完整指南（含形状导出）
 url: /zh/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 DOCX 创建 PDF – 完整指南与形状导出
 
 是否曾经需要在 .NET 项目中 **create PDF from DOCX**，但不确定从何入手？只需几行代码，使用强大的 Aspose.Words 库即可实现。本教程将演示如何将 Word 文档转换为 PDF，处理浮动形状，并确保输出与源文件完全一致。
@@ -248,8 +244,3 @@ namespace DocxToPdfDemo
 - 将此逻辑集成到 **ASP.NET Core API** 中，让用户上传 DOCX 并即时返回 PDF。
 
 尝试这些进阶功能，你就能构建出面向生产环境的强大文档处理流水线。祝编码愉快，如有问题欢迎留言交流！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

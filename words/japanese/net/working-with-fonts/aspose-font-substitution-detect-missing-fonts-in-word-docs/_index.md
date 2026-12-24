@@ -19,10 +19,6 @@ title: 'Aspose フォント置換: Word 文書の欠損フォントを検出'
 url: /ja/net/working-with-fonts/aspose-font-substitution-detect-missing-fonts-in-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Font Substitution – Word 文書で欠落フォントを検出する
 
 別のマシンで Word 文書の表示が崩れる理由を考えたことはありませんか？多くの場合、その原因は欠落フォントです。**Aspose font substitution** は、視覚的な災害になる前にそのギャップを見つけることができるツールです。このチュートリアルでは、**Word 文書をロードした瞬間に欠落フォントを検出**し、**欠落フォントの詳細を取得**して修正または置き換える方法を順を追って説明します。
@@ -271,8 +267,3 @@ Console.WriteLine("Missing fonts exported to missing-fonts.json");
 ---
 
 ![Screenshot of
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

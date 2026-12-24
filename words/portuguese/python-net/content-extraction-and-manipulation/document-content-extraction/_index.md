@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extração eficiente de conteúdo em documentos do Word
-
 
 ## Introdução
 
@@ -122,14 +115,3 @@ Sim, você pode extrair conteúdo de cabeçalhos e rodapés usando código aprop
 ### Onde posso encontrar mais informações sobre o Aspose.Words para Python?
 
 Para documentação e referências abrangentes, visite [aqui](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

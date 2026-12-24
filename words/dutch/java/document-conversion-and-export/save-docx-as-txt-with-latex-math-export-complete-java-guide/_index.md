@@ -57,10 +57,6 @@ title: Docx opslaan als txt met LaTeX‑wiskunde‑export – Complete Java‑gi
 url: /nl/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als txt met LaTeX‑wiskunde‑export – Complete Java‑gids
 
 Heb je je ooit afgevraagd **hoe je docx als txt kunt opslaan** terwijl die vervelende vergelijkingen intact blijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer een Word‑bestand Office‑Math‑objecten bevat en de platte‑tekst‑export alleen maar onzin produceert.  
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Document opslaan als TXT – Complete C#‑gids om DOCX naar platte tekst te converteren](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

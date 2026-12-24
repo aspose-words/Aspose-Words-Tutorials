@@ -62,10 +62,6 @@ title: เพิ่มเงาให้กับรูปร่างใน Jav
 url: /th/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเงาให้กับรูปร่างใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **เพิ่มเงาให้กับรูปร่าง** ในเอกสาร Word แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? ในคู่มือนี้เราจะพาคุณผ่านการโหลดเอกสาร Word, ปรับความเบลอของเงา, มุมเงา, และแม้กระทั่งเปลี่ยนสีเงา—ทั้งหมดด้วยโค้ด Java ที่สะอาดและเข้าใจง่าย
@@ -251,14 +247,8 @@ public class ShadowDemo {
 
 ![ตัวอย่างการเพิ่มเงาให้กับรูปร่างใน Java](add-shadow-to-shape-java.png)
 
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [วิธีเพิ่มลายน้ำให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

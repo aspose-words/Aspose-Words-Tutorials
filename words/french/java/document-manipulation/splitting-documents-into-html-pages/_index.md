@@ -11,12 +11,6 @@ url: /fr/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Word en HTML et diviser les documents en pages HTML avec Aspose.Words for Java
 
 ## Introduction à la division des documents en pages HTML dans Aspose.Words for Java
@@ -191,11 +185,3 @@ Dans ce guide complet, nous avons démontré comment **convertir Word en HTML** 
 **Dernière mise à jour :** 2026-01-06  
 **Testé avec :** Aspose.Words for Java 24.12 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

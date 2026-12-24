@@ -75,23 +75,11 @@ og_description: دليل خطوة بخطوة لإضافة مخطط عمودي، 
 og_image_alt: دليل يوضح كيفية التحقق من سلاسل المخطط ونقاط البيانات في مستند Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من سلاسل المخطط ونقاط البيانات في مستند Word باستخدام Aspose.Words
 في هذا البرنامج التعليمي ستتعلم كيفية إنشاء مستند Word يحتوي على مخطط عمودي، وإضافة سلاسل البيانات المطلوبة برمجيًا، والتحقق من أن المخطط يحتوي على العدد المتوقع من السلاسل ونقاط البيانات قبل الحفظ. يضمن ذلك أن المخططات التي تولدها كاملة ودقيقة.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/validate-chart-data" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: استبدل الثابت `requiredPointsPerSeries` بفحص لكل سلسل�
 
 **Q: إذا قمت بتحميل مستند يحتوي بالفعل على مخطط بسلاسل مُعبأة مسبقًا، هل ما زلت بحاجة إلى مسحها؟**  
 A: فقط إذا كانت السلاسل الموجودة ستؤدي إلى تجاوز `chartObj.Series.Count` للعدد المتوقع `requiredSeriesCount`؛ وإلا يمكنك الاحتفاظ بها وتعديل `requiredSeriesCount` ليتطابق مع العدد الفعلي للسلاسل التي تنوي التحقق منها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

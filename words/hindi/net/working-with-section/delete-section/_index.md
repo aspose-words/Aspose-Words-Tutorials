@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुभाग हटाएं
 
 ## परिचय
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## निष्कर्ष
 
 Word दस्तावेज़ों को प्रोग्रामेटिक रूप से मैनिपुलेट करने से आपका बहुत समय और प्रयास बच सकता है। Aspose.Words for .NET के साथ, अनुभागों को हटाना जैसे कार्य आसान हो जाते हैं। विस्तृत जानकारी का पता लगाना न भूलें [प्रलेखन](https://reference.aspose.com/words/net/) और भी अधिक शक्तिशाली सुविधाओं को अनलॉक करने के लिए। हैप्पी कोडिंग!
@@ -76,14 +69,3 @@ Aspose.Words एक निःशुल्क परीक्षण प्रद�
 
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप Aspose समुदाय से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Como salvar Word como PDF e criar PDF acessível em Java
 url: /pt/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar word como pdf e criar PDF acessível em Java
 
 Já precisou **criar PDF acessível** a partir de um documento Word, mas não tinha certeza de qual API escolher? Você não está sozinho—acessibilidade é essencial nos dias de hoje, e o código correto torna tudo muito fácil. Neste tutorial, vamos percorrer a conversão de um DOCX para um PDF acessível usando Java, com foco na conformidade PDF/UA‑2.
@@ -288,11 +284,3 @@ A: Quando `PdfCompliance.PDF_UA_2` está definido, o Aspose.Words cria uma árvo
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx To Pdf Complete Guide To Creating Accessible Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

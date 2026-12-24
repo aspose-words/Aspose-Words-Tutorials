@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Függőleges és vízszintes cellaegyesítés elsajátítása táblázatokban Aspose.Words Java segítségével
 
 ## Bevezetés
@@ -197,13 +190,3 @@ A2: Az Aspose.Words egységesen kezeli a formázást a különböző formátumok
 
 **3. kérdés: Vannak-e korlátozások a képeket vagy összetett tartalmat tartalmazó cellák egyesítésére?**
 A3: Az alapvető szövegek zökkenőmentesen működnek, de ügyeljen arra, hogy az összetett elemek megtartsák formátumukat az egyesítési folyamat során.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

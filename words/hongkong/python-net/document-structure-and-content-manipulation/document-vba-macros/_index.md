@@ -7,17 +7,9 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Word 文件中的 VBA 巨集解鎖高級自動化
 
-
 在當今科技快速進步的時代，自動化已成為各領域效率的基石。在處理和操作 Word 文件時，Aspose.Words for Python 與 VBA 巨集的集成為解鎖高級自動化提供了強大的解決方案。在本指南中，我們將深入研究 Aspose.Words Python API 和 VBA 巨集的世界，探索如何無縫組合它們以實現卓越的文件自動化。透過逐步說明和說明性原始程式碼，您將深入了解如何利用這些工具的潛力。
-
 
 ## 介紹
 
@@ -135,14 +127,3 @@ Aspose.Words for Python 和 VBA 巨集的融合為 Word 文件的高級自動化
 
 ### 在哪裡可以找到更多有關 Aspose.Words Python 的資源和範例？
 您可以在 [Aspose.Words Python API 參考](https://reference.aspose.com/words/python-net/) 頁。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

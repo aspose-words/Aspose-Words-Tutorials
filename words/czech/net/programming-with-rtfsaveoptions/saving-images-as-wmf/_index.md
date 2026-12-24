@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání obrázků jako WMF
 
 ## Zavedení
@@ -90,14 +84,3 @@ Rozhodně! Aspose nabízí komplexní podporu prostřednictvím svých fór. Mů
 
 ### Existují nějaké specifické systémové požadavky pro Aspose.Words pro .NET?
 Aspose.Words pro .NET je kompatibilní s .NET Framework, .NET Core a .NET Standard. Ujistěte se, že vaše vývojové prostředí splňuje tyto požadavky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

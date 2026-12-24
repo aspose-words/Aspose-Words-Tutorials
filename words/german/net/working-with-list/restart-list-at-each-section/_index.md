@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste in jedem Abschnitt neu starten
 
 ## Einführung
@@ -118,14 +112,3 @@ Ja, Sie können Aspose.Words verwenden, um Word-Dokumente in andere Formate wie 
 
 ### Wie kann ich eine kostenlose Testversion von Aspose.Words für .NET erhalten?
 Sie erhalten eine kostenlose Testversion von der [Aspose-Veröffentlichungen](https://releases.aspose.com/) Seite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

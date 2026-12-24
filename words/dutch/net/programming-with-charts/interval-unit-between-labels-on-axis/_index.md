@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intervaleenheid tussen labels op de as van een grafiek
 
 ## Invoering
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithCharts.IntervalUnitBetweenLabelsOnAxis.docx");
 
 Gefeliciteerd! Je hebt geleerd hoe je grafieken kunt integreren en bewerken met Aspose.Words voor .NET. Deze krachtige bibliotheek stelt ontwikkelaars in staat om moeiteloos dynamische en visueel aantrekkelijke documenten te maken.
 
-
 ## Veelgestelde vragen
 
 ### Wat is Aspose.Words voor .NET?
@@ -101,15 +94,3 @@ Voor ondersteuning en discussies met de community kunt u terecht op de [Aspose.W
 
 ### Waar kan ik een licentie voor Aspose.Words voor .NET kopen?
 U kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

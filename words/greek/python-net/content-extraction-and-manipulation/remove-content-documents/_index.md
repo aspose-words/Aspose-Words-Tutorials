@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση και βελτίωση περιεχομένου σε έγγραφα του Word
-
 
 ## Εισαγωγή στην αφαίρεση και βελτίωση περιεχομένου σε έγγραφα του Word
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση του Aspose.Words για Python;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και αναφορές API στη διεύθυνση [Aspose.Words για τεκμηρίωση Python](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

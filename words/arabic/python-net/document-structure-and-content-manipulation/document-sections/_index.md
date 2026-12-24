@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة أقسام المستندات وتخطيطها
 
 في مجال معالجة المستندات، يُعدّ Aspose.Words for Python أداةً فعّالة لإدارة أقسام المستندات وتخطيطها بسهولة. سيرشدك هذا البرنامج التعليمي خلال الخطوات الأساسية لاستخدام واجهة برمجة تطبيقات Aspose.Words Python لمعالجة أقسام المستندات، وتغيير تخطيطاتها، وتحسين سير عمل معالجة المستندات.
@@ -108,14 +102,3 @@ doc_builder.write("Content after page break.")
 
 ### أين يمكنني تنزيل الإصدار الأحدث من Aspose.Words لـ Python؟
 يمكنك تنزيل أحدث إصدار من Aspose.Words for Python من [صفحة إصدارات Aspose.Words](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

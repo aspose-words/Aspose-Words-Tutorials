@@ -10,12 +10,6 @@ url: /vi/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown với Aspose.Words cho Java
 
 ## Giới thiệu về Chuyển đổi Word sang Markdown với Aspose.Words cho Java
@@ -189,11 +183,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến mọi thứ bạn
 **Cập nhật lần cuối:** 2026-02-24  
 **Kiểm tra với:** Aspose.Words cho Java 24.12 (mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

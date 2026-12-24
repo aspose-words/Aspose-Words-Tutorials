@@ -37,10 +37,6 @@ title: Как создать пустой документ и добавить �
 url: /ru/java/images-shapes/how-to-create-blank-document-and-add-shapes-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ и добавить фигуры с помощью Aspose.Words в C#
 
 Если вам нужно **создать пустой документ** и заполнить его графикой, это руководство покажет вам, как это сделать. Вы увидите, как **вставить прямоугольную фигуру**, добавить другие графические объекты и затем **группировать несколько фигур**, чтобы они вели себя как единый объект.
@@ -188,8 +184,3 @@ class Program
 - [Создать групповую фигуру в документе Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Создать пустой документ Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

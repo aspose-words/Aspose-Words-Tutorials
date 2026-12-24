@@ -36,10 +36,6 @@ title: Jak utworzyć pusty dokument Word i grupować wiele kształtów
 url: /pl/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty dokument Word i grupować wiele kształtów
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** programowo, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak wstawić kształt grupowy, a następnie **dodać prostokąt** do tej grupy, obejmując pełny przepływ pracy od pustego dokumentu do grupowanego rysunku.
@@ -159,8 +155,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

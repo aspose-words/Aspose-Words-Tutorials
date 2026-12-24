@@ -46,10 +46,6 @@ title: Maak een leeg Word‑document met een opdrachtknop – stapsgewijze handl
 url: /nl/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document met een opdrachtknop – stap‑voor‑stap gids
 
 Als je een **leeg Word‑document maken** moet die een interactieve knop bevat, laat deze tutorial je precies zien hoe je dit doet met Aspose.Words for .NET. Je leert hoe je een **command button invoegen**, het uiterlijk kunt aanpassen en de knop klikbaar kunt maken — alles in een paar regels C#.
@@ -228,8 +224,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

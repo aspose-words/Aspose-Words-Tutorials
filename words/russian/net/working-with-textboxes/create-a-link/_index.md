@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Связывание текстовых полей в Word с помощью Aspose.Words
 
 ## Введение
@@ -144,14 +138,3 @@ doc.Save("LinkedTextBoxes.docx");
 
 ### Где я могу найти больше руководств по Aspose.Words для .NET?
 Дополнительные руководства и ресурсы можно найти на сайте [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

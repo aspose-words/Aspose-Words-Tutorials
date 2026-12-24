@@ -57,10 +57,6 @@ title: Hogyan szúrjunk be alakzatot, és csoportosítsunk több alakzatot a Doc
 url: /hu/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be alakzatot és csoportosítsunk több alakzatot a DocumentBuilder segítségével C#-ban
 
 Ha tudni szeretnéd, **hogyan szúrjunk be alakzatot** egy Word dokumentumba az Aspose.Words segítségével, ez az útmutató pontos lépéseket mutat. Emellett megtanulod, hogyan **csoportosíts több alakzatot**, hogy egyetlen objektumként viselkedjenek, és hogyan **szúrj be téglalap alakzatot** más grafikák mellett.
@@ -215,8 +211,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Hogyan hozzunk létre és szúrjunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words segítségével](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Hogyan csoportosítsunk alakzatokat egy Word dokumentumban az Aspose.Words használatával](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

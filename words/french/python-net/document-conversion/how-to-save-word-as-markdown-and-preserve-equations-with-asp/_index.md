@@ -49,10 +49,6 @@ title: Comment enregistrer Word en markdown et préserver les équations avec As
 url: /fr/python/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Word au format markdown et préserver les équations avec Aspose.Words pour Python
 
 Si vous devez **enregistrer Word au format markdown** tout en conservant toutes les formules, ce guide vous montre exactement comment faire. Que vous publiiez des blogs techniques, construisiez de la documentation pour site statique, ou migriez des rapports anciens, vous apprendrez à **convertir docx en markdown** et à **exporter les équations Word en LaTeX** en quelques minutes.
@@ -189,16 +185,9 @@ Vous disposez maintenant d’une méthode complète et prête pour la production
 
 N’hésitez pas à expérimenter avec les propriétés de `MarkdownSaveOptions` pour adapter la sortie à votre flux de travail — que ce soit pour intégrer les images, personnaliser les niveaux de titres ou ajuster les sauts de ligne. Bonne publication !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Export Word Documents to Markdown using Aspose.Words API for .NET with MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

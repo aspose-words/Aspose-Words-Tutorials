@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشكل إلى رياضيات مكتبية
 
 ## مقدمة
@@ -95,15 +89,3 @@ Office Math هي ميزة في Microsoft Word تسمح بإنشاء وتحرير
 
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Words؟  
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

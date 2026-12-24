@@ -55,10 +55,6 @@ title: Crear documento de Word en blanco con rectángulos agrupados – Guía de
 url: /es/java/images-shapes/create-blank-word-document-with-grouped-rectangles-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de Word en blanco con rectángulos agrupados – Guía C#
 
 ¿Alguna vez necesitaste **crear documento de Word en blanco** que ya contenga un conjunto de formas, pero no estabas seguro de cómo agruparlas correctamente? No eres el único. En muchos escenarios de generación de informes o plantillas deseas un lienzo limpio con un par de rectángulos que actúen como marcadores de posición, y que se muevan juntos como una sola unidad.
@@ -256,8 +252,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Insertar formas en documentos Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

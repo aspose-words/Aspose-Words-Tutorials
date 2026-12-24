@@ -54,10 +54,6 @@ title: convertir docx a txt y exportar ecuaciones de Word como LaTeX – Guía c
 url: /es/python/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir docx a txt – Exportar ecuaciones de Word a LaTeX
 
 ¿Alguna vez necesitaste **convertir docx a txt** pero temías que tus elegantes ecuaciones desaparecieran? No estás solo. Muchos desarrolladores se encuentran con este problema al intentar extraer texto plano de un archivo Word que contiene Office Math. ¿La buena noticia? Con unas pocas líneas de Python y Aspose.Words puedes **exportar ecuaciones de Word** como LaTeX limpio, y luego **guardar Word como txt** sin perder ni un solo símbolo.
@@ -223,8 +219,3 @@ Siéntete libre de experimentar: cambia la codificación, ajusta el manejo de ta
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Guardar documento como Txt – Exportar Word Math a LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

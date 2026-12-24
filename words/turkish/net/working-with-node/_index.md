@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Node ile Kelime İşleme
 
 Aspose.Words for .NET'teki düğümler, paragraflar, tablolar, resimler ve daha fazlası gibi bir Word belgesinin çeşitli öğelerini temsil eder. Geliştiriciler bu düğümleri düzenleyerek bir Word belgesinin içeriğini ve biçimlendirmesini programatik olarak değiştirebilirler. Düğümler, belgeye hiyerarşik bir yapı sağlayarak belirli öğelerin kolayca gezinmesine ve düzenlenmesine olanak tanır.
@@ -28,14 +22,3 @@ Geliştiriciler, Aspose.Words for .NET'te düğümlerle çalışmak için kütü
 | [Çocuk Düğümlerini Say](./enumerate-child-nodes/) | Bu adım adım eğitimle Aspose.Words for .NET kullanarak bir Word belgesindeki alt düğümleri nasıl numaralandıracağınızı öğrenin.
 | [Yazılı Erişim](./typed-access/) | Tablolar ve satırlar gibi belge öğelerini kolayca düzenlemek için Aspose.Words for .NET'te Yazılı Erişimi nasıl kullanacağınızı öğrenin. Bu adım adım kılavuz iş akışınızı basitleştirir. |
 | [Paragraf Düğümü Oluştur ve Ekle](./create-and-add-paragraph-node/) | Bu ayrıntılı, adım adım eğitimle Aspose.Words for .NET kullanarak bir belgede paragraf düğümü oluşturmayı ve eklemeyi öğrenin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

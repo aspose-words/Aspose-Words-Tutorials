@@ -7,10 +7,6 @@ weight: 14
 url: /vi/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tài liệu
 
 Bảo vệ tài liệu là điều cần thiết để bảo vệ thông tin nhạy cảm và đảm bảo an toàn cho tài liệu. Aspose.Words for Python cung cấp hướng dẫn toàn diện về bảo vệ tài liệu, giúp các nhà phát triển triển khai các biện pháp bảo mật mạnh mẽ và kiểm soát quyền truy cập vào tài liệu của họ.
@@ -30,9 +26,3 @@ Bằng cách làm chủ bảo vệ tài liệu với Aspose.Words for Python, c�
 ## Bảo vệ tài liệu bằng Python
 ### [Bảo mật tài liệu bằng Python - Hướng dẫn từng bước](./document-security-python/)
 Bảo mật tài liệu nhạy cảm của bạn bằng Aspose.Words for Python! Mã hóa, bảo vệ và kiểm soát quyền truy cập vào các tệp Word của bạn theo chương trình.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

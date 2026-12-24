@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinden Vba Modülünü Klonlama
-
 
 ## giriiş
 
@@ -135,14 +128,3 @@ Word belgelerinde VBA, genellikle tekrarlayan görevleri otomatikleştirmek, öz
 
 ### Aspose.Words for .NET'i nereden satın alabilirim?  
 Aspose.Words for .NET'i şu adresten satın alabilirsiniz: [Aspose.Satın al](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

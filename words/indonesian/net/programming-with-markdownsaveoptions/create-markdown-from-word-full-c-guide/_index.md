@@ -25,10 +25,6 @@ title: Buat markdown dari Word – Panduan Lengkap C#
 url: /id/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat markdown dari Word – Tutorial Lengkap C#
 
 Pernah perlu **membuat markdown dari Word** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal ini ketika mereka mencoba memindahkan konten dari file .docx ke generator situs statis atau repositori dokumentasi. Kabar baiknya? Dengan Aspose.Words Anda dapat **mengonversi docx ke markdown**, mengambil setiap gambar dari file asli, dan mengontrol tepat di mana sumber daya tersebut ditempatkan—semua dengan callback sederhana.
@@ -244,8 +240,3 @@ Ada pertanyaan lebih lanjut atau file Word yang sulit dikonversi? Tinggalkan kom
 ---
 
 ![Diagram yang menunjukkan proses konversi Word ke Markdown](image.png "Buat markdown dari diagram word")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: docx को txt में बदलें और Word समीकरण�
 url: /hi/python/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को TXT में बदलें और Word समीकरणों को LaTeX में निर्यात करें
 
 यदि आपको गणितीय सामग्री को संरक्षित रखते हुए **docx को txt में बदलने** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने‑योग्य समाधान दिखाता है। आप **Word समीकरणों को LaTeX में कैसे बदलें** और **Word दस्तावेज़ को सादा पाठ के रूप में सहेजें** एक ही चरण में सीखेंगे, ताकि आप आउटपुट को वैज्ञानिक पाइपलाइन या स्थैतिक‑साइट जेनरेटर में फीड कर सकें।
@@ -187,8 +183,3 @@ print("Conversion complete: DOCX → TXT with LaTeX equations.")
 
 - [DOCX को TXT में बदलें – Word को सादा पाठ के रूप में सहेजने की पूर्ण गाइड](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [DOCX को Markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

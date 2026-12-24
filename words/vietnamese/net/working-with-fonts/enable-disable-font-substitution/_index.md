@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật Tắt Thay Thế Phông Chữ
 
 ## Giới thiệu
@@ -122,14 +116,3 @@ Có, Aspose.Words cung cấp các phương pháp để ghi lại và theo dõi v
 ### Tôi có thể sử dụng phương pháp này cho các định dạng tài liệu khác ngoài DOCX không?
 
 Chắc chắn rồi! Aspose.Words hỗ trợ nhiều định dạng khác nhau và bạn có thể áp dụng các cài đặt phông chữ này cho bất kỳ định dạng nào được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

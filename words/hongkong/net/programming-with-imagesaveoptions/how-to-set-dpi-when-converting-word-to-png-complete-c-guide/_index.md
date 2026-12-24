@@ -20,10 +20,6 @@ title: 將 Word 轉換為 PNG 時如何設定 DPI – 完整 C# 指南
 url: /zh-hant/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 Word 轉換為 PNG 時設定 DPI – 完整 C# 指南
 
 有沒有想過在將 Word 文件轉換為 PNG 時**如何設定 DPI**？也許你需要在簡報中使用清晰的螢幕截圖，或是要產生必須在 300 dpi 下保持銳利的可列印資產。無論哪種情況，你都來對地方了。在本教學中，我們將示範如何使用 Aspose.Words 將多頁 `.docx` 轉換為高解析度 PNG 圖片，並且會告訴你如何正確設定影像解析度，避免輸出模糊。
@@ -203,8 +199,3 @@ A: 可將上述邏輯包在 `foreach (var file in Directory.GetFiles(folder, "*.
 祝程式開發順利，願你的 PNG 永遠銳利如刀！
 
 ![將 Word 轉換為 PNG 時設定 DPI 的範例輸出](/images/how-to-set-dpi-word-to-png.png "設定 DPI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

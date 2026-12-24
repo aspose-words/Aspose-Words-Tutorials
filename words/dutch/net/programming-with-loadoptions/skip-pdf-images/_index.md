@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-afbeeldingen overslaan
 
 ## Invoering
@@ -108,15 +102,3 @@ U kunt het uitvoerdocument openen in een tekstverwerker om visueel te bevestigen
 ### Wat gebeurt er als het PDF-bestand geen afbeeldingen bevat?
 
 Het document wordt zoals gebruikelijk geladen, zonder dat het proces wordt beïnvloed. `SkipPdfImages` optie heeft in dit geval eenvoudigweg geen effect.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

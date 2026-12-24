@@ -25,10 +25,6 @@ title: Aspose.Words में फ़ॉन्ट चेतावनियों 
 url: /hi/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words में फ़ॉन्ट चेतावनियाँ सक्षम करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि प्रोग्रामेटिकली लोड करने के बाद Word दस्तावेज़ अचानक अलग क्यों दिखता है? **Enable Font Warnings** और आप तुरंत जान पाएँगे कि Aspose.Words कब किसी गायब फ़ॉन्ट को फ़ॉलबैक से बदलता है। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से चलेंगे जो न केवल उन प्रतिस्थापनों को पकड़ता है बल्कि यह भी समझाता है कि *क्यों* वे होते हैं।
@@ -165,8 +161,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **विभिन्न दस्तावेज़ फ़ॉर्मैट्स** (`.doc`, `.rtf`, `.html`) के साथ प्रयोग करें यह देखने के लिए कि प्रत्येक कैसे गायब फ़ॉन्ट्स को संभालता है।  
 
 कोई प्रश्न या अजीब स्थिति है? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

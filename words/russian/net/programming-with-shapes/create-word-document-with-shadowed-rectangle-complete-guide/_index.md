@@ -23,10 +23,6 @@ title: Создание документа Word с прямоугольнико�
 url: /ru/net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word‑документа с прямоугольником в тени – Полное руководство
 
 Когда‑нибудь вам нужно было **create word document**, который выглядит более профессионально, чем обычная страница текста? Возможно, вы создаёте шаблон отчёта или листовку, и простой прямоугольник с лёгкой тенью решит задачу. В этом руководстве мы пошагово покажем, как вставить форму‑прямоугольник, включить тень и настроить её цвет, размытие и смещения — всё с помощью C# и Aspose.Words.
@@ -163,8 +159,3 @@ A: После вставки установите `rectangle.FillColor = Color.T
 - Мы сохранили файл, готовый к распространению.
 
 Теперь у вас есть надёжная база для добавления визуального шарма в любой проект автоматизации Word. Есть идеи? Оставляйте комментарий, и будем обсуждать дальше. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

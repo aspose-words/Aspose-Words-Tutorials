@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุคุณสมบัติ
 
 ## การแนะนำ
@@ -121,15 +115,3 @@ Aspose.Words เสนอ [ทดลองใช้งานฟรี](https://r
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [Aspose.Words สำหรับเอกสาร .NET](https://reference.aspose.com/words/net/) สำหรับตัวอย่างเพิ่มเติมและข้อมูลโดยละเอียด
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

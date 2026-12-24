@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bygg ett bord med stil
 
 ## Introduktion
@@ -154,14 +148,3 @@ Absolut! Aspose.Words för .NET stöder olika dokumenttyper, inklusive DOCX, PDF
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Du hittar omfattande dokumentation och exempel på [Dokumentationssida för Aspose.Words för .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

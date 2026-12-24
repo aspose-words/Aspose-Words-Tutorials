@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie korespondencji seryjnej z niestandardowymi źródłami danych w Aspose.Words dla języka Java
 
 ## Wstęp
@@ -260,13 +253,3 @@ Gotowy do tworzenia wyrafinowanych dokumentów? Zacznij od zintegrowania Aspose.
    - To jest implementacja `IMailMergeDataSource` umożliwiając korzystanie z niestandardowych obiektów Java do korespondencji seryjnej w Aspose.Words.
 2. **Jak radzić sobie z zagnieżdżonymi strukturami danych w korespondencji seryjnej?**
    - Użyj `getChildDataSource` metodę w klasach źródeł danych, aby skutecznie zarządzać relacjami hierarchicznymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

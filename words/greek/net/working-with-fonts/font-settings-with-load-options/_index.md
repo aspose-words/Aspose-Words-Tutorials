@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις γραμματοσειράς με επιλογές φόρτωσης
 
 ## Εισαγωγή
@@ -101,14 +95,3 @@ Document doc = new Document(dataDir + "Rendering.docx", loadOptions);
 
 ### Μπορώ να εφαρμόσω αυτές τις ρυθμίσεις γραμματοσειράς σε πολλά έγγραφα ταυτόχρονα;
 Απολύτως! Μπορείτε να κάνετε επανάληψη σε πολλά έγγραφα και να εφαρμόσετε τις ίδιες ρυθμίσεις γραμματοσειράς σε κάθε ένα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

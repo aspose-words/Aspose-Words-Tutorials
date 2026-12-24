@@ -67,10 +67,6 @@ title: Tạo PDF có thể truy cập bằng Python – Hướng dẫn chi tiế
 url: /vi/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy cập được với Python – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** từ các tài liệu Word nhưng không chắc làm sao để đáp ứng tiêu chuẩn PDF/UA? Bạn không phải là người duy nhất. Trong nhiều ngành—chính phủ, giáo dục, tài chính—việc tạo PDF thực sự truy cập được không phải là tùy chọn, mà là yêu cầu pháp lý. May mắn là Aspose.Words for Python giúp bạn **làm cho PDF truy cập được** một cách đơn giản chỉ với vài dòng mã.
@@ -278,8 +274,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tối ưu hoá dấu trang PDF bằng Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Xử lý PDF nâng cao với Aspose.Words for Python: Hướng dẫn toàn diện](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

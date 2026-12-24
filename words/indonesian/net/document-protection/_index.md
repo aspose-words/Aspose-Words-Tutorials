@@ -7,12 +7,6 @@
 "weight": 1430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perlindungan Dokumen Word
 
 Tutorial Perlindungan Dokumen Aspose.Words untuk .NET menawarkan panduan langkah demi langkah tentang cara mengamankan dokumen Word Anda dengan fitur perlindungan yang tangguh. Tutorial ini mengajarkan Anda cara menerapkan kata sandi pada dokumen, melindungi konten dengan izin tertentu, membatasi penyuntingan dan modifikasi, serta menambahkan tanda tangan digital untuk memastikan integritas dokumen.
@@ -32,14 +26,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Dapatkan Jenis Perlindungan Dalam Dokumen Word](./get-protection-type/) | Pelajari cara memeriksa jenis perlindungan dokumen Word menggunakan Aspose.Words untuk .NET. Panduan langkah demi langkah, contoh kode, dan FAQ disertakan. Bahasa Indonesia:
 | [Perlindungan Hanya Baca Dalam Dokumen Word](./read-only-protection/) | Pelajari cara melindungi dokumen Word Anda dengan menerapkan perlindungan baca-saja menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah kami. Bahasa Indonesia:
 | [Hapus Batasan Hanya Baca](./remove-read-only-restriction/) Hapus batasan baca-saja dari dokumen Word dengan mudah menggunakan Aspose.Words untuk .NET dengan panduan terperinci dan langkah demi langkah kami. Sempurna untuk pengembang. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

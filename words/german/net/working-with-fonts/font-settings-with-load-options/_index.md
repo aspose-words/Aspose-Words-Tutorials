@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarteinstellungen mit Ladeoptionen
 
 ## Einführung
@@ -101,14 +95,3 @@ Ja, Aspose.Words für .NET unterstützt eine Vielzahl von Word-Dokumentformaten,
 
 ### Kann ich diese Schrifteinstellungen auf mehrere Dokumente gleichzeitig anwenden?
 Absolut! Sie können mehrere Dokumente durchlaufen und für jedes Dokument die gleichen Schrifteinstellungen anwenden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

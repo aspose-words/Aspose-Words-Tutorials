@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat vlastní vlastnosti dokumentu
 
 ## Zavedení
@@ -116,14 +110,3 @@ Podívejte se na [dokumentace](https://reference.aspose.com/words/net/) pro dal�
 
 ### 5. Jak si mohu zakoupit licenci pro Aspose.Words pro .NET?
 Můžeš [koupit licenci](https://purchase.aspose.com/buy) přímo z webových stránek Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

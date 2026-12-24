@@ -20,10 +20,6 @@ title: DOCXからMarkdownに画像を埋め込む方法
 url: /ja/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から Markdown への画像埋め込み方法
 
 Word ファイルをクリーンな Markdown ドキュメントに変換する際に **画像を埋め込む方法** を疑問に思ったことはありませんか？ あなただけではありません—開発者は画像が失われたり変換後にぼやけて見える壁にしばしばぶつかります。 良いニュースは、数行の C# で画像を鮮明に保ち、数式を LaTeX としてエクスポートし、すぐに公開できる `.md` ファイルを作成できることです。
@@ -216,8 +212,3 @@ $$
 ぜひ試してオプションを調整し、Markdown ドキュメントが元の Word ファイルと同等に洗練されたものになるようにしてください。質問や変わったエッジケースがあればコメントを残してください—ハッピーコーディング！
 
 ![画像埋め込み例](placeholder-image.png)   <!-- alt テキストには主要キーワードが含まれています -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

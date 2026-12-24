@@ -37,10 +37,6 @@ title: 'Salva docx come pdf con Aspose.Words: una guida passo‑passo'
 url: /it/python/document-conversion/save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva docx come pdf con Aspose.Words: una guida passo‑passo
 
 Se hai bisogno di **salvare docx come pdf** e mantenere il risultato accessibile, questa guida ti mostra esattamente come farlo con Aspose.Words per Python. Vedrai anche come **convertire word in pdf** applicando le *opzioni di accessibilità PDF* che migliorano l'accessibilità dei PDF per i lettori di schermo e altre tecnologie assistive.
@@ -213,8 +209,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Tutorial Word to PDF: Converti DOCX in PDF con Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
 - [Salva Word come PDF in C# – Guida completa per convertire DOCX in PDF con esportazione forme](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Salva docx come pdf con Aspose.Words – Guida Java completa](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

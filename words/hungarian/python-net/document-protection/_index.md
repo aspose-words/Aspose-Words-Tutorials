@@ -7,10 +7,6 @@ weight: 14
 url: /hu/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumvédelem
 
 dokumentumok védelme nélkülözhetetlen az érzékeny információk védelme és a dokumentumok biztonsága érdekében. Az Aspose.Words for Python átfogó oktatóanyagokat kínál a dokumentumvédelemről, lehetővé téve a fejlesztők számára, hogy robusztus biztonsági intézkedéseket hajtsanak végre, és ellenőrizzék a dokumentumaikhoz való hozzáférést.
@@ -30,9 +26,3 @@ Az Aspose.Words for Python segítségével a dokumentumvédelem elsajátításá
 ## Dokumentumvédelem Python segítségével
 ### [Dokumentumbiztonság Python segítségével – Útmutató lépésről lépésre](./document-security-python/)
 Biztosítsa bizalmas dokumentumait az Aspose.Words for Python segítségével! Programozottan titkosíthatja, védheti és szabályozhatja a Word-fájlokhoz való hozzáférést.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

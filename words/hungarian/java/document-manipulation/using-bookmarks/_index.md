@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők használata az Aspose.Words Java-ban
-
 
 ## Bevezetés a könyvjelzők használatába az Aspose.Words Java-ban
 
@@ -122,14 +115,3 @@ A könyvjelzőket gyakran használják tartalomjegyzék létrehozásához, adott
 ### Hol találok további információt az Aspose.Words for Java-ról?
 
 Részletes dokumentációért és letöltésekért látogasson el a következő oldalra: [Aspose.Words Java dokumentációhoz](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

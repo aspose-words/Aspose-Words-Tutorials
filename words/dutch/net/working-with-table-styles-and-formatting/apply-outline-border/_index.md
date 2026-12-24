@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een omtreklijn toepassen op een tabel in Word met Aspose.Words
 
 Aspose.Words voor .NET is een krachtige bibliotheek voor Word-documentverwerking. Dit voorbeeld laat zien hoe u een tabel opmaakt door een omtreklijn toe te passen, de tabel te centreren en een lichtgroene achtergrond toe te voegen aan de tabelcellen. Of u nu met complexe Word-documenten werkt of nauwkeurige controle over de opmaak nodig hebt, Aspose.Words vereenvoudigt het proces. Verbeter uw Word-documenten programmatisch met de robuuste en aanpasbare functies van deze bibliotheek.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 ### Vereisten  
@@ -48,12 +35,3 @@ Aspose.Words voor .NET is een krachtige bibliotheek voor Word-documentverwerking
 ## Zie ook
 [Aspose.Word voor .NET-documentatie](https://docs.aspose.com/words/net/)
 [Aspose.Word voor .NET-referenties](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

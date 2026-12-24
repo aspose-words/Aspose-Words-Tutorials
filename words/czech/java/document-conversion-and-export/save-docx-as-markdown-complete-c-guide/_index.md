@@ -23,10 +23,6 @@ title: Uložte docx jako markdown – kompletní průvodce C#
 url: /cs/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení docx jako markdown – Kompletní průvodce C#
 
 Už jste někdy potřebovali **uložit docx jako markdown**, ale nebyli jste si jisti, která knihovna to zvládne bez ztráty vašich složitých rovnic? Nejste v tom sami. Mnoho vývojářů narazilo na tento problém při přesunu dokumentace z Wordu do generátoru statických stránek, jen aby zjistili, že matematické vzorce zmizí nebo se změnily v nesmysly.  
@@ -235,8 +231,3 @@ Další kroky? Zkuste vložit vygenerovaný markdown do generátoru statických 
 ---
 
 ![příklad uložení docx jako markdown](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

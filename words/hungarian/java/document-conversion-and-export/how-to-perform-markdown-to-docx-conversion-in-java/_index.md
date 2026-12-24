@@ -54,10 +54,6 @@ title: Hogyan hajtsuk végre a markdown‑docx konverziót Java‑ban
 url: /hu/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre markdown‑ból docx konverziót Java‑ban
 
 Ha megbízható **markdown‑ból docx‑be konvertálásra** van szüksége Java‑ban, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Emellett megtanulja, **hogyan konvertáljon markdown‑t**, miközben **megőrzi a szövegformázást**, beleértve az aláhúzott szöveget is.
@@ -294,8 +290,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ba és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Hogyan ágyazzunk be képeket Markdown‑ba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [DOCX konvertálása markdown‑ba – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

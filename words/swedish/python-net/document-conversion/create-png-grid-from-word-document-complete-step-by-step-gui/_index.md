@@ -30,10 +30,6 @@ title: Skapa PNG‑rutnät från Word‑dokument – Komplett steg‑för‑steg
 url: /sv/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG‑rutnät från Word‑dokument – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **skapar PNG‑rutnät** från en flersidig Word‑fil utan att manuellt ta skärmdumpar? Du är inte ensam. I många rapport‑ eller arkiveringsprojekt behöver vi omvandla ett DOCX till en enda bild som visar flera sidor sida‑vid‑sida — tänk på en snabb förhandsgranskning du kan e‑mailla till en kund. Den goda nyheten är att Aspose.Words för Python gör detta till en barnlek.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

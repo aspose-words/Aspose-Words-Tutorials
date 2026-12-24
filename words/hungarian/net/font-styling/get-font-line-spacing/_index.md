@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-sorköz beolvasása Word dokumentumban
 Az Aspose.Words for .NET leegyszerűsíti a Word dokumentumok létrehozását és kezelését. Ez a példa bemutatja, hogyan inicializálhat egy Word dokumentumot, hogyan állíthat be egyéni betűtípust, és hogyan kérheti le egy adott betűtípus sorközét. Akár dokumentumgenerálást automatizál, akár szövegstílusokat elemez, ez az útmutató világos utasításokat és praktikus kódrészleteket tartalmaz a céljai hatékony eléréséhez. Az Aspose.Words for .NET egy hatékony könyvtár a C# vagy VB.NET nyelven Word dokumentumokkal dolgozó fejlesztők számára.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 A példa használatához kövesse az alábbi lépéseket:  
 1. Aspose.Words .NET-hez való letöltése és telepítése  
@@ -45,12 +33,3 @@ A példa használatához kövesse az alábbi lépéseket:
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматировать таблицу и ячейку с разными границами
 
 ## Введение
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 Примените затенение к ячейкам, чтобы сделать их визуально различимыми. В этом примере мы установим цвет фона первой ячейки на красный.
 
-
 ```csharp
 // Установите затенение для этой ячейки.
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## Шаг 6: Очистите форматирование ячеек
 
 Очистите форматирование ячеек от предыдущих операций, чтобы гарантировать, что следующие ячейки не унаследуют те же стили.
-
 
 ```csharp
 // Очистить форматирование ячеек от предыдущих операций.
@@ -153,14 +145,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.FormatTableAndCellWithDi
 
 ### Как объединить ячейки в таблице?
 Вы можете объединить ячейки, используя `CellFormat.HorizontalMerge` и `CellFormat.VerticalMerge` характеристики.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

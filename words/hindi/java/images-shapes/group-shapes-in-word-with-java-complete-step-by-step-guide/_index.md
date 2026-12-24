@@ -55,10 +55,6 @@ title: जावा के साथ वर्ड में ग्रुप श�
 url: /hi/java/images-shapes/group-shapes-in-word-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Word में Shapes को समूहित करें – पूर्ण चरण-दर-चरण गाइड
 
 यदि आपको Java का उपयोग करके Word में **shapes को समूहित** करने की आवश्यकता है, तो यह गाइड आपकी मदद करेगा। चाहे आप रिपोर्ट जेनरेटर बना रहे हों या एक डायनामिक टेम्पलेट इंजन, shapes को समूहित करने से आपके दस्तावेज़ अधिक पेशेवर दिखते हैं और संबंधित ग्राफ़िक्स एक साथ रहते हैं।
@@ -252,8 +248,3 @@ Hidden shapes डिफ़ॉल्ट रूप से Word में **प्�
 - [Aspose.Words for Java में Document Shapes का उपयोग](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Word Document Java बनाएं – Shadow Effect के साथ Rectangle Shape जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में Shapes का रेंडरिंग](/words/english/java/rendering-documents/rendering-shapes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

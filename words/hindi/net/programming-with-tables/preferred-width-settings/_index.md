@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पसंदीदा चौड़ाई सेटिंग्स
 
 ## परिचय
@@ -137,14 +131,3 @@ Aspose.Words for .NET में पसंदीदा चौड़ाई से�
 
 ### यदि तालिका की कुल चौड़ाई सभी कक्षों की चौड़ाई के योग से कम है तो क्या होगा?
 तालिका उपलब्ध स्थान में फिट होने के लिए कोशिकाओं की चौड़ाई को स्वचालित रूप से समायोजित कर देगी, जिसके कारण कुछ कोशिकाएं छोटी हो सकती हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

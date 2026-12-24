@@ -38,10 +38,6 @@ title: Comment créer un diagramme circulaire, l’insérer et personnaliser son
 url: /fr/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme circulaire, l'insérer et personnaliser l'orientation en Java
 
 Si vous devez **créer un diagramme circulaire** dans un document Word, ce guide vous montre exactement comment le faire. Vous verrez comment **insérer un diagramme circulaire**, exploser une tranche pour la mettre en évidence, et **modifier l'orientation du diagramme** avec une simple rotation.
@@ -192,8 +188,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment insérer un diagramme circulaire dans un document Word avec Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Comment exploser une tranche de diagramme circulaire en Java – tutoriel de diagramme Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

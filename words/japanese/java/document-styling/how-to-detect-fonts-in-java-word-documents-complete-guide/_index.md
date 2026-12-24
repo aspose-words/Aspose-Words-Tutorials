@@ -20,10 +20,6 @@ title: JavaのWord文書でフォントを検出する方法 – 完全ガイド
 url: /ja/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word ドキュメントでフォントを検出する方法 – 完全ガイド
 
 Javaコードを書いているときに、Wordファイル内の**フォントを検出する方法**を考えたことはありませんか？ あなただけではありません—フォントが欠けていると、完璧にフォーマットされたレポートが文字化けした混乱に変わってしまい、ほとんどの開発者はドキュメントがすでに公開された後に問題に気付くことが多いです。  
@@ -222,8 +218,3 @@ A: Use `FontSettings.getSubstitutionSettings().getTableSubstitution().addSubstit
 次は、ヘルパーメソッドを拡張してフォールバックフォントを自動埋め込みしたり、QA チーム向けにレポートを生成したりしてみてください。さらに、Aspose.Words の **font substitution tables** を調べて、より細かい制御を検討するのもおすすめです。  
 
 Happy coding, and may all your documents render exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

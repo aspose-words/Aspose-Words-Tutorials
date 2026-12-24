@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista wypunktowana
 
 ## Wstęp
@@ -105,14 +99,3 @@ Możesz swobodnie eksperymentować z różnymi stylami i formatami list, aby dop
 
 ### Jak mogę utworzyć listę wypunktowaną składającą się z wielu kolumn?
    Za pomocą formatowania tabeli można tworzyć listy wielokolumnowe, w których każda komórka będzie zawierała oddzielną listę wypunktowaną.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

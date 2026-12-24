@@ -36,10 +36,6 @@ title: Рисовать прямоугольник в Word – Добавлен�
 url: /ru/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Полное руководство по добавлению фигур в Word
 
 Когда‑то задумывались, как **draw rectangle word** документы без постоянного открытия пользовательского интерфейса? Вы не одиноки. Многие разработчики нуждаются в генерации файлов Word «на лету», и самый простой способ – позволить библиотеке выполнить всю тяжёлую работу. В этом руководстве мы покажем, как **добавлять фигуры** — конкретно прямоугольник и линию — используя Aspose.Words for .NET, и будем сосредоточены на фразе *draw rectangle word*, чтобы вы никогда не терялись.
@@ -204,16 +200,9 @@ Aspose.Words может сохранять в старый формат `.doc`, 
 
 Счастливого кодинга! Если столкнётесь с нюансами или захотите поделиться интересным случаем применения, оставляйте комментарий ниже. Ваши отзывы помогают всем нам освоить искусство **draw rectangle word** и не только.
 
-
 ## What Should You Learn Next?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

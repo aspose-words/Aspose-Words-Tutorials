@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML invoegen in Word-document
 
 ## Invoering
@@ -116,14 +110,3 @@ Je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/) of 
 
 ### Waar kan ik meer tutorials en voorbeelden vinden?  
 De [documentatie](https://reference.aspose.com/words/net/) En [ondersteuningsforums](https://forum.aspose.com/c/words/8) zijn geweldige plekken om te beginnen als u op zoek bent naar meer gedetailleerde gidsen en ondersteuning van de community.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 如何在 Python 中將 Word 匯出為符合 PDF/UA 標準的 PDF
 url: /zh-hant/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Word 為 PDF 並符合 PDF/UA 標準（Python）
 
 如果您需要 **export Word to PDF** 同時確保檔案符合 PDF/UA 標準，本指南將逐步說明。 我們將說明 **如何設定合規性**、**如何使 PDF/UA 符合規範**，以及如何使用 Aspose.Words for Python **建立 PDF/UA** 文件。
@@ -156,8 +152,3 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 - [從 Word 建立 PDF – 完整 Python 指南（使用 Aspose.Words）](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [使用 Python 建立可存取 PDF（從 Word） – 步驟說明指南](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

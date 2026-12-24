@@ -7,12 +7,7 @@ weight: 11
 url: /pl/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystanie mocy zakładek dokumentów
-
 
 ## Wstęp
 
@@ -158,9 +153,3 @@ Oczywiście! Możesz wyodrębnić tekst i inną zawartość z zakładek, co jest
 ### Gdzie mogę uzyskać dostęp do dokumentacji API Aspose.Words dla języka Python?
 
  Dokumentację interfejsu API Aspose.Words dla języka Python można znaleźć pod adresem[Tutaj](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

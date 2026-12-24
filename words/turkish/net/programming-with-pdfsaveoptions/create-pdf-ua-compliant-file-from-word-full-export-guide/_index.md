@@ -53,10 +53,6 @@ title: Word'den PDF/UA Uyumlu Dosya Oluşturma – Tam Dışa Aktarma Kılavuzu
 url: /tr/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA Uyumlu Dosya Oluşturma – Tam Dışa Aktarım Öğreticisi
 
 PDF/UA uyumlu dosya **PDF/UA uyumlu dosya oluşturma** gerektiğinde ama hangi ayarları değiştirmeniz gerektiğinden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok geliştirici, bir Word belgesini *erişilebilir* PDF'ye dönüştürürken, özellikle PDF/UA (Evrensel Erişilebilirlik) uyumluluğu bir zorunluluk olduğunda bir engelle karşılaşıyor.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [C#'ta Erişilebilir PDF Oluşturma – PDF Erişilebilirlik Öğreticisi](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

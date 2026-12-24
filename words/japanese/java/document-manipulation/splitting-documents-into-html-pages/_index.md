@@ -8,12 +8,6 @@ url: /ja/java/document-manipulation/splitting-documents-into-html-pages/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を HTML に変換し、Aspose.Words for Java でドキュメントを HTML ページに分割する
 
 ## Aspose.Words for Java におけるドキュメントを HTML ページに分割する概要
@@ -190,11 +184,3 @@ A: はい、Aspose のウェブサイトから 30 日間の無料トライアル
 **Last Updated:** 2026-01-06  
 **Tested With:** Aspose.Words for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

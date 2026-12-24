@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trường biểu mẫu Combo Box vào tài liệu Word bằng Aspose.Words
 Hướng dẫn này trình bày cách sử dụng DocumentBuilder của Aspose.Words for .NET để tạo một tài liệu Word mới và chèn một trường biểu mẫu combo box được điền bằng các mục đã định trước. Bằng cách làm theo mã từng bước, bạn sẽ thấy cách cấu hình các tùy chọn của combo box và sau đó lưu tài liệu để sử dụng trong các biểu mẫu tương tác.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Có—di chuyển con trỏ `DocumentBuilder` đến vị trí mong muốn b�
 
 **Q: Định dạng tệp nào được tạo ra bởi đoạn mã này và nó có thể mở được trong các phiên bản Word cũ hơn không?**
 A: Đoạn mã lưu một tệp `.docx`, có thể được mở bằng Word 2007 trở lên, cũng như bất kỳ ứng dụng nào hỗ trợ định dạng OpenXML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

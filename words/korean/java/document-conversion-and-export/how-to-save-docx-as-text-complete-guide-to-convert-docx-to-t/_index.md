@@ -22,10 +22,6 @@ title: DOCX를 텍스트로 저장하는 방법 – 수학 내보내기와 함�
 url: /ko/java/document-conversion-and-export/how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX 저장 방법 – DOCX를 TXT로 변환하고 수학을 내보내는 완전 가이드
 
 임베디드된 수식을 잃지 않고 깔끔하고 검색 가능한 텍스트 파일로 **how to save docx**를 저장하는 방법이 궁금하셨나요? 검색 인덱스에 내용을 넣거나 머신러닝 파이프라인에 활용하거나, 단순히 Word 문서에서 순수 텍스트를 빠르게 추출하고 싶을 수도 있습니다. 제 경험상 가장 쉬운 방법은 Office Math 객체를 처리하고 LaTeX로 내보내는 옵션을 제공하는 전용 라이브러리를 사용하는 것입니다.
@@ -223,8 +219,3 @@ A: 핵심 로직을 `foreach (string file in Directory.GetFiles(folder, "*.docx"
 3. 다른 인코딩(UTF‑8, UTF‑16)으로 **convert docx to txt**가 필요할 경우 Aspose.Words의 `SaveFormat` 열거형을 살펴보세요.
 
 질문이 있거나 해결하기 어려운 DOCX 파일이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando painéis de tarefas de extensão da Web
 
 ## Introdução
@@ -173,14 +167,3 @@ Você pode vincular uma extensão da Web a uma parte do documento usando o `WebE
 
 ### Onde posso encontrar mais informações sobre o Aspose.Words para .NET?
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

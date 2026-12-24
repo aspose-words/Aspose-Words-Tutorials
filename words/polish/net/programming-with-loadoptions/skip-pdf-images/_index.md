@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pomiń obrazy PDF
 
 ## Wstęp
@@ -108,15 +102,3 @@ Aby wizualnie potwierdzić brak obrazów, możesz otworzyć dokument wyjściowy 
 ### Co się stanie, jeśli plik PDF nie będzie zawierał żadnych obrazów?
 
 Dokument ładuje się normalnie, bez wpływu na proces. `SkipPdfImages` opcja ta po prostu nie ma w tym przypadku żadnego znaczenia.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: ترجمة ملف docx إلى الفرنسية باستخدام الذك�
 url: /ar/net/ai-powered-document-processing/translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترجمة docx إلى الفرنسية باستخدام AI في C#
 
 إذا كنت بحاجة إلى **ترجمة docx إلى الفرنسية** بسرعة، يوضح لك هذا الدليل حلًا كاملاً بلغة C# يستفيد من ترجمة المستندات بالذكاء الاصطناعي. ستتعرف على كيفية تعيين لغة الهدف، ترجمة مستند Word، وحتى ترجمة مجموعة من المستندات دفعة واحدة دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -212,8 +208,3 @@ string TranslateWithCache(string text)
 - [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [استخدام القوالب والأنماط في مستند Word](/words/english/net/programming-with-styles-and-themes/)
 - [تعيين خصائص القالب في مستند Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖表中座標軸的數字格式
 
 ## 介紹
@@ -128,15 +122,3 @@ Aspose.Words for .NET 是一個強大的程式庫，可讓開發人員以程式�
 
 ### 在哪裡可以找到更詳細的文件？
 詳細文件可在 [Aspose.Words for .NET 文件頁面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

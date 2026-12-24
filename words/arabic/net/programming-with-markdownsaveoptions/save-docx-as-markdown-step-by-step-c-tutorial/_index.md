@@ -22,10 +22,6 @@ title: حفظ ملف docx كـ markdown – دليل C# خطوة ب�
 url: /ar/net/programming-with-markdownsaveoptions/save-docx-as-markdown-step-by-step-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف docx كـ markdown – دليل خطوة بخطوة بلغة C# Tutorial
 
 هل تساءلت يومًا كيف **save docx as markdown** دون أن تمزق شعرك؟ لست وحدك—المطورون يحتاجون باستمرار إلى طريقة موثوقة لـ **convert word to markdown** للمواقع الثابتة، خطوط توثيق، أو أنظمة إدارة محتوى بدون رأس. الخبر السار؟ مع Aspose.Words for .NET يمكنك القيام بذلك في ثلاث أسطر نظيفة من الشيفرة، وحتى يمكنك التحكم فيما إذا كانت الفقرات الفارغة ستبقى في الناتج.
@@ -178,8 +174,3 @@ mdOptions.EmptyParagraphExportMode = MarkdownEmptyParagraphExportMode.Keep;
 ---
 
 **برمجة سعيدة!** إذا واجهت مشكلة أو كان لديك أفكار لسيناريوهات أكثر تقدمًا (مثل معالجة الحواشي أو المخططات المدمجة)، لا تتردد في ترك تعليق أدناه. دعونا نستمر في الحوار لجعل تحويل Markdown أكثر سلاسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

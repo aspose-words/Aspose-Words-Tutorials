@@ -72,10 +72,6 @@ title: Настройка параметров загрузки документ
 url: /ru/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров загрузки документа в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **configure document load options** в C#, потому что поведение загрузки по умолчанию просто не устраивало? Возможно, вы видите неожиданные замены шрифтов или хотите регистрировать каждое предупреждение, появляющееся при импорте файла. В этом руководстве мы пройдем практическое, сквозное решение, которое не только настраивает эти параметры, но и демонстрирует **warning callback** для предупреждений о замене шрифтов.
@@ -269,8 +265,3 @@ Callback выполняется в том же потоке, который за
 - [Освойте параметры загрузки Markdown в Aspose.Words на Python для улучшенной обработки документов](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Оптимизация загрузки документов с параметрами HTML, RTF и TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Использование параметров и настроек документа в Aspose.Words для Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

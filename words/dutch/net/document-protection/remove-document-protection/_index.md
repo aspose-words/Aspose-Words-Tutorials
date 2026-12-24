@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbeveiliging in Word-document verwijderen
-
 
 ## Invoering
 
@@ -124,15 +117,3 @@ Met Aspose.Words kunt u verschillende soorten beveiliging toepassen, zoals ReadO
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 
 Gedetailleerde documentatie vindt u op de [Aspose.Words voor .NET-documentatiepagina](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

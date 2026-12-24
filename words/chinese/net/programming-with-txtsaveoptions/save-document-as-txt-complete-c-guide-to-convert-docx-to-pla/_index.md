@@ -21,10 +21,6 @@ title: 将文档保存为 TXT – 完整的 C# 指南：将 DOCX 转换为纯文
 url: /zh/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档保存为 TXT – 完整的 C# 将 DOCX 转换为纯文本指南
 
 是否曾经想要 **save document as txt**，却不确定如何保留那些恼人的公式？你并不孤单。许多开发者在尝试 **convert docx to txt** 时会遇到障碍，因为 Word 的内置 “另存为” 要么会破坏数学公式，要么直接丢失它们。
@@ -181,8 +177,3 @@ LaTeX 导出在 Aspose.Words 20.10 中引入。如果使用更旧的版本，请
 对文档转换、授权或批量处理还有其他疑问吗？在下方留言吧，祝编码愉快！
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

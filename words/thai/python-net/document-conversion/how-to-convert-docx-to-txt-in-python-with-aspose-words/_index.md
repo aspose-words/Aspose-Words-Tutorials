@@ -33,10 +33,6 @@ title: วิธีแปลงไฟล์ docx เป็น txt ใน Python 
 url: /th/python/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง docx เป็น txt ใน Python ด้วย Aspose.Words
 
 หากคุณต้องการ **convert docx to txt** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วนใน Python คุณจะได้เรียนรู้วิธี **load word document python**, ตั้งค่า UTF‑8 encoding, และ **export word document txt** เพียงไม่กี่บรรทัดของโค้ด
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 
 - [แปลง docx เป็น txt – คู่มือเต็มสำหรับการบันทึก Word เป็น Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
 - [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

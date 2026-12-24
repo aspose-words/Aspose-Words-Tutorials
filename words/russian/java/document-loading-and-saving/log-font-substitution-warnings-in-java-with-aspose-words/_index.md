@@ -48,10 +48,6 @@ title: Ведение журнала предупреждений о замен�
 url: /ru/java/document-loading-and-saving/log-font-substitution-warnings-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Логирование предупреждений о замене шрифтов в Java – Полное руководство
 
 Вы когда‑нибудь задумывались, как **логировать предупреждения о замене шрифтов**, когда документ Word пытается использовать шрифт, которого нет на сервере? Вы не единственный, кто ломает голову над отсутствующими шрифтами, которые тихо заменяются. Хорошая новость? Aspose.Words for Java предоставляет простой способ отлавливать такие замены в момент загрузки документа.
@@ -279,8 +275,3 @@ Document has 3 sections.
 
 - [Захват предупреждений о замене шрифтов в Java с Aspose.Words – Полное руководство](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Использование параметров и настроек документа в Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

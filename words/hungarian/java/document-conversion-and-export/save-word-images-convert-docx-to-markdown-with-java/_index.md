@@ -25,10 +25,6 @@ title: Word képek mentése – DOCX konvertálása Markdown-re Java-val
 url: /hu/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word képek mentése – DOCX konvertálása Markdown formátumba Java-val
 
 Szükséged van **Word képek mentésére**, amikor egy DOCX fájlt Markdown‑ra konvertálsz? Nem vagy egyedül ezzel a problémával. Sok fejlesztő kérdezi, *„Hogyan tudok képeket kinyerni a Wordből, és mégis tiszta markdown fájlt kapni?”* Ebben az útmutatóban végigvezetünk a teljes folyamaton – egy DOCX betöltése, az Aspose.Words konfigurálása úgy, hogy minden kép az `assets/` mappába kerüljön, majd egy markdown dokumentum írása, amely hivatkozik ezekre a képekre. A végére **konvertálni tudod a docx‑t markdown‑ra**, **exportálni a docx képeket**, és **markdown‑t létrehozni a docx‑ből** néhány Java sorral.
@@ -230,8 +226,3 @@ public class MarkdownResourceDemo {
 ## Összegzés
 
 Most már tudod, **hogyan mentheted a Word képeket**, miközben **docx‑t konvertálsz markdown‑ra** az Aspose.Words for Java segítségével. A kulcsfontosságú lépések a dokumentum betöltése, egy `Markdown
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

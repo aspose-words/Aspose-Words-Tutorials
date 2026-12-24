@@ -53,10 +53,6 @@ title: Cách chèn hình chữ nhật và thêm bóng trong Word bằng Aspose
 url: /vi/python/images-shapes/how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình chữ nhật và thêm bóng trong Word bằng Aspose
 
 Bạn đã bao giờ tự hỏi **cách chèn hình chữ nhật** vào tệp Word mà không cần mở giao diện người dùng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo báo cáo, hoá đơn hoặc chứng chỉ một cách nhanh chóng, và việc vẽ một hình chữ nhật đơn giản với bóng đẹp mắt có thể làm cho kết quả trông chuyên nghiệp hơn. Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để tạo tài liệu Word, chèn một hình dạng hình chữ nhật, và áp dụng bóng thực tế bằng Aspose.Words cho Python.
@@ -224,12 +220,6 @@ Chạy script này sẽ tạo ra tài liệu giống hệt như chúng ta đã t
 
 **Q: Điều này có hoạt động trên Linux không?**
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật có hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

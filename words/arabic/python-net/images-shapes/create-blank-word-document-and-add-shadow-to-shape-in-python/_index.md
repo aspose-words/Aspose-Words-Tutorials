@@ -35,10 +35,6 @@ title: إنشاء مستند Word فارغ وإضافة ظل إلى الشكل �
 url: /ar/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word فارغ وإضافة ظل إلى الشكل في Python
 
 إذا كنت بحاجة إلى **إنشاء مستند Word فارغ** باستخدام Aspose.Words for Python، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستكتشف أيضًا **كيفية إضافة ظل** إلى شكل، **تطبيق تأثير الظل**، و**تغيير شفافية الظل** للحصول على مظهر احترافي.
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [كيفية إضافة ظل إلى شكل Word باستخدام Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [إضافة ظل إلى الشكل في Word باستخدام Python – دليل كامل](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

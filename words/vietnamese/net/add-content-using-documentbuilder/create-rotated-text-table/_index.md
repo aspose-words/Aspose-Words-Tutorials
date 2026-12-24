@@ -78,23 +78,11 @@ og_description: Mã từng bước để xây dựng bảng có độ rộng c�
 og_image_alt: Ảnh chụp màn hình hiển thị tài liệu Word có bảng với độ rộng cột cố định, văn bản xoay trong các ô và chiều cao hàng được xác định, được tạo bằng Aspose.Words cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng Văn Bản Với Văn Bản Xoay trong Word bằng Aspose.Words cho .NET
 Hướng dẫn này chỉ ra cách tạo tài liệu Word và thêm một bảng có các cột có độ rộng cố định, các hàng có chiều cao chính xác, và văn bản trong ô được xoay theo chiều dọc. Bạn sẽ học cách đặt căn dọc, áp dụng hướng văn bản, điền nội dung vào từng ô, và cuối cùng lưu tài liệu — tất cả đều sử dụng Aspose.Words cho .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -132,12 +120,3 @@ A: Có — đặt `builder.RowFormat.Height` và `builder.RowFormat.HeightRule =
 
 **Q: Làm thế nào để khôi phục lại hướng văn bản mặc định sau khi đã sử dụng `TextOrientation.Upward` hoặc `Downward`?**  
 A: Đặt lại hướng bằng cách gán `builder.CellFormat.Orientation = TextOrientation.Horizontal;` trước khi ghi vào ô tiếp theo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

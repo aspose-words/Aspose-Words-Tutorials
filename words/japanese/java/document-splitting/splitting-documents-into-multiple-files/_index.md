@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントを複数のファイルに分割する
 
 ## 導入
@@ -93,14 +87,3 @@ Aspose.WordsはDOCX、PDF、HTMLなど、さまざまな形式をサポートし
 
 ### このコードをWebアプリケーションで使用できますか?
 もちろんです！ファイルI/O操作に必要な権限が設定されていることを確認してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

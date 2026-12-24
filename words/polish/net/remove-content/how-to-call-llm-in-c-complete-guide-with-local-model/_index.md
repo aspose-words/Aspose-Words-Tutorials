@@ -23,10 +23,6 @@ title: Jak wywołać LLM w C# – Kompletny przewodnik z lokalnym modelem
 url: /pl/net/remove-content/how-to-call-llm-in-c-complete-guide-with-local-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wywołać LLM w C# – Kompletny przewodnik z modelem lokalnym
 
 Zastanawiałeś się kiedyś **how to call LLM** z aplikacji .NET, nie wysyłając danych do chmury? Nie jesteś sam. Wielu programistów chce trzymać swoje prompt’y i dokumenty na miejscu, zwłaszcza przy pracy z wrażliwymi tekstami. W tym tutorialu przejdziemy przez realistyczny scenariusz: użycie własnego punktu końcowego LLM do przepisania dokumentu Word, usunięcia całej zawartości, edycji pliku i w końcu **how to save docx** z powrotem na dysk.
@@ -183,8 +179,3 @@ Każde z tych rozszerzeń bazuje na omówionym wzorcu, więc adaptacja kodu będ
 W tym przewodniku omówiliśmy **how to call llm** z C# przy użyciu własnego punktu końcowego, zaprezentowaliśmy **use local llm**, pokazaliśmy prawidłowy sposób **remove all content** z pliku Word, wyjaśniliśmy **how to edit word** programowo oraz podsumowaliśmy przykład **how to save docx**. Gotowy, uruchamialny przykład możesz wkleić do dowolnego projektu .NET, a wyjaśnienia dostarczają „dlaczego” każdego kroku – dzięki czemu możesz modyfikować, rozszerzać lub debugować z pewnością.
 
 Wypróbuj, eksperymentuj z różnymi promptami i pozwól lokalnemu LLM wykonać ciężką pracę w Twoich pipeline’ach automatyzacji dokumentów. Jeśli napotkasz problemy, sekcja troubleshooting wskaże właściwą drogę. Powodzenia w kodowaniu i ciesz się mocą on‑prem LLM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

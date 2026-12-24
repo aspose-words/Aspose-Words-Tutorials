@@ -53,10 +53,6 @@ title: Jak pracovat s vlastními tvary ve Wordu v C#
 url: /cs/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pracovat s vlastními tvary Word v C#
 
 Pokud potřebujete pracovat s vlastními tvary Word v souboru .docx, tento průvodce vám ukáže kompletní postup. Naučíte se, jak vložit obdélníkový tvar, seskupit více tvarů a skrýt tvar ve Wordu pomocí Aspose.Words pro .NET.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit tvar a seskupit více tvarů pomocí Aspose.Words DocumentBuilder v C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Vytvořit obdélníkový tvar a seskupit více tvarů v C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [Jak seskupit tvary ve Wordu pomocí C# a Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบ่งเอกสาร Word ตามหน้า
 
 ## การแนะนำ
@@ -86,14 +80,3 @@ Aspose.Words รักษาการจัดรูปแบบดั้งเ�
 
 ### ฉันสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติสำหรับเอกสารหลายฉบับได้ไหม
 ใช่ คุณสามารถสร้างสคริปต์เพื่อทำให้กระบวนการแยกเอกสารหลายฉบับในไดเร็กทอรีเป็นไปโดยอัตโนมัติได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

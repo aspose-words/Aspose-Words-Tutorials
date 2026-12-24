@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解開Word文檔中的行書籤
 
 ## 介紹
@@ -142,9 +138,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.UntangleRowBookmarks.docx");
 ### 使用這種方法有限制嗎？
 
 此方法假設書籤在表格儲存格內定義良好。如果書籤放置在儲存格外部或意外位置，則解開過程可能無法如預期進行。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

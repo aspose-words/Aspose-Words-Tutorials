@@ -49,10 +49,6 @@ title: '문서를 이미지로 저장: Python에서 DOCX를 PNG로 변환'
 url: /ko/python/document-conversion/save-document-as-image-convert-docx-to-png-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 이미지로 저장: Python에서 DOCX를 PNG로 변환
 
 다중 페이지 Word 파일에 대한 단일 미리보기를 생성하고 **문서를 이미지로 저장**해야 하는 경우, 이 가이드는 Aspose.Words for Python을 사용하여 수행하는 방법을 보여줍니다. 또한 **DOCX를 PNG로 변환**하는 간단한 작업 방법도 배울 수 있습니다.
@@ -209,8 +205,3 @@ print(f"Document successfully saved as image: {output_path}")
 - [Python에서 Aspose.Words API를 사용한 RTF 이미지 처리 최적화: WMF로 저장하고 호환성 보장](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
 - [Python에서 Aspose.Words를 사용하여 DOCX를 고정형 XAML으로 변환: 종합 가이드](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
 - [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

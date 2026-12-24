@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ความคิดเห็นใน Aspose.Words สำหรับ Java
-
 
 ในโลกของการประมวลผลเอกสาร การเพิ่มความคิดเห็นลงในเอกสารของคุณถือเป็นฟีเจอร์ที่สำคัญ เนื่องจากฟีเจอร์นี้ช่วยให้ทำงานร่วมกัน แสดงความคิดเห็น และใส่คำอธิบายประกอบในเนื้อหาได้ Aspose.Words สำหรับ Java มอบ API ที่แข็งแกร่งและหลากหลายสำหรับทำงานกับเอกสาร และในบทช่วยสอนทีละขั้นตอนนี้ เราจะมาสำรวจวิธีใช้ความคิดเห็นใน Aspose.Words สำหรับ Java
 
@@ -71,7 +64,6 @@ comment.getFirstParagraph().getRuns().add(new Run(doc, "Comment text."));
 doc.save(outPath + "WorkingWithComments.AddComments.docx");
 ```
 
-
 ## 7. บทสรุป
 ในบทช่วยสอนนี้ เราได้เรียนรู้วิธีใช้คำอธิบายประกอบใน Aspose.Words สำหรับ Java ตอนนี้คุณสามารถสร้างเอกสารแบบไดนามิกพร้อมคำอธิบายประกอบและคำอธิบายประกอบ เพื่อปรับปรุงการทำงานร่วมกันและความชัดเจนของเอกสาร
 
@@ -96,15 +88,3 @@ Aspose.Words สำหรับ Java ช่วยให้คุณสามา�
 ### 5. ฉันสามารถเข้าถึง Aspose.Words สำหรับ Java ได้จากที่ใด
 
 ตอนนี้คุณมีความเข้าใจที่ครอบคลุมเกี่ยวกับการทำงานกับคำอธิบายประกอบใน Aspose.Words สำหรับ Java แล้ว คุณสามารถเริ่มสร้างเอกสารแบบไดนามิกและให้ข้อมูลได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

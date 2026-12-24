@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الحواشي السفلية والختامية في Aspose.Words للغة Java
-
 
 في هذا البرنامج التعليمي، سنشرح لك عملية استخدام الحواشي السفلية والختامية في Aspose.Words لجافا. تُعد الحواشي السفلية والختامية عناصر أساسية في تنسيق المستندات، وغالبًا ما تُستخدم للاستشهادات والمراجع والمعلومات الإضافية. يوفر Aspose.Words لجافا وظائف قوية للتعامل مع الحواشي السفلية والختامية بسلاسة.
 
@@ -134,14 +127,3 @@ public void setEndnoteOptions() throws Exception {
 نعم، تعتبر الحواشي السفلية والختامية ضرورية لتوفير المراجع والمعلومات الإضافية في المستندات.
 
 لا تتردد في استكشاف المزيد من ميزات Aspose.Words لجافا، وحسّن قدراتك على إنشاء المستندات. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,13 +7,6 @@ weight: 1500
 url: /net/join-and-append-documents/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Join And Append Documents
 
 Aspose.Words for .NET tutorials walk you through different features and techniques for Words Processing with Word documents in your applications. One such tutorial is "Join and Merge Documents", which shows you how to combine multiple Word documents into one. You will learn how to use the `Document` class to open and manipulate documents, as well as the `AppendDocument` method to append the contents of one document to another. This tutorial gives you step-by-step instructions to perform this operation with ease.
@@ -49,14 +42,3 @@ These Aspose.Words for .NET tutorials provide you with valuable resources to mas
 | [Link Headers Footers](./link-headers-footers/) | Learn how to link headers and footers between documents in Aspose.Words for .NET. Ensure consistency and formatting integrity effortlessly. |
 | [Remove Source Headers Footers](./remove-source-headers-footers/) | Learn how to remove headers and footers in Word documents using Aspose.Words for .NET. Simplify your document management with our step-by-step guide. |
 | [Unlink Headers Footers](./unlink-headers-footers/) | Learn how to unlink headers and footers in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide to master document manipulation. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

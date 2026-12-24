@@ -20,10 +20,6 @@ title: 从Pages创建PDF – 提取特定页面指南
 url: /zh/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从页面创建 PDF – 提取特定页面指南
 
 是否曾经需要**从页面创建 PDF**，但不确定哪些 API 调用能够从大文档中提取出正确的片段？你并不孤单。在许多项目中——比如法律文档包、报告生成器或电子书拆分器——我们必须**提取特定页面**从源文件并将其转换为全新的 PDF。  
@@ -176,8 +172,3 @@ customExtract.Save("custom-extract.pdf");
 我们演示了如何通过加载源文档、配置 `PageExtractOptions`、提取所需片段并将其保存为新 PDF，来**从页面创建 PDF**。相同的模式同样适用于**提取特定页面**、**提取多个页面**以及任何**提取页面范围**的场景。获取代码，按需调整选项，您即可在几分钟内拥有可靠的页面拆分工具。
 
 祝编码愉快，如遇问题欢迎留言！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

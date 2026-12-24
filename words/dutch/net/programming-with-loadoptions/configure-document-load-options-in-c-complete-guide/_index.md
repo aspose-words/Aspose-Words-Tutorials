@@ -71,10 +71,6 @@ title: Configureer documentlaadopties in C# – Complete gids
 url: /nl/net/programming-with-loadoptions/configure-document-load-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document laadopties configureren in C# – Complete gids
 
 Heb je ooit **document laadopties moeten configureren** in C# omdat het standaard laadgedrag gewoon niet voldeed? Misschien zie je onverwachte lettertype‑substituties of wil je elke waarschuwing die tijdens een bestandsimport verschijnt loggen. In deze tutorial lopen we een praktische, end‑to‑end oplossing door die niet alleen die opties instelt, maar ook een **waarschuwings‑callback** demonstreert voor waarschuwingen over lettertype‑substitutie.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheers Aspose.Words Markdown Load Options in Python voor verbeterde documentverwerking](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [Documentladen optimaliseren met HTML-, RTF- en TXT‑opties](/words/english/java/word-processing/optimizing-document-loading-options/)
 - [Documentopties en -instellingen gebruiken in Aspose.Words voor Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

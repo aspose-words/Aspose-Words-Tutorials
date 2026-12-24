@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 - 텍스트 찾기 및 바꾸기
 
 텍스트 찾기 및 바꾸기 튜토리얼에서는 Word 문서에서 텍스트 찾기 및 바꾸기 기능을 사용하여 빠르고 효율적으로 편집하는 방법을 설명합니다. 특정 단어, 구문 또는 패턴을 검색하여 새 내용으로 바꾸는 방법을 배우게 됩니다. 이러한 기술을 사용하면 텍스트 편집 작업을 자동화하고 시간을 절약하며 문서 처리 워크플로의 효율성을 높일 수 있습니다.
@@ -38,13 +32,3 @@ Aspose.Words for .NET은 .NET 애플리케이션에서 Word 문서의 단어 처
 | [C#에서 문서 템플릿을 생성하고 데이터를 채우는 방법](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Aspose.Words for .NET을 사용하여 C#에서 문서 템플릿을 만들고 데이터를 삽입하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용하여 docx 파일의 자리표시자를 교체하는 방법](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Aspose.Words for .NET을 사용해 docx 파일 내 자리표시자를 교체하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용한 문서 메일 머지 방법](./how-to-mail-merge-a-document-with-aspose-words/) | Aspose.Words for .NET을 활용해 문서를 메일 머지하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

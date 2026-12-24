@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Styles và Themes để chuyển đổi tài liệu
-
 
 ## Giới thiệu về Phong cách và Chủ đề
 
@@ -118,14 +111,3 @@ Các chủ đề cung cấp giao diện thống nhất bằng cách nhóm các k
 ### Tôi có thể xóa định dạng khỏi tài liệu của mình không?
 
 Có, bạn có thể dễ dàng xóa định dạng và kiểu bằng cách sử dụng `clear_formatting()` phương pháp được cung cấp bởi Aspose.Words cho Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

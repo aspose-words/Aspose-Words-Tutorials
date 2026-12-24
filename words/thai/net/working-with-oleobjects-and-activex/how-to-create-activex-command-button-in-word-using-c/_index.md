@@ -37,10 +37,6 @@ title: วิธีสร้างปุ่มคำสั่ง ActiveX ใน 
 url: /th/net/working-with-oleobjects-and-activex/how-to-create-activex-command-button-in-word-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างปุ่มคำสั่ง ActiveX ใน Word ด้วย C#
 
 หากคุณต้องการ **สร้างปุ่มคำสั่ง ActiveX** ภายในไฟล์ Word คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอน โดยใช้ Aspose.Words for .NET คุณสามารถเพิ่ม, กำหนดตำแหน่ง, และตั้งค่าปุ่มได้ทั้งหมดจากโค้ด C#
@@ -207,8 +203,3 @@ static Forms2OleControl AddCommandButton(DocumentBuilder builder,
 - [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

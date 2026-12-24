@@ -24,10 +24,6 @@ title: πώς να αποθηκεύσετε docx ως txt – μετατροπή
 url: /el/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποθηκεύσετε docx ως txt – ένας πλήρης οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε docx** αρχεία ως απλό κείμενο ενώ διατηρείτε τυχόν ενσωματωμένες εξισώσεις σε μορφή LaTeX; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται έναν γρήγορο, προγραμματιστικό τρόπο να μετατρέψουν ένα έγγραφο Word σε αρχείο `.txt` **και** να διατηρήσουν τη σήμανση μαθηματικών για περαιτέρω επεξεργασία.  
@@ -133,8 +129,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Place this
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

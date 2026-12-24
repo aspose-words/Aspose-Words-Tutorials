@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de datos XML en Aspose.Words para Java
-
 
 ## Introducción al uso de datos XML en Aspose.Words para Java
 
@@ -84,14 +77,3 @@ Sí, puede controlar si se recortan los espacios iniciales y finales durante la 
 ### ¿Qué es la sintaxis Mustache y cuándo debo utilizarla?
 
 La sintaxis Mustache le permite formatear los campos de combinación de correspondencia de una manera más flexible. Utilice `doc.getMailMerge().setUseNonMergeFields(true)` para habilitar la sintaxis Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

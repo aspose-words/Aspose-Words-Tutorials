@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกแผนภูมิคอลัมน์ในเอกสาร Word
 
 ## การแนะนำ
@@ -94,16 +88,3 @@ doc.Save(dataDir + "InsertColumnChart.docx");
 
 ### ฉันจะได้รับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมสำหรับ Aspose.Words สำหรับ .NET ได้จากที่ใด
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose.Words สำหรับ .NET](https://forum.aspose.com/c/words/8) หรือติดต่อฝ่ายสนับสนุน Aspose
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

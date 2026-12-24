@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komentarz rozwiązany i odpowiedzi
 
 ## Wstęp
@@ -115,14 +109,3 @@ Tak, Aspose.Words obsługuje różne formaty, w tym DOCX, PDF, HTML i inne.
 
 ### Gdzie mogę znaleźć szczegółową dokumentację Aspose.Words dla .NET?  
 Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

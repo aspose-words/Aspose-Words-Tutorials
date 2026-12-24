@@ -44,10 +44,6 @@ title: Δημιουργία αναφοράς σύνοψης σε C# – Πλήρ
 url: /el/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναφοράς σύνοψης σε C# – Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να συνοψίζετε αυτόματα έγγραφα Word** χωρίς να αντιγράφετε‑επικολλάτε παραγράφους με το χέρι; Δεν είστε οι μόνοι. Είτε χρειάζεστε μια γρήγορη περίληψη για μια εκτενή αναφορά είτε θέλετε να τροφοδοτήσετε έναν πίνακα ελέγχου με συνοπτικές πληροφορίες, η δυνατότητα **δημιουργίας αναφοράς σύνοψης** προγραμματιστικά μπορεί να εξοικονομήσει ώρες χειροκίνητης εργασίας.
@@ -324,8 +320,3 @@ namespace SummaryReportDemo
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

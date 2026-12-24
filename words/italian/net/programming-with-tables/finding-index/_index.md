@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indice di ricerca
 
 ## Introduzione
@@ -105,14 +99,3 @@ Aspose.Words può gestire un gran numero di tabelle, ma le prestazioni possono v
 
 ### Posso modificare le proprietà di una cella specifica utilizzando il suo indice?
 Sì, una volta ottenuto l'indice della cella, puoi facilmente modificarne le proprietà, come testo, formattazione e altro ancora.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

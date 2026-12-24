@@ -37,10 +37,6 @@ title: Aspose.Words for Python के साथ भ्रष्ट docx फ़�
 url: /hi/python/document-operations/how-to-recover-corrupted-docx-files-with-aspose-words-for-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python के साथ भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करने का तरीका
 
 यदि आपको **भ्रष्ट docx** फ़ाइलों को **पुनर्प्राप्त** करना है, तो Aspose.Words for Python इसे आसान बनाता है। यह ट्यूटोरियल दिखाता है कि **रिकवरी मोड** कैसे सक्षम करें, क्षतिग्रस्त दस्तावेज़ को लोड करें, और **पेज काउंट** जाँचकर यह पुष्टि करें कि **रिकवर वर्ड डॉक्यूमेंट** ऑपरेशन सफल रहा।
@@ -205,7 +201,6 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 
 *आपने सीख लिया कि कैसे एक भ्रष्ट DOCX फ़ाइल को पुनर्प्राप्त करें, रिकवरी मोड सक्षम करें, और पेज काउंट जाँचकर सफलता की पुष्टि करें। इन पैटर्न को लागू करके अपने दस्तावेज़‑प्रोसेसिंग सर्विस को लचीला और उपयोगकर्ता‑मित्र बनाएं।*
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -213,8 +208,3 @@ Failed to recover 'YOUR_DIRECTORY/corrupted.docx': The file is corrupted and can
 - [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to recover docx – Enable Recovery Mode & Read Warnings](/words/english/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mode-read-warnings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Создать новый документ Word – пошагово�
 url: /ru/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новый документ Word – добавление структурированного тега документа
 
 Ever wondered how to **создать новый документ Word** that already contains a ready‑to‑use placeholder for user input? You're not the only one. In many business apps you need a Word file with a control—think of a form field that says “Enter text here” until the user types something.  
@@ -216,8 +212,3 @@ Successfully created new word document with a control at: C:\YourProject\output.
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

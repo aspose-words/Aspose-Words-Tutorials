@@ -63,23 +63,11 @@ og_description: Lépésről‑lépésre kód a Word láblécébe élő oldalszá
 og_image_alt: Útmutató, amely bemutatja, hogyan adhat hozzá automatikus oldalszámokat egy Word dokumentum láblécéhez az Aspose.Words for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámok hozzáadása egy Word dokumentum láblécéhez az Aspose.Words for .NET használatával
 Ez a bemutató azt mutatja be, hogyan használhatja az Aspose.Words Document és DocumentBuilder osztályokat automatikusan frissülő oldalszámok beszúrásához a Word dokumentum elsődleges láblécébe. Az oldalszámok programozott hozzáadásával biztosíthatja a következetes oldalszámozást a teljes fájlban manuális szerkesztés nélkül. A példakód készen áll a .NET környezetben való futtatásra.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -118,12 +106,3 @@ A: Az `InsertField` a mezőkódot és egy opcionális mezőeredményt vár; a `n
 
 **Q: Elhelyezhetem ugyanazt a "Page X of Y" mezőt a fejlécben a lábléc helyett?**  
 A: Igen – cserélje a `HeaderFooterType.FooterPrimary`-t `HeaderFooterType.HeaderPrimary`-ra (vagy egy másik fejléc típusra) a mezők beszúrása előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの結合
-
 
 ドキュメントの結合は、ワードプロセッサや文書処理において非常に重要な機能であり、複数のドキュメントを単一の統合ファイルに結合することができます。Aspose.Words for Javaは、Javaアプリケーションでシームレスなドキュメント結合を実現する、強力で多用途なライブラリです。この記事では、ドキュメント結合の基礎を深く掘り下げ、Aspose.WordsがJava開発者のプロセスをどのように簡素化するかを探ります。
 
@@ -42,13 +35,3 @@ Aspose.Words for Java を使用してドキュメントを結合および追加�
 JavaでAspose.Wordsを使用してドキュメントの相違点を比較する方法を学びましょう。ステップバイステップガイドで正確なドキュメント管理を実現します。
 ### [DocumentBuilder によるドキュメントの結合](./merging-documents-documentbuilder/)
 Aspose.Words for Java を使って Word 文書を操作する方法を学びましょう。Java でプログラム的に文書を作成、編集、結合、変換できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图表中定义 XY 轴属性
 
 ## 介绍
@@ -135,15 +129,3 @@ doc.Save(dataDir + "WorkingWithCharts.DefineXYAxisProperties.docx");
 
 ### 在哪里可以找到更多教程和文档？
 您可以在 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

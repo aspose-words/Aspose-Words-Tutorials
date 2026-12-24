@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení záložního písma
 
 ## Zavedení
@@ -124,14 +118,3 @@ Soubor XML lze vytvořit pomocí libovolného textového editoru. Měl by mít s
 ### Q5: Je k dispozici podpora pro Aspose.Words?
 
 Ano, podporu můžete najít na [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: บันทึกไฟล์ docx เป็น markdown – �
 url: /th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือฉบับสมบูรณ์พร้อมสมการ LaTeX
 
 เคยสงสัยไหมว่า **บันทึก docx เป็น markdown** อย่างไรโดยไม่ทำให้สูตรคณิตศาสตร์หายไป? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการไฟล์ Markdown ที่สะอาดและยังคงรักษาสมการ OfficeMath ไว้ได้ ในบทแนะนำนี้เราจะพาคุณผ่านวิธีแก้ที่ตรงไปตรงมาซึ่ง **แปลง docx เป็น markdown**, เก็บสมการเป็น LaTeX, และทำงานได้กับโครงการ .NET ใดก็ได้
@@ -192,8 +188,3 @@ foreach (var file in files)
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kişisel Bilgileri Kaldır
 
 ## giriiş
@@ -97,14 +91,3 @@ Aspose.Words'ü ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c
 ### Aspose.Words başka hangi özellikleri sunuyor?
 
 Aspose.Words özelliklerle doludur. Belgeleri çok sayıda yolla oluşturabilir, düzenleyebilir, dönüştürebilir ve işleyebilirsiniz. Tam liste için şuraya bakın: [belgeleme](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

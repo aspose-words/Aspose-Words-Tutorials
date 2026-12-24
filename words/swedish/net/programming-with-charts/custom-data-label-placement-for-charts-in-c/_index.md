@@ -36,10 +36,6 @@ title: Anpassad placering av dataetiketter för diagram i C#
 url: /sv/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad placering av dataetiketter för diagram i C#
 
 **Anpassad placering av dataetiketter för diagram** låter dig styra exakt var varje etikett visas i ett diagram i ett Word‑dokument. I den här handledningen lär du dig hur du centrerar alla dataetiketter på varje segment med C# och Aspose.Words diagram‑API.
@@ -210,17 +206,10 @@ Du har nu en komplett **Anpassad placering av dataetiketter för diagram**‑lö
 
 Utforska nästa steg, som andra **diagram‑dataetikett‑positionerings**‑alternativ såsom `InsideEnd` eller `OutsideEnd`, eller experimentera med **C#‑diagrammanipulation** för att ändra färger, lägga till förklaringar eller generera diagram från grunden. Dessa utökningar bygger direkt på teknikerna i den här guiden och breddar dina färdigheter i automatisering av Word‑dokumentdiagram. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
 - [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

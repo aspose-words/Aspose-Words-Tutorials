@@ -9,12 +9,6 @@ url: /nl/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document maken met watermerk met Aspose.Words voor Java
 
 In deze tutorial **maak je een document met watermerk** met behulp van de Aspose.Words for Java API. Watermerken—of het nu tekst of afbeeldingen zijn—helpen je een bestand te labelen als vertrouwelijk, concept of goedgekeurd, en ze kunnen programmatisch worden toegepast op elk Word‑document. We lopen door het instellen van de bibliotheek, het toevoegen van zowel tekst‑ als afbeelding‑watermerken, het aanpassen van hun uiterlijk, en zelfs het verwijderen ervan wanneer ze niet meer nodig zijn.
@@ -150,14 +144,6 @@ A: Stel `options.setSemitransparent(true)` in bij `TextWatermarkOptions`. Voor a
 
 **V: Kan ik watermerken toevoegen aan specifieke secties van een document?**  
 A: Ja. Doorloop `doc.getSections()` en voeg het watermerk alleen toe aan de gewenste secties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

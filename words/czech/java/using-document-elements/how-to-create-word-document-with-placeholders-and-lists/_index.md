@@ -61,10 +61,6 @@ title: Jak vytvořit dokument Word s zástupci a seznamy
 url: /cs/java/using-document-elements/how-to-create-word-document-with-placeholders-and-lists/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Word dokument s místodržci a seznamy
 
 Pokud potřebujete **vytvořit Word dokument** programově, tento průvodce vám ukáže přesně jak. Provedeme vás **nastavením textu místodržce**, **přidáním položek seznamu** a **jak používat SDT** (Structured Document Tag) ovládací prvky s Aspose.Words pro .NET.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument s Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Vytvořit stylovanou tabulku ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

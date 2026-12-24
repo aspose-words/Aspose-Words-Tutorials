@@ -23,10 +23,6 @@ title: Tạo thư mục C# – Chuyển đổi Word sang Markdown & Trích xuấ
 url: /vi/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo thư mục C# – Chuyển Word sang Markdown & Trích xuất Hình ảnh
 
 Bạn đã bao giờ cần **tạo thư mục C#** đồng thời chuyển một tài liệu Word sang markdown và trích xuất mọi hình ảnh ra không? Bạn không phải là người duy nhất bối rối về việc này. Trong nhiều quy trình tự động, bạn sẽ phải xử lý các công việc hệ thống tệp, chuyển đổi định dạng và xử lý dữ liệu nhị phân—tất cả trong một lần.  
@@ -254,8 +250,3 @@ Mở markdown bằng bất kỳ trình xem nào (VS Code, GitHub, hoặc một
 | Câu hỏi | Câu trả lời |
 |----------|--------|
 | **Nếu thư mục đích đã có tệp?** | `Directory.CreateDirectory` sẽ không ghi đè. Nếu bạn cần một lần chạy sạch, delete
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

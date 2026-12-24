@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 包括的なガイド - Python を使用した Word 文書の作成
 
 ## 導入
@@ -172,14 +166,3 @@ Aspose.Words for Python は、次のような幅広い機能を提供します�
 ### 8. Aspose.Words for Python は、複数のセクションとヘッダーを含む複雑なドキュメントの生成に適していますか?
 
 はい、Aspose.Words for Python は、複数のセクション、ヘッダー、フッター、ページ設定を含む複雑なドキュメントを処理できるように設計されています。必要に応じて、プログラムでドキュメントの構造を作成および変更できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

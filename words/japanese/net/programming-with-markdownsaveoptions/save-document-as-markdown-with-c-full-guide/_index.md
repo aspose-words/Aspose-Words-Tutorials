@@ -23,10 +23,6 @@ title: C#でドキュメントをMarkdownとして保存する – 完全ガイ�
 url: /ja/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントを Markdown として保存 – 完全プログラミングチュートリアル
 
 ドキュメントを **save document as markdown** したいと思ったことはありませんか？しかし、画像や CSS ファイル、その他の外部アセットを正しい場所に保持する方法が分からないことがあります。あなただけではありません。多くのプロジェクトで、開発者は Word や HTML のコンテンツを Markdown にエクスポートしますが、リソースが保存されていなかったり、URI が書き換えられていなかったりして、リンク切れに悩まされます。
@@ -241,8 +237,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 コーディングを楽しんで、Markdown が常に整然としていることを願っています！
 
 ![ソースドキュメントから Markdown へのフローとリソースフォルダーを示す図 – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown フローダイアグラム")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtémák testreszabása
-
 
 ## Bevezetés
 
@@ -131,14 +124,3 @@ Az Aspose.Words for Java előre definiált témákat kínál, amelyeket kiindul�
 Az Aspose.Words for Java segítségével testreszabhatja a dokumentumtémákat, így vizuálisan vonzó és egységes dokumentumokat hozhat létre Java alkalmazásaiban. Ebben az útmutatóban a témák testreszabásának lényegét ismertettük, beleértve a színek és betűtípusok módosítását. A megadott példák és a legjobb gyakorlatok követésével elsajátíthatja a dokumentumtémák testreszabásának művészetét.
 
 Most, hogy a rendelkezésedre áll a tudás és a kód, fejleszd Java dokumentumfeldolgozási képességeidet az Aspose.Words segítségével. Készíts lenyűgöző dokumentumokat, amelyek kitűnnek a tömegből és lenyűgözik a felhasználóidat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

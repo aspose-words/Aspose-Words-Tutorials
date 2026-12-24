@@ -36,10 +36,6 @@ title: Create AI summary in C# – step‑by‑step guide
 url: /net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create AI summary in C# – step‑by‑step guide
 
 If you need to **create AI summary** of a large Word file, this tutorial shows you exactly how to do it with C# and the GroupDocs AI SDK. You’ll learn how to **summarize Word document** content, **set OpenAI API key**, and **automate document summarization** for repeatable workflows.
@@ -247,17 +243,10 @@ You now know how to **create AI summary** of a Word file in C# using the GroupDo
 
 Happy coding, and enjoy the productivity boost that AI‑driven summarization brings to your document workflows!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

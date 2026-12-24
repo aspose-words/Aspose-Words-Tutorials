@@ -28,10 +28,6 @@ title: 從 Word 建立可存取 PDF – 完整程式設計指南
 url: /zh-hant/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 完整程式設計指南
 
 有沒有想過如何直接從 Word 文件建立 **可存取的 PDF** 檔案，而不必在無盡的設定中搜尋？你並非唯一有此需求的人——可存取性是必備的，特別是對於需要符合 PDF/UA‑1 標準的法律、教育或企業內容。本指南將一步一步說明如何將 `.docx` 轉換為完全符合規範的 PDF。
@@ -164,8 +160,3 @@ if __name__ == "__main__":
 
 - [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [將 Word 檔案轉換為 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

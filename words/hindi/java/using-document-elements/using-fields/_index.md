@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Words में फ़ील्ड का उपयोग करना
-
 
 इस चरण-दर-चरण ट्यूटोरियल में, हम आपको बताएंगे कि दस्तावेज़ों को आसानी से मैनिपुलेट करने के लिए Aspose.Words for Java में फ़ील्ड का उपयोग कैसे करें। Aspose.Words for Java एक शक्तिशाली API है जो आपको Word दस्तावेज़ों के साथ प्रोग्रामेटिक रूप से काम करने की अनुमति देता है, जिससे आपको उनकी सामग्री और फ़ॉर्मेटिंग पर पूरा नियंत्रण मिलता है।
 
@@ -386,16 +379,3 @@ doc.save(outPath + "WorkingWithFields.MailMergeFormFields.docx");
 Aspose.Words for Java एक व्यावसायिक उत्पाद है, लेकिन आप इसके फीचर्स को निःशुल्क परीक्षण के माध्यम से देख सकते हैं। [यहाँ](https://releases.aspose.com/).
 
 आज ही Aspose.Words for Java के साथ शुरुआत करें और अपने Word दस्तावेज़ों पर पहले जैसा नियंत्रण रखें!
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

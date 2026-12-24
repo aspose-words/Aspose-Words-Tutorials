@@ -21,10 +21,6 @@ title: 儲存 Word 文件 – 設定字型設定，處理缺少的字型
 url: /zh-hant/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存 Word 文件 – 設定字型設定，處理缺少的字型
 
 是否曾經需要 **save Word document**（儲存 Word 文件），但來源檔案使用了伺服器上沒有的字型？這是一個常見的問題，會把本來順暢的自動化流程變成頭痛的麻煩。  
@@ -205,8 +201,3 @@ public class SaveWordWithFontHandling {
 ```
 
 執行程式，觀察主控台是否有任何 **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

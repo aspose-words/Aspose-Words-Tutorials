@@ -20,10 +20,6 @@ title: 如何在 Aspose.Words 中为形状设置阴影 – 完整指南
 url: /zh/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中为形状设置阴影 – 完整指南
 
 是否曾经想过 **如何为形状设置阴影**，却不想在海量 API 文档中苦苦寻找？你并不孤单。许多开发者在需要为 Word 文档中的图表、徽标或标注添加细腻的投影时会卡住。好消息是？使用 Aspose.Words for Java，这件事轻而易举，只需几行代码。
@@ -227,8 +223,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 如果本指南对你有帮助，欢迎留言、分享你的实现方式，或浏览我们的其他教程，如 **形状格式化**、**文字效果**、**文档转换** 等。祝编码愉快！
 
 ![如何在形状上设置阴影示例](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

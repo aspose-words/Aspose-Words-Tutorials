@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου φόρμας εισαγωγής κειμένου σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -105,15 +99,3 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertTextInputFormField.docx
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Words για .NET;
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά βοηθήματα και τεκμηρίωση στο [Aspose.Words για τη σελίδα τεκμηρίωσης .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

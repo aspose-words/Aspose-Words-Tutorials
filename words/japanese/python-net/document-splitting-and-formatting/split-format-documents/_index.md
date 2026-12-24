@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 効率的なドキュメント分割とフォーマット戦略
 
 今日の急速に変化するデジタル世界において、企業にとっても個人にとっても、ドキュメントを効率的に管理し、フォーマットすることは非常に重要です。Aspose.Words for Pythonは、強力で汎用性の高いAPIを提供し、ドキュメントの操作とフォーマットを容易にします。このチュートリアルでは、Aspose.Words for Pythonを使ってドキュメントを効率的に分割し、フォーマットする方法をステップバイステップで解説します。また、各ステップのソースコード例も提供し、プロセスを実践的に理解できるようにします。
@@ -107,14 +101,3 @@ for paragraph in section.paragraphs:
 ```python
 document.sections.remove(section_to_remove)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

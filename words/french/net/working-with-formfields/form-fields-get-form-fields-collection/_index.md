@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Champs de formulaire Obtenir la collection de champs de formulaire
 
 ## Introduction
@@ -105,14 +99,3 @@ La documentation d'Aspose.Words pour .NET est disponible [ici](https://reference
 
 ### Comment obtenir de l'assistance pour Aspose.Words pour .NET ?
 Vous pouvez obtenir de l'aide pour Aspose.Words pour .NET via leur forum d'assistance [ici](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

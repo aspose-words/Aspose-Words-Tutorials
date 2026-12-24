@@ -37,10 +37,6 @@ title: Wie man Ellipsen‑ und Rechteckformen in eine Gruppierungsform mit Aspos
 url: /de/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ellipsen- und Rechteckformen in einer Gruppierungsform mit Aspose.Words einfügt
 
 Wenn Sie wissen möchten, **wie man eine Ellipse** in ein Word‑Dokument programmgesteuert einfügt, zeigt Ihnen diese Anleitung den kompletten Prozess. Sie werden außerdem sehen, **wie man ein Rechteck** einfügt, lernen, **den Cursor zur Form zu bewegen**, und entdecken, **wie man eine Gruppierungsform** erstellt, die mehrere Zeichenobjekte enthält.
@@ -172,8 +168,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man ein leeres Word‑Dokument erstellt und eine versteckte Ellipse in C# hinzufügt](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Wie man eine Gruppierungsform‑docx erstellt und interaktive Steuerelemente in C# hinzufügt](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

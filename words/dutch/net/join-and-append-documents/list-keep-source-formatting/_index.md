@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst Bronopmaak behouden
 
 ## Invoering
@@ -94,14 +88,3 @@ Aspose.Words biedt efficiënte API's voor documentmanipulatie, geoptimaliseerd v
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 kunt meer voorbeelden en gedetailleerde documentatie bekijken op [Aspose.Words-documentatie](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

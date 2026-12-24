@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zielstile verwenden
 
 ## Einführung
@@ -97,14 +91,3 @@ Mit Aspose.Words können Sie Dokumente in verschiedenen Formaten anhängen, das 
 
 ### Wie kann ich eine kostenlose Testversion von Aspose.Words für .NET erhalten?
 Sie können eine kostenlose Testversion erhalten [Hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลคำด้วย OleObjects และ ActiveX
-
 
 บทช่วยสอน Aspose.Words for .NET เกี่ยวกับการประมวลผลคำด้วยอ็อบเจกต์ OLE และ ActiveX จะแนะนำคุณเกี่ยวกับคุณลักษณะและเทคนิคต่างๆ ในการจัดการอ็อบเจกต์ OLE และ ActiveX ในเอกสาร Word ของคุณอย่างมีประสิทธิภาพ ในบทช่วยสอนเหล่านี้ คุณจะได้เรียนรู้วิธีการแทรก ตรวจสอบ อัปเดต และลบอ็อบเจกต์ OLE และ ActiveX เช่น แผนภูมิ สเปรดชีต และตัวควบคุม ActiveX ลงในเอกสาร Word ของคุณ นอกจากนี้ คุณจะได้เรียนรู้วิธีการปรับแต่งลักษณะที่ปรากฏและการทำงานของอ็อบเจกต์เหล่านี้ ตลอดจนวิธีการจัดการข้อผิดพลาดและข้อยกเว้นที่เกี่ยวข้องกับอ็อบเจกต์ OLE และ ActiveX
 
@@ -35,13 +28,3 @@
 - [สร้างเอกสาร Word ด้วยโปรแกรมและเพิ่มปุ่ม ActiveX](./create-word-document-programmatically-and-add-activex-button/) | เรียนรู้วิธีสร้างเอกสาร Word อย่างอัตโนมัติและเพิ่มปุ่ม ActiveX ด้วย Aspose.Words for .NET |
 - [วิธีสร้างเอกสาร Word ด้วย C# พร้อมปุ่มคำสั่ง ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# และ Aspose.Words -
 - [วิธีแทรกปุ่ม ActiveX ในเอกสาร Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | เรียนรู้วิธีแทรกปุ่ม ActiveX ลงในเอกสาร Word ด้วย C# โดยใช้ Aspose.Words for .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

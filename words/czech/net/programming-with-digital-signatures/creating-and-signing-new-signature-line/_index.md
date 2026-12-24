@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření a podepsání nového řádku podpisu
 
 ## Zavedení
@@ -123,14 +117,3 @@ Budete muset získat digitální certifikát od důvěryhodné certifikační au
 
 ### Jak ověřím digitální podpis v dokumentu?
 Podepsaný dokument můžete otevřít ve Wordu a přejít na podrobnosti o podpisu, abyste ověřili pravost a integritu podpisu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Λεξικού Συλλαβισμού για Γλώσσα
 
 ## Εισαγωγή
@@ -117,14 +111,3 @@ doc.Save(dataDir + "ProcessingByBreakingWithDictionary.pdf");
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Words;
 
 Ναι, το Aspose.Words απαιτεί άδεια χρήσης για πλήρη λειτουργικότητα. Μπορείτε να αγοράσετε μια άδεια χρήσης. [εδώ](https://purchase.aspose.com/buy) ή να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

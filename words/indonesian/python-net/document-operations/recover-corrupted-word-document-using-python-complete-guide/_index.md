@@ -22,10 +22,6 @@ title: Pulihkan dokumen Word yang rusak menggunakan Python – Panduan Lengkap
 url: /id/python/document-operations/recover-corrupted-word-document-using-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulihkan dokumen Word yang rusak menggunakan Python – Panduan Lengkap
 
 Pernah mencoba **memulihkan dokumen Word yang rusak** dan menemui kebuntuan? Anda membuka file, mendapatkan error, dan bertanya-tanya apakah ada pekerjaan Anda yang masih dapat diselamatkan. Menurut pengalaman saya, frustrasinya nyata—tetapi ada cara yang dapat diandalkan untuk memperbaiki file docx yang rusak tanpa harus menggaruk kepala.  
@@ -223,8 +219,3 @@ Selanjutnya, Anda mungkin ingin mengeksplorasi mengekstrak teks (`document.get_t
 Cobalah, sesuaikan penanganan error agar cocok dengan alur kerja Anda, dan beri tahu kami bagaimana hasilnya. Jika Anda menemui file keras kepala yang masih tidak dapat dibuka, pertimbangkan untuk menghubungi forum Aspose—mereka cukup membantu.
 
 *Selamat coding, semoga file Anda tetap tidak rusak!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

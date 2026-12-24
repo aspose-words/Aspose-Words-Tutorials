@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte a upravte styl dokumentu Word v Aspose.Words
 Aspose.Words pro .NET umožňuje vývojářům snadno programově vytvářet, upravovat a stylovat dokumenty Wordu. Tento příklad ukazuje jednoduchý, ale účinný způsob, jak vytvořit dokument Wordu, použít styl odstavce „Titul“ a uložit jej ve formátu .docx. Ať už vytváříte řešení pro automatizaci dokumentů, nebo jen zkoumáte funkce Aspose.Words, tato příručka je perfektním výchozím bodem. Postupujte podle níže uvedených kroků a začněte se stylováním dokumentů v .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 1. Stáhněte si Aspose.Words pro .NET:  
    Získejte nejnovější verzi z [Stránka pro stažení Aspose.Words pro .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words pro .NET umožňuje vývojářům snadno programově vytvářet, up
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

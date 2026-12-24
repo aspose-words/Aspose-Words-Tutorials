@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opruimopties gebruiken in Aspose.Words voor Java
-
 
 ## Inleiding tot het gebruik van opruimopties in Aspose.Words voor Java
 
@@ -183,14 +176,3 @@ Om het verwijderen van alinea's met leestekens mogelijk te maken, kunt u de volg
 ### Kan ik de opruimopties in Aspose.Words voor Java aanpassen?
 
 Ja, u kunt de opschoonopties aanpassen aan uw specifieke behoeften. U kunt kiezen welke opschoonopties u wilt toepassen en deze configureren op basis van uw documentopschoonvereisten, zodat uw uiteindelijke document aan de gewenste normen voldoet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontwar rijbladwijzers in Word-document
 
 ## Invoering
@@ -142,9 +138,3 @@ Momenteel richt de code zich op het ontwarren van bladwijzers die zich over aang
 ### Zijn er beperkingen aan het gebruik van deze aanpak?
 
 Bij deze benadering wordt ervan uitgegaan dat bladwijzers goed gedefinieerd zijn binnen tabelcellen. Als bladwijzers buiten cellen of op onverwachte locaties worden geplaatst, werkt het ontwarringsproces mogelijk niet zoals bedoeld.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

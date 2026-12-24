@@ -49,10 +49,6 @@ title: Guardar como texto plano – Guía completa para exportar ecuaciones de W
 url: /es/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # guardar como texto sin formato – Tutorial Full‑Stack para Convertir DOCX con Ecuaciones
 
 ¿Alguna vez necesitaste **guardar como texto sin formato** pero tu archivo de Word contiene fórmulas matemáticas que se desordenan? No eres el único. Ya sea que estés archivando artículos de investigación, alimentando un índice de búsqueda, o simplemente necesites una versión ligera de un contrato, el desafío es mantener esos objetos OfficeMath legibles después de la conversión.
@@ -219,8 +215,3 @@ Ahora sabes cómo **guardar como texto sin formato** mientras **conviertes docx 
 - [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

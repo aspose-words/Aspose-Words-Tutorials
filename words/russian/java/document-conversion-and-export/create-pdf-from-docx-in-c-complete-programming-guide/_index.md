@@ -49,10 +49,6 @@ title: Создание PDF из DOCX в C# – Полное руководст�
 url: /ru/java/document-conversion-and-export/create-pdf-from-docx-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из DOCX в C# – Полное руководство по программированию
 
 В этом руководстве вы узнаете, как **создать PDF из DOCX** с помощью Aspose.Words для .NET, охватывая всё от загрузки файла Word до экспорта плавающих фигур, чтобы макет оставался идеальным. Независимо от того, создаёте ли вы сервис генерации документов или добавляете кнопку экспорта в один клик во внутренний инструмент, приведённые ниже шаги предоставят готовое к использованию решение.
@@ -165,8 +161,6 @@ Aspose.Words может открывать зашифрованные файлы
 **Тестировано с:** Aspose.Words 24.11 for .NET  
 **Автор:** Aspose  
 
-
-
 ```csharp
 using Aspose.Words;
 
@@ -257,11 +251,3 @@ pdfSaveOptions.Metadata.Title = "Converted Document";
 - [Конвертация DOCX в PDF в Java с Aspose.Words – Использование конвертации документов](/words/java/document-converting/using-document-converting/)
 - [Как сохранить документ как pdf с Aspose.Words для Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Создание PDF из Word с генерацией штрихкода – Aspose.Words для Java](/words/java/document-conversion-and-export/using-barcode-generation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

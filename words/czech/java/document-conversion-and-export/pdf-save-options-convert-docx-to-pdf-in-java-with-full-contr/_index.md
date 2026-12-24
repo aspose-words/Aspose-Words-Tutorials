@@ -22,10 +22,6 @@ title: Možnosti ukládání PDF – Převod DOCX do PDF v Javě s plnou kontrol
 url: /cs/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Převod DOCX na PDF v Javě
 
 Už jste někdy potřebovali **pdf save options** při převodu souboru Word na PDF? Možná jste zkusili rychlý export a všimli si, že pole formuláře zmizela nebo průhlednost zmizela. To je frustrující, zejména když dodáváte dokument připravený pro klienta.  
@@ -193,8 +189,3 @@ Pokud jste připraveni jít dál, zvažte prozkoumání:
 Neváhejte experimentovat – zaměňte `setPreserveGraphicsState(false)` a podívejte se na vizuální rozdíl, nebo přidejte `pdfSaveOptions.setCompliance(PdfCompliance.PdfA1b)` pro archivní PDF.
 
 > *Šťastné kódování! Pokud vám tento průvodce pomohl, dejte hvězdičku repozitáři, sdílejte ho s kolegou nebo zanechte komentář níže.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Başlığını Pencere Başlık Çubuğunda Görüntüle
 
 ## giriiş
@@ -94,15 +88,3 @@ Evet, Aspose.Words for .NET kullanarak DOCX, RTF, HTML ve daha fazlası gibi çe
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Ziyaret edebilirsiniz [Aspose.Words Destek Forumu](https://forum.aspose.com/c/words/8) Herhangi bir sorun veya sorunuz olduğunda yardım için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 13
 url: /cs/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Využití značek strukturovaného dokumentu (SDT) pro strukturovaná data
-
 
 ## Úvod do značek strukturovaných dokumentů (SDT)
 
@@ -160,9 +155,3 @@ Od této chvíle Microsoft Word podporuje předdefinovanou sadu typů SDT. Vlast
 ### Jak mohu odstranit SDT z dokumentu?
 
 SDT můžete z dokumentu odstranit tak, že vyberete SDT a stisknete klávesu "Delete" nebo pomocí příslušné metody v Aspose.Words API.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

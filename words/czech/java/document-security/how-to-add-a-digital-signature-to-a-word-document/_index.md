@@ -58,10 +58,6 @@ title: Jak přidat digitální podpis do dokumentu Word
 url: /cs/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat digitální podpis do dokumentu Word
 
 Pokud potřebujete digitální podpis pro smlouvu, zprávu nebo jakýkoli úřední dokument, tento průvodce vás provede celým procesem. Naučíte se, jak podepsat soubor Word pomocí certifikátu, nakonfigurovat možnosti XAdES‑EPES a uložit podepsaný dokument, aniž byste opustili svůj projekt v Javě.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Detekovat digitální podpis v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Ověřit digitální podpis pomocí Aspose.Words pro Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Správa digitálních podpisů Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

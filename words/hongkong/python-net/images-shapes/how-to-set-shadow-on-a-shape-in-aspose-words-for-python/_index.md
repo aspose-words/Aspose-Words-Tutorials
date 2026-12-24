@@ -32,10 +32,6 @@ title: 如何在 Aspose.Words for Python 中為形狀設定陰影
 url: /zh-hant/python/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words for Python 中為圖形設定陰影
 
 如果您需要 **設定陰影** 給繪圖物件，本指南將完整說明整個流程。您將看到如何為圖形加入陰影、設定陰影的模糊度、偏移量與顏色，並在不離開程式碼的情況下儲存更新後的文件。
@@ -206,14 +202,8 @@ if __name__ == "__main__":
 
 *隨意將程式碼調整為其他圖形類型、顏色或偏移值。如遇問題，先參考「常見問題」表格是個不錯的起點。*
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南緊密相關，進一步延伸所學技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [在 Word 中為圖形加入陰影 – 完整 Aspose.Words 教學](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

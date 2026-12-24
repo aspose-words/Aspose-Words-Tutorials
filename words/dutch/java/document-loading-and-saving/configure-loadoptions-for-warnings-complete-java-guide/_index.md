@@ -31,10 +31,6 @@ title: Configureer LoadOptions voor waarschuwingen – Complete Java-gids
 url: /nl/java/document-loading-and-saving/configure-loadoptions-for-warnings-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LoadOptions configureren voor waarschuwingen – Complete Java-gids
 
 Heb je ooit **LoadOptions voor waarschuwingen moeten configureren** bij het openen van een Word‑document met Aspose.Words voor Java? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer een ontbrekend lettertype stilletjes wordt vervangen, waardoor de uiteindelijke PDF er niet meer volgens het merk uitziet. Het goede nieuws? Door een **Java‑waarschuwings‑callback** in je `LoadOptions` te integreren, kun je elke waarschuwing voor lettertype‑vervanging opvangen op het moment dat deze zich voordoet.
@@ -252,7 +248,6 @@ Probeer het, pas de substitutietabel aan om bij je merklettertypen te passen, en
 
 ![Diagram showing the flow of configuring LoadOptions for warnings, loading a document, capturing font substitution events, and saving the output](configure-loadoptions-for-warnings-diagram.png "Configure LoadOptions for warnings flow")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -260,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Lettertype‑vervangingswaarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Hoe RTF‑documenten te laden met het configureren van RTF‑Load‑Options in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

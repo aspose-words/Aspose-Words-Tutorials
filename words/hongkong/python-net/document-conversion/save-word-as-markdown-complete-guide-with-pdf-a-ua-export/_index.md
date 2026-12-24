@@ -22,10 +22,6 @@ title: 將 Word 另存為 Markdown – 完整指南（含 PDF/A‑UA 匯出）
 url: /zh-hant/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 另存為 markdown – 完整指南與 PDF/A‑UA 匯出
 
 有沒有曾經需要 **將 Word 另存為 markdown**，卻不確定如何保留 LaTeX 方程式與高解析度影像？在本教學中，我們將示範如何使用 Aspose.Words for Python **將 Word 另存為 markdown**，同時說明如何 **將 docx 轉換為 markdown**、**設定 markdown 影像解析度**，以及 **將 Word 轉換為 PDF/A‑UA**。
@@ -203,8 +199,3 @@ Aspose.Words 可在評估模式下免費使用，但產生的檔案會帶有浮�
 現在您已掌握如何 **將 Word 另存為 markdown**，同時保留方程式、高解析度影像與空白段落，亦學會如何 **將 word 轉換為 pdf** 為 PDF/A‑UA 格式。同一支腳本示範了 **以復原模式載入 docx**、**設定 markdown 影像解析度**，以及在實務專案中可能遇到的各種邊緣情況。
 
 準備好進一步了嗎？試著將此腳本串接至 CI 流程，讓每次 `.docx` 的提交都自動產生最新的 markdown 與 PDF 資產。或是使用 `HtmlSaveOptions` 產生網頁版的輸出與 markdown 同時存在。可能性無窮——只要微調選項，即可見證成果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

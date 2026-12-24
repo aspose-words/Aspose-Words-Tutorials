@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabele i formatowanie
-
-
 
 ## Wprowadzenie do tabel i formatowania w samouczkach Aspose.Words
 
@@ -48,13 +40,3 @@ Dowiedz się, jak tworzyć i formatować znaki wodne w dokumentach za pomocą As
 Dowiedz się, jak optymalizować tabele pod kątem prezentacji danych w dokumentach Word za pomocą Aspose.Words dla Pythona. Zwiększ czytelność i atrakcyjność wizualną dzięki wskazówkom krok po kroku i przykładom kodu źródłowego.
 ### [Style i formatowanie tabeli dokumentu](./document-table-styles-formatting/)
 Dowiedz się, jak stylizować i formatować tabele dokumentów za pomocą Aspose.Words dla Pythona. Twórz, dostosowuj i eksportuj tabele za pomocą przewodników krok po kroku i przykładów kodu. Ulepsz swoje prezentacje dokumentów już dziś! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

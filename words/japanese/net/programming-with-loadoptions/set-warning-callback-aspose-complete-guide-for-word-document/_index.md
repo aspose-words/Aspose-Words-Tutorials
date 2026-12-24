@@ -45,10 +45,6 @@ title: Asposeで警告コールバックを設定する – Word文書読み込�
 url: /ja/net/programming-with-loadoptions/set-warning-callback-aspose-complete-guide-for-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set warning callback aspose – Word ドキュメント読み込みの完全ガイド
 
 Ever wondered how to **set warning callback aspose** so you never miss a font‑substitution alert again? You're not alone. When a DOCX references a font that isn’t installed, Aspose.Words silently swaps it, and without a proper callback you might never know something changed.
@@ -282,8 +278,3 @@ From here you might:
 
 - [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Java 用 Aspose.Words の LoadOptions 設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

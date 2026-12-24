@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Informasi Perjalanan Pulang Pergi
 
 ## Perkenalan
@@ -91,14 +85,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum.asp
 
 ### Apakah mungkin untuk mempertahankan format saat mengonversi dokumen Word ke HTML?
 Ya, dengan menggunakan properti ExportRoundtripInformation di HtmlSaveOptions, Anda dapat mempertahankan semua format selama konversi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

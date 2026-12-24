@@ -45,10 +45,6 @@ title: Aspose.Words を使用した Java での脚注のスタイル設定方法
 url: /ja/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Words を使用した脚注のスタイリング方法
 
 Java を使用して Word 文書の脚注をスタイル設定する必要がある場合、このガイドでは Aspose.Words を使用した **脚注のスタイル設定方法** を示します。脚注の区切り線の変更方法、脚注区切りの書式設定の編集方法、そして変更された文書の保存方法をいくつかの明確な手順で学びます。
@@ -237,8 +233,3 @@ public class FootnoteStyler {
 - [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [テーブルのセル枠線を変更する方法 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [透かしを追加する方法 – Aspose.Words for Java を使用した文書変換とエクスポート](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

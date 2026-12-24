@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Mail Merge với HTML và Hình ảnh bằng Aspose.Words cho Java
 
 ## Giới thiệu
@@ -235,13 +228,3 @@ Bây giờ bạn đã khám phá cách khai thác Aspose.Words for Java để th
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/words/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để sử dụng Aspose.Words for Java trong các dự án trộn thư của mình, cho phép bạn dễ dàng tạo các tài liệu phong phú và năng động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

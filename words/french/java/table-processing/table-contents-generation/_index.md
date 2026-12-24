@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Génération de la table des matières
 
 ## Introduction
@@ -42,7 +36,6 @@ Suivez ces étapes pour générer une table des matières dynamique dans votre d
 
 La première étape consiste à créer un nouveau document et à utiliser le `DocumentBuilder` classe pour le manipuler.
 
-
 ```java
 string dataDir = "Your Document Directory";
 Document doc = new Document();
@@ -55,7 +48,6 @@ DocumentBuilder builder = new DocumentBuilder(doc);
 ## Étape 2 : Insérer la table des matières
 
 Maintenant, insérons la table des matières au début du document.
-
 
 ```java
 builder.insertTableOfContents("\\o \"1-3\" \\h \\z \\u");
@@ -72,7 +64,6 @@ builder.insertBreak(BreakType.PAGE_BREAK);
 ## Étape 3 : Ajouter des titres pour remplir la table des matières
 
 POUR remplir la table des matières, vous devez ajouter des paragraphes avec des styles de titre.
-
 
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_1);
@@ -93,7 +84,6 @@ builder.writeln("Heading 2");
 
 Pour démontrer les niveaux de table des matières, incluez des titres imbriqués.
 
-
 ```java
 builder.getParagraphFormat().setStyleIdentifier(StyleIdentifier.HEADING_3);
 builder.writeln("Heading 3.1.1");
@@ -111,7 +101,6 @@ builder.writeln("Heading 3.1.3.2");
 
 Le champ TOC doit être mis à jour pour afficher les derniers titres.
 
-
 ```java
 doc.updateFields();
 ```
@@ -121,7 +110,6 @@ doc.updateFields();
 ## Étape 6 : Enregistrer le document
 
 Enfin, enregistrez le document au format souhaité.
-
 
 ```java
 doc.save(dataDir + "DocumentBuilder.InsertToc.docx");
@@ -149,14 +137,3 @@ Oui, la table des matières apparaîtra dans le PDF si vous enregistrez le docum
 
 ### Où puis-je trouver plus de documentation ?
 Découvrez le [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/) pour plus d'exemples et de détails.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

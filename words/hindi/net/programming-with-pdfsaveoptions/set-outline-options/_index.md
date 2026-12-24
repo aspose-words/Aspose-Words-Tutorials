@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF दस्तावेज़ में आउटलाइन विकल्प सेट करें
 
 ## परिचय
@@ -109,14 +103,3 @@ PDF दस्तावेज़ में आउटलाइन विकल्�
 ### मैं Aspose.Words के साथ कौन से अन्य PDF सेव विकल्प कॉन्फ़िगर कर सकता हूं?
 
 Aspose.Words विभिन्न विकल्प प्रदान करता है जैसे पीडीएफ अनुपालन स्तर सेट करना, फ़ॉन्ट एम्बेड करना और छवि गुणवत्ता समायोजित करना।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

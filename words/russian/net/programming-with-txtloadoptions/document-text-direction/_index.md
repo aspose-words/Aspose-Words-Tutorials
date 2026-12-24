@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Направление текста документа
 
 ## Введение
@@ -114,14 +108,3 @@ The `DocumentDirection` недвижимость в `TxtLoadOptions` опред�
 ### Где я могу найти более подробную информацию об Aspose.Words для .NET?
 
 Для получения более подробной информации посетите [Документация Aspose.Words для .NET](https://reference.aspose.com/words/net/). Вы также можете изучить дополнительные ресурсы, такие как [Ссылка для скачивания](https://releases.aspose.com/words/net/), [Купить](https://purchase.aspose.com/buy), [Бесплатная пробная версия](https://releases.aspose.com/), [Временная лицензия](https://purchase.aspose.com/temporary-license/), и [Поддерживать](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

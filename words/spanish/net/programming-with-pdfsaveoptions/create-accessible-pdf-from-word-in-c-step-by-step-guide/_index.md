@@ -23,10 +23,6 @@ title: Crear PDF accesible desde Word en C# – Guía paso a paso
 url: /es/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF accesible desde Word en C# – Guía completa
 
 ¿Necesitas **crear pdf accesible** a partir de un archivo Word? En este tutorial te mostraremos cómo **convertir Word a pdf** usando Aspose.Words mientras cumples con el estricto estándar de accesibilidad PDF/UA‑1. Ya sea que estés construyendo un portal centrado en el cumplimiento o simplemente quieras que todos los usuarios lean tus documentos, los pasos a continuación te llevan de .docx a un PDF totalmente etiquetado en unas pocas líneas de C#.
@@ -199,8 +195,3 @@ Ahora sabes cómo **crear pdf accesible** a partir de un archivo Word usando Asp
 Si encontraste útil esta guía, compártela, deja un comentario con tus propios consejos, o explora los demás tutoriales de Aspose.Words sobre **guardar Word como PDF**, **validación PDF/UA**, y **automatización de documentos**. ¡Feliz codificación y disfruta creando documentos realmente accesibles!  
 
 ![Ejemplo de pdf accesible](image-placeholder.png "Ejemplo de pdf accesible")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

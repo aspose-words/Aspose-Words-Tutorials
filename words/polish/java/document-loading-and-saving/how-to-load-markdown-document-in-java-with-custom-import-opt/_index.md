@@ -53,10 +53,6 @@ title: Jak załadować dokument markdown w Javie z niestandardowymi opcjami impo
 url: /pl/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać dokument markdown w Javie z niestandardowymi opcjami importu
 
 Jeśli potrzebujesz **wczytać dokument markdown** zachowując określone formatowanie, ten przewodnik przedstawia zwięzłe, gotowe do produkcji rozwiązanie. Konfigurując instancję `LoadOptions`, możesz kontrolować, jak styl podkreślenia i inne funkcje są importowane z pliku źródłowego.
@@ -205,8 +201,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ładowanie podkreślenia markdown w Javie – kompletny przewodnik programistyczny](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Jak wczytać Markdown w Javie – kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Jak odczytać i wczytać plik Markdown w Javie przy użyciu Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

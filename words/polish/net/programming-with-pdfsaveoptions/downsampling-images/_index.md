@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmniejsz rozmiar dokumentu PDF dzięki próbkowaniu obrazów w dół
 
 ## Wstęp
@@ -96,14 +90,3 @@ Idealna rozdzielczość zależy od Twoich konkretnych potrzeb. Zwykle 72 DPI jes
 
 ### Czy Aspose.Words dla .NET jest darmowy?
 Aspose.Words dla platformy .NET to produkt komercyjny, ale możesz pobrać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/) lub złóż wniosek o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

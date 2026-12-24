@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบเอกสารใน Aspose.Words สำหรับ Java
-
 
 ## บทนำเกี่ยวกับการจัดรูปแบบเอกสารใน Aspose.Words สำหรับ Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## บทสรุป
 
 ในบทความนี้ เราได้สำรวจแง่มุมต่างๆ ของการจัดรูปแบบเอกสารใน Aspose.Words สำหรับ Java ด้วยข้อมูลเชิงลึกเหล่านี้ คุณสามารถสร้างเอกสารที่มีรูปแบบสวยงามสำหรับแอปพลิเคชัน Java ของคุณได้ อย่าลืมดู [Aspose.Words สำหรับเอกสาร Java](https://reference.aspose.com/words/java/) เพื่อรับคำแนะนำที่เจาะลึกยิ่งขึ้น
@@ -190,14 +182,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 ### ฉันจะเพิ่มประสิทธิภาพระยะห่างย่อหน้าสำหรับข้อความภาษาเอเชียได้อย่างไร
 
 คุณสามารถปรับแต่งระยะห่างย่อหน้าสำหรับข้อความภาษาเอเชียได้โดยการปรับการตั้งค่าที่เกี่ยวข้องใน Aspose.Words สำหรับ Java
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 拆分表
 
 ## 介绍
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### 我可以针对多个文档自动执行此过程吗？
 当然！您可以创建一个脚本或应用程序来自动执行多个文档的表拆分过程。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: วิธีกู้คืนเอกสาร Word ที่เสี�
 url: /th/python/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ Word ที่เสียหายและบันทึกไฟล์ Word ที่กู้คืน
 
 หากคุณต้องการ **กู้คืนไฟล์ Word ที่เสียหาย** นี้จะแสดงขั้นตอนที่ต้องทำด้วย Aspose.Words for Python อย่างชัดเจน คุณยังจะได้เรียนรู้วิธีที่แนะนำในการ **บันทึกไฟล์ Word ที่กู้คืน** เพื่อให้คุณสามารถดำเนินการต่อได้โดยไม่ต้องซ่อมแซมด้วยมือ
@@ -230,8 +226,3 @@ for filename in os.listdir(source_folder):
 
 - [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดไฟล์ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [บันทึกไฟล์ Word เป็น PostScript ใน Python ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

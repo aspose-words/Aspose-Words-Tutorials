@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von XML-Daten in Aspose.Words für Java
-
 
 ## Einführung in die Verwendung von XML-Daten in Aspose.Words für Java
 
@@ -84,14 +77,3 @@ Ja, Sie können steuern, ob führende und nachfolgende Leerzeichen während der 
 ### Was ist die Mustache-Syntax und wann sollte ich sie verwenden?
 
 Mit der Mustache-Syntax können Sie Serienbrieffelder flexibler formatieren. Verwenden Sie `doc.getMailMerge().setUseNonMergeFields(true)` um die Mustache-Syntax zu aktivieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

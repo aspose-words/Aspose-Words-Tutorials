@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga dokument vid dokumentkoppling
 
 ## Introduktion
@@ -160,14 +154,3 @@ Ja, Aspose.Words stöder olika filformat, inklusive DOCX, PDF och mer.
 
 ### Hur hanterar jag fel under dokumentinsättningsprocessen?
 Implementera felhantering i din callback-hanterare för att hantera eventuella undantag som kan uppstå.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

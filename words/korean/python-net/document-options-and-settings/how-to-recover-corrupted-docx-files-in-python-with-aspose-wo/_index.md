@@ -34,10 +34,6 @@ title: Python과 Aspose.Words를 사용하여 손상된 docx 파일 복구 방�
 url: /ko/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python과 Aspose.Words를 사용하여 손상된 docx 파일 복구하기
 
 손상된 **docx** 파일을 **복구**해야 할 경우, 이 가이드는 Aspose.Words for Python을 이용한 신뢰할 수 있는 방법을 보여줍니다. 파일 저장 중 중단되었거나, 불안정한 네트워크를 통해 전송되었거나, 디스크 오류로 손상된 경우에도 복구 모드로 문서를 로드하여 대부분의 내용을 되살릴 수 있습니다.
@@ -161,17 +157,10 @@ for filename in os.listdir(source_folder):
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [손상된 Word 문서를 복구하고 Aspose.Words로 복구된 Word 파일 저장하기](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [손상된 DOCX 복구 및 Aspose.Words (Python)로 PDF 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Aspose.Words for Python을 사용한 손상된 DOCX 완전 가이드](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Kontrol Konten
 
 ## Perkenalan
@@ -148,7 +142,6 @@ Gunakan `GetChildNodes` metode dengan parameter yang sesuai untuk mengakses SDT 
 
 Pastikan SDT tidak disembunyikan atau dilindungi. Periksa pengaturan dokumen dan pastikan kode Anda menargetkan jenis SDT dengan benar.
 
-
 ### Contoh kode sumber untuk Modifikasi Kontrol Konten menggunakan Aspose.Words untuk .NET 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 Selesai! Anda telah berhasil mengubah berbagai jenis kontrol konten dalam dokumen Word Anda menggunakan Aspose.Words for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

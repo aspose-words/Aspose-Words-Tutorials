@@ -49,10 +49,6 @@ title: Xuất docx sang txt bằng Java – Hướng dẫn lập trình toàn di
 url: /vi/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất docx sang txt bằng Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **export docx to txt** nhưng lo lắng về việc mất các ký tự đặc biệt? Bạn không phải là người duy nhất. Khi bạn chuyển đổi tài liệu Word sang các tệp plain‑text, các ký hiệu Unicode, bảng và thậm chí định dạng đơn giản có thể biến mất như ma thuật.  
@@ -230,8 +226,3 @@ Chúc lập trình vui vẻ, và mong các tệp văn bản của bạn luôn gi
 - [Chuyển đổi Docx sang Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Chuyển đổi DOCX sang PDF trong Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Chuyển đổi docx sang markdown – Xuất phương trình toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

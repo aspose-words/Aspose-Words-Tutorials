@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書でのリストの作成と管理
-
 
 リストは多くのドキュメントの基本的な構成要素であり、情報を構造化して整理された形で提示することができます。Aspose.Words for Python を使えば、Word ドキュメント内でリストをシームレスに作成・管理できます。このチュートリアルでは、Aspose.Words Python API を使用してリストを操作する手順を説明します。
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### リストを作成した後、ドキュメントを保存するにはどうすればよいですか?
 ドキュメントを保存するには、 `doc.save()` メソッドを使用し、DOCX や PDF などの目的の出力形式を指定します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブルを分割する
 
 ## 導入
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithTables.SplitTable.docx");
 
 ### 複数のドキュメントに対してこのプロセスを自動化できますか?
 もちろんです！複数のドキュメントのテーブル分割プロセスを自動化するスクリプトまたはアプリケーションを作成できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Tùy chọn Tóm tắt
 
 ## Giới thiệu
@@ -124,14 +118,3 @@ Chắc chắn rồi! Bạn có thể tải xuống bản dùng thử miễn phí
 
 ### Tôi phải làm gì nếu gặp vấn đề?
 Nếu bạn đang gặp phải bất kỳ vấn đề nào hoặc có thắc mắc, hãy truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/words/8/) để được hướng dẫn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

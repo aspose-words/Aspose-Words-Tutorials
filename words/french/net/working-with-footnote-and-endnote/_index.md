@@ -7,12 +7,6 @@
 "weight": 660
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec notes de bas de page et de fin
 
 Traitement de texte avec notes de bas de page et de fin est une ressource complète qui vous guide dans le traitement de texte avec notes de bas de page et de fin dans vos documents Word à l'aide de la bibliothèque Aspose.Words pour .NET. Les tutoriels fournissent des explications détaillées étape par étape, le code source complet et des exemples pratiques pour ajouter, modifier et supprimer des notes de bas de page et de fin. Vous apprendrez également à personnaliser le format et le style des notes, à naviguer entre elles et à les convertir en différents formats, tels que PDF ou HTML. Cette ressource est essentielle pour les développeurs souhaitant gérer les références et les annotations dans leurs documents Word avec Aspose.Words pour .NET.
@@ -23,14 +17,3 @@ Traitement de texte avec notes de bas de page et de fin est une ressource compl�
 | [Définir les colonnes de notes de bas de page](./set-foot-note-columns/) | Apprenez à définir des colonnes de notes de bas de page dans vos documents Word avec Aspose.Words pour .NET. Personnalisez facilement la mise en page de vos notes de bas de page grâce à notre guide étape par étape. |
 | [Définir la position des notes de bas de page et de fin](./set-footnote-and-end-note-position/) Apprenez à définir les positions des notes de bas de page et de fin dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide détaillé étape par étape. |
 | [Définir les options de note de fin](./set-endnote-options/) | Apprenez à définir les options de note de fin dans les documents Word à l'aide d'Aspose.Words pour .NET avec ce guide complet étape par étape. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

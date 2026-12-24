@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 克隆完整表
 
 ## 介绍
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTables.CloneCompleteTable.docx");
 
 ### 可以从其他文档格式克隆表格吗？
 Aspose.Words 支持各种格式，因此您可以从 DOC、DOCX 和 RTF 等格式克隆表格，只要 Aspose.Words 支持它们。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

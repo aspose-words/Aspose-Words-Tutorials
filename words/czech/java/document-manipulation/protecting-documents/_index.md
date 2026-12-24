@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana dokumentů v Aspose.Words pro Javu
-
 
 ## Úvod do ochrany dokumentů
 
@@ -53,7 +46,6 @@ int protectionType = doc.getProtectionType();
 
 Ten/Ta/To `getProtectionType` Metoda vrací celé číslo představující typ ochrany použitý na dokument.
 
-
 ## Závěr
 
 V tomto článku jsme se zabývali tím, jak chránit dokumenty Wordu pomocí Aspose.Words pro Javu. Naučili jsme se, jak nastavit heslo pro omezení přístupu, odebrat ochranu a zkontrolovat typ ochrany. Zabezpečení dokumentů je nezbytné a s Aspose.Words pro Javu si můžete zajistit důvěrnost svých informací.
@@ -79,14 +71,3 @@ Ano, konkrétní části dokumentu můžete chránit použitím ochrany na jedno
 ### Je možné chránit dokumenty v jiných formátech, jako je PDF nebo HTML?
 
 Aspose.Words pro Javu se primárně zabývá dokumenty Wordu, ale dokumenty můžete převést do jiných formátů, jako je PDF nebo HTML, a v případě potřeby je chránit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

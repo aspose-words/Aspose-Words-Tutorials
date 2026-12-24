@@ -25,10 +25,6 @@ title: Python के साथ Word से सुलभ PDF बनाएं – 
 url: /hi/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ Word से सुलभ PDF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी Word फ़ाइल से **सुलभ pdf** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी आपके दस्तावेज़ को अनुपालन‑तैयार रखेगी? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम `.docx` को **PDF/UA‑1** दस्तावेज़ में बदलने की प्रक्रिया दिखाएंगे, Aspose.Words for Python का उपयोग करके, ताकि आप **convert word to pdf**, **save docx as pdf**, और **export docx to pdf** बिना एक्सेसिबिलिटी तोड़े कर सकें।
@@ -188,8 +184,3 @@ python create_accessible_pdf.py
 ## Conclusion
 
 हमने अभी-अभी Python का उपयोग करके Word दस्तावेज़ों से **सुलभ PDF** फ़ाइलें बनाई हैं, इंस्टॉल से लेकर वैरिफिकेशन तक सब कुछ कवर किया। यह स्क्रिप्ट **convert word to pdf**, **save docx as pdf**, और **export docx to pdf** को एक साफ़ तरीके से दिखाती है जबकि PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

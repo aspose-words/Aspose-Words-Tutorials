@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить Удалить комментарий Ответить
 
 ## Введение
@@ -102,14 +96,3 @@ doc.Save(dataDir + "WorkingWithComments.AddRemoveCommentReply.docx");
 ### Поддерживает ли Aspose.Words for .NET другие функции, связанные с комментариями?
 
 Да, Aspose.Words для .NET обеспечивает обширную поддержку различных функций, связанных с комментариями, включая добавление новых комментариев, настройку свойств комментариев и многое другое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

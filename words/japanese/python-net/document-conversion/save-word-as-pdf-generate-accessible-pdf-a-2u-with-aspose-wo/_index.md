@@ -56,10 +56,6 @@ title: Word を PDF として保存 – Aspose.Words でアクセシブルな PD
 url: /ja/python/document-conversion/save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PDF として保存 – Aspose.Words でアクセシブルな PDF/A‑2U を生成
 
 Ever needed to **save Word as PDF** but also guarantee that the resulting file meets accessibility standards? You’re not alone—many developers hit that wall when they discover that a plain PDF isn’t enough for screen‑readers or legal archiving.  
@@ -231,8 +227,3 @@ if __name__ == "__main__":
 
 - [Aspose.Words で Word を PDF として保存 – 完全な C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word からアクセシブルな PDF を作成 – 完全ガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

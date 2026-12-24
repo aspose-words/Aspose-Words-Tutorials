@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị bản sửa đổi trong Balloons
 
 ## Giới thiệu
@@ -97,14 +91,3 @@ Aspose.Words chủ yếu được thiết kế cho .NET, nhưng bạn có thể 
 
 ### Aspose.Words có hỗ trợ các định dạng tài liệu khác ngoài Word không?
 Có, Aspose.Words hỗ trợ nhiều định dạng tài liệu khác nhau, bao gồm PDF, HTML, EPUB, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

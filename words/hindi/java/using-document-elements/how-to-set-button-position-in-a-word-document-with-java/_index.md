@@ -79,10 +79,6 @@ title: जावा के साथ वर्ड दस्तावेज़ �
 url: /hi/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Word दस्तावेज़ में बटन की स्थिति कैसे सेट करें
 
 यदि आपको Word फ़ाइल के भीतर **set button position** सेट करना है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। चाहे आप उपयोगकर्ता इंटरैक्शन की आवश्यकता वाले टेम्पलेट बना रहे हों या फ़ॉर्म को स्वचालित कर रहे हों, आप Aspose.Words for Java का उपयोग करके **how to insert button** कैसे डालें और उसकी स्थिति को नियंत्रित करना सीखेंगे।
@@ -292,8 +288,3 @@ A: `insertForms2OleControl` कॉल करने से पहले `Document
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for .NET के साथ Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Aspose.Words Java के साथ Word दस्तावेज़ लोड करना कैसे करें: व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

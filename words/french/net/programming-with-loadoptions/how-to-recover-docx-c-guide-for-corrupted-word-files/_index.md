@@ -24,10 +24,6 @@ title: Comment récupérer un docx – Guide C# pour les fichiers Word corrompus
 url: /fr/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment récupérer docx – Tutoriel complet C# 
 
 Vous êtes‑vous déjà demandé **comment récupérer docx** des fichiers qui refusent de s'ouvrir ? Peut‑être qu'un collègue vous a envoyé un document Word qui fait planter Visual Studio, ou qu'un job batch nocturne a planté sur un rapport à moitié rédigé. Dans ces moments‑là, la capacité de récupérer un fichier Word corrompu de façon programmatique peut ressembler à un sauveur.  
@@ -173,8 +169,3 @@ Nous avons couvert **comment récupérer docx** en utilisant Aspose.Words, démo
 Prêt pour l’étape suivante ? Essayez de convertir le document récupéré en PDF, ou intégrez la logique dans une API ASP .NET Core qui accepte les téléchargements et renvoie une copie propre. Le modèle s’adapte magnifiquement—souvenez‑vous simplement des points clés : configurez `LoadOptions`, vérifiez `PageCount`, et enregistrez toujours dans un nouveau fichier.  
 
 Des questions ou un fichier récalcitrant qui ne s’ouvre toujours pas ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage !  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

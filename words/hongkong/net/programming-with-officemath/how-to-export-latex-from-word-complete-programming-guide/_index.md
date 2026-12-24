@@ -28,10 +28,6 @@ title: 如何從 Word 匯出 LaTeX – 完整程式設計指南
 url: /zh-hant/net/programming-with-officemath/how-to-export-latex-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 LaTeX – 完整程式指南
 
 有沒有想過 **如何從 Microsoft Word 檔案匯出 LaTeX** 而不必手動複製每個方程式？你並不是唯一有此需求的人。在許多科學或學術工作流程中，你需要將方程式以 LaTeX 形式取得，將整份文件儲存為純文字，甚至可能把結果放入 `.txt` 檔案以供之後處理。
@@ -217,8 +213,3 @@ dotnet run
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [將文件儲存為 Txt – 在 C# 中匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit název dokumentu v záhlaví okna
 
 ## Zavedení
@@ -94,15 +88,3 @@ Ano, pomocí Aspose.Words pro .NET můžete převádět různé formáty soubor�
 
 ### Jak získám podporu, pokud narazím na problémy?
 Můžete navštívit [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8) pro pomoc s jakýmikoli problémy nebo dotazy, které byste mohli mít.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

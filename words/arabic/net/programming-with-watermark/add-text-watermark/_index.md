@@ -66,23 +66,11 @@ og_description: شاهد كيفية تطبيق علامة مائية حمراء 
 og_image_alt: دليل يوضح كيفية إضافة علامة مائية نصية حمراء مائلة إلى مستندات Word باستخدام Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية نصية حمراء مائلة إلى مستندات Word باستخدام Aspose.Words
 يوضح هذا البرنامج التعليمي كيفية دمج علامة مائية نصية حمراء مائلة تلقائيًا في كل مستند Word يتم إنشاؤه أثناء توليد تقارير دفعة. باستخدام فئتي Document و DocumentBuilder في Aspose.Words for .NET، يتم تطبيق العلامة المائية برمجيًا أثناء إنشاء الملفات، مما يضمن أن يحمل كل مستند نفس العلامة التجارية أو إشعار السرية دون جهد يدوي.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -122,12 +110,3 @@ A: المقتطف ينشئ كائن **Document** جديد، لكن يمكنك ف
 
 **Q: كيف يمكنني استخدام لون RGB مخصص للعلامة المائية بدلاً من **Color.Red** المحدد مسبقًا؟**  
 A: عيّن لونًا مخصصًا باستخدام **Color.FromArgb(red, green, blue)** إلى الخاصية **Color** في **TextWatermarkOptions**، على سبيل المثال، `Color = Color.FromArgb(128, 0, 128)` للون الأرجواني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

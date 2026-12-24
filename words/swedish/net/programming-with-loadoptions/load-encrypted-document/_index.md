@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda in krypterat Word-dokument
 
 ## Introduktion
@@ -78,15 +72,3 @@ Ja, Aspose.Words erbjuder olika alternativ för att kryptera dokument, inklusive
 
 ### Finns det någon gräns för hur stor dokumentet kan krypteras?
 Nej, Aspose.Words kan hantera dokument av alla storlekar, med förbehåll för begränsningarna i ditt systemminne.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

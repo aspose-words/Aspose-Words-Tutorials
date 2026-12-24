@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Folder Font Jenis Benar
 
 ## Perkenalan
@@ -103,14 +97,3 @@ Ya, Aspose.Words memungkinkan Anda untuk menyematkan font dalam dokumen untuk me
 
 ### Dalam format apa saya dapat menyimpan dokumen saya?
 Aspose.Words mendukung berbagai format termasuk PDF, DOCX, HTML, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

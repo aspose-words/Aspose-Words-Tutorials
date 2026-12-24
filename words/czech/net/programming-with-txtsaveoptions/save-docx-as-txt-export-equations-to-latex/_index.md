@@ -22,10 +22,6 @@ title: Uložit docx jako txt – Exportovat rovnice do LaTeXu
 url: /cs/net/programming-with-txtsaveoptions/save-docx-as-txt-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako txt – Export rovnic do LaTeXu
 
 Ever needed to **save docx as txt** but worried that the math inside would turn into gibberish? You're not alone. Many developers hit that wall when they try to extract plain text from Word files that contain Office Math objects. The good news? With a few lines of C# and the right options, you can **convert equations to LaTeX** while the rest of the document becomes ordinary text.
@@ -218,8 +214,3 @@ We’ve covered everything you need to **save docx as txt** while preserving equ
 What’s next? Try piping the generated `.txt` into a Markdown processor that understands LaTeX, or feed the LaTeX snippets into a scientific publishing pipeline. You could also experiment with other export formats (HTML, PDF) using similar option objects—Aspose makes it painless.
 
 If you ran into any snags, drop a comment below. Happy coding, and enjoy the simplicity of turning Word into clean, searchable plain text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

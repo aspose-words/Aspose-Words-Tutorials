@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda sidhuvuden och sidfot i Aspose.Words för Java
-
 
 I den här omfattande guiden guidar vi dig genom processen att arbeta med sidhuvuden och sidfot i Aspose.Words för Java. Sidhuvuden och sidfot är viktiga element i dokumentformatering, och Aspose.Words erbjuder kraftfulla verktyg för att skapa och anpassa dem efter dina behov.
 
@@ -235,14 +228,3 @@ Ja, du kan använda `PageSetup.OddAndEvenPagesHeaderFooter` att ange olika rubri
 
 ### 5. Hur kommer jag igång med Aspose.Words för Java?
 För att börja, besök [Aspose.Words Java-dokumentation](https://reference.aspose.com/words/java/) för omfattande vägledning om hur man använder API:et.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

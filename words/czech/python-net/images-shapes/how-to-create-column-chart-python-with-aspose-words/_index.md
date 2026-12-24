@@ -46,10 +46,6 @@ title: Jak vytvořit sloupcový graf v Pythonu s Aspose.Words
 url: /cs/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sloupcový graf v Pythonu pomocí Aspose.Words
 
 Pokud potřebujete vytvořit sloupcový graf v Pythonu, tento průvodce vám ukáže přesný kód a postup, který potřebujete. Pomocí API pro grafy v Aspose.Words můžete definovat přesné rozměry, použít vestavěný styl a exportovat výsledek, aniž byste opustili Python.
@@ -184,8 +180,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Vložení jednoduchého sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

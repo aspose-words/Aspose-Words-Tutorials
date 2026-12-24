@@ -53,10 +53,6 @@ title: Wie man ein Dokument mit Aspose.Words per Seriendruck verarbeitet
 url: /de/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Dokument mit Aspose.Words mail‑merged
 
 Wenn Sie Daten in eine Word‑Vorlage **mail‑merge** möchten, zeigt Ihnen dieser Leitfaden eine komplette End‑to‑End‑Lösung. Sie lernen, wie Sie zusammengeführte Dokumentdateien erstellen, Platzhalter in großen Mengen ersetzen und ein großes DOCX anhand von Überschriften aufteilen – alles mit der Aspose.Words LowCode API.
@@ -254,14 +250,8 @@ Passen Sie das Beispiel gern an Ihre eigenen Vorlagen, Datenmodelle und Ordnerst
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Platzhalter in docx‑Dateien mit Aspose.Words ersetzt](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Wie man Mail‑Merge durchführt und DOCX in PDF in C# konvertiert – Vollständiger Aspose‑Leitfaden](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Wie man mehrere DOCX‑Dateien mit Aspose.Words für Java zusammenführt](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,16 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulowanie nagłówkami i stopkami w dokumentach Word
 
 Nagłówki i stopki w dokumentach Word odgrywają kluczową rolę w zapewnianiu kontekstu, marki i dodatkowych informacji do Twojej treści. Manipulowanie tymi elementami za pomocą Aspose.Words for Python API może znacznie poprawić wygląd i funkcjonalność Twoich dokumentów. W tym przewodniku krok po kroku przyjrzymy się, jak pracować z nagłówkami i stopkami za pomocą Aspose.Words for Python.
-
 
 ## Pierwsze kroki z Aspose.Words dla Pythona
 
@@ -137,15 +130,3 @@ Tak, możesz wyczyścić zawartość nagłówków i stopek, aby skutecznie je us
 ### Gdzie mogę dowiedzieć się więcej o Aspose.Words dla języka Python?
 
 Aby uzyskać bardziej szczegółową dokumentację i przykłady, odwiedź stronę [Aspose.Words dla API Pythona](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

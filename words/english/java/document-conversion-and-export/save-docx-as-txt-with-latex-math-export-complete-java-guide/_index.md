@@ -55,10 +55,6 @@ title: Save docx as txt with LaTeX Math Export – Complete Java Guide
 url: /java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as txt with LaTeX Math Export – Complete Java Guide
 
 Ever wondered **how to save docx as txt** while keeping those pesky equations intact? You're not the only one. Many developers hit a wall when a Word file contains Office Math objects and the plain‑text export just spits out gibberish.  
@@ -226,16 +222,9 @@ Feel free to experiment: swap `LATEX` for `MathML`, tweak encoding, or integrate
 
 Got more questions about converting Word equations to LaTeX or handling other file formats? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

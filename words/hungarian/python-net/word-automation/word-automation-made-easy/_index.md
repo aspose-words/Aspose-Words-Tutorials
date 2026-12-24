@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Automation egyszerűen
 
 ## Bevezetés
@@ -185,14 +179,3 @@ Abszolút! Az Aspose.Words lehetővé teszi szöveg kinyerését Word dokumentum
 
 ### Az Aspose.Words támogatja a felhőalapú dokumentumkezelést?
 Igen, az Aspose.Words zökkenőmentesen integrálható felhőplatformokkal, így kiváló választás a felhőalapú alkalmazásokhoz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

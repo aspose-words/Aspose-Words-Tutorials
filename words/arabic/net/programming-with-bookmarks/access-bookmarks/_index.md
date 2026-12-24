@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الإشارات المرجعية في مستند Word
 
 ## مقدمة
@@ -139,15 +133,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 
 ### هل Aspose.Words for .NET متوافق مع .NET Core؟
 نعم، Aspose.Words for .NET متوافق مع .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

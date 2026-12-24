@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng được định dạng
 
 ## Giới thiệu
@@ -183,14 +177,3 @@ Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn cộng đồn
 
 ### Tôi có thể tạo các loại tài liệu khác bằng Aspose.Words cho .NET không?
 Có, Aspose.Words for .NET hỗ trợ nhiều định dạng tài liệu khác nhau, bao gồm PDF, HTML và TXT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

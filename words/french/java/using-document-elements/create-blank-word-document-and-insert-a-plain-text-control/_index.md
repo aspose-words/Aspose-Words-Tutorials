@@ -59,10 +59,6 @@ title: Créer un document Word vierge et insérer un contrôle de texte brut
 url: /fr/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document Word vierge et insérer un contrôle de texte brut
 
 Si vous devez **créer un document Word vierge** de manière programmatique, ce guide vous montre comment le faire avec C#. Vous apprendrez à **insérer un contrôle de texte brut**, **définir le texte d’espace réservé**, **ajouter un nom d’espace réservé**, et enfin **enregistrer le document au format docx**. Les étapes sont entièrement autonomes, vous pouvez donc copier le code dans n’importe quel projet .NET et l’exécuter immédiatement.
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Insérer un champ de saisie de texte dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
 - [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 디지털 서명 및 진위성 관리
 
 ## 디지털 서명 소개
@@ -105,14 +99,3 @@ Aspose.Words는 디지털 서명에 일반적으로 사용되는 PFX 파일을 �
 ### 디지털 서명은 법적으로 유효합니까?
 
 네, 디지털 서명은 많은 국가에서 법적으로 유효하며 종종 손으로 쓴 서명과 동일한 것으로 간주됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

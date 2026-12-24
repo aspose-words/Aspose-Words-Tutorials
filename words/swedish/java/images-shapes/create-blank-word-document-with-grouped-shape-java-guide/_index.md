@@ -52,10 +52,6 @@ title: Skapa ett tomt Word‑dokument med grupperad form – Java‑guide
 url: /sv/java/images-shapes/create-blank-word-document-with-grouped-shape-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tomt Word-dokument med grupperad form – Java‑guide
 
 Har du någonsin undrat hur man **skapa tomt Word-dokument** som redan innehåller en snyggt grupperad form? Kanske bygger du en rapportmall, eller så behöver du en platshållare för en logotyp och en bildtext. Oavsett är problemet vanligt: du börjar med en tom fil, sedan måste du lägga till en grupp, släppa in en rektangel och slutligen bädda in en bild – allt programatiskt.
@@ -200,8 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

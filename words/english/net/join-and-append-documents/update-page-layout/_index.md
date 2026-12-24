@@ -7,13 +7,6 @@ weight: 10
 url: /net/join-and-append-documents/update-page-layout/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Page Layout
 
 ## Introduction
@@ -116,7 +109,6 @@ This final save operation will capture the changes you made and apply the update
 
 Updating page layouts in Word documents with Aspose.Words for .NET is a powerful way to ensure your documents look exactly how you want them to. By following these steps, you can load your document, apply modifications, update the layout, and save your changes seamlessly. Whether you're adjusting fonts, changing orientations, or tweaking margins, this process helps maintain the visual integrity of your documents.
 
-
 ## FAQ's
 
 ### What is Aspose.Words for .NET used for?  
@@ -133,14 +125,3 @@ Aspose offers a free trial version of the library, which you can obtain [here](h
 
 ### Where can I get support for Aspose.Words for .NET?  
 You can get support through the [Aspose support forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: DOCXからLaTeXをエクスポートする方法 – WordをTXTに変換�
 url: /ja/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-txt-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCXからLaTeXをエクスポートする方法 – WordをTXTに変換するガイド
 
 Wordファイルから**LaTeXをエクスポート**する際に、派手な数式を失わずに済む方法を考えたことはありますか？ あなただけではありません。多くの科学プロジェクトでは、ソース文書は *.docx* 形式で保存されている一方、下流のワークフローはプレーンテキストファイルに埋め込まれたLaTeXスニペットを期待しています。良いニュースは、数行のC#コードで**docxをtxtに変換**し、すべてのWord数式をクリーンなLaTeXとして保持し、すぐに使える *.txt* ファイルを作成できることです。
@@ -164,8 +160,3 @@ txtSaveOptions.OfficeMathExportMode = OfficeMathExportMode.MathML;
 - **他のフォーマットの探索:** Aspose.Words は `HtmlSaveOptions`、`MarkdownSaveOptions` などもサポートしており、Web コンテンツの提供が必要な場合に最適です。
 
 自由に実験し、`TxtSaveOptions` を調整して結果を共有してください。問題が発生したり改善案があれば、下のコメント欄に書き込んでください。コーディングを楽しみながら、Word と LaTeX をシームレスに結びつけましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

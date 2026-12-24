@@ -24,10 +24,6 @@ title: Jak wyeksportować Markdown z Worda – Kompletny przewodnik
 url: /pl/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Markdown z Worda – Kompletny przewodnik
 
 Czy kiedykolwiek zastanawiałeś się **jak wyeksportować markdown** z dokumentu Word bez utraty osadzonych obrazów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy potrzebują czystego pliku Markdown i uporządkowanego folderu z obrazami dla generatorów stron statycznych, witryn dokumentacyjnych lub plików README na GitHub .
@@ -235,8 +231,3 @@ Miłego kodowania i niech Twoja dokumentacja zawsze pozostaje czysta i bogata w 
 ---  
 
 ![Diagram ilustrujący, jak wyeksportować markdown z Word – przepływ od DOCX do Markdown z obrazami w podfolderze](https://example.com/placeholder.png "diagram eksportu markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

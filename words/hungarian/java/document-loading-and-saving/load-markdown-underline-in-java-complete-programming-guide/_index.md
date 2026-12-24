@@ -49,10 +49,6 @@ title: Markdown aláhúzás betöltése Java-ban – teljes programozási útmut
 url: /hu/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown aláhúzás betöltése Java-ban – teljes programozási útmutató
 
 Ha **load markdown underline**-t kell betöltenie egy Markdown fájl `Document` objektummá konvertálása során, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Megtanulja, hogyan **load markdown into document**-et végezhet aláhúzási stílus elvesztése nélkül, biztosítva, hogy az eredeti Markdown formázás teljesen megmaradjon.
@@ -206,8 +202,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Markdown betöltési beállítások elsajátítása az Aspose.Words for Java segítségével](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Markdown betöltési beállítások elsajátítása Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

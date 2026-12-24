@@ -23,17 +23,6 @@ title: วิธีกู้คืนไฟล์ docx – คู่มือเ
 url: /th/java/document-loading-and-saving/how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนไฟล์ docx – คู่มือฉบับสมบูรณ์สำหรับอ่านไฟล์ Word ที่เสียหาย
 
 เคยสงสัย **วิธีกู้คืน docx** ที่เปิดไม่ขึ้นหรือไม่? มันเกิดขึ้นกับใครหลายคน—อาจเป็นเพราะไฟฟ้าดับขณะบันทึกหรือข้อขัดข้องของเครือข่ายทำให้เอกสาร Word ของคุณอยู่ในสภาพเสียหาย ข่าวดีคือคุณไม่จำเป็นต้องลบไฟล์ออก; คุณสามารถอ่านไฟล์ Word ที่เสียหายโดยโปรแกรมและดึงข้อมูลที่ยังเหลืออยู่ได้
@@ -189,8 +178,3 @@ Recovered document saved to: YOUR_DIRECTORY/Recovered.docx
 ต่อไปคุณอาจลองสลับ `RecoveryMode.RECOVER_WITH_WARNINGS` เป็น `RECOVER_SILENTLY` ในงานแบตช์ที่ต้องประมวลผลจำนวนมาก, หรือทดลองดึงเฉพาะข้อความธรรมดาด้วย `doc.getText()` คุณอาจสนใจแปลงเอกสารที่กู้คืนเป็น PDF หรือ HTML—ทั้งสองเป็นคำสั่งบรรทัดเดียวกับ Aspose.Words
 
 มีคำถามเพิ่มเติมเกี่ยวกับการกู้คืนเอกสาร Word หรืออยากรู้วิธีจัดการไฟล์ที่เข้ารหัส? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

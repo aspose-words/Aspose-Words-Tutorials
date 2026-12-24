@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء المستندات
-
 
 إنشاء المستندات جانب أساسي في معالجة النصوص والوثائق. يقدم Aspose.Words لـ Python دروسًا تعليمية شاملة حول إنشاء المستندات، مما يُمكّن المطورين من إنشاء مستندات احترافية بكفاءة برمجيًا.
 
@@ -35,13 +28,3 @@
 أنشئ مستندات وورد ديناميكية باستخدام بايثون مع Aspose.Words. أتمتة المحتوى والتنسيق والمزيد. سهّل إنشاء المستندات بكفاءة.
 ### [إنشاء مستندات PDF/UA متوافقة مع Aspose.Words لبايثون – دليل كامل](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 أنشئ مستندات PDF/UA متوافقة باستخدام Aspose.Words لبايثون. دليل شامل لإنشاء ملفات PDF معيارية بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

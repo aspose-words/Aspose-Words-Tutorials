@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardinstanz für Schriftartenordner festlegen
 
 ## Einführung
@@ -100,14 +94,3 @@ Durch die Einstellung der `FontSettings` korrekt und stellt sicher, dass die Sch
 
 ### Was passiert, wenn eine Schriftart im angegebenen Ordner nicht gefunden wird?
 Aspose.Words verwendet eine Ersatzschriftart, wenn die angegebene Schriftart nicht gefunden wird.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

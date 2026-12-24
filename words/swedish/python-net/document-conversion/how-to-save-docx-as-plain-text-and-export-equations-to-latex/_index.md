@@ -56,10 +56,6 @@ title: Hur man sparar docx som vanlig text och exporterar ekvationer till LaTeX 
 url: /sv/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar docx som vanlig text och exporterar ekvationer till LaTeX
 
 Om du behöver **how to save docx** filer som vanlig text samtidigt som du behåller varje ekvation i LaTeX‑format, visar den här guiden exakt det. I slutet av tutorialen kommer du att kunna konvertera ett Word‑dokument till en `.txt`‑fil, exportera alla Office Math‑ekvationer som LaTeX och bevara den ursprungliga textlayouten.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera och spara docx som txt med Aspose.Words för Java API – Exportera Word‑ekvationer till LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [spara docx som txt – Exportera Word‑ekvationer till LaTeX med C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [Hur man sparar docx som txt med LaTeX‑ekvationer med Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

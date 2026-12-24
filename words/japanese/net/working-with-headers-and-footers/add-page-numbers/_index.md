@@ -49,23 +49,11 @@ og_description: Aspose.Words for .NET を使用して、Word フッターにリ�
 og_image_alt: Aspose.Words for .NET を使用して、Word 文書のフッターに自動ページ番号を追加する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word 文書のフッターにページ番号を追加する
 このチュートリアルでは、Aspose.Words の Document と DocumentBuilder を使用して、Word 文書のプライマリフッターに自動更新されるページ番号を挿入する方法を示します。ページ番号をプログラムで追加することで、手動で編集することなくファイル全体で一貫したページ付けを実現できます。サンプルコードは .NET 環境で実行できる状態になっています。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-headers-and-footers/add-page-numbers" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -104,12 +92,3 @@ A: `InsertField` はフィールドコードとオプションのフィールド
 
 **Q: 同じ "Page X of Y" フィールドをフッターではなくヘッダーに配置できますか？**  
 A: はい。フィールドを挿入する前に `HeaderFooterType.FooterPrimary` を `HeaderFooterType.HeaderPrimary`（または別のヘッダータイプ）に置き換えます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

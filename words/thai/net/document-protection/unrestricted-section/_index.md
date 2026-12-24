@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่วนที่ไม่จำกัดในเอกสาร Word
 
 ## การแนะนำ
@@ -150,14 +144,3 @@ Aspose.Words รองรับการป้องกันหลายปร�
 
 ### ฉันจะตรวจสอบได้อย่างไรว่าส่วนใดได้รับการปกป้องหรือไม่
 คุณสามารถตรวจสอบได้ `ProtectedForForms` คุณสมบัติของส่วนเพื่อพิจารณาว่าได้รับการคุ้มครองหรือไม่
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter Supprimer Commentaire Répondre
 
 ## Introduction
@@ -102,14 +96,3 @@ Oui, vous pouvez naviguer dans les sections du document et accéder aux commenta
 ### Aspose.Words pour .NET prend-il en charge d’autres fonctionnalités liées aux commentaires ?
 
 Oui, Aspose.Words pour .NET fournit une prise en charge étendue de diverses fonctionnalités liées aux commentaires, notamment l'ajout de nouveaux commentaires, la définition des propriétés des commentaires, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Python के साथ docx को PDF के रूप में सह
 url: /hi/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को pdf के रूप में सहेजें – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है **docx को pdf के रूप में कैसे सहेजें** बिना उन जटिल floating shapes को खोए? शायद आपने जल्दी‑कॉपी‑पेस्ट किया और एक गड़बड़ PDF मिला, या accessibility checker ने चिल्लाना शुरू कर दिया। आप अकेले नहीं हैं जो इस समस्या का सामना कर रहे हैं।  
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 - [Aspose.Words for Java के साथ दस्तावेज़ को pdf के रूप में सहेजने का तरीका](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)  
 - [DOCX से सुलभ PDF बनाना – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)  
 - [Aspose.Words for Java का उपयोग करके Word को PDF में बदलने का तरीका](/words/english/java/document-converting/using-document-converting/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

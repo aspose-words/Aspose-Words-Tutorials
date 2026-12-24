@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 水平合并
 
 ## 介绍
@@ -124,14 +118,3 @@ Aspose.Words for .NET 提供免费试用，但要获得完整功能，您需要�
 
 ### 在哪里可以获得 Aspose.Words for .NET 的支持？
 如有任何疑问或问题，您可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

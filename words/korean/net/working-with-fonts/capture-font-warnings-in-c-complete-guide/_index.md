@@ -22,10 +22,6 @@ title: C#에서 폰트 경고 포착하기 – 완전 가이드
 url: /ko/net/working-with-fonts/capture-font-warnings-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 폰트 경고 캡처 – 완전 가이드
 
 Word 문서를 처리할 때 **폰트 경고를 캡처**해야 했던 적이 있나요? 폰트 경고를 캡처하는 것은 **누락된 폰트를 감지**하고 최종 출력이 의도한 대로 정확히 표시되도록 보장하는 데 필수적입니다.  
@@ -251,8 +247,3 @@ Document loaded successfully.
 - 이미지 해상도나 지원되지 않는 기능 등 다른 경고 유형을 캡처하려면 동일한 접근 방식을 사용하십시오.
 
 폰트 처리나 Aspose.Words 전반에 대해 더 궁금한 점이 있나요? 댓글을 남기거나 Aspose 커뮤니티 포럼에 문의하십시오. 즐거운 코딩 되시고, 문서가 언제나 기대한 폰트로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

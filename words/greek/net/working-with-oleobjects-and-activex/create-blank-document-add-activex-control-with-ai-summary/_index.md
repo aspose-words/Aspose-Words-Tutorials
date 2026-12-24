@@ -37,10 +37,6 @@ title: Δημιουργία κενής εγγράφου, προσθήκη ελέ
 url: /el/net/working-with-oleobjects-and-activex/create-blank-document-add-activex-control-with-ai-summary/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου, προσθήκη ελέγχου ActiveX με σύνοψη AI
 
 Αν χρειάζεται να **δημιουργήσετε κενό έγγραφο** και να ενσωματώσετε διαδραστικά στοιχεία, αυτός ο οδηγός σας δείχνει πώς να **προσθέσετε έλεγχο ActiveX**, να εκτελέσετε έναν **συνοπτικό AI**, να **μεταφράσετε κείμενο στα Ισπανικά**, και τελικά να **αποθηκεύσετε το έγγραφο Word**. Θα δείτε ένα πλήρες, εκτελέσιμο πρόγραμμα C# που χρησιμοποιεί Aspose.Words, Aspose.Words.AI και τα απαιτούμενα κλειδιά cloud.
@@ -79,15 +75,9 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 ```
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

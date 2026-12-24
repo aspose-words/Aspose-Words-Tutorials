@@ -57,10 +57,6 @@ title: Πώς να αποθηκεύσετε ένα docx ως απλό κείμε
 url: /el/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε docx ως απλό κείμενο και να εξάγετε εξισώσεις σε LaTeX
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε docx** αρχεία ως απλό‑κείμενο ενώ διατηρείτε κάθε εξίσωση σε μορφή LaTeX, αυτός ο οδηγός σας δείχνει ακριβώς αυτό. Στο τέλος του σεμινάριου θα μπορείτε να μετατρέψετε ένα έγγραφο Word σε αρχείο `.txt`, να εξάγετε όλες τις εξισώσεις Office Math ως LaTeX και να διατηρήσετε την αρχική διάταξη του κειμένου.
@@ -233,8 +229,3 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีบันทึก PDF จาก DOCX ด้วย Aspose.Wor
 url: /th/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-docx-with-aspose-words-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF จาก DOCX ด้วย Aspose.Words – บทเรียนฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก PDF** จากเอกสาร Word โดยไม่เสียรูปแบบของวัตถุลอยอยู่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นตัวสร้างใบแจ้งหนี้, ตัวส่งออกรายงาน, หรือเครื่องมือจัดเก็บเอกสารอย่างง่าย—นักพัฒนาต้องการวิธีที่เชื่อถือได้ในการแปลง DOCX เป็น PDF พร้อมคงรูปลักษณ์เดิมเหมือนใน Word
@@ -190,8 +186,3 @@ class Program
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณออกมาตรงตามที่คุณต้องการเสมอ!
 
 ![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "แผนภาพวิธีบันทึก pdf") 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

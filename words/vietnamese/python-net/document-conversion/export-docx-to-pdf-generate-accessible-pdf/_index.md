@@ -34,10 +34,6 @@ title: Xuất docx sang PDF – tạo PDF có khả năng truy cập
 url: /vi/python/document-conversion/export-docx-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # export docx to pdf – generate accessible PDF
 
 Nếu bạn cần **export docx to pdf** và giữ cho tài liệu hoàn toàn có khả năng truy cập, hướng dẫn này cung cấp giải pháp toàn diện. Bạn sẽ học cách tạo một PDF có khả năng truy cập tuân thủ PDF/A‑1a và PDF/UA, đảm bảo khả năng truy cập từ Word sang PDF cho người dùng trình đọc màn hình.
@@ -151,8 +147,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

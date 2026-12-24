@@ -10,12 +10,6 @@ url: /zh/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 的折页设置将 Word 转换为 PostScript
 
 了解如何轻松 **convert Word to PostScript** 并使用 Aspose.Words for Java 创建专业外观的小册子。本分步指南将带您完成 Java 环境的设置、必要的保存选项配置以及应用折页打印设置以获得高质量输出。
@@ -223,11 +217,3 @@ public class UseBookFoldPrintingSettingsDataProvider {
 **最后更新：** 2026-02-06  
 **测试环境：** Aspose.Words 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

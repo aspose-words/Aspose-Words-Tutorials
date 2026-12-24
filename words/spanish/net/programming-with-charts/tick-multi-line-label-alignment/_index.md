@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcar la alineación de etiquetas de varias líneas en un gráfico
 
 ## Introducción
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Paso 1: Configure su directorio de documentos
 
 Primero, debemos especificar la ruta del directorio de tu documento. Aquí es donde se guardará tu documento de Word.
-
 
 Definamos la ruta al directorio de su documento. Reemplace `"YOUR DOCUMENT DIRECTORY"` con la ruta real donde desea guardar su documento.
 
@@ -133,14 +126,3 @@ Puede obtener ayuda de la [Foro de la comunidad Aspose](https://forum.aspose.com
 ### ¿Cuáles son los requisitos del sistema para Aspose.Words para .NET?
 
 Aspose.Words para .NET requiere un entorno .NET. Los requisitos específicos del sistema se pueden encontrar en [documentación](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: สร้างแผนภูมิวงกลมด้วย Aspose.Wo
 url: /th/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลมด้วย Aspose.Words Java – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่าจะแบบใดที่จะ **สร้างแผนภูมิวงกลม** ด้วยโปรแกรมใน Java โดยไม่ต้องต่อสู้กับ API การวาดระดับต่ำ? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการภาพรวดเร็วสำหรับรายงาน, แดชบอร์ด, หรือเอกสารอัตโนมัติ และพวกเขาจึงเลือกใช้ Aspose.Words เพราะมันจัดการงานหนักให้
@@ -197,8 +193,3 @@ Aspose.Words ทำให้การแทรกแผนภูมิเป็�
 - [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [วิธีเพิ่มลายน้ำให้เอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

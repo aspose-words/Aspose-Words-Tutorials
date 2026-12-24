@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트의 축 경계
 
 ## 소개
@@ -130,14 +124,3 @@ Aspose.Words for .NET은 .NET 프레임워크를 사용하여 Word 문서를 프
 
 ### Aspose.Words에 대한 지원은 어떻게 받을 수 있나요?
 방문할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/words/8) 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

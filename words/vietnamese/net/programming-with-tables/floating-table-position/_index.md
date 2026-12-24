@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí của bảng nổi
 
 ## Giới thiệu
@@ -120,14 +114,3 @@ Có, Aspose.Words hỗ trợ định vị tương đối cho cả căn chỉnh t
 ### Aspose.Words có hỗ trợ bảng nổi ở các phần khác nhau của tài liệu không?
 
 Có, bạn có thể định vị các bảng nổi ở các phần khác nhau bằng cách truy cập vào phần cụ thể và các bảng của phần đó trong tài liệu của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

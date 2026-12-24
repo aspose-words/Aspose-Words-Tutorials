@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizovat pro MS Word
 
 ## Zavedení
@@ -91,15 +85,3 @@ Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/words/net/).
 
 ### Co když budu potřebovat pomoc?
 Pokud narazíte na jakékoli problémy, můžete vždy vyhledat pomoc na [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

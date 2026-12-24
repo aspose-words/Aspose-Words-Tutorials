@@ -45,10 +45,6 @@ title: Java로 docx에 이미지 삽입하고 Word에서 이미지 숨기기
 url: /ko/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 DOCX에 이미지 삽입 및 Word에서 이미지 숨기기
 
 문서를 인쇄하거나 화면에 표시할 때 사진이 절대 나타나지 않도록 **DOCX에 이미지 삽입**이 필요하다면, 이 가이드는 완전한 솔루션을 제공합니다. 몇 줄의 Java 코드만으로 그림을 숨겨진 도형으로 전환하여 **Word에서 이미지 숨기기** 방법을 배울 수 있습니다.
@@ -232,8 +228,3 @@ Document saved to output/HiddenShape.docx
 - [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

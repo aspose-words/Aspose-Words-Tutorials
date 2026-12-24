@@ -24,10 +24,6 @@ title: Hoe je lettertypen in Java met Aspose.Words beheert – Complete gids
 url: /nl/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen te behandelen in Java – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen moet behandelen** wanneer een Word‑document een lettertype aanroept dat niet op je server is geïnstalleerd? Het is een situatie die veel ontwikkelaars in de problemen brengt, vooral wanneer je documentgeneratie of -conversie automatiseert met Aspose.Words. Het goede nieuws? Je kunt elk lettertype‑substitutie‑event opvangen en erop reageren—zonder giswerk.
@@ -229,8 +225,3 @@ Door deze stappen te volgen krijg je volledige zichtbaarheid op ontbrekende lett
 Klaar voor de volgende uitdaging? Probeer de callback te wijzigen zodat *alle* waarschuwingen worden gelogd, experimenteer met `FontSettings` voor aangepaste substitutieregels, of integreer deze logica in een Spring‑Boot microservice die documenten on‑the‑fly verwerkt.
 
 Happy coding, en moge je documenten altijd renderen met het juiste lettertype!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

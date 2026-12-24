@@ -7,12 +7,6 @@
 "weight": 1600
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý văn bản với DocSaveOptions
 
 Hướng dẫn Aspose.Words for .NET về Xử lý Words với DocSaveOptions cung cấp hướng dẫn toàn diện về Xử lý Words với các tùy chọn lưu tài liệu trong Aspose.Words. Các hướng dẫn này hướng dẫn bạn qua các tính năng khác nhau, bao gồm lưu tài liệu ở định dạng PDF, XPS, HTML, v.v. Bạn cũng sẽ tìm hiểu cách quản lý các tùy chọn nén, bảo mật tài liệu, siêu dữ liệu, phông chữ nhúng, v.v.
@@ -27,13 +21,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ học được các 
 | [Mã hóa tài liệu bằng mật khẩu](./encrypt-document-with-password/) | Tìm hiểu cách mã hóa tài liệu bằng mật khẩu bằng Aspose.Words cho .NET trong hướng dẫn chi tiết từng bước này. Bảo mật thông tin nhạy cảm của bạn một cách dễ dàng. |
 | [Không nén các tệp siêu dữ liệu nhỏ](./do-not-compress-small-metafiles/) | Tìm hiểu cách sử dụng Aspose.Words cho .NET để đảm bảo các siêu tệp nhỏ trong tài liệu Word không bị nén, bảo toàn chất lượng và tính toàn vẹn của chúng. Có kèm hướng dẫn từng bước. |
 | [Không Lưu Hình Ảnh Bullet](./do-not-save-picture-bullet/) tìm hiểu cách xử lý các dấu đầu dòng hình ảnh trong Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. Đơn giản hóa việc quản lý tài liệu và tạo các tài liệu Word chuyên nghiệp một cách dễ dàng. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

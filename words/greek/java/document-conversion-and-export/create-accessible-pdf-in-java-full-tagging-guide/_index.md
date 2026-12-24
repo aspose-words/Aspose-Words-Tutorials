@@ -45,10 +45,6 @@ title: Δημιουργία Προσβάσιμου PDF σε Java – Πλήρη�
 url: /el/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσβάσιμου PDF σε Java – Οδηγός Πλήρους Επισήμανσης
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε προσβάσιμο PDF** απευθείας από κώδικα Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές πρέπει να εξυπηρετούν χρήστες που βασίζονται σε προγράμματα ανάγνωσης οθόνης, και η διαφορά μεταξύ ενός απλού PDF και ενός προσβάσιμου μπορεί να είναι τεράστια. Σε αυτό το tutorial θα σας καθοδηγήσουμε βήμα‑βήμα **πώς να επισημάνετε PDF για προσβασιμότητα**, θα σας δείξουμε **πώς να δημιουργήσετε επισημασμένο PDF** με το Aspose PDF for Java, και θα αποκαλύψουμε τα ακριβή βήματα για **προσθήκη ετικετών προσβασιμότητας σε PDF** ώστε κάθε αναγνώστης να λαμβάνει τις ίδιες πληροφορίες.
@@ -215,15 +211,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## Πλήρες Παράδειγμα Εργασίας (Έτοιμο για Αντιγραφή‑Επικόλληση)
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

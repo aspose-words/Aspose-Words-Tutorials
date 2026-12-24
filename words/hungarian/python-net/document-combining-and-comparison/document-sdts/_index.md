@@ -7,12 +7,7 @@ weight: 13
 url: /hu/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturált dokumentumcímkék (SDT) használata strukturált adatokhoz
-
 
 ## Bevezetés a strukturált dokumentumcímkékbe (SDT)
 
@@ -160,9 +155,3 @@ Jelenleg a Microsoft Word az SDT-típusok előre meghatározott készletét tám
 ### Hogyan távolíthatok el egy SDT-t a dokumentumból?
 
 Eltávolíthat egy SDT-t a dokumentumból, ha kiválasztja az SDT-t és megnyomja a "Delete" billentyűt, vagy az Aspose.Words API megfelelő módszerével.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

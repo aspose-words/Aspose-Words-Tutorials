@@ -57,10 +57,6 @@ title: كيفية إضافة مخطط دائري إلى مستند Word باست
 url: /ar/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مخطط دائري إلى مستند Word – دليل Java كامل
 
 إذا كنت بحاجة إلى **إضافة مخطط دائري إلى مستند Word** برمجياً، يوضح لك هذا الدرس خطوة بخطوة كيفية القيام بذلك باستخدام Aspose.Words for Java. ستشاهد سير العمل الكامل: تحميل ملف DOCX، إنشاء مخطط دائري، تفجير الشريحة الأولى، وتحويل المخطط إلى مخطط حلقة عن طريق ضبط حجم الفتحة.
@@ -317,8 +313,3 @@ public class AddPieChart {
 
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

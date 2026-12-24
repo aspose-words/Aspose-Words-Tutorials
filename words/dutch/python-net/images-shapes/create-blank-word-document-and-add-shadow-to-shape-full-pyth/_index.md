@@ -62,10 +62,6 @@ title: Maak een leeg Word‑document en voeg een schaduw toe aan een vorm – Vo
 url: /nl/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word-document en voeg een schaduw toe aan een vorm – Volledige Python-gids
 
 Heb je ooit een **create blank word document** vanaf nul moeten maken en vervolgens een vorm laten opvallen met een subtiele schaduw? Je bent niet de enige. Of je nu een templating‑engine bouwt of gewoon een rapport prototype, het beheersen van hoe je een schaduw aan een vorm toevoegt kan je Word‑bestanden die professionele afwerking geven.
@@ -267,8 +263,3 @@ Elk van deze bouwt voort op de kernconcepten die hier behandeld zijn, dus voel j
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Maak Word-document Java – Voeg rechthoekige vorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

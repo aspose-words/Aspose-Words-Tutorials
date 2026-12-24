@@ -50,10 +50,6 @@ title: แปลง docx เป็น markdown – คู่มือ Aspose.Wor
 url: /th/python/document-conversion/convert-docx-to-markdown-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **convert docx to markdown** อย่างไรโดยไม่สูญเสียคุณภาพของภาพ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะย้ายฐานความรู้หรือส่งออกรายงาน การได้ markdown ที่สะอาดจากไฟล์ Word เป็นปัญหาที่หลายคนเจอ ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Python และ Aspose.Words คุณสามารถ **save Word as markdown** และยังควบคุม DPI ของภาพได้—ใช่, คุณสามารถ **set image resolution 300 dpi** เพื่อให้ภาพฝังในเอกสารคมชัด
@@ -225,8 +221,3 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 - [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

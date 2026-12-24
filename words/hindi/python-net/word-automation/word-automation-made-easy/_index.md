@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड ऑटोमेशन को आसान बनाया गया
 
 ## परिचय
@@ -185,14 +179,3 @@ A6: हां, आप आसानी से पायथन के लिए As
 
 ### क्या Aspose.Words क्लाउड-आधारित दस्तावेज़ हेरफेर के लिए समर्थन प्रदान करता है?
 हां, Aspose.Words को क्लाउड प्लेटफॉर्म के साथ सहजता से एकीकृत किया जा सकता है, जिससे यह क्लाउड-आधारित अनुप्रयोगों के लिए एक उत्कृष्ट विकल्प बन जाता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

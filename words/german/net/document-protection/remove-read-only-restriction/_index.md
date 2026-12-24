@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesebeschränkung entfernen
 
 ## Einführung
@@ -122,14 +116,3 @@ Ja, Sie können mehrere Dokumente durchlaufen und auf jedes die gleiche Methode 
 ### Was ist, wenn das Dokument passwortgeschützt ist und ich das Passwort nicht kenne?
 
 Leider benötigen Sie das Passwort, um Einschränkungen aufzuheben. Ohne das Passwort können Sie die Schutzeinstellungen nicht ändern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

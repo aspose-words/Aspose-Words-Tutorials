@@ -48,10 +48,6 @@ title: DOCX konvertálása Markdownra – Teljes útmutató a matematikai export
 url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása Markdownra – Teljes útmutató matematikai exporttal
 
 Valaha is szükséged volt **DOCX konvertálásra Markdownba**, de elakadtál a makacs egyenletek kezelése miatt? Nem vagy egyedül. Sok dokumentációs folyamatban a Word fájlok a forrásigazság, míg a végtermék Markdownban él, gyakran LaTeX‑stílusú matematikával. Ez az útmutató pontosan megmutatja, **hogyan exportáljunk matematikát**, miközben **Word‑et mentünk Markdownként**, így tiszta, hordozható fájlokat kapsz manuális másolás‑beillesztés nélkül.
@@ -253,8 +249,3 @@ Próbáld ki, finomhangold a beállításokat, és hagyd, hogy a dokumentációs
 ## Kapcsolódó útmutatók
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

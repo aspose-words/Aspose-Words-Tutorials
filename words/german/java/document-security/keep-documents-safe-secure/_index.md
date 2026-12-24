@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So bewahren Sie Ihre Dokumente sicher auf
-
 
 Im digitalen Zeitalter, in dem Informationen von entscheidender Bedeutung sind, ist die Sicherheit Ihrer Dokumente von größter Bedeutung. Ob persönliche Dateien, Geschäftsdokumente oder vertrauliche Daten – der Schutz vor unbefugtem Zugriff und potenziellen Bedrohungen ist entscheidend. In dieser umfassenden Anleitung führen wir Sie durch den Prozess der Dokumentensicherung mit Aspose.Words für Java, einer leistungsstarken Textverarbeitungs- und Dokumentbearbeitungsbibliothek.
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. Konvertieren sicherer Dokumente in andere Formate
 
 Mit Aspose.Words für Java können Sie Ihre geschützten Dokumente auch in verschiedene Formate wie PDF oder HTML konvertieren:
@@ -200,13 +192,3 @@ Nein, Aspose.Words bietet keine Funktionen zur Passwortwiederherstellung. Bewahr
 
 ### Kann ich das Erscheinungsbild von Wasserzeichen anpassen?
 Ja, Sie können das Erscheinungsbild von Wasserzeichen vollständig anpassen, einschließlich Text, Schriftart, Farbe, Größe und Drehung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

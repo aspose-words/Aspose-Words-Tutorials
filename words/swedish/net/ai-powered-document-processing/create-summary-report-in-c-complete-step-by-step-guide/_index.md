@@ -43,10 +43,6 @@ title: Skapa sammanfattningsrapport i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sammanfattningsrapport i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin funderat **hur man automatiskt sammanfattar Word**‑dokument utan att kopiera och klistra in stycken för hand? Du är inte ensam. Oavsett om du behöver en snabb briefing för en lång rapport eller vill fylla ett dashboard med koncisa insikter, kan förmågan att **skapa sammanfattningsrapport** programatiskt spara timmar av manuellt arbete.
@@ -323,8 +319,3 @@ Följande tutorials täcker närliggande ämnen som bygger vidare på teknikerna
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

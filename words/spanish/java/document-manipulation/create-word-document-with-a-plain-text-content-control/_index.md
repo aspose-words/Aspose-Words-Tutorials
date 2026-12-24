@@ -66,10 +66,6 @@ title: Crear documento de Word con un control de contenido de texto plano
 url: /es/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de Word con un control de contenido de texto sin formato
 
 Si necesitas **crear documento de Word** que contenga una región editable por el usuario, un control de contenido de texto sin formato es el enfoque más fiable. Este tutorial muestra exactamente cómo insertar una Structured Document Tag (SDT), establecer un marcador de posición y guardar el resultado como un **docx con marcador de posición**. Verás un ejemplo completo y ejecutable en Java que funciona con Aspose.Words for Java 23.8.
@@ -229,8 +225,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Crear documento de Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Cómo crear documentos PDF con Aspose.Words for Java | API de procesamiento de documentos](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

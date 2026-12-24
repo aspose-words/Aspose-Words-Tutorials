@@ -31,10 +31,6 @@ title: 使用 Aspose.Words 在 Java 中建立含隱藏圖片的 Word 文件
 url: /zh-hant/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 建立含隱藏圖片的 Word 文件
 
 如果您需要以程式方式 **create word document**，Aspose.Words for Java 讓這變得簡單。本教學示範 **how to hide image**、**add image word**，以及 **insert hidden picture**，在同一份文件中同時保持版面整潔。
@@ -177,8 +173,3 @@ public class HiddenShapeDemo {
 - [在 Word 文件中插入內嵌圖片（使用 Aspose.Words）](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [在 Word 文件中插入浮動圖片](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [使用 Java 建立 Word 文件 – 加入帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

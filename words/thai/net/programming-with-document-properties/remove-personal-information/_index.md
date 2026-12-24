@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบข้อมูลส่วนบุคคล
 
 ## การแนะนำ
@@ -97,14 +91,3 @@ Aspose.Words เสนอ [ทดลองใช้งานฟรี](https://r
 ### Aspose.Words มีฟีเจอร์อื่น ๆ อะไรอีกบ้าง?
 
 Aspose.Words เต็มไปด้วยคุณสมบัติ คุณสามารถสร้าง แก้ไข แปลง และจัดการเอกสารได้หลายวิธี หากต้องการดูรายการทั้งหมด โปรดดูที่ [เอกสารประกอบ](https://reference-aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: كيفية حفظ ماركداون من ملف DOCX باستخدام Aspo
 url: /ar/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Markdown من ملف DOCX باستخدام Aspose.Words للـ Python
 
 إذا كنت بحاجة إلى **كيفية حفظ markdown** من مستند Word، فإن هذا الدرس يوضح الخطوات الدقيقة باستخدام Aspose.Words للـ Python. سواءً كنت تبني مولد مواقع ثابتة، أو تُعد وثائق، أو تستخرج المحتوى لقاعدة معرفة، يمكنك تحويل docx إلى markdown، والحفاظ على المعادلات، والتحكم في النتيجة ببضع أسطر من الشيفرة.
@@ -198,8 +194,3 @@ $$
 - [كيفية تحويل docx إلى markdown باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [كيفية تصدير markdown من DOCX باستخدام Aspose.Words للـ Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [كيفية حفظ Word كـ markdown والحفاظ على المعادلات باستخدام Aspose.Words للـ Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

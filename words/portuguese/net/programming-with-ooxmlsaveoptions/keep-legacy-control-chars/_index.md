@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manter caracteres de controle legados
 
 ## Introdução
@@ -108,15 +102,3 @@ Sim, você precisa de uma licença válida. Você pode obter uma licença tempor
 ### Onde posso encontrar mais documentação sobre o Aspose.Words para .NET?
 
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/words/net/).
- 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

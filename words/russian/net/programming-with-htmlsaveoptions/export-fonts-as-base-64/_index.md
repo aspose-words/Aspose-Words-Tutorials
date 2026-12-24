@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспортировать шрифты как Base 64
 
 ## Введение
@@ -86,7 +80,6 @@ Document doc = new Document(dataDir + "Rendering.docx");
 
 Чтобы экспортировать шрифты в формате Base64, нам нужно настроить `HtmlSaveOptions`.
 
-
 Создать экземпляр `HtmlSaveOptions` и установите `ExportFontsAsBase64` собственность `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Шаг 4: Сохраните документ как HTML
 
 Наконец, сохраним документ с настроенными параметрами.
-
 
 Используйте `Save` Метод `Document` класс для сохранения вашего документа:
 
@@ -126,15 +118,3 @@ Base64 — это метод кодирования двоичных данны�
 
 ### Является ли Aspose.Words для .NET бесплатным для использования?
 Aspose.Words for .NET — это коммерческая библиотека. Однако вы можете загрузить бесплатную пробную версию с [Релизы Aspose](https://releases.aspose.com/) страница.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

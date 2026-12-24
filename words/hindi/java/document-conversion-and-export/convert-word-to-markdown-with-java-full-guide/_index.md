@@ -55,10 +55,6 @@ title: जावा के साथ वर्ड को मार्कडा�
 url: /hi/java/document-conversion-and-export/convert-word-to-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ Word को Markdown में बदलें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **convert word to markdown** कैसे किया जाए बिना किसी एम्बेडेड चित्र को खोए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब समस्या आती है जब उनके DOCX फ़ाइलों में चित्र, तालिकाएँ, या कस्टम स्टाइल होते हैं, और साधारण एक्सपोर्ट से टूटे हुए लिंक या डुप्लिकेट फ़ाइलनाम बन जाते हैं।  
@@ -235,8 +231,3 @@ try {
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
 - [Word इमेज सहेजें – Aspose के साथ Word को Markdown में बदलें](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

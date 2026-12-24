@@ -13,12 +13,6 @@ url: /cs/java/content-management/aspose-words-java-document-manipulation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy pozadí stránky pomocí Aspose.Words pro Java
 
 V tomto tutoriálu objevíte **jak nastavit barvu pozadí stránky** pomocí Aspose.Words pro Java a prozkoumáte související úkoly, jako je **změna barvy stránky ve Word** dokumentech, **sloučení sekcí dokumentu**, **vytváření obrázků pozadí dokumentu** a **import sekce z dokumentu**. Na konci budete mít robustní, připravený workflow pro programové přizpůsobení vzhledu a struktury souborů Word.
@@ -263,11 +257,3 @@ A: Načtěte dokument pomocí `new Document("file.doc")`, zavolejte `setPageColo
 **Poslední aktualizace:** 2025-11-26  
 **Testováno s:** Aspose.Words for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

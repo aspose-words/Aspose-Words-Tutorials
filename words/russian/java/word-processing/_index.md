@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка текстов
-
 
 Aspose.Words для Java — это мощная и универсальная библиотека, которая позволяет разработчикам Java создавать, редактировать, манипулировать и управлять документами Microsoft Word программным способом. С Aspose.Words разработчики могут легко выполнять широкий спектр задач по обработке текстов, таких как создание отчетов, автоматическое создание документов и извлечение данных из файлов.
 
@@ -55,13 +48,3 @@ Aspose.Words для Java — это мощная и универсальная �
 ### [Создать радиальную диаграмму и вставить её в Word с Java](./create-radial-chart-and-insert-chart-into-word-with-java/)
 
 Создайте радиальную диаграмму и вставьте её в документ Word, используя Aspose.Words for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

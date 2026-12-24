@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít tabulátor na úroveň pro odsazení seznamu
 
 ## Zavedení
@@ -133,14 +127,3 @@ Velikost karty v `TxtSaveOptions` je opraveno. Chcete-li upravit velikost odsaze
 
 ### Mohu tato nastavení použít při exportu do jiných formátů, jako je PDF nebo DOCX?
 Nastavení znaku tabulátoru platí pro textové soubory. U formátů jako PDF nebo DOCX je nutné upravit možnosti formátování v rámci těchto formátů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

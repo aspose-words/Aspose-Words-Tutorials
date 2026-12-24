@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia tài liệu Word theo phạm vi trang
 
 ## Giới thiệu
@@ -98,15 +92,3 @@ Có, nhưng bạn sẽ cần thực hiện nhiều thao tác trích xuất cho t
 ### Aspose.Words cho .NET có hỗ trợ các định dạng khác ngoài DOCX không?
 
 Chắc chắn rồi! Aspose.Words for .NET hỗ trợ nhiều định dạng khác nhau bao gồm DOC, PDF, HTML, v.v.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

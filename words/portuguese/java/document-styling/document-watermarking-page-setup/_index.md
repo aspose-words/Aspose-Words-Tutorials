@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marca d'água em documentos e configuração de página
 
 ## Introdução
@@ -149,14 +143,3 @@ Você pode centralizar o texto no cabeçalho ou rodapé usando o método setAlig
 Neste guia completo, exploramos a arte da marca d'água em documentos e da configuração de páginas usando o Aspose.Words para Java. Munido dos trechos de código-fonte e insights fornecidos, você agora possui as ferramentas para manipular e formatar seus documentos com delicadeza. O Aspose.Words para Java permite que você crie documentos profissionais e personalizados, sob medida para suas especificações exatas.
 
 Dominar a manipulação de documentos é uma habilidade valiosa para desenvolvedores, e o Aspose.Words para Java é seu companheiro de confiança nessa jornada. Comece a criar documentos incríveis hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

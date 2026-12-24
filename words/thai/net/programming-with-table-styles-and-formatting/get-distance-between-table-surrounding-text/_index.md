@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับระยะห่างระหว่างตารางกับข้อความโดยรอบ
 
 ## การแนะนำ
@@ -104,14 +98,3 @@ Console.WriteLine("Distance from Left: " + table.DistanceLeft);
 
 ### มีข้อจำกัดใด ๆ เกี่ยวกับประเภทเอกสารที่รองรับโดย Aspose.Words หรือไม่
 Aspose.Words รองรับรูปแบบเอกสารหลากหลาย เช่น DOCX, DOC, PDF, HTML และอื่นๆ ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/words/net/) สำหรับรายการรูปแบบที่รองรับทั้งหมด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

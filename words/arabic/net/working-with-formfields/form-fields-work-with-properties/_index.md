@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حقول النموذج تعمل مع الخصائص
 
 ## مقدمة
@@ -130,14 +124,3 @@ doc.Save(dataDir + "ModifiedFormFields.docx");
 
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Words لـ .NET؟
 يمكنك العثور على الوثائق الكاملة [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

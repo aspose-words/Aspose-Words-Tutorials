@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment optimiser les fichiers Excel avec Aspose.Words pour Java : compresser et diviser efficacement les classeurs
 
 ## Introduction
@@ -185,13 +178,3 @@ En suivant ce guide, vous avez appris à compresser et à diviser des documents 
 - **Forum d'assistance :** [Forum communautaire Aspose](https://forum.aspose.com/c/words/10)
 
 En exploitant ces ressources, vous pourrez approfondir votre compréhension et votre utilisation d'Aspose.Words pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

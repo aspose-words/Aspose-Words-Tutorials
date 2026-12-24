@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री तालिका के साथ शब्द प्रसंस्करण
 
 सामग्री की तालिका के साथ वर्ड प्रोसेसिंग पर Aspose.Words for .NET ट्यूटोरियल आपको अपने Word दस्तावेज़ों में सामग्री की तालिकाओं में हेरफेर और उन्हें अनुकूलित करने के चरणों के माध्यम से मार्गदर्शन करते हैं। आप सीखेंगे कि अपने दस्तावेज़ों की सामग्री को प्रभावी ढंग से व्यवस्थित करने के लिए सामग्री की तालिकाओं को कैसे बनाएँ, अपडेट करें और अनुकूलित करें।
@@ -26,14 +20,3 @@
 | --- | --- |
 | [वर्ड दस्तावेज़ में TOC शैली बदलें](./change-style-of-toc-level/) | इस चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में TOC शैली को बदलने का तरीका जानें। अपने TOC को आसानी से अनुकूलित करें। |
 | [वर्ड दस्तावेज़ में TOC टैब स्टॉप बदलें](./change-toc-tab-stops/) | .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में TOC टैब स्टॉप को बदलने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका आपको एक पेशेवर दिखने वाली विषय-सूची बनाने में मदद करेगी। |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

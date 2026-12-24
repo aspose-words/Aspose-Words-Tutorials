@@ -34,10 +34,6 @@ title: استعادة ملف docx التالف باستخدام Aspose.Words
 url: /ar/python/document-operations/recover-corrupted-docx-with-aspose-words-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة ملفات docx التالفة باستخدام Aspose.Words – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **استعادة ملفات docx التالفة**، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك باستخدام Aspose.Words لـ .NET. سواءً تم تلف المستند أثناء النقل، أو حفظه من محرر غير مستقر، أو تم تقصيره بسبب عطل، يمكنك فتح الملف بأمان والسماح للمكتبة بمحاولة الإصلاحات التلقائية.
@@ -251,8 +247,3 @@ Missing images  : False
 
 - [كيفية استعادة docx – تعيين وضع الاسترداد وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [استعادة docx التالف باستخدام Aspose.Words – تعيين وضع الاسترداد وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorera text inuti fält
 
 ## Introduktion
@@ -102,14 +96,3 @@ Besök [Aspose.Words-dokumentation](https://reference.aspose.com/words/net/) fö
 
 ### Hur kan jag få teknisk support för Aspose.Words?
 För teknisk hjälp, besök [Aspose.Words supportforum](https://forum.aspose.com/c/words/8) där du kan ställa dina frågor och interagera med communityn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

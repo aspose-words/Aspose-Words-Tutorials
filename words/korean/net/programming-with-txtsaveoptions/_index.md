@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Txtsaveoptions를 사용한 단어 처리
 
 Aspose.Words for .NET 튜토리얼은 Word 문서 조작과 관련하여 라이브러리의 다양한 기능과 사용법을 안내합니다. 튜토리얼 중 하나는 TXT 저장 옵션을 사용한 단어 처리에 중점을 두고, Word 문서에서 콘텐츠 서식과 구조를 유지하면서 텍스트 파일을 생성하는 방법을 보여줍니다. 열 구분 기호 지정 및 공백 관리 등 문서를 텍스트 파일로 변환하는 데 사용할 수 있는 다양한 옵션을 사용하는 방법을 배우게 됩니다.
@@ -41,13 +35,3 @@ Aspose.Words for .NET 튜토리얼은 Word 문서 조작과 관련하여 라이�
 | [Word에서 LaTeX 내보내기 – LaTeX 내보내기 완전 가이드](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Aspose.Words for .NET을 사용하여 Word 문서에서 LaTeX 형식으로 내보내는 방법을 단계별로 안내합니다. |
 | [docx를 txt로 저장 – Word 방정식을 LaTeX로 내보내는 완전 가이드](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Aspose.Words for .NET을 사용해 docx 파일을 txt로 변환하고, Word 방정식을 LaTeX 형식으로 내보내는 방법을 단계별로 안내합니다. |
 | [docx를 txt로 저장 – Aspose.Words를 사용하여 수학을 LaTeX로 내보내기](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Aspose.Words for .NET을 사용해 docx 파일을 txt로 변환하고 수학 수식을 LaTeX 형식으로 내보내는 방법을 알아보세요. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

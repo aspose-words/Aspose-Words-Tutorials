@@ -50,10 +50,6 @@ title: Schaduw toevoegen aan vorm in Python – Complete programmeergids
 url: /nl/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg schaduw toe aan vorm in Python – Complete programmeergids
 
 Heb je je ooit afgevraagd **hoe je een vormschaduw** aan een Word‑document kunt toevoegen wanneer je rapporten automatiseert? Je bent niet de enige. Het toevoegen van een subtiele slagschaduw kan een rechthoek laten opvallen, waardoor een saaie tekstblok verandert in een visuele aanwijzing die de aandacht van de lezer trekt.  
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Rechthoekvorm maken in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Word‑document maken in Java – Rechthoekvorm met schaduweffect toevoegen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

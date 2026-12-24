@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setext-kop
 
 ## Invoering
@@ -150,14 +144,3 @@ Aspose biedt een [gratis proefperiode](https://releases.aspose.com/) waarmee u d
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Words voor .NET?
 U kunt ondersteuning krijgen van de Aspose-community op hun [ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

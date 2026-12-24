@@ -5,9 +5,7 @@
 "url": "/fr/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Améliorer les projets Python : maîtriser la manipulation des champs de formulaire avec Aspose.Words
 
 ## Introduction
@@ -260,7 +258,3 @@ doc.save(file_name="VOTRE_RÉPERTOIRES_DE_DOCUMENTS/FormFields.ManageDropDownIte
    ```
 
 **Key Considerations:** Ensure changes reflect correctly in the document and are easy for users to understand.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

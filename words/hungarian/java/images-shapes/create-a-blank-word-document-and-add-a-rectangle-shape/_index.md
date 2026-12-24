@@ -34,10 +34,6 @@ title: Hozzon létre egy üres Word-dokumentumot, és adjon hozzá egy téglalap
 url: /hu/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása és egy téglalap alakzat hozzáadása
 
 Ha **üres Word dokumentumot** kell létrehoznod, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.Words for .NET segítségével. Emellett megtanulod, **hogyan illessz be alakzatot** — konkrétan egy téglalapot — és **hogyan rejtsd el az alakzatot** a Wordben, hogy ne befolyásolja a megjelenést.
@@ -198,8 +194,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

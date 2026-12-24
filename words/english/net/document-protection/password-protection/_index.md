@@ -7,13 +7,6 @@ weight: 10
 url: /net/document-protection/password-protection/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Password Protection In Word Document
 
 ## Introduction
@@ -88,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Finally, let’s save our protected document to a specified directory.
 
-
 Use the `Save` method to save your document. Provide the path where you want to save the document along with the filename.
 
 ```csharp
@@ -120,15 +112,3 @@ Absolutely! You can load an existing document using the `Document` class and the
 ### Where can I find more documentation on Aspose.Words?
 
 You can find more documentation on the [Aspose.Words documentation page](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

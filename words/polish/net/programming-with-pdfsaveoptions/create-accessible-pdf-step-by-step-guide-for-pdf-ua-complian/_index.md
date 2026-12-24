@@ -25,10 +25,6 @@ title: Utwórz dostępny PDF – Przewodnik krok po kroku po zgodności z PDF/UA
 url: /pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dostępny PDF – Kompletny samouczek
 
 Zastanawiałeś się kiedyś, jak **create accessible PDF** bezpośrednio z dokumentu Word, nie walcząc z narzędziami firm trzecich? Nie jesteś sam. Wielu programistów musi tworzyć PDF‑y spełniające standardy PDF/UA (Universal Accessibility), szczególnie przy kontraktach rządowych lub inkluzywnych portalach internetowych. W tym przewodniku przeprowadzimy Cię przez dokładne kroki, aby **generate accessible PDF**, pokażemy **how to set compliance**, a nawet omówimy **how to create PDF/UA** przy użyciu Aspose.Words for .NET.
@@ -178,8 +174,3 @@ Teraz dokładnie wiesz, **how to create accessible PDF** z Word przy użyciu Asp
 Co dalej? Spróbuj dodać własne metadane, osadzić czcionkę zgodną z PDF/UA lub przetworzyć wsadowo cały folder dokumentów. Te same zasady mają zastosowanie, a Twoi użytkownicy podziękują Ci za dostarczanie naprawdę inkluzywnej treści.
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak rozbudowałeś ten przepływ w swoich projektach. Szczęśliwego kodowania i utrzymuj te PDF‑y dostępne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

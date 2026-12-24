@@ -56,10 +56,6 @@ title: Aspose.Words for Python ile Word'den Erişilebilir PDF Oluşturun
 url: /tr/python/document-conversion/create-accessible-pdf-from-word-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python ile Word'den Erişilebilir PDF Oluşturma
 
 Eğer bir Word belgesinden **erişilebilir PDF** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Sonunda *PDF'i erişilebilir hâle getirme* ve sadece birkaç satır Python kodu ile PDF/UA‑uyumlu bir dosya üretme konusunda bilgi sahibi olacaksınız.
@@ -244,17 +240,10 @@ Sonraki adım olarak **Java ile PDF/UA oluşturma**, **özel PDF meta verileri e
 
 Yeni bilginizi pratiğe dökmeye hazır mısınız? Betiği çalıştırın, ortaya çıkan `output_ua.pdf` dosyasını açın ve erişilebilir bir PDF'in tüm kullanıcılar için ne kadar fark yarattığını deneyimleyin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
 - [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
 - [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

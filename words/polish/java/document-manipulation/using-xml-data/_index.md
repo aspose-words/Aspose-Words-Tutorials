@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z danych XML w Aspose.Words dla Java
-
 
 ## Wprowadzenie do korzystania z danych XML w Aspose.Words dla Java
 
@@ -84,14 +77,3 @@ Tak, możesz kontrolować, czy początkowe i końcowe odstępy mają zostać prz
 ### Czym jest składnia Mustache i kiedy powinienem jej używać?
 
 Składnia Mustache pozwala na bardziej elastyczne formatowanie pól korespondencji seryjnej. Użyj `doc.getMailMerge().setUseNonMergeFields(true)` aby włączyć składnię Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

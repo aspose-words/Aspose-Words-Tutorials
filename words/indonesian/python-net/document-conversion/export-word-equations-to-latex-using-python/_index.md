@@ -33,10 +33,6 @@ title: Ekspor persamaan Word ke LaTeX menggunakan Python
 url: /id/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Persamaan Word ke LaTeX menggunakan Python
 
 Jika Anda perlu **mengekspor persamaan Word ke LaTeX**, tutorial Python ini menunjukkan cara melakukannya dalam tiga langkah sederhana. Anda juga akan belajar cara **menyimpan Word sebagai txt** dan **mengonversi Word math LaTeX** tanpa meninggalkan lingkungan pengembangan Anda.
@@ -179,8 +175,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Konversi docx ke txt dan ekspor persamaan Word ke LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Simpan Dokumen sebagai TXT – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

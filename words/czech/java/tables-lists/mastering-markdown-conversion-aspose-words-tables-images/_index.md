@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte převod Markdownu s Aspose.Words: Průvodce tabulkami a obrázky
 ## Zavedení
 Máte potíže s převodem složitých dokumentů Wordu do čistých a dobře strukturovaných souborů Markdownu? Ať už jde o zarovnání obsahu tabulek nebo přejmenování obrázků během převodu, správné nástroje mohou znamenat velký rozdíl. Tato příručka vám pomůže používat **Aspose.Words pro Javu** pro bezproblémové převody Markdownu. Naučíte se:
@@ -182,13 +175,3 @@ Pro zajištění optimálního výkonu:
 - **Využijte multithreading**V případě potřeby použijte pro velké dokumenty souběžné zpracování.
 ## Závěr
 Zvládnutím těchto funkcí Aspose.Words pro Javu můžete přesně a snadno převádět dokumenty Wordu do formátu Markdown. Ať už se jedná o zarovnávání tabulek, přejmenování obrázků nebo export formátování, tato příručka vás vybaví potřebnými dovednostmi pro efektivní převod dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

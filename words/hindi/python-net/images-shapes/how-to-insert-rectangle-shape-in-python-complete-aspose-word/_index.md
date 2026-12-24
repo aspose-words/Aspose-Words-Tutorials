@@ -45,10 +45,6 @@ title: Python में आयताकार आकार कैसे डा�
 url: /hi/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Rectangle Shape in Python – Complete Aspose.Words Guide
 
 क्या आपने कभी **Python** का उपयोग करके Word दस्तावेज़ में **rectangle shape** डालने के बारे में सोचा है? आप अकेले नहीं हैं—कई डेवलपर्स रिपोर्ट ऑटोमेट करने या टेम्प्लेट बनाने के दौरान इस समस्या का सामना करते हैं। अच्छी खबर यह है कि Aspose.Words इसे बहुत आसान बनाता है, और इस ट्यूटोरियल में हम पूरी प्रक्रिया को कवर करेंगे, यानी rectangle को ड्रॉ करने से लेकर उसे एक सुन्दर outer shadow देने तक।
@@ -204,15 +200,8 @@ print(f"✅ Document generated: {output_path}")
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## What Should You Learn Next?
-
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

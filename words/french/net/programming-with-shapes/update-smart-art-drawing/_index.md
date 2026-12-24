@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour Smart Art Drawing
 
 ## Introduction
@@ -136,14 +130,3 @@ Une licence Aspose.Words valide est requise pour utiliser ses fonctionnalités a
 
 ### Où puis-je trouver plus de documentation sur Aspose.Words ?
 Vous pouvez accéder à la documentation [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

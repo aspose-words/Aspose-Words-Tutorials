@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追蹤和審查文件修訂
-
 
 文件修訂和追蹤是協作工作環境的關鍵方面。 Aspose.Words for Python 提供了強大的工具來促進高效追蹤和審查文件修訂。在本綜合指南中，我們將逐步探討如何使用 Aspose.Words for Python 來實現這一點。在本教學結束時，您將對如何將修訂追蹤功能整合到 Python 應用程式中有深入的了解。
 
@@ -131,14 +124,3 @@ Aspose.Words for Python 簡化了文件的修訂和跟踪，增強了協作並�
 ### 我如何以程式方式接受或拒絕修訂？
 
 您可以遍歷修訂集合，並使用 Aspose.Words 的 API 函數以程式設計方式接受或拒絕每個修訂。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

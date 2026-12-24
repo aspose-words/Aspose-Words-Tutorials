@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj właściwości niestandardowe w dokumencie PDF
 
 ## Wstęp
@@ -95,15 +89,3 @@ Aspose.Words for .NET obsługuje eksportowanie do różnych formatów, w tym DOC
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum wsparcia Aspose.Words](https://forum.aspose.com/c/words/8) po pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

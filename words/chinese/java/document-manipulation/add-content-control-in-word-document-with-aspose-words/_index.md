@@ -33,10 +33,6 @@ title: 使用 Aspose.Words 在 Word 文档中添加内容控件
 url: /zh/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 文档中添加内容控件
 
 如果您需要以编程方式 **在 Word 文档中添加内容控件**，本教程将向您展示如何使用 Aspose.Words for .NET 完成此操作。无论您是构建文档生成服务还是自动化表单创建，您都将学习插入纯文本结构化文档标签（SDT）并为其赋予有意义的标题。
@@ -225,8 +221,3 @@ Document saved to ContentControlExample.docx
 - [在 Aspose.Words for .NET 中使用 Document Builder 添加内容](/words/english/net/add-content-using-document-builder/)
 - [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

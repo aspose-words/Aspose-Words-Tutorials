@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書のコメント機能の活用
-
 
 コメントは、複数の人がWord文書内で考えや提案を共有できるため、文書の共同作業やレビューにおいて重要な役割を果たします。Aspose.Words for Pythonは、開発者がWord文書内のコメントを簡単に操作できる強力なAPIを提供します。この記事では、Aspose.Words for Pythonを使用してWord文書のコメント機能を活用する方法を説明します。
 
@@ -155,13 +148,3 @@ pip install aspose-words
 ### Aspose.Words for Python は、特定のテキスト範囲へのコメントの追加をサポートしていますか?
 
 はい、Aspose.Words for Python の豊富な API を使用して、ドキュメント内の特定の範囲のテキストにコメントを追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

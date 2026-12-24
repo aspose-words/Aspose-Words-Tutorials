@@ -40,10 +40,6 @@ title: Salva documento Word dopo aver modificato il grafico a ciambella in Java
 url: /it/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento Word dopo aver modificato il grafico a ciambella in Java
 
 Se hai bisogno di **salvare documento Word** che contiene un grafico a ciambella personalizzato, questa guida ti mostra esattamente come fare. In poche righe di Java puoi modificare il foro della ciambella, ruotare il grafico a ciambella e poi scrivere il risultato su disco.
@@ -207,8 +203,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Come salvare un documento come PDF con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Salva Word con password usando Aspose.Words per Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

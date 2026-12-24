@@ -23,10 +23,6 @@ title: Docx opslaan als txt – Exporteer Word‑vergelijkingen naar LaTeX
 url: /nl/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als txt – Export Word‑vergelijkingen naar LaTeX
 
 Heb je je ooit afgevraagd hoe je **save docx as txt** kunt uitvoeren zonder de wiskunde die je zorgvuldig in Word hebt getypt te verliezen? Je bent niet de enige. Veel ontwikkelaars moeten een Word‑bestand naar platte tekst dumpen terwijl de vergelijkingen leesbaar blijven, en de gebruikelijke copy‑paste truc vervormt de symbolen.  
@@ -208,8 +204,3 @@ Voel je vrij om te experimenteren met `TxtSaveOptions`—je kunt `setEncoding(En
 Als je een probleem tegenkomt, laat dan een reactie achter of bekijk de officiële documentatie van Aspose—die is verrassend uitgebreid en bevat tientallen praktijkvoorbeelden.
 
 Veel plezier met coderen, en geniet van de eenvoud om rijke Word‑bestanden om te zetten naar lichte, LaTeX‑klare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

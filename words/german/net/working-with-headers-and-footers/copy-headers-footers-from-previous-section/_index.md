@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeilen aus dem vorherigen Abschnitt kopieren
 
 ## Einführung
@@ -115,14 +109,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose.Words API-Dokumentation
 ### Gibt es eine kostenlose Testversion für Aspose.Words für .NET?
 
 Ja, Sie können eine kostenlose Testversion herunterladen von der [Download-Seite](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

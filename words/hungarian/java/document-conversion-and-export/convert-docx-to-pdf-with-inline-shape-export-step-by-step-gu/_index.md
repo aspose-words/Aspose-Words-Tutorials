@@ -48,10 +48,6 @@ title: Hogyan konvertáljuk a DOCX-et PDF-re Java-ban – shape export guide
 url: /hu/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk DOCX-et PDF-re Java-ban – alakzat exportálási útmutató
 
 Ha kíváncsi vagy **hogyan konvertáljunk DOCX-et PDF-re Java-ban**, miközben megőrzöd a lebegő képeket vagy szövegdobozokat, jó helyen jársz. Sok projektben—gondolj az automatizált jelentésgenerátorokra vagy kötegelt feldolgozási csővezetékekre—egy Word-dokumentum pontos elrendezésének megőrzése nem tárgyalható.
@@ -227,11 +223,6 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a PDF‑ek pontosan
 **Tested with:** Aspose.Words for Java 23.12  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.setPassword("mySecret");
@@ -247,11 +238,3 @@ pdfOptions.setRasterizeTransformedElements(false);
 - [DOCX konvertálása PDF-re Java-ban lépésről lépésre útmutató](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
 - [DOCX mentése PDF-ként Java-val teljes lépésről lépésre útmutató](/words/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 - [DOCX konvertálása PDF-re Java-val az Aspose.Words segítségével – Dokumentum konvertálás használata](/words/java/document-converting/using-document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

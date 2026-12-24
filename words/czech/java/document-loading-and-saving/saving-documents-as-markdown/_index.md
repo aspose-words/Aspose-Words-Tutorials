@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/saving-documents-as-markdown/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu do Markdown pomocí Aspose.Words pro Java
 
 ## Úvod do převodu Wordu do Markdown pomocí Aspose.Words pro Java
@@ -189,11 +183,3 @@ V tomto průvodci jsme pokryli vše, co potřebujete k **převodu Wordu do markd
 **Poslední aktualizace:** 2026-02-24  
 **Testováno s:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

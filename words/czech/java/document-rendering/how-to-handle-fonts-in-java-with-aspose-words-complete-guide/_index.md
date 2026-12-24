@@ -24,10 +24,6 @@ title: Jak pracovat s fonty v Javě pomocí Aspose.Words – kompletní průvodc
 url: /cs/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zacházet s fonty v Javě – kompletní průvodce
 
 Už jste se někdy zamysleli **jak zacházet s fonty**, když Word dokument odkazuje na písmo, které není nainstalováno na vašem serveru? Jedná se o situaci, která mnohé vývojáře zaskočí, zejména když automatizujete generování nebo konverzi dokumentů pomocí Aspose.Words. Dobrá zpráva? Můžete zachytit každou událost nahrazení fontu a na ni reagovat – bez hádání.
@@ -213,8 +209,3 @@ Dodržením těchto kroků získáte úplný přehled o chybějících fontech, 
 Jste připraveni na další výzvu? Zkuste přepnout callback tak, aby logoval *všechna* varování, experimentujte s `FontSettings` pro vlastní pravidla nahrazování, nebo integrujte tuto logiku do Spring‑Boot microservice, která dokumenty zpracovává za běhu.
 
 Šťastné programování a ať se vaše dokumenty vždy zobrazují se správným typem písma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

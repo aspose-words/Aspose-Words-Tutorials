@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hledání a nahrazování textu v Aspose.Words pro Javu
-
 
 ## Úvod do vyhledávání a nahrazování textu v Aspose.Words pro Javu
 
@@ -364,14 +357,3 @@ Ano, text v záhlaví a zápatí dokumentu Word můžete nahradit. Stačí přej
 ### K čemu slouží možnost UseLegacyOrder?
 
 Ten/Ta/To `UseLegacyOrder` možnost v `FindReplaceOptions` umožňuje použít starší pořadí při provádění operací hledání a nahrazování. To může být užitečné v určitých scénářích, kde je požadováno chování staršího pořadí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Markdown aus Word mit Aspose.Words erstellen – Vollständige C#‑Anlei
 url: /de/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-words-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown aus Word erstellen – Komplettes C#‑Tutorial  
 
 Haben Sie jemals **Markdown aus Word erstellen** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen auf dasselbe Problem, wenn ein Projekt eine saubere Markdown‑Version einer .docx‑Datei verlangt, inklusive der Bilder im richtigen Ordner.  
@@ -208,8 +204,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Konvertierung mit einem 
 Viel Spaß beim Coden!  
 
 ![Diagramm, das die Konvertierungspipeline von DOCX zu Markdown mit in einem img‑Ordner gespeicherten Bildern zeigt – Markdown aus Word erstellen](/images/conversion-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

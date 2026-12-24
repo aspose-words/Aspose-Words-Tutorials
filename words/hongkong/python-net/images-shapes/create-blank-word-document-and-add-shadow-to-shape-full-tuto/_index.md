@@ -54,10 +54,6 @@ title: 建立空白 Word 文件並為形狀加入陰影 – 完整教學
 url: /zh-hant/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白 Word 文件並為形狀添加陰影 – 完整教學
 
 有沒有需要**建立空白 Word 文件**，然後讓形狀以細緻的陰影突顯出來？你並非唯一有此需求的人。在許多報告、傳單或內部儀表板中，一點深度就能把平面的矩形變成吸引目光的視覺提示。  
@@ -245,8 +241,3 @@ print(f"💾 Document saved as '{output_path}'. Open it in Word to see the effec
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟教學](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

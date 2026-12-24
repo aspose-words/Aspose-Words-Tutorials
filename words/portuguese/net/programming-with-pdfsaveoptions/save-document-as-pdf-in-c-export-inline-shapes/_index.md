@@ -42,10 +42,6 @@ title: Salvar documento como PDF em C# – Exportar formas em linha
 url: /pt/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-export-inline-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Documento como PDF em C# – Exportar Formas Inline
 
 Já se perguntou como **save document as PDF** diretamente do C# sem perder o layout das imagens flutuantes? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando um arquivo Word contém imagens ou caixas de texto que flutuam sobre o texto — esses elementos frequentemente desaparecem ou se deslocam ao simplesmente chamar `doc.Save("output.pdf")`.  
@@ -225,8 +221,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 
 - [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Salvar Word como PDF com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

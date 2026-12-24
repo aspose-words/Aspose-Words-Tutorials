@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ القسم في مستند Word
-
 
 ## مقدمة
 
@@ -169,14 +162,3 @@ doc.Save(dataDir + "ClonedDocument.docx");
 ### أين يمكنني العثور على المزيد من الموارد على Aspose.Words؟
 
 لمزيد من المعلومات يمكنك زيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/) أو ال [منتدى الدعم](https://forum.aspose.com/c/words/8) للحصول على المساعدة والمناقشات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

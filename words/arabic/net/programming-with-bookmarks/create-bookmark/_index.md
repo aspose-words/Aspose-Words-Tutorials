@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إشارة مرجعية في مستند Word
 
 ## مقدمة
@@ -142,14 +136,3 @@ doc.Save(dataDir + "WorkingWithBookmarks.CreateBookmark.pdf", options);
 ### كيف يمكنني التأكد من ظهور العلامات المرجعية بشكل صحيح في ملف PDF؟
 
 تأكد من تحديد `BookmarksOutlineLevels` بشكل صحيح في `PdfSaveOptions`. وهذا يضمن تضمين الإشارات المرجعية في مخطط PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

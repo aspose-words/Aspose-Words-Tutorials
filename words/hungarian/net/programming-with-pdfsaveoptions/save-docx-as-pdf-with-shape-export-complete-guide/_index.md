@@ -24,11 +24,6 @@ title: DOCX mentése PDF-ként Shape Exporttel – Teljes útmutató
 url: /hu/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése PDF‑ként – Full‑stack oktatóanyag (C#)
 
 Valaha is szükséged volt **docx mentése pdf‑ként**, és hogy a lebegő diagramok pontosan ugyanúgy nézzenek ki? Nem vagy egyedül. Sok fejlesztő akad el, amikor a Word alakzatok eltűnnek vagy torzulnak a konverzió után. A jó hír? Néhány C# sorral megmondhatod a könyvtárnak, hogy minden alakzatot blokk‑szintű elemként kezeljen, és az eredmény egy hű PDF másolat.
@@ -188,8 +183,3 @@ Az alábbi vázlatos képernyőkép (helyőrző) a lebegő szövegdobozos dokume
 - Fedezz fel más kimeneti formátumokat (pl. XPS, HTML) ugyanazzal a `Document` objektummal; az egyetlen változás a `Save` metódus formátum argumentuma.
 
 Van még kérdésed? Hagyj egy megjegyzést, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

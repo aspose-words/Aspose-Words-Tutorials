@@ -26,10 +26,6 @@ title: Salva documento Word – Imposta le impostazioni del carattere, gestisci 
 url: /it/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento Word – Imposta le impostazioni dei font, gestisci i font mancanti
 
 Ti è mai capitato di **salvare un documento Word** ma il file di origine utilizza font che il tuo server non possiede? È un inconveniente comune che può trasformare una pipeline di automazione fluida in un mal di testa.  
@@ -210,8 +206,3 @@ public class SaveWordWithFontHandling {
 ```
 
 Run the program, watch the console for any **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Comment insérer une image dans un docx et masquer l'image dans Word avec
 url: /fr/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer une image dans un docx et masquer l'image dans Word avec Java
 
 Si vous devez **insérer une image dans un docx** tout en vous assurant que l'image n'apparaît jamais lors de l'impression ou de la visualisation du document, ce guide vous fournit une solution complète. Vous apprendrez comment masquer une image dans Word en transformant l'image en forme cachée, le tout avec quelques lignes de code Java.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

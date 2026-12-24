@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz aus Datei anwenden
 
 ## Einführung
@@ -106,14 +100,3 @@ Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Website](https://purchase.a
 
 ### Ist die Lizenzdatei maschinenspezifisch?  
 Nein, die Lizenzdatei ist nicht an einen bestimmten Rechner gebunden. Sie können sie auf jedem Rechner verwenden, solange die Bedingungen der Lizenzvereinbarung eingehalten werden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

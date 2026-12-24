@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir campo de formulário de entrada de texto em documento do Word
 
 ## Introdução
@@ -105,15 +99,3 @@ Você pode personalizar a aparência dos campos do formulário usando várias pr
 
 ### Onde posso encontrar mais tutoriais sobre Aspose.Words para .NET?
 Você pode encontrar mais tutoriais e documentação em [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

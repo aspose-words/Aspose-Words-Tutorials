@@ -52,10 +52,6 @@ title: C#でカスタムシェイプのWordを操作する方法
 url: /ja/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でカスタムシェイプ（Word）を扱う方法
 
 .custom shapes word を .docx ファイルで扱う必要がある場合、このガイドでは全工程を示します。Aspose.Words for .NET を使用して、矩形シェイプの挿入、複数シェイプのグループ化、Word シェイプの非表示方法を学べます。
@@ -270,8 +266,3 @@ namespace CustomShapesWordDemo
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

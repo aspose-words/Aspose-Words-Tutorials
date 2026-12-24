@@ -51,10 +51,6 @@ title: Aspose.Words ActiveX‑tutorial – een CommandButton invoegen met Java
 url: /nl/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX‑tutorial – een CommandButton invoegen met Java
 
 Als je een ActiveX‑besturingselement in een Word‑bestand wilt insluiten, leidt deze **Aspose.Words ActiveX‑tutorial** je door het volledige proces. Je ziet hoe je een leeg document maakt, een CommandButton invoegt, de eigenschappen instelt en het resultaat opslaat – allemaal met gewone Java‑code.
@@ -222,17 +218,10 @@ Vanaf hier kun je extra besturingselementtypen verkennen, VBA‑macro‑injectie
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

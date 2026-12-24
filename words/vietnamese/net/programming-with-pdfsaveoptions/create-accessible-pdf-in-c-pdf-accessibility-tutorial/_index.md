@@ -24,10 +24,6 @@ title: Tạo PDF có khả năng truy cập trong C# – Hướng dẫn về kh�
 url: /vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể truy cập trong C# – Hướng dẫn Truy cập PDF
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create accessible PDF** trực tiếp từ ứng dụng C# của mình chưa? Bạn không phải là người duy nhất—các nhà phát triển trên toàn thế giới đang cố gắng đáp ứng tiêu chuẩn PDF/UA‑2 mà không làm rối mình.  
@@ -207,8 +203,3 @@ Chạy đoạn mã này sẽ tạo ra `Accessible.pdf` được gắn thẻ đ�
 ## Kết luận
 
 Bây giờ bạn đã có một quy trình toàn diện để **create accessible PDF** trong C#. Bằng cách cài đặt Aspose.PDF, cấu hình `PdfSaveOptions` với `PdfCompliance.PdfUa2`, và xuất kết quả, bạn đã học cách **tag PDF for accessibility**, **export
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

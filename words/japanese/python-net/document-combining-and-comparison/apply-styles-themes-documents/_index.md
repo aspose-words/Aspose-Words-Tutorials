@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイルとテーマを適用してドキュメントを変換する
-
 
 ## スタイルとテーマの紹介
 
@@ -118,14 +111,3 @@ Aspose.Words for Python は次の Web サイトからダウンロードできま
 ### ドキュメントの書式をクリアすることは可能ですか?
 
 はい、書式やスタイルを簡単に削除できます。 `clear_formatting()` Aspose.Words for Python によって提供されるメソッド。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

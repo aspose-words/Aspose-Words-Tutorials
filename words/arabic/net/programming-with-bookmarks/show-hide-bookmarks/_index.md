@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/programming-with-bookmarks/show-hide-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار إخفاء الإشارات المرجعية في مستند Word
 
 ## مقدمة
@@ -158,9 +154,3 @@ Aspose.Words for .NET هي مكتبة قوية لمعالجة المستندات
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
  يمكنك الحصول على الدعم من مجتمع Aspose[هنا](https://forum.aspose.com/c/words/8).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

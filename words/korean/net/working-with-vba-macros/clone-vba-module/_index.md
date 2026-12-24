@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 VBA 모듈 복제
-
 
 ## 소개
 
@@ -135,14 +128,3 @@ Word 문서의 VBA는 일반적으로 반복적인 작업을 자동화하고, �
 
 ### Aspose.Words for .NET은 어디서 구매할 수 있나요?  
 Aspose.Words for .NET을 다음에서 구매할 수 있습니다. [Aspose.Purchase](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

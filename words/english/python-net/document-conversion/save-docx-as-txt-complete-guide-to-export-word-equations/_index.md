@@ -40,10 +40,6 @@ title: save docx as txt – Complete Guide to Export Word Equations
 url: /python/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as txt – Complete Guide to Export Word Equations
 
 Ever wondered how to **save docx as txt** while keeping those pesky math formulas intact? You're not the only one. Many developers hit a wall when they need plain‑text output but still want the equations rendered in a usable format.  
@@ -238,15 +234,8 @@ If you’re ready for the next challenge, try exporting the same document to **M
 
 Got questions about edge cases or need help integrating this into a larger pipeline? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

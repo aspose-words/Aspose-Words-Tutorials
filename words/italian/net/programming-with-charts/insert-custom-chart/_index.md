@@ -80,23 +80,11 @@ og_description: Sostituisci i dati predefiniti di un grafico con il tuo array e 
 og_image_alt: Screenshot che mostra un documento Word con un grafico a colonne personalizzato creato usando Aspose.Words per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci un grafico a colonne personalizzato in un documento Word usando Aspose.Words per .NET
 Questo tutorial ti guida nella creazione di un documento Word, nell'inserimento di un grafico a colonne, nella cancellazione dei dati predefiniti e nella popolazione del grafico con valori personalizzati da un array bidimensionale—mappando ogni riga a una serie e ogni colonna a una categoria. Vedrai anche come aggiungere un titolo al grafico prima di salvare il file. Segui i passaggi per ottenere un grafico completamente personalizzato direttamente nel tuo file Word.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-custom-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -136,12 +124,3 @@ A: Regola le proprietà `Width` e `Height` dell'oggetto `Shape` restituito da `I
 
 **Q: Esiste un modo rapido per mostrare le etichette dei dati su ogni colonna del grafico?**  
 A: Imposta `chartObj.Series[i].HasDataLabel = true;` per ogni serie dopo averla aggiunta, oppure itera su `chartObj.Series` e abilita `HasDataLabel` per visualizzare i valori sul grafico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: वर्ड दस्तावेज़ में पृष्ठों 
 url: /hi/net/programming-with-document-properties/how-to-count-pages-in-a-word-document-recover-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में पृष्ठों की संख्या कैसे गिनें – पुनर्प्राप्ति और गणना
 
 क्या आपने कभी सोचा है **पृष्ठों की संख्या कैसे गिनें** जब Word फ़ाइल खुल नहीं रही हो? शायद दस्तावेज़ क्षतिग्रस्त है, या आपको Microsoft Word लॉन्च किए बिना पृष्ठ कुल चाहिए। आप अकेले नहीं हैं—डेवलपर्स अक्सर रिपोर्टिंग इंजन या माइग्रेशन टूल बनाते समय इस समस्या का सामना करते हैं।  
@@ -242,8 +238,3 @@ class Program
 ---
 
 ## निष्कर्ष
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

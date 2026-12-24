@@ -49,10 +49,6 @@ title: Hoe LaTeX exporteren van DOCX naar TXT met Aspose.Words
 url: /nl/java/document-conversion-and-export/how-to-export-latex-from-docx-to-txt-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LaTeX exporteren vanuit DOCX naar TXT met Aspose.Words
 
 Heb je je ooit afgevraagd **hoe je LaTeX kunt exporteren** uit een Word‑document zonder een enkel van die mooie vergelijkingen te verliezen? Je bent niet de enige—ontwikkelaars vragen constant *hoe je LaTeX kunt exporteren* wanneer ze een schone, doorzoekbare platte‑tekstversie van een rapport nodig hebben.  
@@ -222,17 +218,10 @@ Daar heb je het—een beknopte, end‑to‑end‑gids over **hoe je LaTeX kunt e
 
 Heb je meer vragen? Laat gerust een reactie achter of open een issue op de Aspose.Words GitHub‑repo. Happy coding—en moge je vergelijkingen altijd perfect renderen in LaTeX!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe een platte‑tekstbestand maken met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hoe LaTeX exporteren vanuit Word: Docx naar Markdown & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

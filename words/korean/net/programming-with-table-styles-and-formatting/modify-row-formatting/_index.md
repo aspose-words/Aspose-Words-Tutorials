@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 행 서식 수정
 
 ## 소개
@@ -121,14 +115,3 @@ Aspose.Words for .NET은 개발자가 C#을 사용하여 Word 문서를 프로�
 
 ### 문서의 각 부분에 다른 서식을 적용할 수 있나요?
 물론입니다! Aspose.Words for .NET은 문서 내 개별 섹션, 단락 및 요소의 서식을 지정하는 데 광범위한 지원을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

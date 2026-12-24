@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔編輯和資料保護
-
 
 在當今數位時代，保護敏感資訊和資料隱私至關重要。無論您處理的是法律文件、財務報告或醫療記錄，確保機密資訊的保密性都至關重要。本逐步指南將引導您完成使用 Aspose.Words for Java 進行文件編輯和資料保護的過程，Aspose.Words for Java 是一個強大的 Java API，可讓您輕鬆操作 Word 文件。
 
@@ -107,14 +100,3 @@ doc.save("redacted_and_protected.docx");
 答：造訪 Aspose.Words for Java 文檔 [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) 提供全面的資源和指南。
 
 使用 Aspose.Words for Java 增強文件安全性和資料保護。立即開始保護您的敏感資訊！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

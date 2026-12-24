@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 針對 Ms Word 進行最佳化
 
 ## 介紹
@@ -91,15 +85,3 @@ Aspose.Words for .NET 是一個強大的程式庫，可讓開發人員以程式�
 
 ### 如果我需要幫助怎麼辦？
 如果您遇到任何問題，可以隨時尋求協助 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

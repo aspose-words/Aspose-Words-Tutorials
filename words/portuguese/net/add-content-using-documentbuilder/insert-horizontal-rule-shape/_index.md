@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder 
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir Forma de Regra Horizontal em Documento Word Usando Aspose.Words
 Neste tutorial você aprenderá como inserir programaticamente uma forma de regra horizontal em um documento Word com Aspose.Words for .NET. Usando as classes Document e DocumentBuilder criamos um novo documento, adicionamos um parágrafo de texto e, em seguida, posicionamos uma forma de linha horizontal no local desejado. A regra horizontal fornece um separador visual que pode ser útil para quebras de seção ou ênfase visual.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-horizontal-rule-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -64,12 +52,3 @@ A: Com certeza; a regra é salva como uma forma dentro do arquivo .docx, então 
 
 **Q: O que acontece se a pasta `dataDir` não existir antes de chamar `doc.Save(...)`?**  
 A: `doc.Save` lançará uma `DirectoryNotFoundException`; assegure que o diretório de destino exista ou crie-o programaticamente antes de salvar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

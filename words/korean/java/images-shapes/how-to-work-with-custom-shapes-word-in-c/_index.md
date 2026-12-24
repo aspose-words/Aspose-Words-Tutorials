@@ -53,10 +53,6 @@ title: C#에서 Word의 사용자 정의 도형을 사용하는 방법
 url: /ko/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 custom shapes word 사용 방법
 
 .docx 파일에서 custom shapes word를 사용해야 할 경우, 이 가이드는 전체 과정을 보여줍니다. 사각형 도형 삽입, 여러 도형을 그룹화, 그리고 Aspose.Words for .NET을 사용한 Word 도형 숨기기를 배울 수 있습니다.
@@ -266,7 +262,6 @@ namespace CustomShapesWordDemo
 
 코드를 자유롭게 실험하고, 크기를 조정하거나 도형 안에 텍스트를 추가해 보세요. custom shapes word를 마스터하면 일반 텍스트를 넘어서는 정교한 Word 자동화의 문을 열 수 있습니다. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -274,8 +269,3 @@ namespace CustomShapesWordDemo
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

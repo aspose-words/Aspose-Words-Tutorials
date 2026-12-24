@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS osztálynév előtag hozzáadása
 
 ## Bevezetés
@@ -104,7 +98,6 @@ saveOptions.CssClassNamePrefix = "pfx_";
 
 Végül mentsük el a dokumentumot HTML fájlként a konfigurált beállításokkal.
 
-
 Adja meg a kimeneti HTML fájl elérési útját, és mentse el a dokumentumot.
 
 ```csharp
@@ -135,14 +128,3 @@ Természetesen! A dokumentumot egy adatfolyamba mentheted a stream objektum áta
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

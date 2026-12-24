@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام Node
 
 تُمثل العقد في Aspose.Words لـ .NET عناصر مستند Word المختلفة، مثل الفقرات والجداول والصور وغيرها. من خلال تعديل هذه العقد، يُمكن للمطورين تعديل محتوى وتنسيق مستند Word برمجيًا. تُوفر العقد هيكلًا هرميًا للمستند، مما يُتيح سهولة التنقل والتعديل على عناصر مُحددة.
@@ -28,14 +22,3 @@
 | [تعداد العقد الفرعية](./enumerate-child-nodes/) |تعرف على كيفية تعداد العقد الفرعية في مستند Word باستخدام Aspose.Words for .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. |
 | [الوصول المكتوب](./typed-access/) تعرّف على كيفية استخدام Typed Access في Aspose.Words لـ .NET للتعامل بسهولة مع عناصر المستند، مثل الجداول والصفوف. يُبسّط هذا الدليل خطوة بخطوة سير عملك.
 | [إنشاء وإضافة عقدة فقرة](./create-and-add-paragraph-node/) |تعرف على كيفية إنشاء فقرة وإضافة عقدة إليها في مستند باستخدام Aspose.Words for .NET من خلال هذا البرنامج التعليمي المفصل خطوة بخطوة. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

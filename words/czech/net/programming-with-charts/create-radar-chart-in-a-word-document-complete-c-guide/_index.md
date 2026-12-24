@@ -56,10 +56,6 @@ title: Vytvořte radarový graf v dokumentu Word – kompletní průvodce C#
 url: /cs/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vytvořit radarový graf v dokumentu Word – kompletní průvodce C#
 
 Pokud potřebujete **vytvořit radarový graf** v souboru Word, tento tutoriál vám ukáže přesné kroky. Uvidíte, jak **vložit graf do dokumentu Word** pomocí Aspose.Words, nakonfigurovat stupnice os a přidat datové řady, aby byl graf připraven k prezentaci.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit plošný graf do dokumentu Word \| Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Vytvořit rozptylový graf ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

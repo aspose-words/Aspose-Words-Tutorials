@@ -20,10 +20,6 @@ title: WordからPDFへのチュートリアル：Aspose.WordsでDOCXをPDFに�
 url: /ja/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word to PDF チュートリアル – C# で DOCX を PDF に変換
 
 **Word to PDF tutorial** を実際に動くコードに変える方法を考えたことはありますか？ *.docx* ファイルがたくさんあって PDF にしたい、あるいは浮動形状をインラインに保つという厄介な要件を満たしたい、という状況かもしれません。要するに、**convert docx to pdf** を手間なく確実に行う方法が欲しいということです。
@@ -223,8 +219,3 @@ namespace WordToPdfDemo
 ここからは実験が可能です。例えば透かしを追加したり、PDF を暗号化したり、変換機能を Web API に組み込んだりできます。可能性は無限で、コードが完全に自己完結しているので、今すぐ任意の .NET プロジェクトに組み込めます。
 
 質問がありますか？遠慮なく下にコメントしてください。または、クラウド関数での **how to convert docx** や、Open XML SDK など他のライブラリを使った **save word as pdf** など関連トピックを探ってみてください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

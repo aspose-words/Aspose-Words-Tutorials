@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram adatcímkéinek alapértelmezett beállításainak megadása
 
 ## Bevezetés
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## 1. lépés: Új dokumentum létrehozása
-
 
 Az utazás egy új dokumentum létrehozásával és inicializálásával kezdődik. `DocumentBuilder`. A `DocumentBuilder` Az osztály metódusokat biztosít a dokumentum tartalmának egyszerű kezeléséhez.
 
@@ -150,16 +143,3 @@ Igen, az Aspose.Words kompatibilis a .NET Core-ral. További információkat a k
 
 ### Hogyan vásárolhatok licencet az Aspose.Words-höz?
 Licenc vásárlása a következő címen lehetséges: [Aspose áruház](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Simpan docx sebagai txt – Ekspor Matematika Word ke LaTeX dengan Python
 url: /id/python/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan Python
 
 Pernah bertanya-tanya **bagaimana mengekspor matematika** dari file Word tanpa kehilangan format yang indah? Mungkin Anda pernah mencoba menyalin persamaan secara manual dan berakhir dengan kekacauan simbol Unicode. Kabar baiknya, Anda tidak perlu melakukannya. Dengan beberapa baris Python dan Aspose.Words, Anda dapat **save docx as txt** sambil **exporting word equations latex** secara otomatis.  
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 
 - [Simpan Dokumen sebagai TXT – Panduan Cepat untuk Mengekspor Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

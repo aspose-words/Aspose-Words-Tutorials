@@ -50,10 +50,6 @@ title: Aspose.Words Java ile Pasta Grafiği Oluşturma – Tam Adım Adım Kıla
 url: /tr/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java ile Pasta Grafiği Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **create pie chart** işlemini Java’da düşük seviyeli çizim API’leriyle uğraşmadan programatik olarak yapmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok geliştirici raporlar, gösterge panelleri veya otomatik belgeler için hızlı bir görsele ihtiyaç duyar ve bu işi halletmek için Aspose.Words’e yönelir çünkü ağır işleri halleder.  
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
 - [Java için Aspose.Words ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/english/java/)
 - [Java için Aspose.Words Kullanarak Belgelere Filigran Ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

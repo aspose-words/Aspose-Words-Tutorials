@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spojování a přidávání dokumentů v Aspose.Words pro Javu
-
 
 ## Úvod do spojování a přidávání dokumentů v Aspose.Words pro Javu
 
@@ -149,14 +142,3 @@ Soubor `importFormatOptions.setIgnoreTextBoxes(false)` zahrnout textová pole b�
 ### Co když chci propojit/odpojit záhlaví a zápatí mezi dokumenty?
 
 Záhlaví a zápatí můžete propojit s `linkToPrevious(true)` nebo je odpojit od `linkToPrevious(false)` podle potřeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

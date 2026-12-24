@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 不要壓縮小的圖元文件
 
 ## 介紹
@@ -111,15 +105,3 @@ Aspose.Words for .NET 可讓您設定合規選項，例如 `PdfCompliance.PdfA1a
 ### 在哪裡可以找到有關 Aspose.Words for .NET 的更多資訊？
 
 您可以找到全面的文檔 [這裡](https://reference.aspose.com/words/net/)，您可以下載最新版本 [這裡](https://releases。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

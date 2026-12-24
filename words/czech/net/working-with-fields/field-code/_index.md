@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kód pole
 
 ## Zavedení
@@ -124,14 +118,3 @@ Aspose.Words podporuje různé typy polí, jako jsou záložky, hromadná koresp
 ### Kde mohu získat více informací o Aspose.Words?
 
 Podrobnou dokumentaci, návody a podporu naleznete na [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/), [Stránka ke stažení](https://releases.aspose.com/words/net/)nebo [Fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

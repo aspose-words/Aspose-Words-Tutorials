@@ -49,10 +49,6 @@ title: DOCXにForms2OleControlを追加 – 完全なAspose.Wordsガイド
 url: /ja/java/using-document-elements/add-forms2olecontrol-to-docx-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX に Forms2OleControl を追加 – 完全な Aspose.Words ガイド
 
 髪の毛を抜かずに **add Forms2OleControl to DOCX** を行う方法、気になったことはありませんか？ あなただけではありません。テンプレート駆動のレポートを作成する場合でも、Word ファイル内にクリック可能なボタンが必要な場合でも、ActiveX コントロールを埋め込むことが秘訣です。
@@ -190,8 +186,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
 - [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

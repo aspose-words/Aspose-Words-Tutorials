@@ -35,10 +35,6 @@ title: Erstelle ein leeres Word‑Dokument und füge einen ActiveX‑Button (Jav
 url: /de/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein leeres Word‑Dokument und fügen Sie eine ActiveX‑Schaltfläche hinzu (Java)
 
 Wenn Sie **programmgesteuert ein leeres Word‑Dokument erstellen** möchten, zeigt Ihnen diese Anleitung, wie Sie das mit Java und Aspose.Words erledigen. Sie lernen außerdem, wie Sie **eine ActiveX‑Schaltfläche hinzufügen**, **die Beschriftung der Schaltfläche festlegen** und **die Abmessungen der Schaltfläche einstellen**, sodass das Steuerelement exakt so aussieht, wie Sie es erwarten.
@@ -196,8 +192,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

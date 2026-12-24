@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड में सरल टेक्स्ट खोजें और बदलें
 
 ## परिचय
@@ -123,14 +117,3 @@ Aspose.Words for .NET निःशुल्क परीक्षण प्र�
 
 ### क्या Aspose.Words अन्य पाठ हेरफेर सुविधाओं का समर्थन करता है?
 हां, Aspose.Words एक शक्तिशाली लाइब्रेरी है जो विभिन्न टेक्स्ट हेरफेर और दस्तावेज़ प्रसंस्करण सुविधाओं का समर्थन करती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

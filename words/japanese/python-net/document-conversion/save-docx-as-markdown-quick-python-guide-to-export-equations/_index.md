@@ -24,10 +24,6 @@ title: docx を markdown に保存 – 方程式を LaTeX にエクスポート�
 url: /ja/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に保存 – LaTeX 方程式で Word を Markdown に変換
 
 Word の数式部分でつまずいたことはありませんか？ **save docx as markdown** が必要でも、数式の取り扱いで壁にぶつかることは多いです。開発者は Word からプレーンテキスト形式へ移行する際、数式を正しく保持するのに苦労しています。朗報です！ Aspose.Words for Python を使えば **convert word to markdown** が可能で、すべての Office Math オブジェクトが LaTeX としてスムーズに出力されます。
@@ -225,8 +221,3 @@ for docx_file in glob.glob("YOUR_DIRECTORY/*.docx"):
 ![save docx as markdown workflow illustration](image.png){: .img-fluid alt="docx を markdown に保存するワークフローのイラスト"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

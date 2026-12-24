@@ -37,10 +37,6 @@ title: Wie man ein ActiveX‑Steuerelement in Word mit C# hinzufügt
 url: /de/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein ActiveX‑Steuerwort in Word mit C# hinzufügt
 
 Wenn Sie ein **ActiveX-Steuerwort** in eine Microsoft Word‑Datei einbetten müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie sehen ein komplettes, ausführbares Beispiel, das einen anklickbaren Button einfügt, das Dokument speichert und mit der neuesten Aspose.Words for .NET funktioniert.
@@ -207,8 +203,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Einbetten von OLE‑Objekten und ActiveX‑Steuerelementen in Word‑Dokumenten](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Hinzufügen eines Kombinationsfeld‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Hinzufügen eines Kontrollkästchen‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

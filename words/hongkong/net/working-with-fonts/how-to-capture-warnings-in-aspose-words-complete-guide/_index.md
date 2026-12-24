@@ -18,10 +18,6 @@ title: 如何在 Aspose.Words 中捕獲警告 – 完整指南
 url: /zh-hant/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Words 中捕獲警告 – 完整指南
 
 有沒有想過 **如何捕獲警告**，當 Aspose.Words 載入文件時彈出？在許多實務專案中，你會看到字型替換警示、已棄用功能的提示，甚至與安全相關的訊息。忽視它們就像開車時擋風玻璃裂了——你可能仍能抵達目的地，但永遠不知道什麼時候會出問題。
@@ -264,8 +260,3 @@ public class HtmlWarningHandler : IWarningCallback
 接下來的步驟？試著將 `Console.WriteLine` 呼叫換成結構化記錄器，例如 Serilog，或將警告推送至 Application Insights 以進行即時監控。如果需要在載入後檢查文件內容，也可以探索 `DocumentVisitor` 模式。
 
 對其他警告類型或字型嵌入策略有疑問嗎？在下方留下評論吧——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

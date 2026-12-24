@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε το έγγραφο ως docx από
 url: /el/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα έγγραφο ως docx από αρχείο Markdown σε Java
 
 Αν χρειάζεστε **αποθήκευση εγγράφου ως docx** από πηγή Markdown, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να πραγματοποιήσετε τη μετατροπή σε Java. Θα δείτε πώς να μετατρέψετε markdown σε docx, να κατανοήσετε τις απαιτούμενες ρυθμίσεις και να λάβετε ένα έτοιμο‑για‑εκτέλεση δείγμα κώδικα.
@@ -212,8 +208,3 @@ Stream.of(markdownDir.listFiles((d, name) -> name.endsWith(".md")))
 - [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

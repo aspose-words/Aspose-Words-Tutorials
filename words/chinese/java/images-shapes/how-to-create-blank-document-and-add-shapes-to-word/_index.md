@@ -33,10 +33,6 @@ title: 如何创建空白文档并向 Word 添加形状
 url: /zh/java/images-shapes/how-to-create-blank-document-and-add-shapes-to-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建空白文档并向 Word 添加形状
 
 如果您需要 **创建空白文档** 并随后使用图形丰富它，本指南将一步步演示具体操作。我们将从零开始创建 Word 文件并 **向 Word 添加形状**，包括 **如何插入三角形** 形状，使用 Aspose.Words for Java。
@@ -179,15 +175,9 @@ public class ShapeDemo {
 
 *准备好自动化您的下一份报告了吗？克隆示例代码，调整尺寸，并将代码集成到您自己的应用中吧。*
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

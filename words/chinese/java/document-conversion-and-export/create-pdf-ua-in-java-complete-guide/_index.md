@@ -67,10 +67,6 @@ title: 如何在 Java 中将 word 转换为 pdf 并创建 PDF UA
 url: /zh/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 Word 转换为 PDF 并创建 PDF UA
 
 将 Word 文档转换为 PDF 并确保 PDF/UA 1.0 可访问性其实比想象中更简单。在本指南中，您将使用 Aspose.Words for Java **将 word 转换为 pdf**、**将 docx 保存为 pdf**，以及 **生成可访问的 pdf** 文件，只需几行代码。完成后，您还将了解如何正确 **设置合规性**，以便生成的 PDF 能通过政府合同或包容性数字出版所需的严格 PDF/UA 验证检查。
@@ -178,11 +174,6 @@ A: 支持 Java 8 及更高版本，但建议使用 Java 17+ 以获得最佳�
 **测试环境：** Aspose.Words for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance
         PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
@@ -250,11 +241,3 @@ public class PdfUaGenerator {
 - [为 Java 开发者提供的从 Word 创建 PDF 的分步指南](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [使用 Aspose Words 将 Word 保存为 PDF 的分步 Java 指南](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [在 Java 中将 Docx 转换为 Pdf 的分步指南](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

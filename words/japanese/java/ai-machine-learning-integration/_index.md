@@ -6,12 +6,6 @@ url: /ja/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 用 AI と機械学習統合チュートリアル
 
 ドキュメントワークフローに **AI** を統合することは、もはや未来的な概念ではなく、生産性を向上させ、*スマートドキュメント処理* ソリューションを作成する実用的な方法です。このガイドでは、Aspose.Words for Java と **AI** を統合する方法を学び、AI 主導のデータ抽出、コンテンツ生成、さらには最新の機械学習モデルを使用したドキュメントの翻訳などの機能を有効にします。
@@ -120,11 +114,3 @@ A: 多くのケースでは事前学習済みモデルで十分です。より�
 **最終更新日:** 2025-11-25  
 **テスト環境:** Aspose.Words for Java 24.11  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

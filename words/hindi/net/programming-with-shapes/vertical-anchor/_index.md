@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्टिकल एंकर
 
 ## परिचय
@@ -111,14 +105,3 @@ doc.Save(dataDir + "WorkingWithShapes.VerticalAnchor.docx");
 
 ### मैं Aspose.Words for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) अधिक जानकारी और मार्गदर्शन के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

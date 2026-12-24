@@ -33,10 +33,6 @@ title: สร้างเอกสาร Word ด้วยโปรแกรม 
 url: /th/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word อย่างโปรแกรมเมติก – เพิ่มคอนเทนต์คอนโทรลและตัวแทนข้อความ
 
 หากคุณต้องการ **create word document programmatically**, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธี **add content control to word**, ตั้งชื่อที่มีความหมาย, และ **set placeholder text word** เพื่อให้ผู้ใช้ปลายทางสามารถกรอกข้อมูลในภายหลัง  
@@ -230,8 +226,3 @@ class Program
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

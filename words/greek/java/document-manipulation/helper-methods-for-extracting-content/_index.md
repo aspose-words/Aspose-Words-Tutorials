@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βοηθητικές μέθοδοι για την εξαγωγή περιεχομένου στο Aspose.Words για Java
-
 
 ## Εισαγωγή στις Βοηθητικές Μεθόδους για την Εξαγωγή Περιεχομένου στο Aspose.Words για Java
 
@@ -171,14 +164,3 @@ public static Document generateDocument(Document srcDoc, ArrayList<Node> nodes) 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα για το Aspose.Words για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα για το Aspose.Words για Java στον ιστότοπο Aspose. Επισκεφθείτε [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) για λεπτομερή τεκμηρίωση και πόρους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

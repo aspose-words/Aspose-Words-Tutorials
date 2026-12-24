@@ -23,10 +23,6 @@ title: วิธีฝังรูปภาพเมื่อแปลง DOCX �
 url: /th/python/document-conversion/how-to-embed-images-when-converting-docx-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพเมื่อแปลง DOCX เป็น Markdown – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังรูปภาพ** ในไฟล์ Markdown ที่มาจากเอกสาร Word หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายามแปลง DOCX เป็น Markdown แล้วพบลิงก์รูปภาพเสีย ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ Aspose.Words คุณสามารถรักษาภาพทุกภาพให้คงอยู่ได้ แม้จะเป็น Base64 data‑URI
@@ -250,7 +246,3 @@ print("   Images are now inline Base64 data‑URIs.")
 ลองทดลองได้เลย — บางทีคุณอาจเปลี่ยนการฝัง Base64 เป็น URL ของ CDN สำหรับไฟล์ขนาดใหญ่, หรือเพิ่ม OCR สำหรับรูปภาพสแกน ไม่ว่าคุณจะทำอะไร sky’s the limit, และตอนนี้คุณมีพื้นฐานที่แข็งแรงแล้ว
 
 If you hit any sn
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

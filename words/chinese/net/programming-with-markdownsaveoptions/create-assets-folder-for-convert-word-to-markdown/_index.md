@@ -31,10 +31,6 @@ title: 为 Word 转换为 Markdown 创建 Assets 文件夹
 url: /zh/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 Word 转 Markdown 创建 Assets 文件夹
 
 是否曾在 **将 Word 转换为 Markdown** 时需要 **创建 assets 文件夹**？如果你要从 DOCX 中提取图片，正确设置该文件夹是顺利转换的第一步。
@@ -231,8 +227,3 @@ Assets folder: C:\Temp\Output\assets
 
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

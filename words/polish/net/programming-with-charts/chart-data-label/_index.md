@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj etykietę danych wykresu
 
 ## Wstęp
@@ -141,15 +135,3 @@ Tak, Aspose.Words dla .NET jest zgodny z .NET Core, .NET Standard i .NET Framewo
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Words dla .NET?
 Możesz odwiedzić [forum wsparcia](https://forum.aspose.com/c/words/8) Aby uzyskać pomoc i wsparcie od społeczności Aspose i ekspertów.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cara Menggunakan LoadOptions untuk Mendeteksi Font yang Hilang
 url: /id/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan LoadOptions untuk Mendeteksi Font yang Hilang
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan LoadOptions** saat memuat dokumen Word dengan Aspose.Words? Pada tutorial ini kami akan menunjukkan **cara menggunakan LoadOptions** untuk **mendeteksi font yang hilang** dan menanganinya dengan elegan. Baik Anda membangun layanan konversi dokumen maupun mesin pelaporan, font yang hilang dapat menyebabkan perubahan tata letak yang tak terduga, sehingga menangkapnya lebih awal sangat penting.
@@ -264,15 +260,8 @@ Document loaded successfully.
 
 - **Kesalahan:**
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Uložit docx jako txt – exportovat rovnice Wordu do LaTeXu
 url: /cs/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte docx jako txt – Export rovnic z Wordu do LaTeXu
 
 Už jste se někdy zamýšleli, jak **uložit docx jako txt** bez ztráty matematiky, kterou jste do Wordu pečlivě napsali? Nejste v tom sami. Mnoho vývojářů potřebuje převést soubor Word do prostého textu a přitom zachovat rovnice čitelné, a běžný trik kopírovat‑vložit jen rozbije symboly.
@@ -210,8 +206,3 @@ Klidně experimentujte s `TxtSaveOptions` – můžete přepnout `setEncodin
 Pokud narazíte na problém, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci Aspose – je překvapivě podrobná a obsahuje desítky reálných scénářů.
 
 Šťastné programování a užívejte si jednoduchost převodu bohatých Word souborů na lehké, LaTeX‑připravené texty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

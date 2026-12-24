@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegélyek és árnyékolás alkalmazása bekezdésre az Aspose.Words-ben
 Az Aspose.Words for .NET lehetővé teszi a fejlesztők számára, hogy programozott módon gazdagon formázott Word-dokumentumokat hozzanak létre. Ez a példa bemutatja, hogyan alkalmazhat szegélyeket és árnyékolást egy Word-dokumentum bekezdésére az Aspose.Words segítségével. Megtanulod, hogyan állíthatsz be dupla vonalas szegélyeket és átlós keresztárnyékolást egyéni színekkel az elegáns és professzionális megjelenés érdekében. A mellékelt C# kódrészlet leegyszerűsíti a megvalósítási folyamatot, így ideális megoldást kínál azoknak a fejlesztőknek, akik programozottan szeretnék javítani a dokumentumok esztétikáját.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 1. Aspose.Words letöltése .NET-hez  
@@ -39,16 +27,6 @@ Az Aspose.Words for .NET lehetővé teszi a fejlesztők számára, hogy programo
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Lásd még
 [Aspose.Word .NET dokumentációhoz](https://docs.aspose.com/words/net/)
 [Aspose.Word .NET-hez kapcsolódó hivatkozások](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

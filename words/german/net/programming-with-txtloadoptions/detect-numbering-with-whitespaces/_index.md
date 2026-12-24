@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nummerierung mit Leerzeichen erkennen
 
 ## Einführung
@@ -116,16 +110,3 @@ Diese spezielle Funktion ist auf Aspose.Words für .NET zugeschnitten und für d
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Words für .NET erhalten?
 Eine vorläufige Lizenz erhalten Sie bei der [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

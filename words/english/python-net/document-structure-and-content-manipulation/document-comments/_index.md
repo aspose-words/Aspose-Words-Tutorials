@@ -7,15 +7,7 @@ weight: 11
 url: /python-net/document-structure-and-content-manipulation/document-comments/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizing Comment Features in Word Documents
-
 
 Comments play a crucial role in collaborating and reviewing documents, allowing multiple individuals to share their thoughts and suggestions within a Word document. Aspose.Words for Python provides a powerful API that enables developers to effortlessly work with comments in Word documents. In this article, we will explore how to utilize the comment features in Word documents using Aspose.Words for Python.
 
@@ -156,13 +148,3 @@ Yes, you can control the visibility of comments using the `comment.visible` prop
 ### Does Aspose.Words for Python support adding comments to specific ranges of text?
 
 Absolutely, you can add comments to specific ranges of text within a document using Aspose.Words for Python's rich API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

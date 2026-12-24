@@ -23,10 +23,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก Word
 url: /th/python/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Python – คู่มือแบบขั้นตอน
 
 เคยต้อง **สร้าง PDF ที่เข้าถึงได้** จากไฟล์ Word แต่ไม่แน่ใจว่าลibraryไหนจะทำให้เอกสารของคุณพร้อมตามมาตรฐานหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะอธิบายการแปลงไฟล์ `.docx` ให้เป็นเอกสาร **PDF/UA‑1** ด้วย Aspose.Words for Python เพื่อให้คุณ **แปลง word เป็น pdf**, **บันทึก docx เป็น pdf**, และ **ส่งออก docx ไปเป็น pdf** โดยไม่ทำลายความสามารถในการเข้าถึง
@@ -204,8 +200,3 @@ python create_accessible_pdf.py
 ## สรุป
 
 เราได้ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word ด้วย Python ครอบคลุมตั้งแต่การติดตั้งจนถึงการตรวจสอบ สคริปต์นี้แสดงวิธี **แปลง word เป็น pdf**, **บันทึก docx เป็น pdf**, และ **ส่งออก docx ไปเป็น pdf** อย่างเป็นมาตรฐาน PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

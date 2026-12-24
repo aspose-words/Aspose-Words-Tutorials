@@ -33,10 +33,6 @@ title: 在 DOCX 中更改脚注间距 – 完整指南
 url: /zh/java/document-styling/change-footnote-spacing-in-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 DOCX 中脚注间距 – 完整指南
 
 是否曾经需要**更改 Word 文档中的脚注间距**却不知从何入手？你并不孤单。无论是润色论文还是微调合同，脚注分隔线的间距恰到好处都能产生显著的效果。
@@ -219,8 +215,3 @@ implementation 'com.aspose:aspose-words:24.9'
 - [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
 - [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

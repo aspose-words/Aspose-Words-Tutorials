@@ -30,10 +30,6 @@ title: 如何在 Python 中使用 Aspose.Words 将 docx 保存为 pdf
 url: /zh/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Python 将 docx 保存为 pdf
 
 如果您需要以编程方式 **将 docx 保存为 pdf**，Aspose.Words for Python 可以让这项工作变得简单直观。本教程将向您展示如何 **将 Word 转换为 pdf**，并让您能够控制浮动形状的处理、图像质量以及其他转换细节。
@@ -209,8 +205,3 @@ Word 页数与 PDF 页数不匹配通常表明浮动形状的导出出现问题�
 - [使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

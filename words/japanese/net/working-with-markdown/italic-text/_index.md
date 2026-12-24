@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 斜体テキスト
 
 ## 導入
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### 特定のフォント サイズや色で斜体のテキストを作成したい場合はどうすればよいでしょうか?
 次のような追加のプロパティを設定できます `builder.Font.Size = 14;` または `builder.Font.Color = Color.Red;` テキストの外観をさらにカスタマイズします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

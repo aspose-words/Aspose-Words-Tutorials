@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 PDF 頁面範圍
 
 ## 介紹
@@ -112,17 +106,3 @@ Aspose.Words 允許您一次指定單一頁面範圍。要載入多個範圍，�
 
 ### 在哪裡可以找到更詳細的文件？
 您可以找到有關 Aspose.Words for .NET 的全面文檔 [這裡](https://reference。aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

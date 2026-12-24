@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Yer İmi Satırını Sil
 
 ## giriiş
@@ -98,14 +92,3 @@ Evet, Aspose.Words for .NET, farklı ölçütlere göre belge öğelerinde gezin
 
 ### Bu yöntem her türlü Word belgesi için işe yarıyor mu?
 Bu yöntem Aspose.Words for .NET ile uyumlu belgeler için işe yarar. Belge formatınızın desteklendiğinden emin olun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

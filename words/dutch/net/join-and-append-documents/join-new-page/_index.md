@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word lid van een nieuwe pagina
 
 ## Invoering
@@ -103,14 +97,3 @@ Aspose.Words ondersteunt het toevoegen van macro's en formuliervelden aan docume
 
 ### Kan ik taken voor het toevoegen van documenten automatiseren in een batchproces met behulp van Aspose.Words?
 Met Aspose.Words voor .NET kunt u taken voor het toevoegen van documenten automatiseren in batchprocessen, waardoor de productiviteit van documentbeheer wordt verbeterd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

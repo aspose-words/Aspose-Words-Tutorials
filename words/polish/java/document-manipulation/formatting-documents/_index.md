@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie dokumentów w Aspose.Words dla Java
-
 
 ## Wprowadzenie do formatowania dokumentów w Aspose.Words dla Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Wniosek
 
 W tym artykule zbadaliśmy różne aspekty formatowania dokumentów w Aspose.Words for Java. Uzbrojony w te spostrzeżenia możesz tworzyć pięknie sformatowane dokumenty dla swoich aplikacji Java. Pamiętaj, aby odwołać się do [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/) w celu uzyskania bardziej szczegółowych wskazówek.
@@ -190,14 +182,3 @@ Tak, Aspose.Words for Java oferuje doskonałą obsługę tworzenia i formatowani
 ### Jak mogę zoptymalizować odstępy między akapitami w tekście azjatyckim?
 
 Odstępy między akapitami w tekście azjatyckim można dostosować, zmieniając odpowiednie ustawienia w Aspose.Words for Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

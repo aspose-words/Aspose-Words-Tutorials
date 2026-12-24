@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Index de recherche
 
 ## Introduction
@@ -105,14 +99,3 @@ Aspose.Words peut gérer un grand nombre de tableaux, mais les performances peuv
 
 ### Puis-je modifier les propriétés d'une cellule spécifique à l'aide de son index ?
 Oui, une fois que vous avez l'index de la cellule, vous pouvez facilement modifier ses propriétés telles que le texte, la mise en forme, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi Boşluğa Ekle
 
 ## giriiş
@@ -143,14 +137,3 @@ Evet, Aspose.Words çeşitli belge biçimlerini destekler ve farklı türdeki be
 ### Eklenen belge düzgün görünmüyorsa sorunu nasıl giderebilirim?
 
 Eklemeden önce hedef belgenin tamamen boş olup olmadığını kontrol edin. Herhangi bir kalan içerik biçimlendirme sorunlarına neden olabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

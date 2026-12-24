@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パスワードで文書を保護する
 
-
 Aspose.Words for Java のパワーを解き放ち、ドキュメントをパスワードで保護しましょう。この包括的なガイドでは、ソースコードと専門家の解説を提供しながら、すべての手順を丁寧に解説します。Aspose.Words for Java で、機密データを簡単に保護しましょう。
-
 
 ## 導入
 
@@ -94,14 +86,3 @@ Aspose.Words for Java は強力なパスワード保護を提供しますが、�
 ドキュメントをパスワードで保護することは、データ保護の基本です。Aspose.Words for Java はこのプロセスを簡素化し、開発者が利用できるようにします。このステップバイステップガイドに従い、提供されているソースコードを使用することで、貴重なドキュメントを確実に保護できます。
 
 Aspose.Words for Java を使用してデータを安全に保ち、今すぐドキュメントのセキュリティを強化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

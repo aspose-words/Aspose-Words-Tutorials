@@ -62,10 +62,6 @@ title: Конвертировать docx в pdf с помощью Python – П
 url: /ru/python/document-conversion/convert-docx-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to pdf with Python – Complete Guide
 
 Когда‑нибудь нужно было **convert docx to pdf** «на лету», но не было уверенности, какая библиотека справится с задачей? Всего в нескольких строках кода можно превратить файл Word в отшлифованный PDF, готовый к распространению или архивированию.  
@@ -279,8 +275,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
 - [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Words 優化 Java 中的 PDF 載入：跳過圖片教學
 
 ## 介紹
@@ -162,14 +155,3 @@ public void skipPdfImages(boolean isSkipPdfImages) throws Exception {
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/words/10)
 
 透過利用 Aspose.Words for Java，您可以優化 PDF 處理任務並提高應用程式效能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

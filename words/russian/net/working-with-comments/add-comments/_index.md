@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарии
 
 ## Введение
@@ -121,14 +115,3 @@ Aspose.Words для .NET — это мощный API, позволяющий р�
 ### Могу ли я добавлять ответы на комментарии?
 
 Aspose.Words позволяет работать с ветвями комментариев, что позволяет добавлять ответы к существующим комментариям для более подробных обсуждений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

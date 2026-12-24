@@ -21,10 +21,6 @@ title: Jak obnovit docx – uložit obnovený dokument pomocí Javy
 url: /cs/java/document-loading-and-saving/how-to-recover-docx-save-recovered-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak obnovit docx – Java průvodce ukládáním obnovených dokumentů
 
 Už jste se někdy ptali, **how to recover docx** soubory, které se odmítají otevřít? Možná jste obdrželi zprávu od klienta, která havaruje ve Wordu, nebo noční dávkový úkol zanechal na disku polovičně zapsaný dokument. Z mé zkušenosti je bolest poškozeného .docx příliš reálná, ale dobrá zpráva je, že jej nemusíte vyhazovat. Pomocí Aspose.Words for Java můžete **load word document java**‑styl, povolit přísný režim obnovy a poté **save recovered document** do čistého souboru.
@@ -202,8 +198,3 @@ Probrali jsme **how to recover docx** soubory v Javě od začátku do konce: nas
 Další kroky? Zkuste zabalit tuto logiku do znovupoužitelné služby, přidejte logování do centrálního monitorovacího systému nebo experimentujte s konverzí obnoveného souboru do PDF pro archivaci. Můžete také prozkoumat scénáře **recover corrupted docx** zahrnující makra nebo vložené objekty — Aspose zvládá mnoho z nich přímo.
 
 Máte otázky ohledně konkrétních hraničních případů nebo chcete vidět, jak hromadně zpracovat složku souborů? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

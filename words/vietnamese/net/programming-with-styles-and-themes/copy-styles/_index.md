@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép kiểu tài liệu Word
 
 ## Giới thiệu
@@ -94,14 +88,3 @@ Các `CopyStylesFromTemplate` phương pháp này sẽ ghi đè các kiểu hi�
 
 ### Aspose.Words cho .NET có miễn phí sử dụng không?  
 Aspose.Words cho .NET là một sản phẩm thương mại, nhưng bạn có thể dùng thử miễn phí từ [Aspose.Words cho .NET dùng thử miễn phí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

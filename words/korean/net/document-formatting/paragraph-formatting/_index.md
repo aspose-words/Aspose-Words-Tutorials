@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 단락 서식
 
 ## 소개
@@ -116,14 +110,3 @@ Aspose.Words for .NET을 다음에서 다운로드할 수 있습니다. [여기]
 
 ### 더 자세한 문서와 지원은 어디에서 찾을 수 있나요?
 자세한 문서에 접근할 수 있습니다 [여기](https://reference.aspose.com/words/net/) 그리고 지원을 구하다 [여기](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

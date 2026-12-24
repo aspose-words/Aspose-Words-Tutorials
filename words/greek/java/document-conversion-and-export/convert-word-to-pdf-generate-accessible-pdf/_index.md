@@ -23,10 +23,6 @@ title: Μετατροπή Word σε PDF – Δημιουργία Προσβάσ�
 url: /el/java/document-conversion-and-export/convert-word-to-pdf-generate-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε PDF – Δημιουργία Προσβάσιμου PDF
 
 Έχετε χρειαστεί ποτέ να **μετατρέψετε Word σε PDF** και να αναρωτηθείτε αν το παραγόμενο αρχείο θα περάσει τους ελέγχους προσβασιμότητας; Δεν είστε μόνοι. Πολλοί προγραμματιστές αποστέλλουν PDF που φαίνονται εντάξει, αλλά αποτυγχάνουν στα προγράμματα ανάγνωσης οθόνης επειδή λείπουν οι σωστές ετικέτες ή οι ρυθμίσεις συμμόρφωσης.  
@@ -188,8 +184,3 @@ namespace WordToPdfAccessible
 Πειραματιστείτε — αντικαταστήστε το πηγαίο έγγραφο, δοκιμάστε διαφορετικά επίπεδα συμμόρφωσης ή προσθέστε μια σελίδα εξωφύλλου. Όσο περισσότερο παίζετε με το API, τόσο πιο σίγουροι θα γίνετε στο **save as accessible pdf** για οποιοδήποτε έργο.
 
 Καλό coding, και εύχομαι τα PDF σας να είναι πάντα αναγνώσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

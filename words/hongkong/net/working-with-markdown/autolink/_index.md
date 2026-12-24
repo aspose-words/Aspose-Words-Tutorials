@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動連結
 
 ## 介紹
@@ -102,14 +96,3 @@ builder.InsertHyperlink("Aspose Website", "http://www.aspose.com", 假);
 
 ### 如何更新或更改現有的超連結？
 您可以透過文件節點存取現有超連結並修改其屬性來更新它。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

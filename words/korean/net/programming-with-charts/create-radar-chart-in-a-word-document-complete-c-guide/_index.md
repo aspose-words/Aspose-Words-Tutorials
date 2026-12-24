@@ -55,10 +55,6 @@ title: Word 문서에 레이더 차트 만들기 – 완전 C# 가이드
 url: /ko/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 레이더 차트 만들기 – 완전 C# 가이드
 
 Word 파일에 **레이더 차트**를 **생성**해야 한다면, 이 튜토리얼이 정확한 단계를 보여줍니다. Aspose.Words를 사용해 **워드 문서에 차트 삽입**하는 방법, 축 눈금 설정, 데이터 시리즈 추가 등을 확인하고 차트를 프레젠테이션용으로 준비할 수 있습니다.
@@ -213,17 +209,10 @@ document.Save("RadialChartGraduations.docx");
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

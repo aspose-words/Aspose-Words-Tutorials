@@ -24,10 +24,6 @@ title: Dokumentum mentése TXT‑ként – Teljes C# útmutató a DOCX egyszerű
 url: /hu/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése TXT‑ként – Teljes C# útmutató a DOCX konvertálásához egyszerű szöveggé
 
 Valaha is szükséged volt **save document as txt** funkcióra, de nem tudtad, hogyan tartsd meg a makacs egyenleteket? Nem vagy egyedül. Sok fejlesztő akad el, amikor **convert docx to txt** próbálkozik, mert a Word beépített „Mentés másként” funkciója vagy eltorzítja a matematikát, vagy egyáltalán nem menti azt.
@@ -184,8 +180,3 @@ A következő lépésként érdemes a generált `.txt` fájlokat egy statikus we
 További kérdéseid vannak a dokumentumkonverzióval, licenceléssel vagy kötegelt feldolgozással kapcsolatban? Írj egy megjegyzést alul, és jó kódolást!
 
 ![Screenshot of the C# code saving a DOCX as TXT](/images/save-document-as-txt.png "save document as txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

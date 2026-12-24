@@ -24,10 +24,6 @@ title: DOCX konvertálása PDF-be – Hozzon létre hozzáférhető PDF-et (PDF/
 url: /hu/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF‑re – Hozzáférhető PDF (PDF/UA) generálása
 
 Volt már szükséged **convert DOCX to PDF**-re, de emellett meg kellett felelned a hozzáférhetőségi szabványoknak is? Nem vagy egyedül. Sok fejlesztő akad el, amikor rájön, hogy egy egyszerű PDF nem elegendő a képernyőolvasókat használó felhasználók számára.  
@@ -217,8 +213,3 @@ Most már beillesztheted ezt a kódrészletet nagyobb munkafolyamatokba – köt
 - Digitális aláírások hozzáadása a `PdfSignatureOptions`‑szal.  
 - Több DOCX fájl egyesítése egyetlen PDF/UA dokumentummá.  
 - A validációs lépés automatizálása a `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

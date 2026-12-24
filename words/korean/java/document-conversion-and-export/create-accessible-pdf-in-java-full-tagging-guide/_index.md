@@ -43,10 +43,6 @@ title: Java로 접근성 PDF 만들기 – 전체 태깅 가이드
 url: /ko/java/document-conversion-and-export/create-accessible-pdf-in-java-full-tagging-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 접근 가능한 PDF 만들기 – 전체 태깅 가이드
 
 Java 코드에서 직접 **접근 가능한 PDF** 파일을 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스크린 리더에 의존하는 사용자들을 지원해야 하며, 일반 PDF와 접근 가능한 PDF의 차이는 매우 큽니다. 이 튜토리얼에서는 **PDF를 접근성을 위해 태깅하는 방법**을 살펴보고, Aspose PDF for Java를 사용하여 **태그가 있는 PDF를 만드는 방법**을 보여드리며, 모든 독자가 동일한 정보를 얻을 수 있도록 **PDF에 접근성 태그를 추가하는** 정확한 단계들을 공개합니다.
@@ -211,15 +207,8 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 전체 작업 예제 (복사‑붙여넣기 준비 완료)
 
-
-
 ## 관련 튜토리얼
 
 - [Word에서 접근 가능한 PDF 만들기 – PDF/UA로 변환](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [DOCX에서 접근 가능한 PDF 만들기 – 완전 가이드](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

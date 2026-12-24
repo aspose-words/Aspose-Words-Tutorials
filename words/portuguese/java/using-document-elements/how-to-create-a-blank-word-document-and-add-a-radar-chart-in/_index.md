@@ -63,10 +63,6 @@ title: Como criar um documento Word em branco e adicionar um gráfico de radar e
 url: /pt/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um documento Word em branco e adicionar um gráfico de radar em C#
 
 Se você precisa **criar um documento Word em branco** e incorporar um gráfico de radar (radial), este tutorial oferece uma solução pronta‑para‑executar. Você verá como usar Aspose.Words .NET para gerar o arquivo, inserir o gráfico e salvar o resultado — tudo em alguns passos concisos.
@@ -270,8 +266,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

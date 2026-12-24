@@ -25,10 +25,6 @@ title: Word-dokumentum összefoglalása helyi LLM-mel – lépésről lépésre 
 url: /hu/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglalás Word dokumentumról helyi LLM-mel – Teljes C# útmutató
 
 Valaha is szükséged volt arra, hogy **summarize word document** automatikusan összefoglalj, de a szervezeted nem engedi, hogy az adatokat a felhőbe küldjék? Nem vagy egyedül. Sok szabályozott környezetben az egyetlen biztonságos mód az, hogy **run LLM locally** és hagyjuk, hogy a helyi gépen végezze a nehéz munkát. Ez az útmutató pontosan megmutatja, hogyan **connect to local llm**, hogyan táplálj egy Word fájlt az Aspose.Words-ba, és hogyan **generate document summary** néhány C# sorban.
@@ -222,8 +218,3 @@ Most már tudod, hogyan **summarize word document** tartalmat **connect to a loc
 Következő lépések? Próbáld ki a `Summarize` hívást `ExtractKeyPhrases` vagy `TranslateDocument`-re cserélni – mindkettő elérhető a `DocumentAI`-ban. Kísérletezhetsz különböző LLM-ekkel (pl. `phi‑3`, `gemma‑2b`) a minőség és késleltetés összehasonlításához. A minta ugyanaz marad: betöltés, csatlakozás, meghívás és felhasználás.
 
 Boldog kódolást, és nyugodtan oszd meg tapasztalataidat vagy tegyél fel további kérdéseket a megjegyzésekben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

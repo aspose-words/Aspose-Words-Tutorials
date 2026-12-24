@@ -8,12 +8,6 @@ url: /ja/java/document-loading-and-saving/using-load-options/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for JavaでLoadOptionsを設定する方法
 
 このチュートリアルでは、Aspose.Words for Java を使用するさまざまな実務シナリオにおいて **LoadOptionsの設定方法** を順を追って解説します。LoadOptions を使用すると、ドキュメントの開き方を細かく制御できます。たとえば、ダーティフィールドの更新、暗号化ファイルの取り扱い、シェイプを Office Math に変換、または一時データの保存場所を指定することが可能です。最後まで読むと、アプリケーションの正確な要件に合わせてロード動作をカスタマイズできるようになります。
@@ -246,11 +240,3 @@ A: もちろんです—`loadOptions.setConvertMetafilesToPng(true)` を有効�
 **最終更新日:** 2025-12-27  
 **テスト環境:** Aspose.Words for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 文档中不受限制的可编辑区域
 
 ## 介绍
@@ -140,15 +134,3 @@ Aspose.Words 支持各种保护类型，如 AllowOnlyComments、AllowOnlyFormFie
 
 ### 如何申请 Aspose.Words 的许可证？
 您可以通过从文件或流中加载许可证来应用许可证。查看文档了解详细步骤。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

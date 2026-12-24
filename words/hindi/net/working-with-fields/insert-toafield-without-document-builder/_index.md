@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंट बिल्डर के बिना TOA फ़ील्ड डालें
 
 ## परिचय
@@ -132,14 +126,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertTOAFieldWithoutDocumentBuilder.docx"
 
 ### मैं एक ही दस्तावेज़ में एकाधिक TOA फ़ील्ड को कैसे प्रबंधित करूँ?
 आप अलग-अलग TOA फ़ील्ड असाइन करके कई TOA फ़ील्ड प्रबंधित कर सकते हैं `EntryCategory` मानों को ध्यान में रखते हुए यह सुनिश्चित करना कि प्रत्येक TOA फ़ील्ड अपनी श्रेणी के आधार पर प्रविष्टियों को फ़िल्टर करे।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

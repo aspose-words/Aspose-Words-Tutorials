@@ -57,10 +57,6 @@ title: Word belgesinde radar grafiği oluşturma – tam C# rehberi
 url: /tr/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesinde radar grafiği oluşturma – tam C# rehberi
 
 Bir Word dosyasında **create radar chart** oluşturmanız gerekiyorsa, bu öğretici size tam adımları gösterir. Aspose.Words ile **insert chart into word document** nasıl yapılacağını, eksen işaretlemelerini yapılandırmayı ve veri serileri eklemeyi göreceksiniz, böylece grafik sunuma hazır olur.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbir
 - [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Aspose.Words for .NET ile Word'de Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-column-chart/)
 - [Aspose.Words for .NET ile Word Dağılım Grafiği Oluştur](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

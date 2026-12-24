@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelerde Tabloları ve Düzenleri Yönetme
-
 
 ## giriiş
 
@@ -129,14 +122,3 @@ Ayrıntılı belgeler ve ek kaynaklar için Aspose.Words for Java belgelerini zi
 ## Çözüm
 
 Bu kapsamlı kılavuzda, Aspose.Words for Java kullanarak belgelerdeki tabloları ve düzenleri yönetmenin inceliklerini inceledik. Temel tablo oluşturmadan gelişmiş düzen düzenlemesine kadar, artık belge işleme yeteneklerinizi geliştirmek için bilgi ve kaynak kodu örneklerine sahipsiniz. Profesyonel görünümlü belgeler oluşturmak için etkili belge düzeninin önemli olduğunu unutmayın ve Aspose.Words tam da bunu başarmanız için gereken araçları sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

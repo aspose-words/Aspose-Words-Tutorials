@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenführen und Vergleichen von Dokumenten in Word
-
 
 ## Einführung in Aspose.Words für Python
 
@@ -116,14 +109,3 @@ Ja, Sie können beliebig viele Dokumente zusammenführen mit dem `append_documen
 ### Wo kann ich auf die Bibliothek und Ressourcen zugreifen?
 
 Greifen Sie auf die Bibliothek zu und erfahren Sie mehr unter [Hier](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

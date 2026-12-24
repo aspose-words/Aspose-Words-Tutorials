@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentkombinering och jämförelse
 
 ## Introduktion till dokumentkombinering och jämförelse med Aspose.Words
@@ -48,13 +42,3 @@ Skapa en läsvänlig innehållsförteckning med Aspose.Words för Python. Lär d
 Skydda dina dokument med avancerat skydd med Aspose.Words för Python. Lär dig hur du lägger till lösenord, krypterar innehåll, använder digitala signaturer och mer.
 ### [Hantera digitala signaturer och autenticitet](./manage-digital-signatures/)
 Lär dig hur du hanterar digitala signaturer och säkerställer dokumentäkthet med Aspose.Words för Python. Steg-för-steg-guide med källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

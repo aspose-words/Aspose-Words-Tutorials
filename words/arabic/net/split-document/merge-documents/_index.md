@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج مستندات Word
 
 ## مقدمة
@@ -120,14 +114,3 @@ Aspose.Words لـ .NET مكتبة فعّالة تُمكّن المطورين م�
 ### هل يمكنني دمج تنسيقات ملفات أخرى مع Aspose.Words لـ .NET؟
 
 نعم، يدعم Aspose.Words دمج تنسيقات الملفات المختلفة، بما في ذلك DOCX وPDF وHTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách xuất LaTeX từ DOCX – Chuyển sang TXT
 url: /vi/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX từ DOCX – Chuyển sang TXT
 
 Bạn đã bao giờ tự hỏi **cách xuất LaTeX** từ một tệp Word *.docx* mà không cần mở tài liệu thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng ta cần **chuyển đổi docx sang txt**, trích xuất văn bản thô, và giữ lại các phương trình OfficeMath phiền phức dưới dạng LaTeX hoặc MathML sạch sẽ.  
@@ -190,8 +186,3 @@ Chúng tôi vừa trình bày **cách xuất LaTeX** từ một tệp DOCX, chuy
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay đổi `OfficeMathExportMode.MathML` để tạo MathML, hoặc kết hợp cách này với một bộ xử lý hàng loạt duyệt qua toàn bộ thư mục các tệp Word. Bạn cũng có thể đưa `.txt` kết quả vào một trình tạo trang tĩnh để tạo cơ sở tri thức có thể tìm kiếm.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với các mẹo của bạn. Chúc lập trình vui vẻ, và mong các xuất LaTeX của bạn luôn hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 将 Word 保存为文本 – 使用 Aspose.Words 导出公式为 LaTeX
 url: /zh/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为文本 – 使用 Aspose.Words 导出公式为 LaTeX
 
 需要 **将 Word 保存为文本** 并且保持那些恼人的数学公式完整吗？你并不是唯一遇到这个问题的人。在许多科学工作流中，最终交付物是一个仍然包含 LaTeX 可用公式的纯文本文件。幸运的是，Aspose.Words for Java 让这变得轻而易举——只需设置正确的选项，让库来完成繁重的工作。
@@ -152,8 +148,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 接下来，你可能想探索 **export word equations latex** 到其他格式，如 HTML 或 Markdown，或尝试 `OMathXml` 模式进行自定义公式处理。无论哪种方式，你现在都有了一个可靠的基础，能够将富含内容的 Word 文档转化为轻量、LaTeX‑ready 的文本文件。
 
 有问题或遇到顽固的公式无法渲染？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

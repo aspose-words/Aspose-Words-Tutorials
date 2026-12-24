@@ -38,10 +38,6 @@ title: Como formatar séries em um gráfico de linhas do Word com C#
 url: /pt/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como formatar séries em um gráfico de linhas do Word com C#
 
 Se você precisa **formatar séries** em um gráfico de linhas do Word, este guia fornece uma solução completa e pronta‑para‑executar. Você verá como **criar um documento Word**, **inserir um gráfico de linhas** e **aplicar um formato numérico personalizado** aos valores do eixo Y — tudo com Aspose.Words para .NET.
@@ -175,17 +171,10 @@ Agora você sabe **como formatar séries** em um gráfico de linhas do Word usan
 
 Sinta‑se à vontade para adaptar esse padrão para gerar dashboards, relatórios financeiros ou qualquer documento que precise de gráficos programáticos. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

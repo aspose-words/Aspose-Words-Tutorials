@@ -24,10 +24,6 @@ title: Vytvořit PDF z Pages – Průvodce extrakcí konkrétních stránek
 url: /cs/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF ze stránek – Průvodce extrahováním konkrétních stránek
 
 Už jste někdy potřebovali **create PDF from pages**, ale nebyli jste si jisti, které API volání skutečně vytáhnou správný výsek z velkého dokumentu? Nejste v tom sami. V mnoha projektech—například právní balíčky, generátory zpráv nebo rozdělování e‑knih—musíme **extract specific pages** ze zdrojového souboru a převést je na zcela nový PDF.  
@@ -180,8 +176,3 @@ Všechny tyto témata přirozeně rozšiřují dovednosti, které jste právě z
 Ukázali jsme, jak **create PDF from pages** načtením zdrojového dokumentu, nastavením `PageExtractOptions`, extrahováním požadovaného výseku a uložením jako nový PDF. Stejný vzor funguje pro **extract specific pages**, **extract multiple pages** a jakýkoli scénář **extract range of pages**, se kterým se můžete setkat. Vezměte si kód, přizpůsobte možnosti svým potřebám a během několika minut budete mít spolehlivý nástroj pro rozdělení stránek.
 
 Šťastné programování a neváhejte zanechat komentář, pokud narazíte na nějaké potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

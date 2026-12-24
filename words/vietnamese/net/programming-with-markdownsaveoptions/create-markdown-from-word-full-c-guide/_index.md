@@ -25,10 +25,6 @@ title: Tạo markdown từ Word – Hướng dẫn C# đầy đủ
 url: /vi/net/programming-with-markdownsaveoptions/create-markdown-from-word-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo markdown từ Word – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo markdown từ Word** nhưng không chắc bắt đầu từ đâu? Bạn không cô đơn; nhiều nhà phát triển gặp khó khăn này khi họ cố gắng chuyển nội dung từ tệp .docx sang một trình tạo trang tĩnh hoặc kho tài liệu. Tin tốt? Với Aspose.Words bạn có thể **chuyển đổi docx sang markdown**, lấy mọi hình ảnh ra khỏi tệp gốc, và kiểm soát chính xác nơi các tài nguyên này được lưu — tất cả bằng một callback đơn giản.
@@ -246,8 +242,3 @@ Có thêm câu hỏi hoặc tệp Word khó chịu không chuyển đổi? Hãy 
 ---
 
 ![Sơ đồ cho quá trình chuyển đổi Word sang Markdown](image.png "Sơ đồ tạo markdown từ Word")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

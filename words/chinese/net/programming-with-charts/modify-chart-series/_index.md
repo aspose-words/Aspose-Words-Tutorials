@@ -45,23 +45,11 @@ og_description: 使用 Aspose.Words for .NET 在 Word 文件中更改图表系�
 og_image_alt: 本指南展示使用 Aspose.Words for .NET 更新系列数据前后，Word 文档中柱形图的对比。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 更新 Word 文档中的图表系列数据
 本教程展示如何创建包含柱形图的 Word 文档，然后重新打开文件，获取已有的图表系列，修改其数据点，并保存文档，使图表显示新的数值。按照一步一步的代码示例，您可以看到使用 Aspose.Words for .NET 以编程方式调整图表数据是多么简单。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/modify-chart-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -104,12 +92,3 @@ A: 尝试访问不存在的系列会抛出 `ArgumentOutOfRangeException`；在�
 
 **Q: 在修改图表后，我是否需要重新保存原始的 `document`，还是保存 `openedDoc` 已足够？**  
 A: 保存 `openedDoc` 已足够，因为它是包含已修改图表的文档实例；原始的 `document` 仅用于创建初始文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

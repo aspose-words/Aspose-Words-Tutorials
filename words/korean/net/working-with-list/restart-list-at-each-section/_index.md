@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 각 섹션의 재시작 목록
 
 ## 소개
@@ -118,14 +112,3 @@ doc.Save(dataDir + "WorkingWithList.RestartListAtEachSection.docx", options);
 
 ### Aspose.Words for .NET의 무료 평가판을 받으려면 어떻게 해야 하나요?
 무료 체험판을 받아보실 수 있습니다. [Aspose 릴리스](https://releases.aspose.com/) 페이지.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

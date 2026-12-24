@@ -10,12 +10,6 @@ url: /tr/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java ile düz metin dosyası nasıl oluşturulur
 
 ## Aspose.Words for Java'da Belgeleri Metin Dosyaları Olarak Kaydetmeye Giriş
@@ -185,11 +179,3 @@ Evet, `doc.save(outputStream, saveOptions)` ile bir `OutputStream`e geçerek bel
 **Son Güncelleme:** 2025-12-24  
 **Test Edilen Versiyon:** Aspose.Words for Java 24.12 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

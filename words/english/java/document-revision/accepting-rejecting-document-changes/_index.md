@@ -7,15 +7,7 @@ weight: 12
 url: /java/document-revision/accepting-rejecting-document-changes/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accepting and Rejecting Document Changes
-
 
 ## Introduction to Aspose.Words for Java
 
@@ -103,14 +95,3 @@ Unfortunately, changes that have been accepted or rejected cannot be easily undo
 ### Where can I find more information and documentation for Aspose.Words for Java?
 
 For detailed documentation and examples, visit the [Aspose.Words for Java API Reference](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

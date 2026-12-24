@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить форму интеллектуального искусства
-
 
 ## Введение
 
@@ -111,14 +104,3 @@ Aspose.Words for .NET — мощная библиотека, которая по
 ### 5. Можно ли программно манипулировать фигурами SmartArt?
 
 Да, Aspose.Words позволяет программно манипулировать фигурами SmartArt. Проверьте [документация](https://reference.aspose.com/words/net/) для получения подробных инструкций.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

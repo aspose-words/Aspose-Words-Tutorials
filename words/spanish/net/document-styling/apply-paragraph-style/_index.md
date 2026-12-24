@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear y aplicar estilo a un documento de Word en Aspose.Words
 Aspose.Words para .NET permite a los desarrolladores crear, modificar y aplicar estilos a documentos de Word mediante programación sin esfuerzo. Este ejemplo muestra una forma sencilla pero eficaz de crear un documento de Word, aplicar el estilo de párrafo "Título" y guardarlo en formato .docx. Tanto si está desarrollando una solución de automatización de documentos como si simplemente está explorando las funciones de Aspose.Words, esta guía es el punto de partida perfecto. ¡Siga los pasos a continuación para empezar a aplicar estilos a documentos en .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 1. Descargar Aspose.Words para .NET:  
    Obtenga la última versión de [Página de descarga de Aspose.Words para .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@ Aspose.Words para .NET permite a los desarrolladores crear, modificar y aplicar 
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

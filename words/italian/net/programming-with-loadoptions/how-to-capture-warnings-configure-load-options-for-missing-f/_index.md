@@ -26,10 +26,6 @@ title: come catturare gli avvisi – configurare le opzioni di caricamento per i
 url: /it/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come catturare gli avvisi – configurare le opzioni di caricamento per i font mancanti
 
 Ti sei mai chiesto **come catturare gli avvisi** che compaiono quando un documento tenta di utilizzare un font che non hai installato? È uno scenario che mette in difficoltà molti sviluppatori che lavorano con librerie di elaborazione testi, soprattutto quando è necessario **rilevare i font mancanti** prima che interrompano la tua pipeline di esportazione PDF.  
@@ -220,8 +216,3 @@ Fai il passo successivo integrando questa logica nella tua pipeline di conversio
 - **Automatizza i test** – scrivi test unitari che caricano documenti con font noti mancanti e verifica che la lista degli avvisi contenga i messaggi attesi.  
 
 Se incontri problemi o hai idee per miglioramenti, sentiti libero di lasciare un commento. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

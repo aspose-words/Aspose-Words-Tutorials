@@ -54,10 +54,6 @@ title: 如何使用 Aspose.Words AI 將 docx 翻譯成法文
 url: /zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words AI 將 docx 翻譯成法文
 
 如果您需要 **將 docx 翻譯成法文**，本教學將向您展示一個完整、可直接執行的解決方案。您將看到如何翻譯 Word 文件、將英文轉換為法文，以及僅用幾行 C# 程式碼翻譯整個文件。
@@ -202,8 +198,3 @@ Document successfully translated to French.
 - [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [建立空白 Word 文件並翻譯成法文](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [如何在 C# 中使用 AI 將 docx 翻譯成法文](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Word'den Markdown Nasıl Dışa Aktarılır – Tam C# Rehberi
 url: /tr/net/programming-with-markdownsaveoptions/how-to-export-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to export markdown from Word using Aspose.Words
 
 Hiç **markdown olarak dışa aktarmayı** bir Word belgesinden, değerli görsellerinizi kaybetmeden yapmayı düşündünüz mü? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *“Word'ü markdown'a dönüştürüp görselleri güvenli bir yerde tutabilir miyim?”* sorusunu soruyor. Kısa cevap **evet**, uzun cevap ise bu işi sizin için halleden düzenli bir C# kod parçacığı.
@@ -194,8 +190,3 @@ Bu desen sorumlulukları ayırır, ana programınızı düzenli tutar ve yükley
 Bir sonraki adıma hazır mısınız? Yer tutucu `UploadToCloud` metodunu gerçek bir Azure Blob çağrısı ile değiştirin ya da büyük toplu işler için async yüklemeler deneyin. Desen aynı kalır; sadece depolama detayları değişir.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: C# ile X509 sertifikası kullanarak Word belgesini nasıl imzalarsınız
 url: /tr/java/document-security/how-to-sign-word-document-in-c-using-an-x509-certificate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile X509 sertifikası kullanarak Word belgesi nasıl imzalanır
 
 Programlı olarak **Word belgesini imzalama** yapmanız gerekiyorsa, bu öğretici size eksiksiz, hemen çalıştırılabilir bir çözüm gösterir. **x509 sertifikasını yükleme**'ı *.pfx* dosyasından nasıl yükleyeceğinizi, imza seviyesini nasıl yapılandıracağınızı ve bir sözleşmeye eklenebilecek standartlara uygun bir XML imzası nasıl oluşturacağınızı öğreneceksiniz.  
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

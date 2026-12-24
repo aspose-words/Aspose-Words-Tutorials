@@ -42,10 +42,6 @@ title: Create summary report in C# – Complete Step‑by‑Step Guide
 url: /net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create summary report in C# – Complete Step‑by‑Step Guide
 
 Ever wondered **how to summarize Word** documents automatically without copy‑pasting paragraphs by hand? You're not the only one. Whether you need a quick briefing for a lengthy report or you want to feed a dashboard with concise insights, the ability to **create summary report** programmatically can save hours of manual work.
@@ -316,16 +312,9 @@ Replace the stubbed `Summarize` methods with real HTTP calls to the respective A
 | *What happens when the API key is invalid?* | The `Summarize` call will throw an exception. Wrap the call in a `try/catch` and fallback to a simple heuristic (e.g., first N sentences). |
 | *Is there a limit
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

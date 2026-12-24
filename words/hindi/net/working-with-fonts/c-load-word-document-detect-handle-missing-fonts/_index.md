@@ -23,10 +23,6 @@ title: c# वर्ड दस्तावेज़ लोड करें – �
 url: /hi/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – फ़ॉन्ट की कमी का पता लगाएँ और संभालें
 
 क्या आपको कभी **c# load word document** करने की ज़रूरत पड़ी है और आप यह सोचते थे कि क्या हर फ़ॉन्ट सही ढंग से रेंडर होगा? आप अकेले नहीं हैं। फ़ॉन्ट की कमी एक चुपचाप दोषी है जो एक पूरी तरह से फॉर्मेटेड रिपोर्ट को गड़बड़ बना सकता है।  
@@ -205,8 +201,3 @@ class Program
 - **Integration with ASP.NET Core:** एक API एंडपॉइंट एक्सपोज़ करें जो Word फ़ाइल स्वीकार करे, डिटेक्शन रूटीन चलाए, और JSON रिपोर्ट रिटर्न करे।
 
 इन विचारों को आज़माएँ, और आप अपनी टीम में विश्वसनीय दस्तावेज़ रेंडरिंग के लिए go‑to व्यक्ति बन जाएंगे। Happy coding, और आपके फ़ॉन्ट हमेशा मिलते रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

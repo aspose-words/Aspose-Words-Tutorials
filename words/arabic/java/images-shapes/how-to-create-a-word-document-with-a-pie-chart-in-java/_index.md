@@ -50,10 +50,6 @@ title: كيفية إنشاء مستند Word يحتوي على مخطط دائر
 url: /ar/java/images-shapes/how-to-create-a-word-document-with-a-pie-chart-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند Word يحتوي على مخطط دائري في Java
 
 إذا كنت بحاجة إلى **إنشاء مستند Word** يُظهر البيانات بصريًا، فإن هذا الدليل يوضح لك كيفية القيام بذلك باستخدام Aspose.Words for Java. ستتعلم كيفية إدراج مخطط دائري، تفجير شريحة، تدوير المخطط، وأخيرًا **إنشاء ملف Word** يمكنك فتحه في Microsoft Word.
@@ -220,8 +216,3 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

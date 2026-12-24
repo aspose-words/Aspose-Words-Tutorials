@@ -47,10 +47,6 @@ title: Spara docx som markdown – Komplett guide med bildextraktion
 url: /sv/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara docx som markdown – Komplett guide med bildextraktion
 
 Har du någonsin undrat hur man **save docx as markdown** utan att förlora bilderna som är gömda i din Word‑fil? Du är inte ensam. Många utvecklare stöter på problem när de försöker omvandla ett rik‑text‑dokument till ren markdown och får trasiga bildlänkar.  
@@ -285,8 +281,3 @@ Härifrån kan du:
 
 - [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer opciones de nota final
 
 ## Introducción
@@ -100,14 +94,3 @@ Puede personalizar las opciones de notas finales, como numeración, posición y 
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Words para .NET?
 La documentación detallada está disponible en [Documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/) página.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

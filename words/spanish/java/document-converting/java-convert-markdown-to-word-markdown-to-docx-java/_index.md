@@ -55,10 +55,6 @@ title: Java Convertir Markdown a Word – Markdown a DOCX Java
 url: /es/java/document-converting/java-convert-markdown-to-word-markdown-to-docx-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Convertir Markdown a Word – Tutorial Completo
 
 ¿Alguna vez te has preguntado cómo **java convert markdown to word** sin volverte loco con bibliotecas desordenadas? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan convertir un archivo de texto plano *.md* en un *.docx* pulido para clientes, informes o documentación interna. ¿La buena noticia? Con Aspose.Words for Java todo el proceso es tan suave como la mantequilla, y puedes obtener un archivo Word listo para usar en solo tres líneas de código.
@@ -203,8 +199,6 @@ Para archivos Markdown muy grandes (decenas de megabytes), podrías encontrarte 
 
 A continuación se muestra el programa Java completo y autónomo que puedes copiar y pegar en un archivo `Main.java` y ejecutar. Se asume que ya has añadido la dependencia Maven.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -212,8 +206,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
 - [Convertir HTML a DOCX con Aspose.Words para Java](/words/english/java/document-converting/converting-html-documents/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

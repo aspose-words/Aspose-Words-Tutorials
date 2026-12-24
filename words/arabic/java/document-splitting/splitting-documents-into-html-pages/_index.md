@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات إلى صفحات HTML
-
 
 في هذا الدليل الشامل، سنستكشف كيفية تقسيم المستندات إلى صفحات HTML باستخدام Aspose.Words لجافا. Aspose.Words هي واجهة برمجة تطبيقات Java فعّالة تُمكّن المطورين من العمل مع مستندات Word برمجيًا. سنشرح لك العملية خطوة بخطوة، مع تقديم أمثلة على الكود المصدري.
 
@@ -24,7 +17,6 @@
 
 - تم تثبيت Java Development Kit (JDK) على نظامك.
 - مكتبة Aspose.Words لجافا. يمكنك تنزيلها من [هنا](https://releases.aspose.com/words/java/).
-
 
 ## مقدمة
 
@@ -97,15 +89,4 @@ for (int i = 0; i < pages.size(); i++) {
 
 يمكنك العثور على وثائق مفصلة وأمثلة التعليمات البرمجية على صفحة وثائق Aspose.Words لـ Java [هنا](https://reference.aspose.com/words/java/).
 
-
 الآن وقد فهمتَ جيدًا كيفية تقسيم مستندات Word إلى صفحات HTML باستخدام Aspose.Words لجافا، يمكنك البدء بتطبيق هذه الميزة في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

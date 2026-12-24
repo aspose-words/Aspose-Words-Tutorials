@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 Word 문서에 스타일이 적용된 테이블 만들기
 
 이 튜토리얼에서는 Aspose.Words for .NET을 사용하여 사용자 지정 표가 포함된 Word 문서를 만드는 과정을 안내합니다. 새 문서를 초기화하고, 표에 행과 열을 삽입하고, 특정 테두리 설정과 패딩을 사용하여 사용자 지정 표 스타일을 적용하는 방법을 배웁니다. 튜토리얼을 마치면 필요에 맞게 스타일이 적용된 표가 포함된 완전한 서식의 Word 문서를 저장할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침:
 Aspose.Words for .NET을 시작하려면 다음 단계를 따르세요.
 
@@ -43,12 +31,3 @@ Aspose.Words for .NET을 시작하려면 다음 단계를 따르세요.
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خصائص المستند في Aspose.Words لـ Java
-
 
 ## مقدمة إلى خصائص المستند
 
@@ -171,14 +164,3 @@ public void useControlCharacters()
 ### كيف يمكنني التحويل بين وحدات القياس المختلفة في Aspose.Words لـ Java؟
 
 يمكنك التحويل بين وحدات القياس المختلفة في Aspose.Words for Java باستخدام `ConvertUtil` يوفر طرقًا لتحويل الوحدات مثل البوصات إلى نقاط، والنقاط إلى سنتيمترات، والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

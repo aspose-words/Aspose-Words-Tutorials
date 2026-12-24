@@ -21,14 +21,6 @@ title: Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης 
 url: /el/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words
 
 Κάποτε χρειάστηκε να **προσθέσετε σκιά σε σχήμα** σε ένα έγγραφο Word αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος σου—οι προγραμματιστές συχνά ρωτούν *πώς να αλλάξουν το χρώμα της σκιάς στο Word* όταν θέλουν ένα επιπλέον οπτικό αποτέλεσμα.  
@@ -251,8 +243,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον με συναδέλφους, δώστε αστέρι στο repo του Aspose.Words ή αφήστε ένα σχόλιο με τις δικές σας δοκιμές. Καλό coding!  
 
 ![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "παράδειγμα προσθήκης σκιάς σε σχήμα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

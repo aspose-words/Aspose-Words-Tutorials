@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пропустить PDF-изображения
 
 ## Введение
@@ -108,15 +102,3 @@ The `SkipPdfImages` опция предназначена специально �
 ### Что произойдет, если в PDF-файле нет изображений?
 
 Документ загружается как обычно, без влияния на процесс. `SkipPdfImages` в данном случае опция просто не имеет никакого эффекта.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

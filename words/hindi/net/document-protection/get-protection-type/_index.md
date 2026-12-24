@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ में सुरक्षा प्रकार प्राप्त करें
 
 ## परिचय
@@ -93,14 +87,3 @@ Aspose.Words विभिन्न सुरक्षा प्रकारो�
 
 ### क्या Aspose.Words .NET कोर के साथ संगत है?
 हां, Aspose.Words .NET फ्रेमवर्क और .NET कोर दोनों के साथ संगत है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

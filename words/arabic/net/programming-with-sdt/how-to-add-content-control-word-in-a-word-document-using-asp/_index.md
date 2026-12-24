@@ -47,10 +47,6 @@ title: كيفية إضافة عنصر تحكم المحتوى في مستند Wo
 url: /ar/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة كلمة تحكم المحتوى في مستند Word باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى **إضافة كلمة تحكم المحتوى** إلى ملف Word، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك باستخدام مكتبة Aspose.Words لـ .NET. سواءً كنت تبني مستندًا شبيهًا بنموذج أو تقوم بأتمتة إدخال البيانات، ستتعلم **كيفية إنشاء تحكم محتوى** يلتقط معرف الموظف في خطوة واحدة.
@@ -149,8 +145,3 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 将文档保存为 TXT – 在 C# 中导出 Word 数学为 LaTeX
 url: /zh/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存文档为 TXT – 将 Word 数学公式导出为 LaTeX（C#）
 
 有没有需要 **save document as txt** 并且保留精美公式的情况？你并不是唯一的。Word 内置的“另存为纯文本”会丢弃 Office Math，导致得到不可读的乱码。如果可以保留这些公式，并以干净的 LaTeX 形式输出呢？
@@ -223,8 +219,3 @@ A: By default, `TxtSaveOptions` writes UTF‑8, which is safe for most languages
 你现在已经掌握了如何 **save document as txt**，同时将每个公式保留为干净的 LaTeX 标记。此方法让你能够 **convert Word to LaTeX** 而无需第三方工具，并且可以从单个文件扩展到整个文件夹。接下来，你可以探索 **convert word equations to LaTeX** 的批量处理，或深入了解 **export word math latex** 在 HTML 或 Markdown 流程中的应用。
 
 欢迎随意实验——将 `OfficeMathExportMode` 换成 MathML，调整换行处理，或将此代码片段集成到更大的文档生成工作流中。祝编码愉快，愿你的公式始终完美渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

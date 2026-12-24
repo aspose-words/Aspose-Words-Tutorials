@@ -23,10 +23,6 @@ title: สร้าง PDF ที่เข้าถึงได้ – คู่
 url: /th/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ – คู่มือฉบับเต็ม
 
 เคยต้องการ **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าการตั้งค่า API ใดที่รับประกันการปฏิบัติตามมาตรฐาน PDF/UA จริงหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายองค์กร ทีมกฎหมายจะปฏิเสธ PDF ที่ไม่ได้ทำแท็กเพื่อการเข้าถึง แม้ว่าการจัดวางภาพจะดูสมบูรณ์แบบก็ตาม  
@@ -202,8 +198,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![ภาพหน้าจอของ PDF ที่เข้าถึงได้ที่เปิดใน Adobe Acrobat แสดงแท็ก PDF/UA ในคุณสมบัติของเอกสาร](/images/accessible-pdf-properties.png){: .center-image alt="ตัวอย่างการสร้าง PDF ที่เข้าถึงได้ใน Acrobat"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

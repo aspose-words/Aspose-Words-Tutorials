@@ -22,10 +22,6 @@ title: Wie man in C# Schatten hinzufügt – Vollständiger Programmierleitfaden
 url: /de/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schatten in C# – Vollständiger Programmierleitfaden
 
 Schatten in C# hinzuzufügen ist ein häufiges Bedürfnis, wenn Sie möchten, dass Ihre Grafiken von der Seite hervortreten. In diesem Tutorial führen wir Sie durch die genauen Schritte, um den Schatten einer Form einzurichten, einschließlich wie man den Schattenabstand festlegt, die Unschärfe anpasst und die richtige Farbe auswählt.
@@ -250,8 +246,3 @@ Jetzt, wo Sie die Grundlagen beherrscht haben, probieren Sie Experimente aus:
 Jede Variation verstärkt dieselben Kernkonzepte, sodass Sie sich beim Anpassen von Schatten für jede Situation wohlfühlen.
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar, und viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

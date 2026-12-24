@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití ohraničení a stínování na odstavec v dokumentu Word
 
 ## Zavedení
@@ -131,15 +125,3 @@ Ano, můžete použít ohraničení a stínování na konkrétní úseky textu p
 
 ### Mohu tento proces automatizovat pro více odstavců?  
 Rozhodně! Můžete procházet odstavce a programově aplikovat stejná nastavení ohraničení a stínování.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

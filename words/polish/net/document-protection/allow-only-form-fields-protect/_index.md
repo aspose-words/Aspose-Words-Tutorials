@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zezwalaj tylko na ochronę pól formularza w dokumencie Word
 
 ## Wstęp
@@ -107,15 +101,3 @@ Jeśli podane zostanie nieprawidłowe hasło, dokument pozostanie chroniony, a w
 
 ###	 Czy mogę programowo sprawdzić, czy dokument jest chroniony?  
 Tak, możesz użyć `doc.ProtectionType` właściwość umożliwiająca sprawdzenie statusu ochrony dokumentu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a mala direta com fontes de dados personalizadas no Aspose.Words para Java
 
 ## Introdução
@@ -260,13 +253,3 @@ Pronto para criar documentos sofisticados? Comece integrando o Aspose.Words aos 
    - É uma implementação de `IMailMergeDataSource` permitindo que você use objetos Java personalizados para mala direta no Aspose.Words.
 2. **Como lidar com estruturas de dados aninhadas em mala direta?**
    - Use o `getChildDataSource` método em suas classes de fonte de dados para gerenciar relacionamentos hierárquicos de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

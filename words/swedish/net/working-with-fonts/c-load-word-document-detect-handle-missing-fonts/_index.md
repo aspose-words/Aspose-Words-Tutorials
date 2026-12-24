@@ -23,10 +23,6 @@ title: c# ladda Word-dokument – upptäck och hantera saknade teckensnitt
 url: /sv/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Upptäck & hantera saknade teckensnitt
 
 Har du någonsin behövt **c# load word document** och undrat om varje teckensnitt kommer att renderas korrekt? Du är inte ensam. Saknade teckensnitt är en tyst bov som kan förvandla en perfekt formaterad rapport till ett rörigt kaos.  
@@ -205,8 +201,3 @@ Nästa steg du kan utforska:
 - **Integration med ASP.NET Core:** Exponera en API‑endpoint som tar emot en Word‑fil, kör detekteringsrutinen och returnerar en JSON‑rapport.
 
 Prova dessa idéer, så blir du go‑to‑personen för pålitlig dokumentrendering i ditt team. Lycka till med kodandet, och må dina teckensnitt alltid finnas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

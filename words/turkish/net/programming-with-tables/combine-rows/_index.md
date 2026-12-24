@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satırları Birleştir
 
 ## giriiş
@@ -121,14 +115,3 @@ Kesinlikle! Bu süreci birden fazla belge için otomatikleştirmek üzere bir be
 ### Sorunla karşılaşırsam nereden yardım alabilirim?
 
 The [Aspose.Words destek forumu](https://forum.aspose.com/c/words/8) Yardım almak ve yaygın sorunlara çözüm bulmak için harika bir yerdir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

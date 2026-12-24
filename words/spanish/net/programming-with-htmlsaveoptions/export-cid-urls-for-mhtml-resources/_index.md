@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar URLs de Cid para recursos Mhtml
 
 ## Introducción
@@ -114,14 +108,3 @@ Sí, necesita una licencia para usar Aspose.Words para .NET. Puede obtener una p
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Si necesita ayuda, visite el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/words/8) para obtener ayuda de la comunidad y los desarrolladores de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

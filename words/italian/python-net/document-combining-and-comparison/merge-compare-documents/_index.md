@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire e confrontare documenti in Word
-
 
 ## Introduzione ad Aspose.Words per Python
 
@@ -116,14 +109,3 @@ Sì, puoi unire qualsiasi numero di documenti utilizzando `append_document` meto
 ### Dove posso accedere alla biblioteca e alle risorse?
 
 Accedi alla biblioteca e scopri di più su [Qui](https://releases.aspose.com/words/python/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

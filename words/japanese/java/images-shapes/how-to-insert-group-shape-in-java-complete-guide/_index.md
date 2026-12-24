@@ -59,10 +59,6 @@ title: Javaでグループシェイプを挿入する方法 – 完全ガイド
 url: /ja/java/images-shapes/how-to-insert-group-shape-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでグループシェイプを挿入する方法 – 完全ガイド
 
 Ever wondered **グループシェイプを挿入する方法** in a Word document using Java? You're not the only one. Whether you're building a report generator or a dynamic flyer creator, grouping shapes keeps your layout tidy and your code manageable.
@@ -224,8 +220,3 @@ The following tutorials cover closely related topics that build on the technique
 - [JavaでWord文書を作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for JavaでDocumentBuilderを使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.WordsでWordに矩形シェイプを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga Ole-objekt som ikon med hjälp av Stream
 
 ## Introduktion
@@ -105,14 +99,3 @@ Metoden kommer att utlösa ett undantag. Se till att sökvägarna till dina file
 
 ### Är det möjligt att länka det inbäddade objektet istället för att bädda in det?
 Ja, Aspose.Words låter dig infoga länkade OLE-objekt, som refererar till filen utan att bädda in dess innehåll.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

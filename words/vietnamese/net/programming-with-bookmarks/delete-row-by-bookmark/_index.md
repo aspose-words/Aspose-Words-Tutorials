@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Hàng Theo Dấu Trang Trong Tài Liệu Word
 
 ## Giới thiệu
@@ -98,14 +92,3 @@ Có, Aspose.Words for .NET cung cấp nhiều phương pháp khác nhau để đ
 
 ### Phương pháp này có áp dụng được với mọi loại tài liệu Word không?
 Phương pháp này áp dụng cho các tài liệu tương thích với Aspose.Words cho .NET. Đảm bảo định dạng tài liệu của bạn được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

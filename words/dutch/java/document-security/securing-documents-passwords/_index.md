@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten beveiligen met wachtwoorden
 
-
 Benut de kracht van Aspose.Words voor Java om uw documenten met wachtwoorden te beveiligen. In deze uitgebreide handleiding begeleiden we u bij elke stap en voorzien we u van broncode en deskundige inzichten. Bescherm uw gevoelige gegevens moeiteloos met Aspose.Words voor Java.
-
 
 ## Invoering
 
@@ -94,14 +86,3 @@ Ja, u kunt het wachtwoordaanvraagproces automatiseren met behulp van scripts of 
 Het beveiligen van uw documenten met wachtwoorden is een fundamentele stap in gegevensbescherming. Aspose.Words voor Java vereenvoudigt dit proces en maakt het toegankelijk voor ontwikkelaars. Door deze stapsgewijze handleiding te volgen en de meegeleverde broncode te gebruiken, kunt u uw waardevolle documenten met vertrouwen beveiligen.
 
 Houd uw gegevens veilig met Aspose.Words voor Java en verbeter de beveiliging van uw documenten vandaag nog.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Hogyan aláírjunk DOCX fájlokat C#-ban – Teljes lépésről‑lépés
 url: /hu/java/document-security/how-to-sign-docx-files-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk alá DOCX fájlokat C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogy **how to sign docx** fájlokat programozottan aláírj? Lehet, hogy szerződés‑automatizálási szolgáltatást építesz, vagy jogi pecsétet kell beágyaznod a jelentésekbe manuális kattintás nélkül. Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor először kell **digitally sign word document** fájlokat.
@@ -238,8 +234,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
 - [Word Document - How to Remove Content](/words/english/net/remove-content/)
 - [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

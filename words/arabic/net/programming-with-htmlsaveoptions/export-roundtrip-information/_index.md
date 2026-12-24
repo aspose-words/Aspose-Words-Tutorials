@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير معلومات الرحلات ذهابًا وإيابًا
 
 ## مقدمة
@@ -91,14 +85,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportRoundtripInformation.html",
 
 ### هل من الممكن الحفاظ على التنسيق عند تحويل مستندات Word إلى HTML؟
 نعم، من خلال استخدام الخاصية ExportRoundtripInformation في HtmlSaveOptions، يمكنك الحفاظ على كافة التنسيقات أثناء التحويل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

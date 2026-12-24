@@ -58,10 +58,6 @@ title: Jak dodać cień do kształtu w Wordzie przy użyciu Pythona
 url: /pl/python/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać cień do kształtu Word przy użyciu Pythona
 
 Jeśli potrzebujesz **jak dodać cień** do kształtu w dokumencie Word, ten przewodnik pokaże Ci dokładne kroki. Nauczysz się, jak zastosować efekt cienia, jak utworzyć efekt cienia i jak zapisać dokument Word bez opuszczania IDE.
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Jak zapisać Markdown z Word – Kompletny przewodnik w Pythonie](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件創建
-
 
 文件建立是文字處理和文件處理的一個基本面向。 Aspose.Words for Python 提供了有關文件建立的全面教程，使開發人員能夠以程式設計方式有效地產生專業文件。
 
@@ -36,13 +29,3 @@
 
 ### [完整指南：使用 Aspose.Words Python 建立符合 PDF/UA 標準的文件](./create-pdfua-compliant-documents-with-aspose-words-python-fu/)
 使用 Aspose.Words Python 生成符合 PDF/UA 標準的 PDF 文件，確保可存取性與合規性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

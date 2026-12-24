@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knotentyp verwenden
 
 ## Einführung
@@ -88,14 +82,3 @@ Sie können die Knoten in einem Dokument durchlaufen und sie basierend auf ihrer
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

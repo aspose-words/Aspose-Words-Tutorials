@@ -54,10 +54,6 @@ title: Hogyan szerkeszthető diagram egy Word-dokumentumban Java-val
 url: /hu/java/using-document-elements/how-to-edit-chart-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk diagramot egy Word dokumentumban Java segítségével
 
 Ha **hogyan szerkesszünk diagramot** egy Word fájlban, ez az útmutató pontos lépéseket mutat. Megtanulod, hogyan frissítsd a diagram beállításait, engedélyezd a diagram rácsvonalait, módosítsd a diagram opcióit, és végül **mentsd el a frissített dokumentumot** anélkül, hogy elveszítenéd a formázást.
@@ -275,8 +271,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

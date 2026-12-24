@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer columnas de notas al pie
 
 ## Introducción
@@ -89,14 +83,3 @@ No, la configuración de columnas de notas al pie solo afecta al área de notas 
 
 ### ¿Puedo obtener una vista previa de los cambios antes de guardar el documento?  
 Sí, puedes usar las opciones de renderizado de Aspose.Words para previsualizar el documento. Sin embargo, esto requiere pasos y configuración adicionales.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

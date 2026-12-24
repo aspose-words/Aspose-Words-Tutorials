@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コンテンツコントロールの変更
 
 ## 導入
@@ -148,7 +142,6 @@ SDT は、テキスト ボックス、ドロップダウン リスト、画像�
 
 SDT が非表示または保護されていないことを確認してください。ドキュメント設定を確認し、コードが SDT 型を正しくターゲットにしていることを確認してください。
 
-
 ### Aspose.Words for .NET を使用してコンテンツ コントロールを変更するためのサンプル ソース コード 
 
 ```csharp
@@ -190,13 +183,3 @@ doc.Save(dataDir + "WorkingWithSdt.ModifyContentControls.docx");
 ```
 
 これで完了です。Aspose.Words for .NET を使用して、Word 文書内のさまざまな種類のコンテンツ コントロールを正常に変更できました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

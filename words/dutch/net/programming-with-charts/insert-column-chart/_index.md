@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolomdiagram invoegen in een Word-document
 
 ## Invoering
@@ -94,16 +88,3 @@ Ja, met Aspose.Words voor .NET kunt u documenten met grafieken in verschillende 
 
 ### Waar kan ik verdere ondersteuning of hulp krijgen voor Aspose.Words voor .NET?
 Voor verdere hulp kunt u terecht op de [Aspose.Words voor .NET forum](https://forum.aspose.com/c/words/8) of neem contact op met Aspose support.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi commenti
 
 ## Introduzione
@@ -121,14 +115,3 @@ Sì, è possibile rimuovere i commenti a livello di programmazione, scorrendo i 
 ### Posso aggiungere risposte ai commenti?
 
 Aspose.Words consente di lavorare con commenti strutturati in thread, consentendo di aggiungere risposte ai commenti esistenti per discussioni più dettagliate.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

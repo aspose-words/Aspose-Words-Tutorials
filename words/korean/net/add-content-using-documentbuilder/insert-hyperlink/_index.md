@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에 하이퍼링크 삽입
 
 ## 소개
@@ -131,14 +125,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에 하이퍼링크를 삽입�
 ### 하이퍼링크를 삽입한 후에 제거할 수 있나요?
 
 예, 하이퍼링크를 제거하려면 다음을 수행하세요. `FieldHyperlink` 그리고 호출 `Remove` 방법.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

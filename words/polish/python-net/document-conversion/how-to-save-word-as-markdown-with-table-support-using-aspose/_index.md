@@ -37,10 +37,6 @@ title: Jak zapisać dokument Word jako markdown z obsługą tabel przy użyciu A
 url: /pl/python/document-conversion/how-to-save-word-as-markdown-with-table-support-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Word jako markdown z obsługą tabel przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **zapisać Word jako markdown** zachowując układy tabel, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Konfigurując opcje zapisu Markdown, możesz także **eksportować tabele jako HTML**, co daje czysty plik markdown, który renderuje tabele poprawnie w większości przeglądarek markdown.
@@ -169,8 +165,3 @@ Teraz wiesz, jak **zapisać Word jako markdown**, skonfigurować eksport **tabel
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Zapisz obrazy Word – Konwertuj Word na Markdown z Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

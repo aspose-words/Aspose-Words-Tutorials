@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder et vérifier la signature dans un document Word
 
 ## Introduction
@@ -98,7 +92,6 @@ Ce code parcourt chaque signature numérique du document et affiche divers déta
 
 Une fois tout configuré, il est temps d’exécuter votre code et de voir les résultats.
 
-
 1. Appuyez sur F5 ou cliquez sur le bouton Démarrer dans Visual Studio pour exécuter votre programme.
 2. Si votre document est signé numériquement, vous verrez les détails de la signature imprimés dans la console.
 
@@ -157,14 +150,3 @@ Vous pouvez obtenir une licence temporaire pour Aspose.Words pour .NET auprès d
 ### Où puis-je trouver plus de documentation sur Aspose.Words pour .NET ?
 
 Vous pouvez trouver une documentation détaillée pour Aspose.Words pour .NET [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hoe voetnoten opmaken in Java met Aspose.Words
 url: /nl/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe voetnoten opmaken in Java met Aspose.Words
 
 Als je voetnoten in een Word-document wilt opmaken met Java, laat deze gids je zien **how to style footnotes** met Aspose.Words. Je leert hoe je de voetnootscheiding kunt wijzigen, de opmaak van de voetnootscheiding kunt bewerken, en het gewijzigde document in een paar duidelijke stappen kunt opslaan.
@@ -241,8 +237,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hoe celranden in tabellen wijzigen – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Hoe een watermerk toevoegen – Documentconversie en export met Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opties voor het verwerken van spaties
 
 ## Invoering
@@ -120,14 +114,3 @@ Aspose.Words richt zich voornamelijk op voorloop- en eindspaties. Voor complexer
 
 ### Waar kan ik meer informatie vinden over Aspose.Words voor .NET?  
 U kunt de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) voor meer gedetailleerde informatie en bronnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

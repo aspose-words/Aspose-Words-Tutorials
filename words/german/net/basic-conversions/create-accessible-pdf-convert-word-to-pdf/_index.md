@@ -25,10 +25,6 @@ title: Barrierefreies PDF erstellen – Word in PDF konvertieren
 url: /de/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF erstellen – Word in PDF konvertieren mit Aspose.Words
 
 Haben Sie schon einmal **ein barrierefreies PDF** aus einer Word‑Datei erstellen müssen, waren sich aber nicht sicher, welche Einstellungen die Konformität garantieren? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie feststellen, dass ein einfacher PDF‑Export häufig die Zugänglichkeits‑Metadaten weglässt, die Screen‑Reader benötigen.  
@@ -232,8 +228,3 @@ Führen Sie es aus, öffnen Sie das erzeugte PDF und Sie sehen ein vollständig 
 ## Fazit
 
 Wir haben gerade **ein barrierefreies PDF** aus einer Word‑Quelle erstellt und dabei alles abgedeckt – vom Laden der `.docx` (also **docx in pdf umwandeln**) über die Konfiguration der PDF/UA‑2‑Konformität bis hin zum **Speichern des Dokuments als PDF**. Das gleiche Muster funktioniert in jedem .NET‑Projekt, das **Word in PDF konvertieren** muss.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Zapisz docx jako pdf w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz docx jako pdf w Javie – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **zapisz docx jako pdf**, ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś sam — większość programistów napotyka tę przeszkodę, gdy po raz pierwszy próbuje zautomatyzować przepływy pracy Word‑do‑PDF.
@@ -204,8 +200,3 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy!
 ![podgląd wyniku zapisu docx jako pdf](https://example.com/images/save-docx-as-pdf.png "zapisz docx jako pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

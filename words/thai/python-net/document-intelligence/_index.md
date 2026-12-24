@@ -7,12 +7,7 @@ weight: 12
 url: /th/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอกสารข่าวกรอง
-
 
 Document Intelligence เป็นสาขาที่ล้ำสมัยซึ่งใช้ประโยชน์จาก AI และการเรียนรู้ของเครื่องจักรเพื่อดึงข้อมูลเชิงลึกจากเอกสาร Aspose.Words for Python นำเสนอบทช่วยสอนที่ครอบคลุมเกี่ยวกับ Document Intelligence ช่วยให้นักพัฒนาสามารถปลดล็อกคุณค่าที่ซ่อนอยู่ในเอกสารของตนได้
 
@@ -31,9 +26,3 @@ Document Intelligence เป็นสาขาที่ล้ำสมัยซ�
 ## บทช่วยสอนเกี่ยวกับความชาญฉลาดของเอกสาร Python
 ### [มาสเตอร์เอกสารอินเทลลิเจนซ์](./master-document-intelligence/)
 เรียนรู้การวิเคราะห์เอกสารอย่างชาญฉลาดด้วย Aspose.Words สำหรับ Python สร้างกระบวนการทำงานอัตโนมัติ วิเคราะห์ข้อมูล และประมวลผลเอกสารอย่างมีประสิทธิภาพ เริ่มต้นเลยตอนนี้!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

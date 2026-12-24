@@ -35,10 +35,6 @@ title: Cách tạo thẻ tài liệu có cấu trúc trong Java bằng Aspose.Wo
 url: /vi/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Structured Document Tag trong Java bằng Aspose.Words
 
 Nếu bạn cần **tạo structured document tag** trong một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java. Bạn sẽ học cách **thêm plain‑text content control**, đặt tiêu đề thân thiện cho nó, và **lưu tài liệu Word vào một thư mục cụ thể**—tất cả trong vài bước ngắn gọn.
@@ -209,17 +205,10 @@ Hãy tự do thử nghiệm các loại tag, tiêu đề và vị trí tệp kh�
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
 - [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
 - [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

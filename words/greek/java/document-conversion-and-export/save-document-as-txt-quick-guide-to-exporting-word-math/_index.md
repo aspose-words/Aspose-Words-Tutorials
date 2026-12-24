@@ -23,10 +23,6 @@ title: Αποθήκευση εγγράφου ως TXT – Σύντομος οδ�
 url: /el/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως TXT – Σύντομος Οδηγός για Εξαγωγή Μαθηματικών στο Word
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε το έγγραφο ως txt** αλλά δεν ήξερες πώς να διατηρήσεις ανέπαφα τις μαθηματικές εξισώσεις; Δεν είσαι μόνος. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν προσπαθούν να μετατρέψουν ένα πλούσιο αρχείο Word σε απλό κείμενο, ειδικά όταν αυτά τα αρχεία περιέχουν Office Math.  
@@ -224,8 +220,3 @@ txtOpts.setExportHeadersFootersMode(TxtSaveOptions.ExportHeadersFootersMode.CUST
 * **Πώς να αποθηκεύσεις txt** με προσαρμοσμένες συμβάσεις λήξης γραμμής για Windows vs. Unix.  
 
 Μη διστάσεις να αφήσεις σχόλιο αν αντιμετωπίσεις πρόβλημα, ή να μοιραστείς τις δικές σου συμβουλές για τη διαχείριση δύσκολων εξισώσεων. Καλός κώδικας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

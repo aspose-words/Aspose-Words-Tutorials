@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzésfunkciók használata Word-dokumentumokban
-
 
 A megjegyzések kulcsszerepet játszanak a dokumentumok együttműködésében és áttekintésében, lehetővé téve, hogy több személy megossza gondolatait és javaslatait egy Word-dokumentumon belül. Az Aspose.Words for Python egy hatékony API-t biztosít, amely lehetővé teszi a fejlesztők számára, hogy könnyedén dolgozzanak a Word-dokumentumokban található megjegyzésekkel. Ebben a cikkben azt vizsgáljuk meg, hogyan használhatók a megjegyzésfunkciók a Word-dokumentumokban az Aspose.Words for Python használatával.
 
@@ -155,13 +148,3 @@ Igen, a hozzászólások láthatóságát a következővel szabályozhatod: `com
 ### Az Aspose.Words for Python támogatja a megjegyzések hozzáadását bizonyos szövegtartományokhoz?
 
 Természetesen, a Python gazdag API-jához tartozó Aspose.Words használatával megjegyzéseket fűzhetsz egy dokumentum adott szövegtartományaihoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

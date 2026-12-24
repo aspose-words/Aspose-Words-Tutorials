@@ -55,10 +55,6 @@ title: Temukan Font yang Hilang di Java dengan Aspose.Words – Panduan Lengkap
 url: /id/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temukan Font yang Hilang di Java dengan Aspose.Words – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menemukan font yang hilang** dalam dokumen Word sebelum merusak tata letaknya? Anda bukan satu-satunya—para pengembang terus-menerus menghadapi pertukaran font diam yang merusak PDF atau laporan cetak. Kabar baiknya, Aspose.Words untuk Java menyediakan API diagnostik bawaan yang memudahkan menemukan font yang hilang tersebut.
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Menggunakan Font di Aspose.Words untuk Java](/words/english/java/using-document-elements/using-fonts/)
 - [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Cara Mendeteksi Font di Aspose.Words – Menangani Peringatan & Pengaturan](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

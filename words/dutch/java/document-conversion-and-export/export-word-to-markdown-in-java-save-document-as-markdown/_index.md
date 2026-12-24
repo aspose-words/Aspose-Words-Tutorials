@@ -42,10 +42,6 @@ title: Export Word naar Markdown in Java – Document opslaan als Markdown
 url: /nl/java/document-conversion-and-export/export-word-to-markdown-in-java-save-document-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word exporteren naar Markdown in Java – Document opslaan als Markdown
 
 Heb je ooit **Word naar markdown geëxporteerd** maar wist je niet hoe je de afbeeldingen netjes kon houden? Je bent niet de enige. In veel projecten—statische site‑generators, documentatie‑pijplijnen, of snelle prototypes—een schoon *.md*-bestand uit een *.docx* halen bespaart echt tijd.  
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

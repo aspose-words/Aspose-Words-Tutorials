@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서의 포괄적인 목차 작성
-
 
 ## 목차 소개
 
@@ -104,14 +97,3 @@ Aspose.Words for Python을 사용하여 포괄적인 목차를 만들면 문서�
 ### 문서에서 목차를 제거하려면 어떻게 해야 하나요?
 
 목차를 삭제하려면 목차가 포함된 섹션만 삭제하세요. 변경 사항을 반영하도록 나머지 페이지 번호도 업데이트하는 것을 잊지 마세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

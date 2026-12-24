@@ -33,10 +33,6 @@ title: Xuất các công thức Word sang LaTeX bằng Python
 url: /vi/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất công thức Word sang LaTeX bằng Python
 
 Nếu bạn cần **export Word equations to LaTeX**, hướng dẫn Python này sẽ chỉ cho bạn cách thực hiện trong ba bước đơn giản. Bạn cũng sẽ học cách **save Word as txt** và **convert Word math LaTeX** mà không cần rời khỏi môi trường phát triển của mình.
@@ -179,8 +175,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

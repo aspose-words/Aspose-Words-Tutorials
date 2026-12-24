@@ -63,10 +63,6 @@ title: 创建带有纯文本内容控件的 Word 文档
 url: /zh/java/document-manipulation/create-word-document-with-a-plain-text-content-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建包含纯文本内容控件的 Word 文档
 
 如果您需要 **创建 Word 文档**，其中包含用户可编辑的区域，使用纯文本内容控件是最可靠的方法。本教程将详细演示如何插入结构化文档标签（SDT）、设置占位符，并将结果保存为 **带占位符的 docx**。您将看到一个完整、可运行的 Java 示例，适用于 Aspose.Words for Java 23.8。
@@ -228,8 +224,3 @@ public class SdtDemo {
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

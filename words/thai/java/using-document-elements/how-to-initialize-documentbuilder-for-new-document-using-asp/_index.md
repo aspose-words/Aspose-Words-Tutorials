@@ -35,10 +35,6 @@ title: วิธีเริ่มต้น DocumentBuilder สำหรับ�
 url: /th/java/using-document-elements/how-to-initialize-documentbuilder-for-new-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเริ่มต้น DocumentBuilder สำหรับเอกสารใหม่โดยใช้ Aspose.Words
 
 หากคุณต้องการ **initialize DocumentBuilder for new document** ในโครงการ Java นี้ บทแนะนำจะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีสร้างไฟล์ Word เปล่า แนบปุ่มคำสั่ง ActiveX และบันทึกผลลัพธ์—ทั้งหมดด้วยตัวอย่างโค้ดเดียวที่รวมทุกอย่างไว้
@@ -203,8 +199,3 @@ Document saved to output/ActiveXButton.docx
 - [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [เพิ่มลายน้ำให้เอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

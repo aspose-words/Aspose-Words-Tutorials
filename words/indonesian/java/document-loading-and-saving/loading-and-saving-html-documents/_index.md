@@ -9,12 +9,6 @@ url: /id/java/document-loading-and-saving/loading-and-saving-html-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML dan Menyimpan sebagai DOCX dengan Aspose.Words untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara memuat html** file ke dalam objek `Document` dan kemudian **cara menyimpan docx**—semua dengan pustaka **Aspose.Words for Java** yang kuat. Baik Anda mengonversi potongan sederhana maupun halaman web lengkap, langkah‑langkah di bawah ini memberikan pendekatan yang andal dan siap produksi untuk konversi HTML‑ke‑DOCX.
@@ -123,11 +117,3 @@ Anda kini memiliki panduan lengkap, ujung‑ke‑ujung tentang **cara memuat htm
 **Terakhir Diperbarui:** 2026-02-24  
 **Diuji Dengan:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

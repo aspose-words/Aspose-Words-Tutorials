@@ -47,10 +47,6 @@ title: Ενεργοποίηση λειτουργίας ανάκτησης – Α
 url: /el/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση λειτουργίας ανάκτησης – Ανάκτηση κατεστραμμένου εγγράφου Word
 
 Προσπαθήσατε ποτέ να ανοίξετε ένα **κατεστραμμένο docx** και να δείτε το παράθυρο σφάλματος να σας κοιτάζει; Είναι απογοητευτικό, ειδικά όταν το αρχείο περιέχει εβδομάδες δουλειά. Ευτυχώς, το Aspose.Words σας παρέχει έναν τρόπο *ενεργοποίησης της λειτουργίας ανάκτησης* ώστε να προσπαθήσετε να σώσετε το περιεχόμενο χωρίς χειροκίνητο copy‑paste.
@@ -246,8 +242,3 @@ Recovered document saved to: C:\Temp\recovered.docx
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

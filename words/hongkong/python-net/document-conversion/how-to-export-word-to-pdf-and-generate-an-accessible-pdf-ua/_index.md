@@ -47,10 +47,6 @@ title: 如何將 Word 匯出為 PDF 並產生可存取的 PDF/UA
 url: /zh-hant/python/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Word 匯出為 PDF 並產生符合可存取性 PDF/UA
 
 如果您需要在保持檔案可存取性的前提下將 Word 匯出為 PDF，本指南將示範如何使用 Aspose.Words 完成。您將學會載入 Word 文件、將 docx 轉換為 PDF，並只需幾行程式碼即可產生符合可存取性 PDF/UA 的檔案。
@@ -232,8 +228,3 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [匯出 Word 文件結構至 PDF 文件](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

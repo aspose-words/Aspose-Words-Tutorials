@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formato de fila
 
 ## Introducción
@@ -117,14 +111,3 @@ Sí, puedes fusionar celdas usando el `CellMerge` propiedad de la `CellFormat`.
 
 ### ¿Cómo aplico formato condicional a las filas?  
 Puede utilizar lógica condicional en su código para aplicar diferentes formatos según condiciones específicas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

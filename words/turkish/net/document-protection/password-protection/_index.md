@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Şifre Koruması
 
 ## giriiş
@@ -87,7 +81,6 @@ doc.Protect(ProtectionType.NoProtection, "password");
 
 Son olarak korunan belgemizi belirtilen dizine kaydedelim.
 
-
 Kullanın `Save` Belgenizi kaydetme yöntemi. Belgeyi kaydetmek istediğiniz yolu dosya adıyla birlikte belirtin.
 
 ```csharp
@@ -119,15 +112,3 @@ Kesinlikle! Mevcut bir belgeyi kullanarak yükleyebilirsiniz. `Document` sınıf
 ### Aspose.Words hakkında daha fazla dokümanı nerede bulabilirim?
 
 Daha fazla belgeyi şu adreste bulabilirsiniz: [Aspose.Words dokümantasyon sayfası](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

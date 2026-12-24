@@ -20,17 +20,6 @@ title: 使用 Aspose.Words 在 Java 中处理字体的完整指南
 url: /zh/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中处理字体 – 完整指南
 
 有没有想过 **如何处理字体**，当 Word 文档引用了服务器上未安装的字体时会怎样？这是许多开发者常碰到的难题，尤其是在使用 Aspose.Words 自动生成或转换文档时。好消息是？你可以捕获每一次字体替换事件并作出响应——无需猜测。
@@ -234,8 +223,3 @@ loadOptions.setFontSettings(fontSettings);
 准备好迎接下一个挑战了吗？尝试将回调改为记录 **所有** 警告，实验 `FontSettings` 的自定义替换规则，或将此逻辑集成到 Spring‑Boot 微服务中，实现即时文档处理。
 
 祝编码愉快，愿你的文档永远使用正确的字体！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

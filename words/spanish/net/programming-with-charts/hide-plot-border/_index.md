@@ -70,23 +70,11 @@ og_description: Elimine el borde del área de trazado mientras mantiene visibles
 og_image_alt: Guía que muestra un documento Word con un gráfico de columnas donde el borde del área de trazado está oculto pero las líneas de los ejes permanecen visibles usando Aspose.Words para .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar el borde del área de trazado en un gráfico de columnas con Aspose.Words para .NET
 En este tutorial aprenderá a generar un documento Word, insertar un gráfico de columnas, rellenarlo con datos de ejemplo y luego ocultar el borde del área de trazado del gráfico mientras se mantienen visibles las líneas de los ejes. El código paso a paso muestra cada operación y finaliza guardando el documento, para que pueda ver el resultado de inmediato.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Sí, la propiedad `Stroke` es independiente de `ChartType`, por lo que establ
 
 **Q: Después de llamar a `columnChart.Series.Clear()`, ¿es necesario actualizar el gráfico antes de guardar el documento?**  
 A: No se requiere una actualización adicional; al eliminar las series y añadir una nueva se actualiza el gráfico internamente, y `wordDoc.Save(...)` escribe el estado actual en el archivo .docx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Pythonで長方形を作成する – 影の追加とPDF保存の完全�
 url: /ja/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 長方形シェイプの作成 – Python 開発者向け完全チュートリアル
 
 Word 文書で **長方形シェイプを作成** したい、そして洗練された影を付ける方法が知りたいことはありませんか？レポートジェネレータを構築していて、最終出力が PDF の場合は特にビジュアルの仕上がりが重要です。朗報です！Aspose.Words for Python を使えば、**シェイプの追加方法** だけでなく、色から距離まであらゆる影のプロパティを調整し、**PDF として文書を保存** するまでをスムーズに行えます。
@@ -202,8 +198,3 @@ print(f"PDF saved to {output_path}")
 ぜひ実験してみてください—`blur_radius` を変更したり、`direction` をいじったり、`gray` をブランド固有の色に置き換えたり。API は柔軟なので、少しの調整でビジュアルインパクトが大きく変わります。
 
 質問や難しいシナリオがありますか？コメントを残すか、Aspose コミュニティフォーラムで質問してください。コーディングを楽しみながら、影付き長方形を存分に活用しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стили и форматирование таблиц документов с использованием Aspose.Words Python
-
 
 Таблицы документов играют важную роль в представлении информации в организованном и визуально привлекательном виде. Aspose.Words для Python предоставляет мощный набор инструментов, которые позволяют разработчикам эффективно работать с таблицами и настраивать их стили и форматирование. В этой статье мы рассмотрим, как управлять таблицами документов и улучшать их с помощью API Aspose.Words для Python. Давайте погрузимся в это!
 
@@ -205,15 +198,3 @@ pip install aspose-words
 ### Где я могу узнать больше об Aspose.Words для Python?
 
 Для получения полной документации и ссылок посетите [Ссылки на API Aspose.Words для Python](https://reference.aspose.com/words/python-net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐츠 빌더를 사용하여 문서 분할을 정밀하게
-
 
 Aspose.Words for Python은 Word 문서 작업을 위한 강력한 API를 제공하여 다양한 작업을 효율적으로 수행할 수 있도록 합니다. 핵심 기능 중 하나는 Content Builder를 사용하여 문서를 나누는 기능인데, 이는 문서의 정확성과 체계성을 높이는 데 도움이 됩니다. 이 튜토리얼에서는 Aspose.Words for Python의 Content Builder 모듈을 사용하여 문서를 나누는 방법을 살펴보겠습니다.
 
@@ -110,15 +103,3 @@ Python용 Aspose.Words는 새 페이지, 연속, 페이지 나누기 등 다양�
 
 ### 설명서와 다운로드는 어디에서 볼 수 있나요?
 방문하세요 [Python 문서용 Aspose.Words](https://reference.aspose.com/words/python-net/) 그리고 라이브러리를 다운로드하세요 [Aspose.Words Python 릴리스](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

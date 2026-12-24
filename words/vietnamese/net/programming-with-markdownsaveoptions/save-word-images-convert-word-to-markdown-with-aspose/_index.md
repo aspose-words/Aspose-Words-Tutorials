@@ -22,10 +22,6 @@ title: Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose
 url: /vi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Hình Ảnh Word – Chuyển Word sang Markdown với Aspose
 
 Bạn đã bao giờ cần **lưu hình ảnh Word** khi chuyển một tệp `.docx` sang Markdown chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi quá trình chuyển đổi đưa các hình ảnh vào một khối duy nhất hoặc, tệ hơn, mất chúng hoàn toàn.  
@@ -261,8 +257,3 @@ Từ đây bạn có thể:
 Hãy thử trên một dự án thực tế, điều chỉnh logic đặt tên để phù hợp với quy ước của bạn, và để tự động hoá thực hiện công việc nặng. Chúc lập trình vui vẻ!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

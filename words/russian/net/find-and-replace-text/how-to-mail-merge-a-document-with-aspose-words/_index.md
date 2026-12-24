@@ -51,10 +51,6 @@ title: Как выполнить слияние писем в документе
 url: /ru/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить mail merge документа с Aspose.Words
 
 Если вам нужно **выполнить mail merge** данных в шаблон Word, это руководство покажет полное решение от начала до конца. Вы узнаете, как создавать объединённые файлы документов, заменять массовые плейсхолдеры и разбивать большой DOCX по заголовкам — всё с помощью Aspose.Words LowCode API.
@@ -257,8 +253,3 @@ All operations completed successfully.
 - [Как заменить плейсхолдеры в файлах docx с помощью Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Как выполнить Mail Merge и конвертировать DOCX в PDF на C# – Полное руководство Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Как объединить несколько файлов DOCX с помощью Aspose.Words для Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم حرف Tab لكل مستوى لتقسيم القائمة
 
 ## مقدمة
@@ -133,14 +127,3 @@ doc.Save(dataDir + "WorkingWithTxtSaveOptions.UseTabCharacterPerLevelForListInde
 
 ### هل يمكنني استخدام هذه الإعدادات عند التصدير إلى تنسيقات أخرى مثل PDF أو DOCX؟
 تنطبق إعدادات أحرف علامات التبويب المحددة على ملفات النصوص. بالنسبة لتنسيقات مثل PDF أو DOCX، ستحتاج إلى ضبط خيارات التنسيق ضمن هذه التنسيقات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

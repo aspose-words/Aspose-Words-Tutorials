@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에서 단일 차트 데이터 포인트 사용자 지정
 
 ## 소개
@@ -149,14 +143,3 @@ Aspose.Words에서는 이미지를 마커로 직접 사용할 수는 없지만, 
 ### 차트에서 데이터 포인트에 애니메이션을 적용할 수 있나요?
 
 Aspose.Words for .NET은 차트 데이터 요소에 대한 애니메이션을 지원하지 않습니다. 하지만 다른 도구를 사용하여 애니메이션 차트를 만들고 Word 문서에 포함할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Tạo tài liệu tuân thủ PDF/UA-2 – Hướng dẫn Java đầy đ�
 url: /vi/java/document-conversion-and-export/create-pdf-ua-2-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu Tuân Thủ PDF/UA-2 – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ cần **tạo tài liệu tuân thủ PDF/UA-2** từ một tệp Word nhưng không chắc gọi API nào sẽ thực hiện công việc nặng? Bạn không phải là người duy nhất. Các tiêu chuẩn truy cập như PDF/UA‑2 có thể giống như một mê cung, đặc biệt khi bạn đang xử lý chuyển đổi tài liệu trong dự án Java.
@@ -248,8 +244,3 @@ Tất cả những điều này dựa trên mẫu cốt lõi chúng ta vừa đ�
 - [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
 - [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

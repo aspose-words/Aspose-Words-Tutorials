@@ -53,10 +53,6 @@ title: Criar documento Word com gráfico de pizza usando Aspose.Words
 url: /pt/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word com gráfico de pizza usando Aspose.Words
 
 Se você precisa **criar documento Word com gráfico de pizza** programaticamente, este tutorial mostra exatamente como fazer. Vamos percorrer a inserção de um gráfico, **personalizar cores do gráfico de pizza**, e **alterar a cor de fatia da pizza** usando Aspose.Words para .NET.
@@ -236,8 +232,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Inserir gráfico de área em documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Criar gráfico de dispersão no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

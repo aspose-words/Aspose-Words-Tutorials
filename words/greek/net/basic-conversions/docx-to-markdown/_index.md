@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Docx σε Markdown
 
 ## Εισαγωγή
@@ -74,15 +68,3 @@ doc.Save(dataDir + "ConvertedDocument.md", SaveFormat.Markdown);
 
 ### Πού μπορώ να λάβω υποστήριξη από την κοινότητα για το Aspose.Words για .NET;
 Μπορείτε να βρείτε υποστήριξη από την κοινότητα και να αλληλεπιδράσετε με άλλους χρήστες [εδώ](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

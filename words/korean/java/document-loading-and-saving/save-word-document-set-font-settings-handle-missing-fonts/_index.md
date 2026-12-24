@@ -23,10 +23,6 @@ title: 워드 문서 저장 – 글꼴 설정 및 누락된 글꼴 처리
 url: /ko/java/document-loading-and-saving/save-word-document-set-font-settings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서 저장 – 글꼴 설정 지정 및 누락된 글꼴 처리
 
 소스 파일에 사용된 글꼴이 서버에 없을 때 **Word 문서를 저장**해야 했던 적이 있나요? 자동화 파이프라인을 원활하게 진행하던 중 흔히 겪는 문제입니다.  
@@ -207,8 +203,3 @@ public class SaveWordWithFontHandling {
 ```
 
 프로그램을 실행하고 콘솔에 표시되는 **font
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

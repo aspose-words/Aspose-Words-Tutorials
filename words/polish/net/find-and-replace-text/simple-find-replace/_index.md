@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proste wyszukiwanie i zamiana tekstu w programie Word
 
 ## Wstęp
@@ -123,14 +117,3 @@ Można przeglądać wiele dokumentów i programowo stosować funkcję znajdowani
 
 ### Czy Aspose.Words obsługuje inne funkcje manipulacji tekstem?
 Tak, Aspose.Words to potężna biblioteka obsługująca różnorodne funkcje edycji tekstu i przetwarzania dokumentów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

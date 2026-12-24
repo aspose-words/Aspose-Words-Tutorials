@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกรูปภาพเป็น WMF
 
 ## การแนะนำ
@@ -90,14 +84,3 @@ doc.Save(dataDir + "WorkingWithRtfSaveOptions.SavingImagesAsWmf.rtf", saveOption
 
 ### มีข้อกำหนดระบบเฉพาะใดๆ สำหรับ Aspose.Words สำหรับ .NET หรือไม่
 Aspose.Words สำหรับ .NET เข้ากันได้กับ .NET Framework, .NET Core และ .NET Standard ตรวจสอบให้แน่ใจว่าสภาพแวดล้อมการพัฒนาของคุณตรงตามข้อกำหนดเหล่านี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

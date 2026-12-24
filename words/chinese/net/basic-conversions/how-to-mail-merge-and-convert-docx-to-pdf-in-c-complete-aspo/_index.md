@@ -50,10 +50,6 @@ title: 如何在 C# 中进行邮件合并并将 DOCX 转换为 PDF – 完整的
 url: /zh/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中进行邮件合并并将 DOCX 转换为 PDF – 完整 Aspose 指南
 
 是否曾经想过 **如何进行邮件合并** 一个 Word 模板，然后在不使用多个库的情况下将结果转换为 PDF？你并不孤单。许多开发者在需要既有动态文档（得益于邮件合并）**又**有干净的 PDF 输出以供下游系统使用时，常常碰壁。  
@@ -289,8 +285,3 @@ PDF generated at: C:\Docs\final.pdf
 - [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [使用 Aspose.Words 在 Java 中进行自定义数据邮件合并 – 综合指南](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
 - [使用 Aspose.Words for Java 实现 HTML 与图像的邮件合并](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

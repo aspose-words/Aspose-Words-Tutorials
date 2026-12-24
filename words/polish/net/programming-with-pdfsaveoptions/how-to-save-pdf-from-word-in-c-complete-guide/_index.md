@@ -22,10 +22,6 @@ title: Jak zapisać PDF z Worda w C# – Kompletny przewodnik
 url: /pl/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PDF z Worda w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zapisać PDF** bezpośrednio z dokumentu Word, nie otwierając najpierw Microsoft Word? Nie jesteś sam — deweloperzy często zadają to pytanie, gdy muszą zautomatyzować generowanie raportów, tworzenie faktur lub dowolne zadania przetwarzania wsadowego. W tym samouczku przeprowadzimy Cię przez praktyczne rozwiązanie, które nie tylko pokaże **jak zapisać PDF**, ale także omówi **convert word to pdf**, **save docx as pdf**, **create accessible pdf** oraz **add tags to pdf** przy użyciu biblioteki Aspose.Words.
@@ -187,8 +183,3 @@ Masz teraz solidną, kompleksową odpowiedź na **jak zapisać pdf** z dokumentu
 Gotowy na kolejny krok? Spróbuj zintegrować ten fragment kodu z API ASP.NET Core, aby użytkownicy mogli przesyłać pliki DOCX i otrzymywać otagowane PDF‑y w locie. Albo odkryj inne funkcje Aspose.Words — takie jak znaki wodne, podpisy cyfrowe czy OCR — aby jeszcze bardziej wzbogacić swój pipeline dokumentów.
 
 Miłego kodowania i niech Twoje PDF‑y będą zawsze zarówno piękne, *jak i* dostępne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

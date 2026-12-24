@@ -9,12 +9,6 @@ url: /sv/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dokument med vattenstämpel med Aspose.Words för Java
 
 I den här handledningen kommer du att **skapa dokument med vattenstämpel** med hjälp av Aspose.Words for Java API. Vattenstämplar—oavsett om de är text eller bilder—hjälper dig att märka en fil som konfidentiell, utkast eller godkänd, och de kan appliceras programatiskt på vilket Word‑dokument som helst. Vi går igenom hur du installerar biblioteket, lägger till både text‑ och bildvattenstämplar, anpassar deras utseende och till och med tar bort dem när de inte längre behövs.
@@ -150,14 +144,6 @@ A: Ställ in `options.setSemitransparent(true)` i `TextWatermarkOptions`. För b
 
 **Q: Kan jag lägga till vattenstämplar i specifika sektioner av ett dokument?**  
 A: Ja. Iterera genom `doc.getSections()` och lägg till vattenstämpeln endast i de önskade sektionerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

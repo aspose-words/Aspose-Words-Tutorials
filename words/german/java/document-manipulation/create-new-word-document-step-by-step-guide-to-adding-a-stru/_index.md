@@ -47,10 +47,6 @@ title: Neues Word‑Dokument erstellen – Schritt‑für‑Schritt‑Anleitung 
 url: /de/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Word-Dokument erstellen – Hinzufügen eines strukturierten Dokumenten‑Tags
 
 Haben Sie sich jemals gefragt, wie man **ein neues Word-Dokument** erstellt, das bereits einen sofort einsatzbereiten Platzhalter für Benutzereingaben enthält? Sie sind nicht allein. In vielen Business‑Apps benötigen Sie eine Word‑Datei mit einem Steuerelement – denken Sie an ein Formularfeld, das „Enter text here“ anzeigt, bis der Benutzer etwas eingibt.  
@@ -214,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

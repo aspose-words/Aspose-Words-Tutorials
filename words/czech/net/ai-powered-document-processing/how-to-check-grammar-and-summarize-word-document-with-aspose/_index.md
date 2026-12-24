@@ -23,10 +23,6 @@ title: Jak zkontrolovat gramatiku a shrnout dokument Word pomocí Aspose.Words A
 url: /cs/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkontrolovat gramatiku a shrnout Word dokument pomocí Aspose.Words AI
 
 Už jste se někdy zamysleli **jak zkontrolovat gramatiku** v dokumentu Word, aniž byste soubor odesílali třetí straně? Možná také potřebujete rychle získat souhrn pro zprávu – zní to jako klasický vývojářský problém, že? V tomto tutoriálu vyřešíme oba problémy najednou: použijeme Aspose.Words AI k **kontrole gramatiky**, poté **shrnutí obsahu Word dokumentu**, vše z jednoduché C# konzolové aplikace.
@@ -237,8 +233,3 @@ Nyní máte solidní, end‑to‑end příklad **how to check grammar** v Word d
 Jste připraveni na další krok? Zkuste vyměnit lokální endpoint za cloud‑based model, experimentujte s vlastními promptami pro podrobnější souhrny, nebo propojte kontrolu gramatiky s automatickou opravou. Možnosti jsou neomezené, když kombinujete Aspose.Words s moderním AI.
 
 Šťastné kódování a nezapomeňte sdílet své výsledky v komentářích! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

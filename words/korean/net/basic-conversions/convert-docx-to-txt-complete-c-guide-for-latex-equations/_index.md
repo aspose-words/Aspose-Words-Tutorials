@@ -49,10 +49,6 @@ title: DOCX를 TXT로 변환 – LaTeX 수식을 위한 완전한 C# 가이드
 url: /ko/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 TXT로 변환 – LaTeX 수식 포함 완전 C# 가이드
 
 DOCX를 **TXT로 변환**하면서 멋진 수식을 잃어버릴까 걱정되셨나요? 혼자가 아닙니다. 많은 비즈니스 보고서나 학술 논문에서 수식은 문서의 핵심이며, 다운스트림 처리를 위해 일반 텍스트 출력이 종종 필요합니다.  
@@ -218,8 +214,3 @@ public class DocxToTxtConverter
 
 - [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

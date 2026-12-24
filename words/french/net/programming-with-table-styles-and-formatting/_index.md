@@ -7,12 +7,6 @@
 "weight": 1580
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec styles et formatage de tableau
 
 Les tutoriels Aspose.Words pour .NET sur le traitement de texte avec les styles et la mise en forme des tableaux constituent une ressource précieuse pour les développeurs souhaitant manipuler et mettre en forme efficacement les tableaux dans leurs documents Word. Ces tutoriels abordent les concepts fondamentaux des styles de tableau, tels que la création, la modification et la suppression de styles. Ils expliquent également comment appliquer des styles prédéfinis et personnalisés aux tableaux, ainsi que comment mettre en forme les cellules, les bordures et autres éléments de tableau.
@@ -40,14 +34,3 @@ Ces tutoriels aideront les développeurs à maîtriser les techniques essentiell
 | [Définir la mise en forme conditionnelle](./define-conditional-formatting/) | Apprenez à définir la mise en forme conditionnelle dans vos documents Word avec Aspose.Words pour .NET. Améliorez l'esthétique et la lisibilité de vos documents grâce à notre guide. |
 | [Définir la mise en forme des cellules du tableau](./set-table-cell-formatting/) | Améliorez vos documents Word grâce à une mise en forme professionnelle des cellules de tableau grâce à Aspose.Words pour .NET. Ce guide étape par étape simplifie le processus. |
 | [Définir le formatage des lignes du tableau](./set-table-row-formatting/) | Découvrez comment définir la mise en forme des lignes de tableau dans vos documents Word avec Aspose.Words pour .NET grâce à notre guide. Idéal pour créer des documents professionnels et bien mis en forme. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

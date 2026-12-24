@@ -22,10 +22,6 @@ title: एक्सेसिबल PDF बनाएं – डेवलपर्
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेसिबल PDF बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **एक्सेसिबल PDF** फ़ाइलें कैसे बनाएं बिना घंटों तक स्पेसिफिकेशन पढ़ते‑पढ़ते थक जाएँ? आप अकेले नहीं हैं। कई डेवलपर्स को **PDF को एक्सेसिबल बनाना** पड़ता है ताकि स्क्रीन‑रीडर उपयोगकर्ता इसे पढ़ सकें, फिर भी API अक्सर एक भूलभुलैया जैसी लगती है।  
@@ -221,8 +217,3 @@ namespace AccessiblePdfDemo
 इसे आज़माएँ, कुछ PDFs को तोड़‑मरोड़ कर देखें, और देखें कि आप कितनी जल्दी उन्हें PDF/UA चेक्स पास करा सकते हैं। अगर कोई समस्या आती है, तो `PdfValidator` के एरर मैसेज आमतौर पर बहुत स्पष्ट होते हैं—उनका पालन करें और आप फिर से ट्रैक पर आ जाएंगे।
 
 **क्या आप अपने डॉक्यूमेंट पाइपलाइन को अगले स्तर पर ले जाना चाहते हैं?** अपना उपयोग‑केस कमेंट में शेयर करें, या कोई कठिन PDF का स्निपेट पोस्ट करें जिसे आप एक्सेसिबल बनाना चाहते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

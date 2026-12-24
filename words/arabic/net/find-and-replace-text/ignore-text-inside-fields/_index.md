@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجاهل النص الموجود داخل الحقول
 
 ## مقدمة
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.Words؟
 للحصول على المساعدة الفنية، قم بزيارة [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8) حيث يمكنك نشر استفساراتك والتفاعل مع المجتمع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak obnovit DOCX, exportovat do Markdown a PDF/UA – kompletní Java pr�
 url: /cs/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit DOCX, exportovat do Markdown a PDF/UA – Kompletní průvodce v Javě
 
 Už jste se někdy zamýšleli **jak obnovit docx** soubory, které mohou být poškozené? Možná jste se pokusili otevřít dokument Word a zobrazil se vám děsivý „soubor je poškozený“ zpráva. Podle mé zkušenosti lze bolest z rozbitého DOCX vyřešit několika řádky Java kódu – zejména pokud používáte knihovnu, která podporuje režim obnovy.
@@ -208,8 +204,3 @@ Spusťte tuto třídu z vašego IDE nebo z příkazové řádky – ujistěte se
 | **Mohu exportovat do jiných variant markdownu?** | Ano – `MarkdownSaveOptions` také podporuje markdown ve stylu GitHubu pomocí `setSaveFormat(SaveFormat.MARKDOWN)`. Export LaTeXu zůstává stejný. |
 | **Musím nastavit alt text pro obrázky, aby byl splněn PDF/UA?** | Rozhodně. Po načtení iterujte přes uzly `Shape` typu `IMAGE` a zavolejte `setAlternativeText("Description")`. Tím zajistíte, že PDF projde kontrolou *alternativního textu*. |
 | **Jak zacházet s velkými dokumenty, aniž by došlo k přetečení paměti?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

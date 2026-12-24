@@ -38,10 +38,6 @@ title: Khôi phục tệp docx bị hỏng bằng Aspose.Words cho Python
 url: /vi/python/document-operations/recover-corrupted-docx-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục file docx bị hỏng với Aspose.Words cho Python
 
 Nếu bạn cần **khôi phục docx bị hỏng** files, hướng dẫn này cho bạn cách thực hiện đáng tin cậy trong Python. Bằng cách cấu hình Aspose.Words for Python, bạn có thể *mở file word bị hỏng* một cách an toàn, bật chế độ khôi phục, và **tự động sửa tài liệu word** mà không cần can thiệp thủ công.
@@ -219,8 +215,6 @@ if __name__ == "__main__":
 
 **Kết quả mong đợi** (khi khôi phục thành công):
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -228,8 +222,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ sử dụng Aspose.Words cho Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
 - [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ để bật chế độ khôi phục & lấy trang](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
 - [Khôi phục DOCX bị hỏng và chuyển đổi sang PDF với Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

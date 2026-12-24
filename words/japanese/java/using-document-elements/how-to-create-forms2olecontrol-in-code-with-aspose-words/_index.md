@@ -60,10 +60,6 @@ title: Aspose.Words を使用してコードで forms2olecontrol を作成する
 url: /ja/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用したコードで forms2olecontrol を作成する方法
 
 コードで **forms2olecontrol を作成** する必要がある場合、このガイドでは Aspose.Words .NET API を使用して正確に行う方法を示します。ActiveX コマンドボタンが必要なテンプレートを自動化する場合でも、単にプログラムで Word ドキュメントを拡張したい場合でも、以下の手順でコントロールの挿入から外観の設定までをすべてカバーしています。
@@ -283,8 +279,3 @@ namespace Forms2OleControlDemo
 - [Java 用 Aspose.Words の DocumentBuilder でフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for .NET を使用して Word ドキュメントにグループ シェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

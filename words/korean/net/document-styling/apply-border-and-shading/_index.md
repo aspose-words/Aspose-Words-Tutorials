@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words에서 문단에 테두리 및 음영 적용
 Aspose.Words for .NET을 사용하면 개발자가 프로그래밍 방식으로 서식이 풍부한 Word 문서를 만들 수 있습니다. 이 예제에서는 Aspose.Words를 사용하여 Word 문서의 단락에 테두리와 음영을 적용하는 방법을 보여줍니다. 사용자 지정 색상을 사용하여 이중선 테두리와 대각선 교차 음영을 설정하여 우아하고 전문적인 느낌을 주는 방법을 배우게 됩니다. 제공된 C# 코드 조각은 구현 과정을 간소화하여 문서의 미적 요소를 프로그래밍 방식으로 향상시키려는 개발자에게 이상적인 솔루션입니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 1. Aspose.Words for .NET 다운로드  
@@ -39,16 +27,6 @@ Aspose.Words for .NET을 사용하면 개발자가 프로그래밍 방식으로 
    using Aspose.Words.Drawing;
    ```  
 
-
 ## 또한 참조하세요
 [Aspose.Word for .NET 문서](https://docs.aspose.com/words/net/)
 [.NET용 Aspose.Word 참조](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

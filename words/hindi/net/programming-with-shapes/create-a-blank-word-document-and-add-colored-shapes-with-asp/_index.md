@@ -35,10 +35,6 @@ title: Aspose.Words के साथ एक खाली Word दस्ताव
 url: /hi/net/programming-with-shapes/create-a-blank-word-document-and-add-colored-shapes-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words के साथ एक खाली Word दस्तावेज़ बनाएं और रंगीन आकार जोड़ें
 
 यदि आपको प्रोग्रामेटिक रूप से **एक खाली Word दस्तावेज़ बनाना** है, तो यह गाइड Aspose.Words के साथ यह दिखाता है। आप सीखेंगे कि कैसे **आकार का आकार सेट करें**, **आकार की स्थिति सेट करें**, **आकार का रंग सेट करें**, और अंत में **docx फ़ाइल को सहेजें** बिना अपने IDE से निकले।
@@ -250,8 +246,3 @@ class Program
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

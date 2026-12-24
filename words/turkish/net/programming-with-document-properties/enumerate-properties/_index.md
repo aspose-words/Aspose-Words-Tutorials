@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özellikleri Say
 
 ## giriiş
@@ -121,15 +115,3 @@ Evet, Aspose.Words VB.NET de dahil olmak üzere birden fazla .NET dilini destekl
 
 ### Daha fazla örneği nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Words for .NET belgeleri](https://reference.aspose.com/words/net/) Daha fazla örnek ve detaylı bilgi için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

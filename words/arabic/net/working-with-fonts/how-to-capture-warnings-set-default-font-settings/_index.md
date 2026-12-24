@@ -23,10 +23,6 @@ title: كيفية التقاط التحذيرات – ضبط إعدادات ال
 url: /ar/net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط التحذيرات – تعيين إعدادات الخط الافتراضية
 
 **كيفية التقاط التحذيرات** هي حاجة شائعة عندما تعمل مع Aspose.Words، خاصة إذا كانت مستنداتك تعتمد على خطوط محددة قد لا تكون موجودة على الجهاز الهدف. هل فتحت ملف DOCX وتساءلت لماذا يبدو التخطيط غير صحيح؟ الجواب غالبًا ما يكون مخفيًا في تحذير حول خط مفقود.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **لا تظهر تحذيرات** رغم أن التخطيط يبدو خاطئًا | قد يستخدم المستند خطوطًا *مضمنة*، والتي يعرضها Aspose.Words دون استبدال. | تحقق من `Document.HasEmbeddedFonts` وفكّ الخطوط المضمنة إذا احتجتها على جهاز آخر. |
 | **تحذيرات متعددة للـ | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

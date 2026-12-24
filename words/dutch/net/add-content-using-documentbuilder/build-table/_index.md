@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel bouwen in Word-document
 
 ## Invoering
@@ -143,14 +137,3 @@ Naast het maken van tabellen kunt u met Aspose.Words werken met tekst, afbeeldin
 
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 Als u ondersteuning nodig heeft, bekijk dan de [Aspose.Words forum](https://forum.aspose.com/c/words/8) waar u vragen kunt stellen en hulp kunt krijgen van de community en Aspose-ontwikkelaars.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

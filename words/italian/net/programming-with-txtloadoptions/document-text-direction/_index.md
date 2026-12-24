@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direzione del testo del documento
 
 ## Introduzione
@@ -114,14 +108,3 @@ Per i documenti con direzioni di testo miste, potrebbe essere necessario gestire
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?
 
 Per maggiori dettagli, consulta il [Documentazione di Aspose.Words per .NET](https://reference.aspose.com/words/net/)Puoi anche esplorare risorse aggiuntive come [Link per il download](https://releases.aspose.com/words/net/), [Acquistare](https://purchase.aspose.com/buy), [Prova gratuita](https://releases.aspose.com/), [licenza temporanea](https://purchase.aspose.com/temporary-license/), E [Supporto](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

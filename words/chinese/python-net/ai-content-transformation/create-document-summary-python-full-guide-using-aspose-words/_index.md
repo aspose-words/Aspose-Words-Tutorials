@@ -49,10 +49,6 @@ title: 创建文档摘要（Python）——使用 Aspose.Words AI 的完整指�
 url: /zh/python/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建文档摘要 Python – 使用 Aspose.Words AI 的完整指南
 
 有没有想过如何在不手动浏览页面的情况下，以 **create document summary python**‑style 的方式创建文档摘要？你并不是唯一有这种想法的人。当你面对一份庞大的报告、年度审查或法律简报时，最不想做的就是一行行阅读只为抓住要点。幸运的是，Aspose.Words for Python 与 Anthropic 的 Claude 模型结合，使这变得轻而易举。
@@ -307,8 +303,3 @@ aw.License().set_license("Aspose.Words.lic")
 - [掌握 Aspose.Words 在 Python 中的 Markdown 加载选项，以提升文档处理](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
 - [如何在 Python 中使用 Aspose.Words 管理文档变量：完整指南](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
 - [释放文档自动化的力量：使用 Aspose.Words 在 Python 中创建安全合规的 DOCX 文件](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

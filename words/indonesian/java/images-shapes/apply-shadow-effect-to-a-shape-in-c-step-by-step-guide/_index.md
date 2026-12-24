@@ -25,10 +25,6 @@ title: Terapkan Efek Bayangan pada Bentuk di C# – Panduan Langkah demi Langkah
 url: /id/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Efek Bayangan pada Bentuk di C# – Panduan Langkah‑per‑Langkah
 
 Jika Anda perlu **menerapkan efek bayangan pada bentuk di C#**, Anda berada di tempat yang tepat. Pernah bertanya‑tanya bagaimana *menambahkan bayangan ke objek bentuk* tanpa harus menyelam ke dalam dokumentasi yang tak berujung? Tutorial ini memberikan solusi siap‑jalankan, menjelaskan mengapa setiap baris penting, dan menunjukkan cara menyesuaikan transparansi serta warna sehingga bayangan terlihat persis seperti yang Anda bayangkan.
@@ -243,8 +239,3 @@ Saat Anda membuka dokumen yang disimpan, bentuk pertama harus menampilkan **baya
 ## Kesimpulan
 
 Anda baru saja mempelajari cara **menerapkan efek bayangan** pada bentuk di C# menggunakan Aspose.Words, dan kini Anda tahu cara **menambahkan bayangan ke bentuk**, **mengubah transparansi bayangan**, serta **cara mengubah warna bayangan**. Contoh lengkap menunjukkan alur kerja praktis, menjelaskan alasan di balik setiap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Crea un file conforme a PDF/UA da Word – Guida completa all’esportazi
 url: /it/net/programming-with-pdfsaveoptions/create-pdf-ua-compliant-file-from-word-full-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea file conforme a PDF/UA – Tutorial completo di esportazione
 
 Ti è mai capitato di dover **creare un file conforme a PDF/UA** ma non sapevi quali impostazioni attivare? Non sei solo. Molti sviluppatori si trovano in difficoltà quando trasformano un documento Word in un PDF *accessibile*, soprattutto quando è necessario rispettare lo standard PDF/UA (Universal Accessibility).
@@ -269,8 +265,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Crea PDF accessibile da Word – Guida completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Crea PDF accessibile in C# – Tutorial di accessibilità PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrivskydd i Word-dokument
 
 ## Introduktion
@@ -132,14 +126,3 @@ Ja, Aspose.Words för .NET stöder olika typer av skydd, inklusive att endast ti
 
 ### Finns det en gratis testversion av Aspose.Words för .NET?
 Ja, du kan ladda ner en gratis provversion från [Aspose-utgåvorsida](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

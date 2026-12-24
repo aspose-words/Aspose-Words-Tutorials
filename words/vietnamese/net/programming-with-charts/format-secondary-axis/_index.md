@@ -74,23 +74,11 @@ og_description: Thêm trục X phụ vào biểu đồ đường Word và địn
 og_image_alt: Hướng dẫn cách thêm trục X phụ vào biểu đồ đường Word và định dạng các nhãn để hiển thị đơn vị hàng nghìn bằng Aspose.Words cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng Trục X Phụ và Đặt Đơn vị Hiển thị thành Hàng nghìn trong Biểu đồ Đường Word bằng Aspose.Words cho .NET
 Hướng dẫn này sẽ đưa bạn qua quá trình tạo một tài liệu Word chứa biểu đồ đường, thêm trục X phụ, và cấu hình trục đó để hiển thị giá trị dưới dạng hàng nghìn. Bạn cũng sẽ học cách áp dụng định dạng số tùy chỉnh cho nhãn trục phụ, cho phép bạn kiểm soát chính xác cách dữ liệu được trình bày. Thực hiện các bước để cải thiện khả năng đọc của các biểu đồ đa trục trong báo cáo Word của bạn.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/format-secondary-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -130,12 +118,3 @@ A: Không – mã định dạng chỉ được áp dụng cho trục bạn ch�
 
 **Q: Điều gì sẽ xảy ra nếu tôi quên xóa series demo bằng `lineChart.Series.Clear();`?**  
 A: Biểu đồ sẽ chứa series demo mặc định cùng với các series bạn thêm, có thể dẫn đến các đường thừa và danh mục không khớp; việc xóa bộ sưu tập đảm bảo chỉ có dữ liệu bạn muốn hiển thị.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

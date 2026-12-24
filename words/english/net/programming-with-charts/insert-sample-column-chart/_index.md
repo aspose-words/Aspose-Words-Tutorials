@@ -57,23 +57,11 @@ og_description: Add a ready‑made column chart to a Word document with Aspose.W
 og_image_alt: Screenshot showing a Word document with a sample column chart inserted using Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Sample Column Chart in Word Document Using Aspose.Words
 This tutorial walks you through creating a new Word document and inserting a default column chart with DocumentBuilder.InsertChart. You’ll also see how to retrieve the embedded Chart object for further manipulation. Finally, the guide shows how to save the document as a .docx file.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -113,12 +101,3 @@ A: Simply replace `ChartType.Column` with another enum value such as `ChartType.
 
 **Q: Do I need to call any additional method to embed the chart before saving the document?**  
 A: No—`docBuilder.InsertChart` automatically embeds the chart in a `Shape`; calling `wordDoc.Save` writes the chart together with the document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

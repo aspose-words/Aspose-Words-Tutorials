@@ -54,10 +54,6 @@ title: Πώς να εκτελέσετε τη μετατροπή markdown σε do
 url: /el/java/document-conversion-and-export/how-to-perform-markdown-to-docx-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε τη μετατροπή markdown σε docx σε Java
 
 Αν χρειάζεστε αξιόπιστη **μετατροπή markdown σε docx** σε Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε επίσης **πώς να μετατρέπετε markdown** διατηρώντας **τη μορφοποίηση κειμένου**, συμπεριλαμβανομένου του υπογραμμισμένου κειμένου.
@@ -294,8 +290,3 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 - [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Πώς να ενσωματώσετε εικόνες στο Markdown κατά τη μετατροπή DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

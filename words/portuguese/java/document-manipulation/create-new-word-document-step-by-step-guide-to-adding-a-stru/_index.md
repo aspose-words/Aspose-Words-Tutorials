@@ -44,10 +44,6 @@ title: Criar Novo Documento do Word – Guia Passo a Passo para Adicionar uma Ta
 url: /pt/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Novo Documento Word – Adicionando uma Tag de Documento Estruturado
 
 Já se perguntou como **criar novo documento Word** que já contenha um placeholder pronto para uso para a entrada do usuário? Você não está sozinho. Em muitos aplicativos empresariais você precisa de um arquivo Word com um controle — pense em um campo de formulário que diz “Enter text here” até que o usuário digite algo.  
@@ -213,8 +209,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Novo Documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Criar Documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Criar um Documento Word com Tabela Usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

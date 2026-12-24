@@ -24,10 +24,6 @@ title: Establecer el modo de recuperación para recuperar un documento de Word d
 url: /es/java/document-loading-and-saving/set-recovery-mode-to-recover-broken-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set recovery mode – Cómo recuperar un documento Word dañado con Aspose.Words
 
 ¿Alguna vez intentaste abrir un archivo Word que de repente se niega a cargarse? Puede que estés mirando un *.docx* corrupto y preguntándote si necesitas comenzar de cero. ¿La buena noticia? **set recovery mode** en Aspose.Words te ofrece una forma elegante de *load document with recovery* y mantener la mayor parte del contenido intacto.  
@@ -194,8 +190,3 @@ Hemos cubierto todo lo que necesitas para **set recovery mode** en Aspose.Words,
 ¿Listo para el próximo desafío? Prueba combinar **set recovery mode** con las APIs de **document cleaning** de Aspose.Words—eliminando párrafos ocultos, reparando hipervínculos rotos, o incluso convirtiendo el archivo recuperado a PDF de una sola vez. Las posibilidades son infinitas, y ahora tienes una base sólida para abordar archivos Word corruptos de frente.
 
 ¡Feliz codificación, y que tus documentos se mantengan sanos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

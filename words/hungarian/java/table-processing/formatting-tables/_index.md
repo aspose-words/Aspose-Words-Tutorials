@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok formázása dokumentumokban
 
 ## Bevezetés
@@ -154,14 +148,3 @@ Igen, használhatod a `DocumentBuilder` képek beszúrásához a táblázat cell
 
 ### Hol találok további forrásokat az Aspose.Words for Java-hoz?  
 Ellenőrizze a [dokumentáció](https://reference.aspose.com/words/java/) vagy a [támogatási fórum](https://forum.aspose.com/c/words/8/) részletes útmutatókért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

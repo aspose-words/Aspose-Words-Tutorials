@@ -46,10 +46,6 @@ title: Hur man lägger till en knapp i Word‑dokument – Steg‑för‑steg‑
 url: /sv/java/using-document-elements/how-to-add-button-to-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en knapp i Word-dokument – Komplett Aspose.Words-handledning
 
 Har du någonsin undrat **hur man lägger till en knapp i Word-dokument** utan att öppna UI:t och klicka runt? Du är inte ensam. Många utvecklare behöver programatiskt bädda in interaktiva kontroller – tänk på en “Submit”-knapp i en mall som senare fylls i av en slutanvändare. De goda nyheterna? Med Aspose.Words för Java kan du göra det på några få rader.
@@ -251,8 +247,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Infoga inbäddad bild i Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

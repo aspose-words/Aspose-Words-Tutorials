@@ -23,10 +23,6 @@ title: เปิดใช้งานการแจ้งเตือนฟอ�
 url: /th/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานการแจ้งเตือนฟอนต์ใน Aspose.Words – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าเหตุใดเอกสาร Word จึงเปลี่ยนรูปลักษณ์โดยทันทีหลังจากที่คุณโหลดโดยโปรแกรม? **Enable Font Warnings** จะทำให้คุณทราบทันทีเมื่อ Aspose.Words แทนที่ฟอนต์ที่หายไปด้วยฟอนต์สำรอง ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่ไม่เพียงจับการแทนที่เหล่านั้น แต่ยังอธิบาย *เหตุผล* ที่เกิดขึ้นด้วย
@@ -163,8 +159,3 @@ loadOptions.FontSettings.SubstitutionSettings.FontSubstitutes.AddSubstitutes(
 - **ทดลองกับรูปแบบเอกสารต่าง ๆ** (`.doc`, `.rtf`, `.html`) เพื่อดูว่าตัวแต่ละรูปแบบจัดการฟอนต์ที่หายไปอย่างไร  
 
 มีคำถามหรือสถานการณ์แปลก ๆ ไหม? แสดงความคิดเห็นด้านล่าง แล้วขอให้โค้ดของคุณสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

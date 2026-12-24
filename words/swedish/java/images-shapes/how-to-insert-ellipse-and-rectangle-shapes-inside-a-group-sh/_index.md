@@ -36,10 +36,6 @@ title: Hur man infogar ellips- och rektangelformer i en gruppform med Aspose.Wor
 url: /sv/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar ellips‑ och rektangelformer i en gruppform med Aspose.Words
 
 Om du behöver veta **hur man infogar ellips** i ett Word‑dokument programatiskt, visar den här guiden hela processen. Du kommer också att se **hur man lägger till rektangel**‑formen, lära dig att **flytta markören till formen**, och upptäcka **hur man skapar gruppform** som innehåller flera ritobjekt.
@@ -171,8 +167,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 
 - [Hur man skapar ett tomt Word‑dokument och lägger till en dold ellipsform i C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [Hur man skapar gruppform‑docx och lägger till interaktiva kontroller i C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

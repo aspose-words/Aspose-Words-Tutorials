@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить поле формы «Комбинированный список» в документ Word
 
 ## Введение
@@ -127,14 +121,3 @@ Aspose.Words для .NET — мощная библиотека, позволяю
 
 ### Где я могу найти дополнительную документацию?  
 Подробную документацию вы можете найти на [Страница документации Aspose.Words](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

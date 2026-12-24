@@ -64,10 +64,6 @@ title: C# में Aspose.Words के साथ आयताकार आक�
 url: /hi/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Words के साथ आयताकार आकार सम्मिलित करें – चरण‑दर‑चरण गाइड
 
 यदि आपको C# से Word दस्तावेज़ में **आयताकार आकार** सम्मिलित करने की आवश्यकता है, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे किया जाए। आप देखेंगे कि भरने का रंग कैसे सेट करें, आकार को छुपाएँ ताकि वह अंतिम लेआउट में न दिखे, और फ़ाइल को सहेजें—सिर्फ कुछ पंक्तियों के कोड से।
@@ -277,8 +273,3 @@ class InsertRectangleShapeDemo
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Jak grupować kształty w dokumencie Word przy użyciu Aspose.Words
 url: /pl/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak grupować kształty w dokumencie Word przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **jak grupować kształty** w pliku Word, ten tutorial pokazuje pełne rozwiązanie w Javie. Zobaczysz, jak **ustawić rozmiar kształtu**, **wstawić obraz do dokumentu**, **dodać obraz do grupy** oraz **utworzyć kształt prostokąta** — wszystko z jasnymi wyjaśnieniami i uruchamialnym przykładem kodu.
@@ -231,8 +227,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz dokument Word w Javie – Dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Używanie kształtów dokumentu w Aspose.Words dla Javy](/words/english/java/document-conversion-and-export/using-document-shapes/)
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

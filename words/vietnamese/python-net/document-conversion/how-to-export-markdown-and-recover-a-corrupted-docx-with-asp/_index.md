@@ -69,10 +69,6 @@ title: Cách xuất markdown và khôi phục tệp DOCX bị hỏng bằng Aspo
 url: /vi/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất markdown và khôi phục DOCX bị hỏng với Aspose.Words
 
 Nếu bạn cần **how to export markdown** từ một tệp Word có thể bị hỏng, hướng dẫn này sẽ cho bạn các bước chính xác. Nó cũng đề cập đến các vấn đề **how to recover document**, **export docx to txt**, và **save word as pdf** bằng API Aspose.Words cho Python.
@@ -281,8 +277,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Khôi phục DOCX, Xuất sang Markdown & PDF/UA – Hướng dẫn Java đầy đủ](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [Cách xuất markdown từ DOCX bằng Aspose.Words cho Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

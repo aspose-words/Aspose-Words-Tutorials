@@ -77,10 +77,6 @@ title: JavaでWord文書のボタン位置を設定する方法
 url: /ja/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWord文書のボタン位置を設定する方法
 
 Word ファイル内に **ボタン位置を設定** したい場合、このガイドでは完全に実行可能なソリューションを示します。ユーザー操作が必要なテンプレートを作成する場合でも、フォームを自動化する場合でも、**ボタンの挿入方法** を Aspose.Words for Java を使って学び、その配置を制御する方法が分かります。
@@ -292,8 +288,3 @@ Happy coding, and enjoy automating Word documents with Java!
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

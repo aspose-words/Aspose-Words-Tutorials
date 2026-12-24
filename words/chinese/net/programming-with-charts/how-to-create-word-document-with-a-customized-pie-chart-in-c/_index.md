@@ -34,10 +34,6 @@ title: 如何在 C# 中创建带有自定义饼图的 Word 文档
 url: /zh/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建带有自定义饼图的 Word 文档
 
 如果您需要 **以编程方式创建 Word 文档**，本教程将向您展示如何使用 Aspose.Words for .NET **插入饼图** 并自定义其数据标签。您还将学习如何 **生成包含完整样式图表的 Word 文件**，涵盖从项目设置到保存最终文档的全部过程。
@@ -169,8 +165,3 @@ class Program
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

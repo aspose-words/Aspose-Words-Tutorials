@@ -56,10 +56,6 @@ title: Lokale LLM‑tutorial – Hoe een lokale LLM aan te roepen en een grammat
 url: /nl/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokale LLM Tutorial – Roep een Lokale LLM aan en Voer Grammaticacontrole uit
 
 Heb je je ooit afgevraagd hoe je **grammaticacontrole** op een Word‑bestand kunt uitvoeren zonder iets naar de cloud te sturen? In deze **lokale llm tutorial** gaan we een zelf‑gehost groot taalmodel aansluiten, een `.docx`‑bestand laden, en de AI de tekst laten opruimen. Geen API‑sleutels, geen extern verkeer—alleen je eigen machine die het zware werk doet.
@@ -262,8 +258,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

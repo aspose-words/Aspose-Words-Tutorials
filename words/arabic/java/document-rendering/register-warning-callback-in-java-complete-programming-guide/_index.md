@@ -30,10 +30,6 @@ title: تسجيل رد النداء التحذيري في جافا – دليل 
 url: /ar/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسجيل رد نداء التحذير في Java – دليل برمجة كامل
 
 هل احتجت يوماً إلى **تسجيل رد نداء التحذير** في Java لكنك لم تكن متأكدًا من كيفية التقاط مشاكل الخطوط المفقودة؟ لست وحدك. عندما تعتمد المستندات على خطوط مخصصة، يمكن أن تؤدي استبدالات الخط الصامتة إلى إفساد التخطيط، والطريقة الوحيدة الموثوقة لاكتشاف ذلك هي الاستماع إلى التحذيرات. في هذا الدليل سنستعرض حلاً عمليًا لا يقوم فقط **بتسجيل رد نداء التحذير** بل أيضًا **يكشف عن الخطوط المفقودة** قبل أن تتسبب في كسر المخرجات بصمت.
@@ -237,8 +233,3 @@ Document loaded and saved successfully.
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

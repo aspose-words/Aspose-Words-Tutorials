@@ -27,10 +27,6 @@ title: Πώς να ελέγξετε τη γραμματική και να συν
 url: /el/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ελέγξετε τη γραμματική και να συνοψίσετε ένα έγγραφο Word με το Aspose.Words AI
 
 Αναρωτηθήκατε ποτέ **πώς να ελέγξετε τη γραμματική** σε ένα έγγραφο Word χωρίς να στέλνετε το αρχείο σας σε υπηρεσία τρίτου μέρους; Ίσως χρειάζεστε επίσης μια γρήγορη σύνοψη για μια αναφορά — ακούγεται σαν κλασικό δίλημμα προγραμματιστή, σωστά; Σε αυτό το tutorial θα λύσουμε και τα δύο προβλήματα ταυτόχρονα: θα χρησιμοποιήσουμε το Aspose.Words AI για **έλεγχο γραμματικής**, έπειτα θα **συνοψίσουμε το περιεχόμενο του Word** εγγράφου, όλα από μια απλή εφαρμογή C# console.
@@ -255,8 +251,3 @@ The report outlines Q1 sales performance, highlighting a 12% increase in revenue
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το τοπικό endpoint με ένα cloud‑based μοντέλο, πειραματιστείτε με προσαρμοσμένα prompts για πιο λεπτομερείς συνόψεις, ή συνδέστε τον έλεγχο γραμματικής με μια αυτόματη διαδικασία διόρθωσης. Οι δυνατότητες είναι απεριόριστες όταν συνδυάζετε το Aspose.Words με σύγχρονη AI.
 
 Καλό coding, και μην ξεχάσετε να μοιραστείτε τα αποτελέσματά σας στα σχόλια! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

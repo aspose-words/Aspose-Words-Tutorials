@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerző mező beszúrása
 
 ## Bevezetés
@@ -151,14 +145,3 @@ Igen, az Aspose.Words különféle mezőtípusokat támogat, beleértve a dátum
 ### Hol találok támogatást, ha problémákba ütközöm?
 
 Támogatást az Aspose.Words fórumon találhatsz. [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

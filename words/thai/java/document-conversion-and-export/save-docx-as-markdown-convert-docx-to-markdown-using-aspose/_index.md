@@ -29,10 +29,6 @@ title: 'บันทึกไฟล์ docx เป็น markdown: แปลง 
 url: /th/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น markdown – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้อง **บันทึก docx เป็น markdown** แต่ไม่แน่ใจว่ามีไลบรารีใดที่ทำได้โดยไม่ลบย่อหน้าว่างหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลาย ๆ กระบวนการทำเอกสาร การแปลงไฟล์ Word ไปเป็น Markdown พร้อมคงระยะห่างของหน้าตาเป็นปัญหาประจำวัน โชคดีที่ด้วยโค้ด Java เพียงไม่กี่บรรทัด คุณสามารถ **แปลง docx เป็น markdown** คงบรรทัดว่างไว้ และส่งออก Word ไปเป็น Markdown ได้ในขั้นตอนเดียวที่สะอาดเรียบร้อย  
@@ -211,8 +207,3 @@ java -cp "path/to/aspose-words.jar;." com.example.docx2md.DocxToMarkdown input.d
 
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

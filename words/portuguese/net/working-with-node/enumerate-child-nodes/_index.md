@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enumerar nós filhos
 
 ## Introdução
@@ -111,15 +105,3 @@ Você pode começar com um teste gratuito ou obter uma licença temporária em [
 
 ### Onde posso encontrar mais exemplos e documentação?
 Visite o [Documentação da API Aspose.Words para .NET](https://reference.aspose.com/words/net/) para mais exemplos e documentação detalhada.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

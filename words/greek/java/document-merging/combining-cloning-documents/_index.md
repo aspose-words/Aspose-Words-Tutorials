@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνδυασμός και κλωνοποίηση εγγράφων
-
 
 ## Εισαγωγή
 
@@ -157,14 +150,3 @@ clonedDoc.save("cloned_document.docx");
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Words για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πρόσθετους πόρους για το Aspose.Words για Java στη διεύθυνση [εδώ](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

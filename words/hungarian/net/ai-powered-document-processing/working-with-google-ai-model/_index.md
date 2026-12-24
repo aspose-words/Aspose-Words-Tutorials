@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Google AI modelljével való munka
 
 ## Bevezetés
@@ -134,15 +128,3 @@ Az igényeidnek megfelelően rövid, közepes és hosszú összefoglalók közü
 
 ### Hol találok további Aspose.Words forrásokat?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) további példákért és útmutatásért.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

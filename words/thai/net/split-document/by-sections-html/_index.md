@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบ่งเอกสาร Word ตามส่วน HTML
 
 ## การแนะนำ
@@ -107,14 +101,3 @@ Aspose.Words สำหรับ .NET เป็นผลิตภัณฑ์เ�
 ### ฉันสามารถแปลงเอกสาร Word เป็นรูปแบบอื่นใดได้อีกบ้าง?
 
 Aspose.Words สำหรับ .NET รองรับรูปแบบต่างๆ รวมถึง PDF, DOCX, TXT และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

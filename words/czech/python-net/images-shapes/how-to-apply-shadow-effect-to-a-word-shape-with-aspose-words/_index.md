@@ -38,10 +38,6 @@ title: Jak aplikovat efekt stínu na tvar ve Wordu pomocí Aspose.Words
 url: /cs/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak aplikovat efekt stínu na tvar ve Wordu pomocí Aspose.Words
 
 Pokud potřebujete **aplikovat efekt stínu** na tvar ve Word dokumentu, tento tutoriál vám přesně ukáže, jak na to. Pomocí Aspose.Words pro Python můžete **přidat stín k tvaru**, nastavit **barvu stínu** a **uložit upravený dokument** bez nutnosti ručně otevírat Word.
@@ -185,15 +181,9 @@ Nyní víte, jak **aplikovat efekt stínu** na tvar ve Wordu pomocí Aspose.Word
 
 Happy coding!
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Appliquer un effet d'ombre à une forme en C# – Guide étape par étape
 url: /fr/java/images-shapes/apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer un effet d'ombre à une forme en C# – Guide étape par étape
 
 Si vous devez **appliquer un effet d'ombre à une forme en C#**, vous êtes au bon endroit. Vous êtes-vous déjà demandé comment *ajouter une ombre à une forme* sans fouiller dans d'innombrables documents ? Ce tutoriel vous fournit une solution prête à l’emploi, explique pourquoi chaque ligne est importante, et montre comment ajuster la transparence et la couleur afin que l’ombre corresponde exactement à votre vision.
@@ -243,8 +239,3 @@ Lorsque vous ouvrez le document enregistré, la première forme doit afficher un
 ## Conclusion
 
 Vous venez d’apprendre comment **appliquer un effet d'ombre** à une forme en C# avec Aspose.Words, et vous savez maintenant comment **ajouter une ombre à une forme**, **modifier la transparence de l’ombre**, et **comment changer la couleur de l’ombre**. L’exemple complet démontre un flux de travail pratique, explique la logique derrière chaque étape et vous donne les bases pour l’étendre à vos propres projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

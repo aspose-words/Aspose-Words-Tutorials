@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng định dạng OOXML trong Aspose.Words cho Java
-
 
 ## Giới thiệu về Lưu tài liệu dưới định dạng OOXML trong Aspose.Words cho Java
 
@@ -185,14 +178,3 @@ Có, bạn có thể thiết lập các thuộc tính tùy chỉnh cho một tà
 ### Mức nén mặc định khi lưu tài liệu ở định dạng OOXML là gì?
 
 Mức nén mặc định khi lưu tài liệu ở định dạng OOXML bằng Aspose.Words cho Java là `NORMAL`. Bạn có thể thay đổi mức độ nén thành `SUPER_FAST` hoặc `MAXIMUM` khi cần thiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

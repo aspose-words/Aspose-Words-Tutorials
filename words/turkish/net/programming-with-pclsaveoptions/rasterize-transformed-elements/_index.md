@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dönüştürülmüş Öğeleri Rasterleştir
 
 ## giriiş
@@ -105,15 +99,3 @@ Aspose.Words'ün en son sürümüne sahip olduğunuzdan emin olun ve herhangi bi
 
 ### Aspose.Words for .NET deneme sürümünde herhangi bir sınırlama var mı?  
 Deneme sürümünde değerlendirme filigranı gibi bazı sınırlamalar vardır. Tam işlevsel bir deneyim için, bir tane edinmeyi düşünün [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

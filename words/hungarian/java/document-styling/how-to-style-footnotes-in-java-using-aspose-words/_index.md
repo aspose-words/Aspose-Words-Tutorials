@@ -49,10 +49,6 @@ title: Hogyan formázzuk a lábjegyzeteket Java-ban az Aspose.Words használatá
 url: /hu/java/document-styling/how-to-style-footnotes-in-java-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan formázzuk a lábjegyzeteket Java-ban az Aspose.Words használatával
 
 Ha Java-val kell lábjegyzeteket formázni egy Word dokumentumban, ez az útmutató megmutatja, hogyan **formázhatók a lábjegyzetek** az Aspose.Words segítségével. Megtanulja, hogyan változtathatja meg a lábjegyzet elválasztót, szerkesztheti az elválasztó formázását, és mentheti a módosított dokumentumot néhány egyszerű lépésben.
@@ -241,8 +237,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Hogyan változtassa meg a cella szegélyeket a táblázatokban – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
 - [Hogyan adjon hozzá vízjelet – Dokumentum konvertálás és exportálás az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

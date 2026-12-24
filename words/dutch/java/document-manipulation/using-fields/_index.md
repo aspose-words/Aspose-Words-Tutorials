@@ -7,15 +7,8 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Velden gebruiken in Aspose.Words voor Java
 
- 
 ## Inleiding tot het gebruik van velden in Aspose.Words voor Java
 
 In deze stapsgewijze handleiding onderzoeken we hoe je velden in Aspose.Words voor Java kunt gebruiken. Velden zijn krachtige tijdelijke aanduidingen die dynamisch gegevens in je documenten kunnen invoegen. We behandelen verschillende scenario's, waaronder het samenvoegen van velden, voorwaardelijke velden, werken met afbeeldingen en afwisselende rijopmaak. We geven Java-codefragmenten en uitleg voor elk scenario.
@@ -128,14 +121,3 @@ Als u hulp nodig hebt, vragen hebt of problemen ondervindt bij het gebruik van A
 ### Is Aspose.Words voor Java compatibel met verschillende Java IDE's?
 
 Ja, Aspose.Words voor Java is compatibel met diverse Java Integrated Development Environments (IDE's), zoals Eclipse, IntelliJ IDEA en NetBeans. U kunt het integreren in uw favoriete IDE om uw documentverwerking te stroomlijnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

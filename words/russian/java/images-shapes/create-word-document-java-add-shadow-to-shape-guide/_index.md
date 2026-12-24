@@ -31,10 +31,6 @@ title: Создание Word‑документа на Java – Руководс
 url: /ru/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word документа Java – Руководство по добавлению тени к фигуре
 
 Ever needed to **create word document java** code that produces a polished DOCX file without opening Microsoft Word? You’re not alone. In many enterprise apps we have to generate reports, invoices, or certificates on the fly, and doing it directly from Java saves time and licenses.  
@@ -195,8 +191,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создание Word документа Java – Добавление прямоугольной фигуры с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java: Полное руководство по обработке Word документов](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Отслеживание изменений в Word документах с помощью Aspose.Words Java: Полное руководство по ревизиям документов](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

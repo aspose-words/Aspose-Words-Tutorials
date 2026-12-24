@@ -35,10 +35,6 @@ title: Java ile radyal grafik oluştur ve grafiği Word'e ekle
 url: /tr/java/word-processing/create-radial-chart-and-insert-chart-into-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radial grafik oluşturun ve Java ile Word'e grafik ekleyin
 
 Java kullanarak bir Word dosyasında **radial grafik oluşturmanız** gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. **Grafiği Word'e ekleme**, grafiğin boyutlarını ayarlama ve sıfırdan **boş bir Word belgesi** oluşturma konularını göreceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word Belgesi Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Bir Word Belgesine Alan Grafiği Ekleme](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

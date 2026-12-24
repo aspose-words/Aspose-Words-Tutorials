@@ -25,10 +25,6 @@ title: Относительный путь к изображению в markdown
 url: /ru/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # относительный путь к изображению markdown – Конвертация Word в Markdown
 
 Когда‑то вам нужен был **относительный путь к изображению markdown** при **конвертации Word в markdown**? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда сгенерированный Markdown ссылается на изображения в плоской папке, нарушая ожидаемую структуру относительных ссылок в статическом сайте или репозитории GitHub.
@@ -200,8 +196,3 @@ And a picture inside a table:
 Что дальше? Попробуйте передать сгенерированный markdown в генератор статических сайтов, такой как Hugo или Jekyll, либо поэкспериментируйте с обратным вызовом, чтобы встраивать изображения напрямую как Base64‑строки. Если столкнётесь с особенными случаями — например, SVG‑изображениями или необычно большими файлами — обратитесь к таблице «Распространённые подводные камни»; небольшая правка обычно решает проблему.
 
 Счастливого кодинга, и пусть ваш markdown всегда указывает в правильную папку!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

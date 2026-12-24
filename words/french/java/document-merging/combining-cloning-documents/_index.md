@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinaison et clonage de documents
-
 
 ## Introduction
 
@@ -157,14 +150,3 @@ Absolument ! Aspose.Words vous permet d'appliquer un style et une mise en forme 
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Words pour Java ?
 
 Vous pouvez trouver une documentation complète et des ressources supplémentaires pour Aspose.Words pour Java sur [ici](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

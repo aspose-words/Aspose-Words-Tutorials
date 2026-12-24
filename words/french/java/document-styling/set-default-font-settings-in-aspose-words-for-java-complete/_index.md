@@ -43,10 +43,6 @@ title: Définir les paramètres de police par défaut dans Aspose.Words pour Jav
 url: /fr/java/document-styling/set-default-font-settings-in-aspose-words-for-java-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les paramètres de police par défaut dans Aspose.Words pour Java – Guide complet
 
 Vous êtes‑vous déjà demandé comment **définir les paramètres de police par défaut** lors du chargement d'un document Word avec Aspose.Words pour Java ? Vous n'êtes pas seul. Des glyphes manquants peuvent transformer un rapport soigné en un fouillis illisible, et détecter ces avertissements de substitution de police tôt permet d'économiser des heures de débogage.  
@@ -230,8 +226,3 @@ Des questions ou un scénario de substitution de police difficile ? Laissez un
 - [Définir les paramètres de secours de police](/words/english/net/working-with-fonts/set-font-fallback-settings/)
 - [Définir les paramètres de secours de police](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
 - [Définir les paramètres de secours de police](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

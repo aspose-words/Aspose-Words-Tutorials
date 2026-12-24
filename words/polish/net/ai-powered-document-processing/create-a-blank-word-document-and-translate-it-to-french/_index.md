@@ -35,10 +35,6 @@ title: Utwórz pusty dokument Word i przetłumacz go na francuski
 url: /pl/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty dokument Word i przetłumacz go na francuski
 
 Jeśli potrzebujesz **utworzyć pusty dokument Word** i następnie **przetłumaczyć tekst na francuski**, ten przewodnik pokaże Ci, jak zrobić oba te kroki przy użyciu Aspose.Words AI w zaledwie kilku linijkach C#. Otrzymasz plik Word, który zawiera Rich‑Text StructuredDocumentTag oraz francuskie tłumaczenie dowolnego ciągu wejściowego.
@@ -231,8 +227,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Utwórz wielostronicowy dokument Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
 - [Utwórz i stylizuj dokument Word w Aspose.Words dla .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

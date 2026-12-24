@@ -7,12 +7,6 @@
 "weight": 1550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkesztés az Officemath segítségével
 
 Az Aspose.Words for .NET oktatóanyagok az OfficeMath szövegszerkesztésről végigvezetnek az OfficeMath funkcióinak használatán, hogy matematikai egyenleteket kezelhess és formázhass Word-dokumentumaidban. Megtanulod, hogyan hozhatsz létre, módosíthatsz és törölhetsz matematikai egyenleteket, valamint hogyan alkalmazhatsz bizonyos stílusokat és formázásokat. Ezek az oktatóanyagok mélyreható ismereteket nyújtanak a matematikai egyenletek Word-dokumentumokban történő kezeléséről.
@@ -34,13 +28,3 @@ Az Aspose.Words for .NET oktatóanyagok az OfficeMath szövegszerkesztésről v�
 | [LaTeX exportálása a Wordből – Teljes programozási útmutató](./how-to-export-latex-from-word-complete-programming-guide/) | Ismerje meg, hogyan exportálhatja a Word dokumentumokból a LaTeX képleteket teljes körű C# programozási útmutatóval. |
 | [Word egyenletek konvertálása LaTeX‑be – Teljes C# útmutató](./convert-word-equations-to-latex-complete-c-guide/) | Ismerje meg, hogyan konvertálhatja a Word egyenleteket LaTeX formátumba teljes C# példákkal. |
 | [Docx mentése txt‑ként – Word egyenletek exportálása MathML‑be](./save-docx-as-txt-export-word-equations-to-mathml/) | Tanulja meg, hogyan menthet DOCX fájlt TXT‑ként, és exportálja a Word egyenleteket MathML‑be. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

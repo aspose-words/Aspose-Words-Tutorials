@@ -24,10 +24,6 @@ title: Lưu DOCX thành TXT – Xuất các phương trình Word sang LaTeX
 url: /vi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX dưới dạng TXT – Xuất Phương trình Word sang LaTeX
 
 Bạn đã bao giờ cần **save docx as txt** nhưng lo lắng rằng các phương trình tinh vi của mình sẽ biến mất? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi họ cố gắng trích xuất plain‑text từ một tệp Word và vẫn cần các công thức ở định dạng mà các công cụ downstream hiểu được.  
@@ -212,8 +208,3 @@ Bây giờ bạn có một bộ sưu tập các đoạn mã `.tex` sẵn sàng �
 ## Mẫu Toàn Bộ End‑to‑End (Không Thiếu Phần Nào)
 
 Dưới đây là **toàn bộ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

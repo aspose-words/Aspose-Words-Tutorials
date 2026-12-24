@@ -37,10 +37,6 @@ title: Insertar forma de rectángulo en Java – Agrupar y posicionar formas
 url: /es/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar forma rectangular en Java – Agrupar y posicionar formas
 
 ¿Alguna vez necesitaste **insertar una forma rectangular** en un documento Word mientras escribías código Java? No eres el único: los desarrolladores que crean informes, facturas o plantillas personalizadas se topan con este problema todo el tiempo. La buena noticia es que con unas pocas líneas de Aspose.Words para Java puedes **insertar una forma rectangular**, **establecer el tamaño de la forma**, **posicionar la forma**, e incluso **cómo agrupar formas** para que se muevan como una sola unidad.
@@ -180,16 +176,9 @@ Hemos cubierto todo el ciclo de vida de **insertar forma rectangular** en Java: 
 
 - Añadir texto dentro de cada rectángulo mediante
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

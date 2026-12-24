@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบฟิลด์
 
 ## การแนะนำ
@@ -109,15 +103,3 @@ doc.Save(dataDir + "modified-document.docx", SaveFormat.Docx);
 
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Words ได้จากที่ใด
 เยี่ยมชม [เอกสารประกอบ API Aspose.Words สำหรับ .NET](https://reference.aspose.com/words/net/) และ [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8) เพื่อความช่วยเหลือเพิ่มเติม
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

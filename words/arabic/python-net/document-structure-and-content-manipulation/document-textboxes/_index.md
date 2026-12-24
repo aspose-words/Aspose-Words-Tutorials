@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين المحتوى المرئي باستخدام مربعات النص في مستندات Word
-
 
 مربعات النص ميزة فعّالة في مستندات Word، تُمكّنك من إنشاء تخطيطات محتوى جذابة بصريًا ومنظّمة. مع Aspose.Words لـ Python، يمكنك الارتقاء بإنشاء مستنداتك إلى مستوى أعلى من خلال دمج مربعات النص بسلاسة. في هذا الدليل المُفصّل، سنستكشف كيفية تحسين المحتوى المرئي باستخدام مربعات النص باستخدام واجهة برمجة تطبيقات Aspose.Words لـ Python.
 
@@ -131,13 +124,3 @@ doc.save("output.docx")
 نعم، يمكنك نسخ مربع نص من مستند واحد ولصقه في مستند آخر باستخدام `builder.insert_node` طريقة.
 
 مع Aspose.Words لبايثون، لديك الأدوات اللازمة لإنشاء مستندات جذابة بصريًا ومنظمة جيدًا، تتضمن مربعات النص بسلاسة. جرّب أنماطًا وتخطيطات ومحتوى مختلفًا لتعزيز تأثير مستندات وورد. تصميم مستندات ممتع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

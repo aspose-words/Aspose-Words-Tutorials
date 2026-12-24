@@ -48,10 +48,6 @@ title: Generate a concise summary of a Word document with the OpenAI API using C
 url: /net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Summarize word document with OpenAI API using C#
 
 If you need to **summarize word document** content programmatically, this guide shows you exactly how. By loading a Word file C# and calling the OpenAI service, you can generate concise summaries in seconds. The solution works with the official OpenAI API and the popular GroupDocs Viewer SDK, so you get reliable results without building a custom language model.
@@ -254,16 +250,9 @@ From here you can:
 
 Experiment with different `MaxTokens` and `Temperature` values to fine‑tune the tone and brevity of your summaries. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

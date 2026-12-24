@@ -29,10 +29,6 @@ title: 使用 Python 将 docx 转换为 markdown – 完整分步指南
 url: /zh/python/document-conversion/convert-docx-to-markdown-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 将 docx 转换为 markdown – 完整分步指南
 
 是否曾需要 **将 docx 转换为 markdown**，但不确定哪个库能够完整保留公式？你并不孤单——许多开发者在默认转换器会剥离数学公式时卡住了。好消息是，Aspose.Words for Python 能轻松实现 **将 docx 转换为 markdown** 并同时将公式渲染为 LaTeX。
@@ -259,8 +255,3 @@ preview(txt_path)
 
 - [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

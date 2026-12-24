@@ -37,10 +37,6 @@ title: Jak uložit dokument jako docx z Markdown souboru v Javě
 url: /cs/java/document-conversion-and-export/how-to-save-document-as-docx-from-a-markdown-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit dokument jako docx z Markdown souboru v Javě
 
 Pokud potřebujete **uložit dokument jako docx** ze zdroje Markdown, tento průvodce vám ukáže spolehlivý způsob, jak provést konverzi v Javě. Uvidíte, jak převést markdown na docx, pochopíte požadovaná nastavení a získáte připravený ukázkový kód.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit Markdown jako DOCX pomocí Javy – kompletní průvodce](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [Jak uložit Markdown jako DOCX pomocí Aspose.Words pro Javu](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 - [Jak převést docx na markdown pomocí Aspose.Words pro Javu](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu có biểu đồ bằng Aspose.Words
 
 Hướng dẫn này trình bày cách tạo tài liệu Word có biểu đồ bằng Aspose.Words cho .NET. Bạn sẽ học cách chèn biểu đồ cột, xóa chuỗi hiện có, thêm dữ liệu mới và tùy chỉnh ranh giới trục Y. Với hướng dẫn từng bước, bao gồm khởi tạo, thao tác dữ liệu và lưu tài liệu dưới dạng tệp DOCX, hướng dẫn này giúp đơn giản hóa việc làm việc với biểu đồ trong Aspose.Words cho .NET. Cho dù bạn đang phát triển báo cáo chuyên nghiệp hay hình ảnh hóa dữ liệu động, ví dụ này giúp bạn bắt đầu dễ dàng.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 1. Tải xuống Aspose.Words cho .NET  
@@ -48,12 +36,3 @@ Hướng dẫn này trình bày cách tạo tài liệu Word có biểu đồ b�
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

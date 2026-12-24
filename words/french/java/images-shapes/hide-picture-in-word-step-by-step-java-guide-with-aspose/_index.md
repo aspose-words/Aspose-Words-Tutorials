@@ -35,10 +35,6 @@ title: Masquer une image dans Word – guide Java étape par étape avec Aspose
 url: /fr/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer une image dans Word – guide Java étape par étape avec Aspose
 
 Si vous devez **masquer une image dans Word** de façon programmatique, ce guide présente la solution complète. Vous verrez comment localiser une image, appliquer le drapeau hidden, et écrire le fichier mis à jour sur le disque.
@@ -175,8 +171,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Masquer l'axe du graphique dans un document Word](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Afficher/Masquer le contenu bookmarké dans un document Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

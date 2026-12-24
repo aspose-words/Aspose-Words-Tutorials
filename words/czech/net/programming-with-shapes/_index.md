@@ -7,12 +7,6 @@
 "weight": 1560
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování slov s tvary
 
 Výukové programy Aspose.Words pro .NET o zpracování textu pomocí tvarů nabízejí komplexní návod k manipulaci a správě tvarů v dokumentech Word. Tyto výukové programy krok za krokem vysvětlují, jak vytvářet, upravovat a mazat tvary a také jak je přizpůsobit z hlediska barvy, velikosti, umístění a dalších atributů. Výukové programy obsahují jasné příklady kódu a podrobná vysvětlení pro snadné pochopení a implementaci.
@@ -58,13 +52,3 @@ Používáním Aspose.Words pro .NET a podle těchto tutoriálů zvládnete mani
 | [Vytvořit dokument Word programově a seskupit tvary v C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Naučte se, jak programově vytvořit dokument Word a seskupit tvary pomocí Aspose.Words pro .NET v C#. |
 | [Programově vytvořit dokument Word s tvary v C#](./programmatically-create-word-document-with-shapes-in-c/) | Naučte se, jak programově vytvořit dokument Word s tvary pomocí Aspose.Words pro .NET v C#. |
 | [Vložit obdélníkový tvar ve Wordu pomocí C# – kompletní průvodce](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Kompletní návod, jak vložit obdélníkový tvar do dokumentu Word pomocí C# a Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

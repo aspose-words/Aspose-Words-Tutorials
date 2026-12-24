@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjuntar documento
-
 
 ## Introducción
 
@@ -108,14 +101,3 @@ Puede obtener ayuda visitando el [Foro de soporte de Aspose](https://forum.aspos
 ### 5. ¿Puedo adjuntar documentos de diferentes formatos?
 
 Sí, Aspose.Words admite varios formatos y puedes adjuntar documentos de diferentes formatos, como DOCX, DOC, RTF, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

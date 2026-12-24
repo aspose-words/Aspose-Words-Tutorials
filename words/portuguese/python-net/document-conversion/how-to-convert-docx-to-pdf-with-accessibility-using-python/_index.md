@@ -36,10 +36,6 @@ title: Como converter docx para pdf com acessibilidade usando Python
 url: /pt/python/document-conversion/how-to-convert-docx-to-pdf-with-accessibility-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter docx para pdf com acessibilidade usando Python
 
 Se você precisa **converter docx para pdf** e manter o arquivo resultante acessível, este guia mostra os passos exatos. Você aprenderá como **exportar documento Word como pdf** com conformidade PDF/UA‑1 usando Aspose.Words for Python.
@@ -176,8 +172,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [salvar docx como pdf com Python – converter docx para pdf e exportar formas](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 - [Converter docx para pdf – Guia completo para PDFs acessíveis](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
 - [Converter DOCX para PDF – Gerar PDF acessível (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

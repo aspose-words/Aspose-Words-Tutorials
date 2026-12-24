@@ -46,10 +46,6 @@ title: Wiederherstellungsmodus aktivieren – Beschädigtes Word‑Dokument wied
 url: /de/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiederherstellungsmodus aktivieren – Beschädigtes Word-Dokument wiederherstellen
 
 Haben Sie schon versucht, ein **corrupted docx** zu öffnen und sahen, wie das Fehlermeldungsfenster Sie anstarrt? Das ist frustrierend, besonders wenn die Datei wochenlange Arbeit enthält. Glücklicherweise bietet Aspose.Words eine Möglichkeit, *enable recovery mode* zu aktivieren, sodass Sie versuchen können, den Inhalt zu retten, ohne manuell zu kopieren‑und‑einzufügen.
@@ -245,8 +241,3 @@ Wir haben gerade gezeigt, wie man **enable recovery mode** in Aspose.Words **akt
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [wie man docx wiederherstellt – Wiederherstellungsmodus setzen & beschädigte Word‑Dateien öffnen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

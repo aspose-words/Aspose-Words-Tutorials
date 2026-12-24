@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Démêler les signets de ligne dans un document Word
 
 ## Introduction
@@ -142,9 +138,3 @@ Actuellement, le code se concentre sur le démêlage des signets qui s’étende
 ### Y a-t-il des limites à l’utilisation de cette approche ?
 
 Cette approche suppose que les signets sont bien définis dans les cellules du tableau. Si les signets sont placés en dehors des cellules ou à des endroits inattendus, le processus de démêlage risque de ne pas fonctionner comme prévu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

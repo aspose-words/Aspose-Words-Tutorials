@@ -24,10 +24,6 @@ title: Как восстановить DOCX – загрузка поврежд�
 url: /ru/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить DOCX – загрузка повреждённых файлов с параметрами восстановления
 
 Когда‑то задавались вопросом, **как восстановить docx**‑файлы, которые отказываются открываться? Возможно, коллега прислал вам документ Word, который падает каждый раз при двойном щелчке, или же пакетная задача испортила набор отчётов за ночь. В такие моменты нужен надёжный способ *загрузить docx с восстановлением*, чтобы спасти содержимое и не останавливать проект.
@@ -249,8 +245,3 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 Есть сложный сценарий, который не охвачен? Оставьте комментарий ниже, и мы разберём его вместе. Приятного кодинга, и пусть ваши документы всегда остаются неповреждёнными! 
 
 ![Как восстановить docx – визуальный обзор процесса восстановления](/images/recover-docx-flow.png "диаграмма рабочего процесса восстановления docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

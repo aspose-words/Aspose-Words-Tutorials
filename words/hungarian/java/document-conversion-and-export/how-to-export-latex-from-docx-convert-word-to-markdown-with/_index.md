@@ -23,10 +23,6 @@ title: Hogyan exportáljunk LaTeX-et DOCX‑ből – Word konvertálása Markdow
 url: /hu/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk LaTeX‑et DOCX‑ből – Word konvertálása Markdown‑ra C#‑el
 
 Gondolkodtál már azon, **hogyan exportáljunk LaTeX‑et** egy Word dokumentumból, amikor tiszta Markdown fájlra van szükséged? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor az egyenletek eltűnnek vagy összezavart képekké alakulnak a konverzió során. A jó hír? Néhány C#‑sorral és a megfelelő mentési beállításokkal minden matematikai képletet megfelelő LaTeX‑ként tarthatsz meg, és még egy szépen formázott Markdown fájlt is kapsz.
@@ -217,8 +213,3 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a folyam
 Ha bármilyen akadályba ütközöl—például hiányzó egyenletek vagy váratlan képméretek—tekintsd vissza a tippek szekcióra vagy hagyj megjegyzést alul. Boldog konvertálást!
 
 ![Diagram a DOCX‑ről Markdown‑ra konverzió folyamatáról LaTeX exportálással – how to export latex](https://example.com/convert-flow.png "Diagram, amely bemutatja, hogyan exportáljunk latex‑et a DOCX‑ről Markdown‑ra konvertálás közben")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

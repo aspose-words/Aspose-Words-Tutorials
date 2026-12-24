@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Rentang Halaman Tiff
 
 ## Perkenalan
@@ -114,14 +108,3 @@ Ya, Anda dapat menggunakan Aspose.Words untuk menambahkan anotasi atau tanda air
 ### Format gambar lain apa yang didukung oleh Aspose.Words untuk .NET?
 
 Aspose.Words untuk .NET mendukung berbagai format gambar, termasuk PNG, JPEG, BMP, dan GIF. Anda dapat menentukan format yang diinginkan di `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

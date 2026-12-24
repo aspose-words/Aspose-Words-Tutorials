@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweitern der Dokumentfunktionalität mit Weberweiterungen
-
 
 ## Einführung
 
@@ -122,14 +115,3 @@ Aspose.Words unterstützt verschiedene Formate zum Speichern von Dokumenten, dar
 ### Gibt es eine Möglichkeit, die Leistung von Web-Erweiterungen zu optimieren?
 
 Um die Leistung von Weberweiterungen zu optimieren, minimieren Sie externe Anfragen, verwenden Sie asynchrones Laden und führen Sie gründliche Tests auf verschiedenen Browsern und Geräten durch.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

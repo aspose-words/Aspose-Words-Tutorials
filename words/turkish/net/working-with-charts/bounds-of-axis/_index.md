@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Grafikler İçeren Bir Belge Oluşturun
 
 Bu eğitim, Aspose.Words for .NET kullanarak bir grafik içeren bir Word belgesinin nasıl oluşturulacağını gösterir. Bir sütun grafiği eklemeyi, mevcut serileri temizlemeyi, yeni veri eklemeyi ve Y ekseni sınırlarını özelleştirmeyi öğreneceksiniz. Başlatma, veri işleme ve belgeyi DOCX dosyası olarak kaydetme dahil olmak üzere adım adım talimatlarla bu kılavuz, Aspose.Words for .NET'te grafiklerle çalışmayı basitleştirir. İster profesyonel raporlar ister dinamik veri görselleştirmeleri geliştiriyor olun, bu örnek zahmetsizce başlamanıza yardımcı olur.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 1. .NET için Aspose.Words'ü indirin  
@@ -48,12 +36,3 @@ Bu eğitim, Aspose.Words for .NET kullanarak bir grafik içeren bir Word belgesi
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

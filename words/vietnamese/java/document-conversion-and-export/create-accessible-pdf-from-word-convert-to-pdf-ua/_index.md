@@ -65,10 +65,6 @@ title: Tạo PDF có khả năng truy cập từ Word – Chuyển đổi sang P
 url: /vi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có khả năng truy cập từ Word – Chuyển đổi sang PDF/UA
 
 Nếu bạn cần **tạo các tệp PDF có khả năng truy cập** từ tài liệu Microsoft Word và phải đáp ứng tiêu chuẩn PDF/UA 1, bạn đã đến đúng nơi. Nhiều tổ chức phải tuân thủ các yêu cầu pháp lý hoặc tuân thủ quy định yêu cầu PDF có thể đọc được bởi trình đọc màn hình, và đội phát triển thường phải tìm kiếm một giải pháp đáng tin cậy, dựa trên mã. Với Aspose.Words for Java, bạn có thể chuyển đổi Word sang PDF, bật tuân thủ PDF/UA, và tạo ra tài liệu vượt qua các kiểm tra khả năng truy cập mà không cần xử lý thủ công.
@@ -300,11 +296,3 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 - [Aspose Word To Pdf Convert Docx To Pdf In Java](/words/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Save Word As Pdf With Aspose Words Step By Step Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Pdf Save Options Convert Docx To Pdf In Java With Full Contr](/words/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

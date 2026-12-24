@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj oś wykresu w dokumencie Word
 
 ## Wstęp
@@ -127,15 +121,3 @@ Szczegółową dokumentację Aspose.Words dla .NET można znaleźć [Tutaj](http
 
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Words dla .NET?
 Możesz uzyskać wsparcie od społeczności Aspose [Tutaj](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

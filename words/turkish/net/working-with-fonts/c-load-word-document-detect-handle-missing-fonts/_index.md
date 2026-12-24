@@ -23,10 +23,6 @@ title: c# Word belgesi yükle – eksik fontları tespit et ve işle
 url: /tr/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Eksik Yazı Tiplerini Algıla ve İşle
 
 Hiç **c# load word document** yapmanız gerektiğinde, her bir yazı tipinin doğru şekilde render edilip edilmediğini merak ettiniz mi? Tek başınıza değilsiniz. Eksik yazı tipleri, kusursuz biçimlendirilmiş bir raporu karışık bir karmaşaya dönüştürebilen sessiz bir suçludur.  
@@ -205,8 +201,3 @@ Keşfedebileceğiniz sonraki adımlar:
 - **ASP.NET Core ile entegrasyon:** Bir Word dosyasını kabul eden, tespit rutinini çalıştıran ve JSON raporu dönen bir API uç noktası sunun.
 
 Bu fikirleri deneyin ve ekibinizde güvenilir belge render’ı konusunda başvurulan kişi olun. İyi kodlamalar, ve yazı tipleriniz her zaman bulunmuş olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: ค้นหาแบบอักษรที่หายไปใน Jav
 url: /th/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาแบบอักษรที่หายไปใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีค้นหาแบบอักษรที่หายไป** ในเอกสาร Word ก่อนที่มันจะทำให้การจัดหน้าเสียหาย? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอการสลับแบบอักษรโดยไม่มีการแจ้งเตือนที่ทำลาย PDF หรือรายงานที่พิมพ์ออกมา ข่าวดีคือ Aspose.Words for Java มี API การวินิจฉัยในตัวที่ทำให้การตรวจจับแบบอักษรที่หายไปเป็นเรื่องง่าย
@@ -194,8 +190,3 @@ Happy coding, and may your documents always render with the fonts you intended!
 - [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

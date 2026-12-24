@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás beszúrása Word dokumentumba
 
 ## Bevezetés
@@ -131,14 +125,3 @@ A `InsertHyperlink` A metódus nem ellenőrzi az URL-eket, ezért fontos ellenő
 ### Lehetséges egy hiperhivatkozás eltávolítása a beszúrás után?
 
 Igen, eltávolíthat egy hivatkozást a következő megnyitásával: `FieldHyperlink` és felhívja a `Remove` módszer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

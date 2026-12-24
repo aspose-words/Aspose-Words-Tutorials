@@ -35,10 +35,6 @@ title: Digitální podpis souboru PFX v Javě – kompletní průvodce
 url: /cs/java/document-security/digital-signature-pfx-file-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitální podpisový soubor PFX v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak použít **digital signature pfx file** k podepsání dokumentu v Javě? Nejste sami — mnoho vývojářů narazí na stejnou překážku, když potřebují aplikovat právně závazný podpis bez služby třetí strany. Dobrá zpráva? Je to ve skutečnosti celkem jednoduché, jakmile máte správné kroky a trochu kódu.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat digitální podpis do PDF pomocí Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
 - [Detekovat digitální podpis v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Aspose Words Java Správa digitálních podpisů](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

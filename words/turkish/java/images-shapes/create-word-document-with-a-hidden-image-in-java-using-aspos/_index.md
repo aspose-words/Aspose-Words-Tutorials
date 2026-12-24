@@ -33,10 +33,6 @@ title: Aspose.Words kullanarak Java'da gizli bir resim içeren Word belgesi olu�
 url: /tr/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Aspose.Words ile gizli bir resim içeren Word belgesi oluşturma
 
 Programlı olarak **Word belgesi oluşturma** ihtiyacınız varsa, Aspose.Words for Java bunu kolaylaştırır. Bu öğreticide **görseli gizleme**, **Word’e resim ekleme** ve **gizli resim ekleme** tek bir belgede, düzeni temiz tutarak gösterilmektedir.
@@ -179,8 +175,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Words kullanarak Word Belgesine Satır İçi Resim Ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Word Belgesine Yüzen Resim Ekleme](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

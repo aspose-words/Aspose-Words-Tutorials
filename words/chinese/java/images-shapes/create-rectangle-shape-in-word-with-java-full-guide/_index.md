@@ -22,10 +22,6 @@ title: 使用 Java 在 Word 中创建矩形形状 – 完整指南
 url: /zh/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Java 创建矩形形状 – 完整指南
 
 是否曾需要在 Word 文档中 **创建矩形形状**，却不知从何入手？你并不孤单——许多开发者在首次尝试以编程方式绘制 Word 图形时都会遇到这个难题。好消息是？使用 Aspose.Words for Java，你可以在页面上放置一个矩形，给它添加漂亮的阴影，并在几秒钟内保存文件。在本教程中，我们将逐步演示 **如何添加阴影**、**设置阴影颜色**，以及 **从头创建 Word 文档** 的完整过程。
@@ -211,8 +207,3 @@ private static void applyStandardShadow(Shape shape) {
 * **如何为文本运行设置阴影颜色** – 为标题增添细腻的立体感。
 * **使用表格和图片创建 Word 文档** – 将形状与其他内容组合。
 * **如何创建形状动画**，利用 Word 内置的...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

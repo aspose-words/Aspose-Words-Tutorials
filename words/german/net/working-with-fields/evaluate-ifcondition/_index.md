@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IF-Bedingung auswerten
 
 ## Einführung
@@ -108,14 +102,3 @@ Ja, Sie können mit dem WENN-Feld komplexe Bedingungen verwenden, indem Sie je n
 
 ### Wo finde ich weitere Informationen zu Aspose.Words für .NET?
 Weitere Informationen finden Sie auf der [Aspose.Words-Dokumentation](https://reference.aspose.com/words/net/), oder erkunden Sie zusätzliche Ressourcen und Supportoptionen von Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

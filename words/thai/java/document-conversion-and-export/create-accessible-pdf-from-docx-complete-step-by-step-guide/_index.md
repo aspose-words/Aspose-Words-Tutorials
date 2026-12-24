@@ -51,10 +51,6 @@ title: สร้าง PDF ที่เข้าถึงได้จาก DOCX
 url: /th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **สร้าง PDF ที่เข้าถึงได้** จากเอกสาร Word แต่ไม่แน่ใจว่าการตั้งค่าใดทำให้ไฟล์อ่านได้โดยโปรแกรมอ่านหน้าจอ? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องปฏิบัติตามมาตรฐาน การแปลง *.docx* เป็น PDF เพียงอย่างเดียวไม่พอ—you ต้องบอกเครื่องมือ PDF ว่าจะทำการแท็กเนื้อหาอย่างไร ระดับ compliance ที่ต้องการ และแม้กระทั่งการจัดการกับองค์ประกอบภาพเช่นเส้นแนวนอน
@@ -215,8 +211,3 @@ doc.save("plain.pdf", plainOpts);
 - [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words สำหรับ Java | Document Processing API](/words/english/java/)
 - [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown และบันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

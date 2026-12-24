@@ -49,10 +49,6 @@ title: Αποθήκευση docx ως markdown – Πλήρης οδηγός μ�
 url: /el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση docx ως markdown – Πλήρης Οδηγός με Εξαγωγή Εικόνων
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε docx ως markdown** χωρίς να χάσετε τις εικόνες που κρύβονται μέσα στο αρχείο Word σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να μετατρέψουν ένα έγγραφο πλούσιου κειμένου σε καθαρό markdown και καταλήγουν με σπασμένους συνδέσμους εικόνων.  
@@ -297,8 +293,3 @@ namespace DocxToMarkdownDemo
 
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

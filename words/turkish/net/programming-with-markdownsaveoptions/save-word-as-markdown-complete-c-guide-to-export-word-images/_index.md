@@ -23,10 +23,6 @@ title: Word'ü Markdown Olarak Kaydet – Word Görsellerini Dışa Aktarmak İ�
 url: /tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide-to-export-word-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tam C# Rehberi
 
 Ever needed to **save Word as markdown** but weren’t sure how to keep the pictures intact? You’re not alone. Many developers hit a wall when they try to convert a DOCX file to markdown and still want the original images to show up correctly.  
@@ -264,8 +260,3 @@ We’ve just covered how to **save Word as markdown** while preserving every pic
 From here you can branch out—maybe generate a static‑site blog, feed the markdown into a documentation generator, or integrate the conversion into a CI pipeline. If you need to **convert docx to markdown** on the fly for dozens of files, just wrap the code in a loop and you’re golden.
 
 Got more questions about Aspose.Words, handling tables, or customizing markdown syntax? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

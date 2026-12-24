@@ -23,10 +23,6 @@ title: Δημιουργία φακέλου assets και μετατροπή DOCX
 url: /el/net/programming-with-markdownsaveoptions/create-assets-folder-and-convert-docx-to-markdown-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία φακέλου assets και μετατροπή DOCX σε Markdown με Aspose.Words
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε φάκελο assets** όταν μετατρέπετε ένα αρχείο Word σε Markdown; Δεν είστε μόνοι—οι προγραμματιστές ζητούν συνεχώς πώς να διατηρούν τις εικόνες τακτοποιημένες ενώ *μετατρέπουν docx σε markdown*. Τα καλά νέα είναι ότι το Aspose.Words σας παρέχει έναν καθαρό, προγραμματιζόμενο τρόπο για να κάνετε και τα δύο σε ένα μόνο βήμα.
@@ -241,8 +237,3 @@ class Program
 Δοκιμάστε το, αλλάξτε τη μορφή της εικόνας, ή τυλίξτε τη λογική σε μια επαναχρησιμοποιήσιμη υπηρεσία—ό,τι και αν επιλέξετε, τώρα έχετε μια σταθερή βάση για οποιοδήποτε *convert docx to markdown* workflow που χρειάζεται να *extract images from word* και *save word as markdown*.
 
 Καλή προγραμματιστική δουλειά! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 20
 url: /nl/python-net/document-structure-and-content-manipulation/document-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentknooppunten begrijpen en er doorheen navigeren
-
 
 Documentverwerking is een fundamenteel aspect van veel applicaties en Aspose.Words voor Python biedt een krachtige API om Word-documenten programmatisch te manipuleren. Deze tutorial begeleidt u door het proces van het begrijpen en navigeren van documentknooppunten met behulp van Aspose.Words voor Python. Aan het einde van deze gids kunt u de mogelijkheden van deze API benutten om uw documentmanipulatietaken te verbeteren.
 
@@ -217,9 +212,3 @@ Jazeker, u kunt tekst uit specifieke secties, paragrafen of zelfs afzonderlijke 
 ### Waar kan ik meer bronnen en documentatie vinden?
 
  Voor uitgebreide documentatie en voorbeelden, bezoek de[Aspose.Words voor Python API-referenties](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

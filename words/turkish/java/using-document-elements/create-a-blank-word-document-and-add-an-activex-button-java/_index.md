@@ -32,10 +32,6 @@ title: Boş bir Word belgesi oluşturun ve bir ActiveX düğmesi ekleyin (Java)
 url: /tr/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve bir ActiveX düğmesi ekleyin (Java)
 
 Programlı olarak **boş bir Word belgesi oluşturmanız** gerekiyorsa, bu kılavuz Java ve Aspose.Words ile bunu nasıl yapacağınızı gösterir. Ayrıca **bir ActiveX düğmesi eklemeyi**, **düğme başlığını ayarlamayı** ve **düğme boyutlarını ayarlamayı** öğrenecek ve kontrolün tam istediğiniz gibi görünmesini sağlayacaksınız.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java ile Word Belgesi Oluştur – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Aspose.Words for Java kullanarak belgeye filigran ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

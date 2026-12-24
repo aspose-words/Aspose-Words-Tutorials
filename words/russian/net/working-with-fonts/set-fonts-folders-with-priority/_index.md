@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить папки шрифтов с приоритетом
 
 ## Введение
@@ -98,14 +92,3 @@ doc.Save(dataDir + "WorkingWithFonts.SetFontsFoldersWithPriority.pdf");
 
 ### Можно ли использовать сетевые пути для пользовательских папок шрифтов?
 Да, вы можете указать сетевые пути как пользовательские папки шрифтов, что позволит вам централизовать ресурсы шрифтов в сетевом расположении.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

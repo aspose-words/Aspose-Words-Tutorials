@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Posisi Meja Mengambang
 
 ## Perkenalan
@@ -118,14 +112,3 @@ Tentu saja! Aspose.Words untuk .NET dirancang untuk otomatisasi dokumen berkiner
 
 ### Di mana saya dapat menemukan informasi dan sumber daya lebih lanjut tentang Aspose.Words untuk .NET?
 Anda dapat menemukan dokumentasi dan sumber daya terperinci di [Halaman dokumentasi Aspose.Words untuk .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

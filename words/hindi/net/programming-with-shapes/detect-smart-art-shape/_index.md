@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट आर्ट आकार का पता लगाएं
-
 
 ## परिचय
 
@@ -111,14 +104,3 @@ Aspose.Words for .NET एक शक्तिशाली लाइब्रे�
 ### 5. क्या मैं स्मार्टआर्ट आकृतियों को प्रोग्रामेटिक रूप से परिवर्तित कर सकता हूँ?
 
 हां, Aspose.Words आपको प्रोग्रामेटिक रूप से SmartArt आकृतियों में हेरफेर करने की अनुमति देता है। [प्रलेखन](https://reference.aspose.com/words/net/) विस्तृत निर्देशों के लिए कृपया देखें.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

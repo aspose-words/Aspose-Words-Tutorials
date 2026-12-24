@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂圖表中的單一圖表資料點
 
 ## 介紹
@@ -149,14 +143,3 @@ doc.Save(dataDir + "WorkingWithCharts.SingleChartDataPoint.docx");
 ### 是否可以為圖表中的數據點製作動畫？
 
 Aspose.Words for .NET 不支援圖表資料點的動畫。但是，您可以使用其他工具建立動畫圖表並將其嵌入到 Word 文件中。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

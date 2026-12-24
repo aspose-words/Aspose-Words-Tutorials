@@ -53,10 +53,6 @@ title: Πώς να αποθηκεύσετε το docx ως pdf με το Aspose.
 url: /el/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε docx ως pdf με Aspose.Words ενώ εξάγετε σχήματα
 
 Αν χρειάζεστε να **save docx as pdf** και να διατηρήσετε κάθε αιωρούμενο σχήμα ακριβώς εκεί που ανήκει, αυτός ο οδηγός σας δείχνει τη πλήρη διαδικασία. Στο τέλος του tutorial θα μπορείτε να μετατρέψετε ένα έγγραφο Word σε αρχείο PDF, να εξάγετε τα σχήματα σωστά και να καταλάβετε γιατί κάθε ρύθμιση έχει σημασία.
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - [Πώς να αποθηκεύσετε docx ως pdf με Aspose.Words σε Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
 - [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για τη Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [Αποθήκευση docx ως pdf & ανίχνευση ελλιπών γραμματοσειρών χρησιμοποιώντας Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

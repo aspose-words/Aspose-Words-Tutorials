@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือครอบคลุม - การสร้างเอกสาร Word โดยใช้ Python
 
 ## การแนะนำ
@@ -172,14 +166,3 @@ Aspose.Words สำหรับ Python มีคุณสมบัติมา�
 ### 8. Aspose.Words สำหรับ Python เหมาะสำหรับการสร้างเอกสารที่ซับซ้อนที่มีหลายส่วนและส่วนหัวหรือไม่
 
 ใช่ Aspose.Words สำหรับ Python ได้รับการออกแบบมาเพื่อจัดการเอกสารที่ซับซ้อนที่มีหลายส่วน ส่วนหัว ส่วนท้าย และการตั้งค่าหน้า คุณสามารถสร้างและปรับเปลี่ยนโครงสร้างของเอกสารตามต้องการได้ด้วยการเขียนโปรแกรม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

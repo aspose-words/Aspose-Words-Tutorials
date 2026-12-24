@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělit dokument Word podle sekcí HTML
 
 ## Zavedení
@@ -107,14 +101,3 @@ Komplexní dokumentaci naleznete na [Dokumentace k Aspose.Words pro .NET](https:
 ### Do jakých dalších formátů mohu převádět dokumenty Wordu?
 
 Aspose.Words pro .NET podporuje různé formáty, včetně PDF, DOCX, TXT a mnoha dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: hozzáférhető PDF létrehozása – Teljes útmutató az Aspose.Words h
 url: /hu/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hozzáférhető pdf létrehozása – Teljes útmutató az Aspose.Words segítségével
 
 Valaha is szükséged volt **hozzáférhető pdf** fájlok létrehozására, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a problémába, amikor PDF‑jeiknek át kell menniük a hozzáférhetőségi auditokon. Szerencsére az Aspose.Words for Python segítségével **pdf‑t hozzáférhetővé** tehetsz néhány sor kóddal, és megtanulod, hogyan állítsd be helyesen a **pdf/ua** megfelelőséget.
@@ -179,7 +175,6 @@ Nyugodtan kísérletezz különböző forrásfájlokkal, próbálj meg tábláza
 
 *Boldog kódolást! Ha bármilyen furcsaságba ütközöl, hagyj egy megjegyzést alább, és együtt megoldjuk.*
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -187,8 +182,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Hozzáférhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfelelőséghez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

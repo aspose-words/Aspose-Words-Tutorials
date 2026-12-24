@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Teks Dalam Tabel
 
 ## Perkenalan
@@ -111,14 +105,3 @@ Aspose.Words untuk .NET memungkinkan Anda mengganti teks dengan berbagai objek, 
 
 ### Bagaimana jika teks yang akan diganti mengandung karakter khusus?
 Karakter khusus perlu diloloskan atau ditangani dengan benar menggunakan metode yang sesuai yang disediakan oleh Aspose.Words untuk .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

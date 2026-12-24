@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar un gráfico de columnas en Word con Aspose.Words
 
 Aspose.Words para .NET facilita enormemente la creación y manipulación programática de documentos de Word. Este ejemplo muestra cómo insertar un gráfico de columnas en un documento de Word con solo unas pocas líneas de código. Con la potente API, puede agregar gráficos, definir categorías y valores, y guardar el documento en el formato que desee. Siga esta guía para descubrir lo sencillo que es generar gráficos profesionales directamente desde sus aplicaciones .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 1. Descargar Aspose.Words para .NET  
@@ -47,12 +35,3 @@ Aspose.Words para .NET facilita enormemente la creación y manipulación program
 ## Ver también
 [Documentación de Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Referencias de Aspose.Word para .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

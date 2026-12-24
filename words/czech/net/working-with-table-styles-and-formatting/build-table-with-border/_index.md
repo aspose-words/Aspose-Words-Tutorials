@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava okrajů tabulky ve Wordu pomocí Aspose.Words
  
 Aspose.Words pro .NET je výkonná knihovna pro programovou tvorbu, úpravu a manipulaci s dokumenty Wordu. V tomto příkladu se naučíte, jak načíst existující dokument Wordu, upravit ohraničení první tabulky a použít vlastní formátování pomocí Aspose.Words. Tato příručka vás provede vymazáním existujících ohraničení, použitím zeleného ohraničení kolem a uvnitř tabulky a uložením aktualizovaného dokumentu. Díky této funkci můžete efektivně vylepšit prezentaci tabulek v dokumentech Wordu.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/build-table-with-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li začít s Aspose.Words pro .NET, postupujte takto:  
 
@@ -42,12 +30,3 @@ Chcete-li začít s Aspose.Words pro .NET, postupujte takto:
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

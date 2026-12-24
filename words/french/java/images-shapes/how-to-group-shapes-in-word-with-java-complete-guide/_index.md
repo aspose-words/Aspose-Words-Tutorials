@@ -54,10 +54,6 @@ title: Comment regrouper des formes dans Word avec Java – guide complet
 url: /fr/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment regrouper des formes dans Word avec Java – guide complet
 
 Si vous devez **regrouper des formes dans Word** de manière programmatique, ce tutoriel vous fournit une solution prête à l’emploi. Vous verrez comment **ajouter une forme rectangle**, ajuster sa taille, définir les dimensions de la forme, et enfin enregistrer un fichier DOCX contenant un rectangle groupé et une ellipse.
@@ -246,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

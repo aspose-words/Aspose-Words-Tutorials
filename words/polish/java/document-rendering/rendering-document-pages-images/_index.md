@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie stron dokumentu jako obrazów
-
 
 ## Wprowadzenie do Aspose.Words dla Javy
 
@@ -101,14 +94,3 @@ Tak, Aspose.Words jest dobrze przystosowany do przetwarzania dokumentów wsadowy
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów?
 
 Aby zapoznać się z pełną dokumentacją i przykładami, odwiedź Aspose.Words for Java API Reference pod adresem [Tutaj](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

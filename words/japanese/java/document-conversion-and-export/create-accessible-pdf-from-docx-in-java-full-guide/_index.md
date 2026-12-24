@@ -68,10 +68,6 @@ title: JavaでWordをPDFに保存し、アクセシブルなPDFを作成する�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PDF として保存し、Java でアクセシブルな PDF を作成する方法
 
 Word ドキュメントから **アクセシブルな PDF** を作成したいが、どの API を選べばよいか分からないことはありませんか？ 最近はアクセシビリティが必須で、適切なコードさえあれば簡単に実現できます。このチュートリアルでは、Java を使って DOCX をアクセシブルな PDF に変換する手順を、PDF/UA‑2 準拠に焦点を当てて解説します。
@@ -284,11 +280,3 @@ A: `PdfCompliance.PDF_UA_2` を設定すると、Aspose.Words は準拠した構
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx To Pdf Complete Guide To Creating Accessible Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

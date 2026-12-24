@@ -36,10 +36,6 @@ title: Aspose.Words for Python을 사용하여 DOCX 파일에서 Markdown 저장
 url: /ko/python/document-conversion/how-to-save-markdown-from-a-docx-file-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python을 사용하여 DOCX 파일에서 Markdown 저장하기
 
 Word 문서에서 **markdown 저장 방법**이 필요하다면, 이 튜토리얼은 Aspose.Words for Python을 사용한 정확한 단계들을 보여줍니다. 정적 사이트 생성기 구축, 문서 준비, 혹은 지식 베이스용 콘텐츠 추출 등 어떤 작업을 하시든, docx를 markdown으로 변환하고, 수식을 보존하며, 몇 줄의 코드만으로 출력물을 제어할 수 있습니다.
@@ -192,8 +188,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Words (Python)으로 docx를 markdown으로 변환하는 방법](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
 - [Aspose.Words for Python을 사용하여 DOCX에서 markdown 내보내는 방법](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Aspose.Words for Python으로 Word를 markdown으로 저장하고 수식 보존하는 방법](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

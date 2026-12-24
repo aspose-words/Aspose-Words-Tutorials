@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ย่อยลงในเอกสาร PDF
 
 ## การแนะนำ
@@ -91,15 +85,3 @@ Aspose.Words สำหรับ .NET รองรับการฝังเซ�
 
 ### ฉันจะตรวจสอบว่าแบบอักษรใดบ้างที่ฝังอยู่ใน PDF ของฉัน?
 คุณสามารถเปิดไฟล์ PDF ใน Adobe Acrobat Reader และตรวจสอบคุณสมบัติภายใต้แท็บแบบอักษรเพื่อดูแบบอักษรที่ฝังไว้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

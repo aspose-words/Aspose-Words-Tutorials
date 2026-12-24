@@ -45,10 +45,6 @@ title: DOCX에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가�
 url: /ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 접근 가능한 PDF 만들기 – 완전 프로그래밍 가이드
 
 Word 파일에서 **접근 가능한 PDF**를 만들어야 했지만 어떤 설정을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 접근성이 요구될 때 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 코드만으로 DOCX를 완전 준수 PDF/UA‑2 문서로 변환할 수 있으며, **Word를 PDF로 저장**하고 **PDF를 접근 가능하게** 만드는 방법도 배울 수 있습니다. 타사 도구 없이도 가능합니다.
@@ -280,8 +276,3 @@ A: Word UI도 접근 가능한 PDF를 만들 수 있지만, “Create PDF/A‑2a
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gidiş-Dönüş Bilgilerini Dışa Aktar
 
 ## giriiş
@@ -91,14 +85,3 @@ Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/w
 
 ### Word belgelerini HTML'e dönüştürürken biçimlendirmeyi korumak mümkün müdür?
 Evet, HtmlSaveOptions'daki ExportRoundtripInformation özelliğini kullanarak dönüştürme sırasında tüm biçimlendirmeyi koruyabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

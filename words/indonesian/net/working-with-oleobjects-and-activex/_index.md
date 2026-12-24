@@ -7,14 +7,7 @@
 "weight": 1080
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan OleObjects dan ActiveX
-
 
 Tutorial Aspose.Words untuk .NET tentang Pemrosesan Kata dengan objek OLE dan ActiveX memandu Anda melalui berbagai fitur dan teknik untuk memanipulasi objek OLE dan ActiveX secara efektif dalam dokumen Word Anda. Dalam tutorial ini, Anda akan mempelajari cara menyisipkan, memeriksa, memperbarui, dan menghapus objek OLE dan ActiveX, seperti bagan, lembar kerja, dan kontrol ActiveX, ke dalam dokumen Word Anda. Anda juga akan mempelajari cara menyesuaikan tampilan dan perilaku objek ini, serta cara menangani kesalahan dan pengecualian yang terkait dengan objek OLE dan ActiveX.
 
@@ -37,13 +30,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Menambahkan Kontrol ActiveX ke Word dengan C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Pelajari cara menambahkan kontrol ActiveX ke dokumen Word menggunakan Aspose.Words untuk .NET dengan C#. |
 | [Buat dokumen Word secara programatis dan tambahkan tombol ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Pelajari cara membuat dokumen Word secara programatis dan menambahkan tombol ActiveX menggunakan Aspose.Words untuk .NET. |
 | [Cara menyisipkan kontrol Forms2Ole di Word menggunakan C# dan Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Pelajari cara menambahkan kontrol Forms2Ole ke dokumen Word dengan C# dan Aspose.Words. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

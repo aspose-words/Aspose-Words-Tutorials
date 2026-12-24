@@ -25,10 +25,6 @@ title: Как вставлять изображения при конверта�
 url: /ru/java/document-conversion-and-export/how-to-embed-images-when-converting-word-to-markdown-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать изображения при конвертации Word в Markdown – Полное руководство
 
 Вы когда‑нибудь задумывались **как встраивать изображения** в файл Markdown, который генерируется из документа Word? Возможно, вы пробовали быстрый экспорт, но в итоге получили кучу висячих файлов изображений и сломанные ссылки. Это распространённая проблема — особенно когда нужен один, переносимый `.md`, который можно разместить в генераторе статических сайтов или в README на GitHub.
@@ -260,8 +256,3 @@ public class WordToMarkdownWithEmbeddedImages {
 Абсолютно. Тот же `ResourceSavingCallback` работает и с `HtmlSaveOptions`. Просто замените класс параметров и оставьте логику Base64.
 
 ##
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

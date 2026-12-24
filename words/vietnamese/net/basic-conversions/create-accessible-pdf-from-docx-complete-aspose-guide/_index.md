@@ -25,16 +25,6 @@ title: Tạo PDF Truy cập được từ DOCX – Hướng dẫn đầy đủ c
 url: /vi/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Truy Cập Được từ DOCX – Hướng Dẫn Đầy Đủ của Aspose
 
 Bạn đã bao giờ cần **tạo PDF truy cập được** từ một tài liệu Word nhưng không chắc phải bật những thiết lập nào chưa? Bạn không phải là người duy nhất. Khả năng truy cập không chỉ là một từ khóa thời thượng; nó là yêu cầu pháp lý và đạo đức đối với nhiều ngành công nghiệp. Tin tốt là gì? Với Aspose.Words, bạn có thể chuyển một tệp `.docx` thành tệp tuân thủ PDF/UA‑2 chỉ trong vài dòng C#.
@@ -232,8 +222,3 @@ Có câu hỏi về các trường hợp đặc biệt hoặc cần hỗ trợ g
 ![Create accessible PDF example showing the PDF/UA‑2 tag tree in Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="create accessible pdf example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

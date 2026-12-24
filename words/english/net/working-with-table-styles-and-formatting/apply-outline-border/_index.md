@@ -7,25 +7,12 @@ keywords: [Aspose.Words for .NET, Word table formatting, outline border, apply t
 url: /net/working-with-table-styles-and-formatting/apply-outline-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Outline Border to a Table in Word using Aspose.Words
 
 Aspose.Words for .NET is a powerful library for Word document processing. This example demonstrates how to format a table by applying an outline border, centering the table, and adding a light green background to the table cells. Whether you're working with complex Word documents or need precise control over formatting, Aspose.Words simplifies the process. Enhance your Word documents programmatically with robust and customizable features provided by this library.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 
 ### Prerequisites  
@@ -50,12 +37,3 @@ Aspose.Words for .NET is a powerful library for Word document processing. This e
 ## Also See
 [Aspose.Word for .NET Documentation](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET References](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

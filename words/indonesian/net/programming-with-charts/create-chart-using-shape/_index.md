@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat & Menyesuaikan Bagan Menggunakan Bentuk
 
 ## Perkenalan
@@ -111,15 +105,3 @@ Anda dapat membeli lisensi langsung dari situs web Aspose [Di Sini](https://purc
 ### Bagaimana jika saya memerlukan lisensi sementara untuk proyek jangka pendek?
 
 Aspose menawarkan lisensi sementara, yang dapat Anda minta [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

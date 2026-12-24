@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़्लोटिंग टेबल स्थिति प्राप्त करें
 
 ## परिचय
@@ -118,14 +112,3 @@ if (table.TextWrapping == TextWrapping.Around)
 
 ### मैं .NET के लिए Aspose.Words पर अधिक जानकारी और संसाधन कहां पा सकता हूं?
 आप विस्तृत दस्तावेज और संसाधन यहां पा सकते हैं [.NET के लिए Aspose.Words दस्तावेज़न पृष्ठ](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

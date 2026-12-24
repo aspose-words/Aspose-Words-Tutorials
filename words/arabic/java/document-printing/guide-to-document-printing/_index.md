@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل طباعة المستندات
-
 
 ## مقدمة
 
@@ -181,8 +174,6 @@ try {
 
 ### دمج طباعة المستندات في تطبيقات Java
 
-
-
 يتمكن المطورون من دمج طباعة المستندات في تطبيقات Java الخاصة بهم، مما يجعل من الأسهل على المستخدمين إنشاء نسخ مطبوعة من المستندات المهمة.
 
 ### الطباعة الآلية للمستندات
@@ -214,13 +205,3 @@ try {
 ### هل يدعم Aspose.Words for Java الطباعة المزدوجة؟
 
 نعم، يوفر Aspose.Words for Java خيارات للطباعة المزدوجة، مما يتيح لك الطباعة على كلا جانبي الورقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

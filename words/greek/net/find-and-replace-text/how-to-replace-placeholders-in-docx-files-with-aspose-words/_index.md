@@ -33,10 +33,6 @@ title: Πώς να αντικαταστήσετε τα σύμβολα κράτη
 url: /el/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντικαταστήσετε τα placeholders σε αρχεία docx με Aspose.Words
 
 Αν χρειάζεται να **αντικαταστήσετε placeholders σε αρχεία docx**, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for .NET. Θα μάθετε επίσης πώς να **συμπληρώσετε ένα πρότυπο Word με δεδομένα** ώστε να μπορείτε να δημιουργείτε εξατομικευμένα έγγραφα αυτόματα.
@@ -277,8 +273,3 @@ if (string.IsNullOrEmpty(placeholderValues["{{OptionalField}}"]))
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

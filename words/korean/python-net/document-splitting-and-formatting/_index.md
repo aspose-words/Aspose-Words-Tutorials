@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 분할 및 서식 지정
-
 
 ## Aspose.Words 튜토리얼을 사용한 문서 분할 및 서식 지정 소개
 
@@ -50,13 +43,3 @@ Aspose.Words for Python을 사용하여 문서를 효율적으로 결합하고 �
 Aspose.Words for Python을 사용하여 문서 버전을 효과적으로 비교하는 방법을 알아보세요. 버전 관리를 위한 소스 코드가 포함된 단계별 가이드를 통해 협업을 강화하고 오류를 방지하세요.
 ### [시각적 효과를 위한 문서 서식 기술 마스터하기](./document-formatting-techniques/)
 Aspose.Words for Python을 사용하여 문서 서식을 완벽하게 만드는 방법을 알아보세요. 글꼴 스타일, 표, 이미지 등을 활용하여 시각적으로 매력적인 문서를 만들어 보세요. 코드 예제가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

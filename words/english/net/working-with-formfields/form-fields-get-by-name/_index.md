@@ -7,13 +7,6 @@ weight: 10
 url: /net/working-with-formfields/form-fields-get-by-name/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Fields Get By Name
 
 ## Introduction
@@ -137,14 +130,3 @@ You can visit the [Aspose support forum](https://forum.aspose.com/c/words/8) for
 ### Where can I find more documentation on Aspose.Words for .NET?
 
 Detailed documentation is available [here](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

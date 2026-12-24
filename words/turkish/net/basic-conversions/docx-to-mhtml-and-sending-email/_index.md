@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx'i Mhtml'e Dönüştürme ve E-posta Gönderme
 
 ## giriiş
@@ -107,15 +101,3 @@ Evet, her iki kütüphane de lisans gerektirir. Geçici bir lisansı şuradan al
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Aspose.Words için ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/words/net/) ve Aspose.Email için [Burada](https://reference.aspose.com/email/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

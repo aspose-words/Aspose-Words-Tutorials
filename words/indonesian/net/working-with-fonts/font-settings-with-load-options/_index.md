@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Font Dengan Opsi Muat
 
 ## Perkenalan
@@ -101,14 +95,3 @@ Ya, Aspose.Words untuk .NET mendukung berbagai format dokumen Word, termasuk DOC
 
 ### Bisakah saya menerapkan pengaturan font ini ke beberapa dokumen sekaligus?
 Tentu saja! Anda dapat mengulang beberapa dokumen dan menerapkan pengaturan font yang sama pada masing-masing dokumen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

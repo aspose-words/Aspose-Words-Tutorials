@@ -25,10 +25,6 @@ title: Jak konwertować równania w Wordzie na LaTeX – zapisz jako TXT
 url: /pl/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować równania w Wordzie do LaTeX – zapisz jako TXT
 
 Konwersja równań z dokumentu Word do znaczników LaTeX jest powszechną potrzebą programistów pracujących z pracami naukowymi, treściami e‑learningowymi lub każdym procesem łączącym Microsoft Office i LaTeX. Czy kiedykolwiek miałeś problem z kopiowaniem złożonego bloku Office Math i otrzymywaniem zniekształconych znaków? Nie jesteś sam.  
@@ -202,8 +198,3 @@ Masz teraz solidny, kompleksowy przepis na **konwersję równań** z dokumentu W
 Od tego momentu możesz chcieć zbadać **jak eksportować równania** do innych formatów (HTML, Markdown) lub zautomatyzować **zapis docx jako txt** dla dużych zbiorów prac naukowych. Ten sam schemat — wczytaj, skonfiguruj, zapisz — działa we wszystkich przypadkach, więc śmiało eksperymentuj.
 
 Masz więcej scenariuszy, które Cię interesują? Dodaj komentarz lub napisz do mnie na GitHubie. Szczęśliwej konwersji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

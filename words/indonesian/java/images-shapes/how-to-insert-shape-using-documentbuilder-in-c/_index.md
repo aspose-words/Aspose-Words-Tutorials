@@ -53,10 +53,6 @@ title: Cara menyisipkan bentuk menggunakan DocumentBuilder di C#
 url: /id/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan shape menggunakan DocumentBuilder di C#
 
 Jika Anda perlu **menyisipkan shape menggunakan DocumentBuilder** dalam file .docx, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Words untuk .NET. Baik Anda membuat kontrak, laporan, atau diagram khusus, Anda akan belajar membuat grup shape, menambahkan persegi panjang, dan menyimpan hasilnya—semua dalam beberapa baris kode C# yang singkat.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man lägger till en ActiveX‑kontroll i Word med C#
 url: /sv/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till ett ActiveX‑kontrollord i Word med C#
 
 Om du behöver bädda in ett **ActiveX control word** i en Microsoft Word‑fil, visar den här guiden exakt hur du gör det. Du får se ett komplett, körbart exempel som infogar en klickbar knapp, sparar dokumentet och fungerar med den senaste Aspose.Words för .NET.
@@ -205,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [Lägg till ett kombinationsruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Lägg till ett kryssruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

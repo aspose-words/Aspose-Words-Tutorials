@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διάταξη σε κελί
 
 ## Εισαγωγή
@@ -153,14 +147,3 @@ doc.Save(dataDir + "WorkingWithShapes.LayoutInCell.docx");
 
 ### Πώς μπορώ να αφαιρέσω ένα υδατογράφημα από ένα έγγραφο;
 Μπορείτε να αφαιρέσετε το υδατογράφημα εντοπίζοντάς το στη συλλογή σχημάτων του εγγράφου και καλώντας το `Remove` μέθοδος.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

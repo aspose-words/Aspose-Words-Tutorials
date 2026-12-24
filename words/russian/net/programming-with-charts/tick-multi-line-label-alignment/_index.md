@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отметьте галочкой выравнивание многострочных меток на диаграмме
 
 ## Введение
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Шаг 1: Настройте каталог документов
 
 Прежде всего, нам нужно указать путь к каталогу ваших документов. Это место, где будет сохранен ваш документ Word.
-
 
 Давайте определим путь к каталогу ваших документов. Заменить `"YOUR DOCUMENT DIRECTORY"` на фактический путь, по которому вы хотите сохранить документ.
 
@@ -133,14 +126,3 @@ Aspose предлагает [бесплатная пробная версия](h
 ### Каковы системные требования для Aspose.Words для .NET?
 
 Aspose.Words для .NET требует среду .NET. Конкретные системные требования можно найти в [документация](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

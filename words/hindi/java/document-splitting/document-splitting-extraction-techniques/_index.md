@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विभाजन और निष्कर्षण तकनीक
-
 
 दस्तावेज़ हेरफेर और निष्कर्षण की दुनिया में, Aspose.Words for Java एक शक्तिशाली उपकरण के रूप में सामने आता है। यह व्यापक गाइड आपको Aspose.Words for Java के साथ दस्तावेज़ों को विभाजित करने और निकालने के आवश्यक चरणों से गुज़रने में मदद करेगी। चाहे आप एक अनुभवी डेवलपर हों या इस लाइब्रेरी के साथ अभी शुरुआत कर रहे हों, स्रोत कोड उदाहरणों के साथ यह चरण-दर-चरण मार्गदर्शिका आपको दस्तावेज़ हेरफेर की कला में महारत हासिल करने में मदद करेगी।
 
@@ -138,14 +131,3 @@ Aspose.Words for Java दस्तावेज़ विभाजन और स�
 ### मैं Java के लिए Aspose.Words के अधिक ट्यूटोरियल और संसाधन कहां से प्राप्त कर सकता हूं?
 
 अतिरिक्त ट्यूटोरियल और संसाधनों के लिए, Aspose दस्तावेज़ देखें: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

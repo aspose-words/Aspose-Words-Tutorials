@@ -61,10 +61,6 @@ title: Enregistrer Word en PDF avec Aspose.Words – Guide complet Java
 url: /fr/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Word en PDF – Guide Java complet
 
 Vous avez déjà eu besoin de **enregistrer Word en PDF** depuis une application Java mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas seul. De nombreux développeurs luttent pour convertir des fichiers DOCX tout en préservant la mise en page, surtout lorsque des formes flottantes sont impliquées.  
@@ -253,8 +249,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
 - [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

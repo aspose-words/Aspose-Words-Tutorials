@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustrukturyzowany zakres znaczników dokumentu początkowego mapowania XML
 
 ## Wstęp
@@ -128,14 +122,3 @@ Oczywiście! Możesz mapować złożone struktury XML na SDT, używając szczeg�
 
 ### Jak mogę usunąć część XML z dokumentu?
 Możesz usunąć część XML, wywołując `Remove` metoda na `CustomXmlParts` kolekcja, przekazywanie `xmlPartId` części XML, którą chcesz usunąć.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,17 +22,6 @@ title: 在 C# 中将 PNG 转换为 Base64 – 完整指南
 url: /zh/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PNG 转换为 Base64（C#） – 完整指南
 
 是否曾经需要**将 PNG 转换为 Base64**却不知从何入手？你并不孤单；很多开发者在尝试直接在 HTML 或 CSS 中嵌入图片时都会遇到这个难题。好消息是，一旦掌握正确的步骤，解决方案其实相当简单。
@@ -210,8 +199,3 @@ await args.Stream.CopyToAsync(memory);
 接下来，你可以探索实时图像缩放、缓存生成的 data‑URI，甚至生成 SVG 占位符。无论选择哪条路，上述模式都将为你在需要将**image stream to base64**并直接嵌入标记的场景提供坚实基础。
 
 对这个工作流有自己的改进思路吗？也许你在使用 WebAssembly 或 Blazor——欢迎在评论区分享你的实验。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

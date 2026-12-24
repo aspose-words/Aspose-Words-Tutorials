@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบรายการหลายระดับในเอกสาร Word
 
 ## การแนะนำ
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### ฉันสามารถสร้างรายการหลายระดับในรูปแบบเอกสารอื่นๆ เช่น PDF ได้หรือไม่
 ใช่ Aspose.Words รองรับการบันทึกเอกสารในรูปแบบต่างๆ รวมถึง PDF และรักษาการจัดรูปแบบไว้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Lägg till skugga på en form i Java – Komplett programmeringsguide
 url: /sv/java/images-shapes/add-shadow-to-shape-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till skugga på form i Java – Komplett programmeringsguide
 
 Har du någonsin behövt **add shadow to shape** i ett Word‑dokument men varit osäker på var du ska börja? I den här guiden går vi igenom hur du laddar ett Word‑dokument, justerar skuggans oskärpa, vinkel och till och med byter skuggfärg – allt med ren Java‑kod.
@@ -253,14 +249,8 @@ Lycka till med kodandet, och känn dig fri att lämna en kommentar om du stöter
 
 ![Exempel på att lägga till skugga på form i Java](add-shadow-to-shape-java.png)
 
-
 ## Relaterade handledningar
 
 - [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Hur man lägger till vattenstämpel i dokument med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

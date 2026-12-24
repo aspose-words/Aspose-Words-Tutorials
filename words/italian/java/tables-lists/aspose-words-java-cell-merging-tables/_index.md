@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'unione di celle verticali e orizzontali nelle tabelle con Aspose.Words Java
 
 ## Introduzione
@@ -197,13 +190,3 @@ A2: Aspose.Words gestisce la formattazione in modo coerente in tutti i formati. 
 
 **D3: Esistono limitazioni nell'unione di celle con immagini o contenuti complessi?**
 A3: Il testo di base funziona senza problemi, ma assicurati che tutti gli elementi complessi mantengano il loro formato durante il processo di unione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

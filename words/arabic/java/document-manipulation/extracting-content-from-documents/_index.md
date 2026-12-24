@@ -9,12 +9,6 @@ url: /ar/java/document-manipulation/extracting-content-from-documents/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص باستخدام Aspose.Words for Java
 
 ## كيفية استخراج النص باستخدام Aspose.Words for Java
@@ -269,11 +263,3 @@ for (Shape shape : (Iterable<Shape>) shapes) {
 **آخر تحديث:** 2026-01-01  
 **تم الاختبار مع:** Aspose.Words for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

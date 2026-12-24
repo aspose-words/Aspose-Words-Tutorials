@@ -22,10 +22,6 @@ title: Tạo tài liệu Word bằng Java – Thêm hình chữ nhật có hiệ
 url: /vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Word bằng Java – Thêm hình chữ nhật với hiệu ứng bóng
 
 Bạn đã bao giờ cần **tạo word document java** và muốn nó trông chuyên nghiệp hơn chưa? Có thể bạn đang xây dựng một công cụ tạo báo cáo và một trang trống không đủ. Tin tốt là gì? Với Aspose.Words for Java, bạn có thể chèn một hình chữ nhật vào tài liệu, tô màu cho nó, và thậm chí thêm một bóng nhẹ – tất cả chỉ trong vài dòng mã.
@@ -203,8 +199,3 @@ Bạn giờ đã có một công thức toàn diện, từ đầu đến cuối,
 Tiếp theo bạn có thể thử xếp chồng nhiều hình, thử `ShadowStyle.ETCHED` để có cảm giác trực quan khác, hoặc kết hợp với tạo bảng để xây dựng các báo cáo đầy đủ. Các khả năng chỉ bị giới hạn bởi trí tưởng tượng của bạn (và có thể là mức giấy phép Aspose).
 
 Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và làm cho các tài liệu Word trở nên sinh động hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

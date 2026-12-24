@@ -37,10 +37,6 @@ title: Buat dokumen Word kosong dan tambahkan bayangan pada bentuk di Python
 url: /id/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan tambahkan bayangan ke bentuk di Python
 
 Jika Anda perlu **membuat dokumen Word kosong** dengan Aspose.Words untuk Python, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan menemukan **cara menambahkan bayangan** ke sebuah bentuk, **menerapkan efek bayangan**, dan **mengubah opasitas bayangan** untuk tampilan profesional.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

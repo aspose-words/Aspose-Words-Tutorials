@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campo unione tramite DOM
 
 ## Introduzione
@@ -129,14 +123,3 @@ Aspose.Words supporta più versioni di .NET, tra cui .NET Framework, .NET Core e
 
 ###  Dove posso trovare la documentazione API per Aspose.Words?
 La documentazione API è disponibile [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

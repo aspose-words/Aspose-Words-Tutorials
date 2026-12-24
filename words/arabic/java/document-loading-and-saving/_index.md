@@ -10,12 +10,6 @@ url: /ar/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الصور من Word – تحميل المستندات وحفظها
 
 Aspose.Words for Java يجعل من السهل **حفظ الصور من Word** المستندات بينما يوفر أيضًا إمكانيات قوية للتحميل والحفظ. في هذا الدليل ستكتشف كيفية استخراج الصور، تحميل أنواع مختلفة من المستندات، وحفظ عملك بصيغ مثل PDF، HTML، وأكثر—كل ذلك بشرح واضح خطوة بخطوة.
@@ -221,11 +215,3 @@ Aspose.Words for Java يجعل من السهل **حفظ الصور من Word** �
 **آخر تحديث:** 2025-12-19  
 **تم الاختبار مع:** Aspose.Words for Java 24.12 (latest)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบส่วน
 
 ## การแนะนำ
@@ -55,7 +49,6 @@ Document doc = new Document("input.docx");
 doc.FirstSection.Remove();
 ```
 
-
 ## บทสรุป
 
 การจัดการเอกสาร Word ด้วยโปรแกรมสามารถช่วยคุณประหยัดเวลาและความพยายามได้มาก ด้วย Aspose.Words สำหรับ .NET งานต่างๆ เช่น การลบส่วนต่างๆ จะกลายเป็นเรื่องง่ายดาย อย่าลืมสำรวจข้อมูลโดยละเอียด [เอกสารประกอบ](https://reference.aspose.com/words/net/) เพื่อปลดล็อกฟีเจอร์ที่ทรงพลังยิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
@@ -76,14 +69,3 @@ Aspose.Words เสนอการทดลองใช้ฟรีซึ่ง�
 
 ### ฉันจะได้รับความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

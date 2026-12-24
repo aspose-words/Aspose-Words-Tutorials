@@ -37,10 +37,6 @@ title: Πώς να κρύψετε σχήμα σε ένα έγγραφο Word χ�
 url: /el/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java
 
 Αν χρειάζεστε να κρύψετε ένα σχήμα σε αρχείο Word, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να κρύψετε σχήμα** προγραμματιστικά. Είτε δημιουργείτε αναφορές, καθαρίζετε πρότυπα, είτε προετοιμάζετε έγγραφα για συμμόρφωση, μπορείτε να κάνετε ένα σχήμα αόρατο χωρίς να το αφαιρέσετε από τη δομή του αρχείου.
@@ -219,8 +215,3 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 - [Δημιουργία ορθογώνιου σχήματος σε Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Δημιουργία εγγράφου Word με Java – Προσθήκη ορθογώνιου σχήματος με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

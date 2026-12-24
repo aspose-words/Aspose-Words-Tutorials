@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover para parágrafo em documento do Word
 
 ## Introdução
@@ -100,15 +94,3 @@ Sim, o Aspose.Words para .NET requer uma licença para funcionalidade completa. 
 
 ### Onde posso encontrar documentação mais detalhada?
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,23 +81,11 @@ og_description: Lépésről‑lépésre kód egy rögzített szélességű tábl
 og_image_alt: Képernyőfelvétel, amely egy Word dokumentumot mutat egy táblázattal, amelynek rögzített oszlopszélességei, a cellákban elforgatott szövege és meghatározott sormagasságai vannak, az Aspose.Words for .NET használatával létrehozva
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forgatott szöveges táblázat létrehozása Word dokumentumban az Aspose.Words for .NET használatával
 Ez a bemutató azt mutatja be, hogyan lehet Word dokumentumot generálni és egy táblázatot hozzáadni, amelynek oszlopai rögzített szélességűek, sorai pontos magasságúak, és a cellák szövege függőlegesen van elforgatva. Megtanulja, hogyan állítsa be a függőleges igazítást, alkalmazza a szövegorientációt, töltsön fel minden cellát tartalommal, és végül mentse a dokumentumot – mindezt az Aspose.Words for .NET segítségével.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Igen – állítsa be a `builder.RowFormat.Height` és a `builder.RowFormat.H
 
 **Q: Hogyan állíthatom vissza a szövegorientációt az alapértelmezettre a `TextOrientation.Upward` vagy `Downward` használata után?**  
 A: Állítsa vissza az orientációt a `builder.CellFormat.Orientation = TextOrientation.Horizontal;` hozzárendelésével a következő cellába írás előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

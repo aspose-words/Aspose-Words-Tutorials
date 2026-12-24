@@ -54,10 +54,6 @@ title: Πώς να αποθηκεύσετε αρχείο DOCX με Java – Οδ
 url: /el/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Αρχείο DOCX με Java – Οδηγός Εισαγωγής Content Control
 
 Το πώς να αποθηκεύσετε αρχείο docx αποτελεί ένα συχνό εμπόδιο για προγραμματιστές Java που χρειάζεται να δημιουργούν έγγραφα Word σε πραγματικό χρόνο. Αν επίσης αναρωτιέστε **πώς να προσθέσετε content control**, βρίσκεστε στο σωστό μέρος — αυτό το tutorial σας καθοδηγεί βήμα‑βήμα και στις δύο εργασίες μέσα σε ένα εκτελέσιμο παράδειγμα.
@@ -263,8 +259,3 @@ public class InsertContentControlDemo {
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

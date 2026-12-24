@@ -47,10 +47,6 @@ title: जावा वर्ड दस्तावेज़ में आयत
 url: /hi/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Word Document में आयताकार आकार बनाएं – पूर्ण चरण‑दर‑चरण मार्गदर्शिका
 
 क्या आपको कभी Java Word दस्तावेज़ में **आयताकार आकार बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्ट या इनवॉइस प्रोग्रामेटिकली जनरेट करते समय यही समस्या आती है। इस ट्यूटोरियल में हम बिल्कुल बताएँगे कि **आयताकार आकार कैसे बनाएं**, एक परिष्कृत शैडो लागू करें, और शैडो की दूरी को फाइन‑ट्यून करें ताकि परिणाम पेशेवर दिखे।
@@ -253,8 +249,3 @@ Aspose.Words प्रत्येक आकार के लिए केवल
 - [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Word से PDF बनाना बारकोड जेनरेशन के साथ – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

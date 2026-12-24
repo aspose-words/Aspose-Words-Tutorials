@@ -46,10 +46,6 @@ title: كيفية إنشاء مخطط عمودي في بايثون باستخد�
 url: /ar/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط عمودي في بايثون باستخدام Aspose.Words
 
 إذا كنت بحاجة إلى إنشاء مخطط عمودي في بايثون، يوضح لك هذا الدليل الشيفرة الدقيقة والمنطق اللازم. باستخدام Aspose.Words chart API، يمكنك تحديد أبعاد دقيقة، وتطبيق نمط مدمج، وتصدير النتيجة دون مغادرة بايثون.
@@ -182,8 +178,3 @@ print(f"Chart saved to {output_path}")
 - [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words للغة Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

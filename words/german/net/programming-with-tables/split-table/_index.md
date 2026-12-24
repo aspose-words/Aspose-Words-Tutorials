@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geteilte Tabelle
 
 ## Einführung
@@ -128,14 +122,3 @@ Ja, Aspose.Words für .NET unterstützt auch Operationen an verschachtelten Tabe
 
 ### Kann ich diesen Vorgang für mehrere Dokumente automatisieren?
 Absolut! Sie können ein Skript oder eine Anwendung erstellen, um den Tabellenaufteilungsprozess für mehrere Dokumente zu automatisieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

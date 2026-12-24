@@ -51,10 +51,6 @@ title: Aspose.Words ActiveX útmutató – CommandButton beszúrása Java-val
 url: /hu/java/images-shapes/aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ActiveX oktató – CommandButton beszúrása Java-val
 
 Ha ActiveX vezérlőt kell beágyazni egy Word fájlba, ez a **Aspose.Words ActiveX oktató** végigvezet a teljes folyamaton. Megmutatja, hogyan hozhatsz létre egy üres dokumentumot, szúrj be egy CommandButton‑t, állítsd be a tulajdonságait, és mentsd el az eredményt – mindezt egyszerű Java kóddal.
@@ -222,7 +218,6 @@ Innen tovább felfedezheted a különböző vezérlőtípusokat, automatizálhat
 
 ---
 
-
 ## Mi legyen a következő tanulnivaló?
 
 Az alábbi oktatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -230,8 +225,3 @@ Az alábbi oktatók szorosan kapcsolódó témákat fednek le, amelyek a jelen �
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

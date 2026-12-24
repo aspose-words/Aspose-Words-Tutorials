@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler macros VBA de um documento do Word
 
 ## Introdução
@@ -145,14 +139,3 @@ O Aspose.Words para .NET é compatível com uma ampla variedade de versões do W
 
 ### Onde posso comprar o Aspose.Words para .NET?  
 Você pode comprar o Aspose.Words para .NET no [página oficial de compra](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

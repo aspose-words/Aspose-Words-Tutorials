@@ -58,10 +58,6 @@ title: Hur man sammanfattar ett Word‑dokument med AI‑leverantörer i C#
 url: /sv/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sammanfattar du Word-dokument med AI-leverantörer i C#
 
 Om du snabbt behöver **sammanfatta Word-dokument** visar den här guiden exakt hur. Du får ett komplett, körbart exempel som låter dig **välja AI-leverantör** (OpenAI eller Google) och hantera ett **sammanfatta stort dokument**-scenario utan att lämna din IDE.
@@ -235,8 +231,3 @@ Lycka till med kodandet, och njut av kraften i AI‑driven dokument‑sammanfatt
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa tomt Word-dokument med Aspose.Words – Steg‑för‑steg guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

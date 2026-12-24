@@ -24,10 +24,6 @@ title: Word'ü Markdown olarak kaydet – Tam Java Rehberi (2026)
 url: /tr/java/document-converting/save-word-as-markdown-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown Olarak Kaydet – Tam Java Rehberi
 
 Word'ü **markdown olarak kaydetmeniz** gerektiğinde ama hangi kütüphaneye güveneceğinizi bilemediğiniz oldu mu? Tek başınıza değilsiniz—birçok geliştirici, belgeleri .docx'ten statik siteler veya wiki'ler için hafif bir formata taşımak zorunda kaldıklarında bu engelle karşılaşıyor.  
@@ -233,8 +229,3 @@ Deneyin, boş‑paragraf modunu stil rehberinize göre ayarlayın ve çıktıyı
 ![output.md dosyasının Word olarak markdown kaydedildikten sonraki ekran görüntüsü](/images/save-word-as-markdown-example.png "save word as markdown örneği")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

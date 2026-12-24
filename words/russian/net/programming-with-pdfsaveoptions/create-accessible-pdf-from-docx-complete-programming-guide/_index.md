@@ -46,10 +46,6 @@ title: Создание доступного PDF из DOCX – полное р�
 url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание доступного PDF из DOCX – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **create accessible PDF** из Word‑файла, но вы не знали, какие настройки изменить? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда доступность становится требованием. Хорошая новость? С несколькими строками кода вы можете преобразовать DOCX в полностью соответствующий PDF/UA‑2 документ, а также узнаете, как **save Word as PDF** и **make PDF accessible** без сторонних хлопот.
@@ -270,8 +266,3 @@ A: UI Word может генерировать доступные PDF, но ча
 - [Создание доступного PDF – пошаговое руководство по соответствию PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Создание доступного PDF из Word – полное руководство](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Сохранить Word как PDF с Aspose.Words – полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách định dạng biểu đồ trong tài liệu Word bằng Python
 url: /vi/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách định dạng biểu đồ trong tài liệu Word bằng Python
 
 Nếu bạn cần **cách định dạng biểu đồ** trong một tệp Word, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Chỉ trong hai câu đầu tiên, bạn sẽ biết cách tải tài liệu Word bằng Python, lấy một biểu đồ và áp dụng một kiểu biểu đồ đã được định sẵn. Giải pháp này hoạt động với thư viện Aspose.Words for Python và không yêu cầu chỉnh sửa thủ công tài liệu.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

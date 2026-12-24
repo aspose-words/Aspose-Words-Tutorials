@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funktioner för öppen typ
 
 ## Introduktion
@@ -118,14 +112,3 @@ Aspose.Words stöder olika .NET-versioner, inklusive .NET Framework, .NET Core o
 
 ### Hur kan jag prova Aspose.Words innan jag köper?
 Du kan ladda ner en gratis provversion från [Aspose webbplats](https://releases.aspose.com/) och ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

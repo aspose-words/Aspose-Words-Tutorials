@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 미학을 위한 워터마크 만들기 및 서식 지정
-
 
 워터마크는 문서에서 미묘하지만 강렬한 요소로 작용하여 전문성과 미적 감각을 더합니다. Aspose.Words for Python을 사용하면 워터마크를 쉽게 만들고 서식을 지정하여 문서의 시각적 매력을 높일 수 있습니다. 이 튜토리얼에서는 Aspose.Words for Python API를 사용하여 문서에 워터마크를 추가하는 단계별 과정을 안내합니다.
 
@@ -154,14 +147,3 @@ Aspose.Words for Python을 사용하여 문서에 워터마크를 추가하는 �
 네, Aspose.Words for Python은 Windows와 Linux 환경 모두와 호환됩니다.
 
 자세한 내용과 포괄적인 API 참조는 Aspose.Words 설명서에서 확인하세요. [Python API 참조를 위한 Aspose.Words](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java에서 스마트 태그 생성 마스터하기: 완벽한 가이드
 
 문서 자동화 분야에서 스마트 태그를 생성하고 관리하는 것은 매우 중요한 요소입니다. 이 종합 가이드는 Aspose.Words for Java를 사용하여 스마트 태그를 생성, 제거 및 조작하고 날짜나 주식 시세 표시기와 같은 동적 요소를 사용하여 문서를 개선하는 방법을 안내합니다.
@@ -219,13 +212,3 @@ A: Maven 또는 Gradle을 통해 프로젝트에 종속성으로 추가한 다�
 
 **질문: Aspose.Words Java의 고급 기능에는 어떤 것이 있나요?**
 답변: 문서 사용자 정의, 다른 소프트웨어와의 통합 등을 통해 기능을 강화해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

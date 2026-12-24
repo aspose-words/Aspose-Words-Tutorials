@@ -51,10 +51,6 @@ title: إنشاء شكل مستطيل في جافا باستخدام Aspose.Word
 url: /ar/java/images-shapes/create-rectangle-shape-in-java-with-aspose-words-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل في Java باستخدام Aspose.Words – دليل كامل
 
 هل تساءلت يومًا كيف **إنشاء شكل مستطيل** في Java دون التعامل مع واجهات برمجة رسومية منخفضة المستوى؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة سريعة وموثوقة لإدراج مستطيل في مستند Word، وإعطائه ظلًا خفيفًا، وتعديل شفافيته، ثم تسليم النتيجة كملف PDF.  
@@ -240,8 +236,3 @@ public class RectangleShadowDemo {
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj plik tekstowy do dokumentu Word
 
 ## Wstęp
@@ -74,14 +68,3 @@ Tak, możesz przetwarzać wsadowo wiele plików tekstowych za pomocą interfejs�
 
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Words?
 Odwiedź [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) I [forum wsparcia](https://forum.aspose.com/c/words/8) Aby uzyskać więcej informacji i pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sidhuvud/sidfot
 
 ## Introduktion
@@ -196,15 +190,3 @@ Du kan hitta omfattande dokumentation om [Aspose.Words API-dokumentationssida](h
 ### Finns det stöd för Aspose.Words?
 
 Ja, Aspose erbjuder support genom sina [supportforum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

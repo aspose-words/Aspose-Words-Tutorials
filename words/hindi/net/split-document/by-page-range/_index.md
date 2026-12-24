@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ को पृष्ठ श्रेणी के अनुसार विभाजित करें
 
 ## परिचय
@@ -98,15 +92,3 @@ Aspose.Words दस्तावेज़ अनुभागों में ह�
 ### क्या .NET के लिए Aspose.Words DOCX के अलावा अन्य प्रारूपों का समर्थन करता है?
 
 बिल्कुल! .NET के लिए Aspose.Words DOC, PDF, HTML, और अधिक सहित प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

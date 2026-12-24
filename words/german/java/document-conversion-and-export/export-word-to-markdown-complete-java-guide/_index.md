@@ -45,10 +45,6 @@ title: Word nach Markdown exportieren – Vollständiger Java‑Leitfaden
 url: /de/java/document-conversion-and-export/export-word-to-markdown-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word nach Markdown exportieren – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Word nach markdown exportiert** ohne die ausgefallenen Gleichungen zu verlieren? Sie sind nicht allein. Viele Entwickler müssen Inhalte aus einer `.docx`‑Datei in ein sauberes, versionskontrollfreundliches Markdown‑Format überführen, besonders wenn ihre Dokumente auf GitHub oder einem statischen Site‑Generator liegen.
@@ -232,8 +228,3 @@ Viel Spaß beim Coden, und zögern Sie nicht, einen Kommentar zu hinterlassen, f
 - [Convert docx to markdown – Math‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Word‑Bilder speichern – Word nach Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [Beschädigtes DOCX wiederherstellen & Word nach Markdown konvertieren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

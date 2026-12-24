@@ -24,10 +24,6 @@ title: Document opslaan als Markdown met C# – Volledige gids
 url: /nl/net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als Markdown – Complete Programmeertutorial
 
 Heb je ooit moeten **document opslaan als markdown** maar wist je niet hoe je de afbeeldingen, CSS‑bestanden en andere externe assets op de juiste plek moet houden? Je bent niet de enige. In veel projecten exporteren ontwikkelaars Word‑ of HTML‑inhoud naar Markdown en lopen ze vervolgens tegen kapotte links aan omdat de resources nooit zijn opgeslagen of hun URI’s niet zijn herschreven.
@@ -242,8 +238,3 @@ Als je klaar bent voor de volgende stap, probeer dan te experimenteren met:
 Veel plezier met coderen, en moge je Markdown altijd netjes blijven!
 
 ![Diagram dat de stroom van bron‑document naar Markdown met resources‑map toont – Document opslaan als Markdown](https://example.com/placeholder-diagram.png "Diagram van document opslaan als Markdown stroom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el espaciado y la sangría de párrafos asiáticos en un documento de Word
 
 ## Introducción
@@ -115,15 +109,3 @@ Puede encontrar documentación completa en el [Página de documentación de Aspo
 
 ### ¿Qué pasa si encuentro problemas o tengo preguntas?
 Si tiene algún problema o más preguntas, el [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8) Es un gran lugar para buscar ayuda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

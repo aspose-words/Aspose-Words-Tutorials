@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फॉर्म फ़ील्ड डालें
 
 ## परिचय
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## चरण 1: नया दस्तावेज़ बनाएँ
 
 सबसे पहले, आपको एक नया वर्ड डॉक्यूमेंट बनाना होगा। यह डॉक्यूमेंट आपके फॉर्म फ़ील्ड को जोड़ने के लिए कैनवास के रूप में काम करेगा।
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Aspose.Words में विभिन्न गुणों और विधि
 ### मैं खरीदने से पहले .NET के लिए Aspose.Words कैसे आज़मा सकता हूँ?
 
 आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/) और एक अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

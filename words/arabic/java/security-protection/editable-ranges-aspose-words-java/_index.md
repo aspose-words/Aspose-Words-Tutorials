@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words لـ Java
 
 يُعد إنشاء نطاقات قابلة للتعديل ضمن مستندات للقراءة فقط ميزة فعّالة تُمكّنك من حماية المعلومات الحساسة مع السماح لمستخدمين أو مجموعات مُحددة بإجراء تغييرات. سيُرشدك هذا البرنامج التعليمي خلال تنفيذ وإدارة هذه النطاقات القابلة للتعديل باستخدام Aspose.Words لجافا، مُغطيًا إنشاءها، وتداخلها، وتقييد صلاحيات التحرير، ومعالجة الاستثناءات.
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/words/10)
 
 ابدأ بتنفيذ النطاقات القابلة للتحرير في مستنداتك اليوم لتبسيط عملية التحرير لمستخدمين أو مجموعات محددة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

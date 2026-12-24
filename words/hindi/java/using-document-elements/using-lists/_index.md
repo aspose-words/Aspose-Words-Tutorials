@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Words में सूचियों का उपयोग करना
-
 
 इस व्यापक ट्यूटोरियल में, हम जावा के लिए Aspose.Words में सूचियों का प्रभावी ढंग से उपयोग करने का तरीका जानेंगे, जो कि Microsoft Word दस्तावेज़ों के साथ प्रोग्रामेटिक रूप से काम करने के लिए एक शक्तिशाली API है। आपके दस्तावेज़ों में सामग्री को संरचित और व्यवस्थित करने के लिए सूचियाँ आवश्यक हैं। हम सूचियों के साथ काम करने के दो मुख्य पहलुओं को कवर करेंगे: प्रत्येक अनुभाग में सूचियों को फिर से शुरू करना और सूची स्तरों को निर्दिष्ट करना। आइए गोता लगाएँ!
 
@@ -242,15 +235,3 @@ builder.getDocument().save(outPath + "SpecifyListLevel.docx");
 
 ### मैं Java के लिए Aspose.Words का अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

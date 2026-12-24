@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie mit Aspose.Words einen Gliederungsrahmen auf eine Tabelle in Word an
 
 Aspose.Words für .NET ist eine leistungsstarke Bibliothek zur Verarbeitung von Word-Dokumenten. Dieses Beispiel zeigt, wie Sie eine Tabelle formatieren, indem Sie einen Rahmen anbringen, die Tabelle zentrieren und den Tabellenzellen einen hellgrünen Hintergrund hinzufügen. Ob Sie mit komplexen Word-Dokumenten arbeiten oder präzise Kontrolle über die Formatierung benötigen – Aspose.Words vereinfacht den Prozess. Optimieren Sie Ihre Word-Dokumente programmgesteuert mit den robusten und anpassbaren Funktionen dieser Bibliothek.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 ### Voraussetzungen  
@@ -48,12 +35,3 @@ Aspose.Words für .NET ist eine leistungsstarke Bibliothek zur Verarbeitung von 
 ## Siehe auch
 [Aspose.Word für .NET-Dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word für .NET-Referenzen](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie obrazu do nagłówka dokumentu Word
 
 Aspose.Words for .NET upraszcza przetwarzanie dokumentów Word, umożliwiając programistom automatyzację zadań, takich jak wstawianie obrazów do nagłówków. Ten samouczek pokazuje, jak używać klas Document i DocumentBuilder, aby dodać obraz z precyzyjnym wyrównaniem, wymiarami i opcjami zawijania do głównego nagłówka dokumentu Word. Proces jest prosty, co czyni go idealnym dla programistów, którzy chcą dynamicznie ulepszać szablony dokumentów. Dzięki szczegółowym krokom i przykładowemu kodowi będziesz w stanie bez wysiłku zintegrować tę funkcjonalność ze swoimi aplikacjami .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 Aby rozpocząć korzystanie z Aspose.Words dla platformy .NET, wykonaj następujące proste kroki:  
@@ -51,12 +39,3 @@ Aby rozpocząć korzystanie z Aspose.Words dla platformy .NET, wykonaj następuj
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

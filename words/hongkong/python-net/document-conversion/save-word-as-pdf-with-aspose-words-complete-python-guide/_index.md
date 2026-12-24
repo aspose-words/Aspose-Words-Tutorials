@@ -58,10 +58,6 @@ title: 使用 Aspose.Words 將 Word 另存為 PDF – 完整 Python 指南
 url: /zh-hant/python/document-conversion/save-word-as-pdf-with-aspose-words-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 將 Word 另存為 PDF – 完整 Python 教學
 
 有沒有想過 **將 Word 另存為 PDF** 時不必與繁雜的 UI 對話框糾纏？您並不孤單。在許多自動化專案中，我們需要即時將 Word 檔案轉換成 PDF，而內建的 Office Interop 在伺服器環境下並不可靠。
@@ -227,8 +223,3 @@ A: 設定 `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddingMode.EMBED_ALL`
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

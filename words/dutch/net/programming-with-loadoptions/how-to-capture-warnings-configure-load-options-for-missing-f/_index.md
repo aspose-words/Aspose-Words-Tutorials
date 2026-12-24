@@ -25,10 +25,6 @@ title: waarschuwingen vastleggen – laadopties configureren voor ontbrekende le
 url: /nl/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # waarschuwingen vastleggen – laadopties configureren voor ontbrekende lettertypen
 
 Heb je je ooit afgevraagd **hoe je waarschuwingen kunt vastleggen** die verschijnen wanneer een document een lettertype probeert te gebruiken dat je niet geïnstalleerd hebt? Het is een scenario dat veel ontwikkelaars die met Word‑verwerkingsbibliotheken werken, in de war brengt, vooral wanneer je **ontbrekende lettertypen moet detecteren** voordat ze je PDF‑exportpipeline breken.  
@@ -231,8 +227,3 @@ Neem de volgende stap door deze logica in je PDF‑conversiepijplijn te integrer
 - **Automatiseer testen** – schrijf unit‑tests die documenten laden met bekende ontbrekende lettertypen en controleer dat de waarschuwingslijst de verwachte berichten bevat.  
 
 Als je tegen problemen aanloopt of ideeën hebt voor verbetering, laat dan gerust een reactie achter. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

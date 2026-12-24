@@ -31,10 +31,6 @@ title: Simpan docx sebagai PDF & deteksi font yang hilang menggunakan Aspose.Wor
 url: /id/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as pdf & detect missing fonts using Aspose.Words
 
 Pernah perlu **save docx as pdf** tetapi khawatir PDF yang dihasilkan secara diam-diam mengganti font yang tidak Anda miliki? Anda tidak sendirian. Dalam banyak pipeline perusahaan, peringatan font yang hilang adalah perbedaan antara laporan yang tampak profesional dan kekacauan yang tidak terbaca.  
@@ -191,8 +187,3 @@ Selamat coding, semoga PDF Anda selalu dirender dengan font yang Anda maksud!
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Simpan PDF ke Format Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

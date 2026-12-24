@@ -22,10 +22,6 @@ title: กู้คืนไฟล์ docx ที่เสียหายด้�
 url: /th/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนไฟล์ docx ที่เสีย – คู่มือฉบับสมบูรณ์สำหรับ Aspose.Words Recovery Mode
 
 เคยเจอไฟล์ **recover damaged docx** ที่เปิดไม่ขึ้นหรือไม่? คุณไม่ได้เป็นคนเดียว—ไฟล์ Word ที่เสียหายมักปรากฏบ่อยกว่าที่เราต้องการ, โดยเฉพาะหลังจากการปิดเครื่องอย่างกะทันหันหรือข้อขัดข้องของเครือข่าย. ข่าวดีคือ? ด้วย Aspose.Words คุณสามารถ **recover damaged docx** ได้ด้วยไม่กี่บรรทัดของโค้ด C# และคุณจะกลับมาสามารถแก้ไขได้ในเวลาอันสั้น.
@@ -192,8 +188,3 @@ A: ใช้ `RecoveryMode.RecoverAll`. มันพยายามเก็บ�
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้เอกสารของคุณพร้อมใช้งานเสมอ!  
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

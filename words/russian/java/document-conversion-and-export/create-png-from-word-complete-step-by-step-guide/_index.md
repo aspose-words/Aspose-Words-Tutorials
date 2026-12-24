@@ -23,10 +23,6 @@ title: Создание PNG из Word – полное пошаговое ру�
 url: /ru/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из Word – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **create png from word**, но вы не знали, какой API использовать? Вы не одиноки. Будь то генератор миниатюр для портала управления документами или быстрый снимок контракта для письма, преобразование DOCX в изображение PNG — распространённая, иногда болезненная задача.  
@@ -234,8 +230,3 @@ namespace WordToPngDemo
 Экспериментируйте с DPI, макетами и потоками, чтобы подстроить процесс под свои требования — будь то веб‑служба, возвращающая миниатюры «на лету», или настольный пакетный конвертер для архивирования.  
 
 Got questions about handling large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

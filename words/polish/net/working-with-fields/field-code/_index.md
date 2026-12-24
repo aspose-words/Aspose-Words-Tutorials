@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kod pola
 
 ## Wstęp
@@ -124,14 +118,3 @@ Aspose.Words obsługuje różne typy pól, takie jak zakładki, korespondencja s
 ### Gdzie mogę uzyskać więcej informacji na temat Aspose.Words?
 
 Aby uzyskać szczegółową dokumentację, samouczki i pomoc techniczną, odwiedź stronę [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/), [Strona do pobrania](https://releases.aspose.com/words/net/), Lub [Forum wsparcia](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

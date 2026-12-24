@@ -59,10 +59,6 @@ title: Cara menambahkan tanda tangan digital ke dokumen Word
 url: /id/java/document-security/how-to-add-a-digital-signature-to-a-word-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan tanda tangan digital ke dokumen Word
 
 Jika Anda memerlukan tanda tangan digital pada kontrak, laporan, atau dokumen resmi apa pun, panduan ini akan memandu Anda melalui proses lengkap. Anda akan belajar cara menandatangani file Word dengan sertifikat, mengonfigurasi opsi XAdES‑EPES, dan menyimpan dokumen yang telah ditandatangani tanpa meninggalkan proyek Java Anda.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
 - [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

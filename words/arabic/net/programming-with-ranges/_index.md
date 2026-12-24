@@ -7,12 +7,6 @@
 "weight": 1390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات باستخدام النطاقات
 
 تُعد دروس Aspose.Words لـ .NET "معالجة النصوص باستخدام النطاقات" موردًا شاملًا لتعلم كيفية التعامل مع نطاقات النصوص في مستندات Word. ستُرشدك هذه الدروس من خلال أمثلة عملية، توضح لك كيفية تحديد نطاقات النصوص ونسخها ونقلها وحذفها، بالإضافة إلى كيفية تطبيق تنسيقات محددة عليها.
@@ -26,14 +20,3 @@
 | --- | --- |
 | [نطاقات حذف النص في مستند Word](./ranges-delete-text/) تعلّم كيفية حذف نص من نطاق في مستند وورد باستخدام Aspose.Words لـ .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. مثالي لمطوري C#.
 | [النطاقات تحصل على نص في مستند Word](./ranges-get-text/) استخرج النصوص من مستندات وورد بسهولة باستخدام Aspose.Words لـ .NET. اتبع دليلنا المفصل للبدء بسهولة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le opzioni predefinite per le etichette dati in un grafico
 
 ## Introduzione
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## Passaggio 1: creare un nuovo documento
-
 
 Il viaggio inizia con la creazione di un nuovo documento e l'inizializzazione di un `DocumentBuilder`. IL `DocumentBuilder` La classe fornisce un set di metodi per manipolare facilmente il contenuto del documento.
 
@@ -150,16 +143,3 @@ Sì, Aspose.Words è compatibile con .NET Core. Puoi trovare maggiori informazio
 
 ### Come posso acquistare una licenza per Aspose.Words?
 È possibile acquistare una licenza da [Negozio Aspose](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

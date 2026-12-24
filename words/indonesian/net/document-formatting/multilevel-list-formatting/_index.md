@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Daftar Multilevel Dalam Dokumen Word
 
 ## Perkenalan
@@ -137,15 +131,3 @@ Anda dapat mengubah tingkat indentasi secara dinamis dengan menggunakan `ListInd
 
 ### Bisakah saya membuat daftar bertingkat dalam format dokumen lain seperti PDF?
 Ya, Aspose.Words mendukung penyimpanan dokumen dalam berbagai format termasuk PDF dengan tetap mempertahankan formatnya.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

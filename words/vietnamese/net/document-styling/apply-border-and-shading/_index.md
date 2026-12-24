@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Đường viền & Tô bóng cho Đoạn văn trong Aspose.Words
 Aspose.Words for .NET cho phép các nhà phát triển tạo các tài liệu Word được định dạng phong phú theo chương trình. Ví dụ này minh họa cách áp dụng đường viền và đổ bóng cho một đoạn văn trong tài liệu Word bằng Aspose.Words. Bạn sẽ học cách thiết lập đường viền hai dòng và đổ bóng chéo với màu tùy chỉnh để có giao diện thanh lịch và chuyên nghiệp. Đoạn mã C# được cung cấp giúp đơn giản hóa quy trình triển khai, biến nó thành giải pháp lý tưởng cho các nhà phát triển muốn nâng cao tính thẩm mỹ của tài liệu theo chương trình.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 1. Tải xuống Aspose.Words cho .NET  
@@ -39,16 +27,6 @@ Aspose.Words for .NET cho phép các nhà phát triển tạo các tài liệu W
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Cũng xem
 [Tài liệu Aspose.Word cho .NET](https://docs.aspose.com/words/net/)
 [Tài liệu tham khảo Aspose.Word cho .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

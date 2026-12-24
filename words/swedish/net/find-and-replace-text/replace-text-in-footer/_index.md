@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt text i sidfot
 
 ## Introduktion
@@ -114,14 +108,3 @@ Ja, Aspose.Words stöder användning av reguljära uttryck för sök- och ersät
 
 ### Hur hanterar jag flera sidfot i ett dokument?
 Om ditt dokument har flera avsnitt med olika sidfot, gå igenom varje avsnitt och tillämpa textersättningen för varje sidfot individuellt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

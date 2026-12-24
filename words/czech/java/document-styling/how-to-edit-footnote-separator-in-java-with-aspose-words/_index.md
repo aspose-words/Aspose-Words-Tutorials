@@ -52,10 +52,6 @@ title: Jak upravit oddělovač poznámky pod čarou v Javě s Aspose.Words
 url: /cs/java/document-styling/how-to-edit-footnote-separator-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit oddělovač poznámky pod čarou v Javě s Aspose.Words
 
 Pokud potřebujete **edit footnote separator** v dokumentu Word, tento průvodce vám přesně ukáže, jak to provést v Javě. Ať už chcete **change footnote separator** na pomlčku, hvězdičku nebo jakékoli **custom separator word**, níže uvedené kroky pokrývají vše, co potřebujete.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
 - [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Не сохранять изображение маркера
 
 ## Введение
@@ -103,15 +97,3 @@ Aspose.Words для .NET — мощная библиотека для созда
 
 ### Как приобрести лицензию на Aspose.Words для .NET?
 Вы можете приобрести лицензию у [Магазин Aspose](https://purchase.aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

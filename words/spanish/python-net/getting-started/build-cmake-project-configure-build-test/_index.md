@@ -29,10 +29,6 @@ title: 'Construir proyecto CMake: Configurar, compilar y probar'
 url: /es/python/getting-started/build-cmake-project-configure-build-test/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construir proyecto CMake: Configurar, Compilar y Probar
 
 ¿Alguna vez te has preguntado cómo **construir un proyecto CMake** sin pasar horas buscando en StackOverflow? No eres el único. La mayoría de los desarrolladores se topan con el mismo problema cuando intentan pasar de un simple `CMakeLists.txt` a una canalización de compilación reproducible.
@@ -160,8 +156,3 @@ Siéntete libre de experimentar con diferentes tipos de compilación, añadir m�
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

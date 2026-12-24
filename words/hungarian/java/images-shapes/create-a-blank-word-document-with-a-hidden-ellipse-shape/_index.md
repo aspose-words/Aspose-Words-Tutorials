@@ -65,10 +65,6 @@ title: Készítsen egy üres Word-dokumentumot rejtett ellipszis alakzattal
 url: /hu/java/images-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása rejtett ellipszis alakzattal
 
 Ha **üres Word dokumentumot** kell létrehoznod, amely olyan alakzatot tartalmaz, amelyet nem szeretnél megjeleníteni a elrendezésben, ez az útmutató pontosan megmutatja, hogyan teheted ezt. Az Aspose.Words for .NET használatával programozottan beilleszthetsz egy ellipszist, majd elrejtheted az alakzatot, így a dokumentum vizuálisan üres marad, miközben az alakzat adatai megmaradnak.
@@ -238,8 +234,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

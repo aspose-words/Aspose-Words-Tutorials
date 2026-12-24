@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อมูลการส่งออกไปกลับ
 
 ## การแนะนำ
@@ -91,14 +85,3 @@ doc.Save(dataDir + "WorkingWithHtmlSaveOptions.ExportRoundtripInformation.html",
 
 ### เป็นไปได้หรือไม่ที่จะรักษาการจัดรูปแบบไว้เมื่อแปลงเอกสาร Word เป็น HTML
 ใช่ ด้วยการใช้คุณสมบัติ ExportRoundtripInformation ใน HtmlSaveOptions คุณสามารถรักษาการจัดรูปแบบทั้งหมดในระหว่างการแปลงได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

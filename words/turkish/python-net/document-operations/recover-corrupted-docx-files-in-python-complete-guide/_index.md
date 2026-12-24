@@ -62,10 +62,6 @@ title: Python'da Bozuk DOCX Dosyalarını Kurtarma – Tam Kılavuz
 url: /tr/python/document-operations/recover-corrupted-docx-files-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Bozuk DOCX Dosyalarını Kurtarma – Tam Kılavuz
 
 İstisna fırlatmadan **bozuk DOCX** dosyalarını kurtarmanız mı gerekiyor? Yalnız değilsiniz—birçok geliştirici, bir Word belgesi aktarım veya düzenleme sırasında bozulduğunda sorun yaşıyor. Neyse ki, Aspose.Words for Python, **bozuk DOCX** dosyasını **açmanıza** ve içerikle çalışmaya devam etmenize olanak tanıyan yerleşik bir kurtarma modu sunuyor. Bu adım‑adım kılavuzda, **load docx with recovery** için ihtiyacınız olan tam kodu inceleyecek, her ayarın neden önemli olduğunu açıklayacak ve belgenin başarıyla yüklendiğini nasıl doğrulayacağınızı göstereceğiz.
@@ -272,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

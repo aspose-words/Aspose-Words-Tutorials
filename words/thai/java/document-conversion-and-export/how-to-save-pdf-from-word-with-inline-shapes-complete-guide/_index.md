@@ -47,10 +47,6 @@ title: วิธีบันทึก PDF จาก Word ที่มีรู�
 url: /th/java/document-conversion-and-export/how-to-save-pdf-from-word-with-inline-shapes-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF จาก Word พร้อม Inline Shapes – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก PDF** จากไฟล์ Word โดยไม่เสียการจัดวางของภาพลอยอยู่หรือไม่? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น ในแอปพลิเคชันการรายงานหรือการออกใบแจ้งหนี้หลาย ๆ ตัว รูปทรงลอยเหล่านั้น—เช่น กล่องข้อความ, คำอธิบาย, หรือไอคอนตกแต่ง—มักจะตำแหน่งผิดพลาดเมื่อคุณคลิก “Save As PDF” เพียงอย่างเดียว  
@@ -239,8 +235,3 @@ public class InlineShapePdfExporter {
 - [aspose word to pdf – แปลง DOCX เป็น PDF ใน Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [บันทึก docx เป็น pdf ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

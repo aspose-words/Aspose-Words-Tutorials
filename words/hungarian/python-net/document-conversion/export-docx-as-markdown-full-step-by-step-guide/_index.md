@@ -52,10 +52,6 @@ title: DOCX exportálása markdownként – Teljes lépésről lépésre útmuta
 url: /hu/python/document-conversion/export-docx-as-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx markdown formátumba – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **docx exportálására markdown formátumba**, de mindig akadályba ütköztél? Lehet, hogy már próbálkoztál a másolás‑beillesztéssel, online konverterekkel, és még mindig hibás formázást kaptál. A jó hír? Az Aspose.Words for Python segítségével **Word‑t markdown‑ba konvertálhatsz** egyetlen, tiszta hívással – manuális tisztítást nem igényel.
@@ -222,8 +218,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan menthetünk markdown‑t Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Word képek mentése – Word konvertálása markdown‑ba az Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [docx konvertálása markdown‑ba – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

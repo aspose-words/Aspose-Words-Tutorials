@@ -24,10 +24,6 @@ title: Xuất DOCX sang PDF – Hướng dẫn toàn diện để tạo PDF có 
 url: /vi/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất DOCX sang PDF – Hướng dẫn toàn diện để tạo PDF có khả năng truy cập
 
 Bạn đã bao giờ cần xuất DOCX sang PDF và tự hỏi kết quả có đáp ứng kiểm tra khả năng truy cập hay không? Bạn không phải là người duy nhất. Ở nhiều doanh nghiệp, PDF phải tuân thủ PDF/UA 2.0, nếu không tài liệu sẽ không qua kiểm tra pháp lý. Bài hướng dẫn này sẽ cho bạn **cách chuyển đổi một tệp Word sang PDF có khả năng truy cập** bằng Aspose.Words cho .NET, và lý do tại sao mỗi cài đặt lại quan trọng.
@@ -235,8 +231,3 @@ Bây giờ bạn có thể tích hợp đoạn mã này vào bất kỳ dịch v
 - Tự động hoá việc kiểm tra PDF bằng công cụ dòng lệnh **PAC 3**
 
 Hãy thử nghiệm, điều chỉnh các tùy chọn để phù hợp với môi trường của bạn, và bạn sẽ sớm phát hành các PDF đáp ứng cả kiểm toán pháp lý và mong đợi của người dùng. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

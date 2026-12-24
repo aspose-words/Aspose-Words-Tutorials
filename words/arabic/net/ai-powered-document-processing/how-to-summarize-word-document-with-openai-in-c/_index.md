@@ -34,10 +34,6 @@ title: كيفية تلخيص مستند Word باستخدام OpenAI في C#
 url: /ar/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص مستند Word باستخدام OpenAI في C#
 
 إذا كنت بحاجة إلى **تلخيص مستند Word** بسرعة ودقة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام OpenAI في C#. سنستعرض تحميل مستند كبير، **إنشاء ملخص OpenAI** باستخدام أداة التلخيص المدمجة، و**كتابة ملف الملخص** إلى القرص بحيث يمكن أتمتة العملية بالكامل.
@@ -235,15 +231,8 @@ class Program
 
 عند تشغيل البرنامج (مثلاً `dotnet run`)، يجب أن ترى شيئًا مشابهًا لما يلي:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [تلخيص مستند Word في C# – دليل خطوة بخطوة باستخدام AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

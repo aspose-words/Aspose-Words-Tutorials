@@ -74,10 +74,6 @@ title: Hogyan konvertáljunk docx-et markdownra képekkel egy alkönyvtárban
 url: /hu/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk docx-et markdownra képekkel egy alkönyvtárban
 
 Ha **docx-et markdownra** kell konvertálni, miközben minden beágyazott képet rendezett módon szeretnél tárolni, jó helyen jársz. Sok fejlesztő programozottan generál jelentéseket, kézikönyveket vagy blogvázlatokat, és egy kaotikus képfájl‑keverékkel végződik, amely a kimeneti könyvtárban szóródik. Ez a tutorial egy tiszta, callback‑alapú megközelítést mutat be az Aspose.Words for .NET használatával, amely egy dokumentumot exportál markdownba, minden képet egy dedikált *md‑resources* mappába helyez, és elmenti a végleges markdown fájlt a közzétételhez készen.
@@ -309,8 +305,3 @@ További kérdésed van, vagy találtál egy olyan esetet, amit nem fedtünk le?
 - [Markdown létrehozása dokumentum exportból és képek mentése](/words/java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/)
 - [Markdown konverzió mestersége Aspose.Words‑szal: Táblázatok és képek útmutatója](/words/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/)
 - [Docx konvertálása PDF‑re beágyazott alakzat exporttal lépésről‑lépésre](/words/java/document-conversion-and-export/convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı Sanat Şeklini Algıla
-
 
 ## giriiş
 
@@ -111,14 +104,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](http
 ### 5. SmartArt şekillerini program aracılığıyla düzenleyebilir miyim?
 
 Evet, Aspose.Words SmartArt şekillerini programatik olarak düzenlemenize olanak tanır. [belgeleme](https://reference.aspose.com/words/net/) Ayrıntılı talimatlar için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

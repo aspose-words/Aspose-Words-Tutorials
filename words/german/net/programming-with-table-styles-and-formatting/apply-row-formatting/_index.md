@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenformatierung anwenden
 
 ## Einführung
@@ -117,14 +111,3 @@ Absolut! Sie können Zeilenränder hinzufügen, indem Sie die `Borders` Eigentum
 
 ### Wie wende ich eine bedingte Formatierung auf Zeilen an?  
 Sie können in Ihrem Code bedingte Logik verwenden, um je nach bestimmten Bedingungen unterschiedliche Formatierungen anzuwenden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

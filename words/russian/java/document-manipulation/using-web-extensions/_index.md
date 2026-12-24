@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование веб-расширений в Aspose.Words для Java
-
 
 ## Введение в использование веб-расширений в Aspose.Words для Java
 
@@ -112,14 +105,3 @@ Aspose.Words for Java поддерживает различные типы ве�
 ### Где я могу найти дополнительную информацию и ресурсы об использовании веб-расширений в Aspose.Words для Java?
 
 Подробную документацию и ресурсы по использованию веб-расширений в Aspose.Words для Java можно найти в документации Aspose по адресу [здесь](https://reference.aspose.com/words/java/). Он содержит подробную информацию, примеры и рекомендации по работе с веб-расширениями для улучшения функциональности вашего документа.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

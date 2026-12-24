@@ -22,10 +22,6 @@ title: Docx opslaan als txt – Volledige C#‑gids
 url: /nl/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX opslaan als txt – Complete C# Tutorial
 
 Heb je ooit **docx als txt opslaan** moeten, maar wist je niet hoe je je vergelijkingen intact kon houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer platte‑tekstoutput de wiskunde verwijdert, waardoor er een wirwar van symbolen ontstaat.  
@@ -239,8 +235,3 @@ Als je nieuwsgierig bent naar de andere exportmodi, probeer dan `OfficeMathExpor
 - Integreer met een LaTeX‑renderer (bijv. `MathJax`) om vergelijkingen te previewen in een web‑UI.
 
 Heb je vragen over **export latex equations** of heb je hulp nodig bij het afstemmen van het proces voor jouw specifieke workflow? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

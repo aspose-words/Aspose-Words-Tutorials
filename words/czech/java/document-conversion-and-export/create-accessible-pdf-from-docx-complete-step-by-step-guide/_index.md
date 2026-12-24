@@ -52,10 +52,6 @@ title: Vytvořte přístupný PDF z DOCX – kompletní průvodce krok za krokem
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z DOCX – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** z dokumentu Word, ale nebyli jste si jisti, která nastavení skutečně umožní souboru číst čtečky obrazovky? Nejste v tom sami. V mnoha projektech zaměřených na shodu samotná konverze *.docx* na PDF nestačí — musíte PDF enginu říci, jak má označovat obsah, jakou úroveň shody má cílit a dokonce jak má zacházet s vizuálními prvky, jako jsou vodorovné čáry.
@@ -216,8 +212,3 @@ Máte otázky nebo chcete sdílet svůj úspěch v oblasti přístupnosti? Zanec
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เก็บโต๊ะไว้ด้วยกัน
 
 ## การแนะนำ
@@ -139,14 +133,3 @@ doc.Save(dataDir + "WorkingWithTables.KeepTableTogether.docx");
 ### Aspose.Words สำหรับ .NET เป็นไลบรารีฟรีหรือไม่
 
 Aspose.Words สำหรับ .NET นำเสนอรุ่นทดลองใช้งานฟรี แต่หากต้องการเข้าถึงฟีเจอร์ทั้งหมดอย่างเต็มรูปแบบ คุณจะต้องซื้อใบอนุญาต คุณสามารถสำรวจตัวเลือกใบอนุญาตได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

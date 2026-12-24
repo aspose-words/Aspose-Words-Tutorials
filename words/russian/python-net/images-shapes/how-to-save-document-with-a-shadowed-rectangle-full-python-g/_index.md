@@ -32,10 +32,6 @@ title: Как сохранить документ с теневым прямоу
 url: /ru/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить документ с прямоугольником с тенью – Полное руководство на Python
 
 Когда‑нибудь задумывались **как сохранить документ**, содержащий красиво затенённый прямоугольник? Возможно, вы создаёте генератор отчётов и хотите добавить визуальный акцент — вы не одни. В этом руководстве мы пройдёмся по **добавлению тени** к фигуре, **созданию прямоугольника**, **применению тени** и, наконец, **установке непрозрачности** перед тем, как **сохранить документ**.
@@ -209,8 +205,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

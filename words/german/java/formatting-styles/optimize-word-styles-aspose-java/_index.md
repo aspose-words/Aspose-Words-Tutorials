@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Word-Stile mit Aspose.Words Java optimieren: Nicht verwendete und doppelte Stile entfernen
 
 ## Einführung
@@ -176,13 +169,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Words für Java ungenut
 - **Kostenlose Testversion**: [Holen Sie sich eine kostenlose Lizenz](https://releases.aspose.com/words/java/)
 - **Temporäre Lizenz**: [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

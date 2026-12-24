@@ -24,10 +24,6 @@ title: Konvertera Word till Markdown – Komplett guide med bildextraktion
 url: /sv/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Word till Markdown – Komplett guide med bildextraktion
 
 Har du någonsin behövt **konvertera Word till markdown** men oroat dig för att bilderna skulle gå förlorade? Du är inte ensam. Många utvecklare stöter på detta problem när de migrerar dokumentation eller statiska webbplatser, och de saknade bilderna gör hela saken till ett kaos.  
@@ -248,8 +244,3 @@ Vi har gått igenom allt du behöver för att **konvertera word till markdown**,
 - **Anpassad markdown‑styling:** Justera `MarkdownSaveOptions` (t.ex. `ExportHeadersAsHtml`) för att matcha din statiska webbplatsgenerators förväntningar.  
 
 Känn dig fri att experimentera, och om du stöter på problem, lämna en kommentar nedanför. Lycka till med kodandet, och njut av den sömlösa övergången från Word till markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

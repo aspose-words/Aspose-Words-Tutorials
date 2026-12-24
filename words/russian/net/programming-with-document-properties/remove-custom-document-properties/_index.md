@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить пользовательские свойства документа
 
 ## Введение
@@ -116,14 +110,3 @@ Aspose.Words for .NET специально разработан для прил�
 
 ### 5. Как я могу приобрести лицензию на Aspose.Words для .NET?
 Ты можешь [купить лицензию](https://purchase.aspose.com/buy) непосредственно с сайта Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

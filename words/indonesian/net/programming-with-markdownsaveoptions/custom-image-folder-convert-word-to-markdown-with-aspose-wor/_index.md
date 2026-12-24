@@ -24,10 +24,6 @@ title: folder gambar khusus – Konversi Word ke Markdown dengan Aspose.Words
 url: /id/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # folder gambar khusus – Convert Word to Markdown with Aspose.Words
 
 Pernah bertanya-tanya bagaimana cara **custom image folder** konversi Word‑to‑Markdown Anda sehingga gambar‑gambar berakhir tepat di tempat yang Anda inginkan? Anda tidak sendirian. Banyak pengembang mengalami kesulitan ketika perilaku default Aspose.Words menyebarkan gambar‑gambar ke folder yang sama dengan file Markdown, membuat pembersihan proyek menjadi mimpi buruk.  
@@ -263,8 +259,3 @@ Silakan bereksperimen: ganti `SaveFormat.Jpeg` dengan `SaveFormat.Png`, tambahka
 ---
 
 *Siap untuk tantangan berikutnya?* Cobalah menghubungkan konversi ini dengan generator situs statis seperti Hugo atau MkDocs untuk mengotomatisasi alur kerja dokumentasi Anda. Atau jelajahi exporter **HTML** dan **PDF** milik Aspose.Words untuk penerbitan multi‑format. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

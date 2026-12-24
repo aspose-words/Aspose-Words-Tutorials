@@ -11,12 +11,6 @@ url: /de/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word in PostScript mit Book-Fold-Einstellungen in Java konvertieren
 
 Entdecken Sie, wie Sie **Word in PostScript** mühelos konvertieren und professionelle Broschüren mit Aspose.Words für Java erstellen können. Diese Schritt‑für‑Schritt‑Anleitung führt Sie durch die Einrichtung Ihrer Java‑Umgebung, die Konfiguration der erforderlichen Speicheroptionen und die Anwendung von Book‑Fold‑Druckeinstellungen für hochwertige Ausgaben.
@@ -224,11 +218,3 @@ A: Die Einstellung wird pro Abschnitt angewendet; stellen Sie sicher, dass jeder
 **Zuletzt aktualisiert:** 2026-02-06  
 **Getestet mit:** Aspose.Words 25.3 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

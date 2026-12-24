@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm ngắt dòng kiểu chữ Châu Á trong tài liệu Word
 
 ## Giới thiệu
@@ -109,15 +103,3 @@ Mặc dù Visual Studio được khuyến khích, bạn có thể sử dụng b�
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Words cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/words/net/)và đối với bất kỳ thắc mắc nào, diễn đàn hỗ trợ rất hữu ích [đây](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

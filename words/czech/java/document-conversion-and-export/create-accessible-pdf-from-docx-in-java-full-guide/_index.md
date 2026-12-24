@@ -72,10 +72,6 @@ title: Jak uložit Word jako PDF a vytvořit přístupný PDF v Javě
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Word jako PDF a vytvořit přístupný PDF v Javě
 
 Už jste někdy potřebovali **vytvořit přístupný PDF** z dokumentu Word, ale nebyli si jisti, kterou API zvolit? Nejste sami — přístupnost je dnes nutností a správný kód to udělá hračkou. V tomto tutoriálu projdeme převodem DOCX na přístupný PDF pomocí Javy, se zaměřením na shodu s PDF/UA‑2.
@@ -284,10 +280,3 @@ A: Když je nastaveno `PdfCompliance.PDF_UA_2`, Aspose.Words vytvoří shodný s
 - [Uložit Docx jako PDF s kompletním průvodcem Aspose Words pro Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Export Docx do PDF – kompletní průvodce tvorbou přístupného PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Převod Docx na PDF v Javě – krok za krokem průvodce](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

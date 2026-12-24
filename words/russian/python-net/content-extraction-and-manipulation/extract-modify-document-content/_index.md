@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение и изменение содержимого в документах Word
-
 
 ## Введение в Aspose.Words для Python
 
@@ -150,14 +143,3 @@ Aspose.Words for Python — это универсальная библиотек
 ### В какие еще форматы я могу конвертировать документы Word?
 
 Aspose.Words поддерживает конвертацию в различные форматы, такие как PDF, HTML, EPUB и другие.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

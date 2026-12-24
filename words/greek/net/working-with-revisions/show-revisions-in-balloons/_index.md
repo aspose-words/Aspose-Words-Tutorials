@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση αναθεωρήσεων σε μπαλόνια
 
 ## Εισαγωγή
@@ -97,14 +91,3 @@ doc.Save(dataDir + "WorkingWithRevisions.ShowRevisionsInBalloons.pdf");
 
 ### Υποστηρίζει το Aspose.Words άλλες μορφές εγγράφων εκτός από το Word;
 Ναι, το Aspose.Words υποστηρίζει διάφορες μορφές εγγράφων, όπως PDF, HTML, EPUB και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

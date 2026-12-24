@@ -51,10 +51,6 @@ title: Hogyan készítsünk kördiagramot a Wordben, és mentsük PNG formátumb
 url: /hu/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk kördiagramot a Wordben, és mentsük PNG-ként
 
 Ha **kördiagram** objektumokat kell létrehoznod egy Microsoft Word fájlban, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java-val. Emellett megtanulod, hogyan **adj hozzá adat sorozatokat** a diagramhoz és **mentsd a diagramot PNG-ként**, hogy a vizuális elemet a Wordön kívül is felhasználhasd.
@@ -167,8 +163,6 @@ Másold a következő osztályt a projektedbe, állítsd be a fájl útvonalakat
 3. **Mentse a diagramot PNG-ként** (`radial.png`).
 4. A módosított Word fájlt elmenti `output.docx` néven.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
@@ -176,8 +170,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan készítsünk oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
 - [Word szórásdiagram létrehozása az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Oszlopdiagram beszúrása Wordbe az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

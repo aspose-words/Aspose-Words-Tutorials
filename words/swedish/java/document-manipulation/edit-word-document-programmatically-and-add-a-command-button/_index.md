@@ -56,10 +56,6 @@ title: Redigera Word-dokument programatiskt och lägg till en kommandoknapp
 url: /sv/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigera Word-dokument programatiskt och lägg till en kommandoknapp
 
 Om du behöver **redigera Word-dokument programatiskt**, är det snabbaste sättet att använda Aspose.Words API. Denna handledning visar dig exakt **hur du lägger till knapp**-kontroller, konfigurerar deras rubrik och **sätter kommandoknappens namn** så att dokumentet kan fungera som ett enkelt formulär. I slutet har du ett fullt redigerbart *.docx* som innehåller en funktionell kommandoknapp klar för vidare bearbetning.
@@ -256,8 +252,3 @@ Känn dig fri att experimentera med knappens storlek, position och händelsehant
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Skapa Word-dokument programatiskt och lägg till ActiveX‑knapp](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

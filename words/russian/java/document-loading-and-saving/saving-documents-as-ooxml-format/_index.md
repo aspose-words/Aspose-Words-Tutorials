@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение документов в формате OOXML в Aspose.Words для Java
-
 
 ## Введение в сохранение документов в формате OOXML в Aspose.Words для Java
 
@@ -185,14 +178,3 @@ public void setCompressionLevel() throws Exception
 ### Какой уровень сжатия используется по умолчанию при сохранении документа в формате OOXML?
 
 Уровень сжатия по умолчанию при сохранении документа в формате OOXML с помощью Aspose.Words для Java составляет `NORMAL`. Вы можете изменить уровень сжатия на `SUPER_FAST` или `MAXIMUM` по мере необходимости.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

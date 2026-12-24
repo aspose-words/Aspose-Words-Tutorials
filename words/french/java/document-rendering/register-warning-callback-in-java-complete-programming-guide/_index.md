@@ -32,10 +32,6 @@ title: Enregistrer le rappel d’avertissement en Java – Guide complet de prog
 url: /fr/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un rappel d’avertissement en Java – Guide de programmation complet
 
 Vous avez déjà eu besoin d’**enregistrer un rappel d’avertissement** en Java mais vous ne saviez pas comment détecter les problèmes de polices manquantes ? Vous n’êtes pas seul. Lorsque des documents utilisent des polices personnalisées, les substitutions silencieuses peuvent ruiner la mise en page, et la seule façon fiable de les repérer est d’écouter les avertissements. Dans ce guide, nous allons parcourir une solution pratique qui non seulement **enregistre un rappel d’avertissement**, mais aussi **détecte les polices manquantes** avant qu’elles ne cassent silencieusement votre sortie.
@@ -235,13 +231,7 @@ Prêt pour l’étape suivante ? Essayez d’ajouter un répertoire de polices
 
 Bon codage, et que vos PDF se rendent toujours exactement comme prévu !
 
-
 ## Tutoriels associés
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

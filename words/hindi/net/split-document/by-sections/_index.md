@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ को अनुभागों के अनुसार विभाजित करें
 
 ## परिचय
@@ -116,14 +110,3 @@ Aspose.Words for .NET, Word दस्तावेज़ों के साथ �
 
 ### मैं .NET के लिए Aspose.Words हेतु अधिक दस्तावेज़ और समर्थन कहां पा सकता हूं?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/)सहायता के लिए आप यहां जा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-export/using-charts/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 创建柱状图
 
 在本教程中，您将 **创建柱状图** 可视化，直接嵌入 Word 文档，使用 Aspose.Words for Java。我们将演示如何创建不同类型的图表、添加多个系列、格式化图表数据标签、更改坐标轴类型，甚至在需要更简洁外观时隐藏坐标轴。完成后，您将掌握在文档中嵌入丰富图表的完整、可投入生产的方案。
@@ -177,11 +171,3 @@ doc.save("Your Directory Path" + "WorkingWithCharts.NumberFormatForAxis.docx");
 **最后更新：** 2025-12-13  
 **测试环境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

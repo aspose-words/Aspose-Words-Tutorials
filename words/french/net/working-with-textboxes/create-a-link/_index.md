@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lier des zones de texte dans Word avec Aspose.Words
 
 ## Introduction
@@ -144,14 +138,3 @@ Oui, vous pouvez dissocier les zones de texte en définissant le `Next` proprié
 
 ### Où puis-je trouver plus de tutoriels sur Aspose.Words pour .NET ?
 Vous pouvez trouver plus de tutoriels et de ressources sur le [Page de documentation d'Aspose.Words pour .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

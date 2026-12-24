@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить макет страницы
 
 ## Введение
@@ -115,7 +109,6 @@ doc.Save(dataDir + "Document.UpdatePageLayout.2.pdf");
 
 Обновление макетов страниц в документах Word с помощью Aspose.Words for .NET — это эффективный способ гарантировать, что ваши документы будут выглядеть именно так, как вы хотите. Выполнив эти шаги, вы сможете загрузить документ, применить изменения, обновить макет и сохранить изменения без проблем. Независимо от того, настраиваете ли вы шрифты, меняете ориентацию или настраиваете поля, этот процесс помогает поддерживать визуальную целостность ваших документов.
 
-
 ## Часто задаваемые вопросы
 
 ### Для чего используется Aspose.Words для .NET?  
@@ -132,14 +125,3 @@ Aspose предлагает бесплатную пробную версию б�
 
 ### Где я могу получить поддержку по Aspose.Words для .NET?  
 Вы можете получить поддержку через [Форум поддержки Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานอัตโนมัติของคำศัพท์
 
 ## บทช่วยสอนเกี่ยวกับการสร้างระบบอัตโนมัติของคำศัพท์โดยใช้ Aspose.Words สำหรับ Python
@@ -41,13 +35,3 @@
 
 ### [สร้างเอกสาร Word ว่างพร้อมรูปร่างที่มีเงาใน Python](./create-blank-word-document-with-shadowed-shape-in-python/)
 ใช้ Aspose.Words สำหรับ Python เพื่อสร้างเอกสาร Word ว่างและเพิ่มรูปร่างที่มีเงาอย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Markdown aus Word erstellen – Vollständiger C#‑Leitfaden
 url: /de/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Markdown aus Word – Vollständiger C#‑Leitfaden
 
 Ever needed to **create markdown from word** but weren’t sure where to start? In this tutorial we’ll walk you through the exact steps to convert a DOCX file to Markdown, preserving equations and all the little formatting quirks that usually get lost.  
@@ -286,11 +282,3 @@ Next steps? Try chaining this conversion with a static‑site generator like MkD
 - [Docx zu Markdown konvertieren mit Aspose Words – Vollständiger Leitfaden](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
 - [Docx zu Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Wie man Markdown aus Word exportiert – Schritt‑für‑Schritt‑Java‑Leitfaden](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

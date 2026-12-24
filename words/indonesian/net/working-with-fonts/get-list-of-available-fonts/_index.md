@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Daftar Font yang Tersedia
 
 ## Perkenalan
@@ -120,14 +114,3 @@ Ya, Anda dapat mengambil detail font dari sumber font mana pun dengan menentukan
 
 ### Apakah Aspose.Words untuk .NET mendukung substitusi font?
 Ya, aplikasi ini mendukung substitusi font untuk memastikan teks ditampilkan dengan benar meskipun font asli tidak tersedia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

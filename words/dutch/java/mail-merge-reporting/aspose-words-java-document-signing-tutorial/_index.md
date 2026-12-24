@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer documentondertekening in Java met Aspose.Words: een uitgebreide handleiding
 
 ## Invoering
@@ -244,13 +237,3 @@ In deze tutorial heb je geleerd hoe je het maken en ondertekenen van documenten 
 - Ontdek extra Aspose.Words-functies zoals samenvoegen en rapporten genereren.
 - Raadpleeg de Aspose-documentatie voor gedetailleerde handleidingen en API-referenties.
 - Experimenteer met verschillende documentformaten die door Aspose.Words worden ondersteund.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

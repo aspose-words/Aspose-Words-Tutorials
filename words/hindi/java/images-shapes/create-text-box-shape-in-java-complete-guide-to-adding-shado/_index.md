@@ -64,10 +64,6 @@ title: जावा में टेक्स्ट बॉक्स आकार
 url: /hi/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में टेक्स्ट बॉक्स शैप बनाएं – शैडो जोड़ने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **टेक्स्ट बॉक्स शैप** जावा में कैसे बनाएं और उसे एक सुन्दर ड्रॉप शैडो दें? आप अकेले नहीं हैं। चाहे आप रिपोर्ट बना रहे हों, मार्केटिंग फ़्लायर तैयार कर रहे हों, या सिर्फ़ दस्तावेज़ स्टाइलिंग के साथ खेल रहे हों, शैडो वाला टेक्स्ट बॉक्स आपके आउटपुट को बहुत अधिक प्रोफ़ेशनल दिखा सकता है।
@@ -278,12 +274,6 @@ API समान है; केवल अंतर शैप टाइप मे
 
 हमने अभी-अभी एक पूर्ण, एंड‑टू‑एंड उदाहरण के माध्यम से दिखाया कि कैसे
 
-
 ## आप अगला क्या सीखें?
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

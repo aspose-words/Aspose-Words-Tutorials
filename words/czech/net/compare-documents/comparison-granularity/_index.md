@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnání granularity v dokumentu Word
 
 Zde je podrobný návod, který vysvětluje zdrojový kód C# níže, jenž využívá funkci porovnání granularity v dokumentu Word v Aspose.Words pro .NET.
@@ -115,14 +109,3 @@ A: Aspose.Words pro .NET nabízí tři úrovně granularity porovnání:
 #### Otázka: Jak mohu interpretovat výsledky porovnání s granularitou na úrovni znaků?
 
 A: Při granularitě na úrovni znaků se u každého znaku v porovnávaných dokumentech analyzuje rozdíl. Výsledky porovnání ukážou změny na úrovni jednotlivých znaků, včetně přidání, odstranění a úprav.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

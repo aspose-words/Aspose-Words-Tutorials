@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャート内の複数行のラベルの配置をチェックする
 
 ## 導入
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## ステップ1: ドキュメントディレクトリを設定する
 
 まず最初に、ドキュメントディレクトリへのパスを指定する必要があります。ここにWord文書が保存されます。
-
 
 ドキュメントディレクトリへのパスを定義しましょう。 `"YOUR DOCUMENT DIRECTORY"` ドキュメントを保存する実際のパスを入力します。
 
@@ -133,14 +126,3 @@ Asposeは [無料トライアル](https://releases.aspose.com/) 製品の評価�
 ### Aspose.Words for .NET のシステム要件は何ですか?
 
 Aspose.Words for .NET には .NET 環境が必要です。具体的なシステム要件については、 [ドキュメント](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

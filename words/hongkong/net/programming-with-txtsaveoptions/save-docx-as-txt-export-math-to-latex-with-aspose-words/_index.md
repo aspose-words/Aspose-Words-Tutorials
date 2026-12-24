@@ -21,10 +21,6 @@ title: 將 docx 另存為 txt – 使用 Aspose.Words 匯出數學為 LaTeX
 url: /zh-hant/net/programming-with-txtsaveoptions/save-docx-as-txt-export-math-to-latex-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 儲存為 txt – 使用 Aspose.Words 匯出數學為 LaTeX
 
 有沒有曾經需要 **save docx as txt** 但擔心你的精美方程式會消失？你並不是唯一的——開發者常常問：「如何在不遺失數學公式的情況下將 docx 轉換為 txt？」好消息是 Aspose.Words 讓這件事變得輕而易舉。只需幾行 C# 程式碼，你就可以 **convert docx to txt**，且每個 Office Math 物件都會以 LaTeX 形式呈現。
@@ -181,8 +177,3 @@ class Program
 接下來可以做什麼？如果需要純文字數學，可將 `OfficeMathExportMode` 改為 `Unicode`，或將產生的 `.txt` 輸入靜態網站產生器以建立文件。你也可以使用簡單的 `foreach` 迴圈批次處理整個資料夾的 Word 檔案——非常適合自動化報告流水線。
 
 對於其他格式的 **how to export math** 有任何問題，或需要將此功能整合至 ASP.NET Core 服務中？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

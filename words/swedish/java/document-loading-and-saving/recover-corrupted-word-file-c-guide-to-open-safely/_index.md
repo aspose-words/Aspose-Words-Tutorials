@@ -21,10 +21,6 @@ title: Återställ korrupt Word‑fil – C#‑guide för att öppna säkert
 url: /sv/java/document-loading-and-saving/recover-corrupted-word-file-c-guide-to-open-safely/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återställ skadad Word-fil – Komplett C#-handledning
 
 Har du någonsin försökt **återställa en skadad Word-fil** och slutat stirra på ett kryptiskt felmeddelande? Du är inte ensam. På många kontor kan en enda skadad *.docx* stoppa en deadline, och det vanliga “bara öppna den”‑tricket misslyckas ofta.  
@@ -262,8 +258,3 @@ Vi har just gått igenom ett praktiskt sätt att **recover corrupted word file**
 Nu har du en solid grund för att hantera skadade Word‑dokument i vilket .NET‑projekt som helst. Har du fler knepiga fall? Prova att justera `RecoveryMode` eller kombinera detta tillvägagångssätt med ZIP‑nivåreparationer. Lycka till med kodningen, och må dina filer förbli friska! 
 
 <img src="recover-word.png" alt="Recover corrupted word file illustration">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

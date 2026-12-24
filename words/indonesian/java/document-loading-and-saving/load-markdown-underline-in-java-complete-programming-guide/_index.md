@@ -50,10 +50,6 @@ title: Muat garis bawah markdown di Java – panduan pemrograman lengkap
 url: /id/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat underline markdown di Java – panduan pemrograman lengkap
 
 Jika Anda perlu **load markdown underline** saat mengonversi file Markdown menjadi objek `Document`, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan belajar cara **load markdown into document** tanpa kehilangan styling underline, memastikan format Markdown asli tetap sepenuhnya terjaga.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

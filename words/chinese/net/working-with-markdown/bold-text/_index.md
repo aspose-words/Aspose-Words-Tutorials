@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 粗体文本
 
 ## 介绍
@@ -78,14 +72,3 @@ Aspose.Words 提供了多种文本格式选项，例如字体大小、下划线�
 
 ### 我需要许可证才能使用 Aspose.Words 吗？
 您可以使用 Aspose.Words 的免费试用版或临时许可证，但为了获得完整功能，建议您购买许可证。查看 [买](https://purchase.aspose.com/buy) 页面以了解更多详情。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

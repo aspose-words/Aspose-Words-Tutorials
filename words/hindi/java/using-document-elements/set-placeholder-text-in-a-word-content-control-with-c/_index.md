@@ -38,10 +38,6 @@ title: C# के साथ Word कंटेंट कंट्रोल मे�
 url: /hi/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Word कंटेंट कंट्रोल में प्लेसहोल्डर टेक्स्ट सेट करें
 
 यदि आपको प्रोग्रामेटिक रूप से Word दस्तावेज़ में **प्लेसहोल्डर टेक्स्ट सेट** करने की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक बताता है कि कैसे करना है। Aspose.Words for .NET का उपयोग करके आप एक कस्टम टैग बना सकते हैं, एक plain‑text कंट्रोल इन्सर्ट कर सकते हैं, और टैग में प्लेसहोल्डर जोड़ सकते हैं ताकि दस्तावेज़ उपयोगकर्ता इनपुट के लिए तैयार हो।
@@ -234,8 +230,3 @@ namespace WordPlaceholderDemo
 - [प्रोग्रामेटिक रूप से Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words में प्लेसहोल्डर टेक्स्ट सेट करें – पूर्ण C# गाइड](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [नया Word दस्तावेज़ बनाएं और C# में कंटेंट कंट्रोल इन्सर्ट करें](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

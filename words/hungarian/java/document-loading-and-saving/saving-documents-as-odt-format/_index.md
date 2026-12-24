@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/saving-documents-as-odt-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save as odt java – Dokumentumok mentése ODT formátumba az Aspose.Words segítségével
 
 ## Bevezetés a dokumentumok ODT formátumba mentéséhez az Aspose.Words for Java-ban
@@ -123,11 +117,3 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a **save as odt 
 **Last Updated:** 2025-12-22  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan rejtsünk el egy képszót egy Word-dokumentumban Java segítség�
 url: /hu/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rejtsünk el egy képet a Word dokumentumban Java-val
 
 Ha **el kell rejtenie egy képet** egy Word dokumentumban, ez az útmutató pontosan megmutatja, hogyan teheti ezt Java-val. Megtanulja, **hogyan rejtsünk el képet** programozottan, megtekintheti a **kép elrejtés kódját**, és megértheti, hogyan **távolítsa el a képet** vagy **tegye láthatatlanná az alakzatot**, ha szükséges.
@@ -185,7 +181,6 @@ Most már tudja, hogyan **rejtse el a képet** egy Word dokumentumban Java‑val
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -193,8 +188,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create new Word document with a hidden picture – step‑by‑step guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
 - [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

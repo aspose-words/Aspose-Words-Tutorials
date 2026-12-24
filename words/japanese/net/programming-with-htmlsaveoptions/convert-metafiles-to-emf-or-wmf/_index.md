@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メタファイルをEMFまたはWMFに変換する
 
 ## 導入
@@ -115,14 +109,3 @@ SVG を EMF または WMF に変換すると、SVG が完全にサポートさ�
 
 ### Aspose.Words for .NET に関するその他のリソースやサポートはどこで入手できますか?
 包括的なドキュメントが見つかります [ここ](https://reference.aspose.com/words/net/) Asposeコミュニティからのサポートを受ける [ここ](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

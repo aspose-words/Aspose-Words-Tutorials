@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入面積圖 
 
 Aspose.Words for .NET 可以輕鬆地為 Word 文件添加動態且具有視覺吸引力的圖表。本教學課程示範如何以程式設計方式將面積圖插入 Word 文件。提供的逐步指南包括初始化文件、插入面積圖、添加帶有自訂資料點的資料系列以及保存最終文件。非常適合希望透過圖表功能增強文件自動化工作流程的開發人員。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 
 若要遵循此範例，請確保您已安裝 Aspose.Words for .NET。以下是如何開始：  
@@ -50,12 +38,3 @@ Aspose.Words for .NET 可以輕鬆地為 Word 文件添加動態且具有視覺�
 ## 另請參閱
 [Aspose.Word for .NET 文檔](https://docs.aspose.com/words/net/)
 [Aspose.Words for .NET 參考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

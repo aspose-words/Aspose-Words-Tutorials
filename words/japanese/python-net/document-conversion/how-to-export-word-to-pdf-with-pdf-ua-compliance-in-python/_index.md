@@ -34,10 +34,6 @@ title: PythonでPDF/UAに準拠したWordをPDFにエクスポートする方法
 url: /ja/python/document-conversion/how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPDF/UA準拠のWordをPDFにエクスポートする
 
 PDF/UA規格に準拠したファイルを確保しながら **WordをPDFにエクスポート** する必要がある場合、本ガイドで具体的な手順を示します。**コンプライアンスの設定方法**、**PDF/UAに準拠させる方法**、そして Aspose.Words for Python を使用した **PDF/UAドキュメントの作成方法** を順に解説します。
@@ -154,8 +150,3 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 - [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
 - [Python で Word からアクセシブル PDF を作成 – ステップバイステップガイド](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

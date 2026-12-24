@@ -54,10 +54,6 @@ title: 如何在 Java 中建立 ActiveX 指令按鈕
 url: /zh-hant/java/using-document-elements/how-to-create-activex-command-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立 ActiveX command button
 
 如果您需要在 Word 文件中使用 Java **建立 ActiveX command button**，本指南將會精確說明步驟。您將看到一個完整、可執行的範例，示範如何 **以程式方式加入 command button**，並使用 `setLeft` 與 `setTop` 來定位，最後將結果儲存為 `.docx` 檔案。
@@ -226,8 +222,3 @@ public class ActiveXButtonDemo {
 - [在 Word 文件中嵌入 OLE 物件與 ActiveX 控制項](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
 - [使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位與加入內容的方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Java 在 Word 中建立矩形形狀 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l'espacement des lignes de police
 
 ## Introduction
@@ -107,14 +101,3 @@ Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.as
 
 ### Où puis-je trouver la documentation d'Aspose.Words pour .NET ?
 La documentation d'Aspose.Words pour .NET est disponible [ici](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

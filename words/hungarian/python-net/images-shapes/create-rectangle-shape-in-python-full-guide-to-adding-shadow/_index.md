@@ -27,10 +27,6 @@ title: Téglalap alakzat létrehozása Pythonban – Teljes útmutató az árny�
 url: /hu/python/images-shapes/create-rectangle-shape-in-python-full-guide-to-adding-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alak létrehozása – Teljes útmutató Python fejlesztőknek
 
 Volt már szükséged **téglalap alak létrehozására** egy Word dokumentumban, és azon tűnődtél, hogyan adhatnál neki kifinomult árnyékot? Lehet, hogy jelentésgenerátort építesz, és a vizuális megjelenés fontos – különösen, ha a végső kimenet PDF. A jó hír? Az Aspose.Words for Python segítségével nem csak **hogyan adjunk hozzá alakzatot**, hanem minden árnyék tulajdonságot is finomhangolhatsz, a színtől a távolságig, majd **mentheted a dokumentumot PDF‑ként** egy folyamatban.
@@ -207,8 +203,3 @@ Futtasd a szkriptet, nyisd meg a keletkezett `ShadowedShape.pdf`‑t, és egy ti
 Nyugodtan kísérletezz – változtasd meg a `blur_radius`‑t, játszd a `direction`‑t, vagy cseréld le a `gray`‑t egy márkaspecifikus színre. Az API elég rugalmas, hogy néhány finomhangolás drámaian megváltoztassa a vizuális hatást.
 
 Van kérdésed vagy bonyolult helyzeted? Hagyj egy megjegyzést alább, vagy jelezd az Aspose közösségi fórumain. Boldog kódolást, és élvezd a gyönyörűen árnyékolt téglalapokat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

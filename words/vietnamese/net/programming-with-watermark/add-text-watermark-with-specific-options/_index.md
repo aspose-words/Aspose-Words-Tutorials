@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình mờ văn bản với các tùy chọn cụ thể
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Các `WatermarkLayout` thuộc tính xác định hướng, nhưng các điều 
 ### Tôi phải làm sao nếu cần hình mờ bán trong suốt?
 
 Đặt `IsSemitrasparent` tài sản để `true` để làm cho hình mờ của bạn trở nên trong suốt một phần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

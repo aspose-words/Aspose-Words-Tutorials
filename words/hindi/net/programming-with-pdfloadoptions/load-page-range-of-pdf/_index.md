@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ लोड पेज रेंज
 
 ## परिचय
@@ -112,17 +106,3 @@ Aspose.Words आपको एक बार में पृष्ठों क�
 
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप .NET के लिए Aspose.Words पर व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kursiv text
 
 ## Introduktion
@@ -97,14 +91,3 @@ Absolut! Använd samma `DocumentBuilder` tekniker för att formatera text i tabe
 
 ### Vad händer om jag vill göra kursiv text i en specifik teckenstorlek eller färg?
 Du kan ange ytterligare egenskaper som `builder.Font.Size = 14;` eller `builder.Font.Color = Color.Red;` för att ytterligare anpassa textens utseende.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

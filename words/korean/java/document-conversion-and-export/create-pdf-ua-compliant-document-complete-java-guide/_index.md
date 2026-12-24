@@ -41,10 +41,6 @@ title: PDF/UA 준수 문서 만들기 – 완전한 Java 가이드
 url: /ko/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/UA 준수 문서 만들기 – 완전한 Java 가이드
 
 PDF/UA‑1 접근성 표준을 만족하면서도 보기 좋은 PDF를 만들기 위해 방대한 API 문서를 뒤져야 한다고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 올바른 모양뿐만 아니라 엄격한 PDF/UA‑1 접근성 표준을 만족하는 PDF가 필요할 때 벽에 부딪히곤 합니다.  
@@ -219,8 +215,3 @@ public class AccessiblePdfCreator {
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

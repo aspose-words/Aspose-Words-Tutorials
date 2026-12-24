@@ -36,10 +36,6 @@ title: Jak zapisać dokument jako PDF z dostępnością przy użyciu Aspose.Word
 url: /pl/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument jako PDF z dostępnością przy użyciu Aspose.Words
 
 Jeśli potrzebujesz **zapisać dokument jako PDF** spełniając standardy dostępności PDF/UA, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się generować dostępny PDF z pliku Word w Pythonie, używając wbudowanych funkcji Aspose.Words.
@@ -201,8 +197,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Generowanie dostępnego PDF w Pythonie – Kompletny przewodnik krok po kroku](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [Jak wyeksportować Word do PDF i wygenerować dostępny PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Tworzenie PDF z dokumentu Word w Pythonie – Przewodnik krok po kroku](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

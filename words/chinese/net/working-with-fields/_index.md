@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用字段进行文字处理
 
 这是一个全面的资源，用于学习如何使用 Aspose.Words for .NET 库处理 Word 文档中的字段。教程提供了分步讲解、详细的源代码和实际示例，帮助您有效地操作和管理字段，例如字段代码、更新、结果显示、IF 条件、邮件合并等等。对于希望使用 Aspose.Words for .NET 自动生成和操作 Word 文档的开发人员来说，此资源至关重要。
@@ -46,14 +40,3 @@
 | [转换文档中的字段](./convert-fields-in-document/) 本指南将指导您如何使用 Aspose.Words for .NET 转换 Word 文档中的字段。按照我们的教程，高效地管理和转换文档中的字段。|
 | [转换正文中的字段](./convert-fields-in-body/) 了解如何使用 Aspose.Words for .NET 将页面字段转换为 Word 文档正文中的文本。|
 | [更改区域设置](./change-locale/) 本指南将指导您如何使用 Aspose.Words for .NET 更改 Word 文档的语言环境。非常适合处理国际客户和项目。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

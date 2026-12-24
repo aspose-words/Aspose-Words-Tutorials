@@ -40,10 +40,6 @@ title: Cómo crear un documento Word en blanco con un control de contenido de te
 url: /es/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un documento Word en blanco con un control de contenido de texto sin formato en C#
 
 Si necesitas **crear un documento Word en blanco** de forma programática, esta guía te muestra exactamente cómo. Usando Aspose.Words para .NET puedes comenzar con un archivo vacío, insertar un StructuredDocumentTag (SDT) de texto sin formato, asignarle un título y agregar un marcador de posición útil, todo en unas pocas líneas de C#.
@@ -194,8 +190,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear nuevo documento Word e insertar control de contenido en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Crear documento Word programáticamente – agregar control de contenido y marcador de posición](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Cómo agregar control de contenido y crear documento Word con Aspose – Completo](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

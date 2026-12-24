@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text nahrazující slovo obsahující metaznaky
 
 ## Zavedení
@@ -131,14 +125,3 @@ Ano, písma a další možnosti formátování si můžete přizpůsobit pomocí
 
 ### Kde najdu více informací o Aspose.Words pro .NET?
 Můžete navštívit [Dokumentace k Aspose.Words](https://reference.aspose.com/words/net/) pro více podrobností a příkladů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: How to Capture Warnings – Set Default Font Settings
 url: /net/working-with-fonts/how-to-capture-warnings-set-default-font-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Capture Warnings – Set Default Font Settings
 
 **How to capture warnings** is a common need when you work with Aspose.Words, especially if your documents rely on specific fonts that might not be present on the target machine. Ever opened a DOCX and wondered why the layout looked off? The answer is often hidden in a warning about a missing font.  
@@ -203,8 +199,3 @@ namespace CaptureWarningsDemo
 |-----------|----------------|------------------|
 | **No warnings appear** even though the layout looks wrong | The document may be using *embedded* fonts, which Aspose.Words renders without substitution. | Check `Document.HasEmbeddedFonts` and consider extracting the embedded fonts if you need them on another machine. |
 | **Multiple warnings for the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

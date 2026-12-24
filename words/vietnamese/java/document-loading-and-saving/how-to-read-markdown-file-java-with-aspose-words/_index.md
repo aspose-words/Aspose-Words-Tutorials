@@ -34,10 +34,6 @@ title: Cách đọc tệp markdown bằng Java với Aspose.Words
 url: /vi/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc markdown file java với Aspose.Words
 
 Nếu bạn cần **read markdown file java**, hướng dẫn này sẽ chỉ cho bạn cách **load markdown document** bằng Aspose.Words. Bạn sẽ nhận được một ví dụ sẵn sàng chạy, giải thích từng tùy chọn, và các mẹo cho các dự án thực tế.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [chuyển markdown sang docx với Aspose.Words cho Java – hướng dẫn từng bước](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

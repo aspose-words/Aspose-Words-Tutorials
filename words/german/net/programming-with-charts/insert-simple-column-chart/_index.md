@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen eines einfachen Säulendiagramms in ein Word-Dokument
 
 ## Einführung
@@ -103,14 +97,3 @@ Ja, mit Aspose.Words für .NET können Sie Diagramme dynamisch mit Daten aus ext
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Words für .NET?
 Besuchen Sie die [Aspose.Words für .NET-Dokumentation](https://reference.aspose.com/words/net/) für detaillierte API-Referenzen und Beispiele. Für Unterstützung können Sie auch die [Aspose.Words Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Как создать пустой документ Word и добави�
 url: /ru/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой документ Word и добавить радиальную (radar) диаграмму в C#
 
 Если вам нужно **создать пустой документ Word** и встроить радиальную (radar) диаграмму, этот учебник предоставляет готовое решение. Вы увидите, как использовать Aspose.Words .NET для генерации файла, вставки диаграммы и сохранения результата — всё в нескольких лаконичных шагах.
@@ -263,17 +259,10 @@ class RadarChartDemo
 
 Не стесняйтесь экспериментировать с кодом, менять размеры или заменять примерные данные реальными бизнес‑метриками. Приятного кодинга!
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

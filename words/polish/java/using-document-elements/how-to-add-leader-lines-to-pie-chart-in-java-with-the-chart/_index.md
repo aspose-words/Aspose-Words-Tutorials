@@ -37,10 +37,6 @@ title: Jak dodać linie prowadzące do wykresu kołowego w Javie przy użyciu AP
 url: /pl/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać linie prowadzące do wykresu kołowego w Javie przy użyciu Chart API
 
 Jeśli potrzebujesz **dodać linie prowadzące do wykresu kołowego** w Javie, ten przewodnik przeprowadzi Cię przez cały proces. Zobaczysz, jak wstawić wykres kołowy, „wybuchnąć” (explode) wycinek dla podkreślenia, zmienić jego kolor oraz w końcu włączyć linie prowadzące, które opisują wycinek.
@@ -215,8 +211,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

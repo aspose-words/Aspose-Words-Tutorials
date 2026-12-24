@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าหน้ากระดาษและการจัดรูปแบบส่วน
 
 ## การแนะนำ
@@ -107,15 +101,3 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Words สำหรับ .NET ได้ที่ไหน
 
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose.Words](https://forum.aspose.com/c/words/8) ซึ่งคุณสามารถถามคำถามและรับความช่วยเหลือจากชุมชนและนักพัฒนา Aspose ได้
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

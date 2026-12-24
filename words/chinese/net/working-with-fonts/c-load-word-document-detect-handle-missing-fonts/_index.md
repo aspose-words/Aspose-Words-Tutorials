@@ -20,10 +20,6 @@ title: c# 加载 Word 文档 – 检测并处理缺失字体
 url: /zh/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 加载 Word 文档 – 检测并处理缺失字体
 
 是否曾经需要 **c# load word document**，并且想知道每种字体是否都能正确渲染？你并不是唯一遇到这种情况的人。缺失的字体是潜在的罪魁祸首，它们会把原本排版完美的报告变成一团乱麻。
@@ -202,8 +198,3 @@ class Program
 - **与 ASP.NET Core 集成：**提供一个 API 端点，接受 Word 文件，运行检测例程，并返回 JSON 报告。
 
 尝试这些想法，您将成为团队中可靠文档渲染的首选专家。祝编码愉快，愿您的字体永远被找到！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

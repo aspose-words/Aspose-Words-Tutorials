@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Markdownsaveoptions
-
 
 Words Processing with MarkdownSaveOptions là một nguồn tài nguyên chuyên sâu hướng dẫn bạn cách sử dụng Words Processing with MarkdownSaveOptions bằng thư viện Aspose.Words cho .NET. Các hướng dẫn cung cấp cho bạn các giải thích từng bước, mã nguồn đầy đủ và các ví dụ thực tế để hiểu và sử dụng MarkdownSaveOptions để xuất tài liệu Word sang định dạng Markdown. Bạn sẽ học cách tùy chỉnh các tùy chọn xuất, chẳng hạn như quản lý hình ảnh, căn chỉnh nội dung bảng, chuyển đổi kiểu, v.v. Nguồn tài nguyên này rất cần thiết cho các nhà phát triển muốn tích hợp chức năng xuất Markdown vào ứng dụng của họ bằng Aspose.Words cho .NET.
 
@@ -72,13 +65,3 @@ Words Processing with MarkdownSaveOptions là một nguồn tài nguyên chuyên
 | [Lưu docx thành markdown – Export Word Math to LaTeX with Aspose.Words](./save-docx-as-markdown-export-word-math-to-latex-with-aspose/) | Hướng dẫn xuất công thức toán học từ tài liệu Word sang LaTeX khi lưu dưới dạng markdown bằng Aspose.Words. |
 | [Lưu Word thành Markdown – Xuất bảng sang HTML với Aspose.Words](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) | Hướng dẫn xuất bảng trong tài liệu Word sang HTML khi lưu dưới dạng Markdown bằng Aspose.Words cho .NET. |
 | [Aspose docx sang markdown – Hướng dẫn đầy đủ để chuyển đổi và trích xuất hình ảnh](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) | Hướng dẫn chi tiết cách chuyển đổi file docx sang markdown và trích xuất hình ảnh bằng Aspose.Words cho .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

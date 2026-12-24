@@ -21,10 +21,6 @@ title: DOCX에서 마크다운에 이미지를 삽입하는 방법
 url: /ko/net/programming-with-markdownsaveoptions/how-to-embed-images-in-markdown-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 Markdown으로 이미지 삽입하기
 
 Word 파일을 깔끔한 Markdown 문서로 변환하면서 **이미지를 삽입하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 이미지가 사라지거나 변환 후 흐릿해지는 문제에 자주 부딪힙니다. 좋은 소식은? C# 몇 줄만으로 모든 그림을 선명하게 유지하고, 수학을 LaTeX로 내보내며, 바로 배포 가능한 `.md` 파일을 만들 수 있다는 것입니다.
@@ -225,8 +221,3 @@ VS Code, GitHub 프리뷰 또는 MathJax를 지원하는 any Markdown 뷰어�
 한 번 시도해 보고 옵션을 조정하여 Markdown 문서가 원본 Word 파일만큼 깔끔하게 보이도록 하세요. 질문이나 특이한 엣지 케이스가 있나요? 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
 ![how to embed images 예시](placeholder-image.png)   <!-- alt text includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

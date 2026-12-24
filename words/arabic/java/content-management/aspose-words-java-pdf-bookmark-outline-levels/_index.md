@@ -66,10 +66,6 @@ url: /ar/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء إشارات مرجعية في PDF باستخدام Aspose.Words for Java
 
 ## مقدمة
@@ -260,10 +256,3 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 - [إضافة إشارات مرجعية Word باستخدام Aspose.Words for Java – الإدراج، التحديث، الحذف](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 - [حفظ Word كـ PDF باستخدام Aspose Words خطوة بخطوة دليل Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/java/document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

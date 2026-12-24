@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ أنماط مستندات Word
 
 ## مقدمة
@@ -94,14 +88,3 @@ doc.Save(dataDir + "WorkingWithStylesAndThemes.CopyStyles.docx");
 
 ### هل استخدام Aspose.Words for .NET مجاني؟  
 Aspose.Words for .NET هو منتج تجاري، ولكن يمكنك الحصول على نسخة تجريبية مجانية من [نسخة تجريبية مجانية من Aspose.Words لـ .NET](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

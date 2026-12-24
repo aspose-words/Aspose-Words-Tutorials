@@ -23,10 +23,6 @@ title: Tóm tắt tài liệu Word bằng LLM cục bộ – Hướng dẫn C# c
 url: /vi/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tóm tắt tài liệu Word bằng Local LLM – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tóm tắt tài liệu word** tự động nhưng tổ chức của bạn từ chối gửi dữ liệu lên đám mây? Bạn không phải là người duy nhất. Trong nhiều môi trường được quy định, cách duy nhất an toàn là **chạy LLM cục bộ** và để nó thực hiện các công việc nặng trên máy chủ nội bộ. Hướng dẫn này sẽ chỉ cho bạn cách **kết nối tới local llm**, đưa một tệp Word vào Aspose.Words, và **tạo bản tóm tắt tài liệu** chỉ trong vài dòng C#.
@@ -220,8 +216,3 @@ Bạn giờ đã biết cách **tóm tắt tài liệu word** bằng cách **k�
 Bước tiếp theo? Hãy thử thay thế lời gọi `Summarize` bằng `ExtractKeyPhrases` hoặc `TranslateDocument`—cả hai đều có trong `DocumentAI`. Bạn cũng có thể thử nghiệm các LLM khác (ví dụ: `phi‑3`, `gemma‑2b`) để so sánh chất lượng và độ trễ. Mẫu workflow vẫn giống nhau: load, connect, invoke, và consume.
 
 Chúc lập trình vui vẻ, và đừng ngại chia sẻ trải nghiệm hoặc đặt câu hỏi tiếp theo trong phần bình luận!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

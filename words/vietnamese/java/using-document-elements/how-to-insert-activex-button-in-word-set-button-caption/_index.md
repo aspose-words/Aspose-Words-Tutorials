@@ -33,10 +33,6 @@ title: Cách chèn nút ActiveX trong Word – Đặt nhãn nút
 url: /vi/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn nút ActiveX vào Word – Đặt chú thích nút
 
 Bạn đã bao giờ tự hỏi **how to insert ActiveX** điều khiển vào một tệp Word mà không cần mở giao diện người dùng chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn cần một nút có thể nhấp được để chạy macro, và việc thực hiện nó bằng chương trình sẽ tiết kiệm hàng giờ. Hướng dẫn này sẽ cho bạn thấy chính xác **how to insert ActiveX** CommandButton bằng Aspose.Words cho Java, và—đúng—cách **set button caption** để người dùng biết cần nhấn gì.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

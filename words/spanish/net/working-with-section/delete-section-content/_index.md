@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar contenido de la sección
 
 ## Introducción
@@ -122,14 +116,3 @@ Sí, Aspose.Words admite varios formatos de Word, incluidos DOC, DOCX, RTF y má
 ### ¿Puedo probar Aspose.Words para .NET gratis?
 
 Sí, puedes descargar una prueba gratuita [aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

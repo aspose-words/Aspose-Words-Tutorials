@@ -63,10 +63,6 @@ title: วิธีบันทึกไฟล์ Word เป็น Markdown พ
 url: /th/python/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Word เป็น Markdown พร้อมสมการ LaTeX ด้วย Aspose.Words for Python
 
 หากคุณต้องการ **บันทึก Word เป็น Markdown** พร้อมคงสมการที่ซับซ้อน คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด โดยการกำหนดค่า `MarkdownSaveOptions` คุณยังสามารถ **ส่งออกสมการ Word เป็น LaTeX** ได้ ทำให้คุณได้ไฟล์ Markdown ที่สะอาดและพกพาได้ ซึ่งแสดงคณิตศาสตร์อย่างถูกต้องในโปรแกรมดูที่รองรับ LaTeX ใด ๆ
@@ -247,8 +243,3 @@ python convert_to_md.py
 - [บันทึก Word เป็น Markdown – คู่มือครบถ้วนในการแปลง DOCX เป็น Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
 - [บันทึก Word เป็น markdown – ส่งออก Math เป็น LaTeX ด้วย Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
 - [บันทึก docx เป็น markdown – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

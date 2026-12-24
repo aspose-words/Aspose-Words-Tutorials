@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить таблицу из HTML
 
 ## Введение
@@ -107,14 +101,3 @@ Aspose.Words для .NET автоматически обрабатывает б�
 
 ### Могу ли я использовать Aspose.Words для .NET в веб-приложении?
 Да, Aspose.Words для .NET можно использовать как в настольных, так и в веб-приложениях, что делает его универсальным инструментом для работы с документами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

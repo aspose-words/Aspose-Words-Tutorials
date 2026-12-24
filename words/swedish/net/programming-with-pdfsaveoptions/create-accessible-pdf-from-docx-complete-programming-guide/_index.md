@@ -46,10 +46,6 @@ title: Skapa tillgänglig PDF från DOCX – Komplett programmeringsguide
 url: /sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tillgänglig PDF från DOCX – Komplett programmeringsguide
 
 Har du någonsin behövt **skapa tillgänglig PDF** från en Word‑fil men varit osäker på vilka inställningar du ska justera? Du är inte ensam—många utvecklare stöter på problem när tillgänglighet blir ett krav. De goda nyheterna? Med några rader kod kan du konvertera en DOCX till ett fullt kompatibelt PDF/UA‑2‑dokument, och du kommer också att lära dig hur du **sparar Word som PDF** och **gör PDF tillgänglig** utan tredjepartsbesvär.
@@ -274,8 +270,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

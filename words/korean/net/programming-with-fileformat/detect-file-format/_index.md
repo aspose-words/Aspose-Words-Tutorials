@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 파일 형식 감지
 
 ## 소개
@@ -180,15 +174,3 @@ Aspose.Words는 DOC, DOCX, RTF, HTML, MHTML, ODT 등 다양한 형식을 감지�
 
 ### Aspose.Words에 대한 문서는 어디에서 찾을 수 있나요?
 Aspose.Words에 대한 설명서를 찾을 수 있습니다. [여기](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

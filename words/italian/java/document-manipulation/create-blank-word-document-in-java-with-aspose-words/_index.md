@@ -37,10 +37,6 @@ title: Crea un documento Word vuoto in Java con Aspose.Words
 url: /it/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un documento Word vuoto in Java con Aspose.Words
 
 Se hai bisogno di **creare un documento Word vuoto** programmaticamente, Aspose.Words per Java lo rende semplice. Questa guida ti accompagna nella creazione di un documento Word vuoto, nell'aggiunta di un controllo di testo semplice, **impostare il testo segnaposto** e infine **salvare il documento come docx** per l'elaborazione successiva.
@@ -204,15 +200,9 @@ public class SDTDemo {
         // Step 5
 ```
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Come creare un file di testo semplice con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

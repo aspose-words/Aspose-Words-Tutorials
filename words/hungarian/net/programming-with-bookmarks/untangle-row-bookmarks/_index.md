@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/programming-with-bookmarks/untangle-row-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldja ki a sor könyvjelzőit a Word dokumentumban
 
 ## Bevezetés
@@ -142,9 +138,3 @@ Jelenleg a kód a szomszédos sorokon átívelő könyvjelzők feloldására ös
 ### Vannak korlátai ennek a megközelítésnek?
 
 Ez a megközelítés feltételezi, hogy a könyvjelzők jól meghatározottak a táblázatcellákon belül. Ha a könyvjelzőket a cellákon kívülre vagy váratlan helyekre helyezi, előfordulhat, hogy a kibontási folyamat nem fog megfelelően működni.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

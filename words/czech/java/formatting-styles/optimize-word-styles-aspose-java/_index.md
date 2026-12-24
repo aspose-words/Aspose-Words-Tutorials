@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace stylů slov pomocí Aspose.Words v Javě: Odstranění nepoužívaných a duplicitních stylů
 
 ## Zavedení
@@ -176,13 +169,3 @@ Díky tomuto tutoriálu jste se naučili, jak pomocí Aspose.Words pro Javu odst
 - **Bezplatná zkušební verze**: [Získejte bezplatnou licenci](https://releases.aspose.com/words/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

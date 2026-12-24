@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurações de largura preferenciais
 
 ## Introdução
@@ -137,14 +131,3 @@ Sim, você pode aplicar vários estilos e formatações às células, independen
 
 ### O que acontece se a largura total da tabela for menor que a soma de todas as larguras das células?
 A tabela ajustará automaticamente a largura das células para caber no espaço disponível, o que pode fazer com que algumas células encolham.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

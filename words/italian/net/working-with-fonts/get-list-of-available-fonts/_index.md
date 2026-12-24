@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni l'elenco dei font disponibili
 
 ## Introduzione
@@ -120,14 +114,3 @@ Sì, puoi recuperare i dettagli del font da qualsiasi sorgente di font specifica
 
 ### Aspose.Words per .NET supporta la sostituzione dei font?
 Sì, supporta la sostituzione dei font per garantire che il testo venga visualizzato correttamente anche se il font originale non è disponibile.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

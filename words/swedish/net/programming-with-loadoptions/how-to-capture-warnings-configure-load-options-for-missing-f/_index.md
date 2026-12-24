@@ -23,10 +23,6 @@ title: hur man fångar varningar – konfigurera laddningsalternativ för saknad
 url: /sv/net/programming-with-loadoptions/how-to-capture-warnings-configure-load-options-for-missing-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man fångar varningar – konfigurera laddningsalternativ för saknade teckensnitt
 
 Har du någonsin undrat **hur man fångar varningar** som dyker upp när ett dokument försöker använda ett teckensnitt du inte har installerat? Det är ett scenario som får många utvecklare som arbetar med ordbehandlingsbibliotek att snubbla, särskilt när du behöver **upptäcka saknade teckensnitt** innan de bryter din PDF‑exportpipeline.
@@ -227,8 +223,3 @@ Ta nästa steg genom att integrera denna logik i din PDF‑konverteringspipeline
 - **Automatisera testning** – skriv enhetstester som laddar dokument med kända saknade teckensnitt och verifiera att varningslistan innehåller de förväntade meddelandena.  
 
 Om du stöter på problem eller har idéer för förbättringar, tveka inte att lämna en kommentar. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

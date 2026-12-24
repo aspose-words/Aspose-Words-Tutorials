@@ -22,11 +22,6 @@ title: กู้คืนไฟล์ Word ที่เสียหาย – �
 url: /th/net/programming-with-loadoptions/recover-corrupted-word-document-complete-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กู้คืนเอกสาร Word ที่เสียหาย – คู่มือ C# ฉบับเต็ม
 
 เคยพยายาม **recover a corrupted Word document** แล้วเจอข้อผิดพลาดที่ดูเหมือนกำแพงอิฐหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ ไฟล์ .docx ที่เสียหายมักปรากฏขึ้นในเวลาที่คุณต้องการที่สุด และข้อความ “file is unreadable” ปกติก็เหมือนกับจุดจบที่ไม่มีทางออก ข่าวดีคือ Aspose.Words มีวิธีในตัวเพื่อ **open corrupted docx** ไฟล์โดยไม่ทำให้โปรแกรมขัดข้อง
@@ -241,8 +236,3 @@ First paragraph: This is the first line of the recovered document.
 มีคำถามเพิ่มเติมเกี่ยวกับการจัดการรูปแบบความเสียหายเฉพาะหรือไม่? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
 
 ![Recover corrupted Word document process](/images/recover-corrupted-word-document.png "Diagram showing the recover corrupted word document flow from loading to saving a repaired file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

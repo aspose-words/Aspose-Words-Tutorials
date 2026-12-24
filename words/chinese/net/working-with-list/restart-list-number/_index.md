@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重启列表编号
 
 ## 介绍
@@ -129,17 +123,3 @@ builder.Document.Save(dataDir + "WorkingWithList.RestartListNumber.docx");
 ### 如果我想从之前的列表继续编号而不是重新开始，该怎么办？
 
 如果您想继续编号，则无需创建列表副本。只需继续将项目添加到原始列表中即可。
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

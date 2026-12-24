@@ -22,10 +22,6 @@ title: C#에서 DOCX를 PDF로 변환하기 – 단계별 가이드
 url: /ko/net/basic-conversions/convert-docx-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DOCX를 PDF로 변환 – 완전한 프로그래밍 워크스루
 
 실시간으로 **DOCX를 PDF로 변환**해야 하는데, 무거운 설정 없이 할 수 있는 라이브러리를 찾지 못해 고민한 적 있나요? 여러분만 그런 것이 아닙니다—문서 중심의 웹 서비스나 데스크톱 도구를 만들 때 많은 개발자가 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Words Low‑Code를 사용하면 몇 줄의 코드만으로 Word 파일을 PDF로 변환할 수 있으며, **PDF 파일 저장**, **DOCX에서 PDF 생성**, **DOCX를 PDF로 내보내기**, 그리고 **Word를 PDF로 변환**하는 방법도 배울 수 있습니다.
@@ -216,8 +212,3 @@ A: 가능합니다. `File.ReadAllBytes`를 `await new MemoryStream(await stream.
 다음 단계는? `PdfSaveOptions`에 워터마크를 추가하거나 `SaveFormat.Xps` 같은 다른 출력 형식을 실험해 보세요. 헤더·푸터 조작이나 여러 Word 파일을 병합해야 한다면 전체 기능을 제공하는 `Document` 클래스를 살펴보는 것도 좋습니다.
 
 코딩 즐겁게, 그리고 PDF가 언제나 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

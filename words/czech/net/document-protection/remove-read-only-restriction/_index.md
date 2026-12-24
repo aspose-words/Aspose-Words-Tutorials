@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat omezení pouze pro čtení
 
 ## Zavedení
@@ -122,14 +116,3 @@ Ano, můžete procházet více dokumentů a na každý z nich použít stejnou m
 ### Co když je dokument chráněn heslem a já heslo neznám?
 
 Bohužel k odstranění jakýchkoli omezení potřebujete znát heslo. Bez hesla nebudete moci změnit nastavení ochrany.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumstílusok
-
 
 Az Aspose.Words for Java hatékony eszközöket kínál a dokumentumformázáshoz, lehetővé téve a fejlesztők számára, hogy könnyedén javítsák dokumentumaik megjelenését és elrendezését. Ezekben az átfogó oktatóanyagokban elmerülünk az Aspose.Words for Java használatával történő dokumentumformázás művészetében, a különböző formázási lehetőségekre összpontosítva, hogy vizuálisan vonzó és professzionális dokumentumokat hozzunk létre. A betűtípusok, színek és méretek beállításától kezdve a bekezdések közötti térközök és igazítások testreszabásáig ezek az oktatóanyagok a dokumentumformázási lehetőségek teljes spektrumát lefedik. Akár kezdő, akár tapasztalt fejlesztő vagy, ezek a lépésről lépésre szóló útmutatók segítenek elsajátítani a dokumentumformázást, és a következő szintre emelik dokumentumfeldolgozási készségeidet.
 
@@ -32,7 +25,6 @@ Ezekben az oktatóanyagokban nemcsak a vizuálisan vonzó dokumentumok létrehoz
 
 ## Dokumentumstílus-oktatóanyagok
 ### [How to explode slice in a Word chart and customize its appearance](./how-to-explode-slice-in-a-word-chart-and-customize-its-appea/)
-
 
 ### [Word dokumentum formázása](./word-document-styling/)
 Tanuld meg, hogyan formázd és dolgozd fel a dokumentumokat az Aspose.Words for Java segítségével! Hozz létre vizuálisan lenyűgöző kimeneteket forráskódpéldákkal. 
@@ -61,13 +53,3 @@ Tanuld meg, hogyan formázhatod a lábjegyzeteket Java-ban az Aspose.Words segí
 Tanuld meg, hogyan állíthatod be a lábjegyzetek közti távolságot DOCX dokumentumokban az Aspose.Words for Java segítségével. 
 ### [Lábjegyzet szerkesztése Java-ban az Aspose.Words segítségével](./how-to-edit-footnote-in-java-with-aspose-words/)
 Tanuld meg, hogyan szerkesztheted a lábjegyzeteket az Aspose.Words for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

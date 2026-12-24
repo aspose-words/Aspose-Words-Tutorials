@@ -43,10 +43,6 @@ title: Создайте сводный отчет в C# – Полное по�
 url: /ru/net/ai-powered-document-processing/create-summary-report-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание отчёта‑резюме на C# – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как автоматически резюмировать документы Word** без ручного копирования абзацев? Вы не одиноки. Нужно быстро подготовить краткое изложение объёмного отчёта или заполнить дашборд лаконичными выводами — возможность **создавать отчёт‑резюме** программно может сэкономить часы ручного труда.
@@ -323,8 +319,3 @@ namespace SummaryReportDemo
 
 - [Создать markdown из Word – Полное руководство C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
 - [Создать документ Word с таблицей, используя Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

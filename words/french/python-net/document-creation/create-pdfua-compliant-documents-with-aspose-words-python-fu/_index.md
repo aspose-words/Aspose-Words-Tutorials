@@ -64,10 +64,6 @@ title: Créer des documents conformes PDF/UA avec Aspose.Words Python – Guide 
 url: /fr/python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des documents conformes à PDF/UA avec Aspose.Words Python – Guide complet
 
 Vous êtes‑vous déjà demandé comment **créer des fichiers conformes à PDF/UA** sans passer des heures à vous battre avec les balises d’accessibilité ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils ont besoin d’un document prêt pour PDF/UA‑1 pour des soumissions légales ou gouvernementales, et les bibliothèques PDF habituelles manquent soit de prise en charge adéquate, soit exigent un labyrinthe de gestion manuelle des balises.
@@ -256,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Manipulation avancée de PDF avec Aspose.Words pour Python : Guide complet](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimiser les signets PDF avec Aspose.Words pour Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimiser le chargement PDF en Python avec Aspose Words – Ignorer les images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: कस्टम इमेज फ़ोल्डर – Aspose.Words क�
 url: /hi/net/programming-with-markdownsaveoptions/custom-image-folder-convert-word-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम इमेज फ़ोल्डर – Aspose.Words के साथ Word को Markdown में बदलें
 
 क्या आप कभी सोचते रहे हैं कि अपने Word‑to‑Markdown रूपांतरण में **custom image folder** कैसे लागू करें ताकि चित्र ठीक उसी जगह पर हों जहाँ आप चाहते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को डिफ़ॉल्ट Aspose.Words व्यवहार में समस्या आती है, जहाँ इमेजेज़ Markdown फ़ाइल के समान फ़ोल्डर में बिखर जाती हैं, जिससे प्रोजेक्ट की सफ़ाई एक दुःस्वप्न बन जाता है।  
@@ -263,8 +259,3 @@ Here is an image:
 ---
 
 *अगली चुनौती के लिए तैयार हैं?* इस रूपांतरण को Hugo या MkDocs जैसे static‑site जेनरेटर के साथ चेन करें ताकि आपका डॉक्यूमेंटेशन वर्कफ़्लो ऑटोमेट हो सके। या Aspose.Words के **HTML** और **PDF** एक्सपोर्टर्स को मल्टी‑फ़ॉर्मेट पब्लिशिंग के लिए एक्सप्लोर करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

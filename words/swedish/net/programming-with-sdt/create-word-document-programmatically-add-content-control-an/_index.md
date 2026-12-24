@@ -34,10 +34,6 @@ title: Skapa Word-dokument programatiskt – lägg till innehållskontroll och p
 url: /sv/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument programatiskt – lägg till innehållskontroll och platshållare
 
 Om du behöver **create word document programmatically**, visar den här handledningen en komplett, färdig‑att‑köra lösning. Du kommer att se hur du **add content control to word**, ger den en meningsfull titel och **set placeholder text word** så att slutanvändare kan fylla i data senare.
@@ -231,8 +227,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

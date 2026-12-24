@@ -28,10 +28,6 @@ title: FontSettings Nasıl Ayarlanır – Eksik Yazı Tipleriyle Baş Etme
 url: /tr/net/working-with-fonts/how-to-set-fontsettings-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FontSettings Nasıl Ayarlanır – Eksik Yazı Tipleri Nasıl Ele Alınır
 
 Aspose.Words ile çalışırken **FontSettings nasıl ayarlanır** diye hiç merak ettiniz mi ve aniden yüklü olmayan bir yazı tipine referans veren bir belgeyle karşılaştınız mı? Bu, özellikle sunucuda sadece sınırlı bir yazı tipi seti bulunan bir Linux konteynerinde istemci‑taraflı dosyalar işlenirken sıkça karşılaşılan bir sorundur. İyi haber? Bu boşlukları yakalayabilir ve **eksik yazı tiplerini** uygulamanızın çökmesi ya da çirkin PDF’ler üretmesi olmadan **ele alabilirsiniz**.
@@ -205,8 +201,3 @@ Sağ‑sol (RTL) betikler ya da emoji yazı tipleri gibi köşe durumlarıyla il
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 - [Aspose.Words’ta Yazı Tiplerini Algılama – Uyarılar ve Ayarlar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

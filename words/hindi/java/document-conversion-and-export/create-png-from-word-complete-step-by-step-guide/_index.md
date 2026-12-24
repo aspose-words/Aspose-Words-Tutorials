@@ -21,10 +21,6 @@ title: वर्ड से PNG बनाएं – पूर्ण चरण-द
 url: /hi/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से PNG बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create png from word** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन सा API इस्तेमाल करें? आप अकेले नहीं हैं। चाहे आप दस्तावेज़‑प्रबंधन पोर्टल के लिए थंबनेल जेनरेटर बना रहे हों या ईमेल के लिए किसी अनुबंध की त्वरित स्नैपशॉट चाहिए, DOCX को PNG इमेज में बदलना एक सामान्य, कभी‑कभी‑दुखद कार्य है।  
@@ -232,8 +228,3 @@ namespace WordToPngDemo
 DPI, लेआउट और स्ट्रीमिंग के साथ प्रयोग करें ताकि यह आपके विशिष्ट आवश्यकताओं के अनुरूप हो—चाहे आप ऑन‑द‑फ़्लाई थंबनेल लौटाने वाली वेब सर्विस बना रहे हों या आर्काइविंग के लिए डेस्कटॉप बैच‑कन्वर्टर।  
 
 बड़ी फ़ाइलों को संभालने के बारे में आपके प्रश्न हैं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

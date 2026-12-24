@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatisasi Kata Menjadi Mudah
 
 ## Perkenalan
@@ -185,14 +179,3 @@ Tentu saja! Aspose.Words memungkinkan Anda mengekstrak teks dari dokumen Word, s
 
 ### Apakah Aspose.Words menawarkan dukungan untuk manipulasi dokumen berbasis cloud?
 Ya, Aspose.Words dapat diintegrasikan secara mulus dengan platform cloud, menjadikannya pilihan yang sangat baik untuk aplikasi berbasis cloud.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Teken een rechthoek in PDF met Aspose.Words voor Python
 url: /nl/python/images-shapes/draw-rectangle-in-pdf-with-aspose-words-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoek tekenen in PDF met Aspose.Words voor Python
 
 Als je een **rechthoek in PDF** moet tekenen tijdens het werken in Python, biedt deze gids een complete, kant‑klaar oplossing. Je ziet precies hoe je **schaduw aan vorm toevoegt**, die schaduw configureert, en uiteindelijk **document opslaat als PDF** voor distributie of archivering.
@@ -204,8 +200,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF-bladwijzers optimaliseren met Aspose.Words voor Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [PDF-laden optimaliseren Python Aspose Words Sla afbeeldingen over](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
 - [Aspose Words Python PDF-manipulatie](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

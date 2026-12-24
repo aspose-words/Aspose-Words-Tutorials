@@ -52,10 +52,6 @@ title: Create Custom AI Model – Full Guide to Grammar Checking in C#
 url: /net/ai-powered-document-processing/create-custom-ai-model-full-guide-to-grammar-checking-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Custom AI Model – Full Guide to Grammar Checking in C#
 
 Ever wondered how to **create custom AI model** that can spot grammar errors in your Word documents? You're not alone. In many projects the need to **check grammar with AI** pops up, but the usual cloud services feel heavyweight or cost‑prohibitive.  
@@ -284,16 +280,9 @@ From here you might:
 
 Give it a spin, tweak the prompts, and watch your documents become error‑free with just a few lines of code. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
 - [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

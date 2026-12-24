@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python dokumentumkonverzió - Teljes útmutató
-
 
 ## Bevezetés
 
@@ -256,14 +249,3 @@ Igen, az Aspose.Words támogatja a Word-dokumentumok különféle képformátumo
 ### Hogyan kezelhetem a nagyméretű Word dokumentumokat konvertálás közben?
 
 Az Aspose.Words for Python nagyméretű Word-dokumentumok hatékony kezelésére készült. A fejlesztők optimalizálhatják a memóriahasználatot és a teljesítményt a kiterjedt fájlok feldolgozása közben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

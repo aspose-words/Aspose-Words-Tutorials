@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم المستندات إلى ملفات متعددة
 
 ## مقدمة
@@ -93,14 +87,3 @@ for (int i = 0; i < doc.getSections().getCount(); i++) {
 
 ### هل يمكنني استخدام هذا الكود في تطبيق الويب؟
 بالتأكيد! فقط تأكد من ضبط الأذونات اللازمة لعمليات إدخال/إخراج الملفات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

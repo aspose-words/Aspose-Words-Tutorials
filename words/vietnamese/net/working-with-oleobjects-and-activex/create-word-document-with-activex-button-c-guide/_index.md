@@ -66,10 +66,6 @@ title: Tạo tài liệu Word với nút ActiveX – Hướng dẫn C#
 url: /vi/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu Word với Nút ActiveX – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create word document** chứa một nút ActiveX hoạt động? Có thể bạn đang tự động hoá báo cáo và cần một điều khiển “Approve” có thể nhấn ngay trong tệp. Trong hướng dẫn này, chúng tôi sẽ đi qua từng bước—sử dụng Aspose.Words cho .NET để thêm một nút lệnh ActiveX, đặt kích thước và chèn nó vào vị trí bạn muốn.  
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Tạo Nhóm Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

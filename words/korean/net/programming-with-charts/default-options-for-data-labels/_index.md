@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트의 데이터 레이블에 대한 기본 옵션 설정
 
 ## 소개
@@ -43,7 +37,6 @@ using Aspose.Words.ReportingServices;
 ```
 
 ## 1단계: 새 문서 만들기
-
 
 여행은 새 문서를 만들고 초기화하는 것으로 시작됩니다. `DocumentBuilder`. 그 `DocumentBuilder` 클래스는 문서 내용을 쉽게 조작할 수 있는 일련의 메서드를 제공합니다.
 
@@ -150,16 +143,3 @@ Aspose.Words를 무료로 사용할 수 있습니다. [임시 면허](https://pu
 
 ### Aspose.Words 라이선스를 어떻게 구매할 수 있나요?
 라이센스는 다음에서 구매할 수 있습니다. [애스포즈 매장](https://purchase.aspose.com/buy).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

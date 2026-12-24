@@ -52,10 +52,6 @@ title: Cách nhóm các hình dạng trong Word bằng Java – hướng dẫn �
 url: /vi/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhóm các hình dạng trong Word bằng Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **group shapes in Word** một cách lập trình, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách **add rectangle shape**, điều chỉnh kích thước, đặt shape dimensions, và cuối cùng lưu một tệp DOCX chứa một hình chữ nhật đã nhóm và một hình bầu dục.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Tạo hình chữ nhật trong Word bằng Java – Hướng dẫn đầy đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

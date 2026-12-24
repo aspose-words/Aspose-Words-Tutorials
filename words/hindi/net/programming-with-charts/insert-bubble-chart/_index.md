@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में बबल चार्ट डालें
 
 ## परिचय
@@ -114,14 +108,3 @@ doc.Save(dataDir + "WorkingWithCharts.InsertBubbleChart.docx");
 ### मैं .NET के लिए Aspose.Words हेतु अधिक ट्यूटोरियल और समर्थन कहां पा सकता हूं?
 
 अधिक ट्यूटोरियल और सहायता के लिए, यहां जाएं [Aspose.Words समर्थन मंच](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

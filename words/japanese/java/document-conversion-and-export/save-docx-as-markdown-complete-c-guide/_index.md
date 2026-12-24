@@ -21,10 +21,6 @@ title: docx を markdown に保存 – 完全な C# ガイド
 url: /ja/java/document-conversion-and-export/save-docx-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as markdown – Complete C# Guide
 
 Word の文書を **docx から markdown に保存** したいけど、数式が失われたり文字化けしたりして困ったことはありませんか？ 同じ問題に直面した開発者は多いです。Word から静的サイトジェネレータへ移行する際、数式が消えてしまうことがよくあります。
@@ -233,8 +229,3 @@ Happy converting, and feel free to drop a comment if you hit any snags! 🚀
 ---
 
 ![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Aspose.Words를 사용하여 문서를 DOCX로 저장하기 – 완전한
 url: /ko/java/document-conversion-and-export/save-document-as-docx-with-aspose-words-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 DOCX 문서 저장 – 완전 Java 가이드
 
 문서에 약간의 시각적 효과를 넣으면서 **docx 형식으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 사각형에 사용자 지정 채우기 색상과 은은한 그림자를 적용한 Word 파일을 빠르게 생성해야 할 때 난관에 부딪히곤 합니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—사각형 도형을 삽입하고, 채우기 색상을 설정하고, 투명도를 조정한 뒤, 단 한 줄의 코드로 **docx 형식으로 저장**하는 방법을 다룹니다.
@@ -255,17 +251,10 @@ public class ShadowEffectDemo {
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

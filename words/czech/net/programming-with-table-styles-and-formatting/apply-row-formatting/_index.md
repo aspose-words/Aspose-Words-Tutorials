@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít formátování řádků
 
 ## Zavedení
@@ -117,14 +111,3 @@ Rozhodně! Ohraničení řádků můžete přidat nastavením `Borders` majetek 
 
 ### Jak aplikuji podmíněné formátování na řádky?  
 V kódu můžete použít podmíněnou logiku k použití různého formátování na základě specifických podmínek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

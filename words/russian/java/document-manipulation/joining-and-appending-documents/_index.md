@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение и добавление документов в Aspose.Words для Java
-
 
 ## Введение в объединение и добавление документов в Aspose.Words для Java
 
@@ -149,14 +142,3 @@ Smart Style Behavior помогает поддерживать единообр�
 ### Что делать, если я хочу связать/отсоединить верхние и нижние колонтитулы между документами?
 
 Вы можете связать верхние и нижние колонтитулы с `linkToPrevious(true)` или отсоединить их от `linkToPrevious(false)` по мере необходимости.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

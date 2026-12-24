@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh chuỗi biểu đồ đơn trong biểu đồ
 
 ## Giới thiệu
@@ -130,14 +124,3 @@ Chắc chắn rồi! Aspose.Words hỗ trợ nhiều loại biểu đồ như bi
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/words/net/) để biết hướng dẫn và ví dụ chi tiết hơn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

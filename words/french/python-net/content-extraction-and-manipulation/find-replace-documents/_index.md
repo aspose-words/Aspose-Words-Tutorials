@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques avancées de recherche et de remplacement dans les documents Word
-
 
 ## Introduction aux techniques avancées de recherche et de remplacement dans les documents Word
 
@@ -127,14 +120,3 @@ Oui, vous pouvez utiliser des caractères génériques et des expressions régul
 ### Puis-je remplacer du texte tout en gardant une trace des modifications apportées ?
 
 Oui, vous pouvez suivre les modifications en utilisant le `revision` Fonctionnalité d'Aspose.Words : elle permet de suivre toutes les modifications apportées au document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

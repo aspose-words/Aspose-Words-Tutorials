@@ -24,10 +24,6 @@ title: PDF/UA aus Word erstellen – Schritt‑für‑Schritt‑Anleitung
 url: /de/python/document-conversion/create-pdf-ua-from-word-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA aus Word erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **PDF UA** aus einer Word‑Datei erstellen müssen, waren sich aber nicht sicher, welcher API‑Aufruf tatsächlich Barrierefreiheit garantiert? Sie sind nicht allein. Viele Entwickler starren auf ein DOCX, klicken auf „Als PDF speichern“ und fragen sich, warum die resultierende Datei immer noch die WCAG‑Prüfungen nicht besteht.  
@@ -228,8 +224,3 @@ Fühlen Sie sich frei, mit diesen Varianten zu experimentieren; das Kernmuster b
 ### TL;DR
 
 Wir haben Ihnen gezeigt, wie Sie mit Aspose.Words für Python **PDF UA** aus einem Word‑Dokument **erstellen**. Das Skript lädt `input.docx`, setzt `PdfSaveOptions` auf `PDF_UA_1` und schreibt `output.pdf`. Mit einigen optionalen Validierungsschritten können Sie sicher sein, dass die resultierende Datei wirklich barrierefrei ist. Jetzt können Sie **Word in PDF konvertieren**, **docx als PDF exportieren**, **barrierefreies PDF generieren** und **Dokument als PDF speichern** – alles mit einer einzigen, kompakten Code‑Basis. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

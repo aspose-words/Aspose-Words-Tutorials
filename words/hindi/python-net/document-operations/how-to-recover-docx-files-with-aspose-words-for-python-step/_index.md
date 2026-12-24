@@ -52,10 +52,6 @@ title: Aspose.Words for Python के साथ docx फ़ाइलों क�
 url: /hi/python/document-operations/how-to-recover-docx-files-with-aspose-words-for-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Python के साथ docx फ़ाइलों को पुनर्प्राप्त करने का चरण‑दर‑चरण मार्गदर्शक
 
 यदि आपको **docx फ़ाइलों को पुनर्प्राप्त करने** की आवश्यकता है जो ट्रांसफ़र या संपादन के दौरान क्षतिग्रस्त हो गई थीं, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। Aspose.Words for Python का उपयोग करके आप **क्षतिग्रस्त docx** दस्तावेज़ खोल सकते हैं, पुनर्प्राप्ति मोड सक्षम कर सकते हैं, और बाकी सामग्री को खोए बिना प्रोसेसिंग जारी रख सकते हैं।
@@ -227,8 +223,3 @@ test_recovery("samples/corrupted2.docx")
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
 - [How to Recover DOCX – Load Corrupted Files with Recovery Options](/words/english/java/document-loading-and-saving/how-to-recover-docx-load-corrupted-files-with-recovery-optio/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

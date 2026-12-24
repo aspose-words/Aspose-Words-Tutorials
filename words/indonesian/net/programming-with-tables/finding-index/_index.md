@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menemukan Indeks
 
 ## Perkenalan
@@ -105,14 +99,3 @@ Aspose.Words dapat menangani sejumlah besar tabel, tetapi kinerjanya dapat berva
 
 ### Bisakah saya mengubah properti sel tertentu menggunakan indeksnya?
 Ya, setelah Anda memiliki indeks sel, Anda dapat dengan mudah mengubah propertinya seperti teks, pemformatan, dan lainnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

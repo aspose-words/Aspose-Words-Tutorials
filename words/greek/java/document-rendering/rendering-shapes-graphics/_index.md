@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση σχημάτων και γραφικών σε έγγραφα
 
 ## Εισαγωγή
@@ -173,14 +167,3 @@ shape.setFillColor(Color.GREEN);
 ### Πώς μπορώ να τακτοποιήσω τα σχήματα με μια συγκεκριμένη σειρά;
 
 Μπορείτε να ελέγξετε τη σειρά των σχημάτων χρησιμοποιώντας την ιδιότητα Z-order. Ορίστε την `ZOrder` ιδιότητα ενός σχήματος για να προσδιορίσει τη θέση του στη στοίβα σχημάτων. Οι χαμηλότερες τιμές αποστέλλονται στο πίσω μέρος, ενώ οι υψηλότερες τιμές μεταφέρονται στο μπροστινό μέρος.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

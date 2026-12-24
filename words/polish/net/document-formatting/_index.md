@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie dokumentu
-
 
 Samouczek obejmuje różne aspekty, takie jak formatowanie tekstu, akapitów, tabel, obrazów i wiele więcej. Zawiera jasne przykłady kodu i wyjaśnienia krok po kroku, które przeprowadzą Cię przez proces formatowania dokumentów za pomocą Aspose.Words. Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programistą, ten samouczek będzie cennym źródłem informacji do doskonalenia umiejętności formatowania dokumentów za pomocą Aspose.Words dla .NET.
 
@@ -30,14 +23,3 @@ Samouczek obejmuje różne aspekty, takie jak formatowanie tekstu, akapitów, ta
 | [Zmień odstępy i wcięcia akapitów azjatyckich w dokumencie Word](./change-asian-paragraph-spacing-and-indents/) | Dowiedz się, jak zmienić odstępy między akapitami i wcięcia w językach azjatyckich w dokumentach programu Word za pomocą pakietu Aspose.Words dla platformy .NET, korzystając z tego kompleksowego przewodnika krok po kroku. |
 | [Przyciąganie do siatki w dokumencie Word](./snap-to-grid/) | Dowiedz się, jak włączyć funkcję Snap to Grid w dokumentach Worda przy użyciu Aspose.Words dla .NET. Ten szczegółowy samouczek obejmuje wymagania wstępne, przewodnik krok po kroku i często zadawane pytania. |
 | [Uzyskaj separator stylu akapitu w dokumencie Word](./get-paragraph-style-separator/) Dowiedz się, jak identyfikować i obsługiwać separatory stylów akapitu w dokumentach programu Word przy użyciu pakietu Aspose.Words dla platformy .NET, korzystając z tego kompleksowego samouczka krok po kroku. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: c# carica documento Word – rileva e gestisci i font mancanti
 url: /it/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# load word document – Rileva e Gestisci i Font Mancanti
 
 Ti è mai capitato di **c# load word document** e ti sei chiesto se tutti i font verranno visualizzati correttamente? Non sei l'unico. I font mancanti sono un colpevole silenzioso che può trasformare un report perfettamente formattato in un caos incomprensibile.  
@@ -204,8 +200,3 @@ Prossimi passi che potresti esplorare:
 - **Integrazione con ASP.NET Core:** Esporre un endpoint API che accetta un file Word, esegue la routine di rilevamento e restituisce un report JSON.
 
 Prova queste idee e diventerai la persona di riferimento per il rendering affidabile dei documenti nel tuo team. Buon coding, e che i tuoi font siano sempre trovati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

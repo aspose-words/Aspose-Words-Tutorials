@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci campi nidificati
 
 ## Introduzione
@@ -124,14 +118,3 @@ Sì, Aspose.Words supporta tutti i linguaggi .NET, inclusi VB.NET e F#.
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Words per .NET?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /nl/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiskunde Inline weergeven met Office Math in Aspose.Words voor Java
 
 ## Introductie tot het gebruiken van Office Math-objecten in Aspose.Words voor Java
@@ -66,7 +60,6 @@ Document doc = new Document("Your Directory Path" + "OfficeMath.docx");
 ### Stap 2: Toegang tot het Office Math-object
 
 Haal de eerste `OfficeMath`‑node op (u kunt later een lus gebruiken als u er meerdere heeft):
-
 
 ```java
 OfficeMath officeMath = (OfficeMath) doc.getChild(NodeType.OFFICE_MATH, 0, true);
@@ -139,11 +132,3 @@ A: U kunt de nieuwste release downloaden van de officiële site: [Download Aspos
 **Laatst bijgewerkt:** 2025-12-15  
 **Getest met:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

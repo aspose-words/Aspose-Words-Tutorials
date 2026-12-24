@@ -70,23 +70,11 @@ og_description: Nhanh chóng đặt cùng một kích thước phông chữ và 
 og_image_alt: Hướng dẫn hiển thị tài liệu Word có biểu đồ cột, trong đó tất cả các nhãn dữ liệu chia sẻ cùng một kích thước phông chữ và màu, được tạo bằng Aspose.Words for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Nhãn Dữ liệu Đồng nhất trong Biểu đồ Cột bằng Aspose.Words
 Hướng dẫn này cho thấy cách tạo tài liệu Word, chèn biểu đồ cột và thêm chuỗi dữ liệu tùy chỉnh bằng Aspose.Words for .NET. Sau đó nó trình bày cách định nghĩa kích thước phông chữ và màu sắc mặc định cho nhãn dữ liệu sao cho mỗi chuỗi trong biểu đồ hiển thị nhãn giống nhau. Bằng cách áp dụng một kiểu duy nhất, bạn đảm bảo giao diện trực quan nhất quán trên toàn bộ biểu đồ.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/uniform-data-labels" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: Các nhãn dữ liệu sẽ bị ẩn, vì vậy các thiết lập phông ch
 
 **Q: Tôi có cần lặp lại qua các chuỗi nữa nếu sau này tôi thêm một chuỗi khác trong mã không?**  
 A: Có — mỗi `ChartSeries` có đối tượng `DataLabels` riêng, vì vậy bất kỳ chuỗi nào được thêm sau vòng lặp ban đầu cũng phải có `HasDataLabels`, `ShowValue` và các thuộc tính phông chữ được thiết lập, có thể bằng cách lặp lại hoặc bằng cách tách kiểu dáng ra thành một phương thức trợ giúp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

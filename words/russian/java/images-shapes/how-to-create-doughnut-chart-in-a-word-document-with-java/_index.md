@@ -35,10 +35,6 @@ title: Как создать кольцевую диаграмму в докум
 url: /ru/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать кольцевую диаграмму в документе Word с помощью Java
 
 Если вам нужно **create doughnut chart** внутри файла Word, этот учебник покажет полное, готовое к запуску решение. Вы увидите, как **insert pie chart**, превратить его в кольцевую диаграмму, **rotate pie chart** для лучшего баланса и **format pie chart** в соответствии с вашим брендом. К концу вы получите профессиональный документ Word, который можно использовать в отчетах, панелях мониторинга или автоматических вложениях к письмам.
@@ -210,8 +206,3 @@ Document saved successfully.
 - [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Вставка столбчатой диаграммы в документ Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Вставка точечной диаграммы в документ Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 如何将 docx 保存为纯文本并导出公式为 LaTeX – 步骤指�
 url: /zh/python/document-conversion/how-to-save-docx-as-plain-text-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 docx 保存为纯文本并导出公式为 LaTeX
 
 如果您需要 **how to save docx** 文件为纯文本，同时保持每个公式的 LaTeX 格式，本指南将完整演示该过程。教程结束后，您将能够将 Word 文档转换为 `.txt` 文件，导出所有 Office Math 公式为 LaTeX，并保留原始文本布局。
@@ -229,8 +225,3 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 - [Convert and Save docx as txt using Aspose.Words for Java API – Export Word Equations to LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Export Word equations to LaTeX with C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
 - [How to save docx as txt with LaTeX equations using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

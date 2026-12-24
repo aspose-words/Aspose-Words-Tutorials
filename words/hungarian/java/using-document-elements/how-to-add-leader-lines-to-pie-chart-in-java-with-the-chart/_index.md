@@ -37,10 +37,6 @@ title: Hogyan adhatunk hozzá vezetővonalakat a kördiagramhoz Java-ban a Chart
 url: /hu/java/using-document-elements/how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk vezető vonalakat kördiagramhoz Java-ban a Chart API-val
 
 Ha Java-ban **vezető vonalakat a kördiagramhoz adni** kell, ez az útmutató végigvezet a teljes folyamaton. Megmutatjuk, hogyan szúrj be egy kördiagramot, hogyan robbants ki egy szeletet a hangsúlyozáshoz, hogyan változtasd meg a színét, és végül hogyan engedélyezd a vezető vonalakat, amelyek feliratozzák a kirobbanó szegmenst.
@@ -211,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

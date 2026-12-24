@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenten opmaken in Aspose.Words voor Java
-
 
 ## Inleiding tot het opmaken van documenten in Aspose.Words voor Java
 
@@ -164,7 +157,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) doc.getChildNodes(NodeType.PARA
 }
 ```
 
-
 ## Conclusie
 
 In dit artikel hebben we verschillende aspecten van het opmaken van documenten in Aspose.Words voor Java onderzocht. Gewapend met deze inzichten kunt u prachtig opgemaakte documenten maken voor uw Java-applicaties. Vergeet niet de [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/) voor meer diepgaande begeleiding.
@@ -190,14 +182,3 @@ Ja, Aspose.Words voor Java biedt uitstekende ondersteuning voor het maken en opm
 ### Hoe kan ik de alinea-afstand voor Aziatische tekst optimaliseren?
 
 U kunt de alinea-afstand voor Aziatische tekst nauwkeurig afstemmen door de relevante instellingen in Aspose.Words voor Java aan te passen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

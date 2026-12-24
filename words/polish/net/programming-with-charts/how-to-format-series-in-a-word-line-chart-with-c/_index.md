@@ -38,10 +38,6 @@ title: Jak sformatować serie w wykresie liniowym w Wordzie przy użyciu C#
 url: /pl/net/programming-with-charts/how-to-format-series-in-a-word-line-chart-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sformatować serie w wykresie liniowym Word przy użyciu C#
 
 Jeśli potrzebujesz **jak sformatować serie** w wykresie liniowym Word, ten przewodnik dostarczy Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **utworzyć dokument Word**, **wstawić wykres liniowy** oraz **zastosować własny format liczbowy** do wartości Y — wszystko przy użyciu Aspose.Words for .NET.
@@ -182,8 +178,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

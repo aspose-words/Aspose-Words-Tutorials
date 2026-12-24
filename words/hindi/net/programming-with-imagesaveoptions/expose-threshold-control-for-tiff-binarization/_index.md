@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टिफ़ बिनराइज़ेशन के लिए थ्रेशोल्ड नियंत्रण को उजागर करें
 
 ## परिचय
@@ -107,15 +101,3 @@ Aspose.Words for .NET एक व्यावसायिक लाइब्र�
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 आप .NET के लिए Aspose.Words के लिए व्यापक दस्तावेज़ यहाँ पा सकते हैं [Aspose वेबसाइट](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words'de Paragraflara Kenarlıklar ve Gölgelendirme Uygula
 .NET için Aspose.Words, geliştiricilerin zengin biçimlendirilmiş Word belgelerini programatik olarak oluşturmasını sağlar. Bu örnek, Aspose.Words kullanarak Word belgesindeki bir paragrafa kenarlık ve gölgelendirmenin nasıl uygulanacağını gösterir. Zarif ve profesyonel bir görünüm için özel renklerle çift çizgili kenarlıklar ve çapraz gölgelendirme ayarlamayı öğreneceksiniz. Sağlanan C# kod parçacığı, uygulama sürecini basitleştirerek belge estetiğini programatik olarak geliştirmek isteyen geliştiriciler için ideal bir çözüm haline getirir.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 1. .NET için Aspose.Words'ü indirin  
@@ -39,16 +27,6 @@
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

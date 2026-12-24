@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用連字符
-
 
 在文件處理領域，精確度和美觀度起著至關重要的作用。當創建不同語言的文檔時，連字符就成為一個至關重要的方面。連字符可確保單字在行尾正確拆分，從而保持文件的可讀性和外觀。在本教程中，我們將探討如何在 Aspose.Words for Java 中使用連字符來提高文件的品質。
 
@@ -85,14 +78,3 @@ doc.save(outPath + "WorkingWithHyphenation.LoadHyphenationDictionaryForLanguage.
 ### 5. 如何存取 Aspose.Words for Java？
 
 要存取 Aspose.Words for Java， [點這裡](https://purchase.aspose.com/buy)。體驗 Java 應用程式中文件處理的強大功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

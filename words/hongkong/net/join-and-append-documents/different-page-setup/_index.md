@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 不同的頁面設置
 
 ## 介紹
@@ -145,15 +139,3 @@ dstDoc.Save(dataDir + "JoinAndAppendDocuments.DifferentPageSetup.docx");
 
 ### 我可以在哪裡獲得有關 Aspose.Words 的更多幫助？
 查看 [Aspose.Words 文檔](https://reference.aspose.com/words/net/) 或訪問他們的 [支援論壇](https://forum.aspose.com/c/words/8) 獲得更多幫助。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

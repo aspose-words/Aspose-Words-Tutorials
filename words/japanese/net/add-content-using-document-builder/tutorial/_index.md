@@ -20,11 +20,6 @@ og_title: "convert docx to markdown – Export Word to Markdown"
 og_description: "convert docx to markdown with a complete C# guide. Export Word to markdown, save word as markdown, and control empty paragraph handling."
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を markdown に変換 – Word を Markdown にエクスポート
 
 **docx を markdown に変換**したいけど、どの API 呼び出しが実際に機能するのか分からないことはありませんか？ あなただけではありません。多くの開発者が、出力に余計な空白行が入ったり、空の段落が完全に消えてしまう壁にぶつかります。
@@ -159,8 +154,3 @@ class Program
 * 関連キーワード **how to convert docx** を調べ、アーカイブ全体の変換や ASP.NET Core エンドポイントとの統合といった高度なシナリオにも挑んでみてください。
 
 Happy coding, and may your markdown always render exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 書類を安全に保管する方法
-
 
 情報が鍵となるデジタル時代において、文書を安全かつ確実に保管することは極めて重要です。個人ファイル、ビジネス文書、機密データなど、あらゆる文書を不正アクセスや潜在的な脅威から保護することは極めて重要です。この包括的なガイドでは、強力なワードプロセッサおよびドキュメント操作ライブラリであるAspose.Words for Javaを使用して、文書を安全に保管するプロセスを詳しく説明します。
 
@@ -164,7 +157,6 @@ for (Section sect : doc.getSections()) {
 doc.save("path/to/watermarked/document.docx");
 ```
 
-
 ## 10. セキュア文書を他の形式に変換する
 
 Aspose.Words for Java を使用すると、保護されたドキュメントを PDF や HTML などのさまざまな形式に変換することもできます。
@@ -200,13 +192,3 @@ doc.save("path/to/converted/document.html");
 
 ### 透かしの外観をカスタマイズできますか?
 はい、テキスト、フォント、色、サイズ、回転など、透かしの外観を完全にカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

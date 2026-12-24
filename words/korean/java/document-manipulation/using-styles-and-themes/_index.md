@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java에서 스타일 및 테마 사용
-
 
 ## Aspose.Words for Java에서 스타일 및 테마 사용 소개
 
@@ -121,7 +114,6 @@ public void insertStyleSeparator() throws Exception
 
 이 가이드에서는 Aspose.Words for Java에서 스타일과 테마를 사용하는 기본 사항을 다루었습니다. 스타일을 검색 및 복사하고, 테마를 관리하고, 스타일 구분 기호를 삽입하여 시각적으로 매력적이고 형식이 잘 잡힌 문서를 만드는 방법을 알아보았습니다. 이러한 기법을 활용하여 요구 사항에 맞게 문서를 사용자 정의해 보세요.
 
-
 ## 자주 묻는 질문
 
 ### Java용 Aspose.Words에서 테마 속성을 어떻게 검색할 수 있나요?
@@ -135,14 +127,3 @@ public void insertStyleSeparator() throws Exception
 ### 같은 문단 내에서 스타일을 전환하려면 스타일 구분 기호를 어떻게 사용해야 하나요?
 
 다음을 사용하여 스타일 구분 기호를 삽입할 수 있습니다. `insertStyleSeparator` 방법 `DocumentBuilder` 수업.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

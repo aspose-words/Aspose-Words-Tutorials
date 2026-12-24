@@ -23,10 +23,6 @@ title: Lưu docx thành txt – Xuất các phương trình Word sang LaTeX
 url: /vi/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành txt – Xuất Phương Trình Word sang LaTeX
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save docx as txt** mà không mất đi các công thức toán học mà bạn đã tốn công gõ trong Word? Bạn không đơn độc. Nhiều nhà phát triển cần xuất một tệp Word ra dạng plain‑text trong khi vẫn giữ các phương trình có thể đọc được, và thủ thuật sao chép‑dán thông thường chỉ làm hỏng các ký hiệu.  
@@ -208,8 +204,3 @@ Bạn có thể thoải mái thử nghiệm với `TxtSaveOptions`—có thể b
 Nếu gặp vấn đề, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của Aspose—chúng rất chi tiết và bao gồm hàng chục kịch bản thực tế.
 
 Chúc lập trình vui vẻ, và tận hưởng sự đơn giản khi chuyển các tệp Word phong phú thành văn bản nhẹ, sẵn sàng cho LaTeX!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

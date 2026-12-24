@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link doorbreken in Word-document
-
 
 ## Invoering
 
@@ -137,14 +130,3 @@ Verbroken links kunnen mogelijk van invloed zijn op de lay-out, vooral als de te
 ### Waar kan ik meer informatie vinden over het werken met Aspose.Words?
 
 Voor meer informatie en hulpmiddelen kunt u terecht op de [Aspose.Words-documentatie](https://reference.aspose.com/words/net/) En [ondersteuningsforum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

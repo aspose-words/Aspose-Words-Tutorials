@@ -53,10 +53,6 @@ title: Jak grupować kształty w Wordzie za pomocą Javy – kompletny przewodni
 url: /pl/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak grupować kształty w Wordzie przy użyciu Java – kompletny przewodnik
 
 Jeśli potrzebujesz **grupować kształty w Wordzie** programowo, ten tutorial dostarcza gotowe rozwiązanie do uruchomienia. Zobaczysz, jak **dodać kształt prostokąta**, dostosować jego rozmiar, ustawić wymiary kształtu i ostatecznie zapisać plik DOCX zawierający zgrupowany prostokąt oraz elipsę.
@@ -243,8 +239,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz dokument Word w Java – Dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Utwórz kształt prostokąta w Wordzie przy użyciu Java – Pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

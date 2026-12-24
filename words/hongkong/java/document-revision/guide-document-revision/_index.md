@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文檔修訂終極指南
 
-
 在當今快節奏的世界中，文件管理和協作是各個行業的重要方面。無論是法律合約、技術報告或學術論文，有效追蹤和管理修訂的能力至關重要。 Aspose.Words for Java 提供了強大的解決方案，用於管理文件修訂、接受更改、理解不同的修訂類型以及處理文字處理和文件處理。在本綜合指南中，我們將帶您逐步了解使用 Aspose.Words for Java 有效處理文件修訂的過程。
-
 
 ## 了解文件修訂
 
@@ -212,14 +204,3 @@ Aspose.Words 支援將文件匯出為不同的文件格式，包括 PDF、HTML�
 
 ### Aspose.Words 是否適合處理具有大量修訂版本的大型文檔
    - 絕對地！ Aspose.Words 旨在有效處理大型文件並有效管理大量修訂，同時不影響效能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

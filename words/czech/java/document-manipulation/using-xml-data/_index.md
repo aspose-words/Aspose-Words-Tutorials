@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití XML dat v Aspose.Words pro Javu
-
 
 ## Úvod do používání XML dat v Aspose.Words pro Javu
 
@@ -84,14 +77,3 @@ Ano, můžete ovládat, zda se během hromadné korespondence ořezávají úvod
 ### Co je syntaxe Mustache a kdy ji mám použít?
 
 Syntaxe Mustache umožňuje flexibilnější formátování polí hromadné korespondence. Použití `doc.getMailMerge().setUseNonMergeFields(true)` pro povolení syntaxe Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

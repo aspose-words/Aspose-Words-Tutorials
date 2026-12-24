@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás mezőkkel
 
 Ez egy átfogó forrásanyag, amely segít elsajátítani a Word-dokumentumok mezőinek kezelését az Aspose.Words for .NET könyvtár segítségével. Az oktatóanyagok lépésről lépésre bemutatják a folyamatot, részletes forráskódot és gyakorlati példákat tartalmaznak a mezők, például a mezőkódok, frissítések, eredménymegjelenítések, HA feltételek, körlevelek és még sok más hatékony kezeléséhez és manipulálásához. Ez a forrásanyag elengedhetetlen azoknak a fejlesztőknek, akik az Aspose.Words for .NET segítségével szeretnék automatizálni a Word-dokumentumok létrehozását és manipulálását.
@@ -46,14 +40,3 @@ Ez egy átfogó forrásanyag, amely segít elsajátítani a Word-dokumentumok me
 | [Mezők konvertálása a dokumentumban](./convert-fields-in-document/) | Tanulja meg, hogyan konvertálhat mezőket Word-dokumentumokban az Aspose.Words for .NET segítségével ebből az útmutatóból. Kövesse oktatóanyagunkat a dokumentumok mezőinek hatékony kezeléséhez és átalakításához. |
 | [Mezők konvertálása a törzsben](./convert-fields-in-body/) | Ismerje meg, hogyan használható az Aspose.Words for .NET az oldalmezők szöveggé alakításához egy Word-dokumentum törzsében. |
 | [Nyelv módosítása](./change-locale/) Tanulja meg, hogyan módosíthatja a területi beállításokat Word-dokumentumokban az Aspose.Words for .NET használatával ebből az útmutatóból. Tökéletes nemzetközi ügyfelek és projektek kezeléséhez. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak uložit Markdown z Wordu – kompletní průvodce
 url: /cs/java/document-conversion-and-export/how-to-save-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Markdown z Wordu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, **jak uložit markdown** přímo ze souboru Word, aniž byste přišli o své rovnice nebo obrázky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést bohatý obsah Wordu do lehkého workflow s Markdownem. Dobrá zpráva? Několika řádky Java a knihovnou Aspose.Words můžete exportovat `.docx` do `.md`, převést každý objekt Office Math na čistý LaTeX a dokonce nastavit rozlišení obrázků pro vložené obrázky.
@@ -186,8 +182,3 @@ Probrali jsme **how to save markdown** z Word dokumentu pomocí Java a Aspose.Wo
 Další kroky? Zkuste integrovat tento úryvek do CI/CD úlohy, která automaticky převádí dokumentaci uloženou ve Word souborech do zdrojů Markdown vašeho webu. Nebo experimentujte s dalšími výstupními formáty – HTML, PDF nebo i prostý text – výměnou `MarkdownSaveOptions` za odpovídající třídu. Flexibilita Aspose.Words vám umožní mít jediný zdroj pravdy (Word soubor) a publikovat na více platformách.
 
 Máte otázky ohledně okrajových případů, nebo chcete sdílet, jak jste upravili rozlišení obrázků? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

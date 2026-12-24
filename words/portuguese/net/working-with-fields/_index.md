@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de palavras com campos
 
 Este é um recurso abrangente para aprender a trabalhar com campos em documentos do Word usando a biblioteca Aspose.Words para .NET. Os tutoriais fornecem explicações passo a passo, código-fonte detalhado e exemplos práticos para manipular e gerenciar campos com eficácia, como códigos de campo, atualizações, exibição de resultados, condições IF, mala direta e muito mais. Este recurso é essencial para desenvolvedores que desejam automatizar a geração e a manipulação de documentos do Word usando o Aspose.Words para .NET.
@@ -46,13 +40,3 @@ Este é um recurso abrangente para aprender a trabalhar com campos em documentos
 | [Converter campos no documento](./convert-fields-in-document/) | Aprenda a converter campos em documentos do Word usando o Aspose.Words para .NET com este guia. Siga nosso tutorial para gerenciar e transformar campos em seus documentos com eficiência. |
 | [Converter campos no corpo](./convert-fields-in-body/) | Aprenda a usar o Aspose.Words for .NET para converter campos de página em texto no corpo de um documento do Word. |
 | [Alterar localidade](./change-locale/) Aprenda a alterar a localidade em documentos do Word usando o Aspose.Words para .NET com este guia. Perfeito para lidar com clientes e projetos internacionais. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

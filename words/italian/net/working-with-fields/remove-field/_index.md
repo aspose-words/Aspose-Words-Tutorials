@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi campo
 
 ## Introduzione
@@ -96,14 +90,3 @@ Una volta rimosso e salvato il documento, non è possibile annullare l'operazion
 
 ### Questo metodo funziona con tutti i formati di documento Word?
 Sì, funziona con DOCX, DOC e altri formati Word supportati da Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-tartalék beállítások megadása
 
 ## Bevezetés
@@ -124,14 +118,3 @@ Az XML fájl bármilyen szövegszerkesztővel létrehozható. A példában bemut
 ### 5. kérdés: Van-e támogatás az Aspose.Words-höz?
 
 Igen, támogatást találhatsz a következő oldalon: [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

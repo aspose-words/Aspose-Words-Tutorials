@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z Txtloadoptions
 
 Samouczki Aspose.Words for .NET przeprowadzą Cię przez różne funkcje i aspekty Words Processing with Aspose.Words, potężnej biblioteki do przetwarzania dokumentów Word. Samouczek „Words Processing with TxtLoadOptions” pokazuje, jak ładować i manipulować plikami tekstowymi w Aspose.Words. Dowiesz się, jak określać opcje ładowania, wyodrębniać tekst z pliku tekstowego i wstawiać go do dokumentu Word oraz wykonywać inne operacje przetwarzania tekstu.
@@ -27,14 +21,3 @@ Korzystając z Aspose.Words, możesz skutecznie zautomatyzować zadania przetwar
 | [Wykryj numerację z odstępami](./detect-numbering-with-whitespaces/) | Dowiedz się, jak używać Aspose.Words for .NET do wykrywania numeracji zawierającej spacje w dokumentach zwykłego tekstu i mieć pewność, że Twoje listy będą prawidłowo rozpoznawane. |
 | [Opcje obsługi przestrzeni](./handle-spaces-options/) | Dowiedz się, jak radzić sobie z początkowymi i końcowymi spacjami w dokumentach tekstowych za pomocą Aspose.Words dla .NET. Ten samouczek zawiera przewodnik po porządkowaniu formatowania tekstu. |
 | [Kierunek tekstu dokumentu](./document-text-direction/) | Dowiedz się, jak ustawić kierunek tekstu dokumentu w programie Word za pomocą Aspose.Words dla .NET dzięki temu przewodnikowi krok po kroku. Idealne do obsługi języków pisanych od prawej do lewej. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

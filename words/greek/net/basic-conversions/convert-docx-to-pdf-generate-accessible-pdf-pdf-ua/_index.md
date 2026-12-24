@@ -24,10 +24,6 @@ title: Μετατροπή DOCX σε PDF – Δημιουργία Προσβάσ�
 url: /el/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DOCX σε PDF – Δημιουργία Προσβάσιμου PDF (PDF/UA)
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε DOCX σε PDF** αλλά επίσης να τηρήσετε πρότυπα προσβασιμότητας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν ανακαλύπτουν ότι ένα απλό PDF δεν αρκεί για χρήστες που βασίζονται σε προγράμματα ανάγνωσης οθόνης.  
@@ -217,8 +213,3 @@ namespace DocxToPdfDemo
 - Προσθήκη ψηφιακών υπογραφών με `PdfSignatureOptions`.  
 - Συγχώνευση πολλαπλών αρχείων DOCX σε ένα ενιαίο έγγραφο PDF/UA.  
 - Αυτοματοποίηση του βήματος επικύρωσης χρησιμοποιώντας `verap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tytuł i opis do tabeli w programie Word za pomocą Aspose.Words
 
 Ten przewodnik pokazuje, jak ulepszyć dokumenty Word, dodając tytuł i opis do tabel za pomocą Aspose.Words dla .NET. Dowiesz się, jak manipulować właściwościami tabeli w istniejącym dokumencie Word, konfigurować opcje zapisywania dla pożądanej zgodności i zapewnić zoptymalizowane formatowanie dla Word 2016. Przykładowy kod przeprowadzi Cię przez ładowanie dokumentu, aktualizowanie jego właściwości tabeli i zapisywanie pliku z precyzyjnymi ustawieniami konfiguracji.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:
 
 Aby rozpocząć pracę z Aspose.Words dla platformy .NET i uruchomić ten przykład, wykonaj następujące proste kroki:
@@ -39,12 +27,3 @@ Aby rozpocząć pracę z Aspose.Words dla platformy .NET i uruchomić ten przyk�
 ## Zobacz także
 [Dokumentacja Aspose.Word dla .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word dla .NET Odwołania](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

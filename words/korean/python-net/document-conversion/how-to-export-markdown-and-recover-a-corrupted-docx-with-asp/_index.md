@@ -69,10 +69,6 @@ title: Aspose.Words를 사용하여 마크다운을 내보내고 손상된 DOCX 
 url: /ko/python/document-conversion/how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words를 사용하여 마크다운 내보내기 및 손상된 DOCX 복구 방법
 
 손상될 수 있는 Word 파일에서 **how to export markdown**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 **how to recover document** 문제, **export docx to txt**, 그리고 Aspose.Words for Python API를 사용한 **save word as pdf**에 대해서도 다룹니다.
@@ -281,8 +277,3 @@ A: 전혀 문제 없습니다. MathJax는 Markdown 및 Txt 내보내기에서 �
 - [DOCX 복구, Markdown 및 PDF/UA 내보내기 – 완전한 Java 가이드](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
 - [Aspose.Words for Python을 사용하여 DOCX에서 마크다운 내보내기](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 - [Word를 PDF로 저장하고 DOCX를 Markdown으로 변환하기](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

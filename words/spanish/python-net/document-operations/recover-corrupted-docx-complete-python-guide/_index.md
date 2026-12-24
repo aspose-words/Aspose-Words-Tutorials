@@ -62,10 +62,6 @@ title: Recuperar DOCX corrupto – Guía completa de Python
 url: /es/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar DOCX corrupto – Guía completa de Python
 
 ¿Alguna vez intentaste **recuperar DOCX corruptos** y te sentiste atascado sin salida? No estás solo. En muchos proyectos del mundo real un DOCX puede dañarse por un bloqueo, una carga interrumpida o una macro rebelde, y el constructor habitual `Document` simplemente lanza una excepción. Afortunadamente, Aspose.Words for Python nos brinda un modo de recuperación que nos permite **abrir DOCX corruptos** sin que todo el proceso se desborde.
@@ -214,8 +210,6 @@ Estos números te permiten decidir si el documento resultante cumple con los est
 
 A continuación se muestra el script completo, listo para copiar y pegar, que reúne todo. Reemplaza `YOUR_DIRECTORY` con la ruta real donde se encuentran tus archivos.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -223,8 +217,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [Recuperar DOCX corrupto y convertir Word a Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Python ile Word'de Şekle Gölge Ekle – Tam Rehber
 url: /tr/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Word'de Şekle Gölge Ekle – Tam Kılavuz
 
 Word belgesinde **şekle gölge eklemek** istediğinizde nereden başlayacağınızı bilemediniz mi? Bu öğreticide, Aspose.Words for Python kütüphanesini kullanarak **Word dosyalarına gölge efekti uygulama** konusunu adım adım göstereceğiz.  
@@ -246,16 +242,9 @@ Python kullanarak bir Word dosyasında **şekle gölge ekleme** için gereken he
 
 Deneyin, bulanıklık ve opaklık değerlerini ayarlayın ve küçük bir gölgenin büyük bir görsel fark yaratabildiğini görün. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

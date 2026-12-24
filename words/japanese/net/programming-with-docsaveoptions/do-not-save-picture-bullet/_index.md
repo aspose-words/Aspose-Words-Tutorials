@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像を保存しない
 
 ## 導入
@@ -103,15 +97,3 @@ Aspose.Words for .NET は、.NET アプリケーション内で Word 文書を�
 
 ### Aspose.Words for .NET のライセンスを購入するにはどうすればよいですか?
 ライセンスは以下から購入できます。 [Aspose ストア](https://purchase。aspose.com/buy).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

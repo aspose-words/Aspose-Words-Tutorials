@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染時指定預設字體
 
 ## 介紹
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 透過遵循這些步驟，您可以確保您的 Word 文件以指定的預設字體呈現，從而在不同平台之間保持一致性。這對於廣泛共享或在具有不同字體可用性的系統上查看的文件特別有用。
 
-
 ## 常見問題解答
 
 ### 為什麼要在 Aspose.Words 中指定預設字體？
@@ -101,14 +94,3 @@ Aspose.Words 將使用機器上最接近的可用字體來盡可能保持文件�
 
 ### 如果遇到問題，我可以在哪裡獲得支援？
 您可以從 Aspose 社群和開發人員獲得支持 [Aspose.Words 支援論壇](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

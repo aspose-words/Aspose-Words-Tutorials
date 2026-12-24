@@ -50,10 +50,6 @@ title: Imposta l'interlinea del paragrafo in un documento Word con Java
 url: /it/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare l'interlinea dei paragrafi in un documento Word con Java
 
 Se devi **impostare l'interlinea dei paragrafi** in un documento Word, questo tutorial ti mostra come farlo con Java e Aspose.Words. Imparerai anche **come impostare l'interlinea** per i separatori delle note a piè di pagina—una esigenza comune nella formattazione di documenti professionali.
@@ -216,8 +212,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come impostare le opzioni in Aspose.Words per Java – guida completa](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
 - [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
 - [Modificare la spaziatura e i rientri dei paragrafi asiatici in un documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

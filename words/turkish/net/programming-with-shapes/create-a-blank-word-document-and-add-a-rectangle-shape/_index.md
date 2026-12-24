@@ -53,10 +53,6 @@ title: Boş bir Word belgesi oluşturun ve bir dikdörtgen şekli ekleyin
 url: /tr/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş bir Word belgesi oluşturun ve bir dikdörtgen şekli ekleyin
 
 Eğer **blank word document** oluştururken, düzen içinde görünmesini istemediğiniz bir şekil de eklemek istiyorsanız, bu kılavuz Aspose.Words for .NET ile bunu nasıl yapacağınızı adım adım gösterir. Yeni bir belge oluşturup, bir dikdörtgen şekli ekleyip, bu şekli gizleyip ve dosyayı kaydeden tam, çalıştırılabilir bir örnek göreceksiniz—ekstra bir araç gerektirmez.
@@ -225,14 +221,6 @@ Bunu yalnızca sadece yazdırma görünürlüğüne ihtiyaç duyduğunuzda kulla
 
 Gizli bir şekil, görünür bir şekil ile aynı XML yükünü ekler, bu yüzden dosya boyutu artışı aynıdır. Ancak şekil
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

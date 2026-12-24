@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輸出往復情報
 
 ## 導入
@@ -91,14 +85,3 @@ Asposeコミュニティからサポートを受けることができます [こ
 
 ### Word 文書を HTML に変換するときに書式を保持することは可能ですか?
 はい、HtmlSaveOptions の ExportRoundtripInformation プロパティを使用すると、変換中にすべての書式を保持できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

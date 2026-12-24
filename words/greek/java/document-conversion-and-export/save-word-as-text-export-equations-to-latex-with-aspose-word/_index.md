@@ -24,10 +24,6 @@ title: Αποθήκευση Word ως κείμενο – Εξαγωγή εξισ
 url: /el/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως κείμενο – Εξαγωγή εξισώσεων σε LaTeX με Aspose.Words
 
 Χρειάζεστε **save Word as text** ενώ διατηρείτε εκείνες τις επίμονες μαθηματικές φόρμουλες; Δεν είστε οι μόνοι. Σε πολλές επιστημονικές ροές εργασίας το τελικό προϊόν είναι ένα αρχείο απλού κειμένου που περιέχει εξισώσεις έτοιμες για LaTeX. Ευτυχώς, το Aspose.Words for Java το κάνει παιχνιδάκι—απλώς ορίστε τις σωστές επιλογές και αφήστε τη βιβλιοθήκη να κάνει το βαριά δουλειά.
@@ -154,8 +150,3 @@ Document largeDoc = new Document("big.docx", loadOpts);
 Στη συνέχεια, ίσως θελήσετε να εξερευνήσετε το **export word equations latex** για άλλες μορφές, όπως HTML ή Markdown, ή να πειραματιστείτε με τη λειτουργία `OMathXml` για προσαρμοσμένη επεξεργασία εξισώσεων. Σε κάθε περίπτωση, έχετε τώρα μια αξιόπιστη βάση για τη μετατροπή πλούσιων εγγράφων Word σε ελαφριά αρχεία κειμένου έτοιμα για LaTeX.
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε μια ιδιόρρυθμη εξίσωση που αρνείται να αποδοθεί; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

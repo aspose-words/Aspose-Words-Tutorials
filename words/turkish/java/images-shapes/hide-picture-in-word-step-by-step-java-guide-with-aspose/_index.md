@@ -35,10 +35,6 @@ title: Word'de resmi gizle – Aspose ile adım adım Java rehberi
 url: /tr/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de Resmi Gizleme – adım adım Java rehberi Aspose ile
 
 Programatik olarak **hide picture in Word** ihtiyacınız varsa, bu rehber tam çözümü gösterir. Bir resmi nasıl bulacağınızı, gizli bayrağını nasıl uygulayacağınızı ve güncellenmiş dosyayı diske nasıl yazacağınızı göreceksiniz.
@@ -175,8 +171,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Word Belgesinde Grafik Eksenini Gizle](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Word Belgesinde Yer İmiyle İşaretlenmiş İçeriği Göster/Gizle](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Aspose.Words Kullanarak Word Belgesine Satır İçi Resim Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /vi/java/document-loading-and-saving/loading-text-files/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Hướng và Tải Các Tệp Văn Bản với Aspose.Words cho Java
 
 ## Giới thiệu về việc tải các tệp văn bản với Aspose.Words cho Java
@@ -232,11 +226,3 @@ Bạn giờ đã có một bộ công cụ hoàn chỉnh để **tải các tệ
 **Cập nhật lần cuối:** 2025-12-27  
 **Kiểm tra với:** Aspose.Words for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ja/java/document-comparison-tracking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java を使用した 2 つの Word ファイルの比較方法
 
 ## クイック回答
@@ -162,11 +158,3 @@ A: 現行の安定版リリース（24.11）は Java 8‑21 を完全にサポ
 - [Aspose.Words for Java で変更追跡を実装する](/words/java/document-comparison-tracking/)
 - [Aspose.Words for Java で複数の Word ファイルを結合する](/words/java/document-manipulation/cloning-and-combining-documents/)
 - [Aspose.Words for Java ドキュメント変換 API で Word を PDF に変換する](/words/java/document-converting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

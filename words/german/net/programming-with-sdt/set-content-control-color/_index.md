@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Farbe des Inhaltssteuerelements festlegen
 
 ## Einführung
@@ -102,14 +96,3 @@ Aspose.Words unterstützt die Ereignisbehandlung für SDTs nicht direkt. Sie kö
 ### Ist es möglich, ein SDT aus dem Dokument zu entfernen?
 
 Ja, Sie können ein SDT entfernen, indem Sie den `Remove()` Methode auf dem übergeordneten Knoten des SDT.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

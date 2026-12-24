@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sections multiples
 
 ## Introduction
@@ -109,8 +103,6 @@ Vous pouvez filtrer et récupérer différents types de SDT en ajustant le `Node
 ### Où puis-je obtenir plus d’aide avec Aspose.Words pour .NET ?
 Pour une assistance supplémentaire, vous pouvez visiter le [Forum d'assistance Aspose.Words](https://forum.aspose.com/c/words/8).
 
-
-
 ### Exemple de code source pour Multi Section avec Aspose.Words pour .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 Et voilà ! Vous avez récupéré et traité avec succès les balises de document structurées à sections multiples dans votre document Word avec Aspose.Words pour .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

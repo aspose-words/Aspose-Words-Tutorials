@@ -56,10 +56,6 @@ title: Salva DOCX come PDF con Aspose.Words – Guida completa passo passo
 url: /it/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva DOCX come PDF con Aspose.Words – Guida Completa Passo‑per‑Passo
 
 Ti sei mai chiesto come **salvare DOCX come PDF** senza perdere quelle forme fluttuanti difficili? Non sei l'unico. In molti progetti aziendali il PDF finale deve apparire esattamente come il file Word originale, forme incluse, e una rapida ricerca su Google ti porta spesso a risposte a metà.  
@@ -248,15 +244,9 @@ Sentiti libero di lasciare un commento se incontri problemi, o condividi come ha
 
 ![Diagramma che mostra il flusso da DOCX a PDF usando Aspose.Words – salva docx come pdf](/images/save-docx-as-pdf-flow.png "diagramma flusso salva docx come pdf")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [salva docx come pdf con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Salva Word come PDF con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

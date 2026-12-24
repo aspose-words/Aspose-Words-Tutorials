@@ -7,12 +7,7 @@ weight: 13
 url: /ko/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 시각적으로 인상적인 문서 모양 및 레이아웃 제작
-
 
 ## 소개
 
@@ -105,9 +100,3 @@ Aspose.Words for Python의 기능 덕분에 시각적으로 인상적인 문서 
 
 ### Python용 Aspose.Words에는 더욱 고급 기능이 있나요?
 네, Python용 Aspose.Words는 표, 차트, 하이퍼링크 등 다양한 고급 기능을 제공하여 동적이고 매력적인 문서를 만들 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

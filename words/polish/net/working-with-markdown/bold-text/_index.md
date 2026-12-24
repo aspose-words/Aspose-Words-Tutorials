@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pogrubiony tekst
 
 ## Wstęp
@@ -78,14 +72,3 @@ Aspose.Words oferuje szeroką gamę opcji formatowania tekstu, takich jak rozmia
 
 ### Czy potrzebuję licencji, aby używać Aspose.Words?
 Możesz używać Aspose.Words z bezpłatną wersją próbną lub licencją tymczasową, ale dla pełnej funkcjonalności zaleca się zakup licencji. Sprawdź [kupić](https://purchase.aspose.com/buy) Więcej szczegółów znajdziesz na stronie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

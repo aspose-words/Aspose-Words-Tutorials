@@ -31,10 +31,6 @@ title: How to Save Document with a Shadowed Rectangle – Full Python Guide
 url: /python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Document with a Shadowed Rectangle – Full Python Guide
 
 Ever wondered **how to save document** that contains a nicely shadowed rectangle? Maybe you’re building a report generator and need that extra visual punch—​you’re not alone. In this tutorial we’ll walk through **how to add shadow** to a shape, **how to create rectangle**, **how to apply shadow**, and finally **how to set opacity** before we actually **save the document**.
@@ -202,16 +198,9 @@ Each of those topics builds on the same core concepts we covered, so you’re we
 
 Happy coding, and feel free to drop a comment if you hit any snags!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создание прямоугольной фигуры в Word с по�
 url: /ru/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание прямоугольной формы в Word с помощью C# – Полный учебный материал
 
 Когда‑нибудь вам нужно было **create rectangle shape** в файле Word, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые погружаются в программную генерацию документов. Хорошая новость в том, что с помощью нескольких строк C# вы можете вставить прямоугольник, **add shadow to shape**, и **apply shadow effect**, не открывая Word. В этом руководстве мы пройдем весь процесс, от свежего **create blank document** до сохранения окончательного **save word document** на диск.
@@ -198,8 +194,3 @@ namespace ShapeShadowDemo
 Мы только что **create rectangle shape**, **add shadow to shape**, и **apply shadow effect** в файле Word с помощью C#. Следуя пяти лаконичным шагам, вы получили переиспользуемый шаблон для любой задачи автоматизации документов и знаете, как надёжно **save word document**. Не стесняйтесь менять размеры, цвета или даже заменять прямоугольник другой геометрией — Aspose.Words делает всё это простым.
 
 Если этот учебник оказался полезным, поставьте звёздочку на GitHub или поделитесь своими вариантами в комментариях. Приятного кодинга, и пусть ваши документы всегда выглядят так же безупречно, как этот прямоугольник с тенью!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

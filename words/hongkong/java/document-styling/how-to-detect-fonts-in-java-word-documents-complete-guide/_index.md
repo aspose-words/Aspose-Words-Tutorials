@@ -20,10 +20,6 @@ title: 如何在 Java Word 文檔中偵測字型 – 完整指南
 url: /zh-hant/java/document-styling/how-to-detect-fonts-in-java-word-documents-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java Word 文件中偵測字型 – 完整指南
 
 有沒有想過在編寫 Java 程式碼時，**如何偵測 Word 檔案中的字型**？你並非唯一遇到此問題的人——缺少字型會把原本排版完美的報告變成亂碼，且大多數開發者直到文件已經發佈後才發現這個問題。  
@@ -222,8 +218,3 @@ A: 在載入文件前使用 `FontSettings.getSubstitutionSettings().getTableSubs
 接下來，試著擴充輔助方法，以自動嵌入備用字型或為 QA 團隊產生報告。你也可以探索 Aspose.Words 的 **font substitution tables**，以取得更細緻的控制。  
 
 祝程式開發順利，願你的所有文件都能如預期般正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

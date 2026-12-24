@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tanda Bidi di Dokumen Word
 
 ## Perkenalan
@@ -98,14 +92,3 @@ Dalam contoh yang diberikan, dokumen disimpan sebagai berkas teks. Namun, Aspose
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Words untuk .NET?
 Anda dapat menjelajahi lebih lanjut tentang Aspose.Words untuk .NET melalui [Dokumentasi Aspose](https://reference.aspose.com/words/net/) dan mengakses [Forum Dukungan](https://forum.aspose.com/c/words/8) untuk bantuan tambahan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

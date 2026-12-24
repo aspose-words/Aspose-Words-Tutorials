@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к закладкам в документе Word
 
 ## Введение
@@ -139,15 +133,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 
 ### Совместим ли Aspose.Words для .NET с .NET Core?
 Да, Aspose.Words для .NET совместим с .NET Core.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentenverschlüsselung und -entschlüsselung
 
 Sicher! Hier finden Sie eine Schritt-für-Schritt-Anleitung zur Dokumentverschlüsselung und -entschlüsselung mit Aspose.Words für Java.
@@ -110,13 +104,3 @@ Denken Sie daran, dass die Dokumentverschlüsselung eine wertvolle Sicherheitsma
 Indem Sie die in diesem Lernprogramm beschriebenen Schritte befolgen, können Sie die Sicherheit Ihrer Java-Anwendungen verbessern und vertrauliche Informationen in Ihren Dokumenten wirksam schützen.
 
 Aspose.Words für Java vereinfacht den Prozess der Dokumentbearbeitung und -sicherheit und ermöglicht Entwicklern die Erstellung robuster Anwendungen, die ihren Anforderungen an die Dokumentverarbeitung gerecht werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

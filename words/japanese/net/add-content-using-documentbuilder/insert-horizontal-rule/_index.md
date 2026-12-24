@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書に水平線を挿入する
 
 ## 導入
@@ -134,14 +128,3 @@ Aspose.Wordsは [無料トライアル](https://releases.aspose.com/) ライセ�
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
 
 サポートを受けるには、 [Aspose.Words サポートフォーラム](https://forum。aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Πώς να κάνετε συγχώνευση αλληλογραφίας 
 url: /el/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε mail merge ένα έγγραφο με το Aspose.Words
 
 Αν χρειάζεστε **how to mail merge** δεδομένα σε ένα πρότυπο Word, αυτός ο οδηγός σας δείχνει μια πλήρη λύση από την αρχή μέχρι το τέλος. Θα μάθετε πώς να δημιουργείτε αρχεία συγχωνευμένων εγγράφων, να αντικαθιστάτε μαζικά placeholders και να χωρίζετε ένα μεγάλο DOCX ανά επικεφαλίδα — όλα με το Aspose.Words LowCode API.
@@ -259,8 +255,3 @@ All operations completed successfully.
 - [Πώς να αντικαταστήσετε placeholders σε αρχεία docx με το Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [Πώς να κάνετε Mail Merge και να μετατρέψετε DOCX σε PDF σε C# – Πλήρης οδηγός Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [Πώς να συγχωνεύσετε πολλά αρχεία DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

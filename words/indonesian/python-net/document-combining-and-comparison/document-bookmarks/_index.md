@@ -7,12 +7,7 @@ weight: 11
 url: /id/python-net/document-combining-and-comparison/document-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanfaatkan Kekuatan Penanda Dokumen
-
 
 ## Perkenalan
 
@@ -158,9 +153,3 @@ Tentu saja! Anda dapat mengekstrak teks dan konten lain dari bookmark, yang sang
 ### Di mana saya dapat mengakses dokumentasi API Aspose.Words untuk Python?
 
  Anda dapat menemukan dokumentasi untuk Aspose.Words untuk API Python di[Di Sini](https://reference.aspose.com/words/python-net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

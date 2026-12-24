@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين معرف موفر التوقيع في مستند Word
 
 ## مقدمة
@@ -124,15 +118,3 @@ DigitalSignatureUtil.Sign(dataDir + "Digitally signed.docx",
 ### ماذا لو لم يكن لدي سطر توقيع في مستندي؟
 
 ستحتاج أولاً إلى إدراج سطر توقيع. يوفر Aspose.Words طرقًا لإضافة أسطر توقيع برمجيًا.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

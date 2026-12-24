@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेटाफ़ाइल्स को Png में बदलें
 
 ## परिचय
@@ -103,15 +97,3 @@ Aspose.Words for .NET विभिन्न फ़ाइल स्वरूप�
 
 ### क्या मैं इस विधि का उपयोग JPEG या GIF जैसे अन्य ग्राफिक प्रारूपों के लिए कर सकता हूँ?
 यह विशिष्ट विधि मेटाफ़ाइल्स के लिए है, लेकिन Aspose.Words for .NET विभिन्न छवि प्रारूपों का समर्थन करता है। [प्रलेखन](https://reference.aspose.com/words/net/) अधिक जानकारी के लिए.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

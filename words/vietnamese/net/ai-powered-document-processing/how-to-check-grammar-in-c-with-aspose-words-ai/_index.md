@@ -22,10 +22,6 @@ title: Cách kiểm tra ngữ pháp trong C# bằng Aspose.Words AI
 url: /vi/net/ai-powered-document-processing/how-to-check-grammar-in-c-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Ngữ Pháp trong C# với Aspose.Words AI
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra ngữ pháp** trong một tài liệu Word trực tiếp từ ứng dụng C# của mình chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần tự động kiểm tra chính tả mà không mở Word thủ công. Tin tốt là gì? Với Aspose.Words AI bạn có thể tải một .docx, gửi yêu cầu kiểm tra ngữ pháp tới một LLM cục bộ, và ngay lập tức nhận lại các đề xuất.
@@ -271,8 +267,3 @@ Chúng ta đã đề cập **cách kiểm tra ngữ pháp** trong một tệp Wo
 - Đào sâu hơn vào Aspose.Words AI bằng cách khám phá kiểm tra kiểu, kiểm tra chính tả, hoặc tích hợp mô hình ngôn ngữ tùy chỉnh.
 
 Feel free to tweak the code, add logging, or integrate it into a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

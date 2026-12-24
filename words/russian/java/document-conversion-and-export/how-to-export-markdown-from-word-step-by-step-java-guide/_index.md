@@ -25,10 +25,6 @@ title: Как экспортировать Markdown из Word – пошаго�
 url: /ru/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Markdown из Word – Полное руководство на Java
 
 Вы когда‑нибудь задавались вопросом **как экспортировать markdown** из файла Word, не теряя встроенные изображения? Вы не одиноки. Во многих проектах — подумайте о генераторах статических сайтов или конвейерах документации — разработчикам нужен надёжный способ превратить `.docx` в чистый markdown, сохранив изображения.
@@ -198,8 +194,3 @@ img/
 Есть дополнительные вопросы о **convert word to markdown** или нужна помощь с настройкой обработки изображений? Оставьте комментарий, и удачной разработки!  
 
 ![Diagram illustrating how to export markdown from Word](/assets/how-to-export-markdown-diagram.png "how to export markdown example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

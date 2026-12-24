@@ -22,10 +22,6 @@ title: Aspose.Words로 Word를 PDF로 저장하기 – 완전 가이드
 url: /ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words로 Word를 PDF로 저장 – 완전 가이드
 
 실시간으로 **Word를 PDF로 저장**해야 할 때, 중간에 폰트가 누락될까 고민해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 문서를 변환할 때 누락된 폰트 문제와 끊임없이 씨름합니다. 이 가이드에서는 **docx를 pdf로 변환**할 뿐만 아니라 Aspose.Words의 폰트 대체 경고를 사용해 **누락된 폰트 감지**까지 할 수 있는 실전 솔루션을 단계별로 안내합니다.
@@ -252,8 +248,3 @@ class FullDemo
 이제 **Word를 PDF로 저장**하면서 **누락된 폰트 감지**와 **Aspose.Words 폰트 대체** 상황을 처리할 수 있는 견고하고 프로덕션 수준의 패턴을 갖추었습니다. 경고 콜백을 연결하고, 폰트 폴더를 맞춤 설정하며, 필요에 따라 `PdfSaveOptions`를 조정하면 **docx를 pdf로 변환**하면서 레이아웃 정확도에 영향을 줄 수 있는 폰트 문제를 사용자에게 명확히 알릴 수 있습니다.
 
 다음 단계가 준비되셨나요? 여러 문서를 병렬로 PDF로 생성해 보거나, 워터마크와 디지털 서명 추가 기능을 탐색해 보세요—두 기능 모두 방금 익힌 코드를 기반으로 손쉽게 확장할 수 있습니다. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 의도한 대로 정확히 표시되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

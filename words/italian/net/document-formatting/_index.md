@@ -7,14 +7,7 @@
 "weight": 1490
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione del documento
-
 
 Il tutorial copre vari aspetti, come la formattazione di testo, paragrafi, tabelle, immagini e molto altro. Fornisce esempi di codice chiari e spiegazioni dettagliate per guidarvi attraverso il processo di formattazione dei documenti con Aspose.Words. Che siate principianti o sviluppatori esperti, questo tutorial sarà una risorsa preziosa per migliorare le vostre competenze di formattazione dei documenti con Aspose.Words per .NET.
 
@@ -30,14 +23,3 @@ Il tutorial copre vari aspetti, come la formattazione di testo, paragrafi, tabel
 | [Modificare la spaziatura e i rientri dei paragrafi asiatici nel documento Word](./change-asian-paragraph-spacing-and-indents/) | Scopri come modificare la spaziatura dei paragrafi e i rientri asiatici nei documenti Word utilizzando Aspose.Words per .NET con questa guida completa e dettagliata. |
 | [Aggancia alla griglia nel documento Word](./snap-to-grid/) | Scopri come abilitare l'aggancio alla griglia nei documenti Word utilizzando Aspose.Words per .NET. Questo tutorial dettagliato illustra i prerequisiti, una guida dettagliata e le FAQ. |
 | [Ottieni il separatore di stile di paragrafo nel documento Word](./get-paragraph-style-separator/) Scopri come identificare e gestire i separatori di stile di paragrafo nei documenti Word utilizzando Aspose.Words per .NET con questo tutorial completo e dettagliato. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

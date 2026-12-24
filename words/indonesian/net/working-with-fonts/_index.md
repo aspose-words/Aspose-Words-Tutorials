@@ -7,14 +7,7 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan Kata dengan Font
-
 
 Tutorial Pengolahan Kata dengan Font memandu Anda melalui berbagai aspek Pengolahan Kata dengan font, yang memungkinkan Anda melakukan operasi seperti mengubah format font, memuat font dari direktori tertentu, mengelola substitusi font, dan banyak lagi.
 
@@ -70,13 +63,3 @@ Bahasa Indonesia: [Atur Folder Font](./set-fonts-folder/) | Pelajari cara mengat
 
 ### [Menangani Substitusi Font di Aspose.Words – Panduan Pemrograman Lengkap](./handle-font-substitution-in-aspose-words-complete-programmin/)
 Pelajari cara menangani substitusi font dalam Aspose.Words dengan panduan pemrograman lengkap untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

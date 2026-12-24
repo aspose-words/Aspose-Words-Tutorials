@@ -17,10 +17,6 @@ title: 擷取字型替換警示 – 偵測缺少字型
 url: /zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 捕捉字體替換警告 – 偵測缺失字體
 
 有沒有曾經在開啟 Word 檔案時需要 **捕捉字體替換警告**，卻發現關鍵字體缺失？你並不孤單。在許多企業工作流程中，缺少字體會把原本排版完好的報告變成亂碼，而唯一的線索往往是一個大多數開發者看不到的靜默警告。
@@ -175,8 +171,3 @@ if (info.getWarningType() == WarningType.SUBSTITUTED_FONT) {
 * **掃描整個資料夾** 的文件以偵測缺失字體，並產生摘要報告。
 
 今天就說到這裡——祝開發愉快，願你的文件永遠以正確的字體呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

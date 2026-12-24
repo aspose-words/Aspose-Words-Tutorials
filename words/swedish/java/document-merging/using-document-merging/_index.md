@@ -10,12 +10,6 @@ url: /sv/java/document-merging/using-document-merging/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga flera DOCX-filer med Aspose.Words för Java
 
 Att sammanfoga flera DOCX-filer är ett vanligt behov när du behöver samla rapporter, kontrakt eller batch‑genererade brev till ett enda, polerat dokument. I den här handledningen lär du dig **hur du sammanfogar flera DOCX-filer** snabbt och pålitligt med Aspose.Words för Java, samtidigt som formateringen bevaras och vanliga utmaningar som stilkonflikter och sidbrytning hanteras.
@@ -218,11 +212,3 @@ Aspose.Words för Java ger Java‑utvecklare möjlighet att **sammanfoga flera D
 **Senast uppdaterad:** 2026-02-11  
 **Testat med:** Aspose.Words 24.12 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

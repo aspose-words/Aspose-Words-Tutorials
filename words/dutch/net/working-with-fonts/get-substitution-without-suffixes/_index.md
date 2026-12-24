@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substitutie verkrijgen zonder achtervoegsels
 
 ## Invoering
@@ -129,14 +123,3 @@ Voor ondersteuning, bezoek de [Aspose.Words ondersteuningsforum](https://forum.a
 ### Is het mogelijk om een tijdelijke licentie te kopen?
 
 Ja, u kunt een tijdelijke vergunning krijgen van de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

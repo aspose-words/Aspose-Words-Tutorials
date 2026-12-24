@@ -5,9 +5,7 @@
 "url": "/ru/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Как реализовать ИИ-суммирование и перевод с помощью Aspose.Words и OpenAI на Python
 
 В современном быстро меняющемся мире эффективная обработка больших объемов текста имеет решающее значение. Независимо от того, резюмируете ли вы длинные отчеты или переводите документы на разные языки, автоматизация может сэкономить время и усилия. Это руководство проведет вас через использование Aspose.Words для Python вместе с моделями ИИ от OpenAI для выполнения резюмирования и перевода ИИ.
@@ -214,7 +212,3 @@ Aspose.Words for Python позволяет работать с документ�
 - «Резюмирование ИИ Python»
 - "Aspose.Words перевод"
 - «Обработка документов OpenAI»
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

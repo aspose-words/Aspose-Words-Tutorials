@@ -52,10 +52,6 @@ title: إضافة شكل مستطيل وتجميع الأشكال في جافا
 url: /ar/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شكل مستطيل وتجميع الأشكال في Java
 
 إذا كنت بحاجة إلى **إضافة شكل مستطيل** إلى مستند Word باستخدام Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم أيضًا كيفية **تحديد حجم الشكل**، **تجميع عدة أشكال**، و**إلحاق الشكل بالمجموعة** دون مغادرة بيئة التطوير المتكاملة.
@@ -239,8 +235,3 @@ public class ShapeDemo {
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create rectangle shape in a Word document using Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

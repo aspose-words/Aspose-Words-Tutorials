@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga fält
 
 ## Introduktion
@@ -110,14 +104,3 @@ Ja, du kan automatisera infogandet av fält i bulk genom att loopa igenom dina d
 
 ### Var kan jag hitta mer detaljerad dokumentation om Aspose.Words för .NET?  
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

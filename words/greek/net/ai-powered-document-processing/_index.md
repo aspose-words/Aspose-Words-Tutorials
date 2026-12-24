@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εγγράφων με τεχνητή νοημοσύνη με το Aspose.Words
 
 ## Εισαγωγή
@@ -69,10 +63,3 @@
 | [Πώς να φορτώσετε docx και να το μεταφράσετε στα Γαλλικά σε C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Μάθετε πώς να φορτώσετε αρχεία docx και να τα μεταφράσετε αυτόματα στα Γαλλικά χρησιμοποιώντας C# και Aspose.Words. |
 | [Πώς να συνοψίσετε έγγραφο Word με AI χρησιμοποιώντας το Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Μάθετε πώς να δημιουργήσετε αυτόματες περιλήψεις εγγράφων Word με AI μέσω Aspose.Words σε C#. |
 | [Πώς να μεταφράσετε docx στα Γαλλικά με το Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα γαλλικά χρησιμοποιώντας το Aspose.Words AI σε C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

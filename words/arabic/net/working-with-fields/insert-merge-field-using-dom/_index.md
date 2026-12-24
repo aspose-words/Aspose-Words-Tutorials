@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج حقل الدمج باستخدام DOM
 
 ## مقدمة
@@ -129,14 +123,3 @@ doc.Save(dataDir + "InsertionChampMergeChamp.docx");
 
 ###  أين يمكنني العثور على وثائق API الخاصة بـ Aspose.Words؟
 وثائق API متاحة [هنا](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

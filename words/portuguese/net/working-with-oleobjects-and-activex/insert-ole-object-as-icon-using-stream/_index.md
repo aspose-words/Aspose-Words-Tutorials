@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir objeto Ole como ícone usando fluxo
 
 ## Introdução
@@ -105,14 +99,3 @@ O método lançará uma exceção. Certifique-se de que os caminhos para os seus
 
 ### É possível vincular o objeto incorporado em vez de incorporá-lo?
 Sim, o Aspose.Words permite que você insira objetos OLE vinculados, que fazem referência ao arquivo sem incorporar seu conteúdo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

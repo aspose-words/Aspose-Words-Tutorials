@@ -20,10 +20,6 @@ title: 将 docx 保存为 txt 并将 Word 方程导出为 LaTeX
 url: /zh/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 txt 并导出 Word 方程为 LaTeX
 
 是否曾经需要 **save docx as txt**，同时又要保留那些恼人的 Word 方程？你并不是唯一一个为此抓头的人。在许多自动化流水线中，需要将文档导出为纯文本以供下游处理，但方程必须保留下来——最好是以 LaTeX 形式，这样以后可以渲染。
@@ -181,8 +177,3 @@ File.WriteAllText(outputPath, txt);
 * 在整个文档文件夹上实现批量转换。  
 
 欢迎尝试上述可选设置，如有问题请留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

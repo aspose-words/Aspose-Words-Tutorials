@@ -22,10 +22,6 @@ title: Spara Word‑bilder – Konvertera Word till Markdown med Aspose
 url: /sv/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Word‑bilder – Konvertera Word till Markdown med Aspose
 
 Har du någonsin behövt **spara Word‑bilder** när du omvandlar en `.docx` till Markdown? Du är inte ensam. Många utvecklare stöter på problem när konverteringen lägger alla bilder i en enda blob eller, ännu värre, tappar dem helt.  
@@ -259,8 +255,3 @@ Du har precis lärt dig hur du **sparar Word‑bilder** när du **konverterar do
 Prova det i ett riktigt projekt, justera namngivningslogiken så den passar dina konventioner, och låt automatiseringen sköta det tunga arbetet. Lycka till med kodandet!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Opslaan als platte tekst – Complete gids voor het exporteren van Word�
 url: /nl/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # opslaan als platte tekst – Full‑Stack Tutorial voor het converteren van DOCX met vergelijkingen
 
 Heb je ooit **opslaan als platte tekst** nodig gehad, maar bevat je Word‑bestand wiskundige formules die vervormd raken? Je bent niet de enige. Of je nu onderzoeksartikelen archiveert, een zoekindex voedt, of gewoon een lichtgewicht versie van een contract nodig hebt, de uitdaging is om die OfficeMath‑objecten leesbaar te houden na de conversie.
@@ -218,8 +214,3 @@ Veel plezier met coderen, en moge je platte‑tekstconversies voor altijd verlie
 - [Document opslaan als TXT – Snelle gids voor het exporteren van Word‑wiskunde](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
 - [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

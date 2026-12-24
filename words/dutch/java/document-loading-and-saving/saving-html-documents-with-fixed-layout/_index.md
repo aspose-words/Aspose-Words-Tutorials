@@ -10,12 +10,6 @@ url: /nl/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan met vaste lay-out met Aspose.Words voor Java
 
 In deze tutorial ontdek je **hoe je html** documenten opslaat met een vaste lay-out terwijl je de oorspronkelijke Word-opmaak behoudt. Of je nu **Word naar HTML wilt converteren**, **Word HTML wilt exporteren** voor weergave op het web, of simpelweg **document als html wilt opslaan** voor archivering, de onderstaande stappen leiden je door het volledige proces met behulp van Aspose.Words voor Java.
@@ -114,11 +108,3 @@ Je weet nu **hoe je html** documenten met een vaste lay-out opslaat met Aspose.W
 **Laatst bijgewerkt:** 2025-12-27  
 **Getest met:** Aspose.Words for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

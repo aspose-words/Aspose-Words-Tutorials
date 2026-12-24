@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบีบอัดภาพในเอกสาร PDF
 
 ## การแนะนำ
@@ -119,7 +113,6 @@ doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", save
 
 การลดขนาดเอกสาร PDF โดยการบีบอัดรูปภาพเป็นขั้นตอนสำคัญในการเพิ่มประสิทธิภาพและการจัดเก็บเอกสาร ด้วย Aspose.Words สำหรับ .NET คุณมีเครื่องมืออันทรงพลังเพื่อควบคุมการบีบอัดรูปภาพอย่างมีประสิทธิภาพ เมื่อทำตามขั้นตอนที่ระบุไว้ในบทช่วยสอนนี้ คุณจะมั่นใจได้ว่าเอกสาร PDF ของคุณมีคุณภาพสูงและกะทัดรัด ไม่ว่าคุณจะต้องการการบีบอัดขั้นพื้นฐานหรือขั้นสูง Aspose.Words ก็มอบความยืดหยุ่นเพื่อตอบสนองความต้องการของคุณ
 
-
 ## คำถามที่พบบ่อย
 
 ### การบีบอัดภาพใน PDF คืออะไร
@@ -164,14 +157,3 @@ PdfSaveOptions saveOptionsA2U = new PdfSaveOptions
 doc.Save(dataDir + "WorkingWithPdfSaveOptions.PdfImageCompression_A2u.pdf", saveOptionsA2U);
 	
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

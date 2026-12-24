@@ -39,10 +39,6 @@ title: Platzhaltertext in einem Word‑Inhaltssteuerelement mit C# festlegen
 url: /de/java/using-document-elements/set-placeholder-text-in-a-word-content-control-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platzhaltertext in einem Word‑Inhaltssteuerelement mit C# setzen
 
 Wenn Sie **Platzhaltertext setzen** in einem Word‑Dokument programmgesteuert benötigen, zeigt Ihnen dieses Handbuch genau, wie das geht. Mit Aspose.Words für .NET können Sie ein benutzerdefiniertes Tag erstellen, ein Nur‑Text‑Steuerelement einfügen und dem Tag einen Platzhalter hinzufügen, sodass das Dokument für die Benutzereingabe bereit ist.
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

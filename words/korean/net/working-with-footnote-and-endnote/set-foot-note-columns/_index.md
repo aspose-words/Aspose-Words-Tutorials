@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 각주 열 설정
 
 ## 소개
@@ -89,14 +83,3 @@ Aspose.Words for .NET은 개발자가 Word 문서를 프로그래밍 방식으�
 
 ### 문서를 저장하기 전에 변경 사항을 미리 볼 수 있나요?  
 네, Aspose.Words의 렌더링 옵션을 사용하여 문서를 미리 볼 수 있습니다. 하지만 추가 단계와 설정이 필요합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

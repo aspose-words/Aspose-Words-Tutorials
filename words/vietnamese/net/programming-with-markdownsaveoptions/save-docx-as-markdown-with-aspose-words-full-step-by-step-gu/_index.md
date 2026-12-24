@@ -66,10 +66,6 @@ title: Lưu DOCX dưới dạng Markdown với Aspose.Words – Hướng dẫn c
 url: /vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu DOCX thành Markdown – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save DOCX as markdown** mà không mất công thức toán học? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần phát hành tài liệu kết hợp văn bản phong phú với các phương trình, và các thủ thuật sao chép‑dán thông thường không đủ.
@@ -256,8 +252,3 @@ Có câu hỏi nào về loại phương trình cụ thể hoặc định dạng
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu ảnh Word – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

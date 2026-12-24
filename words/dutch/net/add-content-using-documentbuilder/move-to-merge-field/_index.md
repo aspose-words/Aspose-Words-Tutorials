@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar samenvoegveld in Word-document
 
 ## Invoering
@@ -127,14 +121,3 @@ U kunt een tijdelijke vergunning verkrijgen bij [deze link](https://purchase.asp
 
 ### Waar kan ik meer voorbeelden en ondersteuning voor Aspose.Words voor .NET vinden?
 Bezoek de website voor meer voorbeelden en ondersteuning. [Aspose.Words voor .NET forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

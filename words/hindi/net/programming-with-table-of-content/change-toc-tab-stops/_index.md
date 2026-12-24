@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में TOC टैब स्टॉप बदलें
 
 ## परिचय
@@ -129,14 +123,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 
 ### क्या मुझे .NET के लिए Aspose.Words का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, आपको परीक्षण अवधि से परे .NET के लिए Aspose.Words का उपयोग करने के लिए एक वैध लाइसेंस की आवश्यकता है। आप एक प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/tempयाary-license/) or [एक खरीदें](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

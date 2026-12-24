@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πεδίου μπλοκ διεύθυνσης συγχώνευσης αλληλογραφίας χρησιμοποιώντας DOM
 
 ## Εισαγωγή
@@ -131,14 +125,3 @@ doc.Save(dataDir + "WorkingWithFields.InsertMailMergeAddressBlockFieldUsingDOM.d
 
 ### Μπορώ να αυτοματοποιήσω άλλες πτυχές των εγγράφων του Word με το Aspose.Words;
 Απολύτως! Το Aspose.Words για .NET παρέχει ένα ευρύ φάσμα λειτουργιών για την αυτοματοποίηση της δημιουργίας, της επεξεργασίας, της μετατροπής εγγράφων και άλλων. Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/words/net/) για περισσότερες λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

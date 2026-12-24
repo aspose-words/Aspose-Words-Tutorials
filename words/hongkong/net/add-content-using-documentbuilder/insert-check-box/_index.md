@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中加入核取方塊表單欄位
 本教學說明如何建立全新的 Word 文件，並使用 Aspose.Words for .NET 的 DocumentBuilder 插入核取方塊表單欄位。依照步驟操作，即可看到加入互動元件的完整程式碼，然後將文件儲存為檔案。這是以程式方式快速建立簡易表單功能 Word 檔的方式。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 先載入文件（例如 `Document doc = new Document("Existing.docx");`）�
 
 **Q: 文件儲存後，我該如何讀取已插入核取方塊的狀態？**
 A: 透過 `doc.Range.FormFields["CheckBox"]` 取得表單欄位，檢查其 `Checked` 屬性即可得知是否已勾選。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

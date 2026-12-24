@@ -63,10 +63,6 @@ title: Πώς να δημιουργήσετε το forms2olecontrol σε κ�
 url: /el/java/using-document-elements/how-to-create-forms2olecontrol-in-code-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε forms2olecontrol σε κώδικα με το Aspose.Words
 
 Αν χρειάζεστε **να δημιουργήσετε forms2olecontrol σε κώδικα**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας το Aspose.Words .NET API. Είτε αυτοματοποιείτε ένα πρότυπο που απαιτεί ένα κουμπί εντολών ActiveX είτε απλώς θέλετε να εμπλουτίσετε ένα έγγραφο Word προγραμματιστικά, τα παρακάτω βήματα καλύπτουν τα πάντα, από την εισαγωγή του ελέγχου μέχρι τη διαμόρφωση της εμφάνισής του.
@@ -286,8 +282,3 @@ namespace Forms2OleControlDemo
 - [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words για Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία σχήματος ορθογωνίου σε Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

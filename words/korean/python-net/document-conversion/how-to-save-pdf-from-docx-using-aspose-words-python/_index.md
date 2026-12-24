@@ -36,10 +36,6 @@ title: Aspose.Words (Python)를 사용하여 DOCX를 PDF로 저장하는 방법
 url: /ko/python/document-conversion/how-to-save-pdf-from-docx-using-aspose-words-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words (Python)으로 DOCX에서 PDF 저장하는 방법
 
 DOCX 파일에서 **PDF 저장 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 문서 생성 서비스 구축이든 보고서 내보내기 자동화이든, **DOCX를 PDF로 저장**하는 방법, 도형 처리 제어, 그리고 깔끔한 PDF 출력까지 배울 수 있습니다.
@@ -215,8 +211,3 @@ python convert_docx_to_pdf.py
 - [Aspose.Words for Java를 사용한 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

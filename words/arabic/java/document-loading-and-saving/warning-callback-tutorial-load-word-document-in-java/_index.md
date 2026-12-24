@@ -20,10 +20,6 @@ title: دليل استدعاء التحذير – تحميل مستند Word ف�
 url: /ar/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل استدعاء التحذير – تحميل مستند Word في Java
 
 هل حاولت يوماً تحميل ملف **.docx** في Java لتظهر لك تحذيرات غامضة بخصوص الخطوط المفقودة؟ أنت لست وحدك. في هذا **warning callback tutorial**، سنستعرض مثالًا كاملاً جاهزًا للتنفيذ لا يقتصر فقط على تحميل مستند Word بل يلتقط أيضًا تحذيرات استبدال الخطوط حتى تتمكن من التعامل معها برمجيًا.
@@ -221,8 +217,3 @@ public class WordLoader {
 ### هل لديك أسئلة؟
 
 لا تتردد في ترك تعليق أدناه أو مراسلتي على GitHub. برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخطوط التي تتوقعها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

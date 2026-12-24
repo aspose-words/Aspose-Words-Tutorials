@@ -34,10 +34,6 @@ title: วิธีทำให้ชิ้นพายแยกออกใน 
 url: /th/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ชิ้นพายระเบิดใน Java – บทแนะนำการใช้แผนภูมิ Aspose.Words
 
 หากคุณต้องการทราบ **วิธีทำให้ชิ้นพายระเบิด** ในเอกสาร Word ด้วย Java, บทแนะนำนี้ครอบคลุมทั้งหมด เราจะสาธิต **วิธีเพิ่มเส้นเชื่อมต่อ (leader lines) ให้กับแผนภูมิพาย**, **java create word chart** objects, และ **การปรับแต่งชิ้นพาย** เพื่อให้ได้ผลลัพธ์ที่ดูเป็นมืออาชีพ เมื่ออ่านจบคุณจะมีตัวอย่างที่ทำงานได้เต็มรูปแบบและสามารถนำไปใช้ในโปรเจกต์ Java ใดก็ได้
@@ -243,8 +239,3 @@ public class PieChartDemo {
 - [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

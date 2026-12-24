@@ -31,10 +31,6 @@ title: C# を使って Word の図形を非表示にする方法 – ステッ�
 url: /ja/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Word でシェイプを非表示にする方法 – 完全プログラミングガイド
 
 Microsoft Word ファイル内で **シェイプを非表示にする方法** が必要な場合、このガイドでは C# での正確な手順を示します。Word ドキュメントの読み込み、最初のシェイプの取得、Hidden プロパティの設定、更新されたファイルの保存を、単一の実行可能な例で確認できます。
@@ -201,8 +197,3 @@ Microsoft Word で `ShapeHidden.docx` を開くと、元々表示されていた
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose.Words for .NET を使用して Word ドキュメントにグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

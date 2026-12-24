@@ -32,10 +32,6 @@ title: ส่งออกสมการ Word ไปยัง LaTeX ด้วย
 url: /th/python/document-conversion/export-word-equations-to-latex-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกสมการ Word เป็น LaTeX ด้วย Python
 
 หากคุณต้องการ **export Word equations to LaTeX** นี้เป็นบทแนะนำ Python ที่จะแสดงวิธีทำในสามขั้นตอนง่าย ๆ คุณยังจะได้เรียนรู้วิธี **save Word as txt** และ **convert Word math LaTeX** โดยไม่ต้องออกจากสภาพแวดล้อมการพัฒนาของคุณ
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 - [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
 - [แปลง docx เป็น txt และส่งออกสมการ Word เป็น LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
 - [บันทึกเอกสารเป็น TXT – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

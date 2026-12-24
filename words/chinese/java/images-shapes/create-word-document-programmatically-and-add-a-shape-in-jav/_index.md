@@ -31,10 +31,6 @@ title: 在 Java 中以编程方式创建 Word 文档并添加形状
 url: /zh/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中以编程方式创建 Word 文档并添加形状
 
 如果您需要**以编程方式创建 Word 文档**，本教程将准确展示如何操作，添加形状，然后在 Word 中隐藏该对象。无论您是在构建报告生成器还是自动化合同系统，您都能在几分钟内获得完整的、可直接运行的解决方案。
@@ -205,8 +201,3 @@ Document created successfully.
 - [如何使用 Aspose.Words for Java 创建空白 Word 文档](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
 - [如何使用 Java 在 Word 文档中隐藏形状](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
 - [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定內容控制樣式
 
 ## 介紹
@@ -112,14 +106,3 @@ doc.Save(dataDir + "WorkingWithSdt.SetContentControlStyle.docx");
 
 ### Aspose.Words 除了 .NET 之外還支援其他平台嗎？  
 是的，Aspose.Words 適用於 Java、C++ 和其他平台。檢查他們的 [文件](https://reference.aspose.com/words/net/) 了解更多詳情。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή στυλ και θεμάτων για τον μετασχηματισμό εγγράφων
-
 
 ## Εισαγωγή σε Στυλ και Θέματα
 
@@ -118,14 +111,3 @@ header.paragraph_format.style = style
 ### Είναι δυνατόν να διαγράψω τη μορφοποίηση από το έγγραφό μου;
 
 Ναι, μπορείτε εύκολα να καταργήσετε τη μορφοποίηση και τα στυλ χρησιμοποιώντας το `clear_formatting()` μέθοδος που παρέχεται από το Aspose.Words για Python.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

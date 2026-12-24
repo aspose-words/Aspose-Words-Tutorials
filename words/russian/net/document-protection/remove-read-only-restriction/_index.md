@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить ограничение «Только чтение»
 
 ## Введение
@@ -122,14 +116,3 @@ The `doc.Protect(ProtectionType.NoProtection)` Метод гарантирует
 ### Что делать, если документ защищен паролем, а я его не знаю?
 
 К сожалению, для снятия ограничений вам необходимо знать пароль. Без пароля вы не сможете изменить настройки защиты.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

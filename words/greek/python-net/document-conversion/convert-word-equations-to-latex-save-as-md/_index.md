@@ -61,10 +61,6 @@ title: Μετατροπή εξισώσεων Word σε LaTeX – Αποθήκε�
 url: /el/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εξισώσεων Word σε LaTeX – Αποθήκευση ως .md
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε εξισώσεις Word σε LaTeX** χωρίς να αντιγράφετε χειροκίνητα κάθε τύπο; Δεν είστε οι μόνοι. Σε πολλά τεχνικά έγγραφα, οι εξισώσεις βρίσκονται μέσα σε ένα αρχείο *.docx*, αλλά το τελικό αποτέλεσμα πρέπει να είναι ένα αρχείο Markdown με αποσπάσματα LaTeX. Τα καλά νέα; Με λίγες γραμμές Python και Aspose.Words μπορείτε να **αποθηκεύσετε το έγγραφο Word ως .md** αφήνοντας τη βιβλιοθήκη να κάνει το σκληρό έργο για εσάς.
@@ -304,8 +300,3 @@ python convert_word_to_latex_md.py
 
 - [Μετατροπή docx σε markdown – Εξαγωγή Εξισώσεων Math σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Αποθήκευση Εγγράφου ως Txt – Εξαγωγή Word Math σε LaTeX σε C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

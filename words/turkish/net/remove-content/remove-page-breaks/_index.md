@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesindeki Sayfa Sonlarını Kaldır
 
 ## giriiş
@@ -125,14 +119,3 @@ Aspose topluluğundan ve forumlarından destek alabilirsiniz. [Aspose Desteği](
 
 ### Aspose.Words hangi dosya formatlarını destekler?
 Aspose.Words, DOCX, DOC, PDF, HTML ve daha fazlası dahil olmak üzere çok sayıda dosya biçimini destekler. Tam listeyi şurada bulabilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

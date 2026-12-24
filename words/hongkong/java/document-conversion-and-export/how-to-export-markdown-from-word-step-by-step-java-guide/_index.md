@@ -23,10 +23,6 @@ title: 如何從 Word 匯出 Markdown – Java 一步一步指南
 url: /zh-hant/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出 Markdown – 完整 Java 教學
 
 有沒有想過 **如何從 Word 檔案匯出 markdown**，同時不遺失任何內嵌圖片？你並不是唯一有此需求的人。在許多專案——例如靜態網站產生器或文件管線——開發者都需要一個可靠的方法，將 `.docx` 轉換成乾淨的 markdown，且圖片保持完整。  
@@ -212,8 +208,3 @@ A：當然可以。只要把 `MarkdownSaveOptions` 換成 `HtmlSaveOptions` 或 
 對 **convert word to markdown** 有更多疑問，或需要協助微調圖片處理方式？歡迎留言，祝開發順利！  
 
 ![說明如何從 Word 匯出 markdown 的圖示](/assets/how-to-export-markdown-diagram.png "說明如何從 Word 匯出 markdown 的範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclagem de documentos
-
 
 A mesclagem de documentos é um aspecto crucial do processamento de texto e de documentos, permitindo aos usuários combinar vários documentos em um único arquivo unificado. O Aspose.Words para Java é uma biblioteca poderosa e versátil que facilita a mesclagem perfeita de documentos em aplicativos Java. Neste artigo, abordaremos os fundamentos da mesclagem de documentos e exploraremos como o Aspose.Words simplifica o processo para desenvolvedores Java.
 
@@ -42,13 +35,3 @@ Aprenda a unir e anexar documentos usando o Aspose.Words para Java. Guia passo a
 Aprenda a comparar documentos e identificar diferenças usando o Aspose.Words em Java. Nosso guia passo a passo garante um gerenciamento preciso de documentos.
 ### [Mesclando documentos com o DocumentBuilder](./merging-documents-documentbuilder/)
 Aprenda a manipular documentos do Word com o Aspose.Words para Java. Crie, edite, mescle e converta documentos programaticamente em Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

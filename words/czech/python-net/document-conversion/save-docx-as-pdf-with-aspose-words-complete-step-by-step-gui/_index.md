@@ -61,10 +61,6 @@ title: Uložte DOCX jako PDF pomocí Aspose.Words – Kompletní průvodce krok 
 url: /cs/python/document-conversion/save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení DOCX jako PDF pomocí Aspose.Words – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **uložit DOCX jako PDF** bez ztráty rozvržení vašich plovoucích tvarů? Nejste jediní – vývojáři neustále bojují s nesprávně umístěnou grafikou, když jen zavolají obecný konvertor. Dobrou zprávou je, že Aspose.Words vám poskytuje jemnou kontrolu, takže vaše PDF vypadá přesně jako původní soubor Word.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
 - [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

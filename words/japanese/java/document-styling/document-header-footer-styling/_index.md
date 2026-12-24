@@ -7,16 +7,9 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのヘッダーとフッターのスタイル
 
 Javaでドキュメントの書式設定スキルを向上させたいとお考えですか？この包括的なガイドでは、Aspose.Words for Javaを使ってドキュメントのヘッダーとフッターのスタイルを設定するプロセスを詳しく説明します。経験豊富な開発者の方でも、開発を始めたばかりの方でも、ステップバイステップの説明とソースコード例を参考にすれば、ドキュメント処理におけるこの重要な側面を習得できます。
-
 
 ## 導入
 
@@ -132,13 +125,3 @@ Aspose.Words for Javaは、DOC、DOCX、PDFなど、幅広いドキュメント�
 これらのスキルを実践し、様々なスタイルを試して、ドキュメントに最適なスタイルを見つけてください。Aspose.Words for Java を使えば、ドキュメントの書式設定を自由にコントロールできるため、魅力的なコンテンツを作成するための無限の可能性が広がります。
 
 さあ、記憶に残るようなドキュメントを作り始めましょう。ドキュメントのヘッダーとフッターのスタイル設定に関する新たな知識が、きっと完璧なドキュメントへの道を切り開くでしょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transzformált elemek raszterezése
 
 ## Bevezetés
@@ -105,15 +99,3 @@ Győződjön meg róla, hogy az Aspose.Words legújabb verziójával rendelkezik
 
 ### Vannak-e korlátozások az Aspose.Words for .NET próbaverziójára vonatkozóan?  
 A próbaverziónak vannak bizonyos korlátai, például az értékelési vízjel. A teljes funkcionalitású élmény érdekében érdemes lehet beszerezni egyet. [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

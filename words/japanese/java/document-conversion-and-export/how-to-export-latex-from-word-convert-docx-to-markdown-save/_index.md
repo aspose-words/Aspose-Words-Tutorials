@@ -75,10 +75,6 @@ title: Word から LaTeX をエクスポートする方法：DOCX を Markdown �
 url: /ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換して PDF として保存
 
 Ever wondered **how to export LaTeX** from a Word file without losing any of those fancy equations? You're not alone. In many projects—academic papers, technical blogs, or internal docs—people need to pull LaTeX out of a `.docx`, turn the whole thing into markdown, and still keep a tidy PDF version for distribution.  
@@ -315,9 +311,3 @@ A: Not natively; PDFs don’t understand LaTeX. You’d have to render the equat
 - [Word から LaTeX をエクスポートする完全ガイド（Java）](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx を Markdown に変換する完全ガイド（数式エクスポート付き）](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx を Txt として保存し、LaTeX 数式エクスポートする完全ガイド（Java）](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

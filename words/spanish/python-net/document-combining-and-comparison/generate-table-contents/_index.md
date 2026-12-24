@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaboración de un índice completo para documentos de Word
-
 
 ## Introducción a la tabla de contenidos
 
@@ -104,14 +97,3 @@ Sí, puede generar una tabla de contenido para documentos existentes. Simplement
 ### ¿Cómo elimino la tabla de contenidos de mi documento?
 
 Si decide eliminar el índice, simplemente borre la sección que lo contiene. No olvide actualizar los números de página restantes para reflejar los cambios.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

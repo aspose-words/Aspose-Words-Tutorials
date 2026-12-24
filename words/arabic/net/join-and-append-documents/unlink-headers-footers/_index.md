@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء ربط الرؤوس والتذييلات
 
 ## مقدمة
@@ -109,15 +103,3 @@ Aspose.Words for .NET هي مكتبة فعّالة للعمل مع مستندا�
 
 ### أين يمكنني العثور على مزيد من الوثائق والدعم لـ Aspose.Words لـ .NET؟  
 يمكنك العثور على وثائق شاملة حول [صفحة توثيق Aspose.Words لـ .NET](https://reference.aspose.com/words/net/)، والدعم متاح على [منتدى Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

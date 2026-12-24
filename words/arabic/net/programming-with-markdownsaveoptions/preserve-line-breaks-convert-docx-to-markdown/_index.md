@@ -22,10 +22,6 @@ title: 'حافظ على فواصل الأسطر: تحويل DOCX إلى مارك
 url: /ar/net/programming-with-markdownsaveoptions/preserve-line-breaks-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على فواصل الأسطر: تحويل DOCX إلى Markdown
 
 هل احتجت يومًا إلى **الحفاظ على فواصل الأسطر** عند تحويل ملف DOCX إلى Markdown؟ إنها مشكلة شائعة—يصبح مستند Word الجميل جدارًا من النص، وتختفي تلك الأسطر الفارغة المتعمدة. الخبر السار؟ يمكنك الاحتفاظ بكل فاصل سطر، حتى الفقرات الفارغة، باستخدام بعض الإعدادات البسيطة.
@@ -221,8 +217,3 @@ Console.WriteLine($"Document contains {emptyCount} empty paragraph(s).");
 ## المشكلات الشائعة والنصائح الاحترافية
 
 - **المشكلة:** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

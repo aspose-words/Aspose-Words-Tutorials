@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a felbontást Word PNG-re konvertálásakor – Telj
 url: /hu/net/programming-with-imagesaveoptions/how-to-set-resolution-when-converting-word-to-png-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan állítsuk be a felbontást Word PNG-re konvertálásakor – Teljes útmutató
 
 Gondoltad már, **hogyan állítsuk be a felbontást** egy PNG exportálásához, és végül egy homályos képet kaptál? Nem vagy egyedül. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **convert word to png** kristálytiszta minőségben, az Aspose.Words for .NET használatával.  
@@ -252,8 +248,3 @@ A konzolon látnod kell a oldal számát és a generált PNG helyét megerősít
 Ebben az útmutatóban megválaszoltuk a **how to set resolution** kérdést egy PNG exportálásához, bemutattuk a teljes **convert word to png** munkafolyamatot, és megmutattuk, hogyan **export word as image** a **Grid** elrendezés használatával. Akár dokumentum előnézeti szolgáltatást építesz, automatizált jelentéskészítő csővezetéket, vagy csak gyors képernyőképre van szükséged egy Word fájlból, a fenti lépések teljes irányítást adnak a DPI, az elrendezés és a formátum felett.
 
 Készen állsz a következő kihívásra? Próbáld ki a **convert docx to image** párhuzamos szálakon nagy kötegelt feladatokhoz, vagy kísérletezz különböző `PageLayout` beállításokkal, mint a `SinglePage` és a `Flow`. Ezt be is integrálhatod egy ASP.NET Core API‑ba, hogy a felhasználók feltölthessenek egy DOCX‑et és azonnal
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

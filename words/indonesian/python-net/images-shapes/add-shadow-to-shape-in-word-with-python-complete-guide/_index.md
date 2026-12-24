@@ -55,10 +55,6 @@ title: Tambahkan Bayangan pada Bentuk di Word dengan Python – Panduan Lengkap
 url: /id/python/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bayangan ke Bentuk di Word dengan Python – Panduan Lengkap
 
 Pernah membutuhkan **add shadow to shape** dalam dokumen Word tetapi tidak yakin harus mulai dari mana? Dalam tutorial ini kami akan memandu Anda melalui cara praktis untuk **apply shadow effect Word** file menggunakan pustaka Aspose.Words for Python.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 
 - [Buat Bentuk Segi Empat di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Buat Dokumen Word Java – Tambahkan Bentuk Segi Empat dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

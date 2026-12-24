@@ -55,10 +55,6 @@ title: Αποθήκευση Word ως Markdown με το Aspose.Words για Pyt
 url: /el/python/document-conversion/save-word-as-markdown-with-aspose-words-for-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Word ως Markdown με Aspose.Words for Python – πλήρης οδηγός
 
 Αν χρειάζεστε **αποθήκευση Word ως Markdown**, αυτό το tutorial σας παρουσιάζει μια έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να μετατρέψετε ένα αρχείο DOCX σε αρχείο markdown (`.md`), να εξάγετε το Word σε markdown και να διαχειριστείτε κενές παραγράφους με τον τρόπο που οι περισσότερες εργαλεία τεκμηρίωσης αναμένουν. Στο τέλος του οδηγού μπορείτε να εκτελέσετε ένα μόνο script Python που παράγει καθαρό markdown από οποιοδήποτε έγγραφο Word.
@@ -265,8 +261,3 @@ else:
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

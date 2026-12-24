@@ -22,10 +22,6 @@ title: C#로 폴더 만들기 – Word를 Markdown으로 변환하고 이미지 
 url: /ko/net/programming-with-markdownsaveoptions/create-folder-c-convert-word-to-markdown-extract-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create folder C# – Convert Word to Markdown & Extract Images
 
 Word 문서를 markdown으로 변환하고 모든 그림을 추출하면서 **C#으로 폴더 만들기**가 필요했던 적 있나요? 이런 고민은 혼자만이 아닙니다. 많은 자동화 파이프라인에서 파일 시스템 작업, 포맷 변환, 바이너리 데이터 처리를 한 번에 다루게 됩니다.  
@@ -269,8 +265,3 @@ markdown을 VS Code, GitHub, 혹은 정적 사이트 생성기 등에서 열�
 | **Is there a way to process multiple DOCX files in a batch?** | 루프 안에서 위 로직을 호출하고, 각 파일마다 고유한 출력 폴더를 지정하면 배치 처리가 가능합니다. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: DOCX mentése markdown formátumba LaTeX egyenletekkel – Python útmuta
 url: /hu/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés docx‑ből markdownba LaTeX egyenletekkel – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **mentse el a docx‑et markdownba** anélkül, hogy elveszítené a makacs egyenleteket? Nem vagy egyedül. Sok fejlesztő akad el, amikor a Word matematikai objektumai nem fordíthatók tiszta szöveges formátumba.  
@@ -238,15 +234,8 @@ Van visszajelzésed, szélsőséges esetekkel kapcsolatos történeted, vagy má
 
 ![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

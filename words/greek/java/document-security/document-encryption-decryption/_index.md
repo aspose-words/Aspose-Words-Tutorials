@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση και αποκρυπτογράφηση εγγράφων
 
 Σίγουρα! Ακολουθεί ένας αναλυτικός οδηγός για το πώς να εκτελέσετε κρυπτογράφηση και αποκρυπτογράφηση εγγράφων χρησιμοποιώντας το Aspose.Words για Java.
@@ -110,13 +104,3 @@ public class DocumentDecryptionExample {
 Ακολουθώντας τα βήματα που περιγράφονται σε αυτό το σεμινάριο, μπορείτε να βελτιώσετε την ασφάλεια των εφαρμογών Java και να προστατεύσετε αποτελεσματικά τις ευαίσθητες πληροφορίες στα έγγραφά σας.
 
 Το Aspose.Words για Java απλοποιεί τη διαδικασία χειρισμού και ασφάλειας εγγράφων, δίνοντας τη δυνατότητα στους προγραμματιστές να δημιουργούν ισχυρές εφαρμογές που ανταποκρίνονται στις ανάγκες επεξεργασίας εγγράφων τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

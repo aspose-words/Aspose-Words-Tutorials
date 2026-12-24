@@ -36,10 +36,6 @@ title: Crea documento Word programmaticamente – aggiungi controllo del contenu
 url: /it/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Word programmaticamente – aggiungi controllo contenuto e segnaposto
 
 Se hai bisogno di **creare documenti Word programmaticamente**, questo tutorial ti mostra una soluzione completa, pronta all'uso. Vedrai come **aggiungere un controllo contenuto a Word**, assegnargli un titolo significativo e **impostare il testo segnaposto in Word** così gli utenti finali potranno inserire i dati in seguito.
@@ -231,8 +227,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Crea documento Word con intestazione e piè di pagina usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

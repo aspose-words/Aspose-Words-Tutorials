@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de tabelas facilitado
-
 
 O Aspose.Words para Java oferece um conjunto abrangente de APIs para processamento de tabelas, permitindo que desenvolvedores criem, manipulem e formatem tabelas com eficiência em documentos do Word. Com o Aspose.Words, os desenvolvedores podem adicionar ou remover linhas e colunas facilmente, mesclar e dividir células, definir propriedades de células e preencher tabelas dinamicamente com dados usando mala direta.
 
@@ -29,7 +22,6 @@ Aqui estão alguns dos benefícios de usar o Aspose.Words para Java para process
 * APIs fáceis de usar
 * Suporte para uma ampla variedade de formatos de documentos
 * Alto desempenho e escalabilidade
-
 
 ## Tutoriais de processamento de tabelas
 
@@ -47,13 +39,3 @@ Aprenda a criar tabelas e linhas em documentos usando o Aspose.Words para Java. 
 Domine a arte de formatar tabelas em documentos usando o Aspose.Words para Java. Explore orientações passo a passo e exemplos de código-fonte para uma formatação precisa de tabelas.
 ### [Geração de Índice](./table-contents-generation/)
 Aprenda a criar um Sumário dinâmico usando o Aspose.Words para Java. Domine a geração de Sumário com orientações passo a passo e exemplos de código-fonte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

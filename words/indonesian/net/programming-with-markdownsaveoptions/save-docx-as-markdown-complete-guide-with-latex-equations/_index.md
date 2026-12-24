@@ -55,10 +55,6 @@ title: Simpan docx sebagai markdown – Panduan Lengkap dengan Persamaan LaTeX
 url: /id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai markdown – Panduan Lengkap dengan Persamaan LaTeX
 
 Pernah bertanya-tanya bagaimana cara **menyimpan docx sebagai markdown** tanpa kehilangan rumus matematika Anda? Anda bukan satu‑satunya. Banyak pengembang menemui kendala ketika mereka membutuhkan file Markdown bersih yang tetap menghormati persamaan OfficeMath. Dalam tutorial ini kami akan membimbing Anda melalui solusi sederhana yang **mengonversi docx ke markdown**, mempertahankan persamaan sebagai LaTeX, dan dapat bekerja dengan proyek .NET apa pun.
@@ -190,13 +186,7 @@ Cobalah, sesuaikan opsi agar cocok dengan alur kerja Anda, dan biarkan Markdown 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

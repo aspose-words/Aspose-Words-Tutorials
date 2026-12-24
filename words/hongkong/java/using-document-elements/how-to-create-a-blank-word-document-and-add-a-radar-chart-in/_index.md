@@ -59,10 +59,6 @@ title: 如何在 C# 中建立空白 Word 文件並加入雷達圖
 url: /zh-hant/java/using-document-elements/how-to-create-a-blank-word-document-and-add-a-radar-chart-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立空白 Word 文件並加入雷達圖表
 
 如果您需要 **建立空白 Word 文件** 並嵌入雷達（徑向）圖表，本教學提供即用的解決方案。您將看到如何使用 Aspose.Words .NET 產生檔案、插入圖表，並儲存結果——只需幾個簡潔步驟。
@@ -266,8 +262,3 @@ class RadarChartDemo
 - [在 Word 中使用 Aspose.Words for .NET 插入柱狀圖](/words/english/net/working-with-charts/insert-column-chart/)
 - [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [在 Word 中使用 Aspose.Words for .NET 插入氣泡圖](/words/english/net/working-with-charts/insert-bubble-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

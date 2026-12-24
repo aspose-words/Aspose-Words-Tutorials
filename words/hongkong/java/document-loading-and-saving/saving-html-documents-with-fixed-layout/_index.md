@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/saving-html-documents-with-fixed-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 以固定版面儲存 HTML
 
 在本教學中，您將了解 **如何儲存 html** 文件，使用固定版面同時保留原始 Word 格式。無論您需要 **將 Word 轉換為 HTML**、**匯出 Word HTML** 以供網頁檢視，或僅僅 **將文件儲存為 html** 作為存檔，下列步驟將引導您使用 Aspose.Words for Java 完成整個過程。
@@ -113,11 +107,3 @@ A: 使用 `HtmlSaveOptions`（而非 `HtmlFixedSaveOptions`），它會產生流
 **最後更新：** 2025-12-27  
 **測試環境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

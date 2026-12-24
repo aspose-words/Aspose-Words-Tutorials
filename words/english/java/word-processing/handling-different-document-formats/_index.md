@@ -7,15 +7,7 @@ weight: 10
 url: /java/word-processing/handling-different-document-formats/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handling Different Document Formats
-
 
 In the realm of document processing and manipulation, Aspose.Words for Java shines as a versatile and powerful API. This step-by-step guide will walk you through the process of handling various document formats using Aspose.Words for Java. From understanding the basics to performing advanced operations, we've got you covered.
 
@@ -139,14 +131,3 @@ Absolutely! Aspose.Words for Java caters to a wide range of document processing 
 ### Where can I find comprehensive documentation for Aspose.Words for Java?
 
 You can explore detailed documentation and API references for Aspose.Words for Java at [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /ru/java/document-converting/converting-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в DOCX
 
 ## Введение
@@ -107,11 +101,3 @@ doc.save("Output.docx");
 **Последнее обновление:** 2025-12-16  
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

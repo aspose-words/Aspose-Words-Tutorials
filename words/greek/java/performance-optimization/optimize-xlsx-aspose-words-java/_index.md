@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να βελτιστοποιήσετε αρχεία Excel χρησιμοποιώντας το Aspose.Words για Java: Συμπίεση και διαχωρισμός βιβλίων εργασίας αποτελεσματικά
 
 ## Εισαγωγή
@@ -185,13 +178,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/words/10)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να βελτιώσετε περαιτέρω την κατανόηση και τη χρήση του Aspose.Words για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

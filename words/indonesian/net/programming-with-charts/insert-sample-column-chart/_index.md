@@ -61,23 +61,11 @@ og_description: Tambahkan diagram kolom siap pakai ke dokumen Word dengan Aspose
 og_image_alt: Tangkapan layar yang menampilkan dokumen Word dengan diagram kolom contoh yang disisipkan menggunakan Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Diagram Kolom Contoh dalam Dokumen Word Menggunakan Aspose.Words
 Tutorial ini memandu Anda membuat dokumen Word baru dan menyisipkan diagram kolom default dengan DocumentBuilder.InsertChart. Anda juga akan melihat cara memperoleh objek Chart yang tersemat untuk manipulasi lebih lanjut. Akhirnya, panduan ini menunjukkan cara menyimpan dokumen sebagai file .docx.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/insert-sample-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -117,12 +105,3 @@ A: Cukup ganti `ChartType.Column` dengan nilai enum lain seperti `ChartType.Line
 
 **Q: Apakah saya perlu memanggil metode tambahan apa pun untuk menyematkan diagram sebelum menyimpan dokumen?**  
 A: Tidak—`docBuilder.InsertChart` secara otomatis menyematkan diagram dalam `Shape`; memanggil `wordDoc.Save` menulis diagram bersama dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

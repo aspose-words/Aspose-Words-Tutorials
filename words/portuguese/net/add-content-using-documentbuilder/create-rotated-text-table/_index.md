@@ -81,23 +81,11 @@ og_description: Código passo a passo para criar uma tabela de largura fixa com 
 og_image_alt: Captura de tela mostrando um documento Word com uma tabela que tem larguras de coluna fixas, texto rotacionado nas células e alturas de linha definidas, criada usando Aspose.Words para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Tabela com Texto Rotacionado em Documento Word Usando Aspose.Words para .NET
 Este tutorial mostra como gerar um documento Word e adicionar uma tabela cujas colunas têm larguras fixas, as linhas têm alturas exatas e o texto das células é rotacionado verticalmente. Você aprenderá a definir o alinhamento vertical, aplicar a orientação de texto, preencher cada célula com conteúdo e, finalmente, salvar o documento — tudo com Aspose.Words para .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/create-rotated-text-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -135,12 +123,3 @@ A: Sim — defina `builder.RowFormat.Height` e `builder.RowFormat.HeightRule = H
 
 **Q: Como reverto a orientação do texto para o padrão após usar `TextOrientation.Upward` ou `Downward`?**  
 A: Redefina a orientação atribuindo `builder.CellFormat.Orientation = TextOrientation.Horizontal;` antes de escrever na próxima célula.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

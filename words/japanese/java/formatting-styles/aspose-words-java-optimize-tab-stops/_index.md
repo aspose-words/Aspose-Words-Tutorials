@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java を使用して Word 文書のタブ ストップをマスターする
 
 ## 導入
@@ -203,13 +196,3 @@ Aspose.Words for Java のタブストップ最適化をマスターすること�
 - **購入**： [Aspose.Wordsを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル**： [一時ライセンス申請](https://releases.aspose.com/words/java/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

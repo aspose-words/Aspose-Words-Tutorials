@@ -51,10 +51,6 @@ title: Πώς να συγκρίνετε δύο έγγραφα Word και να �
 url: /el/net/compare-documents/how-to-compare-two-word-documents-and-detect-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συγκρίνετε δύο έγγραφα Word και να εντοπίσετε αλλαγές
 
 Αν χρειάζεστε να **συγκρίνετε δύο έγγραφα Word** προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση σε C#. Θα μάθετε πώς να **συγκρίνετε αρχεία docx**, **εντοπίζετε αλλαγές στο Word**, και **αποθηκεύετε το αποτέλεσμα της σύγκρισης** ως νέο αρχείο που επισημαίνει τις διαφορές. Είτε παρακολουθείτε αναθεωρήσεις είτε δημιουργείτε μια ροή εργασίας ελέγχου εγγράφων, τα παρακάτω βήματα καλύπτουν όλα όσα χρειάζεστε.
@@ -238,8 +234,3 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 - [Επιλογές Σύγκρισης σε Έγγραφο Word](/words/english/net/compare-documents/compare-options/)
 - [Σύγκριση για Ισότητα σε Έγγραφο Word](/words/english/net/compare-documents/compare-for-equal/)
 - [Πώς να Φορτώσετε Έγγραφα Word χρησιμοποιώντας Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تعيين الظل على شكل في Aspose.Words – دلي
 url: /ar/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ظل إلى شكل في Aspose.Words – دليل كامل
 
 هل تساءلت يومًا **كيفية إضافة ظل** إلى شكل دون الغوص في وثائق API اللامتناهية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ظل خفيف لتخطيط، شعار، أو توضيح في مستند Word. الخبر السار؟ الأمر سهل جدًا مع Aspose.Words for Java، ويمكنك القيام به في بضع أسطر فقط.
@@ -229,8 +225,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 إذا وجدت هذا الدليل مفيدًا، اترك تعليقًا، شارك تنويعاتك، أو استكشف دروسنا الأخرى حول **تنسيق الأشكال**، **تأثيرات النص**، و**تحويل المستندات**. برمجة سعيدة! 
 
 ![مثال على كيفية إضافة ظل إلى شكل](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

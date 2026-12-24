@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خيارات التنظيف في Aspose.Words لـ Java
-
 
 ## مقدمة حول استخدام خيارات التنظيف في Aspose.Words لـ Java
 
@@ -183,14 +176,3 @@ doc.save("WorkingWithCleanupOptions.RemoveEmptyTableRows.docx");
 ### هل يمكنني تخصيص خيارات التنظيف في Aspose.Words لـ Java؟
 
 نعم، يمكنك تخصيص خيارات التنظيف وفقًا لاحتياجاتك الخاصة. يمكنك اختيار خيارات التنظيف المُراد تطبيقها وتكوينها وفقًا لمتطلبات تنظيف مستنداتك، مما يضمن أن مستندك النهائي يلبي المعايير المطلوبة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

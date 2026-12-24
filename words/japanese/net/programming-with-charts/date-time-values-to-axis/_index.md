@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの軸に日付と時刻の値を追加する
 
 ## 導入
@@ -134,14 +128,3 @@ Aspose.Words for .NET を使えば、ドキュメント内のグラフの軸に�
 ### Aspose.Words for .NET の詳細なドキュメントはどこで入手できますか?
 
 より詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

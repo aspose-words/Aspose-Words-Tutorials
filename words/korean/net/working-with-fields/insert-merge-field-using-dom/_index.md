@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM을 사용하여 병합 필드 삽입
 
 ## 소개
@@ -129,14 +123,3 @@ Aspose.Words는 .NET Framework, .NET Core, .NET Standard를 포함한 여러 버
 
 ###  Aspose.Words에 대한 API 문서는 어디에서 찾을 수 있나요?
 API 문서를 사용할 수 있습니다 [여기](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

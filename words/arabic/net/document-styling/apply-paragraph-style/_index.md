@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتنسيق مستند Word في Aspose.Words
 يُمكّن Aspose.Words for .NET المطورين من إنشاء مستندات Word وتعديلها وتنسيقها برمجيًا بسهولة. يوضح هذا المثال طريقة بسيطة وفعّالة لإنشاء مستند Word، وتطبيق نمط فقرة "عنوان"، وحفظه بصيغة .docx. سواء كنت تُنشئ حلاً لأتمتة المستندات أو تستكشف ميزات Aspose.Words، يُعد هذا الدليل نقطة انطلاق مثالية. اتبع الخطوات التالية للبدء في تنسيق المستندات في .NET!  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-paragraph-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 1. تنزيل Aspose.Words لـ .NET:  
    احصل على أحدث إصدار من [صفحة تنزيل Aspose.Words لـ .NET](https://releases.aspose.com/words/net/).  
@@ -37,12 +25,3 @@
 ## انظر أيضا
 [توثيق Aspose.Word لـ .NET](https://docs.aspose.com/words/net/)
 [مراجع Aspose.Word لـ .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen und Verfeinern von Inhalten in Word-Dokumenten
-
 
 ## Einführung in das Entfernen und Verfeinern von Inhalten in Word-Dokumenten
 
@@ -150,14 +143,3 @@ Verwenden Sie die `save` Methode für das Dokumentobjekt, die den Ausgabedateipf
 ### Wo kann ich auf die Dokumentation zu Aspose.Words für Python zugreifen?
 
 Eine ausführliche Dokumentation und API-Referenzen finden Sie unter [Aspose.Words für Python-Dokumentation](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

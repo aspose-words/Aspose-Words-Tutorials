@@ -57,10 +57,6 @@ title: 從 Word 建立可及 PDF – 完整程式設計指南
 url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立可存取的 PDF – 完整程式指南
 
 是否曾需要直接從 Word 文件 **建立可存取的 PDF** 檔案，但不確定要調整哪些設定？你並不孤單——許多開發者在發現單純呼叫 `doc.Save()` 並不會自動嵌入符合 PDF/UA‑2 標準所需的可存取資訊時，常會卡住。
@@ -298,13 +294,7 @@ namespace AccessiblePdfDemo
 
 ![建立可存取 PDF 範例](https://example.com/images/create-accessible-pdf.png "建立可存取 PDF 範例")
 
-
 ## 接下來該學什麼？
 
 - [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

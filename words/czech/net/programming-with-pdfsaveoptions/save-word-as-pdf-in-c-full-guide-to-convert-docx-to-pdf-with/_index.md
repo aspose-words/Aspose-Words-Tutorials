@@ -24,10 +24,6 @@ title: Uložení Wordu jako PDF v C# – Kompletní průvodce konverzí DOCX do 
 url: /cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte Word jako PDF v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **uložit Word jako PDF** z .NET aplikace, ale nebyli jste si jisti, jak zachovat plovoucí obrázky na správném místě? Nejste v tom sami. Mnoho vývojářů narazí na problém při konverzi DOCX, který obsahuje obrázky, textová pole nebo grafy – tyto prvky buď zmizí, nebo se posunou na novou stránku.  
@@ -210,8 +206,3 @@ Vezměte si tento úryvek, upravte možnosti podle svých potřeb a budete schop
 Dále můžete zkoumat **convert word pdf c#** pro jiné výstupní formáty (HTML, XPS) nebo se ponořit do pokročilých PDF funkcí, jako jsou digitální podpisy. Možnosti jsou nekonečné a základní vzorec zůstává stejný: načíst → nastavit → uložit.
 
 Máte vlastní tip, který byste chtěli sdílet? Zanechte komentář nebo vytvořte Pull Request na GitHub gist uvedeném níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

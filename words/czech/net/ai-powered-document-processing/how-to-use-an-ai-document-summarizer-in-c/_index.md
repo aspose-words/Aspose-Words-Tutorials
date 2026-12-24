@@ -54,10 +54,6 @@ title: Jak použít AI sumarizátor dokumentů v C#
 url: /cs/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít ai dokumentový sumarizátor v C#
 
 Pokud potřebujete **ai dokumentový sumarizátor** pro soubory .docx, tento návod vám ukáže, jak vytvořit souhrn z Wordu pomocí C#. Uvidíte kompletní, spustitelný příklad, který funguje jak s OpenAI, tak s Google, a poskytne vám **ai powered summarization** řešení během několika minut.
@@ -323,8 +319,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Vytvořit a stylovat Word dokument v Aspose.Words pro .NET](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

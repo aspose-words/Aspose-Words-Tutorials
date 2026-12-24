@@ -50,10 +50,6 @@ title: تلخيص مستند Word باستخدام واجهة برمجة تطب�
 url: /ar/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلخيص مستند Word باستخدام OpenAI API باستخدام C#
 
 إذا كنت بحاجة إلى **تلخيص مستند word** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. عن طريق تحميل ملف Word باستخدام C# واستدعاء خدمة OpenAI، يمكنك إنشاء ملخصات مختصرة في ثوانٍ. يعمل الحل مع واجهة OpenAI API الرسمية ومع مجموعة أدوات GroupDocs Viewer SDK الشهيرة، لذا ستحصل على نتائج موثوقة دون الحاجة إلى بناء نموذج لغة مخصص.
@@ -262,8 +258,3 @@ class Program
 
 - [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
 - [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

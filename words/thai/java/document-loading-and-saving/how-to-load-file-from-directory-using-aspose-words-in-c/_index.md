@@ -32,10 +32,6 @@ title: วิธีโหลดไฟล์จากไดเรกทอรี�
 url: /th/java/document-loading-and-saving/how-to-load-file-from-directory-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไฟล์จากไดเรกทอรีด้วย Aspose.Words ใน C#
 
 หากคุณต้องการ **โหลดไฟล์จากไดเรกทอรี** ไปยังกระบวนการประมวลผล Word, Aspose.Words ทำให้เรื่องนี้ง่ายขึ้น คู่มือนี้จะแสดงวิธีใช้ **default load options**, **set document encoding**, และ **set load options** ให้เหมาะกับสถานการณ์ของคุณ
@@ -252,17 +248,10 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 | `IncorrectPasswordException` even though the file isn’t password‑protected | The loader mis‑detected a binary file as encrypted | Explicitly set `LoadFormat` to the correct type (e.g., `LoadFormat.Docx`). |
 | Out
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
 - [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

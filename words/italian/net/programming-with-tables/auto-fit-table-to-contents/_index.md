@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatta automaticamente la tabella al contenuto
 
 ## Introduzione
@@ -109,14 +103,3 @@ Sì, ma assicurati di avere le autorizzazioni necessarie per modificare il docum
 
 ### Come faccio a sapere se l'adattamento automatico è riuscito?
 Apri il documento salvato e controlla il layout della tabella. Dovrebbe adattarsi al contenuto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

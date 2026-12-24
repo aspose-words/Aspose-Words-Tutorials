@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni variabili
 
 ## Introduzione
@@ -101,7 +95,6 @@ Ora estraiamo le variabili dal nostro documento.
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Immagina questo passaggio come se stessi sfogliando il libro e annotando tutti gli appunti importanti. Stiamo esaminando il documento, estraendo le coppie chiave-valore e memorizzandole in una stringa da visualizzare in seguito.
 
 ## Conclusione
@@ -124,15 +117,3 @@ Sì, puoi integrare Aspose.Words in applicazioni web, applicazioni desktop e alt
 
 ### Dove posso trovare altri esempi e documentazione?
 Dai un'occhiata al [Documentazione di Aspose.Words](https://reference.aspose.com/words/net/) per ulteriori esempi e guide dettagliate.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

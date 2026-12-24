@@ -31,10 +31,6 @@ title: PNG‑Gitter aus Word‑Dokument erstellen – Vollständige Schritt‑f�
 url: /de/python/document-conversion/create-png-grid-from-word-document-complete-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG‑Raster aus Word‑Dokument erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man ein **PNG‑Raster** aus einer mehrseitigen Word‑Datei erstellt, ohne manuell Screenshots zu machen? Sie sind nicht allein. In vielen Reporting‑ oder Archivierungsprojekten müssen wir ein DOCX in ein einzelnes Bild umwandeln, das mehrere Seiten nebeneinander zeigt – denken Sie an eine schnelle Vorschau, die Sie einem Kunden per E‑Mail senden können. Die gute Nachricht ist, dass Aspose.Words für Python das zum Kinderspiel macht.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Wie man DOCX zu PNG in Java konvertiert – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
 - [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

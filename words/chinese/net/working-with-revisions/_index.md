@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字处理与修订
 
 带修订功能的文字处理教程将引导您了解 Aspose.Words for .NET 中带修订功能的文字处理功能。这些教程将向您展示如何在 Word 文档中添加、接受、拒绝和查看修订。您还将学习如何浏览修订、检索每个修订的详细信息以及执行合并修订等高级操作。
@@ -33,14 +27,3 @@
 | [访问修订版本](./access-revised-version/) 了解如何使用 Aspose.Words for .NET 访问和显示文档的修订版本。按照我们的分步指南，实现无缝文档管理。|
 | [在跟踪文档中移动节点](./move-node-in-tracked-document/) 学习如何使用 Aspose.Words for .NET 在跟踪的 Word 文档中移动节点，并遵循我们详细的分步指南。非常适合开发人员。|
 | [形状修改](./shape-revision/) 学习如何使用 Aspose.Words for .NET 处理 Word 文档中的形状修订，并掌握跟踪更改、插入形状等操作。|
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

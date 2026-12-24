@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ole objektum beszúrása ikonként Stream használatával
 
 ## Bevezetés
@@ -105,14 +99,3 @@ A metódus kivételt dob. A hibák elkerülése érdekében győződjön meg arr
 
 ### Lehetséges a beágyazott objektumot linkelni beágyazás helyett?
 Igen, az Aspose.Words lehetővé teszi csatolt OLE objektumok beszúrását, amelyek a fájlra hivatkoznak a tartalom beágyazása nélkül.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

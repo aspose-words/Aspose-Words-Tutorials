@@ -23,10 +23,6 @@ title: Konversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Bias
 url: /id/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Biasa
 
 Pernah membutuhkan **convert docx to txt** tetapi tidak yakin bagaimana menjaga persamaan matematika tetap utuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka menemukan bahwa ekspor teks sederhana menghapus Office Math, membuat dokumen ilmiah mereka tidak berguna.  
@@ -238,8 +234,3 @@ Siap untuk langkah selanjutnya? Cobalah menggabungkan konverter ini dengan gener
 ![Diagram yang menunjukkan alur konversi dari DOCX → Aspose.Words → File TXT dengan LaTeX](convert-docx-to-txt-flow.png "diagram alur convert docx to txt")
 
 *Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda memperluas skrip untuk proyek Anda sendiri. Selamat coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

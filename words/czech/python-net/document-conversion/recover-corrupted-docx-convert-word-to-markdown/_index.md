@@ -23,10 +23,6 @@ title: Obnovit poškozený DOCX a převést Word na Markdown
 url: /cs/python/document-conversion/recover-corrupted-docx-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovte poškozený DOCX a převést Word na Markdown
 
 Už jste někdy zápasili s **obnovením poškozených docx** souborů a přemýšleli, jestli je můžete také převést na čistý Markdown? Nejste v tom sami. V mnoha reálných pipelinech se objeví rozbitý Word dokument a je potřeba zachránit obsah, vložit obrázky a dokonce exportovat matematiku jako LaTeX — někdy zároveň potřebujete i verzi PDF/UA.
@@ -205,8 +201,3 @@ Právě jste se naučili, jak **recover corrupted docx**, **convert word to mark
 Další kroky? Zkuste vyměnit `MarkdownSaveOptions` za `HtmlSaveOptions`, pokud potřebujete HTML místo Markdownu, nebo prozkoumejte příznaky `PdfSaveOptions` pro šifrování a digitální podpisy. Stejný režim obnovy funguje i pro soubory `.dotx` a `.rtf`, takže můžete rozšířit svůj nástroj na opravu dokumentů.
 
 Máte vlastní tip, třeba vlastní zpětné volání pro ukládání SVG? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

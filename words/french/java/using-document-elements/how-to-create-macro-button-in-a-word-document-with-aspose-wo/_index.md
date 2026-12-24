@@ -61,10 +61,6 @@ title: Comment créer un bouton macro dans un document Word avec Aspose.Words po
 url: /fr/java/using-document-elements/how-to-create-macro-button-in-a-word-document-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un bouton macro dans un document Word avec Aspose.Words pour Java
 
 Si vous devez **créer un bouton macro** dans un fichier Word, ce guide vous accompagne à travers les étapes exactes requises. Vous apprendrez comment **insérer un bouton de commande**, **définir le texte du bouton**, et **lier une macro au bouton** afin que le document devienne entièrement interactif.
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment insérer un bouton de commande dans un document Word en Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Comment définir la position du bouton dans un document Word avec Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
 - [Comment insérer un bouton ActiveX dans Word – Définir la légende du bouton](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

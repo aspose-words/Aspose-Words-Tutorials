@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi Docx dengan Kata Sandi
 
 ## Perkenalan
@@ -100,15 +94,3 @@ Jika Anda lupa kata sandinya, tidak ada cara untuk memulihkan dokumen terenkrips
 ### Apakah Aspose.Words untuk .NET mendukung enkripsi batch untuk beberapa dokumen?
 
 Ya, Anda dapat menulis skrip untuk mengulang beberapa dokumen dan menerapkan enkripsi pada masing-masing dokumen menggunakan langkah-langkah yang sama yang diuraikan dalam tutorial ini.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

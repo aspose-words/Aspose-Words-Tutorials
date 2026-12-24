@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-export/using-office-math-objects/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for Java 在 Office Math 中显示行内数学
 
 ## 在 Aspose.Words for Java 中使用 Office Math 对象的介绍
@@ -137,11 +131,3 @@ A: 您可以从官方站点下载最新版本： [Download Aspose.Words for Java
 **Last Updated:** 2025-12-15  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

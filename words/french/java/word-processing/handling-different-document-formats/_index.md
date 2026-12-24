@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de différents formats de documents
-
 
 Dans le domaine du traitement et de la manipulation de documents, Aspose.Words pour Java se distingue par sa polyvalence et sa puissance. Ce guide vous guidera pas à pas dans la gestion de différents formats de documents avec Aspose.Words pour Java. Des bases aux opérations avancées, nous vous accompagnons.
 
@@ -138,14 +131,3 @@ Absolument ! Aspose.Words pour Java répond à un large éventail de besoins de
 ### Où puis-je trouver une documentation complète pour Aspose.Words pour Java ?
 
 Vous pouvez explorer la documentation détaillée et les références API pour Aspose.Words pour Java sur [Références d'API Java Aspose.Words](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: สร้างรูปทรงกล่องข้อความใ�
 url: /th/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปทรง Text Box ใน Java – คู่มือฉบับสมบูรณ์สำหรับการเพิ่มเงา
 
 เคยสงสัยไหมว่าจะแบบ **create text box shape** ใน Java อย่างไรและเพิ่มเงาตกที่ดูเรียบหรู? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างรายงาน, ทำโบรชัวร์การตลาด, หรือแค่เล่นกับการจัดรูปแบบเอกสาร, TextBox ที่มีเงาจะทำให้ผลลัพธ์ของคุณดูเป็นมืออาชีพมากขึ้น.
@@ -276,8 +272,3 @@ API เหมือนกัน; ความแตกต่างเพีย�
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

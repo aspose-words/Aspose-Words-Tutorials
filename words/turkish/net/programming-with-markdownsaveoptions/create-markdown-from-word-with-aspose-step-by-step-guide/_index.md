@@ -24,10 +24,6 @@ title: Aspose ile Word'den Markdown Oluşturma — Adım Adım Rehber
 url: /tr/net/programming-with-markdownsaveoptions/create-markdown-from-word-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Markdown Oluşturma – Tam Aspose.Words Öğreticisi
 
 Hiç **Word'den markdown oluşturma** ihtiyacı duydunuz mu, ama resimlerin kaybolması ya da biçimlendirmelerin bozulması gibi engellerle karşılaştınız mı? Tek başınıza değilsiniz. Birçok projede—statik site jeneratörleri, dokümantasyon hatları, hatta hızlı notlar—`.docx` dosyasını temiz bir Markdown'a dönüştürmek gerçek bir zaman kazandırıcıdır.  
@@ -254,8 +250,3 @@ Sonraki adımlar? Şunları deneyin:
 * Dönüştürücüyü Hugo veya MkDocs gibi bir statik site jeneratörüne entegre ederek dokümantasyon oluşturmayı otomatikleştirin.
 
 **aspose**'u diğer formatlar (PDF, HTML, EPUB) için nasıl kullanacağınız hakkında sorularınız mı var ya da resim‑adlandırma şemasını değiştirmek mi istiyorsunuz? Aşağıya yorum bırakın ya da GitHub'da bana ulaşın. İyi dönüşümler!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

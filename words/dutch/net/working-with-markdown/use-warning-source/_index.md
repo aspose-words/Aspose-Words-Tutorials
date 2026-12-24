@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik waarschuwingsbron
 
 ## Invoering
@@ -114,14 +108,3 @@ Ja, u kunt de waarschuwingsafhandeling aanpassen door de volgende stappen te imp
 
 ### Hoe sla ik een document in verschillende formaten op met Aspose.Words?
 U kunt een document in verschillende formaten opslaan (zoals DOCX, PDF, Markdown) met behulp van de `Save` methode van de `Document` klasse, waarbij het gewenste formaat als parameter wordt opgegeven.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

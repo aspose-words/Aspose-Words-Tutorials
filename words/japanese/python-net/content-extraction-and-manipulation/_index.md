@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コンテンツの抽出と操作
 
 ## Aspose.Words のコンテンツ抽出と操作入門チュートリアル
@@ -48,13 +42,3 @@ Aspose.Words for Python を使って、Word 文書内での高度な検索と置
 Aspose.Words for Python を使用して、Word 文書内のコンテンツを効率的に削除および調整する方法を学びます。ソースコード例付きのステップバイステップガイドです。
 ### [DOCX から画像をエクスポートするコールバックの設定方法](./how-to-set-callback-for-exporting-images-from-docx/)
 Aspose.Words for Python を使用して、DOCX から画像をエクスポートする際にコールバックを設定する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

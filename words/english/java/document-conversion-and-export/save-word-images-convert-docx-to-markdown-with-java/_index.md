@@ -21,10 +21,6 @@ title: Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Wo
 url: /java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API
 
 Need to **save Word images** when you convert a DOCX file to Markdown? You're not the only one hitting this snag. Many developers ask, *“How do I extract images from Word and still get a clean markdown file?”* In this guide we’ll walk you through the complete process—loading a DOCX, configuring Aspose.Words so every picture lands in an `assets/` folder, and finally writing out a markdown document that references those images. By the end you’ll be able to **convert docx to markdown**, **export docx images**, and **create markdown from docx** with just a few lines of Java.
@@ -226,10 +222,3 @@ public class MarkdownResourceDemo {
 ## Conclusion
 
 You now know **how to save Word images** while you **convert docx to markdown** using Aspose.Words for Java. The key steps are loading the document, configuring a `MarkdownSaveOptions` with a resource‑saving callback, and saving the result.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

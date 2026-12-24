@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng danh sách đa cấp trong tài liệu Word
 
 ## Giới thiệu
@@ -137,15 +131,3 @@ Bạn có thể thay đổi mức thụt lề một cách động bằng cách s
 
 ### Tôi có thể tạo danh sách đa cấp ở các định dạng tài liệu khác như PDF không?
 Có, Aspose.Words hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau bao gồm PDF, mà vẫn giữ nguyên định dạng.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

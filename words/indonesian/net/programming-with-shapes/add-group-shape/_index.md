@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bentuk Grup
 
 ## Perkenalan
@@ -143,14 +137,3 @@ Ya, Anda dapat menambahkan teks ke bentuk menggunakan `AppendChild` metode untuk
 
 ### Apakah mungkin untuk mengelompokkan bentuk secara dinamis berdasarkan masukan pengguna?
 Ya, Anda dapat membuat dan mengelompokkan bentuk secara dinamis berdasarkan masukan pengguna dengan menyesuaikan properti dan metode sebagaimana mestinya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

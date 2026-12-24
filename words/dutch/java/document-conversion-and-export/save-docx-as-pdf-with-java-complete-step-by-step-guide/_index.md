@@ -22,12 +22,6 @@ title: Docx opslaan als PDF met Java – Complete stap‑voor‑stap gids
 url: /nl/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als pdf met Java – Complete stap‑voor‑stap gids
 
 Heb je ooit **docx opslaan als pdf** moeten doen, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die hindernis aan wanneer ze voor het eerst proberen Word‑naar‑PDF‑workflows te automatiseren.  
@@ -191,8 +185,3 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 ![preview van docx opslaan als pdf](https://example.com/images/save-docx-as-pdf.png "docx opslaan als pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

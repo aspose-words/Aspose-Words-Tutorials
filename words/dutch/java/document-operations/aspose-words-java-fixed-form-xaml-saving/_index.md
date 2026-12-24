@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java onder de knie krijgen voor het opslaan van vaste XAML-documenten
 
 ## Invoering
@@ -228,13 +221,3 @@ Omsluit uw codeblokken met try-catch-instructies om mogelijke uitzonderingen eff
 
 **3. Kan ik Aspose.Words voor Java gebruiken zonder licentie?**
 Ja, maar je krijgt te maken met beperkingen zoals watermerken op documenten. Overweeg om een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) indien nodig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

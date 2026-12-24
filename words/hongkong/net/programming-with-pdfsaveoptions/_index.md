@@ -7,12 +7,6 @@
 "weight": 1680
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Pdfsaveoptions 進行文字處理
 
 Aspose.Words for .NET 教學中有關使用 PdfSaveOptions 進行文字處理的內容將引導您了解使用 PDF 儲存選項進行文字處理的各種功能和技術。這些教學課程可協助您了解如何透過變更版面設定、字體、圖片、元資料等來自訂 Word 到 PDF 的轉換。
@@ -74,11 +68,3 @@ Aspose.Words for .NET 教學中有關使用 PdfSaveOptions 進行文字處理的
 | [使用 Aspose.Words 將 Word 另存為 PDF – 完整可存取性指南](./save-word-as-pdf-complete-guide-with-accessibility/) |透過本完整指南，了解如何使用 Aspose.Words 將 Word 文件轉換為符合可存取性標準的 PDF。 |
 | [從 Word 建立符合 PDF/UA 標準的完整匯出檔案](./create-pdf-ua-compliant-file-from-word-full-export-guide/) |本指南說明如何使用 Aspose.Words for .NET 從 Word 建立符合 PDF/UA 標準的完整匯出檔案。 |
 | [在 C# 中將文件另存為 PDF – 匯出內嵌圖形](./save-document-as-pdf-in-c-export-inline-shapes/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 在 C# 中將文件另存為 PDF 並匯出內嵌圖形。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

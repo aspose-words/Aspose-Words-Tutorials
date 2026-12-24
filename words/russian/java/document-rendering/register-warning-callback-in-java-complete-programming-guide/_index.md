@@ -32,10 +32,6 @@ title: Регистрация обратного вызова предупреж
 url: /ru/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регистрация обратного вызова предупреждений в Java – Полное руководство по программированию
 
 Когда‑то вам нужно было **зарегистрировать обратный вызов предупреждения** в Java, но вы не знали, как отловить проблемы с отсутствующими шрифтами? Вы не одиноки. Когда документы используют пользовательские типы шрифтов, тихие подстановки шрифтов могут испортить макет, и единственный надёжный способ их обнаружить — слушать предупреждения. В этом руководстве мы пройдём практическое решение, которое не только **регистрирует обратный вызов предупреждения**, но и **обнаруживает отсутствующие шрифты** до того, как они тихо испортят ваш вывод.
@@ -235,13 +231,7 @@ Document loaded and saved successfully.
 
 Счастливого кодинга, и пусть ваши PDF всегда отображаются точно так, как задумано!
 
-
 ## Связанные руководства
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

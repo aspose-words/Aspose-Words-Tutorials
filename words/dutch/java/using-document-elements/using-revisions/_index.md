@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisies gebruiken in Aspose.Words voor Java
-
 
 Ben je een Java-ontwikkelaar die met documenten wil werken en revisiebeheer moet implementeren? Aspose.Words voor Java biedt een krachtige set tools om revisies effectief te beheren. In deze tutorial laten we je stap voor stap zien hoe je revisies in Aspose.Words voor Java gebruikt. 
 
@@ -150,15 +143,3 @@ Ja, u hebt een licentie nodig om Aspose.Words voor Java in uw projecten te gebru
 Voor vragen of problemen kunt u terecht op de [Aspose.Words voor Java-ondersteuningsforum](https://forum.aspose.com/).
 
 Ga vandaag nog aan de slag met Aspose.Words voor Java en stroomlijn uw documentbeheerprocessen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

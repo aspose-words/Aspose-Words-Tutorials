@@ -7,14 +7,7 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउनसेवऑप्शन के साथ शब्द प्रसंस्करण
-
 
 MarkdownSaveOptions के साथ वर्ड प्रोसेसिंग एक गहन संसाधन है जो आपको .NET के लिए Aspose.Words लाइब्रेरी का उपयोग करके MarkdownSaveOptions के साथ वर्ड प्रोसेसिंग के बारे में बताता है। ट्यूटोरियल आपको MarkdownSaveOptions को समझने और Word दस्तावेज़ों को Markdown प्रारूप में निर्यात करने के लिए व्यावहारिक उदाहरण प्रदान करते हैं। आप सीखेंगे कि निर्यात विकल्पों को कैसे अनुकूलित किया जाए, जैसे कि छवियों का प्रबंधन करना, तालिका सामग्री को संरेखित करना, शैलियों को परिवर्तित करना, और बहुत कुछ। यह संसाधन उन डेवलपर्स के लिए आवश्यक है जो .NET के लिए Aspose.Words का उपयोग करके अपने अनुप्रयोगों में Markdown निर्यात कार्यक्षमता को एकीकृत करना चाहते हैं।
 
@@ -75,10 +68,3 @@ MarkdownSaveOptions के साथ वर्ड प्रोसेसिंग
 | [markdown इमेज रिलेटिव पाथ – वर्ड को मार्कडाउन में बदलें](./markdown-image-relative-path-convert-word-to-markdown/) | Word दस्तावेज़ को Markdown में बदलते समय इमेज के रिलेटिव पाथ को सेट करने का तरीका सीखें। |
 | [Aspose.Words के साथ DOCX को Markdown में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](./save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/) | Aspose.Words का उपयोग करके C# में DOCX को Markdown में बदलने की विस्तृत चरण‑दर‑चरण गाइड। |
 | [C# में markdown को docx के रूप में सहेजें – चरण‑दर‑चरण गाइड](./save-markdown-as-docx-in-c-step-by-step-guide/) | C# में markdown को docx फ़ाइल में बदलने की चरण‑दर‑चरण प्रक्रिया। |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

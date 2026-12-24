@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words Java에서 테마 색상 및 글꼴 사용자 지정: 포괄적인 가이드
 
 ## 소개
@@ -182,14 +175,3 @@ Aspose.Words Java에서 테마 색상과 글꼴을 사용자 지정하면 개발
 - **무료 체험:** 구매하기 전에 기능을 시험해보세요 [여기](https://releases.aspose.com/words/java/)
 - **임시 면허 요청:** 제한 없이 기능 테스트 [여기](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** 다른 사용자와 도움을 받고 통찰력을 공유하세요. [Aspose 포럼](https://forum.aspose.com/c/words/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum titkosítása jelszóval
 
 ## Bevezetés
@@ -112,14 +106,3 @@ Igen, a dokumentum jelszó megadása nélküli mentésével eltávolíthatja a m
 
 ### Mennyire biztonságos az Aspose.Words által .NET-hez biztosított titkosítás?
 Az Aspose.Words for .NET erős titkosítási szabványokat használ, biztosítva a dokumentumok megfelelő védelmét.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

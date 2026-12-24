@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesinde Birleştirme Alanına Taşı
 
 ## giriiş
@@ -127,14 +121,3 @@ Geçici lisansı şuradan alabilirsiniz: [bu bağlantı](https://purchase.aspose
 
 ### Aspose.Words for .NET için daha fazla örnek ve desteği nerede bulabilirim?
 Daha fazla örnek ve destek için şu adresi ziyaret edin: [Aspose.Words for .NET forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

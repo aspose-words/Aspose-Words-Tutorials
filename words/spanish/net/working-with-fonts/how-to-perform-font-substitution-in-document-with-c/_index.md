@@ -37,10 +37,6 @@ title: Cómo realizar la sustitución de fuentes en un documento con C#
 url: /es/net/working-with-fonts/how-to-perform-font-substitution-in-document-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sustitución de fuentes en documento – tutorial completo de C#
 
 Si necesita **font substitution in document** para renderizar archivos chinos heredados correctamente, esta guía le muestra exactamente cómo hacerlo. Configurando la codificación de texto adecuada y sustituyendo una fuente obsoleta por una moderna, garantiza que el DOCX final se muestre como se pretende.
@@ -234,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Registrar advertencias de sustitución de fuentes – Guía completa de Aspose.Words](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
 - [Cargar con codificación en documento Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

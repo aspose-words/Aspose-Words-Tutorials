@@ -54,10 +54,6 @@ title: C# में एआई दस्तावेज़ सारांशक�
 url: /hi/net/ai-powered-document-processing/how-to-use-an-ai-document-summarizer-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में ai document summarizer का उपयोग कैसे करें
 
 यदि आपको .docx फ़ाइलों के लिए **ai document summarizer** चाहिए, तो यह गाइड आपको C# का उपयोग करके Word से सारांश बनाने का तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो OpenAI या Google दोनों के साथ काम करता है, जिससे आपको कुछ ही मिनटों में **ai powered summarization** समाधान मिल जाएगा।
@@ -323,8 +319,3 @@ class Program
 
 - [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Aspose.Words for .NET में Word दस्तावेज़ बनाएं और शैली दें](/words/english/net/document-styling/apply-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

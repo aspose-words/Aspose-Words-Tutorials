@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segédmetódusok tartalom kinyeréséhez az Aspose.Words for Java-ban
-
 
 ## Bevezetés a tartalom kinyerésére szolgáló segédmetódusokba az Aspose.Words for Java-ban
 
@@ -171,14 +164,3 @@ Igen, testreszabhatja a kinyerett tartalom formázását az importált csomópon
 ### Hol találok további dokumentációt és példákat az Aspose.Words for Java-hoz?
 
 Az Aspose.Words for Java átfogó dokumentációját és példáit az Aspose weboldalán találja. Látogasson el a következőre: [https://reference.aspose.com/words/java/](https://reference.aspose.com/words/java/) részletes dokumentációért és forrásokért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

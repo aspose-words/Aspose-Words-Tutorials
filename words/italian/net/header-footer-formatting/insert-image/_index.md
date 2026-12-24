@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire un'immagine nell'intestazione del documento Word
 
 Aspose.Words per .NET semplifica l'elaborazione dei documenti Word consentendo agli sviluppatori di automatizzare attività come l'inserimento di immagini nelle intestazioni. Questo tutorial illustra come utilizzare le classi Document e DocumentBuilder per aggiungere un'immagine con allineamento, dimensioni e opzioni di ritorno a capo precisi all'intestazione principale di un documento Word. Il processo è semplice, il che lo rende ideale per gli sviluppatori che desiderano migliorare dinamicamente i modelli di documento. Grazie a passaggi dettagliati e codice di esempio, potrete integrare questa funzionalità nelle vostre applicazioni .NET senza sforzo.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/insert-image" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per iniziare a utilizzare Aspose.Words per .NET, segui questi semplici passaggi:  
@@ -51,12 +39,3 @@ Per iniziare a utilizzare Aspose.Words per .NET, segui questi semplici passaggi:
 ## Vedi anche
 [Documentazione di Aspose.Word per .NET](https://docs.aspose.com/words/net/)
 [Riferimenti ad Aspose.Word per .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

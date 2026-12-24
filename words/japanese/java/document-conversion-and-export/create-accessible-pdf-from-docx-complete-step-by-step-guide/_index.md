@@ -51,10 +51,6 @@ title: DOCXからアクセシブルPDFを作成する – 完全ステップバ�
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX からアクセシブル PDF を作成する – 完全ステップバイステップガイド
 
 Word 文書から **アクセシブル PDF** を作成したいと思ったことはありますか？しかし、どの設定が実際にスクリーンリーダーで読み取れるようにするか分からないことも多いでしょう。あなたは一人ではありません。コンプライアンス重視のプロジェクトでは、単に *.docx* を PDF に変換するだけでは不十分です。PDF エンジンにコンテンツのタグ付け方法、対象とするコンプライアンスレベル、さらには水平線のような視覚要素の扱い方を指示する必要があります。
@@ -215,8 +211,3 @@ doc.save("plain.pdf", plainOpts);
 - [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/english/java/)
 - [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

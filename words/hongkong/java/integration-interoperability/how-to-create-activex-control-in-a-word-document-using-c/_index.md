@@ -58,10 +58,6 @@ title: 如何使用 C# 在 Word 文件中建立 ActiveX 控制項
 url: /zh-hant/java/integration-interoperability/how-to-create-activex-control-in-a-word-document-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Word 文件中建立 ActiveX 控制項
 
 如果您需要在 Microsoft Word 檔案中 **建立 ActiveX 控制項**，本指南會精確說明操作步驟。您將會看到如何 **在 Word 中加入按鈕**、設定按鈕尺寸，以及讓控制項可點擊——全部透過一個簡短且獨立的 C# 程式完成。
@@ -246,8 +242,3 @@ for (int i = 0; i < 3; i++)
 - [使用 .NET 建立帶浮動影像的 Word 文件](/words/english/net/add-content-using-document-builder/insert-floating-image/)
 - [使用 Aspose.Words 建立帶頁首與頁尾的 Word 文件](/words/english/net/header-footer-formatting/create-header-footer/)
 - [從 Word 建立符合無障礙標準的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

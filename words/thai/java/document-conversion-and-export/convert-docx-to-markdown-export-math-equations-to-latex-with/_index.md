@@ -50,10 +50,6 @@ title: แปลง docx เป็น markdown พร้อมสมการ La
 url: /th/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown พร้อมสมการ LaTeX ด้วย Aspose.Words
 
 หากคุณต้องการ **convert docx to markdown** และต้องการให้สมการแสดงผลอย่างสมบูรณ์ คุณมาถูกที่แล้ว วัตถุ Office Math ใน Word มักจะแปลงเป็นตัวแทนที่อ่านไม่ออกเมื่อทำการแปลงแบบธรรมดา ทำให้ Markdown ของคุณเหลือครึ่งหนึ่ง ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีที่เชื่อถือได้ในการ **convert docx to markdown** พร้อมเลือกว่าต้องการให้สมการเป็น LaTeX หรือข้อความธรรมดา ทั้งหมดด้วยโปรแกรม Java เพียงไฟล์เดียว
@@ -313,8 +309,3 @@ A: แทนที่ `MarkdownSaveOptions` ด้วย `HtmlSaveOptions`; ส�
 - [แปลง Docx เป็น Markdown พร้อมการส่งออก Math คู่มือ Java เต็มรูปแบบ](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
 - [บันทึก Docx เป็น Markdown ใน Java คู่มือขั้นตอนเต็ม](/words/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 - [วิธีส่งออก Markdown จาก Word ขั้นตอนต่อขั้น Java คู่มือ](/words/java/document-conversion-and-export/how-to-export-markdown-from-word-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

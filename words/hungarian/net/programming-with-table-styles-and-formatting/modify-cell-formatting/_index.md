@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaformázás módosítása
 
 ## Bevezetés
@@ -123,14 +117,3 @@ Az Aspose.Words for .NET-et olyan .NET nyelvekhez tervezték, mint a C#, de más
 
 ### Hol találok részletesebb dokumentációt?
 A teljes dokumentációt megtalálhatja [itt](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 将 Word 保存为 Markdown – 使用 Aspose.Words 的完整指南
 url: /zh/python/document-conversion/save-word-as-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 保存为 Markdown – 完整 Aspose.Words 教程
 
 是否曾想过如何 **将 Word 保存为 Markdown** 而不丢失那些花哨的公式？你并不是唯一有此困惑的人。开发者在处理包含数学公式的 DOCX 文件时，经常会遇到转换器把公式扁平化为图片或纯文本的尴尬局面。好消息是？使用 Aspose.Words，你可以 **将 Word 保存为 Markdown** 并以干净的 LaTeX 语法保留每个公式。
@@ -199,15 +195,9 @@ print(f"Found {len(latex_eqs) + len(display_eqs)} LaTeX equations.")
 
 *准备好将你的 Word 文档转换为干净、支持 LaTeX 的 Markdown 了吗？获取 Aspose.Words，按照上面的步骤操作，几秒钟即可完成转换。如遇到问题，欢迎在下方留言，我乐意提供帮助。*
 
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

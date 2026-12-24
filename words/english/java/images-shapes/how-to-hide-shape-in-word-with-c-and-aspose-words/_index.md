@@ -64,10 +64,6 @@ title: How to hide shape in Word with C# and Aspose.Words
 url: /java/images-shapes/how-to-hide-shape-in-word-with-c-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to hide shape in Word with C# and Aspose.Words
 
 If you need to hide shape in Word while keeping the shape in the document structure, this tutorial shows you exactly how. Using Aspose.Words for .NET you can insert a rectangle shape, hide it, and still retain its position for later processing.
@@ -254,16 +250,9 @@ You now know how to hide shape in Word using C# and Aspose.Words, as well as how
 
 Next, explore related topics such as **updating shape properties at runtime**, **converting hidden shapes to images**, or **using the Open XML SDK to manipulate hidden elements directly**. These extensions will deepen
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

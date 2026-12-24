@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp lại các hàng trên các trang tiếp theo
 
 ## Giới thiệu
@@ -127,14 +121,3 @@ Có, bạn có thể sửa đổi các bảng hiện có bằng cách truy cập
 
 ### Có những tùy chọn định dạng bảng nào khác khả dụng trong Aspose.Words cho .NET?
 Aspose.Words cho .NET cung cấp nhiều tùy chọn định dạng bảng, bao gồm hợp nhất ô, cài đặt đường viền và căn chỉnh bảng. Hãy xem [tài liệu](https://reference.aspose.com/words/net/) để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

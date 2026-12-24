@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardschriftart beim Rendern angeben
 
 ## Einführung
@@ -84,7 +78,6 @@ doc.Save(dataDir + "WorkingWithFonts.SpecifyDefaultFontWhenRendering.pdf");
 
 Mit diesen Schritten stellen Sie sicher, dass Ihre Word-Dokumente mit einer festgelegten Standardschriftart dargestellt werden und so die Konsistenz über verschiedene Plattformen hinweg gewährleistet ist. Dies ist besonders nützlich für Dokumente, die häufig geteilt oder auf Systemen mit unterschiedlicher Schriftartenverfügbarkeit angezeigt werden.
 
-
 ## Häufig gestellte Fragen
 
 ### Warum eine Standardschriftart in Aspose.Words angeben?
@@ -101,14 +94,3 @@ Ja, Aspose.Words für .NET unterstützt eine Vielzahl von Word-Dokumentformaten,
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie erhalten Unterstützung von der Aspose-Community und den Entwicklern auf der [Aspose.Words Support Forum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

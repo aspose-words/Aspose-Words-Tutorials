@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaznacz wieloliniowe wyrównanie etykiet na wykresie
 
 ## Wstęp
@@ -40,7 +34,6 @@ using Aspose.Words.Drawing;
 ## Krok 1: Skonfiguruj katalog dokumentów
 
 Po pierwsze, musimy określić ścieżkę do katalogu dokumentów. To tutaj zostanie zapisany dokument Word.
-
 
 Zdefiniujmy ścieżkę do katalogu dokumentów. Zastąp `"YOUR DOCUMENT DIRECTORY"` z rzeczywistą ścieżką, pod którą chcesz zapisać dokument.
 
@@ -133,14 +126,3 @@ Możesz uzyskać wsparcie od [Forum społeczności Aspose](https://forum.aspose.
 ### Jakie są wymagania systemowe dla Aspose.Words dla .NET?
 
 Aspose.Words dla .NET wymaga środowiska .NET. Szczegółowe wymagania systemowe można znaleźć w [dokumentacja](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

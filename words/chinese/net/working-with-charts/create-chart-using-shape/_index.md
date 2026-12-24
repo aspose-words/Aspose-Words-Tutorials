@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 在 Word 中创建折线图  
 
 Aspose.Words for .NET 使开发人员能够轻松创建外观精美、专业水准的文档。本教程将逐步指导您使用 Aspose.Words for .NET 在 Word 文档中创建折线图。无论您是构建报表、仪表板还是演示文稿，嵌入动态图表的功能都能增强文档的视觉效果。您可以按照提供的简单代码示例开始操作，其中包含详细的说明、图片和技巧，以确保无缝集成到您的项目中。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/create-chart-using-shape" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 1. 下载 Aspose.Words for .NET：  
@@ -38,16 +26,6 @@ Aspose.Words for .NET 使开发人员能够轻松创建外观精美、专业水�
    - 如需评估，请申请 [临时执照](https://purchase。aspose.com/temporary-license/).  
    - 从购买完整许可证 [Aspose 商店](https://purchase。aspose.com/buy).  
 
-
 ## 另请参阅
 [Aspose.Word for .NET 文档](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET 参考](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: aspose words loadoptions – Java’da Bozuk Word Belgelerini Kurtarın
 url: /tr/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose words loadoptions – Bozuk Word Belgelerini Java’da Kurtarın
 
 Hiç bir Word dosyasını açmaya çalıştığınızda aniden yüklenmediğini gördünüz mü? Bir müşteriniz size **bozuk bir docx** gönderdiğinde ve onu kurtarıp kurtaramayacağınızı bilmediğinizde o iç sıkıntısı… İyi haber? **aspose words loadoptions** ile Aspose.Words’e belge bozuk olduğunda nasıl davranması gerektiğini, bir istisna fırlatmasını mı yoksa sessiz bir düzeltme denemesi mi yapacağını söyleyebilirsiniz.  
@@ -173,8 +169,3 @@ Artık **aspose words loadoptions** kullanarak **bozuk Word** belgelerini **kurt
 Daha ileri gitmeye hazır mısınız? Bir toplu işte `RecoveryMode.STRICT` yerine `REPAIR` kullanın ya da örneği otomatik olarak kurtarılan dosyayı güvenli bir klasöre kaydedecek şekilde genişletin. Olanaklar sınırsızdır ve Aspose.Words ile en inatçı Word dosyası hatalarını bile yönetebilirsiniz.
 
 İyi kodlamalar, ve belgeleriniz her zaman sorunsuz yüklensin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

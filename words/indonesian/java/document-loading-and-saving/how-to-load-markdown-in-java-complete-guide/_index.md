@@ -56,10 +56,6 @@ title: Cara Memuat Markdown di Java – Panduan Lengkap
 url: /id/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Markdown di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara memuat markdown** dalam aplikasi Java tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Baik Anda sedang membangun generator situs statis, portal dokumentasi, atau hanya perlu mengonversi Markdown ke PDF secara langsung, menguasai proses ini benar‑benar meningkatkan produktivitas.
@@ -295,8 +291,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menguasai Opsi Muat Markdown dengan Aspose.Words untuk Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Menguasai Opsi Muat Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Menguasai Opsi Muat Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

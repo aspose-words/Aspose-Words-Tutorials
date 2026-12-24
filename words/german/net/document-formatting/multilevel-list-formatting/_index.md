@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrstufige Listenformatierung im Word-Dokument
 
 ## Einführung
@@ -137,15 +131,3 @@ Sie können die Einrückungsebene dynamisch ändern, indem Sie `ListIndent` Und 
 
 ### Kann ich mehrstufige Listen in anderen Dokumentformaten wie PDF erstellen?
 Ja, Aspose.Words unterstützt das Speichern von Dokumenten in verschiedenen Formaten, einschließlich PDF, unter Beibehaltung der Formatierung.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durch Zeichenfolge ersetzen
-
 
 ## Einführung
 
@@ -111,14 +104,3 @@ Wenn das Wort nicht gefunden wird, ändert der Ersetzungsvorgang einfach nichts.
 
 ### Wie erhalte ich Unterstützung für Aspose.Words für .NET?
 Unterstützung erhalten Sie von der [Aspose-Community](https://forum.aspose.com/c/words/8) oder erwerben Sie bei Bedarf Premium-Support.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

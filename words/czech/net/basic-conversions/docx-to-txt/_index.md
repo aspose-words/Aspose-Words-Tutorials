@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Docx do Txt
 
 ## Zavedení
@@ -105,16 +99,3 @@ Ano, Aspose.Words pro .NET podporuje převod souborů DOCX do různých formát�
 ### Kde najdu další návody a podporu pro Aspose.Words pro .NET?
 
 Další návody najdete na [Dokumentace Aspose](https://reference.aspose.com/words/net/)a pro podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/words/8).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

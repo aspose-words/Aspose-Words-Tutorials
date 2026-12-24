@@ -24,10 +24,6 @@ title: Hoe LaTeX te exporteren vanuit DOCX – Converteer Word naar Markdown met
 url: /nl/java/document-conversion-and-export/how-to-export-latex-from-docx-convert-word-to-markdown-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe LaTeX exporteren vanuit DOCX – Word naar Markdown converteren met C#
 
 Heb je je ooit afgevraagd **hoe je LaTeX kunt exporteren** vanuit een Word‑document wanneer je een nette Markdown‑file nodig hebt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun vergelijkingen verdwijnen of veranderen in onleesbare afbeeldingen tijdens de conversie. Het goede nieuws? Met een paar regels C# en de juiste opslaan‑opties kun je elke wiskundige formule behouden als correcte LaTeX en toch een prachtig opgemaakte Markdown‑file krijgen.
@@ -218,8 +214,3 @@ Klaar voor de volgende uitdaging? Probeer deze pipeline te combineren met een CI
 Als je ergens vastloopt—bijvoorbeeld missende vergelijkingen of onverwachte afbeeldingsgroottes—raadpleeg dan de tip‑sectie of laat een reactie achter hieronder. Veel succes met converteren! 
 
 ![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

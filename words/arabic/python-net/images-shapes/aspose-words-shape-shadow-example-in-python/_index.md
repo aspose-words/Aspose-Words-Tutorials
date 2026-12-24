@@ -59,10 +59,6 @@ title: مثال على ظل الشكل في Aspose.Words باستخدام باي
 url: /ar/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال ظل الشكل في Aspose.Words باستخدام بايثون
 
 يوضح مثال ظل الشكل في Aspose.Words كيفية إضافة تأثير الظل إلى شكل في مستند Word باستخدام بايثون. في هذا الدرس ستحصل على برنامج نصي كامل قابل للتنفيذ يقوم بتحميل مستند، ضبط الظل، وحفظ النتيجة.
@@ -232,8 +228,3 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 - [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lay-out in cel
 
 ## Invoering
@@ -153,14 +147,3 @@ Ja, u kunt voor elke rij verschillende hoogtes instellen door de `RowFormat.Heig
 
 ### Hoe verwijder ik een watermerk uit een document?
 U kunt het watermerk verwijderen door het in de vormenverzameling van het document te zoeken en de `Remove` methode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

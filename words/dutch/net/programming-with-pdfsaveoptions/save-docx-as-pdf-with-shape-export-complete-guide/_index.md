@@ -23,10 +23,6 @@ title: Docx opslaan als pdf met Shape Export – Complete gids
 url: /nl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-shape-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save docx as pdf – Full‑stack Tutorial (C#)
 
 Heb je ooit moeten **save docx as pdf** en die zwevende diagrammen er precies hetzelfde uit laten zien? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de vormen van Word verdwijnen of vervormd raken na conversie. Het goede nieuws? Met een paar regels C# kun je de bibliotheek vertellen elke vorm als een blok‑niveau element te behandelen, en het resultaat is een getrouwe PDF‑replicatie.
@@ -186,8 +182,3 @@ We hebben **how to save docx as pdf** behandeld terwijl elke zwevende vorm intac
 - Verken andere uitvoerformaten (bijv. XPS, HTML) met hetzelfde `Document`‑object; de enige wijziging is het `Save`‑method argument voor het formaat.
 
 Heb je meer vragen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

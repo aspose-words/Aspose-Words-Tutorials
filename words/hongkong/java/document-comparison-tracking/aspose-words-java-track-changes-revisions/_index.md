@@ -79,10 +79,6 @@ url: /zh-hant/java/document-comparison-tracking/aspose-words-java-track-changes-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words Java 追蹤 Word 文件變更
 
 在重要文件上協同作業時，往往需要 **追蹤 Word 文件的變更**，讓每一次編輯都能被看見且可控。Aspose.Words for Java 提供一個程式化的「追蹤變更」引擎，無需 Microsoft Word，即可在程式碼中啟動、查詢、接受或拒絕修訂。本指南將說明如何設定函式庫、探索內嵌修訂的處理方式，並發掘適用於大型檔案的效能友好技巧。
@@ -274,11 +270,3 @@ A: 以節為單位處理檔案，使用低記憶體載入選項，並利用批�
 - [在 Aspose.Words for Java 中實作變更追蹤](/words/java/document-comparison-tracking/)
 - [使用 Aspose.Words for Java 文件轉換 API 將 Word 轉為 PDF](/words/java/document-converting/)
 - [Aspose Words Loadoptions 在 Java 中復原損毀的 Word 文件](/words/java/document-loading-and-saving/aspose-words-loadoptions-recover-corrupted-word-docs-in-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق القائمة متعددة المستويات في مستند Word
 
 ## مقدمة
@@ -137,15 +131,3 @@ doc.Save(dataDir + "DocumentFormatting.MultilevelListFormatting.docx");
 
 ### هل يمكنني إنشاء قوائم متعددة المستويات في تنسيقات مستندات أخرى مثل PDF؟
 نعم، يدعم Aspose.Words حفظ المستندات بتنسيقات مختلفة بما في ذلك PDF، مع الحفاظ على التنسيق.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

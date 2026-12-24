@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نطاقات حذف النص في مستند Word
 
 ## مقدمة
@@ -110,14 +104,3 @@ Aspose.Words for .NET هي مكتبة فئات لمعالجة مستندات Wor
 ### هل يمكنني حذف النص من أقسام متعددة مرة واحدة؟
 
 نعم، يمكنك التنقل عبر أقسام متعددة واستخدام `Range.Delete` طريقة حذف النص من كل قسم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

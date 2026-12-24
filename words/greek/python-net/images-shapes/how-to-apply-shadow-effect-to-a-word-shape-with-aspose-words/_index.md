@@ -38,10 +38,6 @@ title: Πώς να εφαρμόσετε το εφέ σκιάς σε ένα σχ�
 url: /el/python/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε το εφέ σκιάς σε σχήμα Word με το Aspose.Words
 
 Αν χρειάζεστε **εφαρμογή εφέ σκιάς** σε ένα σχήμα σε έγγραφο Word, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Words for Python μπορείτε να **προσθέσετε σκιά σε σχήμα**, να ελέγξετε το **ορισμό χρώματος σκιάς**, και να **αποθηκεύσετε το επεξεργασμένο έγγραφο** χωρίς ποτέ να ανοίξετε το Word χειροκίνητα.
@@ -191,8 +187,3 @@ Happy coding!
 
 - [Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης οδηγός Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
 - [Δημιουργία ορθογώνιου σχήματος σε Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

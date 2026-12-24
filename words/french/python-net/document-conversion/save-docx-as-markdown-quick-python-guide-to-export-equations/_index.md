@@ -27,10 +27,6 @@ title: Enregistrer un docx en markdown – Guide Python rapide pour exporter les
 url: /fr/python/document-conversion/save-docx-as-markdown-quick-python-guide-to-export-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save docx as markdown – Convertir Word en Markdown avec des équations LaTeX
 
 Vous avez déjà eu besoin de **save docx as markdown** mais vous êtes bloqué sur la partie mathématique ? Vous n'êtes pas le seul—les développeurs luttent souvent pour préserver les équations lors du passage de Word à des formats texte brut. Bonne nouvelle ? Avec Aspose.Words for Python, vous pouvez **convert word to markdown** et faire rendre chaque objet Office Math en LaTeX en une seule opération fluide.
@@ -228,8 +224,3 @@ Des questions sur la licence, la gestion des images intégrées, ou l’intégra
 ![exemple de save docx as markdown](image.png){: .img-fluid alt="illustration du flux de travail save docx as markdown"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

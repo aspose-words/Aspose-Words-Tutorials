@@ -61,10 +61,6 @@ title: Příklad stínu tvaru v Aspose.Words v Pythonu
 url: /cs/python/images-shapes/aspose-words-shape-shadow-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad stínu tvaru v Aspose.Words v Pythonu
 
 Příklad stínu tvaru v Aspose.Words ukazuje, jak přidat efekt stínu k tvaru ve Word dokumentu pomocí Pythonu. V tomto tutoriálu získáte kompletní, spustitelný skript, který načte dokument, nastaví stín a uloží výsledek.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 - [Jak nastavit stín na tvar v Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 - [Jak uložit PNG a přidat stín k tvaru pomocí Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

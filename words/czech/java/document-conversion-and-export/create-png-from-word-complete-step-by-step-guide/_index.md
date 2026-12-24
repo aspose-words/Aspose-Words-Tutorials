@@ -21,10 +21,6 @@ title: Vytvořte PNG z Wordu – kompletní krok za krokem průvodce
 url: /cs/java/document-conversion-and-export/create-png-from-word-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z Wordu – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit png z Word** a nebyli jste si jisti, kterou API použít? Nejste v tom sami. Ať už vytváříte generátor náhledů pro portál pro správu dokumentů nebo potřebujete rychlý snímek smlouvy do e‑mailu, převod DOCX na PNG obrázek je běžný, někdy i obtížný úkol.  
@@ -232,8 +228,3 @@ Nyní máte robustní end‑to‑end řešení pro **create png from word** pomo
 Experimentujte s DPI, rozvržením a streamováním, aby vyhovovalo vašim konkrétním potřebám – ať už budujete webovou službu, která vrací náhledy za běhu, nebo desktopový dávkový konvertor pro archivaci.  
 
 Máte otázky ohledně zpracování velkých
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

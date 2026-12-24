@@ -57,10 +57,6 @@ title: 如何在 C# 中使用 AI 將 docx 翻譯成法文
 url: /zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 AI 在 C# 中將 docx 翻譯成法文
 
 如果您需要快速且可靠地 **將 docx 翻譯成法文**，本教學將向您展示一個基於 AI 驅動翻譯服務的完整解決方案。完成本指南後，您將能夠 **翻譯整個文件**、處理常見的邊緣情況，並在不離開 C# 專案的情況下保存結果。
@@ -296,8 +292,3 @@ dotnet run
 
 - [將文件儲存為 TXT – 完整 C# 指南：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [將 DOCX 轉換為 Markdown – 使用 Aspose.Words 的完整指南](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

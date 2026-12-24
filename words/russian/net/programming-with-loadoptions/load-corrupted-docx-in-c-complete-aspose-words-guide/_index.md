@@ -23,10 +23,6 @@ title: Загрузка повреждённого DOCX в C# – Полное 
 url: /ru/net/programming-with-loadoptions/load-corrupted-docx-in-c-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка повреждённого DOCX – Полное руководство Aspose.Words
 
 Когда‑нибудь пытались **load corrupted docx** и видели, как ваше приложение сразу падает? Это раздражает — особенно когда остальная часть файла в порядке. Хорошая новость: Aspose.Words предоставляет тонкую настройку того, как обращаться с повреждёнными частями, так что вы всё равно можете извлечь полезное.
@@ -296,11 +292,4 @@ class LoadCorruptedDocxDemo
 
 Есть вопросы или «упрямый» файл, который отказывается сотрудничать? Оставьте комментарий ниже, и мы разберёмся вместе. Счастливого кодинга!  
 
-
-
 ![Диаграмма, показывающая процесс загрузки повреждённого docx](/images/load-corrupted-docx-workflow.png "диаграмма процесса загрузки повреждённого docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quellennummerierung beibehalten
 
 ## Einführung
@@ -99,15 +93,3 @@ Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu behandeln, die während des Imp
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Words für .NET?
 Besuchen Sie die [Dokumentation](https://reference.aspose.com/words/net/) für umfassende Anleitungen und API-Referenzen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

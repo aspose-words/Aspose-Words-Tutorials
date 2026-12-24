@@ -34,10 +34,6 @@ title: Jak stylovat graf v dokumentu Word pomocí Pythonu
 url: /cs/python/formatting-styles/how-to-style-chart-in-a-word-document-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stylovat graf v dokumentu Word pomocí Pythonu
 
 Pokud potřebujete **jak stylovat graf** v souboru Word, tento tutoriál vám ukáže přesné kroky. Na konci prvních dvou vět budete vědět, jak načíst dokument Word pomocí Pythonu, získat graf a použít předdefinovaný styl grafu. Toto řešení funguje s knihovnou Aspose.Words pro Python a nevyžaduje žádnou ruční úpravu dokumentu.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vložit sloupcový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Vložit jednoduchý sloupcový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
 - [Vložit oblastní graf do dokumentu Word](/words/english/net/programming-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

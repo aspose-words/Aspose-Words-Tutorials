@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-Dokument erstellen
 
 ## Einführung
@@ -206,13 +200,3 @@ Ja, neben Word-Dokumenten kann Aspose.Words für Java Dateien in PDF, HTML, EPUB
 ### 5. Wie oft wird Aspose.Words für Java aktualisiert?
 
 Aspose veröffentlicht regelmäßig Updates und Verbesserungen für seine Bibliotheken, um eine optimale Leistung sicherzustellen und alle auftretenden Probleme zu beheben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

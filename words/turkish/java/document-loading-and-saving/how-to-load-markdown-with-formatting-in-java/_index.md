@@ -34,10 +34,6 @@ title: Java'da biçimlendirmeli markdown nasıl yüklenir
 url: /tr/java/document-loading-and-saving/how-to-load-markdown-with-formatting-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da biçimlendirmeli markdown nasıl yüklenir
 
 Görsel stillerini koruyarak **markdown nasıl yüklenir** ihtiyacınız varsa, bu öğretici size hazır‑çalıştır bir çözüm sunar. Altı çizili metin gibi **biçimlendirmeli markdown nasıl okunur** olduğunu tam olarak göreceksiniz, böylece oluşturulan belge orijinal kaynağa eşleşir.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da özel içe aktarma seçenekleriyle markdown belgesi nasıl yüklenir](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
 - [Aspose.Words ile Java'da bir Markdown dosyasını nasıl okur ve yüklersiniz](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Java'da Markdown Yükleme – Tam Kılavuz](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

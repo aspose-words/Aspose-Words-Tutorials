@@ -62,10 +62,6 @@ title: Recuperar DOCX corrupto en Java – Guía completa de programación
 url: /es/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar DOCX corrupto en Java – Guía completa de programación
 
 ¿Alguna vez intentaste abrir un DOCX que de repente se niega a cargarse? Probablemente estés mirando un archivo *corrupto* y preguntándote si hay alguna esperanza. **Recuperar docx corruptos** en Java es más fácil de lo que piensas—Aspose.Words te brinda un motor de recuperación incorporado que puede limpiar la mayoría de los problemas automáticamente.
@@ -299,8 +295,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Cómo combinar varios archivos DOCX usando Aspose.Words para Java](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

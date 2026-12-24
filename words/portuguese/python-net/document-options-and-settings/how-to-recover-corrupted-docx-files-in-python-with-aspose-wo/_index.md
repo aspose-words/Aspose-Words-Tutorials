@@ -36,10 +36,6 @@ title: Como recuperar arquivos docx corrompidos em Python com Aspose.Words
 url: /pt/python/document-options-and-settings/how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como recuperar arquivos docx corrompidos em Python com Aspose.Words
 
 Se você precisa **recuperar arquivos docx corrompidos**, este guia mostra uma maneira confiável de fazer isso usando Aspose.Words para Python. Seja porque o arquivo foi interrompido durante um salvamento, transferido por uma rede instável ou simplesmente danificado por um erro de disco, você pode carregar o documento em modo de recuperação e salvar a maior parte do conteúdo.
@@ -163,17 +159,10 @@ Em seguida, explore tópicos relacionados como **extrair texto de documentos dan
 
 ---
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
 - [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 - [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

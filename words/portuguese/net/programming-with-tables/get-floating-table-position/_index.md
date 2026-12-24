@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter posição de mesa flutuante
 
 ## Introdução
@@ -118,14 +112,3 @@ Com certeza! O Aspose.Words para .NET foi projetado para automação de document
 
 ### Onde posso encontrar mais informações e recursos sobre o Aspose.Words para .NET?
 Você pode encontrar documentação e recursos detalhados em [Página de documentação do Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

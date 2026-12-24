@@ -36,10 +36,6 @@ title: Add content control in Word document with Aspose.Words
 url: /java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add content control in Word document with Aspose.Words
 
 If you need to **add content control in Word document** programmatically, this tutorial shows you exactly how to do it with Aspose.Words for .NET. Whether you are building a document‑generation service or automating form creation, you’ll learn to insert a plain‑text Structured Document Tag (SDT) and give it a meaningful title.
@@ -221,17 +217,10 @@ Ready to go further? Explore these related topics:
 
 Experiment with the code, adapt it to your own form‑generation workflow, and enjoy the power of programmatic Word automation.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

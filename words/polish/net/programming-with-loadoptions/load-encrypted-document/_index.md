@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj zaszyfrowany dokument Word
 
 ## Wstęp
@@ -78,15 +72,3 @@ Tak, Aspose.Words oferuje różne opcje szyfrowania dokumentów, w tym możliwo�
 
 ### Czy istnieje ograniczenie rozmiaru dokumentu, który można zaszyfrować?
 Nie, Aspose.Words radzi sobie z dokumentami dowolnej wielkości, o ile pozwala na to pamięć Twojego systemu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

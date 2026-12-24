@@ -61,10 +61,6 @@ title: Convertir ecuaciones de Word a LaTeX – Guardar como .md
 url: /es/python/document-conversion/convert-word-equations-to-latex-save-as-md/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir ecuaciones de Word a LaTeX – Guardar como .md
 
 ¿Alguna vez te has preguntado cómo **convertir ecuaciones de Word a LaTeX** sin copiar manualmente cada fórmula? No eres el único. En muchos documentos técnicos, las ecuaciones están dentro de un archivo *.docx*, pero la salida final debe ser un archivo Markdown con fragmentos de LaTeX. ¿La buena noticia? Con unas pocas líneas de Python y Aspose.Words puedes **guardar un documento Word como .md** mientras la biblioteca hace el trabajo pesado por ti.
@@ -304,8 +300,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Guardar documento como Txt – Exportar Word Math a LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

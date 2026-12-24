@@ -7,23 +7,11 @@ keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo bo
 url: /net/add-content-using-documentbuilder/insert-combo-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie einem Word‑Dokument ein Kombinationsfeld‑Formularfeld mit Aspose.Words für .NET hinzu.
 Dieses Tutorial demonstriert, wie man den DocumentBuilder von Aspose.Words für .NET verwendet, um ein neues Word‑Dokument zu erstellen und ein Kombinationsfeld‑Formularfeld mit vordefinierten Elementen einzufügen. Wenn Sie dem Schritt‑für‑Schritt‑Code folgen, sehen Sie, wie Sie die Optionen des Kombinationsfelds konfigurieren und das Dokument anschließend für die Verwendung in interaktiven Formularen speichern.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-combo-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Ja – verschieben Sie den Cursor des `DocumentBuilder` an die gewünschte St
 
 **Q: Welches Dateiformat wird durch diesen Code erstellt und kann es in älteren Word‑Versionen geöffnet werden?**
 A: Der Code speichert eine `.docx`‑Datei, die von Word 2007 und neueren Versionen sowie von jeder Anwendung, die das OpenXML‑Format unterstützt, geöffnet werden kann.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

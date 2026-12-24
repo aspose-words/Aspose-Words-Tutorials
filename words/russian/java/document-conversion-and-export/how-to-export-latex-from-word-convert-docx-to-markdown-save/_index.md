@@ -78,10 +78,6 @@ title: 'Как экспортировать LaTeX из Word: конвертир�
 url: /ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать LaTeX из Word: преобразовать DOCX в markdown и сохранить как PDF
 
 Когда‑нибудь задумывались **как экспортировать LaTeX** из файла Word, не потеряв при этом все красивые формулы? Вы не одиноки. Во многих проектах — научные статьи, технические блоги или внутренние документы — нужно извлечь LaTeX из `.docx`, превратить всё в markdown и при этом иметь аккуратную PDF‑версию для распространения.  
@@ -318,9 +314,3 @@ Aspose.Words поддерживает **более 35 форматов ввод�
 - [How To Export Latex From Docx Complete Java Guide](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Convert Docx To Markdown Complete Guide With Math Export](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Save Docx As Txt With Latex Math Export Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

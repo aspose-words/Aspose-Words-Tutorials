@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل إلى حقل الدمج في مستند Word
 
 ## مقدمة
@@ -127,14 +121,3 @@ Aspose.Words for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### أين يمكنني العثور على المزيد من الأمثلة والدعم لـ Aspose.Words لـ .NET؟
 لمزيد من الأمثلة والدعم، قم بزيارة [منتدى Aspose.Words لـ .NET](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

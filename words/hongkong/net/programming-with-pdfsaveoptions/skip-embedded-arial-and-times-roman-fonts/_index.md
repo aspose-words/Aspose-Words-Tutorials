@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用「跳過嵌入的 Arial 和 Times Roman 字體」優化 PDF 大小
 
 ## 介紹
@@ -93,14 +87,3 @@ Aspose.Words for .NET 提供免費試用版，您可以下載 [這裡](https://r
 
 ### 在哪裡可以找到更多關於 Aspose.Words for .NET 的教學？
 您可以找到全面的文件和教程 [這裡](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα έγγραφο με γραφήματα χρησιμοποιώντας το Aspose.Words
 
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα έγγραφο Word με ένα γράφημα χρησιμοποιώντας το Aspose.Words για .NET. Θα μάθετε να εισάγετε ένα γράφημα στηλών, να διαγράφετε υπάρχουσες σειρές, να προσθέτετε νέα δεδομένα και να προσαρμόζετε τα όρια του άξονα Y. Με οδηγίες βήμα προς βήμα, όπως αρχικοποίηση, χειρισμό δεδομένων και αποθήκευση του εγγράφου ως αρχείο DOCX, αυτός ο οδηγός απλοποιεί την εργασία με γραφήματα στο Aspose.Words για .NET. Είτε αναπτύσσετε επαγγελματικές αναφορές είτε δυναμικές απεικονίσεις δεδομένων, αυτό το παράδειγμα σας βοηθά να ξεκινήσετε χωρίς κόπο.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/bounds-of-axis" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 1. Λήψη Aspose.Words για .NET  
@@ -48,12 +36,3 @@
 ## Δείτε επίσης
 [Aspose.Word για τεκμηρίωση .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word για αναφορές .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

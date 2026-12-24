@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinación y clonación de documentos
-
 
 ## Introducción
 
@@ -157,14 +150,3 @@ Sí, Aspose.Words está optimizado para trabajar con documentos grandes. Sin emb
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.Words para Java?
 
 Puede encontrar documentación completa y recursos adicionales para Aspose.Words para Java en [aquí](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

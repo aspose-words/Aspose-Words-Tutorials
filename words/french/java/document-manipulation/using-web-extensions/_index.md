@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des extensions Web dans Aspose.Words pour Java
-
 
 ## Introduction à l'utilisation des extensions Web dans Aspose.Words pour Java
 
@@ -112,14 +105,3 @@ Bien qu'Aspose.Words pour Java offre une prise en charge robuste des extensions 
 ### Comment puis-je trouver plus d’informations et de ressources sur l’utilisation des extensions Web dans Aspose.Words pour Java ?
 
 Pour une documentation détaillée et des ressources sur l'utilisation des extensions Web dans Aspose.Words pour Java, vous pouvez vous référer à la documentation Aspose à l'adresse [ici](https://reference.aspose.com/words/java/)Il fournit des informations détaillées, des exemples et des directives pour travailler avec des extensions Web afin d'améliorer les fonctionnalités de votre document.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

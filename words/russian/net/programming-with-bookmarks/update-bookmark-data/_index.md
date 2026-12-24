@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление данных закладок в документе Word
 
 ## Введение
@@ -132,14 +126,3 @@ doc.Save(dataDir + "UpdatedBookmarks.docx");
 ### Существуют ли какие-либо ограничения на содержимое закладок?
 
 Хотя вы можете вставлять текст и даже форматированный HTML в закладки, могут быть ограничения относительно сложных объектов, таких как изображения или таблицы. Обратитесь к документации для получения подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

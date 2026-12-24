@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận tên trường trộn thư
 
 ## Giới thiệu
@@ -118,14 +112,3 @@ Có, bạn có thể sử dụng nó trong thời gian dùng thử, nhưng để
 
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Words?
 Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

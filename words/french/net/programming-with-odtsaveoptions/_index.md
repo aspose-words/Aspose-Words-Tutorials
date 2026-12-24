@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Odtsaveoptions
 
 Les tutoriels Aspose.Words pour .NET sont une ressource précieuse pour apprendre à manipuler et exploiter pleinement les fonctionnalités du logiciel dans vos projets de développement. Le tutoriel « Traitement de texte avec OdtSaveOptions » vous guide pas à pas dans l'utilisation de la classe OdtSaveOptions pour enregistrer et convertir des documents Word au format ODT (Open Document Text). Vous apprendrez à spécifier diverses options de sauvegarde, telles que la compression d'images, la gestion des polices, les options de formatage du texte, etc.
@@ -25,14 +19,3 @@ Que vous ayez besoin de convertir des documents, de manipuler du contenu, de gé
 | Titre | Description |
 | --- | --- |
 | [Unité de mesure](./measure-unit/) | Apprenez à configurer la fonctionnalité d'unité de mesure dans Aspose.Words pour .NET pour préserver la mise en forme du document lors de la conversion ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

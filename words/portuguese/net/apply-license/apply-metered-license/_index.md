@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licença medida
 
 ## Introdução
@@ -116,13 +110,3 @@ Se as chaves estiverem incorretas, a licença não será aplicada e seu aplicati
 
 ### Como posso verificar se a licença medida foi aplicada corretamente?
 Você pode verificar a licença medida executando qualquer operação em um documento do Word (como imprimir a contagem de páginas) e garantir que ela seja executada sem erros de licenciamento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

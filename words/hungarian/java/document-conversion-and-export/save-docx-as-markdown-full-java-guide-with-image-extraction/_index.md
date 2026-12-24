@@ -54,10 +54,6 @@ title: docx mentése markdownként – Teljes Java útmutató képek kinyerésé
 url: /hu/java/document-conversion-and-export/save-docx-as-markdown-full-java-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX mentése markdownként – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan lehet a docx-et markdownként menteni** anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. Sok fejlesztőnek kell gazdag Word-dokumentumokat könnyű Markdown-fájlokká alakítania, miközben a képek érintetlenek maradnak. Ebben az útmutatóban egy gyakorlati megoldást mutatunk be az Aspose.Words for Java használatával, és válaszolunk a felmerülő “**hogyan lehet képeket kinyerni a docx‑ből**” kérdésre is.
@@ -237,8 +233,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Hogyan ágyazzunk be képeket a Markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

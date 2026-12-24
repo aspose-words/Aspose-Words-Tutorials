@@ -33,10 +33,6 @@ title: Skapa Word-dokument med en dold bild i Java med Aspose.Words
 url: /sv/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument med en dold bild i Java med Aspose.Words
 
 Om du behöver **skapa Word-dokument** programatiskt gör Aspose.Words för Java det enkelt. Denna handledning visar **hur du döljer en bild**, **lägger till bild i Word**, och **infogar dold bild** i ett enda dokument samtidigt som layouten hålls ren.
@@ -172,17 +168,10 @@ Dessa tillägg låter dig bygga sofistikerade dokumentgenererings‑pipelines sa
 
 *Du vet nu hur du skapar ett Word‑dokument, lägger till en bild och döljer den bilden med Aspose.Words för Java. Experimentera med att infoga flera dolda bilder, växla deras synlighet, eller integrera tekniken i ett större rapporteringssystem.*
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

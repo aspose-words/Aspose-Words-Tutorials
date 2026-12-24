@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-helyettesítés engedélyezése/letiltása
 
 ## Bevezetés
@@ -122,14 +116,3 @@ Igen, az Aspose.Words metódusokat biztosít a betűtípus-helyettesítés napl�
 ### Használhatom ezt a módszert a DOCX-en kívül más dokumentumformátumokhoz is?
 
 Határozottan! Az Aspose.Words számos formátumot támogat, és ezeket a betűtípus-beállításokat bármelyik támogatott formátumra alkalmazhatod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

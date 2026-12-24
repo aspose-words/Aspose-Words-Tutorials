@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Words 对文档进行邮件合并
 url: /zh/net/find-and-replace-text/how-to-mail-merge-a-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 进行邮件合并文档
 
 如果您需要 **如何进行邮件合并** 数据到 Word 模板，本指南将为您展示一个完整的端到端解决方案。您将学习如何创建合并文档文件、批量替换占位符，以及按标题拆分大型 DOCX——全部使用 Aspose.Words LowCode API。
@@ -255,8 +251,3 @@ All operations completed successfully.
 - [如何在 docx 文件中使用 Aspose.Words 替换占位符](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
 - [如何在 C# 中进行邮件合并并将 DOCX 转换为 PDF – 完整 Aspose 指南](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
 - [如何使用 Aspose.Words for Java 合并多个 DOCX 文件](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

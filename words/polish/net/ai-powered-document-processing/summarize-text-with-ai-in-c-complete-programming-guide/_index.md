@@ -36,10 +36,6 @@ title: Streszczanie tekstu przy użyciu AI w C# – Kompletny przewodnik program
 url: /pl/net/ai-powered-document-processing/summarize-text-with-ai-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streszczanie tekstu przy użyciu AI w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **streszczyć tekst przy pomocy AI** nie opuszczając swojego IDE? Być może masz stos raportów w *.docx* i potrzebujesz szybkiego streszczenia dla zarządu. Dobra wiadomość – możesz zrobić to wszystko w C#: wczytać dokument Word, wywołać AI‑owy streszczacz i wydrukować schludne pięciozdaniowe podsumowanie.
@@ -294,14 +290,8 @@ Jeśli zmienisz `options.Model` na `SummarizationModel.Google`, zobaczysz podobn
 
 ## Co warto nauczyć się dalej?
 
-
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Word Document – Find And Replace Text](/words/english/net/find-and-replace-text/)
 - [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
 - [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

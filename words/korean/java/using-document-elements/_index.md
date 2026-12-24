@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 요소 사용
-
 
 문서 처리 작업에 Aspose.Words for Java의 강력한 기능을 활용하고자 하는 Java 개발자라면, 잘 찾아오셨습니다. 이 글에서는 Aspose.Words for Java 튜토리얼을 활용하여 문서 요소를 효과적으로 사용하는 방법을 안내해 드리겠습니다.
 
@@ -46,7 +39,6 @@ Aspose.Words for Java를 사용하면 동적 문서를 즉시 생성할 수 있�
 ### [Java로 Word 문서에서 구분 기호 가져오기](./how-to-get-separator-in-word-docs-with-java/)
 Java를 사용해 Word 문서에서 구분 기호를 추출하는 방법을 단계별로 안내합니다.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Java에서 빈 Word 문서를 만들고 ActiveX 버튼 추가](./create-a-blank-word-document-and-add-an-activex-button-java/)
 빈 Word 문서를 생성하고 ActiveX 버튼을 삽입하는 방법을 단계별로 안내합니다.
@@ -139,13 +131,3 @@ Java용 Aspose.Words를 사용해 Word 문서에 파이 차트를 삽입하고 �
 
 ### [C#로 Word 콘텐츠 컨트롤에 자리 표시자 텍스트 설정](./set-placeholder-text-in-a-word-content-control-with-c/)
 C#를 사용하여 Word 문서의 자리표시자를 관리하기 위해 SDT(구조화된 문서 태그)를 추가하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

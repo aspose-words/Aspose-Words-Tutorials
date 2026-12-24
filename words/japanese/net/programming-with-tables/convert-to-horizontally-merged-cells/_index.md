@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 水平結合セルに変換
 
 ## 導入
@@ -89,14 +83,3 @@ Aspose.Words for .NET は、主に C# などの .NET 言語向けに設計され
 
 ### Aspose.Words for .NET には他にどのような機能がありますか?  
 Aspose.Words for .NETは、ドキュメントの生成、操作、変換、レンダリングなど、幅広い機能を提供します。 [ドキュメント](https://reference.aspose.com/words/net/) 詳細についてはこちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha espaçamento de linha de fonte em documento do Word
 O Aspose.Words para .NET simplifica a criação e a manipulação de documentos do Word. Este exemplo demonstra como inicializar um documento do Word, definir uma fonte personalizada e recuperar o espaçamento entre linhas de uma fonte específica. Seja para automatizar a geração de documentos ou analisar estilos de texto, este guia fornece instruções claras e trechos de código práticos para atingir seus objetivos com eficiência. O Aspose.Words para .NET é uma biblioteca poderosa para desenvolvedores que trabalham com documentos do Word em C# ou VB.NET.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/font-styling/get-font-line-spacing" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para usar este exemplo, siga estas etapas:  
 1. Baixe e instale o Aspose.Words para .NET  
@@ -45,12 +33,3 @@ Para usar este exemplo, siga estas etapas:
 ## Veja também
 [Documentação do Aspose.Word para .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word para referências .NET](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tampilkan Revisi Dalam Balon
 
 ## Perkenalan
@@ -97,14 +91,3 @@ Aspose.Words terutama dirancang untuk .NET, tetapi Anda dapat menggunakannya den
 
 ### Apakah Aspose.Words mendukung format dokumen lain selain Word?
 Ya, Aspose.Words mendukung berbagai format dokumen, termasuk PDF, HTML, EPUB, dan banyak lagi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

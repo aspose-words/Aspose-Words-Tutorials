@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý từ ngữ với Node
 
 Các nút trong Aspose.Words cho .NET biểu diễn các thành phần khác nhau của một tài liệu Word, chẳng hạn như đoạn văn, bảng, hình ảnh, v.v. Bằng cách thao tác các nút này, các nhà phát triển có thể lập trình để sửa đổi nội dung và định dạng của một tài liệu Word. Các nút cung cấp một cấu trúc phân cấp cho tài liệu, cho phép dễ dàng điều hướng và thao tác các thành phần cụ thể.
@@ -28,14 +22,3 @@ Các nút trong Aspose.Words cho .NET biểu diễn các thành phần khác nha
 | [Liệt kê các nút con](./enumerate-child-nodes/) | Tìm hiểu cách liệt kê các nút con trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước này. |
 | [Truy cập được gõ](./typed-access/) | Tìm hiểu cách sử dụng Typed Access trong Aspose.Words cho .NET để dễ dàng thao tác các thành phần tài liệu như bảng và hàng. Hướng dẫn từng bước này giúp đơn giản hóa quy trình làm việc của bạn. |
 | [Tạo và thêm nút đoạn văn](./create-and-add-paragraph-node/) | Tìm hiểu cách tạo và thêm nút đoạn văn vào tài liệu bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

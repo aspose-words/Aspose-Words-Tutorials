@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ne compressez pas les petits métafichiers
 
 ## Introduction
@@ -111,15 +105,3 @@ Aspose.Words pour .NET vous permet de définir des options de conformité telles
 ### Où puis-je trouver plus d'informations sur Aspose.Words pour .NET ?
 
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/words/net/), et vous pouvez télécharger la dernière version [ici](https://releases.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文档中插入文本输入表单字段
 
 ## 介绍
@@ -105,15 +99,3 @@ Aspose.Words 提供免费试用版，但有一些限制。如需完整功能，�
 
 ### 在哪里可以找到有关 Aspose.Words for .NET 的更多教程？
 您可以在 [Aspose.Words for .NET 文档页面](https://reference。aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

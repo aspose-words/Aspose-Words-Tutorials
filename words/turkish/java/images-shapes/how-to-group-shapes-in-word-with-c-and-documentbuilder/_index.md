@@ -68,10 +68,6 @@ title: C# ve DocumentBuilder ile Word’te şekilleri nasıl gruplandırılır
 url: /tr/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve DocumentBuilder ile Word'de Şekilleri Nasıl Gruplandırılır
 
 If you need to **group shapes in Word** from a C# application, this tutorial shows you exactly how to do it. You’ll see how to *insert rectangle shape*, combine several drawings into a single group, and finally **create a blank Word file** that contains the grouped objects.
@@ -366,8 +362,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for .NET kullanarak Word Belgesinde Grup Şekli Oluştur](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words for .NET kullanarak Word Belgelerine Şekil Ekle](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

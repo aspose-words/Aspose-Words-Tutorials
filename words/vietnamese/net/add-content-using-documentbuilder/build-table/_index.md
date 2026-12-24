@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng bảng trong tài liệu Word
 
 ## Giới thiệu
@@ -143,14 +137,3 @@ Ngoài việc tạo bảng, Aspose.Words cho phép bạn làm việc với văn 
 
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 Nếu bạn cần hỗ trợ, hãy kiểm tra [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8) nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng và các nhà phát triển Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال النص في الجدول
 
 ## مقدمة
@@ -111,14 +105,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceTextInTable.docx");
 
 ### ماذا لو كان النص المراد استبداله يحتوي على أحرف خاصة؟
 يجب التخلص من الأحرف الخاصة أو التعامل معها بشكل صحيح باستخدام الطرق المناسبة التي يوفرها Aspose.Words لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

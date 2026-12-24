@@ -50,10 +50,6 @@ title: Come impostare l'ombra in Aspose.Words – Esempio Python
 url: /it/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare l'ombra in Aspose.Words – Esempio Python
 
 Ti sei mai chiesto **come impostare l'ombra** su una forma di Word senza aprire manualmente il documento? Non sei il solo—molti sviluppatori incontrano questo ostacolo quando automatizzano report o creano modelli coerenti con il branding. La buona notizia? Con Aspose.Words per Python puoi modificare l'ombra di una forma, l'opacità, la sfocatura e la distanza con poche righe di codice.
@@ -263,8 +259,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come implementare commenti e risposte nei documenti Word usando Aspose.Words per Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Come gestire le variabili del documento con Aspose.Words in Python: Guida completa](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Java ile Word'ü Markdown'a Dönüştürme – Tam Kılavuz
 url: /tr/java/document-conversion-and-export/convert-word-to-markdown-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word'ü Markdown'a Dönüştür – Tam Kılavuz
 
 Hiç **convert word to markdown** işlemini gömülü resimleri kaybetmeden nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, DOCX dosyalarında resimler, tablolar veya özel stiller olduğunda takılıp kalır ve basit dışa aktarma kırık bağlantılar veya yinelenen dosya adlarıyla sonuçlanır.  
@@ -233,8 +229,3 @@ Denediğiniz bir varyasyon var mı? Yorumlarda paylaşın, iyi kodlamalar!
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Word Görsellerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

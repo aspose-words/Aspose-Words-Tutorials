@@ -43,10 +43,6 @@ title: Crea documento conforme a PDF/UA – Guida completa Java
 url: /it/java/document-conversion-and-export/create-pdf-ua-compliant-document-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # creare documento conforme a pdf/ua – Guida completa Java
 
 Ti sei mai chiesto come **creare documento conforme a pdf/ua** senza scavare tra infinite documentazioni API? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un PDF che non solo abbia un aspetto corretto, ma soddisfi anche i rigidi standard di accessibilità PDF/UA‑1.  
@@ -221,8 +217,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare documenti PDF con Aspose.Words per Java | Document Processing API](/words/english/java/)
 - [Come salvare un documento come PDF con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

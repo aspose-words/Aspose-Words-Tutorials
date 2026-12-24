@@ -34,10 +34,6 @@ title: Hur man skapar ett tomt Word‑dokument med en textkontroll
 url: /sv/java/document-manipulation/how-to-create-a-blank-word-document-with-a-text-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt Word‑dokument med en textkontroll
 
 Om du behöver **skapa ett tomt Word‑dokument** programmässigt, visar den här guiden exakt hur du gör. Du får se hur du lägger till en plain‑text‑kontroll, sätter platshållartext och slutligen **sparar docx‑filen** på disk.
@@ -193,17 +189,10 @@ Du vet nu hur du **skapar ett tomt Word‑dokument**, **lägger till en plain te
 
 Känn dig fri att experimentera med olika platshållarvärden och kontrolltyper – dokumentgenerering är ett kraftfullt sätt att automatisera rapporter, kontrakt och alla återkommande Word‑utdata. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
 - [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

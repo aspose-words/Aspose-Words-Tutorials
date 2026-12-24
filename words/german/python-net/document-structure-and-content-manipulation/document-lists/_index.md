@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen und Verwalten von Listen in Word-Dokumenten
-
 
 Listen sind ein grundlegender Bestandteil vieler Dokumente und bieten eine strukturierte und übersichtliche Möglichkeit, Informationen zu präsentieren. Mit Aspose.Words für Python können Sie Listen in Ihren Word-Dokumenten nahtlos erstellen und verwalten. In diesem Tutorial führen wir Sie durch die Arbeit mit Listen mithilfe der Aspose.Words Python-API.
 
@@ -131,14 +124,3 @@ Ja, Aspose.Words Python bietet Methoden zum Parsen und Formatieren von einfachem
 
 ### Wie kann ich mein Dokument nach dem Erstellen von Listen speichern?
 Sie können Ihr Dokument speichern, indem Sie `doc.save()` Methode und Angabe des gewünschten Ausgabeformats, beispielsweise DOCX oder PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

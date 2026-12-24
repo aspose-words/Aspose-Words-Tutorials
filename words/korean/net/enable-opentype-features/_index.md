@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenType 기능 활성화
 
 Aspose.Words for .NET을 사용하여 Word 문서에서 OpenType 기능을 활성화하는 방법을 알아보세요. 이 자세한 튜토리얼에서는 합자, 스타일 대체, 문맥별 대체 등 OpenType 기능을 사용하는 방법을 단계별로 안내합니다. 이러한 기능을 활성화하여 Word 문서의 타이포그래피와 디자인을 개선하는 방법을 알아보세요.
@@ -21,14 +15,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 OpenType 기능을 활�
 | 제목 | 설명 |
 | --- | --- |
 | [오픈형 특징](./open-type-features/) | 이 자세하고 단계별 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서에서 OpenType 기능을 활성화하는 방법을 알아보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte přístupný PDF z DOCX – kompletní průvodce Aspose
 url: /cs/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přístupného PDF z DOCX – Kompletní průvodce Aspose
 
 Už jste někdy potřebovali **vytvořit přístupné PDF** z dokumentu Word, ale nebyli jste si jisti, jaká nastavení změnit? Nejste v tom sami. Přístupnost není jen módní slovo; je to právní i etický požadavek v mnoha odvětvích. Dobrá zpráva? S Aspose.Words můžete převést `.docx` na soubor splňující PDF/UA‑2 během několika řádků C#.
@@ -224,8 +220,3 @@ Máte otázky ohledně okrajových případů nebo potřebujete pomoc s ladění
 ![Create accessible PDF example showing the PDF/UA‑2 tag tree in Adobe Acrobat](accessible-pdf-example.png){: .align-center alt="create accessible pdf example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

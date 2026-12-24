@@ -37,10 +37,6 @@ title: Hoe een vertaald Word‑document op te slaan in C# met Google AI
 url: /nl/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vertaald Word‑document op te slaan in C# met Google AI
 
 Als je **een vertaald Word‑document** programmatically wilt **opslaan**, laat deze gids je precies zien hoe. Je laadt een bestaande .docx, stuurt de alinea‑tekst naar de AI‑vertalingsservice van Google, vervangt de originele inhoud, en **slaat tenslotte het vertaalde Word‑document** op schijf op.
@@ -280,8 +276,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Word‑document opslaan met SDT met Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [Dynamische kop‑datum invoegen in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [Tekst‑watermerk toevoegen in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

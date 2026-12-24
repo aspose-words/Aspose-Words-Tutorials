@@ -32,10 +32,6 @@ title: Vytvořte kontrolu gramatiky v Javě – Kompletní krok‑za‑krokem pr
 url: /cs/java/ai-machine-learning-integration/build-grammar-checker-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření kontroleru gramatiky v Javě – Kompletní průvodce krok za krokem
 
 Ever wondered how to **build grammar checker java** that runs locally without sending your text to a third‑party API? You're not the only one. In many enterprises the data can’t leave the premises, so a self‑hosted language model is the only viable route. This tutorial shows you exactly how to load a Word document, plug in a custom LLM provider, and run an AI‑powered grammar check—all in pure Java.
@@ -328,8 +324,3 @@ You should see the console output similar to the sample shown earlier.
 - [Jak nastavit směr a načíst textové soubory pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-text-files/)
 - [Jak načíst RTF dokumenty s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
 - [Aspose.Words Java&#58; Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

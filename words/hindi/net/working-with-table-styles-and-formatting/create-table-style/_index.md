@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके Word दस्तावेज़ में स्टाइल्ड तालिका बनाएँ
 
 इस ट्यूटोरियल में, हम आपको Aspose.Words for .NET का उपयोग करके एक अनुकूलित तालिका के साथ एक Word दस्तावेज़ बनाने की प्रक्रिया से परिचित कराएँगे। आप सीखेंगे कि एक नया दस्तावेज़ कैसे आरंभ करें, तालिका पंक्तियाँ और स्तंभ डालें, और विशिष्ट बॉर्डर सेटिंग और पैडिंग के साथ एक कस्टम तालिका शैली लागू करें। अंत में, आप अपनी ज़रूरतों के हिसाब से स्टाइल वाली तालिका के साथ एक पूरी तरह से फ़ॉर्मेट किए गए Word दस्तावेज़ को सहेजने में सक्षम होंगे।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/create-table-style" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश:
 .NET के लिए Aspose.Words के साथ आरंभ करने के लिए, इन चरणों का पालन करें:
 
@@ -43,12 +31,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

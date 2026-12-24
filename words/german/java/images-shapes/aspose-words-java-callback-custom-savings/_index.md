@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie das Speichern von benutzerdefinierten Seiten und Bildern mit Aspose.Words-Rückrufen in Java
 
 ## Einführung
@@ -316,13 +309,3 @@ Testen Sie die Implementierung der Lösung noch heute und erleben Sie die Vortei
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/words/10)
 
 Mit dieser Anleitung können Sie mithilfe von Aspose.Words-Rückrufen effektiv benutzerdefinierte Funktionen zum Speichern von Dokumenten in Ihren Java-Anwendungen implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

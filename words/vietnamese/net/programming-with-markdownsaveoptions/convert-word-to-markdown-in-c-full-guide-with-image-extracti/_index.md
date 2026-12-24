@@ -24,10 +24,6 @@ title: Chuyển đổi Word sang Markdown trong C# – Hướng dẫn đầy đ�
 url: /vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Markdown trong C# – Hướng dẫn đầy đủ kèm trích xuất hình ảnh
 
 Bạn đã bao giờ cần **chuyển đổi Word sang Markdown** nhưng gặp khó khăn với việc xử lý các hình ảnh nhúng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề khi quá trình chuyển đổi thả hình ảnh vào một mớ hỗn loạn, khiến file markdown có các liên kết bị hỏng.  
@@ -247,8 +243,3 @@ Hãy thoải mái thử nghiệm: tùy chỉnh scheme đặt tên, đưa markdow
 Bạn còn các kịch bản khác muốn khám phá—như chuyển đổi bảng, giữ nguyên style tùy chỉnh, hoặc xử lý batch lớn? Hãy để lại bình luận hoặc xem các hướng dẫn liên quan của chúng tôi về **c# convert docx markdown** và các kỹ thuật nâng cao của Aspose.Words.
 
 Chúc lập trình vui vẻ, và mong markdown của bạn luôn hiển thị hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

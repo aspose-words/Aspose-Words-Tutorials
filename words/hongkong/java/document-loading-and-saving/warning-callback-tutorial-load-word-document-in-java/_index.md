@@ -18,10 +18,6 @@ title: 警告回調教學 – 在 Java 中載入 Word 文件
 url: /zh-hant/java/document-loading-and-saving/warning-callback-tutorial-load-word-document-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # warning callback tutorial – 在 Java 中載入 Word 文件
 
 有沒有試過在 Java 中載入 **.docx** 檔案，卻只看到關於缺少字型的神祕警告？你並不孤單。在這個 **warning callback tutorial** 中，我們將一步步示範一個完整、可直接執行的範例，不僅能載入 Word 文件，還能捕捉字型替換警告，讓你能以程式方式回應它們。
@@ -239,8 +235,3 @@ public class WordLoader {
 ### 有問題嗎？
 
 歡迎在下方留言或於 GitHub 上私訊我。祝開發順利，願你的文件永遠以預期的字型正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Erstellen Sie ein barrierefreies PDF aus Word mit Aspose – Schritt‑f�
 url: /de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrierefreies PDF aus Word mit Aspose erstellen – Komplettanleitung
 
 Haben Sie jemals **ein barrierefreies PDF** aus einem Word-Dokument erstellen müssen, waren sich aber nicht sicher, welche Bibliothek die Compliance‑Details übernimmt? Sie sind nicht allein. Viele Entwickler suchen nach einer zuverlässigen Methode, *Word in PDF* zu *konvertieren*, während die Datei für Screenreader und andere Hilfstechnologien nutzbar bleibt.  
@@ -257,8 +253,3 @@ Wir haben Ihnen gerade gezeigt, wie Sie mit Aspose.Words **ein barrierefreies PD
 - Kombinieren Sie diese Konvertierung mit einer Web‑API, damit Benutzer DOCX‑Dateien hochladen und sofort ein barrierefreies PDF erhalten können.
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar oder schauen Sie in die offizielle Dokumentation von Aspose für fortgeschrittene Szenarien. Viel Spaß beim Coden, und mögen all Ihre PDFs barrierefrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

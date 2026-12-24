@@ -61,10 +61,6 @@ title: Lưu Word dưới dạng PDF – Chuyển các hình dạng thành nội 
 url: /vi/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Word dưới dạng PDF – Chuyển Đổi Hình Dạng Thành Inline với Aspose.Words
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu Word dưới dạng PDF** mà vẫn giữ các hình dạng nổi (floating shapes) đúng vị trí mong muốn? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi một tệp DOCX có hình ảnh, hộp văn bản hoặc biểu đồ lại xuất hiện nội dung lệch trong PDF kết quả.  
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

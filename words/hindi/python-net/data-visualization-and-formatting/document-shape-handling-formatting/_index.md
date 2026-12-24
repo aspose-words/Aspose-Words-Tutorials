@@ -7,12 +7,7 @@ weight: 13
 url: /hi/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दृश्य रूप से प्रभावशाली दस्तावेज़ आकार और लेआउट तैयार करना
-
 
 ## परिचय
 
@@ -105,9 +100,3 @@ Aspose.Words for Python की क्षमताओं की बदौलत, 
 
 ### क्या Python के लिए Aspose.Words में और अधिक उन्नत सुविधाएं उपलब्ध हैं?
 हां, पायथन के लिए Aspose.Words गतिशील और आकर्षक दस्तावेज़ बनाने के लिए तालिकाओं, चार्ट, हाइपरलिंक्स और अधिक सहित उन्नत सुविधाओं की एक विस्तृत श्रृंखला प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

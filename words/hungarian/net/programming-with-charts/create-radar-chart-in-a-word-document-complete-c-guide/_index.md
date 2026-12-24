@@ -57,10 +57,6 @@ title: Radar diagram létrehozása Word dokumentumban – teljes C# útmutató
 url: /hu/net/programming-with-charts/create-radar-chart-in-a-word-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radar diagram létrehozása Word dokumentumban – teljes C# útmutató
 
 Ha **radar diagramot** kell létrehoznod egy Word fájlban, ez az útmutató megmutatja a pontos lépéseket. Meg fogod látni, hogyan **ábrát szúrj be a Word dokumentumba** az Aspose.Words segítségével, hogyan állítsd be a tengelyek felosztásait, és hogyan adj hozzá adat sorozatokat, hogy a diagram készen álljon a bemutatásra.
@@ -218,8 +214,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Terület diagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
 - [Oszlop diagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
 - [Szórt diagram létrehozása Word-ben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

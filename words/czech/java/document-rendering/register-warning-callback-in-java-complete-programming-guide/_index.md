@@ -30,10 +30,6 @@ title: Zaregistrovat varovný callback v Javě – Kompletní programovací prů
 url: /cs/java/document-rendering/register-warning-callback-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaregistrovat výstražný callback v Javě – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **zaregistrovat výstražný callback** v Javě, ale nebyli jste si jisti, jak zachytit problémy s chybějícími fonty? Nejste sami. Když dokumenty spoléhají na vlastní typy písma, tiché nahrazení fontů může zničit rozvržení a jediný spolehlivý způsob, jak to odhalit, je poslouchat výstrahy. V tomto průvodci vás provedeme praktickým řešením, které nejen **zaregistruje výstražný callback**, ale také **detekuje chybějící fonty**, než tichounce naruší váš výstup.
@@ -237,8 +233,3 @@ Jste připraveni na další krok? Zkuste přidat složku s fonty, experimentujte
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
 - [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

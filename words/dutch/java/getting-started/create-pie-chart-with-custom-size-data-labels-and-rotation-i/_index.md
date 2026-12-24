@@ -68,10 +68,6 @@ title: Maak een taartdiagram met aangepaste grootte, gegevenslabels en rotatie i
 url: /nl/java/getting-started/create-pie-chart-with-custom-size-data-labels-and-rotation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een pie chart met aangepaste grootte, data‑labels en rotatie in Java
 
 Als je een **pie chart** in Java moet **maken**, leidt deze gids je door het volledige proces. Je leert hoe je **chart size** instelt, **show percentages pie chart** inschakelt, **data labels pie chart** toevoegt, en **rotate pie chart slice** zodat de eerste slice begint onder een hoek van 45 graden.
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [hoe een pie chart in Word in te voegen – add data label percent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
 - [Hoe een pie slice te exploderen in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Pie Chart invoegen in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

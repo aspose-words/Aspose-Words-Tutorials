@@ -51,10 +51,6 @@ title: Menambahkan Bayangan pada Bentuk di Python – Panduan Pemrograman Lengka
 url: /id/python/images-shapes/add-shadow-to-shape-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bayangan ke Bentuk di Python – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menambahkan bayangan bentuk** ke dokumen Word ketika Anda mengotomatisasi laporan? Anda bukan satu-satunya. Menambahkan bayangan drop yang halus dapat membuat sebuah persegi panjang menonjol, mengubah blok teks yang membosankan menjadi isyarat visual yang menarik perhatian pembaca.  
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan langkah‑per‑langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Membuat Dokumen Word Java – Menambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

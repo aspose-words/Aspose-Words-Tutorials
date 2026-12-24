@@ -56,10 +56,6 @@ title: Pythonでカスタム矩形シェイプを使用して文書をPDFとし�
 url: /ja/python/document-conversion/how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでカスタム矩形シェイプを使用して文書をPDFとして保存する方法
 
 カスタムグラフィックを追加しながら **文書をPDFとして保存** したい場合、このガイドで手順を示します。空の Word ファイルを作成し、**矩形シェイプを描画**、サイズを設定し、可視の影を適用し、最後に Aspose.Words for Python ライブラリを使用して **Word を PDF にエクスポート** します。
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Aspose.Words で文書を PDF に保存 – 完全 C# ガイド](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

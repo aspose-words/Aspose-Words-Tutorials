@@ -22,10 +22,6 @@ title: Create Word Document with Shadowed Rectangle – Complete Guide
 url: /net/programming-with-shapes/create-word-document-with-shadowed-rectangle-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Word Document with Shadowed Rectangle – Complete Guide
 
 Ever needed to **create word document** that looks a bit more polished than a plain page of text? Maybe you’re building a report template or a flyer and a simple rectangle with a subtle shadow would do the trick. In this tutorial we’ll walk through exactly that—how to insert a rectangle shape, turn on the shadow, and customize its color, blur, and offsets—all with C# and Aspose.Words.
@@ -162,8 +158,3 @@ Experiment with different colours, blur radii, and offsets—maybe a soft blue g
 - We saved the file, ready for distribution.
 
 Now you have a solid foundation for adding visual flair to any Word automation project. Got more ideas? Drop a comment, and let’s keep the conversation going. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

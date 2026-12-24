@@ -36,10 +36,6 @@ title: Hoe een leeg Word‑document te maken en meerdere vormen te groeperen
 url: /nl/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een leeg Word-document te maken en meerdere vormen te groeperen
 
 Als je programmatically een **blank Word document** moet maken, laat deze tutorial je precies zien hoe. Je ziet hoe je een groepsvorm invoegt, en vervolgens een **add rectangle** aan die groep toevoegt, waardoor de volledige workflow van een leeg document tot een gegroepeerde tekening wordt behandeld.
@@ -159,8 +155,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een leeg Word-document te maken en vormen te groeperen in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [Hoe vormen te groeperen in Word en vormen toe te voegen aan een Word-document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

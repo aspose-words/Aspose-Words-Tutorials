@@ -22,10 +22,6 @@ title: حفظ ملف Word كـ Markdown مع الصور – دليل خطوة ب
 url: /ar/net/programming-with-markdownsaveoptions/save-word-as-markdown-with-images-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كـ markdown – مثال كامل C#
 
 هل احتجت يوماً إلى **حفظ مستند Word كـ markdown** لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور المدمجة؟ لست وحدك. في العديد من المشاريع، التحويل السريع وغير المتقن يفقد الصور، مما يتركك بملف markdown خالٍ.  
@@ -225,8 +221,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 بعد ذلك، قد تستكشف **markdown export with images** لصيغ أخرى (HTML، PDF) أو تدمج المحول في API ASP.NET Core يقدم markdown عند الطلب. نمط الـ callback نفسه يعمل لاستخراج الخطوط، ملفات الأنماط، أو حتى أجزاء XML مخصصة—فقط تحقق من `args.ResourceType` وتعامل وفقًا لذلك.
 
 برمجة سعيدة، ولتكن ملفات markdown الخاصة بك دائمًا غنية بالصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

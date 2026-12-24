@@ -7,12 +7,7 @@ weight: 13
 url: /zh-hant/python-net/document-combining-and-comparison/document-sdts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 利用結構化文件標籤 (SDT) 處理結構化數據
-
 
 ## 結構化文件標籤 (SDT) 簡介
 
@@ -160,9 +155,3 @@ SDT 與 Microsoft Word 2010 及更高版本相容。它們在早期版本中可�
 ### 如何從文件中刪除 SDT？
 
 您可以透過選擇 SDT 並按下「刪除」鍵或使用 Aspose.Words API 中的適當方法從文件中刪除 SDT。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

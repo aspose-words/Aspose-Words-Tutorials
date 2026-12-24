@@ -25,12 +25,6 @@ title: एक्सेसिबल PDF बनाएं – वर्ड को P
 url: /hi/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेसिबल PDF बनाएं – Word से PDF एक्सेसिबिलिटी में कन्वर्ट करें
 
 क्या आपको कभी **एक्सेसिबल PDF** Word फ़ाइल से बनाना पड़ा, लेकिन यह नहीं पता था कि कौन‑से सेटिंग्स वास्तव में अंतर लाते हैं? आप अकेले नहीं हैं। कई डेवलपर्स `docx` देखते हैं और सोचते हैं कि परिणामी PDF स्क्रीन‑रीडर जांच में क्यों फेल हो रहा है। अच्छी खबर? कुछ ही C# लाइनों और सही सेव ऑप्शन्स के साथ, आप **Word को PDF में कन्वर्ट** कर सकते हैं, **docx को PDF के रूप में एक्सपोर्ट** कर सकते हैं, और **PDF में एक्सेसिबिलिटी जोड़** सकते हैं एक ही सहज प्रक्रिया में।
@@ -180,8 +174,3 @@ A: बिल्कुल। Aspose.Words .NET Standard 2.0+ को सपोर�
 
 **Q: अगर मुझे बैच में कई फ़ाइलें कन्वर्ट करनी हों तो?**  
 A: लॉजिक को एक
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Export DOCX to PDF – Complete Guide to Creating Accessible PDFs
 url: /hi/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को PDF में निर्यात करें – सुलभ PDFs बनाने के लिए पूर्ण गाइड
 
 क्या आपको कभी DOCX को PDF में निर्यात करने की ज़रूरत पड़ी और यह जानना चाहा कि परिणाम एक्सेसिबिलिटी चेक पास करेगा या नहीं? आप अकेले नहीं हैं। कई उद्यमों में PDF को PDF/UA 2.0 अनुपालन होना चाहिए, अन्यथा दस्तावेज़ कानूनी समीक्षा में फेल हो जाता है। यह ट्यूटोरियल आपको Aspose.Words for .NET का उपयोग करके **सटीक रूप से बताता है कि Word फ़ाइल को सुलभ PDF में कैसे बदलें**, और प्रत्येक सेटिंग क्यों महत्वपूर्ण है।
@@ -235,8 +231,3 @@ options.Compliance = PdfCompliance.PdfA1b; // or omit entirely
 - **PAC 3** कमांड‑लाइन टूल के साथ PDF वैलिडेशन को स्वचालित करना  
 
 इसे आज़माएँ, विकल्पों को अपने वातावरण के अनुसार समायोजित करें, और आप जल्द ही ऐसे PDFs शिप करेंगे जो कानूनी ऑडिट और उपयोगकर्ता अपेक्षाओं दोनों को पास करेंगे। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

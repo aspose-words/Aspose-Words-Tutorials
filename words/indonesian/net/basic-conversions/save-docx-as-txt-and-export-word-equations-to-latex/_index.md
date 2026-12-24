@@ -23,10 +23,6 @@ title: Simpan docx sebagai txt dan ekspor persamaan Word ke LaTeX
 url: /id/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan docx sebagai txt dan ekspor persamaan Word ke LaTeX
 
 Pernah perlu **save docx as txt** tetapi juga ingin mempertahankan persamaan Word yang mengganggu itu? Anda tidak sendirian. Dalam banyak pipeline otomatisasi, dump teks biasa diperlukan untuk pemrosesan lanjutan, namun persamaan harus tetap ada – idealnya sebagai LaTeX agar dapat dirender nanti.
@@ -184,8 +180,3 @@ Sudah menguasai dasar‑dasarnya? Selanjutnya Anda dapat:
 * Mengotomatiskan konversi batch di seluruh folder dokumen.  
 
 Silakan bereksperimen dengan pengaturan opsional di atas, dan tinggalkan komentar jika Anda mengalami kendala. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

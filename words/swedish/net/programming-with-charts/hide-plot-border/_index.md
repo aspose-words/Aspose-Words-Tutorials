@@ -64,23 +64,11 @@ og_description: Ta bort plotområdesramen samtidigt som du behåller axellinjern
 og_image_alt: Guide som visar ett Word‑dokument med ett stapeldiagram där plotområdesramen är dold men axellinjerna förblir synliga med Aspose.Words för .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj plotområdesram i ett stapeldiagram med Aspose.Words för .NET
 I den här handledningen kommer du att lära dig hur man genererar ett Word‑dokument, infogar ett stapeldiagram, fyller det med exempeldata och sedan döljer diagrammets plotområdesram medan axellinjerna förblir synliga. Steg‑för‑steg‑koden demonstrerar varje operation och avslutas med att spara dokumentet, så att du kan se resultatet omedelbart.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/hide-plot-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -120,12 +108,3 @@ A: Ja, `Stroke`‑egenskapen är oberoende av `ChartType`, så att sätta dess `
 
 **Q: Efter att ha anropat `columnChart.Series.Clear()`, behöver jag uppdatera diagrammet innan jag sparar dokumentet?**  
 A: Ingen extra uppdatering krävs; att rensa serierna och lägga till en ny uppdaterar diagrammet internt, och `wordDoc.Save(...)` skriver det aktuella tillståndet till .docx‑filen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

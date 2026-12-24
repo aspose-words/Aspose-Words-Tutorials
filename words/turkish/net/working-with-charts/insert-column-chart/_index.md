@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Kullanarak Word'e Sütun Grafiği Ekleme
 
 Aspose.Words for .NET, Word belgelerini programatik olarak oluşturmayı ve düzenlemeyi inanılmaz derecede kolaylaştırır. Bu örnek, yalnızca birkaç satır kodla bir Word belgesine sütun grafiğinin nasıl ekleneceğini gösterir. Güçlü API'yi kullanarak grafikler ekleyebilir, kategoriler ve değerler tanımlayabilir ve belgeyi istediğiniz biçimde kaydedebilirsiniz. .NET uygulamalarınızdan doğrudan profesyonel grafikler oluşturmanın ne kadar basit olduğunu görmek için bu kılavuzu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-column-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 1. .NET için Aspose.Words'ü indirin  
@@ -47,12 +35,3 @@ Aspose.Words for .NET, Word belgelerini programatik olarak oluşturmayı ve düz
 ## Ayrıca Bakınız
 [Aspose.Word for .NET Belgeleri](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET Referansları](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

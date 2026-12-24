@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントの美観を高める透かしの作成とフォーマット
-
 
 透かしは、ドキュメントにさりげなくもインパクトのある要素として機能し、プロフェッショナルな印象を与え、美しさを高めます。Aspose.Words for Pythonを使えば、透かしを簡単に作成・フォーマットし、ドキュメントの視覚的な魅力を高めることができます。このチュートリアルでは、Aspose.Words for Python APIを使ってドキュメントに透かしを追加する手順をステップバイステップで解説します。
 
@@ -154,14 +147,3 @@ Aspose.Words for Python を使ってドキュメントに透かしを追加す�
 はい、Aspose.Words for Python は Windows 環境と Linux 環境の両方と互換性があります。
 
 詳細と包括的な API リファレンスについては、Aspose.Words のドキュメントをご覧ください。 [Aspose.Words for Python API リファレンス](https://reference.aspose.com/words/python-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

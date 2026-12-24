@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word με C# και
 url: /el/net/working-with-oleobjects-and-activex/how-to-create-word-document-c-with-an-activex-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word C# με κουμπί εντολής ActiveX
 
 Αν χρειάζεστε **create Word document C#** που περιέχει ένα διαδραστικό κουμπί, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε τη γενική προσέγγιση, και τα επόμενα βήματα θα σας καθοδηγήσουν μέσα από κάθε γραμμή κώδικα που πρέπει να γράψετε.
@@ -197,8 +193,3 @@ class Program
 
 - [Πώς να προσθέσετε κουμπί ActiveX σε έγγραφο Word με το Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Δημιουργία εγγράφου Word με κουμπί ActiveX – Οδηγός C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

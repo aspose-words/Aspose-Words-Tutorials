@@ -24,10 +24,6 @@ title: Buat bentuk persegi panjang di Word dengan Java – Panduan Lengkap
 url: /id/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat bentuk persegi panjang di Word dengan Java – Panduan Lengkap
 
 Pernah perlu **membuat bentuk persegi panjang** dalam dokumen Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali mencoba menggambar grafik secara programatik di Word. Kabar baiknya? Dengan Aspose.Words untuk Java Anda dapat menambahkan persegi panjang ke halaman, memberi bayangan yang bagus, dan menyimpan file dalam hitungan detik. Pada tutorial ini kami akan menjelaskan secara detail **cara menambahkan bayangan**, **mengatur warna bayangan**, dan **membuat dokumen Word** dari awal.  
@@ -213,8 +209,3 @@ Sekarang Anda sudah tahu **cara menambahkan bayangan**, pertimbangkan untuk meng
 * **Cara mengatur warna bayangan** untuk run teks – memberi judul efek angkat halus.
 * **Membuat dokumen Word** dengan tabel dan gambar – menggabungkan bentuk dengan konten lain.
 * **Cara membuat animasi bentuk** menggunakan fitur bawaan Word
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

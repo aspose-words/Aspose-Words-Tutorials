@@ -7,13 +7,6 @@ weight: 11
 url: /java/document-styling/styling-paragraphs-text/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styling Paragraphs and Text in Documents
 
 ## Introduction
@@ -418,14 +411,3 @@ pageSetup.setBottomMargin(72); // Bottom margin in points
 In this comprehensive guide, we've explored the powerful capabilities of Aspose.Words for Java for styling paragraphs and text in documents. You've learned how to create, format, and enhance your documents programmatically, from basic text manipulation to advanced features. Aspose.Words for Java empowers developers to automate document formatting tasks efficiently. Keep practicing and experimenting with different features to become proficient in document styling with Aspose.Words for Java.
 
 Now that you have a solid understanding of how to style paragraphs and text in documents using Aspose.Words for Java, you're ready to create beautifully formatted documents tailored to your specific needs. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

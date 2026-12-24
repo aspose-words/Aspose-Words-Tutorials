@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interpolacja obrazów w dokumencie PDF
 
 ## Wstęp
@@ -109,14 +103,3 @@ Możesz [pobierz bezpłatną wersję próbną](https://releases.aspose.com/) Asp
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 
 Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/words/8) gdzie możesz uzyskać pomoc od społeczności i ekspertów Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

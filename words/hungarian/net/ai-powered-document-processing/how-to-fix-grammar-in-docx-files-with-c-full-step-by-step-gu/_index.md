@@ -25,10 +25,6 @@ title: Hogyan javítsuk a nyelvtant DOCX fájlokban C#‑val – Teljes lépésr
 url: /hu/net/ai-powered-document-processing/how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk a nyelvtant DOCX fájlokban C#‑vel – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan javítsd a nyelvtant** egy Word dokumentumban anélkül, hogy magad megnyitnád a Word‑ot? Nem vagy egyedül. Sok fejlesztőnek kell automatizálni a lektorálást jelentések, szerződések vagy tömegesen generált levelek esetén, és a manuális megközelítés aláássa az automatizálás célját.  
@@ -244,8 +240,3 @@ Futtasd a programot (`dotnet run`), és figyeld, ahogy a konzol felsorolja a hib
 Most már van egy robusztus, vég‑től‑végig példád arra, **hogyan javítsd a nyelvtant** egy DOCX fájlban C#‑vel. A dokumentum betöltésével, **nyelvtani ellenőrző futtatásával**, **nyelvtani hibák ellenőrzésével**, **c# nyelvtani javítás** alkalmazásával, majd a végeredmény mentésével automatizálhatod a lektorálást bármely .NET alkalmazásban.  
 
 Próbáld ki, finomítsd az AI modellt, vagy illeszd be a kódot egy nagyobb dokumentum‑generáló szolgáltatásba – az automatizált szerkesztőd készen áll. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

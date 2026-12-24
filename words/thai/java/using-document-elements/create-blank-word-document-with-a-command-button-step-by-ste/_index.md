@@ -45,10 +45,6 @@ title: สร้างเอกสาร Word ว่างด้วยปุ่�
 url: /th/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word เปล่าพร้อมปุ่มคำสั่ง – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างเอกสาร Word เปล่า** ที่มีปุ่มโต้ตอบอยู่ คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Words for .NET คุณจะได้เรียนรู้วิธี **แทรกปุ่มคำสั่ง**, ปรับลักษณะของมัน, และทำให้สามารถคลิกได้—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -229,8 +225,3 @@ namespace WordButtonDemo
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: วิธีสร้างเอกสาร Word ด้วย C# พร
 url: /th/net/programming-with-charts/how-to-create-word-document-c-with-a-column-chart-and-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร Word ด้วย C# พร้อมแผนภูมิคอลัมน์และป้ายกำกับที่จัดรูปแบบ
 
 หากคุณต้องการ **create Word document C#** ที่รวมแผนภูมิ คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธีแทรกแผนภูมิคอลัมน์ การกำหนดตำแหน่งป้ายข้อมูล และการแสดงค่าของป้าย—ทั้งหมดด้วย Aspose.Words for .NET.
@@ -204,8 +200,3 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 - [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [แทรกแผนภูมิคอลัมน์แบบง่ายใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
 - [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

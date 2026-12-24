@@ -7,12 +7,6 @@
 "weight": 1360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Документ Word — Найти и заменить текст
 
 Учебник Find and Replace Text объясняет, как использовать функции Find and Replace Text для быстрого и эффективного редактирования документов Word. Вы узнаете, как искать определенные слова, фразы или шаблоны и заменять их новым содержимым. С помощью этих методов вы можете автоматизировать задачи редактирования текста, сэкономить время и повысить эффективность рабочего процесса обработки документов.
@@ -38,13 +32,3 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 | [Как создать шаблон документа и заполнить его данными в C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Узнайте, как создать шаблон документа Word и заполнить его данными с помощью Aspose.Words для .NET на C#. |
 | [Как заменить заполнители в файлах docx с помощью Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Узнайте, как заменять заполнители в файлах DOCX с помощью Aspose.Words для .NET, используя простой пример кода. |
 | [Как выполнить слияние почты документа с помощью Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Узнайте, как выполнять слияние почты в документах Word с помощью Aspose.Words для .NET, автоматизируя заполнение шаблонов данными. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

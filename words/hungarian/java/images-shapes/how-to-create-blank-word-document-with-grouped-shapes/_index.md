@@ -35,10 +35,6 @@ title: Hogyan készítsünk üres Word-dokumentumot csoportosított alakzatokkal
 url: /hu/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres Word dokumentum létrehozása csoportosított alakzatokkal
 
 Ha **üres Word dokumentumot** kell létrehoznod, amely egyedi grafikákat tartalmaz, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan **helyezz be egy téglalap alakzatot**, **csoportosíts több alakzatot**, és **adj hozzá alakzatokat a csoporthoz** az Aspose.Words for .NET használatával.
@@ -214,8 +210,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
 - [Csoportos alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

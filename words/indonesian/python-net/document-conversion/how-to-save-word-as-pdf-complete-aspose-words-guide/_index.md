@@ -61,10 +61,6 @@ title: Cara Menyimpan Word sebagai PDF – Panduan Lengkap Aspose.Words
 url: /id/python/document-conversion/how-to-save-word-as-pdf-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Word sebagai PDF – Panduan Lengkap Aspose.Words
 
 Pernah bertanya‑tanya **cara menyimpan Word sebagai PDF** tanpa harus berurusan dengan alat pihak ketiga yang berantakan? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka membutuhkan cara yang dapat diandalkan dan programatis untuk mengubah file `.docx` menjadi PDF yang rapi, terutama ketika dokumen sumber berisi bentuk mengambang atau tata letak yang kompleks.
@@ -275,8 +271,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

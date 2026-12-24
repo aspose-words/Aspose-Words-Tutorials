@@ -9,12 +9,6 @@ url: /ko/java/document-conversion-and-export/using-watermarks-to-documents/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java를 사용하여 워터마크가 포함된 문서 만들기
 
 이 튜토리얼에서는 Aspose.Words for Java API를 사용하여 **워터마크가 포함된 문서 만들기**를 소개합니다. 텍스트든 이미지든 워터마크는 파일을 기밀, 초안, 승인 등으로 표시하는 데 도움이 되며, 프로그래밍 방식으로 모든 Word 문서에 적용할 수 있습니다. 라이브러리 설정, 텍스트 및 이미지 워터마크 추가, 외관 커스터마이징, 필요 없을 때 제거하는 과정을 단계별로 안내합니다.
@@ -150,14 +144,6 @@ A: 텍스트 워터마크는 `TextWatermarkOptions` 에서 `options.setSemitrans
 
 **Q: 문서의 특정 섹션에만 워터마크를 추가할 수 있나요?**  
 A: 예. `doc.getSections()` 를 순회하면서 원하는 섹션에만 워터마크를 추가하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

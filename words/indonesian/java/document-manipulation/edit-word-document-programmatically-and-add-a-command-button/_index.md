@@ -56,10 +56,6 @@ title: Sunting dokumen Word secara programatis dan tambahkan tombol perintah
 url: /id/java/document-manipulation/edit-word-document-programmatically-and-add-a-command-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit dokumen Word secara programatis dan tambahkan tombol perintah
 
 Jika Anda perlu **edit dokumen Word secara programatis**, cara tercepat adalah menggunakan API Aspose.Words. Tutorial ini menunjukkan secara tepat **cara menambahkan tombol** kontrol, mengonfigurasi caption‑nya, dan **menetapkan nama tombol perintah** sehingga dokumen dapat berfungsi sebagai formulir sederhana. Pada akhir tutorial Anda akan memiliki *.docx* yang dapat diedit sepenuhnya yang berisi tombol perintah fungsional siap untuk pemrosesan lanjutan.
@@ -256,8 +252,3 @@ Silakan bereksperimen dengan ukuran tombol, posisi, dan penanganan acara untuk m
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

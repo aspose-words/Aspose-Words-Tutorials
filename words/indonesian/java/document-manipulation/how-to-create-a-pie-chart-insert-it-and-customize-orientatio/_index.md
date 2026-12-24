@@ -37,10 +37,6 @@ title: Cara membuat diagram lingkaran, menyisipkannya, dan menyesuaikan orientas
 url: /id/java/document-manipulation/how-to-create-a-pie-chart-insert-it-and-customize-orientatio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram pai, menyisipkannya, dan menyesuaikan orientasi di Java
 
 Jika Anda perlu **membuat diagram pai** di dalam dokumen Word, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara **menyisipkan diagram pai**, meledakkan sebuah irisan untuk penekanan, dan **mengubah orientasi diagram** dengan rotasi sederhana.
@@ -193,8 +189,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Cara meledakkan irisan diagram pai di Java – tutorial chart Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

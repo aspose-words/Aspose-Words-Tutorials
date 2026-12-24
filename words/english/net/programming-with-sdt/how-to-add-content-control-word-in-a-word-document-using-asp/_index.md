@@ -48,10 +48,6 @@ title: How to add content control word in a Word document using Aspose.Words
 url: /net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add content control word in a Word document using Aspose.Words
 
 If you need to **add content control word** to a Word file, this tutorial shows you exactly how to do it with the Aspose.Words for .NET library. Whether you are building a form‑like document or automating data entry, you’ll learn **how to create content control** that captures an employee’s ID in a single step.
@@ -143,17 +139,10 @@ You now know how to **add content control word** to a Word document using Aspose
 
 Next, explore related topics such as **binding content controls to XML data**, **creating repeating content controls for tables**, or **using the Aspose.Words API to extract values from filled‑in controls**. These extensions let you build full‑featured, data‑driven Word forms without ever opening the file manually. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
 - [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

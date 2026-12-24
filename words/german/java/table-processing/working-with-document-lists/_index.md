@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Dokumentlisten
-
 
 Sind Sie bereit, mit Aspose.Words in die Welt der Dokumentbearbeitung in Java einzutauchen? In diesem umfassenden Leitfaden erkunden wir die Feinheiten der Arbeit mit Dokumentlisten mit Aspose.Words für Java. Wir bieten Ihnen Schritt-für-Schritt-Anleitungen und Quellcodebeispiele, damit Sie die volle Leistungsfähigkeit dieser vielseitigen Java-API nutzen können. Los geht‘s!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 In diesem umfassenden Leitfaden haben wir die Arbeit mit Dokumentlisten mithilfe von Aspose.Words für Java erkundet. Sie haben gelernt, wie Sie Informationen aus Dokumentlisten erstellen, ändern und extrahieren – und das alles mit der Leistungsfähigkeit und Flexibilität von Aspose.Words für Java. Implementieren Sie diese Techniken noch heute in Ihren Java-Projekten und optimieren Sie Ihre Dokumentautomatisierungsaufgaben.
 
-
 ## Häufig gestellte Fragen
 
 ### Wie füge ich einer Dokumentliste Aufzählungspunkte hinzu?
@@ -120,14 +112,3 @@ Um eine Dokumentliste in PDF zu konvertieren, laden Sie das Dokument einfach mit
 
 ### Unterstützt Aspose.Words für Java die Arbeit mit Tabellen in Dokumenten?
 Ja, Aspose.Words für Java bietet umfassende Unterstützung für die Arbeit mit Tabellen, sodass Sie mühelos tabellarische Daten erstellen, ändern und extrahieren können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

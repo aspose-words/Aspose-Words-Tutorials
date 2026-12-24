@@ -20,10 +20,6 @@ title: Aspose Font Substitution Tutorial – Handle Missing Fonts
 url: /zh/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 字体替换教程 – 处理缺失字体
 
 是否曾经需要一个 **aspose font substitution tutorial**，因为加载的 DOCX 突然显示错误？你并不孤单——缺失的字体是潜伏的 bug 源，可能把原本排版完好的报告变成一团乱码。好消息是 Aspose.Words 为你提供了一种简洁的方式来 **handle missing fonts**，在它们破坏布局之前进行处理。
@@ -161,8 +157,3 @@ for (FontInfo fontInfo : doc.getFontInfos()) {
 - 扩展回调以在批量文档处理中收集统计信息。
 
 动手试一试，调整回退字体，让你的文档即使在原始字体消失时依然保持美观。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

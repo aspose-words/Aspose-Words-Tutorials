@@ -21,10 +21,6 @@ title: 如何在 C# 中将 Word 文档保存为 PDF – 完整指南
 url: /zh/net/programming-with-pdfsaveoptions/how-to-save-pdf-from-word-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中从 Word 保存 PDF – 完整指南
 
 是否曾想过 **how to save PDF** 直接从 Word 文档保存而无需先打开 Microsoft Word？你并不孤单——开发者在需要自动化报表生成、发票创建或任何批处理任务时经常会提出这个问题。在本教程中，我们将演示一个实用的解决方案，不仅展示 **how to save PDF**，还涵盖 **convert word to pdf**、**save docx as pdf**、**create accessible pdf** 和 **add tags to pdf**，使用 Aspose.Words 库实现。
@@ -186,8 +182,3 @@ options.Compliance = PdfCompliance.PdfA1b;
 准备好下一步了吗？尝试将此代码片段集成到 ASP.NET Core API 中，让用户上传 DOCX 并即时获得带标签的 PDF。或者探索 Aspose.Words 的其他功能——如水印、数字签名或 OCR——进一步丰富你的文档处理管道。
 
 祝编码愉快，愿你的 PDF 始终既美观 *又* 可访问！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

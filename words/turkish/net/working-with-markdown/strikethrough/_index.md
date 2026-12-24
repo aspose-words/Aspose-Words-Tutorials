@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstü çizili
 
 ## giriiş
@@ -85,14 +79,3 @@ Aspose topluluğundan ve uzmanlardan destek alabilirsiniz. [destek forumu](https
 
 ### Aspose.Words for .NET'i kullanarak diğer metin biçimlendirme seçeneklerini uygulayabilir miyim?
 Kesinlikle! Aspose.Words for .NET, kalın, italik, altı çizili ve daha fazlası dahil olmak üzere çok çeşitli metin biçimlendirme seçeneklerini destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

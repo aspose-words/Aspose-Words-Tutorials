@@ -54,10 +54,6 @@ title: วิธีสร้างแผนภูมิวงกลมในเ�
 url: /th/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิวงกลมในเอกสาร Word ด้วย Aspose.Words
 
 หากคุณต้องการ **สร้างแผนภูมิวงกลม** ด้วยโปรแกรมมิ่ง Aspose.Words ทำให้ขั้นตอนนี้ง่ายดาย ในบทแนะนำนี้คุณจะได้เห็นวิธี **แทรกแผนภูมิลงใน Word**, ตั้งค่าซีรีส์, **เพิ่มป้ายข้อมูลให้แผนภูมิวงกลม**, และสุดท้าย **แสดงเปอร์เซ็นต์บนแผนภูมิวงกลม** เพื่อให้ภาพแสดงค่าที่แม่นยำ เมื่ออ่านจบคุณจะมีตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสามารถนำไปใช้ในโปรเจกต์ .NET ใดก็ได้
@@ -286,8 +282,3 @@ class Program
 - [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

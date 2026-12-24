@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impression et rendu de documents
-
 
 ## Introduction à Aspose.Words pour Java
 
@@ -95,14 +88,3 @@ Oui, Aspose.Words pour Java est conçu pour le traitement de documents à petite
 ### Où puis-je trouver plus d'exemples et de documentation ?
 
 Pour plus d'exemples et une documentation détaillée, visitez le [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

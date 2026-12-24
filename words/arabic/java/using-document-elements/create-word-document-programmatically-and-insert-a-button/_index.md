@@ -35,10 +35,6 @@ title: إنشاء مستند Word برمجيًا وإدراج زر
 url: /ar/java/using-document-elements/create-word-document-programmatically-and-insert-a-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند Word برمجيًا وإدراج زر
 
 إذا كنت بحاجة إلى **create word document programmatically**، توفر Aspose.Words واجهة برمجة تطبيقات سلسة تتيح لك إضافة عناصر تحكم تفاعلية مثل CommandButton. يشرح هذا البرنامج التعليمي أيضًا **how to use DocumentBuilder**، وكيفية **save word document button**، وكيفية **set command button caption** بحيث يظهر الزر تمامًا كما تتوقع داخل ملف .docx.
@@ -229,8 +225,3 @@ class Program
 - [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

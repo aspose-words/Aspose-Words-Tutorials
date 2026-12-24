@@ -55,10 +55,6 @@ title: LoadOptions を使用して欠落フォントを検出する方法
 url: /ja/net/programming-with-loadoptions/how-to-use-loadoptions-to-detect-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LoadOptions を使用して欠落フォントを検出する方法
 
 Aspose.Words で Word ドキュメントを読み込む際に **LoadOptions の使い方** を疑問に思ったことはありませんか？このチュートリアルでは、**LoadOptions の使い方** を正確に示し、**欠落フォントを検出**して適切に処理する方法をご紹介します。ドキュメント変換サービスやレポートエンジンを構築している場合でも、欠落フォントはレイアウトの予期せぬ変化を引き起こす可能性があるため、早期に検出することが重要です。
@@ -264,8 +260,3 @@ Document loaded successfully.
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose.Words でフォントを検出する方法 – 警告と設定の処理](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

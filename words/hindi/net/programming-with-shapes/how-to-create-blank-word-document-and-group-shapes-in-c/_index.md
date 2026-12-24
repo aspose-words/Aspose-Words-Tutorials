@@ -36,10 +36,6 @@ title: C# में खाली Word दस्तावेज़ कैसे �
 url: /hi/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में खाली Word दस्तावेज़ कैसे बनाएं और आकारों को समूहित करें
 
 यदि आपको प्रोग्रामेटिक रूप से **create blank Word document** बनाना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप देखेंगे कि कैसे **add rectangle shape**, **insert image shape**, और **group multiple shapes** को इस प्रकार जोड़ा जाए कि वे बाद में जब आप **add image to Word** करें तो एकल वस्तु की तरह व्यवहार करें।
@@ -229,8 +225,3 @@ class Program
 
 - [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

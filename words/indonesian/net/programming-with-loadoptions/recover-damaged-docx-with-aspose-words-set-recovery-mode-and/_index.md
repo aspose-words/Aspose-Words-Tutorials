@@ -25,10 +25,6 @@ title: Pulihkan DOCX yang Rusak dengan Aspose.Words – Atur Mode Pemulihan dan 
 url: /id/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recover damaged docx – Panduan Lengkap Mode Pemulihan Aspose.Words
 
 Pernah menemukan file **recover damaged docx** yang tidak dapat dibuka? Anda bukan satu‑satunya—dokumen Word yang rusak muncul lebih sering daripada yang diharapkan, terutama setelah pemadaman mendadak atau gangguan jaringan. Kabar baiknya? Dengan Aspose.Words Anda dapat **recover damaged docx** dalam beberapa baris kode C#, dan Anda akan kembali mengedit dalam sekejap.
@@ -217,8 +213,3 @@ Selamat coding, semoga dokumen Anda selalu siap!
 ---
 
 ![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

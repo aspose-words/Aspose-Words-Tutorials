@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Kontrol Stilini Ayarla
 
 ## giriiş
@@ -112,14 +106,3 @@ Kesinlikle! Bu yöntem çeşitli belge öğeleri için işe yarar. Sadece kodu i
 
 ### Aspose.Words .NET dışında başka platformları da destekliyor mu?  
 Evet, Aspose.Words Java, C++ ve diğer platformlar için kullanılabilir. Kontrol edin [belgeleme](https://reference.aspose.com/words/net/) Daha detaylı bilgi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 섹션 삭제
 
 ## 소개
@@ -81,14 +75,3 @@ Aspose.Words for .NET은 Word 문서를 프로그래밍 방식으로 조작할 �
 
 ### 임시 면허가 필요한 경우는 어떻게 되나요?
 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

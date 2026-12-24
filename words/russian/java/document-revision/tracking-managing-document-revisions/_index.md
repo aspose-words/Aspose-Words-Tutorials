@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отслеживание и управление изменениями документов
-
 
 ## Введение
 
@@ -132,14 +125,3 @@ doc.save("MyDocument_v2.docx");
 ## Заключение
 
 В этом подробном руководстве мы рассмотрели, как отслеживать и управлять ревизиями документов с помощью Aspose.Words for Java. От понимания основ Aspose.Words for Java до включения отслеживания ревизий и управления версиями документов, теперь у вас есть знания для эффективного управления ревизиями документов в ваших проектах. Aspose.Words for Java — это мощный инструмент, который упрощает процесс, независимо от того, новичок вы или опытный разработчик. Начните использовать его сегодня и оптимизируйте свои задачи по управлению документами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

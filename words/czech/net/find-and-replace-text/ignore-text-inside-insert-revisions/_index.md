@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorovat text uvnitř vložených revizí
 
 ## Zavedení
@@ -101,14 +95,3 @@ Navštivte [Dokumentace k Aspose.Words pro .NET](https://reference.aspose.com/wo
 
 ### Existuje nějaké komunitní fórum pro diskusi o dotazech souvisejících s Aspose.Words pro .NET?
 Ano, můžete navštívit [Fórum Aspose.Words](https://forum.aspose.com/c/words/8) pro podporu a diskuze v komunitě.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

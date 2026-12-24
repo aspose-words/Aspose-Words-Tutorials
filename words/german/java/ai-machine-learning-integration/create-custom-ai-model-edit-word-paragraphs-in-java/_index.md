@@ -24,10 +24,6 @@ title: Eigenes KI‑Modell erstellen – Word‑Absätze in Java bearbeiten
 url: /de/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle benutzerdefiniertes KI‑Modell – Word‑Absätze in Java bearbeiten
 
 Haben Sie jemals ein **create custom AI model** erstellen müssen, das einen Absatz in einer Word‑Datei verfeinert? Vielleicht haben Sie einen Stapel Verträge, die alle ein wenig zu lässig klingen, und Sie möchten den Text mit einer einzigen Codezeile formeller machen. Die gute Nachricht ist, dass Sie genau das tun können – ohne externe Dienste, ohne schwere SDKs, nur Aspose.Words für Java und einen OpenAI‑kompatiblen Endpunkt.
@@ -202,8 +198,3 @@ Da wir nur den `Run` im selben `Paragraph`‑Objekt ersetzen, bleiben vorhandene
 ## Fazit
 
 Wir haben Ihnen gezeigt, wie Sie **create custom AI model** mit Aspose.Words erstellen, es mit einem OpenAI‑kompatiblen Endpunkt verbinden und dann **edit paragraph with AI** verwenden, um **make text more formal** zu erreichen. Indem Sie die sechs Schritte befolgen – Endpunkt definieren, Dokument laden, Modell initialisieren, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

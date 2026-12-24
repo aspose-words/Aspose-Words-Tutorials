@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera avsnitt
-
 
 ## Introduktion
 
@@ -122,14 +115,3 @@ För mer information kan du besöka [Aspose.Words API-dokumentation](https://ref
 ### Kan jag prova Aspose.Words för .NET gratis?
 
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

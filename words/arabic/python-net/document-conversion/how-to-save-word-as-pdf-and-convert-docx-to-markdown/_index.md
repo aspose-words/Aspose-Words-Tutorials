@@ -37,10 +37,6 @@ title: كيفية حفظ Word كملف PDF وتحويل DOCX إلى Markdown
 url: /ar/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown
 
 إذا كنت بحاجة إلى **حفظ Word كـ PDF** مع تحويل نفس ملف DOCX إلى Markdown، فإن هذا الدليل يوضح لك سير عمل واحد قابل للتكرار. ستلاحظ كيف يمكن لـ Aspose.Words for Python التعامل مع الملفات المصدرية التالفة، وتصدير المعادلات كـ LaTeX، ومنحك تحكمًا دقيقًا في الأشكال العائمة في مخرجات PDF.
@@ -206,8 +202,3 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 - [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [حفظ Word كـ PDF في C# – دليل كامل لتحويل DOCX إلى PDF مع تصدير الأشكال](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
 - [كيفية تصدير LaTeX من Word وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

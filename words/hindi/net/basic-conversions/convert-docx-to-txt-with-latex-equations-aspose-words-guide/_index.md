@@ -24,10 +24,6 @@ title: LaTeX समीकरणों के साथ docx को txt में
 url: /hi/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को txt में बदलें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **convert docx to txt** करने की ज़रूरत पड़ी है लेकिन अंदर की गणित खो जाने की चिंता रही है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके Word फ़ाइलों में Office Math ऑब्जेक्ट्स होते हैं और वे सिर्फ एक plain‑text संस्करण चाहते हैं जो समीकरणों को भी बरकरार रखे।
@@ -219,8 +215,3 @@ Aspose.Words फ़ाइल को स्ट्रीम करता है, �
 यदि आपको कोई समस्या आती है या आगे के सुधारों के विचार हैं, तो नीचे टिप्पणी करें। Happy coding! 
 
 ![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

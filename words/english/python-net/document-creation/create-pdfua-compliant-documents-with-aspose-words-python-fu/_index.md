@@ -63,10 +63,6 @@ title: create pdfua compliant documents with Aspose.Words Python – Full Guide
 url: /python/document-creation/create-pdfua-compliant-documents-with-aspose-words-python-fu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create pdfua compliant documents with Aspose.Words Python – Full Guide
 
 Ever wondered how to **create pdfua compliant** files without spending hours wrestling with accessibility tags? You're not alone. Many developers hit a wall when they need a PDF/UA‑1‑ready document for legal or governmental submissions, and the usual PDF libraries either lack proper support or require a maze of manual tag handling.
@@ -250,17 +246,10 @@ From here you can explore related topics like **Aspose.Words PDF/UA**, **Python 
 
 Got a tricky scenario? Drop a comment or fire up an issue on the Aspose forums. Happy coding, and enjoy building inclusive, accessible PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

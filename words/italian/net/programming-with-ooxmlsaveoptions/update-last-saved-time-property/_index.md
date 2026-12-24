@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna proprietà dell'ora dell'ultimo salvataggio
 
 ## Introduzione
@@ -101,15 +95,3 @@ Aspose.Words per .NET offre una prova gratuita, ma per usufruire di tutte le fun
 
 ### Dove posso trovare altri tutorial su Aspose.Words per .NET?
 Puoi trovare altri tutorial e documentazione [Qui](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

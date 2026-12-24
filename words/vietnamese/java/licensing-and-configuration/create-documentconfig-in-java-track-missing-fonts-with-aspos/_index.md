@@ -41,10 +41,6 @@ title: Tạo DocumentConfig trong Java – Theo dõi phông chữ thiếu với 
 url: /vi/java/licensing-and-configuration/create-documentconfig-in-java-track-missing-fonts-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo DocumentConfig trong Java – Theo dõi các phông chữ thiếu với Aspose.Words
 
 **Create DocumentConfig trong Java** để giám sát các cảnh báo thay thế phông chữ khi tải tài liệu Word. Bạn đã bao giờ tự hỏi tại sao một số ký tự trông lạ sau khi mở một tệp DOCX chưa? Rất có thể phông chữ gốc không có trên máy, và Aspose.Words sẽ tự động thay thế một cách im lặng. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **theo dõi các phông chữ thiếu** để bạn không bao giờ bị bất ngờ bởi một glyph lạc lõng nữa.
@@ -226,8 +222,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sử dụng phông chữ trong Aspose.Words cho Java](/words/english/java/using-document-elements/using-fonts/)
 - [Tùy chỉnh màu sắc chủ đề & phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
 - [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

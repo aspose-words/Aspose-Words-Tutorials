@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الترخيص على Aspose.Words لـ Java
-
 
 في هذا البرنامج التعليمي، سنشرح لك عملية تطبيق الترخيص على Aspose.Words لجافا. يُعدّ الترخيص ضروريًا لإطلاق العنان لإمكانات Aspose.Words الكاملة وضمان استخدام تطبيقك له دون أي قيود. سنزودك بالشفرة المصدرية اللازمة ونرشدك إلى كيفية إعداد الترخيص بفعالية.
 
@@ -111,7 +104,6 @@ try {
 
 في هذا البرنامج التعليمي، تناولنا الخطوات الأساسية لتطبيق الترخيص على Aspose.Words لجافا. يُعدّ الترخيص أمرًا بالغ الأهمية للاستفادة القصوى من هذه المكتبة القوية. الآن، يمكنك إنشاء مستندات Word وتحريرها ومعالجتها في تطبيقات جافا بسلاسة.
 
-
 ## الأسئلة الشائعة
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Words لـ Java؟
@@ -130,15 +122,3 @@ try {
 نعم، يمكنك العثور على مشاريع نموذجية وأمثلة برمجية في وثائق Aspose.Words لـ Java.
 
 الآن بعد أن أصبح لديك فهم شامل لتطبيق الترخيص على Aspose.Words لـ Java، يمكنك البدء في الاستفادة من ميزاته القوية لمعالجة المستندات في تطبيقات Java الخاصة بك.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

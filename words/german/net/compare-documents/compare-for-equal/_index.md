@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergleichen auf Gleichheit im Word-Dokument
 
 ## Einführung
@@ -99,15 +93,3 @@ Sie können das Dokument speichern, indem Sie `Save` Methode, und die Revisionen
 
 ### Unterstützt Aspose.Words für .NET Vergleiche in anderen Sprachen als Englisch?
 Ja, Aspose.Words für .NET unterstützt den Dokumentvergleich in mehreren Sprachen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

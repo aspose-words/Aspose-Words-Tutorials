@@ -51,10 +51,6 @@ title: 如何使用 Java 和 Aspose.Words 创建包含 ActiveX 的 docx
 url: /zh/java/using-document-elements/how-to-create-docx-containing-activex-with-java-and-aspose-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 和 Aspose.Words 创建包含 ActiveX 的 docx
 
 如果您需要 **创建包含 ActiveX 的 docx**，本指南提供完整的解决方案。您将学习如何使用 Aspose.Words for Java **向 Word 文件插入 ActiveX 命令按钮**，然后将结果保存为可在 Microsoft Word 中打开的 .docx。
@@ -248,8 +244,3 @@ public class ActiveXDocxCreator {
 - [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

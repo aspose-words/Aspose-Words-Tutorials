@@ -60,23 +60,11 @@ og_description: Aspose.Words ile Word'de bir grafik serisini hızlıca etiketley
 og_image_alt: Aspose.Words for .NET kullanılarak oluşturulan etiketli bir veri serisi içeren histogram grafiği bulunan bir Word belgesini gösteren ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET kullanarak Word'de bir Histogram Grafiğine Adlandırılmış Veri Serisi Ekleyin
 Bu öğreticide, Aspose.Words for .NET ile bir Word belgesi oluşturma, bir histogram grafiği ekleme ve adı ve değerleri kabul eden ChartSeriesCollection.Add aşırı yüklemesini kullanarak etiketli bir veri serisi ekleme gösterilmektedir. Seriyi adlandırarak, grafikteki her veri kümesini net bir şekilde tanımlayabilir ve görsel çıktının daha kolay okunup yorumlanmasını sağlayabilirsiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -116,12 +104,3 @@ A: Aşırı yükleme bir `double[]` bekler; `int[]` veya diğer sayısal diziler
 
 **Q: Sağladığım seri adı otomatik olarak grafikte görünecek mi?**  
 A: İlk argüman olarak verilen string (ör. "Demo Series"), seri başlığı olarak kullanılır ve varsayılan olarak grafik açıklamasında gösterilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

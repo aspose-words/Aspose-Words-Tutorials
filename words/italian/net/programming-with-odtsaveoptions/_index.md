@@ -7,12 +7,6 @@
 "weight": 1650
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione di testi con Odtsaveoptions
 
 tutorial di Aspose.Words per .NET sono una risorsa preziosa per imparare a gestire e sfruttare appieno le funzionalità del software nei progetti di sviluppo. Il tutorial "Elaborazione testi con OdtSaveOptions" vi guiderà passo dopo passo nell'utilizzo della classe OdtSaveOptions per salvare e convertire documenti Word in formato ODT (Open Document Text). Imparerete a specificare diverse opzioni di backup, come la compressione delle immagini, la gestione dei font, le opzioni di formattazione del testo e altro ancora.
@@ -25,14 +19,3 @@ Che tu abbia bisogno di convertire documenti, manipolare contenuti, gestire la f
 | Titolo | Descrizione |
 | --- | --- |
 | [Unità di misura](./measure-unit/) | Scopri come configurare la funzionalità delle unità di misura in Aspose.Words per .NET per preservare la formattazione del documento durante la conversione ODT. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

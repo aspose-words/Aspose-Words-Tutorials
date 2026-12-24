@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lebegő táblázat pozíciójának lekérése
 
 ## Bevezetés
@@ -118,14 +112,3 @@ Abszolút! Az Aspose.Words for .NET nagy teljesítményű dokumentumautomatizál
 
 ### Hol találok további információkat és forrásokat az Aspose.Words for .NET-ről?
 Részletes dokumentációt és forrásokat találhat a következő címen: [Aspose.Words .NET dokumentációs oldal](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

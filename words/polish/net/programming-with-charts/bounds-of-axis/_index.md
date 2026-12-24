@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Granice osi na wykresie
 
 ## Wstęp
@@ -130,14 +124,3 @@ Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/w
 
 ### Jak mogę uzyskać pomoc dotyczącą Aspose.Words?
 Możesz odwiedzić [forum wsparcia](https://forum.aspose.com/c/words/8) po pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

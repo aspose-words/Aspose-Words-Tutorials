@@ -24,10 +24,6 @@ title: Jak wykrywać czcionki w C# – użyj wywołania zwrotnego z Aspose.Words
 url: /pl/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykrywać czcionki w C# – użycie callbacka z Aspose.Words
 
 Kiedykolwiek potrzebowałeś **jak wykrywać czcionki** w dokumencie Word programowo i zastanawiałeś się, dlaczego niektóre znaki wyglądają dziwnie po konwersji? Nie jesteś sam. W wielu rzeczywistych projektach — generatorach faktur, eksporterach raportów czy potokach przetwarzania wsadowego — brakujące czcionki powodują ciche błędy układu, które trudno zdebugować.  
@@ -318,8 +314,3 @@ No missing fonts detected.
 ## Podsumowanie
 
 Przeszliśmy przez **jak wykrywać czcionki** w dokumencie Word, podłączając własny callback ostrzeżeń do Aspose.Words. Podejście jest lekkie, wymaga
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

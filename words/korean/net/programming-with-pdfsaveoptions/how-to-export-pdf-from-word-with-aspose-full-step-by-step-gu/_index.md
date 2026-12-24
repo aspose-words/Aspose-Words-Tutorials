@@ -30,10 +30,6 @@ title: Aspose를 사용하여 Word에서 PDF로 내보내는 방법 – 전체 �
 url: /ko/net/programming-with-pdfsaveoptions/how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 Aspose를 사용해 PDF 내보내기 – 전체 단계별 가이드
 
 Word 파일에서 레이아웃이나 떠다니는 이미지가 손실되지 않도록 **PDF 내보내는 방법**을 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다. 자동 보고서, 청구서 생성, e‑learning 콘텐츠 등 많은 프로젝트에서 .docx 파일을 신뢰할 수 있는 PDF로 변환하는 것이 일상적인 고민거리입니다.  
@@ -194,16 +190,9 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ![Aspose.Words를 사용한 PDF 내보내기 – 도형을 위한 인라인 Figure 태그](/images/how-to-export-pdf-aspose.png)
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Words로 Word를 PDF로 저장 – 완전 C# 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [Word 문서 헤더·푸터·북마크를 PDF로 내보내기](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरचित दस्तावेज़ टैग रेंज XML मैपिंग प्रारंभ करें
 
 ## परिचय
@@ -128,14 +122,3 @@ doc.Save(dataDir + "WorkingWithSdt.StructuredDocumentTagRangeStartXmlMapping.doc
 
 ### मैं किसी दस्तावेज़ से XML भाग कैसे हटा सकता हूँ?
 आप कॉल करके XML भाग को हटा सकते हैं `Remove` विधि पर `CustomXmlParts` संग्रह, पारित `xmlPartId` XML का वह भाग जिसे आप हटाना चाहते हैं.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Πώς να δημιουργήσετε έγγραφο Word προγραμ
 url: /el/java/document-manipulation/how-to-create-word-document-programmatically-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο Word προγραμματιστικά με το Aspose.Words
 
 Αν χρειάζεστε **να δημιουργήσετε έγγραφο Word προγραμματιστικά**, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να ξεκινήσετε από ένα κενό αρχείο Word, να εισάγετε έναν έλεγχο περιεχομένου (επίσης γνωστό ως Structured Document Tag), και τελικά **να αποθηκεύσετε το έγγραφο ως docx** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Words.
@@ -250,8 +246,3 @@ Document created and saved as SDT.docx
 - [Προσθήκη πεδίου Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
 - [Προσθήκη πεδίου Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
 - [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

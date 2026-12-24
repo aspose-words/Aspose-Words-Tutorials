@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στόχος σύγκρισης σε έγγραφο του Word
 
 ## Εισαγωγή
@@ -128,15 +122,3 @@ docA.Save(dataDir + "ComparedDocument.docx");
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 
 Μπορείτε να δείτε την ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojit se k průběžnému programu
 
 ## Zavedení
@@ -111,14 +105,3 @@ Ano, ale pro zajištění bezproblémového sloučení bude možná nutné uprav
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Podporu můžete získat na fóru komunity Aspose [zde](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose を使用して画像を挿入し、Word 文書で非表示にす�
 url: /ja/java/images-shapes/how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して画像を挿入し、Word 文書で非表示にする方法
 
 Word ファイルに **aspose insert image** を挿入し、画像を非表示にしたい場合、このガイドで具体的な手順を示します。画像を挿入し、非表示としてマークし、レイアウトに影響を与えずに文書を保存する完全な Java の例が確認できます。  
@@ -210,8 +206,3 @@ public class InsertAndHideImage {
 - [Java で docx に画像を挿入し、Word で画像を非表示にする方法](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 - [Aspose.Words を使用して Java で非表示画像付きの Word 文書を作成する](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
 - [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

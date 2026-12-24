@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construye una mesa con estilo
 
 ## Introducción
@@ -154,14 +148,3 @@ Sí, Aspose.Words para .NET requiere una licencia para su funcionalidad completa
 
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Puede encontrar documentación completa y ejemplos en [Página de documentación de Aspose.Words para .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

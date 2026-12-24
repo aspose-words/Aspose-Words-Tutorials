@@ -63,10 +63,6 @@ title: Встраивание изображений в виде base64 при �
 url: /ru/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание изображений в формате base64 при конвертации DOCX в Markdown на Java
 
 Когда‑нибудь вам нужно было **встраивать изображения в формате base64** при конвертации файла Word DOCX в Markdown? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда сгенерированный Markdown ссылается на внешние файлы изображений, нарушая переносимость для генераторов статических сайтов или конвейеров документации.  
@@ -296,11 +292,3 @@ A: Увеличьте размер кучи JVM (`-Xmx4g`) или разбейт
 - [Как встраивать изображения в Markdown при конвертации Docx](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Загрузка изображений в CDN при полной конвертации Docx в Markdown](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Конвертация Docx в Markdown с экспортом математических уравнений в LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

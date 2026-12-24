@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des autorisations de documents
-
 
 ## Introduction
 
@@ -102,13 +95,3 @@ La gestion des autorisations des documents est essentielle pour préserver la co
 Maintenant que vous maîtrisez la gestion des autorisations de documents avec Aspose.Words pour Java, il est temps de mettre ces connaissances en pratique. Améliorez vos processus de gestion documentaire et protégez vos données en toute simplicité.
 
 N'oubliez pas que la sécurité des documents est un processus continu, alors restez vigilant et utilisez les puissantes fonctionnalités offertes par Aspose.Words pour Java pour protéger vos précieux documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera numrering med mellanslag
 
 ## Introduktion
@@ -116,16 +110,3 @@ Den här specifika funktionen är skräddarsydd för Aspose.Words för .NET, utf
 
 ### Hur kan jag få en tillfällig licens för Aspose.Words för .NET?
 Du kan få en tillfällig licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) sida.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Dengan Opsi Format Impor
 
 ## Perkenalan
@@ -112,14 +106,3 @@ Gambar biasanya ditangani dengan lancar, tetapi pastikan dokumen sumber dan tuju
 
 ###ment sebelum menyimpan?
 Anda dapat menyajikan dokumen dalam bentuk aliran atau menggunakan penampil di aplikasi Anda untuk melihat pratinjaunya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

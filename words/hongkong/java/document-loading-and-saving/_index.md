@@ -9,12 +9,6 @@ url: /zh-hant/java/document-loading-and-saving/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 儲存圖像 – 文件載入與儲存
 
 Aspose.Words for Java 讓您輕鬆 **從 Word 儲存圖像**，同時提供強大的載入與儲存功能。在本指南中，您將了解如何擷取圖像、載入各種文件類型，並將工作儲存為 PDF、HTML 等格式——全部以清晰的逐步說明呈現。
@@ -209,11 +203,3 @@ Aspose.Words for Java 讓您輕鬆 **從 Word 儲存圖像**，同時提供強�
 **最後更新：** 2025-12-19  
 **測試環境：** Aspose.Words for Java 24.12（最新）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

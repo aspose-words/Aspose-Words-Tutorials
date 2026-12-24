@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση με συμβολοσειρά
-
 
 ## Εισαγωγή
 
@@ -111,14 +104,3 @@ doc.Save(dataDir + "FindAndReplace.ReplaceWithString.docx");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να λάβετε υποστήριξη από το [Κοινότητα Άσποζ](https://forum.aspose.com/c/words/8) ή αγοράστε premium υποστήριξη εάν χρειάζεται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

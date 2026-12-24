@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση δεδομένων XML στο Aspose.Words για Java
-
 
 ## Εισαγωγή στη χρήση δεδομένων XML στο Aspose.Words για Java
 
@@ -84,14 +77,3 @@ doc.save("Your Directory Path" + "MustacheSyntaxUsingDataSet.docx");
 ### Ποια είναι η σύνταξη του Mustache και πότε πρέπει να τη χρησιμοποιώ;
 
 Η σύνταξη Mustache σάς επιτρέπει να μορφοποιείτε τα πεδία συγχώνευσης αλληλογραφίας με πιο ευέλικτο τρόπο. Χρησιμοποιήστε `doc.getMailMerge().setUseNonMergeFields(true)` για να ενεργοποιήσετε τη σύνταξη Mustache.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

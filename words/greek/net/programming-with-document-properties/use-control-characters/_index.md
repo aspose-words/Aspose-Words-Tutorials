@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση χαρακτήρων ελέγχου
 
 ## Εισαγωγή
@@ -125,15 +119,3 @@ doc.Save("path/to/your/modified/document.docx");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες ή να λάβω υποστήριξη;
 Δείτε το [Τεκμηρίωση Aspose.Words](https://reference.aspose.com/words/net/) ή επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

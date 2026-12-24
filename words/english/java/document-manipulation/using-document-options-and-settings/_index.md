@@ -7,15 +7,7 @@ weight: 31
 url: /java/document-manipulation/using-document-options-and-settings/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Document Options and Settings in Aspose.Words for Java
-
 
 ## Introduction to Using Document Options and Settings in Aspose.Words for Java
 
@@ -134,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Editing languages play a vital role in document processing. With Aspose.Words for Java, you can set and customize editing languages to suit your document's linguistic needs.
 
-
 ## Conclusion
 
 In this guide, we've delved into the various document options and settings available in Aspose.Words for Java. From optimization and error display to style cleanup and viewing options, this powerful library offers extensive capabilities for managing and customizing your documents.
@@ -188,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

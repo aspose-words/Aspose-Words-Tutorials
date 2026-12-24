@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 忽略字段内的文本
 
 ## 介绍
@@ -102,14 +96,3 @@ doc.Range.Replace(regex, "*", options);
 
 ### 如何获得 Aspose.Words 的技术支持？
 如需技术帮助，请访问 [Aspose.Words 支持论坛](https://forum.aspose.com/c/words/8) 您可以在其中发布您的疑问并与社区互动。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

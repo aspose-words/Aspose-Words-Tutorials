@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sabit Formlu XAML Belgelerini Kaydetmek İçin Aspose.Words Java'da Ustalaşma
 
 ## giriiş
@@ -228,13 +221,3 @@ Olası istisnaları etkili bir şekilde yönetmek ve günlüğe kaydetmek için 
 
 **3. Lisans olmadan Aspose.Words for Java'yı kullanabilir miyim?**
 Evet, ancak belgelerde filigran gibi sınırlamalarla karşılaşacaksınız. Başvuruda bulunmayı düşünün [geçici lisans](https://purchase.aspose.com/temporary-license/) gerekirse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

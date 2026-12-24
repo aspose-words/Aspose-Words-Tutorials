@@ -70,23 +70,11 @@ og_description: देखें कि Aspose.Words के साथ बैच �
 og_image_alt: Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ों में लाल तिरछा टेक्स्ट वॉटरमार्क कैसे जोड़ें, यह दर्शाने वाला गाइड
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ों में लाल तिरछा टेक्स्ट वॉटरमार्क जोड़ें
 यह ट्यूटोरियल दिखाता है कि बैच रिपोर्ट जनरेशन के दौरान बनाए गए प्रत्येक Word दस्तावेज़ में स्वचालित रूप से लाल तिरछा टेक्स्ट वॉटरमार्क कैसे एम्बेड किया जाए। Aspose.Words for .NET के Document और DocumentBuilder क्लासों का उपयोग करके, वॉटरमार्क को प्रोग्रामेटिक रूप से फ़ाइलों के निर्मित होने पर लागू किया जाता है, जिससे प्रत्येक दस्तावेज़ में समान ब्रांडिंग या गोपनीयता नोटिस बिना मैन्युअल प्रयास के शामिल हो जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -126,12 +114,3 @@ A: यह स्निपेट एक नया **Document** इंस्टे
 
 **Q: पूर्वनिर्धारित **Color.Red** के बजाय वॉटरमार्क के लिए कस्टम RGB रंग कैसे उपयोग करूँ?**  
 A: **TextWatermarkOptions** की **Color** प्रॉपर्टी को **Color.FromArgb(red, green, blue)** के साथ कस्टम रंग असाइन करें, उदाहरण के लिए बैंगनी के लिए `Color = Color.FromArgb(128, 0, 128)`।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

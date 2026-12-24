@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte bodový graf slov pomocí Aspose.Words
 
 Aspose.Words pro .NET zjednodušuje programově vytvářet a manipulovat s dokumenty Wordu. Tento příklad ukazuje, jak vložit bodový graf do dokumentu Wordu. Inicializací dokumentu pomocí `DocumentBuilder` Pro tvorbu obsahu a programově vkládání dat grafů můžete do svých dokumentů efektivně přidávat bodové grafy profesionální úrovně. Díky intuitivnímu API zefektivňuje Aspose.Words automatizaci dokumentů pro vývojáře .NET a šetří tak čas a úsilí.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-charts/insert-scatter-chart" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li spustit tento příklad, postupujte takto:  
 
@@ -49,12 +37,3 @@ Chcete-li spustit tento příklad, postupujte takto:
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

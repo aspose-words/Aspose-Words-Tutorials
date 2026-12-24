@@ -48,10 +48,6 @@ title: Docx opslaan als markdown – Complete gids met afbeeldingsextractie
 url: /nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-complete-guide-with-image-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docx opslaan als markdown – Complete gids met afbeeldingsextractie
 
 Heb je je ooit afgevraagd hoe je **docx als markdown** kunt opslaan zonder de afbeeldingen die in je Word‑bestand zijn verborgen te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen een rich‑text document om te zetten naar schone markdown en eindigen met kapotte afbeeldingskoppelingen.  
@@ -296,8 +292,3 @@ Vanaf hier kun je:
 
 - [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: สร้างเอกสาร Word อย่างอัตโนม�
 url: /th/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Word อย่างโปรแกรมและเพิ่มปุ่ม ActiveX
 
 หากคุณต้องการ **สร้างเอกสาร Word อย่างโปรแกรม**, คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมดด้วย Aspose.Words for .NET. คุณจะได้เรียนรู้วิธี **เพิ่มองค์ประกอบควบคุม ActiveX ใน Word** และ **แทรกวัตถุปุ่มคำสั่ง ActiveX** ในตัวอย่างเดียวที่สมบูรณ์แบบ
@@ -222,8 +218,3 @@ namespace WordActiveXDemo
 - [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [สร้างเอกสาร Word พร้อม Header และ Footer ด้วย Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [แทรกภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

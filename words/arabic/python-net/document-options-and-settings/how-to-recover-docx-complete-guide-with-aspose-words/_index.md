@@ -49,10 +49,6 @@ title: كيفية استعادة ملفات DOCX – دليل كامل مع Aspo
 url: /ar/python/document-options-and-settings/how-to-recover-docx-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعادة DOCX – دليل كامل مع Aspose.Words
 
 هل تساءلت يومًا **كيف تستعيد ملفات docx** التي ترفض الفتح بعد انقطاع مفاجئ للتيار أو محرر طرف ثالث معطوب؟ لست وحدك. في العديد من المشاريع الواقعية يمكن أن يتسبب DOCX تالف في إيقاف سير العمل بأكمله، لكن Aspose.Words يوفر لك شبكة أمان يمكنك التحكم فيها برمجيًا.
@@ -248,8 +244,3 @@ if __name__ == "__main__":
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية استعادة docx – تعيين وضع الاستعادة وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

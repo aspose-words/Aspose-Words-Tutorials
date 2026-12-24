@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentarer
 
 ## Introduktion
@@ -121,14 +115,3 @@ Ja, du kan ta bort kommentarer programmatiskt genom att gå igenom kommentarerna
 ### Kan jag lägga till svar i kommentarer?
 
 Med Aspose.Words kan du arbeta med trådade kommentarer, vilket gör att du kan lägga till svar på befintliga kommentarer för mer detaljerade diskussioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

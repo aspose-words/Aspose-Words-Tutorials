@@ -65,10 +65,6 @@ title: 如何使用 C# 和 DocumentBuilder 在 Word 中对形状进行分组
 url: /zh/java/images-shapes/how-to-group-shapes-in-word-with-c-and-documentbuilder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Word 中使用 C# 和 DocumentBuilder 对形状进行分组
 
 如果您需要在 C# 应用程序中**对 Word 中的形状进行分组**，本教程将完整演示操作步骤。您将看到如何*插入矩形形状*、将多个绘图合并为一个组，最终**创建一个包含分组对象的空白 Word 文件**。
@@ -287,8 +283,3 @@ static Document CreateBlankWordFile()
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

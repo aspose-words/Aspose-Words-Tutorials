@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vlastností dokumentu v Aspose.Words pro Javu
-
 
 ## Úvod do vlastností dokumentu
 
@@ -171,14 +164,3 @@ Propojení s obsahem v dokumentu umožňuje vytvářet dynamické odkazy na konk
 ### Jak mohu v Aspose.Words pro Javu převádět mezi různými měrnými jednotkami?
 
 V Aspose.Words pro Javu můžete převádět mezi různými měrnými jednotkami pomocí `ConvertUtil` třída. Poskytuje metody pro převod jednotek, jako jsou palce na body, body na centimetry a další.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Wie man Bilder in markdown einbettet – vollständige Anleitung zur Konv
 url: /de/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder in Markdown einbettet – vollständiger Leitfaden zur Konvertierung von Word‑Dokumenten
 
 Haben Sie sich jemals gefragt, wie man **Bilder in Markdown einbettet**, wenn Sie eine Word‑Datei in ein sauberes Markdown‑Dokument umwandeln müssen? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn ihre Bilder nach einer einfachen Konvertierung von docx zu Markdown verschwinden oder als defekte Links erscheinen. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.Words können Sie jedes Bild direkt in die Markdown‑Datei als Base64‑String einbetten – ohne externe Assets. In diesem Leitfaden lernen Sie **wie man Bilder einbettet**, sodass Ihr Markdown eigenständig und portabel bleibt.
@@ -274,11 +270,3 @@ A: Ja, eine kommerzielle Lizenz entfernt Evaluations‑Limits; eine kostenlose T
 - [Convert Docx To Markdown Full Java Guide With Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/)
 - [Embed Images As Base64 When Converting Docx To Markdown In J](/words/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 - [How to Save Page as JPEG and Extract Images from Documents with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-images-from-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

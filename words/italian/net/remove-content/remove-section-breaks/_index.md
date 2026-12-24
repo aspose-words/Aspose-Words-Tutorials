@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi interruzioni di sezione nel documento Word
 
 ## Introduzione
@@ -115,14 +109,3 @@ Assolutamente! Puoi creare uno script per iterare su più documenti e applicare 
 In genere no. Tuttavia, è sempre consigliabile rivedere il documento dopo le modifiche per assicurarsi che la formattazione rimanga intatta.
 
 ### Esempio di codice sorgente per rimuovere le interruzioni di sezione utilizzando Aspose.Words per .NET
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

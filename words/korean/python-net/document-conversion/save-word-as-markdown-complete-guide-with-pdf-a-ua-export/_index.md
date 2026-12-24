@@ -22,10 +22,6 @@ title: 워드를 마크다운으로 저장 – PDF/A‑UA 내보내기가 포함
 url: /ko/python/document-conversion/save-word-as-markdown-complete-guide-with-pdf-a-ua-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 마크다운으로 저장 – PDF/A‑UA 내보내기 완전 가이드
 
 Word를 마크다운으로 **저장**해야 할 때, LaTeX 수식과 고해상도 이미지를 그대로 유지하는 방법을 몰라 고민한 적이 있나요? 이 튜토리얼에서는 Aspose.Words for Python을 사용해 **Word를 마크다운으로 저장**하는 방법과 **docx를 마크다운으로 변환**, **마크다운 이미지 해상도 설정**, 그리고 **Word를 PDF/A‑UA로 변환**하는 방법을 다룹니다.
@@ -203,8 +199,3 @@ Aspose.Words는 평가 모드에서 무료로 동작하지만 생성된 파일�
 이제 수식, 고해상도 이미지, 빈 단락을 보존하면서 **Word를 마크다운으로 저장**하는 방법과 PDF/A‑UA 형식으로 **Word를 PDF로 변환**하는 방법을 알게 되었습니다. 동일한 스크립트는 **복구 모드로 docx 로드**, **마크다운 이미지 해상도 설정**, 그리고 실제 프로젝트에서 마주칠 수 있는 엣지 케이스를 처리하는 방법을 보여줍니다.
 
 다음 단계가 준비되셨나요? 이 스크립트를 CI 파이프라인에 연결해 `.docx` 커밋마다 자동으로 최신 마크다운 및 PDF 자산을 생성해 보세요. 혹은 `HtmlSaveOptions`를 사용해 마크다운과 함께 웹용 버전을 생성해 실험해 볼 수도 있습니다. 가능성은 무한합니다—옵션만 조정하면 됩니다
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

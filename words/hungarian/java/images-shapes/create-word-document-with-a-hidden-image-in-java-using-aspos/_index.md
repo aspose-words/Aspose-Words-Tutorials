@@ -35,10 +35,6 @@ title: Word-dokumentum létrehozása rejtett képpel Java-ban az Aspose.Words se
 url: /hu/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum létrehozása rejtett képpel Java-ban az Aspose.Words segítségével
 
 Ha programozott módon **word dokumentumot** kell létrehoznod, az Aspose.Words for Java egyszerűvé teszi ezt. Ez az útmutató bemutatja, hogyan **rejtett képet** lehet elhelyezni, **képet hozzáadni a Word dokumentumhoz**, és **rejtett képet beszúrni** egyetlen dokumentumban, miközben a elrendezés tiszta marad.
@@ -181,8 +177,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Lebegő kép beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
 - [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

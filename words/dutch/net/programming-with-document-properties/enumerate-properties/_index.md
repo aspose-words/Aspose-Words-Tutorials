@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen opsommen
 
 ## Invoering
@@ -121,15 +115,3 @@ Ja, Aspose.Words ondersteunt meerdere .NET-talen, waaronder VB.NET.
 
 ### Waar kan ik meer voorbeelden vinden?
 Bekijk de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en gedetailleerde informatie.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

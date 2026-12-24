@@ -33,10 +33,6 @@ title: C#를 사용하여 Word에서 도형 숨기기 – 단계별 가이드
 url: /ko/net/programming-with-shapes/how-to-hide-shape-in-word-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Word에서 도형 숨기기 – 완전한 프로그래밍 가이드
 
 If you need to **도형 숨기기** inside a Microsoft Word file, this guide shows you the exact steps in C#. You’ll see how to load a Word document, locate the first shape, set its Hidden property, and save the updated file—all with a single, runnable example.
@@ -203,8 +199,3 @@ Next, you might explore related topics such as **hide shape in word** with condi
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

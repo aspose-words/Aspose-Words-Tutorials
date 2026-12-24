@@ -63,10 +63,6 @@ title: إنشاء شكل صندوق نص في جافا – دليل شامل ل�
 url: /ar/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-adding-shado/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل صندوق نص في Java – دليل كامل لإضافة الظلال
 
 هل تساءلت يومًا كيف **تنشئ شكل صندوق نص** في Java وتضيف له ظلًا أنيقًا؟ لست وحدك. سواء كنت تُنشئ تقارير، أو تصمم منشورات تسويقية، أو مجرد تجربة تنسيق المستندات، فإن صندوق النص المظلل يمكن أن يجعل مخرجاتك تبدو أكثر احترافية.
@@ -280,8 +276,3 @@ public class ShadowEffectDemo {
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

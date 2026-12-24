@@ -5,9 +5,7 @@
 "url": "/zh-hant/python-net/document-operations/aspose-words-markdown-load-options-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # 掌握 Python 中的 Aspose.Words Markdown 載入選項
 
 ## 介紹
@@ -164,7 +162,3 @@ def test_import_underline_formatting(self):
 - **購買**： [購買 Aspose 許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [臨時執照](https://releases.aspose.com/words/python/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/words/10)
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

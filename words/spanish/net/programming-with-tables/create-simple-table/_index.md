@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una tabla sencilla
 
 ## Introducción
@@ -139,14 +133,3 @@ Puede obtener ayuda visitando Aspose.Words [foro de soporte](https://forum.aspos
 
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Words para .NET?
 La documentación detallada se puede encontrar [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

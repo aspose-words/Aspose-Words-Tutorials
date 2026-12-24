@@ -7,23 +7,11 @@ keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html inse
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words for .NET 在 Word 文件中插入對齊的 HTML
 本教學示範如何使用 Aspose.Words for .NET 的 DocumentBuilder 將 HTML 標記嵌入 Word 文件並控制其對齊方式。您將看到如何插入 HTML、設定段落對齊（左、置中或右），以及儲存最終文件。此範例特別適合需要在程式產生 Word 檔時保留網頁樣式格式的開發人員。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-aligned-html" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: 不支援的標籤會被忽略，其內部文字會以純文字形式插入�
 
 **Q: 在儲存文件之前需要關閉 DocumentBuilder 嗎？**  
 A: 不需要額外關閉；插入 HTML 後即可直接呼叫 doc.Save 並指定檔名與格式，builder 的資源會自動釋放。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

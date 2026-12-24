@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita le funzionalità OpenType
 
 Scopri come abilitare le funzionalità OpenType nei tuoi documenti Word con Aspose.Words per .NET. Questo tutorial dettagliato ti guiderà passo dopo passo nell'utilizzo delle funzionalità OpenType come legature, alternative stilistiche, sostituzioni contestuali e altro ancora. Scopri come abilitare queste funzionalità per migliorare la tipografia e l'aspetto dei tuoi documenti Word.
@@ -21,13 +15,3 @@ Scopri come abilitare le funzionalità OpenType nei tuoi documenti Word con Aspo
 | Titolo | Descrizione |
 | --- | --- |
 | [Funzionalità di tipo aperto](./open-type-features/) | Scopri come abilitare le funzionalità OpenType nei documenti Word utilizzando Aspose.Words per .NET con questa guida dettagliata e passo dopo passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 1380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów z zakładkami
-
 
 Samouczki Aspose.Words for .NET przeprowadzą Cię przez różne funkcje i techniki programowania dla Words Processing z zakładkami w dokumentach Word. W tych samouczkach nauczysz się, jak tworzyć, zmieniać nazwy, usuwać i nawigować między zakładkami. Dowiesz się również, jak wyodrębniać i zastępować zawartość zakładek, a także jak dodawać dynamiczne zakładki i używać ich do generowania niestandardowych raportów.
 
@@ -34,14 +27,3 @@ Postępując zgodnie z tymi samouczkami, będziesz w stanie skutecznie manipulow
 | [Pokaż Ukryj Zawartości Zakładek W Dokumencie Word](./show-hide-bookmarked-content/) | Dowiedz się, jak wyświetlać i ukrywać zawartość zakładek w dokumentach programu Word za pomocą pakietu Aspose.Words dla platformy .NET, korzystając ze szczegółowego przewodnika krok po kroku. |
 | [Rozplątywanie w dokumencie Word](./untangle/) | Opanuj rozplątywanie zakładek w dokumentach Worda za pomocą Aspose.Words dla .NET dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Idealne dla programistów .NET. |
 | [Usuń wiersz według zakładki w dokumencie Word](./delete-row-by-bookmark/) | Dowiedz się, jak usunąć wiersz za pomocą zakładki w dokumencie Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby skutecznie zarządzać dokumentami. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: सुलभ PDF बनाएं – Word को PDF में बदल�
 url: /hi/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेसिबल PDF बनाएं – Aspose.Words के साथ Word को PDF में बदलें
 
 क्या आपको कभी **एक्सेसिबल PDF बनाना** पड़ा है Word फ़ाइल से लेकिन आप सुनिश्चित नहीं थे कि कौन सी सेटिंग्स अनुपालन की गारंटी देती हैं? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे पाते हैं कि साधारण PDF निर्यात अक्सर वह एक्सेसिबिलिटी मेटाडेटा नहीं देता जो स्क्रीन रीडर्स पर निर्भर करता है।  
@@ -232,8 +228,3 @@ class Program
 ## निष्कर्ष
 
 हमने अभी **एक्सेसिबल PDF बनाया** एक Word स्रोत से, `.docx` (अर्थात **docx को pdf में बदलें**) लोड करने से लेकर PDF/UA‑2 अनुपालन कॉन्फ़िगर करने, और अंत में **document को pdf के रूप में सहेजें** तक सब कुछ कवर किया। वही पैटर्न किसी भी .NET प्रोजेक्ट में काम करता है जिसे **word को pdf में बदलना** है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Aspose.Words 将 Word 转换为 PDF – 完整指南
 url: /zh/net/basic-conversions/convert-word-to-pdf-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Words 将 Word 转换为 PDF – 完整指南
 
 是否曾想过如何在不使用第三方网页工具的情况下**将 Word 转换为 PDF**？也许你正在构建一个自动化报告引擎，需要一种可靠的方式在运行时*将 Word 保存为 PDF*。好消息是 Aspose.Words 让整个过程轻而易举，甚至可以生成符合 **PDF/UA‑2** 标准的文件——完美满足可访问性需求。
@@ -240,8 +236,3 @@ class Program
 
 **预期结果：**  
 在 `C:\MyFiles` 下会生成名为 `output.pdf` 的文件。使用 Adobe Acrobat 打开时，合规性面板会显示 “PDF/A‑2b, PDF/UA‑1”，证明你已经成功*将 word 转换为 pdf*。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

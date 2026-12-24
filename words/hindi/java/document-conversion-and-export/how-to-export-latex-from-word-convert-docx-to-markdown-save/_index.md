@@ -78,10 +78,6 @@ title: 'Word से LaTeX निर्यात कैसे करें: DOCX 
 url: /hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से LaTeX निर्यात कैसे करें: DOCX को markdown में बदलें और PDF के रूप में सहेजें
 
 क्या आपने कभी सोचा है **how to export LaTeX** को Word फ़ाइल से बिना किसी फैंसी समीकरण को खोए कैसे निर्यात किया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—शैक्षणिक पेपर, तकनीकी ब्लॉग, या आंतरिक दस्तावेज़—में लोगों को `.docx` से LaX निकालना, पूरी फ़ाइल को markdown में बदलना, और वितरण के लिए एक साफ़ PDF संस्करण रखना आवश्यक होता है।  
@@ -316,8 +312,3 @@ A: मूल रूप से नहीं; PDFs LaTeX को समझते �
 - [Word से LaTeX निर्यात करने की पूरी Java गाइड](/words/java/document-conversion-and-export/how-to-export-latex-from-docx-complete-java-guide/)
 - [Docx को Markdown में बदलें और Math Export के साथ पूरी गाइड](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-guide-with-math-export/)
 - [Docx को Txt के रूप में सहेजें और LaTeX Math Export के साथ पूरी Java गाइड](/words/java/document-conversion-and-export/save-docx-as-txt-with-latex-math-export-complete-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

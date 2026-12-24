@@ -7,12 +7,6 @@
 "weight": 1130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الكلمات مع المراجعات
 
 تشرح لك دروس معالجة الكلمات مع المراجعات ميزات معالجة الكلمات مع المراجعات في Aspose.Words for .NET. توضح لك هذه الدروس كيفية إضافة المراجعات وقبولها ورفضها وعرضها في مستند Word. ستتعلم أيضًا كيفية استعراض المراجعات، واسترجاع معلومات مفصلة عن كل مراجعة، وإجراء عمليات متقدمة مثل دمج المراجعات.
@@ -33,14 +27,3 @@
 | [الوصول إلى النسخة المنقحة](./access-revised-version/) تعرّف على كيفية الوصول إلى النسخة المُعدّلة من مستند وعرضها باستخدام Aspose.Words لـ .NET. اتبع دليلنا خطوة بخطوة لإدارة مستنداتك بسلاسة.
 | [نقل العقدة في المستند المتعقب](./move-node-in-tracked-document/) تعلّم كيفية نقل العقد في مستند Word مُتتبّع باستخدام Aspose.Words لـ .NET من خلال دليلنا المُفصّل خطوة بخطوة. مثالي للمطورين.
 | [مراجعة الشكل](./shape-revision/) تعرّف على كيفية التعامل مع تعديلات الأشكال في مستندات Word باستخدام Aspose.Words for .NET من خلال هذا الدليل الشامل. أتقن تتبع التغييرات، وإدراج الأشكال، والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

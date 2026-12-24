@@ -35,10 +35,6 @@ title: How to create blank Word document and group shapes in C#
 url: /net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create blank Word document and group shapes in C#
 
 If you need to **create blank Word document** programmatically, this guide shows you exactly how. You’ll see how to **add rectangle shape**, **insert image shape**, and **group multiple shapes** so they behave as a single object when you **add image to Word** later.
@@ -222,16 +218,9 @@ class Program
 * **Set `Shape.StrokeColor`** if you need a visible border around the rectangle.  
 * **Use high‑resolution PNGs** for the logo to avoid pixelation when
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,9 +5,7 @@
 "url": "/el/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # Τίτλος: Mastering DocSaveOptions στο Aspose.Words Python: Προστασία με κωδικό πρόσβασης και χρήση προσωρινών φακέλων
 
 ## Εισαγωγή
@@ -192,7 +190,3 @@ def save_using_temp_folder():
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/words/10)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις δυνατότητες επεξεργασίας εγγράφων σας με το Aspose.Words για Python. Καλή κωδικοποίηση!
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

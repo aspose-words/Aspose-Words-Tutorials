@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất tài liệu bằng Aspose.Words Java
-
 
 Trong thời đại kỹ thuật số ngày nay, việc kết xuất tài liệu đóng vai trò quan trọng trong nhiều ứng dụng khác nhau, từ việc tạo báo cáo đến việc tạo giao diện thân thiện với người dùng. Nếu bạn là một nhà phát triển Java đang tìm cách khai thác sức mạnh của việc kết xuất tài liệu, bạn đã đến đúng nơi rồi. Trong bài viết này, chúng ta sẽ đi sâu vào việc kết xuất tài liệu bằng Aspose.Words for Java, cung cấp cho bạn tất cả những hiểu biết sâu sắc và hướng dẫn cần thiết.
 
@@ -41,13 +34,3 @@ Nếu có bất kỳ câu hỏi, hỗ trợ hoặc trợ giúp nào, bạn luôn
 ## Hướng dẫn kết xuất tài liệu
 ### [Kết xuất hình dạng trong Aspose.Words cho Java](./rendering-shapes/)
 Học cách kết xuất hình dạng trong Aspose.Words cho Java với hướng dẫn từng bước này. Tạo hình ảnh EMF theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

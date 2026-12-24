@@ -7,18 +7,11 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemisahan Halaman Dokumen
 
 ## Perkenalan
 
 Pernahkah Anda bertanya-tanya bagaimana cara membagi dokumen Word yang besar menjadi beberapa halaman tanpa bersusah payah? Bayangkan Anda memiliki laporan atau manuskrip yang tebal, dan Anda memerlukan setiap halaman sebagai file terpisah. Kedengarannya merepotkan, bukan? Sekarang tidak lagi! Dengan Aspose.Words untuk Java, Anda dapat mengotomatiskan tugas ini hanya dalam beberapa langkah. Artikel ini akan memandu Anda melalui seluruh proses, langkah demi langkah. Jadi, ambil secangkir kopi, dan mari kita mulai!
-
 
 ## Prasyarat  
 
@@ -29,7 +22,6 @@ Sebelum kita mulai, mari pastikan Anda telah menyiapkan semuanya:
 3. Dokumen untuk Dipisah: Miliki dokumen Word Anda (misalnya, `Big document.docx`) siap untuk diproses.  
 4. Lisensi Aspose (opsional): Untuk membuka fitur lengkap, Anda mungkin memerlukan lisensi. Ambil [lisensi sementara](https://purchase.aspose.com/temporary-license/) jika diperlukan.  
 
-
 ## Paket Impor  
 
 Pertama, Anda perlu mengimpor paket yang diperlukan ke dalam proyek Java Anda. Berikut kode boilerplate-nya:  
@@ -39,7 +31,6 @@ import com.aspose.words.Document;
 import java.text.MessageFormat;
 import java.io.IOException;
 ```  
-
 
 ## Langkah 1: Muat Dokumen  
 
@@ -53,7 +44,6 @@ Document doc = new Document(dataDir + "Big document.docx");
 - Mengganti `"Your/Document/Directory/"` dengan jalur ke direktori dokumen Anda.  
 - `"Big document.docx"` adalah berkas yang akan Anda bagi menjadi halaman-halaman individual.  
 
-
 ## Langkah 2: Dapatkan Jumlah Halaman Total  
 
 Sekarang setelah dokumen dimuat, Anda perlu menentukan berapa banyak halaman yang ada di dalamnya. Ini dilakukan dengan menggunakan `getPageCount` metode.  
@@ -64,7 +54,6 @@ int pageCount = doc.getPageCount();
 
 - `getPageCount` mengambil jumlah total halaman pada dokumen Word Anda.  
 - Hasilnya disimpan di `pageCount` variabel untuk diproses lebih lanjut.  
-
 
 ## Langkah 3: Ulangi Setiap Halaman  
 
@@ -89,11 +78,9 @@ for (int page = 0; page < pageCount; page++) {
    - Itu `save` metode menulis halaman yang diekstrak ke berkas baru.  
    - `MessageFormat.format` secara dinamis memberi nama setiap file sebagai `SplitDocument.PageByPage_1.docx`Bahasa Indonesia: `SplitDocument.PageByPage_2.docx`, dan seterusnya.  
 
-
 ## Kesimpulan  
 
 Memisahkan halaman dari dokumen Word yang besar tidak pernah semudah ini. Dengan Aspose.Words untuk Java, Anda dapat menyelesaikan tugas ini dalam hitungan menit. Baik Anda mengelola laporan, kontrak, atau e-book, solusi ini adalah alat yang tepat untuk Anda. Jadi, tunggu apa lagi? Mulailah memisahkan dokumen-dokumen tersebut seperti seorang profesional!  
-
 
 ## Pertanyaan yang Sering Diajukan  
 
@@ -111,14 +98,3 @@ Itu `extractPages` metode mempertahankan semua konten, termasuk gambar, tabel, d
 
 ### Bisakah saya membagi tipe file lain seperti PDF?  
 Tidak, tutorial ini berfokus pada dokumen Word. Untuk pemisahan PDF, gunakan Aspose.PDF.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

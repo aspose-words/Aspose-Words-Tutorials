@@ -59,10 +59,6 @@ title: JavaでDOCXをMarkdownに変換する際に画像をbase64で埋め込む
 url: /ja/java/document-conversion-and-export/embed-images-as-base64-when-converting-docx-to-markdown-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown に変換する際に画像を base64 で埋め込む（Java）
 
 Word DOCX ファイルを Markdown に変換する際に **画像を base64 で埋め込む** 必要がありましたか？ あなただけではありません。生成された Markdown が外部画像ファイルを参照してしまい、静的サイトジェネレータやドキュメントパイプラインでのポータビリティが失われるという壁に多くの開発者がぶつかっています。
@@ -293,10 +289,3 @@ A: JVM ヒープを増やす（`-Xmx4g`）か、ソースドキュメントを�
 - [DOCX を Markdown に変換する際の画像埋め込み方法](/words/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [DOCX を Markdown に変換しながら画像を CDN にアップロード（フル）](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [DOCX を Markdown に変換し、数式を LaTeX でエクスポート](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

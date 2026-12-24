@@ -33,10 +33,6 @@ title: Πώς να αποθηκεύσετε ένα έγγραφο με σκιώ�
 url: /el/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα έγγραφο με ένα σκιώδες ορθογώνιο – Πλήρης οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε ένα έγγραφο** που περιέχει ένα όμορφα σκιώδες ορθογώνιο; Ίσως να δημιουργείτε έναν γεννήτορα αναφορών και χρειάζεστε αυτό το επιπλέον οπτικό αποτέλεσμα—δεν είστε μόνοι. Σε αυτό το σεμινάριο θα περάσουμε από **πώς να προσθέσετε σκιά** σε ένα σχήμα, **πώς να δημιουργήσετε ορθογώνιο**, **πώς να εφαρμόσετε σκιά**, και τελικά **πώς να ορίσετε τη διαφάνεια** πριν πραγματικά **αποθηκεύσουμε το έγγραφο**.
@@ -208,8 +204,3 @@ print(f"Document saved successfully at: {output_file}")
 
 - [Πώς να Αποθηκεύσετε Markdown από Word – Πλήρης Οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [Πώς να Προσθέσετε Σκιά σε C# – Πλήρης Οδηγός Προγραμματισμού](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

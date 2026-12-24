@@ -51,10 +51,6 @@ title: Java에서 사용자 지정 가져오기 옵션으로 마크다운 문서
 url: /ko/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 지정 가져오기 옵션으로 markdown 문서 로드하는 방법
 
 특정 서식을 유지하면서 **markdown 문서를 로드**해야 하는 경우, 이 가이드는 간결하고 프로덕션 수준의 솔루션을 제공합니다. `LoadOptions` 인스턴스를 구성하면 원본 파일에서 밑줄 스타일링 및 기타 기능이 어떻게 가져와지는지 제어할 수 있습니다.
@@ -205,8 +201,3 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 - [Java에서 markdown 밑줄 로드 – 완전한 프로그래밍 가이드](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
 - [Java에서 Markdown 로드 방법 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
 - [Aspose.Words로 Java에서 Markdown 파일 읽고 로드하는 방법](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

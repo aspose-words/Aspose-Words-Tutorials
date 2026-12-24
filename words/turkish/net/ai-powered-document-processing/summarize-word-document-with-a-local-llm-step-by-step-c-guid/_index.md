@@ -24,10 +24,6 @@ title: Yerel LLM ile Word Belgesini Özetle – Adım Adım C# Rehberi
 url: /tr/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yerel LLM ile Word Belgesini Özetle – Tam C# Öğreticisi
 
 Hiç **word belgesini otomatik olarak özetle**meniz gerekti ama kuruluşunuz verileri buluta göndermeyi reddetti mi? Tek başınıza değilsiniz. Düzenlenmiş birçok ortamda, tek güvenli yol **LLM'yi yerel olarak çalıştırmak** ve işi sunucu içinde halletmektir. Bu öğretici, **yerel llm'ye bağlanmayı**, bir Word dosyasını Aspose.Words ile beslemeyi ve **belge özetini** birkaç C# satırıyla nasıl oluşturacağınızı tam olarak gösterir.
@@ -221,8 +217,3 @@ Artık **yerel llm'ye bağlanarak**, Aspose.Words AI API'sini kullanarak **wor
 Sonraki adımlar? `Summarize` çağrısını `ExtractKeyPhrases` ya da `TranslateDocument` ile değiştirin—her ikisi de `DocumentAI` içinde mevcut. Ayrıca farklı LLM'lerle (ör. `phi‑3`, `gemma‑2b`) deney yaparak kalite ve gecikmeyi karşılaştırabilirsiniz. Yükleme, bağlanma, çağırma ve tüketme deseni aynı kalır.
 
 Kodlamaktan keyif alın, deneyimlerinizi paylaşın ya da yorumlarda takip soruları sorun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

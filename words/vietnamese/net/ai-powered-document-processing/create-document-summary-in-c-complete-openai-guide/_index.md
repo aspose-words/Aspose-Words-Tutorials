@@ -60,10 +60,6 @@ title: Tạo Tóm tắt Tài liệu trong C# – Hướng dẫn Toàn diện v�
 url: /vi/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tóm Tắt Tài Liệu trong C# – Hướng Dẫn Toàn Diện OpenAI
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo tóm tắt tài liệu** từ một tệp Word khổng lồ mà không phải làm việc suốt đêm? Bạn không phải là người duy nhất. Dù bạn cần một bản tóm tắt nhanh cho khách hàng hay một bản tóm tắt tự động cho quy trình báo cáo, việc chuyển đổi một `.docx` thành một đoạn văn bản ngắn gọn là một vấn đề phổ biến.
@@ -306,8 +302,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu Tài Liệu dưới dạng TXT – Hướng Dẫn C# Toàn Diện để Chuyển DOCX sang Văn Bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Lưu Tài Liệu dưới dạng Txt – Xuất Công Thức Toán Word sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Tạo Tài Liệu Word Mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

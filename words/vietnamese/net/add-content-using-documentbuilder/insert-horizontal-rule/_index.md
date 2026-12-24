@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Thước Ngang Vào Tài Liệu Word
 
 ## Giới thiệu
@@ -134,14 +128,3 @@ Các [Tài liệu Aspose.Words](https://reference.aspose.com/words/net/) là nơ
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn hỗ trợ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

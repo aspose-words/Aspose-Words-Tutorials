@@ -37,10 +37,6 @@ title: Buat Ringkasan AI di C# – panduan langkah demi langkah
 url: /id/net/ai-powered-document-processing/create-ai-summary-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Ringkasan AI dalam C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **membuat ringkasan AI** dari file Word yang besar, tutorial ini menunjukkan secara tepat cara melakukannya dengan C# dan GroupDocs AI SDK. Anda akan belajar cara **menyimpulkan konten dokumen Word**, **menetapkan kunci API OpenAI**, dan **mengotomatisasi ringkasan dokumen** untuk alur kerja yang dapat diulang.
@@ -255,8 +251,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

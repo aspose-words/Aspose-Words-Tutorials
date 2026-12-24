@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesi Yapısını PDF Belgesine Aktar
 
 ## giriiş
@@ -93,14 +87,3 @@ Kesinlikle! Bu süreci geliştirme ortamınızdaki betikleri ve toplu işlemleri
 
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Yardım isteyebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

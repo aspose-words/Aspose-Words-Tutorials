@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nadpis Setextu
 
 ## Zavedení
@@ -150,14 +144,3 @@ Aspose nabízí [bezplatná zkušební verze](https://releases.aspose.com/) kter
 
 ### Kde mohu získat podporu pro Aspose.Words pro .NET?
 Podporu od komunity Aspose můžete získat na jejich [fórum podpory](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить текстовый водяной знак в документ Word с помощью Aspose.Words
 Добавление текстового водяного знака в документ Word — простой процесс с использованием Aspose.Words для .NET. В этом руководстве показано, как применить настраиваемый текстовый водяной знак к документу. Благодаря таким функциям, как семейство шрифтов, размер, цвет, макет и управление прозрачностью, вы можете настроить водяной знак в соответствии с вашими конкретными потребностями. Будь то брендинг, конфиденциальность или эстетика, Aspose.Words упрощает улучшение ваших документов с помощью профессиональных водяных знаков.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-watermark/add-text-watermark" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 1. Загрузите Aspose.Words для .NET:  
    Получите последнюю версию с сайта [Страница загрузок Aspose](https://releases.aspose.com/words/net/).  
@@ -45,12 +33,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

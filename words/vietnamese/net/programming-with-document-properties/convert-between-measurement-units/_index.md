@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi giữa các đơn vị đo lường
 
 ## Giới thiệu
@@ -108,14 +102,3 @@ Có, bạn có thể tùy chỉnh lề và các thiết lập khác cho các ph�
 
 ### Aspose.Words còn cung cấp những tính năng nào khác?
 Aspose.Words hỗ trợ nhiều tính năng bao gồm chuyển đổi tài liệu, trộn thư và các tùy chọn định dạng mở rộng. Kiểm tra [tài liệu](https://reference.aspose.com/words/net/) để biết thêm chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

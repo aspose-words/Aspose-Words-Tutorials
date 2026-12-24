@@ -55,10 +55,6 @@ title: كيفية حفظ Word كـ PDF وجعله قابلاً للوصول با
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف Word كـ PDF وجعله قابلاً للوصول باستخدام Aspose
 
 إذا كنت بحاجة إلى **حفظ Word كـ PDF** مع ضمان أن الملف الناتج يعمل مع قارئات الشاشة، فأنت في المكان الصحيح. في هذا الدرس سنقوم بتحويل ملف DOCX إلى PDF، ووضع وسوم على الأشكال العائمة لجعلها قابلة للوصول، وإنتاج PDF يتوافق مع معيار WCAG 2.1 AA. ستشاهد أيضًا لماذا يعتبر العلم `setExportFloatingShapesAsInlineTag(true)` الإعداد الأساسي للحصول على نتيجة قابلة للوصول.
@@ -215,9 +211,3 @@ public class PdfShapeTagging {
 - [تحويل Word إلى PDF باستخدام Aspose.Words for Java API تحويل المستندات](/words/java/document-converting/)
 - [تحويل DOCX إلى PDF في Java باستخدام Aspose.Words – باستخدام تحويل المستندات](/words/java/document-converting/using-document-converting/)
 - [إضافة علامة مائية إلى مستندات DOCX باستخدام Aspose.Words for Java – التحويل والتصدير](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

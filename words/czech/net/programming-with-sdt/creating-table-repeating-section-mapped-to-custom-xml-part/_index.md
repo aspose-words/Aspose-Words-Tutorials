@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření opakující se sekce tabulky namapované na vlastní část XML
 
 ## Zavedení
@@ -128,14 +122,3 @@ Ano, vlastní XML část můžete strukturovat s libovolnými datovými typy a p
 
 ### Jak přidám další řádky do opakující se sekce?
 Opakující se sekce automaticky replikuje strukturu řádků pro každou položku v mapované cestě XML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

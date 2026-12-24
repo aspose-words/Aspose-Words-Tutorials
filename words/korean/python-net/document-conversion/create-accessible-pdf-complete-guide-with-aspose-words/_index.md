@@ -28,10 +28,6 @@ title: 접근성 있는 PDF 만들기 – Aspose.Words 완전 가이드
 url: /ko/python/document-conversion/create-accessible-pdf-complete-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 접근성 PDF 만들기 – Aspose.Words 완전 가이드
 
 PDF 파일을 **접근성 있게 만들**어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 PDF가 접근성 검사를 통과해야 할 때 같은 장벽에 부딪힙니다. 다행히 Aspose.Words for Python을 사용하면 **몇 줄만으로 PDF를 접근성 있게** 만들 수 있고, **pdf/ua** 준수를 올바르게 설정하는 방법도 배울 수 있습니다.
@@ -184,8 +180,3 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 - [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
